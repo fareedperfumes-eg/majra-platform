@@ -22,6 +22,8 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 const themeInit = `(function(){try{var t=localStorage.getItem("majra:theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -29,6 +31,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
+        <link rel="icon" href={`${basePath}/icon.svg`} type="image/svg+xml" />
+        <link rel="icon" href={`${basePath}/icon-192.png`} sizes="192x192" type="image/png" />
+        <link rel="apple-touch-icon" href={`${basePath}/apple-touch-icon.png`} />
+        <meta property="og:image" content={`https://fareedperfumes-eg.github.io${basePath}/og.png`} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
       </head>
       <body>
         <a

@@ -1,0 +1,79 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { readTopic, stripTags, topicIds } from "@/lib/topics";
+
+export function generateStaticParams() {
+  return topicIds().map((id) => ({ id }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const { id } = await params;
+  const t = readTopic(id);
+  return { title: t?.title?.ar ?? "موضوع", description: t?.summary?.ar?.slice(0, 150) ?? "" };
+}
+
+export default async function TopicPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const t = readTopic(id);
+  if (!t) return <p className="text-sm text-muted">الموضوع مش موجود.</p>;
+  return (
+    <article className="space-y-6">
+      <header>
+        <p className="eyebrow">موضوع · <span className="font-mono" dir="ltr">{t.track}</span></p>
+        <h1 className="section-title mt-1">{t.title?.ar ?? id}</h1>
+        {t.summary?.ar ? <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">{t.summary.ar}</p> : null}
+      </header>
+
+      {(t.levels ?? []).map((lv) => (
+        <section key={lv.n} className="card p-5">
+          <div className="flex items-center gap-2">
+            <span className="num rounded-lg bg-majra-navy px-2 py-0.5 font-mono text-[11px] font-bold text-majra-aqua">
+              {lv.n}
+            </span>
+            <p className="text-[11px] text-muted">{lv.kind}</p>
+          </div>
+          {lv.goal?.ar ? <p className="mt-2 text-[13px] font-semibold leading-7 text-ink">{stripTags(lv.goal.ar)}</p> : null}
+          {lv.lesson?.intro?.ar ? <p className="mt-2 text-[12px] leading-8 text-muted">{stripTags(lv.lesson.intro.ar)}</p> : null}
+          {(lv.lesson?.blocks ?? []).map((b, i) => (
+            <div key={i} className="mt-3">
+              {b.t === "h" && b.ar ? <h2 className="font-display text-[15px] font-bold text-ink">{stripTags(b.ar)}</h2> : null}
+              {b.t !== "h" && b.ar ? <p className="text-[12px] leading-8 text-muted">{stripTags(b.ar)}</p> : null}
+              {b.items?.length ? (
+                <ul className="mt-1 space-y-1">
+                  {b.items.map((it, j) => (
+                    <li key={j} className="flex gap-2 text-[12px] leading-7 text-ink">
+                      <span aria-hidden className="mt-2 h-1 w-1 shrink-0 rounded-full bg-majra-turquoise" />
+                      <span>{stripTags(it.ar ?? "")}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+            </div>
+          ))}
+        </section>
+      ))}
+
+      {(t.bank ?? []).length ? (
+        <section className="card overflow-hidden">
+          <div className="border-b border-line bg-surface-2 px-4 py-3">
+            <h2 className="font-display text-lg font-bold text-ink">أسئلة الموضوع</h2>
+            <p className="text-[11px] text-muted">{t.bank?.length} سؤالًا بنص إجابته</p>
+          </div>
+          <ol className="divide-y divide-line/70">
+            {(t.bank ?? []).map((q, i) => (
+              <li key={i} className="px-4 py-3">
+                <p className="text-[13px] font-semibold leading-7 text-ink">{stripTags(q.q?.ar ?? "")}</p>
+                <p className="mt-1 text-[12px] leading-7 text-muted">{stripTags(q.a?.ar ?? "")}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
+
+      <div className="flex flex-wrap gap-3">
+        <Link href="/topics/" className="btn btn-ghost">كل الموضوعات</Link>
+        <Link href="/exam/" className="btn-primary">اختبر نفسك</Link>
+      </div>
+    </article>
+  );
+}

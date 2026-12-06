@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { sources } from "@/data/sources";
+import { volumes } from "@/data/volumes";
 import { lessons } from "@/data/lessons";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import { ACCESS_LABEL, STATUS_HINT, STATUS_LABEL, TIER_LABEL, type ContentStatus } from "@/lib/types";
@@ -24,6 +25,42 @@ export default function LibraryPage() {
           «جزئي». مفيش عنوان أو سنة بتتخترع.
         </p>
       </header>
+
+      <section className="card overflow-hidden">
+        <div className="border-b border-line bg-surface-2 px-4 py-3">
+          <h2 className="font-display text-lg font-bold text-ink">مجلدات مَجْرَى</h2>
+          <p className="text-[11px] text-muted">
+            {volumes.length} مجلدًا · كتبنا اللي بنكتبها، مش المراجع الخارجية · قائمة الفصول
+            تُفرَّغ من الفهرس عند وصول الملف، وما بيتكتبش غير اللي موجود
+          </p>
+        </div>
+        <ul className="divide-y divide-line/70">
+          {volumes.map((v) => (
+            <li key={v.id} className="flex flex-wrap items-start gap-3 px-4 py-3">
+              <span
+                className="num mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-line bg-surface-2 font-mono text-[11px] font-bold text-accent-strong"
+                dir="ltr"
+              >
+                {v.n}
+              </span>
+              <div className="min-w-[240px] flex-1">
+                <p className="text-[13px] font-semibold text-ink">{v.title.ar}</p>
+                <p className="text-[11px] text-muted">
+                  {v.series.ar} · {(v.of ?? 0) > 1 ? `المجلد ${v.n} من ${v.of}` : "مجلد مستقل"}
+                  {v.pages ? ` · ${v.pages} صفحة` : ""} · مسار{" "}
+                  <span className="font-mono" dir="ltr">
+                    {v.track}
+                  </span>
+                </p>
+                <p className="mt-1 text-[11px] leading-6 text-muted">{v.summary.ar}</p>
+              </div>
+              <span className="chip shrink-0">
+                {v.status === "progress" ? "قيد الإنتاج" : v.status}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {statuses.map((status) => {
