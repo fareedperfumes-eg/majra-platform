@@ -4562,21 +4562,84 @@
   {
    "page": "10",
    "v": "⁦20.2⁩",
-   "crop": "/downloads/rn-s1-crops/16-09-p10-e9-1.png",
+   "crop": "/downloads/rn-s1-crops//downloads/rn-s1-crops/16-09-p10-e9-1.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
   },
   {
    "page": "10",
    "v": "⁦0.7⁩",
-   "crop": "/downloads/rn-s1-crops/16-09-p10-e9-1.png",
+   "crop": "/downloads/rn-s1-crops//downloads/rn-s1-crops/16-09-p10-e9-1.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
   },
   {
    "page": "10",
    "v": "⁦1⁩",
-   "crop": "/downloads/rn-s1-crops/16-09-p10-e9-1.png",
+   "crop": "/downloads/rn-s1-crops//downloads/rn-s1-crops/16-09-p10-e9-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "14",
+   "v": "⁦0.0216⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p14-e9-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "18",
+   "v": "⁦0.000293⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p18-e9-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "18",
+   "v": "⁦0.058⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p18-e9-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "19",
+   "v": "⁦2.65⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "19",
+   "v": "⁦9.81⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "17",
+   "v": "⁦100⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p17-e9-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "19",
+   "v": "⁦22.1⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "19",
+   "v": "⁦0.32⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "19",
+   "v": "⁦0.0014⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
   }
