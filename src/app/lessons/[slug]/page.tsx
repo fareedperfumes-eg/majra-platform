@@ -62,7 +62,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
           ))}
           {section.table ? (
             <figure className="mt-3 overflow-x-auto rounded-md border border-line bg-surface">
-              <table className="w-full border-collapse text-[12px]">
+              <table className="mob-cards w-full border-collapse text-[12px]" data-mobile="cards">
                 <thead>
                   <tr className="bg-surface-2">
                     {section.table.head.map((cell) => (
@@ -81,13 +81,15 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
                       {row.map((cell, i) => (
                         <td
                           key={`${row[0]}-${i}`}
+                          data-label={section.table!.head[i]}
                           className={
-                            i === 0
+                            (i === 0
                               ? "border-b border-line px-3 py-2 text-start font-semibold text-ink"
-                              : "num border-b border-line px-3 py-2 text-start text-muted"
+                              : "num border-b border-line px-3 py-2 text-start text-muted") +
+                            (/^\s*[\(（].*[\)）]\s*$/.test(cell) ? " mob-nowrap" : "")
                           }
                         >
-                          {iso(cell)}
+                          <span className="mob-val">{iso(cell)}</span>
                         </td>
                       ))}
                     </tr>

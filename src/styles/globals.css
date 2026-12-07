@@ -122,6 +122,23 @@
     content: attr(data-label); flex: 0 0 auto; white-space: nowrap; font-size: 13px; font-weight: 700; color: var(--muted, #64748b);
   }
   table[data-mobile="cards"] td > p { font-size: 14px; }
+
+  /* جداول الأقسام: العمود الأول عنوان الكارت، والباقي تسمية على يمين وقيمة على شمال */
+  table.mob-cards tr { padding: 12px 14px; }
+  table.mob-cards td {
+    display: grid; grid-template-columns: minmax(5rem, 30%) 1fr; align-items: start;
+    gap: 10px; padding: 4px 0; text-align: start; white-space: normal;
+  }
+  table.mob-cards td::before { white-space: normal; font-size: 12.5px; }
+  table.mob-cards td > .mob-val { display: block; min-width: 0; }
+  /* قيمة بين قوسين زي (11.047 رطل/جالون) ما تتكسرش على سطرين */
+  table.mob-cards td.mob-nowrap > .mob-val { white-space: nowrap; }
+  table.mob-cards td:first-child {
+    display: block; padding: 0 0 7px; margin-bottom: 7px;
+    border-bottom: 1px solid var(--line, #e2e8f0);
+    font-size: 15px; font-weight: 700; color: var(--ink); line-height: 1.75;
+  }
+  table.mob-cards td:first-child::before { content: none; }
 }
 
 /* ── قارئ البطاقات ─────────────────────────────────────────────── */
