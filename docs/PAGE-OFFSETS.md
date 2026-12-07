@@ -271,33 +271,37 @@
 
 **ملاحظة على 49 (مصحّحة بعد قراءة الفوتر):** ميتاداتا الملف عنوانها «HEC-RAS Technical Reference Manual»، بينما **الفوتر المطبوع على الصفحة نفسها** بيقول «HEC-RAS Hydraulic Reference Manual– 60»، واسم اللينك الرسمي برضه Hydraulic. يعني الشاهد الورقي (الفوتر) مع اللينك، ضد ميتاداتا الملف. البطاقة بتسجّل العنوان من الفوتر، وميتاداتا الملف تتذكر كملاحظة.
 
-## سلسلة 03 — الهيدروليكا والقنوات المفتوحة (oc-s1)
+## سلسلة 11 — الري الحقلي والري الحديث (fi-s1)
 
-**قاعدة السلسلة:** كل صف بذكر اسم الملف وحجمه بالبايت وعدد صفحاته، والفرق مقيس بالعين من **الفوتر المطبوع** على صفحتين مختلفتين، وصورة الكروب هي الدليل.
+نفس القاعدة: الفرق بيتقاس لكل فصل، والعمود `confidence` بيقول الشاهد. كل الصفوف دي اتقاست بالعين على الصفحة نفسها (الفوتَر المطبوع)، مش من الفهرس.
 
-| المصدر | الفرق | مثال التحقق (PDF = المطبوع) | الملف | البايت | الصفحات | صورة الدليل |
-| --- | --- | --- | --- | --- | --- | --- |
-| 49 HEC-RAS Hydraulic Reference Manual 6.6 | صفر | PDF 24 = ص24 (الفوتر: HEC-RAS Hydraulic Reference Manual– 24) · PDF 31 = ص31 · PDF 133 = ص133 | `hec-ras-ref-v66.pdf` | 24,462,936 | 482 | `/downloads/page-crops/oc-s1/RAS66-p24.png` · `RAS66-p31.png` · `RAS66-p133.png` |
-| FAO Training manual no. 7 «CANALS» | PDF = المطبوع + 11 | PDF 30 = ص19 (الفوتر: 19 · Canals) · PDF 45 = ص34 (الفوتر: 34 · Maintenance and repair works) | `fao-ai585e.pdf` | 7,838,432 | 91 | `/downloads/page-crops/oc-s1/FAO-CANALS-p30.png` · `FAO-CANALS-p45.png` |
+| المصدر | الفصل | الفرق | مثال التحقق | confidence |
+| --- | --- | --- | --- | --- |
+| 88 FAO Irrigation Manual — Module 1 (المجلد الأول في المكتبة) | الفصل 3 «Criteria for the selection of an irrigation system» | PDF = المطبوع + 14 | ص24 = PDF 38 · ص25 = PDF 39 · ص26 = PDF 40 · ص27 = PDF 41 — الملف: `88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص).pdf` · 1,139,667 بايت · 72 صفحة | eye |
+| 92 FAO Irrigation Manual — Module 4 | الفصل 9 «Irrigation Scheduling» | PDF = المطبوع + 10 | ص95 = PDF 105 · ص98 = PDF 108 · ص99 = PDF 109 · ص102 = PDF 112 · ص103 = PDF 113 · ص110 = PDF 120 · ص111 = PDF 121 — الملف: `92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf` · 1,386,411 بايت · 132 صفحة | eye |
+| 89 FAO Irrigation Manual — Module 7 | الفصلان 1 و2 | PDF = المطبوع + 18 | ص1 = PDF 19 · ص4 = PDF 22 · ص5 = PDF 23 · ص7 = PDF 25 · ص9 = PDF 27 · ص15 = PDF 33 · ص17 = PDF 35 · ص18 = PDF 36 — الملف: `89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf` · 2,757,175 بايت · 168 صفحة | eye |
+| 90 FAO Irrigation Manual — Module 8 | الفصلان 2 و3 | PDF = المطبوع + 12 | ص5 = PDF 17 · ص7 = PDF 19 · ص8 = PDF 20 · ص9 = PDF 21 · ص12 = PDF 24 — الملف: `90 FAO Irrigation Manual - المجلد الثالث - الوحدة 8 (92 ص).pdf` · 1,919,963 بايت · 92 صفحة | eye |
+| 94 FAO Irrigation Manual — Module 9 | الفصل 2 «Preliminary design steps» | PDF = المطبوع + 14 | ص4 = PDF 18 · ص5 = PDF 19 · ص6 = PDF 20 · ص7 = PDF 21 · ص8 = PDF 22 — الملف: `94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص).pdf` · 1,050,104 بايت · 96 صفحة | eye |
 
-**ملاحظة على 49:** الميتاداتا الداخلية للملف عنوانها «HEC-RAS Technical Reference Manual»، بينما الفوتر المطبوع على كل صفحة واللينك الرسمي بيقولوا «Hydraulic Reference Manual». الشاهد الورقي هو الفوتر، والعنوان في كل صفوف السلسلة بيتكتب من الفوتر.
+**ملاحظة على 94:** الفوتَر في الملف ده مش بيتقرا من استخراج النص (حروفه متكسّرة: `%'` · `&` · `NEE`)، فالإزاحة اتقاست بالعين على الصورة المرندرة، مش من `pdftotext`.
 
-**مصدر اترفض للسلسلة دي:** 111 HEC-23 Vol 1 (`hec23-vol1.pdf` — 23,741,397 بايت — 255 صفحة). الـTOC كامل عن تدابير مقاومة النحر عند الكباري وعدم استقرار المجرى (Plan of Action ومصفوفة التدابير)، مفيش باب عن تشغيل القنوات وإعادة تأهيلها. اترفض لوحدة 03-20 قبل أي كتابة.
+**ملاحظة على 91:** اسم الملف في المكتبة «المجلد الخامس»، لكن الصفحة الداخلية والفوتَر بيقولوا `Module 10 — Irrigation Equipment for Pressurized Systems`. أي اقتباس منه يتكتب Module 10.
+| 89 FAO Irrigation Manual — Module 7 | الفصل 5 «Design of canals and pipelines» | PDF = المطبوع + 18 | ص37 = PDF 55 · ص39 = PDF 57 · ص40 = PDF 58 · ص49 = PDF 67 · ص51 = PDF 69 — الملف: `89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf` · 2,757,175 بايت · 168 صفحة | eye |
+| 89 FAO Irrigation Manual — Module 7 | الفصل 10 «Operation and maintenance of surface irrigation systems» | PDF = المطبوع + 18 | ص143 = PDF 161 · ص145 = PDF 163 · ص147 = PDF 165 · ص148 = PDF 166 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
+| 91 FAO Irrigation Manual — Module 10 | الفصلان 3 و4 «Pressure pipe systems» و«Water delivery devices» | PDF = المطبوع + 14 | ص8 = PDF 22 · ص13 = PDF 27 · ص24 = PDF 38 · ص26 = PDF 40 · ص33 = PDF 47 · ص34 = PDF 48 — الملف: `91 FAO Irrigation Manual - المجلد الخامس - معدات الأنظمة المضغوطة (82 ص).pdf` · 1,737,119 بايت · 82 صفحة | eye |
+| 91 FAO Irrigation Manual — Module 10 | الفصلان 5 و6 «Pressure and water flow control» و«Speciality items» | PDF = المطبوع + 14 | ص54 = PDF 68 · ص55 = PDF 69 · ص59 = PDF 73 · ص60 = PDF 74 — نفس الملف · 1,737,119 بايت · 82 صفحة | eye |
 
-**حالة الحلقات القديمة (e1–e8):** ٧٢ صف رقم، كلهم بلا صفحة مطبوعة وبلا صورة كروب، والمصدر مكتوب باسم الفصل بس. كل حلقة ٦ مشاهد و٧ دقايق. القرار: تتكتب من جديد على مصدر مطبوع لاحقًا، مش تتصلح صفوفها.
+**ملاحظة على إزاحة 91:** اتأكدت على ست صفحات من فصلين مختلفين (3 و4) وصفحتين من الفصل 6، والفرق ثابت +14 في كلهم. الفوتَر مكتوب بصيغتين: `Module 10 – 24` و`54 – Module 10`، والاتنين بنفس الرقم المطبوع.
+| 89 FAO Irrigation Manual — Module 7 | الفصل 5 §5.2 «Design of pipelines» | PDF = المطبوع + 18 | ص59 = PDF 77 · ص60 = PDF 78 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
+| 92 FAO Irrigation Manual — Module 4 | الفصل 9 §9.1.2 «The use of tensiometers» | PDF = المطبوع + 10 | ص98 = PDF 108 · ص99 = PDF 109 · ص100 = PDF 110 · ص101 = PDF 111 — الملف: `92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf` · 1,386,411 بايت · 132 صفحة | eye |
+| 89 FAO Irrigation Manual — Module 7 | الفصل 9 «Bill of quantities» | PDF = المطبوع + 18 | ص133 = PDF 151 · ص134 = PDF 152 · ص135 = PDF 153 · ص136 = PDF 154 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
+| 88 FAO Irrigation Manual — Module 1 | الفصل 6 §6.8 «Economic and financial analysis» | PDF = المطبوع + 14 | ص55 = PDF 69 · ص56 = PDF 70 — الملف: `88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص).pdf` · 1,139,667 بايت · 72 صفحة | eye |
 
-**المصدر 79 — HEC-20 (ترقيم فصلي، إزاحة لكل فصل):** `79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012)-ee6e4fc2.pdf` — 10,778,351 بايت — 328 صفحة. الصفحة مطبوعة بصيغة «الفصل-الصفحة»، وممنوع تتحول لرقم متصل.
+| 243 USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices» — 6th Edition, Revised December 2018 | الفصل «Soil Moisture-Based Control Product Features and Comparison Criteria» | PDF = المطبوع + 10 | ص99 = PDF 109 · ص102 = PDF 112 · ص103 = PDF 113 — الملف: `243-USBR-Weather-and-Soil-Moisture-Based-Landscape-Irrigation-Scheduling-Devices-6thEd-Dec2018-f4dc01b6.pdf` · 5,596,300 بايت · 150 صفحة | eye |
 
-| الفصل | الفرق | مثال التحقق | صورة الدليل |
-| --- | --- | --- | --- |
-| 1 | PDF = المطبوع + 44 | PDF 45 = 1-1 · PDF 48 = 1-4 | — |
-| 2 | PDF = المطبوع + 52 | PDF 53 = 2-1 · PDF 73 = 2-21 | — |
-| 3 | PDF = المطبوع + 80 | PDF 81 = 3-1 · PDF 93 = 3-13 | — |
-| 4 | PDF = المطبوع + 104 | PDF 105 = 4-1 · PDF 125 = 4-21 | — |
-| 5 | PDF = المطبوع + 128 | PDF 129 = 5-1 · PDF 149 = 5-21 | — |
-| 6 | PDF = المطبوع + 170 | PDF 204 = 6-34 · PDF 206 = 6-36 | `/downloads/page-crops/oc-s1/HEC20-p204.png` · `HEC20-p206.png` |
-| 7 | يبدأ PDF 217 | — | — |
-| 8 | يبدأ PDF 229 | — | — |
-| 9 | يبدأ PDF 245 | — | — |
+**ملاحظة على 243:** التقرير فيه جداول أسعار تجزئة مقترحة وقت إصداره — **ممنوع تتحول لسعر حالي أو تدخل أي حساب**. الحلقة بتذكرها كنص بس، ومفيش رقم سعر في أي صف.
+| 159 FAO IDP 29 «Water quality for agriculture» (Ayers & Westcot) — كود المكتبة 159 | الفصل 1 «Water quality for irrigation» والجدول 1 | PDF = المطبوع + 14 | ص3 = PDF 17 · ص8 = PDF 22 · ص9 = PDF 23 — الملف: `idp29.pdf` (fao.org/3/t0234e/t0234e.pdf) · 1,996,794 بايت · 192 صفحة | eye |
+| 158 USDA NRCS NEH Part 630 Hydrology — Chapter 10 «Estimation of Direct Runoff from Storm Rainfall» (210-VI-NEH, July 2004) | الفصل 10 — ترقيم `10–n` | PDF = المطبوع + 6 | ص10–3 = PDF 9 · ص10–4 = PDF 10 · ص10–6 = PDF 12 · ص10–13 = PDF 19 · ص10–19 = PDF 25 · ص10–22 = PDF 28 — الملف: `158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff-f6a4a553.pdf` · 312,507 بايت · 79 صفحة | eye |
+| 158 USDA NRCS NEH Part 630 — Appendix 10A «Rainfall-Runoff Tables for Selected Runoff» | الملحق 10A — ترقيم `10A–n` | **PDF = المطبوع + 28** | ص10A–1 = PDF 29 · ص10A–4 = PDF 32 · ص10A–12 = PDF 40 — نفس الملف · 312,507 بايت · 79 صفحة | eye |
 
-**مصيدة في 79 لازم تتكتب صريح:** صفحة 1-2 المطبوعة من غير رقم — الـPDF 46 وفوتره مكتوب فيه «Inspection & Maintenance» بدل الرقم. أي إسناد على 1-2 يتكتب «PDF 46» صريح، لأن أي عدّ آلي هيزحّ ويطلع على صفحة تانية.
+**تحذير على 158:** الملف ده **ترقيمين جوه ملف واحد**. جسم الفصل 10 إزاحته **+6**، والملحق 10A إزاحته **+28**. أي كروب من جداول الملحق محسوب بـ+6 هيطلع صفحة غلط بـ22 صفحة. لازم كل صف يقول هو من جسم الفصل ولا من الملحق، ويكتب الترقيم اللي على الصفحة (`10–n` أو `10A–n`).
