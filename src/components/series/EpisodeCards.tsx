@@ -225,9 +225,7 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
           السابق
         </button>
         {last ? (
-          <button type="button" className="cards-nav" onClick={first}>
-            رجوع للأول
-          </button>
+          <span className="text-[11px] text-muted">آخر بطاقة</span>
         ) : (
           <button type="button" className="cards-nav" onClick={() => go(1)}>
             التالي
