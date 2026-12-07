@@ -19,8 +19,8 @@
  ],
  "material": [
   {
-   "n": 29,
-   "title": "FAO IDP 29 «Water quality for agriculture»: الفصل 1 والجدول 1 — درجات تقييد الاستخدام للملوحة والارتشاح والسمّية (ص3–8)",
+   "n": 159,
+   "title": "FAO IDP 29 «Water quality for agriculture»: الفصل 1 والجدول 1 — درجات تقييد الاستخدام للملوحة والارتشاح والسمّية (ص3–8) — كود المكتبة 159",
    "topic": ""
   }
  ],
@@ -136,6 +136,10 @@
    "ar": "الجدول مبني على افتراضات: تربة من رملية لوامية لطينية لوامية بصرف داخلي كويس، ومناخ شبه جاف لجاف بمطر قليل، ومفيش مية أرضية ضحلة في حدود مترين. لو ظروفك مختلفة، الجدول نقطة بداية مش حكم نهائي."
   },
   {
+   "t": "p",
+   "ar": "حدود الدرس: المصدر هو تقرير FAO عن جودة مياه الري للزراعة، وكوده مكتوب في بطاقة المصدر فوق. والنسخة اللي عندنا مسح صور بالكامل، فكل رقم في الحلقة دي اتقرا بالعين من الصفحة المطبوعة، ومفيش رقم اتاخد من نص مستخرج."
+  },
+  {
    "t": "h",
    "ar": "اللي الحلقة دي ما بتحلوش"
   },
@@ -168,7 +172,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "3.0",
@@ -176,7 +180,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "450",
@@ -184,7 +188,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "2000",
@@ -192,7 +196,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "0.2",
@@ -200,7 +204,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "1.2",
@@ -208,7 +212,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "0.3",
@@ -216,7 +220,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "1.9",
@@ -224,7 +228,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "0.5",
@@ -232,7 +236,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "6",
@@ -240,7 +244,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "12",
@@ -248,7 +252,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "9",
@@ -256,7 +260,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "4",
@@ -264,7 +268,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "10",
@@ -272,7 +276,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "5",
@@ -280,7 +284,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "30",
@@ -288,7 +292,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "1.5",
@@ -296,7 +300,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "8.5",
@@ -304,7 +308,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "6.5",
@@ -312,7 +316,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "8.4",
@@ -320,7 +324,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "25",
@@ -328,7 +332,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "2",
@@ -336,7 +340,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، افتراضات الجدول — ص9",
    "crop": "/downloads/ir-s1-crops/11-11-p9-e11-023.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "0",
@@ -344,7 +348,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   },
   {
    "v": "3",
@@ -352,7 +356,7 @@
    "src": "FAO Irrigation and Drainage Paper 29 «Water quality for agriculture» (Ayers & Westcot) — 1، الجدول 1 — ص8",
    "crop": "/downloads/ir-s1-crops/11-11-p8-e11-022.png",
    "crop_kind": "page",
-   "source_id": "SRC/FAO-IDP29"
+   "source_id": "SRC/159"
   }
  ],
  "rules": [

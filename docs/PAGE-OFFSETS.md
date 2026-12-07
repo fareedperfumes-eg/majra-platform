@@ -300,3 +300,4 @@
 | 243 USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices» — 6th Edition, Revised December 2018 | الفصل «Soil Moisture-Based Control Product Features and Comparison Criteria» | PDF = المطبوع + 10 | ص99 = PDF 109 · ص102 = PDF 112 · ص103 = PDF 113 — الملف: `243-USBR-Weather-and-Soil-Moisture-Based-Landscape-Irrigation-Scheduling-Devices-6thEd-Dec2018-f4dc01b6.pdf` · 5,596,300 بايت · 150 صفحة | eye |
 
 **ملاحظة على 243:** التقرير فيه جداول أسعار تجزئة مقترحة وقت إصداره — **ممنوع تتحول لسعر حالي أو تدخل أي حساب**. الحلقة بتذكرها كنص بس، ومفيش رقم سعر في أي صف.
+| 159 FAO IDP 29 «Water quality for agriculture» (Ayers & Westcot) — كود المكتبة 159 | الفصل 1 «Water quality for irrigation» والجدول 1 | PDF = المطبوع + 14 | ص3 = PDF 17 · ص8 = PDF 22 · ص9 = PDF 23 — الملف: `idp29.pdf` (fao.org/3/t0234e/t0234e.pdf) · 1,996,794 بايت · 192 صفحة | eye |
