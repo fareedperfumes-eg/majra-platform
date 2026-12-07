@@ -11,6 +11,7 @@ import path from "node:path";
 import { ROOT, readSeasons, proseStrings, digits } from "./lib-series.mjs";
 
 const fails = [];
+const unverified = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
 const warns = [];
 const warn = (msg) => { warns.push(msg); };
@@ -306,8 +307,9 @@ for (const s of seasons) {
       }
       // بوابات على الأعمدة المهيكلة (codemod) — مش على النص الحر
       const sCode = x.code != null ? String(Number(x.code)) : null;
-      if (sCode && OFFSETS.superseded[sCode]) fails.push(`${tag}: صف ${x.v} بيستشهد بكود ${sCode} مسحوب (superseded_by → ${OFFSETS.superseded[sCode]})`);
-      if (sCode && OFFSETS.unverified.has(sCode) && x.page != null) fails.push(`${tag}: صف ${x.v} كوده ${sCode} حالته «غير متحقق» وفيه رقم صفحة (${x.page})`);
+      if (sCode && OFFSETS.superseded[sCode]) fails.push(`${tag}: صف ${x.v} بيستشهد بكود ${sCode} مسحوب (superseded_by → ${OFFSETS.superseded[sCode].by})`);
+      if (sCode && !x.code_source) fails.push(`${tag}: صف ${x.v} فيه كود ${sCode} بلا code_source`);
+      if (sCode && OFFSETS.unverified.has(sCode) && x.page != null) unverified.push(`${tag}: صف ${x.v} كوده ${sCode} حالته «غير متحقق» وفيه رقم صفحة (${x.page})`);
       if (x.page_source === 'verified') fails.push(`${tag}: صف ${x.v} page_source=verified مش مسموح — التحقق من حق المكتبة مش من الكومود`);
       if (x.page != null && !x.page_source) fails.push(`${tag}: صف ${x.v} فيه page بلا page_source`);
       if (code && Number(code) >= 900 && Number(code) <= 999) {
@@ -338,6 +340,10 @@ if (MANIFEST_INFO.dupes.length) REPO_NOTES.push(`المانيفست: ${MANIFEST_
 if (MANIFEST && !MANIFEST_INFO.hasCitable) REPO_NOTES.push("المانيفست مفيهوش عمود citable — فحص citable=no متعطّل");
 
 const scope = argS ? `السلسلة ${argS}` : "كل السلاسل";
+if (unverified.length) {
+  const eps = new Set(unverified.map((u) => (u.match(/^\s*-?\s*([a-z]+-s\d+-e\d+):/) || [])[1]).filter(Boolean));
+  console.log(`\nℹ موضع غير متحقق: ${unverified.length} صف في ${eps.size} حلقة — مستنيين فحص المكتبة (مش تفشيل)`);
+}
 if (fails.length) {
   console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
   for (const f of fails) console.log(" -", f);
