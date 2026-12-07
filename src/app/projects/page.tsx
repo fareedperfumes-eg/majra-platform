@@ -25,6 +25,18 @@ export default function ProjectsPage() {
     })
     .sort((a, b) => a.trackAr.localeCompare(b.trackAr, "ar") || a.ar.localeCompare(b.ar, "ar"));
 
+  // نص المستوى الثالث متكرر حرفيًا في معظم الموضوعات (زي المصدر)، فبنعرضه بس لما
+  // يكون مميز للموضوع؛ غير كده بنعرض ملخص الموضوع نفسه — مفيش نص مخترع في الحالتين.
+  const freq = new Map<string, number>();
+  for (const r of rows) freq.set(r.caseText, (freq.get(r.caseText) ?? 0) + 1);
+  for (const r of rows) {
+    if ((freq.get(r.caseText) ?? 0) > 3) {
+      const sum = (topics as Topic[]).find((t) => t.id === r.id);
+      const full = readTopic(r.id);
+      r.caseText = stripTags((full?.summary?.ar ?? "") || sum?.en || "").slice(0, 260);
+    }
+  }
+
   return (
     <div className="space-y-6">
       <header>
@@ -35,8 +47,8 @@ export default function ProjectsPage() {
           يُرفض)، ومذكرة مطلوبة. ده الجزء الهندسي الحقيقي — مش تمرين حساب.
         </p>
         <p className="mt-1 text-[11px] text-muted">
-          {ar(rows.length)} حالة قرار من {ar((topics as Topic[]).length)} موضوعًا. كل سطر بيعرض نص
-          الحالة نفسه، والرابط بيوديك على مستواها في الموضوع.
+          {ar(rows.length)} حالة قرار من {ar((topics as Topic[]).length)} موضوعًا. كل سطر بيعرض وصف
+          الحالة، والرابط بيوديك على مستواها في الموضوع.
         </p>
       </header>
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import topics from "@/data/topics-index.json";
 import specialties from "@/data/specialties.json";
+import { ar } from "@/lib/ar";
 import LecturesClient, { type LectureItem } from "@/components/lectures/LecturesClient";
 
 export const metadata: Metadata = {
@@ -30,7 +31,7 @@ export default function LecturesPage() {
         <p className="eyebrow">المحاضرات</p>
         <h1 className="section-title mt-1">كل درس هنا محاضرة</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          {items.length} محاضرة نصية، كل واحدة بمستوياتها ومخططاتها ومعادلاتها وأسئلتها. الفيديو
+          {ar(items.length)} محاضرة نصية، كل واحدة بمستوياتها ومخططاتها ومعادلاتها وأسئلتها. الفيديو
           يحتاج استضافة، والمكان محفوظ له.
         </p>
       </header>
