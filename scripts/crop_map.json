@@ -3343,5 +3343,42 @@
    "crop_kind": "page",
    "source_id": "SRC/NAVEDTRA-14337"
   }
+ ],
+ "fd-s1-e20": [
+  {
+   "page": "age-crops/00-21",
+   "v": "⁦9⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-21-p1.3-e20-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION"
+  },
+  {
+   "page": "age-crops/00-21",
+   "v": "⁦2⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-21-p1.3-e20-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION"
+  },
+  {
+   "page": "age-crops/00-21",
+   "v": "⁦8⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-21-p1.2-e20-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION"
+  },
+  {
+   "page": "age-crops/00-21",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-21-p1.2-e20-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION"
+  },
+  {
+   "page": "age-crops/00-21",
+   "v": "⁦2⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-21-p1.4-e20-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION"
+  }
  ]
 }
