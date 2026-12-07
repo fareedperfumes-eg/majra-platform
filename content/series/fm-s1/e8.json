@@ -9,7 +9,7 @@
     "ar": "الحلقة بتربط معادلة برنولي بحفظ الطاقة، وتشرح إن انخفاض الضغط في المقطع الضيق ناتج عن شغل القوى، وتنتقل للزوجة والجريان الصفحي والمضطرب وأسباب الاضطراب.",
     "en": ""
   },
-  "minutes": 13,
+  "minutes": 8,
   "units": [
     {
       "code": "01-11",
@@ -140,19 +140,19 @@
   "rules": [
     {
       "rule": "في المقطع الضيق بتزيد السرعة وبيقل الضغط، والسبب تحويل شغل الضغط إلى طاقة حركة.",
-      "src": "OpenStax University Physics Vol. 1 — ch.14 Fluid Mechanics — ص716"
+      "src": "OpenStax University Physics Vol. 1 — الفصل 14 Fluid Mechanics — ص716"
     },
     {
       "rule": "معادلة برنولي مشتقة من حفظ الطاقة، وشرطها جريان بلا احتكاك.",
-      "src": "OpenStax University Physics Vol. 1 — ch.14 Fluid Mechanics — ص716"
+      "src": "OpenStax University Physics Vol. 1 — الفصل 14 Fluid Mechanics — ص716"
     },
     {
       "rule": "اللزوجة هي احتكاك المائع، وفي الجريان الصفحي الطبقات بتتحرك من غير خلط، والسرعة قرب الجدار أقل.",
-      "src": "OpenStax University Physics Vol. 1 — ch.14 Fluid Mechanics — ص722"
+      "src": "OpenStax University Physics Vol. 1 — الفصل 14 Fluid Mechanics — ص722"
     },
     {
       "rule": "الاضطراب سببه عائق أو ركن حاد أو سرعة عالية، وبيزيد الاحتكاك والمقاومة.",
-      "src": "OpenStax University Physics Vol. 1 — ch.14 Fluid Mechanics — ص722"
+      "src": "OpenStax University Physics Vol. 1 — الفصل 14 Fluid Mechanics — ص722"
     }
   ],
   "numbers": [
@@ -217,55 +217,55 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 55,
+        "dur": 53,
         "vo": "المقطع الضيق: سرعة أعلى.",
         "screen": "v2 > v1."
       },
       {
         "n": 2,
-        "dur": 55,
+        "dur": 53,
         "vo": "والسرعة الزيادة جاية من شغل الضغط.",
         "screen": "W = ΔKE."
       },
       {
         "n": 3,
-        "dur": 55,
+        "dur": 53,
         "vo": "فالضغط بيقل.",
         "screen": "P2 < P1."
       },
       {
         "n": 4,
-        "dur": 55,
+        "dur": 53,
         "vo": "ستارة الدش والعربيتين: نفس السبب.",
         "screen": "examples."
       },
       {
         "n": 5,
-        "dur": 55,
+        "dur": 53,
         "vo": "وشرط برنولي: بلا احتكاك.",
         "screen": "frictionless."
       },
       {
         "n": 6,
-        "dur": 55,
+        "dur": 53,
         "vo": "واللزوجة هي الاحتكاك.",
         "screen": "viscosity."
       },
       {
         "n": 7,
-        "dur": 55,
+        "dur": 53,
         "vo": "صفحي: طبقات. مضطرب: خلط.",
         "screen": "laminar vs turbulent."
       },
       {
         "n": 8,
-        "dur": 55,
+        "dur": 53,
         "vo": "والاضطراب سببه عائق أو سرعة.",
         "screen": "2 causes."
       },
       {
         "n": 9,
-        "dur": 55,
+        "dur": 56,
         "vo": "اللي الحلقة دي ما بتحلوش: دارسي–فايس باخ ومودي والشبكات.",
         "screen": "قايمة اللي ما اتحلش."
       }
