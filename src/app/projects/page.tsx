@@ -3,6 +3,7 @@ import Link from "next/link";
 import topics from "@/data/topics-index.json";
 import specialties from "@/data/specialties.json";
 import { ar } from "@/lib/ar";
+import { readTopic, stripTags } from "@/lib/topics";
 
 export const metadata: Metadata = {
   title: "المشروعات والحالات",
@@ -13,7 +14,17 @@ type Topic = { id: string; track: string; ar: string; en: string; levels: number
 
 export default function ProjectsPage() {
   const names = new Map(specialties.map((s) => [s.id, s.ar]));
-  const withCase = (topics as Topic[]).filter((t) => t.levels >= 3);
+  const rows = (topics as Topic[])
+    .filter((t) => t.levels >= 3)
+    .map((t) => {
+      const full = readTopic(t.id);
+      const lv = (full?.levels ?? []).find((l) => l.n === 3) ?? (full?.levels ?? [])[2];
+      const goal = stripTags(lv?.goal?.ar ?? "").replace(/\s+/g, " ").trim();
+      const intro = stripTags(lv?.lesson?.intro?.ar ?? "").replace(/\s+/g, " ").trim();
+      return { ...t, trackAr: names.get(t.track) ?? t.track, caseText: (goal || intro).slice(0, 260) };
+    })
+    .sort((a, b) => a.trackAr.localeCompare(b.trackAr, "ar") || a.ar.localeCompare(b.ar, "ar"));
+
   return (
     <div className="space-y-6">
       <header>
@@ -24,7 +35,8 @@ export default function ProjectsPage() {
           يُرفض)، ومذكرة مطلوبة. ده الجزء الهندسي الحقيقي — مش تمرين حساب.
         </p>
         <p className="mt-1 text-[11px] text-muted">
-          {ar(withCase.length)} موضوعًا فيها مستوى قرار من {ar((topics as Topic[]).length)}.
+          {ar(rows.length)} حالة قرار من {ar((topics as Topic[]).length)} موضوعًا. كل سطر بيعرض نص
+          الحالة نفسه، والرابط بيوديك على مستواها في الموضوع.
         </p>
       </header>
 
@@ -34,7 +46,7 @@ export default function ProjectsPage() {
           <p className="text-[11px] text-muted">الرابط بيوديك على مستوى القرار جوه الموضوع.</p>
         </div>
         <ul className="divide-y divide-line/70">
-          {withCase.map((t, n) => (
+          {rows.map((t, n) => (
             <li key={t.id} className="flex flex-wrap items-center gap-3 px-4 py-3">
               <span className="num w-8 shrink-0 font-mono text-[11px] text-muted">{ar(n + 1)}</span>
               <div className="min-w-0 flex-1">
@@ -44,9 +56,9 @@ export default function ProjectsPage() {
                 >
                   {t.ar}
                 </Link>
-                <p className="mt-0.5 text-[11px] text-muted">حالة قرار وأدوار ومذكرة مطلوبة</p>
+                <p className="mt-0.5 text-[11px] leading-6 text-muted">{t.caseText}</p>
               </div>
-              <span className="chip shrink-0">{names.get(t.track) ?? t.track}</span>
+              <span className="chip shrink-0">{t.trackAr}</span>
               <span className="num shrink-0 text-[11px] text-muted">مستوى ٣</span>
             </li>
           ))}
