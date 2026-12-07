@@ -49,13 +49,15 @@ tests/                        اختبارات الوحدة
 ## التصدير والنشر
 
 `out/` مجلد صفحات ثابتة كامل، ينفع على GitHub Pages أو أي استضافة ملفات.
-لو الموقع هينشر تحت مسار فرعي (مشروع Pages):
+لو الموقع هينشر تحت مسار فرعي (مشروع Pages)، المسار الصح هو `/majra-platform`:
 
 ```bash
-NEXT_PUBLIC_BASE_PATH=/majra npm run build
+NEXT_PUBLIC_BASE_PATH=/majra-platform npm run build
 ```
 
 `basePath` بيتطبّق على الروابط والأصول. الريبو ده مستقل تمامًا، ومش بيلمس أي ريبو تاني.
+
+**القاعدة الإلزامية لأي نشر:** كل بناء لازم `NEXT_PUBLIC_BASE_PATH=/majra-platform`، وممنوع `SKIP_BUILD=1` على شجرة مبنية من غير الـbasePath. `npm run deploy` هو الطريق الوحيد المعتمد.
 
 **ممنوع `SKIP_BUILD` على هذا المستودع.** النشر لازم يبني بـ`basePath=/majra-platform` (`npm run deploy` بيحطه لوحده). لو بنيت بـ`npm run build` من غير `NEXT_PUBLIC_BASE_PATH` وبعدين نشرت بـ`SKIP_BUILD=1`، الصفحات بتطلع بروابط من الجذر (`/legacy/...` بدل `/majra-platform/legacy/...`) وGitHub Pages بيرجّع ٤٠٤ جوه الإطارات — الموقع يبان منشور وهو مكسور. حصلت مرة، واتمسكت بفحص المتصفح مش بفحص الـHTTP.
 
