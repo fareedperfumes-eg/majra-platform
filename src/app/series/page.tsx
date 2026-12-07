@@ -34,14 +34,18 @@ export default function SeriesPage() {
         </p>
       </header>
 
-      {seasons.map((season) => (
+      {[...seasons]
+        .sort((a, b) => a.code.localeCompare(b.code, "en", { numeric: true }))
+        .map((season) => (
         <section key={season.id} className="space-y-3">
           <div className="card p-4">
             <p className="eyebrow">
               موسم {ar(season.n)} · السلسلة <span className="font-mono" dir="ltr">{season.code}</span> في المنهج
             </p>
             <h2 className="mt-1 font-display text-lg font-bold text-ink">{season.title}</h2>
-            <p className="mt-0.5 text-[11px] text-muted">{season.curriculum}</p>
+            {season.curriculum && season.curriculum !== season.title ? (
+              <p className="mt-0.5 text-[11px] text-muted">{season.curriculum}</p>
+            ) : null}
             {season.note ? (
               <div className="mt-2 rounded-lg border border-warn/40 bg-warn/5 px-3 py-2">
                 <p className="text-[11px] font-bold text-warn">السلسلة مش مكتملة بعد</p>

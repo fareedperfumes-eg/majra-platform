@@ -45,7 +45,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         <p className="eyebrow">
           <Link href="/series/" className="hover:text-accent">السلاسل</Link>
           {season ? <> · {season.title}</> : null}
-          {season ? <> · {season.curriculum}</> : null}
+          {season && season.curriculum && season.curriculum !== season.title ? <> · {season.curriculum}</> : null}
         </p>
         <h1 className="section-title mt-1 flex items-baseline gap-2">
           <span className="num font-mono text-base text-muted">{ar(ep.n)}</span>
