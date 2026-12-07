@@ -1,10 +1,13 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 
 type Q = { i: string; t: string; g: string; q: string; e: string; o: string[]; a: number; x: string; tr: string; tt: string };
 type Bank = { v: number; count: number; items: Q[] };
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const PER_ROUND = 10;
+/** ٣٦ سؤالًا في البنك مفتوحة (توصيل أو إكمال) بلا اختيارات: تتعرض بلا اختيارات، وما تدخلش جولة عشوائية. */
+const hasOptions = (q: Q) => Array.isArray(q.o) && q.o.length > 1;
 const STORE = "majra:exam:last";
 
 export function ExamRunner() {
@@ -28,10 +31,12 @@ export function ExamRunner() {
     if (!id) return;
     const q = bank.items.find((x) => x.i === id);
     if (!q) return;
-    const rest = bank.items
-      .filter((x) => x.t === q.t && x.i !== q.i)
-      .sort(() => Math.random() - 0.5)
-      .slice(0, PER_ROUND - 1);
+    const rest = hasOptions(q)
+      ? bank.items
+          .filter((x) => x.t === q.t && x.i !== q.i && hasOptions(x))
+          .sort(() => Math.random() - 0.5)
+          .slice(0, PER_ROUND - 1)
+      : [];
     setTopic(q.t);
     setRound([q, ...rest]);
     setAnswers({});
@@ -47,7 +52,7 @@ export function ExamRunner() {
 
   const start = () => {
     if (!bank) return;
-    const pool = topic === "all" ? bank.items : bank.items.filter((q) => q.t === topic);
+    const pool = (topic === "all" ? bank.items : bank.items.filter((q) => q.t === topic)).filter(hasOptions);
     const picked = [...pool].sort(() => Math.random() - 0.5).slice(0, PER_ROUND);
     setRound(picked); setAnswers({}); setGraded(false);
   };
@@ -86,7 +91,7 @@ export function ExamRunner() {
                 <span className="num me-2 text-muted">{idx + 1}.</span>{q.q}
               </p>
               <ul className="mt-2 space-y-1.5">
-                {q.o.map((opt, oi) => {
+                {(q.o ?? []).map((opt, oi) => {
                   const chosen = answers[q.i] === oi;
                   const right = graded && oi === q.a;
                   const wrong = graded && chosen && oi !== q.a;
@@ -107,7 +112,13 @@ export function ExamRunner() {
                   );
                 })}
               </ul>
-              {graded ? <p className="mt-2 rounded-lg bg-surface-2 p-2 text-[11px] leading-6 text-muted">{q.x}</p> : null}
+              {!hasOptions(q) ? (
+                <p className="mt-2 rounded-lg bg-surface-2 p-2 text-[11px] leading-6 text-muted">
+                  سؤال مفتوح (توصيل أو إكمال) — نصه وإجابته في{" "}
+                  <Link href="/bank/" className="font-bold text-accent-strong hover:underline">بنك الأسئلة</Link>.
+                </p>
+              ) : null}
+              {graded && q.x ? <p className="mt-2 rounded-lg bg-surface-2 p-2 text-[11px] leading-6 text-muted">{q.x}</p> : null}
             </li>
           ))}
         </ol>
