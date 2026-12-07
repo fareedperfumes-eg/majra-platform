@@ -20,7 +20,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur">
       <div className="mx-auto flex h-[72px] max-w-shell items-center gap-3 px-4 md:px-6">
-        <Link href="/" className="flex items-center gap-3" aria-label="مَجْرَى — الصفحة الرئيسية">
+        <Link href="/" className="flex items-center gap-3" aria-label="مَجْرَى · الصفحة الرئيسية">
           <BrandMark size={42} />
           <span className="leading-tight">
             <span className="block font-display text-xl font-extrabold tracking-tight text-ink">
