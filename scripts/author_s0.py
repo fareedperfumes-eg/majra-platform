@@ -4,7 +4,7 @@ import importlib, json, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-MODULES = ["ps_s0_1", "ps_s0_2", "ps_s0_3"]
+MODULES = ["ps_s0_1", "ps_s0_2", "ps_s0_3", "ps_s0_4", "ps_s0_5"]
 OUT = HERE.parent / "content" / "series" / "fd-s1"
 SLUG = "fd-s1"
 UNIT_LINK = {}
@@ -75,6 +75,8 @@ def check(ep, rows):
         else:
             assert r.get("src") and re.search(r"(الفصل|شريحة|§)", r["src"]) and len(r["src"]) > 25, f"{ep['id']}: مرجع رقم ناقص"
             assert r["v"].startswith("\u2066") and r["v"].endswith("\u2069"), f"{ep['id']}: خانة قيمة من غير عزل LTR: {r['v']}"
+        for fld in ("src", "v", "what", "rule"):
+            assert not re.search(r"[\u0660-\u0669]", r.get(fld) or ""), f"{ep['id']}: رقم هندي في عمود {fld}: {r.get(fld)}"
     total = sum(x["dur"] for x in ep["script"]["scenes"])
     assert total == ep["minutes"] * 60, f"{ep['id']}: مشاهد {total}"
     for sc in ep["script"]["scenes"]:

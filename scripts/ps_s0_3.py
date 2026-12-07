@@ -27,32 +27,32 @@ def val(x):
 
 rules3 = [
     rule("توقعات أصحاب المصلحة بتحدد إيه اللي النظام لازم يعمله من وجهة نظر اللي هيستخدموه، مش من وجهة نظر اللي بيبنيه.",
-         nasa("٥٣", "§4.1 Stakeholder Expectations Definition")),
+         nasa("53", "§4.1 Stakeholder Expectations Definition")),
     rule("المتطلبات الفنية هي تحويل التوقعات إلى متطلبات قابلة للقياس، كل متطلب ليه معيار قبول واضح.",
-         nasa("٦٣", "§4.2 Technical Requirements Definition")),
+         nasa("63", "§4.2 Technical Requirements Definition")),
     rule("التفكيك المنطقي بيقسّم النظام إلى وظائف فرعية أصغر، عشان كل جزء يتصمم ويتحسب ويتاختبر لوحده.",
-         nasa("٧٣", "§4.3 Logical Decomposition")),
+         nasa("73", "§4.3 Logical Decomposition")),
     rule("تعريف حل التصميم هو اختيار الحل اللي بيحقق المتطلبات، مع تسجيل البدائل اللي اترفضت وسبب الرفض.",
-         nasa("٧٧", "§4.4 Design Solution Definition")),
+         nasa("77", "§4.4 Design Solution Definition")),
     rule(f"الوحدات الأساسية وأبعادها: الكتلة {expr('[M]')} والطول {expr('[L]')} والزمن {expr('[T]')}، وأي كمية تانية بتتكوّن منهم.",
-         slide("Intro to Engineering Analysis", "٣", "الوحدات والأبعاد")),
+         slide("Intro to Engineering Analysis", "3", "الوحدات والأبعاد")),
     rule(f"الوحدات المشتقة: القوة {expr('N = kg·m/s²')}، والضغط والإجهاد {expr('N/m²')}، وقاعدة الملف: راجع الوحدات دايمًا.",
-         slide("Intro to Engineering Analysis", "٤", "الوحدات المشتقة")),
+         slide("Intro to Engineering Analysis", "4", "الوحدات المشتقة")),
     rule("التصميم عملية تكرارية: العب، ارسم، اعمل موديل، فصّل، ابنِ، اختبر — وبعدها ترجع تبدأ من جديد بعدد دورات أكبر.",
-         slide("Engineering design", "٣", "FUNdaMENTALs of Design")),
+         slide("Engineering design", "3", "FUNdaMENTALs of Design")),
     rule("رسم الجسم الحر بيجاوب على سؤال واحد: القوى بتأثر فين بالظبط؟ وبيترسم في دفتر التصميم قبل أي حساب.",
-         slide("Intro to Engineering Analysis", "٥", "Free Body Diagrams")),
+         slide("Intro to Engineering Analysis", "5", "Free Body Diagrams")),
     rule("التحقق (verification) بيسأل: عملنا الحاجة صح؟ والتوكيد (validation) بيسأل: عملنا الحاجة الصح؟ والاتنين مش حاجة واحدة.",
-         nasa("١١", "§2.4 Distinctions between Product Verification and Product Validation")),
+         nasa("11", "§2.4 Distinctions between Product Verification and Product Validation")),
 ]
 
 nums3 = [
     {"v": val("1 N = 1 kg·m/s²"), "what": "تعريف النيوتن بوحدات الأساس",
-     "src": slide("Intro to Engineering Analysis", "٤", "الوحدات المشتقة")},
+     "src": slide("Intro to Engineering Analysis", "4", "الوحدات المشتقة")},
     {"v": val("N/m²"), "what": "وحدة الضغط ووحدة الإجهاد",
-     "src": slide("Intro to Engineering Analysis", "٤", "الوحدات المشتقة")},
+     "src": slide("Intro to Engineering Analysis", "4", "الوحدات المشتقة")},
     {"v": val("[ L T⁻¹ ], [ L T⁻² ]"), "what": "أبعاد السرعة والعجلة بوحدات الأساس",
-     "src": slide("Intro to Engineering Analysis", "٤", "الوحدات المشتقة")},
+     "src": slide("Intro to Engineering Analysis", "4", "الوحدات المشتقة")},
 ]
 
 ep3 = {

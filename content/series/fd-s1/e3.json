@@ -155,56 +155,56 @@
   "rules": [
     {
       "rule": "توقعات أصحاب المصلحة بتحدد إيه اللي النظام لازم يعمله من وجهة نظر اللي هيستخدموه، مش من وجهة نظر اللي بيبنيه.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.1 Stakeholder Expectations Definition — ص٥٣"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.1 Stakeholder Expectations Definition — ص53"
     },
     {
       "rule": "المتطلبات الفنية هي تحويل التوقعات إلى متطلبات قابلة للقياس، كل متطلب ليه معيار قبول واضح.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.2 Technical Requirements Definition — ص٦٣"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.2 Technical Requirements Definition — ص63"
     },
     {
       "rule": "التفكيك المنطقي بيقسّم النظام إلى وظائف فرعية أصغر، عشان كل جزء يتصمم ويتحسب ويتاختبر لوحده.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.3 Logical Decomposition — ص٧٣"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.3 Logical Decomposition — ص73"
     },
     {
       "rule": "تعريف حل التصميم هو اختيار الحل اللي بيحقق المتطلبات، مع تسجيل البدائل اللي اترفضت وسبب الرفض.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.4 Design Solution Definition — ص٧٧"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.4 Design Solution Definition — ص77"
     },
     {
       "rule": "الوحدات الأساسية وأبعادها: الكتلة ⁦[M]⁩ والطول ⁦[L]⁩ والزمن ⁦[T]⁩، وأي كمية تانية بتتكوّن منهم.",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة ٣ — الوحدات والأبعاد"
+      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 3 — الوحدات والأبعاد"
     },
     {
       "rule": "الوحدات المشتقة: القوة ⁦N = kg·m/s²⁩، والضغط والإجهاد ⁦N/m²⁩، وقاعدة الملف: راجع الوحدات دايمًا.",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة ٤ — الوحدات المشتقة"
+      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة"
     },
     {
       "rule": "التصميم عملية تكرارية: العب، ارسم، اعمل موديل، فصّل، ابنِ، اختبر — وبعدها ترجع تبدأ من جديد بعدد دورات أكبر.",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Engineering design — شريحة ٣ — FUNdaMENTALs of Design"
+      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Engineering design — شريحة 3 — FUNdaMENTALs of Design"
     },
     {
       "rule": "رسم الجسم الحر بيجاوب على سؤال واحد: القوى بتأثر فين بالظبط؟ وبيترسم في دفتر التصميم قبل أي حساب.",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة ٥ — Free Body Diagrams"
+      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 5 — Free Body Diagrams"
     },
     {
       "rule": "التحقق (verification) بيسأل: عملنا الحاجة صح؟ والتوكيد (validation) بيسأل: عملنا الحاجة الصح؟ والاتنين مش حاجة واحدة.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §2.4 Distinctions between Product Verification and Product Validation — ص١١"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §2.4 Distinctions between Product Verification and Product Validation — ص11"
     }
   ],
   "numbers": [
     {
       "v": "⁦1 N = 1 kg·m/s²⁩",
       "what": "تعريف النيوتن بوحدات الأساس",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة ٤ — الوحدات المشتقة"
+      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة"
     },
     {
       "v": "⁦N/m²⁩",
       "what": "وحدة الضغط ووحدة الإجهاد",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة ٤ — الوحدات المشتقة"
+      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة"
     },
     {
       "v": "⁦[ L T⁻¹ ], [ L T⁻² ]⁩",
       "what": "أبعاد السرعة والعجلة بوحدات الأساس",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة ٤ — الوحدات المشتقة"
+      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة"
     }
   ],
   "script": {
@@ -356,5 +356,9 @@
     "ep": 2,
     "title": "المعادلة بترجّع نقطة والمتباينة بترجّع فترة"
   },
-  "leads_to": null
+  "leads_to": {
+    "series": "fd-s1",
+    "ep": 4,
+    "title": "النسبة والتناسب: من الميل لتحويل الوحدات"
+  }
 }
