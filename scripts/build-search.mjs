@@ -85,6 +85,12 @@ try {
 } catch (e) {
   console.warn("تخطي فهارس المجلدات", e.message.slice(0, 60));
 }
+// فصول مجلدات الفيضان: من صفحة الفهرس المطبوعة، بعد التحقق من إزاحة الصفحة.
+try {
+  Object.assign(chapterIndex, JSON.parse(read("src/data/volume-chapters-floods.json")));
+} catch (e) {
+  console.warn("تخطي فهارس الفيضان", e.message.slice(0, 60));
+}
 const chaptersOf = (v) => (chapterIndex[v.id]?.length ? chapterIndex[v.id] : (v.chapters ?? []));
 
 const volumes = fromTs("src/data/volumes.ts", "volumes");

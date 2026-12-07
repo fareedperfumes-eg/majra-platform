@@ -5,10 +5,23 @@ import { volumes, VOLUME_STATUS_LABEL } from "@/data/volumes";
 import { readers } from "@/data/readers";
 import { ar } from "@/lib/ar";
 import chapterIndex from "@/data/volume-chapters.json";
+import floodChapters from "@/data/volume-chapters-floods.json";
+import fs from "node:fs";
+import path from "node:path";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const READERS: Record<string, string> = Object.fromEntries(readers.map((r) => [r.volumeId, r.id]));
-const CHAPTERS = chapterIndex as Record<string, { n: number; ar: string; page: number }[]>;
+const CHAPTERS = { ...(chapterIndex as Record<string, { n: number; ar: string; page: number }[]>), ...(floodChapters as Record<string, { n: number; ar: string; page: number }[]>) };
+
+// المجلدات اللي فهرس صفحاتها لسه ما وصلش: بنكتب حالتها «قيد الفهرسة» صريح.
+function indexedVolumeIds(): Set<string> {
+  try {
+    const dir = path.join(process.cwd(), "content/search-index");
+    return new Set(fs.readdirSync(dir).filter((f) => f.endsWith(".jsonl")).map((f) => f.replace(/\.jsonl$/, "")));
+  } catch {
+    return new Set();
+  }
+}
 
 const TRACKS = ["ports", "drinking-water", "floods", "groundwater", "desalination"] as const;
 type Track = (typeof TRACKS)[number];
@@ -48,6 +61,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
   if (!TRACKS.includes(track)) notFound();
 
   const items = volumes.filter((v) => trackOf(v) === track).sort((a, b) => a.n - b.n);
+  const indexed = indexedVolumeIds();
   if (!items.length) notFound();
 
   const readable = items.filter((v) => READERS[v.id]);
@@ -115,8 +129,14 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                   <p className="mt-1 text-[11px] text-muted">
                     مجلد {ar(v.n)} من {ar(v.of ?? items.length)} · {v.pages ? `${ar(v.pages)} صفحة` : "عدد الصفحات غير متاح"} ·{" "}
                     {VOLUME_STATUS_LABEL[v.status]}
+                    {readerId && !indexed.has(v.id) ? " · قيد الفهرسة" : ""}
                   </p>
                 </div>
+                {readerId && !indexed.has(v.id) ? (
+                  <span className="chip text-muted" title="فهرس كلمات هذا المجلد لسه ما وصلش — الصفحات تُقرأ لكنها مش قابلة للبحث">
+                    قيد الفهرسة · اقرأ
+                  </span>
+                ) : null}
                 {readerId ? (
                   <Link href={`/read/${readerId}/p/1/`} className="chip hover:text-accent">
                     اقرأ المجلد
