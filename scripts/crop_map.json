@@ -4811,5 +4811,56 @@
    "crop_kind": "page",
    "source_id": "SRC/USBR-JOINTS"
   }
+ ],
+ "gt-s1-e12": [
+  {
+   "page": 3,
+   "v": "⁦6⁩",
+   "crop": "/downloads/gt-s1-crops/19-12-p3-e12-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CALTRANS-GEOSYN"
+  },
+  {
+   "page": 3,
+   "v": "⁦96⁩",
+   "crop": "/downloads/gt-s1-crops/19-12-p3-e12-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CALTRANS-GEOSYN"
+  },
+  {
+   "page": 3,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-12-p3-e12-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CALTRANS-GEOSYN"
+  },
+  {
+   "page": 4,
+   "v": "⁦3⁩",
+   "crop": "/downloads/gt-s1-crops/19-12-p4-e12-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CALTRANS-GEOSYN"
+  },
+  {
+   "page": 4,
+   "v": "⁦1⁩",
+   "crop": "/downloads/gt-s1-crops/19-12-p4-e12-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CALTRANS-GEOSYN"
+  },
+  {
+   "page": 4,
+   "v": "⁦2⁩",
+   "crop": "/downloads/gt-s1-crops/19-12-p4-e12-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CALTRANS-GEOSYN"
+  },
+  {
+   "page": 4,
+   "v": "⁦3⁩",
+   "crop": "/downloads/gt-s1-crops/19-12-p4-e12-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CALTRANS-GEOSYN"
+  }
  ]
 }
