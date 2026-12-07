@@ -1,9 +1,9 @@
 """يولّد صفحة موضوع لكل أداة من src/data/tool-topics.json — محتوى من الموجود، بلا اختراع.
 الوصف والمستوى والمتطلب من الملف نفسه، ومكان الأداة من وحدات سلسلة ٢١ في المنهج.
 ويكتب الـ١٥ في فهرس الموضوعات (topics-index.json)."""
-import json, io
+import json, io, os
 
-ROOT = "/downloads/majra-platform"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 axis = json.load(open(f"{ROOT}/src/data/tool-topics.json", encoding="utf-8"))
 cur = io.open(f"{ROOT}/src/data/curriculum.ts", encoding="utf-8").read()
 c = json.JSONDecoder().raw_decode(cur[cur.find('{'):])[0]

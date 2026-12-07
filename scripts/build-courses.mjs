@@ -215,7 +215,7 @@ const header = `/* مولَّد آليًا — scripts/build-courses.mjs — ل�
    src/data/curriculum.ts (${curriculum.series.length} سلسلة، ${totalUnits} وحدة) ·
    src/data/tracks.ts (${courses.length} مسارات). */
 
-export interface CourseTopic { id: string; ar: string }
+export interface CourseTopic { id: string; ar: string; linkable?: boolean }
 export interface CourseLevel { id: string; ar: string; en: string; sub: string; topics: CourseTopic[] }
 export interface CourseUnit { t: string; topicId?: string; why?: string }
 export interface CourseSeries { n: string; ar: string; hours: string; units: number; prereq: string; level: string; unitList: CourseUnit[]; linkedUnits: number }

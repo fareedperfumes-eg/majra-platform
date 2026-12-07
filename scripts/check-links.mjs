@@ -32,17 +32,43 @@ function walk(dir, ext, acc = []) {
   return acc;
 }
 
-const OUTSIDE = /^(mailto:|tel:|sms:|https?:|javascript:|data:|blob:|#|\/\/)/i;
+const OUTSIDE = /^(mailto:|tel:|sms:|https?:|javascript:|about:|data:|blob:|file:|#|\/\/)/i;
 
-/** مسار داخلي → ملفات مرشحة في out/، أو {internal:false}. */
+// الدومين بتاعنا: الـURL الكامل لنفس الموقع بيتحسب لينك داخلي، مش خارجي.
+const OWN_HOST = "fareedperfumes-eg.github.io";
+const TOP_LEVEL = new Set(fs.readdirSync(OUT));
+const PATH_CHARS = /^[A-Za-z0-9._~\-/%]+$/;
+
+/** مسار داخلي → ملفات مرشحة في out/، أو {internal:false}، أو {skipped:true}. */
 function resolveTarget(u, fromFile) {
   let s = u.split("#")[0].split("?")[0].trim();
   if (!s) return { internal: false };
+  // URL كامل على دومين الموقع → نحوّله لمسار
+  if (/^https?:/i.test(s)) {
+    let parsed;
+    try {
+      parsed = new URL(s);
+    } catch {
+      return { internal: false };
+    }
+    if (parsed.hostname !== OWN_HOST || !(parsed.pathname === BASE || parsed.pathname.startsWith(BASE + "/"))) {
+      return { internal: false };
+    }
+    s = parsed.pathname;
+  }
   if (OUTSIDE.test(s)) return { internal: false };
   if (!s.startsWith("/")) {
-    // نسبي: في CSS بنحلّه بالنسبة لمكان الملف، وفي HTML/JSON مش مستخدم عندنا.
-    if (!fromFile) return { internal: false };
-    s = "/" + path.relative(OUT, path.resolve(path.dirname(fromFile), s)).split(path.sep).join("/");
+    if (fromFile) {
+      // في CSS بنحلّه بالنسبة لمكان الملف
+      s = "/" + path.relative(OUT, path.resolve(path.dirname(fromFile), s)).split(path.sep).join("/");
+    } else {
+      // في البيانات: مسار من غير / بنحسبه من جذر الموقع، وبس لو أول جزء منه
+      // موجود فعلًا كقسم في الموقع (وإلا يبقى نص عادي زي text/html، مش لينك).
+      if (!PATH_CHARS.test(s) || !s.includes("/")) return { internal: false };
+      const first = s.split("/")[0];
+      if (!TOP_LEVEL.has(first)) return { skipped: true, raw: s };
+      s = "/" + s;
+    }
   }
   if (s === BASE || s.startsWith(BASE + "/")) s = s.slice(BASE.length) || "/";
   let clean;
@@ -74,6 +100,10 @@ function check(kind, urls, origin, fromFile) {
   const r = report(kind);
   for (const href of new Set(urls)) {
     const t = resolveTarget(href, fromFile);
+    if (t.skipped) {
+      r.skipped = (r.skipped || 0) + 1;
+      continue;
+    }
     if (!t.internal) continue;
     r.checked++;
     r.targets.add(t.path);
@@ -85,11 +115,17 @@ function check(kind, urls, origin, fromFile) {
 }
 
 // ١) صفحات HTML
-const pages = walk(OUT, ".html");
+//    أرشيف الكود out/legacy/code/ مستثنى: دي لقطات جزئية من شجرة كود قديمة،
+//    بتشاور على ملفات مكانت اتنسخت أصلًا (assets/js, data, style.css) — مش صفحات موقع.
+//    العدد بيتطبع في التقرير، ولو كبر يبان.
+const allPages = walk(OUT, ".html");
+const codePages = allPages.filter((f) => path.relative(OUT, f).split(path.sep).slice(0, 2).join("/") === "legacy/code");
+const pages = allPages.filter((f) => !codePages.includes(f));
 for (const page of pages) {
   const html = fs.readFileSync(page, "utf8");
   const urls = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
-  check("html", urls, "/" + path.relative(OUT, page).replace(/index\.html$/, ""), null);
+  // fromFile = الصفحة نفسها، عشان أي مسار نسبي يتحلّ بالنسبة لمكانها زي المتصفح.
+  check("html", urls, "/" + path.relative(OUT, page).replace(/index\.html$/, ""), page);
 }
 
 // ٢) ملفات بيانات JSON — كل نص شكله مسار داخلي.
@@ -156,7 +192,7 @@ if (process.argv.includes("--json")) {
     kinds: Object.fromEntries(Object.entries(summary).map(([k, v]) => [k, { checked: v.checked, unique: v.unique, broken: v.broken, items: v.items.slice(0, 60).map(([t, s]) => ({ target: t, pages: [...s].slice(0, 5), count: s.size })) }])),
   }, null, 1));
 } else {
-  console.log(`صفحات HTML: ${pages.length}`);
+  console.log(`صفحات HTML: ${pages.length} (مستثنى أرشيف الكود out/legacy/code: ${codePages.length} صفحة)`);
   console.log(`ملفات بيانات مفحوصة: ${dataFiles.length} (مستثنى أرشيف out/legacy: ${legacyJson.length} ملف كود)`);
   for (const kind of ["html", "data", "css", "sitemap"]) {
     const s = summary[kind];
@@ -164,7 +200,7 @@ if (process.argv.includes("--json")) {
       console.log(`  ${kind}: مش موجود في البناء`);
       continue;
     }
-    console.log(`  ${kind}: ${s.checked} لينك · ${s.unique} هدف · ${s.broken ? "✗ " + s.broken + " مكسور" : "✓ صفر مكسور"}`);
+    console.log(`  ${kind}: ${s.checked} لينك · ${s.unique} هدف · ${s.broken ? "✗ " + s.broken + " مكسور" : "✓ صفر مكسور"}${s.skipped ? ` · ${s.skipped} نص اتخطى (مش مسار)` : ""}`);
     for (const [t, ps] of s.items.slice(0, 25)) console.log(`      ${t}  ←  ${ps.size} موضع (مثال: ${[...ps][0]})`);
   }
   console.log(totalBroken ? `\n✗ إجمالي الأهداف المكسورة: ${totalBroken}` : "\n✓ كل لينك داخلي في الموقع (HTML + بيانات + CSS + sitemap) بيرجع 200.");

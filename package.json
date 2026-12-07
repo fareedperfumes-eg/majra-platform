@@ -5,8 +5,8 @@
   "description": "MAJRA Academy - Phase 1 platform (static Next.js export)",
   "scripts": {
     "dev": "node scripts/gen-tokens.mjs && next dev",
-    "prebuild": "node scripts/gen-tokens.mjs && node scripts/build-search.mjs",
-    "postbuild": "node scripts/gen-seo.mjs",
+    "prebuild": "node scripts/gen-tokens.mjs && node scripts/build-series.mjs && python3 scripts/build-tool-topics.py && node scripts/build-courses.mjs && python3 scripts/copy-search-index.py && node scripts/build-search.mjs",
+    "postbuild": "node scripts/gen-seo.mjs && node scripts/check-links.mjs",
     "build": "next build",
     "start": "npx --yes serve out -l 4173",
     "test": "vitest run",
@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "deploy": "node scripts/deploy.mjs",
     "check:links": "node scripts/check-links.mjs",
-    "predeploy": "node scripts/check-links.mjs"
+    "predeploy": "node scripts/check-links.mjs",
+    "check:numbers": "node scripts/check-numbers.mjs"
   },
   "dependencies": {
     "katex": "^0.16.11",
