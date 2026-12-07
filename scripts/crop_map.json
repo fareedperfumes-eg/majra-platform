@@ -4597,5 +4597,63 @@
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020"
     }
+  ],
+  "rt-s1-e7": [
+    {
+      "page": 42,
+      "v": "⁦15⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p42-e7-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦28⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦700000⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦200000⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦400⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦12⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦8⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 44,
+      "v": "⁦500⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p44-e7-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    }
   ]
 }
