@@ -155,7 +155,7 @@
   {
    "v": "⁦0.0125⁩",
    "what": "ثابت معادلة فصل التعرج عن التشعب في الوحدات الدولية",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23، معادلة 5.3",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
    "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS6"
@@ -163,7 +163,7 @@
   {
    "v": "⁦0.06⁩",
    "what": "نفس الثابت في الوحدات الإنجليزية",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23، معادلة 5.3",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
    "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS6"
@@ -171,7 +171,7 @@
   {
    "v": "⁦0.44⁩",
    "what": "أس التصرف في معادلة فصل التعرج عن التشعب",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23، معادلة 5.3",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
    "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS6"
@@ -179,7 +179,7 @@
   {
    "v": "⁦1.5⁩",
    "what": "الحد الأدنى للتعرج في الأنهار اللي بتتصنف متعرجة",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
    "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS6"
@@ -187,7 +187,7 @@
   {
    "v": "⁦0.0041⁩",
    "what": "ثابت عتبة التشعب في الوحدات الدولية",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
    "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS6"
@@ -195,7 +195,7 @@
   {
    "v": "⁦0.010⁩",
    "what": "ثابت عتبة التشعب في الوحدات الإنجليزية",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
    "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS6"
@@ -203,7 +203,7 @@
   {
    "v": "⁦0.025⁩",
    "what": "الأس اللي بيتحدد بيه النطاق الانتقالي بين التعرج والتشعب",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
    "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS6"
@@ -212,19 +212,19 @@
  "rules": [
   {
    "rule": "الخط الفاصل بين المتعرج والمتشعب بيتوصف بمعادلة الميل في التصرف المالي للبنوك مرفوع لأس 0.44 يساوي ثابت، وقيمته 0.0125 في الوحدات الدولية و0.06 في الإنجليزية.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 §5.4.5 — ص5.23، معادلة 5.3"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5، القسم 5.4.5، ص5.23، معادلة 5.3"
   },
   {
    "rule": "الأنهار اللي بتتصنف متعرجة هي اللي تعرجها أكبر من 1.5، والتعرج هو طول المسار مقسومًا على طول الوادي المستقيم.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 §5.4.5 — ص5.23"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5، القسم 5.4.5، ص5.23"
   },
   {
    "rule": "عتبة التشعب ليها ثابت مختلف: 0.0041 في الوحدات الدولية و0.010 في الإنجليزية، والنطاق بين حد التعرج وحد التشعب هو المنطقة الانتقالية.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 §5.4.5 — ص5.23"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5، القسم 5.4.5، ص5.23"
   },
   {
    "rule": "الهندسة الهيدروليكية هي علاقات كمية بين التصرف وعرض القناة وعمقها وسرعتها وميلها، وبتتقاس من أنهار مقيسة في نفس الإقليم الفيزيوغرافي، فبتتنقل داخله مش بينه وبين إقليم تاني.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 §5.4.6 — ص5.23"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5، القسم 5.4.6، ص5.23"
   }
  ],
  "script": {

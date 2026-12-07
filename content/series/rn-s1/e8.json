@@ -178,7 +178,7 @@
   {
    "v": "⁦0.025⁩",
    "what": "قيمة معامل التحويل Ku في معادلة السرعة الحرجة للنحر العام، في النظام الدولي",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.6.1 — ص7.12",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12",
    "crop": "/downloads/rn-s1-crops/16-08-p7.12-e8-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS-6"
@@ -186,7 +186,7 @@
   {
    "v": "⁦0.0077⁩",
    "what": "قيمة معامل التحويل Ku في نفس المعادلة، في النظام الإنجليزي",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.6.1 — ص7.12",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12",
    "crop": "/downloads/rn-s1-crops/16-08-p7.12-e8-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS-6"
@@ -194,7 +194,7 @@
   {
    "v": "⁦0.645⁩",
    "what": "المعامل في معادلة تصحيح السرعة الحرجة لحجم حبيبة معين",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7.4 — ص7.19، معادلة 7.11",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11",
    "crop": "/downloads/rn-s1-crops/16-08-p7.19-e8-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS-6"
@@ -202,7 +202,7 @@
   {
    "v": "⁦0.053⁩",
    "what": "الأس في معادلة تصحيح السرعة الحرجة لحجم حبيبة معين",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7.4 — ص7.19، معادلة 7.11",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11",
    "crop": "/downloads/rn-s1-crops/16-08-p7.19-e8-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS-6"
@@ -210,7 +210,7 @@
   {
    "v": "⁦0.8⁩",
    "what": "حد نسبة العمق لعرض الدعامة اللي تحته بيتطبق معامل تصحيح الدعامات العريضة",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7.4 — ص7.19",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19",
    "crop": "/downloads/rn-s1-crops/16-08-p7.19-e8-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS-6"
@@ -218,7 +218,7 @@
   {
    "v": "⁦50⁩",
    "what": "حد نسبة عرض الدعامة لمتوسط قطر مادة القاع اللي فوقه بيتطبق معامل تصحيح الدعامات العريضة",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7.4 — ص7.19",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19",
    "crop": "/downloads/rn-s1-crops/16-08-p7.19-e8-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS-6"
@@ -227,19 +227,19 @@
  "rules": [
   {
    "rule": "النحر الكلي عند معبر طريق بيتكوّن من تلات مكوّنات: تدهور أو تعالٍ طويل المدى، ونحر عام من تضييق المقطع أو موقع الجسر، ونحر موضعي عند الدعامات والأركان، وأعماق النحر الموضعي غالبًا أكبر بكتير من التدهور أو النحر العام.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.2 — ص7.4"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.2، ص7.4"
   },
   {
    "rule": "النحر في الماء الصافي بيحصل لما مفيش حركة لمادة القاع في المجرى الرئيسي أعلى المعبر، والنحر في القاع المتحرك بيحصل والرسوبيات داخلة للمقطع ومعاها حركة قاع مستمرة.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.3 — ص7.4"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.3، ص7.4"
   },
   {
    "rule": "معادلة السرعة الحرجة للنحر العام فيها معامل تحويل وحدات قيمته 0.025 في النظام الدولي و0.0077 في النظام الإنجليزي، والغلط فيه بيغيّر عمق النحر بنفس النسبة.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.6.1 — ص7.12"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12"
   },
   {
    "rule": "معادلة إدارة الطرق الاتحادية للنحر الموضعي عند الدعامات هي الموصى بها لعمق النحر النهائي في الماء الصافي والقاع المتحرك، وهي تعديل لمعادلة جامعة كولورادو، وفيها معامل للدعامات العريضة بيتطبق بشروط على نسبة العمق للعرض ونسبة العرض لقطر مادة القاع ورقم فرود تحت الحرج.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7 — ص7.12 و7.19"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7، ص7.12 و7.19"
   }
  ],
  "script": {

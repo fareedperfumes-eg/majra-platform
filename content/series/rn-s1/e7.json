@@ -85,7 +85,7 @@
   },
   {
    "t": "p",
-   "ar": "نقل الرسوبيات معلّقة بيستهلك طاقة أكبر من نقلها على القاع، لأن الاضطراب لازم يفضل شايلها. والحمل الكلي هو مجموع الحملين. وحمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد في الأقنية اللي فيها نسبة كبيرة من الرواسب الخشنة.",
+   "ar": "نقل الرسوبيات معلّقة بيستهلك طاقة أكبر من نقلها على القاع، لأن الاضطراب لازم يفضل شايلها. والحمل الكلي هو مجموع الحملين. وحمل القاع عادة بين 10 و25 في المية من الحمل الكلي، والنسبة بتزيد في الأقنية اللي فيها نسبة كبيرة من الرواسب الخشنة.",
    "en": ""
   },
   {
@@ -178,7 +178,7 @@
   {
    "v": "⁦10⁩",
    "what": "الحد الأدنى لنسبة حمل القاع من الحمل الكلي، بالنسبة المئوية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128",
    "crop": "/downloads/rn-s1-crops/16-07-p128-e7-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -186,7 +186,7 @@
   {
    "v": "⁦25⁩",
    "what": "الحد الأعلى لنسبة حمل القاع من الحمل الكلي، بالنسبة المئوية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128",
    "crop": "/downloads/rn-s1-crops/16-07-p128-e7-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -194,7 +194,7 @@
   {
    "v": "⁦1.0⁩",
    "what": "قيمة الأس في معادلة دوبوا لحمل القاع",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128، معادلة 5-26",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128، معادلة 5-26",
    "crop": "/downloads/rn-s1-crops/16-07-p128-e7-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -202,7 +202,7 @@
   {
    "v": "⁦0.006⁩",
    "what": "حد الميل اللي فوقه بيبدأ نظام الجريان العلوي حسب براونلي",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-3 — ص128",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-3، ص128",
    "crop": "/downloads/rn-s1-crops/16-07-p128-e7-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -210,7 +210,7 @@
   {
    "v": "⁦1.25⁩",
    "what": "المعامل اللي بيفصل نظام الجريان العلوي في شرط رقم فرود",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-3 — ص128",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-3، ص128",
    "crop": "/downloads/rn-s1-crops/16-07-p128-e7-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -218,7 +218,7 @@
   {
    "v": "⁦0.8⁩",
    "what": "المعامل اللي بيفصل نظام الجريان السفلي في شرط رقم فرود",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-3 — ص128",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-3، ص128",
    "crop": "/downloads/rn-s1-crops/16-07-p128-e7-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -227,19 +227,19 @@
  "rules": [
   {
    "rule": "حمل القاع بيحصل لما الرسوبيات غير المتماسكة تتدحرج أو تنزلق أو تقفز على القاع، وحمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد لو نسبة الرواسب الخشنة في القاع عالية.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128"
   },
   {
    "rule": "معادلة دوبوا بتبني معدل حمل القاع على إجهاد القص المسلّط في فرق إجهاد القص الزائد، والأس فيها 1.0، ومفيش حركة لحد ما إجهاد القص يعدّي القيمة الحرجة.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128، معادلة 5-26"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128، معادلة 5-26"
   },
   {
    "rule": "أينشتاين افترض إن حركة حبيبة على القاع بتعتمد على الجريان وقدرة الحبيبة نفسها على الحركة ومش على حركة الحبيبات التانية، وعرّف التوازن كتساوي عدد الحبيبات المترسبة مع المتنحرة لنفس النوع والحجم.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128 و129"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128 و129"
   },
   {
    "rule": "معادلة راوس بتحسب تركيز الرسوبيات عند أي عمق نسبةً لتركيز عند ارتفاع مرجعي، والأس فيها سرعة الترسيب مقسومة على حاصل ضرب ثابت فون كارمان في سرعة القص، والتركيز بيميل لما لا نهاية لما العمق يقرب من الصفر فالمعادلة مابتتكاملش من القاع للسطح.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-5 — ص131، معادلة 5-36"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-5، ص131، معادلة 5-36"
   }
  ],
  "script": {
@@ -259,7 +259,7 @@
    {
     "n": 3,
     "dur": 60,
-    "vo": "النقل المعلّق بيستهلك طاقة أكبر من النقل على القاع، لأن الاضطراب لازم يفضل شايل الحبيبة. والحمل الكلي مجموع الاتنين. حمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد لو القاع فيه نسبة كبيرة من الرواسب الخشنة.",
+    "vo": "النقل المعلّق بيستهلك طاقة أكبر من النقل على القاع، لأن الاضطراب لازم يفضل شايل الحبيبة. والحمل الكلي مجموع الاتنين. حمل القاع عادة بين 10 و25 في المية من الحمل الكلي، والنسبة بتزيد لو القاع فيه نسبة كبيرة من الرواسب الخشنة.",
     "screen": "شريط نسبة: جزء حمل قاع وجزء حمل معلق، والنسبة بتتغير مع خشونة القاع."
    },
    {
@@ -311,12 +311,12 @@
    "q": "حمل القاع عادة بيمثل قد إيه من الحمل الكلي؟",
    "options": [
     "أقل من عُشر الحمل الكلي",
-    "بين 10% و25%",
+    "بين 10 و25 في المية",
     "أكثر من نص الحمل الكلي",
     "كل الحمل الكلي"
    ],
    "a": 1,
-   "why": "المصدر بيقول إن حمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد مع نسبة الرواسب الخشنة."
+   "why": "المصدر بيقول إن حمل القاع عادة بين 10 و25 في المية من الحمل الكلي، والنسبة بتزيد مع نسبة الرواسب الخشنة."
   },
   {
    "q": "في معادلة دوبوا، النقل بيبقى صفر إمتى؟",

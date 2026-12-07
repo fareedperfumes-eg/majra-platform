@@ -71411,115 +71411,115 @@ window.SERIES = {
       {
        "v": "⁦1884⁩",
        "what": "سنة المسح الأول لمقطع نهر المسيسيبي في مقارنة الشكل",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.4، شكل 1.2"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2"
       },
       {
        "v": "⁦1968⁩",
        "what": "سنة المسح الثاني لنفس المقطع",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.4، شكل 1.2"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2"
       },
       {
        "v": "⁦9.6 km⁩",
        "what": "طول الجزء الأخير من النهر اللي اتقارن بين المسحين",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.4، شكل 1.2"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2"
       },
       {
        "v": "⁦50 percent⁩",
        "what": "نسبة نقص مساحة سطح النهر في الجزء ده خلال فترة المقارنة",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.4، شكل 1.2"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2"
       },
       {
        "v": "⁦84 years⁩",
        "what": "مدة الفترة بين المسحين",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.4، شكل 1.2"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2"
       },
       {
        "v": "⁦120 m⁩",
        "what": "انخفاض مستوى البحر في العصر الجليدي الأخير عن منسوبه الحالي",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.4"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4"
       },
       {
        "v": "⁦25 mm⁩",
        "what": "حركة الصدع الجانبية في السنة على صدع سان أندرياس",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.5"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5"
       },
       {
        "v": "⁦7.6 m per 1,000 years⁩",
        "what": "معدل بناء الجبال السنوي اللي قدّره شام عام 1963",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.5"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5"
       },
       {
        "v": "⁦76 mm per decade⁩",
        "what": "نفس المعدل محوّل لعقد واحد، وهو الرقم اللي بيتقارن بميل النهر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.5"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5"
       },
       {
        "v": "⁦47 to 95 mm/km⁩",
        "what": "ميل خط الطاقة في نهر المسيسيبي الأدنى",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.5"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5"
       },
       {
        "v": "⁦760 m/yr⁩",
        "what": "أقصى معدل زحف جانبي لنهر كوسي في الهند",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.5"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5"
       },
       {
        "v": "⁦5,000 years⁩",
        "what": "عمر حلقة التعرج في نهر يوكايالي قبل ما تتقطع",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6"
       },
       {
        "v": "⁦3.2 to 9.7 km⁩",
        "what": "سعة حلقات التعرج في نفس النهر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6"
       },
       {
        "v": "⁦12 m/yr⁩",
        "what": "معدل نمو حلقة التعرج في نفس النهر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6"
       },
       {
        "v": "⁦0.6 m/yr⁩",
        "what": "زحف المنحنى في المسيسيبي الأدنى",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6"
       },
       {
        "v": "⁦305 m/yr⁩",
        "what": "زحف المنحنى في أجزاء المسيسيلي الوسطى والعليا وقت الفيضانات الكبيرة",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6"
       },
       {
        "v": "⁦69 years⁩",
        "what": "المدة اللي اتعمل فيها نص سهل فيضان نهر ليتل ميسوري",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6"
       },
       {
        "v": "⁦15 m⁩",
        "what": "عرض نهر سيمارون في كنساس في آخر القرن التسعتاشر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6"
       },
       {
        "v": "⁦366 m⁩",
        "what": "العرض اللي وصل له سيمارون بعد فيضانات الثلاثينيات",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction» §1.2 «Dynamics of natural rivers» — ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6"
       }
      ],
      "rules": [
       {
        "rule": "في منظومات الأنهار الغرينية، تآكل البنوك وترسيب الرواسب وتغيّر سهول الفيضان والجزر والقنوات الجانبية هي القاعدة، والمجرى الثابت أو الساكن هو الاستثناء.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 §1.2 — ص1.4 و ص1.6"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1، القسم 1.2، ص1.4 و ص1.6"
       },
       {
        "rule": "تغيّر موضع المجرى وشكله بيجي من تغيّر الهيدرولوجيا: تغيّر مناخي طويل المدى، أو تقلبات عشوائية زي الجفاف والفيضان، أو تعديل بشري لنظام التصريف.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 §1.2 — ص1.4"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1، القسم 1.2، ص1.4"
       },
       {
        "rule": "أشكال الأنهار بتتقسم إلى مستقيم ومتعرج ومتشعب أو خليط منها، والزيادة في الميل بتحوّل المتعرج الهادي إلى متشعب سريع التغيّر بسرعات أعلى وحمل رواسب أكبر.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 §1.2.2 — ص1.7"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1، القسم 1.2.2، ص1.7"
       },
       {
        "rule": "شكل قاع المجرى الرملي بيتغيّر مع التصرف والحرارة: كثبان عند التصرف الواطي والمية الدافية بمقاومة عالية ونقل قليل، وقاع مستوي أو كثبان معاكسة عند التصرف الكبير والمية الباردة بمقاومة قليلة ونقل كبير.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 §1.2 — ص1.7"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1، القسم 1.2، ص1.7"
       }
      ],
      "script": {
@@ -71816,64 +71816,64 @@ window.SERIES = {
       {
        "v": "⁦3⁩",
        "what": "الحد الأعلى لحمل القاع في الأنهار ذات الحمل المعلّق، كنسبة مئوية من الحمل الكلي",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment» §5.3.2 — ص5.14، جدول 5.2"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2"
       },
       {
        "v": "⁦11⁩",
        "what": "الحد الفاصل بين الحمل المختلط وحمل القاع، كنسبة مئوية من الحمل الكلي",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment» §5.3.2 — ص5.14، جدول 5.2"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2"
       },
       {
        "v": "⁦10⁩",
        "what": "الحد الأعلى لنسبة العرض إلى العمق في القناة المعلّقة المستقرة",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment» §5.3.2 — ص5.14، جدول 5.2"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2"
       },
       {
        "v": "⁦2.0⁩",
        "what": "التعرج المعتاد في القناة المعلّقة المستقرة، وهو الحد الأدنى ليها",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment» §5.3.2 — ص5.14، جدول 5.2"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2"
       },
       {
        "v": "⁦40⁩",
        "what": "الحد الأدنى لنسبة العرض إلى العمق في قناة حمل القاع",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment» §5.3.2 — ص5.14، جدول 5.2"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2"
       },
       {
        "v": "⁦1.3⁩",
        "what": "التعرج المعتاد في قناة حمل القاع، وهو الحد الأعلى ليها",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment» §5.3.2 — ص5.14، جدول 5.2"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2"
       },
       {
        "v": "⁦13⁩",
        "what": "عدد أنماط القنوات اللي بيجمعها التصنيف: خمسة حمل قاع وخمسة مختلط وتلاتة معلّق",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment» §5.3.2 — ص5.14"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14"
       },
       {
        "v": "⁦5⁩",
        "what": "عدد أنماط قنوات حمل القاع في الشكل 5.7",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment» §5.3.2 — ص5.14، شكل 5.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، شكل 5.7"
       }
      ],
      "rules": [
       {
        "rule": "رتبة النهر بتوصف علاقته بكل مجاري الحوض: المجرى اللي مالوش روافد رتبته واحد، ورتبة اتنين بتنتج من التقاء مجريين من رتبة واحد أو من رتبة واحد واتنين، والرقم بيزيد في اتجاه المصب.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 §5.3.2 — ص5.12"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5، القسم 5.3.2، ص5.12"
       },
       {
        "rule": "الأنواع الرئيسية للأنهار الغرينية تلاتة: مستقيم ومتعرج ومتشعب، وفيه كمان الأنهار المتفرعة اللي ليها قنوات متعددة بينها سهل فيضان نباتي، والأنهار الهائمة بين الأنماط.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 §5.3.2 — ص5.12"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5، القسم 5.3.2، ص5.12"
       },
       {
        "rule": "عرض القناة بيزيد في اتجاه المصب بجذر التصرف، والميل بيقل كل ما التصرف يزيد.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 §5.3.2 — ص5.12"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5، القسم 5.3.2، ص5.12"
       },
       {
        "rule": "تصنيف شام بيربط نسبة حمل القاع من الحمل الكلي بنسبة العرض للعمق والتعرج والميل: حمل قاع أقل من 3 بالمئة مع نسبة عرض للعمق أقل من 10 وتعرج أكبر من 2.0 وميل هادي، وحمل قاع أكبر من 11 بالمئة مع نسبة عرض للعمق أكبر من 40 وتعرج أقل من 1.3 وميل شديد.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 §5.3.2 — ص5.14، جدول 5.2"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5، القسم 5.3.2، ص5.14، جدول 5.2"
       },
       {
        "rule": "تغيّر نمط النهر بيحصل عند قيم حرجة من قدرة النهر والميل وحمل الرواسب، مش بتغيّر تدريجي أملس.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 §5.3.2 — ص5.12"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5، القسم 5.3.2، ص5.12"
       }
      ],
      "script": {
@@ -72154,60 +72154,60 @@ window.SERIES = {
       {
        "v": "⁦0.011⁩",
        "what": "معامل الخشونة للخرسانة الناعمة جدًا والخشب المسحوب في جدول مانينج",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow» §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1"
       },
       {
        "v": "⁦0.014⁩",
        "what": "معامل الخشونة للخشب",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow» §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1"
       },
       {
        "v": "⁦0.020⁩",
        "what": "معامل الخشونة للترع الترابية المستقيمة غير المبطنة في حالة جيدة",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow» §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1"
       },
       {
        "v": "⁦0.025 to 0.033⁩",
        "what": "مدى معامل الخشونة لمجرى صغير نظيف مستقيم بالمرحلة الكاملة بلا حفر ولا أمثال",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow» §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1"
       },
       {
        "v": "⁦0.033 to 0.045⁩",
        "what": "مدى معامل الخشونة لمجرى صغير نظيف متعرج فيه حفر وأمثال",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow» §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1"
       },
       {
        "v": "⁦0.075 to 0.150⁩",
        "what": "مدى معامل الخشونة لوصلات بطيئة مليانة نبات كثيف وحفر عميقة",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow» §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1"
       },
       {
        "v": "⁦0.040 to 0.050⁩",
        "what": "مدى معامل الخشونة للمجاري الجبلية ذات القاع الصخري",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow» §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1"
       },
       {
        "v": "⁦0.030 to 0.050⁩",
        "what": "مدى معامل الخشونة للمجاري الجبلية بقاع من حصى وجلاميد",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow» §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1"
       }
      ],
      "rules": [
       {
        "rule": "الحساب الهيدروليكي في النهر بيرجع لتلات معادلات: الاستمرارية (التصرف يساوي السرعة في المساحة)، والزخم (القوى على حجم الماء تساوي معدل تغيّر كمية الحركة)، والطاقة (منسوب الطاقة يساوي منسوب القاع زائد العمق زائد علو السرعة، والفقد بين مقطعين هو المقاومة).",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.2 — ص2.3"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.2، ص2.3"
       },
       {
        "rule": "معادلة مانينج بتحسب السرعة المتوسطة من نصف القطر الهيدروليكي مرفوع لأس تلتين، وميل الطاقة مرفوع لنص، ومقلوب معامل الخشونة.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.4.3 — ص2.21"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.4.3، ص2.21"
       },
       {
        "rule": "إجهاد القص على القاع بيتناسب مع تدرج السرعة عند الجدار ومع لزوجة المائع، ومش بيظهر إلا لما المائع يتحرك.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.4.2 — ص2.16"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.4.2، ص2.16"
       },
       {
        "rule": "معامل الخشونة في المجاري الطبيعية بيتفاوت بشكل كبير: من قناة نظيفة مستقيمة إلى وصلة مليانة نبات كثيف الفرق بيوصل لأكتر من أربع مرات في نفس المقطع والميل.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.4.3 — ص2.22، جدول 2.1"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.4.3، ص2.22، جدول 2.1"
       }
      ],
      "script": {
@@ -72469,55 +72469,55 @@ window.SERIES = {
       {
        "v": "⁦0.0125⁩",
        "what": "ثابت معادلة فصل التعرج عن التشعب في الوحدات الدولية",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23، معادلة 5.3"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3"
       },
       {
        "v": "⁦0.06⁩",
        "what": "نفس الثابت في الوحدات الإنجليزية",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23، معادلة 5.3"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3"
       },
       {
        "v": "⁦0.44⁩",
        "what": "أس التصرف في معادلة فصل التعرج عن التشعب",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23، معادلة 5.3"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3"
       },
       {
        "v": "⁦1.5⁩",
        "what": "الحد الأدنى للتعرج في الأنهار اللي بتتصنف متعرجة",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23"
       },
       {
        "v": "⁦0.0041⁩",
        "what": "ثابت عتبة التشعب في الوحدات الدولية",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23"
       },
       {
        "v": "⁦0.010⁩",
        "what": "ثابت عتبة التشعب في الوحدات الإنجليزية",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23"
       },
       {
        "v": "⁦0.025⁩",
        "what": "الأس اللي بيتحدد بيه النطاق الانتقالي بين التعرج والتشعب",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 — ص5.23"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23"
       }
      ],
      "rules": [
       {
        "rule": "الخط الفاصل بين المتعرج والمتشعب بيتوصف بمعادلة الميل في التصرف المالي للبنوك مرفوع لأس 0.44 يساوي ثابت، وقيمته 0.0125 في الوحدات الدولية و0.06 في الإنجليزية.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 §5.4.5 — ص5.23، معادلة 5.3"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5، القسم 5.4.5، ص5.23، معادلة 5.3"
       },
       {
        "rule": "الأنهار اللي بتتصنف متعرجة هي اللي تعرجها أكبر من 1.5، والتعرج هو طول المسار مقسومًا على طول الوادي المستقيم.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 §5.4.5 — ص5.23"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5، القسم 5.4.5، ص5.23"
       },
       {
        "rule": "عتبة التشعب ليها ثابت مختلف: 0.0041 في الوحدات الدولية و0.010 في الإنجليزية، والنطاق بين حد التعرج وحد التشعب هو المنطقة الانتقالية.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 §5.4.5 — ص5.23"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5، القسم 5.4.5، ص5.23"
       },
       {
        "rule": "الهندسة الهيدروليكية هي علاقات كمية بين التصرف وعرض القناة وعمقها وسرعتها وميلها، وبتتقاس من أنهار مقيسة في نفس الإقليم الفيزيوغرافي، فبتتنقل داخله مش بينه وبين إقليم تاني.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 §5.4.6 — ص5.23"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5، القسم 5.4.6، ص5.23"
       }
      ],
      "script": {
@@ -72798,155 +72798,155 @@ window.SERIES = {
       {
        "v": "⁦0.0625⁩",
        "what": "الحد الفاصل بين الرمل والسلت في تصنيف الجمعية الجيوفيزيائية الأمريكية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦1.0⁩",
        "what": "الحد الأعلى لفئة الرمل الخشن جدًا بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦0.5⁩",
        "what": "الحد الأعلى لفئة الرمل المتوسط بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦0.25⁩",
        "what": "الحد الأعلى لفئة الرمل الناعم بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦1.41 mm⁩",
        "what": "المتوسط الهندسي لفئة الرمل الخشن جدًا",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦354 µm⁩",
        "what": "المتوسط الهندسي لفئة الرمل المتوسط",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦177 µm⁩",
        "what": "المتوسط الهندسي لفئة الرمل الناعم",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦44.1 µm⁩",
        "what": "المتوسط الهندسي لفئة السلت الخشن",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦0.345 µm⁩",
        "what": "المتوسط الهندسي لفئة الطين الناعم جدًا",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦45.3 mm⁩",
        "what": "المتوسط الهندسي لفئة الحصى الخشن جدًا",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦0.3 to 0.9⁩",
        "what": "مدى الكروية لمعظم الحبيبات الرسوبية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56"
       },
       {
        "v": "⁦0.25⁩",
        "what": "حد الاستدارة اللي تحته الحبيبة بتعتبر زاوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56"
       },
       {
        "v": "⁦0.17⁩",
        "what": "حد الاستدارة اللي تحته الحبيبة بتعتبر زاوية جدًا",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56"
       },
       {
        "v": "⁦2.65⁩",
        "what": "الكثافة النوعية اللي بتتفرض لخلائط الرواسب الخشنة الكوارتزية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56، جدول 3-4"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4"
       },
       {
        "v": "⁦2.60 to 2.70⁩",
        "what": "مدى الكثافة النوعية للكوارتز",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56، جدول 3-4"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4"
       },
       {
        "v": "⁦2.70 to 2.90⁩",
        "what": "مدى الكثافة النوعية للبازلت",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56، جدول 3-4"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4"
       },
       {
        "v": "⁦3.20 to 3.50⁩",
        "what": "مدى الكثافة النوعية للماجنتيت",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56، جدول 3-4"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4"
       },
       {
        "v": "⁦1.14 to 1.25⁩",
        "what": "مدى الكثافة النوعية لمادة البلاستيك المستخدمة في النماذج المادية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56، جدول 3-4"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4"
       },
       {
        "v": "⁦24 °C⁩",
        "what": "درجة حرارة الماء القياسية اللي بتتقاس عندها سرعة الترسيب القياسية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص57"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص57"
       },
       {
        "v": "⁦2.0⁩",
        "what": "الحد الأعلى لفئة الرمل الخشن جدًا في الجدول، والحد الفاصل بين الرمل والحصى الناعم",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦0.125⁩",
        "what": "الحد الأسفل لفئة الرمل الناعم بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦0.031⁩",
        "what": "الحد الأسفل لفئة السلت الخشن بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦0.0005⁩",
        "what": "الحد الأعلى لفئة الطين الناعم جدًا بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦0.00024⁩",
        "what": "الحد الأسفل لفئة الطين الناعم جدًا بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦64⁩",
        "what": "الحد الأعلى لفئة الحصى الخشن جدًا بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦32⁩",
        "what": "الحد الأسفل لفئة الحصى الخشن جدًا بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "v": "⁦2.60 to 2.80⁩",
        "what": "مدى الكثافة النوعية للحجر الجيري",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» §3-2 — ص56، جدول 3-4"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4"
       }
      ],
      "rules": [
       {
        "rule": "تصنيف الجمعية الجيوفيزيائية الأمريكية بيقسم الرواسب من الطين الناعم جدًا للجلاميد الكبيرة بحدود حجم، والمتوسط الهندسي لكل فئة هو الجذر التربيعي لحاصل ضرب حدّيها، ومش متوسط حسابي.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 §3-2 — ص50، جدول 3-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص50، جدول 3-1"
       },
       {
        "rule": "الكثافة النوعية للكوارتز من 2.60 إلى 2.70، والقيمة 2.65 بتتفرض لخلائط الرواسب الخشنة، والافتراض بيسقط لما الحبيبات مش كوارتزية فلازم قياس للموقع.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 §3-2 — ص56، جدول 3-4"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص56، جدول 3-4"
       },
       {
        "rule": "الكروية لمعظم الحبيبات الرسوبية من 0.3 إلى 0.9، والاستدارة أقل من 0.25 بتعتبر زاوية وأقل من 0.17 زاوية جدًا، والحبيبات بتزيد استدارتها كل ما اتنقلت أبعد.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 §3-2 — ص56"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص56"
       },
       {
        "rule": "سرعة الترسيب هي السرعة اللي عندها قوة السحب بتساوي الوزن المغمور، والسرعة القياسية بتتقاس في ماء مقطر ساكن عند 24 °C، والحبيبة تفضل معلقة طالما المركبة الرأسية للاضطراب أكبر من سرعة ترسيبها.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 §3-2 — ص57"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص57"
       }
      ],
      "script": {
@@ -73224,50 +73224,50 @@ window.SERIES = {
       {
        "v": "⁦0.1⁩",
        "what": "الحد الأدنى لحجم الحبيبات اللي عنده السرعة الحرجة أقل ما يمكن، بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص117"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص117"
       },
       {
        "v": "⁦0.2⁩",
        "what": "الحد الأعلى لنطاق الحجم اللي عنده السرعة الحرجة أقل ما يمكن، بالمليمتر",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص117"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص117"
       },
       {
        "v": "⁦0.22⁩",
        "what": "المعامل الأول في معادلة منحنى شيلدز لمعامل شيلدز",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص118، معادلة 5-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص118، معادلة 5-1"
       },
       {
        "v": "⁦0.06⁩",
        "what": "المعامل التاني في معادلة منحنى شيلدز",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص118، معادلة 5-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص118، معادلة 5-1"
       },
       {
        "v": "⁦7.7⁩",
        "what": "معامل الأس في الحد الأسي لمعادلة منحنى شيلدز",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص118، معادلة 5-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص118، معادلة 5-1"
       },
       {
        "v": "⁦0.6⁩",
        "what": "الأس السالب في تعريف بيتا في معادلة شيلدز",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص118، معادلة 5-2"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص118، معادلة 5-2"
       }
      ],
      "rules": [
       {
        "rule": "عتبة حركة الرواسب غير المتماسكة بتتحسب بقيم متوسطة للخصائص الهيدروليكية لو خصائص المائع والراسب معروفة: كثافة ولزوجة المائع، وحجم وشكل وكثافة الحبيبة وموضعها وسط الحبيبات.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-2 — ص117"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-2، ص117"
       },
       {
        "rule": "السرعة الحرجة الدنيا للحبيبات الكوارتزية بتقع بين 0.1 و0.2 mm، وللأصغر منها بتزيد السرعة الحرجة بسبب خشونة القاع الأقل وتماسك الحبيبات.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-2 — ص117"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-2، ص117"
       },
       {
        "rule": "منحنى شيلدز المستخدم في المصدر معرّف بمعادلة: معامل شيلدز يساوي 0.22 في بيتا زائد 0.06 في عشرة مرفوعة لأس سالب 7.7 بيتا، وبيتا بيتحسب من الحجم والكثافة واللزوجة بأس سالب 0.6.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-2 — ص118، معادلة 5-1"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-2، ص118، معادلة 5-1"
       },
       {
        "rule": "متوسط إجهاد القص عند حدود القناة في الجريان المنتظم بيتحدد بتطبيق حفظ الكتلة والزخم على حجم تحكم، فهو ناتج موازنة مش رقم مفترض.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.4.4 — ص2.24"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.4.4، ص2.24"
       }
      ],
      "script": {
@@ -73459,7 +73459,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "نقل الرسوبيات معلّقة بيستهلك طاقة أكبر من نقلها على القاع، لأن الاضطراب لازم يفضل شايلها. والحمل الكلي هو مجموع الحملين. وحمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد في الأقنية اللي فيها نسبة كبيرة من الرواسب الخشنة.",
+       "ar": "نقل الرسوبيات معلّقة بيستهلك طاقة أكبر من نقلها على القاع، لأن الاضطراب لازم يفضل شايلها. والحمل الكلي هو مجموع الحملين. وحمل القاع عادة بين 10 و25 في المية من الحمل الكلي، والنسبة بتزيد في الأقنية اللي فيها نسبة كبيرة من الرواسب الخشنة.",
        "en": ""
       },
       {
@@ -73552,50 +73552,50 @@ window.SERIES = {
       {
        "v": "⁦10⁩",
        "what": "الحد الأدنى لنسبة حمل القاع من الحمل الكلي، بالنسبة المئوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128"
       },
       {
        "v": "⁦25⁩",
        "what": "الحد الأعلى لنسبة حمل القاع من الحمل الكلي، بالنسبة المئوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128"
       },
       {
        "v": "⁦1.0⁩",
        "what": "قيمة الأس في معادلة دوبوا لحمل القاع",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128، معادلة 5-26"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128، معادلة 5-26"
       },
       {
        "v": "⁦0.006⁩",
        "what": "حد الميل اللي فوقه بيبدأ نظام الجريان العلوي حسب براونلي",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-3 — ص128"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-3، ص128"
       },
       {
        "v": "⁦1.25⁩",
        "what": "المعامل اللي بيفصل نظام الجريان العلوي في شرط رقم فرود",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-3 — ص128"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-3، ص128"
       },
       {
        "v": "⁦0.8⁩",
        "what": "المعامل اللي بيفصل نظام الجريان السفلي في شرط رقم فرود",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-3 — ص128"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-3، ص128"
       }
      ],
      "rules": [
       {
        "rule": "حمل القاع بيحصل لما الرسوبيات غير المتماسكة تتدحرج أو تنزلق أو تقفز على القاع، وحمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد لو نسبة الرواسب الخشنة في القاع عالية.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128"
       },
       {
        "rule": "معادلة دوبوا بتبني معدل حمل القاع على إجهاد القص المسلّط في فرق إجهاد القص الزائد، والأس فيها 1.0، ومفيش حركة لحد ما إجهاد القص يعدّي القيمة الحرجة.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128، معادلة 5-26"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128، معادلة 5-26"
       },
       {
        "rule": "أينشتاين افترض إن حركة حبيبة على القاع بتعتمد على الجريان وقدرة الحبيبة نفسها على الحركة ومش على حركة الحبيبات التانية، وعرّف التوازن كتساوي عدد الحبيبات المترسبة مع المتنحرة لنفس النوع والحجم.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-4 — ص128 و129"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-4، ص128 و129"
       },
       {
        "rule": "معادلة راوس بتحسب تركيز الرسوبيات عند أي عمق نسبةً لتركيز عند ارتفاع مرجعي، والأس فيها سرعة الترسيب مقسومة على حاصل ضرب ثابت فون كارمان في سرعة القص، والتركيز بيميل لما لا نهاية لما العمق يقرب من الصفر فالمعادلة مابتتكاملش من القاع للسطح.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-5 — ص131، معادلة 5-36"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-5، ص131، معادلة 5-36"
       }
      ],
      "script": {
@@ -73615,7 +73615,7 @@ window.SERIES = {
        {
         "n": 3,
         "dur": 60,
-        "vo": "النقل المعلّق بيستهلك طاقة أكبر من النقل على القاع، لأن الاضطراب لازم يفضل شايل الحبيبة. والحمل الكلي مجموع الاتنين. حمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد لو القاع فيه نسبة كبيرة من الرواسب الخشنة.",
+        "vo": "النقل المعلّق بيستهلك طاقة أكبر من النقل على القاع، لأن الاضطراب لازم يفضل شايل الحبيبة. والحمل الكلي مجموع الاتنين. حمل القاع عادة بين 10 و25 في المية من الحمل الكلي، والنسبة بتزيد لو القاع فيه نسبة كبيرة من الرواسب الخشنة.",
         "screen": "شريط نسبة: جزء حمل قاع وجزء حمل معلق، والنسبة بتتغير مع خشونة القاع."
        },
        {
@@ -73667,12 +73667,12 @@ window.SERIES = {
        "q": "حمل القاع عادة بيمثل قد إيه من الحمل الكلي؟",
        "options": [
         "أقل من عُشر الحمل الكلي",
-        "بين 10% و25%",
+        "بين 10 و25 في المية",
         "أكثر من نص الحمل الكلي",
         "كل الحمل الكلي"
        ],
        "a": 1,
-       "why": "المصدر بيقول إن حمل القاع عادة بين 10% و25% من الحمل الكلي، والنسبة بتزيد مع نسبة الرواسب الخشنة."
+       "why": "المصدر بيقول إن حمل القاع عادة بين 10 و25 في المية من الحمل الكلي، والنسبة بتزيد مع نسبة الرواسب الخشنة."
       },
       {
        "q": "في معادلة دوبوا، النقل بيبقى صفر إمتى؟",
@@ -73880,50 +73880,50 @@ window.SERIES = {
       {
        "v": "⁦0.025⁩",
        "what": "قيمة معامل التحويل Ku في معادلة السرعة الحرجة للنحر العام، في النظام الدولي",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.6.1 — ص7.12"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12"
       },
       {
        "v": "⁦0.0077⁩",
        "what": "قيمة معامل التحويل Ku في نفس المعادلة، في النظام الإنجليزي",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.6.1 — ص7.12"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12"
       },
       {
        "v": "⁦0.645⁩",
        "what": "المعامل في معادلة تصحيح السرعة الحرجة لحجم حبيبة معين",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7.4 — ص7.19، معادلة 7.11"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11"
       },
       {
        "v": "⁦0.053⁩",
        "what": "الأس في معادلة تصحيح السرعة الحرجة لحجم حبيبة معين",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7.4 — ص7.19، معادلة 7.11"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11"
       },
       {
        "v": "⁦0.8⁩",
        "what": "حد نسبة العمق لعرض الدعامة اللي تحته بيتطبق معامل تصحيح الدعامات العريضة",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7.4 — ص7.19"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19"
       },
       {
        "v": "⁦50⁩",
        "what": "حد نسبة عرض الدعامة لمتوسط قطر مادة القاع اللي فوقه بيتطبق معامل تصحيح الدعامات العريضة",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7.4 — ص7.19"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19"
       }
      ],
      "rules": [
       {
        "rule": "النحر الكلي عند معبر طريق بيتكوّن من تلات مكوّنات: تدهور أو تعالٍ طويل المدى، ونحر عام من تضييق المقطع أو موقع الجسر، ونحر موضعي عند الدعامات والأركان، وأعماق النحر الموضعي غالبًا أكبر بكتير من التدهور أو النحر العام.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.2 — ص7.4"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.2، ص7.4"
       },
       {
        "rule": "النحر في الماء الصافي بيحصل لما مفيش حركة لمادة القاع في المجرى الرئيسي أعلى المعبر، والنحر في القاع المتحرك بيحصل والرسوبيات داخلة للمقطع ومعاها حركة قاع مستمرة.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.3 — ص7.4"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.3، ص7.4"
       },
       {
        "rule": "معادلة السرعة الحرجة للنحر العام فيها معامل تحويل وحدات قيمته 0.025 في النظام الدولي و0.0077 في النظام الإنجليزي، والغلط فيه بيغيّر عمق النحر بنفس النسبة.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.6.1 — ص7.12"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12"
       },
       {
        "rule": "معادلة إدارة الطرق الاتحادية للنحر الموضعي عند الدعامات هي الموصى بها لعمق النحر النهائي في الماء الصافي والقاع المتحرك، وهي تعديل لمعادلة جامعة كولورادو، وفيها معامل للدعامات العريضة بيتطبق بشروط على نسبة العمق للعرض ونسبة العرض لقطر مادة القاع ورقم فرود تحت الحرج.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7 §7.7 — ص7.12 و7.19"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7، ص7.12 و7.19"
       }
      ],
      "script": {
@@ -74303,108 +74303,108 @@ window.SERIES = {
       {
        "v": "⁦20.2⁩",
        "what": "معامل معادلة السرعة القاعية الكافية في النظام المتري (مقاس التدريع بالمليمتر لكل مربع سرعة بالمتر على الثانية)",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — معادلة (3). النسخة الإنجليزية في نفس الصفحة بمعامل 1.88 لوحدات بوصة-رطل"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — معادلة (3). النسخة الإنجليزية في نفس الصفحة بمعامل 1.88 لوحدات بوصة-رطل"
       },
       {
        "v": "⁦0.7⁩",
        "what": "نسبة السرعة القاعية الكافية للسرعة المتوسطة في القناة",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — Competent Bottom Velocity"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — Competent Bottom Velocity"
       },
       {
        "v": "⁦1⁩",
        "what": "الوزن النوعي للماء في النظام المتري بالطن على المتر المكعب المستخدم في معادلة قوة الجر",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — معادلة (4). النسخة الإنجليزية في نفس الصفحة 62.4 رطل على القدم المكعب"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — معادلة (4). النسخة الإنجليزية في نفس الصفحة 62.4 رطل على القدم المكعب"
       },
       {
        "v": "⁦0.0216⁩",
        "what": "معامل معادلة مقاس التدريع في النظام المتري (Dc = 0.0216 Vcr²)",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص14 — معادلة (8). النسخة الإنجليزية في نفس الصفحة 0.00659"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص14 — معادلة (8). النسخة الإنجليزية في نفس الصفحة 0.00659"
       },
       {
        "v": "⁦0.000293⁩",
        "what": "معامل K في معادلة شوكلتش للميل المستقر في النظام المتري",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص18 — معادلة (13). النسخة الإنجليزية 0.00174"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص18 — معادلة (13). النسخة الإنجليزية 0.00174"
       },
       {
        "v": "⁦0.058⁩",
        "what": "معامل K في معادلة ماير-بيتر مولر للميل المستقر في النظام المتري",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص18 — معادلة (14). النسخة الإنجليزية 0.19"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص18 — معادلة (14). النسخة الإنجليزية 0.19"
       },
       {
        "v": "⁦2.65⁩",
        "what": "الوزن النوعي (الكتلي) لحبيبات الرسوبيات بالطن على المتر المكعب",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — معادلة (16). النسخة الإنجليزية 165.4 رطل على القدم المكعب"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — معادلة (16). النسخة الإنجليزية 165.4 رطل على القدم المكعب"
       },
       {
        "v": "⁦9.81⁩",
        "what": "عجلة الجاذبية بالمتر على الثانية تربيع في حساب سرعة القص",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — معادلة (15). النسخة الإنجليزية 32.2 قدم على الثانية تربيع"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — معادلة (15). النسخة الإنجليزية 32.2 قدم على الثانية تربيع"
       },
       {
        "v": "⁦100⁩",
        "what": "عدد السنين الافتراضي لعمر المشروع في حساب حجم التدهور في معظم دراسات المكتب",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص17 — معادلة (12)"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص17 — معادلة (12)"
       },
       {
        "v": "⁦22.1⁩",
        "what": "التصريف السائد في المثال المحلول للميل المستقر، بالمتر المكعب على الثانية",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — بداية المثال المحلول"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — بداية المثال المحلول"
       },
       {
        "v": "⁦0.32⁩",
        "what": "متوسط عمق الماء في المثال المحلول، بالمتر",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — بداية المثال المحلول"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — بداية المثال المحلول"
       },
       {
        "v": "⁦0.0014⁩",
        "what": "ميل خط الطاقة في المثال المحلول",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — بداية المثال المحلول"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — بداية المثال المحلول"
       }
      ],
      "rules": [
       {
        "rule": "التغير في حجم الرسوبيات داخل مقطع بيحصل لما إمداد الرسوبيات الداخل ما يساويش قدرة النقل للخارج، ولو الإمداد أقل من قدرة النقل بيحصل تدهور، ولو أكبر بيحصل تعالٍ.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 §2.4 — ص2.23 و2.24"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2، القسم 2.4، ص2.23 و2.24"
       },
       {
        "rule": "الأنشطة البشرية هي السبب الرئيسي لتغيرات منسوب القاع، وأشهرها تعديل المجرى والتجريف والسدود والخزانات وتغير استخدام الأراضي، وإنشاء الطرق والجسور بيأثر على الاستقرار الرأسي محليًا.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 §2.4.3 — ص2.23"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2، القسم 2.4.3، ص2.23"
       },
       {
        "rule": "التضييق في مجرى نهر بيكبّر السرعات وقدرة النقل في المقطع المضيّق، فالتدهور ممكن يكون محلي أو يمتد لمسافة كبيرة، والتضييق ممكن يعمل تعالي محلي عند المسافة اللي تحت.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 §2.4.3 — ص2.23"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2، القسم 2.4.3، ص2.23"
       },
       {
        "rule": "التشعب بيحصل مع زيادة الرسوبيات فبيحصل ترسيب وتعالي وارتفاع في الميل وتكوّن قنوات متعددة، وفي التفرع الجانبي القنوات بتتقسم بجزر وبتفضل أطول عمرًا وأكبر تصريفًا من قنوات التشعب.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 3 §3.4 — ص3.11"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 3، القسم 3.4، ص3.11"
       },
       {
        "rule": "التبطين لوحده مش وسيلة ناجحة ضد التدهور، وسدود التحكم والدرجات هي الأنجح في وقف التدهور في المجاري الصغيرة والمتوسطة، والدكات الطولية أو دكات الحماية عند الرجل هي أفضل حماية لجوانب المجاري شديدة الحركة أو المتدهورة.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 3 §3.5.1 — ص3.12"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 3، القسم 3.5.1، ص3.12"
       },
       {
        "rule": "مقاس التدريع بالمليمتر بيساوي 20.2 في مربع السرعة المتوسطة بالمتر على الثانية في النظام المتري، والسرعة القاعية الكافية تقريبًا 0.7 من السرعة المتوسطة، فالمقاس بيكبر مع مربع السرعة.",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — معادلة (3) (النسخة الإنجليزية بمعامل 1.88 لوحدات بوصة-رطل)"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — معادلة (3) (النسخة الإنجليزية بمعامل 1.88 لوحدات بوصة-رطل)"
       },
       {
        "rule": "قوة الجر الحرجة بتساوي الوزن النوعي للماء في عمق الماء في الميل، والوزن النوعي للماء في النظام المتري 1 طن على المتر المكعب، وبعد حسابها تتقرا على المنحنى اللي بيربطها بحجم الحبيبة عشان تطلع أقل حجم مادة مش قابلة للنقل.",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — معادلة (4) (النسخة الإنجليزية 62.4 رطل على القدم المكعب)"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — معادلة (4) (النسخة الإنجليزية 62.4 رطل على القدم المكعب)"
       },
       {
        "rule": "معادلة لِين للاتزان: تصريف مادة القاع في القطر الفعال لمخلوط مادة القاع يساوي ثابت في تصريف الماء وميل المجرى، وأي تغير في متغير لازم يقابله تعديل في غيره لحد ما يرجع الاتزان، والمعادلة بتدي تقييم مقارن ومش بتحسب العمق.",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص2، معادلة (1)"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص2، معادلة (1)"
       },
       {
        "rule": "الميل المستقر بيتحسب بأربع طرق: شوكلتش لصفر نقل، وماير-بيتر مولر لبداية النقل، ومخطط شيلدز لعدم الحركة، وعلاقة لِين لقوة الجر الحرجة، والمعامل في النظام المتري 0.000293 لشوكلتش و0.058 لماير-بيتر مولر.",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص18، معادلة (13) و(14)"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص18، معادلة (13) و(14)"
       },
       {
        "rule": "عمق التدهور قبل التدرع بيتحسب من سماكة طبقة التدريع ونسبة المادة الأكبر من مقاس التدريع في القاع، ومقاس التدريع في النظام المتري بمعامل 0.0216 في مربع السرعة الحرجة.",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص14، معادلة (8) إلى (11)"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص14، معادلة (8) إلى (11)"
       },
       {
        "rule": "حجم التعرية الكلي على عمر المشروع بيساوي المعدل السنوي لحجم المادة المتنحرة في عدد السنين، والافتراضي في معظم دراسات المكتب 100 سنة، والوزن النوعي للرسوبيات 2.65 طن على المتر المكعب وعجلة الجاذبية 9.81.",
-       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص17 معادلة (12) · ص19"
+       "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص17 معادلة (12) · ص19"
       }
      ],
      "script": {
@@ -74689,64 +74689,64 @@ window.SERIES = {
       {
        "v": "⁦0.692⁩",
        "what": "المعامل في معادلة إسباش القياسية لحساب مقاس الرباط الصخري",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3، معادلة 5.1"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3، معادلة 5.1"
       },
       {
        "v": "⁦2.65⁩",
        "what": "الكثافة النوعية المعتادة للصخر المستخدم في الرباط",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3"
       },
       {
        "v": "⁦1.0⁩",
        "what": "القيمة الأساسية لمعامل الاضطراب K في معادلة إسباش",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3"
       },
       {
        "v": "⁦2.0⁩",
        "what": "أقصى قيمة موصى بها لمعامل الاضطراب في حالة الدعامات الدائرية",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3"
       },
       {
        "v": "⁦1.5⁩",
        "what": "قيمة معامل الاضطراب الموصى بها في دليل التصميم للدعامات الدائرية",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3"
       },
       {
        "v": "⁦1.7⁩",
        "what": "قيمة معامل الاضطراب الموصى بها في دليل التصميم للدعامات المربعة",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3"
       },
       {
        "v": "⁦1.44⁩",
        "what": "الحد الأدنى لنطاق معامل الاضطراب عند بارولا حسب شكل الدعامة والقاعدة وزاوية الهجوم",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3"
       },
       {
        "v": "⁦1.90⁩",
        "what": "الحد الأعلى لنطاق معامل الاضطراب عند بارولا",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3"
       }
      ],
      "rules": [
       {
        "rule": "معادلة إسباش القياسية بتحسب المقاس المتوسط للرباط الصخري من مربع السرعة مضروبًا في معامل، مقسومًا على الوزن النوعي النسبي للصخر، فالحجم بيكبر مع مربع السرعة والكثافة النوعية المعتادة للصخر 2.65.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.3 — ص5.3، معادلة 5.1"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.3، ص5.3، معادلة 5.1"
       },
       {
        "rule": "معامل الاضطراب بيبدأ من 1.0 وبيترفع مع الاضطراب، وفي الدعامات الدائرية التوصية باستخدام السرعة المحلية فوق الدعامة وقيم للمعامل لحد 2.0، ومقدار الزيادة ده بيعادل زيادة إجهاد القص بأربع مرات.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.3، ص5.3"
       },
       {
        "rule": "في أدلة التصميم القيم الموصى بها لمعامل الاضطراب 1.5 للدعامات الدائرية و1.7 للمربعة، وفي مرجع تاني بتتراوح من 1.44 لـ1.90 حسب شكل الدعامة والقاعدة وزاوية هجوم الجريان.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.3 — ص5.3"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.3، ص5.3"
       },
       {
        "rule": "حدود منظومة الحماية بتتصمم بحيث مايحصلش تنحير من تحت: الحد أو الرجل بيتدق لمنسوب أعمق من مجموع نحر التضييق المتوقع ونحر التدهور طويل المدى، ولو الحفر مش عملي بيستخدم رصيف إطلاق.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.7 — ص5.5"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.7، ص5.5"
       },
       {
        "rule": "المقاس بيتكتب كمقاس تمثيلي أدنى زي المقاس اللي عنده نص الوزن أصغر أو اللي عنده تلاتين في المية أصغر، والشكل بيتوصف بتلات محاور: الطول والعرض والسماكة.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.8 — ص5.5"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.8، ص5.5"
       }
      ],
      "script": {
@@ -75021,55 +75021,55 @@ window.SERIES = {
       {
        "v": "⁦3⁩",
        "what": "أدنى نسبة لتباعد الدكات من طول الدكة اللي فوقها",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.6 — ص6.14"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14"
       },
       {
        "v": "⁦20⁩",
        "what": "أقصى نسبة لتباعد الدكات من طول الدكة اللي فوقها",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.6 — ص6.14"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14"
       },
       {
        "v": "⁦45⁩",
        "what": "أدنى زاوية للصفوف الجانبية في حقل الجيتي، بالدرجات في اتجاه المصب",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.7 — ص6.16"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16"
       },
       {
        "v": "⁦70⁩",
        "what": "أقصى زاوية للصفوف الجانبية في حقل الجيتي، بالدرجات",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.7 — ص6.16"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16"
       },
       {
        "v": "⁦15⁩",
        "what": "أدنى تباعد بين الصفوف الجانبية في حقل الجيتي، بالمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.7 — ص6.16"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16"
       },
       {
        "v": "⁦75⁩",
        "what": "أقصى تباعد بين الصفوف الجانبية في حقل الجيتي، بالمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.7 — ص6.16"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16"
       },
       {
        "v": "⁦30⁩",
        "what": "المسافة المنتظمة بين رباطات الجاك الصلب، بالمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.7 — ص6.16"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16"
       }
      ],
      "rules": [
       {
        "rule": "الدكة النفاذة بتسمح بالجريان خلالها بسرعة أقل فبتمنع تعرية الجوانب وبتشجع ترسيب الرسوبيات المعلقة، ونجاحها بيعتمد على وجود رسوبيات معلقة كافية، ولو السرعة عالية جدًا بتبقى قليلة الفاعلية.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.6 — ص6.14"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14"
       },
       {
        "rule": "تباعد الدكات بيتراوح من 3 لـ20 مرة طول الدكة اللي فوقها، والتباعد الأقرب بيدي أفضل نتيجة، والدكات مش بتستخدم في الأنهار الكبيرة العميقة.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.6 — ص6.14"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14"
       },
       {
        "rule": "الصفوف الجانبية في حقل الجيتي بتتزوي بزاوية من 45 لـ70 درجة في اتجاه المصب، والتباعد بينها من 15 لـ75 متر حسب الرسوبيات، والحقل مابيشتغلش إلا مع تركيز رسوبيات معلقة عالي.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.7 — ص6.16"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16"
       },
       {
        "rule": "رباطات الجاك الصلب بتتثبت في الجانب بمسافات منتظمة 30 متر، والمسافة بين الجاكات نفسها مابتزيدش عن عرض الجاك، ولو الحقل مستخدم لتثبيت مجرى متعرج ممكن تحتاجه على الجانبين.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.7 — ص6.16"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16"
       }
      ],
      "script": {
@@ -75393,115 +75393,115 @@ window.SERIES = {
       {
        "v": "⁦4⁩",
        "what": "معامل معادلة النحر عند رأس منشأة عرضية (نسبة عمق النحر لعمق الجريان تساوي 4 × فرود^0.33)",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.6"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.6"
       },
       {
        "v": "⁦0.33⁩",
        "what": "أس رقم فرود في معادلة النحر عند رأس المنشأة العرضية",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.6"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.6"
       },
       {
        "v": "⁦25⁩",
        "what": "نسبة طول المنشأة العرضية لعمق الجريان اللي بتفصل بين المعادلتين",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.7"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7"
       },
       {
        "v": "⁦1.1⁩",
        "what": "معامل المعادلة البديلة للنحر عند المنشأة العرضية القصيرة",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.7"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7"
       },
       {
        "v": "⁦0.4⁩",
        "what": "أس نسبة الطول للعمق في المعادلة البديلة",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.7"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7"
       },
       {
        "v": "⁦0.97⁩",
        "what": "أقصى إجهاد قص على القاع كنسبة من المتوسط في مقطع متساوي الخشونة",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.7"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7"
       },
       {
        "v": "⁦0.76⁩",
        "what": "أقصى إجهاد قص على الجانب كنسبة من المتوسط",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.7"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7"
       },
       {
        "v": "⁦1.6⁩",
        "what": "أقصى إجهاد قص قاسته التجارب كنسبة من المتوسط",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.7"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7"
       },
       {
        "v": "⁦0.73⁩",
        "what": "الثابت الأول في معادلة النحر عند جدار رأسي بزاوية اصطدام",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9"
       },
       {
        "v": "⁦0.14⁩",
        "what": "الثابت الثاني في نفس المعادلة مضروبًا في ط ومربع فرود",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9"
       },
       {
        "v": "⁦71⁩",
        "what": "أقصى زاوية انحراف ممكنة بين اتجاه الجريان والجدار، بالدرجات",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9"
       },
       {
        "v": "⁦3.5⁩",
        "what": "نسبة عرض الوادي غير المقيّد لعرض القناة اللي بتدي أقصى زاوية",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9"
       },
       {
        "v": "⁦14⁩",
        "what": "طول موجة النهر كنسبة من عرض القناة في الافتراض المستخدم",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9"
       },
       {
        "v": "⁦0.3⁩",
        "what": "أدنى عامل أمان يُضاف لعمق النحر عند تصميم عمق دفن جدار رأسي، بالمتر",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.10"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.10"
       },
       {
        "v": "⁦1.8⁩",
        "what": "المعامل الثابت في معادلة ماينارد لنحر المنحنى",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10"
       },
       {
        "v": "⁦0.051⁩",
        "what": "المعامل المطروح في معادلة ماينارد على نسبة نصف قطر المنحنى للعرض",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10"
       },
       {
        "v": "⁦0.0084⁩",
        "what": "المعامل المضاف في معادلة ماينارد على نسبة العرض لعمق المعبر",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10"
       },
       {
        "v": "⁦215⁩",
        "what": "عدد نقاط البيانات في تحليل الانحدار اللي بنيت عليه معادلة نحر المنحنى",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10"
       },
       {
        "v": "⁦2.5⁩",
        "what": "نسبة المحور الأكبر للمحور الأصغر في الشكل الموصى به لدليل الجسر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.10 — ص6.19"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.10، ص6.19"
       }
      ],
      "rules": [
       {
        "rule": "المنشآت العرضية بتقطع الجريان الراجع للقناة الرئيسية، وتقدير النحر عند رأسها هو شرط التصميم الناجح، والمعادلة تتغير حسب نسبة طول المنشأة لعمق الجريان.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.6"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.6"
       },
       {
        "rule": "إجهاد القص حول محيط المقطع مش منتظم: أقصى قيمة على القاع حوالي 0.97 من المتوسط وعلى الجانب حوالي 0.76، والقياسات بتوصل لـ1.6 مرة المتوسط، والتوزيع بيبقى أكثر انتظامًا كلما زادت نسبة العرض للعمق.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.7"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7"
       },
       {
        "rule": "نحر المنحنى بيتقدّر بمعادلة انحدار على 215 نقطة بيانات، ولازم يتضاف عامل أمان مش أقل من 0.3 متر على عمق النحر المحسوب عند تصميم عمق دفن جدار رأسي.",
-       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10"
+       "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10"
       },
       {
        "rule": "دليل الجسر شكله ربع بيضاوي بنسبة 2.5 بين المحور الأكبر والأصغر، والمحور الأكبر موازي للجريان الرئيسي، ومنسوبه أعلى من فيضان التصميم بحيث مايتعداش عليه الجريان.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.10 — ص6.19"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.10، ص6.19"
       }
      ],
      "script": {
@@ -75804,130 +75804,130 @@ window.SERIES = {
       {
        "v": "⁦5⁩",
        "what": "أدنى تباعد للرافلز كنسبة من عرض القناة",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.6"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6"
       },
       {
        "v": "⁦7⁩",
        "what": "أقصى تباعد للرافلز كنسبة من عرض القناة",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.6"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6"
       },
       {
        "v": "⁦10⁩",
        "what": "أدنى طول موجة تعارج كنسبة من عرض القناة",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.6"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6"
       },
       {
        "v": "⁦14⁩",
        "what": "أقصى طول موجة تعارج كنسبة من عرض القناة",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.6"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6"
       },
       {
        "v": "⁦2⁩",
        "what": "أدنى نصف قطر انحناء كنسبة من عرض القناة",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.6"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6"
       },
       {
        "v": "⁦3⁩",
        "what": "أقصى نصف قطر انحناء كنسبة من عرض القناة",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.6"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6"
       },
       {
        "v": "⁦10.9⁩",
        "what": "معامل العرض في معادلة الطول الموجي (الوحدات الإنجليزية)",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦1.01⁩",
        "what": "أس العرض في معادلة الطول الموجي",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦2.7⁩",
        "what": "معامل العرض في معادلة سعة التعارج",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦1.1⁩",
        "what": "أس العرض في معادلة سعة التعارج",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦4.7⁩",
        "what": "معامل نصف قطر الانحناء في معادلة الطول الموجي",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦0.98⁩",
        "what": "أس نصف قطر الانحناء في معادلة الطول الموجي",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦2.3⁩",
        "what": "معامل العرض في معادلة نصف قطر انحناء المنحنى",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦11.0⁩",
        "what": "معامل الطول الموجي في النظام المتري",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦3.0⁩",
        "what": "معامل سعة التعارج في النظام المتري",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦4.6⁩",
        "what": "معامل نصف قطر الانحناء في النظام المتري",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦12.34⁩",
        "what": "معامل العلاقة الخطية للطول الموجي بعد إعادة التحليل",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦1890⁩",
        "what": "المعامل الأول في معادلة الطول الموجي لمجرى قاعه رملي",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦0.34⁩",
        "what": "أس التصريف في معادلة الطول الموجي لمجرى قاعه رملي",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦0.74⁩",
        "what": "أس مؤشر الطمي في معادلة الطول الموجي (سالب)",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦438⁩",
        "what": "المعامل في صيغة الطول الموجي لقاع متحرك (حبيبات خشنة)",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       },
       {
        "v": "⁦0.43⁩",
        "what": "أس التصريف في صيغة الطول الموجي لقاع متحرك",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       }
      ],
      "rules": [
       {
        "rule": "التحليل بيمشي على تلات مستويات: فحص نوعي بالمفاهيم الجيومورفولوجية، ثم هيدرولوجيا وهيدروليكا ونقل رسوبيات أساسي، ثم نمذجة رياضية أو فيزيائية. والانتقال للمستوى الأعلى مشروط بأن المشكلة ما اتحلّتش والعلاقات ما اتوضحتش.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 4 §4.2 — ص4.2"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 4، القسم 4.2، ص4.2"
       },
       {
        "rule": "التحليل الكمي بيطلب خصائص مواد القاع والجوانب: المقاس والشكل وسرعة السقوط والتماسك والكثافة وزاوية الاستقرار، ونفس البيانات بتطلبها النمذجة بتفصيل أكبر.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 4 §4.3 — ص4.4"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 4، القسم 4.3، ص4.4"
       },
       {
        "rule": "في المجرى المتعرج تباعد الرافلز من 5 لـ7 مرة العرض، وطول موجة التعارج من 10 لـ14 مرة العرض، ونصف قطر الانحناء من 2 لـ3 مرة العرض، وهي علاقات ثابتة بين معاملات التعارج وعرض القناة.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.6"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6"
       },
       {
        "rule": "معادلات الهندسة الهيدروليكية اتكتبت بالوحدات الإنجليزية، ولها ثوابت مختلفة في النظام المتري (11.0 و3.0 و4.6)، فلا يجوز خلط ثابت إنجليزي بأبعاد مترية.",
-       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6 §6.2 — ص6.7"
+       "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7"
       }
      ],
      "script": {
@@ -76226,120 +76226,120 @@ window.SERIES = {
       {
        "v": "⁦0⁩",
        "what": "أدنى قيمة لنسبة توصيل الرسوبيات",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "v": "⁦1⁩",
        "what": "أقصى قيمة لنسبة توصيل الرسوبيات",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "v": "⁦0.2⁩",
        "what": "أس تغيّر نسبة التوصيل مع مساحة الحوض",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "v": "⁦0.001⁩",
        "what": "مساحة الحوض المرجعي في الميل المربع المقابلة لنسبة توصيل 1.0",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "v": "⁦1.0⁩",
        "what": "نسبة التوصيل عند الحوض المرجعي",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "v": "⁦95⁩",
        "what": "معامل معادلة الفقدان المعدّلة (MUSLE)",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "v": "⁦0.56⁩",
        "what": "أس حد الجريان في معادلة الفقدان المعدّلة",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "v": "⁦0.8⁩",
        "what": "النقص السنوي في سعة الخزانات عالميًا بسبب الترسيب، بالنسبة المئوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346"
       },
       {
        "v": "⁦21⁩",
        "what": "التكلفة السنوية لتأثيرات الرسوبيات على الخزانات، بمليارات الدولارات",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346"
       },
       {
        "v": "⁦37⁩",
        "what": "نسبة تكلفة تأثيرات الرسوبيات من إجمالي الإنفاق السنوي على الخزانات، بالنسبة المئوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346"
       },
       {
        "v": "⁦57⁩",
        "what": "إجمالي الإنفاق السنوي على الاستثمار والتشغيل والصيانة، بمليارات الدولارات",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346"
       },
       {
        "v": "⁦5⁩",
        "what": "نسبة السدود الفيدرالية من إجمالي عدد السدود، بالنسبة المئوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346"
       },
       {
        "v": "⁦61⁩",
        "what": "نسبة سعة التخزين اللي بتحتفظ بها السدود الفيدرالية، بالنسبة المئوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346"
       },
       {
        "v": "⁦383⁩",
        "what": "عدد الخزانات اللي بتتدار في المحفظة المذكورة",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
       },
       {
        "v": "⁦700⁩",
        "what": "عدد المنشآت في برنامج سلامة السدود المذكور",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
       },
       {
        "v": "⁦95⁩",
        "what": "نسبة السدود الأقدم من 30 سنة، بالنسبة المئوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
       },
       {
        "v": "⁦30⁩",
        "what": "العمر بالسنوات اللي بتتجاوزه 95 في المية من السدود",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
       },
       {
        "v": "⁦52⁩",
        "what": "نسبة السدود اللي وصلت أو عدّت عمر التصميم، بالنسبة المئوية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
       },
       {
        "v": "⁦50⁩",
        "what": "عمر التصميم بالسنوات اللي وصلته أو عدّته نسبة السدود المذكورة",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
       },
       {
        "v": "⁦100⁩",
        "what": "الحد الأعلى لعمر المشروع بالسنوات في التحليلات التاريخية",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
       }
      ],
      "rules": [
       {
        "rule": "معادلة الفقدان بتحسب التعرية من سطح الحوض بس، ومفيش فيها دالة نقل، فلازم تتضرب في نسبة توصيل من 0 لـ1 للحصول على إنتاج الرسوبيات، والنسبة بتقل مع زيادة مساحة الحوض بأس 0.2.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "rule": "معادلة الفقدان المعدّلة بتحسب الحدث: الإنتاج بيساوي 95 في (حجم الجريان × معدل الذروة) مرفوع لأس 0.56 مضروبًا في عوامل التربة والغطاء والممارسات، فمش محتاجة نسبة توصيل.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
       },
       {
        "rule": "الترسيب بيقلل سعة الخزانات عالميًا بحوالي 0.8 في المية سنويًا، وتكلفة تأثيره حوالي 37 في المية من إجمالي الإنفاق السنوي على الخزانات، فالمشكلة اقتصادية مش هيدروليكية بس.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346"
       },
       {
        "rule": "معظم المحفظة عدّت عمر التصميم المفترض (50 سنة) — 52 في المية منها — و95 في المية أقدم من 30 سنة، فإدارة الرسوبيات بقت قرار تشغيل وصيانة مش قرار تصميم.",
-       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+       "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
       }
      ],
      "script": {
@@ -76378,7 +76378,7 @@ window.SERIES = {
         "n": 6,
         "dur": 60,
         "vo": "في الخزان الرقم اللي بيحكم هو 0.8 في المية في السنة: نسبة نقص السعة العالمية بسبب الترسيب. صغيرة في السنة، وكبيرة جدًا على عمر مشروع.",
-        "screen": "منحنى نقص السعة مع السنين و0.8% كل سنة."
+        "screen": "منحنى نقص السعة مع السنين و0.8 في المية كل سنة."
        },
        {
         "n": 7,
@@ -76617,140 +76617,140 @@ window.SERIES = {
       {
        "v": "⁦152.41⁩",
        "what": "التصريف المقاس في المسألة الأولى، بالمتر المكعب في الثانية",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.68"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68"
       },
       {
        "v": "⁦138.20⁩",
        "what": "مساحة المقطع في المسألة الأولى، بالمتر المربع",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.68"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68"
       },
       {
        "v": "⁦49.71⁩",
        "what": "عرض سطح الماء في المسألة الأولى، بالمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.68"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68"
       },
       {
        "v": "⁦180.46⁩",
        "what": "مجموع السرعة في مساحة العنصر من عناصر القياس",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.68"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68"
       },
       {
        "v": "⁦220.88⁩",
        "what": "مجموع مربع السرعة في مساحة العنصر من عناصر القياس",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.68"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68"
       },
       {
        "v": "⁦1.024⁩",
        "what": "القيمة الوسطية لمعامل تصحيح الطاقة المقروءة من الشكل",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "v": "⁦1.008⁩",
        "what": "القيمة الوسطية لمعامل تصحيح الزخم المقروءة من الشكل",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "v": "⁦0.33⁩",
        "what": "القطر اللي بيسبق مروره 50 في المية من حبيبات القاع، بالملليمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "v": "⁦0.45⁩",
        "what": "القطر المقابل لـ65 في المية من حبيبات القاع، بالملليمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "v": "⁦3.27⁩",
        "what": "معامل التدرج لمادة القاع",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "v": "⁦3.90⁩",
        "what": "العمق الأقصى في مقطع القياس، بالمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "v": "⁦0.00045⁩",
        "what": "خشونة القاع المستخدمة في المسألة، بالمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "v": "⁦750⁩",
        "what": "نسبة العمق للخشونة عند أصغر عمق غير صفري",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "v": "⁦1.221⁩",
        "what": "معامل تصحيح الطاقة المحسوب في المسألة الأولى",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦1.083⁩",
        "what": "معامل تصحيح الزخم المحسوب في المسألة الأولى",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦1.22⁩",
        "what": "القيمة الافتراضية الموصى بها لمعامل الطاقة لو مفيش بيانات",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦1.1⁩",
        "what": "القيمة الافتراضية الموصى بها لمعامل الزخم لو مفيش بيانات",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦923.1⁩",
        "what": "التصريف الكلي في المسألة الثانية، بالمتر المكعب في الثانية",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦2.38⁩",
        "what": "العمق المتوسط في المسألة الثانية، بالمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦0.738⁩",
        "what": "السرعة المتوسطة في المسألة الثانية، بالمتر في الثانية",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦244⁩",
        "what": "مسافة القطاع الرأسي من الجانب الأيمن، بالمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦0.000206⁩",
        "what": "ميل خط الطاقة المقاس في المسألة الثانية",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦0.270⁩",
        "what": "القطر اللي بيسبق مروره 50 في المية من حبيبات القاع في المسألة الثانية، بالملليمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "v": "⁦0.315⁩",
        "what": "القطر المقابل لـ65 في المية من حبيبات القاع في المسألة الثانية، بالملليمتر",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       }
      ],
      "rules": [
       {
        "rule": "معاملات تصحيح الطاقة والزخم مش أرقام نظرية: بتقرا من شكل بعد حساب نسبة العمق لخشونة القاع، وبتعوّض بعدها في علاقة المعامل بالمقطع للوصول للقيمة النهائية.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.70"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70"
       },
       {
        "rule": "لو مفيش بيانات ميدانية، الدليل بيدي قيم افتراضية للمجاري النهرية: 1.22 لمعامل الطاقة و1.1 لمعامل الزخم.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "rule": "الترتيب في المسألتين واحد: معطيات مقاسة من المقطع، بعدين معاملات من الأشكال، بعدين حساب، بعدين توصية. وأي خطوة بتتخطى بتخلي الناتج رقم بلا معنى.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       },
       {
        "rule": "بروفيل السرعة بيزيد مع الارتفاع عن القاع بزيادة غير خطية: أول متر بيكسب أكتر من اللي بعده، وده اللي بيخلي متوسط السرعة أخفض من سرعة السطح ومعاملات التصحيح مختلفة عن الواحد.",
-       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.14 — ص2.71"
+       "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71"
       }
      ],
      "script": {
@@ -76812,8 +76812,8 @@ window.SERIES = {
        {
         "n": 10,
         "dur": 60,
-        "vo": "وخلاصة السلسلة: الأرقام هي اللي بتحوّل الكلام لهندسة، وكل رقم لازم يكون مقروء من صفحته المطبوعة.",
-        "screen": "ملخص السلسلة: مصدر مقروء، صفحة مطبوعة، رقم أو فراغ."
+        "vo": "وخلاصة السلسلة: الأرقام هي اللي بتحوّل الكلام لهندسة، وكل رقم في الحلقة دي متقرأ من صفحة مطبوعة، وصفحته مكتوبة جنبه في الجدول فوق. والفراغ في الجدول معناه إن الرقم مش متاح، مش إنه صفر.",
+        "screen": "لوحة ختام السلسلة: مسار الرقم من صفحته المطبوعة لحد الجدول، والفراغ معناه رقم مش متاح، عشان الطالب يشوف كل رقم في الدرس جاي منين وليه الصفحة مكتوبة جنبه."
        }
       ]
      },
