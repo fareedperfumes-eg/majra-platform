@@ -4849,5 +4849,14 @@
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108"
     }
+  ],
+  "rt-s1-e12": [
+    {
+      "page": 12,
+      "v": "⁦0.881⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    }
   ]
 }
