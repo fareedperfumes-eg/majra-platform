@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rafid achievement paper: the data a certificate carries, and the drawing of
+   Majra achievement paper: the data a certificate carries, and the drawing of
    it on a canvas.
 
    The rule this file exists to enforce: no paper is produced without a real
@@ -13,13 +13,13 @@
    device. The paper says so on its face, so nobody mistakes it for a document
    that can be checked against an issuer.
 
-     var built = RafidCertificate.build({ user: me, level: L, rec: r });
-     if (built.ok) RafidCertificate.draw(canvas, built.cert, { lang: "ar" });
+     var built = MajraCertificate.build({ user: me, level: L, rec: r });
+     if (built.ok) MajraCertificate.draw(canvas, built.cert, { lang: "ar" });
    ========================================================================== */
 (function (root, factory) {
   var api = factory();
   if (typeof module === "object" && module.exports) module.exports = api;
-  else root.RafidCertificate = api;
+  else root.MajraCertificate = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
 

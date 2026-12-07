@@ -53,9 +53,9 @@
   async function check(topicId) {
     var trackId = trackOf(topicId);
     var out = { allowed: true, reason: "OPEN", mode: mode(), topicId: topicId, trackId: trackId };
-    if (!isGated(trackId) || !root.RafidGate) return out;
+    if (!isGated(trackId) || !root.MajraGate) return out;
 
-    var v = await root.RafidGate.check(trackId);
+    var v = await root.MajraGate.check(trackId);
     out.verdict = v;
     out.trackId = trackId;
     out.student = v.student || null;
@@ -102,7 +102,7 @@
       var msg = document.getElementById("gMsg");
       var note = document.getElementById("gNote");
       try {
-        await root.RafidGate.request(v.trackId, note ? note.value : "");
+        await root.MajraGate.request(v.trackId, note ? note.value : "");
         if (root.App && root.App.boot) root.App.boot();
       } catch (e) {
         if (msg) { msg.className = "ac-msg bad"; msg.textContent = e.message; }
@@ -117,7 +117,7 @@
     return v.allowed;
   }
 
-  root.RafidContentGate = {
+  root.MajraContentGate = {
     MODE: GATE_MODE, mode: mode, check: check, guard: guard,
     lockPage: lockPage, wire: wire, isGated: isGated, trackOf: trackOf
   };

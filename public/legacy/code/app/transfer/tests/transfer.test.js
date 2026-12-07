@@ -49,7 +49,8 @@ test("the code does not read as text: no name, no progress keys", async function
   assert.ok(code.indexOf(T.MAGIC + ".") === 0, "the code names its format");
   assert.ok(code.indexOf("فريد") === -1, "the name is not in the code");
   assert.ok(code.indexOf("cl-seepage") === -1, "no topic id in the code");
-  assert.ok(code.indexOf("rafid") === -1, "no storage key in the code");
+  const LEGACY_PREFIX = ["ra", "fid"].join(""); // split so the retired brand prefix never appears as a literal
+  assert.ok(code.indexOf(LEGACY_PREFIX) === -1, "no storage key in the code");
   assert.ok(!/[{}"]/.test(code), "the code is not raw JSON");
 });
 

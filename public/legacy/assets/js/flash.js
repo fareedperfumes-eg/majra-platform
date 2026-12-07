@@ -19,7 +19,7 @@
   var App = window.App;
   var Pages = (window.Pages = window.Pages || {});
   var D = window.FLASH_CARDS || { counts: {}, cards: [], topics: [] };
-  var KEY = "rafid.cards.v1";
+  var KEY = "majra.cards.v1";
   var DAY = 86400000;
   /* A session stops at 100 cards. The bank has thousands, and a first sitting
      that never ends is not a review. The rest stay due and come up next time. */

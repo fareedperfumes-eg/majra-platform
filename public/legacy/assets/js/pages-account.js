@@ -13,7 +13,7 @@
   var auth = null, me = null, tab = "login", notice = null, certLevelId = null;
 
   function engine() {
-    if (!auth) auth = window.MajraAuth.create({ store: window.MajraAuth.localStore("rafid.auth.v1") });
+    if (!auth) auth = window.MajraAuth.create({ store: window.MajraAuth.localStore("majra.auth.v1") });
     return auth;
   }
 
@@ -122,16 +122,16 @@
   /* the same formatter the image uses, so the printed sheet and the PNG cannot
      write the same date two ways */
   function dayOf(iso) {
-    return window.RafidCertificate.dayOf(iso, ar());
+    return window.MajraCertificate.dayOf(iso, ar());
   }
 
   /* The printable paper is HTML, not the canvas image: the browser's own print
      engine shapes the Arabic, embeds the font and writes real text into the
      PDF, so the file stays sharp at any size and can be selected and searched.
-     It is built from the same RafidCertificate.lines() the PNG uses, so the two
+     It is built from the same MajraCertificate.lines() the PNG uses, so the two
      cannot say different things. */
   function printSheet(cert) {
-    var L = window.RafidCertificate.lines(cert, ar() ? "ar" : "en");
+    var L = window.MajraCertificate.lines(cert, ar() ? "ar" : "en");
     function pick(k) { return L.filter(function (x) { return x.k === k; })[0].value; }
     var rows = L.filter(function (x) {
       return ["university", "faculty", "year", "specialty", "date", "serial"].indexOf(x.k) !== -1;
@@ -178,12 +178,12 @@
 
   function chosenCert() {
     var ps = passedLevels();
-    if (!ps.length || !window.RafidCertificate) return null;
+    if (!ps.length || !window.MajraCertificate) return null;
     var pick = ps.filter(function (x) { return x.id === certLevelId; })[0] || ps[0];
     var chapters = chaptersOf(pick.id);
     return {
       pick: pick, chapters: chapters,
-      built: window.RafidCertificate.build({
+      built: window.MajraCertificate.build({
         user: me, level: pick.level, rec: pick.rec, chapters: chapters, lang: ar() ? "ar" : "en"
       })
     };
@@ -191,7 +191,7 @@
 
   function certBlock() {
     var ps = passedLevels();
-    if (!window.RafidCertificate) return "";
+    if (!window.MajraCertificate) return "";
     if (!ps.length) {
       return '<div class="panel ac-card"><h2>' + esc(T("شهادة الإنجاز", "Achievement paper")) + "</h2>" +
         '<p class="ac-hint">' + esc(T("مفيش شهادة قبل نتيجة حقيقية. اجتز امتحان مستوى واحد على الأقل، والشهادة تتولد من نتيجته ومن بيانات حسابك.",
@@ -221,7 +221,7 @@
         '<p class="ac-hint">' + esc(why) + "</p>" + cta + "</div>";
     }
 
-    var rows = window.RafidCertificate.lines(built.cert, ar() ? "ar" : "en").map(function (l) {
+    var rows = window.MajraCertificate.lines(built.cert, ar() ? "ar" : "en").map(function (l) {
       var v = /^[0-9]/.test(l.value) || /^MRD-/.test(l.value) ? ltr(l.value) : esc(l.value);
       return '<div class="dash-row"><span>' + esc(l.label) + "</span><b>" + v + "</b></div>";
     }).join("");
@@ -248,8 +248,8 @@
   /* ---------------------------------------------------------- transfer
      A transfer, not a sync: the code is the whole mechanism, there is no server
      holding the record. Importing replaces what this device had. */
-  var LEVELS_KEY = "rafid.levels.v1";
-  var PROG_KEY = "rafid.progress.v2";
+  var LEVELS_KEY = "majra.levels.v1";
+  var PROG_KEY = "majra.progress.v2";
   var pendingTransfer = null;
 
   /* Arabic counts the noun differently at 1, 2, 3-10 and 11+, and "2 فصلين" is
@@ -268,8 +268,8 @@
   }
 
   function transferBlock() {
-    if (!window.RafidTransfer) return "";
-    var min = window.RafidTransfer.MIN_KEY;
+    if (!window.MajraTransfer) return "";
+    var min = window.MajraTransfer.MIN_KEY;
     return '<div class="panel ac-card"><h2>' + esc(T("نقل التقدم", "Move your progress")) + "</h2>" +
       '<p class="ac-hint">' + esc(T("النقل بيستبدل، مش بيدمج. لو حصل تعارض، اللي في الكود هو اللي يفضل.",
         "A move replaces, it does not merge. If the two disagree, the code wins.")) + "</p>" +
@@ -343,15 +343,15 @@
   /* the same input the card was rendered from, chapters included: the paper is
      rebuilt here rather than trusted from the screen */
   async function exportPaper(pick, chapters) {
-    var built = window.RafidCertificate.build({ user: me, level: pick.level, rec: pick.rec, chapters: chapters, lang: ar() ? "ar" : "en" });
+    var built = window.MajraCertificate.build({ user: me, level: pick.level, rec: pick.rec, chapters: chapters, lang: ar() ? "ar" : "en" });
     if (!built.ok) { say("certMsg", built.message, false); return; }
     await fontsReady();
     var cv = document.createElement("canvas");
-    window.RafidCertificate.draw(cv, built.cert, { lang: ar() ? "ar" : "en" });
+    window.MajraCertificate.draw(cv, built.cert, { lang: ar() ? "ar" : "en" });
     var url = cv.toDataURL("image/png");
     var a = document.createElement("a");
     a.href = url;
-    a.download = window.RafidCertificate.fileName(built.cert);
+    a.download = window.MajraCertificate.fileName(built.cert);
     document.body.appendChild(a);
     a.click();
     a.parentNode.removeChild(a);
@@ -448,12 +448,12 @@
       /* ---------------- transfer ---------------- */
       wire("#trMake", async function () {
         var key = (document.getElementById("trKey") || {}).value || "";
-        var made = await window.RafidTransfer.make({
+        var made = await window.MajraTransfer.make({
           name: me.name, levels: readStore(LEVELS_KEY) || {}, progress: readStore(PROG_KEY) || { v: 2, topics: {} }
         }, key);
         if (!made.ok) {
           say("trMakeMsg", made.reason === "KEY_SHORT"
-            ? T("المفتاح قصير: " + window.RafidTransfer.MIN_KEY + " حروف أو أرقام على الأقل.", "The phrase is short: at least " + window.RafidTransfer.MIN_KEY + " characters.")
+            ? T("المفتاح قصير: " + window.MajraTransfer.MIN_KEY + " حروف أو أرقام على الأقل.", "The phrase is short: at least " + window.MajraTransfer.MIN_KEY + " characters.")
             : T("مش هينفع أطلّع كود دلوقتي.", "A code cannot be made right now."), false);
           return;
         }
@@ -479,7 +479,7 @@
         var code = (document.getElementById("trIn") || {}).value || "";
         var key = (document.getElementById("trKeyIn") || {}).value || "";
         pendingTransfer = null;
-        var got = await window.RafidTransfer.read(code, key);
+        var got = await window.MajraTransfer.read(code, key);
         var box = document.getElementById("trConfirm");
         if (!got.ok) {
           var why = got.reason === "EMPTY" ? T("مفيش كود.", "No code there.")
@@ -491,8 +491,8 @@
           return;
         }
         pendingTransfer = got.payload;
-        var s = window.RafidTransfer.summary(got.payload);
-        var mine = window.RafidTransfer.summary({ progress: readStore(PROG_KEY) || { topics: {} } });
+        var s = window.MajraTransfer.summary(got.payload);
+        var mine = window.MajraTransfer.summary({ progress: readStore(PROG_KEY) || { topics: {} } });
         var head = T("الكود ده فيه تقدم " + s.name + ": " + chaptersPhrase(s.chapters) + " و" + levelsPhrase(s.levels) + ".",
           "This code holds " + s.name + "'s progress: " + s.chapters + " chapters and " + s.levels + " levels.");
         var effect = mine.chapters > 0

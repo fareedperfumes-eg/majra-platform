@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rafid progress transfer: a code one device shows and another device reads.
+   Majra progress transfer: a code one device shows and another device reads.
 
    This is a transfer, not a sync. Nothing is stored anywhere but the two
    devices: there is no server to hold the record and no account that carries it,
@@ -12,15 +12,15 @@
    at a glance and is not a defence against someone guessing hard, and the page
    says so next to the code.
 
-     var made = await RafidTransfer.make({ name: n, levels: l, progress: p }, key);
+     var made = await MajraTransfer.make({ name: n, levels: l, progress: p }, key);
      if (made.ok) show(made.code);
-     var got = await RafidTransfer.read(code, key);
-     if (got.ok) RafidTransfer.summary(got.payload);
+     var got = await MajraTransfer.read(code, key);
+     if (got.ok) MajraTransfer.summary(got.payload);
    ========================================================================== */
 (function (root, factory) {
   var api = factory(root);
   if (typeof module === "object" && module.exports) module.exports = api;
-  else root.RafidTransfer = api;
+  else root.MajraTransfer = api;
 })(typeof self !== "undefined" ? self : this, function (root) {
   "use strict";
 

@@ -68,7 +68,7 @@
 
   function ladderBlock(info) {
     var six = window.LEVELS6 || [];
-    var D = window.RafidData;
+    var D = window.MajraData;
     var lessons = D.lessons();
     var cards = six.map(function (lv, i) {
       var need = D.LADDER[i];
@@ -105,7 +105,7 @@
      started are listed: the catalogue is 158 chapters, and a wall of empty cards
      is not an achievement page. */
   function chapterBlock() {
-    var D = window.RafidData;
+    var D = window.MajraData;
     var all = D.builtTopics().map(function (t) {
       var dots = [1, 2, 3].map(function (n) {
         var r = App.levelRec(t.id, n);
@@ -184,7 +184,7 @@
   }
 
   function calendarBlock() {
-    var D = window.RafidData;
+    var D = window.MajraData;
     var src = D.sources();
     var byDay = src.time.byDay || {};
     var active = D.activityDays();
@@ -249,7 +249,7 @@
   /* ------------------------------------------------------------------ page */
   Pages.achievements = {
     render: function () {
-      var D = window.RafidData;
+      var D = window.MajraData;
       var xp = D.xp();
       var info = D.levelInfo();
       var badges = D.badges();

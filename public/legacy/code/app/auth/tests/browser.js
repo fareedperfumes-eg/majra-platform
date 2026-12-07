@@ -21,7 +21,7 @@ function ok(cond, name, detail) {
 function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
 
 (async function () {
-  var dl = fs.mkdtempSync(path.join(os.tmpdir(), "rafid-dl-"));
+  var dl = fs.mkdtempSync(path.join(os.tmpdir(), "majra-dl-"));
   var b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", headless: "new", args: ["--no-sandbox", "--disable-dev-shm-usage"] });
   var p = await b.newPage();
   var errors = [];
@@ -71,7 +71,7 @@ function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   /* a real pass record, written the way the level check writes it, but with the
      level's chapter still unfinished: the paper must not exist */
   await p.evaluate(function () {
-    localStorage.setItem("rafid.levels.v1", JSON.stringify({
+    localStorage.setItem("majra.levels.v1", JSON.stringify({
       CL1: { tries: 1, last: 83, best: 83, total: 12, correct: 10, passed: true, at: "2026-12-04T18:20:00.000Z" }
     }));
   });
@@ -87,7 +87,7 @@ function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
 
   /* now the chapter's three levels are done too: the level is finished */
   await p.evaluate(function () {
-    localStorage.setItem("rafid.progress.v2", JSON.stringify({
+    localStorage.setItem("majra.progress.v2", JSON.stringify({
       v: 2,
       topics: {
         "cl-seepage": {
@@ -191,7 +191,7 @@ function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   var h1c = await p.$eval("h1", function (e) { return e.innerText; });
   ok(h1c.indexOf("فريد صلاح") !== -1, "editing the profile changes the name on the page", h1c);
 
-  var raw = await p.evaluate(function () { return window.localStorage.getItem("rafid.auth.v1:rafid.auth.v1"); });
+  var raw = await p.evaluate(function () { return window.localStorage.getItem("majra.auth.v1:majra.auth.v1"); });
   ok(!!raw && raw.indexOf("Water2026x") === -1, "the stored record holds no plain password");
   ok(!!raw && raw.indexOf("01123456789") !== -1, "the phone is stored normalized");
 

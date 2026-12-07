@@ -97,7 +97,7 @@
         seed = (seed * 31 + 17) % pool.length;
         picked.push(pool[seed]);
       }
-      var state = store("rafid.place", { done: {}, at: null });
+      var state = store("majra.place", { done: {}, at: null });
       box.innerHTML = picked.map(function (t, i) {
         return '<label class="place-row"><input type="checkbox" data-t="' + t.id + '"' +
           (state.done[t.id] ? " checked" : "") + "><span>" + App.esc(App.L(t.title)) + "</span></label>";
@@ -110,7 +110,7 @@
         Array.prototype.forEach.call(box.querySelectorAll("input[data-t]"), function (inp) {
           if (inp.checked) { done[inp.getAttribute("data-t")] = true; n++; }
         });
-        save("rafid.place", { done: done, at: new Date().toISOString() });
+        save("majra.place", { done: done, at: new Date().toISOString() });
         var out = document.getElementById("placeOut");
         var msg = n >= 7
           ? T("تعرف هذه المادة. ابدأ من تخصصك مباشرة، أو من المستوى الجامعي.", "You know this material. Start from your specialty.")
@@ -165,7 +165,7 @@
     render: function () {
       var trackId = App.qs("track");
       var list = built().filter(function (t) { return !trackId || t.track === trackId; });
-      var resume = store("rafid.resume", null);
+      var resume = store("majra.resume", null);
       return head(T("المحاضرات", "Lectures"),
         T("كل درس هنا محاضرة نصية بمخططاتها ومعادلاتها. الفيديو يحتاج استضافة، والمكان محفوظ له.", "Every lesson here is a text lecture with its diagrams and equations. Video needs hosting; the slot is kept.")) +
         '<section class="section tight"><div class="wrap">' +
@@ -195,12 +195,12 @@
          files on first paint is weight nobody asked for, and only one of them
          can be on screen at a time anyway. */
       var scenes = [
-        { attr: "data-majra-hero3d", g: "RafidHero3D", src: "design/hero3d.js" },
-        { attr: "data-majra-pump3d", g: "RafidPump3D", src: "design/pump3d.js" },
-        { attr: "data-majra-dam3d", g: "RafidDam3D", src: "design/dam3d.js" },
-        { attr: "data-majra-drain3d", g: "RafidDrain3D", src: "design/drain3d.js" },
-        { attr: "data-majra-network3d", g: "RafidNetwork3D", src: "design/network3d.js" },
-        { attr: "data-majra-well3d", g: "RafidWell3D", src: "design/well3d.js" }
+        { attr: "data-majra-hero3d", g: "MajraHero3D", src: "design/hero3d.js" },
+        { attr: "data-majra-pump3d", g: "MajraPump3D", src: "design/pump3d.js" },
+        { attr: "data-majra-dam3d", g: "MajraDam3D", src: "design/dam3d.js" },
+        { attr: "data-majra-drain3d", g: "MajraDrain3D", src: "design/drain3d.js" },
+        { attr: "data-majra-network3d", g: "MajraNetwork3D", src: "design/network3d.js" },
+        { attr: "data-majra-well3d", g: "MajraWell3D", src: "design/well3d.js" }
       ];
       var loading = {};
       function loadScene(src, done) {
@@ -516,7 +516,7 @@
   /* ------------------------------------------------------------------ ask */
   Pages.ask = {
     render: function () {
-      var qs = store("rafid.ask", []);
+      var qs = store("majra.ask", []);
       return head(T("اسأل المهندس", "Ask the engineer"),
         T("سؤال وجواب بين المتعلمين. على هذا الجهاز يعمل كوضع محلي: ما تكتبه يبقى عندك.", "Questions and answers between learners. On this device it is local mode: what you write stays with you.")) +
         '<section class="section tight"><div class="wrap">' +
@@ -537,9 +537,9 @@
         var q = document.getElementById("askQ").value.trim();
         var b = document.getElementById("askB").value.trim();
         if (!q) return;
-        var qs = store("rafid.ask", []);
+        var qs = store("majra.ask", []);
         qs.unshift({ q: q, b: b, at: new Date().toISOString().slice(0, 16).replace("T", " ") });
-        save("rafid.ask", qs.slice(0, 50));
+        save("majra.ask", qs.slice(0, 50));
         window.location.reload();
       });
     }
@@ -554,7 +554,7 @@
       }).filter(function (x) { return x.pct > 0; }).sort(function (a, b) { return b.pct - a.pct; });
       var weak = [];
       try {
-        var prog = JSON.parse(localStorage.getItem("rafid.progress.v2") || "{}");
+        var prog = JSON.parse(localStorage.getItem("majra.progress.v2") || "{}");
         Object.keys(prog).forEach(function (tid) {
           var p = prog[tid];
           if (p && p.wrong && p.wrong.length) weak.push({ id: tid, n: p.wrong.length });
@@ -637,8 +637,8 @@
   /* ---------------------------------------------------------------- admin */
   Pages.admin = {
     render: function () {
-      var lec = store("rafid.admin.lectures", []);
-      var qs = store("rafid.admin.questions", []);
+      var lec = store("majra.admin.lectures", []);
+      var qs = store("majra.admin.questions", []);
       return head(T("الإدارة", "Admin"),
         T("إضافة درس أو سؤال، وإدارة ما أضفته. كل هذا محلي على جهازك، ويُصدَّر ملفًا.", "Add a lesson or a question and manage what you added. All local, exportable as a file.")) +
         '<section class="section tight"><div class="wrap">' +
@@ -673,9 +673,9 @@
         var t = document.getElementById("lecT").value.trim();
         var c = document.getElementById("lecC").value.trim();
         if (!t) return;
-        var arr = store("rafid.admin.lectures", []);
+        var arr = store("majra.admin.lectures", []);
         arr.push({ t: t, c: c, at: new Date().toISOString() });
-        save("rafid.admin.lectures", arr);
+        save("majra.admin.lectures", arr);
         render();
       });
       var qAdd = document.getElementById("qAdd");
@@ -683,33 +683,33 @@
         var q = document.getElementById("qQ").value.trim();
         var a = document.getElementById("qA").value.trim();
         if (!q) return;
-        var arr = store("rafid.admin.questions", []);
+        var arr = store("majra.admin.questions", []);
         arr.push({ q: q, a: a, at: new Date().toISOString() });
-        save("rafid.admin.questions", arr);
+        save("majra.admin.questions", arr);
         render();
       });
       Array.prototype.forEach.call(document.querySelectorAll("[data-del-lec]"), function (b) {
         b.addEventListener("click", function () {
-          var arr = store("rafid.admin.lectures", []);
+          var arr = store("majra.admin.lectures", []);
           arr.splice(parseInt(b.getAttribute("data-del-lec"), 10), 1);
-          save("rafid.admin.lectures", arr);
+          save("majra.admin.lectures", arr);
           render();
         });
       });
       Array.prototype.forEach.call(document.querySelectorAll("[data-del-q]"), function (b) {
         b.addEventListener("click", function () {
-          var arr = store("rafid.admin.questions", []);
+          var arr = store("majra.admin.questions", []);
           arr.splice(parseInt(b.getAttribute("data-del-q"), 10), 1);
-          save("rafid.admin.questions", arr);
+          save("majra.admin.questions", arr);
           render();
         });
       });
       var exp = document.getElementById("expAll");
       if (exp) exp.addEventListener("click", function () {
         document.getElementById("expOut").textContent = JSON.stringify({
-          lectures: store("rafid.admin.lectures", []),
-          questions: store("rafid.admin.questions", []),
-          progress: store("rafid.progress.v2", {})
+          lectures: store("majra.admin.lectures", []),
+          questions: store("majra.admin.questions", []),
+          progress: store("majra.progress.v2", {})
         }, null, 1);
       });
     }

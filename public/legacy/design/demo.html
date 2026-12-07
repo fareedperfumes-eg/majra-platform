@@ -818,7 +818,7 @@
       row.style.cssText = "gap:var(--sp-3);padding-block:var(--sp-2);border-block-end:1px dashed var(--border);cursor:pointer";
       row.innerHTML = '<span class="rf-small">' + d[0] + '</span><span class="spec-row__meta">' + dur + " · " + d[2].replace("--", "") + '</span><span class="demo-dot" style="inline-size:0.75rem;block-size:0.75rem;border-radius:50%;background:var(--accent);flex:none"></span>';
       row.addEventListener("click", function () {
-        if (window.RafidMotion && RafidMotion.reduced()) return;
+        if (window.MajraMotion && MajraMotion.reduced()) return;
         var dot = row.querySelector(".demo-dot");
         var ms = parseFloat(dur) * (dur.indexOf("ms") > -1 ? 1 : 1000);
         dot.animate([{ transform: "translateX(0)" }, { transform: "translateX(-120px)" }], { duration: ms, easing: ease });
@@ -884,8 +884,8 @@
   $$("[data-toast]").forEach(function (b) {
     b.addEventListener("click", function () {
       var kind = b.getAttribute("data-toast");
-      if (kind === "saved") RafidMotion.toast("تم حفظ تقدّمك في هذا الدرس", "success");
-      else RafidMotion.toast("سيُغلق التمرين بعد 5 دقائق", "warning");
+      if (kind === "saved") MajraMotion.toast("تم حفظ تقدّمك في هذا الدرس", "success");
+      else MajraMotion.toast("سيُغلق التمرين بعد 5 دقائق", "warning");
     });
   });
 
@@ -893,12 +893,12 @@
   $$("[data-replay]").forEach(function (b) {
     b.addEventListener("click", function () {
       var what = b.getAttribute("data-replay");
-      if (what === "reveal" || what === "all") RafidMotion.replay();
+      if (what === "reveal" || what === "all") MajraMotion.replay();
       if (what === "count" || what === "all") {
         $$("[data-count]").forEach(function (el) {
           var to = parseFloat(el.getAttribute("data-count"));
           el.textContent = "0";
-          RafidMotion.countUp(el, to, { suffix: el.getAttribute("data-suffix") || "", decimals: parseInt(el.getAttribute("data-decimals") || "0", 10) });
+          MajraMotion.countUp(el, to, { suffix: el.getAttribute("data-suffix") || "", decimals: parseInt(el.getAttribute("data-decimals") || "0", 10) });
         });
       }
       if (what === "draw" || what === "all") {
@@ -908,16 +908,16 @@
           void p.getBoundingClientRect();
           p.style.transition = "";
         });
-        $$("[data-draw-group]").forEach(function (g) { RafidMotion.drawSvg(g); });
+        $$("[data-draw-group]").forEach(function (g) { MajraMotion.drawSvg(g); });
       }
       if (what === "ring" || what === "all") {
         $$("[data-ring]").forEach(function (el) {
           var to = parseFloat(el.getAttribute("data-ring"));
-          RafidMotion.setProgress(el, 0);
+          MajraMotion.setProgress(el, 0);
           var label = el.querySelector("[data-progress-label]");
           if (label) label.textContent = "0%";
           setTimeout(function () {
-            RafidMotion.setProgress(el, to);
+            MajraMotion.setProgress(el, to);
             if (label) label.textContent = Math.round(to) + "%";
           }, 60);
         });

@@ -1,6 +1,6 @@
 /* ==========================================================================
    مَجْرَى · المكتبة الهندسية — وحدة مستقلة، بلا أي مكتبة خارجية.
-   تقرأ الفهرس من window.RAFID_LIBRARY (library-index.js) أو من
+   تقرأ الفهرس من window.MAJRA_LIBRARY (library-index.js) أو من
    library-index.json عبر fetch، وتعمل من القرص مباشرة بلا سيرفر.
    ========================================================================== */
 (function () {
@@ -11,7 +11,7 @@
     siteBase: "../",          // جذر الموقع، لروابط المسارات لاحقًا
     pageSize: 36,             // عدد النتائج في كل دفعة
     showDriveCopies: false,   // true = يجلب library-index.local.json ويظهر نسخ Drive
-    storeKey: "rafid_lib_lang"
+    storeKey: "majra_lib_lang"
   };
 
   /* ------------------------------------------------------------ نصوص الواجهة */
@@ -181,7 +181,7 @@
 
   /* -------------------------------------------------------------- التحميل */
   function load() {
-    if (window.RAFID_LIBRARY && window.RAFID_LIBRARY.items) return Promise.resolve(window.RAFID_LIBRARY);
+    if (window.MAJRA_LIBRARY && window.MAJRA_LIBRARY.items) return Promise.resolve(window.MAJRA_LIBRARY);
     return fetch("library-index.json", { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error("index " + r.status); return r.json(); });
   }

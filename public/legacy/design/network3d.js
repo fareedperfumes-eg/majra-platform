@@ -15,7 +15,7 @@
    0.91 m/s. All three offtakes sit above the 20 m minimum; C is critical.
 
    Contract (same as hero3d.js, pump3d.js and dam3d.js):
-     RafidNetwork3D.mount(element, options) -> { stats, still(), retint(), pause(), resume(), destroy() }
+     MajraNetwork3D.mount(element, options) -> { stats, still(), retint(), pause(), resume(), destroy() }
      auto-mounts every [data-majra-network3d] on load.
    ========================================================================== */
 (function (global) {
@@ -181,8 +181,8 @@
   ].join("\n");
 
   /* ---- shared core: math, mesh, shaders, tokens, stylesheet ---- */
-  var CORE = global.Rafid3DCore;
-  if (!CORE) throw new Error("Rafid3DCore must load before network3d.js");
+  var CORE = global.Majra3DCore;
+  if (!CORE) throw new Error("Majra3DCore must load before network3d.js");
   var mat4 = CORE.math.mat4, ident = CORE.math.ident, perspective = CORE.math.perspective,
       lookAt = CORE.math.lookAt, mul = CORE.math.mul, project = CORE.math.project;
   var mesh = CORE.mesh.mesh, push = CORE.mesh.push, tri = CORE.mesh.tri, quad = CORE.mesh.quad,
@@ -696,7 +696,7 @@
   }
 
   var API = { version: "1.0.0", model: MODEL, mount: mount, solve: solve, hw: hw, chartSVG: chartSVG };
-  global.RafidNetwork3D = API;
+  global.MajraNetwork3D = API;
   function auto() {
     var nodes = document.querySelectorAll("[data-majra-network3d]");
     for (var i = 0; i < nodes.length; i++) if (!nodes[i]._rd3d) nodes[i]._rd3d = mount(nodes[i]);

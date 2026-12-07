@@ -241,7 +241,7 @@
   /* ------------------------------------------------------------------ page */
   Pages.analytics = {
     render: function () {
-      var D = window.RafidData;
+      var D = window.MajraData;
       var model = {
         lessons: D.lessons(),
         chapterAttempts: D.chapterAttempts(),
@@ -271,8 +271,8 @@
           weakBlock(model) +
           nextBlock(model) +
           '<p class="local-note" style="margin-top:30px">' +
-            esc(T("المصادر التي قُرئت: سجل الأحداث المحلي (rafid.events.v1)، ووقت القراءة (rafid.time.v1)، وتقدم الفصول (rafid.progress.v2)، وامتحانات المستويات (rafid.levels.v1)، والمشغّل (rafid.player.v1)، ومحاولات الامتحانات (rafid.exams.v1). مسح بيانات الموقع يمسحها كلها.",
-              "Sources read: the local event log (rafid.events.v1), reading time (rafid.time.v1), chapter progress (rafid.progress.v2), level checks (rafid.levels.v1), the player (rafid.player.v1) and exam attempts (rafid.exams.v1). Clearing site data erases them all.")) + "</p>" +
+            esc(T("المصادر التي قُرئت: سجل الأحداث المحلي (majra.events.v1)، ووقت القراءة (majra.time.v1)، وتقدم الفصول (majra.progress.v2)، وامتحانات المستويات (majra.levels.v1)، والمشغّل (majra.player.v1)، ومحاولات الامتحانات (majra.exams.v1). مسح بيانات الموقع يمسحها كلها.",
+              "Sources read: the local event log (majra.events.v1), reading time (majra.time.v1), chapter progress (majra.progress.v2), level checks (majra.levels.v1), the player (majra.player.v1) and exam attempts (majra.exams.v1). Clearing site data erases them all.")) + "</p>" +
         "</div>";
     }
   };

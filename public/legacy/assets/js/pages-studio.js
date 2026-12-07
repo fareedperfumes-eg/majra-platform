@@ -12,7 +12,7 @@
   var App = window.App;
   var Pages = (window.Pages = window.Pages || {});
 
-  var KEY = "rafid.studio.v1";
+  var KEY = "majra.studio.v1";
   var ID_RE = /^[a-z][a-z0-9-]{2,30}$/;
 
   function T(ar, en) { return App.lang === "en" ? en : ar; }

@@ -25,7 +25,7 @@ function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   async function signOutSilently() {
     await p.goto(base + "/account.html", { waitUntil: "networkidle0" });
     await p.evaluate(function () {
-      var k = "rafid.auth.v1:rafid.auth.v1";
+      var k = "majra.auth.v1:majra.auth.v1";
       var raw = localStorage.getItem(k);
       if (!raw) return;
       try { var db = JSON.parse(raw); db.session = null; localStorage.setItem(k, JSON.stringify(db)); } catch (e) {}

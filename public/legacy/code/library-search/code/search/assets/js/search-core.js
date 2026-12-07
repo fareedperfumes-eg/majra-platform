@@ -1,7 +1,7 @@
 /* ==========================================================================
-   مورد · نواة البحث الموحّد (Rafid unified search core)
+   مورد · نواة البحث الموحّد (Majra unified search core)
 
-   ملف واحد يعمل في مكانين: المتصفح (window.RafidSearch) ومولّد الفهرس في
+   ملف واحد يعمل في مكانين: المتصفح (window.MajraSearch) ومولّد الفهرس في
    Node (module.exports). التطبيع العربي مكتوب هنا مرة واحدة، فيستخدمه
    المولّد والمتصفح معًا، فلا يحدث أن يُفهرَس بنص ويُبحَث بنص آخر.
 
@@ -12,7 +12,7 @@
   "use strict";
   var api = factory();
   if (typeof module === "object" && module.exports) module.exports = api;
-  if (root) root.RafidSearch = api;
+  if (root) root.MajraSearch = api;
 })(typeof window !== "undefined" ? window : (typeof globalThis !== "undefined" ? globalThis : this), function () {
   "use strict";
 

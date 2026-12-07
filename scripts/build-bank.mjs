@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * scripts/build-bank.mjs — ينقل بنك الأسئلة الكامل من المصدر (rafid/data/bank-index.js)
+ * scripts/build-bank.mjs — ينقل بنك الأسئلة الكامل من المصدر (data/bank-index.js)
  * إلى public/data/bank.json بلا تغيير في النص: السؤال، نص الإجابة، معايير التقييم.
  * 3938 سؤالًا، 158 موضوعًا، 5 أنواع.
  */
@@ -10,7 +10,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SRC = process.env.RAFID_BANK ?? "/downloads/rafid-clone/data/bank-index.js";
+const SRC = process.env.MAJRA_BANK ?? "/downloads/majra-clone/data/bank-index.js";
 
 const ctx = { console };
 ctx.window = ctx;

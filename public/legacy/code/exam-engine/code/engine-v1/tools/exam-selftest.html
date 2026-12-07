@@ -56,7 +56,7 @@
     input.dispatchEvent(new Event("change", { bubbles: true }));
   }
   function attempts() {
-    try { return JSON.parse(localStorage.getItem("rafid.exams.v1") || "{}").attempts || []; } catch (e) { return []; }
+    try { return JSON.parse(localStorage.getItem("majra.exams.v1") || "{}").attempts || []; } catch (e) { return []; }
   }
 
   function run() {

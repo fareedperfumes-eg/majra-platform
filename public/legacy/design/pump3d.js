@@ -14,7 +14,7 @@
    -> Q* = 62.32 m3/h, H* = 25.37 m, eta = 0.720, shaft power = 5.98 kW
 
    Contract (same as hero3d.js):
-     RafidPump3D.mount(element, options) -> { stats, still(), retint(), destroy() }
+     MajraPump3D.mount(element, options) -> { stats, still(), retint(), destroy() }
      auto-mounts every [data-majra-pump3d] on load.
    Behaviour:
      - impeller turns; the assembly eases toward the pointer
@@ -66,8 +66,8 @@
      left in this file is the pump: its model, its geometry, its copy, its
      chart and its own shader variant (a stronger head sheen on machined
      surfaces). The variant is the core shader with one constant changed. */
-  var C = global.Rafid3DCore;
-  if (!C) throw new Error("Rafid3DCore must load before pump3d.js");
+  var C = global.Majra3DCore;
+  if (!C) throw new Error("Majra3DCore must load before pump3d.js");
   var mat4 = C.math.mat4, ident = C.math.ident, perspective = C.math.perspective,
       lookAt = C.math.lookAt, mul = C.math.mul, rotX = C.math.rotX, project = C.math.project;
   var mesh = C.mesh.mesh, push = C.mesh.push, tri = C.mesh.tri, quad = C.mesh.quad,
@@ -726,7 +726,7 @@
 
   /* ------------------------------------------------------------------ api */
   var API = { version: "1.0.0", model: MODEL, mount: mount, duty: duty, chartSVG: chartSVG };
-  global.RafidPump3D = API;
+  global.MajraPump3D = API;
 
   function auto() {
     var nodes = document.querySelectorAll("[data-majra-pump3d]");

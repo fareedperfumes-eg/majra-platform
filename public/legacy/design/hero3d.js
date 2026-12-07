@@ -17,7 +17,7 @@
    and the section is modelled at those proportions: 1 unit = 1 metre.
 
    Contract:
-     RafidHero3D.mount(element, options) -> { stats, still(), destroy() }
+     MajraHero3D.mount(element, options) -> { stats, still(), destroy() }
      auto-mounts every [data-majra-hero3d] on load.
    Behaviour:
      - slow orbit, eases toward the pointer
@@ -892,7 +892,7 @@
   }
 
   var API = { mount: mount, hydraulics: hydraulics, MODEL: MODEL };
-  global.RafidHero3D = API;
+  global.MajraHero3D = API;
 
   function auto() {
     var nodes = document.querySelectorAll("[data-majra-hero3d]");

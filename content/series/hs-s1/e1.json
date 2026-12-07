@@ -237,5 +237,9 @@
     }
   ],
   "comes_from": null,
-  "leads_to": null
+  "leads_to": {
+    "series": "hs-s1",
+    "ep": 2,
+    "title": "الهدار: حر ولا مغمور"
+  }
 }

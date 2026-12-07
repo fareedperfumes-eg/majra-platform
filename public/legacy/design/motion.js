@@ -12,7 +12,7 @@
      - parallax / tilt    -> never attached
      - marquee / waterline-> handled in CSS, switched off by the media query
 
-   Public surface: window.RafidMotion
+   Public surface: window.MajraMotion
    ========================================================================== */
 (function (global) {
   "use strict";
@@ -424,7 +424,7 @@
 
   /* Theme switch: sets data-theme on <html> and remembers the choice */
   function initTheme() {
-    var KEY = "rafid-theme";
+    var KEY = "majra-theme";
     var saved = null;
     try { saved = localStorage.getItem(KEY); } catch (e) {}
     if (saved) document.documentElement.setAttribute("data-theme", saved);
@@ -522,7 +522,7 @@
     });
   }
 
-  var RafidMotion = {
+  var MajraMotion = {
     reduced: reduced,
     reveal: reveal,
     countUp: countUp,
@@ -535,7 +535,7 @@
     replay: replay
   };
 
-  global.RafidMotion = RafidMotion;
+  global.MajraMotion = MajraMotion;
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", function () { init(); });

@@ -27,7 +27,7 @@
       var host = document.getElementById("gateHost");
       var body = document.getElementById("gateBody");
       if (!t) { host.innerHTML = '<p class="ac-hint">' + esc(T("التخصص مش موجود.", "That track does not exist.")) + "</p>"; return; }
-      window.RafidGate.guard({ trackId: t.id, host: host }).then(function (open) {
+      window.MajraGate.guard({ trackId: t.id, host: host }).then(function (open) {
         if (!open) return;
         var S = window.SPINE.levels || {};
         var levels = (t.levels || []).map(function (id) { return S[id]; }).filter(Boolean);

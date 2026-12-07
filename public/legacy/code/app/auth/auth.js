@@ -1,11 +1,11 @@
 /* ==========================================================================
-   Rafid accounts: registration, sign-in, session and profile.
+   Majra accounts: registration, sign-in, session and profile.
 
    No DOM in this file. It takes a storage adapter and a crypto provider, so
    the same code runs against device storage today and against a server
    adapter when one exists, and the tests run it against memory.
 
-     var auth = MajraAuth.create({ store: MajraAuth.localStore("rafid.auth.v1") });
+     var auth = MajraAuth.create({ store: MajraAuth.localStore("majra.auth.v1") });
      await auth.register({ name, age, email, password });
      await auth.login(email, password);
      auth.current();            // the signed-in user, or null
@@ -173,7 +173,7 @@
       throw new Error("create() needs a store with read() and write()");
     }
     var now = options.now || function () { return Date.now(); };
-    var key = options.key || "rafid.auth.v" + VERSION;
+    var key = options.key || "majra.auth.v" + VERSION;
 
     async function load() {
       var raw = await store.read(key);
@@ -375,7 +375,7 @@
     };
   }
   function localStore(namespace) {
-    var ns = namespace || "rafid.auth.v1";
+    var ns = namespace || "majra.auth.v1";
     return {
       read: async function (k) { try { return window.localStorage.getItem(ns + ":" + k); } catch (e) { return null; } },
       write: async function (k, v) { try { window.localStorage.setItem(ns + ":" + k, v); } catch (e) {} }

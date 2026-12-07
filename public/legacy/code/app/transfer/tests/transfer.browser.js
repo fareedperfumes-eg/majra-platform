@@ -61,8 +61,8 @@ var SMALL = {
   await pa.setViewport({ width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
   await register(pa, "فريد صالح أحمد", "fareed@example.com");
   await pa.evaluate(function (p, l) {
-    localStorage.setItem("rafid.progress.v2", JSON.stringify(p));
-    localStorage.setItem("rafid.levels.v1", JSON.stringify(l));
+    localStorage.setItem("majra.progress.v2", JSON.stringify(p));
+    localStorage.setItem("majra.levels.v1", JSON.stringify(l));
   }, BIG, { CL1: { tries: 1, best: 83, total: 12, correct: 10, passed: true, at: "2026-12-04T18:20:00.000Z" } });
   await pa.reload({ waitUntil: "domcontentloaded" });
   await sleep(1000);
@@ -92,7 +92,7 @@ var SMALL = {
   pb.on("pageerror", function (e) { errsB.push(e.message); });
   await pb.setViewport({ width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
   await register(pb, "سارة محمد", "sara@example.com");
-  await pb.evaluate(function (p) { localStorage.setItem("rafid.progress.v2", JSON.stringify(p)); }, SMALL);
+  await pb.evaluate(function (p) { localStorage.setItem("majra.progress.v2", JSON.stringify(p)); }, SMALL);
   await pb.reload({ waitUntil: "domcontentloaded" });
   await sleep(1000);
 
@@ -103,7 +103,7 @@ var SMALL = {
   var badMsg = await pb.$eval("#trInMsg", function (e) { return e.innerText; });
   ok(/مش مقروء/.test(badMsg), "a wrong phrase opens nothing", badMsg);
   ok(await pb.$eval("#trConfirm", function (e) { return e.hidden; }), "no import button after a wrong phrase");
-  var stillSmall = await pb.evaluate(function () { return JSON.parse(localStorage.getItem("rafid.progress.v2")).topics; });
+  var stillSmall = await pb.evaluate(function () { return JSON.parse(localStorage.getItem("majra.progress.v2")).topics; });
   ok(Object.keys(stillSmall).join() === "ir-et", "a wrong phrase changes nothing on the device", Object.keys(stillSmall).join());
 
   await pb.$eval("#trKeyIn", function (e) { e.value = ""; });
@@ -118,7 +118,7 @@ var SMALL = {
 
   await pb.click("#trCancel");
   await sleep(300);
-  var afterCancel = await pb.evaluate(function () { return JSON.parse(localStorage.getItem("rafid.progress.v2")).topics; });
+  var afterCancel = await pb.evaluate(function () { return JSON.parse(localStorage.getItem("majra.progress.v2")).topics; });
   ok(Object.keys(afterCancel).join() === "ir-et", "cancel leaves the device as it was", Object.keys(afterCancel).join());
   ok(await pb.$eval("#trConfirm", function (e) { return e.hidden; }), "cancel closes the confirm step");
 
@@ -126,11 +126,11 @@ var SMALL = {
   await sleep(600);
   await pb.click("#trApply");
   await sleep(2200);
-  var after = await pb.evaluate(function () { return JSON.parse(localStorage.getItem("rafid.progress.v2")).topics; });
+  var after = await pb.evaluate(function () { return JSON.parse(localStorage.getItem("majra.progress.v2")).topics; });
   var keys = Object.keys(after).sort().join();
   ok(keys === "cl-seepage", "the import replaces: the code's chapters are there and the old one is gone", keys);
   ok(after["cl-seepage"] && after["cl-seepage"].levels["3"].passed === true, "the imported chapter carries all three levels");
-  var spine = await pb.evaluate(function () { return JSON.parse(localStorage.getItem("rafid.levels.v1") || "null"); });
+  var spine = await pb.evaluate(function () { return JSON.parse(localStorage.getItem("majra.levels.v1") || "null"); });
   ok(spine && spine.CL1 && spine.CL1.passed === true, "the level record came across too", JSON.stringify(spine));
   var sw = await pb.evaluate(function () { return document.documentElement.scrollWidth; });
   ok(sw <= 390, "no sideways scroll at 390", String(sw));

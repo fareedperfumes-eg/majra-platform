@@ -7,17 +7,17 @@
    Nothing here draws a scene on its own; each scene keeps its own model,
    geometry and copy, and mounts through the same core.
 
-     Rafid3DCore.version
-     Rafid3DCore.math      { mat4, ident, perspective, lookAt, mul, rotX, project }
-     Rafid3DCore.mesh      { mesh, push, tri, quad, merge, cyl, annulus }
-     Rafid3DCore.gl        { compile, program, buffer, upload }
-     Rafid3DCore.tokens    { readTokens, rgb, mixc }
-     Rafid3DCore.css       { ensure }
-     Rafid3DCore.shaders   { VS_SOLID, FS_SOLID, VS_SKY, FS_SKY, VS_LINE, FS_LINE }
+     Majra3DCore.version
+     Majra3DCore.math      { mat4, ident, perspective, lookAt, mul, rotX, project }
+     Majra3DCore.mesh      { mesh, push, tri, quad, merge, cyl, annulus }
+     Majra3DCore.gl        { compile, program, buffer, upload }
+     Majra3DCore.tokens    { readTokens, rgb, mixc }
+     Majra3DCore.css       { ensure }
+     Majra3DCore.shaders   { VS_SOLID, FS_SOLID, VS_SKY, FS_SKY, VS_LINE, FS_LINE }
    ========================================================================== */
 (function (global) {
   "use strict";
-  if (global.Rafid3DCore) return;
+  if (global.Majra3DCore) return;
 
   /* ------------------------------------------------------------------ math */
   function mat4() { return new Float32Array(16); }
@@ -377,7 +377,7 @@
     return mixc(rgb(T.surface), rgb(T.fg), Math.max(0, Math.min(1, kk)));
   }
 
-  global.Rafid3DCore = {
+  global.Majra3DCore = {
     version: "1.0.0",
     math: { mat4: mat4, ident: ident, perspective: perspective, lookAt: lookAt, mul: mul, rotX: rotX, project: project },
     mesh: { mesh: mesh, push: push, tri: tri, quad: quad, merge: merge, cyl: cyl, annulus: annulus },

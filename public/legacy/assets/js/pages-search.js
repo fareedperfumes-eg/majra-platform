@@ -9,7 +9,7 @@
 
   var App = window.App;
   var Pages = (window.Pages = window.Pages || {});
-  var S = window.RafidSearch;
+  var S = window.MajraSearch;
   /* The index is 2 MB of JSON: it is fetched on the first sign that the learner
      wants to search, not with the page. Reading it through a function keeps the
      rest of the file working whether or not it has arrived yet. */
@@ -248,10 +248,10 @@
         if (hasData()) { ensureIndex(); return; }
         if (window.majraEnsureSearchData) window.majraEnsureSearchData(function () {
           INDEX = null; GLOSSARY = null;
-          if (window.rafidSearchRepaint) window.rafidSearchRepaint();
+          if (window.majraSearchRepaint) window.majraSearchRepaint();
         });
       }
-      window.rafidSearchRepaint = function () { ensureIndex(); paint(); };
+      window.majraSearchRepaint = function () { ensureIndex(); paint(); };
       if (hasData()) ensureIndex(); else if (App.qs("q")) { loadingState(); want(); }
 
       function paint() {

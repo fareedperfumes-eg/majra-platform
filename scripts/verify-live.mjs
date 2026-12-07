@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// Opens the deployed site at /rafid, records every failed request, and screenshots
+// Opens the deployed site at /majra-platform, records every failed request, and screenshots
 // the real pages served from the live URL.
 import puppeteer from "puppeteer-core";
 import { mkdirSync } from "node:fs";
 
-const BASE = process.env.VERIFY_BASE || "https://fareedperfumes-eg.github.io/rafid";
-const OUT = process.env.VERIFY_OUT || "/downloads/rafid-shots";
+const BASE = process.env.VERIFY_BASE || "https://fareedperfumes-eg.github.io/majra-platform";
+const OUT = process.env.VERIFY_OUT || "/downloads/majra-shots";
 mkdirSync(OUT, { recursive: true });
 
 const failures = [];

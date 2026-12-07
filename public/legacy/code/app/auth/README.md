@@ -17,7 +17,7 @@ logic never touches the page; the page never hashes anything.
 ## The store adapter is the seam
 
 ```js
-var auth = MajraAuth.create({ store: MajraAuth.localStore("rafid.auth.v1") });
+var auth = MajraAuth.create({ store: MajraAuth.localStore("majra.auth.v1") });
 ```
 
 `store` needs `read(key)` and `write(key, value)`, both async. Today that is
@@ -70,7 +70,7 @@ the owner, not for this module.
 
 ## When the paper exists: a finished level, not one lucky attempt
 
-A pass record alone is not enough. `RafidCertificate.build()` also takes
+A pass record alone is not enough. `MajraCertificate.build()` also takes
 `chapters`: every chapter the spine level holds, with `complete` read from the
 progress record (`App.topicComplete`, all three of that chapter's levels). The
 paper is refused when any chapter is unfinished, and the refusal names it:
@@ -95,7 +95,7 @@ cannot write the same date two ways.
 
 ## Moving progress between devices (code/app/transfer)
 
-`RafidTransfer` makes a code on one device and reads it on another. It is a
+`MajraTransfer` makes a code on one device and reads it on another. It is a
 transfer, not a sync: one direction, at the moment of the move, and an import
 replaces what the other device had (the page shows what will be erased and
 offers Cancel). The payload (name, level records, progress record) is encrypted

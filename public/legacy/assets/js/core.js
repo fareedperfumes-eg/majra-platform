@@ -6,8 +6,8 @@
   "use strict";
 
   var App = (window.App = {});
-  var LANG_KEY = "rafid.lang";
-  var PROG_KEY = "rafid.progress.v2";
+  var LANG_KEY = "majra.lang";
+  var PROG_KEY = "majra.progress.v2";
 
   /* Wrap a numeric run so surrounding RTL text cannot reorder it. */
   App.ltr = function (v) { return "\u2066" + v + "\u2069"; };
@@ -133,7 +133,7 @@
 
   /* migrate v1 records: a read lesson becomes level 1 opened, a best exam score becomes level 2 */
   (function migrate() {
-    var old = sget("rafid.progress.v1");
+    var old = sget("majra.progress.v1");
     if (!old) return;
     if (sget(PROG_KEY)) return;
     try {
@@ -200,8 +200,8 @@
     App.progress.topics[topicId] = t;
     App.saveProgress();
     /* the local event log keeps the attempt itself, not only the best score */
-    if (window.RafidEvents) {
-      window.RafidEvents.quiz({ topic: topicId, level: n, score: correct, total: total, passed: rec.passed });
+    if (window.MajraEvents) {
+      window.MajraEvents.quiz({ topic: topicId, level: n, score: correct, total: total, passed: rec.passed });
     }
     return rec;
   };
@@ -487,8 +487,8 @@
         sc.onerror = go;
         document.head.appendChild(sc);
       }
-      if (window.RafidContentGate) {
-        window.RafidContentGate.guard(id).then(function (open) { if (open) loadTopic(); else go(); })
+      if (window.MajraContentGate) {
+        window.MajraContentGate.guard(id).then(function (open) { if (open) loadTopic(); else go(); })
           .catch(function () { loadTopic(); });
         return;
       }

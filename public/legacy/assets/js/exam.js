@@ -28,8 +28,8 @@
   function B() { return window.BANK_INDEX || { items: [], topics: [], count: 0 }; }
   var SPINE = window.SPINE || { pass: 70, levels: {} };
   var PASS = 70;
-  var KEY = "rafid.exams.v1";
-  var DRAFT = "rafid.exams.draft.";
+  var KEY = "majra.exams.v1";
+  var DRAFT = "majra.exams.draft.";
   var MAX_ATTEMPTS = 200;
 
   function T(ar, en) { return App.lang === "ar" ? ar : en; }
@@ -1183,7 +1183,7 @@
 
   function levelPassed(lid) {
     try {
-      var st = JSON.parse(window.localStorage.getItem("rafid.levels.v1") || "{}");
+      var st = JSON.parse(window.localStorage.getItem("majra.levels.v1") || "{}");
       return !!(st && st[lid] && st[lid].passed);
     } catch (e) { return false; }
   }
@@ -1921,7 +1921,7 @@
       if (!window.BANK_INDEX) {
         /* the shell first: the filters and the note are usable while the index
            arrives, and the list fills in without the learner reloading */
-        if (window.rafidEnsureBankData) window.rafidEnsureBankData(function () {
+        if (window.majraEnsureBankData) window.majraEnsureBankData(function () {
           BANK_ALL = null;
           if (window.App && App.boot) App.boot();
         });

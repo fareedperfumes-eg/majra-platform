@@ -7,7 +7,7 @@
   "use strict";
   var App = window.App;
   var Pages = (window.Pages = window.Pages || {});
-  var KEY = "rafid.player.v1";
+  var KEY = "majra.player.v1";
   var S = window.SPINE || { levels: {}, core: [] };
 
   function T(ar, en) { return App.lang === "ar" ? ar : en; }
@@ -55,9 +55,9 @@
     st.history.unshift({ topic: tid, slide: slide, at: st.last.at });
     st.history = st.history.slice(0, 40);
     if (total && slide >= total - 1) st.done[tid] = { at: st.last.at, total: total };
-    if (window.RafidEvents) {
-      if (slide === 0) window.RafidEvents.lesson({ kind: "lesson_open", topic: tid, level: lvl, slide: slide, total: total });
-      if (total && slide >= total - 1) window.RafidEvents.lesson({ kind: "lesson_done", topic: tid, level: lvl, slide: slide, total: total });
+    if (window.MajraEvents) {
+      if (slide === 0) window.MajraEvents.lesson({ kind: "lesson_open", topic: tid, level: lvl, slide: slide, total: total });
+      if (total && slide >= total - 1) window.MajraEvents.lesson({ kind: "lesson_done", topic: tid, level: lvl, slide: slide, total: total });
     }
     save();
   }

@@ -1,17 +1,17 @@
 /* ==========================================================================
    The gate: one question a content page asks before it renders anything.
 
-     var open = await RafidGate.guard({ trackId: "groundwater", host: el });
+     var open = await MajraGate.guard({ trackId: "groundwater", host: el });
      if (!open) return;          // the host now carries the lock, not the lesson
 
-   It reads the same state machine the admin panel writes (RafidAccess), the
+   It reads the same state machine the admin panel writes (MajraAccess), the
    signed-in student from MajraAuth, and the core progress from the spine. The
    decision is made before a single lesson node is created, so a locked page is
    locked in the DOM, not hidden with CSS.
    ========================================================================== */
 (function (root) {
   "use strict";
-  var NS = "rafid.access.v1";
+  var NS = "majra.access.v1";
   var KEY = "state";
 
   function store() {
@@ -22,8 +22,8 @@
   }
   async function loadState() {
     var raw = await store().read();
-    if (!raw) return root.RafidAccess.emptyState();
-    try { return JSON.parse(raw); } catch (e) { return root.RafidAccess.emptyState(); }
+    if (!raw) return root.MajraAccess.emptyState();
+    try { return JSON.parse(raw); } catch (e) { return root.MajraAccess.emptyState(); }
   }
   async function saveState(s) { await store().write(JSON.stringify(s)); }
 
@@ -38,7 +38,7 @@
 
   async function student() {
     if (!root.MajraAuth) return null;
-    var auth = root.MajraAuth.create({ store: root.MajraAuth.localStore("rafid.auth.v1") });
+    var auth = root.MajraAuth.create({ store: root.MajraAuth.localStore("majra.auth.v1") });
     return await auth.current();
   }
 
@@ -55,10 +55,10 @@
     var me = await student();
     var state = await loadState();
     var progress = { coreDone: coreDone() };
-    var verdict = root.RafidAccess.canOpen(state, { studentId: me ? me.id : null, track: track, progress: progress });
+    var verdict = root.MajraAccess.canOpen(state, { studentId: me ? me.id : null, track: track, progress: progress });
     return {
       open: verdict.open, reason: verdict.reason, track: track, student: me,
-      pending: me ? root.RafidAccess.pendingFor(state, me.id, track.id) : null
+      pending: me ? root.MajraAccess.pendingFor(state, me.id, track.id) : null
     };
   }
 
@@ -67,7 +67,7 @@
     var me = await student();
     if (!me) throw Object.assign(new Error("لازم تدخل بحسابك الأول."), { code: "NOT_SIGNED_IN" });
     var state = await loadState();
-    var out = root.RafidAccess.request(state, {
+    var out = root.MajraAccess.request(state, {
       studentId: me.id, track: { id: sp.id, name: sp.ar || sp.id, core: false },
       note: note, at: Date.now(), progress: { coreDone: coreDone() }
     });
@@ -109,5 +109,5 @@
     return false;
   }
 
-  root.RafidGate = { check: check, guard: guard, request: request, loadState: loadState, saveState: saveState, coreDone: coreDone, NS: NS, KEY: KEY };
+  root.MajraGate = { check: check, guard: guard, request: request, loadState: loadState, saveState: saveState, coreDone: coreDone, NS: NS, KEY: KEY };
 })(typeof window !== "undefined" ? window : globalThis);

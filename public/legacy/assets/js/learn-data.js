@@ -10,7 +10,7 @@
   "use strict";
 
   var App = window.App;
-  var D = (window.RafidData = {});
+  var D = (window.MajraData = {});
 
   function T(ar, en) { return App && App.lang === "en" ? en : ar; }
   function sget(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
@@ -56,12 +56,12 @@
   /* ---------- raw sources ---------- */
   D.sources = function () {
     return {
-      events: store("rafid.events.v1", { events: [], days: {} }),
-      time: store("rafid.time.v1", { byTrack: {}, byDay: {}, total: 0 }),
-      progress: store("rafid.progress.v2", { topics: {} }),
-      checks: store("rafid.levels.v1", {}),
-      player: store("rafid.player.v1", { done: {}, notes: {}, history: [] }),
-      exams: store("rafid.exams.v1", { attempts: [] })
+      events: store("majra.events.v1", { events: [], days: {} }),
+      time: store("majra.time.v1", { byTrack: {}, byDay: {}, total: 0 }),
+      progress: store("majra.progress.v2", { topics: {} }),
+      checks: store("majra.levels.v1", {}),
+      player: store("majra.player.v1", { done: {}, notes: {}, history: [] }),
+      exams: store("majra.exams.v1", { attempts: [] })
     };
   };
 

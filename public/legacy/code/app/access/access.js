@@ -16,7 +16,7 @@
 (function (root, factory) {
   var api = factory();
   if (typeof module === "object" && module.exports) module.exports = api;
-  else root.RafidAccess = api;
+  else root.MajraAccess = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
 

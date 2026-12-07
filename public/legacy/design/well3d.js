@@ -16,7 +16,7 @@
    r_w = 0.20 m, aquifer thickness H = 25 m.
 
    Contract (same as the other scenes):
-     RafidWell3D.mount(element, options) -> { stats, still(), retint(), pause(), resume(), destroy() }
+     MajraWell3D.mount(element, options) -> { stats, still(), retint(), pause(), resume(), destroy() }
      auto-mounts every [data-majra-well3d] on load.
    ========================================================================== */
 (function (global) {
@@ -182,8 +182,8 @@
   ].join("\n");
 
   /* ---- shared core: math, mesh, shaders, tokens, stylesheet ---- */
-  var CORE = global.Rafid3DCore;
-  if (!CORE) throw new Error("Rafid3DCore must load before drain3d.js");
+  var CORE = global.Majra3DCore;
+  if (!CORE) throw new Error("Majra3DCore must load before drain3d.js");
   var mat4 = CORE.math.mat4, ident = CORE.math.ident, perspective = CORE.math.perspective,
       lookAt = CORE.math.lookAt, mul = CORE.math.mul, project = CORE.math.project;
   var mesh = CORE.mesh.mesh, push = CORE.mesh.push, tri = CORE.mesh.tri, quad = CORE.mesh.quad,
@@ -740,7 +740,7 @@
   }
 
   var API = { version: "1.1.0", model: MODEL, mount: mount, solve: solve, head: head, chartSVG: chartSVG };
-  global.RafidWell3D = API;
+  global.MajraWell3D = API;
   function auto() {
     var nodes = document.querySelectorAll("[data-majra-well3d]");
     for (var i = 0; i < nodes.length; i++) if (!nodes[i]._rw3d) nodes[i]._rw3d = mount(nodes[i]);

@@ -6,8 +6,8 @@
 (function () {
   "use strict";
 
-  var EV_KEY = "rafid.events.v1";
-  var TIME_KEY = "rafid.time.v1";
+  var EV_KEY = "majra.events.v1";
+  var TIME_KEY = "majra.time.v1";
   var MAX_EVENTS = 1500;
   var TICK_MS = 5000;       /* how often the clock is read */
   var FLUSH_SEC = 20;       /* seconds of reading before a write */
@@ -160,5 +160,5 @@
     }
   };
 
-  window.RafidEvents = API;
+  window.MajraEvents = API;
 })();

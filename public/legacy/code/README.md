@@ -16,7 +16,7 @@ because the generators read their own folders by relative path.
 | Drinking water | `code/drinking-water/` | Volumes 1 to 4: chapter sources in `v*/ch/`, the builders (`conv.py`, `figkit.py`, `svgkit.py`, `mkfigs1.py`), the figures and the built pages and PDFs. Delivered in three archives. | 128 | `a1a257b1a27c0498`, `f10b880f1733db3c`, `4ffb8360b8680dc7` | 2026-12-06 |
 | Ten-domain encyclopedia (master tree) | `code/ten-domain/` | The master encyclopedia tree: `build/` (generators, templates, gates) and `audit/` (the checkers). Code and gates only, no built output. | 162 | `4c2e126004a1fe9c` | 2026-12-06 |
 | Exam engine and question bank | `code/exam-engine/` | The bank and exam engine as it was wired into the platform: `engine-v1/` (the original code), `patches/` (the five patches that took it onto the site), `wired/` (the files as they landed), `final/` (the four patches applied on top, with their messages) and `harness/` (the browser-driven test steps). | 61 | `9e17da687cda8b13` | 2026-12-06 |
-| Video generator (Rafid) | `code/video-generator/` | The episode renderer: the drawing engine after the text fix, with the episode folders. | 11 | `292353d810c703a0` | 2026-12-06 |
+| Video generator (Majra) | `code/video-generator/` | The episode renderer: the drawing engine after the text fix, with the episode folders. | 11 | `292353d810c703a0` | 2026-12-06 |
 | Library and search module | `code/library-search/` | The library and site-search module, as delivered by the library agent. | 10 | `9455bd17bfc0df68` | 2026-12-06 |
 
 **`code/ten-domain/` is a working state, not a finished release.** As delivered on

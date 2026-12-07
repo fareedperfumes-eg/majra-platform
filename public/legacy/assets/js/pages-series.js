@@ -6,7 +6,7 @@
   "use strict";
   var App = window.App;
   var Pages = (window.Pages = window.Pages || {});
-  var KEY = "rafid.series.v1";
+  var KEY = "majra.series.v1";
 
   function seasons() { return (window.SERIES && window.SERIES.seasons) || []; }
   function load() {

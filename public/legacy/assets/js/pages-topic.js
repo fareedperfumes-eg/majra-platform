@@ -359,7 +359,7 @@
   function noteBox(topicId) {
     var ar = App.lang === "ar";
     var saved = "";
-    try { saved = localStorage.getItem("rafid.note." + topicId) || ""; } catch (e) {}
+    try { saved = localStorage.getItem("majra.note." + topicId) || ""; } catch (e) {}
     return '<div style="margin-top:18px">' +
       "<h4 style=\"font-size:14px;margin:0 0 8px\">" + App.esc(ar ? "قرارك أنت" : "Your decision") + "</h4>" +
       '<p style="font-size:13.5px;color:var(--ink-3);margin:0 0 10px">' +
@@ -377,11 +377,11 @@
   function blockIntro(html) { return '<p class="block-intro">' + html + "</p>"; }
 
   /* ---------------------------------------------------------- نقطة تفتيش */
-  /* نوعان، والاتنين بيتسجلوا في نفس المكان (rafid.cp.v1):
+  /* نوعان، والاتنين بيتسجلوا في نفس المكان (majra.cp.v1):
      mcq    — المفتاح «tid:n»، القيم: ok / no / skip
      reveal — المفتاح «tid:n:r»، القيم: ok / part / no / skip
      ترتيب الاختيارات جاي من assets/js/opt-shuffle.js، في مكان واحد مع الامتحان. */
-  var CP_KEY = "rafid.cp.v1";
+  var CP_KEY = "majra.cp.v1";
   function cpAll() { try { return JSON.parse(window.localStorage.getItem(CP_KEY) || "{}") || {}; } catch (e) { return {}; } }
   function cpKey(tid, n, suf) { return tid + ":" + n + (suf || ""); }
   function cpGet(tid, n, suf) { return cpAll()[cpKey(tid, n, suf)] || ""; }
@@ -668,7 +668,7 @@
   Pages.topic = {
     render: function () {
       var gate = window.__majraGate;
-      if (gate && gate.allowed === false && window.RafidContentGate) return window.RafidContentGate.lockPage(gate);
+      if (gate && gate.allowed === false && window.MajraContentGate) return window.MajraContentGate.lockPage(gate);
       var id = App.qs("topic") || "cl-seepage";
       var t = App.topic(id);
       if (!t) {
@@ -834,7 +834,7 @@
 
     after: function () {
       var gate = window.__majraGate;
-      if (gate && gate.allowed === false && window.RafidContentGate) { window.RafidContentGate.wire(gate); return; }
+      if (gate && gate.allowed === false && window.MajraContentGate) { window.MajraContentGate.wire(gate); return; }
       var id = App.qs("topic") || "cl-seepage";
       var t = App.topic(id);
       var C = content(id);
@@ -932,10 +932,10 @@
         checkNote();
         note.addEventListener("input", function () {
           checkNote();
-          try { localStorage.setItem("rafid.note." + id, note.value); } catch (e) {}
+          try { localStorage.setItem("majra.note." + id, note.value); } catch (e) {}
         });
         save.addEventListener("click", function () {
-          try { localStorage.setItem("rafid.note." + id, note.value); } catch (e) {}
+          try { localStorage.setItem("majra.note." + id, note.value); } catch (e) {}
           App.markLevel3(id);
           save.textContent = "✓ " + App.t("lvl_done");
           save.disabled = true;

@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * scripts/build-shelf-cards.mjs — ينقل من المصدر:
- *   rafid/data/shelf.js       → public/data/shelf.json  (رف المجلدات: 252 عنوانًا، 21 رفًا)
- *   rafid/data/flash-cards.js → public/data/cards.json  (5752 بطاقة مراجعة)
+ *   data/shelf.js             → public/data/shelf.json  (رف المجلدات: 252 عنوانًا، 21 رفًا)
+ *   data/flash-cards.js       → public/data/cards.json  (5752 بطاقة مراجعة)
  * النصوص منقولة حرفيًا.
  */
 import fs from "node:fs";
@@ -11,7 +11,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SRC = process.env.RAFID_DIR ?? "/downloads/rafid-clone/data";
+const SRC = process.env.MAJRA_DIR ?? "/downloads/majra-clone/data";
 
 function load(file, key) {
   const ctx = { console };

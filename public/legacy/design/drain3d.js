@@ -14,7 +14,7 @@
    L = 40 m removes 12.9 mm/day; flow to one drain 0.227 m³/day per metre.
 
    Contract (same as hero3d.js, pump3d.js, dam3d.js and network3d.js):
-     RafidDrain3D.mount(element, options) -> { stats, still(), retint(), pause(), resume(), destroy() }
+     MajraDrain3D.mount(element, options) -> { stats, still(), retint(), pause(), resume(), destroy() }
      auto-mounts every [data-majra-drain3d] on load.
    ========================================================================== */
 (function (global) {
@@ -161,8 +161,8 @@
   ].join("\n");
 
   /* ---- shared core: math, mesh, shaders, tokens, stylesheet ---- */
-  var CORE = global.Rafid3DCore;
-  if (!CORE) throw new Error("Rafid3DCore must load before drain3d.js");
+  var CORE = global.Majra3DCore;
+  if (!CORE) throw new Error("Majra3DCore must load before drain3d.js");
   var mat4 = CORE.math.mat4, ident = CORE.math.ident, perspective = CORE.math.perspective,
       lookAt = CORE.math.lookAt, mul = CORE.math.mul, project = CORE.math.project;
   var mesh = CORE.mesh.mesh, push = CORE.mesh.push, tri = CORE.mesh.tri, quad = CORE.mesh.quad,
@@ -646,7 +646,7 @@
   }
 
   var API = { version: "1.0.0", model: MODEL, mount: mount, solve: solve, qOf: qOf, chartSVG: chartSVG };
-  global.RafidDrain3D = API;
+  global.MajraDrain3D = API;
   function auto() {
     var nodes = document.querySelectorAll("[data-majra-drain3d]");
     for (var i = 0; i < nodes.length; i++) if (!nodes[i]._rdr3d) nodes[i]._rdr3d = mount(nodes[i]);

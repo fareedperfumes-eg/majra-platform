@@ -8,7 +8,7 @@
   var App = window.App;
   var Pages = (window.Pages = window.Pages || {});
   var S = window.SPINE || { pass: 70, levels: {}, core: [], specialties: [] };
-  var KEY = "rafid.levels.v1";
+  var KEY = "majra.levels.v1";
 
   function T(ar, en) { return App.lang === "ar" ? ar : en; }
   function esc(s) { return App.esc(s); }
@@ -490,8 +490,8 @@
     r.wrong = wrong;
     store[id] = r;
     save();
-    if (window.RafidEvents) {
-      window.RafidEvents.check({ level: id, pct: pct, correct: correct, total: total, passed: okAll });
+    if (window.MajraEvents) {
+      window.MajraEvents.check({ level: id, pct: pct, correct: correct, total: total, passed: okAll });
     }
 
     document.getElementById("lvScore").textContent = pct + "%";

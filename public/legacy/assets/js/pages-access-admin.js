@@ -1,5 +1,5 @@
 /* The admin panel for unlock requests. It reads and writes the same access
-   state the gate reads, through RafidAccess. Local only: the banner says so. */
+   state the gate reads, through MajraAccess. Local only: the banner says so. */
 (function () {
   var Pages = (window.Pages = window.Pages || {});
   function esc(s) { return window.App && App.esc ? App.esc(s) : String(s == null ? "" : s); }
@@ -18,10 +18,10 @@
   var state = null, me = null, users = [], note = "", loaded = false;
   var q = "", statusFilter = "pending";
 
-  function auth() { return window.MajraAuth.create({ store: window.MajraAuth.localStore("rafid.auth.v1") }); }
+  function auth() { return window.MajraAuth.create({ store: window.MajraAuth.localStore("majra.auth.v1") }); }
   async function load() {
     me = await auth().current();
-    state = await window.RafidGate.loadState();
+    state = await window.MajraGate.loadState();
     users = [];
     if (me && me.role === "admin") {
       try { users = await auth().listUsers(); } catch (e) { users = []; }
@@ -111,11 +111,11 @@
           var trackId = null;
           state.requests.forEach(function (r) { if (r.id === id) trackId = r.trackId; });
           var exists = !!(window.SPINE && (window.SPINE.specialties || []).filter(function (t) { return t.id === trackId; }).length);
-          var out = window.RafidAccess.decide(state, {
+          var out = window.MajraAccess.decide(state, {
             adminId: me.id, adminRole: me.role, requestId: id, decision: decision,
             at: Date.now(), reason: decision === "reject" ? T("قرار المشرف", "admin decision") : "", trackExists: exists
           });
-          await window.RafidGate.saveState(out.state);
+          await window.MajraGate.saveState(out.state);
           note = decision === "approve" ? T("اتفتح التخصص للطالب.", "The track is open for the student.") : T("اترفض الطلب.", "The request was refused.");
           loaded = false; await load(); rerender();
         } catch (e) { note = e.message; rerender(); }

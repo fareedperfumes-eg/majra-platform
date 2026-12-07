@@ -40,7 +40,7 @@ var TOPIC_FILE = "topic-" + TOPIC + ".js";
   async function signOutSilently() {
     await p.goto(base + "/account.html", { waitUntil: "networkidle0" });
     await p.evaluate(function () {
-      var k = "rafid.auth.v1:rafid.auth.v1";
+      var k = "majra.auth.v1:majra.auth.v1";
       var raw = localStorage.getItem(k);
       if (!raw) return;
       try { var db = JSON.parse(raw); db.session = null; localStorage.setItem(k, JSON.stringify(db)); } catch (e) {}
@@ -67,7 +67,7 @@ var TOPIC_FILE = "topic-" + TOPIC + ".js";
 
   /* 1. the default: a visitor sees the platform exactly as before */
   var v = await openTopic();
-  ok((await p.evaluate(function () { return window.RafidContentGate.MODE; })) === "students", "the default mode is students");
+  ok((await p.evaluate(function () { return window.MajraContentGate.MODE; })) === "students", "the default mode is students");
   ok(v.asked, "a visitor's chapter file is fetched, as it is today", TOPIC_FILE);
   ok(!v.lock && v.hasContent, "and the visitor reads the lesson");
 
@@ -123,7 +123,7 @@ var TOPIC_FILE = "topic-" + TOPIC + ".js";
   seen2 = [];
   await p2.goto(base + "/topic.html?topic=" + TOPIC, { waitUntil: "networkidle0" });
   await wait(900);
-  var mode2 = await p2.evaluate(function () { return window.RafidContentGate.mode(); });
+  var mode2 = await p2.evaluate(function () { return window.MajraContentGate.mode(); });
   ok(mode2 === "students_and_visitors", "the switch reads students_and_visitors when it is set", mode2);
   ok(await p2.$("[data-gate=locked]") !== null, "a visitor is locked under that setting");
   ok(!seen2.some(function (u) { return u.indexOf(TOPIC_FILE) !== -1; }), "and the chapter file is not requested for a visitor either");
