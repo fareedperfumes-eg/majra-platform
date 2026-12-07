@@ -117,7 +117,7 @@
     padding: 3px 0; border: 0; font-size: 14px; line-height: 1.8; text-align: start; white-space: normal;
   }
   table[data-mobile="cards"] td::before {
-    content: attr(data-label); flex: 0 0 auto; font-size: 13px; font-weight: 700; color: var(--muted, #64748b);
+    content: attr(data-label); flex: 0 0 auto; white-space: nowrap; font-size: 13px; font-weight: 700; color: var(--muted, #64748b);
   }
   table[data-mobile="cards"] td > p { font-size: 14px; }
 }
