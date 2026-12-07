@@ -23,7 +23,8 @@ const walk = (dir, rel = "") => {
   return out;
 };
 
-const routes = fs.existsSync(OUT) ? walk(OUT) : [];
+// /read/ مستبعد من الـsitemap: صفحات قديمة بتفضل بالرابط المباشر بس لحد ما تتحول لبطاقات.
+const routes = (fs.existsSync(OUT) ? walk(OUT) : []).filter((r) => !r.startsWith("read/"));
 const urls = routes.map((r) => (r ? `${SITE}/${r}/` : `${SITE}/`));
 const today = new Date().toISOString().slice(0, 10);
 

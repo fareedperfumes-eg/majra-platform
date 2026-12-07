@@ -104,9 +104,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
         <div className="border-t border-line px-5 py-4">
           <p className="text-[13px] leading-8 text-ink">{TRACK_NOTE[track]}</p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <Link href={`/read/${firstReaderId}/p/1/`} className="btn btn-accent text-[12px]">
-              ابدأ من المجلد الأول
-            </Link>
+            <span className="btn text-[12px] text-muted">قيد الإعداد</span>
             {firstReadable.file ? (
               <a href={`${BASE}/files/${firstReadable.file}`} className="btn text-[12px]" download>
                 تنزيل المجلد الأول (PDF)
@@ -138,9 +136,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                   </span>
                 ) : null}
                 {readerId ? (
-                  <Link href={`/read/${readerId}/p/1/`} className="chip hover:text-accent">
-                    اقرأ المجلد
-                  </Link>
+                  <span className="chip text-muted">قيد الإعداد</span>
                 ) : v.file ? (
                   // المجلد المجمَّع مش قارئ: زرار التنزيل بس.
                   <a href={`${BASE}/files/${v.file}`} className="chip hover:text-accent" download>
@@ -155,14 +151,8 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                 <ol className="mt-3 grid gap-1 sm:grid-cols-2">
                   {chs.map((c) => (
                     <li key={`${v.id}-${c.n}`}>
-                      {readerId ? (
-                        <Link
-                          href={`/read/${readerId}/p/${c.page}/`}
-                          className="flex items-baseline gap-2 rounded px-2 py-1 text-[12px] text-ink hover:bg-surface-2 hover:text-accent"
-                        >
-                          <span className="text-muted">{ar(c.n)}.</span>
-                          <span>{c.ar}</span>
-                        </Link>
+                      {false ? (
+                        <span />
                       ) : (
                         <span className="flex items-baseline gap-2 px-2 py-1 text-[12px] text-muted">
                           <span>{ar(c.n)}.</span>

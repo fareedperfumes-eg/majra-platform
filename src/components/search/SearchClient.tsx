@@ -141,7 +141,6 @@ export default function SearchClient() {
             أو من القارئ وروح للصفحة نفسها.
           </p>
           <div className="mt-2 flex flex-wrap gap-2">
-            <Link href="/read/" className="chip hover:text-accent">قارئ المجلدات</Link>
             <Link href="/library/" className="chip hover:text-accent">سجل المصادر</Link>
           </div>
         </div>

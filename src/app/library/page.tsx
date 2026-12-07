@@ -92,12 +92,9 @@ export default function LibraryPage() {
                           نزّل الملف (PDF)
                         </a>
                         {READERS[v.id] ? (
-                          <Link
-                            href={`/read/${READERS[v.id]}/`}
-                            className="inline-flex min-h-[44px] items-center rounded-lg border border-line px-3 text-[13px] font-bold text-ink hover:border-accent"
-                          >
-                            اقرأ جوّه المنصة
-                          </Link>
+                          <span className="inline-flex min-h-[44px] items-center rounded-lg border border-line px-3 text-[13px] font-bold text-muted">
+                            قيد الإعداد
+                          </span>
                         ) : null}
                         <span className="font-mono text-[10px] text-muted" dir="ltr">
                           {v.file}
