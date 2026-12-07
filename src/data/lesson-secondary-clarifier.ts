@@ -335,7 +335,7 @@ export const secondaryClarifierLesson: Lesson = {
       text: "أرقام المثال (1.0 mgd تصرف ساعي، 1.0 mgd تصرف يومي، 0.5 mgd إرجاع، 3,000 mg/L MLSS) افتراضية وليست من الوثيقة. المعيار فيه رقمين بس من اللي استُخدم: 1,200 و40.",
       srcId: "SRC-0005",
       locator: "مش في الوثيقة · افتراض المثال",
-      pages: "—",
+      pages: "بدون صفحة (افتراض)",
       status: "NEEDS_VERIFICATION",
       assumption: true,
     },

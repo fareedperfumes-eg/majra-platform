@@ -129,7 +129,7 @@ export const minorLossLesson: Lesson = {
       { symbol: "K_d", meaning: "معامل فقد المخرج (القيمة القياسية 1.0)", unit: "بدون وحدة" },
       { symbol: "K_e", meaning: "معامل فقد المدخل حسب شكل الحرف", unit: "بدون وحدة" },
       { symbol: "V · Q", meaning: "السرعة والتصرف", unit: "ft/s · ft³/s" },
-      { symbol: "n", meaning: "معامل خشونة مانينج المستخدم للاحتكاك", unit: "—" },
+      { symbol: "n", meaning: "معامل خشونة مانينج المستخدم للاحتكاك", unit: "بدون وحدة" },
     ],
   },
   watch: {
@@ -142,7 +142,7 @@ export const minorLossLesson: Lesson = {
     given: [
       { label: "الطول L", value: "550", unit: "ft" },
       { label: "القطر D", value: "2", unit: "ft" },
-      { label: "معامل مانينج n", value: "0.012", unit: "—" },
+      { label: "معامل مانينج n", value: "0.012", unit: "بدون وحدة" },
       { label: "التصرف Q", value: "35", unit: "ft³/s" },
       { label: "معاملات الوصلات", value: "0.04 · 0.90 · 0.75 · 0.19 · 1.00", unit: "K" },
     ],
@@ -181,7 +181,7 @@ export const minorLossLesson: Lesson = {
       { label: "مجموع المعاملات ΣK", value: "2.88", unit: "بدون وحدة" },
       { label: "السرعة V", value: "11.14", unit: "ft/s" },
       { label: "فرق المنسوب H", value: "16.77", unit: "ft" },
-      { label: "نسبة الفقد الموضعي للاحتكاك", value: "0.49", unit: "—" },
+      { label: "نسبة الفقد الموضعي للاحتكاك", value: "0.49", unit: "بدون وحدة" },
     ],
   },
   limits: [

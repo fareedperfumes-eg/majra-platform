@@ -52,7 +52,7 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-line">
         <div className="mx-auto flex max-w-shell flex-col gap-2 px-4 py-5 text-xs text-muted md:flex-row md:items-center md:justify-between md:px-6">
-          <p>© 2026 مَجْرَى — محتوى مؤلَّف داخليًا، والمكتبة المفهرسة تُشار إليها ولا تُنشر.</p>
+          <p>© 2026 مَجْرَى · محتوى مؤلَّف داخليًا، والمكتبة المفهرسة تُشار إليها ولا تُنشر.</p>
           <p className="font-mono" dir="ltr">
             Phase 1 · static export
           </p>

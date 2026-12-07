@@ -12,7 +12,7 @@ export function QuizPanel({ questions }: { questions: QuizQuestion[] }) {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-line bg-surface-2 px-4 py-3">
         <p className="text-sm font-semibold text-ink">
-          جاوبت {answered} من {questions.length} — صح {score}
+          جاوبت {answered} من {questions.length} · صح {score}
         </p>
         <button
           type="button"

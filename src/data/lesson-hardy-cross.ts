@@ -120,8 +120,8 @@ export const hardyCrossLesson: Lesson = {
     ],
     symbols: [
       { symbol: "Q", meaning: "التصرف في الماسورة", unit: "أي وحدة تصرف" },
-      { symbol: "r", meaning: "معامل مقاومة الماسورة، الفاقد عند تصرف الوحدة", unit: "—" },
-      { symbol: "n", meaning: "أس علاقة الفاقد بالتصرف: 1 أو 1.5 أو 2", unit: "—" },
+      { symbol: "r", meaning: "معامل مقاومة الماسورة، الفاقد عند تصرف الوحدة", unit: "بدون وحدة" },
+      { symbol: "n", meaning: "أس علاقة الفاقد بالتصرف: 1 أو 1.5 أو 2", unit: "بدون وحدة" },
       { symbol: "h", meaning: "الفاقد في الماسورة", unit: "طول" },
       { symbol: "Σ r·Q^n", meaning: "مجموع الفواقد في الدايرة في اتجاه واحد", unit: "طول" },
       { symbol: "ΔQ", meaning: "تصحيح التصرف في الدايرة", unit: "وحدة التصرف" },
@@ -137,7 +137,7 @@ export const hardyCrossLesson: Lesson = {
     given: [
       { label: "التصرف الكلي", value: "100", unit: "وحدة تصرف" },
       { label: "طول الماسورة الطويلة", value: "4", unit: "× القصيرة" },
-      { label: "باقي الخصائص", value: "متساوية", unit: "—" },
+      { label: "باقي الخصائص", value: "متساوية", unit: "بدون وحدة" },
       { label: "حالات الفاقد", value: "1 · 1.5 · 2", unit: "أس n" },
     ],
     steps: [
