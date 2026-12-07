@@ -222,7 +222,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p10.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦500.0⁩",
@@ -231,7 +234,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p10.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦8.0⁩",
@@ -240,7 +246,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p10.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦2.0⁩",
@@ -249,7 +258,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p10.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦0.04⁩",
@@ -258,7 +270,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p10.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦0.032⁩",
@@ -267,7 +282,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p10.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦89.2⁩",
@@ -276,7 +294,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p10.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦100.0⁩",
@@ -285,7 +306,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦110.0⁩",
@@ -294,7 +318,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦150.0⁩",
@@ -303,7 +330,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦6.0⁩",
@@ -312,7 +342,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦5.0⁩",
@@ -321,7 +354,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦0.012⁩",
@@ -330,7 +366,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦1⁩",
@@ -339,7 +378,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦90.0⁩",
@@ -348,7 +390,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦160.0⁩",
@@ -357,7 +402,10 @@
       "crop": "/downloads/bm-s1-crops/141-hy-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/HY8-QUICKSTART",
-      "type": "source"
+      "type": "source",
+      "code": "141",
+      "code_source": "registry",
+      "page": 12
     }
   ],
   "rules": [

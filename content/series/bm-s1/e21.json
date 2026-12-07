@@ -165,7 +165,10 @@
       "crop": "/downloads/bim/offsets/sw-413.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-SWMM52",
-      "type": "source"
+      "type": "source",
+      "code": "51",
+      "code_source": "registry",
+      "page": 411
     },
     {
       "v": "⁦101⁩",
@@ -174,7 +177,10 @@
       "crop": "/downloads/bim/offsets/sw-413.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-SWMM52",
-      "type": "source"
+      "type": "source",
+      "code": "51",
+      "code_source": "registry",
+      "page": 411
     },
     {
       "v": "⁦112⁩",
@@ -183,7 +189,10 @@
       "crop": "/downloads/bim/offsets/sw-413.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-SWMM52",
-      "type": "source"
+      "type": "source",
+      "code": "51",
+      "code_source": "registry",
+      "page": 411
     },
     {
       "v": "⁦0⁩",
@@ -192,7 +201,10 @@
       "crop": "/downloads/bim/offsets/sw-413.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-SWMM52",
-      "type": "source"
+      "type": "source",
+      "code": "51",
+      "code_source": "registry",
+      "page": 411
     },
     {
       "v": "⁦3⁩",
@@ -201,7 +213,10 @@
       "crop": "/downloads/bim/offsets/hms-63.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 63
     },
     {
       "v": "⁦512⁩",
@@ -210,7 +225,10 @@
       "crop": "/downloads/bim/offsets/hms-63.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 63
     },
     {
       "v": "⁦120⁩",
@@ -219,7 +237,10 @@
       "crop": "/downloads/bim/offsets/hms-63.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 63
     },
     {
       "v": "⁦1024⁩",
@@ -228,7 +249,10 @@
       "crop": "/downloads/bim/offsets/hms-63.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 63
     }
   ],
   "rules": [

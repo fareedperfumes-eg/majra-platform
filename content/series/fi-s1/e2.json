@@ -197,7 +197,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦5⁩",
@@ -206,7 +209,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦3⁩",
@@ -215,7 +221,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦9⁩",
@@ -224,7 +233,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦10⁩",
@@ -233,7 +245,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦75⁩",
@@ -242,7 +257,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦80⁩",
@@ -251,7 +269,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦90⁩",
@@ -260,7 +281,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦516.2⁩",
@@ -269,7 +293,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦117.1⁩",
@@ -278,7 +305,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦171⁩",
@@ -287,7 +317,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦8⁩",
@@ -296,7 +329,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦75⁩",
@@ -305,7 +341,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦20⁩",
@@ -314,7 +353,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦200⁩",
@@ -323,7 +365,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦0.73⁩",
@@ -332,7 +377,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦1.08⁩",
@@ -341,7 +389,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦160⁩",
@@ -350,7 +401,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦0.75⁩",
@@ -359,7 +413,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦60⁩",
@@ -368,7 +425,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦145.0⁩",
@@ -377,7 +437,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦135⁩",
@@ -386,7 +449,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦94.5⁩",
@@ -395,7 +461,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦0.958⁩",
@@ -404,7 +473,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦90.5⁩",
@@ -413,7 +485,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦80⁩",
@@ -422,7 +497,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦2.7⁩",
@@ -431,7 +509,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦40⁩",
@@ -440,7 +521,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 61
     },
     {
       "v": "⁦90⁩",
@@ -449,7 +533,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 61
     },
     {
       "v": "⁦30⁩",
@@ -458,7 +545,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 61
     },
     {
       "v": "⁦100⁩",
@@ -467,7 +557,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 61
     },
     {
       "v": "⁦1.2⁩",
@@ -476,7 +569,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 64
     },
     {
       "v": "⁦0.7⁩",
@@ -485,7 +581,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 64
     },
     {
       "v": "⁦2.5⁩",
@@ -494,7 +593,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 64
     },
     {
       "v": "⁦0.15⁩",
@@ -503,7 +605,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 64
     },
     {
       "v": "⁦155.0⁩",
@@ -512,7 +617,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 64
     },
     {
       "v": "⁦25.0⁩",
@@ -521,7 +629,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 64
     },
     {
       "v": "⁦397.8⁩",
@@ -530,7 +641,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 64
     },
     {
       "v": "⁦45⁩",
@@ -539,7 +653,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 65
     },
     {
       "v": "⁦75⁩",
@@ -548,7 +665,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 65
     },
     {
       "v": "⁦90⁩",
@@ -557,7 +677,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 65
     },
     {
       "v": "⁦884.0⁩",
@@ -566,7 +689,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 65
     },
     {
       "v": "⁦530.4⁩",
@@ -575,7 +701,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 65
     },
     {
       "v": "⁦0.5⁩",
@@ -584,7 +713,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 67
     },
     {
       "v": "⁦1.5⁩",
@@ -593,7 +725,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 67
     },
     {
       "v": "⁦2⁩",
@@ -602,7 +737,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 67
     },
     {
       "v": "⁦4⁩",
@@ -611,7 +749,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 67
     },
     {
       "v": "⁦726.5⁩",
@@ -620,7 +761,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 76
     },
     {
       "v": "⁦164.8⁩",
@@ -629,7 +773,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 76
     },
     {
       "v": "⁦561.7⁩",
@@ -638,7 +785,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 76
     },
     {
       "v": "⁦10⁩",
@@ -647,7 +797,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 77
     },
     {
       "v": "⁦848.3⁩",
@@ -656,7 +809,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 77
     },
     {
       "v": "⁦1310⁩",
@@ -665,7 +821,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 77
     },
     {
       "v": "⁦113100⁩",
@@ -674,7 +833,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 77
     },
     {
       "v": "⁦1.15⁩",
@@ -683,7 +845,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 77
     },
     {
       "v": "⁦33.3⁩",
@@ -692,7 +857,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 77
     },
     {
       "v": "⁦6.72⁩",
@@ -701,7 +869,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 77
     },
     {
       "v": "⁦804⁩",
@@ -710,7 +881,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p78-e2-088.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 78
     },
     {
       "v": "⁦44⁩",
@@ -719,7 +893,10 @@
       "crop": "/downloads/ir-s1-crops/11-02-p78-e2-088.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IM-M4",
-      "type": "source"
+      "type": "source",
+      "code": "92",
+      "code_source": "registry",
+      "page": 78
     }
   ],
   "rules": [

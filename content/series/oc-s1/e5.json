@@ -184,7 +184,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦200⁩",
@@ -194,7 +196,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦20⁩",
@@ -204,7 +208,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦25⁩",
@@ -214,7 +220,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦15⁩",
@@ -224,7 +232,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦20⁩",
@@ -234,7 +244,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦15⁩",
@@ -244,7 +256,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦25⁩",
@@ -254,7 +268,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦25⁩",
@@ -264,7 +280,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦30⁩",
@@ -274,7 +292,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.05⁩",
@@ -284,7 +304,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.15⁩",
@@ -294,7 +316,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦1:2⁩",
@@ -304,7 +328,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 12,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦1:1⁩",
@@ -314,7 +340,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦1.5:1⁩",
@@ -324,7 +352,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 20,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.20⁩",
@@ -334,7 +364,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 12,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.40⁩",
@@ -344,7 +376,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 12,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦40⁩",
@@ -354,7 +388,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 19,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     }
   ],
   "script": {

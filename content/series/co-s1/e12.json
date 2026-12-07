@@ -195,7 +195,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-48-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-II-6",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 48
     },
     {
       "v": "⁦0.84⁩",
@@ -204,7 +207,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-48-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-II-6",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 48
     },
     {
       "v": "⁦0.61⁩",
@@ -213,7 +219,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-48-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-II-6",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 48
     },
     {
       "v": "⁦100⁩",
@@ -222,7 +231,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-48-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-II-6",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 48
     },
     {
       "v": "⁦150⁩",
@@ -231,7 +243,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-52-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-II-6",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 52
     },
     {
       "v": "⁦20⁩",
@@ -240,7 +255,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-52-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-II-6",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 52
     },
     {
       "v": "⁦28.60⁩",
@@ -249,7 +267,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-V-5-pV-5-9-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-V-5",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦2.6⁩",
@@ -258,7 +279,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-V-5-pV-5-25-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-V-5",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 25
     },
     {
       "v": "⁦0.9⁩",
@@ -267,7 +291,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-V-5-pV-5-34-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-V-5",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 34
     },
     {
       "v": "⁦1.5⁩",
@@ -276,7 +303,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-V-5-pV-5-34-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-V-5",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 34
     },
     {
       "v": "⁦100,000⁩",
@@ -285,7 +315,10 @@
       "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-48-full.png",
       "crop_kind": "page",
       "source_id": "SRC/CEM-II-6",
-      "type": "source"
+      "type": "source",
+      "code": "43",
+      "code_source": "registry",
+      "page": 48
     }
   ],
   "rules": [

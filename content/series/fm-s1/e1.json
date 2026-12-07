@@ -174,7 +174,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦8.44×10³⁩",
@@ -183,7 +186,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦1.90×10³⁩",
@@ -192,7 +198,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦1.05×10³⁩",
@@ -201,7 +210,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦8.79×10²⁩",
@@ -210,7 +222,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦8.06×10²⁩",
@@ -219,7 +234,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦1.29×10⁰⁩",
@@ -228,7 +246,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦1.98×10⁰⁩",
@@ -237,7 +258,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦1.25×10⁰⁩",
@@ -246,7 +270,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦1 g/cm³ = 1000 kg/m³⁩",
@@ -255,7 +282,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦10³⁩",
@@ -264,7 +294,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 688
     },
     {
       "v": "⁦62.4 lb/ft³⁩",
@@ -273,7 +306,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-king-p11-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918",
-      "type": "source"
+      "type": "source",
+      "code": "203",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦62.424 lb/ft³⁩",
@@ -282,7 +318,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-king-p11-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918",
-      "type": "source"
+      "type": "source",
+      "code": "203",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦59.843 lb/ft³⁩",
@@ -291,7 +330,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-king-p11-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918",
-      "type": "source"
+      "type": "source",
+      "code": "203",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦1.00000⁩",
@@ -300,7 +342,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-king-p11-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918",
-      "type": "source"
+      "type": "source",
+      "code": "203",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦0.99907⁩",
@@ -309,7 +354,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-king-p11-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918",
-      "type": "source"
+      "type": "source",
+      "code": "203",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦0.95865⁩",
@@ -318,7 +366,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-king-p11-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918",
-      "type": "source"
+      "type": "source",
+      "code": "203",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦39.3 °F⁩",
@@ -327,7 +378,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-king-p11-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918",
-      "type": "source"
+      "type": "source",
+      "code": "203",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦0.01603 ft³/lb⁩",
@@ -336,7 +390,10 @@
       "crop": "/downloads/fm-s1-crops/01-02-king-p11-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918",
-      "type": "source"
+      "type": "source",
+      "code": "203",
+      "code_source": "registry",
+      "page": 11
     }
   ],
   "script": {

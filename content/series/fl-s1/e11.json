@@ -159,7 +159,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p126-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 126
     },
     {
       "v": "⁦10⁩",
@@ -168,7 +171,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p126-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 126
     },
     {
       "v": "⁦4⁩",
@@ -177,7 +183,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 470
     },
     {
       "v": "⁦50⁩",
@@ -186,7 +195,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 470
     },
     {
       "v": "⁦1.14⁩",
@@ -195,7 +207,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 470
     },
     {
       "v": "⁦0.88⁩",
@@ -204,7 +219,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 470
     },
     {
       "v": "⁦0.2⁩",
@@ -213,7 +231,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p342-e11-2.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 342
     },
     {
       "v": "⁦1.0⁩",
@@ -222,7 +243,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p342-e11-2.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 342
     },
     {
       "v": "⁦0.0⁩",
@@ -231,7 +255,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 394
     },
     {
       "v": "⁦0.5⁩",
@@ -240,7 +267,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 394
     },
     {
       "v": "⁦40665⁩",
@@ -249,7 +279,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 394
     },
     {
       "v": "⁦0.004038⁩",
@@ -258,7 +291,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 394
     },
     {
       "v": "⁦0.035⁩",
@@ -267,7 +303,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 394
     },
     {
       "v": "⁦9.0⁩",
@@ -276,7 +315,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 394
     },
     {
       "v": "⁦0.075⁩",
@@ -285,7 +327,10 @@
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 394
     }
   ],
   "script": {

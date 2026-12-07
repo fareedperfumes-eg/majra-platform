@@ -182,7 +182,10 @@
       "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-23",
-      "type": "source"
+      "type": "source",
+      "code": "111",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦2.65⁩",
@@ -191,7 +194,10 @@
       "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-23",
-      "type": "source"
+      "type": "source",
+      "code": "111",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.0⁩",
@@ -200,7 +206,10 @@
       "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-23",
-      "type": "source"
+      "type": "source",
+      "code": "111",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦2.0⁩",
@@ -209,7 +218,10 @@
       "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-23",
-      "type": "source"
+      "type": "source",
+      "code": "111",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.5⁩",
@@ -218,7 +230,10 @@
       "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-23",
-      "type": "source"
+      "type": "source",
+      "code": "111",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.7⁩",
@@ -227,7 +242,10 @@
       "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-23",
-      "type": "source"
+      "type": "source",
+      "code": "111",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.44⁩",
@@ -236,7 +254,10 @@
       "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-23",
-      "type": "source"
+      "type": "source",
+      "code": "111",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.90⁩",
@@ -245,7 +266,10 @@
       "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-23",
-      "type": "source"
+      "type": "source",
+      "code": "111",
+      "code_source": "registry",
+      "page": 5
     }
   ],
   "rules": [

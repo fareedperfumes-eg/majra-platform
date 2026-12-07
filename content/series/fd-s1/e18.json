@@ -237,7 +237,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦9⁩",
@@ -246,7 +249,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦17 × 22⁩",
@@ -255,7 +261,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦22 × 34⁩",
@@ -264,7 +273,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦28 × 40⁩",
@@ -273,7 +285,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦من 2 إلى 3⁩",
@@ -282,7 +297,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-7-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦من 1 إلى 2⁩",
@@ -291,7 +309,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-7-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦25° 15′⁩",
@@ -300,7 +321,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-7-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦3/4 بوصة = 1 قدم⁩",
@@ -309,7 +333,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-15-p10-27-e18-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 10
     }
   ],
   "script": {

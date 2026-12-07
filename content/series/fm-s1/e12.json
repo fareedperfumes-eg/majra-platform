@@ -158,7 +158,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     },
     {
       "v": "⁦9.584×10²⁩",
@@ -167,7 +170,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     },
     {
       "v": "⁦1.670×10²⁩",
@@ -176,7 +182,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     },
     {
       "v": "⁦1.030×10³⁩",
@@ -185,7 +194,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     },
     {
       "v": "⁦101.3 kPa⁩",
@@ -194,7 +206,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     },
     {
       "v": "⁦20 °C⁩",
@@ -203,7 +218,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     },
     {
       "v": "⁦100 °C⁩",
@@ -212,7 +230,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     },
     {
       "v": "⁦0 °C⁩",
@@ -221,7 +242,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     },
     {
       "v": "⁦4.0 °C⁩",
@@ -230,7 +254,10 @@
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 690
     }
   ],
   "rules": [

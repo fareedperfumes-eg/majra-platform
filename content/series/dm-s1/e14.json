@@ -221,7 +221,10 @@
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64",
       "unverified": true,
-      "type": "source"
+      "type": "source",
+      "code": "249",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦1976⁩",
@@ -231,7 +234,10 @@
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64",
       "unverified": true,
-      "type": "source"
+      "type": "source",
+      "code": "249",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦5 مكونات⁩",
@@ -241,7 +247,10 @@
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64",
       "unverified": true,
-      "type": "source"
+      "type": "source",
+      "code": "249",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦جزئين⁩",
@@ -251,7 +260,10 @@
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64",
       "unverified": true,
-      "type": "source"
+      "type": "source",
+      "code": "249",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦8 أقسام⁩",
@@ -261,7 +273,10 @@
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64",
       "unverified": true,
-      "type": "source"
+      "type": "source",
+      "code": "249",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦4 خطوات⁩",
@@ -271,7 +286,10 @@
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64",
       "unverified": true,
-      "type": "source"
+      "type": "source",
+      "code": "249",
+      "code_source": "registry",
+      "page": 6
     },
     {
       "v": "⁦7 أنواع⁩",
@@ -281,7 +299,10 @@
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64",
       "unverified": true,
-      "type": "source"
+      "type": "source",
+      "code": "249",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦سنويًا⁩",
@@ -291,7 +312,10 @@
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64",
       "unverified": true,
-      "type": "source"
+      "type": "source",
+      "code": "249",
+      "code_source": "registry",
+      "page": 7
     }
   ],
   "rules": [

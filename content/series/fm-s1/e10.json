@@ -180,7 +180,10 @@
       "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS",
-      "type": "source"
+      "type": "source",
+      "code": "201",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦1⁩",
@@ -189,7 +192,10 @@
       "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS",
-      "type": "source"
+      "type": "source",
+      "code": "201",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦2⁩",
@@ -198,7 +204,10 @@
       "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS",
-      "type": "source"
+      "type": "source",
+      "code": "201",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦3⁩",
@@ -207,7 +216,10 @@
       "crop": "/downloads/fm-s1-crops/01-12-intech201-12.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS",
-      "type": "source"
+      "type": "source",
+      "code": "201",
+      "code_source": "registry",
+      "page": 12
     }
   ],
   "rules": [

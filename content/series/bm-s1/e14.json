@@ -250,7 +250,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p5.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦2⁩",
@@ -259,7 +262,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p5.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦9⁩",
@@ -268,7 +274,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p6.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 6
     },
     {
       "v": "⁦3⁩",
@@ -277,7 +286,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p6.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 6
     },
     {
       "v": "⁦2⁩",
@@ -286,7 +298,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p5.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦2009⁩",
@@ -295,7 +310,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦2010⁩",
@@ -304,7 +322,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦2007⁩",
@@ -313,7 +334,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦2023⁩",
@@ -322,7 +346,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦5⁩",
@@ -331,7 +358,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p2.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦6⁩",
@@ -340,7 +370,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p2.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦27⁩",
@@ -349,7 +382,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦1.14⁩",
@@ -358,7 +394,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦10⁩",
@@ -367,7 +406,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦4⁩",
@@ -376,7 +418,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦1.0⁩",
@@ -385,7 +430,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦5⁩",
@@ -394,7 +442,10 @@
       "crop": "/downloads/bm-s1-crops/213-va-p4.png",
       "crop_kind": "page",
       "source_id": "SRC/VA-BIM-MANUAL",
-      "type": "source"
+      "type": "source",
+      "code": "213",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦11⁩",
@@ -403,7 +454,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦17⁩",
@@ -412,7 +466,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦1⁩",
@@ -421,7 +478,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦2⁩",
@@ -430,7 +490,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦4⁩",
@@ -439,7 +502,10 @@
       "crop": "/downloads/bm-s1-crops/215-n7749-p4.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7749",
-      "type": "source"
+      "type": "source",
+      "code": "215",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦25⁩",
@@ -448,7 +514,10 @@
       "crop": "/downloads/bm-s1-crops/215-n7749-p6.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7749",
-      "type": "source"
+      "type": "source",
+      "code": "215",
+      "code_source": "registry",
+      "page": 6
     },
     {
       "v": "⁦1⁩",
@@ -457,7 +526,10 @@
       "crop": "/downloads/bm-s1-crops/215-n7749-p6.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7749",
-      "type": "source"
+      "type": "source",
+      "code": "215",
+      "code_source": "registry",
+      "page": 6
     },
     {
       "v": "⁦5⁩",
@@ -466,7 +538,10 @@
       "crop": "/downloads/bm-s1-crops/215-n7749-p6.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7749",
-      "type": "source"
+      "type": "source",
+      "code": "215",
+      "code_source": "registry",
+      "page": 6
     },
     {
       "v": "⁦3⁩",
@@ -475,7 +550,10 @@
       "crop": "/downloads/bm-s1-crops/215-n7749-p6.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7749",
-      "type": "source"
+      "type": "source",
+      "code": "215",
+      "code_source": "registry",
+      "page": 6
     },
     {
       "v": "⁦2⁩",
@@ -484,7 +562,10 @@
       "crop": "/downloads/bm-s1-crops/215-n7749-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7749",
-      "type": "source"
+      "type": "source",
+      "code": "215",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦4⁩",
@@ -493,7 +574,10 @@
       "crop": "/downloads/bm-s1-crops/215-n7749-p7.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7749",
-      "type": "source"
+      "type": "source",
+      "code": "215",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦18⁩",
@@ -502,7 +586,10 @@
       "crop": "/downloads/bm-s1-crops/215-n7749-p5.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7749",
-      "type": "source"
+      "type": "source",
+      "code": "215",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦9⁩",
@@ -511,7 +598,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦3⁩",
@@ -520,7 +610,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦6⁩",
@@ -529,7 +622,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦36⁩",
@@ -538,7 +634,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦4⁩",
@@ -547,7 +646,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦297⁩",
@@ -556,7 +658,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦10692⁩",
@@ -565,7 +670,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦411⁩",
@@ -574,7 +682,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦96⁩",
@@ -583,7 +694,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦5⁩",
@@ -592,7 +706,10 @@
       "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-AMS-100-10",
-      "type": "source"
+      "type": "source",
+      "code": "216",
+      "code_source": "registry",
+      "page": 35
     },
     {
       "v": "⁦10303⁩",
@@ -601,7 +718,10 @@
       "crop": "/downloads/bm-s1-crops/214-n7796-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7796",
-      "type": "source"
+      "type": "source",
+      "code": "214",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦2⁩",
@@ -610,7 +730,10 @@
       "crop": "/downloads/bm-s1-crops/214-n7796-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7796",
-      "type": "source"
+      "type": "source",
+      "code": "214",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦4⁩",
@@ -619,7 +742,10 @@
       "crop": "/downloads/bm-s1-crops/214-n7796-p4.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7796",
-      "type": "source"
+      "type": "source",
+      "code": "214",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦5⁩",
@@ -628,7 +754,10 @@
       "crop": "/downloads/bm-s1-crops/214-n7796-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/NISTIR-7796",
-      "type": "source"
+      "type": "source",
+      "code": "214",
+      "code_source": "registry",
+      "page": 3
     }
   ],
   "rules": [

@@ -222,7 +222,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-20-p3-e22-1.png",
       "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
-      "type": "source"
+      "type": "source",
+      "code": "139",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦9⁩",
@@ -231,7 +234,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-20-p5-e22-1.png",
       "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
-      "type": "source"
+      "type": "source",
+      "code": "139",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦70⁩",
@@ -240,7 +246,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-20-p5-e22-1.png",
       "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
-      "type": "source"
+      "type": "source",
+      "code": "139",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦8⁩",
@@ -249,7 +258,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-20-p9-e22-1.png",
       "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
-      "type": "source"
+      "type": "source",
+      "code": "139",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦3⁩",
@@ -258,7 +270,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-20-p9-e22-1.png",
       "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
-      "type": "source"
+      "type": "source",
+      "code": "139",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦4⁩",
@@ -267,7 +282,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-20-p9-e22-1.png",
       "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
-      "type": "source"
+      "type": "source",
+      "code": "139",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦2⁩",
@@ -276,7 +294,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-20-p9-e22-1.png",
       "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
-      "type": "source"
+      "type": "source",
+      "code": "139",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦5⁩",
@@ -285,7 +306,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-20-p83-e22-1.png",
       "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
-      "type": "source"
+      "type": "source",
+      "code": "139",
+      "code_source": "registry",
+      "page": 83
     }
   ],
   "script": {

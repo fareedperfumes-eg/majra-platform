@@ -165,7 +165,10 @@
       "crop": "/downloads/bim/offsets/qgis-761.png",
       "crop_kind": "page",
       "source_id": "SRC/QGIS-344",
-      "type": "source"
+      "type": "source",
+      "code": "53",
+      "code_source": "registry",
+      "page": 747
     },
     {
       "v": "⁦8⁩",
@@ -174,7 +177,10 @@
       "crop": "/downloads/bim/offsets/qgis-761.png",
       "crop_kind": "page",
       "source_id": "SRC/QGIS-344",
-      "type": "source"
+      "type": "source",
+      "code": "53",
+      "code_source": "registry",
+      "page": 747
     },
     {
       "v": "⁦4⁩",
@@ -183,7 +189,10 @@
       "crop": "/downloads/bim/offsets/qgis-761.png",
       "crop_kind": "page",
       "source_id": "SRC/QGIS-344",
-      "type": "source"
+      "type": "source",
+      "code": "53",
+      "code_source": "registry",
+      "page": 747
     },
     {
       "v": "⁦10⁩",
@@ -192,7 +201,10 @@
       "crop": "/downloads/bim/offsets/sw-189.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-SWMM52",
-      "type": "source"
+      "type": "source",
+      "code": "51",
+      "code_source": "registry",
+      "page": 187
     },
     {
       "v": "⁦5⁩",
@@ -201,7 +213,10 @@
       "crop": "/downloads/bim/offsets/sw-189.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-SWMM52",
-      "type": "source"
+      "type": "source",
+      "code": "51",
+      "code_source": "registry",
+      "page": 187
     }
   ],
   "rules": [

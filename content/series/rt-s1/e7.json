@@ -182,7 +182,9 @@
       "crop": "/downloads/rt-s1-crops/22-07-p42-e7-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 42
     },
     {
       "v": "⁦28⁩",
@@ -191,7 +193,9 @@
       "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 41
     },
     {
       "v": "⁦700000⁩",
@@ -200,7 +204,9 @@
       "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 41
     },
     {
       "v": "⁦200000⁩",
@@ -209,7 +215,9 @@
       "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 41
     },
     {
       "v": "⁦400⁩",
@@ -218,7 +226,9 @@
       "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 41
     },
     {
       "v": "⁦12⁩",
@@ -227,7 +237,9 @@
       "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 41
     },
     {
       "v": "⁦8⁩",
@@ -236,7 +248,9 @@
       "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 41
     },
     {
       "v": "⁦500⁩",
@@ -245,7 +259,9 @@
       "crop": "/downloads/rt-s1-crops/22-07-p44-e7-3.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 44
     }
   ],
   "rules": [

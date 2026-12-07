@@ -172,7 +172,10 @@
       "crop": "/downloads/bm-s1-crops/222-sp-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/SCIPY-DOCS",
-      "type": "source"
+      "type": "source",
+      "code": "222",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦8⁩",
@@ -181,7 +184,10 @@
       "crop": "/downloads/bm-s1-crops/222-sp-p5.png",
       "crop_kind": "page",
       "source_id": "SRC/SCIPY-DOCS",
-      "type": "source"
+      "type": "source",
+      "code": "222",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦4⁩",
@@ -190,7 +196,10 @@
       "crop": "/downloads/bm-s1-crops/222-sp-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/SCIPY-DOCS",
-      "type": "source"
+      "type": "source",
+      "code": "222",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦7⁩",
@@ -199,7 +208,10 @@
       "crop": "/downloads/bm-s1-crops/222-sp-p5.png",
       "crop_kind": "page",
       "source_id": "SRC/SCIPY-DOCS",
-      "type": "source"
+      "type": "source",
+      "code": "222",
+      "code_source": "registry",
+      "page": 5
     }
   ],
   "rules": [

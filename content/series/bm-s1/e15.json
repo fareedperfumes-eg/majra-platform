@@ -176,7 +176,10 @@
       "crop": "/downloads/bm-s1-crops/221-py-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/PY-CSV-DOCS",
-      "type": "source"
+      "type": "source",
+      "code": "221",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦1⁩",
@@ -185,7 +188,10 @@
       "crop": "/downloads/bm-s1-crops/221-xl-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENPYXL-DOCS",
-      "type": "source"
+      "type": "source",
+      "code": "221",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦0⁩",
@@ -194,7 +200,10 @@
       "crop": "/downloads/bm-s1-crops/221-xl-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENPYXL-DOCS",
-      "type": "source"
+      "type": "source",
+      "code": "221",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦11⁩",
@@ -203,7 +212,10 @@
       "crop": "/downloads/bm-s1-crops/221-py-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/PY-CSV-DOCS",
-      "type": "source"
+      "type": "source",
+      "code": "221",
+      "code_source": "registry",
+      "page": 1
     }
   ],
   "rules": [

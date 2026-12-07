@@ -175,7 +175,10 @@
       "crop": "/downloads/dm-s1-crops/15-12-sd-pdf-251.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 206
     },
     {
       "v": "⁦70 إلى 35 قدم⁩",
@@ -184,7 +187,10 @@
       "crop": "/downloads/dm-s1-crops/15-12-sd-pdf-251.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 206
     },
     {
       "v": "⁦50%⁩",
@@ -193,7 +199,10 @@
       "crop": "/downloads/dm-s1-crops/15-12-sd-pdf-252.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 207
     },
     {
       "v": "⁦25%⁩",
@@ -202,7 +211,10 @@
       "crop": "/downloads/dm-s1-crops/15-12-sd-pdf-252.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 207
     },
     {
       "v": "⁦80%⁩",
@@ -211,7 +223,10 @@
       "crop": "/downloads/dm-s1-crops/15-12-sd-pdf-252.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 207
     }
   ],
   "rules": [

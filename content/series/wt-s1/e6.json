@@ -143,7 +143,9 @@
       "crop": "/downloads/wt-s1-crops/240-dis-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-832-F-03-024",
-      "type": "source"
+      "type": "source",
+      "code": "240",
+      "code_source": "registry"
     },
     {
       "v": "⁦1,000 إلى 20,000⁩",
@@ -153,7 +155,9 @@
       "crop": "/downloads/wt-s1-crops/240-dis-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-832-F-03-024",
-      "type": "source"
+      "type": "source",
+      "code": "240",
+      "code_source": "registry"
     },
     {
       "v": "⁦65⁩",
@@ -163,7 +167,9 @@
       "crop": "/downloads/wt-s1-crops/240-dis-p2.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-832-F-03-024",
-      "type": "source"
+      "type": "source",
+      "code": "240",
+      "code_source": "registry"
     },
     {
       "v": "⁦40⁩",
@@ -173,7 +179,9 @@
       "crop": "/downloads/wt-s1-crops/240-dis-p2.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-832-F-03-024",
-      "type": "source"
+      "type": "source",
+      "code": "240",
+      "code_source": "registry"
     },
     {
       "v": "⁦253.7⁩",
@@ -183,7 +191,9 @@
       "crop": "/downloads/wt-s1-crops/240-dis-p2.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-832-F-03-024",
-      "type": "source"
+      "type": "source",
+      "code": "240",
+      "code_source": "registry"
     },
     {
       "v": "⁦6⁩",
@@ -193,77 +203,90 @@
       "crop": "/downloads/wt-s1-crops/239-dis-p151.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-625-1-86-021",
-      "type": "source"
+      "type": "source",
+      "code": "239",
+      "code_source": "registry",
+      "page": 135
     },
     {
       "v": "1.5 mg/L",
       "what": "تركيز الكلور المتبقي، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "30 min",
       "what": "زمن التلامس، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "45 mg·min/L",
       "what": "قيمة CT الناتجة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.1 L/mg·min",
       "what": "ثابت سرعة التعطيل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "4.5",
       "what": "اللوغاريتم الطبيعي لنسبة البقاء، ناتج",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "1.95",
       "what": "التعطيل بالوحدات اللوغاريتمية العشرية",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.6",
       "what": "معامل التصحيح BF، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "120 m³",
       "what": "حجم حوض التماس، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.828 m³/s",
       "what": "التصرف بالثانية، ناتج تحويل",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "87.0 s",
       "what": "زمن التلامس الفعلي t₁₀",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     }
   ],
   "script": {

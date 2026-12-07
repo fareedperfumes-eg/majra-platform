@@ -211,7 +211,10 @@
       "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM6A55",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦9⁩",
@@ -220,7 +223,10 @@
       "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM6A55",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦5⁩",
@@ -229,7 +235,10 @@
       "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM6A55",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦7⁩",
@@ -238,7 +247,10 @@
       "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM6A55",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦225⁩",
@@ -247,7 +259,10 @@
       "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM6A55",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦6⁩",
@@ -256,7 +271,10 @@
       "crop": "/downloads/rt-s1-crops/22-01-p2-6-e1-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM6A55",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦180⁩",
@@ -265,7 +283,10 @@
       "crop": "/downloads/rt-s1-crops/22-01-p2-2-e1-3.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM6A55",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     }
   ],
   "rules": [

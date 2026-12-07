@@ -173,7 +173,10 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 203
     },
     {
       "v": "⁦0.00079 قدم في الثانية⁩",
@@ -182,7 +185,10 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 203
     },
     {
       "v": "⁦35 قدم⁩",
@@ -191,7 +197,10 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 203
     },
     {
       "v": "⁦165 قدم⁩",
@@ -200,7 +209,10 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 203
     },
     {
       "v": "⁦0.212⁩",
@@ -218,7 +230,10 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 203
     },
     {
       "v": "⁦0.012 قدم مكعب في الثانية⁩",
@@ -254,7 +269,10 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 203
     },
     {
       "v": "⁦1,000 قدم⁩",
@@ -263,7 +281,10 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 203
     }
   ],
   "rules": [

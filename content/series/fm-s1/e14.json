@@ -153,7 +153,10 @@
       "crop": "/downloads/fm-s1-crops/01-14-osx-p022-e14-032.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 22
     },
     {
       "v": "⁦7⁩",
@@ -162,7 +165,10 @@
       "crop": "/downloads/fm-s1-crops/01-14-osx-p022-e14-032.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 22
     },
     {
       "v": "⁦1.486⁩",
@@ -171,7 +177,9 @@
       "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 634
     },
     {
       "v": "⁦1.0⁩",
@@ -180,7 +188,9 @@
       "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 634
     },
     {
       "v": "⁦2/3⁩",
@@ -189,7 +199,9 @@
       "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 634
     },
     {
       "v": "⁦9.806 m/s²⁩",
@@ -198,7 +210,9 @@
       "crop": "/downloads/fm-s1-crops/01-14-neh-p4-e14-05.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 634
     },
     {
       "v": "⁦32.2 ft/s²⁩",
@@ -207,7 +221,9 @@
       "crop": "/downloads/fm-s1-crops/01-14-neh-p4-e14-05.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 634
     }
   ],
   "rules": [

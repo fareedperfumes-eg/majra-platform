@@ -189,7 +189,10 @@
       "crop": "/downloads/bim/offsets/qgis-435.png",
       "crop_kind": "page",
       "source_id": "SRC/QGIS-344",
-      "type": "source"
+      "type": "source",
+      "code": "53",
+      "code_source": "registry",
+      "page": 421
     },
     {
       "v": "⁦140⁩",
@@ -198,7 +201,10 @@
       "crop": "/downloads/bim/offsets/qgis-435.png",
       "crop_kind": "page",
       "source_id": "SRC/QGIS-344",
-      "type": "source"
+      "type": "source",
+      "code": "53",
+      "code_source": "registry",
+      "page": 421
     },
     {
       "v": "⁦23⁩",
@@ -207,7 +213,10 @@
       "crop": "/downloads/bim/offsets/qgis-509.png",
       "crop_kind": "page",
       "source_id": "SRC/QGIS-344",
-      "type": "source"
+      "type": "source",
+      "code": "53",
+      "code_source": "registry",
+      "page": 495
     },
     {
       "v": "⁦16⁩",
@@ -216,7 +225,10 @@
       "crop": "/downloads/bim/offsets/qgis-667.png",
       "crop_kind": "page",
       "source_id": "SRC/QGIS-344",
-      "type": "source"
+      "type": "source",
+      "code": "53",
+      "code_source": "registry",
+      "page": 653
     },
     {
       "v": "⁦3⁩",
@@ -225,7 +237,10 @@
       "crop": "/downloads/bim/offsets/qgis-667.png",
       "crop_kind": "page",
       "source_id": "SRC/QGIS-344",
-      "type": "source"
+      "type": "source",
+      "code": "53",
+      "code_source": "registry",
+      "page": 653
     },
     {
       "v": "⁦3⁩",
@@ -234,7 +249,10 @@
       "crop": "/downloads/bim/offsets/ras2d-15.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-RAS-2D",
-      "type": "source"
+      "type": "source",
+      "code": "50",
+      "code_source": "registry",
+      "page": 15
     }
   ],
   "rules": [

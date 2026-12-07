@@ -134,7 +134,10 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦0.25 إلى 1.0⁩",
@@ -144,7 +147,10 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦500 إلى 1000⁩",
@@ -154,7 +160,10 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦1000⁩",
@@ -164,7 +173,10 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦30 إلى 60⁩",
@@ -174,7 +186,10 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦20 إلى 100⁩",
@@ -184,7 +199,10 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦36,000 إلى 360,000⁩",
@@ -194,154 +212,178 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "30 mg/L",
       "what": "جرعة الشب المستخدمة، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "594",
       "what": "الوزن الجزيئي للمخثر، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "6",
       "what": "عدد مكافئات التفاعل للمخثر، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.303 meq/L",
       "what": "القلوية المستهلكة بالملّي مكافئ",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "15.2 mg/L as CaCO3",
       "what": "القلوية المستهلكة معبرًا عنها بكربونات الكالسيوم",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "800 W",
       "what": "القدرة المدخلة في الخلط السريع، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.001 Pa·s",
       "what": "اللزوجة الديناميكية للماء، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "20 m³",
       "what": "حجم حوض الخلط، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "200 s⁻¹",
       "what": "تدرج السرعة في الخلط السريع",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "1000 kg/m³",
       "what": "كثافة الماء، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "9.81 m/s²",
       "what": "عجلة الجاذبية، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.3 m³/s",
       "what": "التصرف في الخلط الهيدروليكي، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.25 m",
       "what": "فقد المنسوب في الخلط الهيدروليكي، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "735.8 W",
       "what": "القدرة الناتجة من فقد المنسوب",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "192 s⁻¹",
       "what": "التدرج الناتج من فقد المنسوب",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "60 s⁻¹",
       "what": "تدرج السرعة المطلوب في التلبيد، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "600 m³",
       "what": "حجم حوض التلبيد، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.73 m",
       "what": "فقد المنسوب المطلوب للتلبيد",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "30 mg/L",
       "what": "جرعة المندّف التجاري، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.16",
       "what": "نسبة المادة الفعالة في المندّف، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "187.5 mg/L",
       "what": "الجرعة المكافئة بالمادة الفعالة",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "⁦90 إلى 50 إلى 30⁩",
@@ -351,7 +393,10 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦2.0⁩",
@@ -361,7 +406,10 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     }
   ],
   "script": {

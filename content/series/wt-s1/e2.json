@@ -155,7 +155,8 @@
       "what": "مستوى الثقة المرتبط بمعامل الثقة 1.96",
       "kind": "given",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "⁦1000⁩",
@@ -165,7 +166,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦3.3⁩",
@@ -175,7 +178,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦2.82⁩",
@@ -185,7 +190,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-6.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦3⁩",
@@ -195,7 +202,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-6.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦1.5⁩",
@@ -205,7 +214,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦653⁩",
@@ -215,105 +226,121 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "1.96",
       "what": "معامل الثقة للحد 95%، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "25 NTU",
       "what": "الانحراف المعياري للعكارة من بيانات سابقة، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "40 NTU",
       "what": "متوسط العكارة المتوقع، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.1",
       "what": "الدقة النسبية المطلوبة، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "150 عينة",
       "what": "عدد العينات المطلوب لتقدير المتوسط بالدقة المطلوبة",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "6.2",
       "what": "مجموع الكاتيونات بالملّي مكافئ، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "6.45",
       "what": "مجموع الأنيونات بالملّي مكافئ، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "-1.98%",
       "what": "نسبة اختلاف ميزان الشحنات",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "65,000 m³/day",
       "what": "أقصى تصرف يومي مسجل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.1",
       "what": "هامش التصميم، معطى ومبرر",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "71,500 m³/day",
       "what": "التصرف التصميمي الناتج",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "3%",
       "what": "خطأ تقدير العينة، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "4%",
       "what": "خطأ المعايرة، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "5%",
       "what": "الخطأ الكلي الناتج من انتشار الخطأ",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     }
   ],
   "script": {

@@ -165,7 +165,10 @@
       "crop": "/downloads/bim/offsets/mf6-20.png",
       "crop_kind": "page",
       "source_id": "SRC/MODFLOW6",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦4⁩",
@@ -174,7 +177,10 @@
       "crop": "/downloads/bim/offsets/mf6-20.png",
       "crop_kind": "page",
       "source_id": "SRC/MODFLOW6",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦3⁩",
@@ -183,7 +189,10 @@
       "crop": "/downloads/bim/offsets/mf6-26.png",
       "crop_kind": "page",
       "source_id": "SRC/MODFLOW6",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦2⁩",
@@ -192,7 +201,10 @@
       "crop": "/downloads/bim/offsets/mf6-26.png",
       "crop_kind": "page",
       "source_id": "SRC/MODFLOW6",
-      "type": "source"
+      "type": "source",
+      "code": "52",
+      "code_source": "registry",
+      "page": 2
     }
   ],
   "rules": [

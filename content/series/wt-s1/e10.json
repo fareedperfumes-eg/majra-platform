@@ -210,7 +210,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦65⁩",
@@ -219,7 +222,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦25⁩",
@@ -228,7 +234,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦40⁩",
@@ -237,7 +246,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦3.0⁩",
@@ -246,7 +258,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦67⁩",
@@ -255,7 +270,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦300⁩",
@@ -264,7 +282,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦500⁩",
@@ -273,7 +294,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦800⁩",
@@ -282,7 +306,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦1,200⁩",
@@ -291,7 +318,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦2.5⁩",
@@ -300,7 +330,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦1.5⁩",
@@ -309,7 +342,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦5,000⁩",
@@ -318,7 +354,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦2⁩",
@@ -327,7 +366,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦7⁩",
@@ -336,7 +378,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦9⁩",
@@ -345,7 +390,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦10⁩",
@@ -354,7 +402,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 11
     }
   ],
   "rules": [

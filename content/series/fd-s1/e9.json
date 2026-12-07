@@ -179,7 +179,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-08-p4-e9-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 4
     },
     {
       "v": "⁦y = x⁻³⁄²⁩",
@@ -188,7 +190,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-08-p4-e9-2.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 4
     },
     {
       "v": "⁦y(4) = 1/8⁩",
@@ -197,7 +201,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-08-p6-e9-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 6
     },
     {
       "v": "⁦y′(4) = −3/64⁩",
@@ -206,7 +212,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-08-p6-e9-2.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 6
     },
     {
       "v": "⁦2t·y′ + 4y = 3⁩",
@@ -215,7 +223,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-08-p6-e9-3.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 6
     },
     {
       "v": "⁦y(1) = −4⁩",
@@ -224,7 +234,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-08-p6-e9-4.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 6
     },
     {
       "v": "⁦y² = t² − 3⁩",
@@ -233,7 +245,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-08-p8-e9-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 8
     },
     {
       "v": "⁦v = 50⁩",
@@ -242,7 +256,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-08-p11-e9-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 11
     }
   ],
   "script": {

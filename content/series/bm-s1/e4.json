@@ -222,7 +222,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦1⁩",
@@ -231,7 +234,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦2⁩",
@@ -240,7 +246,10 @@
       "crop": "/downloads/bm-s1-crops/228-neh-p11.png",
       "crop_kind": "page",
       "source_id": "SRC/NEH-645-CH5",
-      "type": "source"
+      "type": "source",
+      "code": "228",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦4⁩",
@@ -249,7 +258,10 @@
       "crop": "/downloads/bm-s1-crops/228-neh-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/NEH-645-CH5",
-      "type": "source"
+      "type": "source",
+      "code": "228",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦100⁩",
@@ -258,7 +270,10 @@
       "crop": "/downloads/bm-s1-crops/228-neh-p13.png",
       "crop_kind": "page",
       "source_id": "SRC/NEH-645-CH5",
-      "type": "source"
+      "type": "source",
+      "code": "228",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1,550⁩",
@@ -267,7 +282,10 @@
       "crop": "/downloads/bm-s1-crops/228-neh-p19.png",
       "crop_kind": "page",
       "source_id": "SRC/NEH-645-CH5",
-      "type": "source"
+      "type": "source",
+      "code": "228",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦100⁩",
@@ -276,7 +294,10 @@
       "crop": "/downloads/bm-s1-crops/228-neh-p20.png",
       "crop_kind": "page",
       "source_id": "SRC/NEH-645-CH5",
-      "type": "source"
+      "type": "source",
+      "code": "228",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦10,000⁩",
@@ -285,7 +306,10 @@
       "crop": "/downloads/bm-s1-crops/228-neh-p20.png",
       "crop_kind": "page",
       "source_id": "SRC/NEH-645-CH5",
-      "type": "source"
+      "type": "source",
+      "code": "228",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦27⁩",
@@ -294,7 +318,10 @@
       "crop": "/downloads/bm-s1-crops/228-neh-p20.png",
       "crop_kind": "page",
       "source_id": "SRC/NEH-645-CH5",
-      "type": "source"
+      "type": "source",
+      "code": "228",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦6⁩",
@@ -303,7 +330,10 @@
       "crop": "/downloads/bm-s1-crops/228-neh-p20.png",
       "crop_kind": "page",
       "source_id": "SRC/NEH-645-CH5",
-      "type": "source"
+      "type": "source",
+      "code": "228",
+      "code_source": "registry",
+      "page": 5
     }
   ],
   "rules": [

@@ -216,7 +216,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦3.0⁩",
@@ -225,7 +228,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦1⁩",
@@ -234,7 +240,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦2.0⁩",
@@ -243,7 +252,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦1.547⁩",
@@ -252,7 +264,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦25⁩",
@@ -261,7 +276,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦15⁩",
@@ -270,7 +288,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦1.0⁩",
@@ -279,7 +300,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦50⁩",
@@ -288,7 +312,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦2.5⁩",
@@ -297,7 +324,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦8⁩",
@@ -306,7 +336,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦3⁩",
@@ -315,7 +348,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦30⁩",
@@ -324,7 +360,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦10⁩",
@@ -333,7 +372,10 @@
       "crop": "/downloads/wt-s1-crops/180-tm-p10-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-814-3",
-      "type": "source"
+      "type": "source",
+      "code": "180",
+      "code_source": "registry",
+      "page": 10
     }
   ],
   "rules": [

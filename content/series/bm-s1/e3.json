@@ -180,7 +180,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p28.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 28
     },
     {
       "v": "⁦0.18⁩",
@@ -189,7 +192,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p28.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 28
     },
     {
       "v": "⁦0.35⁩",
@@ -198,7 +204,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p28.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 28
     },
     {
       "v": "⁦2.00⁩",
@@ -207,7 +216,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p28.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 28
     },
     {
       "v": "⁦60⁩",
@@ -216,7 +228,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p31.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "⁦20⁩",
@@ -225,7 +240,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p31.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "⁦102⁩",
@@ -234,7 +252,10 @@
       "crop": "/downloads/bm-s1-crops/212-erdc-p31.png",
       "crop_kind": "page",
       "source_id": "SRC/ERDC-CAD-R62",
-      "type": "source"
+      "type": "source",
+      "code": "212",
+      "code_source": "registry",
+      "page": 31
     }
   ],
   "rules": [

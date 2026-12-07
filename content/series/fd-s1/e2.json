@@ -190,7 +190,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p196-e2-1.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 196
     },
     {
       "v": "⁦−4ac, 2a⁩",
@@ -199,7 +202,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p194-e2-1.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 194
     },
     {
       "v": "⁦0.89, 112.44⁩",
@@ -208,7 +214,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p197-e2-1.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 197
     },
     {
       "v": "⁦56.67, 4666.67⁩",
@@ -217,7 +226,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p197-e2-2.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 197
     },
     {
       "v": "⁦1, 112⁩",
@@ -226,7 +238,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p197-e2-3.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 197
     },
     {
       "v": "⁦−3/2, 1⁩",
@@ -235,7 +250,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p215-e2-1.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 215
     },
     {
       "v": "⁦−2, 0, 2⁩",
@@ -244,7 +262,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p215-e2-2.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 215
     },
     {
       "v": "⁦3, −3, 7⁩",
@@ -253,7 +274,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p215-e2-3.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 215
     },
     {
       "v": "⁦1 ± √2⁩",
@@ -262,7 +286,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p216-e2-1.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 216
     },
     {
       "v": "⁦−0.4, 2.4⁩",
@@ -271,7 +298,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p216-e2-2.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 216
     },
     {
       "v": "⁦−1, 0, 3⁩",
@@ -280,7 +310,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p216-e2-3.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 216
     },
     {
       "v": "⁦2, −1, 2⁩",
@@ -289,7 +322,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-02-p216-e2-4.png",
       "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
-      "type": "source"
+      "type": "source",
+      "code": "116",
+      "code_source": "registry",
+      "page": 216
     }
   ],
   "script": {

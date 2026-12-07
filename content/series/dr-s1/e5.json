@@ -180,7 +180,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p148-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 148
     },
     {
       "v": "⁦0.10⁩",
@@ -189,7 +192,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p154-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 154
     },
     {
       "v": "⁦0.80⁩",
@@ -198,7 +204,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p154-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 154
     }
   ],
   "rules": [

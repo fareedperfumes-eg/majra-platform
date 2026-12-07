@@ -163,7 +163,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦1.002 mPa·s⁩",
@@ -172,7 +175,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦0.282 mPa·s⁩",
@@ -181,7 +187,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦0.0181 mPa·s⁩",
@@ -190,7 +199,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦0.0450 mPa·s⁩",
@@ -199,7 +211,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦3.015 mPa·s⁩",
@@ -208,7 +223,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦1.257 mPa·s⁩",
@@ -217,7 +235,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦1.20 mPa·s⁩",
@@ -226,7 +247,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦0.0728 N/m⁩",
@@ -235,7 +259,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p415-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 415
     },
     {
       "v": "⁦0.0589 N/m⁩",
@@ -244,7 +271,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p415-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 415
     },
     {
       "v": "⁦0.465 N/m⁩",
@@ -253,7 +283,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p415-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 415
     },
     {
       "v": "⁦0.0370 N/m⁩",
@@ -262,7 +295,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p415-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 415
     },
     {
       "v": "⁦2.00×10⁻⁴ m⁩",
@@ -271,7 +307,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p415-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 415
     },
     {
       "v": "⁦740 Pa⁩",
@@ -280,7 +319,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p415-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 415
     },
     {
       "v": "⁦5.56 mm Hg⁩",
@@ -289,7 +331,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p415-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 415
     },
     {
       "v": "⁦140°⁩",
@@ -298,7 +343,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p418-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 418
     },
     {
       "v": "⁦107°⁩",
@@ -307,7 +355,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p418-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 418
     },
     {
       "v": "⁦26°⁩",
@@ -316,7 +367,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p418-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 418
     },
     {
       "v": "⁦0°⁩",
@@ -325,7 +379,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p418-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 418
     },
     {
       "v": "⁦20 °C⁩",
@@ -334,7 +391,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦100 °C⁩",
@@ -343,7 +403,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦37 °C⁩",
@@ -352,7 +415,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦4⁩",
@@ -361,7 +427,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p411-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 413
     },
     {
       "v": "⁦2⁩",
@@ -370,7 +439,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p419-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS",
-      "type": "source"
+      "type": "source",
+      "code": "137",
+      "code_source": "registry",
+      "page": 418
     }
   ],
   "script": {

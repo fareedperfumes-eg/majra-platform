@@ -141,7 +141,10 @@
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf10.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ACAP85",
-      "type": "source"
+      "type": "source",
+      "code": "165",
+      "code_source": "src_dash",
+      "page": 1
     },
     {
       "v": "⁦2⁩",
@@ -150,7 +153,10 @@
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf10.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ACAP85",
-      "type": "source"
+      "type": "source",
+      "code": "165",
+      "code_source": "src_dash",
+      "page": 1
     },
     {
       "v": "⁦1975⁩",
@@ -159,7 +165,10 @@
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf10.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ACAP85",
-      "type": "source"
+      "type": "source",
+      "code": "165",
+      "code_source": "src_dash",
+      "page": 1
     },
     {
       "v": "⁦3⁩",
@@ -168,7 +177,10 @@
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ACAP85",
-      "type": "source"
+      "type": "source",
+      "code": "165",
+      "code_source": "src_dash",
+      "page": 5
     },
     {
       "v": "⁦1.0 قدم⁩",
@@ -177,7 +189,10 @@
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ACAP85",
-      "type": "source"
+      "type": "source",
+      "code": "165",
+      "code_source": "src_dash",
+      "page": 5
     },
     {
       "v": "⁦0.1 قدم⁩",
@@ -186,7 +201,10 @@
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ACAP85",
-      "type": "source"
+      "type": "source",
+      "code": "165",
+      "code_source": "src_dash",
+      "page": 5
     },
     {
       "v": "⁦0.01 قدم⁩",
@@ -195,7 +213,10 @@
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ACAP85",
-      "type": "source"
+      "type": "source",
+      "code": "165",
+      "code_source": "src_dash",
+      "page": 5
     },
     {
       "v": "⁦1.0 متر⁩",
@@ -204,7 +225,10 @@
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ACAP85",
-      "type": "source"
+      "type": "source",
+      "code": "165",
+      "code_source": "src_dash",
+      "page": 5
     }
   ],
   "rules": [

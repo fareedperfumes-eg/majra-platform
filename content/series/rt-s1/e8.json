@@ -182,7 +182,10 @@
       "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020",
-      "type": "source"
+      "type": "source",
+      "code": "224",
+      "code_source": "registry",
+      "page": 275
     },
     {
       "v": "⁦127⁩",
@@ -191,7 +194,10 @@
       "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020",
-      "type": "source"
+      "type": "source",
+      "code": "224",
+      "code_source": "registry",
+      "page": 275
     },
     {
       "v": "⁦5⁩",
@@ -200,7 +206,10 @@
       "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020",
-      "type": "source"
+      "type": "source",
+      "code": "224",
+      "code_source": "registry",
+      "page": 275
     },
     {
       "v": "⁦4⁩",
@@ -209,7 +218,10 @@
       "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020",
-      "type": "source"
+      "type": "source",
+      "code": "224",
+      "code_source": "registry",
+      "page": 275
     },
     {
       "v": "⁦20⁩",
@@ -218,7 +230,10 @@
       "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020",
-      "type": "source"
+      "type": "source",
+      "code": "224",
+      "code_source": "registry",
+      "page": 275
     },
     {
       "v": "⁦15⁩",
@@ -227,7 +242,10 @@
       "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020",
-      "type": "source"
+      "type": "source",
+      "code": "224",
+      "code_source": "registry",
+      "page": 275
     },
     {
       "v": "⁦2.31⁩",
@@ -236,7 +254,10 @@
       "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020",
-      "type": "source"
+      "type": "source",
+      "code": "224",
+      "code_source": "registry",
+      "page": 275
     },
     {
       "v": "⁦34.65⁩",
@@ -245,7 +266,10 @@
       "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020",
-      "type": "source"
+      "type": "source",
+      "code": "224",
+      "code_source": "registry",
+      "page": 275
     }
   ],
   "rules": [

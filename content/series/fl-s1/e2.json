@@ -156,7 +156,8 @@
       "source_id": "48",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "page": 470
+      "page": 470,
+      "code": null
     },
     {
       "v": "⁦10⁩",
@@ -166,7 +167,8 @@
       "source_id": "48",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "page": 470
+      "page": 470,
+      "code": null
     },
     {
       "v": "⁦1.14⁩",
@@ -176,7 +178,8 @@
       "source_id": "48",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "page": 470
+      "page": 470,
+      "code": null
     },
     {
       "v": "⁦0.88⁩",
@@ -186,7 +189,8 @@
       "source_id": "48",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "page": 470
+      "page": 470,
+      "code": null
     },
     {
       "v": "⁦1.0⁩",
@@ -196,7 +200,8 @@
       "source_id": "48",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "page": 470
+      "page": 470,
+      "code": null
     },
     {
       "v": "⁦50⁩",
@@ -206,7 +211,8 @@
       "source_id": "48",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "page": 470
+      "page": 470,
+      "code": null
     }
   ],
   "script": {

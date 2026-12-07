@@ -181,7 +181,10 @@
       "crop": "/downloads/gt-s1-crops/19-12-p3-e12-1.png",
       "crop_kind": "page",
       "source_id": "SRC/CALTRANS-GEOSYN",
-      "type": "source"
+      "type": "source",
+      "code": "81",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦96⁩",
@@ -190,7 +193,10 @@
       "crop": "/downloads/gt-s1-crops/19-12-p3-e12-1.png",
       "crop_kind": "page",
       "source_id": "SRC/CALTRANS-GEOSYN",
-      "type": "source"
+      "type": "source",
+      "code": "81",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦10⁩",
@@ -199,7 +205,10 @@
       "crop": "/downloads/gt-s1-crops/19-12-p3-e12-1.png",
       "crop_kind": "page",
       "source_id": "SRC/CALTRANS-GEOSYN",
-      "type": "source"
+      "type": "source",
+      "code": "81",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦3⁩",
@@ -208,7 +217,10 @@
       "crop": "/downloads/gt-s1-crops/19-12-p4-e12-2.png",
       "crop_kind": "page",
       "source_id": "SRC/CALTRANS-GEOSYN",
-      "type": "source"
+      "type": "source",
+      "code": "81",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦1⁩",
@@ -217,7 +229,10 @@
       "crop": "/downloads/gt-s1-crops/19-12-p4-e12-2.png",
       "crop_kind": "page",
       "source_id": "SRC/CALTRANS-GEOSYN",
-      "type": "source"
+      "type": "source",
+      "code": "81",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦2⁩",
@@ -226,7 +241,10 @@
       "crop": "/downloads/gt-s1-crops/19-12-p4-e12-2.png",
       "crop_kind": "page",
       "source_id": "SRC/CALTRANS-GEOSYN",
-      "type": "source"
+      "type": "source",
+      "code": "81",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦3⁩",
@@ -235,7 +253,10 @@
       "crop": "/downloads/gt-s1-crops/19-12-p4-e12-2.png",
       "crop_kind": "page",
       "source_id": "SRC/CALTRANS-GEOSYN",
-      "type": "source"
+      "type": "source",
+      "code": "81",
+      "code_source": "registry",
+      "page": 4
     }
   ],
   "rules": [

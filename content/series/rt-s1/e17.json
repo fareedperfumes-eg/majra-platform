@@ -196,7 +196,9 @@
       "crop": "/downloads/rt-s1-crops/22-17-p147-e17-3.png",
       "crop_kind": "page",
       "source_id": "SRC/WWC-HANDBOOK-5",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 147
     },
     {
       "v": "⁦3⁩",
@@ -205,7 +207,9 @@
       "crop": "/downloads/rt-s1-crops/22-17-p147-e17-3.png",
       "crop_kind": "page",
       "source_id": "SRC/WWC-HANDBOOK-5",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 147
     },
     {
       "v": "⁦4⁩",
@@ -214,7 +218,9 @@
       "crop": "/downloads/rt-s1-crops/22-17-p146-e17-2.png",
       "crop_kind": "page",
       "source_id": "SRC/WWC-HANDBOOK-5",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 146
     }
   ],
   "rules": [

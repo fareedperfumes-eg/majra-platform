@@ -180,7 +180,10 @@
       "crop": "/downloads/bim/offsets/hms-61.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 61
     },
     {
       "v": "⁦2⁩",
@@ -189,7 +192,10 @@
       "crop": "/downloads/bim/offsets/hms-60.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦20⁩",
@@ -198,7 +204,10 @@
       "crop": "/downloads/bim/offsets/hms-63.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 63
     },
     {
       "v": "⁦30⁩",
@@ -207,7 +216,10 @@
       "crop": "/downloads/bim/offsets/hms-63.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS",
-      "type": "source"
+      "type": "source",
+      "code": "48",
+      "code_source": "registry",
+      "page": 63
     }
   ],
   "rules": [

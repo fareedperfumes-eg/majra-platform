@@ -172,7 +172,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦500000⁩",
@@ -181,7 +184,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦1370000⁩",
@@ -190,7 +196,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p3-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦330000⁩",
@@ -199,7 +208,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦17000⁩",
@@ -208,7 +220,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦2000⁩",
@@ -217,7 +232,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦1500000⁩",
@@ -226,7 +244,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦16⁩",
@@ -235,7 +256,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦8⁩",
@@ -244,7 +268,10 @@
       "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108",
-      "type": "source"
+      "type": "source",
+      "code": "96",
+      "code_source": "registry",
+      "page": 7
     }
   ],
   "rules": [

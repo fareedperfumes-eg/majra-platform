@@ -182,7 +182,10 @@
       "crop": "/downloads/rn-s1-crops/16-08-p7.12-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS-6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦0.0077⁩",
@@ -191,7 +194,10 @@
       "crop": "/downloads/rn-s1-crops/16-08-p7.12-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS-6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦0.645⁩",
@@ -200,7 +206,10 @@
       "crop": "/downloads/rn-s1-crops/16-08-p7.19-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS-6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦0.053⁩",
@@ -209,7 +218,10 @@
       "crop": "/downloads/rn-s1-crops/16-08-p7.19-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS-6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦0.8⁩",
@@ -218,7 +230,10 @@
       "crop": "/downloads/rn-s1-crops/16-08-p7.19-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS-6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦50⁩",
@@ -227,7 +242,10 @@
       "crop": "/downloads/rn-s1-crops/16-08-p7.19-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS-6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 7
     }
   ],
   "rules": [

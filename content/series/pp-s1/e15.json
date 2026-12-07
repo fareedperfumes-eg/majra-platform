@@ -202,7 +202,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦0.15⁩",
@@ -212,7 +215,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦7.5⁩",
@@ -222,7 +228,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦32⁩",
@@ -232,7 +241,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦5000⁩",
@@ -242,7 +254,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦35⁩",
@@ -252,7 +267,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦1200⁩",
@@ -262,7 +280,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 4
     },
     {
       "v": "⁦600⁩",
@@ -272,7 +293,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 4
     },
     {
       "v": "⁦100⁩",
@@ -282,7 +306,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 4
     },
     {
       "v": "⁦150⁩",
@@ -292,7 +319,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 4
     },
     {
       "v": "⁦50⁩",
@@ -302,7 +332,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 4
     },
     {
       "v": "⁦1000⁩",
@@ -312,7 +345,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 4
     },
     {
       "v": "⁦10⁩",
@@ -323,7 +359,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦2000⁩",
@@ -334,7 +373,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦0.02⁩",
@@ -345,7 +387,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦60⁩",
@@ -356,7 +401,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦80000⁩",
@@ -367,7 +415,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦40⁩",
@@ -378,7 +429,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦54.1⁩",
@@ -389,7 +443,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦300⁩",
@@ -400,7 +457,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦654.1⁩",
@@ -411,7 +471,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦39246⁩",
@@ -422,7 +485,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦2.04⁩",
@@ -433,7 +499,10 @@
       "crop": "/downloads/pp-s1-crops/02-18-p2-10-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 2
     },
     {
       "v": "⁦6⁩",
@@ -443,7 +512,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 4
     },
     {
       "v": "⁦24⁩",
@@ -453,7 +525,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-816-R-10-019",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "130",
+      "code_source": "lib_code",
+      "page": 4
     }
   ],
   "rules": [

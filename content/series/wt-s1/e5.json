@@ -139,7 +139,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦2⁩",
@@ -149,7 +151,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦20⁩",
@@ -159,7 +163,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦15⁩",
@@ -169,7 +175,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-3.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦0.5 إلى 2.0⁩",
@@ -179,91 +187,106 @@
       "crop": "/downloads/wt-s1-crops/189-wt-p2-12.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "71,500 m³/day",
       "what": "التصرف التصميمي اليومي، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "2,979.2 m³/h",
       "what": "التصرف بالساعة، ناتج قسمة التصرف اليومي على ساعات اليوم",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "5 m/h",
       "what": "معدل الترشيح المطلوب، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "595.8 m²",
       "what": "مساحة وسط الترشيح المطلوبة",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.04",
       "what": "معامل الاحتكاك، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.42",
       "what": "مسامية الوسط، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.9 m",
       "what": "سمك طبقة الرمل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.001 m",
       "what": "قطر حبيبات الرمل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.0 m",
       "what": "فقد المنسوب في الوسط النظيف",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.9 m",
       "what": "سمك الطبقة قبل الغسيل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "1.17 m",
       "what": "سمك الطبقة بعد التمدد، معطى",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "30%",
       "what": "نسبة تمدد الطبقة في الغسيل",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     }
   ],
   "script": {

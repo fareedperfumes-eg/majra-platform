@@ -201,7 +201,10 @@
       "crop": "/downloads/gt-s1-crops/19-09-p5-1-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-2504",
-      "type": "source"
+      "type": "source",
+      "code": "105",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦5⁩",
@@ -210,7 +213,10 @@
       "crop": "/downloads/gt-s1-crops/19-09-p5-1-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-2504",
-      "type": "source"
+      "type": "source",
+      "code": "105",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦2.00⁩",
@@ -219,7 +225,10 @@
       "crop": "/downloads/gt-s1-crops/19-09-p5-5-e9-2.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-2504",
-      "type": "source"
+      "type": "source",
+      "code": "105",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.50⁩",
@@ -228,7 +237,10 @@
       "crop": "/downloads/gt-s1-crops/19-09-p5-5-e9-2.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-2504",
-      "type": "source"
+      "type": "source",
+      "code": "105",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.75⁩",
@@ -237,7 +249,10 @@
       "crop": "/downloads/gt-s1-crops/19-09-p5-5-e9-2.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-2504",
-      "type": "source"
+      "type": "source",
+      "code": "105",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.25⁩",
@@ -246,7 +261,10 @@
       "crop": "/downloads/gt-s1-crops/19-09-p5-5-e9-2.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-2504",
-      "type": "source"
+      "type": "source",
+      "code": "105",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.10⁩",
@@ -255,7 +273,10 @@
       "crop": "/downloads/gt-s1-crops/19-09-p5-5-e9-2.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-2504",
-      "type": "source"
+      "type": "source",
+      "code": "105",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1⁩",
@@ -264,7 +285,10 @@
       "crop": "/downloads/gt-s1-crops/19-09-p5-5-e9-2.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-2504",
-      "type": "source"
+      "type": "source",
+      "code": "105",
+      "code_source": "registry",
+      "page": 5
     }
   ],
   "rules": [

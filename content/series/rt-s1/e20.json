@@ -171,7 +171,9 @@
       "crop": "/downloads/rt-s1-crops/22-20-p96-e20-2.png",
       "crop_kind": "page",
       "source_id": "SRC/ORI-RCR-INTRO",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 96
     }
   ],
   "rules": [

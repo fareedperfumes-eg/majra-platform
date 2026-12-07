@@ -165,7 +165,10 @@
       "crop": "/downloads/bim/offsets/rasref-61.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-RAS-REF",
-      "type": "source"
+      "type": "source",
+      "code": "49",
+      "code_source": "registry",
+      "page": 61
     },
     {
       "v": "⁦1⁩",
@@ -174,7 +177,10 @@
       "crop": "/downloads/bim/offsets/rasref-60.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-RAS-REF",
-      "type": "source"
+      "type": "source",
+      "code": "49",
+      "code_source": "registry",
+      "page": 60
     },
     {
       "v": "⁦118⁩",
@@ -183,7 +189,10 @@
       "crop": "/downloads/bim/offsets/rasref-62.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-RAS-REF",
-      "type": "source"
+      "type": "source",
+      "code": "49",
+      "code_source": "registry",
+      "page": 62
     },
     {
       "v": "⁦119⁩",
@@ -192,7 +201,10 @@
       "crop": "/downloads/bim/offsets/rasref-62.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-RAS-REF",
-      "type": "source"
+      "type": "source",
+      "code": "49",
+      "code_source": "registry",
+      "page": 62
     }
   ],
   "rules": [

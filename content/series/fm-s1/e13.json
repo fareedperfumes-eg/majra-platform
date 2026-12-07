@@ -153,7 +153,10 @@
       "crop": "/downloads/fm-s1-crops/01-09-osx-p713-e13-723.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 713
     },
     {
       "v": "⁦10³ cm³⁩",
@@ -162,7 +165,10 @@
       "crop": "/downloads/fm-s1-crops/01-09-osx-p713-e13-723.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 713
     },
     {
       "v": "⁦1000⁩",
@@ -171,7 +177,10 @@
       "crop": "/downloads/fm-s1-crops/01-09-osx-p713-e13-723.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 713
     }
   ],
   "rules": [

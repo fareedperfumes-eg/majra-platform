@@ -163,7 +163,10 @@
       "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 344
     },
     {
       "v": "⁦3.2⁩",
@@ -172,7 +175,10 @@
       "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 344
     },
     {
       "v": "⁦3.8⁩",
@@ -181,7 +187,10 @@
       "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 344
     },
     {
       "v": "⁦3/2⁩",
@@ -190,7 +199,10 @@
       "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 344
     },
     {
       "v": "⁦1,000 إلى 2,200⁩",
@@ -199,7 +211,10 @@
       "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "src_dash",
+      "page": 344
     }
   ],
   "rules": [

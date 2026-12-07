@@ -210,7 +210,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p268-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 268
     },
     {
       "v": "⁦2⁩",
@@ -219,7 +222,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p268-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 268
     },
     {
       "v": "⁦450⁩",
@@ -228,7 +234,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p268-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 268
     },
     {
       "v": "⁦10⁩",
@@ -237,7 +246,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p268-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 268
     },
     {
       "v": "⁦3⁩",
@@ -246,7 +258,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p269-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 269
     },
     {
       "v": "⁦4⁩",
@@ -255,7 +270,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p269-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 269
     },
     {
       "v": "⁦100⁩",
@@ -264,7 +282,10 @@
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p269-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "source",
+      "code": "78",
+      "code_source": "registry",
+      "page": 269
     }
   ],
   "rules": [

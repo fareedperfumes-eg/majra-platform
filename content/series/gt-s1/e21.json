@@ -205,7 +205,10 @@
       "crop": "/downloads/gt-s1-crops/19-21-p263-e21-3.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 263
     },
     {
       "v": "⁦3⁩",
@@ -214,7 +217,10 @@
       "crop": "/downloads/gt-s1-crops/19-21-p263-e21-3.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 263
     }
   ],
   "rules": [

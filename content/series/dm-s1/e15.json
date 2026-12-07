@@ -195,7 +195,10 @@
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "src_dash",
+      "page": 370
     },
     {
       "v": "⁦100 سنة⁩",
@@ -204,7 +207,10 @@
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "src_dash",
+      "page": 370
     },
     {
       "v": "⁦نص السعة الأصلية⁩",
@@ -213,7 +219,10 @@
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "src_dash",
+      "page": 370
     },
     {
       "v": "⁦6%⁩",
@@ -222,7 +231,10 @@
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "src_dash",
+      "page": 370
     },
     {
       "v": "⁦100%⁩",
@@ -231,7 +243,10 @@
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "src_dash",
+      "page": 370
     },
     {
       "v": "⁦سعة الخزان⁩",
@@ -240,7 +255,10 @@
       "crop": "/downloads/dm-s1-crops/15-15-em-0462.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "src_dash",
+      "page": 436
     }
   ],
   "rules": [

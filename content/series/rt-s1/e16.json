@@ -177,7 +177,9 @@
       "crop": "/downloads/rt-s1-crops/22-16-p14-e16-1.png",
       "crop_kind": "page",
       "source_id": "SRC/ORI-RCR-INTRO",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 14
     },
     {
       "v": "⁦55⁩",
@@ -186,7 +188,9 @@
       "crop": "/downloads/rt-s1-crops/22-16-p14-e16-1.png",
       "crop_kind": "page",
       "source_id": "SRC/ORI-RCR-INTRO",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 14
     }
   ],
   "rules": [

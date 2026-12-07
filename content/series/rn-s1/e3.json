@@ -178,7 +178,10 @@
       "crop": "/downloads/rn-s1-crops/16-03-p2.22-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦0.014⁩",
@@ -187,7 +190,10 @@
       "crop": "/downloads/rn-s1-crops/16-03-p2.22-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦0.020⁩",
@@ -196,7 +202,10 @@
       "crop": "/downloads/rn-s1-crops/16-03-p2.22-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦0.025 to 0.033⁩",
@@ -205,7 +214,10 @@
       "crop": "/downloads/rn-s1-crops/16-03-p2.22-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦0.033 to 0.045⁩",
@@ -214,7 +226,10 @@
       "crop": "/downloads/rn-s1-crops/16-03-p2.22-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦0.075 to 0.150⁩",
@@ -223,7 +238,10 @@
       "crop": "/downloads/rn-s1-crops/16-03-p2.22-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦0.040 to 0.050⁩",
@@ -232,7 +250,10 @@
       "crop": "/downloads/rn-s1-crops/16-03-p2.22-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦0.030 to 0.050⁩",
@@ -241,7 +262,10 @@
       "crop": "/downloads/rn-s1-crops/16-03-p2.22-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 2
     }
   ],
   "rules": [

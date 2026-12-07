@@ -190,7 +190,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦3⁩",
@@ -199,7 +202,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦5⁩",
@@ -208,7 +214,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦4⁩",
@@ -217,7 +226,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦6⁩",
@@ -226,7 +238,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p29-e2-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦1⁩",
@@ -235,7 +250,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦12⁩",
@@ -244,7 +262,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p29-e2-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦4⁩",
@@ -253,7 +274,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p29-e2-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦7⁩",
@@ -262,7 +286,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p29-e2-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 10
     },
     {
       "v": "⁦50⁩",
@@ -271,7 +298,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p31-e2-3.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦220⁩",
@@ -280,7 +310,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p37-e2-7.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 18
     },
     {
       "v": "⁦140⁩",
@@ -289,7 +322,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p37-e2-7.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 18
     },
     {
       "v": "⁦60⁩",
@@ -298,7 +334,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦10⁩",
@@ -307,7 +346,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦30⁩",
@@ -316,7 +358,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVFAC-DM701",
-      "type": "source"
+      "type": "source",
+      "code": "106",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦40⁩",
@@ -325,7 +370,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p34-e2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 34
     },
     {
       "v": "⁦80⁩",
@@ -334,7 +382,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p34-e2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 34
     },
     {
       "v": "⁦28⁩",
@@ -343,7 +394,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p34-e2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 34
     },
     {
       "v": "⁦20⁩",
@@ -352,7 +406,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p34-e2-5.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 34
     },
     {
       "v": "⁦36⁩",
@@ -361,7 +418,10 @@
       "crop": "/downloads/gt-s1-crops/19-02-p35-e2-6.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 35
     }
   ],
   "rules": [

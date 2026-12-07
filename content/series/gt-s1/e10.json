@@ -209,7 +209,10 @@
       "crop": "/downloads/gt-s1-crops/19-10-p225-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/DSD",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 225
     },
     {
       "v": "⁦5⁩",
@@ -218,7 +221,10 @@
       "crop": "/downloads/gt-s1-crops/19-10-p225-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/DSD",
-      "type": "source"
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 225
     }
   ],
   "rules": [

@@ -148,7 +148,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-4.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦4⁩",
@@ -158,7 +160,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦30⁩",
@@ -168,7 +172,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦15,000⁩",
@@ -178,7 +184,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦50⁩",
@@ -188,7 +196,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦330⁩",
@@ -198,63 +208,73 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-5.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "30 mg/L",
       "what": "الجرعة المطلوبة، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "71,500 m³/day",
       "what": "تصرف المحطة، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "50,000 mg/L",
       "what": "تركيز المحلول التجاري، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "42,900 L/day",
       "what": "تصرف محلول الجرعة المطلوب في اليوم",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "8.5 m",
       "what": "المنسوب الداخل للمحطة، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "5.2 m",
       "what": "مجموع الفواقد الهيدروليكية، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "1.0 m",
       "what": "المنسوب المطلوب عند الخروج، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "2.3 m",
       "what": "المنسوب المتاح للمحطة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     }
   ],
   "script": {

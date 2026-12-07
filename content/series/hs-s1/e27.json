@@ -175,7 +175,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 87
     },
     {
       "v": "3",
@@ -184,7 +186,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 87
     },
     {
       "v": "0.75",
@@ -193,7 +197,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 87
     },
     {
       "v": "40",
@@ -202,7 +208,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 87
     },
     {
       "v": "200",
@@ -211,7 +219,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 87
     },
     {
       "v": "0.005",
@@ -220,7 +230,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 87
     },
     {
       "v": "0.002",
@@ -229,7 +241,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 87
     },
     {
       "v": "0.25",
@@ -238,7 +252,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 87
     },
     {
       "v": "100",
@@ -247,7 +263,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p70-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 70
     },
     {
       "v": "25",
@@ -256,7 +274,9 @@
       "crop": "/downloads/page-crops/hs-s1/DSOD-p71-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 71
     }
   ],
   "script": {

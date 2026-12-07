@@ -123,7 +123,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦0.55 إلى 0.75⁩",
@@ -133,7 +135,10 @@
       "crop": "/downloads/wt-s1-crops/197-wsp-p165.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-WSP-2254",
-      "type": "source"
+      "type": "source",
+      "code": "197",
+      "code_source": "registry",
+      "page": 165
     },
     {
       "v": "⁦2.497⁩",
@@ -143,7 +148,10 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-ISM02.3",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "244",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦4.118⁩",
@@ -153,112 +161,130 @@
       "crop_kind": "page",
       "source_id": "SRC/EPA-ISM02.3",
       "kind": "source",
-      "type": "source"
+      "type": "source",
+      "code": "244",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "250,000 نسمة",
       "what": "عدد السكان المعطى في المثال",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "200 L/cap/day",
       "what": "معدل الاستهلاك للفرد في اليوم، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "1.3",
       "what": "معامل التغير اليومي K_d، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "65,000 m³/day",
       "what": "الطلب اليومي الناتج من المعادلة",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.15",
       "what": "نسبة الفاقد L، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "76,471 m³/day",
       "what": "التصرف الداخل للمحطة بعد الفاقد",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "800 µS/cm",
       "what": "التوصيل الكهربي للمياه الخام، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.6",
       "what": "معامل التحويل من التوصيل إلى الأملاح الذائبة، معطى داخل النطاق المطبوع",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "480 mg/L",
       "what": "الأملاح الذائبة الناتجة",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "60 mg/L",
       "what": "الكالسيوم في التحليل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "18 mg/L",
       "what": "الماغنسيوم في التحليل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "223.9 mg/L as CaCO3",
       "what": "العسر الكلي الناتج",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "180 mg/L",
       "what": "البيكربونات في التحليل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "12 mg/L",
       "what": "الكربونات في التحليل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "167.5 mg/L as CaCO3",
       "what": "القلوية الكلية الناتجة",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     }
   ],
   "script": {

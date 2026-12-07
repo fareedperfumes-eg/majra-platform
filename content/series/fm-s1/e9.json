@@ -146,7 +146,10 @@
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN",
-      "type": "source"
+      "type": "source",
+      "code": "200",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.28⁩",
@@ -155,7 +158,10 @@
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN",
-      "type": "source"
+      "type": "source",
+      "code": "200",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.24⁩",
@@ -164,7 +170,10 @@
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN",
-      "type": "source"
+      "type": "source",
+      "code": "200",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.07⁩",
@@ -173,7 +182,10 @@
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN",
-      "type": "source"
+      "type": "source",
+      "code": "200",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.004 Pa·sⁿ⁩",
@@ -182,7 +194,10 @@
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN",
-      "type": "source"
+      "type": "source",
+      "code": "200",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦120 Pa·sⁿ⁩",
@@ -191,7 +206,10 @@
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN",
-      "type": "source"
+      "type": "source",
+      "code": "200",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦1⁩",
@@ -200,7 +218,10 @@
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf3-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN",
-      "type": "source"
+      "type": "source",
+      "code": "200",
+      "code_source": "registry",
+      "page": 49
     }
   ],
   "rules": [

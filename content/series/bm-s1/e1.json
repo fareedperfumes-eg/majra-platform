@@ -226,7 +226,10 @@
       "crop": "/downloads/bm-s1-crops/136-py-p2.png",
       "crop_kind": "page",
       "source_id": "SRC/PY4E-CH1",
-      "type": "source"
+      "type": "source",
+      "code": "136",
+      "code_source": "registry",
+      "page": 2
     },
     {
       "v": "⁦5⁩",
@@ -235,7 +238,10 @@
       "crop": "/downloads/bm-s1-crops/136-py-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/PY4E-CH1",
-      "type": "source"
+      "type": "source",
+      "code": "136",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦3.0⁩",
@@ -244,7 +250,10 @@
       "crop": "/downloads/bm-s1-crops/136-py-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/PY4E-CH1",
-      "type": "source"
+      "type": "source",
+      "code": "136",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦42⁩",
@@ -253,7 +262,10 @@
       "crop": "/downloads/bm-s1-crops/136-py-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/PY4E-CH1",
-      "type": "source"
+      "type": "source",
+      "code": "136",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦4⁩",
@@ -262,7 +274,10 @@
       "crop": "/downloads/bm-s1-crops/136-py-p9.png",
       "crop_kind": "page",
       "source_id": "SRC/PY4E-CH1",
-      "type": "source"
+      "type": "source",
+      "code": "136",
+      "code_source": "registry",
+      "page": 9
     },
     {
       "v": "⁦10⁩",
@@ -271,7 +286,10 @@
       "crop": "/downloads/bm-s1-crops/136-py-p11.png",
       "crop_kind": "page",
       "source_id": "SRC/PY4E-CH1",
-      "type": "source"
+      "type": "source",
+      "code": "136",
+      "code_source": "registry",
+      "page": 11
     },
     {
       "v": "⁦6⁩",
@@ -280,7 +298,10 @@
       "crop": "/downloads/bm-s1-crops/136-py-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/PY4E-CH1",
-      "type": "source"
+      "type": "source",
+      "code": "136",
+      "code_source": "registry",
+      "page": 12
     },
     {
       "v": "⁦1⁩",
@@ -289,7 +310,10 @@
       "crop": "/downloads/bm-s1-crops/136-py-p12.png",
       "crop_kind": "page",
       "source_id": "SRC/PY4E-CH1",
-      "type": "source"
+      "type": "source",
+      "code": "136",
+      "code_source": "registry",
+      "page": 12
     }
   ],
   "rules": [

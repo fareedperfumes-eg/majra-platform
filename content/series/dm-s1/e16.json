@@ -180,7 +180,10 @@
       "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DS13-10",
-      "type": "source"
+      "type": "source",
+      "code": "229",
+      "code_source": "src_dash",
+      "page": 10
     },
     {
       "v": "⁦من 8 إلى 12⁩",
@@ -189,7 +192,10 @@
       "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DS13-10",
-      "type": "source"
+      "type": "source",
+      "code": "229",
+      "code_source": "src_dash",
+      "page": 10
     },
     {
       "v": "⁦4 بوصات⁩",
@@ -198,7 +204,10 @@
       "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DS13-10",
-      "type": "source"
+      "type": "source",
+      "code": "229",
+      "code_source": "src_dash",
+      "page": 10
     },
     {
       "v": "⁦برنامجين⁩",
@@ -207,7 +216,10 @@
       "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EP-1110-2-13",
-      "type": "source"
+      "type": "source",
+      "code": "223",
+      "code_source": "src_dash",
+      "page": 5
     },
     {
       "v": "⁦فئتين⁩",
@@ -216,7 +228,10 @@
       "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EP-1110-2-13",
-      "type": "source"
+      "type": "source",
+      "code": "223",
+      "code_source": "src_dash",
+      "page": 5
     }
   ],
   "rules": [

@@ -165,7 +165,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦2.06⁩",
@@ -175,7 +178,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦0.19⁩",
@@ -185,7 +191,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦0.06⁩",
@@ -195,7 +204,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦0.90⁩",
@@ -205,7 +217,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦0.60⁩",
@@ -215,7 +230,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦0.42⁩",
@@ -225,7 +243,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦1.80⁩",
@@ -235,7 +256,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦2.20⁩",
@@ -245,7 +269,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦2.80⁩",
@@ -255,7 +282,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦0.04⁩",
@@ -265,7 +295,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦0.75⁩",
@@ -275,7 +308,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦1.00⁩",
@@ -285,7 +321,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦550⁩",
@@ -295,7 +334,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦2⁩",
@@ -305,7 +347,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦0.012⁩",
@@ -315,7 +360,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦35⁩",
@@ -325,7 +373,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦2.88⁩",
@@ -335,7 +386,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦16.77⁩",
@@ -345,7 +399,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦10.8⁩",
@@ -356,7 +413,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦166.7⁩",
@@ -367,7 +427,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     },
     {
       "v": "⁦12.69⁩",
@@ -378,7 +441,10 @@
       "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source"
+      "type": "source",
+      "code": "177",
+      "code_source": "lib_code",
+      "page": 634
     }
   ],
   "rules": [

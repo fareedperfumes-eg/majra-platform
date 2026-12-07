@@ -186,7 +186,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-21-p1.3-e20-1.png",
       "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
-      "type": "source"
+      "type": "source",
+      "code": "97",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦2⁩",
@@ -195,7 +198,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-21-p1.3-e20-1.png",
       "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
-      "type": "source"
+      "type": "source",
+      "code": "97",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦8⁩",
@@ -204,7 +210,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-21-p1.2-e20-1.png",
       "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
-      "type": "source"
+      "type": "source",
+      "code": "97",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦3⁩",
@@ -213,7 +222,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-21-p1.2-e20-1.png",
       "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
-      "type": "source"
+      "type": "source",
+      "code": "97",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦2⁩",
@@ -222,7 +234,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-21-p1.4-e20-1.png",
       "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
-      "type": "source"
+      "type": "source",
+      "code": "97",
+      "code_source": "registry",
+      "page": 1
     }
   ],
   "script": {

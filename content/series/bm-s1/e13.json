@@ -176,7 +176,10 @@
       "crop": "/downloads/bm-s1-crops/227-epa-p108.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-EPANET22",
-      "type": "source"
+      "type": "source",
+      "code": "40",
+      "code_source": "registry",
+      "page": 108
     },
     {
       "v": "⁦2⁩",
@@ -185,7 +188,10 @@
       "crop": "/downloads/bm-s1-crops/227-epa-p108.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-EPANET22",
-      "type": "source"
+      "type": "source",
+      "code": "40",
+      "code_source": "registry",
+      "page": 108
     },
     {
       "v": "⁦6⁩",
@@ -194,7 +200,10 @@
       "crop": "/downloads/bm-s1-crops/227-epa-p82.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-EPANET22",
-      "type": "source"
+      "type": "source",
+      "code": "40",
+      "code_source": "registry",
+      "page": 82
     },
     {
       "v": "⁦3⁩",
@@ -203,7 +212,10 @@
       "crop": "/downloads/bm-s1-crops/227-epa-p82.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-EPANET22",
-      "type": "source"
+      "type": "source",
+      "code": "40",
+      "code_source": "registry",
+      "page": 82
     },
     {
       "v": "⁦20⁩",
@@ -212,7 +224,10 @@
       "crop": "/downloads/bm-s1-crops/227-epa-p82.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-EPANET22",
-      "type": "source"
+      "type": "source",
+      "code": "40",
+      "code_source": "registry",
+      "page": 82
     }
   ],
   "rules": [

@@ -181,7 +181,10 @@
       "crop": "/downloads/gt-s1-crops/19-07-p146-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 146
     },
     {
       "v": "⁦5⁩",
@@ -190,7 +193,10 @@
       "crop": "/downloads/gt-s1-crops/19-07-p146-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 146
     },
     {
       "v": "⁦3⁩",
@@ -199,7 +205,10 @@
       "crop": "/downloads/gt-s1-crops/19-07-p146-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 146
     }
   ],
   "rules": [

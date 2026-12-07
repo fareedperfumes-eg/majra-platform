@@ -134,7 +134,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-6.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦3⁩",
@@ -144,7 +146,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-6.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦12⁩",
@@ -154,7 +158,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-6.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦980⁩",
@@ -164,7 +170,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-7.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦1.5⁩",
@@ -174,7 +182,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦653⁩",
@@ -184,7 +194,9 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "⁦2160⁩",
@@ -194,84 +206,97 @@
       "crop": "/downloads/wt-s1-crops/189-wt-pB-9.png",
       "crop_kind": "page",
       "source_id": "SRC/TM-5-813-3",
-      "type": "source"
+      "type": "source",
+      "code": "189",
+      "code_source": "registry"
     },
     {
       "v": "71,500 m³/day",
       "what": "التصرف التصميمي الداخل للترسيب، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "30 m³/m²·day",
       "what": "معدل التحميل السطحي المطلوب، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "2,383 m²",
       "what": "المساحة السطحية المطلوبة للترسيب",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "250 m³/m·day",
       "what": "معدل التحميل على الهدار، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "286 m",
       "what": "طول الهدار المطلوب",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "500 m²",
       "what": "المساحة الأفقية لأحواض الترويق، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "1.0 m",
       "what": "طول الصفيحة المائلة، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.5",
       "what": "جيب تمام زاوية الميل، معطى",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "0.05 m",
       "what": "المسافة بين الصفائح، معطاة",
       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
       "kind": "given",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "5,000 m²",
       "what": "المساحة الفعالة للمروّقات",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "14.3 m/day",
       "what": "سرعة الصعود الناتجة",
       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
       "kind": "derived",
-      "type": "source"
+      "type": "source",
+      "code": null
     }
   ],
   "script": {

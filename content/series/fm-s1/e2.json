@@ -183,7 +183,10 @@
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 729
     },
     {
       "v": "⁦0.0181 mPa·s⁩",
@@ -192,7 +195,10 @@
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 729
     },
     {
       "v": "⁦0.15 m/s⁩",
@@ -201,7 +207,10 @@
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 729
     },
     {
       "v": "⁦1835⁩",
@@ -210,7 +219,10 @@
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 729
     },
     {
       "v": "⁦من 2000 إلى 3000⁩",
@@ -219,7 +231,10 @@
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 729
     },
     {
       "v": "⁦من 3 إلى 5 ×10⁵⁩",
@@ -228,7 +243,10 @@
       "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NACA-TM-1218",
-      "type": "source"
+      "type": "source",
+      "code": "210",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦2500⁩",
@@ -237,7 +255,10 @@
       "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NACA-TM-1218",
-      "type": "source"
+      "type": "source",
+      "code": "210",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦2300⁩",
@@ -246,7 +267,10 @@
       "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NACA-TM-1218",
-      "type": "source"
+      "type": "source",
+      "code": "210",
+      "code_source": "registry",
+      "page": 4
     },
     {
       "v": "⁦من 0.065 إلى 0.085 N/m⁩",
@@ -255,7 +279,10 @@
       "crop": "/downloads/fm-s1-crops/206-pdf40-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-MONO-41",
-      "type": "source"
+      "type": "source",
+      "code": "206",
+      "code_source": "registry",
+      "page": 26
     },
     {
       "v": "⁦20 °C⁩",
@@ -264,7 +291,10 @@
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 724
     },
     {
       "v": "⁦0.09 m⁩",
@@ -273,7 +303,10 @@
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 729
     },
     {
       "v": "⁦2⁩",
@@ -282,7 +315,10 @@
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 729
     },
     {
       "v": "⁦من −10 إلى 40 °C⁩",
@@ -291,7 +327,10 @@
       "crop": "/downloads/fm-s1-crops/206-pdf40-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-MONO-41",
-      "type": "source"
+      "type": "source",
+      "code": "206",
+      "code_source": "registry",
+      "page": 26
     },
     {
       "v": "⁦4/5⁩",
@@ -300,7 +339,10 @@
       "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NACA-TM-1218",
-      "type": "source"
+      "type": "source",
+      "code": "210",
+      "code_source": "registry",
+      "page": 4
     }
   ],
   "rules": [

@@ -174,7 +174,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦0.44⁩",
@@ -183,7 +186,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦0.56⁩",
@@ -192,7 +198,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦0.68⁩",
@@ -201,7 +210,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦0.77⁩",
@@ -210,7 +222,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦0.23⁩",
@@ -219,7 +234,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦12.1⁩",
@@ -228,7 +246,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦165⁩",
@@ -237,7 +258,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1309-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1309
     },
     {
       "v": "⁦2050⁩",
@@ -246,7 +270,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦2100⁩",
@@ -255,7 +282,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦1.9⁩",
@@ -264,7 +294,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦2.6⁩",
@@ -273,7 +306,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦4.5⁩",
@@ -282,7 +318,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦7.0⁩",
@@ -291,7 +330,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     },
     {
       "v": "⁦8.5⁩",
@@ -300,7 +342,10 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9",
-      "type": "source"
+      "type": "source",
+      "code": "118",
+      "code_source": "registry",
+      "page": 1302
     }
   ],
   "rules": [

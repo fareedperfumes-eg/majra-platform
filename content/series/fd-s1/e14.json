@@ -224,7 +224,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p30-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 30
     },
     {
       "v": "0.2",
@@ -233,7 +236,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p30-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 30
     },
     {
       "v": "3.9",
@@ -242,7 +248,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p30-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 30
     },
     {
       "v": "4",
@@ -251,7 +260,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p30-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 30
     },
     {
       "v": "0.05",
@@ -260,7 +272,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p30-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 30
     },
     {
       "v": "2",
@@ -269,7 +284,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p31-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "1",
@@ -278,7 +296,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p31-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "3",
@@ -287,7 +308,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p31-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "0.36",
@@ -296,7 +320,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p31-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "0.01",
@@ -305,7 +332,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p31-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "36.7",
@@ -314,7 +344,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p31-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "0.053",
@@ -323,7 +356,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p31-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "4.5",
@@ -332,7 +368,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p31-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "15.2",
@@ -341,7 +380,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-13-p32-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 32
     }
   ],
   "script": {

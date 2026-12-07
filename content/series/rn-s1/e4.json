@@ -159,7 +159,10 @@
       "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦0.06⁩",
@@ -168,7 +171,10 @@
       "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦0.44⁩",
@@ -177,7 +183,10 @@
       "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦1.5⁩",
@@ -186,7 +195,10 @@
       "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦0.0041⁩",
@@ -195,7 +207,10 @@
       "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦0.010⁩",
@@ -204,7 +219,10 @@
       "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦0.025⁩",
@@ -213,7 +231,10 @@
       "crop": "/downloads/rn-s1-crops/16-04-p5.23-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 5
     }
   ],
   "rules": [

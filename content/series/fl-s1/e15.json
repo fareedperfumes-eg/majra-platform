@@ -179,7 +179,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦5⁩",
@@ -188,7 +191,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦4.8⁩",
@@ -197,7 +203,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦30⁩",
@@ -206,7 +215,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦15⁩",
@@ -215,7 +227,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦100⁩",
@@ -224,7 +239,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦1,000⁩",
@@ -233,7 +251,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦12⁩",
@@ -242,7 +263,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p58-e15-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦90⁩",
@@ -251,7 +275,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p58-e15-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦95⁩",
@@ -260,7 +287,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦70⁩",
@@ -269,7 +299,10 @@
       "crop": "/downloads/fl-s1-crops/05-14-p58-e15-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 58
     }
   ],
   "script": {

@@ -195,19 +195,22 @@
       "v": "⁦1 N = 1 kg·m/s²⁩",
       "what": "تعريف النيوتن بوحدات الأساس",
       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "⁦N/m²⁩",
       "what": "وحدة الضغط ووحدة الإجهاد",
       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
-      "type": "source"
+      "type": "source",
+      "code": null
     },
     {
       "v": "⁦[ L T⁻¹ ], [ L T⁻² ]⁩",
       "what": "أبعاد السرعة والعجلة بوحدات الأساس",
       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
-      "type": "source"
+      "type": "source",
+      "code": null
     }
   ],
   "script": {

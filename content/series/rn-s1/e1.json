@@ -184,7 +184,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.4-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦1968⁩",
@@ -193,7 +196,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.4-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦9.6 km⁩",
@@ -202,7 +208,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.4-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦50 percent⁩",
@@ -211,7 +220,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.4-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦84 years⁩",
@@ -220,7 +232,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.4-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦120 m⁩",
@@ -229,7 +244,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.4-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦25 mm⁩",
@@ -238,7 +256,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦7.6 m per 1,000 years⁩",
@@ -247,7 +268,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦76 mm per decade⁩",
@@ -256,7 +280,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦47 to 95 mm/km⁩",
@@ -265,7 +292,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦760 m/yr⁩",
@@ -274,7 +304,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.5-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦5,000 years⁩",
@@ -283,7 +316,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.6-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦3.2 to 9.7 km⁩",
@@ -292,7 +328,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.6-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦12 m/yr⁩",
@@ -301,7 +340,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.6-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦0.6 m/yr⁩",
@@ -310,7 +352,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.6-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦305 m/yr⁩",
@@ -319,7 +364,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.6-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦69 years⁩",
@@ -328,7 +376,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.6-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦15 m⁩",
@@ -337,7 +388,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.6-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     },
     {
       "v": "⁦366 m⁩",
@@ -346,7 +400,10 @@
       "crop": "/downloads/rn-s1-crops/16-01-p1.6-e1-1.png",
       "crop_kind": "page",
       "source_id": "SRC/HDS6",
-      "type": "source"
+      "type": "source",
+      "code": "108",
+      "code_source": "registry",
+      "page": 1
     }
   ],
   "rules": [

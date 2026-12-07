@@ -177,7 +177,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p20-e13-1.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 20
     },
     {
       "v": "⁦1 km = 1000 m⁩",
@@ -186,7 +189,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p20-e13-2.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 20
     },
     {
       "v": "⁦80 m = 0.080 km⁩",
@@ -195,7 +201,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p20-e13-3.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 20
     },
     {
       "v": "⁦0.50 mi/min⁩",
@@ -204,7 +213,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p20-e13-4.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 20
     },
     {
       "v": "⁦13 m/s⁩",
@@ -213,7 +225,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p21-e13-1.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 21
     },
     {
       "v": "⁦7.86 g/cm³⁩",
@@ -222,7 +237,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p21-e13-2.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 21
     },
     {
       "v": "⁦7.86 × 10³ kg/m³⁩",
@@ -231,7 +249,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p21-e13-3.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 21
     },
     {
       "v": "⁦1 L = 10⁻³ m³⁩",
@@ -240,7 +261,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p16-e13-1.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 16
     },
     {
       "v": "⁦1 lb = 4.45 N⁩",
@@ -249,7 +273,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-12-p22-e13-1.png",
       "crop_kind": "region",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 22
     }
   ],
   "script": {

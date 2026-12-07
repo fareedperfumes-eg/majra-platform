@@ -201,7 +201,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 130
     },
     {
       "v": "⁦2⁩",
@@ -210,7 +213,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 130
     },
     {
       "v": "⁦6⁩",
@@ -219,7 +225,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 130
     },
     {
       "v": "⁦0.5⁩",
@@ -228,7 +237,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 130
     },
     {
       "v": "⁦1.5⁩",
@@ -237,7 +249,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 130
     },
     {
       "v": "⁦1⁩",
@@ -246,7 +261,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p126-e3-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 126
     },
     {
       "v": "⁦3⁩",
@@ -255,7 +273,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p126-e3-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 126
     },
     {
       "v": "⁦2.0⁩",
@@ -264,7 +285,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p126-e3-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 126
     },
     {
       "v": "⁦8.0⁩",
@@ -273,7 +297,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p126-e3-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 126
     },
     {
       "v": "⁦0.3360⁩",
@@ -282,7 +309,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p139-e3-4.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 139
     },
     {
       "v": "⁦0.2165⁩",
@@ -291,7 +321,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p139-e3-4.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 139
     },
     {
       "v": "⁦0.7008⁩",
@@ -300,7 +333,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p139-e3-4.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 139
     },
     {
       "v": "⁦0.4647⁩",
@@ -309,7 +345,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p139-e3-4.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 139
     },
     {
       "v": "⁦1.76⁩",
@@ -318,7 +357,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p144-e3-5.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 144
     },
     {
       "v": "⁦5⁩",
@@ -327,7 +369,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p144-e3-5.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 144
     },
     {
       "v": "⁦62.4⁩",
@@ -336,7 +381,10 @@
       "crop": "/downloads/gt-s1-crops/19-03-p124-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-1905",
-      "type": "source"
+      "type": "source",
+      "code": "103",
+      "code_source": "registry",
+      "page": 124
     }
   ],
   "rules": [

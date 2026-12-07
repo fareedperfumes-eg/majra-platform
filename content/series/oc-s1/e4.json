@@ -258,7 +258,9 @@
       "crop_kind": "page",
       "source_id": "SRC/86",
       "printed_page": 151,
-      "kind": "source"
+      "kind": "source",
+      "code": "86",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦1⁩",
@@ -268,7 +270,9 @@
       "crop_kind": "page",
       "source_id": "SRC/86",
       "printed_page": 151,
-      "kind": "source"
+      "kind": "source",
+      "code": "86",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.30⁩",
@@ -278,7 +282,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 10,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.30⁩",
@@ -288,7 +294,9 @@
       "crop_kind": "page",
       "source_id": "SRC/900",
       "printed_page": 10,
-      "kind": "source"
+      "kind": "source",
+      "code": "900",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.94⁩",
@@ -298,7 +306,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 33,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.1⁩",
@@ -308,7 +318,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 33,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦0.003⁩",
@@ -318,7 +330,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 35,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦30⁩",
@@ -328,7 +342,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 35,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦1.5⁩",
@@ -338,7 +354,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 35,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦25⁩",
@@ -348,7 +366,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 35,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦5⁩",
@@ -358,7 +378,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 35,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦1.6⁩",
@@ -368,7 +390,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 39,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦8.2⁩",
@@ -378,7 +402,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 39,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     },
     {
       "v": "⁦1.72⁩",
@@ -388,7 +414,8 @@
       "crop_kind": "",
       "source_id": "DERIVED",
       "printed_page": "",
-      "kind": "derived"
+      "kind": "derived",
+      "code": null
     },
     {
       "v": "⁦0.17⁩",
@@ -398,7 +425,8 @@
       "crop_kind": "",
       "source_id": "DERIVED",
       "printed_page": "",
-      "kind": "derived"
+      "kind": "derived",
+      "code": null
     },
     {
       "v": "⁦0.0046⁩",
@@ -408,7 +436,8 @@
       "crop_kind": "",
       "source_id": "DERIVED",
       "printed_page": "",
-      "kind": "derived"
+      "kind": "derived",
+      "code": null
     },
     {
       "v": "⁦0.3046⁩",
@@ -418,7 +447,8 @@
       "crop_kind": "",
       "source_id": "DERIVED",
       "printed_page": "",
-      "kind": "derived"
+      "kind": "derived",
+      "code": null
     },
     {
       "v": "⁦0.015⁩",
@@ -428,7 +458,8 @@
       "crop_kind": "",
       "source_id": "DERIVED",
       "printed_page": "",
-      "kind": "derived"
+      "kind": "derived",
+      "code": null
     },
     {
       "v": "⁦1.41⁩",
@@ -438,7 +469,8 @@
       "crop_kind": "",
       "source_id": "DERIVED",
       "printed_page": "",
-      "kind": "derived"
+      "kind": "derived",
+      "code": null
     }
   ],
   "script": {

@@ -171,7 +171,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p186-e7-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 186
     },
     {
       "v": "⁦2t² − 16t + 35⁩",
@@ -180,7 +182,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p193-e7-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 193
     },
     {
       "v": "⁦4t − 16⁩",
@@ -189,7 +193,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p193-e7-2.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 193
     },
     {
       "v": "⁦1, 5⁩",
@@ -198,7 +204,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 194
     },
     {
       "v": "⁦−12⁩",
@@ -207,7 +215,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-2.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 194
     },
     {
       "v": "⁦4⁩",
@@ -216,7 +226,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-3.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 194
     },
     {
       "v": "⁦15x¹⁰⁰ − 3x¹² + 5x − 46⁩",
@@ -225,7 +237,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 205
     },
     {
       "v": "⁦1500x⁹⁹ − 36x¹¹ + 5⁩",
@@ -234,7 +248,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-2.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 205
     },
     {
       "v": "⁦2t⁶ + 7t⁻⁶⁩",
@@ -243,7 +259,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-3.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 205
     },
     {
       "v": "⁦12t⁵ − 42t⁻⁷⁩",
@@ -252,7 +270,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-4.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 205
     }
   ],
   "script": {

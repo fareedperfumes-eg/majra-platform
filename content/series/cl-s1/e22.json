@@ -168,7 +168,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: بطانة نفذت سنة 1945 وفحصت بعد سنة والتلف من المية المضطربة — ص 44",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf57.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 44
     },
     {
       "v": "⁦1⁩",
@@ -176,7 +179,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: بطانة نفذت سنة 1945 وفحصت بعد سنة والتلف من المية المضطربة — ص 44",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf57.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 44
     },
     {
       "v": "⁦2⁩",
@@ -184,7 +190,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 45
     },
     {
       "v": "⁦3⁩",
@@ -192,7 +201,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 45
     },
     {
       "v": "⁦4⁩",
@@ -200,7 +212,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 45
     },
     {
       "v": "⁦85⁩",
@@ -208,7 +223,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 45
     },
     {
       "v": "⁦100⁩",
@@ -216,7 +234,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 45
     },
     {
       "v": "⁦10⁩",
@@ -224,7 +245,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 45
     },
     {
       "v": "⁦20⁩",
@@ -232,7 +256,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 45
     },
     {
       "v": "⁦1⁩",
@@ -240,7 +267,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 45
     }
   ],
   "rules": [

@@ -190,7 +190,10 @@
       "crop": "/downloads/bim/offsets/t4-55.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "⁦2016⁩",
@@ -199,7 +202,10 @@
       "crop": "/downloads/bim/offsets/t4-55.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 31
     },
     {
       "v": "⁦10⁩",
@@ -208,7 +214,10 @@
       "crop": "/downloads/bim/offsets/t4-83.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦12⁩",
@@ -217,7 +226,10 @@
       "crop": "/downloads/bim/offsets/t4-83.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦5⁩",
@@ -226,7 +238,10 @@
       "crop": "/downloads/bim/offsets/t4-83.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦1⁩",
@@ -235,7 +250,10 @@
       "crop": "/downloads/bim/offsets/t4-83.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦90⁩",
@@ -244,7 +262,10 @@
       "crop": "/downloads/bim/offsets/t4-83.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM4A3",
-      "type": "source"
+      "type": "source",
+      "code": "71",
+      "code_source": "registry",
+      "page": 59
     },
     {
       "v": "⁦3⁩",
@@ -253,7 +274,10 @@
       "crop": "/downloads/bim/offsets/mml-178.png",
       "crop_kind": "page",
       "source_id": "SRC/MML",
-      "type": "source"
+      "type": "source",
+      "code": "138",
+      "code_source": "registry",
+      "page": 172
     },
     {
       "v": "⁦4⁩",
@@ -262,7 +286,10 @@
       "crop": "/downloads/bim/offsets/mml-178.png",
       "crop_kind": "page",
       "source_id": "SRC/MML",
-      "type": "source"
+      "type": "source",
+      "code": "138",
+      "code_source": "registry",
+      "page": 172
     },
     {
       "v": "⁦9⁩",
@@ -271,7 +298,10 @@
       "crop": "/downloads/bim/offsets/sw-163.png",
       "crop_kind": "page",
       "source_id": "SRC/EPA-SWMM52",
-      "type": "source"
+      "type": "source",
+      "code": "51",
+      "code_source": "registry",
+      "page": 161
     }
   ],
   "rules": [

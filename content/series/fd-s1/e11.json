@@ -172,7 +172,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-10-p1003-e11-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 1003
     },
     {
       "v": "⁦4xy³⁩",
@@ -181,7 +183,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-10-p1004-e11-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 1004
     },
     {
       "v": "⁦6x²y²⁩",
@@ -190,7 +194,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-10-p1004-e11-2.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 1004
     },
     {
       "v": "⁦f_xx = −4cos(2x) − 2e^(5y)⁩",
@@ -199,7 +205,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-10-p1018-e11-1.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 1018
     },
     {
       "v": "⁦f_xy = f_yx = −10x·e^(5y)⁩",
@@ -208,7 +216,9 @@
       "crop": "/downloads/fd-s1-page-crops/00-10-p1018-e11-2.png",
       "crop_kind": "region",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source"
+      "type": "source",
+      "code": null,
+      "page": 1018
     }
   ],
   "script": {

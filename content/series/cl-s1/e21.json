@@ -168,7 +168,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VI القسم 37: ضبط جودة الأسفلت للممبرين وشهادات التحليل وأخذ العينات — ص 81",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf94.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 81
     },
     {
       "v": "⁦50⁩",
@@ -176,7 +179,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VI القسم 37: ضبط جودة الأسفلت للممبرين وشهادات التحليل وأخذ العينات — ص 81",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf94.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 81
     },
     {
       "v": "⁦2⁩",
@@ -184,7 +190,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VI القسم 37: عدد مرات الرش وتفتيش الفتحات قبل الغطاء — ص 82",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf95.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 82
     },
     {
       "v": "⁦1⁩",
@@ -192,7 +201,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VI القسم 37: عدد مرات الرش وتفتيش الفتحات قبل الغطاء — ص 82",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf95.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 82
     },
     {
       "v": "⁦5⁩",
@@ -200,7 +212,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(k): الهواء المحتوي وأثره على الانكماش — ص 55",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf68.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 55
     },
     {
       "v": "⁦7⁩",
@@ -208,7 +223,10 @@
       "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(k): الهواء المحتوي وأثره على الانكماش — ص 55",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf68.png",
       "crop_kind": "page",
-      "source_id": "75"
+      "source_id": "75",
+      "code": "75",
+      "code_source": "madda",
+      "page": 55
     }
   ],
   "rules": [

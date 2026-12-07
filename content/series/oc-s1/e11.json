@@ -179,7 +179,9 @@
       "crop_kind": "page",
       "source_id": "SRC/49",
       "printed_page": 134,
-      "kind": "source"
+      "kind": "source",
+      "code": "49",
+      "code_source": "sid_num"
     }
   ],
   "script": {

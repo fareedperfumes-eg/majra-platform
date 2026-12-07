@@ -237,7 +237,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p5.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦4⁩",
@@ -246,7 +249,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p5.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 5
     },
     {
       "v": "⁦5⁩",
@@ -255,7 +261,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p6.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 6
     },
     {
       "v": "⁦1000⁩",
@@ -264,7 +273,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p7.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦30⁩",
@@ -273,7 +285,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p7.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦30,000⁩",
@@ -282,7 +297,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p7.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦8⁩",
@@ -291,7 +309,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p7.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦3,750⁩",
@@ -300,7 +321,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p7.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦80⁩",
@@ -309,7 +333,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p7.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 7
     },
     {
       "v": "⁦10⁩",
@@ -318,7 +345,10 @@
       "crop": "/downloads/wt-s1-crops/149-ufc-p8.png",
       "crop_kind": "page",
       "source_id": "SRC/UFC-3-240-02",
-      "type": "source"
+      "type": "source",
+      "code": "149",
+      "code_source": "registry",
+      "page": 8
     }
   ],
   "rules": [

@@ -270,7 +270,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-19-tpw-p263-e23-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TPW-FLEMING",
-      "type": "source"
+      "type": "source",
+      "code": "125",
+      "code_source": "registry",
+      "page": 263
     },
     {
       "v": "⁦3⁩",
@@ -279,7 +282,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-19-tpw-p228-e23-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TPW-FLEMING",
-      "type": "source"
+      "type": "source",
+      "code": "125",
+      "code_source": "registry",
+      "page": 228
     },
     {
       "v": "⁦2⁩",
@@ -288,7 +294,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-19-tpw-p58-e23-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TPW-FLEMING",
-      "type": "source"
+      "type": "source",
+      "code": "125",
+      "code_source": "registry",
+      "page": 58
     },
     {
       "v": "⁦2⁩",
@@ -297,7 +306,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-19-tpw-p282-e23-1.png",
       "crop_kind": "page",
       "source_id": "SRC/TPW-FLEMING",
-      "type": "source"
+      "type": "source",
+      "code": "125",
+      "code_source": "registry",
+      "page": 282
     },
     {
       "v": "⁦6⁩",
@@ -306,7 +318,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦5⁩",
@@ -315,7 +330,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source"
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": 3
     },
     {
       "v": "⁦3.89⁩",
@@ -324,7 +342,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-19-hem-p55-e23-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-WSP2254",
-      "type": "source"
+      "type": "source",
+      "code": "197",
+      "code_source": "registry",
+      "page": 55
     },
     {
       "v": "⁦7,000⁩",
@@ -333,7 +354,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-19-hem-p55-e23-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-WSP2254",
-      "type": "source"
+      "type": "source",
+      "code": "197",
+      "code_source": "registry",
+      "page": 55
     },
     {
       "v": "⁦7.00⁩",
@@ -342,7 +366,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-19-hem-p61-e23-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-WSP2254",
-      "type": "source"
+      "type": "source",
+      "code": "197",
+      "code_source": "registry",
+      "page": 61
     },
     {
       "v": "⁦1×10⁻⁷⁩",
@@ -351,7 +378,10 @@
       "crop": "/downloads/fd-s1-page-crops/00-19-hem-p61-e23-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-WSP2254",
-      "type": "source"
+      "type": "source",
+      "code": "197",
+      "code_source": "registry",
+      "page": 61
     }
   ],
   "script": {

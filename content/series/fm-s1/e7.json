@@ -157,7 +157,10 @@
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 714
     },
     {
       "v": "⁦0.900 cm⁩",
@@ -166,7 +169,10 @@
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 714
     },
     {
       "v": "⁦0.500 cm⁩",
@@ -175,7 +181,10 @@
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 714
     },
     {
       "v": "⁦0.500 L/s⁩",
@@ -184,7 +193,10 @@
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 714
     },
     {
       "v": "⁦1.96 m/s⁩",
@@ -193,7 +205,10 @@
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 714
     },
     {
       "v": "⁦v₂ = (0.900/0.250)² × 1.96 m/s⁩",
@@ -202,7 +217,10 @@
       "crop": "/downloads/fm-s1-crops/01-10-p715-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 715
     },
     {
       "v": "⁦25.5 m/s⁩",
@@ -211,7 +229,10 @@
       "crop": "/downloads/fm-s1-crops/01-10-p715-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 715
     },
     {
       "v": "⁦10⁻³ m³⁩",
@@ -220,7 +241,10 @@
       "crop": "/downloads/fm-s1-crops/01-10-p713-e7-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 713
     }
   ],
   "script": {

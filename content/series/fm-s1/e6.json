@@ -171,7 +171,10 @@
       "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 710
     },
     {
       "v": "⁦97.0%⁩",
@@ -180,7 +183,10 @@
       "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 710
     },
     {
       "v": "⁦10³ kg/m³⁩",
@@ -189,7 +195,10 @@
       "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 710
     },
     {
       "v": "⁦970 kg/m³⁩",
@@ -198,7 +207,10 @@
       "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 710
     },
     {
       "v": "⁦1.000×10³ kg/m³⁩",
@@ -207,7 +219,10 @@
       "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 689
     },
     {
       "v": "⁦9.17×10² kg/m³⁩",
@@ -216,7 +231,10 @@
       "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 689
     },
     {
       "v": "⁦1.36×10⁴ kg/m³⁩",
@@ -225,7 +243,10 @@
       "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 689
     },
     {
       "v": "⁦7.86×10³ kg/m³⁩",
@@ -234,7 +255,10 @@
       "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 689
     },
     {
       "v": "⁦0.970⁩",
@@ -243,7 +267,10 @@
       "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 710
     },
     {
       "v": "⁦4 °C⁩",
@@ -252,7 +279,10 @@
       "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source"
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page": 689
     },
     {
       "v": "⁦7°⁩",
@@ -261,7 +291,10 @@
       "crop": "/downloads/navpers_p38-046-48100e91.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVPERS-10788B",
-      "type": "source"
+      "type": "source",
+      "code": "217",
+      "code_source": "registry",
+      "page": 38
     },
     {
       "v": "⁦37°⁩",
@@ -270,7 +303,10 @@
       "crop": "/downloads/navpers_p45-053-9c4c0b42.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVPERS-10788B",
-      "type": "source"
+      "type": "source",
+      "code": "217",
+      "code_source": "registry",
+      "page": 45
     },
     {
       "v": "⁦53°⁩",
@@ -279,7 +315,10 @@
       "crop": "/downloads/navpers_p45-053-9c4c0b42.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVPERS-10788B",
-      "type": "source"
+      "type": "source",
+      "code": "217",
+      "code_source": "registry",
+      "page": 45
     },
     {
       "v": "⁦30°⁩",
@@ -288,7 +327,10 @@
       "crop": "/downloads/navpers_p45-053-9c4c0b42.png",
       "crop_kind": "page",
       "source_id": "SRC/NAVPERS-10788B",
-      "type": "source"
+      "type": "source",
+      "code": "217",
+      "code_source": "registry",
+      "page": 45
     }
   ],
   "rules": [

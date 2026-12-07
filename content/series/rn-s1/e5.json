@@ -178,7 +178,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦1.0⁩",
@@ -187,7 +190,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.5⁩",
@@ -196,7 +202,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.25⁩",
@@ -205,7 +214,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦1.41 mm⁩",
@@ -214,7 +226,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦354 µm⁩",
@@ -223,7 +238,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦177 µm⁩",
@@ -232,7 +250,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦44.1 µm⁩",
@@ -241,7 +262,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.345 µm⁩",
@@ -250,7 +274,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦45.3 mm⁩",
@@ -259,7 +286,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.3 to 0.9⁩",
@@ -268,7 +298,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     },
     {
       "v": "⁦0.25⁩",
@@ -277,7 +310,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     },
     {
       "v": "⁦0.17⁩",
@@ -286,7 +322,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     },
     {
       "v": "⁦2.65⁩",
@@ -295,7 +334,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     },
     {
       "v": "⁦2.60 to 2.70⁩",
@@ -304,7 +346,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     },
     {
       "v": "⁦2.70 to 2.90⁩",
@@ -313,7 +358,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     },
     {
       "v": "⁦3.20 to 3.50⁩",
@@ -322,7 +370,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     },
     {
       "v": "⁦1.14 to 1.25⁩",
@@ -331,7 +382,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     },
     {
       "v": "⁦24 °C⁩",
@@ -340,7 +394,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p57-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 57
     },
     {
       "v": "⁦2.0⁩",
@@ -349,7 +406,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.125⁩",
@@ -358,7 +418,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.031⁩",
@@ -367,7 +430,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.0005⁩",
@@ -376,7 +442,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦0.00024⁩",
@@ -385,7 +454,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦64⁩",
@@ -394,7 +466,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦32⁩",
@@ -403,7 +478,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 50
     },
     {
       "v": "⁦2.60 to 2.80⁩",
@@ -412,7 +490,10 @@
       "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM1110-2-4000",
-      "type": "source"
+      "type": "source",
+      "code": "107",
+      "code_source": "registry",
+      "page": 56
     }
   ],
   "rules": [
