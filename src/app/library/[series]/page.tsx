@@ -147,7 +147,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                     تنزيل (PDF)
                   </a>
                 ) : (
-                  <span className="chip text-muted">غير متاح للقراءة</span>
+                  <span className="chip text-muted">مش في المكتبة</span>
                 )}
               </div>
 

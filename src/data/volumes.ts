@@ -383,6 +383,6 @@ export const volumes: Volume[] = [
 
 export const VOLUME_STATUS_LABEL: Record<VolumeStatus, string> = {
   received: "مستلم — الملف عندنا ومقيس",
-  offsite: "مستلم عند المستخدم — الملف مش متاح للمنصة دلوقتي",
-  unavailable: "غير متاح",
+  offsite: "مش في المكتبة",
+  unavailable: "مش في المكتبة",
 };
