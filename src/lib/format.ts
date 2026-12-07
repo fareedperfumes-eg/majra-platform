@@ -24,6 +24,7 @@ export function formatPercent(part: number, total: number): string {
    ومفيش صيغة رقمية مختصرة (٧/١٢/٢٦) ولا ISO خام (2026-12-07) في أي شاشة. */
 const AR_D = "٠١٢٣٤٥٦٧٨٩";
 const arDigits = (s: string) => s.replace(/\d/g, (d) => AR_D[Number(d)]);
+export { arDigits };
 const AR_MONTHS = [
   "يناير",
   "فبراير",

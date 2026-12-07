@@ -109,6 +109,8 @@ export interface LessonSection {
   /** Optional display equation rendered with KaTeX. */
   latex?: string;
   srcId?: string;
+  /** Optional table under the body. Every cell must come from the source page. */
+  table?: { caption?: string; head: string[]; rows: string[][] };
 }
 
 export interface LessonStep {

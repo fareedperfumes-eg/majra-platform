@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { publishedLessons } from "@/data/lessons";
+import { arDigits } from "@/lib/format";
+
+const publishedCount = arDigits(String(publishedLessons.length));
 
 export const metadata: Metadata = {
   title: "حالة المنصة: ما هو مبني وما يحتاج سيرفر",
@@ -22,7 +26,9 @@ const tests: { n: number; title: string; verdict: Verdict; evidence: string }[] 
     title: "تسجيل في كورس ومشاهدة الدروس",
     verdict: "نصف ناجح",
     evidence:
-      "التسجيل في الكورس شغال ومحفوظ، وصفحة «مساري» بتعرض الكورس ودروسه بالترتيب ونسبة الإنجاز و«كمّل من هنا». السبب في النصف: المنصة فيها درس منشور واحد على مستوى المنهج كله، وكورس التأسيس دروسه مسودات. مفيش درس منشور يتفرّج عليه جوه الكورس.",
+      "التسجيل في الكورس شغال ومحفوظ، وصفحة «مساري» بتعرض الكورس ودروسه بالترتيب ونسبة الإنجاز و«كمّل من هنا». السبب في النصف: المنصة فيها " +
+      publishedCount +
+      " دروس منشورة على مستوى المنهج كله، ومفيش واحدة منها جوه كورس التأسيس لأن دروسه مسودات. فالمتعلّم بيسجل في كورس ومفيش درس منشور يتفرّج عليه جواه.",
   },
   {
     n: 3,

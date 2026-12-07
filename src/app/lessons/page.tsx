@@ -6,7 +6,7 @@ import { StatusBadge } from "@/components/ui/StatusBadge";
 
 export const metadata: Metadata = {
   title: "المسارات والدروس",
-  description: "ستة مسارات تعليمية، درس نموذجي منشور والباقي قيد التأليف، بلا صفحة فاضية.",
+  description: "ستة مسارات تعليمية، الدروس المنشورة بتفتح والباقي قيد التأليف، بلا صفحة فاضية.",
 };
 
 export default function LessonsPage() {
@@ -17,7 +17,7 @@ export default function LessonsPage() {
         <h1 className="section-title mt-1">ستة مسارات، وكل درس بيتبني بنفس القالب</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           الفهرس هنا حقيقي: اللي منشور بيفتح، واللي قيد التأليف مكتوب عليه كده ومش بيفتح صفحة فاضية.
-          الدرس النموذجي كامل بخمس تبويبات، وهو المرجع اللي باقي الدروس هتتبني عليه.
+          كل درس منشور بيتبني بنفس القالب: خمس تبويبات، وحدود مكتوبة، وسجل ادعاءات كل واحد جنبه رقم صفحته.
         </p>
       </header>
 

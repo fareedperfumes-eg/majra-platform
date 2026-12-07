@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { lessonBySlug, publishedLessons } from "@/data/lessons";
 import { sourceById } from "@/data/sources";
+import { formatDateAr } from "@/lib/format";
 import { trackById } from "@/data/tracks";
 import { Math } from "@/components/ui/Math";
 import { SrcChip, StatusBadge } from "@/components/ui/StatusBadge";
@@ -53,6 +54,47 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
               {paragraph}
             </p>
           ))}
+          {section.table ? (
+            <figure className="mt-3 overflow-x-auto rounded-md border border-line bg-surface">
+              <table className="w-full border-collapse text-[12px]">
+                <thead>
+                  <tr className="bg-surface-2">
+                    {section.table.head.map((cell) => (
+                      <th
+                        key={cell}
+                        className="border-b border-line px-3 py-2 text-start font-bold text-ink"
+                      >
+                        {cell}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {section.table.rows.map((row) => (
+                    <tr key={row.join("|")} className="odd:bg-surface-2/40">
+                      {row.map((cell, i) => (
+                        <td
+                          key={`${row[0]}-${i}`}
+                          className={
+                            i === 0
+                              ? "border-b border-line px-3 py-2 text-start font-semibold text-ink"
+                              : "num border-b border-line px-3 py-2 text-start text-muted"
+                          }
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              {section.table.caption ? (
+                <figcaption className="border-t border-line px-3 py-2 text-[10px] leading-5 text-muted">
+                  {section.table.caption}
+                </figcaption>
+              ) : null}
+            </figure>
+          ) : null}
           {section.latex ? (
             <div className="mt-3 overflow-x-auto rounded-md border border-line bg-surface-2 px-4 py-3">
               <Math latex={section.latex} display />
@@ -186,7 +228,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
     },
     { id: "try", label: "جرّب", hint: "حاسبة ومقطع 3D", content: tryPanel },
     { id: "solve", label: "حل", hint: "مثال بخطوات", content: solvePanel },
-    { id: "test", label: "اختبر", hint: "أربع أسئلة", content: <QuizPanel questions={lesson.quiz} /> },
+    { id: "test", label: "اختبر", hint: `${lesson.quiz.length} أسئلة`, content: <QuizPanel questions={lesson.quiz} /> },
   ];
 
   return (
@@ -212,10 +254,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
             المسار {track?.code} · {track?.nameAr}
           </span>
           <span className="chip">
-            آخر تحديث{" "}
-            <span className="font-mono" dir="ltr">
-              {lesson.updatedAt}
-            </span>
+            آخر تحديث <span className="num font-mono">{formatDateAr(lesson.updatedAt)}</span>
           </span>
         </div>
         <h1 className="mt-3 font-display text-2xl font-extrabold leading-snug text-ink md:text-[32px]">
