@@ -9,6 +9,25 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROOT, readSeasons } from "./lib-series.mjs";
 
+const UNVERIFIED_CODES = (() => {
+  const f = path.join(ROOT, 'docs/page-offsets.csv');
+  const set = new Set();
+  if (fs.existsSync(f)) {
+    const lines = fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').trim().split(/\r?\n/);
+    const head = lines[0].split(',').map((h) => h.trim());
+    const iCode = head.indexOf('code'), iStatus = head.indexOf('status');
+    for (const line of lines.slice(1)) {
+      const cells = line.split(',');
+      if ((cells[iStatus] || '').trim() === 'غير متحقق') {
+        const raw = (cells[iCode] || '').trim();
+        const ascii = raw.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+        if (ascii) set.add(ascii.replace(/^0+/, ''));
+      }
+    }
+  }
+  return set;
+})();
+
 const seasons = readSeasons();
 
 // ── تنظيف الوصلات: أي comes_from/leads_to بيشاور على حلقة مش موجودة في الشجرة يتشال،
@@ -87,7 +106,7 @@ const legacySeason = (s) => ({
     comes_from: asLink(ep.comes_from),
     leads_to: asLink(ep.leads_to),
     transcript: ep.transcript,
-    numbers: (ep.numbers ?? []).map(({ v, what, type, src, printed, external_source, code, code_source, page, page_pdf, page_source, quote, quote_lang, quote_page, quote_hash, verified_at, verified_by }) => ({ v, what, type, src, printed, external_source, code, code_source, page, page_pdf, page_source, quote, quote_lang, quote_page, quote_hash, verified_at, verified_by })),
+    numbers: (ep.numbers ?? []).map(({ v, what, type, src, printed, external_source, code, code_source, page, page_pdf, page_source, quote, quote_lang, quote_page, quote_hash, verified_at, verified_by }) => ({ v, what, type, src, printed, external_source, code, code_source, page, page_pdf, page_source, unverified: !!(code && UNVERIFIED_CODES.has(String(Number(code)))), quote, quote_lang, quote_page, quote_hash, verified_at, verified_by })),
     rules: ep.rules,
     script: ep.script,
     quiz: ep.quiz,
@@ -153,7 +172,7 @@ const tsSeason = (s) => ({
     material: (ep.material ?? []).map((m) => ({ n: m.n, title: m.title, topic: m.topic ?? "" })),
     units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
     transcript: flatBlocks(ep.transcript),
-    numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, type: x.type, src: x.src, printed: x.printed, external_source: x.external_source, code: x.code, code_source: x.code_source, page: x.page, page_pdf: x.page_pdf, page_source: x.page_source, quote: x.quote, quote_lang: x.quote_lang, quote_page: x.quote_page, quote_hash: x.quote_hash, verified_at: x.verified_at, verified_by: x.verified_by })),
+    numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, type: x.type, src: x.src, printed: x.printed, external_source: x.external_source, unverified: !!(x.code && UNVERIFIED_CODES.has(String(Number(x.code)))), code: x.code, code_source: x.code_source, page: x.page, page_pdf: x.page_pdf, page_source: x.page_source, quote: x.quote, quote_lang: x.quote_lang, quote_page: x.quote_page, quote_hash: x.quote_hash, verified_at: x.verified_at, verified_by: x.verified_by })),
     rules: (ep.rules ?? []).map((x) => ({ rule: x.rule, src: x.src })),
     script: { scenes: (ep.script?.scenes ?? []).map((sc) => ({ n: sc.n, dur: sc.dur, vo: sc.vo, screen: sc.screen })) },
     quiz: (ep.quiz ?? []).map((q) => ({ q: q.q, options: q.options ?? [], a: q.a ?? 0, why: q.why ?? "" })),
@@ -177,6 +196,7 @@ export type EpisodeNumber = {
   page?: number | null;
   page_pdf?: number | null;
   page_source?: "prose" | "volume" | "writer" | "verified";
+  unverified?: boolean;
   quote?: string;
   quote_lang?: "ar" | "en";
   quote_page?: number;
