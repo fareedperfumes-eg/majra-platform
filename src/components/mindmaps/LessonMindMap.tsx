@@ -16,10 +16,14 @@ export function LessonMindMap() {
   const [open, setOpen] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    const el = scrollRef.current;
-    if (!open || !el) return;
-    el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
-    el.scrollTop = Math.max(0, (el.scrollHeight - el.clientHeight) / 2);
+    if (!open) return;
+    const id = requestAnimationFrame(() => {
+      const el = scrollRef.current;
+      if (!el) return;
+      el.scrollLeft = Math.max(0, (el.scrollWidth - el.clientWidth) / 2);
+      el.scrollTop = Math.max(0, (el.scrollHeight - el.clientHeight) / 2);
+    });
+    return () => cancelAnimationFrame(id);
   }, [open]);
   const { center, branches } = lessonMindMap;
   const cx = 460;
