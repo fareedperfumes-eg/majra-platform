@@ -3802,5 +3802,56 @@
    "crop_kind": "page",
    "source_id": "SRC/OPENSTAX-UP1"
   }
+ ],
+ "fm-s1-e8": [
+  {
+   "page": "716",
+   "v": "⁦5⁩",
+   "crop": "/downloads/fm-s1-crops/01-11-p716-e8-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "716",
+   "v": "⁦1738⁩",
+   "crop": "/downloads/fm-s1-crops/01-11-p716-e8-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "716",
+   "v": "⁦14.27⁩",
+   "crop": "/downloads/fm-s1-crops/01-11-p716-e8-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "716",
+   "v": "⁦14.29⁩",
+   "crop": "/downloads/fm-s1-crops/01-11-p716-e8-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "722",
+   "v": "⁦6⁩",
+   "crop": "/downloads/fm-s1-crops/01-11-p722-e8-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "722",
+   "v": "⁦2⁩",
+   "crop": "/downloads/fm-s1-crops/01-11-p722-e8-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "722",
+   "v": "⁦14.34⁩",
+   "crop": "/downloads/fm-s1-crops/01-11-p722-e8-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  }
  ]
 }
