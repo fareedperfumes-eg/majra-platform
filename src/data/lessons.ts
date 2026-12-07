@@ -1,4 +1,8 @@
 import type { Lesson } from "@/lib/types";
+import { septicTanksLesson } from "@/data/lesson-septic-tanks";
+import { moundSystemsLesson } from "@/data/lesson-mound-systems";
+import { waterlessFiltrationLesson } from "@/data/lesson-waterless-filtration";
+import { percolationTestsLesson } from "@/data/lesson-percolation-tests";
 import { wasteManagementLesson } from "@/data/lesson-waste-management";
 import { filterWashBrinesLesson } from "@/data/lesson-filter-wash-brines";
 import { treatmentChemicalsLesson } from "@/data/lesson-treatment-chemicals";
@@ -38,6 +42,10 @@ import { tasteOdorLesson } from "@/data/lesson-taste-odor";
  * empty page.
  */
 export const lessons: Lesson[] = [
+  septicTanksLesson,
+  moundSystemsLesson,
+  waterlessFiltrationLesson,
+  percolationTestsLesson,
   treatmentChemicalsLesson,
   filterWashBrinesLesson,
   wasteManagementLesson,
