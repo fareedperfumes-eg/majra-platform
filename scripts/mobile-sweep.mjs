@@ -116,11 +116,14 @@ async function worker() {
       rec.error = String(e).slice(0, 160);
     }
     results.push(rec);
+    if (results.length % 25 === 0) {
+      try { fs.writeFileSync(OUTJSON + ".partial", JSON.stringify({ done: results.length, results })); } catch {}
+    }
   }
-  await page.close();
+  try { await page.close(); } catch {}
 }
 
-await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
+await Promise.all(Array.from({ length: CONCURRENCY }, () => worker().catch((e) => { console.error("worker died:", String(e).slice(0, 120)); })));
 await browser.close();
 server.close();
 
