@@ -225,14 +225,23 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
               </thead>
               <tbody className="divide-y divide-line/70">
                 {ep.rules.map((r, i) => {
-                  const m = r.src.match(/ص\s*([\u0660-\u0669\d]+)/);
+                  // رقم الصفحة = آخر رقم في النمط، مش أوله:
+                  // «ص7.1-260» ← 260 · «ص7.1-259…288» ← 259 (بداية المدى) · «ص24» ← 24
+                  const pageNo = (() => {
+                    const m = r.src.match(/ص\s*([\u0660-\u0669\d][\u0660-\u0669\d.\-…]*)/);
+                    if (!m) return null;
+                    const raw = m[1].split("…")[0].replace(/[.\-]+$/, "");
+                    if (!raw.includes("-")) return raw;
+                    const parts = raw.split("-").filter(Boolean);
+                    return parts.length ? parts[parts.length - 1] : raw;
+                  })();
                   return (
                     <tr key={i}>
                       <td className="px-3 py-2 leading-7 text-ink">
                         {r.rule}
                         <span className="mt-1 block text-[10.5px] leading-5 text-muted">{r.src}</span>
                       </td>
-                      <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink">{m ? `ص ${m[1]}` : "—"}</td>
+                      <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink">{pageNo ? `ص ${pageNo}` : "—"}</td>
                     </tr>
                   );
                 })}
