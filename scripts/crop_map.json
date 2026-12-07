@@ -3519,5 +3519,14 @@
       "crop_kind": "page",
       "source_id": "SRC/DSD"
     }
+  ],
+  "gt-s1-e7": [
+    {
+      "page": 146,
+      "v": "⁦1⁩",
+      "crop": "/downloads/gt-s1-crops/19-07-p146-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1905"
+    }
   ]
 }
