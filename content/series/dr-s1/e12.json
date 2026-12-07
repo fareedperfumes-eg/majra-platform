@@ -320,7 +320,7 @@
     },
     {
       "v": "⁦10000⁩",
-      "what": "١٠٬٠٠٠ م² في الهكتار: طول المجاري للهكتار = 10000 ÷ تباعد المجاري — الرقم مش مطبوع في الصفحة، ده تحويل وحدة على معادلة الصفحة (C وCu وL)",
+      "what": "١ هكتار = ١٠٬٠٠٠ م² — والوحدة في معادلة الصفحة بالمتر المربع، فالناتج ١٠٬٠٠٠ لكل هكتار (تحويل وحدة، مش معامل من الصفحة)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — المعادلة 10 — ص 96",
       "crop": "/downloads/dr-s1-crops/IDP62-p96-full.png",
       "crop_kind": "page",
