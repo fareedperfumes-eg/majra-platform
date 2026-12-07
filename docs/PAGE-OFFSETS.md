@@ -291,5 +291,8 @@
 | 235 EPA Sequencing Batch Reactors fact sheet (932-F-99-073، سبتمبر 1999) | **مفيش ترقيم مطبوع** | 9 صفحات بدون أي رقم في الفوتر؛ الإحالة بترتيب الورقة في الملف | `235-EPA-Sequencing-Batch-Reactors-Fact-Sheet.pdf` | 236,614 | 9 | `/downloads/wt-s1-crops/235-sbr-p3.png` · `235-sbr-p6.png` |
 | 236 EPA Membrane Bioreactors fact sheet (832-F-00-038، يناير 2008) | PDF = المطبوع (ترقيم متصل) | PDF 2 = ص2 · PDF 5 = ص5 · PDF 7 = ص7 | `236-EPA-Membrane-Bioreactors-Fact-Sheet.pdf` | 300,026 | 9 | `/downloads/wt-s1-crops/236-mbr-p3.png` · `236-mbr-p5.png` · `236-mbr-p7.png` |
 | 238 EPA Municipal Nutrient Removal Technologies Reference Document (2008) | ترقيم بالفصل | PDF 69 = ص2-15 · PDF 71 = ص2-17 · PDF 68 = ص2-14 | `238-EPA-Municipal-Nutrient-Removal-Technologies-2008.pdf` | 14,530,524 | 449 | `/downloads/wt-s1-crops/238-nr-p2-15.png` · `238-nr-p2-17.png` |
+| 230 EPA 2012 Guidelines for Water Reuse (EPA/600/R-12/618، سبتمبر 2012) | ترقيم بالفصل: PDF = المطبوع + 122 (الفصل 4) | PDF 131 = ص4-9 · PDF 132 = ص4-10 · PDF 133 = ص4-11 | `230-EPA-2012-Guidelines-for-Water-Reuse-EPA600-R-12-618.pdf` | 18,480,431 | 643 | `/downloads/wt-s1-crops/230-reuse-p4-9.png` · `230-reuse-p4-10.png` · `230-reuse-p4-11.png` |
+**ملاحظة على 230:** الفوتر بيقول «2012 Guidelines for Water Reuse» وجنبه رقم الفصل-الصفحة، وبيتبدّل يمين وشمال بين الصفحات الزوجية والفردية؛ الأرقام في الحلقة كلها من جدول المعايير المقترحة في الفصل الرابع، وهي إرشادية مش لوائح ملزمة.
+
 
 **ملاحظة:** كل ورقة من أوراق EPA التقنية (232 · 235) ليها ترتيب صفحات خاص بها ومفيش ترقيم مطبوع عليها؛ الإحالة ليها بترتيب الورقة مع تصريح صريح في الحلقة، والكروب على القرص هو الشاهد.

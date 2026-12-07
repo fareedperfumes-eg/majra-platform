@@ -1,0 +1,570 @@
+{
+ "id": "wt-s1-e20",
+ "n": 20,
+ "title": {
+  "ar": "إعادة الاستخدام: الجودة بتتحدد بالاستخدام مش بالتقنية",
+  "en": "Water reuse: the required quality follows the use, not the technology"
+ },
+ "idea": {
+  "ar": "الفئات الأربعة لإعادة الاستخدام، والفرق بين مقيّد وغير مقيّد، وأرقام الجودة والمسافات اللي بتحمي الآبار، وليه المراقبة جزء من التصميم.",
+  "en": ""
+ },
+ "minutes": 14,
+ "note": "المصدر: EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618)، 643 صفحة، 18,480,431 بايت، ترقيم بالفصل (PDF 131 = 4-9 · PDF 132 = 4-10 · PDF 133 = 4-11، أي الإزاحة: رقم الصفحة المطبوعة + 122). الأرقام دي إرشادية مقترحة مش لوائح ملزمة، والدولة اللي عندها لائحة بتمشي على لوائحها.",
+ "symbols": [
+  "BOD",
+  "TSS",
+  "NTU",
+  "pH",
+  "mg/L",
+  "Cl2",
+  "TOC"
+ ],
+ "units": [
+  {
+   "code": "08-23",
+   "title": "إعادة الاستخدام"
+  }
+ ],
+ "material": [
+  {
+   "n": 230,
+   "title": "EPA 2012 Guidelines for Water Reuse — Chapter 4, Table 4-4 (ص4-9 إلى ص4-11)",
+   "topic": ""
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "إعادة الاستخدام (water reuse): استخدام مياه الصرف المعالجة في غرض مفيد بدل رميها.",
+     "en": ""
+    },
+    {
+     "ar": "المعالجة الثانوية (secondary treatment): معالجة بيولوجية تخلّي العوالق الحيوية والمواد الصلبة المعلقة في حدود محددة.",
+     "en": ""
+    },
+    {
+     "ar": "الترشيح (filtration): تمرير المياه على وسط حبيبي أو غشاء لخفض العوالق.",
+     "en": ""
+    },
+    {
+     "ar": "العكارة (turbidity): مقياس لوضوح المياه، وبتتقاس بوحدة NTU.",
+     "en": ""
+    },
+    {
+     "ar": "مسافة الأمان (setback distance): أقل مسافة بين نقطة الاستخدام وبين بئر مياه شرب.",
+     "en": ""
+    },
+    {
+     "ar": "الاستخدام غير المباشر لمياه الشرب (indirect potable reuse): تغذية مياه جوفية أو سطحية بمياه معالجة، والسحب بعد فترة احتجاز.",
+     "en": ""
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "ar": "الفكرة: الجودة بتتحدد بالاستخدام مش بالتقنية",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "إعادة الاستخدام مش تقنية واحدة. نفس المياه المعالجة ممكن تكون كافية لري محصول غير غذائي، ومش كافية لري محصول بيتاكل ني، ومرفوضة تمامًا لتغذية بئر شرب. اللي بيتغير هو مستوى المعالجة والجودة المطلوبة والمسافة من الناس.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المستند بيبني الجدول على ثلاث خانات لكل فئة: المعالجة المطلوبة، وجودة المياه المنتجة، والمراقبة. الخانة التالتة هي اللي بتخلي الجودة حقيقية، لأن رقم من غير مراقبة هو وعد مش ضمان.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الفئات الأربعة الكبيرة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الفئة الأولى استخدام حضري في أماكن مفتوحة للناس، زي ري المسطحات الخضراء. الفئة الثانية استخدام زراعي لمحاصيل بتتاكل. الفئة الثالثة خزانات ومجاري مائية. الفئة الرابعة استخدام صناعي وتبريد. وفيه فوقهم الاستخدام غير المباشر لمياه الشرب.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والفرق بين «مقيّد» و«غير مقيّد» هو الفرق بين مكان فيه ناس بتلمس المياه وأماكن مغلقة بسور ولوحات إرشاد. نفس الفئة بتتقسم على حسب مين بيوصل للمياه.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الأرقام: الاستخدام الحضري غير المقيّد",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الاستخدام الحضري غير المقيّد بيطلب معالجة ثانوية وترشيح وتطهير. جودة المياه: BOD لحد 10 ملجم/لتر، وعكارة لحد 2 NTU، ومفيش كوليفورم برازي في عينة 100 ملليمتر، وكلور متبقي 1 ملجم/لتر على الأقل. والأس الهيدروجيني من 6.0 إلى 9.0.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ومسافة الأمان للآبار 50 قدم، يعني 15 متر. ولو البئر في وسط مسامي، المسافة بتزيد لـ100 قدم، يعني 30 متر. المسافة مش شكلية: المسامي بيعدّي الملوث أسرع.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الاستخدام المقيّد والزراعي",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الاستخدام المقيّد أرقامه أوسع: معالجة ثانوية وتطهير من غير ترشيح إلزامي، وBOD لحد 30 ملجم/لتر، وعوالق معلقة لحد 30، وكوليفورم برازي لحد 200 في 100 ملليمتر. ومسافة الأمان للآبار 300 قدم، يعني 90 متر.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي الزراعي، المحاصيل اللي بتتاكل ني بتاخد نفس أرقام الاستخدام غير المقيّد: BOD لحد 10، وعكارة لحد 2 NTU، ومفيش كوليفورم برازي، وكلور متبقي 1. المحاصيل اللي بتتصنّع قبل الأكل أرقامها أوسع.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفيه شرط مش رقم على الحنفية: الحيوانات الحلّابة تمنع من الرعي 15 يوم بعد وقف الري. لو المدة دي مش متحترمة، لازم تطهير أعلى.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الخزانات والاستخدام غير المباشر للشرب",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الخزان المفتوح للسباحة واللمس بيطلب ترشيح وتطهير، ومسافة أمان للآبار 500 قدم، يعني 150 متر، لو قاع الخزان مش مبطن. الخزان المقيّد أخف في المعالجة، لكن مسافة الأمان هي هي.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي التغذية بالرشح على أحواض، الشرط الأهم مش في المعالجة: عمق المياه الجوفية لازم يكون 6 قدم على الأقل، يعني 2 متر، عند أعلى نقطة تراكم، والمياه تفضل تحت الأرض 2 شهر قبل السحب. والكربون العضوي الكلي لحد 2 ملجم/لتر، والأس الهيدروجيني من 6.5 إلى 8.5.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الاحتجاز تحت الأرض هنا هو جزء من المعالجة. لو الفترة قصيرة أو العمق قليل، المعالجة اللي في المحطة مش هتعوّض اللي الأرض كانت بتعمله.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "لوائح الدول: المستند بيقول صريح إن الأرقام دي إرشادية للدول اللي ماعندهاش لوائح، والدولة اللي عندها لائحة بتمشي على لوائحها.",
+     "en": ""
+    },
+    {
+     "ar": "حساب أحمال الملوثات في التربة والمحاصيل: في جداول تانية في نفس المستند، والحلقة بتوقف عند حدود الجودة.",
+     "en": ""
+    },
+    {
+     "ar": "تكلفة وطاقة إعادة الاستخدام: مش موضوع الجدول، والحلقة مش بتدخل فيه.",
+     "en": ""
+    },
+    {
+     "ar": "الأرقام دي مقترحة مش ملزمة قانونًا، والقارئ اللي بيصمّم منشأة دلوقتي لازم يرجع للائحة السارية في مكانه. الدرس بيوريه منطق التصميم مش بياخدله قرار.",
+     "en": ""
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: حدد الاستخدام الأول، وبعده اقرا الجودة والمسافة. الفئة هي اللي بتحدد الأرقام، والمراقبة هي اللي بتخلي الأرقام حقيقية.",
+   "en": ""
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦10⁩",
+   "what": "أقصى BOD في مياه الاستخدام الحضري غير المقيّد والمحاصيل الغذائية (ملجم/لتر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted / Food Crops — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦10⁩",
+   "what": "أقصى BOD في مياه الاستخدام الحضري غير المقيّد والمحاصيل الغذائية (ملجم/لتر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقصى عكارة قبل التطهير (NTU)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقصى عكارة في الزراعي للمحاصيل الغذائية (NTU)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦100⁩",
+   "what": "حجم العينة المرجعي لعدّ الكوليفورم البرازي (ملليمتر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦1⁩",
+   "what": "أقل كلور متبقي (ملجم/لتر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦6.0⁩",
+   "what": "الحد الأدنى للأس الهيدروجيني",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦9.0⁩",
+   "what": "الحد الأقصى للأس الهيدروجيني",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦50⁩",
+   "what": "مسافة الأمان لآبار مياه الشرب في الاستخدام غير المقيّد (قدم)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦15⁩",
+   "what": "مسافة الأمان نفسها بالمتر",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦100⁩",
+   "what": "مسافة الأمان لآبار مياه الشرب في وسط مسامي (قدم)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦30⁩",
+   "what": "مسافة الأمان في الوسط المسامي بالمتر",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦30⁩",
+   "what": "أقصى BOD في الاستخدام المقيّد والمحاصيل غير الغذائية (ملجم/لتر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted / Non-Food Crops — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦30⁩",
+   "what": "أقصى مواد صلبة معلقة في الاستخدام المقيّد (ملجم/لتر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦200⁩",
+   "what": "أقصى كوليفورم برازي في الاستخدام المقيّد (في 100 ملليمتر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦300⁩",
+   "what": "مسافة الأمان لآبار مياه الشرب في الاستخدام المقيّد (قدم)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦90⁩",
+   "what": "مسافة الأمان في الاستخدام المقيّد بالمتر",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦15⁩",
+   "what": "مدة منع رعي الحيوانات الحلّابة بعد وقف الري (يوم)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Non-Food Crops — ص4-9",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦500⁩",
+   "what": "مسافة الأمان لآبار الشرب من خزان مفتوح غير مبطن (قدم)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-10.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦150⁩",
+   "what": "مسافة الأمان نفسها بالمتر",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-10.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦6⁩",
+   "what": "أقل عمق للمياه الجوفية عند أعلى نقطة تراكم في التغذية بالرشح (قدم)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقل عمق للمياه الجوفية بالمتر",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقل مدة احتجاز تحت الأرض قبل السحب (شهر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقصى كربون عضوي كلي من أصل مياه صرف (ملجم/لتر)",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦6.5⁩",
+   "what": "الحد الأدنى للأس الهيدروجيني في تغذية المياه الجوفية",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  },
+  {
+   "v": "⁦8.5⁩",
+   "what": "الحد الأقصى للأس الهيدروجيني في تغذية المياه الجوفية",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
+   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EPA-600-R-12-618"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "مستوى المعالجة والجودة بيتحدد بالاستخدام النهائي، ومكان الاستخدام (مقيّد ولا مفتوح للناس) هو اللي بيفصل الفئتين.",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — ص4-9"
+  },
+  {
+   "rule": "الاستخدام غير المقيّد بيطلب ترشيح زيادة على الثانوية والتطهير، والاستخدام المقيّد بيكفيه ثانوية وتطهير بأرقام أوسع.",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — ص4-9"
+  },
+  {
+   "rule": "مسافة الأمان لآبار الشرب بتزيد في الوسط المسامي عن الأرض العادية، وبتزيد تاني في الاستخدام المقيّد.",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Setback Distances — ص4-9"
+  },
+  {
+   "rule": "كل حد جودة لازمه مراقبة بتكرار محدد، ولو المراقبة مش موجودة الحد يبقى وعد مش ضمان.",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Reclaimed Water Monitoring — ص4-9"
+  },
+  {
+   "rule": "في التغذية بالرشح، العمق والمدة تحت الأرض جزء من المعالجة نفسها مش شرط شكلي.",
+   "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 60,
+    "vo": "إعادة الاستخدام مش تقنية واحدة. نفس المياه المعالجة ممكن تكون كافية لري محصول غير غذائي، ومش كافية لري محصول بيتاكل ني، ومرفوضة لتغذية بئر شرب.",
+    "screen": "ثلاث حالات استخدام جنب بعض، وكل واحدة بلون تحذير مختلف"
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "المستند بيبني جدول لكل فئة بثلاث خانات: المعالجة المطلوبة، وجودة المياه المنتجة، والمراقبة. الخانة التالتة هي اللي بتخلي الجودة حقيقية.",
+    "screen": "جدول بثلاث خانات بيتكشف خانة خانة"
+   },
+   {
+    "n": 3,
+    "dur": 60,
+    "vo": "الفئات أربعة في الجدول: استخدام حضري، وزراعي، وخزانات ومجاري مائية، وصناعي وتبريد. وفوقهم فئة خامسة للاستخدام غير المباشر لمياه الشرب، وهي اللي بتمشي بمنطق مختلف خالص عن الأربعة.",
+    "screen": "خريطة بأربع فئات للاستخدام: حضري وزراعي وخزانات وصناعي، وسهم خامس منفصل للاستخدام غير المباشر لمياه الشرب"
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "والفرق بين مقيّد وغير مقيّد هو الفرق بين مكان فيه ناس بتلمس المياه، وأماكن مغلقة بسور ولوحات إرشاد. نفس الفئة بتتقسم على حسب مين بيوصل للمياه.",
+    "screen": "حديقة مفتوحة مقابل موقع مسوّر بلوحة إرشاد"
+   },
+   {
+    "n": 5,
+    "dur": 60,
+    "vo": "الاستخدام الحضري غير المقيّد بيطلب معالجة ثانوية وترشيح وتطهير. وBOD لحد 10 ملجم/لتر، وعكارة لحد 2 NTU، وكلور متبقي 1 ملجم/لتر على الأقل.",
+    "screen": "سلسلة معالجة بثلاث خطوات، والأرقام جنب كل خطوة"
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "والأس الهيدروجيني من 6.0 إلى 9.0، ومفيش كوليفورم برازي في العينة. الحد الأدنى للكلور مش رفاهية: هو اللي بيحمي الشبكة من النمو البكتيري.",
+    "screen": "مقياس أس هيدروجيني بعلامتين، وعداد كلور"
+   },
+   {
+    "n": 7,
+    "dur": 60,
+    "vo": "ومسافة الأمان للآبار 50 قدم، يعني 15 متر. ولو البئر في وسط مسامي، المسافة بتزيد لـ100 قدم، يعني 30 متر. المسامي بيعدّي الملوث أسرع.",
+    "screen": "بئر وحديقة، والمسافة بتتوسع لما التربة تتغير لرمل"
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "الاستخدام المقيّد أرقامه أوسع: BOD لحد 30 ملجم/لتر، وعوالق معلقة لحد 30، وكوليفورم برازي لحد 200 في العينة. لكن مسافة الأمان بتكبر لـ300 قدم، يعني 90 متر.",
+    "screen": "نفس الحديقة لكن مقفولة، والأرقام أوسع والمسافة أطول"
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "وفي الزراعي، المحاصيل اللي بتتاكل ني بتاخد أرقام الاستخدام غير المقيّد بالظبط: BOD لحد 10، وعكارة لحد 2 NTU، وكلور متبقي 1. المحاصيل اللي بتتصنّع قبل الأكل أرقامها أوسع.",
+    "screen": "حقل خضار بيتاكل ني مقابل حقل قمح"
+   },
+   {
+    "n": 10,
+    "dur": 60,
+    "vo": "وفيه شرط مش رقم على الحنفية: الحيوانات الحلّابة تمنع من الرعي 15 يوم بعد وقف الري. لو المدة دي مش متحترمة، لازم تطهير أعلى.",
+    "screen": "قطيع بعيد عن الحقل، وتقويم بيعد خمسة عشر يوم"
+   },
+   {
+    "n": 11,
+    "dur": 60,
+    "vo": "الخزان المفتوح للسباحة واللمس بيطلب ترشيح وتطهير، ومسافة أمان للآبار 500 قدم، يعني 150 متر، لو قاع الخزان مش مبطن.",
+    "screen": "خزان مفتوح وقاعه غير مبطن، والمسافة للبئر"
+   },
+   {
+    "n": 12,
+    "dur": 60,
+    "vo": "وفي التغذية بالرشح على أحواض، الشرط الأهم مش في المعالجة: عمق المياه الجوفية 6 قدم على الأقل، يعني 2 متر، والمياه تفضل تحت الأرض 2 شهر قبل السحب.",
+    "screen": "مقطع أرضي بالعمق والزمن، وسهم سحب بعد شهرين"
+   },
+   {
+    "n": 13,
+    "dur": 60,
+    "vo": "والكربون العضوي الكلي لحد 2 ملجم/لتر، والأس الهيدروجيني من 6.5 إلى 8.5. الاحتجاز تحت الأرض هنا جزء من المعالجة، مش شرط شكلي.",
+    "screen": "طبقات الأرض بتشتغل كفلتر، والأرقام على الجانب"
+   },
+   {
+    "n": 14,
+    "dur": 60,
+    "vo": "اللي تاخده معاك: حدد الاستخدام الأول، وبعده اقرا الجودة والمسافة. الفئة هي اللي بتحدد الأرقام، والمراقبة هي اللي بتخلي الأرقام حقيقية.",
+    "screen": "ثلاث خطوات مرتبة: الاستخدام ثم الجودة ثم المراقبة"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "إيه اللي بيفصل بين الفئة المقيّدة وغير المقيّدة؟",
+   "options": [
+    "نوع المطهر المستخدم",
+    "هل في ناس بتوصل للمياه وتلمسها",
+    "حجم المحطة",
+    "سعر المياه"
+   ],
+   "a": 1,
+   "why": "المكان ومين بيوصل للمياه هو اللي بيحدد الفئة، وبعدها الأرقام."
+  },
+  {
+   "q": "ليه مسافة الأمان بتزيد في الوسط المسامي؟",
+   "options": [
+    "لأن التربة المسامية بتعدّي الملوث أسرع",
+    "لأن المياه بتتحرك أبطأ",
+    "لأن البئر بيبقى أعمق",
+    "لأن الكلور بيزيد"
+   ],
+   "a": 0,
+   "why": "المسامي أقل مقاومة لحركة الملوث، فالمسافة بتتعوّض."
+  },
+  {
+   "q": "في التغذية بالرشح، إيه اللي بيعتبر جزء من المعالجة؟",
+   "options": [
+    "لون الخزان",
+    "الاحتجاز تحت الأرض والعمق",
+    "عدد العمال",
+    "نوع الطلمبات"
+   ],
+   "a": 1,
+   "why": "العمق ومدة الاحتجاز تحت الأرض بيشتغلوا كمعالجة إضافية."
+  },
+  {
+   "q": "إيه قيمة خانة المراقبة في الجدول؟",
+   "options": [
+    "إنها بتخلي حد الجودة متابَع مش وعد",
+    "إنها بتغني عن الترشيح",
+    "إنها بتحدد سعر المياه",
+    "إنها بتقلل عدد المشغلين"
+   ],
+   "a": 0,
+   "why": "حد من غير مراقبة مش مضمون."
+  },
+  {
+   "q": "الأرقام في الجدول إيه وضعها القانوني؟",
+   "options": [
+    "ملزمة لكل الدول",
+    "إرشادية للدول اللي ماعندهاش لوائح",
+    "بتاعة الصناعة بس",
+    "قديمة ومش مستخدمة"
+   ],
+   "a": 1,
+   "why": "المستند بيقول صريح إنها إرشادية، والدولة اللي عندها لائحة بتمشي على لوائحها."
+  }
+ ]
+}
