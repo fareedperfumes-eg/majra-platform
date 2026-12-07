@@ -169,6 +169,25 @@ export const sources: SourceRecord[] = [
     status: "VERIFIED",
     note:
       "210-634-H، الطبعة الأولى فبراير 2022. الدرس اتقرأ من صورة الصفحات 634-4.6 و634-4.7 و634-4.8 (PDF 11–13) مش من OCR، لأن المعادلات صور. ملاحظة داخلية: الوثيقة بتطبع V = 3.7 ft/s (مقرّبة من 3.65) وبتحسب عليها Re = 58,347؛ بالسرعة غير المقرّبة الرقم 57,600 والتصنيف واحد.",
+  },  {
+    srcId: "SRC-0010",
+    type: "standard",
+    typeLabel: "دليل حكومي رسمي",
+    title: "Handbook for Sampling and Sample Preservation of Water and Wastewater (EPA-600/4-82-029)",
+    author: "U.S. Environmental Protection Agency · Environmental Monitoring and Support Laboratory, Cincinnati",
+    authors: "U.S. EPA",
+    publisher: "U.S. Environmental Protection Agency",
+    year: "1982",
+    pages: "368–397",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "مكتبة المنصة · مادة 183 · SRC-L201 (ملف محلي: 183-EPA-600-4-82-029-Handbook-Sampling-Sample-Preservation-1982.pdf)",
+    access: "PARTIAL",
+    rights: "مصدر مفتوح · ملكية عامة (وثيقة حكومية أمريكية، بلا إشعار حقوق) · يجوز الاقتباس بإسناد",
+    tier: "A",
+    status: "VERIFIED",
+    note:
+      "سبتمبر ١٩٨٢. الترخيص اتأكد من الوثيقة نفسها: صفحة العنوان وصفحة DISCLAIMER فيها اعتماد للنشر ومفيش إشعار حقوق. الدرس مبني على الفصل 17 (ص 368–397) اللي اتقرأ من صورة صفحاته المطبوعة 368–373 (PDF 382–387) مش من طبقة النص، لأن الطبقة فيها أخطاء (4°C بتتقرا «40 C» وNa2S2O3 بتتقرا «Na 2s 2o36»).",
   },
 ];
 
