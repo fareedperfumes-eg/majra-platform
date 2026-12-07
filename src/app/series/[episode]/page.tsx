@@ -34,6 +34,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const fromId = ep.comes_from ? `${ep.comes_from.series}-e${ep.comes_from.ep}` : (prevEp ? prevEp.id : null);
   const toId = ep.leads_to ? `${ep.leads_to.series}-e${ep.leads_to.ep}` : (nextEp ? nextEp.id : null);
   const videoSrc = ep.video ? `${BASE}/legacy/${ep.video}` : "";
+  const hasVideo = Boolean(videoSrc || ep.videos.length);
   const posterSrc = ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
   const scenes = ep.script?.scenes ?? [];
   const scriptSeconds = scenes.reduce((a, s) => a + s.dur, 0);
@@ -94,14 +95,14 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           اقرأها بطاقات
         </Link>
       </div>
-      <div className="grid gap-4 md:grid-cols-[1fr_240px] md:items-start">
+      <div className={`grid gap-4 ${hasVideo ? "md:grid-cols-[1fr_240px] md:items-start" : ""}`}>
         {ep.idea ? (
           <section className="card border-s-2 border-s-accent/50 p-4">
             <p className="eyebrow">فكرة الحلقة</p>
             <p className="mt-1 text-[13px] leading-8 text-ink">{ep.idea}</p>
           </section>
         ) : null}
-        {videoSrc || !ep.videos.length ? (
+        {videoSrc ? (
         <VideoFrame
           className="mx-auto w-full max-w-[280px] md:mx-0 md:max-w-none"
           src={videoSrc || undefined}
