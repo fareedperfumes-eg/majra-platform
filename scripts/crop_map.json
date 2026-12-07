@@ -3454,43 +3454,8 @@
       "source_id": "SRC/USBR-SMALL-DAMS"
     },
     {
-      "page": "344",
-      "v": "⁦3.2⁩",
-      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "344",
-      "v": "⁦3.8⁩",
-      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "344",
-      "v": "⁦3/2⁩",
-      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "344",
-      "v": "⁦1,000 إلى 2,200⁩",
-      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
       "page": "346",
       "v": "⁦60 قدم⁩",
-      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-390.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "346",
-      "v": "⁦4,000 قدم مكعب في الثانية⁩",
       "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-390.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -3500,76 +3465,6 @@
     {
       "page": "203",
       "v": "⁦25,000 قدم في السنة⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦0.00079 قدم في الثانية⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦35 قدم⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦165 قدم⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦0.212⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦70 قدم⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦0.012 قدم مكعب في الثانية⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦1.2 قدم مكعب في الثانية⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦12 قدم مكعب في الثانية⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦100 قدم⁩",
-      "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
-    },
-    {
-      "page": "203",
-      "v": "⁦1,000 قدم⁩",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -3584,95 +3479,20 @@
       "source_id": "SRC/USACE-EM-2200"
     },
     {
-      "page": "4-4",
-      "v": "⁦1.7⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦1.3⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦1/3⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦1/2⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦1.33⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦0.3⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦0.5⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦0.9⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦0.6⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦1.5⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
-      "page": "4-4",
-      "v": "⁦2/3⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
-    },
-    {
       "page": "4-3",
       "v": "⁦0.7⁩",
       "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-24.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-2200"
-    },
+    }
+  ],
+  "gt-s1-e19": [
     {
-      "page": "4-3",
-      "v": "⁦0.8⁩",
-      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-24.png",
+      "page": "4-4",
+      "v": "⁦2.0⁩",
+      "crop": "/downloads/gt-s1-crops/19-19-p4-4-e19-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-2200"
+      "source_id": "SRC/EM-2200"
     }
   ]
 }
