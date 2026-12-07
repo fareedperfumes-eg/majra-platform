@@ -25,6 +25,15 @@ export default function LecturesPage() {
     }))
     .sort((a, b) => a.trackAr.localeCompare(b.trackAr, "ar") || a.ar.localeCompare(b.ar, "ar"));
 
+  // العدّاد من نفس المصفوفة: مفيش رقم مكتوب بإيد في القالب.
+  const byTrack = new Map<string, number>();
+  for (const i of items) byTrack.set(i.track, (byTrack.get(i.track) ?? 0) + 1);
+  const tracks = [...byTrack.entries()]
+    .map(([id, n]) => ({ id, ar: names.get(id) ?? id, n }))
+    .sort((a, b) => b.n - a.n);
+  const total = tracks.reduce((a, t) => a + t.n, 0);
+  if (total !== items.length) throw new Error(`عدد المحاضرات ${items.length} لا يساوي مجموع الفلاتر ${total}`);
+
   return (
     <div className="space-y-6">
       <header>
@@ -35,7 +44,7 @@ export default function LecturesPage() {
           يحتاج استضافة، والمكان محفوظ له.
         </p>
       </header>
-      <LecturesClient items={items} />
+      <LecturesClient items={items} tracks={tracks} />
     </div>
   );
 }

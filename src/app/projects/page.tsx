@@ -30,11 +30,9 @@ export default function ProjectsPage() {
   const freq = new Map<string, number>();
   for (const r of rows) freq.set(r.caseText, (freq.get(r.caseText) ?? 0) + 1);
   for (const r of rows) {
-    if ((freq.get(r.caseText) ?? 0) > 3) {
-      const sum = (topics as Topic[]).find((t) => t.id === r.id);
-      const full = readTopic(r.id);
-      r.caseText = stripTags((full?.summary?.ar ?? "") || sum?.en || "").slice(0, 260);
-    }
+    // نص المستوى الثالث متكرر حرفيًا في كتير من الموضوعات (زي المصدر). بدل ما نطبع
+    // نفس الجملة عشرات المرات، السطر بيسمّي الموضوع — ومفيش نص مخترع في الحالتين.
+    if ((freq.get(r.caseText) ?? 0) > 1) r.caseText = `المستوى الثالث في هذا الموضوع: ${r.ar}`;
   }
 
   return (

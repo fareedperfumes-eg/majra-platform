@@ -26,6 +26,8 @@ export const sections: NavItem[] = [
   { id: "tools", label: "الأدوات", href: "/tools/", phase: 1 },
   { primary: true, id: "glossary", label: "المسرد", href: "/glossary/", phase: 1 },
   { primary: true, id: "library", label: "المكتبة الهندسية", href: "/library/", phase: 1 },
+  { id: "shelf", label: "الرف", href: "/shelf/", phase: 1 },
+  { id: "cards", label: "الكروت", href: "/cards/", phase: 1 },
   { id: "search", label: "البحث", href: "/search/", phase: 1 },
   { id: "references", label: "المراجع", href: "/references/", phase: 1 },
   { id: "projects", label: "المشروعات", href: "/projects/", phase: 1 },

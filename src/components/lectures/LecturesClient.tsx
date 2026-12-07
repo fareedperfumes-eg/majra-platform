@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { ar } from "@/lib/ar";
 import { useLastTopic } from "@/components/topics/TopicVisit";
 
@@ -15,19 +15,15 @@ export interface LectureItem {
   questions: number;
 }
 
-export default function LecturesClient({ items }: { items: LectureItem[] }) {
+export interface TrackCount {
+  id: string;
+  ar: string;
+  n: number;
+}
+
+export default function LecturesClient({ items, tracks }: { items: LectureItem[]; tracks: TrackCount[] }) {
   const [track, setTrack] = useState("all");
   const { last, ready } = useLastTopic();
-
-  const tracks = useMemo(() => {
-    const m = new Map<string, { id: string; ar: string; n: number }>();
-    for (const i of items) {
-      const e = m.get(i.track) ?? { id: i.track, ar: i.trackAr, n: 0 };
-      e.n++;
-      m.set(i.track, e);
-    }
-    return [...m.values()].sort((a, b) => b.n - a.n);
-  }, [items]);
 
   const list = track === "all" ? items : items.filter((i) => i.track === track);
 

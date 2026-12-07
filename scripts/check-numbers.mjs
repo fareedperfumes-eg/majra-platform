@@ -1,0 +1,62 @@
+#!/usr/bin/env node
+/**
+ * scripts/check-numbers.mjs — فحص «الأرقام في الشاشة = الأرقام في البيانات».
+ * بيقرأ صفحات out/ بعد البناء ويقارن كل رقم مطبوع بالمصدر. أي فرق = فشل (exit 1).
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
+const AR = "٠١٢٣٤٥٦٧٨٩";
+const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.indexOf(d))).replace(/[^\d]/g, ""));
+
+const fails = [];
+const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), console.log("✗", msg)));
+
+// ── المحاضرات ────────────────────────────────────────────────────────────
+const topics = JSON.parse(read("src/data/topics-index.json"));
+const lec = read("out/lectures/index.html");
+const headerN = toNum((lec.match(/([٠-٩]+)(?:<!-- -->)?\s*محاضرة نصية/) ?? [])[1] ?? "");
+const chipNums = [...lec.matchAll(/<span class="num opacity-70">([٠-٩]+)<\/span>/g)].map((m) => toNum(m[1]));
+const chipSum = chipNums.reduce((a, b) => a + b, 0);
+ok(headerN === topics.length, `المحاضرات: العنوان ${headerN} = ${topics.length}`);
+ok(chipNums.length >= 2 && chipSum - chipNums[0] === topics.length, `المحاضرات: مجموع شرائح التخصصات ${chipSum - (chipNums[0] ?? 0)} = ${topics.length} (${chipNums.length - 1} تخصصًا)`);
+ok(chipNums[0] === topics.length, `المحاضرات: شريحة «الكل» ${chipNums[0]} = ${topics.length}`);
+
+// ── المشروعات ────────────────────────────────────────────────────────────
+const proj = read("out/projects/index.html");
+const rows = [...proj.matchAll(/<li class="flex flex-wrap items-center gap-3 px-4 py-3">/g)].length;
+const cases = [...proj.matchAll(/text-\[11px\] leading-6 text-muted">([^<]{20,})</g)].map((m) => m[1].trim());
+const dupes = cases.length - new Set(cases).size;
+const maxRepeat = cases.reduce((m, c) => Math.max(m, cases.filter((x) => x === c).length), 0);
+ok(rows === topics.length, `المشروعات: ${rows} صفًا = ${topics.length} موضوعًا`);
+ok(maxRepeat <= 3, `المشروعات: أقصى تكرار لنفس نص الحالة ${maxRepeat} (لازم ≤ ٣)`);
+ok(dupes < cases.length / 2, `المشروعات: ${cases.length - dupes} نصًا مختلفًا من ${cases.length}`);
+
+// ── الكروت ───────────────────────────────────────────────────────────────
+const counts = JSON.parse(read("src/data/cards-counts.json"));
+const cards = read("out/cards/index.html");
+const cardsN = toNum((cards.match(/([٠-٩]+)(?:<!-- -->)?\s*بطاقة على/) ?? [])[1] ?? "");
+ok(cardsN === counts.count, `الكروت: العنوان ${cardsN} = ${counts.count}`);
+
+// ── الرف ────────────────────────────────────────────────────────────────
+const shelf = JSON.parse(read("src/data/shelf-static.json"));
+const shelfHtml = read("out/shelf/index.html");
+const shelfRows = [...shelfHtml.matchAll(/class="px-4 py-3"/g)].length;
+ok(shelfRows >= shelf.count, `الرف: ${shelfRows} صفًا مقابل ${shelf.count} عنوانًا`);
+
+// ── بنك الأسئلة ─────────────────────────────────────────────────────────
+const bank = JSON.parse(read("public/data/bank.json"));
+const bankHtml = read("out/bank/index.html");
+const bankN = toNum((bankHtml.match(/([٠-٩]+)(?:<!-- -->)?\s*سؤالًا، كل واحد/) ?? [])[1] ?? "");
+ok(bankN === bank.count, `البنك: العنوان ${bankN} = ${bank.count}`);
+const bankChips = [...bankHtml.matchAll(/<span class="num opacity-70">([٠-٩]+)<\/span>/g)].map((m) => toNum(m[1]));
+ok(bankChips.length === 0 || bankChips.slice(0, 6).reduce((a, b) => a + b, 0) === bank.count * 2, `البنك: شرائح الأنواع (${bankChips.slice(0, 6).join("+")})`);
+
+if (fails.length) {
+  console.error(`\nفشل ${fails.length} فحص أرقام`);
+  process.exit(1);
+}
+console.log("\nكل الأرقام مطابقة للبيانات.");

@@ -1,0 +1,11 @@
+{
+ "count": 5752,
+ "counts": {
+  "bank": 4929,
+  "terms": 18,
+  "map": 224,
+  "formula": 581,
+  "skipped": 0
+ },
+ "topics": 158
+}
