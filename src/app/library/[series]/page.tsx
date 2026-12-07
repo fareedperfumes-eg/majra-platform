@@ -141,6 +141,11 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                   <Link href={`/read/${readerId}/p/1/`} className="chip hover:text-accent">
                     اقرأ المجلد
                   </Link>
+                ) : v.file ? (
+                  // المجلد المجمَّع مش قارئ: زرار التنزيل بس.
+                  <a href={`${BASE}/files/${v.file}`} className="chip hover:text-accent" download>
+                    تنزيل (PDF)
+                  </a>
                 ) : (
                   <span className="chip text-muted">غير متاح للقراءة</span>
                 )}
