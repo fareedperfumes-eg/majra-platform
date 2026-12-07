@@ -244,7 +244,7 @@ for (const s of seasons) {
     ok(numbers.length > 0 || rules.length > 0, `${tag}: جدول الأرقام فاضي (ولا قواعد من المصدر)`);
     for (const r of rules) {
       ok(!!r.rule && !!r.src, `${tag}: صف قاعدة بلا نص أو مصدر`);
-      ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(r.src) && /(ص|PDF)\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
+      ok(/(الفصل|الباب|القسم|البند|الجدول|§|Section|Chapter|Table|Fig)/.test(r.src) && /(ص|PDF)\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
     }
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
     const crows = CROP[ep.id] ?? [];
@@ -270,7 +270,7 @@ for (const s of seasons) {
       if (!x.src && x.external_source) x.src = x.external_source;
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
       const src = String(x.src || "");
-      ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(src) && src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
+      ok(/(الفصل|الباب|القسم|البند|الجدول|§|Section|Chapter|Table|Fig)/.test(src) && src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
       // صارم: صفحة مطبوعة + كود في المانيفست + كروب + ممنوع الإسناد لكود موضوع على المنصة
       ok(/ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src), `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);
       ok(!TOPIC.test(src), `${tag}: صارم — صف ${x.v} بيسند لكود موضوع على المنصة (المنصة مش مصدر لذاتها)`);
