@@ -27,7 +27,7 @@ export default async function SimPage({ params }: { params: Promise<{ slug: stri
         <p className="eyebrow">
           <Link href="/sims/" className="hover:text-accent">المحاكيات</Link> · <span className="font-mono" dir="ltr">{sim.n}</span>
         </p>
-        <h1 className="section-title mt-1">{sim.title}</h1>
+        <h1 className="sr-only">{sim.title}</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">{sim.blurb}</p>
         <p className="mt-2 text-[12px] text-muted">
           <a href={full} className="link-underline">افتح المحاكاة في صفحة كاملة</a>

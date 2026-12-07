@@ -25,7 +25,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
     <article className="space-y-4">
       <header>
         <p className="eyebrow"><Link href="/tools/" className="hover:text-accent">الأدوات</Link></p>
-        <h1 className="section-title mt-1">{tool.title}</h1>
+        <h1 className="sr-only">{tool.title}</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">{tool.blurb}</p>
         <p className="mt-2 text-[12px] text-muted">
           <a href={full} className="link-underline">افتح الأداة في صفحة كاملة</a>
