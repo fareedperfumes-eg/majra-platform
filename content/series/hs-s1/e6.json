@@ -202,91 +202,104 @@
       "what": "معامل معادلة الهدار المستطيل المنكمش بالوحدات الإنجليزية",
       "src": "USBR — Small Canal Structures (1978) — الفصل الأول «متطلبات عامة واعتبارات التصرف» — البند 1-17 (ب) الهدارات: معاملات التصرف في معادلة الهدار — ص ١٠",
       "crop": "/downloads/page-crops/hs-s1/USBR-p10-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "0.2",
       "what": "أقل عمق مسموح على الهدار المستطيل والـCipolletti (قدم)، وهو نفسه المعامل المطروح مع العمق في معادلة الهدار المنكمش",
       "src": "USBR — Small Canal Structures (1978) — الفصل الأول «متطلبات عامة واعتبارات التصرف» — البند 1-17 (ب) الهدارات: معاملات التصرف في معادلة الهدار — ص ١٠",
       "crop": "/downloads/page-crops/hs-s1/USBR-p10-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "1.5",
       "what": "أس العمق في معادلة الهدار المستطيل المنكمش (العمق مرفوع لأس واحد ونصف)",
       "src": "USBR — Small Canal Structures (1978) — الفصل الأول «متطلبات عامة واعتبارات التصرف» — البند 1-17 (ب) الهدارات: معاملات التصرف في معادلة الهدار — ص ١٠",
       "crop": "/downloads/page-crops/hs-s1/USBR-p10-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "1.652",
       "what": "معامل معادلة هدار الفيوم الحر حتى عمق ٠.١٤ م",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "1.54",
       "what": "أس عمق الماء فوق القمة في المعادلة الأولى لهدار الفيوم",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "1.956",
       "what": "معامل معادلة هدار الفيوم من عمق ٠.١٤ م إلى ١.٠٠ م",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "1.72",
       "what": "أس عمق الماء فوق القمة في المعادلة التانية لهدار الفيوم",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "0.014",
       "what": "الحد المضاف في المعادلة التانية لهدار الفيوم (متر مكعب لكل ثانية لكل متر عرض)",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "0.14",
       "what": "عمق الماء فوق القمة اللي بتتغير عنده معادلة هدار الفيوم من الأولى للتانية (متر)",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "1.00",
       "what": "أقصى عمق تشغيل لهدار الفيوم فوق القمة (متر)",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "0.01",
       "what": "أقل عمق تشغيل لهدار الفيوم، وكذلك أقل عرض له (متر)",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "10",
       "what": "أقصى عرض لهدار الفيوم (متر)",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     },
     {
       "v": "0.65",
       "what": "الارتفاع القياسي لهدار الفيوم فوق قاع القناة (متر)",
       "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل والتصميم — ص ٣٢٠ و٣٢٤ مطبوعة",
       "crop": "/downloads/page-crops/hs-s1/FAO26-p324-e6-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP26"
     }
   ],
   "script": {

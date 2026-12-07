@@ -175,63 +175,72 @@
       "what": "معامل التحويل بين الميل والمتر اللي الكتاب بيستخدمه",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.3⁩ البند Unit Conversion — ص20",
       "crop": "/downloads/fd-s1-page-crops/00-12-p20-e13-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦1 km = 1000 m⁩",
       "what": "معامل التحويل بين الكيلومتر والمتر",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.3⁩ البند Unit Conversion — ص20",
       "crop": "/downloads/fd-s1-page-crops/00-12-p20-e13-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦80 m = 0.080 km⁩",
       "what": "مثال التحويل اللي الكتاب بيبدأ بيه القسم",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.3⁩ البند Unit Conversion — ص20",
       "crop": "/downloads/fd-s1-page-crops/00-12-p20-e13-3.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦0.50 mi/min⁩",
       "what": "السرعة الوسطى في المثال قبل التحويل",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.3⁩ البند Example 1.2 — ص20",
       "crop": "/downloads/fd-s1-page-crops/00-12-p20-e13-4.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦13 m/s⁩",
       "what": "نفس السرعة بعد التحويل للمتر لكل ثانية",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.3⁩ البند Example 1.2 — ص21",
       "crop": "/downloads/fd-s1-page-crops/00-12-p21-e13-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦7.86 g/cm³⁩",
       "what": "كثافة الحديد في الوحدة القديمة",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.3⁩ البند Example 1.3 — ص21",
       "crop": "/downloads/fd-s1-page-crops/00-12-p21-e13-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦7.86 × 10³ kg/m³⁩",
       "what": "نفس الكثافة في وحدات النظام الدولي",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.3⁩ البند Example 1.3 — ص21",
       "crop": "/downloads/fd-s1-page-crops/00-12-p21-e13-3.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦1 L = 10⁻³ m³⁩",
       "what": "تحويل اللتر للمتر المكعب",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.2⁩ البند SI Units: Base and Derived Units — ص16",
       "crop": "/downloads/fd-s1-page-crops/00-12-p16-e13-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦1 lb = 4.45 N⁩",
       "what": "تحويل الرطل للنيوتن في قصة المركبة المريخية",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 1 ⁦§1.3⁩ البند Check Your Understanding 1.4 — ص22",
       "crop": "/downloads/fd-s1-page-crops/00-12-p22-e13-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     }
   ],
   "script": {

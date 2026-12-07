@@ -175,70 +175,80 @@
       "what": "قراءتي الحرارة: الساعة 6 والدرجة 24، والساعة 10 والدرجة 32",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154",
       "crop": "/downloads/fd-s1-page-crops/00-03-p154-e4-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦2⁩",
       "what": "معدل التغير في الحرارة: درجة لكل ساعة",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154",
       "crop": "/downloads/fd-s1-page-crops/00-03-p154-e4-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦4, 36⁩",
       "what": "الزيادة المتوقعة في ساعتين، ودرجة الحرارة المتوقعة عند الظهر",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154",
       "crop": "/downloads/fd-s1-page-crops/00-03-p154-e4-3.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦33⁩",
       "what": "القراءة الفعلية اللي ذكرها الكتاب عند الظهر للمقارنة",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154",
       "crop": "/downloads/fd-s1-page-crops/00-03-p154-e4-4.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦100, 2, 50⁩",
       "what": "مثال متوسط السرعة: المسافة بالأميال، الزمن بالساعات، السرعة المتوسطة",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند معدل التغير المتوسط — ص161",
       "crop": "/downloads/fd-s1-page-crops/00-03-p161-e4-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦175, 25, −125⁩",
       "what": "معدلات التغير في الإيراد على التلات فترات: من صفر لخمسين، من خمسين لمية، من مية لمية وخمسين",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.7 — ص161",
       "crop": "/downloads/fd-s1-page-crops/00-03-p161-e4-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦0, 32, 100, 212⁩",
       "what": "نقط التجمد والغليان في المقياسين: سيلزيوس وفهرنهايت",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164",
       "crop": "/downloads/fd-s1-page-crops/00-03-p164-e4-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦212 − 32⁩",
       "what": "الفرق بين نقطتي الغليان والتجمد في مقياس فهرنهايت",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164",
       "crop": "/downloads/fd-s1-page-crops/00-03-p164-e4-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦9/5⁩",
       "what": "معامل التحويل اللي بيطلع من فرق نقطتي التجمد والغليان",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164",
       "crop": "/downloads/fd-s1-page-crops/00-03-p164-e4-3.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     },
     {
       "v": "⁦20, 110⁩",
       "what": "القيمتين المطلوب تحويلها في التمرين: 20 سيلزيوس و110 فهرنهايت",
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164",
       "crop": "/downloads/fd-s1-page-crops/00-03-p164-e4-4.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/STITZ-ZEAGER-2014"
     }
   ],
   "script": {
