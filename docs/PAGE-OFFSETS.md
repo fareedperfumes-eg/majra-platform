@@ -270,32 +270,3 @@
 
 
 **ملاحظة على 49 (مصحّحة بعد قراءة الفوتر):** ميتاداتا الملف عنوانها «HEC-RAS Technical Reference Manual»، بينما **الفوتر المطبوع على الصفحة نفسها** بيقول «HEC-RAS Hydraulic Reference Manual– 60»، واسم اللينك الرسمي برضه Hydraulic. يعني الشاهد الورقي (الفوتر) مع اللينك، ضد ميتاداتا الملف. البطاقة بتسجّل العنوان من الفوتر، وميتاداتا الملف تتذكر كملاحظة.
-
-
-**مقيس بنفسي على الصفحات (سلسلة ٠٨):**
-
-| المصدر | الفرق | مثال التحقق (PDF = المطبوع) | الملف | البايت | الصفحات | صورة الدليل |
-| --- | --- | --- | --- | --- | --- | --- |
-| 149 UFC 3-240-02 Domestic Wastewater Treatment (2012) | PDF = المطبوع + 8 | PDF 13 = ص5 · PDF 15 = ص7 · PDF 16 = ص8 | `149-UFC-3-240-02-Domestic-Wastewater-Treatment-2012-aadffff4.pdf` | 810,070 | 41 | `/downloads/wt-s1-crops/149-ufc-p5.png` · `149-ufc-p7.png` |
-| 180 TM 5-814-3 / AFM 88-11 Vol. III (1988) | ترقيم بالفصل | PDF 71 = ص10-1 · PDF 83 = ص11-1 · PDF 94 = ص12-1 · PDF 104 = ص13-1 | `180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988-a7ac2c4b.pdf` | 4,227,345 | 254 | `/downloads/wt-s1-crops/180-tm-p10-3.png` · `180-tm-p11-4.png` |
-
-**قاعدة 180:** الكتاب مش بترقيم متصل، الصفحة مطبوعة «الفصل–الصفحة» (مثال: `10-3`، `11-4`، `12-5`، `13-2`). كل فصل بيبدأ من `-1`، وممنوع تحويلها لرقم متصل.
-
-**ملاحظة على 149:** نسخة الـPDF عليها علامة مائية قطرية «CANCELLED» من جهة التوزيع، مع إن الغلاف مكتوب عليه APPROVED FOR PUBLIC RELEASE؛ الاستشهاد بالبند والصفحة المطبوعين.
-
-| 232 EPA GAC Fact Sheet (832-F-00-017، سبتمبر 2000) | **مفيش ترقيم مطبوع** | الورقة 7 صفحات ومفيهاش أي رقم صفحة في الفوتر؛ الإحالة بترتيب الورقة في الملف | `232-EPA-GAC-Fact-Sheet-EPA832-F-00-017.pdf` | 74,485 | 7 | `/downloads/wt-s1-crops/232-gac-4.png` · `232-gac-5.png` |
-| 233 EPA Membrane Filtration Guidance Manual (815-R-06-009، نوفمبر 2005) | ترقيم بالفصل: الفصل 2 → PDF = المطبوع + 46 · الفصل 7 → PDF = المطبوع + 233 | PDF 49 = 2-3 · PDF 60 = 2-14 · PDF 245 = 7-12 · PDF 246 = 7-13 | `233-EPA-Membrane-Filtration-Guidance-Manual-EPA815-R-06-009.pdf` | 2,596,143 | 332 | `/downloads/wt-s1-crops/233-mem-p2-3.png` · `233-mem-p2-4.png` · `233-mem-p7-13.png` |
-
-**قاعدة 233:** كل فصل ليه إزاحة مختلفة (الفصل 2 = +46، الفصل 7 = +233)، فممنوع تعميم إزاحة فصل على فصل تاني. الفوتر بيقول «Membrane Filtration Guidance Manual» وجنبه رقم الفصل-الصفحة.
-
-| 235 EPA Sequencing Batch Reactors fact sheet (932-F-99-073، سبتمبر 1999) | **مفيش ترقيم مطبوع** | 9 صفحات بدون أي رقم في الفوتر؛ الإحالة بترتيب الورقة في الملف | `235-EPA-Sequencing-Batch-Reactors-Fact-Sheet.pdf` | 236,614 | 9 | `/downloads/wt-s1-crops/235-sbr-p3.png` · `235-sbr-p6.png` |
-| 236 EPA Membrane Bioreactors fact sheet (832-F-00-038، يناير 2008) | PDF = المطبوع (ترقيم متصل) | PDF 2 = ص2 · PDF 5 = ص5 · PDF 7 = ص7 | `236-EPA-Membrane-Bioreactors-Fact-Sheet.pdf` | 300,026 | 9 | `/downloads/wt-s1-crops/236-mbr-p3.png` · `236-mbr-p5.png` · `236-mbr-p7.png` |
-| 238 EPA Municipal Nutrient Removal Technologies Reference Document (2008) | ترقيم بالفصل | PDF 69 = ص2-15 · PDF 71 = ص2-17 · PDF 68 = ص2-14 | `238-EPA-Municipal-Nutrient-Removal-Technologies-2008.pdf` | 14,530,524 | 449 | `/downloads/wt-s1-crops/238-nr-p2-15.png` · `238-nr-p2-17.png` |
-| 190 EPA 2012 Guidelines for Water Reuse (EPA/600/R-12/618، سبتمبر 2012) | ترقيم بالفصل: PDF = المطبوع + 122 (الفصل 4) | PDF 131 = ص4-9 · PDF 132 = ص4-10 · PDF 133 = ص4-11 | `230-EPA-2012-Guidelines-for-Water-Reuse-EPA600-R-12-618.pdf` | 18,480,431 | 643 | `/downloads/wt-s1-crops/190-reuse-p4-9.png` · `230-reuse-p4-10.png` · `230-reuse-p4-11.png` |
-**ملاحظة على 230:** الفوتر بيقول «2012 Guidelines for Water Reuse» وجنبه رقم الفصل-الصفحة، وبيتبدّل يمين وشمال بين الصفحات الزوجية والفردية؛ الأرقام في الحلقة كلها من جدول المعايير المقترحة في الفصل الرابع، وهي إرشادية مش لوائح ملزمة.
-
-
-**ملاحظة:** كل ورقة من أوراق EPA التقنية (232 · 235) ليها ترتيب صفحات خاص بها ومفيش ترقيم مطبوع عليها؛ الإحالة ليها بترتيب الورقة مع تصريح صريح في الحلقة، والكروب على القرص هو الشاهد.
-| 189 USACE TM 5-813-3 / AFM 88-10 Vol. 3 Water Supply, Water Treatment | ترقيم فصلي: الفصل 2 = PDF − 4 · الفصل 6 = PDF − 40 · الملحق B = PDF − 46 · الملحق E = PDF − 65 | PDF 47 = B-1 · PDF 52 = B-6 · PDF 55 = B-9 (الفوتر فيه رقم الملحق-الصفحة على اليمين أو الشمال) | `242-USACE-TM-5-813-3-AFM-88-10-Vol3-Water-Supply-Water-Treatment-4031fd99.pdf` (نسخة سكان مكررة؛ الصح الكود 189) | 2,485,395 | 70 | `/downloads/wt-s1-crops/189-wt-pB-1.png` · `242-wt-pB-6.png` · `242-wt-pB-9.png` |
-| 244 EPA Equations Utilized In Conjunction With ISM02.3 (نوفمبر 2015) | إزاحة صفر: PDF = المطبوع | PDF 5 = ص5 (الفوتر «ISM02.3 Equations 5»)، وفيها Exhibit D وEQ. 10 حساب العسر | `244-EPA-Equations-Utilized-In-Conjunction-With-ISM02.3-Nov2015-233404bb.pdf` | 316,434 | 24 | `/downloads/wt-s1-crops/243-eq-p5.png` |
-| 901 USGS WSP 2254 «Study and Interpretation of the Chemical Characteristics of Natural Water» (Hem) — **بره المكتبة، في نطاق الكاتب ٩٠٠–٩٩٩** | ترقيم متصل: PDF = المطبوع + 11 | PDF 176 = ص165 (الفوتر «Organization and Study of Water-Analysis Data 165») | `901-USGS-WSP-2254-Hem-Study-Interpretation-Chemical-Characteristics-Natural-Water.pdf` | 29,074,896 | 272 | `/downloads/wt-s1-crops/901-wsp-p165.png` |
