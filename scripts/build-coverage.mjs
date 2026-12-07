@@ -14,6 +14,7 @@ const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 
 // ── الوحدات المتغطّاة
 const covered = new Set();
+const partial = new Set();
 const seriesDir = path.join(ROOT, "content/series");
 let episodes = 0;
 for (const s of fs.readdirSync(seriesDir)) {
@@ -25,10 +26,14 @@ for (const s of fs.readdirSync(seriesDir)) {
     const ep = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
     for (const u of ep.units ?? []) {
       const code = typeof u === "string" ? u : u.code;
-      if (code) covered.add(code);
+      if (!code) continue;
+      if (typeof u === "object" && u.part === true) partial.add(code);
+      else covered.add(code);
     }
   }
 }
+// الوحدة اللي ليها حلقة كاملة مابتتحسبش جزئية
+for (const code of covered) partial.delete(code);
 
 // ── وحدات متغطّاة بالإحالة: series.json بيفرّض referrals (كود وحدة + سلسلة + حلقات)
 //    الوحدة بتتحسب مغطّاة لأنها مشروحة بالكامل في سلسلة تانية، والحلقة مش بتتكرر.
@@ -56,6 +61,7 @@ for (const s of cur.series) total += (s.units ?? []).length;
 const percent = total ? Math.round((covered.size / total) * 100) : 0;
 const out = {
   covered: covered.size,
+  partial: partial.size,
   total,
   percent,
   episodes,
@@ -64,4 +70,4 @@ const out = {
   generated: "scripts/build-coverage.mjs",
 };
 fs.writeFileSync(path.join(ROOT, "src/data/coverage.json"), JSON.stringify(out, null, 1) + "\n");
-console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة`);
+console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · ${partial.size} وحدة جزئي · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة`);

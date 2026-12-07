@@ -18,6 +18,7 @@ const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.index
 
 // ── الحساب المستقل من الملفات
 const covered = new Set();
+const partial = new Set();
 const fails0 = [];
 let episodes = 0;
 const seriesSet = new Set();
@@ -32,7 +33,9 @@ for (const s of fs.readdirSync(dir)) {
     const ep = JSON.parse(fs.readFileSync(path.join(d, f), "utf8"));
     for (const u of ep.units ?? []) {
       const code = typeof u === "string" ? u : u.code;
-      if (code) covered.add(code);
+      if (!code) continue;
+      if (typeof u === "object" && u.part === true) partial.add(code);
+      else covered.add(code);
     }
   }
 }
@@ -58,6 +61,10 @@ for (const s of fs.readdirSync(dir)) {
     covered.add(r.code);
   }
 }
+
+// وحدة عندها حلقة كاملة مابتتحسبش جزئية، والجزئية مابتتحسبش متغطّاة
+for (const code of covered) partial.delete(code);
+for (const code of partial) covered.delete(code);
 
 const src = read("src/data/curriculum.ts");
 const cur = JSON.parse(src.slice(src.indexOf("= {") + 2, src.lastIndexOf("}") + 1));
