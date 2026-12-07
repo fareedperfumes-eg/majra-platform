@@ -120,9 +120,15 @@ export default function SearchClient() {
               href={i.url}
               className="card flex items-start justify-between gap-3 p-3 transition-colors hover:border-accent"
             >
-              <span className="min-w-0">
-                <span className="block truncate text-sm font-bold text-ink">{i.title}</span>
-                {i.sub ? <span className="mt-0.5 block truncate text-[11px] text-muted">{i.sub}</span> : null}
+              <span className="flex min-w-0 items-start gap-2">
+                <span className="num mt-0.5 shrink-0 font-mono text-[10px] text-muted">{ar(n + 1)}</span>
+                <span className="min-w-0">
+                  <span className="block truncate text-sm font-bold text-ink">{i.title}</span>
+                  <span className="mt-0.5 block truncate text-[11px] text-muted">
+                    في قسم: {i.kind}
+                    {i.sub ? ` · ${i.sub}` : ""}
+                  </span>
+                </span>
               </span>
               <span className="shrink-0 rounded-full border border-line px-2 py-0.5 text-[10px] font-bold text-muted">
                 {i.kind}

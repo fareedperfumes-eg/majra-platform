@@ -1,0 +1,11 @@
+import puppeteer from "puppeteer-core";
+const B="https://fareedperfumes-eg.github.io/majra-platform", OUT="/downloads/majra-search";
+const br=await puppeteer.launch({executablePath:"/usr/bin/google-chrome",headless:"new",args:["--no-sandbox","--disable-dev-shm-usage"]});
+const p=await br.newPage(); await p.setViewport({width:1440,height:1000,deviceScaleFactor:2});
+await p.goto(B+"/tracks/",{waitUntil:"networkidle0"}); await new Promise(r=>setTimeout(r,600));
+const card=await p.$("article");
+await p.type("article input[id^='gate-']","محتاج المسار لشغل الموقع");
+await p.evaluate(()=>{[...document.querySelectorAll("button")].find(b=>b.textContent.includes("اطلب فتح التخصص"))?.click();});
+await new Promise(r=>setTimeout(r,400));
+await card.screenshot({path:OUT+"/track-gate-card.png"});
+await br.close(); console.log("ok");
