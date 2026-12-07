@@ -38,7 +38,7 @@ export default function MediaPage() {
                 controls
                 preload="metadata"
                 className="h-[220px] w-full bg-black object-contain"
-                src={`${BASE}/media/${v.file}`}
+                src={`${BASE}/legacy/assets/media/${v.file}`}
               />
               <figcaption className="flex items-center justify-between gap-2 px-3 py-2 text-[11px] text-muted">
                 <span dir="ltr" className="font-mono">
@@ -57,7 +57,7 @@ export default function MediaPage() {
           {media.baseImages.map((i) => (
             <figure key={i.file} className="card overflow-hidden p-0">
               <img
-                src={`${BASE}/media/img/${i.file}`}
+                src={`${BASE}/legacy/assets/media/img/${i.file}`}
                 alt={`صورة من مكتبة مَجْرَى: ${name(i.file)}`}
                 loading="lazy"
                 className="h-[130px] w-full object-cover"
@@ -74,7 +74,7 @@ export default function MediaPage() {
         <p className="font-bold text-ink">سجل المصدر</p>
         <ul className="mt-1 space-y-0.5">
           <li>
-            الملفات: <code dir="ltr">public/media/</code> — منسوخة من{" "}
+            الملفات: <code dir="ltr">public/legacy/assets/media/</code> — منسوخة من{" "}
             <code dir="ltr">rafid/assets/media</code> ({ar(media.videos.length + media.images.length)} ملفًا)
           </li>
           <li>
