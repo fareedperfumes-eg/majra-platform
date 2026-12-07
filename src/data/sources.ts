@@ -199,7 +199,7 @@ export const sources: SourceRecord[] = [
     authors: "Joint Departments of the Army and Air Force, USA",
     publisher: "U.S. Army / U.S. Air Force",
     year: "1988",
-    pages: "4-2…4-5",
+    pages: "4-2…4-5 · 16-1…16-25",
     evidence: "page",
     language: "الإنجليزية",
     location: "مكتبة المنصة · مادة 180 · SRC-L185 (ملف محلي: 180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf)",
@@ -209,7 +209,7 @@ export const sources: SourceRecord[] = [
     tier: "A",
     status: "VERIFIED",
     note:
-      "31 أغسطس 1988. الترخيص اتأكد من صورة صفحة الحقوق (PDF 2) قبل كتابة أي حرف. اتقرأ الفصل 4 (Basic Design Considerations) البنود 4-3…4-7 من صور الصفحات المطبوعة 4-2…4-5 (PDF 32–35) مش من طبقة النص. نفس التحقق بيغطي الفصل 16 (الحمأة) لدرس 08-22.",
+      "31 أغسطس 1988. الترخيص اتأكد من صورة صفحة الحقوق (PDF 2) قبل كتابة أي حرف. اتقرأ الفصل 4 (Basic Design Considerations) البنود 4-3…4-7 من صور الصفحات المطبوعة 4-2…4-5 (PDF 32–35)، والفصل 16 (الحمأة) البنود 16-1…16-6 من صور الصفحات المطبوعة 16-1 و16-3 و16-4 و16-23…16-25 (PDF 144 و146 و147 و166–168)، كله من صور الصفحات مش من طبقة النص.",
   },
 ];
 

@@ -9,6 +9,7 @@ import { samplingPreservationLesson } from "@/data/lesson-sampling-preservation"
 import { tricklingFiltersLesson } from "@/data/lesson-trickling-filters";
 import { activatedSludgeLesson } from "@/data/lesson-activated-sludge";
 import { wastewaterCharacteristicsLesson } from "@/data/lesson-wastewater-characteristics";
+import { sludgeHandlingLesson } from "@/data/lesson-sludge-handling";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -26,6 +27,7 @@ export const lessons: Lesson[] = [
   tricklingFiltersLesson,
   activatedSludgeLesson,
   wastewaterCharacteristicsLesson,
+  sludgeHandlingLesson,
   {
     slug: "manning-equation",
     trackId: "university",
