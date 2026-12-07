@@ -126,7 +126,7 @@ export function LessonMindMap() {
                       y={pos.y + offset + 5}
                       textAnchor={index < 2 ? "end" : "start"}
                       fill="var(--muted)"
-                      fontSize="13"
+                      fontSize="14"
                       style={{ unicodeBidi: "plaintext", fontFamily: "var(--font-arabic, system-ui)" }}
                      
                     >

@@ -214,3 +214,14 @@ main td,
 main blockquote {
   overflow-wrap: break-word;
 }
+
+/* صفحات البطاقات القديمة: أصغر من ١٤px على الموبايل */
+@media (max-width: 767px) {
+  .cards-brand-mark,
+  .cards-card-head {
+    font-size: 14px;
+  }
+  .cards-brand-meta {
+    font-size: 14px;
+  }
+}
