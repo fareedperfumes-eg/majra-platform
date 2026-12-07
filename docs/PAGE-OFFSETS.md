@@ -18,11 +18,11 @@
 | USGS WSP 2254 (225) |  | PDF = المطبوع + 11 |  |  |
 | TPW Fleming (125) |  | PDF = المطبوع + 8 |  |  |
 | FAO Irrigation & Drainage Paper 26 (26) |  | يختلف بالفصل — يُقاس كل فصل |  |  |
-| CEM Part I | Ch.2 «Coastal Diversity» | PDF − 3 |  | PDF ص16 = I-2-13 |
-| CEM Part II | Ch.1 «Water Wave Mechanics» | PDF − 6 |  | PDF ص14 = II-1-8 |
-| CEM Part II | Ch.5 «Water Levels and Long Waves» | PDF − 5 |  | PDF ص21 = II-5-16 |
-| IPCC AR6 WG1 Ch.9 — الجزء 3 من 3 |  | PDF + 1315 |  | PDF ص1 = 1316 |
-| IPCC AR6 WG1 Ch.9 — الجزء 2 من 3 |  | PDF + 1265 |  | PDF ص37 = 1302 |
+| CEM Part I | Ch.2 «Coastal Diversity» | PDF = المطبوع + 3 |  | PDF ص16 = I-2-13 |
+| CEM Part II | Ch.1 «Water Wave Mechanics» | PDF = المطبوع + 6 |  | PDF ص14 = II-1-8 |
+| CEM Part II | Ch.5 «Water Levels and Long Waves» | PDF = المطبوع + 5 |  | PDF ص21 = II-5-16 |
+| IPCC AR6 WG1 Ch.9 — الجزء 3 من 3 |  | PDF = المطبوع − 1315 |  | PDF ص1 = 1316 |
+| IPCC AR6 WG1 Ch.9 — الجزء 2 من 3 |  | PDF = المطبوع − 1265 |  | PDF ص37 = 1302 |
 | 108 FHWA HDS-6 — الجزء 1 من 2 | الفصل 1 | PDF = المطبوع + 62 |  |  |
 | 108 FHWA HDS-6 — الجزء 1 من 2 | الفصل 2 | PDF = المطبوع + 84 |  | §2.4.4 عند ص2.24 = PDF 108 · §2.14 عند ص2.68 = PDF 152 |
 | 108 FHWA HDS-6 — الجزء 1 من 2 | الفصل 5 | PDF = المطبوع + 296 |  |  |
