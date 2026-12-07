@@ -4871,5 +4871,77 @@
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
     }
+  ],
+  "dm-s1-e5": [
+    {
+      "page": "28",
+      "v": "⁦1 بوصة في ساعة⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf73-p28.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "28",
+      "v": "⁦5⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf73-p28.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "28",
+      "v": "⁦1932⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf73-p28.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "30",
+      "v": "⁦0.33⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf75-p30.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "30",
+      "v": "⁦26⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf75-p30.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "31",
+      "v": "⁦162⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "31",
+      "v": "⁦من 0.260 إلى 0.130⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "31",
+      "v": "⁦0.160⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "31",
+      "v": "⁦من 0.073 إلى 0.050⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "31",
+      "v": "⁦100⁩",
+      "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    }
   ]
 }
