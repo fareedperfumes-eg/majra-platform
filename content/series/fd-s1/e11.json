@@ -170,35 +170,40 @@
       "what": "الدالة اللي الكتاب بيشتقها جزئيًا في المثال",
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1003",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1003-e11-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/PAUL-CALC"
     },
     {
       "v": "⁦4xy³⁩",
       "what": "المشتقة الجزئية بالنسبة لـx لنفس الدالة",
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1004",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1004-e11-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/PAUL-CALC"
     },
     {
       "v": "⁦6x²y²⁩",
       "what": "المشتقة الجزئية بالنسبة لـy لنفس الدالة",
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1004",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1004-e11-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/PAUL-CALC"
     },
     {
       "v": "⁦f_xx = −4cos(2x) − 2e^(5y)⁩",
       "what": "المشتقة التانية بالنسبة لـx في مثال الرتب الأعلى",
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1 — ص1018",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1018-e11-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/PAUL-CALC"
     },
     {
       "v": "⁦f_xy = f_yx = −10x·e^(5y)⁩",
       "what": "المشتقة المختلطة: الاتنين متساويين",
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1 — ص1018",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1018-e11-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/PAUL-CALC"
     }
   ],
   "script": {

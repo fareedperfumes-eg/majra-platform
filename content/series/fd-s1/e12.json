@@ -169,63 +169,72 @@
       "what": "كتلة نظام المزلاج الصاروخي في المثال",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.4 — ص222",
       "crop": "/downloads/fd-s1-page-crops/00-11-p222-e12-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦49 m/s²⁩",
       "what": "تسارع المزلاج الابتدائي",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.4 — ص222",
       "crop": "/downloads/fd-s1-page-crops/00-11-p222-e12-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦650 N⁩",
       "what": "قوة الاحتكاك المعاكسة للحركة",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.4 — ص222",
       "crop": "/downloads/fd-s1-page-crops/00-11-p222-e12-3.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦600.0 N⁩",
       "what": "محصلة القوة في مثال كتلة العربية",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.6 — ص224",
       "crop": "/downloads/fd-s1-page-crops/00-11-p224-e12-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦0.2 m/s²⁩",
       "what": "التسارع في نفس المثال",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.6 — ص224",
       "crop": "/downloads/fd-s1-page-crops/00-11-p224-e12-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦3000 kg⁩",
       "what": "الكتلة اللي طلعت من قسمة القوة على التسارع",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.6 — ص224",
       "crop": "/downloads/fd-s1-page-crops/00-11-p224-e12-3.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦9.80 m/s²⁩",
       "what": "عجلة الجذب اللي الكتاب بيستخدمها في حساب الوزن",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.4⁩ البند Mass and Weight — ص228",
       "crop": "/downloads/fd-s1-page-crops/00-11-p228-e12-1.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦1.00 kg⁩",
       "what": "الكتلة اللي الكتاب بيحسب وزنها في المثال",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.4⁩ البند Mass and Weight — ص228",
       "crop": "/downloads/fd-s1-page-crops/00-11-p228-e12-2.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     },
     {
       "v": "⁦9.80 N⁩",
       "what": "وزن كتلة كيلو جرام واحد على سطح الأرض",
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.4⁩ البند Mass and Weight — ص228",
       "crop": "/downloads/fd-s1-page-crops/00-11-p228-e12-3.png",
-      "crop_kind": "region"
+      "crop_kind": "region",
+      "source_id": "SRC/OPENSTAX-UP1"
     }
   ],
   "script": {

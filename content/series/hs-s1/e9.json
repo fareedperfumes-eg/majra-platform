@@ -204,67 +204,81 @@
       "v": "10, 12, 5",
       "what": "أقصى سرعة للماسورة وهي مليانة (قدم/ث): مع انتقال خرساني، مع مبدد طاقة، ومن غير خرسانة",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند سرعة الماسورة — ص٢٠٧",
-      "crop": "/downloads/page-crops/hs-s1/14-12-p207-e9-0-full.png",
-      "crop_kind": "page"
+      "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "20",
       "what": "سرعة الخروج اللي فوقها لازم مبدد طاقة (قدم/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند سرعة الماسورة — ص٢٠٧",
-      "crop": "/downloads/page-crops/hs-s1/14-12-p207-e9-1-full.png",
-      "crop_kind": "page"
+      "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "50",
       "what": "أقصى سرعة نظرية مسموحة عند استخدام مخرج مكتّم (قدم/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند سرعة الماسورة — ص٢٠٧",
-      "crop": "/downloads/page-crops/hs-s1/14-12-p207-e9-2-full.png",
-      "crop_kind": "page"
+      "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "1.13",
       "what": "ثابت معادلة قطر الماسورة من التصرف والسرعة",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند قطر الماسورة — ص٢٠٧"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند قطر الماسورة — ص٢٠٧",
+      "source_id": "SRC/USBR-DSCS-1978",
+      "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "24",
       "what": "أقل قطر مسموح للعبارات (بوصة)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند قطر الماسورة — ص٢٠٧",
-      "crop": "/downloads/page-crops/hs-s1/14-12-p207-e9-4-full.png",
-      "crop_kind": "page"
+      "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "3",
       "what": "زيادة قطر الماسورة المتاحة في السوق (بوصة)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند قطر الماسورة — ص٢٠٧",
-      "crop": "/downloads/page-crops/hs-s1/14-12-p207-e9-5-full.png",
-      "crop_kind": "page"
+      "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "0.6",
       "what": "معامل التصرف في معادلة فتحة المدخل",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند هيدروليكا التحكم عند المدخل — ص٢٠٩",
-      "crop": "/downloads/page-crops/hs-s1/14-12-p209-e9-6-full.png",
-      "crop_kind": "page"
+      "crop": "/downloads/page-crops/hs-s1/USBR-p209-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "0.0433",
       "what": "معامل تحويل السرعة إلى عمق مطلوب في حالة التحكم عند المدخل",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند هيدروليكا التحكم عند المدخل — ص٢٠٩"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند هيدروليكا التحكم عند المدخل — ص٢٠٩",
+      "source_id": "SRC/USBR-DSCS-1978",
+      "crop": "/downloads/page-crops/hs-s1/USBR-p209-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "2",
       "what": "الرقم ٢ في جذر (٢ × الجاذبية × العمق) في معادلة الفتحة",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند هيدروليكا التحكم عند المدخل — ص٢٠٩",
-      "crop": "/downloads/page-crops/hs-s1/14-12-p209-e9-8-full.png",
-      "crop_kind": "page"
+      "crop": "/downloads/page-crops/hs-s1/USBR-p209-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     },
     {
       "v": "8, 3",
       "what": "أُس القطر في معادلة الميل الحرج (ثمانية على تلاتة)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند تحديد نوع التحكم — ص٢٠٩",
-      "crop": "/downloads/page-crops/hs-s1/14-12-p209-e9-9-full.png",
-      "crop_kind": "page"
+      "crop": "/downloads/page-crops/hs-s1/USBR-p209-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DSCS-1978"
     }
   ],
   "script": {

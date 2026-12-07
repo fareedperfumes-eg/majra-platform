@@ -12,6 +12,24 @@ import { ROOT, readSeasons } from "./lib-series.mjs";
 const seasons = readSeasons();
 const built = new Date().toISOString().slice(0, 10);
 
+// ── فحص دليل الكروبات: أي صف ليه crop لازم يبقى في crop_map بنفس source_id ──
+const CROP_MAP = path.join(ROOT, "scripts/crop_map.json");
+const cropMap = fs.existsSync(CROP_MAP) ? JSON.parse(fs.readFileSync(CROP_MAP, "utf8")) : {};
+const unverified = [];
+for (const s of seasons) for (const ep of s.episodes) {
+  const recs = cropMap[ep.id] ?? [];
+  for (const row of ep.numbers ?? []) {
+    if (!row.crop) continue;
+    const hit = recs.some((r) => r.crop === row.crop && r.source_id === row.source_id);
+    if (!hit) unverified.push(`${ep.id} · ${row.v} · ${row.crop} · ${row.source_id ?? "بلا source_id"}`);
+  }
+}
+if (unverified.length) {
+  console.error(`كروب مش متحقَّق (${unverified.length} صف) — مش هيتحسب دليل:`);
+  for (const u of unverified.slice(0, 40)) console.error("  - " + u);
+  process.exit(1);
+}
+
 // ── series.js ─────────────────────────────────────────────────────────────
 const legacySeason = (s) => ({
   id: s.id,
