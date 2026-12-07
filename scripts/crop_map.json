@@ -5995,74 +5995,39 @@
   ],
   "oc-s1-e14": [
     {
-      "page": "",
-      "v": "63100",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
+      "page": 321,
+      "v": "20",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p344.png",
       "crop_kind": "page",
-      "source_id": "SRC/79"
+      "source_id": "SRC/72"
     },
     {
-      "page": "",
-      "v": "1787",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
-      "crop_kind": "page",
-      "source_id": "SRC/79"
-    },
-    {
-      "page": "",
-      "v": "10.7",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
-      "crop_kind": "page",
-      "source_id": "SRC/79"
-    },
-    {
-      "page": "",
-      "v": "3.26",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
-      "crop_kind": "page",
-      "source_id": "SRC/79"
-    },
-    {
-      "page": "",
-      "v": "19.0",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
-      "crop_kind": "page",
-      "source_id": "SRC/79"
-    },
-    {
-      "page": "",
-      "v": "5.79",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
-      "crop_kind": "page",
-      "source_id": "SRC/79"
-    },
-    {
-      "page": "",
-      "v": "110",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
-      "crop_kind": "page",
-      "source_id": "SRC/79"
-    },
-    {
-      "page": "",
-      "v": "0.361",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
-      "crop_kind": "page",
-      "source_id": "SRC/79"
-    },
-    {
-      "page": "",
+      "page": 321,
       "v": "12",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p206.png",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p344.png",
       "crop_kind": "page",
-      "source_id": "SRC/79"
+      "source_id": "SRC/72"
     },
     {
-      "page": "",
-      "v": "3",
-      "crop": "/downloads/page-crops/oc-s1/HEC20-p204.png",
+      "page": 321,
+      "v": "6",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p344.png",
       "crop_kind": "page",
-      "source_id": "SRC/79"
+      "source_id": "SRC/72"
+    },
+    {
+      "page": 321,
+      "v": "50",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p344.png",
+      "crop_kind": "page",
+      "source_id": "SRC/72"
+    },
+    {
+      "page": 321,
+      "v": "1/6",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p344.png",
+      "crop_kind": "page",
+      "source_id": "SRC/72"
     }
   ],
   "oc-s1-e15": [
