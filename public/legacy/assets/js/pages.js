@@ -126,7 +126,7 @@
     var ar = App.lang === "ar";
     var c = window.MAJRA_COVERS;
     return '<div class="hero-shot ticks">' +
-      c.img("hero-canal-gate", ar
+      c.img("canal-desert", ar
         ? "صورة جوية لقناة مبطنة وقنطرة تحكم تصرف الماء منها إلى المصب"
         : "Aerial of a lined canal and the barrage that releases its water downstream", "", "(max-width:1000px) 100vw, 46vw") +
       '<span class="shot-corner">' + App.esc(ar ? "قناة · قنطرة تحكم" : "canal · barrage") + "</span>" +
