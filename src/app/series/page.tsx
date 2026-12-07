@@ -37,7 +37,12 @@ export default function SeriesPage() {
             </p>
             <h2 className="mt-1 font-display text-lg font-bold text-ink">{season.title}</h2>
             <p className="mt-0.5 text-[11px] text-muted">{season.curriculum}</p>
-            {season.note ? <p className="mt-1 text-[12px] leading-7 text-muted">{season.note}</p> : null}
+            {season.note ? (
+              <div className="mt-2 rounded-lg border border-warn/40 bg-warn/5 px-3 py-2">
+                <p className="text-[11px] font-bold text-warn">السلسلة مش مكتملة بعد</p>
+                <p className="mt-1 text-[12px] leading-7 text-ink">{season.note}</p>
+              </div>
+            ) : null}
           </div>
           <ul className="grid gap-2">
             {season.episodes.map((ep) => (
