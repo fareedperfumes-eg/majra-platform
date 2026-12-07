@@ -180,3 +180,28 @@
   .cards-h { font-size: 1.1em; }
   .cards-p, .cards-ul li { line-height: 1.95; }
 }
+
+/* BEGIN mobile-font-floor (مولّد بـscripts/mobile-font-floor.mjs) */
+/* 16 قاعدة في 3 ملف CSS — كلها بتترفع لـ14px على الموبايل بس. */
+@media (max-width: 767px) {
+  .cards-btn,
+  .cards-first,
+  .cards-nav,
+  .chip,
+  .eyebrow,
+  .text-\[10\.5px\],
+  .text-\[10px\],
+  .text-\[11\.5px\],
+  .text-\[11px\],
+  .text-\[12\.5px\],
+  .text-\[12px\],
+  .text-\[13px\],
+  .text-\[8\.5px\],
+  .text-\[9\.5px\],
+  .text-xs,
+  table[data-mobile=cards] td:before {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+}
+/* END mobile-font-floor */

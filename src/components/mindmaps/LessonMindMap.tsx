@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import { lessonMindMap } from "@/data/mindmap";
 
 const BRANCH_POS = [
@@ -10,16 +13,12 @@ const BRANCH_POS = [
 const CHILD_X = [70, 830, 70, 830];
 
 export function LessonMindMap() {
+  const [open, setOpen] = useState(false);
   const { center, branches } = lessonMindMap;
   const cx = 460;
   const cy = 230;
 
-  return (
-    <figure className="rounded-lg border border-line bg-surface p-4">
-      <figcaption className="mb-2 flex items-center justify-between">
-        <span className="text-sm font-bold text-ink">خريطة الدرس</span>
-        <span className="text-[11px] text-muted">أربع مجموعات، كل واحدة بتغذّي المعادلة</span>
-      </figcaption>
+  const map = (
       <svg
         viewBox="0 0 920 460"
         role="img"
@@ -124,6 +123,53 @@ export function LessonMindMap() {
           );
         })}
       </svg>
+  );
+
+  return (
+    <figure className="rounded-lg border border-line bg-surface p-4">
+      <figcaption className="mb-2 flex items-center justify-between">
+        <span className="text-sm font-bold text-ink">خريطة الدرس</span>
+        <span className="text-[11px] text-muted">أربع مجموعات، كل واحدة بتغذّي المعادلة</span>
+      </figcaption>
+      <div className="relative hidden overflow-hidden rounded-lg border border-line bg-surface-2 max-md:block">
+        <div className="max-h-[200px] overflow-hidden">{map}</div>
+        <button
+          type="button"
+          onClick={() => setOpen(true)}
+          className="absolute inset-x-0 bottom-0 flex min-h-[44px] items-center justify-center bg-majra-navy/90 text-[13px] font-bold text-majra-aqua"
+        >
+          افتح الخريطة
+        </button>
+      </div>
+
+      <div className="hidden md:block">{map}</div>
+
+      {open ? (
+        <div
+          className="fixed inset-0 z-50 flex flex-col bg-majra-navy/95 p-3 md:hidden"
+          role="dialog"
+          aria-modal="true"
+          aria-label="خريطة الدرس"
+        >
+          <div className="flex items-center justify-between gap-2 pb-2">
+            <span className="text-sm font-bold text-white">خريطة الدرس</span>
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              className="min-h-[44px] rounded-lg bg-white/10 px-3 text-[13px] font-bold text-white"
+            >
+              إغلاق
+            </button>
+          </div>
+          <div
+            className="flex-1 overflow-auto rounded-xl bg-white"
+            style={{ touchAction: "pan-x pan-y pinch-zoom" }}
+          >
+            <div className="w-[920px]">{map}</div>
+          </div>
+          <p className="pt-2 text-[12px] text-white/70">اسحب أفقيًا، وكبّر بإصبعين.</p>
+        </div>
+      ) : null}
     </figure>
   );
 }
