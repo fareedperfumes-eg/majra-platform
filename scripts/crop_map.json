@@ -17656,5 +17656,21 @@
    "crop_kind": "page",
    "source_id": "SRC/100"
   }
+ ],
+ "ex-s1-e24": [
+  {
+   "page": 505,
+   "v": "⁦5⁩",
+   "crop": "/downloads/ex-s1-crops/20-24-p505-e24-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/74"
+  },
+  {
+   "page": 505,
+   "v": "⁦6⁩",
+   "crop": "/downloads/ex-s1-crops/20-24-p505-e24-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/74"
+  }
  ]
 }
