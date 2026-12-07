@@ -664,6 +664,11 @@
         '<span class="sep">/</span><a href="track.html?track=' + tr.id + '">' + App.esc(App.L(tr.title)) + "</a>" +
         '<span class="sep">/</span><span class="here">' + App.esc(App.L(t.title)) + "</span></nav></div>";
 
+      var authBanner = (C && C.authored) ? '<div class="panel sand" style="margin:14px 0;padding:12px 16px;border-inline-start:4px solid var(--brand)"><b>' +
+        App.esc(App.lang === "ar" ? "تأليف من عندنا — بلا مصدر مكتبي" : "Authored here — no library source") +
+        "</b> · " + App.esc(App.lang === "ar"
+          ? "الفصل ده مكتوب على المنصة، ومفيش له فصل في المكتبة. كل رقم فيه إما معطى معلن أو ناتج من معادلة مطبوعة على نفس الصفحة."
+          : "This chapter is written on the platform and has no library counterpart. Every number is a declared given or comes from an equation printed on this page.") + "</div>" : "";
       var head = '<div class="page-head"><div class="wrap">' +
         '<div style="font-size:12.5px;font-weight:600;color:var(--brand);margin-bottom:6px">' + App.esc(App.L(tr.title)) + "</div>" +
         "<h1>" + App.esc(App.L(t.title)) + "</h1>" +
@@ -797,7 +802,7 @@
             }).join("") + "</div>"
           : "") + "</section></div>";
 
-      return crumbs + head + body;
+      return crumbs + head + authBanner + body + (C && C.authored ? authBanner : "");
     },
 
     after: function () {

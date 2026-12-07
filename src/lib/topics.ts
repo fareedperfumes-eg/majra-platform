@@ -3,13 +3,14 @@ import path from "node:path";
 
 const DIR = path.join(process.cwd(), "content", "topics");
 
-export interface Block { t?: string; ar?: string; en?: string; items?: { ar?: string }[] }
+export interface Block { t?: string; ar?: string; en?: string; title?: string; lines?: string[]; cap?: { ar?: string }; items?: { ar?: string }[] }
 export interface Topic {
   id: string;
   track?: string;
   title?: { ar?: string; en?: string };
   summary?: { ar?: string; en?: string };
   minutes?: number;
+  authored?: boolean;
   source?: { ar?: string } | string;
   volume?: { ar?: string } | string;
   levels?: {
@@ -34,6 +35,7 @@ export function readTopic(id: string): Topic | null {
   return JSON.parse(fs.readFileSync(file, "utf8")) as Topic;
 }
 
-export function stripTags(s: string): string {
+export function stripTags(s: unknown): string {
+  if (typeof s !== "string") return "";
   return s.replace(/<[^>]+>/g, "").trim();
 }

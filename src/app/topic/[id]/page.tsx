@@ -25,6 +25,12 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
         {t.summary?.ar ? <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">{t.summary.ar}</p> : null}
       </header>
 
+      {t.authored ? (
+        <div className="card border-s-4 border-majra-aqua p-4 text-[13px] leading-8">
+          <b>تأليف من عندنا — بلا مصدر مكتبي</b> · الفصل ده مكتوب على المنصة، ومفيش له فصل في المكتبة. كل رقم فيه إما معطى معلن أو ناتج من معادلة مطبوعة على نفس الصفحة.
+        </div>
+      ) : null}
+
       {(t.levels ?? []).map((lv) => (
         <section key={lv.n} id={`level-${lv.n}`} className="card scroll-mt-24 p-5">
           <div className="flex items-center gap-2">
@@ -38,7 +44,21 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
           {(lv.lesson?.blocks ?? []).map((b, i) => (
             <div key={i} className="mt-3">
               {b.t === "h" && b.ar ? <h2 className="font-display text-[15px] font-bold text-ink">{stripTags(b.ar)}</h2> : null}
-              {b.t !== "h" && b.ar ? <p className="text-[12px] leading-8 text-muted">{stripTags(b.ar)}</p> : null}
+              {b.t === "formula" && b.lines?.length ? (
+                <div className="rounded-lg border border-line bg-surface-2 px-4 py-3">
+                  {b.lines.map((ln, k) => (
+                    <p key={k} dir="ltr" className="font-mono text-[13px] leading-8 text-ink">{ln}</p>
+                  ))}
+                  {stripTags(b.cap?.ar) ? <p className="mt-2 text-[11px] leading-7 text-muted">{stripTags(b.cap?.ar)}</p> : null}
+                </div>
+              ) : null}
+              {b.t === "callout" && b.ar ? (
+                <div className="rounded-lg border-s-4 border-majra-aqua bg-surface-2 px-4 py-3">
+                  {b.title ? <p className="text-[12px] font-bold text-ink">{stripTags(b.title)}</p> : null}
+                  <p className="mt-1 text-[12px] leading-8 text-muted">{stripTags(b.ar)}</p>
+                </div>
+              ) : null}
+              {b.t !== "h" && b.t !== "formula" && b.t !== "callout" && b.ar ? <p className="text-[12px] leading-8 text-muted">{stripTags(b.ar)}</p> : null}
               {b.items?.length ? (
                 <ul className="mt-1 space-y-1">
                   {b.items.map((it, j) => (
@@ -77,6 +97,11 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
         <Link href="/topics/" className="btn btn-ghost">كل الموضوعات</Link>
         <Link href="/exam/" className="btn-primary">اختبر نفسك</Link>
       </div>
+      {t.authored ? (
+        <div className="card border-s-4 border-majra-aqua p-4 text-[13px] leading-8">
+          <b>تأليف من عندنا — بلا مصدر مكتبي</b> · الفصل ده مكتوب على المنصة، ومفيش له فصل في المكتبة. كل رقم فيه إما معطى معلن أو ناتج من معادلة مطبوعة على نفس الصفحة.
+        </div>
+      ) : null}
     </article>
   );
 }

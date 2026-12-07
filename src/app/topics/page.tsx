@@ -4,8 +4,11 @@ import index from "@/data/topics-index.json";
 
 export const metadata: Metadata = {
   title: "الموضوعات",
-  description: "١٥٨ موضوعًا في مَجْرَى: لكل موضوع نصه وهدفه وخريطته وأسئلته، منقولًا من فهرس المنهج.",
+  description: "موضوعات مَجْرَى: لكل موضوع نصه وهدفه وخريطته وأسئلته، ومعظمه منقول من فهرس المنهج، وفيه فصول مكتوبة على المنصة ومعلّمة بذلك.",
 };
+
+const AR = "٠١٢٣٤٥٦٧٨٩";
+const arNum = (n: number) => String(n).split("").map((c) => (/[0-9]/.test(c) ? AR[Number(c)] : c)).join("");
 
 type Row = { id: string; track: string; ar: string; en: string; summary: string; levels: number; questions: number };
 
@@ -16,9 +19,9 @@ export default function TopicsPage() {
     <div className="space-y-6">
       <header>
         <p className="eyebrow">الموضوعات</p>
-        <h1 className="section-title mt-1">{rows.length} موضوعًا، كل واحد بصفحته</h1>
+        <h1 className="section-title mt-1">{arNum(rows.length)} موضوعًا، كل واحد بصفحته</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          كل موضوع فيه هدفه، وشرحه، ووحداته، وأسئلته. المحتوى منقول من فهرس المنهج كما هو.
+          كل موضوع فيه هدفه، وشرحه، ووحداته، وأسئلته. المحتوى منقول من فهرس المنهج كما هو، والفصول المكتوبة على المنصة معلّمة على صفحتها بإنها بلا مصدر مكتبي.
         </p>
       </header>
       <div className="flex flex-wrap gap-1.5">

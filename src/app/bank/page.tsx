@@ -14,7 +14,7 @@ export default function BankPage() {
         <p className="eyebrow">بنك الأسئلة</p>
         <h1 className="section-title mt-1">٣٩٣٨ سؤالًا، كل واحد بإجابته</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          بنك الأسئلة كامل: ١٩٨٨ سؤال مفهوم، و٧٠٤ مقابلة، و٦٤٢ ميدان، و٥٨٥ حساب، و١٩ قرار — على ١٥٨
+          بنك الأسئلة كامل: ١٩٨٨ سؤال مفهوم، و٧٠٤ مقابلة، و٦٤٢ ميدان، و٥٨٥ حساب، و١٩ قرار — على ١٧١
           موضوعًا. كل سؤال بنص إجابته النموذجية ومعايير تقييمه، زي ما هي في المصدر.
         </p>
         <p className="mt-2 text-[12px] leading-7 text-muted">
