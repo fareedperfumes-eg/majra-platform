@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { readTopic, stripTags, topicIds } from "@/lib/topics";
+import TopicVisit from "@/components/topics/TopicVisit";
 
 export function generateStaticParams() {
   return topicIds().map((id) => ({ id }));
@@ -25,7 +26,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
       </header>
 
       {(t.levels ?? []).map((lv) => (
-        <section key={lv.n} className="card p-5">
+        <section key={lv.n} id={`level-${lv.n}`} className="card scroll-mt-24 p-5">
           <div className="flex items-center gap-2">
             <span className="num rounded-lg bg-majra-navy px-2 py-0.5 font-mono text-[11px] font-bold text-majra-aqua">
               {lv.n}
@@ -69,6 +70,8 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
           </ol>
         </section>
       ) : null}
+
+      <TopicVisit id={id} title={t.title?.ar ?? id} />
 
       <div className="flex flex-wrap gap-3">
         <Link href="/topics/" className="btn btn-ghost">كل الموضوعات</Link>

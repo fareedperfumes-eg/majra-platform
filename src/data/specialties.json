@@ -1,0 +1,72 @@
+[
+ {
+  "id": "core",
+  "ar": "المسار الأساسي",
+  "en": "Core path"
+ },
+ {
+  "id": "floods",
+  "ar": "الفيضانات والسيول",
+  "en": "Floods and stormwater"
+ },
+ {
+  "id": "groundwater",
+  "ar": "المياه الجوفية",
+  "en": "Groundwater"
+ },
+ {
+  "id": "drinking-water",
+  "ar": "معالجة مياه الشرب",
+  "en": "Drinking water treatment"
+ },
+ {
+  "id": "desalination",
+  "ar": "التحلية",
+  "en": "Desalination"
+ },
+ {
+  "id": "technical-office",
+  "ar": "المكتب الفني",
+  "en": "Technical office"
+ },
+ {
+  "id": "project-management",
+  "ar": "إدارة المشروعات",
+  "en": "Project management"
+ },
+ {
+  "id": "software",
+  "ar": "البرامج والنمذجة",
+  "en": "Software and modelling"
+ },
+ {
+  "id": "research",
+  "ar": "البحث المتقدم",
+  "en": "Advanced research"
+ },
+ {
+  "id": "surveying",
+  "ar": "المساحة",
+  "en": "Surveying"
+ },
+ {
+  "id": "design",
+  "ar": "التصميم الهندسي",
+  "en": "Engineering design"
+ },
+ {
+  "id": "canal-lining",
+  "ar": "تبطين القنوات",
+  "en": "Canal lining"
+ },
+ {
+  "id": "irrigation",
+  "ar": "الري والصرف",
+  "en": "Irrigation and drainage"
+ },
+ {
+  "id": "shop-drawing",
+  "ar": "الرسم الهندسي وشوب دروينج",
+  "en": "Engineering drawing"
+ }
+]

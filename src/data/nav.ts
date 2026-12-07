@@ -15,7 +15,7 @@ export const sections: NavItem[] = [
   { primary: true, id: "tracks", label: "المسارات التعليمية", href: "/lessons/", phase: 1 },
   { primary: true, id: "curriculum", label: "المنهج الأكاديمي", href: "/curriculum/", phase: 1 },
   { id: "courses", label: "الكورسات", href: null, phase: 2 },
-  { id: "lectures", label: "المحاضرات", href: null, phase: 2 },
+  { id: "lectures", label: "المحاضرات", href: "/lectures/", phase: 1 },
   { primary: true, id: "lab", label: "المختبر التفاعلي", href: "/calculators/", phase: 1 },
   { id: "questions", label: "بنك الأسئلة", href: null, phase: 2 },
   { id: "exams", label: "الامتحانات", href: null, phase: 2 },
@@ -28,7 +28,7 @@ export const sections: NavItem[] = [
   { primary: true, id: "library", label: "المكتبة الهندسية", href: "/library/", phase: 1 },
   { id: "search", label: "البحث", href: "/search/", phase: 1 },
   { id: "references", label: "المراجع", href: "/references/", phase: 1 },
-  { id: "projects", label: "المشروعات", href: null, phase: 2 },
+  { id: "projects", label: "المشروعات", href: "/projects/", phase: 1 },
   { id: "ask", label: "اسأل المهندس", href: null, phase: 2 },
 ];
 
