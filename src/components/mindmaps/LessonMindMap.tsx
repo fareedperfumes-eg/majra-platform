@@ -75,6 +75,7 @@ export function LessonMindMap() {
             fill="var(--majra-aqua)"
             fontSize="18"
             fontWeight="700"
+            style={{ unicodeBidi: "plaintext", fontFamily: "var(--font-arabic, system-ui)" }}
           >
             {center}
           </text>
@@ -102,6 +103,7 @@ export function LessonMindMap() {
                 fill="var(--ink)"
                 fontSize="14"
                 fontWeight="700"
+                style={{ unicodeBidi: "plaintext", fontFamily: "var(--font-arabic, system-ui)" }}
                
               >
                 {branch.title}
@@ -122,6 +124,7 @@ export function LessonMindMap() {
                       textAnchor="middle"
                       fill="var(--muted)"
                       fontSize="13"
+                      style={{ unicodeBidi: "plaintext", fontFamily: "var(--font-arabic, system-ui)" }}
                      
                     >
                       {child}
