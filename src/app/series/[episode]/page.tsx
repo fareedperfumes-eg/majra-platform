@@ -121,7 +121,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           src={videoSrc || undefined}
           poster={posterSrc}
           label={`فيديو الحلقة ${ep.n}: ${ep.title}`}
-          note="إطار رأسي ٩:١٦ — صامت بالكابشن العربي، وبضغطة الصوت بيفتح."
+          note="فيديو الحلقة — بيتشغّل من زر التشغيل، والصوت من زر المتصفح."
         />
         {ep.videos.length ? (
           <figure className="card overflow-hidden">

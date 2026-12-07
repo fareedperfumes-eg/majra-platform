@@ -36,7 +36,7 @@ export default function HomePage() {
           <VideoFrame
             className="mx-auto w-full max-w-[150px] md:mx-0"
             label="فيديو البوصلة"
-            note="إطار رأسي ٩:١٦ — صامت بالكابشن العربي، وبضغطة الصوت بيفتح."
+            note="فيديو الحلقة — بيتشغّل من زر التشغيل، والصوت من زر المتصفح."
           />
         </div>
       </section>
