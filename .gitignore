@@ -7,3 +7,4 @@ next-env.d.ts
 .deploy/
 *.log
 .github/workflows/
+scripts/__pycache__/

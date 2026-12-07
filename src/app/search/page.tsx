@@ -1,5 +1,14 @@
 import type { Metadata } from "next";
+import fs from "node:fs";
+import path from "node:path";
 import SearchClient from "@/components/search/SearchClient";
+import { ar } from "@/lib/ar";
+
+type Entry = { kind: string };
+const searchData = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "public/data/search.json"), "utf8"),
+) as { count: number; items: Entry[] };
+const kindCount = (kind: string) => searchData.items.filter((i) => i.kind === kind).length;
 
 export const metadata: Metadata = {
   title: "البحث",
@@ -13,9 +22,11 @@ export default function SearchPage() {
         <p className="eyebrow">البحث</p>
         <h1 className="section-title mt-1">ابحث في مَجْرَى</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          فهرس واحد يغطي ١٬٢٣٧ مدخلًا: ١٧١ موضوعًا، و٤٣٦ مصطلحًا في المسرد، و٢٤ سلسلة و١٢ مسارًا،
-          و١٠ مجلدات، و٤٣٣ مرجعًا، و١٧١ موضوعًا في بنك الأسئلة، و٦ دروس. البحث يجري في متصفحك على
-          الفهرس المحمَّل، فلا يحتاج خادمًا ولا يرسل كلماتك إلى أي جهة.
+          فهرس واحد يغطي {ar(searchData.items.length)} مدخلًا: {ar(kindCount("موضوع"))} موضوعًا،
+          و{ar(kindCount("مسرد"))} مصطلحًا في المسرد، و{ar(kindCount("منهج"))} سلسلة و
+          {ar(kindCount("مسار"))} مسارًا، و{ar(kindCount("مجلد"))} مجلدات، و{ar(kindCount("مرجع"))}{" "}
+          مرجعًا، و{ar(kindCount("امتحان"))} سؤالًا في بنك الأسئلة، و{ar(kindCount("درس"))} دروس.
+          البحث يجري في متصفحك على الفهرس المحمَّل، فلا يحتاج خادمًا ولا يرسل كلماتك إلى أي جهة.
         </p>
       </header>
       <SearchClient />
