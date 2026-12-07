@@ -5465,5 +5465,95 @@
       "crop_kind": "page",
       "source_id": "SRC/WWC-HANDBOOK-5"
     }
+  ],
+  "pp-s1-e9": [
+    {
+      "page": 634,
+      "printed": "634-4.26",
+      "v": "⁦0.45⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-26-e9-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.26",
+      "v": "⁦0.00⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-26-e9-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.29",
+      "v": "⁦5⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-29-e9-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.29",
+      "v": "⁦12.58⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-29-e9-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.29",
+      "v": "⁦14.79⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-29-e9-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.29",
+      "v": "⁦17.56⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-29-e9-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.30",
+      "v": "⁦30⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.30",
+      "v": "⁦14.95⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.30",
+      "v": "⁦20.78⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.30",
+      "v": "⁦20.71⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    },
+    {
+      "page": 634,
+      "printed": "634-4.30",
+      "v": "⁦56.44⁩",
+      "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4"
+    }
   ]
 }
