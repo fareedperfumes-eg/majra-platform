@@ -3700,5 +3700,107 @@
    "crop_kind": "page",
    "source_id": "SRC/APPLIED-FLUID-LAB"
   }
+ ],
+ "fm-s1-e6": [
+  {
+   "page": "707",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p707-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "707",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p707-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "708",
+   "v": "⁦2⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p708-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "708",
+   "v": "⁦14.20⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p708-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "708",
+   "v": "⁦14.21⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p708-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  }
+ ],
+ "fm-s1-e4": [
+  {
+   "page": "686",
+   "v": "⁦8⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p686-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "686",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p686-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "697",
+   "v": "⁦4⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p697-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "697",
+   "v": "⁦27⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p697-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "697",
+   "v": "⁦300⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p697-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "697",
+   "v": "⁦8800⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p697-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "707",
+   "v": "⁦4⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p707-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "707",
+   "v": "⁦2.50⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p707-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "707",
+   "v": "⁦1.25×10⁴⁩",
+   "crop": "/downloads/fm-s1-crops/01-08-p707-e6-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  }
  ]
 }
