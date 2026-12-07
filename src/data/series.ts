@@ -35437,7 +35437,11 @@ export const seasons: Season[] = [
           "ep": 14,
           "title": "السحارة: أنبوب بيشتغل بالفرق مش بالمضخة"
         },
-        "leads_to": null,
+        "leads_to": {
+          "series": "hs-s1",
+          "ep": 17,
+          "title": "الانتقال: المكان اللي بتتغير فيه السرعة"
+        },
         "material": [
           {
             "n": 23,
@@ -35737,8 +35741,8 @@ export const seasons: Season[] = [
         "status": "available",
         "comes_from": {
           "series": "hs-s1",
-          "ep": 16,
-          "title": "الأكيدكت: لما القناة تعدّي فوق"
+          "ep": 15,
+          "title": "السحارة: أنبوب بيشتغل بالفرق مش بالمضخة"
         },
         "leads_to": null,
         "material": [
