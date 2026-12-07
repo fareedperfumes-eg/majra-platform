@@ -185,7 +185,11 @@ export function AdminPanel({ courses }: { courses: Course[] }) {
       <section className="card p-4 text-[11px] leading-7 text-muted">
         <p className="font-bold text-ink">محتوى المدرّس على الجهاز</p>
         <p className="mt-1">
-          <span className="num">{counts.lectures}</span> محاضرة و<span className="num">{counts.questions}</span> سؤال
+          {counts.lectures === 0 && counts.questions === 0
+            ? "مفيش محاضرات ولا أسئلة على الجهاز لحد الآن."
+            : `${counts.lectures === 0 ? "مفيش محاضرات" : counts.lectures === 1 ? "محاضرة واحدة" : counts.lectures + " محاضرات"} و${
+                counts.questions === 0 ? "مفيش أسئلة" : counts.questions === 1 ? "سؤال واحد" : counts.questions + " أسئلة"
+              }`}{" "}
           من شاشة المدرّس.{" "}
           <Link href="/teacher/" className="font-bold text-accent-strong hover:underline">افتح شاشة المدرّس</Link>
         </p>

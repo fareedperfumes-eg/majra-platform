@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { sections } from "@/data/nav";
 
 export function SideNav({ onNavigate }: { onNavigate?: () => void }) {
   const pathname = usePathname() || "/";
+  const activeRef = useRef<HTMLAnchorElement | null>(null);
   const matches = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href.replace(/\/$/, ""));
   // Only the most specific match is active: /lessons/manning-equation must not light up
@@ -16,11 +18,18 @@ export function SideNav({ onNavigate }: { onNavigate?: () => void }) {
       .filter((href) => matches(href))
       .sort((a, b) => b.length - a.length)[0] ?? null;
 
+  // البند النشط بيتظبط في مكانه جوه القايمة، عشان الصفحات اللي في آخر القايمة
+  // (زي الحساب المحلي) ما تبقاش مضيئة على بند مش ظاهر، والمستخدم يفتكر إنه في الرئيسية.
+  useEffect(() => {
+    activeRef.current?.scrollIntoView({ block: "nearest" });
+  }, [activeHref]);
+
   return (
     <nav aria-label="أقسام المنصة" className="text-sm">
       <p className="mb-3 px-3 text-[11px] font-bold uppercase tracking-[0.16em] text-muted">
         أقسام المنصة
       </p>
+      <div className="max-h-[calc(100vh-230px)] overflow-y-auto overscroll-contain pe-1">
       <ul className="space-y-1">
         {sections.map((item, index) => {
           const active = item.href === activeHref;
@@ -32,6 +41,7 @@ export function SideNav({ onNavigate }: { onNavigate?: () => void }) {
           return (
             <li key={item.id}>
               <Link
+                ref={active ? activeRef : undefined}
                 href={item.href}
                 onClick={onNavigate}
                 aria-current={active ? "page" : undefined}
@@ -57,6 +67,7 @@ export function SideNav({ onNavigate }: { onNavigate?: () => void }) {
           );
         })}
       </ul>
+      </div>
     </nav>
   );
 }
