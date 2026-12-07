@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { allEpisodes, episodeById, seasons } from "@/data/series";
+import { allEpisodes, episodeById, seasonOf } from "@/data/series";
+import { ar } from "@/lib/ar";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -19,12 +20,14 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const { episode } = await params;
   const ep = episodeById(episode);
   if (!ep) notFound();
-  const season = seasons.find((s) => s.episodes.some((e) => e.id === ep.id));
+  const season = seasonOf(ep.id);
   const index = allEpisodes.findIndex((e) => e.id === ep.id);
   const prev = index > 0 ? allEpisodes[index - 1] : null;
   const next = index < allEpisodes.length - 1 ? allEpisodes[index + 1] : null;
   const videoSrc = ep.video ? `${BASE}/legacy/${ep.video}` : "";
   const posterSrc = ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
+  const scenes = ep.script?.scenes ?? [];
+  const scriptSeconds = scenes.reduce((a, s) => a + s.dur, 0);
 
   return (
     <article className="space-y-6">
@@ -32,16 +35,24 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         <p className="eyebrow">
           <Link href="/series/" className="hover:text-accent">السلاسل</Link>
           {season ? <> · {season.title}</> : null}
+          {season ? <> · {season.curriculum}</> : null}
         </p>
         <h1 className="section-title mt-1 flex items-baseline gap-2">
-          <span className="num font-mono text-base text-muted">{ep.n}</span>
+          <span className="num font-mono text-base text-muted">{ar(ep.n)}</span>
           <span>{ep.title}</span>
         </h1>
         <p className="mt-2 text-[12px] text-muted">
-          {ep.minutes} دقائق · {ep.material.length} مادة من الفهرس
+          {ar(ep.minutes)} دقائق · {ar(ep.material.length)} مادة من الفهرس
           {ep.topic ? <> · <Link href={`/topic/${ep.topic}/`} className="link-underline">الموضوع <span className="font-mono" dir="ltr">{ep.topic}</span></Link></> : null}
         </p>
       </header>
+
+      {ep.idea ? (
+        <section className="card border-s-2 border-s-accent/50 p-4">
+          <p className="eyebrow">فكرة الحلقة</p>
+          <p className="mt-1 text-[13px] leading-8 text-ink">{ep.idea}</p>
+        </section>
+      ) : null}
 
       <section className="card overflow-hidden">
         {videoSrc ? (
@@ -49,15 +60,37 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <source src={videoSrc} type="video/mp4" />
             المتصفح لا يشغّل الفيديو.
           </video>
-        ) : (
+        ) : posterSrc ? (
           <div className="flex aspect-video w-full flex-col items-center justify-center gap-2 bg-majra-navy text-center">
-            {posterSrc ? (
-              <img src={posterSrc} alt={`ملصق الحلقة ${ep.n}: ${ep.title}`} className="h-full w-full object-contain" />
-            ) : null}
-            <p className="px-4 py-3 text-[12px] text-majra-aqua">الحلقة بلا فيديو في المصدر. نصها كامل تحت.</p>
+            <img src={posterSrc} alt={`ملصق الحلقة ${ep.n}: ${ep.title}`} className="h-full w-full object-contain" />
+            <p className="px-4 py-3 text-[12px] text-majra-aqua">
+              الحلقة بلا فيديو في المصدر. نصها كامل تحت، وسكربت الفيديو جاهز للتصوير.
+            </p>
+          </div>
+        ) : (
+          <div className="flex flex-wrap items-center justify-between gap-3 bg-surface-2 px-4 py-3">
+            <p className="text-[12px] leading-7 text-muted">
+              الحلقة بلا فيديو في المصدر. نصها كامل تحت، وسكربت الفيديو جاهز للتصوير.
+            </p>
+            <span className="chip">نص كامل، بلا فيديو</span>
           </div>
         )}
       </section>
+
+      {ep.units.length ? (
+        <section className="card p-4">
+          <h2 className="font-display text-[14px] font-bold text-ink">الوحدات اللي الحلقة بتخدمها</h2>
+          <ul className="mt-2 space-y-1 text-[12px] leading-7 text-muted">
+            {ep.units.map((u) => (
+              <li key={u.code} className="flex flex-wrap items-baseline gap-2">
+                <span className="num rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[10px] font-bold text-majra-aqua" dir="ltr">{u.code}</span>
+                <span>{u.title}</span>
+                {u.part ? <span className="chip border-warn/40 bg-warn/10 text-warn">جزئي</span> : null}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       <section className="space-y-4">
         {ep.transcript.map((block, i) => {
@@ -71,9 +104,116 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
               </ul>
             );
           }
+          if (block.t === "formula") {
+            return (
+              <figure key={i} className="card bg-surface-2 p-4">
+                <div className="space-y-1 text-center font-mono text-[13px] text-ink" dir="ltr">
+                  {block.lines.map((l, j) => <div key={j}>{l}</div>)}
+                </div>
+                {block.note ? <figcaption className="mt-2 text-[11.5px] leading-7 text-muted">{block.note}</figcaption> : null}
+              </figure>
+            );
+          }
+          if (block.t === "callout") {
+            return (
+              <aside key={i} className="card border-s-2 border-s-warn/60 p-4">
+                <p className="text-[12px] font-bold text-warn">{block.title}</p>
+                <p className="mt-1 text-[12px] leading-8 text-muted">{block.ar}</p>
+              </aside>
+            );
+          }
           return <p key={i} className="text-[12.5px] leading-8 text-muted">{block.ar}</p>;
         })}
       </section>
+
+      {ep.numbers.length ? (
+        <section className="card overflow-hidden">
+          <div className="border-b border-line bg-surface-2 px-4 py-3">
+            <h2 className="font-display text-lg font-bold text-ink">أرقام الحلقة ومصادرها</h2>
+            <p className="text-[11px] leading-6 text-muted">
+              كل رقم في الحلقة له صف هنا. اللي مكتوب جنبه «يتطلب تحققاً» معناه إن الرقم مطبوع في الفصل
+              لكن رقم صفحته مش مسجّل في الفهرس بعد، فمينفعش يُنشر كمرجع مقروء.
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-[11.5px]">
+              <thead>
+                <tr className="border-b border-line text-start text-[11px] text-muted">
+                  <th className="px-3 py-2 text-start font-normal">القيمة</th>
+                  <th className="px-3 py-2 text-start font-normal">أين تظهر</th>
+                  <th className="px-3 py-2 text-start font-normal">المصدر</th>
+                  <th className="px-3 py-2 text-start font-normal">الصفحة</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line/70">
+                {ep.numbers.map((n, i) => (
+                  <tr key={i}>
+                    <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink" dir="ltr">{n.v}</td>
+                    <td className="px-3 py-2 leading-6 text-muted">{n.what}</td>
+                    <td className="px-3 py-2 leading-6 text-muted">{n.src}</td>
+                    <td className={`whitespace-nowrap px-3 py-2 ${n.page === "يتطلب تحققاً" ? "text-warn" : "text-muted"}`}>{n.page}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ) : null}
+
+      {scenes.length ? (
+        <section className="card p-4">
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="font-display text-lg font-bold text-ink">سكربت الفيديو</h2>
+            <p className="text-[11px] text-muted">
+              {ar(scenes.length)} مشاهد · {ar(Math.round(scriptSeconds / 60))} دقائق تعليق صوتي
+            </p>
+          </div>
+          <ol className="mt-3 space-y-3">
+            {scenes.map((s) => (
+              <li key={s.n} className="rounded-lg border border-line/70 p-3">
+                <div className="flex flex-wrap items-baseline gap-2">
+                  <span className="num rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[10px] font-bold text-majra-aqua">{ar(s.n)}</span>
+                  <span className="text-[11px] text-muted">{ar(s.dur)} ثانية</span>
+                </div>
+                <p className="mt-1.5 text-[12.5px] leading-8 text-ink">{s.vo}</p>
+                <p className="mt-1 text-[11.5px] leading-7 text-muted">
+                  <span className="font-bold text-accent-strong">على الشاشة: </span>
+                  {s.screen}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
+
+      {ep.quiz.length ? (
+        <section className="card p-4">
+          <h2 className="font-display text-lg font-bold text-ink">أسئلة آخر الحلقة</h2>
+          <ol className="mt-3 space-y-2">
+            {ep.quiz.map((q, i) => (
+              <li key={i}>
+                <details className="rounded-lg border border-line/70 px-3 py-2">
+                  <summary className="cursor-pointer text-[12.5px] font-semibold leading-8 text-ink">
+                    {ar(i + 1)}. {q.q}
+                  </summary>
+                  <ul className="mt-2 space-y-1">
+                    {q.options.map((o, j) => (
+                      <li key={j} className={`text-[12px] leading-7 ${j === q.a ? "font-bold text-accent-strong" : "text-muted"}`}>
+                        {j === q.a ? "✓ " : "· "}
+                        {o}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-2 text-[11.5px] leading-7 text-muted">
+                    <span className="font-bold text-ink">ليه: </span>
+                    {q.why}
+                  </p>
+                </details>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
 
       {ep.material.length ? (
         <section className="card p-4">
@@ -82,6 +222,9 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             {ep.material.map((m) => (
               <li key={`${m.n}-${m.title}`}>
                 <span className="font-mono text-[10px]" dir="ltr">#{m.n}</span> {m.title}
+                {m.topic ? (
+                  <> · <Link href={`/topic/${m.topic}/`} className="link-underline font-mono text-[10px]" dir="ltr">{m.topic}</Link></>
+                ) : null}
               </li>
             ))}
           </ul>

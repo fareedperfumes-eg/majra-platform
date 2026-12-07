@@ -94,6 +94,57 @@
     }
   };
 
+
+  /* الحقول الجديدة: الوحدات، وأرقام الحلقة بمصادرها، وسكربت الفيديو، وأسئلة آخر الحلقة.
+     الصفحة القديمة بتعرضها تحت النص، والصفحة الحيّة (Next) بتعرضها بنفس الترتيب. */
+  function extra(e) {
+    var ar = function (x) { return App.lang === "ar" ? App.esc(x) : App.esc(x); };
+    var out = "";
+    if (e.idea && e.idea.ar) {
+      out += '<section class="block"><h2>' + ar("فكرة الحلقة") + "</h2><p>" + ar(e.idea.ar) + "</p></section>";
+    }
+    if (e.units && e.units.length) {
+      out += '<section class="block"><h2>' + ar("الوحدات اللي الحلقة بتخدمها") + "</h2><ul class=\"list\">";
+      e.units.forEach(function (u) {
+        out += "<li><span class=\"mono\" dir=\"ltr\">" + App.esc(u.code) + "</span> " + ar(u.title) +
+          (u.part ? ' <span class="chip outline">' + ar("جزئي") + "</span>" : "") + "</li>";
+      });
+      out += "</ul></section>";
+    }
+    if (e.numbers && e.numbers.length) {
+      out += '<section class="block"><h2>' + ar("أرقام الحلقة ومصادرها") + "</h2>" +
+        '<div class="table-wrap"><table class="tbl"><thead><tr>' +
+        "<th>" + ar("القيمة") + "</th><th>" + ar("أين تظهر") + "</th><th>" + ar("المصدر") + "</th><th>" + ar("الصفحة") + "</th>" +
+        "</tr></thead><tbody>";
+      e.numbers.forEach(function (n) {
+        out += '<tr><td class="mono" dir="ltr">' + App.esc(n.v) + "</td><td>" + ar(n.what) + "</td><td>" + ar(n.src) + "</td><td>" + ar(n.page) + "</td></tr>";
+      });
+      out += "</tbody></table></div></section>";
+    }
+    if (e.script && e.script.scenes && e.script.scenes.length) {
+      var total = e.script.scenes.reduce(function (a, x) { return a + (x.dur || 0); }, 0);
+      out += '<section class="block"><h2>' + ar("سكربت الفيديو") + "</h2><p class=\"muted\">" +
+        App.esc(String(e.script.scenes.length)) + " " + ar("مشاهد") + " · " + App.ltr(Math.round(total / 60)) + " " + ar("دقائق") + "</p><ol class=\"list\">";
+      e.script.scenes.forEach(function (sc) {
+        out += "<li><b>" + ar("مشهد") + " " + App.ltr(String(sc.n)) + "</b> · " + App.ltr(String(sc.dur)) + " " + ar("ثانية") +
+          "<p>" + ar(sc.vo) + "</p><p class=\"muted\">" + ar("على الشاشة:") + " " + ar(sc.screen) + "</p></li>";
+      });
+      out += "</ol></section>";
+    }
+    if (e.quiz && e.quiz.length) {
+      out += '<section class="block"><h2>' + ar("أسئلة آخر الحلقة") + "</h2><ol class=\"list\">";
+      e.quiz.forEach(function (q) {
+        out += "<li><b>" + ar(q.q) + "</b><ul class=\"list\">";
+        (q.options || []).forEach(function (o, j) {
+          out += "<li>" + (j === q.a ? "✓ " : "· ") + ar(o) + "</li>";
+        });
+        out += "</ul><p class=\"muted\">" + ar("ليه:") + " " + ar(q.why) + "</p></li>";
+      });
+      out += "</ol></section>";
+    }
+    return out;
+  }
+
   Pages.episode = {
     render: function () {
       var id = App.qs("ep");
@@ -152,6 +203,14 @@
       if (deckEl && window.Deck && e.transcript && e.transcript.length) {
         var lesson = { intro: { ar: "", en: "" }, blocks: e.transcript };
         window.Deck.create(deckEl, window.Deck.buildSlides(lesson, 1, { kicker: App.lang === "ar" ? "نص الحلقة" : "Episode text" }), {});
+      }
+
+      var deckHost = document.getElementById("epDeck");
+      if (deckHost && deckHost.parentNode && extra(e)) {
+        var extraEl = document.createElement("div");
+        extraEl.className = "ep-extra";
+        extraEl.innerHTML = extra(e);
+        deckHost.parentNode.insertBefore(extraEl, deckHost.nextSibling);
       }
 
       var line = document.getElementById("epProgress");

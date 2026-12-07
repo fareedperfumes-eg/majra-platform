@@ -1,0 +1,133 @@
+#!/usr/bin/env node
+/**
+ * scripts/build-series.mjs — يولّد بيانات السلاسل من content/series/ إلى:
+ *   public/legacy/data/series.js  (window.SERIES للصفحات القديمة)
+ *   src/data/series.ts            (النسخة اللي بيقراها الموقع الحيّ)
+ * المصدر الوحيد للتأليف هو content/series/*.json، والملفان دول مخرجات.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { ROOT, readSeasons } from "./lib-series.mjs";
+
+const seasons = readSeasons();
+const built = new Date().toISOString().slice(0, 10);
+
+// ── series.js ─────────────────────────────────────────────────────────────
+const legacySeason = (s) => ({
+  id: s.id,
+  n: s.n,
+  code: s.code,
+  curriculum: s.curriculum,
+  title: s.title,
+  note: s.note,
+  episodes: s.episodes.map((ep) => ({
+    id: ep.id,
+    n: ep.n,
+    title: ep.title,
+    idea: ep.idea,
+    minutes: ep.minutes,
+    units: ep.units,
+    material: ep.material,
+    topic: ep.topic,
+    poster: ep.poster,
+    video: ep.video,
+    audio: ep.audio,
+    status: ep.status,
+    transcript: ep.transcript,
+    numbers: ep.numbers,
+    script: ep.script,
+    quiz: ep.quiz,
+  })),
+});
+
+const legacyHeader = `/* مخرَج من scripts/build-series.mjs — لا يُحرَّر باليد.
+   المصدر: content/series/<id>/series.json + e<n>.json
+   العنوان من المنهج، والترتيب قوس تعليمي، وكل رقم في الحلقة له صف في numbers بمصدره. */
+`;
+const legacySearch = fs.readFileSync(path.join(ROOT, "scripts/series-search-docs.js"), "utf8");
+const legacy =
+  legacyHeader +
+  "window.SERIES = " +
+  JSON.stringify({ v: 1, built, seasons: seasons.map(legacySeason) }, null, 1) +
+  ";\n" +
+  legacySearch;
+fs.writeFileSync(path.join(ROOT, "public/legacy/data/series.js"), legacy);
+
+// ── series.ts ─────────────────────────────────────────────────────────────
+const str = (o) => JSON.stringify(o ?? "", null, 0);
+const flatBlocks = (blocks) =>
+  (blocks ?? []).map((b) => {
+    if (b.t === "ul") return { t: "ul", items: (b.items ?? []).map((it) => it.ar ?? String(it)) };
+    if (b.t === "formula") return { t: "formula", lines: b.lines ?? [], note: b.note ?? "" };
+    if (b.t === "callout") return { t: "callout", kind: b.kind ?? "note", title: b.title ?? "", ar: b.ar ?? "" };
+    return { t: b.t, ar: b.ar ?? "" };
+  });
+
+const tsSeason = (s) => ({
+  id: s.id,
+  n: s.n,
+  code: s.code,
+  curriculum: s.curriculum?.ar ?? "",
+  title: s.title.ar,
+  note: s.note?.ar ?? "",
+  episodes: s.episodes.map((ep) => ({
+    id: ep.id,
+    n: ep.n,
+    title: ep.title.ar,
+    idea: ep.idea?.ar ?? "",
+    minutes: ep.minutes,
+    topic: ep.topic,
+    poster: ep.poster ?? "",
+    video: ep.video ?? "",
+    status: ep.status,
+    material: (ep.material ?? []).map((m) => ({ n: m.n, title: m.title, topic: m.topic ?? "" })),
+    units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
+    transcript: flatBlocks(ep.transcript),
+    numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, src: x.src, page: x.page })),
+    script: { scenes: (ep.script?.scenes ?? []).map((sc) => ({ n: sc.n, dur: sc.dur, vo: sc.vo, screen: sc.screen })) },
+    quiz: (ep.quiz ?? []).map((q) => ({ q: q.q, options: q.options ?? [], a: q.a ?? 0, why: q.why ?? "" })),
+  })),
+});
+
+const ts = `/** مخرَج من scripts/build-series.mjs — لا يُحرَّر باليد.
+ *  المصدر: content/series/<id>/*.json. كل حلقة فكرة واحدة، ومادتها من فصول الفهرس،
+ *  وكل رقم فيها له صف في numbers بمصدره ورقم صفحته أو «يتطلب تحققاً». */
+export type TranscriptBlock =
+  | { t: "h"; ar: string }
+  | { t: "p"; ar: string }
+  | { t: "ul"; items: string[] }
+  | { t: "formula"; lines: string[]; note: string }
+  | { t: "callout"; kind: string; title: string; ar: string };
+
+export type EpisodeNumber = { v: string; what: string; src: string; page: string };
+export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
+export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
+export type EpisodeUnit = { code: string; title: string; part: boolean };
+
+export type Episode = {
+  id: string; n: number; title: string; idea: string; minutes: number; topic: string;
+  poster: string; video: string; status: string;
+  material: { n: number; title: string; topic: string }[];
+  units: EpisodeUnit[];
+  transcript: TranscriptBlock[];
+  numbers: EpisodeNumber[];
+  script: { scenes: ScriptScene[] };
+  quiz: EpisodeQuiz[];
+};
+
+export type Season = {
+  id: string; n: number; code: string; curriculum: string; title: string; note: string;
+  episodes: Episode[];
+};
+
+export const seasons: Season[] = ${JSON.stringify(seasons.map(tsSeason), null, 2)};
+
+export const allEpisodes: Episode[] = seasons.flatMap((s) => s.episodes);
+export const episodeById = (id: string) => allEpisodes.find((e) => e.id === id);
+export const episodesWithVideo = allEpisodes.filter((e) => e.video).length;
+export const episodesWithoutVideo = allEpisodes.length - episodesWithVideo;
+export const seasonOf = (id: string) => seasons.find((s) => s.episodes.some((e) => e.id === id));
+`;
+fs.writeFileSync(path.join(ROOT, "src/data/series.ts"), ts);
+
+console.log(`series.js + series.ts: ${seasons.length} موسم، ${seasons.reduce((a, s) => a + s.episodes.length, 0)} حلقة`);

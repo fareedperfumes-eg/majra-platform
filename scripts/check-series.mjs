@@ -1,0 +1,116 @@
+#!/usr/bin/env node
+/**
+ * scripts/check-series.mjs — فحص قواعد تأليف الحلقات.
+ * 1) بنية: كل حلقة لها عنوان وفكرة ووحدات ومادة وأرقام وسكربت وأسئلة.
+ * 2) كل رقم في النثر أو السكربت أو الأسئلة له صف في numbers بمصدر ورقم صفحة أو «يتطلب تحققاً».
+ * 3) ممنوع شرطة بين رقمين. 4) مدة السكربت = دقائق الحلقة.
+ * 5) أكواد الوحدات من وحدات السلسلة في المنهج.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { ROOT, readSeasons, proseStrings, digits } from "./lib-series.mjs";
+
+const fails = [];
+const ok = (cond, msg) => { if (!cond) fails.push(msg); };
+
+const curriculum = (() => {
+  const s = fs.readFileSync(path.join(ROOT, "public/legacy/data/curriculum.js"), "utf8");
+  const i = s.indexOf("window.CURRICULUM = ");
+  const raw = s.slice(i + "window.CURRICULUM = ".length).trim().replace(/;$/, "");
+  return JSON.parse(raw);
+})();
+const unitsOf = (code) => curriculum.series.find((s) => s.n === code)?.units ?? [];
+
+const seasons = readSeasons();
+const ids = new Set();
+const pageOk = (p) => p === "يتطلب تحققاً" || /ص\s*\d+/.test(p ?? "");
+const DASH = /[\d٠-٩]\s*[-–—]\s*[\d٠-٩]/;
+/** أرقام المراجع (الوحدة 15، الفصل 4، كود 01-15) مراجع مش مقادير. */
+const clean = (t) =>
+  String(t)
+    .replace(/(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*[\d٠-٩]+/g, " ")
+    .replace(/\b\d{2}-\d{2}\b/g, " ");
+
+for (const s of seasons) {
+  const units = unitsOf(s.code);
+  ok(units.length > 0, `${s.id}: السلسلة ${s.code} مش موجودة في المنهج`);
+  ok(!!s.title?.ar, `${s.id}: عنوان السلسلة ناقص`);
+  const served = new Set();
+  for (const ep of s.episodes) {
+    const tag = `${ep.id}`;
+    ok(!ids.has(ep.id), `${tag}: معرّف مكرر`);
+    ids.add(ep.id);
+    for (const { where, text } of proseStrings(ep)) {
+      if (text && DASH.test(clean(text))) fails.push(`${tag}: شرطة بين رقمين في ${where}: ${text.slice(0, 60)}`);
+    }
+    if (s.legacy) continue;
+    ok(!!ep.title?.ar?.trim(), `${tag}: عنوان ناقص`);
+    ok(!!ep.idea?.ar?.trim(), `${tag}: فكرة الحلقة ناقصة`);
+    ok(ep.minutes >= 4 && ep.minutes <= 15, `${tag}: مدة غير معقولة ${ep.minutes}`);
+    ok((ep.units ?? []).length > 0, `${tag}: مفيش وحدات من المنهج`);
+    for (const u of ep.units ?? []) {
+      const m = /^(\d{2})-(\d{2})$/.exec(u.code ?? "");
+      ok(!!m, `${tag}: كود وحدة مش بالشكل 00-00: ${u.code}`);
+      if (m) {
+        ok(m[1] === s.code, `${tag}: كود الوحدة ${u.code} مش من السلسلة ${s.code}`);
+        const idx = Number(m[2]);
+        ok(idx >= 1 && idx <= units.length, `${tag}: وحدة ${u.code} خارج نطاق السلسلة (${units.length} وحدة)`);
+        const real = units[idx - 1] ?? "";
+        ok(real === u.title, `${tag}: عنوان الوحدة ${u.code} مش مطابق للمنهج\n   المنهج: ${real}\n   الحلقة: ${u.title}`);
+        served.add(u.code);
+      }
+    }
+    ok((ep.material ?? []).length > 0, `${tag}: مفيش مادة من الفهرس`);
+    for (const m of ep.material ?? []) ok(m.n > 0 && !!m.title, `${tag}: مادة بلا رقم أو عنوان`);
+
+    const terms = (ep.transcript ?? []).find((b) => b.t === "ul")?.items ?? [];
+    ok(terms.length >= 4, `${tag}: مصطلحات أقل من 4`);
+    const latinTerms = terms.filter((t) => /\([A-Za-z]/.test(t.ar ?? "")).length;
+    ok(latinTerms >= 3, `${tag}: مصطلحات إنجليزية أقل من 3 عند أول ذكر`);
+    const heads = (ep.transcript ?? []).filter((b) => b.t === "h").length;
+    ok(heads >= 4, `${tag}: أقسام قليلة (${heads})`);
+
+    const scenes = ep.script?.scenes ?? [];
+    ok(scenes.length >= 4, `${tag}: مشاهد أقل من 4`);
+    const total = scenes.reduce((a, x) => a + (x.dur ?? 0), 0);
+    ok(total === ep.minutes * 60, `${tag}: مجموع المشاهد ${total} ثانية مش ${ep.minutes * 60}`);
+    for (const sc of scenes) {
+      ok(!!sc.vo && !!sc.screen, `${tag}: مشهد ${sc.n} ناقص تعليق أو شاشة`);
+      ok((sc.vo ?? "").split(/\s+/).length >= 20, `${tag}: تعليق المشهد ${sc.n} قصير جداً`);
+    }
+
+    ok((ep.quiz ?? []).length >= 3, `${tag}: أسئلة أقل من 3`);
+    for (const [i, q] of (ep.quiz ?? []).entries()) {
+      ok(!!q.q && !!q.why, `${tag}: سؤال ${i + 1} ناقص نص أو تفسير`);
+      ok((q.options ?? []).length >= 3, `${tag}: سؤال ${i + 1} أقل من 3 اختيارات`);
+      ok(Number.isInteger(q.a) && q.a >= 0 && q.a < (q.options ?? []).length, `${tag}: سؤال ${i + 1} إجابة مش على اختيار`);
+    }
+
+    const numbers = ep.numbers ?? [];
+    ok(numbers.length > 0, `${tag}: جدول الأرقام فاضي`);
+    const known = new Set(numbers.flatMap((x) => digits(x.v)));
+    for (const x of numbers) {
+      ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
+      ok(pageOk(x.page), `${tag}: صف الرقم ${x.v} بلا رقم صفحة ولا «يتطلب تحققاً»`);
+    }
+    for (const { where, text } of proseStrings(ep)) {
+      if (!text) continue;
+      const t = clean(text);
+      if (DASH.test(t)) fails.push(`${tag}: شرطة بين رقمين في ${where}: ${text.slice(0, 60)}`);
+      for (const d of digits(t)) if (!known.has(d)) fails.push(`${tag}: رقم ${d} في ${where} بلا صف مصدر — «${text.slice(0, 70)}»`);
+    }
+  }
+  const missing = units
+    .map((u, i) => `${s.code}-${String(i + 1).padStart(2, "0")} ${u}`)
+    .filter((x) => !served.has(x.slice(0, 5)));
+  console.log(`${s.id}: ${s.episodes.length} حلقة · وحدات مخدومة ${served.size} من ${units.length}`);
+  if (missing.length) console.log(`  وحدات غير مخدومة:\n   ${missing.join("\n   ")}`);
+}
+
+if (fails.length) {
+  console.log(`\n✗ ${fails.length} ملاحظة:`);
+  for (const f of fails.slice(0, 90)) console.log(" -", f);
+  if (fails.length > 90) console.log(` ... و${fails.length - 90} غيرها`);
+  process.exit(1);
+}
+console.log("\n✓ كل قواعد السلسلة مستوفاة");
