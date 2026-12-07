@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import mediaRaw from "@/data/media.json";
 import { ar } from "@/lib/ar";
+import { ResumeVideo } from "@/components/local/ResumeVideo";
 
 const media = mediaRaw as unknown as {
   videos: { file: string; mb: number }[];
@@ -34,9 +35,8 @@ export default function MediaPage() {
         <div className="grid gap-4 md:grid-cols-2">
           {media.videos.map((v) => (
             <figure key={v.file} className="card overflow-hidden p-0">
-              <video
-                controls
-                preload="metadata"
+              <ResumeVideo
+                file={v.file}
                 className="h-[220px] w-full bg-black object-contain"
                 src={`${BASE}/legacy/assets/media/${v.file}`}
               />
