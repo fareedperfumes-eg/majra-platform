@@ -87,7 +87,7 @@ const legacySeason = (s) => ({
     comes_from: asLink(ep.comes_from),
     leads_to: asLink(ep.leads_to),
     transcript: ep.transcript,
-    numbers: (ep.numbers ?? []).map(({ v, what, type, src, printed, external_source }) => ({ v, what, type, src, printed, external_source })),
+    numbers: (ep.numbers ?? []).map(({ v, what, type, src, printed, external_source, code, code_source, page, page_pdf, page_source, quote, quote_lang, quote_page, quote_hash, verified_at, verified_by }) => ({ v, what, type, src, printed, external_source, code, code_source, page, page_pdf, page_source, quote, quote_lang, quote_page, quote_hash, verified_at, verified_by })),
     rules: ep.rules,
     script: ep.script,
     quiz: ep.quiz,
@@ -153,7 +153,7 @@ const tsSeason = (s) => ({
     material: (ep.material ?? []).map((m) => ({ n: m.n, title: m.title, topic: m.topic ?? "" })),
     units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
     transcript: flatBlocks(ep.transcript),
-    numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, type: x.type, src: x.src, printed: x.printed, external_source: x.external_source })),
+    numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, type: x.type, src: x.src, printed: x.printed, external_source: x.external_source, code: x.code, code_source: x.code_source, page: x.page, page_pdf: x.page_pdf, page_source: x.page_source, quote: x.quote, quote_lang: x.quote_lang, quote_page: x.quote_page, quote_hash: x.quote_hash, verified_at: x.verified_at, verified_by: x.verified_by })),
     rules: (ep.rules ?? []).map((x) => ({ rule: x.rule, src: x.src })),
     script: { scenes: (ep.script?.scenes ?? []).map((sc) => ({ n: sc.n, dur: sc.dur, vo: sc.vo, screen: sc.screen })) },
     quiz: (ep.quiz ?? []).map((q) => ({ q: q.q, options: q.options ?? [], a: q.a ?? 0, why: q.why ?? "" })),
@@ -170,7 +170,20 @@ export type TranscriptBlock =
   | { t: "formula"; lines: string[]; note: string }
   | { t: "callout"; kind: string; title: string; ar: string };
 
-export type EpisodeNumber = { v: string; what: string; type?: "source" | "given" | "derived"; src?: string; printed?: string; external_source?: string };
+export type EpisodeNumber = {
+  v: string; what: string; type?: "source" | "given" | "derived"; src?: string; printed?: string; external_source?: string;
+  code?: string | null;
+  code_source?: "registry" | "madda" | "lib_code" | "src_dash" | "sid_num";
+  page?: number | null;
+  page_pdf?: number | null;
+  page_source?: "prose" | "volume" | "writer" | "verified";
+  quote?: string;
+  quote_lang?: "ar" | "en";
+  quote_page?: number;
+  quote_hash?: string;
+  verified_at?: string;
+  verified_by?: string;
+};
 export type EpisodeRule = { rule: string; src: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
