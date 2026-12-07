@@ -255,7 +255,7 @@ export function ManningCalculator({ compact = false }: { compact?: boolean }) {
               <div className="grid grid-cols-3 gap-3">
                 <ResultStat label="المساحة A" value={formatNum(values.area, 3)} unit="m²" />
                 <ResultStat
-                  label="نصف القطر R"
+                  label="نصف القطر الهيدروليكي R"
                   value={formatNum(values.hydraulicRadius, 3)}
                   unit="m"
                 />
@@ -305,8 +305,8 @@ export function ManningCalculator({ compact = false }: { compact?: boolean }) {
         <div className="rounded-md border border-line bg-surface-2 p-4">
           <p className="mb-2 text-xs font-bold text-muted">إزاي الرقم بيتحسب</p>
           <p className="text-xs leading-7 text-ink">
-            الحاسبة بتحسب المقطع الأول (المساحة والمحيط ونصف القطر)، بعدين تدخل بيهم في مانينج
-            للسرعة، وتضرب في المساحة للتصريف. لو غيّرت عمق المياه، المساحة ونصف القطر بيتغيروا معاه،
+            الحاسبة بتحسب المقطع الأول (المساحة والمحيط ونصف القطر الهيدروليكي)، بعدين تدخل بيهم في مانينج
+            للسرعة، وتضرب في المساحة للتصريف. لو غيّرت عمق المياه، المساحة ونصف القطر الهيدروليكي بيتغيروا معاه،
             فالتصريف بيتغير بأس أكتر من واحد.
           </p>
         </div>
