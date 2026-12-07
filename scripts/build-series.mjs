@@ -33,6 +33,8 @@ const legacySeason = (s) => ({
     video: ep.video,
     audio: ep.audio,
     status: ep.status,
+    comes_from: asLink(ep.comes_from),
+    leads_to: asLink(ep.leads_to),
     transcript: ep.transcript,
     numbers: ep.numbers,
     script: ep.script,
