@@ -17352,5 +17352,28 @@
    "crop_kind": "page",
    "source_id": "SRC/120"
   }
+ ],
+ "ex-s1-e15": [
+  {
+   "page": "2-19",
+   "v": "⁦30⁩",
+   "crop": "/downloads/ex-s1-crops/20-15-p2-19-e15-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/153"
+  },
+  {
+   "page": "2-15",
+   "v": "⁦3⁩",
+   "crop": "/downloads/ex-s1-crops/20-15-p2-15-e15-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/153"
+  },
+  {
+   "page": "2-15",
+   "v": "⁦10⁩",
+   "crop": "/downloads/ex-s1-crops/20-15-p2-15-e15-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/153"
+  }
  ]
 }
