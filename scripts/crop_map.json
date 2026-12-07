@@ -4704,5 +4704,63 @@
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
     }
+  ],
+  "dm-s1-e1": [
+    {
+      "page": 59,
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 59,
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 59,
+      "v": "⁦2⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 59,
+      "v": "⁦2⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 59,
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 60,
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf105-p60.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 60,
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf105-p60.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 61,
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf106-p61.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    }
   ]
 }
