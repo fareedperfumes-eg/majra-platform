@@ -10,6 +10,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const tertiaryDisinfectionLesson: Lesson = {
   slug: "tertiary-treatment-disinfection",
+  strand: "wastewater",
   trackId: "professional",
   title: "المعالجة الثلاثية والتطهير: آخر خطين قبل المجرى",
   subtitle: "ترشيح دقيق وتلميع، وكلور بزمن تلامس محسوب، وUV بشروط نضارة",

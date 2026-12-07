@@ -11,6 +11,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const waterPlantBasisLesson: Lesson = {
   slug: "water-plant-design-basis",
+  strand: "drinking",
   trackId: "professional",
   title: "أسس تصميم محطة مياه: الطلب الأقصى، تخطيط الموقع، والمعمل",
   subtitle: "الفصل 2 من معايير المياه 2012: القرارات اللي بتتاخد قبل أي معدة",

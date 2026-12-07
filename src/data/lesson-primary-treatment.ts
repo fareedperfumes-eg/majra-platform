@@ -12,6 +12,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const primaryTreatmentLesson: Lesson = {
   slug: "primary-settling-tanks",
+  strand: "wastewater",
   trackId: "professional",
   title: "الترسيب الابتدائي: معدل السطح وشرط الحمأة الراجعة",
   subtitle: "ليه نفس الحوض بيتصمم على 1,000 في حالة و700 في حالة تانية",

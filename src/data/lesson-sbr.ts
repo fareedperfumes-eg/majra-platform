@@ -14,6 +14,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const sbrLesson: Lesson = {
   slug: "sbr-sequencing-batch-reactor",
+  strand: "wastewater",
   trackId: "professional",
   title: "المفاعلات الدفعية المتتابعة SBR: محطة في حوض واحد",
   subtitle: "ملء وتفريغ وهوا وخلط: أرقام البند 92.7",

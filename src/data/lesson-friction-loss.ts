@@ -9,6 +9,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const frictionLossLesson: Lesson = {
   slug: "friction-loss-darcy-weisbach",
+  strand: "fundamentals",
   trackId: "university",
   title: "الفقد بالاحتكاك ومعادلة دارسي–فايسباخ",
   subtitle: "من رقم رينولدز لمعامل الاحتكاك: الطريق اللي بيحدد الفقد في أي ماسورة",

@@ -9,6 +9,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const minorLossLesson: Lesson = {
   slug: "minor-local-losses-pipelines",
+  strand: "fundamentals",
   trackId: "university",
   title: "الفقد الموضعي في الأنابيب: معامل K",
   subtitle: "المدخل والمخرج والوصلات: الفقد اللي مش على طول الخط",

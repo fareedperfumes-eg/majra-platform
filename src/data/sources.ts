@@ -253,6 +253,48 @@ export const sources: SourceRecord[] = [
     note:
       "سبتمبر 2012 · 643 صفحة PDF. صفحة الإشعار (ii) اتقرأت كصورة قبل أي كتابة. اتقرأ البند 4.4.1…4.4.3 والجدولان 4-3 و4-4 من صور الصفحات المطبوعة 4-7…4-11 (PDF 129–133)، كله من صور الصفحات مش من طبقة النص. المصدر ده بديل مفتوح لدرس 08-23 بعد ما كان مصدره الداخلي بس.",
   },
+  {
+    srcId: "SRC-0014",
+    type: "standard",
+    typeLabel: "مانوال عسكري",
+    title: "Water Supply, Water Treatment (TM 5-813-3 / AFM 88-10, Volume 3)",
+    author: "Joint Departments of the Army and Air Force, USA",
+    authors: "Joint Departments of the Army and Air Force, USA",
+    publisher: "U.S. Army / U.S. Air Force",
+    year: "1985",
+    pages: "1-1…1-3 · 2-1…2-3 · A-1…A-3",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "مكتبة المنصة · مادة 189 · (ملف محلي: 189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf)",
+    access: "PARTIAL",
+    rights:
+      "ملكية عامة (حكومة الولايات المتحدة) · صفحة REPRODUCTION AUTHORIZATION/RESTRICTIONS في الوثيقة نفسها (PDF 2): «This manual has been prepared by or for the Government and, except to the extent indicated below, is public property and not subject to copyright» · الإسناد المطلوب: Joint Departments of the Army and Air Force, USA, Technical Manual TM 5-813-3/AFM 88-10, Volume 3, Water Supply, Water Treatment, 16 September 1985 · والصفحة نفسها بتنص إن أي مادة محفوظة الحقوق جوه المانوال معلَّمة عند موضعها ومحتاجة إذن منفصل من أصحابها، فاللي معلَّم كده ما بيتنقلش",
+    tier: "A",
+    status: "VERIFIED",
+    note:
+      "16 سبتمبر 1985 · 70 صفحة PDF. صفحة الحقوق (PDF 2) اتقرأت كصورة قبل أي كتابة. اتقرأ الفصل 1 (البنود 1-1…1-3) من صورة الصفحة المطبوعة 1-1 (PDF 4)، والبند 2-1 من صورة 2-1 (PDF 5)، والملحق A كله (الجداول A-1…A-6 والمعايير البكتريولوجية وعدد العينات) من صور الصفحات المطبوعة A-1…A-3 (PDF 44–46)، كله من صور الصفحات مش من طبقة النص.",
+  },
+  {
+    srcId: "SRC-0015",
+    type: "standard",
+    typeLabel: "معيار صناعي",
+    title: "Recommended Standards for Water Works (Ten States Standards) 2012",
+    author: "Great Lakes–Upper Mississippi River Board of State and Provincial Public Health and Environmental Managers",
+    authors: "Great Lakes–Upper Mississippi River Board (Ten States Standards)",
+    publisher: "Health Research Inc. · New York",
+    year: "2012",
+    pages: "لسه ما اتقرأتش",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "مكتبة المنصة · مادة 181 · (ملف محلي: 181-Ten-States-Recommended-Standards-for-Water-Works-2012-1de88374.pdf)",
+    access: "PARTIAL",
+    rights:
+      "حقوق محفوظة + تصريح بإعادة نشر بالإسناد (ص3) — التصنيف ده من وصف المالك لسه، وصفحة الحقوق نفسها ما اتقرأتش كصورة. ما يُستشهدش بالمصدر ده في أي درس قبل قراءة الصفحة كصورة وتأكيد التصنيف.",
+    tier: "A",
+    status: "NEEDS_VERIFICATION",
+    note:
+      "166 صفحة PDF. السجل اتفتح بناءً على طلب المالك (7:21 م) بتصنيفه المعلن، وحالة السجل «بحاجة لتحقق» لحد ما تتقرأ صفحة الحقوق (PDF 3) كصورة. مفيش درس بيستشهد بيه لحد الآن.",
+  },
 ];
 
 

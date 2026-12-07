@@ -122,6 +122,8 @@ export interface LessonStep {
 export interface Lesson {
   slug: string;
   trackId: string;
+  /** Visual grouping inside a course page: fundamentals / drinking / wastewater. */
+  strand?: "fundamentals" | "drinking" | "wastewater";
   title: string;
   subtitle: string;
   summary: string;

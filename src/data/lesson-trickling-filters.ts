@@ -11,6 +11,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const tricklingFiltersLesson: Lesson = {
   slug: "trickling-filters-design",
+  strand: "wastewater",
   trackId: "professional",
   title: "المرشحات البيولوجية: الوسيط والتوزيع وإعادة التدوير",
   subtitle: "بند بند من الفصل 90: أعماق الوسيط، حدود الصرف السفلي، ومدى إعادة التدوير",

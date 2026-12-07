@@ -8,6 +8,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const secondaryClarifierLesson: Lesson = {
   slug: "secondary-clarifier-area",
+  strand: "wastewater",
   trackId: "professional",
   title: "مساحة حوض الترسيب النهائي: معدل التدفق السطحي ولا التحميل الصلب؟",
   subtitle: "البند 72.232 بيقول احسب الاتنين وخد الأكبر، ومثال محلول بأرقام المعيار",

@@ -11,6 +11,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const wastewaterCharacteristicsLesson: Lesson = {
   slug: "wastewater-characteristics-loads",
+  strand: "wastewater",
   trackId: "professional",
   title: "خصائص مياه الصرف والأحمال: من الفرد للتصرف والحمل",
   subtitle: "أرقام الفرد والوردية، والفرق بين المتوسط والحاد، ومن استهلاك المياه للصرف",

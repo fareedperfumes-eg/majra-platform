@@ -11,6 +11,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const samplingPreservationLesson: Lesson = {
   slug: "sampling-preservation-holding-times",
+  strand: "fundamentals",
   trackId: "professional",
   title: "أخذ العينات: الحفظ وأزمنة التحليل",
   subtitle: "العينة بتتغير بعد ما تسحبها · إيه اللي بيوقف التغيير وكام ساعة عندك",

@@ -11,6 +11,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const nutrientRemovalLesson: Lesson = {
   slug: "nutrient-removal",
+  strand: "wastewater",
   trackId: "professional",
   title: "إزالة المغذيات: الفوسفور والنيتروجين",
   subtitle: "بكتيريا بتخزّن الفوسفور، ومنطقة بلا أكسجين بترجّع النيتروجين غاز",

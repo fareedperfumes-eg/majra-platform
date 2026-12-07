@@ -11,6 +11,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const screeningGritLesson: Lesson = {
   slug: "screening-grit-removal",
+  strand: "wastewater",
   trackId: "professional",
   title: "المصافي وإزالة الرمال: أول ما تشوفه المحطة",
   subtitle: "فتحات المصافي وسرعة الاقتراب وزمن الرمال: أرقام البند 60",

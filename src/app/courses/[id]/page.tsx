@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { courses } from "@/data/courses";
 import { lessons } from "@/data/lessons";
+import type { Lesson } from "@/lib/types";
 import fs from "node:fs";
 import path from "node:path";
 import { ar } from "@/lib/ar";
@@ -45,6 +46,18 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
   const bankAll = bankItems.filter((q) => topicIds.has(q.t));
   const bankInterview = bankAll.filter((q) => q.g === "interview").length;
   const courseLessons = lessons.filter((l) => l.trackId === c.id && l.published);
+  const STRANDS: { id: NonNullable<Lesson["strand"]>; ar: string }[] = [
+    { id: "fundamentals", ar: "الأساسيات الهيدروليكية" },
+    { id: "drinking", ar: "معالجة مياه الشرب" },
+    { id: "wastewater", ar: "معالجة المياه العادمة" },
+  ];
+  const strandGroups = STRANDS.map((s) => ({
+    ...s,
+    items: courseLessons.filter((l) => l.strand === s.id),
+  })).filter((g) => g.items.length > 0);
+  const ungrouped = courseLessons.filter((l) => !l.strand);
+  // Headings only earn their place when the course really spans more than one strand.
+  const useGroups = strandGroups.length > 1;
   const prereqs = [...new Set(c.series.map((s) => s.prereq.trim()).filter(Boolean))];
   const topicsTotal = new Set(courses.flatMap((x) => x.levels.flatMap((l) => l.topics.map((t) => t.id)))).size;
 
@@ -173,18 +186,55 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         <div className="card p-5">
           <h2 className="font-display text-lg font-bold text-ink">الدروس</h2>
           {courseLessons.length ? (
-            <ul className="mt-2 space-y-1">
-              {courseLessons.map((l) => (
-                <li key={l.slug}>
-                  <Link
-                    href={`/lesson/${l.slug}/`}
-                    className="text-[12px] font-semibold text-ink hover:text-accent-strong"
-                  >
-                    {l.title}
-                  </Link>
-                </li>
+            <div className="mt-2 space-y-3">
+              {useGroups && strandGroups.map((g) => (
+                <div key={g.id}>
+                  <h3 className="mb-1 border-b border-line pb-1 text-[11px] font-bold text-muted">
+                    {g.ar}
+                  </h3>
+                  <ul className="space-y-1">
+                    {g.items.map((l) => (
+                      <li key={l.slug}>
+                        <Link
+                          href={`/lesson/${l.slug}/`}
+                          className="text-[12px] font-semibold text-ink hover:text-accent-strong"
+                        >
+                          {l.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+              {!useGroups && courseLessons.length > 0 && (
+                <ul className="space-y-1">
+                  {courseLessons.map((l) => (
+                    <li key={l.slug}>
+                      <Link
+                        href={`/lesson/${l.slug}/`}
+                        className="text-[12px] font-semibold text-ink hover:text-accent-strong"
+                      >
+                        {l.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {useGroups && ungrouped.length > 0 && (
+                <ul className="space-y-1">
+                  {ungrouped.map((l) => (
+                    <li key={l.slug}>
+                      <Link
+                        href={`/lesson/${l.slug}/`}
+                        className="text-[12px] font-semibold text-ink hover:text-accent-strong"
+                      >
+                        {l.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
           ) : (
             <p className="mt-2 text-[11px] leading-7 text-muted">
               مفيش درس منشور في الكورس ده لحد الآن. الدروس المكتوبة بتظهر هنا أول ما تتنشر، والمواضيع

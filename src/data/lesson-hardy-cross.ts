@@ -10,6 +10,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const hardyCrossLesson: Lesson = {
   slug: "hardy-cross-network",
+  strand: "fundamentals",
   trackId: "professional",
   title: "توزيع التصرف في شبكة: طريقة هاردي كروس",
   subtitle: "من Problem 1 في نشر 1936: التصرف بيتوزّع إزاي لما الفاقد يتبع أس مختلف",

@@ -12,6 +12,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const activatedSludgeLesson: Lesson = {
   slug: "activated-sludge-aeration",
+  strand: "wastewater",
   trackId: "professional",
   title: "الحمأة المنشطة: حجم الحوض والأكسجين والحمأة الراجعة",
   subtitle: "من جدول الأحمال المسموحة لحجم الحوض، ومن BOD5 لأكاسيد الأكسجين والهوا",

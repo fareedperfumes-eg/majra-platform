@@ -9,6 +9,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const fluidPropertiesLesson: Lesson = {
   slug: "fluid-properties-density",
+  strand: "fundamentals",
   trackId: "foundation",
   title: "الكثافة والوزن النوعي والكثافة النوعية",
   subtitle: "تلات خواص بتحكم كل حساب بعدهم، وأرقامها من دليل هندسي أمريكي مفتوح",

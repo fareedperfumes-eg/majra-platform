@@ -11,6 +11,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const sludgeHandlingLesson: Lesson = {
   slug: "sludge-thickening-digestion-dewatering",
+  strand: "wastewater",
   trackId: "professional",
   title: "الحمأة: التكثيف والهضم ونزع المياه",
   subtitle: "من 3% مواد صلبة لِـ20%: الأرقام اللي بتحدد حجم الحمأة وتكلفة التخلص منها",

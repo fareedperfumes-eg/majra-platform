@@ -16,6 +16,7 @@ import { nutrientRemovalLesson } from "@/data/lesson-nutrient-removal";
 import { tertiaryDisinfectionLesson } from "@/data/lesson-tertiary-disinfection";
 import { sbrLesson } from "@/data/lesson-sbr";
 import { reuseLesson } from "@/data/lesson-reuse";
+import { waterSourcesLesson } from "@/data/lesson-water-sources";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -40,6 +41,7 @@ export const lessons: Lesson[] = [
   tertiaryDisinfectionLesson,
   sbrLesson,
   reuseLesson,
+  waterSourcesLesson,
   {
     slug: "manning-equation",
     trackId: "university",

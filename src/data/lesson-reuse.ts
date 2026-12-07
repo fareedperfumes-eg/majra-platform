@@ -11,6 +11,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const reuseLesson: Lesson = {
   slug: "reuse-water-categories",
+  strand: "wastewater",
   trackId: "professional",
   title: "إعادة استخدام المياه المعالجة: التصنيفات وحدود الجودة المقترحة",
   subtitle: "جدول 4-4 في دليل EPA 2012: التجهيز والجودة والمراقبة والمسافات",
