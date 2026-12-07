@@ -4558,7 +4558,29 @@
    "source_id": "SRC/HDS-6"
   }
  ],
- "rn-s1-e9": [],
+ "rn-s1-e9": [
+  {
+   "page": "10",
+   "v": "⁦20.2⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p10-e9-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "10",
+   "v": "⁦0.7⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p10-e9-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  },
+  {
+   "page": "10",
+   "v": "⁦1⁩",
+   "crop": "/downloads/rn-s1-crops/16-09-p10-e9-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DEGRADATION"
+  }
+ ],
  "rn-s1-e10": [
   {
    "page": "5.3",
