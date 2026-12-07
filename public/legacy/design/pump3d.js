@@ -15,7 +15,7 @@
 
    Contract (same as hero3d.js):
      RafidPump3D.mount(element, options) -> { stats, still(), retint(), destroy() }
-     auto-mounts every [data-rafid-pump3d] on load.
+     auto-mounts every [data-majra-pump3d] on load.
    Behaviour:
      - impeller turns; the assembly eases toward the pointer
      - prefers-reduced-motion: no rAF loop, one frame drawn, handle stays
@@ -729,7 +729,7 @@
   global.RafidPump3D = API;
 
   function auto() {
-    var nodes = document.querySelectorAll("[data-rafid-pump3d]");
+    var nodes = document.querySelectorAll("[data-majra-pump3d]");
     for (var i = 0; i < nodes.length; i++) {
       if (!nodes[i]._rp3d) nodes[i]._rp3d = mount(nodes[i]);
     }

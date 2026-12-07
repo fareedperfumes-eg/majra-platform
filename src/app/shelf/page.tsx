@@ -78,7 +78,7 @@ export default function ShelfPage() {
         <ul className="mt-1 space-y-0.5">
           <li>
             البيانات: <code dir="ltr">public/data/shelf.json</code> — منقولة حرفيًا من{" "}
-            <code dir="ltr">rafid/data/shelf.js</code>
+            <code dir="ltr">data/shelf.js</code>
           </li>
           <li>
             البناء: <code dir="ltr">node scripts/build-shelf-cards.mjs</code>

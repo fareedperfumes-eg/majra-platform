@@ -1,4 +1,4 @@
-# رافد exam engine — the code I wrote
+# MAJRA exam engine — the code I wrote
 
 Source code only. No generated output and no data: `data/exam-index.js` and
 `data/bank-index.js` are left out on purpose, because `tools/build-exam-index.js`

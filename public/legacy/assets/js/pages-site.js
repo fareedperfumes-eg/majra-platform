@@ -195,12 +195,12 @@
          files on first paint is weight nobody asked for, and only one of them
          can be on screen at a time anyway. */
       var scenes = [
-        { attr: "data-rafid-hero3d", g: "RafidHero3D", src: "design/hero3d.js" },
-        { attr: "data-rafid-pump3d", g: "RafidPump3D", src: "design/pump3d.js" },
-        { attr: "data-rafid-dam3d", g: "RafidDam3D", src: "design/dam3d.js" },
-        { attr: "data-rafid-drain3d", g: "RafidDrain3D", src: "design/drain3d.js" },
-        { attr: "data-rafid-network3d", g: "RafidNetwork3D", src: "design/network3d.js" },
-        { attr: "data-rafid-well3d", g: "RafidWell3D", src: "design/well3d.js" }
+        { attr: "data-majra-hero3d", g: "RafidHero3D", src: "design/hero3d.js" },
+        { attr: "data-majra-pump3d", g: "RafidPump3D", src: "design/pump3d.js" },
+        { attr: "data-majra-dam3d", g: "RafidDam3D", src: "design/dam3d.js" },
+        { attr: "data-majra-drain3d", g: "RafidDrain3D", src: "design/drain3d.js" },
+        { attr: "data-majra-network3d", g: "RafidNetwork3D", src: "design/network3d.js" },
+        { attr: "data-majra-well3d", g: "RafidWell3D", src: "design/well3d.js" }
       ];
       var loading = {};
       function loadScene(src, done) {
@@ -248,7 +248,7 @@
         function mount() {
           var api = window[sc.g];
           if (!api || !host.parentNode) return;
-          /* the design modules auto-mount every [data-rafid-*] they find and
+          /* the design modules auto-mount every [data-majra-*] they find and
              keep the handle on _rd3d; mounting again stacks a second scene in
              the same box, which is what made the board look half empty. */
           if (host._rd3d) { handle = host._rd3d; return; }

@@ -179,7 +179,7 @@
 
   Pages.home = {
     after: function () {
-      var el = document.querySelector("[data-rafid-hero3d]");
+      var el = document.querySelector("[data-majra-hero3d]");
       if (!el || !window.RafidHero3D || el.getAttribute("data-rh3d")) return;
       try { el._rh3d = window.RafidHero3D.mount(el); } catch (e) {}
     },
@@ -206,7 +206,7 @@
           "</div>" +
           '<div class="hero-fig">' + heroShot() + heroIdea() + "</div>" +
         "</div>" +
-        '<div class="wrap hero3d-wrap"><div class="hero3d" data-rafid-hero3d aria-label="' +
+        '<div class="wrap hero3d-wrap"><div class="hero3d" data-majra-hero3d aria-label="' +
           App.esc(ar2() ? "مقطع القناة ثلاثي الأبعاد" : "The channel section in three dimensions") + '"></div>' +
           '<p class="hero3d-cap">' + App.esc(ar2()
             ? "مقطع القناة بمنسوب الماء نفسه المحسوب من مانينغ. الأبعاد والتصرف على الرسم."

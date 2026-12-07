@@ -17,7 +17,7 @@ export interface Reference {
   tr?: string[];
 }
 
-/** سجل المراجع الكامل كما وصل من rafid (library-index.json) — بلا تعديل. */
+/** سجل المراجع الكامل كما وصل من النسخة القديمة (library-index.json) — بلا تعديل. */
 export function references(): Reference[] {
   const file = path.join(process.cwd(), "content", "references.json");
   if (!fs.existsSync(file)) return [];

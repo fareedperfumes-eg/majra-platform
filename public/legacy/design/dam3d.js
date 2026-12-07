@@ -15,7 +15,7 @@
 
    Contract (same as hero3d.js and pump3d.js):
      RafidDam3D.mount(element, options) -> { stats, still(), retint(), destroy() }
-     auto-mounts every [data-rafid-dam3d] on load.
+     auto-mounts every [data-majra-dam3d] on load.
    ========================================================================== */
 (function (global) {
   "use strict";
@@ -778,7 +778,7 @@
   var API = { version: "1.0.0", model: MODEL, mount: mount, hydraulics: hydraulics, chartSVG: chartSVG };
   global.RafidDam3D = API;
   function auto() {
-    var nodes = document.querySelectorAll("[data-rafid-dam3d]");
+    var nodes = document.querySelectorAll("[data-majra-dam3d]");
     for (var i = 0; i < nodes.length; i++) if (!nodes[i]._rd3d) nodes[i]._rd3d = mount(nodes[i]);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", auto);

@@ -45,7 +45,7 @@ export default function CardsPage() {
         <ul className="mt-1 space-y-0.5">
           <li>
             البيانات: <code dir="ltr">public/data/cards.json</code> — منقولة من{" "}
-            <code dir="ltr">rafid/data/flash-cards.js</code> (built 2026-12-06)
+            <code dir="ltr">data/flash-cards.js</code> (built 2026-12-06)
           </li>
           <li>
             البناء: <code dir="ltr">node scripts/build-shelf-cards.mjs</code>

@@ -1,4 +1,4 @@
-/** مشاهد ثلاثية الأبعاد: ٦ ملفات WebGL مكتوبة يدويًا، كل واحد يُركَّب على عنصر data-rafid-*. */
+/** مشاهد ثلاثية الأبعاد: ٦ ملفات WebGL مكتوبة يدويًا، كل واحد يُركَّب على عنصر بيانات المشهد. */
 export type Scene3D = { slug: string; title: string; blurb: string; file: string };
 
 export const scenes: Scene3D[] = [

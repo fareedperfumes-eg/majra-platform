@@ -42,7 +42,7 @@ export default function BankPage() {
         <ul className="mt-1 space-y-0.5">
           <li>
             البيانات: <code dir="ltr">public/data/bank.json</code> — منقولة حرفيًا من{" "}
-            <code dir="ltr">rafid/data/bank-index.js</code> (built 2026-12-06)
+            <code dir="ltr">data/bank-index.js</code> (built 2026-12-06)
           </li>
           <li>
             البناء: <code dir="ltr">node scripts/build-bank.mjs</code> — لا تعديل على نص أي سؤال.

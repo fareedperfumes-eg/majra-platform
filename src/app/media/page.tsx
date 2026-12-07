@@ -75,7 +75,7 @@ export default function MediaPage() {
         <ul className="mt-1 space-y-0.5">
           <li>
             الملفات: <code dir="ltr">public/legacy/assets/media/</code> — منسوخة من{" "}
-            <code dir="ltr">rafid/assets/media</code> ({ar(media.videos.length + media.images.length)} ملفًا)
+            <code dir="ltr">assets/media</code> ({ar(media.videos.length + media.images.length)} ملفًا)
           </li>
           <li>
             البيان: <code dir="ltr">src/data/media.json</code> — بناء <code dir="ltr">node scripts/build-media.mjs</code>

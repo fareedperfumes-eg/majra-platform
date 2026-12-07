@@ -18,7 +18,7 @@
 
    Contract:
      RafidHero3D.mount(element, options) -> { stats, still(), destroy() }
-     auto-mounts every [data-rafid-hero3d] on load.
+     auto-mounts every [data-majra-hero3d] on load.
    Behaviour:
      - slow orbit, eases toward the pointer
      - prefers-reduced-motion: no rAF loop at all, one frame is drawn
@@ -895,7 +895,7 @@
   global.RafidHero3D = API;
 
   function auto() {
-    var nodes = document.querySelectorAll("[data-rafid-hero3d]");
+    var nodes = document.querySelectorAll("[data-majra-hero3d]");
     for (var i = 0; i < nodes.length; i++) {
       if (nodes[i].getAttribute("data-rh3d")) continue;
       try { nodes[i]._rh3d = mount(nodes[i]); } catch (e) { if (global.console) console.warn("hero3d:", e.message); }

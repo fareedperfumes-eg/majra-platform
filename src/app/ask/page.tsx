@@ -36,7 +36,7 @@ export default function AskPage() {
 
       <p className="text-[10px] leading-6 text-muted">
         المصدر: <code dir="ltr">public/data/bank.json</code> — مجموعة <code dir="ltr">interview</code>{" "}
-        المنقولة من <code dir="ltr">rafid/data/bank-index.js</code>. الإجابة المعروضة هي أول جملتين من
+        المنقولة من <code dir="ltr">data/bank-index.js</code>. الإجابة المعروضة هي أول جملتين من
         إجابة المصدر، والسؤال كامل بإجابته الكاملة في{" "}
         <Link href="/bank/" className="font-bold text-accent-strong hover:underline">
           بنك الأسئلة

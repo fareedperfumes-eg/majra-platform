@@ -1,4 +1,4 @@
-/* مولَّد آليًا بـ scripts/build-content.mjs من rafid/data — لا يُعدَّل يدويًا. */
+/* مولَّد آليًا بـ scripts/build-content.mjs من بيانات النسخة القديمة — لا يُعدَّل يدويًا. */
 export interface GlossaryTopic { id: string; ar: string }
 export interface GlossaryTerm { en: string; ar: string[]; topics: GlossaryTopic[] }
 

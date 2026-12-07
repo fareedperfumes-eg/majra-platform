@@ -17,7 +17,7 @@
 
    Contract (same as the other scenes):
      RafidWell3D.mount(element, options) -> { stats, still(), retint(), pause(), resume(), destroy() }
-     auto-mounts every [data-rafid-well3d] on load.
+     auto-mounts every [data-majra-well3d] on load.
    ========================================================================== */
 (function (global) {
   "use strict";
@@ -742,7 +742,7 @@
   var API = { version: "1.1.0", model: MODEL, mount: mount, solve: solve, head: head, chartSVG: chartSVG };
   global.RafidWell3D = API;
   function auto() {
-    var nodes = document.querySelectorAll("[data-rafid-well3d]");
+    var nodes = document.querySelectorAll("[data-majra-well3d]");
     for (var i = 0; i < nodes.length; i++) if (!nodes[i]._rw3d) nodes[i]._rw3d = mount(nodes[i]);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", auto);
