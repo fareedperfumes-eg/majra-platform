@@ -5403,5 +5403,21 @@
    "crop_kind": "page",
    "source_id": "SRC/EM-2504"
   }
+ ],
+ "gt-s1-e10": [
+  {
+   "page": 225,
+   "v": "⁦50⁩",
+   "crop": "/downloads/gt-s1-crops/19-10-p225-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/DSD"
+  },
+  {
+   "page": 225,
+   "v": "⁦5⁩",
+   "crop": "/downloads/gt-s1-crops/19-10-p225-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/DSD"
+  }
  ]
 }
