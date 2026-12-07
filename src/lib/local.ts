@@ -12,7 +12,7 @@ export const K = {
   exam: "majra:local:exam",
   lectures: "majra:local:lectures",
   admin: "majra:local:admin",
-  lessons: "majra:local:lessons",
+  lessons: "majra:completed-lessons",
 } as const;
 
 export type LocalAccount = {
@@ -312,4 +312,27 @@ export function wipe(): void {
   try {
     for (const key of Object.values(K)) window.localStorage.removeItem(key);
   } catch {}
+}
+
+/* ---------- تنبيه النسخة الاحتياطية ---------- */
+export const BACKUP_KEY = "majra:local:lastBackup";
+
+export function markBackup(): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(BACKUP_KEY, new Date().toISOString());
+  } catch {}
+}
+
+export function backupAgeDays(): number | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(BACKUP_KEY);
+    if (!raw) return null;
+    const t = new Date(raw).getTime();
+    if (Number.isNaN(t)) return null;
+    return Math.floor((Date.now() - t) / 86400000);
+  } catch {
+    return null;
+  }
 }

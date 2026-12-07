@@ -14,6 +14,8 @@ import {
   signIn,
   signOut,
   wipe,
+  backupAgeDays,
+  markBackup,
 } from "@/lib/local";
 
 type Mode = "register" | "login" | "recover" | "manage";
@@ -30,6 +32,7 @@ export function AccountPanel() {
   const [who, setWho] = useState({ signed: false, name: "", email: "", created: "" });
   const [busy, setBusy] = useState(false);
   const [importNote, setImportNote] = useState("");
+  const [backupAge, setBackupAge] = useState<number | null>(null);
 
   const refresh = () => {
     const a = getAccount();
@@ -44,6 +47,7 @@ export function AccountPanel() {
 
   useEffect(() => {
     refresh();
+    setBackupAge(backupAgeDays());
   }, []);
 
   const run = async (fn: () => Promise<void>) => {
@@ -115,6 +119,8 @@ export function AccountPanel() {
     a.download = `majra-local-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(a.href);
+    markBackup();
+    setBackupAge(0);
     setMsg({ kind: "ok", text: "نزّل ملف النسخة الاحتياطية." });
   };
 
@@ -258,6 +264,16 @@ export function AccountPanel() {
 
       <div className="card p-4">
         <p className="text-[12px] font-bold text-ink">النسخة الاحتياطية</p>
+        {backupAge === null || backupAge >= 7 ? (
+          <p className="mt-2 rounded-md border border-accent/40 bg-accent-soft px-3 py-2 text-[11px] leading-6 text-ink">
+            <span className="font-bold">تنبيه نسخة احتياطية:</span>{" "}
+            {backupAge === null
+              ? "معملتش نسخة احتياطية على الجهاز ده لحد الآن."
+              : `آخر نسخة كانت من ${backupAge} يوم.`}{" "}
+            خد نسخة دلوقتي — ده تنبيه مش نسخ تلقائي: المتصفح ما بينسخش نفسه لوحده، والنسخ التلقائي
+            محتاج خادم.
+          </p>
+        ) : null}
         <p className="mt-1 text-[11px] leading-6 text-muted">
           بتنزّل كل بياناتك المحلية في ملف JSON واحد (الحساب، التسجيل، مواضع الفيديو، نتائج الامتحانات،
           محتوى المدرّس، إعدادات الأدمن). الاسترجاع بيقرا نفس الملف ويرجّع المفاتيح المعروفة بس.
