@@ -467,6 +467,20 @@
       var id = App.qs("topic") || "cl-seepage";
       function loadTopic() {
         if (window.TOPIC_CONTENT && window.TOPIC_CONTENT[id]) return go();
+        /* الموضوعات المخططة مالهاش ملف محتوى. بنسأل البيان الأول بدل ما نطلب ملف
+           وناخد 404 في الكونسول، وبنقول للمستخدم إن العرض مش متاح. */
+        if (window.LEGACY_TOPIC_IDS && window.LEGACY_TOPIC_IDS.indexOf(id) < 0) {
+          window.__TOPIC_MISSING = id;
+          try {
+            var host = document.getElementById("main") || document.body;
+            var note = document.createElement("div");
+            note.className = "panel";
+            note.setAttribute("data-topic-missing", "1");
+            note.innerHTML = '<p class="ac-hint">الموضوع ده مخطّط في المنهج ومحتواه لسه ما اتكتبش، فمفيش صفحة محتوى ليه هنا. العرض غير متاح لحد ما يتكتب.</p>';
+            host.appendChild(note);
+          } catch (e) {}
+          return go();
+        }
         var sc = document.createElement("script");
         sc.src = "data/topic-" + id + ".js";
         sc.onload = go;

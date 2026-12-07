@@ -107,7 +107,11 @@
 
   /* load the chapter files a level needs, then run cb */
   function loadTopics(ids, cb) {
-    var missing = (ids || []).filter(function (id) { return !(window.TOPIC_CONTENT && window.TOPIC_CONTENT[id]); });
+    var missing = (ids || []).filter(function (id) {
+      if (window.TOPIC_CONTENT && window.TOPIC_CONTENT[id]) return false;
+      /* ملفات مش موجودة في المصدر: ما نطلبهاش، وما نكسّرش التحميل. */
+      return !(window.LEGACY_TOPIC_IDS && window.LEGACY_TOPIC_IDS.indexOf(id) < 0);
+    });
     if (!missing.length) return cb();
     var left = missing.length;
     missing.forEach(function (id) {
