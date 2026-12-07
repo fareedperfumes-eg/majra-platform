@@ -27,9 +27,12 @@ const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS
 if (argS && !seasons.length) { console.log(`✗ مفيش سلسلة بالمعرّف ${argS}`); process.exit(2); }
 const ids = new Set();
 const DASH = /[\d٠-٩]\s*[-–—]\s*[\d٠-٩]/;
+/** لينكات (ماركداون أو URL) بتتشال قبل عدّ الأرقام: لينكات مش مقادير. */
+const stripLinks = (t) => String(t).replace(/\[([^\]]*)\]\(([^)\s]+)\)/g, "$1").replace(/https?:\/\/\S+/g, " ");
 /** أرقام المراجع (الوحدة 15، الفصل 4، كود 01-15) مراجع مش مقادير. */
 const clean = (t) =>
-  String(t)
+  stripLinks(t)
+    .toString()
     .replace(/(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*[\d٠-٩]+/g, " ")
     .replace(/\b\d{2}-\d{2}\b/g, " ");
 
