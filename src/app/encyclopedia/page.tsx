@@ -19,6 +19,11 @@ export default function EncyclopediaIndex() {
           {ar(encyclopediaStats.cards)} بطاقة. كل فصل صفحة تُقرأ لوحدها، والبطاقات بترتيبها الأصلي بلا
           إعادة ترتيب ولا دمج.
         </p>
+        <p className="mt-3">
+          <Link href="/encyclopedia/search/" className="btn-primary">
+            ابحث في كل الموسوعة
+          </Link>
+        </p>
       </header>
 
       <section className="grid gap-3 sm:grid-cols-2">

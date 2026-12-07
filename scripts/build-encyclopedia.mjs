@@ -131,4 +131,20 @@ export function chapterMeta(v: number, key: string): EncChapterMeta | undefined 
 
 fs.writeFileSync(path.join(ROOT, "src/data/encyclopedia.ts"), ts);
 fs.writeFileSync(path.join(ROOT, "src/data/encyclopedia-admin.json"), JSON.stringify(admin, null, 1) + "\n");
+
+// فهرس بحث فوق الموسوعة كلها: بيتحمّل في صفحة البحث بس، ومفيهوش source_ref.
+const searchIndex = [];
+for (const dir of vols) {
+  const v = Number(dir.slice(1));
+  const chDir = path.join(OUT_DATA, dir);
+  if (!fs.existsSync(chDir)) continue;
+  for (const f of fs.readdirSync(chDir).filter((x) => x.endsWith(".json")).sort()) {
+    const ch = JSON.parse(fs.readFileSync(path.join(chDir, f), "utf8"));
+    for (const c of ch.cards) {
+      searchIndex.push({ v, c: ch.key, id: c.id, y: c.type, t: c.title, b: (c.body || "").slice(0, 400) });
+    }
+  }
+}
+fs.writeFileSync(path.join(OUT_DATA, "search-index.json"), JSON.stringify(searchIndex));
+console.log(`بحث: ${searchIndex.length} بطاقة في الفهرس`);
 console.log(`encyclopedia: ${volumes.length} مجلد · ${totalChapters} فصل · ${totalCards} بطاقة · ملفات ${fs.readdirSync(OUT_DATA).length} مجلد في public/data/encyclopedia`);

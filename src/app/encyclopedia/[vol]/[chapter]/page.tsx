@@ -48,6 +48,40 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
   const prev = idx > 0 ? v.chapters[idx - 1] : null;
   const next = idx >= 0 && idx < v.chapters.length - 1 ? v.chapters[idx + 1] : null;
 
+  // لو كل عناوين الفصل بتبدأ بنفس البادئة («المقدمة — …») نشيلها في العرض بس، والداتا ما تتلمسش.
+  const prefix = (() => {
+    if (ch.cards.length < 2) return "";
+    const heads = ch.cards.map((c) => {
+      const i = c.title.indexOf("—");
+      return i > 0 ? c.title.slice(0, i + 1).trim() : null;
+    });
+    if (heads.some((h) => h === null)) return "";
+    const first = heads[0] as string;
+    return heads.every((h) => h === first) ? first : "";
+  })();
+  const title = (t: string) => (prefix && t.startsWith(prefix) ? t.slice(prefix.length).trim() : t);
+
+  const chapterNav = (
+    <nav aria-label="التنقل بين الفصول" className="flex flex-wrap items-center justify-between gap-2 text-[12px]">
+      {prev ? (
+        <Link href={`/encyclopedia/v${v.v}/${prev.key}/`} className="card px-3 py-2 hover:border-accent">
+          <span className="block text-[10px] text-muted">الفصل السابق</span>
+          <span className="font-bold text-ink">{prev.titleAr}</span>
+        </Link>
+      ) : (
+        <span />
+      )}
+      {next ? (
+        <Link href={`/encyclopedia/v${v.v}/${next.key}/`} className="card px-3 py-2 text-left hover:border-accent">
+          <span className="block text-[10px] text-muted">الفصل التالي</span>
+          <span className="font-bold text-ink">{next.titleAr}</span>
+        </Link>
+      ) : (
+        <span />
+      )}
+    </nav>
+  );
+
   return (
     <article className="space-y-6">
       <header>
@@ -62,6 +96,8 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
         </p>
       </header>
 
+      {chapterNav}
+
       <section className="space-y-3">
         {ch.cards.map((c, i) => (
           <article key={c.id} id={c.id} className="card scroll-mt-24 p-4">
@@ -71,9 +107,9 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
                 {c.id} · {ar(i + 1)}
               </span>
             </div>
-            <h2 className="mt-2 font-display text-[14px] font-extrabold leading-7 text-ink">{c.title}</h2>
+            <h2 className="mt-2 font-display text-[15px] font-extrabold leading-8 text-ink">{title(c.title)}</h2>
             {c.body ? (
-              <p className="mt-2 whitespace-pre-line text-[13px] leading-8 text-muted">{c.body}</p>
+              <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-[#1f2937]">{c.body}</p>
             ) : null}
             {c.figure ? (
               <img
@@ -87,18 +123,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
         ))}
       </section>
 
-      <nav aria-label="التنقل بين الفصول" className="flex flex-wrap items-center justify-between gap-2 border-t border-line pt-4 text-[12px]">
-        {prev ? (
-          <Link href={`/encyclopedia/v${v.v}/${prev.key}/`} className="link-underline">السابق: {prev.titleAr}</Link>
-        ) : (
-          <span />
-        )}
-        {next ? (
-          <Link href={`/encyclopedia/v${v.v}/${next.key}/`} className="link-underline">التالي: {next.titleAr}</Link>
-        ) : (
-          <span />
-        )}
-      </nav>
+      {chapterNav}
     </article>
   );
 }
