@@ -10,7 +10,8 @@ const BRANCH_POS = [
   { x: 670, y: 350 },
 ];
 
-const CHILD_X = [70, 830, 70, 830];
+// أطفال كل فرع على الجهة البعيدة عنه: فرعين على الشمال (x=250) وفرعين على اليمين (x=670)
+const CHILD_X = [70, 70, 830, 830];
 
 export function LessonMindMap() {
   const [open, setOpen] = useState(false);
