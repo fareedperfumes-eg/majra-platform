@@ -38,10 +38,12 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const ep = episodeById(episode);
   if (!ep) notFound();
   const season = seasonOf(ep.id);
-  const siblings = season ? season.episodes : allEpisodes;
-  const sIdx = siblings.findIndex((e) => e.id === ep.id);
-  const prevEp = sIdx > 0 ? siblings[sIdx - 1] : null;
-  const nextEp = sIdx >= 0 && sIdx < siblings.length - 1 ? siblings[sIdx + 1] : null;
+  // التنقّل بترقيم الوحدة جوه السلسلة، مش بترتيب اللي موجود على الموقع.
+  // لو الوحدة اللي قبلها أو بعدها مش مكتوبة لسه، مفيش وصلة أصلاً — مفيش وصلة أحسن من وصلة غلط.
+  const siblings = [...(season ? season.episodes : allEpisodes)].sort((a, b) => a.n - b.n);
+  const byNumber = (k: number) => siblings.find((e) => e.n === ep.n + k) ?? null;
+  const prevEp = byNumber(-1);
+  const nextEp = byNumber(1);
   const fromEp = ep.comes_from ?? (prevEp ? { series: "", ep: prevEp.n, title: prevEp.title } : null);
   const toEp = ep.leads_to ?? (nextEp ? { series: "", ep: nextEp.n, title: nextEp.title } : null);
   const fromId = ep.comes_from ? `${ep.comes_from.series}-e${ep.comes_from.ep}` : (prevEp ? prevEp.id : null);
