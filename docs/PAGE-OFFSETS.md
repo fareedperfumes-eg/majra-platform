@@ -301,3 +301,7 @@
 
 **ملاحظة على 243:** التقرير فيه جداول أسعار تجزئة مقترحة وقت إصداره — **ممنوع تتحول لسعر حالي أو تدخل أي حساب**. الحلقة بتذكرها كنص بس، ومفيش رقم سعر في أي صف.
 | 159 FAO IDP 29 «Water quality for agriculture» (Ayers & Westcot) — كود المكتبة 159 | الفصل 1 «Water quality for irrigation» والجدول 1 | PDF = المطبوع + 14 | ص3 = PDF 17 · ص8 = PDF 22 · ص9 = PDF 23 — الملف: `idp29.pdf` (fao.org/3/t0234e/t0234e.pdf) · 1,996,794 بايت · 192 صفحة | eye |
+| 158 USDA NRCS NEH Part 630 Hydrology — Chapter 10 «Estimation of Direct Runoff from Storm Rainfall» (210-VI-NEH, July 2004) | الفصل 10 — ترقيم `10–n` | PDF = المطبوع + 6 | ص10–3 = PDF 9 · ص10–4 = PDF 10 · ص10–6 = PDF 12 · ص10–13 = PDF 19 · ص10–19 = PDF 25 · ص10–22 = PDF 28 — الملف: `158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff-f6a4a553.pdf` · 312,507 بايت · 79 صفحة | eye |
+| 158 USDA NRCS NEH Part 630 — Appendix 10A «Rainfall-Runoff Tables for Selected Runoff» | الملحق 10A — ترقيم `10A–n` | **PDF = المطبوع + 28** | ص10A–1 = PDF 29 · ص10A–4 = PDF 32 · ص10A–12 = PDF 40 — نفس الملف · 312,507 بايت · 79 صفحة | eye |
+
+**تحذير على 158:** الملف ده **ترقيمين جوه ملف واحد**. جسم الفصل 10 إزاحته **+6**، والملحق 10A إزاحته **+28**. أي كروب من جداول الملحق محسوب بـ+6 هيطلع صفحة غلط بـ22 صفحة. لازم كل صف يقول هو من جسم الفصل ولا من الملحق، ويكتب الترقيم اللي على الصفحة (`10–n` أو `10A–n`).
