@@ -97,7 +97,7 @@ export default function HomePage() {
                 <dd className="num mt-1 font-display text-3xl font-extrabold text-white">
                   {stat.value}
                 </dd>
-                <dd className="mt-1 text-[10px] text-majra-aqua">{stat.note}</dd>
+                <dd className="mt-1 text-[12px] font-semibold text-majra-aqua">{stat.note}</dd>
               </div>
             ))}
           </dl>

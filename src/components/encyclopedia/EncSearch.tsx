@@ -4,7 +4,9 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ar } from "@/lib/ar";
 
-type Row = { v: number; c: string; id: string; y: string; t: string; b: string };
+type Row = { v: number; c: string; id: string; y: string; t: string; d?: string; b: string };
+
+const TYPE_WEIGHT: Record<string, number> = { concept: 60, rule: 40, number: 20, example: 10, mistake: 5, check: 0 };
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const TYPE_AR: Record<string, string> = {
@@ -40,16 +42,40 @@ export function EncSearch() {
       .catch((e) => setErr(`تعذّر تحميل فهرس البحث (${e.message})`));
   }, []);
 
-  const ready = useMemo(() => (rows ? rows.map((r) => ({ ...r, n: norm(`${r.t} ${r.b}`) })) : []), [rows]);
+  const ready = useMemo(
+    () => (rows ? rows.map((r) => ({ ...r, nt: norm(r.d || r.t), nb: norm(r.b) })) : []),
+    [rows]
+  );
 
   const hits = useMemo(() => {
     const needle = norm(q);
     if (!needle) return [];
     const words = needle.split(" ").filter(Boolean);
-    return ready
-      .filter((r) => (vol === "all" || r.v === Number(vol)) && (type === "all" || r.y === type))
-      .filter((r) => words.every((w) => r.n.includes(w)))
-      .slice(0, 200);
+    const count = (h: string, w: string) => (w ? h.split(w).length - 1 : 0);
+    const scored: { r: (typeof ready)[number]; s: number }[] = [];
+    for (const r of ready) {
+      if (vol !== "all" && r.v !== Number(vol)) continue;
+      if (type !== "all" && r.y !== type) continue;
+      if (!words.every((w) => r.nt.includes(w) || r.nb.includes(w))) continue;
+      // العنوان أهم من الجسم ×٤، والعبارة كاملة في العنوان تطلع فوق أي حاجة
+      const nd = r.nt;
+      let s = 0;
+      if (nd === needle) s += 2000;
+      else if (nd.includes(needle)) s += Math.round((1000 * needle.length) / Math.max(nd.length, 1));
+      if (nd.startsWith(needle)) s += 150;
+      s += TYPE_WEIGHT[r.y] ?? 0;
+      for (const w of words) s += 4 * count(nd, w) + count(r.nb, w);
+      scored.push({ r, s });
+    }
+    scored.sort(
+      (a, b) =>
+        b.s - a.s ||
+        a.r.t.length - b.r.t.length ||
+        a.r.v - b.r.v ||
+        a.r.c.localeCompare(b.r.c) ||
+        a.r.id.localeCompare(b.r.id)
+    );
+    return scored.slice(0, 200).map((x) => x.r);
   }, [ready, q, vol, type]);
 
   if (err) return <p className="text-sm text-warn">{err}</p>;
@@ -114,7 +140,7 @@ export function EncSearch() {
           <li key={`${r.v}-${r.c}-${r.id}`}>
             <Link href={`/encyclopedia/v${r.v}/${r.c}/#${r.id}`} className="card block p-3 hover:border-accent">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <span className="text-[13px] font-bold text-ink">{r.t}</span>
+                <span className="text-[13px] font-bold text-ink">{r.d || r.t}</span>
                 <span className="text-[10px] text-muted">
                   المجلد {ar(r.v)} · <span dir="ltr">{r.c}</span> · {TYPE_AR[r.y] ?? r.y}
                 </span>

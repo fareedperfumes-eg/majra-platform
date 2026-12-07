@@ -140,8 +140,15 @@ for (const dir of vols) {
   if (!fs.existsSync(chDir)) continue;
   for (const f of fs.readdirSync(chDir).filter((x) => x.endsWith(".json")).sort()) {
     const ch = JSON.parse(fs.readFileSync(path.join(chDir, f), "utf8"));
+    // نفس قاعدة العرض: البادئة المشتركة بين كل بطاقات الفصل بتتشال من العنوان المعروض بس.
+    const heads = ch.cards.map((c) => {
+      const i = (c.title || "").indexOf("—");
+      return i > 0 ? c.title.slice(0, i + 1).trim() : null;
+    });
+    const prefix = heads.length > 1 && heads.every((h) => h && h === heads[0]) ? heads[0] : "";
     for (const c of ch.cards) {
-      searchIndex.push({ v, c: ch.key, id: c.id, y: c.type, t: c.title, b: (c.body || "").slice(0, 400) });
+      const d = prefix && c.title.startsWith(prefix) ? c.title.slice(prefix.length).trim() : c.title;
+      searchIndex.push({ v, c: ch.key, id: c.id, y: c.type, t: c.title, d, b: (c.body || "").slice(0, 400) });
     }
   }
 }
