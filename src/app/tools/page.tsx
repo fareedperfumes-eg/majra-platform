@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { extraLegacy, tools } from "@/data/tools";
+import { legacyViews } from "@/data/legacyViews";
 
 export const metadata: Metadata = {
   title: "أدوات المنصة",
@@ -29,6 +30,27 @@ export default function ToolsPage() {
           </li>
         ))}
       </ul>
+
+      <section className="card p-4">
+        <h2 className="font-display text-[14px] font-bold text-ink">صفحات بتقرأ معرّفًا من الرابط</h2>
+        <p className="mt-1 text-[11px] leading-6 text-muted">
+          الصفحات دي بتفتح فاضية لو دخلت عليها من غير معرّف. من هنا بتفتح بالمعرّف الصح:
+          {" "}{legacyViews.reduce((n, v) => n + v.count, 0)} معرّفًا متحقَّقًا من بيانات النسخة القديمة نفسها.
+        </p>
+        <ul className="mt-2 grid gap-2 md:grid-cols-2">
+          {legacyViews.map((view) => (
+            <li key={view.kind}>
+              <Link
+                href={`/tools/view/${view.kind}/`}
+                className="flex items-baseline justify-between gap-2 rounded-md border border-line px-3 py-2 transition-colors hover:border-line-strong hover:text-accent-strong"
+              >
+                <span className="text-[12px] font-bold text-ink">{view.label}</span>
+                <span className="font-mono text-[10px] text-muted" dir="ltr">{view.count} · ?{view.param}=</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section className="card p-4">
         <h2 className="font-display text-[14px] font-bold text-ink">صفحات قديمة أخرى تعمل</h2>

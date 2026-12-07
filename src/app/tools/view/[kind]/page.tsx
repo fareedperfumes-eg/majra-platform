@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import ids from "@/data/legacy-ids.json";
+import { LegacyIdViewer } from "@/components/interactive/LegacyIdViewer";
+import { viewByKind, legacyViews } from "@/data/legacyViews";
+
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+type Item = { id: string; label: string; h1: string };
+
+export function generateStaticParams() {
+  return legacyViews.map((view) => ({ kind: view.kind }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ kind: string }> }): Promise<Metadata> {
+  const { kind } = await params;
+  const spec = viewByKind(kind);
+  return spec ? { title: spec.title, description: spec.blurb } : { title: "صفحة قديمة" };
+}
+
+export default async function LegacyViewPage({ params }: { params: Promise<{ kind: string }> }) {
+  const { kind } = await params;
+  const spec = viewByKind(kind);
+  if (!spec) notFound();
+  const items = ((ids as unknown as Record<string, Item[]>)[kind] ?? []).map((item) => ({ id: item.id, label: item.label }));
+
+  return (
+    <article className="space-y-4">
+      <header>
+        <p className="eyebrow">
+          <Link href="/tools/" className="hover:text-accent">الأدوات</Link> · بالمعرّف
+        </p>
+        <h1 className="section-title mt-1">{spec.title}</h1>
+        <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">{spec.blurb}</p>
+        <p className="mt-2 text-[11px] text-muted">
+          {items.length} معرّفًا متحقَّقًا من بيانات النسخة القديمة. المعرّف بيتبعت للصفحة بالبارامتر{" "}
+          <span className="font-mono" dir="ltr">?{spec.param}=</span> اللي بتقرأه فعلًا.
+        </p>
+      </header>
+      <LegacyIdViewer base={`${BASE}/legacy/${spec.file}`} param={spec.param} items={items} label={spec.label} />
+    </article>
+  );
+}
