@@ -12,7 +12,8 @@ type Props = {
 };
 
 /** إطار رأسي ٩:١٦ للفيديو. صامت وبيشتغل لوحده، وبضغطة واحدة الصوت بيفتح.
- *  لو مفيش فيديو لسه، الإطار مبيتحجزش: بيظهر سطر حالة قصير بيقول الحقيقة. */
+ *  الإطار محجوز دايمًا بنسبة ٩:١٦. لو مفيش فيديو لسه، بيفضل واقف بنص حالة —
+ *  من غير أي زر تشغيل أو مثلث. */
 export function VideoFrame({ src, poster, captions, label, note, className = "" }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
   const [muted, setMuted] = useState(true);
@@ -27,7 +28,7 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
 
   return (
     <figure className={`card overflow-hidden ${className}`}>
-      <div className={src ? "relative aspect-[9/16] w-full bg-majra-navy" : "w-full bg-surface-2"}>
+      <div className="relative aspect-[9/16] w-full bg-majra-navy">
         {src ? (
           <>
             <video
@@ -58,9 +59,8 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-3 px-4 text-center">
             <p className="max-w-[24ch] text-[12px] font-bold leading-6 text-majra-aqua">
-              الفيديو الرأسي 9:16 بيتجهّز — هيتحط هنا أول ما يخلص
+              الفيديو الرأسي ٩:١٦ بيتجهّز — هيتحط هنا أول ما يخلص
             </p>
-
           </div>
         )}
       </div>

@@ -34,7 +34,6 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const fromId = ep.comes_from ? `${ep.comes_from.series}-e${ep.comes_from.ep}` : (prevEp ? prevEp.id : null);
   const toId = ep.leads_to ? `${ep.leads_to.series}-e${ep.leads_to.ep}` : (nextEp ? nextEp.id : null);
   const videoSrc = ep.video ? `${BASE}/legacy/${ep.video}` : "";
-  const hasVideo = Boolean(videoSrc || ep.videos.length);
   const posterSrc = ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
   const scenes = ep.script?.scenes ?? [];
   const scriptSeconds = scenes.reduce((a, s) => a + s.dur, 0);
@@ -95,21 +94,20 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           اقرأها بطاقات
         </Link>
       </div>
-      <div className={`grid gap-4 ${hasVideo ? "md:grid-cols-[1fr_240px] md:items-start" : ""}`}>
+      <div className="grid gap-4 md:grid-cols-[1fr_240px] md:items-start">
         {ep.idea ? (
           <section className="card border-s-2 border-s-accent/50 p-4">
             <p className="eyebrow">فكرة الحلقة</p>
             <p className="mt-1 text-[13px] leading-8 text-ink">{ep.idea}</p>
           </section>
         ) : null}
-        {videoSrc ? (
         <VideoFrame
-          className="mx-auto w-full max-w-[280px] md:mx-0 md:max-w-none"
+          className="mx-auto w-full max-w-[220px] md:mx-0 md:max-w-none"
           src={videoSrc || undefined}
+          poster={posterSrc}
           label={`فيديو الحلقة ${ep.n}: ${ep.title}`}
           note="إطار رأسي ٩:١٦ — صامت بالكابشن العربي، وبضغطة الصوت بيفتح."
         />
-        ) : null}
         {ep.videos.length ? (
           <figure className="card overflow-hidden">
             <div className="relative aspect-video w-full bg-majra-navy">
@@ -140,28 +138,6 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         ) : null}
       </div>
 
-      <section className="card overflow-hidden">
-        {videoSrc ? (
-          <video controls preload="metadata" poster={posterSrc} className="aspect-video w-full bg-majra-navy">
-            <source src={videoSrc} type="video/mp4" />
-            المتصفح لا يشغّل الفيديو.
-          </video>
-        ) : posterSrc ? (
-          <div className="flex flex-col items-center gap-2 bg-surface-2 p-3 text-center">
-            <img src={posterSrc} alt={`ملصق الحلقة ${ep.n}: ${ep.title}`} className="max-h-[320px] w-auto max-w-full object-contain" />
-            <p className="px-2 text-[12px] leading-7 text-muted">
-              الفيديو لسه بيتجهّز، وهيوصل في تحديث. نص الحلقة كامل تحت.
-            </p>
-          </div>
-        ) : (
-          <div className="flex flex-wrap items-center justify-between gap-3 bg-surface-2 px-4 py-3">
-            <p className="text-[12px] leading-7 text-muted">
-              الفيديو لسه بيتجهّز، وهيوصل في تحديث. نص الحلقة كامل تحت.
-            </p>
-            <span className="chip">نص كامل، بلا فيديو</span>
-          </div>
-        )}
-      </section>
 
       {ep.units.length ? (
         <section className="card p-4">
