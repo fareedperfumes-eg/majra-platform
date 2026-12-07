@@ -28,6 +28,14 @@ function norm(s: string): string {
     .trim();
 }
 
+/** «ال» التعريف بتتشال من الكلمة عشان «التعقيم» تلاقي «تعقيم» والعكس. */
+function bare(s: string): string {
+  return s
+    .split(" ")
+    .map((w) => w.replace(/^ال/, ""))
+    .join(" ");
+}
+
 const KIND_ORDER = ["موضوع", "مجلد", "فصل", "صفحة", "مسرد", "منهج", "مرجع", "امتحان", "مسار", "درس"];
 
 /** قاعدة الفهرس: مفيش أرقام جوّاه. لو الكلمة فيها رقم، مبنبحثش — بنقول كده وبنوّدي لصورة الصفحة. */
@@ -57,17 +65,18 @@ export default function SearchClient() {
     if (HAS_DIGITS.test(q)) return [];
     const pool = kind === "الكل" ? all : all.filter((i) => i.kind === kind);
     if (!nq) return pool.slice(0, 40);
-    const terms = nq.split(" ").filter(Boolean);
+    const terms = bare(nq).split(" ").filter(Boolean);
     const scored: { i: Item; s: number }[] = [];
     for (const i of pool) {
       const t = norm(i.title);
-      const k = norm(i.keys + " " + i.sub);
+      const tb = bare(t);
+      const k = bare(norm(i.keys + " " + i.sub));
       let s = 0;
       let ok = true;
       for (const term of terms) {
-        if (t.startsWith(term)) s += 6;
-        else if (t.includes(term)) s += 4;
-        else if (k.includes(term)) s += 1;
+        if (t.startsWith(term) || tb.startsWith(term)) s += 6;
+        else if (t.includes(term) || tb.includes(term)) s += 4;
+        else if (k.includes(term)) s += i.kind === "صفحة" ? 3 : 1;
         else {
           ok = false;
           break;

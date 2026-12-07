@@ -12,20 +12,24 @@ function norm(s) {
     .replace(/\s+/g, " ")
     .trim();
 }
+function bare(s) {
+  return s.split(" ").map((w) => w.replace(/^ال/, "")).join(" ");
+}
 const HAS_DIGITS = /[0-9\u0660-\u0669\u06f0-\u06f9]/;
 function search(q) {
-  if (HAS_DIGITS.test(q)) return { blocked: true, hits: [] };
+  if (HAS_DIGITS.test(q)) return { blocked: true, hits: [], total: 0 };
   const nq = norm(q);
-  const terms = nq.split(" ").filter(Boolean);
+  const terms = bare(nq).split(" ").filter(Boolean);
   const scored = [];
   for (const i of d.items) {
     const t = norm(i.title);
-    const k = norm(i.keys + " " + i.sub);
+    const tb = bare(t);
+    const k = bare(norm(i.keys + " " + i.sub));
     let s = 0, ok = true;
     for (const term of terms) {
-      if (t.startsWith(term)) s += 6;
-      else if (t.includes(term)) s += 4;
-      else if (k.includes(term)) s += 1;
+      if (t.startsWith(term) || tb.startsWith(term)) s += 6;
+      else if (t.includes(term) || tb.includes(term)) s += 4;
+      else if (k.includes(term)) s += i.kind === "صفحة" ? 3 : 1;
       else { ok = false; break; }
     }
     if (ok) scored.push({ i, s });
@@ -33,12 +37,12 @@ function search(q) {
   scored.sort((a, b) => b.s - a.s);
   return { blocked: false, hits: scored.slice(0, 60).map((x) => x.i), total: scored.length };
 }
-const words = ["النفاذية", "الترسيب", "التحلية", "الفيضان", "الميناء"];
+const words = process.argv.slice(2);
 const out = {};
 for (const w of words) {
   const r = search(w);
   const kinds = {};
   for (const h of r.hits) kinds[h.kind] = (kinds[h.kind] || 0) + 1;
-  out[w] = { shown: r.hits.length, total: r.total, kinds, first: r.hits[0] ? { title: r.hits[0].title, url: r.hits[0].url, kind: r.hits[0].kind } : null };
+  out[w] = { total: r.total, kinds, first: r.hits[0] ? { title: r.hits[0].title, url: r.hits[0].url, kind: r.hits[0].kind } : null };
 }
 console.log(JSON.stringify(out, null, 1));
