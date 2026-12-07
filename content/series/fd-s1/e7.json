@@ -167,52 +167,72 @@
     {
       "v": "⁦2x² − 16x + 35⁩",
       "what": "الدالة اللي اشتقها الكتاب من التعريف",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Example 1 — ص186"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Example 1 — ص186",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p186-e7-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦2t² − 16t + 35⁩",
       "what": "حجم المياه في الخزان كدالة في الزمن",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p193-e7-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦4t − 16⁩",
       "what": "معدل تغير حجم المياه في أي لحظة",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p193-e7-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦1, 5⁩",
       "what": "الدقيقتين اللي الكتاب بيحسب عندهم المعدل في المثال",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦−12⁩",
       "what": "معدل التغير عند الدقيقة الأولى: الحجم بيتناقص",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦4⁩",
       "what": "معدل التغير عند الدقيقة الخامسة: الحجم بيتزايد",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-3.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦15x¹⁰⁰ − 3x¹² + 5x − 46⁩",
       "what": "دالة مثال قواعد الاشتقاق",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦1500x⁹⁹ − 36x¹¹ + 5⁩",
       "what": "مشتقة نفس الدالة",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦2t⁶ + 7t⁻⁶⁩",
       "what": "دالة مثال الأس السالب",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-3.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦12t⁵ − 42t⁻⁷⁩",
       "what": "مشتقة نفس الدالة",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205"
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
+      "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-4.png",
+      "crop_kind": "region"
     }
   ],
   "script": {

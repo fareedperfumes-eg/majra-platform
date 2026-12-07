@@ -281,87 +281,121 @@
     {
       "v": "15",
       "what": "أقصى هبوط في منسوب الماء لسقوط مستطيل مائل واحد (قدم)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مزايا وعيوب السقوط المائل — ص٥٩"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مزايا وعيوب السقوط المائل — ص٥٩",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p59-e7-0-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "20",
       "what": "نسبة التصرف اللي بتتصمم عليها فتحة التحكم بجانب التصرف التصميمي (٪)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مكونات المنشأة — مدخل التحكم — ص٥٩"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مكونات المنشأة — مدخل التحكم — ص٥٩",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p59-e7-1-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "4",
       "what": "أقصى ميل لقاع المدخل في حالة مدخل التحكم (رأسي لأفقي)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مكونات المنشأة — الانتقال العلوي — ص٥٩"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مكونات المنشأة — الانتقال العلوي — ص٥٩",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p59-e7-2-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "3.5",
       "what": "أقصى سرعة تصميم في فتحة المدخل، وكذلك أقصى سرعة في ماسورة السقوط مع انتقال ترابي (قدم/ث)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مكونات المنشأة — المدخل — ص٦٠"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مكونات المنشأة — المدخل — ص٦٠",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p60-e7-3-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "1.5",
       "what": "أشد ميل للقناة المائلة (رأسي لأفقي)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند القناة المائلة المستطيلة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند القناة المائلة المستطيلة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-4-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "2",
       "what": "الميل الغالب للقناة المائلة (رأسي لأفقي)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند القناة المائلة المستطيلة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند القناة المائلة المستطيلة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-5-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "100",
       "what": "أقصى تصرف للسقوطات اللي ما بتحتاجش مسار منحني، وأقصى تصرف لمعادلة عرض الحوض (قدم³/ث)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-3.png",
+      "crop_kind": "region"
     },
     {
       "v": "3",
       "what": "معامل العمق d₂ في الطول الأدنى لحوض التهدئة للتدفق المتقطع",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-7-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "4",
       "what": "معامل العمق d₂ في الطول الأدنى لحوض التهدئة للتدفق المستمر",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-8-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "360",
       "what": "ثابت بسط معادلة عرض حوض التهدئة",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-6.png",
+      "crop_kind": "region"
     },
     {
       "v": "350",
       "what": "الحد المضاف في مقام معادلة عرض حوض التهدئة",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-7.png",
+      "crop_kind": "region"
     },
     {
       "v": "0.8",
       "what": "نسبة معامل الخشونة المستخدم في حساب أدنى منسوب طاقة في القناة السفلى",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-11-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "24",
       "what": "عمق القاطع الأدنى تحت المدخل والمخرج (بوصة)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-12-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "6",
       "what": "سمك القاطع للأعماق الصغيرة (بوصة)، وكذلك الطول الأدنى للجزء المنخفض في سقوط الماسورة (قدم)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-13-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "2.5",
       "what": "عمق القاطع للأعماق الأكبر (قدم)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-14-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "8",
       "what": "سمك القاطع للأعماق الأكبر (بوصة)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-15-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "10",
       "what": "الطول الأدنى للانتقال الترابي في المدخل أو المخرج (قدم)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند المخرج والقواطع — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-16-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "0.500",
@@ -371,12 +405,16 @@
     {
       "v": "0.005",
       "what": "أقل ميل للجزء المنخفض عند مخرج سقوط الماسورة",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند سقوط الماسورة — ص٦٧"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند سقوط الماسورة — ص٦٧",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p67-e7-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "5",
       "what": "أقصى سرعة في ماسورة السقوط لما الطرفين خرسانة (قدم/ث)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند سقوط الماسورة — ص٦٧"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند سقوط الماسورة — ص٦٧",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p67-e7-19-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "50, 5.0, 2.83, 0.0005, 0.025, 1.91, 0.06, 2.89",
@@ -396,22 +434,30 @@
     {
       "v": "14.28, 15",
       "what": "فرق الطاقة بين المقطعين (قدم) والقيمة المستخدمة في اختيار رقم المنشأة",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — المثال المحلول «سقوط مستطيل مائل بمدخل تحكم وحوض تهدئة» — ص٦٣"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — المثال المحلول «سقوط مستطيل مائل بمدخل تحكم وحوض تهدئة» — ص٦٣",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p63-e7-23-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "0.8, 30.1, 2.53, 22.25, 2.25, 0.08, 2.61, 5394.61",
       "what": "حساب أدنى منسوب طاقة سفلي: نسبة الخشونة المخفّضة، قيمة AR^2/3، العمق (قدم)، المساحة (قدم²)، السرعة (قدم/ث)، ارتفاع السرعة (قدم)، الطاقة النوعية (قدم)، أدنى منسوب طاقة عند D",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — المثال المحلول «سقوط مستطيل مائل بمدخل تحكم وحوض تهدئة» — ص٦٣"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — المثال المحلول «سقوط مستطيل مائل بمدخل تحكم وحوض تهدئة» — ص٦٣",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p63-e7-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "4.02, 5390.59",
       "what": "قيمة (d₂ + h_v2) بالقدم، ومنسوب قاع حوض التهدئة الناتج",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — المثال المحلول «سقوط مستطيل مائل بمدخل تحكم وحوض تهدئة» — ص٦٣"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — المثال المحلول «سقوط مستطيل مائل بمدخل تحكم وحوض تهدئة» — ص٦٣",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p63-e7-25-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "4.57",
       "what": "المكافئ المتري لأقصى هبوط في منسوب الماء (متر)",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مزايا وعيوب السقوط المائل — ص٥٩"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند مزايا وعيوب السقوط المائل — ص٥٩",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p59-e7-26-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "0.305",
@@ -426,12 +472,16 @@
     {
       "v": "24000, 60000, 4000, 1800, 28",
       "what": "إجهاد تشغيل التسليح وحد خضوعه الأدنى (رطل/بوصة²)، ومقاومة ضغط الخرسانة عند ٢٨ يوم وإجهاد تشغيلها",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — ورقة معايير التصميم DESIGN CRITERIA — ص٥٥"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — ورقة معايير التصميم DESIGN CRITERIA — ص٥٥",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p55-e7-29-full.png",
+      "crop_kind": "page"
     },
     {
       "v": "6.36, 7.07, 2545.6, 400",
       "what": "خطوات حساب عرض حوض التهدئة للتصرف ٥٠ قدم³/ث: العرض الناتج (قدم)، جذر التصرف، البسط، المقام",
-      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١"
+      "src": "USBR — Small Canal Structures 1978 — الفصل ٢-٢ «السقوط والـDrops» — البند حوض التهدئة — ص٦١",
+      "crop": "/downloads/page-crops/hs-s1/14-07-p61-e7-14.png",
+      "crop_kind": "region"
     }
   ],
   "script": {

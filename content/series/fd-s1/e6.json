@@ -184,57 +184,79 @@
     {
       "v": "⁦−3, 0, 4, 5⁩",
       "what": "مجال العلاقة في مثال المجال والمدى",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Example 1.3.4 — ص45"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Example 1.3.4 — ص45",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p45-e6-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦1, 2⁩",
       "what": "مدى نفس العلاقة",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Example 1.3.4 — ص45"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Example 1.3.4 — ص45",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p45-e6-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦−x² + 3x + 4⁩",
       "what": "صيغة الدالة في مثال الترميز",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.2 — ص56"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.2 — ص56",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p56-e6-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦4/3⁩",
       "what": "أكبر إدخال مسموح في مثال الجذر التربيعي",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.3 — ص58"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.3 — ص58",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p58-e6-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦−5t² + 100t⁩",
       "what": "صيغة ارتفاع الصاروخ في الزمن",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p61-e6-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦0 ≤ t ≤ 20⁩",
       "what": "الفترة الزمنية المسموحة في مثال الصاروخ",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p61-e6-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦10, 500⁩",
       "what": "الزمن بالثواني والارتفاع بالقدم عنده في المثال",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p61-e6-3.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦−2, 3⁩",
       "what": "صفرا الدالة التربيعية في مثال الرسم",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.1 — ص93"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.1 — ص93",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p93-e6-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦[−4, 4]⁩",
       "what": "مجال المنحنى في مثال قراءة الرسم",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.4 — ص103"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.4 — ص103",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p103-e6-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦[−3, 3]⁩",
       "what": "مدى نفس المنحنى",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.4 — ص103"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.4 — ص103",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p103-e6-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦[1, 5] → [3, 7]⁩",
       "what": "المدى قبل وبعد إزاحة رأسية بمقدار 2",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.2 — ص121"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.2 — ص121",
+      "crop": "/downloads/fd-s1-page-crops/00-05-p121-e6-1.png",
+      "crop_kind": "region"
     }
   ],
   "script": {

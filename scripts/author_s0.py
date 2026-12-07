@@ -6,7 +6,7 @@ sys.path.insert(0, str(HERE))
 
 from rtl import flow  # noqa: F401 — قاعدة الأسهم في scripts/rtl.py
 
-MODULES = ["ps_s0_1","ps_s0_2","ps_s0_3","ps_s0_4","ps_s0_5","ps_s0_6","ps_s0_7","ps_s0_8","ps_s0_9"]
+MODULES = ["ps_s0_1","ps_s0_2","ps_s0_3","ps_s0_4","ps_s0_5","ps_s0_6","ps_s0_7","ps_s0_8","ps_s0_9","ps_s0_10","ps_s0_11","ps_s0_12","ps_s0_13"]
 OUT = HERE.parent / "content" / "series" / "fd-s1"
 SLUG = "fd-s1"
 UNIT_LINK = {}
@@ -139,6 +139,25 @@ def iso_section(ep):
     ep.clear()
     ep.update(out)
 
+CROPMAP = HERE / "crop_map.json"
+
+
+def attach_crops(ep):
+    """إثبات داخلي: كل صف رقم ليه صفحة مطبوعة بياخد مسار كروب الصفحة (مش بينشر للموقع)."""
+    if not CROPMAP.exists():
+        return
+    table = json.loads(CROPMAP.read_text(encoding="utf-8")).get(ep["id"], [])
+    for row in ep.get("numbers") or []:
+        m = re.search(r"ص\s*(\d+)", row.get("src") or "")
+        if not m:
+            continue
+        val = re.sub(r"[\u2066-\u2069]", "", row.get("v") or "")
+        for rec in table:
+            if rec["page"] == int(m.group(1)) and rec["v"] == val:
+                row["crop"] = rec["crop"]
+                row["crop_kind"] = rec.get("crop_kind", "region")
+                break
+
 
 def main():
     series, eps = load()
@@ -160,6 +179,7 @@ def main():
     for ep, _ in eps:
         iso_signed(ep)
         iso_section(ep)
+        attach_crops(ep)
     OUT.mkdir(parents=True, exist_ok=True)
     if series:
         (OUT / "series.json").write_text(json.dumps(series, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
