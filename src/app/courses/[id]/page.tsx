@@ -6,6 +6,7 @@ import { lessons } from "@/data/lessons";
 import fs from "node:fs";
 import path from "node:path";
 import { ar } from "@/lib/ar";
+import { EnrollButton } from "@/components/local/EnrollButton";
 
 type ExamRow = { t: string };
 type BankRow = { t: string; g: string };
@@ -62,6 +63,8 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         </p>
         <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">{c.description}</p>
       </header>
+
+      <EnrollButton courseId={c.id} courseName={c.ar} />
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
         {[
