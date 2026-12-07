@@ -1,0 +1,564 @@
+{
+ "id": "fi-s1-e8",
+ "n": 8,
+ "title": {
+  "ar": "الري بالرش — من عمق الرية لتصرف النظام، ومن الرشاش لمعدل الترسيب",
+  "en": "Sprinkler irrigation: from net depth to system capacity, and from nozzle to precipitation rate"
+ },
+ "idea": {
+  "ar": "الحلقة بتمشي في نفس الترتيب اللي بيتصمم بيه أي نظام رش: عمق صافي من التربة والجذور والاستنزاف، وتكرار من احتياج الذروة، وعمق إجمالي بكفاءة المزرعة، وتصرف نظام من المساحة والمدة. وبعد كده الاختيار: فوهة وضغط ومسافة بين الرشاشات، بشرط إن معدل الترسيب يفضل أقل من معدل ارتشاح التربة.",
+  "en": ""
+ },
+ "minutes": 10,
+ "units": [
+  {
+   "code": "11-08",
+   "title": "الري بالرش",
+   "part": false
+  }
+ ],
+ "material": [
+  {
+   "n": 90,
+   "title": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems»: الفصلان 2 و3 — العمق الصافي والتكرار والتصرف ومعدل الترسيب واختيار الفوهة (ص5–12)",
+   "topic": ""
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "العمق الصافي للرية (net depth): الماء اللي بيرجع للتربة في منطقة الجذور، من غير فاقد.",
+     "en": ""
+    },
+    {
+     "ar": "الاستنزاف المسموح (allowable depletion): نسبة الماء المتاح اللي بنسمح للنبات يستهلكها قبل الريّة.",
+     "en": ""
+    },
+    {
+     "ar": "تكرار الري (irrigation frequency): عدد الأيام اللي بياخدها المحصول لحد ما يستهلك العمق الصافي.",
+     "en": ""
+    },
+    {
+     "ar": "كفاءة المزرعة (farm irrigation efficiency): معامل بيحوّل الصافي لإجمالي، وبيتحرك مع المناخ.",
+     "en": ""
+    },
+    {
+     "ar": "تصرف النظام (system capacity): التصرف المطلوب بالمتر المكعب في الساعة عشان تغطي المساحة في المدة المتاحة.",
+     "en": ""
+    },
+    {
+     "ar": "معدل الترسيب (precipitation rate): عمق المية اللي بتحطه الرشاشات على الأرض في الساعة.",
+     "en": ""
+    },
+    {
+     "ar": "الفوهة (nozzle): فتحة خروج المية من الرشاش، وقطرها بالمليمتر هو اللي بيحدد التصرف.",
+     "en": ""
+    },
+    {
+     "ar": "الضغط التشغيلي (operating pressure): الضغط عند الرشاش بالكيلوباسكال، وبيتحكم في التصرف وحجم القطرة.",
+     "en": ""
+    },
+    {
+     "ar": "التباعد (spacing): المسافة بين الرشاشات في نفس الخط وبين الخطوط، وبتحدد التغطية.",
+     "en": ""
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "نظام الرش بيتصمم بالترتيب، مش بالذوق. كل خطوة بتاخد مخرج الخطوة اللي قبلها، وأول خطوة هي التربة مش الرشاش."
+  },
+  {
+   "t": "h",
+   "ar": "العمق الصافي: تربة وجذور واستنزاف"
+  },
+  {
+   "t": "p",
+   "ar": "العمق الصافي = الماء المتاح × عمق الجذور × نسبة الاستنزاف المسموح. الماء المتاح هو الفرق بين السعة الحقلية ونقطة الذبول. ولما تحوّل العمق لحجم، الحجم = 10 × المساحة بالهكتار × العمق بالملليمتر."
+  },
+  {
+   "t": "p",
+   "ar": "مثال الدليل: مساحة 18 هكتار، تربة لوامية، قمح، واحتياج الذروة 5.8 ملليمتر في اليوم، والماء المتاح 140 ملليمتر لكل متر، والاستنزاف المسموح نص، وعمق الجذور 0.7 متر. العمق الصافي يطلع 49 ملليمتر، والحجم 8820 متر مكعب."
+  },
+  {
+   "t": "h",
+   "ar": "التكرار: قسمة واحدة"
+  },
+  {
+   "t": "p",
+   "ar": "تكرار الري = العمق الصافي ÷ احتياج الذروة. في المثال 49 على 5.8 بيساوي 8.4 يوم. والكسور مش عملية في التشغيل، فبيتقرب لـ8 أيام، والعمق الصافي بيبقى 46.4 ملليمتر، ونسبة الاستنزاف الفعلية 0.47."
+  },
+  {
+   "t": "h",
+   "ar": "الكفاءة: من الصافي للإجمالي"
+  },
+  {
+   "t": "p",
+   "ar": "العمق الإجمالي = الصافي ÷ كفاءة المزرعة. والكفاءة بتتحرك مع المناخ: بارد 80 بالمئة، معتدل 75، حار 70، صحراوي 65. في المثال، بكفاءة 75، الإجمالي 61.87 ملليمتر."
+  },
+  {
+   "t": "h",
+   "ar": "تصرف النظام: المساحة والمدة"
+  },
+  {
+   "t": "p",
+   "ar": "تصرف النظام = 10 × المساحة × العمق الإجمالي ÷ (عدد أيام الدورة × عدد الورديات × ساعات الوردية). في المثال: دورة 7 أيام، وورديتين، و11 ساعة لكل وردية، فالتصرف 72.3 متر مكعب في الساعة."
+  },
+  {
+   "t": "h",
+   "ar": "الرشاش: لازم يترش أقل من اللي التربة بتشرب"
+  },
+  {
+   "t": "p",
+   "ar": "أهم شرط في اختيار الرشاش مش الشكل ولا السعر، هو إن معدل الترسيب يبقى أقل من معدل ارتشاح التربة، وإلا المية بتبدأ تجري على السطح. في الجدول: الطين من 1 لـ7 ملليمتر في الساعة، والطيني اللوحي من 7 لـ15، والسلتي من 15 لـ25، والطيني الرملي من 25 لـ40، والرمل أعلى من 40."
+  },
+  {
+   "t": "p",
+   "ar": "في المثال، التربة معدل ارتشاحها من 5 لـ6 ملليمتر في الساعة. الاختيار الأول: فوهة 4.0 ملليمتر عند ضغط 300 كيلوباسكال وبتباعد 12 في 18 متر بيدي 5.0 ملليمتر في الساعة — مناسب. الاختيار التاني: نفس الفوهة عند 350 كيلوباسكال وتباعد 15 في 15 بيدي 5.16، وبتباعد 12 في 18 بيدي 5.37 — قريب من الحد."
+  },
+  {
+   "t": "p",
+   "ar": "وفوهة 5.0 ملليمتر عند 300 كيلوباسكال وتباعد 18 في 18 بتدي 5.25 ملليمتر في الساعة، وعند 350 بتدي 5.68 — يعني عدّت معدل الارتشاح في الحالة دي، والقرار مش قرار رشاش، القرار قرار تربة."
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "تصميم الشبكة والقطاعات وحساب الفواقد الهيدروليكية: في حلقة شبكات الحقل.",
+     "en": ""
+    },
+    {
+     "ar": "تشغيل النظام وصيانته بالتفصيل: حلقة مستقلة.",
+     "en": ""
+    },
+    {
+     "ar": "اختيار الرشاش من كتالوج المصنّع: في حلقة اختيار المعدات.",
+     "en": ""
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: في الرش، الترتيب هو التصميم. عمق صافي، وتكرار، وإجمالي، وتصرف، وبعد كده رشاش. اللي يبدأ بالرشاش بيرجع يعدّل كل حاجة بعده."
+  }
+ ],
+ "numbers": [
+  {
+   "v": "18",
+   "what": "المساحة المروية في مثال التصميم بالهكتار",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 1 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "5.8",
+   "what": "احتياج الذروة للقمح بالملليمتر في اليوم",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 1 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "140",
+   "what": "الماء المتاح للتربة اللوامية بالملليمتر لكل متر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 1 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "0.7",
+   "what": "عمق الجذور الفعلي في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 1 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "49",
+   "what": "العمق الصافي للرية بالملليمتر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 1 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "8820",
+   "what": "حجم المية الصافي للمساحة كلها بالمتر المكعب",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 1 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "10",
+   "what": "المعامل اللي بيحوّل الهكتار والملليمتر لمتر مكعب في معادلة الحجم",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "8.4",
+   "what": "تكرار الري المحسوب بالأيام قبل التقريب",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "8",
+   "what": "تكرار الري بعد التقريب لعدد أيام صحيح",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "46.4",
+   "what": "العمق الصافي المقابل للتكرار بعد التقريب بالملليمتر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "0.47",
+   "what": "نسبة الاستنزاف الفعلية بعد التقريب",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "80",
+   "what": "كفاءة المزرعة في المناخ البارد بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "75",
+   "what": "كفاءة المزرعة في المناخ المعتدل بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "70",
+   "what": "كفاءة المزرعة في المناخ الحار بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "65",
+   "what": "كفاءة المزرعة في المناخ الصحراوي بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "61.87",
+   "what": "العمق الإجمالي المحسوب في المثال بالملليمتر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 3 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "7",
+   "what": "عدد أيام دورة الري في حساب التصرف",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "2",
+   "what": "عدد الورديات في اليوم في حساب التصرف",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "11",
+   "what": "عدد ساعات الوردية في حساب التصرف",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "72.3",
+   "what": "تصرف النظام المطلوب بالمتر المكعب في الساعة",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-08-p8-e8-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "5",
+   "what": "الحد الأدنى لمعدل ارتشاح تربة المثال بالملليمتر في الساعة",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 1 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "6",
+   "what": "الحد الأعلى لمعدل ارتشاح تربة المثال بالملليمتر في الساعة",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، مثال 1 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-08-p7-e8-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "1",
+   "what": "الحد الأدنى لمعدل ارتشاح التربة الطينية بالملليمتر في الساعة",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3، جدول 4 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "25",
+   "what": "الحد الأدنى لارتشاح الطيني الرملي والحد الأعلى للسلتي بالملليمتر في الساعة",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3، جدول 4 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "40",
+   "what": "الحد الأعلى لارتشاح الطيني الرملي، والحد اللي فوقه الرمل بالملليمتر في الساعة",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3، جدول 4 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "4.0",
+   "what": "قطر الفوهة الأولى في مثال الاختيار بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "300",
+   "what": "الضغط التشغيلي للاختيار الأول بالكيلوباسكال",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "12",
+   "what": "تباعد الرشاشات في الاتجاه الأول بالمتر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "5.0",
+   "what": "معدل الترسيب للاختيار الأول بالملليمتر في الساعة، وقطر الفوهة التانية بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "350",
+   "what": "الضغط التشغيلي في الاختيار التاني بالكيلوباسكال",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "15",
+   "what": "تباعد الرشاشات في الاختيار التاني بالمتر",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "5.16",
+   "what": "معدل الترسيب للاختيار التاني عند تباعد 15 في 15",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "5.37",
+   "what": "معدل الترسيب لنفس الفوهة عند تباعد 12 في 18",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "5.25",
+   "what": "معدل الترسيب لفوهة 5.0 عند 300 كيلوباسكال",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  },
+  {
+   "v": "5.68",
+   "what": "معدل الترسيب لنفس الفوهة عند 350 كيلوباسكال",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3 — ص9",
+   "crop": "/downloads/ir-s1-crops/11-08-p9-e8-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M8"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "العمق الصافي = الماء المتاح × عمق الجذور × نسبة الاستنزاف المسموح.",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، ص7"
+  },
+  {
+   "rule": "تكرار الري = العمق الصافي ÷ احتياج الذروة، والكسر بيتقرب لعدد أيام صحيح.",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، ص8"
+  },
+  {
+   "rule": "العمق الإجمالي = الصافي ÷ كفاءة المزرعة، والكفاءة بتتحرك مع المناخ.",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، ص8"
+  },
+  {
+   "rule": "تصرف النظام بيتحسب من المساحة والعمق الإجمالي وأيام الدورة والورديات.",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 2، ص8"
+  },
+  {
+   "rule": "معدل الترسيب لازم يبقى أقل من معدل ارتشاح التربة، وإلا بيحصل جريان سطحي وفاقد.",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3، ص9"
+  },
+  {
+   "rule": "نفس الفوهة بتدي معدلات ترسيب مختلفة حسب الضغط والتباعد، فاختيار الرشاش قرار نظام مش قرار قطعة.",
+   "src": "FAO Irrigation Manual — Module 8 «Sprinkler irrigation systems: planning, design, operation and maintenance» — الفصل 3، ص9"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 60,
+    "vo": "رشاش بيطلع مية في الهوا، والمية بتنزل على الأرض. اللي بيفرق بين نظام شغال ونظام بيغرق الحقل مش الرشاش، هو الترتيب اللي اتصمم بيه النظام.",
+    "screen": "رشاش شغال على حقل، ونفس الحقل فيه بقع مشبعة وبقع جافة."
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "أول خطوة هي العمق الصافي. تربة وماء متاح واستنزاف مسموح وعمق جذور. الأربعة بيدّوا رقم واحد: كام ملليمتر يرجع للتربة في كل ريّة.",
+    "screen": "أربع مدخلات، وسهم بيطلع عمق بالملليمتر."
+   },
+   {
+    "n": 3,
+    "dur": 60,
+    "vo": "وبعد كده الحجم. العمق لوحده مش كفاية، محتاج تعرف المساحة اللي هترويها، وبعدها تحوّل العمق لحجم بيتسحب من المصدر، والرقم اللي بيطلع هو اللي بتتفق عليه مع مصدر المية.",
+    "screen": "المساحة والعمق بيدخلوا معادلة، والناتج متر مكعب."
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "تاني خطوة هي التكرار. العمق الصافي مقسوم على احتياج الذروة بيديك عدد أيام. والكسور مش عملية، فبتتقرب، والتقريب بيغيّر العمق شوية، فلازم تعرف الفرق.",
+    "screen": "قسمة على الشاشة، والنتيجة بتتقرب، والعمق بيتعدل معاها."
+   },
+   {
+    "n": 5,
+    "dur": 60,
+    "vo": "الكفاءة بعد كده. نفس العمق الصافي في جو بارد بيطلب مية أقل من الجو الحار، لأن الفاقد بيتغير. الصافي هو اللي المحصول محتاجه، والإجمالي هو اللي بتدفعه.",
+    "screen": "نفس الحقل في مناخين، وحجم المية المطلوب مختلف."
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "والخطوة اللي بيغفلها كتير: تصرف النظام. مساحة، وعمق إجمالي، وكام يوم، وكام وردية، وكام ساعة. الناتج متر مكعب في الساعة، وهو اللي بيدور عليه اختيار الطلمبة والمواسير.",
+    "screen": "جدول صغير بأيام وورديات وساعات، وسهم بيطلع تصرف النظام."
+   },
+   {
+    "n": 7,
+    "dur": 65,
+    "vo": "بعد كل ده بيجي الرشاش. الشرط الأول إن معدل الترسيب يبقى أقل من ارتشاح التربة. التربة الطينية بتشرب ببطء، والرمل بيشرب بسرعة، ونفس الرشاش في التربة الطينية بيعمل جريان.",
+    "screen": "مقارنة بين ترستين، ونفس الرشاش، والنتيجة مختلفة."
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "وفي المثال، التربة معدل ارتشاحها من خمسة لستة. فوهة صغيرة بضغط متوسط وتباعد واسع بتيجي في الحد. وفوهة أكبر بنفس الظروف بتعدي الحد، والقرار ساعتها مش تغيير رشاش، القرار تغيير تربة أو مسافة.",
+    "screen": "جدول فوهات وضغوط وتباعدات، والصفوف بتتقارن بخط الارتشاح."
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "كل رقم في الجدول ده مش مستقل. الضغط بيرفع التصرف، والتباعد بيوزع التصرف على مساحة، والناتج هو معدل الترسيب. تغيير واحد بيغيّر التلاتة.",
+    "screen": "تلات متغيرات بتتحرك مع بعض، ومعدل الترسيب بيتحسب في النهاية."
+   },
+   {
+    "n": 10,
+    "dur": 55,
+    "vo": "اللي تاخده معاك: الرش نظام بيتصمم بالترتيب. اللي يبدأ بالرشاش بيرجع يعدّل التصرف والمواسير والطلمبة، واللي يبدأ بالتربة بيطلع بتصميم بيمشي مرة واحدة.",
+    "screen": "مسار تصميم من التربة للرشاش، ومسار عكسي فيه تصحيحات."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "العمق الصافي للرية بيعتمد على إيه؟",
+   "options": [
+    "قطر الفوهة والضغط",
+    "الماء المتاح وعمق الجذور ونسبة الاستنزاف",
+    "عدد ساعات التشغيل"
+   ],
+   "a": 1,
+   "why": "العمق الصافي بيرجع للتربة، فبيتحسب من خصائص التربة والجذور والاستنزاف المسموح."
+  },
+  {
+   "q": "ليه التكرار بيتقرب لعدد أيام صحيح؟",
+   "options": [
+    "لأن الكسور بتزوّد الفاقد",
+    "لأن التشغيل العملي بيتم بأيام كاملة، والتقريب بيغيّر العمق",
+    "لأن الكفاءة بتتغير"
+   ],
+   "a": 1,
+   "why": "الجدول بيتنفذ بأيام، والتقريب بيفرض عمق صافي جديد لازم يتحسب."
+  },
+  {
+   "q": "إيه أخطر شرط في اختيار الرشاش؟",
+   "options": [
+    "لون الفوهة",
+    "إن معدل الترسيب يبقى أقل من معدل ارتشاح التربة",
+    "إن التباعد يبقى أكبر ما يمكن"
+   ],
+   "a": 1,
+   "why": "لو الترسيب أعلى من الارتشاح، المية بتبدأ تجري على السطح وبتضيع مع الجريان."
+  }
+ ]
+}
