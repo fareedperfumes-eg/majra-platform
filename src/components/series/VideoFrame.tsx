@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type Props = {
   src?: string;
@@ -17,6 +17,51 @@ type Props = {
 export function VideoFrame({ src, poster, captions, label, note, className = "" }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
   const [muted, setMuted] = useState(true);
+  const [resumed, setResumed] = useState(false);
+  const lastSave = useRef(0);
+  const storeKey = src ? `majra:video:${src}` : "";
+
+  // استكمال الفيديو من آخر نقطة: بنقرا الموضع المحفوظ على الجهاز أول ما الميتاداتا تجهز،
+  // وبنحفظ كل ٥ ثواني من التشغيل. مفيش أي حساب ولا سيرفر — كله على جهاز الطالب.
+  useEffect(() => {
+    const v = ref.current;
+    if (!v || !storeKey) return;
+    const restore = () => {
+      try {
+        const raw = localStorage.getItem(storeKey);
+        const t = raw ? Number(raw) : 0;
+        if (Number.isFinite(t) && t > 5 && v.duration && t < v.duration - 10) {
+          v.currentTime = t;
+          setResumed(true);
+        }
+      } catch {}
+    };
+    const save = () => {
+      try {
+        if (v.currentTime > 0) localStorage.setItem(storeKey, String(Math.round(v.currentTime)));
+      } catch {}
+    };
+    const onTime = () => {
+      const now = Date.now();
+      if (now - lastSave.current > 5000) {
+        lastSave.current = now;
+        save();
+      }
+    };
+    v.addEventListener("loadedmetadata", restore);
+    v.addEventListener("timeupdate", onTime);
+    v.addEventListener("pause", save);
+    v.addEventListener("seeked", save);
+    v.addEventListener("pagehide", save);
+    if (v.readyState >= 1) restore();
+    return () => {
+      v.removeEventListener("loadedmetadata", restore);
+      v.removeEventListener("timeupdate", onTime);
+      v.removeEventListener("pause", save);
+      v.removeEventListener("seeked", save);
+      v.removeEventListener("pagehide", save);
+    };
+  }, [storeKey]);
 
   function toggleSound() {
     const v = ref.current;
@@ -47,6 +92,11 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
                 <track kind="captions" src={captions} srcLang="ar" label="العربي" default />
               ) : null}
             </video>
+            {resumed ? (
+              <p className="absolute start-3 top-3 rounded-full bg-majra-navy/85 px-2.5 py-1 text-[11px] font-bold text-majra-aqua">
+                كملت من آخر نقطة
+              </p>
+            ) : null}
             <button
               type="button"
               onClick={toggleSound}
