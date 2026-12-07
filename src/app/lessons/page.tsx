@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { iso } from "@/lib/bidi";
 import { tracks } from "@/data/tracks";
 import { lessons } from "@/data/lessons";
 import { StatusBadge } from "@/components/ui/StatusBadge";
@@ -65,7 +66,7 @@ export default function LessonsPage() {
                       <h3 className="mt-3 font-display text-base font-bold leading-snug text-ink">
                         {lesson.title}
                       </h3>
-                      <p className="mt-2 flex-1 text-[12px] leading-6 text-muted">{lesson.summary}</p>
+                      <p className="mt-2 flex-1 text-[12px] leading-6 text-muted">{iso(lesson.summary)}</p>
                       <span className="mt-3 text-xs font-bold text-accent-strong">افتح الدرس ←</span>
                     </Link>
                   ) : (
@@ -80,7 +81,7 @@ export default function LessonsPage() {
                       <h3 className="mt-3 font-display text-base font-bold leading-snug text-ink">
                         {lesson.title}
                       </h3>
-                      <p className="mt-2 flex-1 text-[12px] leading-6 text-muted">{lesson.summary}</p>
+                      <p className="mt-2 flex-1 text-[12px] leading-6 text-muted">{iso(lesson.summary)}</p>
                       <span className="mt-3 text-[11px] font-semibold text-muted">
                         قيد التأليف — مفيش صفحة قبل ما المحتوى يكتمل
                       </span>

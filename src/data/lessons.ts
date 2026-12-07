@@ -1,5 +1,6 @@
 import type { Lesson } from "@/lib/types";
 import { wasteManagementLesson } from "@/data/lesson-waste-management";
+import { filterWashBrinesLesson } from "@/data/lesson-filter-wash-brines";
 import { secondaryClarifierLesson } from "@/data/lesson-secondary-clarifier";
 import { hardyCrossLesson } from "@/data/lesson-hardy-cross";
 import { waterPlantBasisLesson } from "@/data/lesson-water-plant-basis";
@@ -36,6 +37,7 @@ import { tasteOdorLesson } from "@/data/lesson-taste-odor";
  * empty page.
  */
 export const lessons: Lesson[] = [
+  filterWashBrinesLesson,
   wasteManagementLesson,
   secondaryClarifierLesson,
   hardyCrossLesson,

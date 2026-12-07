@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { iso } from "@/lib/bidi";
 import { tracks } from "@/data/tracks";
 import { lessons, publishedLessons } from "@/data/lessons";
 import { sources } from "@/data/sources";
@@ -149,7 +150,7 @@ export default function HomePage() {
                 {featured.title}
               </h2>
               <p className="mt-2 text-sm font-semibold text-accent-strong">{featured.subtitle}</p>
-              <p className="mt-3 max-w-2xl text-[13px] leading-7 text-muted">{featured.summary}</p>
+              <p className="mt-3 max-w-2xl text-[13px] leading-7 text-muted">{iso(featured.summary)}</p>
               <div className="mt-5 flex flex-wrap gap-3">
                 <Link href={`/lessons/${featured.slug}/`} className="btn-dark">
                   افتح الدرس
