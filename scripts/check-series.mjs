@@ -44,6 +44,12 @@ const PAGE = /(?<![\u0621-\u064A])(?:صفحة|ص)\s*[\d٠-٩]+(?:\s*[-–—]\s*
  * اسم المرجع مش مقدار علمي — الكاتب مايشيلوش من النص عشان يعدّي فحص.
  */
 const DOC = /\b(?:NAVEDTRA|WSP|EM|TM|FAO|NEH|USBR|USACE|USDA|NRCS|AWWA|EPA|ISO|ASTM|ACI|ASCE|SCS|HEC|TWRI|IDP|SRC|TR|TP)\s*-?\s*[\d٠-٩][\d٠-٩.\-–]*/g;
+
+/**
+ * رموز رياضية معيارية: C0/C1/C2 (استمرارية) · O(n²) (تعقيد) · L2/L∞ (معايير) · R² · P-value.
+ * معناها محدد في الرياضيات ومش بتدّعي قياس من مصدر، فمش محتاجة صف أرقام.
+ */
+const MATH = /O\([^)]{1,14}\)|\bC[0-9]{1,2}\b|\bL[12∞]\b|R²|\bR2\b|χ²|\b[Pp]-?value\b/g;
 /** أرقام المراجع (الوحدة 15-16، الفصل 4، كود 01-15) مراجع مش مقادير. */
 const clean = (t) =>
   stripLinks(t)
@@ -51,6 +57,7 @@ const clean = (t) =>
     .replace(REF, " ")
     .replace(PAGE, " ")
     .replace(DOC, " ")
+    .replace(MATH, " ")
     .replace(/(?:الوحدة|رقم الوحدة)\s*(?:رقم\s*)?[\d٠-٩]{1,2}\s*-\s*[\d٠-٩]{1,2}/g, " ")
     .replace(/(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*[\d٠-٩]+/g, " ")
     .replace(/\b\d{2}-\d{2}\b/g, " ");
@@ -106,6 +113,10 @@ const stripSymbols = (t, symbols) => {
     { t: "في WSP 2254 ص55", expect: [] },
     { t: "حسب EM 1110-2-2504 الفصل 3", expect: [] },
     { t: "TM 5-813-3 بند 2-13", expect: [] },
+    { t: "تدريج الاستيفاء C0 · C1 · C2", expect: [] },
+    { t: "تعقيدها O(n²) مش O(n)", expect: [] },
+    { t: "معيار L2 وL∞", expect: [] },
+    { t: "معامل التحديد R² = 0.95", expect: ["0.95"] },
   ];
   for (const c of cases) {
     const got = digits(clean(c.t));
