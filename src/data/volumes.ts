@@ -97,7 +97,7 @@ export const volumes: Volume[] = [
     n: 7,
     of: 8,
     title: { ar: "المجلد السابع: تشغيل وصيانة واقتصاد وبيئة وموانئ ذكية", en: "Volume 7: port operations, maintenance, economics, environment and smart ports" },
-    pages: 52,
+    pages: 53,
     status: "received",
     track: "ports",
     file: "MAWRID_Vol7_Ops_Econ_Smart_Fixed.pdf",

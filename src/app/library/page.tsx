@@ -136,7 +136,7 @@ export default function LibraryPage() {
           </p>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[900px] text-right text-sm">
+          <table className="w-full min-w-[900px] text-right text-sm" data-mobile="cards">
             <thead>
               <tr className="border-b border-line text-[11px] font-bold text-muted">
                 <th className="px-4 py-2">SRC</th>
@@ -156,30 +156,30 @@ export default function LibraryPage() {
                   id={source.srcId}
                   className="scroll-mt-24 border-b border-line/70 last:border-0"
                 >
-                  <td className="whitespace-nowrap px-4 py-3 font-mono text-[11px] font-bold text-accent-strong" dir="ltr">
+                  <td data-label="SRC"className="whitespace-nowrap px-4 py-3 font-mono text-[11px] font-bold text-accent-strong" dir="ltr">
                     {source.srcId}
                   </td>
-                  <td className="px-4 py-3 text-[12px] text-muted">{source.typeLabel}</td>
-                  <td className="px-4 py-3">
+                  <td data-label="النوع"className="px-4 py-3 text-[12px] text-muted">{source.typeLabel}</td>
+                  <td data-label="العنوان"className="px-4 py-3">
                     <p className="font-semibold text-ink">{source.title}</p>
                     {source.note ? (
                       <p className="mt-1 text-[10px] leading-5 text-muted">{source.note}</p>
                     ) : null}
                   </td>
-                  <td className="px-4 py-3 text-[12px] text-muted">
+                  <td data-label="المؤلف / السنة"className="px-4 py-3 text-[12px] text-muted">
                     {source.author}
                     <br />
                     <span className="font-mono text-[10px]" dir="ltr">
                       {source.year}
                     </span>
                   </td>
-                  <td className="px-4 py-3">
+                  <td data-label="الطبقة"className="px-4 py-3">
                     <span className="font-mono text-[12px] font-bold text-ink">{source.tier}</span>
                     <p className="text-[10px] leading-4 text-muted">{TIER_LABEL[source.tier]}</p>
                   </td>
-                  <td className="px-4 py-3 text-[12px] text-ink">{ACCESS_LABEL[source.access]}</td>
-                  <td className="px-4 py-3 text-[11px] text-muted">{source.rights}</td>
-                  <td className="px-4 py-3">
+                  <td data-label="الوصول"className="px-4 py-3 text-[12px] text-ink">{ACCESS_LABEL[source.access]}</td>
+                  <td data-label="الحقوق"className="px-4 py-3 text-[11px] text-muted">{source.rights}</td>
+                  <td data-label="الحالة"className="px-4 py-3">
                     <StatusBadge status={source.status} />
                   </td>
                 </tr>
