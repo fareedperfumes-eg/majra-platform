@@ -45,6 +45,23 @@ if (unverified.length) {
   for (const u of unverified.slice(0, 40)) console.error("  - " + u);
 }
 
+// ── فحص وجود ملفات الكروب على القرص: صف متسجل في crop_map مش معناه إن الصورة موجودة ──
+const cropFiles = [];
+for (const ep of Object.keys(cropMap)) {
+  for (const rec of cropMap[ep] ?? []) {
+    if (rec && typeof rec.crop === "string" && rec.crop) cropFiles.push(rec.crop);
+  }
+}
+const uniqueCrops = [...new Set(cropFiles)];
+const missingCrops = uniqueCrops.filter((c) => {
+  const candidates = path.isAbsolute(c) ? [c] : [path.join(ROOT, c), path.join("/downloads", c)];
+  return !candidates.some((q) => fs.existsSync(q));
+});
+if (missingCrops.length) {
+  console.error(`تحذير: ${missingCrops.length} ملف كروب مذكور في crop_map ومش موجود على القرص — الصفحة هتترندر بفراغ مكان الصورة:`);
+  for (const m of missingCrops.slice(0, 40)) console.error("  - " + m);
+}
+
 // ── series.js ─────────────────────────────────────────────────────────────
 const legacySeason = (s) => ({
   id: s.id,
@@ -195,4 +212,4 @@ console.log(`series.js + series.ts: ${seasons.length} موسم، ${seasons.reduc
 
 // س\u0637\u0631 \u0623\u062e\u064a\u0631 \u0645\u0641\u0647\u0648\u0645 \u062f\u0627\u064a\u0645\u064bا
 const _eps = seasons.reduce((a, s) => a + s.episodes.length, 0);
-console.log(`نجح: ${seasons.length} سلسلة · ${_eps} حلقة · ${unverified.length} كروب ناقص`);
+console.log(`نجح: ${seasons.length} سلسلة · ${_eps} حلقة · ${unverified.length} كروب غير متحقّق · ${missingCrops.length} ملف كروب مفقود من القرص`);

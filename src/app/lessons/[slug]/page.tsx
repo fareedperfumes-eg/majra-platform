@@ -9,6 +9,8 @@ import { Math } from "@/components/ui/Math";
 import { SrcChip, StatusBadge } from "@/components/ui/StatusBadge";
 import { LessonTabs, type LessonTab } from "@/components/lesson/LessonTabs";
 import { WatchPanel } from "@/components/lesson/WatchPanel";
+import { VideoFrame } from "@/components/series/VideoFrame";
+import { lessonVideo, lessonPoster } from "@/data/lesson-videos";
 import { QuizPanel } from "@/components/lesson/QuizPanel";
 import { CompleteButton } from "@/components/lesson/CompleteButton";
 import { ClaimsTable } from "@/components/lesson/ClaimsTable";
@@ -230,7 +232,19 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
       id: "watch",
       label: "شاهد",
       hint: "الفصول والنص",
-      content: <WatchPanel chapters={lesson.watch.chapters} note={lesson.watch.note} />,
+      content: (
+        <div className="space-y-6">
+          {lessonVideo(lesson.slug) ? (
+            <VideoFrame
+              src={lessonVideo(lesson.slug)}
+              poster={lessonPoster(lesson.slug)}
+              label={lesson.title}
+              note="فيديو الدرس — بيتشغّل من زر التشغيل، والصوت من زر المتصفح."
+            />
+          ) : null}
+          <WatchPanel chapters={lesson.watch.chapters} note={lesson.watch.note} />
+        </div>
+      ),
     },
     ...(showHydraulics
       ? [{ id: "try", label: "جرّب", hint: "حاسبة ومقطع 3D", content: tryPanel } as LessonTab]
