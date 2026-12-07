@@ -92,7 +92,7 @@
     },
     {
       "t": "p",
-      "ar": "وفيه تصنيفات تانية: متعدد المراكز أو تلات مراكز بأقواس بيضاوية، وسد الزاوية الثابتة (constant-angle) اللي زواياه المركزية شبه ثابتة عند كل المناسيب. وعدد خطوط المراكز ممكن يوصل لستة في سد تلات مراكز بأقواس متغيرة السماكة.",
+      "ar": "وفيه تصنيفات تانية: متعدد المراكز أو تلات مراكز بأقواس بيضاوية، وسد الزاوية الثابتة (constant-angle) اللي زواياه المركزية شبه ثابتة عند كل المناسيب. وعدد خطوط المراكز ممكن يوصل لـ6 في سد تلات مراكز بأقواس متغيرة السماكة.",
       "en": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "v": "⁦0.2⁩",
       "what": "حد نسبة b/h اللي تحته السد القوسي بيتصنف رقيق (thin)",
-      "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص1",
+      "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص1",
       "crop": "/downloads/dm-s1-crops/135-arch-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ARCH-DAMS"
@@ -160,7 +160,7 @@
     {
       "v": "⁦0.3⁩",
       "what": "الحد اللي فوقه السد القوسي بيتصنف تخين (thick)، وما بينهم متوسط التخانة",
-      "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص1",
+      "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص1",
       "crop": "/downloads/dm-s1-crops/135-arch-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ARCH-DAMS"
@@ -168,7 +168,7 @@
     {
       "v": "⁦100 قدم⁩",
       "what": "أقصى ارتفاع للسد القوسي المنخفض إحصائيًا",
-      "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص1",
+      "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص1",
       "crop": "/downloads/dm-s1-crops/135-arch-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ARCH-DAMS"
@@ -176,7 +176,7 @@
     {
       "v": "⁦300 قدم⁩",
       "what": "الارتفاع اللي فوقه السد القوسي بيتصنف عالي",
-      "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص1",
+      "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص1",
       "crop": "/downloads/dm-s1-crops/135-arch-p1.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ARCH-DAMS"
@@ -184,7 +184,7 @@
     {
       "v": "⁦2⁩",
       "what": "نسبة طول القمة للارتفاع اللي الوادي بتاعها مناسب للسد القوسي (حوالي 2 أو أقل)",
-      "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص3",
+      "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص3",
       "crop": "/downloads/dm-s1-crops/135-arch-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ARCH-DAMS"
@@ -192,7 +192,7 @@
     {
       "v": "⁦6⁩",
       "what": "عدد خطوط المراكز اللي ممكن يحتاجها سد تلات مراكز بأقواس متغيرة السماكة",
-      "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص3",
+      "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص3",
       "crop": "/downloads/dm-s1-crops/135-arch-p3.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ARCH-DAMS"
@@ -200,7 +200,7 @@
     {
       "v": "⁦1 قدم⁩",
       "what": "المسافة بين المستويين اللي بيحددوا عنصر القوس وعنصر الكنتليفر في التحليل",
-      "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص2",
+      "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص2",
       "crop": "/downloads/dm-s1-crops/135-arch-p2.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-ARCH-DAMS"
@@ -208,7 +208,7 @@
     {
       "v": "⁦2.0⁩",
       "what": "أقل معامل أمان للانزلاق في حالة التحميل الاعتيادي للسد الثقلي",
-      "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4",
+      "src": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4",
       "crop": "/downloads/dm-s1-crops/93-em2200-p4-4.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-2200"
@@ -216,7 +216,7 @@
     {
       "v": "⁦1.7⁩",
       "what": "أقل معامل أمان للانزلاق في الحالة غير الاعتيادية",
-      "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4",
+      "src": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4",
       "crop": "/downloads/dm-s1-crops/93-em2200-p4-4.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-2200"
@@ -224,7 +224,7 @@
     {
       "v": "⁦1.3⁩",
       "what": "أقل معامل أمان للانزلاق في الحالة القصوى",
-      "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4",
+      "src": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4",
       "crop": "/downloads/dm-s1-crops/93-em2200-p4-4.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-2200"
@@ -232,7 +232,7 @@
     {
       "v": "⁦1.33⁩",
       "what": "أقصى مضاعف للضغط المسموح على الأساس في الحالة القصوى",
-      "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4",
+      "src": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4",
       "crop": "/downloads/dm-s1-crops/93-em2200-p4-4.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-2200"
@@ -333,7 +333,7 @@
       {
         "n": 7,
         "dur": 59,
-        "vo": "وفيه تصنيفات تانية: متعدد المراكز أو تلات مراكز بأقواس بيضاوية، وسد الزاوية الثابتة اللي زواياه المركزية شبه ثابتة عند كل المناسيب. وعدد خطوط المراكز ممكن يوصل لستة في سد تلات مراكز.",
+        "vo": "وفيه تصنيفات تانية: متعدد المراكز أو تلات مراكز بأقواس بيضاوية، وسد الزاوية الثابتة اللي زواياه المركزية شبه ثابتة عند كل المناسيب. وعدد خطوط المراكز ممكن يوصل لـ6 في سد تلات مراكز.",
         "screen": "مساقط أفقية لأربع أنواع أقواس، وخطوط المراكز مرسومة عليهم."
       },
       {

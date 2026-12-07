@@ -77,12 +77,12 @@
     },
     {
       "t": "h",
-      "ar": "ليه بنرصد: أربع مجموعات",
+      "ar": "ليه بنرصد: 4 مجموعات",
       "en": ""
     },
     {
       "t": "p",
-      "ar": "أسباب الرصد بتتجمّع في أربع مجموعات: تشخيصية، وتنبؤية، وقانونية، وبحثية. والتشخيصية نفسها أربعة: التحقق من التصميم، والتحقق من ملاءمة تقنيات تنفيذ جديدة، وتشخيص طبيعة حدث ضار، والتحقق من استمرار الأداء المرضي.",
+      "ar": "أسباب الرصد بتتجمّع في 4 مجموعات: تشخيصية، وتنبؤية، وقانونية، وبحثية. والتشخيصية نفسها أربعة: التحقق من التصميم، والتحقق من ملاءمة تقنيات تنفيذ جديدة، وتشخيص طبيعة حدث ضار، والتحقق من استمرار الأداء المرضي.",
       "en": ""
     },
     {
@@ -92,12 +92,12 @@
     },
     {
       "t": "h",
-      "ar": "أربع أنواع بييزوميتر",
+      "ar": "4 أنواع بييزوميتر",
       "en": ""
     },
     {
       "t": "p",
-      "ar": "جدول 1-1 في الدليل بيقارن أربع أنواع: الماسورة المفتوحة، والهيدروليكي، والهوائي، والسلك المتذبذب. والمقارنة مش على حاجة واحدة — الجدول بيمشي على خصائص متعددة: زمن الاستخدام، ودقة البيانات، وتأخر الاستجابة في التربة الصماء، والتكلفة، والتداخل مع التنفيذ، وتعقيد التركيب، وتعقيد القراءة والصيانة، ومشاكل التركيب، والقراءة المركزية وقيودها، وزمن القراءة، والقدرة على قراءة الضغوط السالبة.",
+      "ar": "جدول 1-1 في الدليل بيقارن 4 أنواع: الماسورة المفتوحة، والهيدروليكي، والهوائي، والسلك المتذبذب. والمقارنة مش على حاجة واحدة — الجدول بيمشي على 14 خاصية: زمن الاستخدام، ودقة البيانات، وتأخر الاستجابة في التربة الصماء، والتكلفة (سطرين: حفر البئر، والتركيب في سد جديد)، والتداخل مع التنفيذ، وتعقيد التركيب، وتعقيد القراءة والصيانة، ومشاكل التركيب، والقراءة المركزية، وقيودها، وزمن القراءة، والقدرة على قراءة الضغوط السالبة، وملاحظات أخرى.",
       "en": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "v": "⁦4 مجموعات⁩",
       "what": "مجموعات أسباب الرصد: تشخيصية وتنبؤية وقانونية وبحثية",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص1",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص1",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-019.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -194,7 +194,7 @@
     {
       "v": "⁦4 أنواع⁩",
       "what": "أنواع البييزوميتر (piezometer) اللي بيقارنها جدول 1-1: ماسورة مفتوحة، وهيدروليكي، وهوائي، وسلك متذبذب",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-023.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -202,7 +202,7 @@
     {
       "v": "⁦14 خاصية⁩",
       "what": "عدد الخصائص اللي بيتقارن بيها كل نوع في جدول 1-1 (زمن الاستخدام، الدقة، تأخر الاستجابة، التكلفة، التداخل، تعقيد التركيب، تعقيد القراءة، مشاكل التركيب، القراءة المركزية، قيودها، زمن القراءة، الضغوط السالبة، وملاحظات)",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-023.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -210,7 +210,7 @@
     {
       "v": "⁦مرتين شهريًا⁩",
       "what": "أقل تردد لقراءة البييزوميترات أثناء التنفيذ",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -218,7 +218,7 @@
     {
       "v": "⁦مرتين أسبوعيًا⁩",
       "what": "أقل تردد لقراءة البييزوميترات في أول ملء",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -226,7 +226,7 @@
     {
       "v": "⁦3 مرات أسبوعيًا⁩",
       "what": "أقل تردد لقراءة أجهزة قياس التسرب (weirs وflumes) في أول ملء",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -234,7 +234,7 @@
     {
       "v": "⁦شهر واحد بعد الإنجاز⁩",
       "what": "موعد أول قراءة لحساسات الهبوط الهوائية بعد الإنجاز، وبعدها سنويًا",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -242,7 +242,7 @@
     {
       "v": "⁦6 أشهر بعد الإنجاز⁩",
       "what": "موعد أول قراءة لأجهزة الحركة الداخلية الرأسية بعد الإنجاز",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -250,7 +250,7 @@
     {
       "v": "⁦كل 6 سنوات⁩",
       "what": "التردد المنتظم لقراءة أجهزة الحركة الداخلية الرأسية بعد السنة الأولى",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -258,7 +258,7 @@
     {
       "v": "⁦من 3 إلى 6 سنوات⁩",
       "what": "التردد المنتظم لقراءة نقاط القياس على جسم السد الترابي",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -266,7 +266,7 @@
     {
       "v": "⁦ربع سنوي⁩",
       "what": "التردد المنتظم لقراءة عدادات الميل (tiltmeters) ومؤشرات الضغط الهيدروستاتيكي",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -274,7 +274,7 @@
     {
       "v": "⁦يوميًا⁩",
       "what": "أقصى تردد ممكن تحتاجه بعض التركيبات: الجدول بيدي حد أدنى، والقراءات ممكن تتكرر لحد يوميًا",
-      "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
+      "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
@@ -290,7 +290,7 @@
       "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص1"
     },
     {
-      "rule": "أسباب الرصد بتتجمّع في أربع مجموعات: تشخيصية، وتنبؤية، وقانونية، وبحثية.",
+      "rule": "أسباب الرصد بتتجمّع في 4 مجموعات: تشخيصية، وتنبؤية، وقانونية، وبحثية.",
       "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص1"
     },
     {
@@ -375,7 +375,7 @@
       {
         "n": 5,
         "dur": 58,
-        "vo": "أسباب الرصد أربع مجموعات: تشخيصية، وتنبؤية، وقانونية، وبحثية. والتشخيصية أربعة: التحقق من التصميم، وملاءمة تقنيات جديدة، وتشخيص حدث ضار، والتحقق من استمرار الأداء المرضي.",
+        "vo": "أسباب الرصد 4 مجموعات: تشخيصية، وتنبؤية، وقانونية، وبحثية. والتشخيصية أربعة: التحقق من التصميم، وملاءمة تقنيات جديدة، وتشخيص حدث ضار، والتحقق من استمرار الأداء المرضي.",
         "screen": "شجرة أسباب بأربع فروع."
       },
       {
@@ -387,7 +387,7 @@
       {
         "n": 7,
         "dur": 63,
-        "vo": "جدول 1-1 بيقارن أربع أنواع بييزوميتر: ماسورة مفتوحة، وهيدروليكي، وهوائي، وسلك متذبذب. والمقارنة مش على حاجة واحدة: دقة، وتأخر استجابة، وتكلفة، وتعقيد تركيب وقراءة، وقدرة على قراءة الضغوط السالبة.",
+        "vo": "جدول 1-1 بيقارن 4 أنواع بييزوميتر: ماسورة مفتوحة، وهيدروليكي، وهوائي، وسلك متذبذب. والمقارنة مش على حاجة واحدة: 14 خاصية، من الدقة وتأخر الاستجابة، للتكلفة وتعقيد التركيب والقراءة، والقدرة على قراءة الضغوط السالبة.",
         "screen": "جدول المقارنة بأربعة أعمدة."
       },
       {

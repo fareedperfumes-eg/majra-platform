@@ -1701,6 +1701,27 @@
       "page": 61,
       "source_id": "SRC/USBR-SMALL-DAMS",
       "v": "⁦3⁩"
+    },
+    {
+      "page": "59",
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "60",
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf105-p60.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "61",
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-01-sd-pdf106-p61.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
     }
   ],
   "dm-s1-e10": [
@@ -1717,6 +1738,20 @@
       "page": "4-3",
       "source_id": "SRC/USACE-EM-2200",
       "v": "⁦0.7⁩"
+    },
+    {
+      "page": "4",
+      "v": "⁦2.0⁩",
+      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-25.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-2200"
+    },
+    {
+      "page": "4",
+      "v": "⁦0.7⁩",
+      "crop": "/downloads/dm-s1-crops/15-10-em2200-pdf-24.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-2200"
     }
   ],
   "dm-s1-e11": [
@@ -1809,6 +1844,41 @@
       "page": "ل)",
       "source_id": "SRC/FEMA-P64",
       "v": "⁦سنويًا⁩"
+    },
+    {
+      "page": "1",
+      "v": "⁦14 شخصًا⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64b-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "2",
+      "v": "⁦جزئين⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64b-18.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "6",
+      "v": "⁦4 خطوات⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64d-22.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "1",
+      "v": "⁦7 أنواع⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64c-67.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "7",
+      "v": "⁦سنويًا⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64c-16.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
     }
   ],
   "dm-s1-e15": [
@@ -1848,6 +1918,27 @@
       "page": 287,
       "source_id": "SRC/USBR-SMALL-DAMS",
       "v": "⁦100⁩"
+    },
+    {
+      "page": "188",
+      "v": "⁦31 قدم⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf233-233.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "192",
+      "v": "⁦10 قدم⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf237-237.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "287",
+      "v": "⁦100⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf-331.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
     }
   ],
   "dm-s1-e3": [
@@ -1878,6 +1969,13 @@
       "page": "4-4",
       "source_id": "SRC/USACE-EM-2200",
       "v": "⁦2.0⁩"
+    },
+    {
+      "page": "4",
+      "v": "⁦2.0⁩",
+      "crop": "/downloads/dm-s1-crops/93-em2200-p4-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-2200"
     }
   ],
   "dm-s1-e4": [
@@ -1940,6 +2038,20 @@
       "page": "5-2",
       "source_id": "SRC/USBR-ACAP85",
       "v": "⁦3⁩"
+    },
+    {
+      "page": "1",
+      "v": "⁦2⁩",
+      "crop": "/downloads/dm-s1-crops/15-06-acap-pdf10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-ACAP85"
+    },
+    {
+      "page": "5",
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-ACAP85"
     }
   ],
   "dm-s1-e7": [
@@ -5051,6 +5163,20 @@
     },
     {
       "page": "5-1",
+      "v": "⁦برنامجين⁩",
+      "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EP-1110-2-13"
+    },
+    {
+      "page": "10",
+      "v": "⁦من 6 إلى 9 بوصة⁩",
+      "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DS13-10"
+    },
+    {
+      "page": "5",
       "v": "⁦برنامجين⁩",
       "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
       "crop_kind": "page",

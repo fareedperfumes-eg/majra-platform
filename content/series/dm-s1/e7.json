@@ -149,7 +149,7 @@
           "en": ""
         },
         {
-          "ar": "تحويل المجرى أثناء التنفيذ — الفصل اللي بيغطيه مكانه الوحدة رقم 15-16 «التنفيذ وإعادة التأهيل»، والحلقة دي بتقف عند التوجيه والتصرفات التصميمية.",
+          "ar": "تحويل المجرى أثناء التنفيذ — خارج نطاق السلسلة دي، والحلقة دي بتقف عند التوجيه والتصرفات التصميمية.",
           "en": ""
         }
       ]
@@ -164,7 +164,7 @@
     {
       "v": "⁦1 في 50⁩",
       "what": "الحد الأدنى لمدى احتمال الفيضان اللي ممكن يُستخدم كـIDF لمنشأ صغير له سعة تخزين معتبرة (1 في 50)",
-      "src": "USBR Design of Small Dams — الفصل 9، ص341",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص341",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-385.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -172,7 +172,7 @@
     {
       "v": "⁦1 في 200⁩",
       "what": "الحد الأعلى لنفس المدى (1 في 200) — يعني فيضان بين هذين الاحتمالين",
-      "src": "USBR Design of Small Dams — الفصل 9، ص341",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص341",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-385.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -180,7 +180,7 @@
     {
       "v": "⁦1 قدم مكعب في الثانية⁩",
       "what": "وحدة التحويل: تصرف 1 ft³/s لمدة 12 ساعة = 1 acre-ft من الحجم",
-      "src": "USBR Design of Small Dams — الفصل 9، ص342",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص342",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-386.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -188,7 +188,7 @@
     {
       "v": "⁦12 ساعة⁩",
       "what": "مدة التحويل اللي عليها القاعدة السابقة (1 ft³/s × 12 h = 1 acre-ft)",
-      "src": "USBR Design of Small Dams — الفصل 9، ص342",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص342",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-386.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -196,7 +196,7 @@
     {
       "v": "⁦0.1 قدم⁩",
       "what": "الفرق المسموح بين منسوب الخزان التجريبي والمنسوب المحسوب قبل قبول نتيجة التوجيه",
-      "src": "USBR Design of Small Dams — الفصل 9، ص343",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص343",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-387.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -204,7 +204,7 @@
     {
       "v": "⁦3,000 قدم مكعب في الثانية⁩",
       "what": "مثال التقريب السريع: مفيض سعته 3,000 ft³/s وذروة منحنى التصرف الخارج بتاعه 3,000 ft³/s",
-      "src": "USBR Design of Small Dams — الفصل 9، ص343",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص343",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-387.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"

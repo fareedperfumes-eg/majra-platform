@@ -270,33 +270,3 @@
 
 
 **ملاحظة على 49 (مصحّحة بعد قراءة الفوتر):** ميتاداتا الملف عنوانها «HEC-RAS Technical Reference Manual»، بينما **الفوتر المطبوع على الصفحة نفسها** بيقول «HEC-RAS Hydraulic Reference Manual– 60»، واسم اللينك الرسمي برضه Hydraulic. يعني الشاهد الورقي (الفوتر) مع اللينك، ضد ميتاداتا الملف. البطاقة بتسجّل العنوان من الفوتر، وميتاداتا الملف تتذكر كملاحظة.
-
-## سلسلة 11 — الري الحقلي والري الحديث (fi-s1)
-
-نفس القاعدة: الفرق بيتقاس لكل فصل، والعمود `confidence` بيقول الشاهد. كل الصفوف دي اتقاست بالعين على الصفحة نفسها (الفوتَر المطبوع)، مش من الفهرس.
-
-| المصدر | الفصل | الفرق | مثال التحقق | confidence |
-| --- | --- | --- | --- | --- |
-| 88 FAO Irrigation Manual — Module 1 (المجلد الأول في المكتبة) | الفصل 3 «Criteria for the selection of an irrigation system» | PDF = المطبوع + 14 | ص24 = PDF 38 · ص25 = PDF 39 · ص26 = PDF 40 · ص27 = PDF 41 — الملف: `88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص).pdf` · 1,139,667 بايت · 72 صفحة | eye |
-| 92 FAO Irrigation Manual — Module 4 | الفصل 9 «Irrigation Scheduling» | PDF = المطبوع + 10 | ص95 = PDF 105 · ص98 = PDF 108 · ص99 = PDF 109 · ص102 = PDF 112 · ص103 = PDF 113 · ص110 = PDF 120 · ص111 = PDF 121 — الملف: `92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf` · 1,386,411 بايت · 132 صفحة | eye |
-| 89 FAO Irrigation Manual — Module 7 | الفصلان 1 و2 | PDF = المطبوع + 18 | ص1 = PDF 19 · ص4 = PDF 22 · ص5 = PDF 23 · ص7 = PDF 25 · ص9 = PDF 27 · ص15 = PDF 33 · ص17 = PDF 35 · ص18 = PDF 36 — الملف: `89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf` · 2,757,175 بايت · 168 صفحة | eye |
-| 90 FAO Irrigation Manual — Module 8 | الفصلان 2 و3 | PDF = المطبوع + 12 | ص5 = PDF 17 · ص7 = PDF 19 · ص8 = PDF 20 · ص9 = PDF 21 · ص12 = PDF 24 — الملف: `90 FAO Irrigation Manual - المجلد الثالث - الوحدة 8 (92 ص).pdf` · 1,919,963 بايت · 92 صفحة | eye |
-| 94 FAO Irrigation Manual — Module 9 | الفصل 2 «Preliminary design steps» | PDF = المطبوع + 14 | ص4 = PDF 18 · ص5 = PDF 19 · ص6 = PDF 20 · ص7 = PDF 21 · ص8 = PDF 22 — الملف: `94 FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - الري الموضعي ومعدات الأنظمة المضغوطة (96 ص).pdf` · 1,050,104 بايت · 96 صفحة | eye |
-
-**ملاحظة على 94:** الفوتَر في الملف ده مش بيتقرا من استخراج النص (حروفه متكسّرة: `%'` · `&` · `NEE`)، فالإزاحة اتقاست بالعين على الصورة المرندرة، مش من `pdftotext`.
-
-**ملاحظة على 91:** اسم الملف في المكتبة «المجلد الخامس»، لكن الصفحة الداخلية والفوتَر بيقولوا `Module 10 — Irrigation Equipment for Pressurized Systems`. أي اقتباس منه يتكتب Module 10.
-| 89 FAO Irrigation Manual — Module 7 | الفصل 5 «Design of canals and pipelines» | PDF = المطبوع + 18 | ص37 = PDF 55 · ص39 = PDF 57 · ص40 = PDF 58 · ص49 = PDF 67 · ص51 = PDF 69 — الملف: `89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf` · 2,757,175 بايت · 168 صفحة | eye |
-| 89 FAO Irrigation Manual — Module 7 | الفصل 10 «Operation and maintenance of surface irrigation systems» | PDF = المطبوع + 18 | ص143 = PDF 161 · ص145 = PDF 163 · ص147 = PDF 165 · ص148 = PDF 166 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
-| 91 FAO Irrigation Manual — Module 10 | الفصلان 3 و4 «Pressure pipe systems» و«Water delivery devices» | PDF = المطبوع + 14 | ص8 = PDF 22 · ص13 = PDF 27 · ص24 = PDF 38 · ص26 = PDF 40 · ص33 = PDF 47 · ص34 = PDF 48 — الملف: `91 FAO Irrigation Manual - المجلد الخامس - معدات الأنظمة المضغوطة (82 ص).pdf` · 1,737,119 بايت · 82 صفحة | eye |
-| 91 FAO Irrigation Manual — Module 10 | الفصلان 5 و6 «Pressure and water flow control» و«Speciality items» | PDF = المطبوع + 14 | ص54 = PDF 68 · ص55 = PDF 69 · ص59 = PDF 73 · ص60 = PDF 74 — نفس الملف · 1,737,119 بايت · 82 صفحة | eye |
-
-**ملاحظة على إزاحة 91:** اتأكدت على ست صفحات من فصلين مختلفين (3 و4) وصفحتين من الفصل 6، والفرق ثابت +14 في كلهم. الفوتَر مكتوب بصيغتين: `Module 10 – 24` و`54 – Module 10`، والاتنين بنفس الرقم المطبوع.
-| 89 FAO Irrigation Manual — Module 7 | الفصل 5 §5.2 «Design of pipelines» | PDF = المطبوع + 18 | ص59 = PDF 77 · ص60 = PDF 78 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
-| 92 FAO Irrigation Manual — Module 4 | الفصل 9 §9.1.2 «The use of tensiometers» | PDF = المطبوع + 10 | ص98 = PDF 108 · ص99 = PDF 109 · ص100 = PDF 110 · ص101 = PDF 111 — الملف: `92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf` · 1,386,411 بايت · 132 صفحة | eye |
-| 89 FAO Irrigation Manual — Module 7 | الفصل 9 «Bill of quantities» | PDF = المطبوع + 18 | ص133 = PDF 151 · ص134 = PDF 152 · ص135 = PDF 153 · ص136 = PDF 154 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
-| 88 FAO Irrigation Manual — Module 1 | الفصل 6 §6.8 «Economic and financial analysis» | PDF = المطبوع + 14 | ص55 = PDF 69 · ص56 = PDF 70 — الملف: `88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص).pdf` · 1,139,667 بايت · 72 صفحة | eye |
-
-| 243 USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices» — 6th Edition, Revised December 2018 | الفصل «Soil Moisture-Based Control Product Features and Comparison Criteria» | PDF = المطبوع + 10 | ص99 = PDF 109 · ص102 = PDF 112 · ص103 = PDF 113 — الملف: `243-USBR-Weather-and-Soil-Moisture-Based-Landscape-Irrigation-Scheduling-Devices-6thEd-Dec2018-f4dc01b6.pdf` · 5,596,300 بايت · 150 صفحة | eye |
-
-**ملاحظة على 243:** التقرير فيه جداول أسعار تجزئة مقترحة وقت إصداره — **ممنوع تتحول لسعر حالي أو تدخل أي حساب**. الحلقة بتذكرها كنص بس، ومفيش رقم سعر في أي صف.
