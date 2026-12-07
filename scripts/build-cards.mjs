@@ -21,7 +21,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check"]);
-const SOURCE_KINDS = new Set(["public-domain", "authored", "all-rights-reserved", "encyclopedia", "unknown"]);
+const SOURCE_KINDS = new Set(["public-domain", "authored", "all-rights-reserved", "encyclopedia", "unknown", "topic"]);
 const fail = (m) => {
   console.error(`✗ ${m}`);
   process.exitCode = 1;
