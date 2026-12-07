@@ -280,6 +280,8 @@
 | 49 HEC-RAS Hydraulic Reference Manual 6.6 | صفر | PDF 24 = ص24 (الفوتر: HEC-RAS Hydraulic Reference Manual– 24) · PDF 31 = ص31 · PDF 133 = ص133 | `hec-ras-ref-v66.pdf` | 24,462,936 | 482 | `/downloads/page-crops/oc-s1/RAS66-p24.png` · `RAS66-p31.png` · `RAS66-p133.png` |
 | FAO Training manual no. 7 «CANALS» | PDF = المطبوع + 11 | PDF 30 = ص19 (الفوتر: 19 · Canals) · PDF 45 = ص34 (الفوتر: 34 · Maintenance and repair works) | `fao-ai585e.pdf` | 7,838,432 | 91 | `/downloads/page-crops/oc-s1/FAO-CANALS-p30.png` · `FAO-CANALS-p45.png` |
 
+**تحديث بعد e3 (صفحات قُرئت بالعين واتأكدت من الفوتر):** 49 — ص26 (فوتر «– 26»، البند «Cross Section Subdivision for Conveyance Calculations»)، ص45 (فوتر «– 45»، مانينغ وشيزي)، ص124 (فوتر «– 124»، الجدول 3-1 لخشونة مانينغ). كلهم بنفس الإزاحة صفر. · FAO CANALS — ص7 (فوتر «Canals 7»، أول الفصل التالت)، ص8، ص9 (فوتر «9 · Discharge»)، ص10 (فوتر «10 · Discharge»)، ص18، ص19 (فوتر «Canals 19»)، ص20 (فوتر «20 · Discharge»). كلهم بنفس الإزاحة +11. صور الكروب على القرص باسم `RAS66-p26.png` · `RAS66-p45.png` · `RAS66-p124.png` · `FAO-CANALS-p18.png` … `FAO-CANALS-p31.png`.
+
 **ملاحظة على 49:** الميتاداتا الداخلية للملف عنوانها «HEC-RAS Technical Reference Manual»، بينما الفوتر المطبوع على كل صفحة واللينك الرسمي بيقولوا «Hydraulic Reference Manual». الشاهد الورقي هو الفوتر، والعنوان في كل صفوف السلسلة بيتكتب من الفوتر.
 
 **مصدر اترفض للسلسلة دي:** 111 HEC-23 Vol 1 (`hec23-vol1.pdf` — 23,741,397 بايت — 255 صفحة). الـTOC كامل عن تدابير مقاومة النحر عند الكباري وعدم استقرار المجرى (Plan of Action ومصفوفة التدابير)، مفيش باب عن تشغيل القنوات وإعادة تأهيلها. اترفض لوحدة 03-20 قبل أي كتابة.
