@@ -25,6 +25,9 @@ const argS = (() => { const i = process.argv.indexOf("--series"); return i > -1 
 const seasonsAll = readSeasons();
 const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
 if (argS && !seasons.length) { console.log(`✗ مفيش سلسلة بالمعرّف ${argS}`); process.exit(2); }
+const CROP_MAP_PATH = path.join(ROOT, "scripts/crop_map.json");
+const cropMap = fs.existsSync(CROP_MAP_PATH) ? JSON.parse(fs.readFileSync(CROP_MAP_PATH, "utf8")) : {};
+const hasCropMap = (id) => Object.prototype.hasOwnProperty.call(cropMap, id);
 const ids = new Set();
 const DASH = /[\d٠-٩]\s*[-–—]\s*[\d٠-٩]/;
 /** لينكات (ماركداون أو URL) بتتشال قبل عدّ الأرقام: لينكات مش مقادير. */
@@ -205,6 +208,15 @@ for (const s of seasons) {
       ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(r.src) && /(ص|PDF)\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
     }
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
+    const cropRows = numbers.filter((x) => x.crop);
+    if (cropRows.length && !hasCropMap(ep.id)) {
+      fails.push(`${tag}: ${cropRows.length} صف بكروب والحلقة مش مسجّلة أصلاً في scripts/crop_map.json — الكروبات مش متحقّقة`);
+    }
+    const mapRows = cropMap[ep.id] ?? [];
+    for (const x of cropRows) {
+      ok(mapRows.some((r) => r.crop === x.crop && r.source_id === x.source_id),
+        `${tag}: كروب الصف ${x.v} مش مسجّل في crop_map بنفس source_id (${x.crop})`);
+    }
     for (const x of numbers) {
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
       ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(x.src) && x.src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
