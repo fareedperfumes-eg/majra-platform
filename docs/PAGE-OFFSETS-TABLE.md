@@ -45,6 +45,7 @@
 | 105 | 105 USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص).pdf |  | «31» و«94» بيتكرروا على كل صفحة | «31» و«94» بيتكرروا على كل صفحة | غير متحقق | library |
 | 106 | 106 NAVFAC DM 7.01 Soil Mechanics - الجزء 3 من 3.pdf |  | مفيش أرقام في الهوامش على ٣ صفحات | مفيش أرقام في الهوامش على ٣ صفحات | غير متحقق | library |
 | 107 | 107 USACE EM 1110-2-4000 — الجزء 1 قسم 1 | متسلسل | PDF = المطبوع + 26 | الفصل 3 ص44 = PDF 70 · الفصل 5 ص114 = PDF 140 · index | متحقق | writer |
+| 107 | USACE EM 1110-2-4000 Sedimentation Investigations (ملف مجمّع 1156 ص = الأجزاء 400+400+356) | متسلسل |  | الكود في المانيفست لوثيقة تانية — 168-NASA-TM-100010-Lecture-Series-in-Computational-Fluid-Dynamics.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 107 | 107 — الجزء 1 قسم 2 | متسلسل | PDF = المطبوع − 174 | PDF 2 = ص176 · PDF 172 = ص346 · PDF 173 = ص347 (متحقق بالعين، e14) · eye | متحقق | writer |
 | 107 | 107 — الجزء 2 | متسلسل | PDF = المطبوع − 374 | يبدأ عند ص375 = PDF 1 · الفصل 9 ص495 = PDF 121 · index | متحقق | writer |
 | 107 | 107 — الجزء 3 قسم 1 | متسلسل | PDF = المطبوع − 774 | يبدأ عند ص775 = PDF 1 · index | متحقق | writer |
@@ -70,6 +71,7 @@
 | 93 | **93** | `93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)-4de993d7.pdf` | ف٣ | **+11** · PDF 17 = ص3-6 | متحقق | writer |
 | 93 | **93** | نفسه | ف٨ | **+43** · PDF 44 = ص8-1 | متحقق | writer |
 | 93 | **93** | نفسه | ملحق C | **+69** · PDF 70 = صC-1 | متحقق | writer |
+| 107 | USACE EM 1110-2-4000 Sedimentation Investigations (ملف مجمّع 1156 ص = الأجزاء 400+400+356) | `168-EM-1110-2-4000-Sedimentation-2025.pdf` |  | الكود في المانيفست لوثيقة تانية — 168-NASA-TM-100010-Lecture-Series-in-Computational-Fluid-Dynamics.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 110 | **110** | `110 USACE EM 1110-2-1902 - Slope Stability (208 ص)-e023f46f.pdf` | ف٤ | **+28** · PDF 41 = ص4-13 | متحقق | writer |
 | 110 | **110** | نفسه | ملحق D | **+97** · PDF 104 = صD-7 | متحقق | writer |
 | 110 | **110** | نفسه | ملحق F | **+150** · PDF 166 = صF-16 | متحقق | writer |
@@ -135,12 +137,9 @@
 | 164 | 164-USBR-Design-Standards-3-Canals-and-Related-Structures.pdf |  |  |  | غير متحقق | library |
 | 165 | 165-USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-1985.pdf |  | PDF 22 = بلا رقم مطابق · PDF 56 = بلا رقم مطابق · PDF 89 = ص299 | PDF 22 = بلا رقم مطابق · PDF 56 = بلا رقم مطابق · PDF 89 = ص299 | متحقق | library |
 | 166 | 166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols.pdf |  | PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4 | PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4 | متحقق | library |
-| 167 | 167 FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | الكود في المانيفست لوثيقة تانية — 167-USBR-Safety-Evaluation-of-Existing-Dams-SEED.pdf | باطل | writer |
-| 168 | 168 USACE EM 1110-2-4000 — الملف الكامل (4 Aug 2025) | متسلسل |  | الكود في المانيفست لوثيقة تانية — 168-NASA-TM-100010-Lecture-Series-in-Computational-Fluid-Dynamics.pdf | باطل | writer |
-| 169 | 169 USBR DS-13(10) Chapter 10: Embankment Construction (May 2012) | الفصل 10 (ترقيم فصل-صفحة) |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf | باطل | writer |
+| 167 | 167 FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | مفيش كود في المانيفست لهذه الوثيقة — FEMA P-64 (Federal Guidelines for Dam Safety, 73 ص) | باطل | writer |
 | 170 | 170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf |  | PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | غير متحقق | library |
-| 171 | 171 USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) | **ترقيم فصلي — إزاحة لكل فصل** (مفيش إزاحة واحدة للوثيقة) |  | الكود في المانيفست لوثيقة تانية — 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf | باطل | writer |
-| 172 | 172-USBR-Desalting-and-Water-Treatment-Membrane-Manual.pdf |  | مفيش أرقام في الهوامش على ٣ صفحات | مفيش أرقام في الهوامش على ٣ صفحات | غير متحقق | library |
+| 172 | 172-USBR-Desalting-and-Water-Treatment-Membrane-Manual.pdf |  | مفيش أرقام في الهوامش على ٣ صفحات | مفيش صف في المانيفست لهذه الوثيقة | باطل | library |
 | 173 | WMO-168-Vol-I-Guide-to-Hydrological-Practices.pdf |  |  |  | غير متحقق | library |
 | 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf |  | مفيش أرقام في الهوامش | مفيش أرقام في الهوامش | غير متحقق | library |
 | 175 | NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf |  |  |  | غير متحقق | library |
@@ -188,6 +187,16 @@
 | 219 | 219-Frontiers-Water-2024-IoT-Precision-Irrigation-CC-BY.pdf |  | PDF 2 = ص2 · PDF 5 = ص5 · PDF 8 = ص8 | PDF 2 = ص2 · PDF 5 = ص5 · PDF 8 = ص8 | متحقق | library |
 | 220 | 220-NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017.pdf |  | PDF 44 = ص36 · PDF 110 = ص102 · PDF 176 = ص168 | PDF 44 = ص36 · PDF 110 = ص102 · PDF 176 = ص168 | متحقق | library |
 | 221 | 221 توثيق Python 3.15.2 (csv) + openpyxl 3.1.3 | صفر | ص1 من الطبعة، فوترها `1/11` | `221-Python-csv-openpyxl-docs-e0845cb3.pdf` · 362,611 · 20 · `/downloads/bm-s1-crops/221-py-p1.png` | غير متحقق | writer |
+| 222 | 222 توثيق SciPy v1.18.0 | صفر | ص1 من الطبعة، فوترها `1/4` | `222-SciPy-reference-integrate-interpolate-linalg-optimize-984518ca.pdf` · 732,630 · 33 · `/downloads/bm-s1-crops/222-sp-p1.png` | غير متحقق | writer |
+| 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | **ترقيم فصلي — إزاحة لكل فصل** (مفيش إزاحة واحدة للوثيقة) |  | الكود في المانيفست لوثيقة تانية — 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
+| 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | `171-USACE-EP-1110-2-13-Dam-Safety-Assurance.pdf` |  | الكود في المانيفست لوثيقة تانية — 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
+| 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | نفسه |  | الكود في المانيفست لوثيقة تانية — 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
+| 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | نفسه |  | الكود في المانيفست لوثيقة تانية — 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
+| 224 | 224-USACE-EM-1110-2-3105-Pumping-Stations-2020-PD.pdf |  |  |  | غير متحقق | library |
+| 225 | 225-USACE-EM-1110-2-3104-Structural-Architectural-Pumping-Stations-1989-PD.pdf |  | PDF 21 = 4-1 · PDF 50 = Plate No.9 | PDF 21 = 4-1 · PDF 50 = Plate No.9 | غير متحقق | library |
+| 227 | 227-EPA-EPANET-2.2-User-Manual-EPA600-R-20-133.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | متحقق | library |
+| 228 | 228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf |  | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | متحقق | library |
+| 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | `169-USBR-DS13-10-Embankment-Construction.pdf` |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
 | ٧٥ | **٧٥** | USBR Linings for Irrigation Canals (1976) | المتن +11، والملاحق بترجع ترقّم من ص2 |  | غير متحقق | writer |
 | ١٥٥ | **١٥٥** | EPA QA/QC Waste Containment 600/R-93/182 | مقدمات رومانية (iii · v · x) قبل المتن (+20) |  | غير متحقق | writer |
@@ -221,15 +230,6 @@
 | 57 | 57 USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976).pdf |  | PDF 20 = ص8 (+12) · PDF 60 = ص46 (+14) · PDF 120 = ص103 (+17) · PDF 180 = ص161 (+19) | PDF 20 = ص8 (+12) · PDF 60 = ص46 (+14) · PDF 120 = ص103 (+17) · PDF 180 = ص161 (+19) | غير متحقق | library |
 | 58 | 58 USGS TWRI 3-B3 - Type Curves for Flow to Wells in Confined Aquifers (Reed 1980).pdf |  |  |  | غير متحقق | library |
 | 62 | 62 USGS TWRI 3-B7 - Analytical Solutions for Solute Transport in Ground-Water Systems (Wexler 1992).pdf |  |  |  | غير متحقق | library |
-| 168 | **168** | `168-EM-1110-2-4000-Sedimentation-2025.pdf` |  | الكود في المانيفست لوثيقة تانية — 168-NASA-TM-100010-Lecture-Series-in-Computational-Fluid-Dynamics.pdf | باطل | writer |
-| 169 | **169** | `169-USBR-DS13-10-Embankment-Construction.pdf` |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf | باطل | writer |
-| 171 | **171** | `171-USACE-EP-1110-2-13-Dam-Safety-Assurance.pdf` |  | الكود في المانيفست لوثيقة تانية — 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf | باطل | writer |
-| 171 | **171** | نفسه |  | الكود في المانيفست لوثيقة تانية — 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf | باطل | writer |
-| 171 | **171** | نفسه |  | الكود في المانيفست لوثيقة تانية — 171-USBR-Desalting-Handbook-for-Planners-3rd-ed-2003.pdf | باطل | writer |
-| 222 | 222 توثيق SciPy v1.18.0 | صفر | ص1 من الطبعة، فوترها `1/4` | `222-SciPy-reference-integrate-interpolate-linalg-optimize-984518ca.pdf` · 732,630 · 33 · `/downloads/bm-s1-crops/222-sp-p1.png` | غير متحقق | writer |
-| 224 | 224-USACE-EM-1110-2-3105-Pumping-Stations-2020-PD.pdf |  |  |  | غير متحقق | library |
-| 225 | 225-USACE-EM-1110-2-3104-Structural-Architectural-Pumping-Stations-1989-PD.pdf |  | PDF 21 = 4-1 · PDF 50 = Plate No.9 | PDF 21 = 4-1 · PDF 50 = Plate No.9 | غير متحقق | library |
-| 227 | 227-EPA-EPANET-2.2-User-Manual-EPA600-R-20-133.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | متحقق | library |
-| 228 | 228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf |  | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | متحقق | library |
+| 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | الفصل 10 (ترقيم فصل-صفحة) |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 
-**الإجمالي: 227 صف** — متحقق: 120 · غير متحقق: 98 · باطل: 9
+**الإجمالي: 227 صف** — متحقق: 128 · غير متحقق: 97 · باطل: 2
