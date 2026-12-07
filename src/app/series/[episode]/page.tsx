@@ -81,7 +81,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <p className="eyebrow">جاي من</p>
             {fromEp && fromId ? (
               <Link href={`/series/${fromId}/`} className="link-underline">
-                <span className="num font-mono text-[11px] text-muted">{ar(fromEp.ep)}</span> {fromEp.title}
+                <span className="num font-mono text-[11px] text-muted">{ar(fromEp.ep)}</span> {iso(fromEp.title)}
               </Link>
             ) : (
               <span className="font-semibold text-muted">بداية السلسلة</span>
@@ -92,7 +92,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <p className="eyebrow text-majra-aqua/80">الحلقة دي</p>
             <p className="font-bold leading-7">
               <span className="num me-1 inline-block shrink-0 rounded bg-majra-aqua/20 px-1 font-mono text-[10px] align-middle text-majra-aqua" title="رقم الحلقة">{ar(ep.n)}</span>
-              <span className="block">{ep.title}</span>
+              <span className="block">{iso(ep.title)}</span>
             </p>
           </div>
           <span aria-hidden className="hidden self-center px-1 text-lg font-bold text-accent-strong sm:block">←</span>
@@ -100,7 +100,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <p className="eyebrow">رايح لـ</p>
             {toEp && toId ? (
               <Link href={`/series/${toId}/`} className="link-underline">
-                <span className="num font-mono text-[11px] text-muted">{ar(toEp.ep)}</span> {toEp.title}
+                <span className="num font-mono text-[11px] text-muted">{ar(toEp.ep)}</span> {iso(toEp.title)}
               </Link>
             ) : (
               <span className="font-semibold text-muted">آخر حلقة منشورة</span>
@@ -147,7 +147,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                   {ep.videos.slice(1).map((v) => (
                     <li key={v.id}>
                       <a className="text-[11px] text-majra-aqua underline" href={`https://www.youtube-nocookie.com/embed/${v.id}`} target="_blank" rel="noreferrer">
-                        فيديو إضافي: {v.title}
+                        فيديو إضافي: {iso(v.title)}
                       </a>
                     </li>
                   ))}
@@ -167,7 +167,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
               <li key={u.code} className="flex flex-wrap items-baseline gap-2">
                 <Link href={`/unit/${u.code}/`} className="num rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[10px] font-bold text-majra-aqua hover:bg-accent-strong" dir="ltr">{u.code}</Link>
                 <Link href={`/curriculum/#u-${u.code}`} className="text-ink underline decoration-dotted hover:text-accent-strong">
-                  {u.title}
+                  {iso(u.title)}
                 </Link>
                 <span className="text-[10px] text-muted">في المسار</span>
                 {u.part ? <span className="chip border-warn/40 bg-warn/10 text-warn">جزئي</span> : null}
