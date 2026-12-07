@@ -5919,30 +5919,9 @@
   ],
   "oc-s1-e11": [
     {
-      "page": "",
-      "v": "4",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p133.png",
-      "crop_kind": "page",
-      "source_id": "SRC/49"
-    },
-    {
-      "page": "",
+      "page": 134,
       "v": "1",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p134.png",
-      "crop_kind": "page",
-      "source_id": "SRC/49"
-    },
-    {
-      "page": "",
-      "v": "200",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p117.png",
-      "crop_kind": "page",
-      "source_id": "SRC/49"
-    },
-    {
-      "page": "",
-      "v": "500",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p117.png",
       "crop_kind": "page",
       "source_id": "SRC/49"
     }
