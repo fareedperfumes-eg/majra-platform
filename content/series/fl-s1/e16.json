@@ -80,7 +80,7 @@
     },
     {
       "t": "p",
-      "ar": "ولو الحوض فيه أنواع أرض مختلطة، المعامل بيتحسب مرجّح بالمساحة. مثال الدليل: مساحة 43.3 فدان، منها جزء غير محسّن بمعامل 0.25 وجزء حشيش بمعامل 0.22، فالمعامل المرجّح 0.235. وبعد التحسين اترصف جزء بمعامل 0.90 واتحول جزء لنجيل، فالمعامل طلع 0.315.",
+      "ar": "ولو الحوض فيه أنواع أرض مختلطة، المعامل بيتحسب مرجّح بالمساحة: كل مساحة مضروبة في معاملها، والمجموع مقسوم على المساحة الكلية. مثال الدليل: 43.3 فدان، منها 22.1 غير محسّنة بمعامل 0.25 و21.2 حشيش بمعامل 0.22، فالمعامل = (22.1 × 0.25 + 21.2 × 0.22) ÷ 43.3 = (5.53 + 4.66) ÷ 43.3 = 0.235. وبعد التحسين: 5.4 مرصوف بمعامل 0.90، و1.6 نجيل بمعامل 0.15، والباقي 18.6 غير محسّن و17.7 حشيش، فالمعامل = (5.4 × 0.90 + 1.6 × 0.15 + 18.6 × 0.25 + 17.7 × 0.22) ÷ 43.3 = (4.86 + 0.24 + 4.65 + 3.89) ÷ 43.3 = 0.315.",
       "en": ""
     },
     {
@@ -314,6 +314,110 @@
       "what": "المسافة اللي غالبًا بيكون الجريان الغشائي أقصر منها، بالقدم",
       "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.3 — ص27",
       "crop": "/downloads/fl-s1-crops/05-15-p27-e16-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦22.1⁩",
+      "what": "مساحة الجزء غير المحسّن في الحالة القائمة، بالفدان",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦21.2⁩",
+      "what": "مساحة الحشيش في الحالة القائمة، بالفدان",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦5.53⁩",
+      "what": "حاصل 22.1 × 0.25",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦4.66⁩",
+      "what": "حاصل 21.2 × 0.22",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦5.4⁩",
+      "what": "مساحة الجزء المرصوف بعد التحسين، بالفدان",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦1.6⁩",
+      "what": "مساحة النجيل بعد التحسين، بالفدان",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦18.6⁩",
+      "what": "مساحة الجزء غير المحسّن بعد التحسين، بالفدان",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦17.7⁩",
+      "what": "مساحة الحشيش بعد التحسين، بالفدان",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦0.15⁩",
+      "what": "معامل الجريان للنجيل في مثال الدليل",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦4.86⁩",
+      "what": "حاصل 5.4 × 0.90",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
+      "crop": "/downloads/fl-s1-crops/05-15-p26-e16-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦0.24⁩",
+      "what": "حاصل 1.6 × 0.15",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
+      "crop": "/downloads/fl-s1-crops/05-15-p26-e16-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦4.65⁩",
+      "what": "حاصل 18.6 × 0.25",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
+      "crop": "/downloads/fl-s1-crops/05-15-p26-e16-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-22"
+    },
+    {
+      "v": "⁦3.89⁩",
+      "what": "حاصل 17.7 × 0.22",
+      "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
+      "crop": "/downloads/fl-s1-crops/05-15-p26-e16-2.png",
       "crop_kind": "page",
       "source_id": "SRC/HEC-22"
     }

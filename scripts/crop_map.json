@@ -6273,5 +6273,14 @@
       "crop_kind": "page",
       "source_id": "SRC/TM-3-34-70"
     }
+  ],
+  "fl-s1-e6": [
+    {
+      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
+      "crop_kind": "page",
+      "page": 81,
+      "source_id": "SRC/HEC-HMS-TRM",
+      "v": "⁦2⁩"
+    }
   ]
 }
