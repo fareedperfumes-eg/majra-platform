@@ -57587,7 +57587,11 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
-     "comes_from": null,
+     "comes_from": {
+      "series": "gt-s1",
+      "ep": 11,
+      "title": "الفلاتر والحماية من Piping: القاعدة اللي بتمنع الحبيبة من الهروب"
+     },
      "leads_to": null,
      "transcript": [
       {
@@ -57951,7 +57955,11 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
-     "comes_from": null,
+     "comes_from": {
+      "series": "gt-s1",
+      "ep": 12,
+      "title": "الجيوسينثتكس: حدد الوظيفة الأول، والمواصفة تتبعها"
+     },
      "leads_to": null,
      "transcript": [
       {
