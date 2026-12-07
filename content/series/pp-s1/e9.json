@@ -19,8 +19,8 @@
  ],
  "material": [
   {
-   "n": 121,
-   "title": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) (ملكية عامة أمريكية) — ص 634-4.25 إلى 634-4.30",
+   "n": 177,
+   "title": "NRCS National Engineering Handbook, Part 634 Hydraulics, Chapter 4 «Pipe Flow» (USDA, 1st Ed., Feb 2022) (ملكية عامة أمريكية) — ص 634-4.25 إلى 634-4.30",
    "topic": ""
   }
  ],
@@ -192,7 +192,7 @@
   {
    "v": "⁦0.45⁩",
    "what": "معامل فقد الانضغاط المفاجئ عند نسبة قطر 0.1 (أعلى قيمة في الجدول)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26",
    "crop": "/downloads/pp-s1-crops/02-07-p4-26-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -200,7 +200,7 @@
   {
    "v": "⁦0.00⁩",
    "what": "معامل فقد الانضغاط عند تساوي القطرين (آخر قيمة في الجدول)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26",
    "crop": "/downloads/pp-s1-crops/02-07-p4-26-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -208,7 +208,7 @@
   {
    "v": "⁦5⁩",
    "what": "نسبة الفواقد الموضعية من الفقد الكلي اللي فوقها لازم تتحسب في التصميم (في المية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
    "crop": "/downloads/pp-s1-crops/02-07-p4-29-e9-3.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -216,7 +216,7 @@
   {
    "v": "⁦12.58⁩",
    "what": "التصرف المحسوب بطريقة دارسي-فايسباخ مع حساب الفواقد الموضعية (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
    "crop": "/downloads/pp-s1-crops/02-07-p4-29-e9-3.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -224,7 +224,7 @@
   {
    "v": "⁦14.79⁩",
    "what": "نفس التصرف عند إهمال الفواقد الموضعية (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
    "crop": "/downloads/pp-s1-crops/02-07-p4-29-e9-3.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -232,7 +232,7 @@
   {
    "v": "⁦17.56⁩",
    "what": "نسبة الفرق في التصرف بين حساب الفواقد وإهمالها في طريقة دارسي-فايسباخ (في المية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
    "crop": "/downloads/pp-s1-crops/02-07-p4-29-e9-3.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -240,7 +240,7 @@
   {
    "v": "⁦30⁩",
    "what": "فرق المنسوب المتاح بين الخزانين في مثال التوازي (قدم)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
    "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -248,7 +248,7 @@
   {
    "v": "⁦14.95⁩",
    "what": "تصرف الفرع الأول في مثال التوازي (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
    "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -256,7 +256,7 @@
   {
    "v": "⁦20.78⁩",
    "what": "تصرف الفرع التاني في مثال التوازي (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
    "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -264,7 +264,7 @@
   {
    "v": "⁦20.71⁩",
    "what": "تصرف الفرع التالت في مثال التوازي (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
    "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -272,7 +272,7 @@
   {
    "v": "⁦56.44⁩",
    "what": "التصرف الكلي لمجموع الفروع التلاتة (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
    "crop": "/downloads/pp-s1-crops/02-07-p4-30-e9-4.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634-CH4"
@@ -281,23 +281,23 @@
  "rules": [
   {
    "rule": "في التوالي التصرف واحد في كل المقاطع والفقد الكلي مجموع فواقد المقاطع، وفي التوازي الفقد بين الطرفين واحد في كل فرع والتصرف الكلي مجموع تصرفات الفروع.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند B (Pipelines in Series) — ص 634-4.25"
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند B (Pipelines in Series) — ص 634-4.25"
   },
   {
    "rule": "تغيّر القطر المفاجئ بيعمل فقد موضعي؛ فقد التمدد بيعتمد على نسبة القطرين، وفقد الانضغاط أكبر منه عند نفس النسبة ويُقرأ من جدول معاملات بدلالة نسبة القطر الصغير للكبير.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26"
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26"
   },
   {
    "rule": "معامل فقد الانضغاط بيساوي صفر عند تساوي القطرين، وبيقرب من نص عند نسبة قطر عُشر تقريبًا، فالفقد بيتحدد بنسبة التغيّر مش بحجم القطر.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26"
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26"
   },
   {
    "rule": "الفواقد الموضعية لازم تتحسب لو عدّت 5 في المية من الفقد الكلي؛ وفي المثال المنشور إهمالها غيّر التصرف بنسبة 17.56 في المية في طريقة دارسي-فايسباخ.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29"
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29"
   },
   {
    "rule": "في التوازي الفقد متساوي في كل الفروع، فالتصرف بيتوزع حسب مقاومة كل فرع، ومجموع التصرفات بيدي التصرف الكلي اللي بيدخل الشبكة.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30"
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30"
   }
  ],
  "script": {
