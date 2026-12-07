@@ -29,6 +29,11 @@ const OFFSET = Number(arg("offset", "0"));
 const CONCURRENCY = Number(arg("concurrency", "8"));
 
 function pages() {
+  const listFile = arg("list", "");
+  if (listFile) {
+    const arr = JSON.parse(fs.readFileSync(listFile, "utf8"));
+    return (Array.isArray(arr) ? arr : arr.pages).map((x) => String(x).replace(/^\/+|\/+$/g, ""));
+  }
   const list = [];
   const walk = (dir) => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
