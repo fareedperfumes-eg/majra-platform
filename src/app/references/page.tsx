@@ -34,7 +34,7 @@ export default function ReferencesPage() {
       </header>
       <div className="card overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[1020px] text-right text-[12px]">
+          <table className="w-full min-w-[1020px] text-right text-[12px]" data-mobile="cards">
             <thead>
               <tr className="border-b border-line bg-surface-2 text-[11px] font-bold text-muted">
                 <th className="px-3 py-2">#</th>
@@ -50,16 +50,16 @@ export default function ReferencesPage() {
             <tbody>
               {items.map((r, i) => (
                 <tr key={i} className="border-b border-line/70 last:border-0">
-                  <td className="num px-3 py-2 font-mono text-[10px] text-muted">{ar(i + 1)}</td>
-                  <td className="px-3 py-2">
+                  <td className="num px-3 py-2 font-mono text-[10px] text-muted" data-label="م">{ar(i + 1)}</td>
+                  <td className="px-3 py-2" data-label="العنوان">
                     <p className="font-semibold text-ink">{r.t}</p>
                     {r.au ? <p className="text-[10px] text-muted">{r.au}</p> : null}
                   </td>
-                  <td className="px-3 py-2 text-muted">{r.sp ?? "—"}</td>
-                  <td className="px-3 py-2 text-muted">{r.ty ?? "—"}</td>
-                  <td className="px-3 py-2 text-muted">{r.lang ?? "—"}</td>
-                  <td className="px-3 py-2 text-muted">{r.lic ?? "—"}</td>
-                  <td className="px-3 py-2">
+                  <td className="px-3 py-2 text-muted" data-label="التخصص">{r.sp ?? "—"}</td>
+                  <td className="px-3 py-2 text-muted" data-label="النوع">{r.ty ?? "—"}</td>
+                  <td className="px-3 py-2 text-muted" data-label="اللغة">{r.lang ?? "—"}</td>
+                  <td className="px-3 py-2 text-muted" data-label="الرخصة">{r.lic ?? "—"}</td>
+                  <td className="px-3 py-2" data-label="المصدر">
                     {r.src ? (
                       <a
                         href={r.src}
@@ -74,7 +74,7 @@ export default function ReferencesPage() {
                       "—"
                     )}
                   </td>
-                  <td className="px-3 py-2">
+                  <td className="px-3 py-2" data-label="التحقق">
                     <span className="whitespace-nowrap rounded border border-majra-gold/50 px-1.5 py-0.5 text-[10px] font-bold text-muted">
                       غير متحقق
                     </span>

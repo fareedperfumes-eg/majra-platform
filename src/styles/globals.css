@@ -102,3 +102,22 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* جداول الموبايل: تحت ٧٦٨px الصف بيتحول كارت والتسمية فوق القيمة، فمفيش سحب أفقي. */
+@media (max-width: 767px) {
+  table[data-mobile="cards"] { display: block; width: 100%; min-width: 0 !important; }
+  table[data-mobile="cards"] thead { display: none; }
+  table[data-mobile="cards"] tbody { display: block; }
+  table[data-mobile="cards"] tr {
+    display: block; margin-bottom: 10px; padding: 10px 12px;
+    border: 1px solid var(--line, #e2e8f0); border-radius: 12px; background: var(--surface, #fff);
+  }
+  table[data-mobile="cards"] td {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+    padding: 3px 0; border: 0; font-size: 14px; line-height: 1.8; text-align: start; white-space: normal;
+  }
+  table[data-mobile="cards"] td::before {
+    content: attr(data-label); flex: 0 0 auto; font-size: 13px; font-weight: 700; color: var(--muted, #64748b);
+  }
+  table[data-mobile="cards"] td > p { font-size: 14px; }
+}
