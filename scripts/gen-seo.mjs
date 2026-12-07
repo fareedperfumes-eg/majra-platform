@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "out");
-const BASE = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
+const BASE = (process.env.NEXT_PUBLIC_BASE_PATH || "/majra-platform").replace(/\/$/, "");
 const SITE = `https://fareedperfumes-eg.github.io${BASE}`;
 
 const EXCLUDE_TOP = new Set(["legacy", "_next", "data", "fonts", "404"]);
