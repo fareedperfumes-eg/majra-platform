@@ -29,9 +29,11 @@ const fail = (m) => {
 const warn = (m) => console.warn(`! ${m}`);
 
 // ── عزل الأرقام والوحدات LTR
-// في نص عربي، «0.0206 م³/ث» بيتقلب ترتيبه. بنلف كل رقم مع وحدته في
-// U+2066 (LRI) … U+2069 (PDI) وقت البناء، فالصفحة بتعرضه بالترتيب الصح.
-const UNITS = ["كجم/م³", "م³/ث", "م²/ث", "م/ث", "م³", "م²", "مم", "سم", "كجم", "%", "ث"];
+// قاعدة: الرقم مع وحدته البسيطة يتلف في U+2066…U+2069 عشان ما يتقلبش ترتيبه.
+// الوحدات المركّبة (م³/ث · كجم/م³ · لتر/ث …) ممنوعة في جسم البطاقة خالص:
+// بتتكسر في النص العربي، فالحل إنها تتقال بالكلام مرة واحدة قبل قايمة الأرقام.
+const UNITS = ["م/ث", "م³", "م²", "مم", "سم", "كجم", "%", "ث"];
+const COMPOSITE = /(?:م[³²]|سم[³²]|مم[³²]|كجم|لتر|ل)\s*\/\s*(?:ث|ثانية|يوم|ساعة|م|م³|م²|كجم|لتر|ل)/;
 const esc = (u) => u.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const NUM_RE = new RegExp(`([0-9]+(?:[.,][0-9]+)?)(\\s?)(${UNITS.map(esc).join("|")})`, "g");
 function isolate(text) {
@@ -100,6 +102,13 @@ for (const f of files) {
     const body = isolate(String(c.body).trim());
     const title = isolate(String(c.title).trim());
     if (body.length < 20) fail(`${where}: الجسم قصير أوي (${body.length} حرف)`);
+    const comp = String(c.body).match(COMPOSITE);
+    if (comp) {
+      fail(
+        `${where}: وحدة مركّبة "${comp[0]}" — اكتبها بالكلام مرة واحدة قبل قايمة الأرقام ` +
+          `(مثال: «بالمتر المكعب في الثانية: 0.0206، 0.0105») أو استخدم وحدة بسيطة`,
+      );
+    }
     list.push({ id: c.id, type: c.type, title, body });
     admin.push({ id: c.id, unit: code, type: c.type, title, body, source: c.source, quote_ok: c.quote_ok });
   }

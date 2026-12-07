@@ -4,7 +4,7 @@ import importlib, json, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-MODULES = ["ps_s0_1", "ps_s0_2"]
+MODULES = ["ps_s0_1", "ps_s0_2", "ps_s0_3"]
 OUT = HERE.parent / "content" / "series" / "fd-s1"
 SLUG = "fd-s1"
 UNIT_LINK = {}
@@ -69,9 +69,11 @@ def check(ep, rows):
     assert not stray, f"{ep['id']}: أرقام بلا صف: {stray}"
     for r in rows:
         if "rule" in r:
-            assert r.get("src") and re.search(r"(الفصل|الباب)", r["src"]) and re.search(r"ص\s*[\d\u0660-\u0669]", r["src"]), f"{ep['id']}: قاعدة بلا صفحة"
+            ok_page = re.search(r"ص\s*[\d\u0660-\u0669]", r["src"]) or re.search(r"شريحة\s*[\d\u0660-\u0669]", r["src"])
+            ok_place = re.search(r"(الفصل|الباب|ملف|§)", r["src"])
+            assert r.get("src") and ok_page and ok_place, f"{ep['id']}: قاعدة بلا صفحة أو شريحة"
         else:
-            assert r.get("src") and "الفصل" in r["src"] and len(r["src"]) > 25, f"{ep['id']}: مرجع رقم ناقص"
+            assert r.get("src") and re.search(r"(الفصل|شريحة|§)", r["src"]) and len(r["src"]) > 25, f"{ep['id']}: مرجع رقم ناقص"
             assert r["v"].startswith("\u2066") and r["v"].endswith("\u2069"), f"{ep['id']}: خانة قيمة من غير عزل LTR: {r['v']}"
     total = sum(x["dur"] for x in ep["script"]["scenes"])
     assert total == ep["minutes"] * 60, f"{ep['id']}: مشاهد {total}"
