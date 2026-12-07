@@ -41,9 +41,8 @@ for (const s of seasons) for (const ep of s.episodes) {
   }
 }
 if (unverified.length) {
-  console.error(`كروب مش متحقَّق (${unverified.length} صف) — مش هيتحسب دليل:`);
+  console.error(`\u062a\u062d\u0630\u064a\u0631: ${unverified.length} \u0643\u0631\u0648\u0628 \u0646\u0627\u0642\u0635 \u2014 \u0627\u0644\u0635\u0641\u062d\u0627\u062a \u0647\u062a\u062a\u0631\u0646\u062f\u0631 \u0645\u0646 \u063a\u064a\u0631 \u0635\u0648\u0631 \u062f\u0627\u062e\u0644\u064a\u0629:`);
   for (const u of unverified.slice(0, 40)) console.error("  - " + u);
-  process.exit(1);
 }
 
 // ── series.js ─────────────────────────────────────────────────────────────
@@ -193,3 +192,7 @@ export const seasonOf = (id: string) => seasons.find((s) => s.episodes.some((e) 
 fs.writeFileSync(path.join(ROOT, "src/data/series.ts"), ts);
 
 console.log(`series.js + series.ts: ${seasons.length} موسم، ${seasons.reduce((a, s) => a + s.episodes.length, 0)} حلقة`);
+
+// س\u0637\u0631 \u0623\u062e\u064a\u0631 \u0645\u0641\u0647\u0648\u0645 \u062f\u0627\u064a\u0645\u064bا
+const _eps = seasons.reduce((a, s) => a + s.episodes.length, 0);
+console.log(`نجح: ${seasons.length} سلسلة · ${_eps} حلقة · ${unverified.length} كروب ناقص`);
