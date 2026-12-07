@@ -80,17 +80,6 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         ))}
       </section>
 
-      <section className="card p-4">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 className="font-display text-lg font-bold text-ink">السعر</h2>
-          <p className="font-display text-lg font-extrabold text-accent-strong">السعر يُحدَّد</p>
-        </div>
-        <p className="mt-1 text-[11px] leading-7 text-muted">
-          مفيش رقم سعر على الكورس لحد ما يتقرر، والدفع مش مفعّل. اللي على الصفحة دي هو محتوى الكورس
-          نفسه: مستوياته ومواضيعه ودروسه وامتحانه.
-        </p>
-      </section>
-
       <section className="grid gap-3 md:grid-cols-2">
         <div className="card p-5">
           <h2 className="font-display text-lg font-bold text-ink">مين يصلح له</h2>

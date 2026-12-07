@@ -236,7 +236,7 @@ export function ThemeToggle() {
               aria-pressed={isDark}
               className="rounded-md border border-line bg-surface-2 px-2 py-1 text-[11px] text-ink"
             >
-              {isDark ? "شغال" : "مقفول"}
+              {isDark ? "مشغّل" : "مطفي"}
             </button>
           </div>
 

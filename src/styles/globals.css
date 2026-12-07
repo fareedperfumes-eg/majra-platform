@@ -125,7 +125,7 @@
 }
 
 /* ── قارئ البطاقات ─────────────────────────────────────────────── */
-.cards-shell { display: flex; flex-direction: column; gap: 0.6rem; max-width: 44rem; margin-inline: auto; }
+.cards-shell { display: flex; flex-direction: column; gap: 0.6rem; max-width: 44rem; margin-inline: auto; min-height: min(76vh, 44rem); }
 .cards-head { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .cards-btn {
   border: 1px solid var(--line); background: var(--surface); color: var(--ink);
@@ -135,16 +135,17 @@
 .cards-btn:hover { background: var(--surface-2); border-color: var(--line-strong); }
 .cards-progress { height: 4px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
 .cards-progress > span { display: block; height: 100%; background: var(--accent); transition: width 0.25s ease; }
-.cards-stage { position: relative; display: block; min-height: 0; touch-action: pan-y; cursor: grab; }
+.cards-stage { position: relative; display: flex; align-items: center; flex: 1 1 auto; min-height: 0; touch-action: pan-y; cursor: grab; }
 .cards-stage:active { cursor: grabbing; }
-.cards-swipe { will-change: transform; }
+.cards-swipe { will-change: transform; width: 100%; }
 .cards-slide { display: flex; flex-direction: column; gap: 0.4rem; }
 .cards-card {
   background: var(--surface); border: 1px solid var(--line);
   border-radius: var(--radius-xl); box-shadow: 0 1px 2px var(--shadow), 0 18px 40px -28px var(--shadow);
   padding: 1.1rem 1.35rem 1.35rem; display: flex; flex-direction: column; gap: 0.6rem;
-  height: auto; max-height: min(72vh, 36rem); overflow-y: auto;
+  height: auto; min-height: 20rem; max-height: min(72vh, 36rem); overflow-y: auto; justify-content: center;
 }
+.cards-card-head { font-family: var(--font-display); font-weight: 700; font-size: 0.78em; color: var(--accent-strong); }
 .cards-brand { display: flex; align-items: center; gap: 0.5rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--line); }
 .cards-brand-mark { font-family: var(--font-display); font-weight: 700; font-size: 0.72em; letter-spacing: 0.02em; color: var(--accent-strong); }
 .cards-brand-mark::before { content: ""; display: inline-block; width: 0.42rem; height: 0.42rem; border-radius: 999px; background: var(--accent); margin-inline-end: 0.35rem; vertical-align: 0.08em; }

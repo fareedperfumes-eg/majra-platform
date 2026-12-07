@@ -10,6 +10,8 @@ type Block =
   | { t: "formula"; lines: string[]; note: string }
   | { t: "callout"; kind: string; title: string; ar: string };
 
+type CardItem = { head?: string; body: Block };
+
 type Props = {
   id: string;
   n: number;
@@ -27,7 +29,23 @@ const SWIPE_MIN = 56;
 const MAX_TILT = 6;
 
 export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks }: Props) {
-  const cards = useMemo<Block[]>(() => (blocks.length ? blocks : [{ t: "p", ar: idea }]), [blocks, idea]);
+  const cards = useMemo<CardItem[]>(() => {
+    const list: Block[] = blocks.length ? blocks : [{ t: "p", ar: idea }];
+    const out: CardItem[] = [];
+    for (let k = 0; k < list.length; k++) {
+      const b = list[k];
+      if (b.t === "h") {
+        const next = list[k + 1];
+        if (next && next.t !== "h") {
+          out.push({ head: b.ar, body: next });
+          k++;
+        }
+        continue;
+      }
+      out.push({ body: b });
+    }
+    return out.length ? out : [{ body: { t: "p", ar: idea } }];
+  }, [blocks, idea]);
   const [i, setI] = useState(0);
   const [dir, setDir] = useState<"next" | "prev">("next");
   const [font, setFont] = useState(1);
@@ -180,29 +198,29 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
                 <span className="cards-brand-mark">مَجْرَى</span>
                 <span className="cards-brand-meta">{seriesTitle}</span>
               </div>
-              {card.t === "h" ? <h2 className="cards-h">{card.ar}</h2> : null}
-              {card.t === "p" ? <p className="cards-p">{card.ar}</p> : null}
-              {card.t === "ul" ? (
+              {card.head ? <p className="cards-card-head">{card.head}</p> : null}
+              {card.body.t === "p" ? <p className="cards-p">{card.body.ar}</p> : null}
+              {card.body.t === "ul" ? (
                 <ul className="cards-ul">
-                  {card.items.map((it, k) => (
+                  {card.body.items.map((it, k) => (
                     <li key={k}>{it}</li>
                   ))}
                 </ul>
               ) : null}
-              {card.t === "formula" ? (
+              {card.body.t === "formula" ? (
                 <div className="cards-formula">
-                  {card.lines.map((l, k) => (
+                  {card.body.lines.map((l, k) => (
                     <p key={k} dir="ltr" className="cards-formula-line">
                       {l}
                     </p>
                   ))}
-                  {card.note ? <p className="cards-note">{card.note}</p> : null}
+                  {card.body.note ? <p className="cards-note">{card.body.note}</p> : null}
                 </div>
               ) : null}
-              {card.t === "callout" ? (
+              {card.body.t === "callout" ? (
                 <div className="cards-callout">
-                  <p className="cards-callout-title">{card.title}</p>
-                  <p className="cards-p">{card.ar}</p>
+                  <p className="cards-callout-title">{card.body.title}</p>
+                  <p className="cards-p">{card.body.ar}</p>
                 </div>
               ) : null}
             </article>

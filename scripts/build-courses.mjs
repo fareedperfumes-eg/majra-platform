@@ -67,10 +67,9 @@ const plan = [
   { id: "foundation", levelIds: ["C1"], seriesNums: ["00"] },
   { id: "university", levelIds: ["C2"], seriesNums: ["01", "02", "03", "04"] },
   { id: "professional", levelIds: ["C3", ...specialtyLevels], seriesNums: Array.from({ length: 15 }, (_, k) => String(5 + k).padStart(2, "0")) },
-  { id: "software", levelIds: [], seriesNums: ["21"] },
+  { id: "software", levelIds: [], seriesNums: ["21"], toolAxis: true },
   { id: "site", levelIds: [], seriesNums: ["20"] },
   { id: "research", levelIds: [], seriesNums: ["22"] },
-  { id: "software-tools", levelIds: [], seriesNums: ["21"], toolAxis: true },
 ];
 
 const tracks = read("src/data/tracks.ts");

@@ -81,9 +81,7 @@ export default function CoursesPage() {
                       {ar(c.hoursMin)}–{ar(c.hoursMax)} ساعة
                     </span>
                   </p>
-                  <p className="mt-3 text-[11px] font-bold text-accent-strong">
-                    السعر يُحدَّد · افتح الكورس ←
-                  </p>
+                  <p className="mt-3 text-[11px] font-bold text-accent-strong">افتح الكورس ←</p>
                 </div>
               </div>
             </Link>
@@ -98,11 +96,7 @@ export default function CoursesPage() {
       </p>
 
       <section className="card p-4 text-[11px] leading-7 text-muted">
-        <p className="font-bold text-ink">السعر</p>
-        <p className="mt-1">
-          السعر يُحدَّد. مفيش رقم سعر مكتوب على أي كورس في المنصة لحد ما يتقرر، والدفع مش مفعّل.
-        </p>
-        <p className="mt-3 font-bold text-ink">مشروع التخرج</p>
+        <p className="font-bold text-ink">مشروع التخرج</p>
         <p className="mt-1">
           سلسلة «{capstone.ar}» ({capstone.hours}) واقفة فوق السبعة: بتاخد سلسلة أو أكتر من
           التخصصات المرتبطة، و{ar(capstone.units)} وحدة مسجّلة فيها لحد الآن.

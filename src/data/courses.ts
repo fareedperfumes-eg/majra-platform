@@ -1,7 +1,7 @@
 /* مولَّد آليًا — scripts/build-courses.mjs — لا يُعدَّل يدويًا.
    المصادر: public/legacy/data/spine.js (١٧ مستوى و186 موضوعًا) ·
    src/data/curriculum.ts (24 سلسلة، 470 وحدة) ·
-   src/data/tracks.ts (7 مسارات). */
+   src/data/tracks.ts (6 مسارات). */
 
 export interface CourseTopic { id: string; ar: string; linkable?: boolean }
 export interface CourseLevel { id: string; ar: string; en: string; sub: string; topics: CourseTopic[] }
@@ -2519,7 +2519,91 @@ export const courses: Course[] = [
   "en": "Software & Modeling",
   "tagline": "من الورقة للنموذج الرقمي",
   "description": "الحساب الآلي، النمذجة الهيدروليكية، والتحقق من مخرجات البرامج قبل ما تعتمدها.",
-  "levels": [],
+  "levels": [
+   {
+    "id": "TOOLS",
+    "ar": "البرامج والأدوات الهندسية",
+    "en": "Engineering software and tools",
+    "sub": "أدوات مذكورة بالحرف في وحدات سلسلة البرامج والنمذجة. لكل أداة موضوع بنفس بنية موضوعات المنصة.",
+    "topics": [
+     {
+      "id": "tool-excel",
+      "ar": "Excel: الحساب الهندسي والجداول",
+      "linkable": true
+     },
+     {
+      "id": "tool-autocad",
+      "ar": "AutoCAD: الرسم الهندسي وإخراج اللوحات",
+      "linkable": true
+     },
+     {
+      "id": "tool-civil3d",
+      "ar": "Civil 3D: المسارات والمناسيب والحجوم",
+      "linkable": true
+     },
+     {
+      "id": "tool-gis",
+      "ar": "GIS: QGIS وArcGIS في مشروعات المياه",
+      "linkable": true
+     },
+     {
+      "id": "tool-hec-hms",
+      "ar": "HEC-HMS: النمذجة الهيدرولوجية للحوض",
+      "linkable": true
+     },
+     {
+      "id": "tool-hec-ras-1d",
+      "ar": "HEC-RAS 1D: السريان في القناة والنهر",
+      "linkable": true
+     },
+     {
+      "id": "tool-hec-ras-2d",
+      "ar": "HEC-RAS 2D: السريان على السطح",
+      "linkable": true
+     },
+     {
+      "id": "tool-epanet",
+      "ar": "EPANET: شبكات التوزيع والضغوط",
+      "linkable": true
+     },
+     {
+      "id": "tool-swmm",
+      "ar": "SWMM: شبكات الصرف ومياه الأمطار",
+      "linkable": true
+     },
+     {
+      "id": "tool-hy8",
+      "ar": "HY-8: تصميم العبارات وتقييمها",
+      "linkable": true
+     },
+     {
+      "id": "tool-modflow",
+      "ar": "MODFLOW: نمذجة الخزان الجوفي",
+      "linkable": true
+     },
+     {
+      "id": "tool-watercad",
+      "ar": "WaterCAD وWaterGEMS: بدائل EPANET التجارية",
+      "linkable": true
+     },
+     {
+      "id": "tool-revit-bim",
+      "ar": "Revit وBIM: نموذج معلومات المنشأ",
+      "linkable": true
+     },
+     {
+      "id": "tool-python",
+      "ar": "Python: حساب وتكرار وأتمتة",
+      "linkable": true
+     },
+     {
+      "id": "tool-matlab",
+      "ar": "MATLAB: الحسابات العددية والمصفوفات",
+      "linkable": true
+     }
+    ]
+   }
+  ],
   "series": [
    {
     "n": "21",
@@ -2607,7 +2691,7 @@ export const courses: Course[] = [
   "hoursMax": 300,
   "units": 22,
   "linkedUnits": 2,
-  "topics": 0
+  "topics": 15
  },
  {
   "id": "site",
@@ -2813,186 +2897,5 @@ export const courses: Course[] = [
   "units": 20,
   "linkedUnits": 4,
   "topics": 0
- },
- {
-  "id": "software-tools",
-  "code": "07",
-  "ar": "البرامج والأدوات الهندسية",
-  "en": "Engineering software and tools",
-  "tagline": "الأدوات اللي الوحدات بتسميها، كل واحدة بموضوعها",
-  "description": "محور البرامج والأدوات: كل أداة مذكورة بالحرف في وحدات «البرامج والنمذجة الهندسية» ليها موضوع بنفس بنية موضوعات المنصة — وصف، ومستوى، ومتطلبات سابقة، والوحدة المرتبطة.",
-  "levels": [
-   {
-    "id": "TOOLS",
-    "ar": "البرامج والأدوات الهندسية",
-    "en": "Engineering software and tools",
-    "sub": "أدوات مذكورة بالحرف في وحدات سلسلة البرامج والنمذجة. لكل أداة موضوع بنفس بنية موضوعات المنصة.",
-    "topics": [
-     {
-      "id": "tool-excel",
-      "ar": "Excel: الحساب الهندسي والجداول",
-      "linkable": true
-     },
-     {
-      "id": "tool-autocad",
-      "ar": "AutoCAD: الرسم الهندسي وإخراج اللوحات",
-      "linkable": true
-     },
-     {
-      "id": "tool-civil3d",
-      "ar": "Civil 3D: المسارات والمناسيب والحجوم",
-      "linkable": true
-     },
-     {
-      "id": "tool-gis",
-      "ar": "GIS: QGIS وArcGIS في مشروعات المياه",
-      "linkable": true
-     },
-     {
-      "id": "tool-hec-hms",
-      "ar": "HEC-HMS: النمذجة الهيدرولوجية للحوض",
-      "linkable": true
-     },
-     {
-      "id": "tool-hec-ras-1d",
-      "ar": "HEC-RAS 1D: السريان في القناة والنهر",
-      "linkable": true
-     },
-     {
-      "id": "tool-hec-ras-2d",
-      "ar": "HEC-RAS 2D: السريان على السطح",
-      "linkable": true
-     },
-     {
-      "id": "tool-epanet",
-      "ar": "EPANET: شبكات التوزيع والضغوط",
-      "linkable": true
-     },
-     {
-      "id": "tool-swmm",
-      "ar": "SWMM: شبكات الصرف ومياه الأمطار",
-      "linkable": true
-     },
-     {
-      "id": "tool-hy8",
-      "ar": "HY-8: تصميم العبارات وتقييمها",
-      "linkable": true
-     },
-     {
-      "id": "tool-modflow",
-      "ar": "MODFLOW: نمذجة الخزان الجوفي",
-      "linkable": true
-     },
-     {
-      "id": "tool-watercad",
-      "ar": "WaterCAD وWaterGEMS: بدائل EPANET التجارية",
-      "linkable": true
-     },
-     {
-      "id": "tool-revit-bim",
-      "ar": "Revit وBIM: نموذج معلومات المنشأ",
-      "linkable": true
-     },
-     {
-      "id": "tool-python",
-      "ar": "Python: حساب وتكرار وأتمتة",
-      "linkable": true
-     },
-     {
-      "id": "tool-matlab",
-      "ar": "MATLAB: الحسابات العددية والمصفوفات",
-      "linkable": true
-     }
-    ]
-   }
-  ],
-  "series": [
-   {
-    "n": "21",
-    "ar": "البرامج والنمذجة الهندسية",
-    "hours": "200–300 ساعة.",
-    "units": 22,
-    "prereq": "تتغير حسب البرنامج، لكن يجب فهم المشكلة الهندسية قبل استخدام الأداة.",
-    "level": "A1 – E1",
-    "unitList": [
-     {
-      "t": "التفكير الحسابي والرقمي"
-     },
-     {
-      "t": "Excel الأساسي والمتقدم"
-     },
-     {
-      "t": "AutoCAD"
-     },
-     {
-      "t": "Civil 3D"
-     },
-     {
-      "t": "GIS وQGIS وArcGIS",
-      "topicId": "gwvv202",
-      "why": "الموضوع «الاستشعار عن بعد وGIS في الاستكشاف» — تطبيق GIS على بيانات حقيقية"
-     },
-     {
-      "t": "HEC-HMS"
-     },
-     {
-      "t": "HEC-RAS 1D"
-     },
-     {
-      "t": "HEC-RAS 2D"
-     },
-     {
-      "t": "EPANET"
-     },
-     {
-      "t": "SWMM"
-     },
-     {
-      "t": "HY-8 وأدوات العبارات المناسبة"
-     },
-     {
-      "t": "MODFLOW"
-     },
-     {
-      "t": "WaterCAD وWaterGEMS عند توافر الترخيص"
-     },
-     {
-      "t": "Revit وBIM"
-     },
-     {
-      "t": "Python للهندسة"
-     },
-     {
-      "t": "MATLAB والحسابات العددية"
-     },
-     {
-      "t": "تحليل البيانات وعرض النتائج"
-     },
-     {
-      "t": "النمذجة الهيدروليكية والعددية"
-     },
-     {
-      "t": "إعداد التقارير الآلية"
-     },
-     {
-      "t": "تنسيق CAD وGIS والنماذج الهندسية"
-     },
-     {
-      "t": "التحقق المستقل من نتائج البرامج",
-      "topicId": "dsvv212",
-      "why": "ملخّص الموضوع: تفهم مدخلات ومخرجات البرنامج وتتحقق من معقولية النتائج بحساب يدوي قبل الاعتماد عليه"
-     },
-     {
-      "t": "حدود النماذج والأخطاء الشائعة"
-     }
-    ],
-    "linkedUnits": 2
-   }
-  ],
-  "hoursMin": 200,
-  "hoursMax": 300,
-  "units": 22,
-  "linkedUnits": 2,
-  "topics": 15
  }
 ];
