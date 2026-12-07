@@ -3985,7 +3985,7 @@ window.SERIES = {
      "material": [
       {
        "n": 202,
-       "title": "OpenStax University Physics Vol. 1 (CC BY 4.0) — الفصل 14 §14.1: Fluids, Density, and Pressure — ص687 وص690 · رابط الحلقة الأولى في السلسلة: https://fareedperfumes-eg.github.io/majra-platform/series/fm-s1-e1/",
+       "title": "OpenStax University Physics Vol. 1 (CC BY 4.0) — الفصل 14 §14.1: Fluids, Density, and Pressure — ص687 وص690",
        "topic": ""
       }
      ],
@@ -4114,7 +4114,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "الحلقة دي هي الأرضية اللي باقي السلسلة مبنية عليها. لو عايز تبدأ من أول خيط في الكثافة والحساب، رابط الحلقة الأولى في السلسلة مكتوب في سطر المصادر تحت الفيديو.",
+       "ar": "الحلقة دي هي الأرضية اللي باقي السلسلة مبنية عليها. لو عايز تبدأ من أول خيط في الكثافة والحساب، الحلقة الأولى في السلسلة هنا: [خواص الموائع: الكثافة](/series/fm-s1-e1/).",
        "en": ""
       }
      ],
