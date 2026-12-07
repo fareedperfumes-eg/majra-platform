@@ -30,6 +30,23 @@ function norm(s: string): string {
     .trim();
 }
 
+/** ترتيب الأرشيف: سؤال من كل موضوع بالتبادل، بدل ما أول صفحة تبقى كلها موضوع واحد. */
+function interleave(list: Item[]): Item[] {
+  const buckets = new Map<string, Item[]>();
+  for (const it of list) {
+    const b = buckets.get(it.t);
+    if (b) b.push(it);
+    else buckets.set(it.t, [it]);
+  }
+  const groups = [...buckets.values()];
+  const longest = Math.max(0, ...groups.map((g) => g.length));
+  const out: Item[] = [];
+  for (let i = 0; i < longest; i += 1) {
+    for (const g of groups) if (g[i]) out.push(g[i]);
+  }
+  return out;
+}
+
 /** إجابة مختصرة: أول جملتين من إجابة البنك، من غير ما نقطع كلمة في نصها. */
 function shortAnswer(text: string): string {
   const clean = String(text || "").trim();
@@ -60,12 +77,13 @@ export default function AskArchive() {
   const hits = useMemo(() => {
     if (!items) return [];
     const terms = norm(q).split(" ").filter(Boolean);
-    return items.filter((it) => {
+    const filtered = items.filter((it) => {
       if (topic !== "all" && it.t !== topic) return false;
       if (!terms.length) return true;
       const hay = norm(it.q + " " + it.n);
       return terms.every((t) => hay.includes(t));
     });
+    return interleave(filtered);
   }, [items, q, topic]);
 
   const topicOptions = useMemo(

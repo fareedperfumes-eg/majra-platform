@@ -1,0 +1,11 @@
+import puppeteer from "puppeteer-core";
+const br = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", headless: "new", args: ["--no-sandbox"] });
+const p = await br.newPage();
+await p.setViewport({ width: 1440, height: 900 });
+await p.goto("https://fareedperfumes-eg.github.io/majra-platform/ask/", { waitUntil: "networkidle2" });
+await new Promise((r) => setTimeout(r, 2500));
+const t = await p.evaluate(() => [...document.querySelectorAll("main p")].map((x) => x.textContent.trim()).filter((x) => x.includes("أرشيف المقابلات")));
+console.log(JSON.stringify(t));
+const topics = await p.evaluate(() => [...document.querySelectorAll("main li.card a[href*='/topic/']")].slice(0, 24).map((a) => a.textContent.trim().slice(0, 26)));
+console.log(JSON.stringify(topics));
+await br.close();

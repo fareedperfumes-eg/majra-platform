@@ -18,7 +18,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = (process.argv[2] || "https://fareedperfumes-eg.github.io/majra-platform").replace(/\/$/, "");
 
 const navSrc = fs.readFileSync(path.join(ROOT, "src/data/nav.ts"), "utf8");
-const items = [...navSrc.matchAll(/\{ id: "([^"]+)", label: "([^"]+)", href: "([^"]+)"/g)].map((m) => ({
+const items = [...navSrc.matchAll(/id: "([^"]+)", label: "([^"]+)", href: "([^"]+)"/g)].map((m) => ({
   id: m[1],
   label: m[2],
   href: m[3],

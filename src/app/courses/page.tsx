@@ -65,6 +65,12 @@ export default function CoursesPage() {
         ))}
       </ul>
 
+      <p className="text-[11px] leading-7 text-muted">
+        الساعات المكتوبة على كل كورس هي مجموع ساعات سلاسله في المنهج، مش مدة محاضرات: كورس المهني فيه{" "}
+        {ar(courses.find((c) => c.id === "professional")!.series.length)} سلسلة تخصصية، فمجموع ساعاتها
+        بيطلع كبير. عدد الساعات الفعلي لأي محتوى بيتحسب من الدروس المنشورة، مش من المنهج.
+      </p>
+
       <section className="card p-4 text-[11px] leading-7 text-muted">
         <p className="font-bold text-ink">السعر</p>
         <p className="mt-1">
