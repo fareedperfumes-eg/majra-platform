@@ -69,7 +69,7 @@ export default async function UnitPage({ params }: { params: Promise<{ code: str
         <p className="mt-2 text-[12px] text-muted">
           الوحدة {ar(u.index)} في سلسلة {u.seriesAr}
           {eps.length ? <> · بتخدمها {ar(eps.length)} حلقة</> : null}
-          {cards.length ? <> · {arCount(cards.length, "بطاقة", "بطاقتين", "بطاقات")}</> : null}
+          {cards.length ? <> · {arCount(cards.length, "بطاقة", "بطاقات", "بطاقة")}</> : null}
         </p>
       </header>
 
@@ -86,7 +86,7 @@ export default async function UnitPage({ params }: { params: Promise<{ code: str
             فمفيش بطاقات مؤقتة ولا محتوى مكرر. لحد ما تيجي بطاقاتها، تقدر تقرا الحلقات اللي بتخدمها تحت.
           </p>
           <p className="mt-3 text-[11px] text-muted">
-            البطاقات الجاهزة على المنصة كلها: {arCount(unitCardStats.totalCards, "بطاقة", "بطاقتين", "بطاقات")} في{" "}
+            البطاقات الجاهزة على المنصة كلها: {arCount(unitCardStats.totalCards, "بطاقة", "بطاقات", "بطاقة")} في{" "}
             {ar(unitCardStats.unitsWithCards)} وحدة من {ar(unitCardStats.totalUnits)}.
           </p>
         </section>
