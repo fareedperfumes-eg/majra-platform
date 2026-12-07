@@ -211,6 +211,27 @@ export const sources: SourceRecord[] = [
     note:
       "31 أغسطس 1988. الترخيص اتأكد من صورة صفحة الحقوق (PDF 2) قبل كتابة أي حرف. اتقرأ الفصل 4 (Basic Design Considerations) البنود 4-3…4-7 من صور الصفحات المطبوعة 4-2…4-5 (PDF 32–35)، والفصل 15 (المعالجة المتقدمة) البنود 15-1…15-4 والجدولان 15-1 و15-2 من صور الصفحات المطبوعة 15-1…15-5 (PDF 118–122)، والفصل 16 (الحمأة) البنود 16-1…16-6 من صور الصفحات المطبوعة 16-1 و16-3 و16-4 و16-23…16-25 (PDF 144 و146 و147 و166–168)، كله من صور الصفحات مش من طبقة النص.",
   },
+  {
+    srcId: "SRC-0012",
+    type: "standard",
+    typeLabel: "دليل رسمي",
+    title: "Nutrient Control Design Manual (EPA/600/R-10/100)",
+    author: "U.S. Environmental Protection Agency · Office of Research and Development / NRMRL (إعداد The Cadmus Group)",
+    authors: "U.S. Environmental Protection Agency",
+    publisher: "U.S. Environmental Protection Agency",
+    year: "2010",
+    pages: "6-3 · 6-11…6-12",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "مكتبة المنصة · مادة 148 · نسخة PDF رسمية من موقع EPA (ملف محلي: epa-nutrient-2010.pdf)",
+    access: "PARTIAL",
+    rights:
+      "عمل حكومي أمريكي (تقرير مكتب البحث والتطوير في EPA) · الوثيقة نفسها مفيهاش أي ادعاء حقوق: صفحة الإشعار (iv) فيها Notice وDisclaimer بس، وصفحة العنوان (ii) بتقول إنها من إعداد Cadmus بعقد مع EPA · مفيش إشعار حقوق طرف تالت · الإسناد المطلوب: U.S. Environmental Protection Agency, Nutrient Control Design Manual, EPA/600/R-10/100, August 2010, p. 6-11",
+    tier: "A",
+    status: "VERIFIED",
+    note:
+      "أغسطس 2010 · 369 صفحة PDF. صفحة الإشعار (iv) اتقرأت كصورة قبل أي كتابة. الملف مفيهوش بيان ملكية عامة صريح، فيه Notice وDisclaimer بس: التصنيف على أساس إنه تقرير مكتب بحث وتطوير تابع لـEPA. اتقرأ القسم 6.2.1.9 (MBBR) من صور الصفحتين المطبوعة 6-11 و6-12 (PDF 141–142)، وجدول 6-1 من صورة الصفحة 6-3 (PDF 133)، كله من صور الصفحات. MBR مذكور عابر + شكل 6-3 ص6-5…6-6، ما اتقرأش للاستشهاد.",
+  },
 ];
 
 
