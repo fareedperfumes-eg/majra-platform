@@ -217,4 +217,5 @@
 | NASA TM 100010 — CFD Lectures (168)، مقتطف §3–§4 | `22-02-NASA-CFD-s1-s3-s4-8e1e05ee.pdf` — 1,993,794 بايت — 47 صفحة (الأصل 4,763,242 بايت / 116 صفحة) | المطبوع = PDF − 8 | PDF 7 = ص29 · PDF 14 = ص36 · PDF 44 = ص66 | eye |
 | NASA — Turbulence Models, Nichols (166)، مقتطف §1 §3 | `22-03-NASA-turbulence-s1-s3-fd5fbdc1.pdf` — 904,416 بايت — 35 صفحة (الأصل 5,497,771 بايت / 214 صفحة) | ترقيم فصلي، بلا إزاحة داخل المقتطف | PDF 4 = 1-4 · PDF 13 = 1-13 · PDF 26 = 3-2 | eye |
 | USACE EM 1110-2-4000 — Sedimentation (107)، مقتطف | `22-04-sedimentation-a796a855.pdf` — 17,253,283 بايت — 281 صفحة | **إزاحتان في ملف واحد:** مقطع الجزء 1 = المطبوع − 26 · مقطع الجزء 2 = المطبوع + 387 | مقتطف 140 = ص527 · مقتطف 179 = ص566 | eye |
+| Ramos et al., Water 2022, 14(8):1304 — Digital Twin in Water Distribution Networks (208) | `22-06-Ramos-2022-DT-water-networks.pdf` — 3,862,800 بايت — 17 صفحة | المطبوع = PDF (بلا إزاحة) | PDF 8 = ص8 · PDF 12 = ص12 (الفوتر «8 of 17» و«12 of 17») | eye |
 | HEC-HMS 4.12 User's Manual (48)، مقتطف الفصل 9 | `22-05-hydro-modeling-ebook-ef6d9a81.pdf` — 6,983,405 بايت — 171 صفحة | المطبوع = PDF + 254 | PDF 36 = ص290 | eye |

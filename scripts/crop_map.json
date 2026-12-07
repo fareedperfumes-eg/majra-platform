@@ -4428,15 +4428,106 @@
   ],
   "rt-s1-e6": [
     {
-      "page": 13,
-      "v": "⁦5⁩",
-      "crop": "/downloads/rt-s1-crops/22-06-p13-e6-1.png",
+      "page": 12,
+      "v": "⁦4769⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/NIST-IR-8356-2025"
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦55.2⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦6267⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦1498⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦24⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦1272⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦226⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦15⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦350000⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦2500000⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦4.30⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦34000⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦200⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦100⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
     },
     {
       "page": 13,
-      "v": "⁦7⁩",
+      "v": "⁦5⁩",
       "crop": "/downloads/rt-s1-crops/22-06-p13-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/NIST-IR-8356-2025"
