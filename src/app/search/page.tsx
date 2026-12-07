@@ -23,9 +23,10 @@ export default function SearchPage() {
         <h1 className="section-title mt-1">ابحث في مَجْرَى</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           فهرس واحد يغطي {ar(searchData.items.length)} مدخلًا: {ar(kindCount("موضوع"))} موضوعًا،
-          و{ar(kindCount("مسرد"))} مصطلحًا في المسرد، و{ar(kindCount("منهج"))} سلسلة و
-          {ar(kindCount("مسار"))} مسارًا، و{ar(kindCount("مجلد"))} مجلدات، و{ar(kindCount("مرجع"))}{" "}
-          مرجعًا، و{ar(kindCount("امتحان"))} سؤالًا في بنك الأسئلة، و{ar(kindCount("درس"))} دروس.
+          و{ar(kindCount("مجلد"))} مجلدًا و{ar(kindCount("فصل"))} فصلًا و{ar(kindCount("صفحة"))} صفحة
+          مجلد مفهرسة بالكلمات، و{ar(kindCount("مسرد"))} مصطلحًا في المسرد، و{ar(kindCount("منهج"))} سلسلة
+          و{ar(kindCount("مسار"))} مسارًا، و{ar(kindCount("مرجع"))} مرجعًا، و{ar(kindCount("امتحان"))} سؤالًا
+          في بنك الأسئلة، و{ar(kindCount("درس"))} دروس.
           البحث يجري في متصفحك على الفهرس المحمَّل، فلا يحتاج خادمًا ولا يرسل كلماتك إلى أي جهة.
         </p>
       </header>
