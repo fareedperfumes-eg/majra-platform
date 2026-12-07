@@ -84,7 +84,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                 <span className="num font-mono text-[11px] text-muted">{ar(toEp.ep)}</span> {toEp.title}
               </Link>
             ) : (
-              <span className="font-semibold text-muted">آخر السلسلة</span>
+              <span className="font-semibold text-muted">آخر حلقة منشورة</span>
             )}
           </div>
         </div>
@@ -147,16 +147,16 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             المتصفح لا يشغّل الفيديو.
           </video>
         ) : posterSrc ? (
-          <div className="flex aspect-video w-full flex-col items-center justify-center gap-2 bg-majra-navy text-center">
-            <img src={posterSrc} alt={`ملصق الحلقة ${ep.n}: ${ep.title}`} className="h-full w-full object-contain" />
-            <p className="px-4 py-3 text-[12px] text-majra-aqua">
-              الحلقة بلا فيديو في المصدر. نصها كامل تحت، وسكربت الفيديو جاهز للتصوير.
+          <div className="flex flex-col items-center gap-2 bg-surface-2 p-3 text-center">
+            <img src={posterSrc} alt={`ملصق الحلقة ${ep.n}: ${ep.title}`} className="max-h-[320px] w-auto max-w-full object-contain" />
+            <p className="px-2 text-[12px] leading-7 text-muted">
+              الفيديو لسه بيتجهّز، وهيوصل في تحديث. نص الحلقة كامل تحت.
             </p>
           </div>
         ) : (
           <div className="flex flex-wrap items-center justify-between gap-3 bg-surface-2 px-4 py-3">
             <p className="text-[12px] leading-7 text-muted">
-              الحلقة بلا فيديو في المصدر. نصها كامل تحت، وسكربت الفيديو جاهز للتصوير.
+              الفيديو لسه بيتجهّز، وهيوصل في تحديث. نص الحلقة كامل تحت.
             </p>
             <span className="chip">نص كامل، بلا فيديو</span>
           </div>

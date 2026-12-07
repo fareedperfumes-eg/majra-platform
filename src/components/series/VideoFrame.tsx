@@ -12,7 +12,7 @@ type Props = {
 };
 
 /** إطار رأسي ٩:١٦ للفيديو. صامت وبيشتغل لوحده، وبضغطة واحدة الصوت بيفتح.
- *  لو مفيش فيديو لسه، الإطار بيفضل محجوز بحالة «الفيديو بيتجهّز» بدل ما يبقى فراغ. */
+ *  لو مفيش فيديو لسه، الإطار مبيتحجزش: بيظهر سطر حالة قصير بيقول الحقيقة. */
 export function VideoFrame({ src, poster, captions, label, note, className = "" }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
   const [muted, setMuted] = useState(true);
@@ -27,7 +27,7 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
 
   return (
     <figure className={`card overflow-hidden ${className}`}>
-      <div className="relative aspect-[9/16] w-full bg-majra-navy">
+      <div className={src ? "relative aspect-[9/16] w-full bg-majra-navy" : "w-full bg-surface-2"}>
         {src ? (
           <>
             <video
@@ -56,17 +56,9 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
             </button>
           </>
         ) : (
-          <div className="flex h-full w-full flex-col items-center justify-center gap-3 px-4 text-center">
-            <span
-              aria-hidden
-              className="flex h-12 w-12 items-center justify-center rounded-full border border-majra-aqua/60 text-lg text-majra-aqua"
-            >
-              ▶
-            </span>
-            <p className="font-display text-[14px] font-bold text-majra-aqua">الفيديو بيتجهّز</p>
-            <p className="max-w-[22ch] text-[11px] leading-6 text-white/70">
-              الإطار الرأسي محجوز. الفيديو هيشتغل هنا صامت بالكابشن العربي، وبضغطة واحدة الصوت بيفتح.
-            </p>
+          <div className="flex flex-col items-center justify-center gap-2 px-4 py-6 text-center">
+            <p className="font-display text-[13px] font-bold text-ink">الفيديو لسه بيتجهّز</p>
+            <p className="max-w-[34ch] text-[11px] leading-6 text-muted">هيوصل في تحديث. مفيش حاجة مطلوبة منك.</p>
           </div>
         )}
       </div>

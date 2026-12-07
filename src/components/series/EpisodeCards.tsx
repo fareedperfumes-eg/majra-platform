@@ -32,17 +32,24 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
   const cards = useMemo<CardItem[]>(() => {
     const list: Block[] = blocks.length ? blocks : [{ t: "p", ar: idea }];
     const out: CardItem[] = [];
+    const pushBody = (b: Block, head?: string) => {
+      if (b.t === "ul") {
+        for (const item of b.items) out.push({ head, body: { t: "p", ar: item } });
+        return;
+      }
+      out.push({ head, body: b });
+    };
     for (let k = 0; k < list.length; k++) {
       const b = list[k];
       if (b.t === "h") {
         const next = list[k + 1];
         if (next && next.t !== "h") {
-          out.push({ head: b.ar, body: next });
+          pushBody(next, b.ar);
           k++;
         }
         continue;
       }
-      out.push({ body: b });
+      pushBody(b);
     }
     return out.length ? out : [{ body: { t: "p", ar: idea } }];
   }, [blocks, idea]);
