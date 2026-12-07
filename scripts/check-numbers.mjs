@@ -82,6 +82,7 @@ ok(searchHtml === searchData.count, `البحث: ${searchHtml} = ${searchData.co
 // ── الكورسات ─────────────────────────────────────────────────────────────
 // الأرقام المطبوعة على صفحة كل كورس لازم تساوي بيانات المنهج والموضوعات والامتحان.
 const courseSrc = read("src/data/courses.ts");
+const allTopicIds = new Set(topics.map((t) => t.id));
 const courseStart = courseSrc.indexOf("export const courses");
 const courseBody = JSON.parse(
   courseSrc.slice(courseSrc.indexOf("= [", courseStart) + 2, courseSrc.lastIndexOf("]") + 1)
@@ -103,8 +104,12 @@ for (const c of courseBody) {
   ok(stat("topics") === c.topics, `الكورسات/${c.id}: ${stat("topics")} موضوعًا = ${c.topics}`);
   ok(stat("units") === c.units, `الكورسات/${c.id}: ${stat("units")} وحدة = ${c.units}`);
   ok(stat("levels") === c.levels.length, `الكورسات/${c.id}: ${stat("levels")} مستوى = ${c.levels.length}`);
+  const unitTopicIds = new Set(c.series.flatMap((s) => s.unitList.filter((u) => u.topicId).map((u) => u.topicId)));
+  const allowed = new Set([...ids, ...unitTopicIds]);
   const topicLinks = [...new Set([...html.matchAll(/href="[^"]*\/topic\/([a-z0-9-]+)\//g)].map((m) => m[1]))];
-  ok(topicLinks.every((t) => ids.has(t)), `الكورسات/${c.id}: ${topicLinks.length} رابط موضوع كلهم من مواضيعه`);
+  ok(topicLinks.every((t) => allowed.has(t)), `الكورسات/${c.id}: ${topicLinks.length} رابط موضوع، كلهم إما من مواضيعه أو من ربط وحداته`);
+  ok(stat("linked") === c.linkedUnits, `الكورسات/${c.id}: ${stat("linked")} وحدة مربوطة = ${c.linkedUnits}`);
+  ok([...unitTopicIds].every((t) => allTopicIds.has(t)), `الكورسات/${c.id}: كل موضوع مربوط بوحدة موجود في الـ${allTopicIds.size} موضوعًا`);
   ok(html.includes("السعر يُحدَّد"), `الكورسات/${c.id}: مكتوب «السعر يُحدَّد» ومفيش رقم سعر`);
 }
 const courseTotals = courseBody.reduce((a, c) => a + c.topics, 0);
