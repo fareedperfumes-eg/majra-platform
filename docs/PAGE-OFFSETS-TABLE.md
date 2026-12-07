@@ -137,9 +137,7 @@
 | 164 | 164-USBR-Design-Standards-3-Canals-and-Related-Structures.pdf |  |  |  | غير متحقق | library |
 | 165 | 165-USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-1985.pdf |  | PDF 22 = بلا رقم مطابق · PDF 56 = بلا رقم مطابق · PDF 89 = ص299 | PDF 22 = بلا رقم مطابق · PDF 56 = بلا رقم مطابق · PDF 89 = ص299 | متحقق | library |
 | 166 | 166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols.pdf |  | PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4 | PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4 | متحقق | library |
-| 167 | 167 FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | مفيش كود في المانيفست لهذه الوثيقة — FEMA P-64 (Federal Guidelines for Dam Safety, 73 ص) | باطل | writer |
 | 170 | 170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf |  | PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | غير متحقق | library |
-| 172 | 172-USBR-Desalting-and-Water-Treatment-Membrane-Manual.pdf |  | مفيش أرقام في الهوامش على ٣ صفحات | مفيش صف في المانيفست لهذه الوثيقة | باطل | library |
 | 173 | WMO-168-Vol-I-Guide-to-Hydrological-Practices.pdf |  |  |  | غير متحقق | library |
 | 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf |  | مفيش أرقام في الهوامش | مفيش أرقام في الهوامش | غير متحقق | library |
 | 175 | NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf |  |  |  | غير متحقق | library |
@@ -196,6 +194,7 @@
 | 225 | 225-USACE-EM-1110-2-3104-Structural-Architectural-Pumping-Stations-1989-PD.pdf |  | PDF 21 = 4-1 · PDF 50 = Plate No.9 | PDF 21 = 4-1 · PDF 50 = Plate No.9 | غير متحقق | library |
 | 227 | 227-EPA-EPANET-2.2-User-Manual-EPA600-R-20-133.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | متحقق | library |
 | 228 | 228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf |  | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | متحقق | library |
+| 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | الفصل 10 (ترقيم فصل-صفحة) |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | `169-USBR-DS13-10-Embankment-Construction.pdf` |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
 | ٧٥ | **٧٥** | USBR Linings for Irrigation Canals (1976) | المتن +11، والملاحق بترجع ترقّم من ص2 |  | غير متحقق | writer |
@@ -230,6 +229,7 @@
 | 57 | 57 USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976).pdf |  | PDF 20 = ص8 (+12) · PDF 60 = ص46 (+14) · PDF 120 = ص103 (+17) · PDF 180 = ص161 (+19) | PDF 20 = ص8 (+12) · PDF 60 = ص46 (+14) · PDF 120 = ص103 (+17) · PDF 180 = ص161 (+19) | غير متحقق | library |
 | 58 | 58 USGS TWRI 3-B3 - Type Curves for Flow to Wells in Confined Aquifers (Reed 1980).pdf |  |  |  | غير متحقق | library |
 | 62 | 62 USGS TWRI 3-B7 - Analytical Solutions for Solute Transport in Ground-Water Systems (Wexler 1992).pdf |  |  |  | غير متحقق | library |
-| 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | الفصل 10 (ترقيم فصل-صفحة) |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
+| 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
+| 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
 
-**الإجمالي: 227 صف** — متحقق: 128 · غير متحقق: 97 · باطل: 2
+**الإجمالي: 227 صف** — متحقق: 130 · غير متحقق: 97
