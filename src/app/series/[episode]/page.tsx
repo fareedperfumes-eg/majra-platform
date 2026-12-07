@@ -37,9 +37,6 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const ep = episodeById(episode);
   if (!ep) notFound();
   const season = seasonOf(ep.id);
-  const index = allEpisodes.findIndex((e) => e.id === ep.id);
-  const prev = index > 0 ? allEpisodes[index - 1] : null;
-  const next = index < allEpisodes.length - 1 ? allEpisodes[index + 1] : null;
   const siblings = season ? season.episodes : allEpisodes;
   const sIdx = siblings.findIndex((e) => e.id === ep.id);
   const prevEp = sIdx > 0 ? siblings[sIdx - 1] : null;
@@ -345,13 +342,23 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         </section>
       ) : null}
 
-      <nav className="flex flex-wrap items-center justify-between gap-2 border-t border-line pt-4 text-[12px]">
-        {prev ? (
-          <Link href={`/series/${prev.id}/`} className="link-underline">→ السابقة: {prev.title}</Link>
-        ) : <span />}
-        {next ? (
-          <Link href={`/series/${next.id}/`} className="link-underline">التالية: {next.title} ←</Link>
-        ) : <span />}
+      <nav className="flex flex-wrap items-center gap-2 border-t border-line pt-4 text-[12px]">
+        {prevEp ? (
+          <Link
+            href={`/series/${prevEp.id}/`}
+            className="inline-flex items-center gap-1 rounded-lg border border-line px-3 py-2 font-semibold text-ink transition-colors hover:border-accent hover:text-accent-strong"
+          >
+            → السابقة: {prevEp.title}
+          </Link>
+        ) : null}
+        {nextEp ? (
+          <Link
+            href={`/series/${nextEp.id}/`}
+            className="ms-auto inline-flex items-center gap-1 rounded-lg border border-line px-3 py-2 font-semibold text-ink transition-colors hover:border-accent hover:text-accent-strong"
+          >
+            التالية: {nextEp.title} ←
+          </Link>
+        ) : null}
       </nav>
     </article>
   );

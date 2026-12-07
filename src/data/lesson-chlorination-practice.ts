@@ -152,7 +152,7 @@ export const chlorinationPracticeLesson: Lesson = {
       { label: "مجموع الأرباع", value: "0.42", unit: "مجم/لتر" },
       { label: "المتوسط السنوي الجاري", value: "0.105", unit: "مجم/لتر = 105 µg/L" },
       { label: "الحد الأقصى", value: "100", unit: "µg/L" },
-      { label: "الحكم", value: "تجاوز", unit: "105 > 100 بـ5 µg/L" },
+      { label: "الحكم", value: "تجاوز", unit: "105 أكبر من 100 بـ5 µg/L" },
       { label: "ملاحظة", value: "ربعين تحت الحد", unit: "الحكم على المتوسط مش على العينة" },
     ],
   },

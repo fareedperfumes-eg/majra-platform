@@ -172,7 +172,7 @@ export const nutrientRemovalLesson: Lesson = {
     answer: [
       { label: "حجم الخلط السريع", value: "116", unit: "ft³ = 868 gal" },
       { label: "أقل قطر ماسورة", value: "21.7", unit: "in → اختيار 24 بوصة" },
-      { label: "السرعة بالقطر المختار", value: "1.23", unit: "ft/s < 1.5" },
+      { label: "السرعة بالقطر المختار", value: "1.23", unit: "ft/s أقل من 1.5" },
       { label: "سعة التخزين", value: "400", unit: "gal لـ10 أيام" },
       { label: "الجرعة", value: "غير مطبوعة", unit: "تحتاج اختبار 111.121" },
       { label: "حالة التمرين", value: "مسودة", unit: "الجرعة والتجربة النموذجية ناقصين" },

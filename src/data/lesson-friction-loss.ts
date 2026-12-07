@@ -165,7 +165,7 @@ export const frictionLossLesson: Lesson = {
     answer: [
       { label: "السرعة", value: "3.7", unit: "ft/s" },
       { label: "رقم رينولدز", value: "58,347", unit: "بدون وحدة" },
-      { label: "التصنيف", value: "مضطرب", unit: "Re > 4000" },
+      { label: "التصنيف", value: "مضطرب", unit: "Re أكبر من 4000" },
       { label: "معامل الاحتكاك", value: "4-15 أو 4-16", unit: "مش 4-14" },
     ],
   },

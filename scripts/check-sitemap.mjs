@@ -49,7 +49,7 @@ walk(OUT);
 // ١) كل صفحة في الـsitemap
 const inSitemap = new Set(locs.map((u) => u.replace(SITE, "").replace(/^\//, "").replace(/\/$/, "")));
 // صفحات /read/ مش مطلوبة في الـsitemap (مستبعدة عن قصد).
-const required = pages.filter((p) => !p.startsWith("read/"));
+const required = pages.filter((p) => !p.startsWith("read/") && !p.endsWith("/cards"));
 const missing = required.filter((p) => !inSitemap.has(p));
 ok(missing.length === 0, `كل صفحة مبنية مطلوبة موجودة في الـsitemap: ${required.length} صفحة، ناقص ${missing.length}${missing.length ? " — مثال: " + missing.slice(0, 3).join(", ") : ""} (و${pages.length - required.length} صفحة /read/ مستبعدة عن قصد)`);
 

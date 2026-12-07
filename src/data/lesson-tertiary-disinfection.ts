@@ -204,7 +204,7 @@ export const tertiaryDisinfectionLesson: Lesson = {
       { label: "حجم حوض التلامس", value: "26,042", unit: "gal = 3,481 ft³" },
       { label: "مساحة السطح (عمق 12 قدم)", value: "290", unit: "ft²" },
       { label: "كتلة الكلور (حمأة منشطة)", value: "166.8", unit: "lb/day" },
-      { label: "الحاوية", value: "طن (907 كجم)", unit: "لأن الاستهلاك > 150 رطل/يوم" },
+      { label: "الحاوية", value: "طن (907 كجم)", unit: "لأن الاستهلاك أكبر من 150 رطل/يوم" },
       { label: "كتلة الكلور (ترشيح ثلاثي)", value: "125.1", unit: "lb/day" },
       { label: "حالة التمرين", value: "مسودة", unit: "البقايا المطلوبة من التصريح ناقصة" },
     ],
