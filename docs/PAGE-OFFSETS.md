@@ -219,5 +219,6 @@
 | USACE EM 1110-2-4000 — Sedimentation (107)، مقتطف | `22-04-sedimentation-a796a855.pdf` — 17,253,283 بايت — 281 صفحة | **إزاحتان في ملف واحد:** مقطع الجزء 1 = المطبوع − 26 · مقطع الجزء 2 = المطبوع + 387 | مقتطف 140 = ص527 · مقتطف 179 = ص566 | eye |
 | USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations، طبعة 30 أبريل 2020 (224) | `128_USACE-EM-1110-2-3105_Pumping-Stations.pdf` — 13,689,057 بايت — 454 صفحة | المطبوع = PDF − 4 | PDF 273 = ص269 · PDF 279 = ص275 | eye |
 | NIST SP 1108r4 — Smart Grid Interoperability Framework, Release 4.0 (22-07) | `22-07-NIST-SP-1108r4-smart-grid.pdf` — 18,458,080 بايت — 239 صفحة | المطبوع = PDF − 16 | PDF 57 = ص41 · PDF 58 = ص42 · PDF 60 = ص44 | eye |
+| Zia et al., Sensors 2021, 21:4175 — IoT vs traditional irrigation, lemon farm (22-09) | `22-09-IoT-lemon-farm-irrigation.pdf` — 3,383,051 بايت — 17 صفحة | المطبوع = PDF (بلا إزاحة) | PDF 12 = ص12 (الفوتر «12 of 17») | eye |
 | Ramos et al., Water 2022, 14(8):1304 — Digital Twin in Water Distribution Networks (208) | `22-06-Ramos-2022-DT-water-networks.pdf` — 3,862,800 بايت — 17 صفحة | المطبوع = PDF (بلا إزاحة) | PDF 8 = ص8 · PDF 12 = ص12 (الفوتر «8 of 17» و«12 of 17») | eye |
 | HEC-HMS 4.12 User's Manual (48)، مقتطف الفصل 9 | `22-05-hydro-modeling-ebook-ef6d9a81.pdf` — 6,983,405 بايت — 171 صفحة | المطبوع = PDF + 254 | PDF 36 = ص290 | eye |
