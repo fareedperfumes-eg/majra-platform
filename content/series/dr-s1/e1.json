@@ -188,7 +188,7 @@
       "v": "⁦48⁩",
       "what": "أطول مدة يقدر الماء الأرضي المالح يقف فيها في منطقة الجذور قبل ما الإنتاج يتأثر (ساعة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-1 — ص 1",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p1-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p1-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -197,7 +197,7 @@
       "v": "⁦5⁩",
       "what": "أقل عمق لماء أرضي كان تحت السطح قبل الري ثم ارتفع (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-4 — ص 4",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p4-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p4-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -206,7 +206,7 @@
       "v": "⁦30⁩",
       "what": "أكبر عمق لماء أرضي كان تحت السطح قبل الري ثم ارتفع (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-4 — ص 4",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p4-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p4-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -215,7 +215,7 @@
       "v": "⁦3⁩",
       "what": "أضعاف الحرارة اللازمة لرفع حرارة تربة مشبعة مقارنة بتربة مصروفة (مرة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5 — ص 5",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p5-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p5-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -224,7 +224,7 @@
       "v": "⁦4⁩",
       "what": "أقل فرق حرارة بين تربة مشبعة وتربة مصروفة (درجة مئوية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5 — ص 5",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p5-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p5-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -233,7 +233,7 @@
       "v": "⁦8⁩",
       "what": "أكبر فرق حرارة بين تربة مشبعة وتربة مصروفة (درجة مئوية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5 — ص 5",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p5-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p5-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -242,7 +242,7 @@
       "v": "⁦2⁩",
       "what": "أقل تقديم للزراعة في تربة مصروفة مقارنة بتربة مشبعة (أسبوع)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5 — ص 5",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p5-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p5-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -251,7 +251,7 @@
       "v": "⁦3⁩",
       "what": "أكبر تقديم للزراعة في تربة مصروفة مقارنة بتربة مشبعة (أسبوع)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5 — ص 5",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p5-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p5-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -260,7 +260,7 @@
       "v": "⁦0.15⁩",
       "what": "ارتفاع الماء الأرضي فوق باطن المصرف اللي عنده التصريف بيقف (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-4 — ص 28",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p28-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p28-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -269,7 +269,7 @@
       "v": "⁦25⁩",
       "what": "نسبة خفض المحصول المرجعية للمحصول الأقل تحملًا عند تحديد ملوحة الصرف (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p30-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -278,7 +278,7 @@
       "v": "⁦640⁩",
       "what": "القاسم اللي بيحوّل التركيز من مليجرام في اللتر إلى ميليمهوز على السنتيمتر",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p30-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -287,7 +287,7 @@
       "v": "⁦1000⁩",
       "what": "أملاح مية الري في مثال الدليل (مليجرام في اللتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p30-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -296,7 +296,7 @@
       "v": "⁦4⁩",
       "what": "ملوحة مستخلص التربة المشبع المسموحة للبطاطس عند خفض الربع (ميليمهوز على السنتيمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p30-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -305,7 +305,7 @@
       "v": "⁦39⁩",
       "what": "احتياج الغسل الناتج في مثال الدليل (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p30-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -314,7 +314,7 @@
       "v": "⁦5⁩",
       "what": "ملوحة مستخلص التربة المشبع للبرسيم الحجازي عند خفض الربع (ميليمهوز على السنتيمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p30-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -323,25 +323,25 @@
       "v": "⁦13⁩",
       "what": "ملوحة مستخلص التربة المشبع لبنجر السكر عند خفض الربع (ميليمهوز على السنتيمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p30-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
     },
     {
       "v": "⁦1.56⁩",
-      "what": "ملوحة مية الري في المثال: ألف مقسومة على ستمية وأربعين (ميليمهوز على السنتيمتر) — حسابنا من معادلة التحويل",
+      "what": "ملوحة مية الري في المثال = 1000 ÷ 640 (ميليمهوز على السنتيمتر) — الرقم 1.56 مش مطبوع، ده ناتج القسمة اللي الصفحة نفسها بتشرحها",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p30-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
-      "type": "source"
+      "type": "derived"
     },
     {
       "v": "⁦80⁩",
       "what": "الماء المتاح في منطقة الجذور في مثال الدليل (مليمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 33",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p33-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p33-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -350,7 +350,7 @@
       "v": "⁦131⁩",
       "what": "عمق مية الري الكلي الناتج: تمانين مقسومة على واحد ناقص تسعة وتلاتين في المية (مليمتر) — حسابنا",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 33",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p33-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p33-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -359,7 +359,7 @@
       "v": "⁦51⁩",
       "what": "الماء اللي بيعدي تحت الجذور ويشيل الملح: مية وواحد وتلاتين ناقص تمانين (مليمتر) — حسابنا",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 33",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p33-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p33-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -368,7 +368,7 @@
       "v": "⁦24⁩",
       "what": "احتياج الغسل لقصب السكر في مثال الدليل (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 33",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p33-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p33-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -377,7 +377,7 @@
       "v": "⁦0.24⁩",
       "what": "ملوحة مية الري في مثال قصب السكر (ميليمهوز على السنتيمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 33",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p33-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p33-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -386,7 +386,7 @@
       "v": "⁦1.0⁩",
       "what": "ملوحة مستخلص التربة المشبع المسموحة لقصب السكر (ميليمهوز على السنتيمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 33",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p33-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p33-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"

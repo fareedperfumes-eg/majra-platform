@@ -232,7 +232,7 @@
       "v": "⁦0.6⁩",
       "what": "أدنى عمق للمصارف المفتوحة في الصرف تحت السطحي (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — نظام المعاملات — ص 95",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p95-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p95-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -241,7 +241,7 @@
       "v": "⁦0.8⁩",
       "what": "أدنى عمق للمواسير في الصرف تحت السطحي (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — نظام المعاملات — ص 95",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p95-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p95-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -250,7 +250,7 @@
       "v": "⁦1.0⁩",
       "what": "أدنى عمق شائع للمواسير في المناطق المعتدلة (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الجدول 9 — ص 95",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p95-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p95-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -259,7 +259,7 @@
       "v": "⁦1.5⁩",
       "what": "أعلى عمق شائع للمواسير في المناطق المعتدلة (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الجدول 9 — ص 95",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p95-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p95-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -268,7 +268,7 @@
       "v": "⁦2.0⁩",
       "what": "أدنى عمق شائع في أراضي السلت الطميية الجافة (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الجدول 9 — ص 95",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p95-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p95-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -277,7 +277,7 @@
       "v": "⁦3.0⁩",
       "what": "أعلى عمق شائع في أراضي السلت الطميية الجافة (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الجدول 9 — ص 95",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p95-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p95-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -286,7 +286,7 @@
       "v": "⁦50⁩",
       "what": "أدنى تباعد بين خطين متوازيين في التربة النفاذة (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — تباعد المصارف — ص 96",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p96-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p96-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -295,7 +295,7 @@
       "v": "⁦150⁩",
       "what": "أعلى تباعد بين خطين متوازيين في التربة النفاذة (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — تباعد المصارف — ص 96",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p96-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p96-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -304,7 +304,7 @@
       "v": "⁦20⁩",
       "what": "أدنى تباعد شائع في الطفلة النفاذة (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — تباعد المصارف — ص 96",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p96-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p96-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -313,25 +313,25 @@
       "v": "⁦10⁩",
       "what": "أدنى تباعد في الطفلة الثقيلة (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — تباعد المصارف — ص 96",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p96-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p96-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
     },
     {
       "v": "⁦10000⁩",
-      "what": "المعامل في معادلة تكلفة الإنشاء للهكتار",
+      "what": "١٠٬٠٠٠ م² في الهكتار: طول المجاري للهكتار = 10000 ÷ تباعد المجاري — الرقم مش مطبوع في الصفحة، ده تحويل وحدة على معادلة الصفحة (C وCu وL)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — المعادلة 10 — ص 96",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p96-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p96-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
-      "type": "source"
+      "type": "derived"
     },
     {
       "v": "⁦0.1⁩",
       "what": "أدنى ميل شائع للمصارف في الأراضي المسطحة (في المية)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -340,7 +340,7 @@
       "v": "⁦0.3⁩",
       "what": "أعلى ميل شائع للمصارف في الأراضي المسطحة (في المية)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -349,7 +349,7 @@
       "v": "⁦1⁩",
       "what": "الميل اللي فوقه بس بيقدر ينقل الرسوبيات (في المية)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -358,7 +358,7 @@
       "v": "⁦0.07⁩",
       "what": "أدنى ميل مقبول في الممارسة (في المية)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -367,7 +367,7 @@
       "v": "⁦0.05⁩",
       "what": "أدنى ميل في الحالات الاستثنائية (في المية)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -376,7 +376,7 @@
       "v": "⁦0.2⁩",
       "what": "الميل المستخدم في مثال فقد الرأس (في المية)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -385,7 +385,7 @@
       "v": "⁦250⁩",
       "what": "طول المصرف في مثال فقد الرأس (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -394,7 +394,7 @@
       "v": "⁦0.50⁩",
       "what": "فقد الرأس المسموح في المثال (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -403,7 +403,7 @@
       "v": "⁦1.50⁩",
       "what": "عمق المخرج تحت السطح في المثال (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -412,7 +412,7 @@
       "v": "⁦1.00⁩",
       "what": "عمق المصرف عند أعلى نقطة في المثال (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -421,7 +421,7 @@
       "v": "⁦0.25⁩",
       "what": "عمق المية الواقفة فوق المصرف عند الميل الأقل في المثال (متر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — الميل وفقد الرأس — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -430,7 +430,7 @@
       "v": "⁦80⁩",
       "what": "أدنى قطر خارجي شائع للمواسير في الأراضي المروية (مليمتر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — قطر المصرف — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"
@@ -439,7 +439,7 @@
       "v": "⁦100⁩",
       "what": "أعلى قطر خارجي شائع للمواسير في الأراضي المروية (مليمتر)",
       "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — قطر المصرف — ص 97",
-      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop": "/downloads/dr-s1-crops/IDP62-p97-full.png",
       "crop_kind": "page",
       "source_id": "SRC/FAO-IDP62",
       "type": "source"

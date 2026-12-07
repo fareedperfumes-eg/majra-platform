@@ -192,7 +192,7 @@
       "v": "⁦0.002⁩",
       "what": "ميل مقترح سهل التنفيذ والفحص في الحقل",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -201,7 +201,7 @@
       "v": "⁦0.00213⁩",
       "what": "ميل بديل أدق عددا وأصعب في الفحص",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -210,7 +210,7 @@
       "v": "⁦1/1000⁩",
       "what": "الحد الأدنى لميل المصرف المغطي",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -219,7 +219,7 @@
       "v": "⁦10⁩",
       "what": "أقصى انحراف مسموح عن الميل كنسبة من القطر الداخلي (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -228,7 +228,7 @@
       "v": "⁦0.03⁩",
       "what": "أقصى انحراف مطلق عن الميل (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -237,7 +237,7 @@
       "v": "⁦2⁩",
       "what": "أقصى معدل رجوع للميل لكل وصلة كنسبة من القطر (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -246,7 +246,7 @@
       "v": "⁦0.9⁩",
       "what": "الطول المرجعي في المواسير البلاستيك لمعدل الرجوع (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -255,7 +255,7 @@
       "v": "⁦20⁩",
       "what": "أقصى انحراف مسموح عن الاستقامة كنسبة من القطر (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -264,7 +264,7 @@
       "v": "⁦5⁩",
       "what": "أقصى معدل رجوع للاستقامة لكل وصلة (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-35 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -273,7 +273,7 @@
       "v": "⁦100⁩",
       "what": "سمك المرشح المحدد اقتصاديا (مليمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-36 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -282,7 +282,7 @@
       "v": "⁦4⁩",
       "what": "سمك المرشح المحدد اقتصاديا (بوصة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-36 — ص 212",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p212-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -291,7 +291,7 @@
       "v": "⁦0.05⁩",
       "what": "أدنى قطر للحبيبات اللي بتتحرك بسهولة في التربة الأساسية (مليمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-36 — ص 213",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p213-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p213-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -300,7 +300,7 @@
       "v": "⁦0.4⁩",
       "what": "أقصى قطر للحبيبات اللي بتتحرك بسهولة في التربة الأساسية (مليمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-36 — ص 213",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p213-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p213-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -309,7 +309,7 @@
       "v": "⁦180⁩",
       "what": "المسافة بين الجسات على محور المصرف (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-36 — ص 213",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p213-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p213-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -318,7 +318,7 @@
       "v": "⁦38.1⁩",
       "what": "أكبر فتحة مسموح إن كل المرشح يعديها (مليمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-36 — ص 213",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p213-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p213-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -327,7 +327,7 @@
       "v": "⁦0.297⁩",
       "what": "المنخل اللي مايزيدش اللي بيعديه عن 5 في المية من المرشح (مليمتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-36 — ص 213",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p213-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p213-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -336,7 +336,7 @@
       "v": "⁦0.015⁩",
       "what": "معامل مانينج المستخدم في منحنيات المقاسات للمواسير حتى 300 مليمتر",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-47 — ص 237",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p237-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p237-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -345,7 +345,7 @@
       "v": "⁦0.018⁩",
       "what": "معامل مانينج الموصى به للمواسير البلاستيك المموجة 300 و375 مليمتر",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-47 — ص 237",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p237-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p237-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -354,7 +354,7 @@
       "v": "⁦0.020⁩",
       "what": "معامل مانينج الموصى به للمواسير البلاستيك المموجة 450 و600 مليمتر",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-47 — ص 237",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p237-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p237-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -363,7 +363,7 @@
       "v": "⁦5⁩",
       "what": "أقصى نسبة تمدد للماسورة عند التركيب (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-46 — ص 237",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p237-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p237-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
