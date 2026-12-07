@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { ar } from "@/lib/ar";
+import { SYNONYMS } from "@/data/synonyms";
 
 interface Item {
   title: string;
@@ -58,6 +59,17 @@ export default function SearchClient() {
     const c = (all ?? []).reduce<Record<string, number>>((a, i) => ((a[i.kind] = (a[i.kind] || 0) + 1), a), {});
     return ["الكل", ...KIND_ORDER.filter((k) => c[k])].map((k) => ({ k, n: k === "الكل" ? (all?.length ?? 0) : c[k] }));
   }, [all]);
+
+  // مرادفات مقترحة: بنقول للمستخدم «جرّب كذا كمان»، مش بندمج النتايج في صمت.
+  const suggestions = useMemo(() => {
+    const nq = bare(norm(q));
+    if (!nq) return [];
+    const out: string[] = [];
+    for (const word of nq.split(" ").filter(Boolean)) {
+      for (const alt of SYNONYMS[word] ?? []) if (!out.includes(alt)) out.push(alt);
+    }
+    return out.slice(0, 4);
+  }, [q]);
 
   const hits = useMemo(() => {
     if (!all) return [];
@@ -130,6 +142,27 @@ export default function SearchClient() {
           <div className="mt-2 flex flex-wrap gap-2">
             <Link href="/read/" className="chip hover:text-accent">قارئ المجلدات</Link>
             <Link href="/library/" className="chip hover:text-accent">سجل المصادر</Link>
+          </div>
+        </div>
+      ) : null}
+
+      {suggestions.length && !HAS_DIGITS.test(q) ? (
+        <div className="card border-s-2 border-s-accent/60 p-3 text-[12px] leading-8 text-ink">
+          <p className="font-bold">جرّب كذا كمان</p>
+          <p className="mt-0.5 text-muted">
+            الكلمة اللي كتبتها مش بالضرورة هي اللي في الكتاب. دي كلمات قريبة منها:
+          </p>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {suggestions.map((w) => (
+              <button
+                key={w}
+                type="button"
+                onClick={() => setQ(w)}
+                className="chip hover:text-accent"
+              >
+                {w}
+              </button>
+            ))}
           </div>
         </div>
       ) : null}
