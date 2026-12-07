@@ -27,6 +27,7 @@ import { disinfectionLesson } from "@/data/lesson-disinfection";
 import { chlorinationPracticeLesson } from "@/data/lesson-chlorination-practice";
 import { alternateDisinfectantsLesson } from "@/data/lesson-alternate-disinfectants";
 import { fluorideLesson } from "@/data/lesson-fluoride";
+import { tasteOdorLesson } from "@/data/lesson-taste-odor";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -47,6 +48,7 @@ export const lessons: Lesson[] = [
   chlorinationPracticeLesson,
   alternateDisinfectantsLesson,
   fluorideLesson,
+  tasteOdorLesson,
   waterPlantBasisLesson,
   fluidPropertiesLesson,
   frictionLossLesson,
