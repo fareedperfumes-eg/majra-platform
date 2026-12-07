@@ -28,7 +28,10 @@ function norm(s: string): string {
     .trim();
 }
 
-const KIND_ORDER = ["موضوع", "مسرد", "منهج", "مجلد", "مرجع", "امتحان", "مسار", "درس"];
+const KIND_ORDER = ["موضوع", "مجلد", "فصل", "مسرد", "منهج", "مرجع", "امتحان", "مسار", "درس"];
+
+/** قاعدة الفهرس: مفيش أرقام جوّاه. لو الكلمة فيها رقم، مبنبحثش — بنقول كده وبنوّدي لصورة الصفحة. */
+const HAS_DIGITS = /[0-9\u0660-\u0669\u06f0-\u06f9]/;
 
 export default function SearchClient() {
   const [all, setAll] = useState<Item[] | null>(null);
@@ -51,6 +54,7 @@ export default function SearchClient() {
   const hits = useMemo(() => {
     if (!all) return [];
     const nq = norm(q);
+    if (HAS_DIGITS.test(q)) return [];
     const pool = kind === "الكل" ? all : all.filter((i) => i.kind === kind);
     if (!nq) return pool.slice(0, 40);
     const terms = nq.split(" ").filter(Boolean);
@@ -106,6 +110,20 @@ export default function SearchClient() {
 
       {err ? <p className="text-sm text-warn">{err}</p> : null}
       {!all && !err ? <p className="text-sm text-muted">جارٍ تحميل الفهرس…</p> : null}
+
+      {HAS_DIGITS.test(q) ? (
+        <div className="card border-s-2 border-s-warn/60 p-4 text-[12px] leading-8 text-ink">
+          <p className="font-bold">الأرقام مش مفهرسة.</p>
+          <p className="mt-1 text-muted">
+            الفهرس للكلمات بس. لو بتدوّر على صفحة أو فصل برقمه، افتح المجلد من المكتبة أو من القارئ
+            وروح للصفحة نفسها — البحث بيوصلك لصورة الصفحة مش للأرقام.
+          </p>
+          <div className="mt-2 flex flex-wrap gap-2">
+            <Link href="/read/" className="chip hover:text-accent">قارئ المجلدات</Link>
+            <Link href="/library/" className="chip hover:text-accent">سجل المصادر</Link>
+          </div>
+        </div>
+      ) : null}
 
       {all ? (
         <p className="text-[12px] text-muted">

@@ -1,18 +1,17 @@
 {
   "id": "gw-s1",
-  "n": 2,
+  "n": 7,
   "code": "06",
   "curriculum": {
     "ar": "المياه الجوفية والهيدروجيولوجيا",
-    "en": ""
+    "en": "Groundwater and hydrogeology"
   },
   "title": {
-    "ar": "مياه جوفية من الصفر للاحتراف",
-    "en": "Groundwater from zero to professional"
+    "ar": "المياه الجوفية من الصفر",
+    "en": "Groundwater from zero"
   },
   "note": {
-    "ar": "ثماني حلقات بترتيب القوس التعليمي، مش بترتيب الفهرس. كل حلقة فكرة واحدة، والمادة من فصول الفهرس اللي بتخدمها.",
+    "ar": "",
     "en": ""
-  },
-  "legacy": true
+  }
 }

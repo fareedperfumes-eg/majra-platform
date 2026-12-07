@@ -1,19 +1,25 @@
-import puppeteer from "puppeteer-core";
-const S = "https://fareedperfumes-eg.github.io/majra-platform";
-const br = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", headless: "new", args: ["--no-sandbox"] });
-const get = async (u) => { const p = await br.newPage(); await p.setViewport({width:1280,height:1000}); await p.goto(u,{waitUntil:"networkidle2"}); await new Promise(r=>setTimeout(r,1200)); const t = await p.evaluate(()=>document.body.innerText.replace(/\s+/g," ")); return {p, t}; };
-let { p, t } = await get(`${S}/legacy/track.html?track=water-science`);
-const links = await p.evaluate(()=>[...document.querySelectorAll('a[href*="topic.html"]')].map(a=>a.getAttribute("href")));
-await p.screenshot({path:"/downloads/majra-batch/legacy-track-ws-1280.png"});
-console.log("water-science topic links:", new Set(links).size);
-await p.close();
-({ p, t } = await get(`${S}/legacy/tracks.html`));
-console.log("tracks has authored section:", /فصول مكتوبة/.test(t), "| chars", t.length);
-const hrefs = await p.evaluate(()=>[...document.querySelectorAll('a[href*="track="]')].map(a=>a.getAttribute("href")));
-console.log("track links:", [...new Set(hrefs)].join(" "));
-await p.close();
-({ p, t } = await get(`${S}/legacy/topic.html?topic=auth-01-01`));
-await p.screenshot({path:"/downloads/majra-batch/legacy-topic-1280.png"});
-console.log("topic text 300-800:", t.slice(300,800));
-await p.close();
-await br.close();
+import fs from "node:fs";
+const s = fs.readFileSync("src/data/volumes.ts", "utf8");
+const at = s.indexOf("export const volumes");
+const eq = s.indexOf("=", at);
+let i = eq + 1;
+while (i < s.length && !"[{".includes(s[i])) i++;
+let depth = 0, inStr = false, esc = false;
+for (let j = i; j < s.length; j++) {
+  const c = s[j];
+  if (inStr) { if (esc) esc = false; else if (c === "\\") esc = true; else if (c === '"') inStr = false; continue; }
+  if (c === '"') inStr = true;
+  else if (c === "[" || c === "{") depth++;
+  else if (c === "]" || c === "}") {
+    depth--;
+    if (depth === 0) {
+      const raw = s.slice(i, j + 1);
+      const body = raw.replace(/\/\/[^\n]*/g, "").replace(/([{,]\s*)([A-Za-z_$][\w$]*)\s*:/g, '$1"$2":');
+      console.log("len", raw.length, "bodyLen", body.length);
+      console.log("body[1150:1350]:", JSON.stringify(body.slice(1150, 1350)));
+      try { const o = JSON.parse(body); console.log("OK", o.length); } catch (e) { console.log("ERR", e.message); }
+      process.exit(0);
+    }
+  }
+}
+console.log("unclosed");

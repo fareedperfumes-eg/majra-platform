@@ -22,12 +22,12 @@ const READERS: Record<string, string> = Object.fromEntries(readers.map((r) => [r
 const seriesGroups = Array.from(
   volumes.reduce((map, v) => {
     const name = v.series?.ar ?? "مجلدات مستقلة";
-    if (!map.has(name)) map.set(name, { name, items: [] as typeof volumes, pages: 0 });
+    if (!map.has(name)) map.set(name, { name, items: [] as typeof volumes, pages: 0, track: v.track ?? "" });
     const g = map.get(name)!;
     g.items.push(v);
     g.pages += v.pages ?? 0;
     return map;
-  }, new Map<string, { name: string; items: typeof volumes; pages: number }>()),
+  }, new Map<string, { name: string; items: typeof volumes; pages: number; track: string }>()),
 ).map(([, g]) => g);
 
 export default function LibraryPage() {
@@ -55,7 +55,13 @@ export default function LibraryPage() {
         {seriesGroups.map((g) => (
           <div key={g.name}>
             <p className="border-b border-line/70 bg-surface-2/60 px-4 py-2 text-[11px] font-bold text-accent-strong">
-              {g.name}
+              {g.track ? (
+                <Link href={`/library/${g.track}/`} className="hover:underline">
+                  {g.name}
+                </Link>
+              ) : (
+                g.name
+              )}
               <span className="ms-2 font-normal text-muted">
                 {ar(g.items.length)} مجلدًا · {ar(g.pages)} صفحة
               </span>

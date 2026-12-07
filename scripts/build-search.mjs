@@ -34,10 +34,18 @@ function fromTs(file, name) {
         continue;
       }
       if (c === '"') inStr = true;
-      else if (c === open) depth++;
-      else if (c === close) {
+      else if (c === "[" || c === "{") depth++;
+      else if (c === "]" || c === "}") {
         depth--;
-        if (depth === 0) return JSON.parse(s.slice(i, j + 1));
+        if (depth === 0) {
+          // ملفات TS بتكتب المفاتيح بلا اقتباس (`id: "..."`) — نلفّها قبل التحليل.
+          const body = s
+            .slice(i, j + 1)
+            .replace(/\/\/[^\n]*/g, "")
+            .replace(/([{,]\s*)([A-Za-z_$][\w$]*)\s*:/g, '$1"$2":')
+            .replace(/,(\s*[}\]])/g, "$1");
+          return JSON.parse(body);
+        }
       }
     }
     throw new Error("قوس غير مقفل");
@@ -48,9 +56,17 @@ function fromTs(file, name) {
 }
 
 const items = [];
+const NO_DIGITS = /[0-9\u0660-\u0669\u06f0-\u06f9]+/g;
 const add = (title, sub, url, kind, keys = "") => {
   if (!title) return;
-  items.push({ title: String(title), sub: sub ? String(sub) : "", url, kind, keys: String(keys).slice(0, 400) });
+  // قاعدة الفهرس: مفيش أرقام فيه خالص — لا في العنوان ولا في المفاتيح.
+  items.push({
+    title: String(title).replace(NO_DIGITS, " ").replace(/\s+/g, " ").trim(),
+    sub: sub ? String(sub).replace(NO_DIGITS, " ").replace(/\s+/g, " ").trim() : "",
+    url,
+    kind,
+    keys: String(keys).replace(NO_DIGITS, " ").replace(/\s+/g, " ").trim().slice(0, 400),
+  });
 };
 
 const curriculum = fromTs("src/data/curriculum.ts", "curriculum");
@@ -61,9 +77,26 @@ if (curriculum?.series) {
   for (const p of curriculum.paths ?? []) add(p.name, "مسار بداية", "/tracks/", "مسار", p.order ?? "");
 }
 
+// فصول المجلدات: من إشارات ملف الـPDF نفسه (scripts/build-volume-chapters.py)،
+// وإلا من السجل اليدوي لو الإشارات مش موجودة.
+let chapterIndex = {};
+try {
+  chapterIndex = JSON.parse(read("src/data/volume-chapters.json"));
+} catch (e) {
+  console.warn("تخطي فهارس المجلدات", e.message.slice(0, 60));
+}
+const chaptersOf = (v) => (chapterIndex[v.id]?.length ? chapterIndex[v.id] : (v.chapters ?? []));
+
 const volumes = fromTs("src/data/volumes.ts", "volumes");
 if (Array.isArray(volumes)) {
-  for (const v of volumes) add(v.title?.ar, `مجلد · ${v.series?.ar ?? ""}`, "/library/", "مجلد", `${v.track ?? ""} ${v.summary?.ar ?? ""}`);
+  for (const v of volumes) {
+    // مدخل المجلد بيفتح أول صفحة فيه في القارئ.
+    add(v.title?.ar, `مجلد · ${v.series?.ar ?? ""}`, `/read/${v.id}/p/1/`, "مجلد", `${v.track ?? ""} ${v.series?.en ?? ""}`);
+    // وكل فصل مدخل لوحده، بيفتح صورة صفحته في القارئ.
+    for (const c of chaptersOf(v)) {
+      add(c.ar, `${v.title?.ar ?? ""} · الفصل ${c.n}`, `/read/${v.id}/p/${c.page}/`, "فصل", `${v.series?.ar ?? ""} ${v.track ?? ""}`);
+    }
+  }
 }
 
 const glossary = fromTs("src/data/glossary.ts", "glossary");
