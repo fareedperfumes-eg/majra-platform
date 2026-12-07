@@ -1,9 +1,12 @@
 #!/usr/bin/env node
 /**
  * scripts/check-links.mjs — بوابة الروابط الداخلية للموقع كله.
- * بيمشي على كل صفحة HTML في out/، ويجمع كل href/src داخلي، ويتأكد إن لكل واحد
- * ملف فعلي في out/ (يعني 200 على GitHub Pages). أي هدف ناقص = فشل، مع قائمة بكل
- * صفحة فيها اللينك المكسور.
+ * أربع فحوص في بوابة واحدة:
+ *   ١) html   — كل href/src داخل صفحات out/**.html
+ *   ٢) data   — كل لينك داخلي متخزّن جوه ملفات بيانات out/**\/*.json (search.json وأي فهرس)
+ *   ٣) css    — كل url(...) جوه ملفات out/**\/*.css (نسبي أو مطلق)
+ *   ٤) sitemap— كل <loc> في out/sitemap.xml
+ * أي هدف ناقص = فشل (exit 1)، والتقرير بيعدّ المكسور لكل نوع على حدة.
  *
  * الاستخدام: node scripts/check-links.mjs [--json]
  */
@@ -20,23 +23,34 @@ if (!fs.existsSync(OUT)) {
   process.exit(1);
 }
 
-function walk(dir, acc = []) {
+function walk(dir, ext, acc = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
-    if (e.isDirectory()) walk(p, acc);
-    else if (e.name.endsWith(".html")) acc.push(p);
+    if (e.isDirectory()) walk(p, ext, acc);
+    else if (e.name.endsWith(ext)) acc.push(p);
   }
   return acc;
 }
 
-/** مسار داخلي → ملف في out/، أو null لو مش داخلي. */
-function resolveTarget(href) {
-  let u = href.split("#")[0].split("?")[0];
-  if (!u) return { internal: false };
-  if (/^(mailto:|tel:|sms:|https?:|javascript:|data:|\/\/)/i.test(u)) return { internal: false };
-  if (!u.startsWith("/")) return { internal: false }; // نسبي مش مستخدم عندنا
-  if (u.startsWith(BASE + "/") || u === BASE) u = u.slice(BASE.length) || "/";
-  const clean = decodeURIComponent(u);
+const OUTSIDE = /^(mailto:|tel:|sms:|https?:|javascript:|data:|blob:|#|\/\/)/i;
+
+/** مسار داخلي → ملفات مرشحة في out/، أو {internal:false}. */
+function resolveTarget(u, fromFile) {
+  let s = u.split("#")[0].split("?")[0].trim();
+  if (!s) return { internal: false };
+  if (OUTSIDE.test(s)) return { internal: false };
+  if (!s.startsWith("/")) {
+    // نسبي: في CSS بنحلّه بالنسبة لمكان الملف، وفي HTML/JSON مش مستخدم عندنا.
+    if (!fromFile) return { internal: false };
+    s = "/" + path.relative(OUT, path.resolve(path.dirname(fromFile), s)).split(path.sep).join("/");
+  }
+  if (s === BASE || s.startsWith(BASE + "/")) s = s.slice(BASE.length) || "/";
+  let clean;
+  try {
+    clean = decodeURIComponent(s);
+  } catch {
+    clean = s;
+  }
   const rel = clean.replace(/^\//, "");
   const candidates = [];
   if (!rel) candidates.push(path.join(OUT, "index.html"));
@@ -49,38 +63,110 @@ function resolveTarget(href) {
   return { internal: true, candidates, path: clean };
 }
 
-const pages = walk(OUT);
-const missing = new Map(); // target -> Set(pages)
-let checked = 0;
-const targets = new Set();
+const results = new Map(); // kind -> { checked, targets:Set, missing:Map }
+function report(kind) {
+  if (!results.has(kind)) results.set(kind, { checked: 0, targets: new Set(), missing: new Map() });
+  return results.get(kind);
+}
 
-for (const page of pages) {
-  const html = fs.readFileSync(page, "utf8");
-  const urls = new Set();
-  for (const m of html.matchAll(/(?:href|src)="([^"]+)"/g)) urls.add(m[1]);
-  for (const href of urls) {
-    const r = resolveTarget(href);
-    if (!r.internal) continue;
-    checked++;
-    targets.add(r.path);
-    if (!r.candidates.some((c) => fs.existsSync(c))) {
-      const pageUrl = "/" + path.relative(OUT, page).replace(/index\.html$/, "");
-      if (!missing.has(r.path)) missing.set(r.path, new Set());
-      missing.get(r.path).add(pageUrl);
+/** يفحص مجموعة روابط ناتجة عن ملف واحد. */
+function check(kind, urls, origin, fromFile) {
+  const r = report(kind);
+  for (const href of new Set(urls)) {
+    const t = resolveTarget(href, fromFile);
+    if (!t.internal) continue;
+    r.checked++;
+    r.targets.add(t.path);
+    if (!t.candidates.some((c) => fs.existsSync(c))) {
+      if (!r.missing.has(t.path)) r.missing.set(t.path, new Set());
+      r.missing.get(t.path).add(origin);
     }
   }
 }
 
-const broken = [...missing.entries()].sort((a, b) => b[1].size - a[1].size);
-if (process.argv.includes("--json")) {
-  console.log(JSON.stringify({ pages: pages.length, checked, unique: targets.size, broken: broken.map(([t, s]) => ({ target: t, pages: [...s].slice(0, 5), count: s.size })) }, null, 1));
-} else {
-  console.log(`صفحات مفحوصة: ${pages.length} · لينكات داخلية: ${checked} · أهداف مختلفة: ${targets.size}`);
-  if (!broken.length) {
-    console.log("✓ كل لينك داخلي في الموقع بيرجع 200.");
-  } else {
-    console.log(`✗ أهداف مكسورة: ${broken.length}`);
-    for (const [t, s] of broken.slice(0, 40)) console.log(`  ${t}  ←  ${s.size} صفحة (مثال: ${[...s][0]})`);
-  }
+// ١) صفحات HTML
+const pages = walk(OUT, ".html");
+for (const page of pages) {
+  const html = fs.readFileSync(page, "utf8");
+  const urls = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
+  check("html", urls, "/" + path.relative(OUT, page).replace(/index\.html$/, ""), null);
 }
-process.exit(broken.length ? 1 : 0);
+
+// ٢) ملفات بيانات JSON — كل نص شكله مسار داخلي.
+//    شجرة out/legacy/ مستثناة: دي نسخة كود وأرشيف (ملفات harness وخطوات تشغيل فيها
+//    مسارات محلية زي /tmp/build/{v}/...)، مش بيانات موقع. المستثنى بيتعدّ ويتقال في التقرير.
+const allJson = walk(OUT, ".json");
+const legacyJson = allJson.filter((f) => path.relative(OUT, f).split(path.sep)[0] === "legacy");
+const dataFiles = allJson.filter((f) => path.relative(OUT, f).split(path.sep)[0] !== "legacy");
+const looksLikePath = (s) => typeof s === "string" && s.startsWith("/") && !OUTSIDE.test(s) && s.length < 400 && !/\s/.test(s);
+function collectPaths(node, acc) {
+  if (typeof node === "string") {
+    if (looksLikePath(node)) acc.push(node);
+  } else if (Array.isArray(node)) {
+    for (const v of node) collectPaths(v, acc);
+  } else if (node && typeof node === "object") {
+    for (const v of Object.values(node)) collectPaths(v, acc);
+  }
+  return acc;
+}
+for (const f of dataFiles) {
+  let data;
+  try {
+    data = JSON.parse(fs.readFileSync(f, "utf8"));
+  } catch {
+    continue; // ملف مش JSON صالح (نادر) — مش شغل البوابة
+  }
+  check("data", collectPaths(data, []), path.relative(OUT, f), null);
+}
+
+// ٣) ملفات CSS — url(...)
+for (const f of walk(OUT, ".css")) {
+  const css = fs.readFileSync(f, "utf8");
+  const urls = [...css.matchAll(/url\(\s*['"]?([^'")]+)['"]?\s*\)/g)].map((m) => m[1].trim());
+  check("css", urls, path.relative(OUT, f), f);
+}
+
+// ٤) sitemap.xml
+const sitemap = path.join(OUT, "sitemap.xml");
+if (fs.existsSync(sitemap)) {
+  const xml = fs.readFileSync(sitemap, "utf8");
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+  const paths = locs.map((u) => {
+    try {
+      const p = new URL(u).pathname;
+      return p;
+    } catch {
+      return u;
+    }
+  });
+  check("sitemap", paths, "sitemap.xml", null);
+}
+
+const summary = {};
+let totalBroken = 0;
+for (const [kind, r] of results) {
+  const broken = [...r.missing.entries()].sort((a, b) => b[1].size - a[1].size);
+  totalBroken += broken.length;
+  summary[kind] = { checked: r.checked, unique: r.targets.size, broken: broken.length, items: broken };
+}
+
+if (process.argv.includes("--json")) {
+  console.log(JSON.stringify({
+    pages: pages.length,
+    kinds: Object.fromEntries(Object.entries(summary).map(([k, v]) => [k, { checked: v.checked, unique: v.unique, broken: v.broken, items: v.items.slice(0, 60).map(([t, s]) => ({ target: t, pages: [...s].slice(0, 5), count: s.size })) }])),
+  }, null, 1));
+} else {
+  console.log(`صفحات HTML: ${pages.length}`);
+  console.log(`ملفات بيانات مفحوصة: ${dataFiles.length} (مستثنى أرشيف out/legacy: ${legacyJson.length} ملف كود)`);
+  for (const kind of ["html", "data", "css", "sitemap"]) {
+    const s = summary[kind];
+    if (!s) {
+      console.log(`  ${kind}: مش موجود في البناء`);
+      continue;
+    }
+    console.log(`  ${kind}: ${s.checked} لينك · ${s.unique} هدف · ${s.broken ? "✗ " + s.broken + " مكسور" : "✓ صفر مكسور"}`);
+    for (const [t, ps] of s.items.slice(0, 25)) console.log(`      ${t}  ←  ${ps.size} موضع (مثال: ${[...ps][0]})`);
+  }
+  console.log(totalBroken ? `\n✗ إجمالي الأهداف المكسورة: ${totalBroken}` : "\n✓ كل لينك داخلي في الموقع (HTML + بيانات + CSS + sitemap) بيرجع 200.");
+}
+process.exit(totalBroken ? 1 : 0);

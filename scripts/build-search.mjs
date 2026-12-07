@@ -202,11 +202,24 @@ try {
 }
 
 // lessons.ts مكتوب TS خالص (مفاتيح بلا علامات اقتباس) — نستخرج الحقول بالنمط.
+// الدروس غير المنشورة (published: false) مالهاش مسار في الموقع، فممنوع تدخل الفهرس:
+// أي نتيجة بحث عليها كانت بترجع ٤٠٤.
 try {
   const src = read("src/data/lessons.ts");
-  const re = /slug:\s*"([^"]+)"[\s\S]*?title:\s*"([^"]+)"[\s\S]*?(?:summary:\s*"([^"]*)")?/g;
-  let m;
-  while ((m = re.exec(src))) add(m[2], "درس", `/lessons/${m[1]}/`, "درس", m[3] ?? "");
+  const starts = [...src.matchAll(/slug:\s*"([^"]+)"/g)];
+  let skipped = 0;
+  for (let i = 0; i < starts.length; i++) {
+    const seg = src.slice(starts[i].index, i + 1 < starts.length ? starts[i + 1].index : src.length);
+    if (!/published:\s*true/.test(seg)) {
+      skipped++;
+      continue;
+    }
+    const slug = starts[i][1];
+    const t = seg.match(/title:\s*"([^"]+)"/);
+    const sm = seg.match(/summary:\s*"([^"]*)"/);
+    add(t ? t[1] : slug, "درس", `/lessons/${slug}/`, "درس", sm ? sm[1] : "");
+  }
+  if (skipped) console.log(`دروس مستثناة من الفهرس (مسودة بلا صفحة): ${skipped}`);
 } catch (e) {
   console.warn("تخطي الدروس", e.message.slice(0, 60));
 }

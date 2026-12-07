@@ -5,7 +5,7 @@
   "description": "MAJRA Academy - Phase 1 platform (static Next.js export)",
   "scripts": {
     "dev": "node scripts/gen-tokens.mjs && next dev",
-    "prebuild": "node scripts/gen-tokens.mjs",
+    "prebuild": "node scripts/gen-tokens.mjs && node scripts/build-search.mjs",
     "postbuild": "node scripts/gen-seo.mjs",
     "build": "next build",
     "start": "npx --yes serve out -l 4173",
