@@ -22,6 +22,9 @@ type Props = {
 
 const KEY = (id: string) => `majra:cards:${id}`;
 const FONT_KEY = "majra:cards:font";
+const TAP_MAX = 10;
+const SWIPE_MIN = 56;
+const MAX_TILT = 6;
 
 export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks }: Props) {
   const cards = useMemo<Block[]>(() => (blocks.length ? blocks : [{ t: "p", ar: idea }]), [blocks, idea]);
@@ -29,7 +32,8 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
   const [dir, setDir] = useState<"next" | "prev">("next");
   const [font, setFont] = useState(1);
   const [reduced, setReduced] = useState(false);
-  const touch = useRef<{ x: number; y: number } | null>(null);
+  const [drag, setDrag] = useState<{ dx: number; tilt: number; on: boolean }>({ dx: 0, tilt: 0, on: false });
+  const start = useRef<{ x: number; y: number; t: number } | null>(null);
 
   useEffect(() => {
     try {
@@ -65,6 +69,16 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
     [cards.length, id]
   );
 
+  const first = useCallback(() => {
+    setDir("prev");
+    setI(0);
+    try {
+      localStorage.setItem(KEY(id), "0");
+    } catch {
+      /* تجاهل */
+    }
+  }, [id]);
+
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.key === "ArrowLeft" || e.key === " " || e.key === "PageDown") {
@@ -90,8 +104,42 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
   }
 
   const card = cards[i];
+  const last = i === cards.length - 1;
   const progress = Math.round(((i + 1) / cards.length) * 100);
-  const anim = reduced ? "" : dir === "next" ? "cards-in-next" : "cards-in-prev";
+  const anim = reduced ? "" : dir === "next" ? "cards-slide-next" : "cards-slide-prev";
+
+  function onDown(e: React.PointerEvent) {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    start.current = { x: e.clientX, y: e.clientY, t: Date.now() };
+    (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId);
+  }
+
+  function onMove(e: React.PointerEvent) {
+    const s = start.current;
+    if (!s) return;
+    const dx = e.clientX - s.x;
+    const dy = e.clientY - s.y;
+    if (Math.abs(dy) > Math.abs(dx) && Math.abs(dy) > 16) return;
+    if (reduced) return;
+    const damped = Math.max(-260, Math.min(260, dx));
+    setDrag({ dx: damped, tilt: (damped / 260) * MAX_TILT, on: true });
+  }
+
+  function onUp(e: React.PointerEvent) {
+    const s = start.current;
+    start.current = null;
+    const wasDrag = drag.on;
+    setDrag({ dx: 0, tilt: 0, on: false });
+    if (!s) return;
+    const dx = e.clientX - s.x;
+    const dy = e.clientY - s.y;
+    const dt = Date.now() - s.t;
+    if (Math.abs(dx) >= SWIPE_MIN && Math.abs(dx) > Math.abs(dy)) {
+      go(dx < 0 ? 1 : -1);
+      return;
+    }
+    if (!wasDrag && Math.abs(dx) < TAP_MAX && Math.abs(dy) < TAP_MAX && dt < 600 && !last) go(1);
+  }
 
   return (
     <div className="cards-shell">
@@ -117,76 +165,74 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
         <span style={{ width: `${progress}%` }} />
       </div>
 
-      <div
-        className="cards-stage"
-        onTouchStart={(e) => {
-          const t = e.touches[0];
-          touch.current = { x: t.clientX, y: t.clientY };
-        }}
-        onTouchEnd={(e) => {
-          const start = touch.current;
-          if (!start) return;
-          const t = e.changedTouches[0];
-          const dx = t.clientX - start.x;
-          const dy = t.clientY - start.y;
-          touch.current = null;
-          if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
-          go(dx < 0 ? 1 : -1);
-        }}
-      >
-        <button
-          type="button"
-          className="cards-zone cards-zone-prev"
-          onClick={() => go(-1)}
-          disabled={i === 0}
-          aria-label="البطاقة السابقة"
-        />
-        <article key={i} className={`cards-card ${anim}`} style={{ fontSize: `${font}rem` }}>
-          {card.t === "h" ? <h2 className="cards-h">{card.ar}</h2> : null}
-          {card.t === "p" ? <p className="cards-p">{card.ar}</p> : null}
-          {card.t === "ul" ? (
-            <ul className="cards-ul">
-              {card.items.map((it, k) => (
-                <li key={k}>{it}</li>
-              ))}
-            </ul>
-          ) : null}
-          {card.t === "formula" ? (
-            <div className="cards-formula">
-              {card.lines.map((l, k) => (
-                <p key={k} dir="ltr" className="cards-formula-line">
-                  {l}
-                </p>
-              ))}
-              {card.note ? <p className="cards-note">{card.note}</p> : null}
+      <div className="cards-stage" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}>
+        <div
+          className="cards-swipe"
+          style={
+            drag.on && !reduced
+              ? { transform: `translateX(${drag.dx}px) rotate(${drag.tilt}deg)`, transition: "none" }
+              : { transform: "none", transition: reduced ? "none" : "transform 300ms cubic-bezier(0.22, 0.61, 0.36, 1)" }
+          }
+        >
+          <div key={i} className={`cards-slide ${anim}`}>
+            <article className="cards-card" style={{ fontSize: `${font}rem` }}>
+              <div className="cards-brand">
+                <span className="cards-brand-mark">مَجْرَى</span>
+                <span className="cards-brand-meta">{seriesTitle}</span>
+              </div>
+              {card.t === "h" ? <h2 className="cards-h">{card.ar}</h2> : null}
+              {card.t === "p" ? <p className="cards-p">{card.ar}</p> : null}
+              {card.t === "ul" ? (
+                <ul className="cards-ul">
+                  {card.items.map((it, k) => (
+                    <li key={k}>{it}</li>
+                  ))}
+                </ul>
+              ) : null}
+              {card.t === "formula" ? (
+                <div className="cards-formula">
+                  {card.lines.map((l, k) => (
+                    <p key={k} dir="ltr" className="cards-formula-line">
+                      {l}
+                    </p>
+                  ))}
+                  {card.note ? <p className="cards-note">{card.note}</p> : null}
+                </div>
+              ) : null}
+              {card.t === "callout" ? (
+                <div className="cards-callout">
+                  <p className="cards-callout-title">{card.title}</p>
+                  <p className="cards-p">{card.ar}</p>
+                </div>
+              ) : null}
+            </article>
+            <div className="cards-meta">
+              <p className="num text-[11px] text-muted" dir="rtl">
+                {i + 1} / {cards.length} · دقايق {minutes}
+              </p>
+              {last ? (
+                <button type="button" className="cards-first" onClick={first}>
+                  رجوع للأول
+                </button>
+              ) : null}
             </div>
-          ) : null}
-          {card.t === "callout" ? (
-            <div className="cards-callout">
-              <p className="cards-callout-title">{card.title}</p>
-              <p className="cards-p">{card.ar}</p>
-            </div>
-          ) : null}
-        </article>
-        <button
-          type="button"
-          className="cards-zone cards-zone-next"
-          onClick={() => go(1)}
-          disabled={i === cards.length - 1}
-          aria-label="البطاقة التالية"
-        />
+          </div>
+        </div>
       </div>
 
       <footer className="cards-foot">
         <button type="button" className="cards-nav" onClick={() => go(-1)} disabled={i === 0}>
           السابق
         </button>
-        <p className="num text-[11px] text-muted" dir="rtl">
-          {i + 1} / {cards.length} · دقايق {minutes}
-        </p>
-        <button type="button" className="cards-nav" onClick={() => go(1)} disabled={i === cards.length - 1}>
-          التالي
-        </button>
+        {last ? (
+          <button type="button" className="cards-nav" onClick={first}>
+            رجوع للأول
+          </button>
+        ) : (
+          <button type="button" className="cards-nav" onClick={() => go(1)}>
+            التالي
+          </button>
+        )}
       </footer>
     </div>
   );

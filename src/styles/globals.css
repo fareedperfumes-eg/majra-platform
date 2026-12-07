@@ -135,17 +135,22 @@
 .cards-btn:hover { background: var(--surface-2); border-color: var(--line-strong); }
 .cards-progress { height: 4px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
 .cards-progress > span { display: block; height: 100%; background: var(--accent); transition: width 0.25s ease; }
-.cards-stage { position: relative; min-height: 22rem; display: flex; align-items: stretch; }
-.cards-zone { position: absolute; inset-block: 0; width: 22%; z-index: 2; background: transparent; border: 0; cursor: pointer; }
-.cards-zone-prev { inset-inline-end: 0; }
-.cards-zone-next { inset-inline-start: 0; }
-.cards-zone:disabled { cursor: default; }
+.cards-stage { position: relative; display: block; min-height: 0; touch-action: pan-y; cursor: grab; }
+.cards-stage:active { cursor: grabbing; }
+.cards-swipe { will-change: transform; }
+.cards-slide { display: flex; flex-direction: column; gap: 0.4rem; }
 .cards-card {
-  flex: 1; margin-inline: 1.5%; background: var(--surface); border: 1px solid var(--line);
+  background: var(--surface); border: 1px solid var(--line);
   border-radius: var(--radius-xl); box-shadow: 0 1px 2px var(--shadow), 0 18px 40px -28px var(--shadow);
-  padding: 1.5rem 1.35rem; display: flex; flex-direction: column; justify-content: center; gap: 0.6rem;
-  min-height: 22rem;
+  padding: 1.1rem 1.35rem 1.35rem; display: flex; flex-direction: column; gap: 0.6rem;
+  height: auto; max-height: min(72vh, 36rem); overflow-y: auto;
 }
+.cards-brand { display: flex; align-items: center; gap: 0.5rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--line); }
+.cards-brand-mark { font-family: var(--font-display); font-weight: 700; font-size: 0.72em; letter-spacing: 0.02em; color: var(--accent-strong); }
+.cards-brand-mark::before { content: ""; display: inline-block; width: 0.42rem; height: 0.42rem; border-radius: 999px; background: var(--accent); margin-inline-end: 0.35rem; vertical-align: 0.08em; }
+.cards-brand-meta { font-size: 0.62em; color: var(--muted); margin-inline-start: auto; }
+.cards-meta { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding-inline: 0.25rem; min-height: 1.6rem; }
+.cards-first { border: 1px solid var(--accent); color: var(--accent-strong); background: var(--accent-soft); border-radius: var(--radius-md); padding: 0.25rem 0.6rem; font-size: 0.72rem; }
 .cards-h { font-family: var(--font-display); font-weight: 700; font-size: 1.25em; line-height: 1.6; color: var(--ink); }
 .cards-p { font-size: 1em; line-height: 2.05; color: var(--ink); }
 .cards-ul { list-style: disc; padding-inline-start: 1.1rem; display: flex; flex-direction: column; gap: 0.5rem; }
@@ -159,18 +164,18 @@
 .cards-nav { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: var(--radius-md); padding: 0.45rem 0.9rem; font-size: 0.78rem; }
 .cards-nav:hover:not(:disabled) { background: var(--surface-2); }
 .cards-nav:disabled, .cards-btn:disabled { opacity: 0.4; }
-@keyframes cardsInNext { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
-@keyframes cardsInPrev { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
-.cards-in-next { animation: cardsInNext 0.28s ease; }
-.cards-in-prev { animation: cardsInPrev 0.28s ease; }
+@keyframes cardsSlideNext { from { transform: translateX(56%); } to { transform: none; } }
+@keyframes cardsSlidePrev { from { transform: translateX(-56%); } to { transform: none; } }
+.cards-slide-next { animation: cardsSlideNext 0.3s cubic-bezier(0.22, 0.61, 0.36, 1); }
+.cards-slide-prev { animation: cardsSlidePrev 0.3s cubic-bezier(0.22, 0.61, 0.36, 1); }
 @media (prefers-reduced-motion: reduce) {
-  .cards-in-next, .cards-in-prev { animation: none; }
+  .cards-slide-next, .cards-slide-prev { animation: none; }
   .cards-progress > span { transition: none; }
+  .cards-swipe { transition: none !important; }
 }
 
 @media (max-width: 640px) {
-  .cards-stage { min-height: 0; }
-  .cards-card { min-height: 0; padding: 1.2rem 1rem; }
+  .cards-card { padding: 1rem 0.9rem 1.1rem; max-height: none; }
   .cards-h { font-size: 1.1em; }
   .cards-p, .cards-ul li { line-height: 1.95; }
 }
