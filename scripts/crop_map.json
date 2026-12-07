@@ -4155,5 +4155,77 @@
    "crop_kind": "page",
    "source_id": "SRC/CEM-II-5"
   }
+ ],
+ "co-s1-e4": [
+  {
+   "page": "",
+   "v": "0.78",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-4-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "0.56",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-4-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "0.42",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-4-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "0.6",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-4-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "0.1",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-4-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "0.06",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-4-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "0.20",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-5-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "1.17",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-23-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "0.005",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-23-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  },
+  {
+   "page": "",
+   "v": "0.01",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-4-pII-4-23-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-4"
+  }
  ]
 }
