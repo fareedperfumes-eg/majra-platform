@@ -57,28 +57,35 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
       </header>
 
       <nav aria-label="مسار الحلقة في السلسلة" className="card p-3">
-        <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-[12px] leading-7">
-          <span className="eyebrow">جاي من</span>
-          {fromEp && fromId ? (
-            <Link href={`/series/${fromId}/`} className="link-underline">
-              <span className="num font-mono text-[11px] text-muted">{ar(fromEp.ep)}</span> {fromEp.title}
-            </Link>
-          ) : (
-            <span className="chip">بداية السلسلة</span>
-          )}
-          <span aria-hidden className="text-muted">←</span>
-          <span className="rounded bg-majra-navy px-2 py-0.5 font-bold text-majra-aqua">
-            <span className="num font-mono text-[11px]">{ar(ep.n)}</span> {ep.title}
-          </span>
-          <span aria-hidden className="text-muted">←</span>
-          <span className="eyebrow">رايح لـ</span>
-          {toEp && toId ? (
-            <Link href={`/series/${toId}/`} className="link-underline">
-              <span className="num font-mono text-[11px] text-muted">{ar(toEp.ep)}</span> {toEp.title}
-            </Link>
-          ) : (
-            <span className="chip">آخر السلسلة</span>
-          )}
+        <div className="flex flex-wrap items-stretch gap-2 text-[12px] leading-7">
+          <div className="min-w-0 rounded-md border border-line bg-surface-2 px-3 py-2">
+            <p className="eyebrow">جاي من</p>
+            {fromEp && fromId ? (
+              <Link href={`/series/${fromId}/`} className="link-underline">
+                <span className="num font-mono text-[11px] text-muted">{ar(fromEp.ep)}</span> {fromEp.title}
+              </Link>
+            ) : (
+              <span className="font-semibold text-muted">بداية السلسلة</span>
+            )}
+          </div>
+          <span aria-hidden className="self-center px-1 text-lg font-bold text-accent-strong">←</span>
+          <div className="min-w-0 rounded-md bg-majra-navy px-3 py-2 text-majra-aqua">
+            <p className="eyebrow text-majra-aqua/80">الحلقة دي</p>
+            <p className="font-bold">
+              <span className="num font-mono text-[11px]">{ar(ep.n)}</span> {ep.title}
+            </p>
+          </div>
+          <span aria-hidden className="self-center px-1 text-lg font-bold text-accent-strong">←</span>
+          <div className="min-w-0 rounded-md border border-line bg-surface-2 px-3 py-2">
+            <p className="eyebrow">رايح لـ</p>
+            {toEp && toId ? (
+              <Link href={`/series/${toId}/`} className="link-underline">
+                <span className="num font-mono text-[11px] text-muted">{ar(toEp.ep)}</span> {toEp.title}
+              </Link>
+            ) : (
+              <span className="font-semibold text-muted">آخر السلسلة</span>
+            )}
+          </div>
         </div>
       </nav>
 

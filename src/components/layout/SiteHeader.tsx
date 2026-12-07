@@ -26,14 +26,14 @@ export function SiteHeader() {
             <span className="block font-display text-xl font-extrabold tracking-tight text-ink">
               مَجْرَى
             </span>
-            <span className="hidden font-mono text-[10px] tracking-[0.18em] text-muted lg:block" dir="ltr">
+            <span className="hidden whitespace-nowrap font-mono text-[9.5px] tracking-[0.12em] text-muted xl:block" dir="ltr">
               MAJRA | Irrigation &amp; Hydraulics
             </span>
           </span>
         </Link>
 
         <span className="mx-2 hidden h-8 w-px bg-line lg:block" aria-hidden />
-        <p className="hidden whitespace-nowrap text-xs font-semibold text-muted xl:block">من الفكرة إلى التطبيق</p>
+        <p className="hidden whitespace-nowrap text-xs font-semibold text-muted 2xl:block">من الفكرة إلى التطبيق</p>
 
         <nav aria-label="التنقل الرئيسي" className="ms-auto hidden items-center gap-0.5 lg:flex">
           {primaryNav.map((item) => {
