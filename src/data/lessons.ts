@@ -7,6 +7,7 @@ import { percolationTestsLesson } from "@/data/lesson-percolation-tests";
 import { wasteManagementLesson } from "@/data/lesson-waste-management";
 import { filterWashBrinesLesson } from "@/data/lesson-filter-wash-brines";
 import { treatmentChemicalsLesson } from "@/data/lesson-treatment-chemicals";
+import { treatmentChemicalsContinuedLesson } from "@/data/lesson-treatment-chemicals-continued";
 import { secondaryClarifierLesson } from "@/data/lesson-secondary-clarifier";
 import { hardyCrossLesson } from "@/data/lesson-hardy-cross";
 import { waterPlantBasisLesson } from "@/data/lesson-water-plant-basis";
@@ -49,6 +50,7 @@ export const lessons: Lesson[] = [
   waterlessFiltrationLesson,
   percolationTestsLesson,
   treatmentChemicalsLesson,
+  treatmentChemicalsContinuedLesson,
   filterWashBrinesLesson,
   wasteManagementLesson,
   secondaryClarifierLesson,
