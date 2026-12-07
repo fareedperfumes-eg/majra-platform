@@ -6,11 +6,12 @@
  *  - manifest.json هو مصدر الترتيب (order)، مش أسماء المجلدات.
  *  - ch00 أولاً، والملاحق (apxA/apxB) في آخر المجلد.
  *  - ترتيب البطاقات = ترتيب المصفوفة، ممنوع إعادة ترتيب أو دمج أو قصّ.
- *  - source_ref لا يخرج للطالب: بيتكتب في ملف أدمن لوحده ومش بيتصدّر في src/data.
+ *  - source_ref لا يخرج للطالب: بيتكتب في ملف أدمن لوحده.
  *
- * الناتج:
- *   src/data/encyclopedia.ts          → volumes + chapters + cards (من غير source_ref)
- *   src/data/encyclopedia-admin.json  → نفس البطاقات + source_ref (للأدمن فقط)
+ * الناتج (عشان صفحة الفصل تاخد بطاقاتها بس):
+ *   public/data/encyclopedia/v<N>/<chapter>.json   → فصل واحد، من غير source_ref
+ *   src/data/encyclopedia.ts                       → فهرس المجلدات والفصول (بلا بطاقات)
+ *   src/data/encyclopedia-admin.json               → البطاقات + source_ref (للأدمن فقط)
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -18,12 +19,16 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = path.join(ROOT, "content/encyclopedia");
+const OUT_DATA = path.join(ROOT, "public/data/encyclopedia");
 const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check"]);
 let bad = 0;
 const fail = (m) => {
   console.error(`✗ ${m}`);
   bad++;
 };
+
+fs.rmSync(OUT_DATA, { recursive: true, force: true });
+fs.mkdirSync(OUT_DATA, { recursive: true });
 
 const volumes = [];
 const admin = {};
@@ -47,21 +52,23 @@ for (const dir of vols) {
   if (!list.length) fail(`${dir}: manifest بدون فصول`);
 
   for (const ch of list) {
-    const file = path.join(vdir, ch.file ?? `${ch.path}cards.json`);
+    const rel = (ch.file ?? `${ch.path}cards.json`).replace(/\/$/, "");
+    const file = path.join(vdir, rel);
     if (!fs.existsSync(file)) {
-      fail(`${dir}/${ch.path}: ملف الفصل مش موجود`);
+      fail(`${dir}/${rel}: ملف الفصل مش موجود`);
       continue;
     }
     const data = JSON.parse(fs.readFileSync(file, "utf8"));
     const cards = data.cards ?? [];
+    const key = data.chapter ?? (ch.path ?? "").replace(/\/$/, "");
     if (ch.count !== undefined && cards.length !== ch.count) {
-      fail(`${dir}/${ch.chapter ?? ch.path}: العد في المانيفست ${ch.count} ≠ البطاقات ${cards.length}`);
+      fail(`${dir}/${key}: العد في المانيفست ${ch.count} ≠ البطاقات ${cards.length}`);
     }
     const seen = new Set();
     const pub = [];
     const adm = [];
     for (const [k, c] of cards.entries()) {
-      const where = `${dir}/${ch.chapter ?? ch.path} بطاقة ${k + 1}`;
+      const where = `${dir}/${key} بطاقة ${k + 1}`;
       for (const f of ["unit_id", "type", "title", "source_ref"]) {
         if (!c[f]) fail(`${where}: ناقص ${f}`);
       }
@@ -73,25 +80,17 @@ for (const dir of vols) {
       pub.push({ id: c.unit_id, type: c.type, title: c.title, body: c.body ?? "", figure: c.figure || undefined });
       adm.push({ id: c.unit_id, type: c.type, title: c.title, body: c.body ?? "", figure: c.figure || undefined, source_ref: c.source_ref });
     }
-    chapters.push({
-      key: data.chapter ?? ch.path.replace(/\/$/, ""),
-      order: ch.order,
-      titleAr: ch.title_ar ?? data.title_ar ?? "",
-      titleEn: ch.title_en ?? data.title_en ?? "",
-      count: pub.length,
-      cards: pub,
-    });
-    admin[`${man.volume}/${chapters[chapters.length - 1].key}`] = adm;
+    const payload = { v: man.volume, key, titleAr: ch.title_ar ?? data.title_ar ?? "", titleEn: ch.title_en ?? data.title_en ?? "", count: pub.length, cards: pub };
+    const outDir = path.join(OUT_DATA, `v${man.volume}`);
+    fs.mkdirSync(outDir, { recursive: true });
+    fs.writeFileSync(path.join(outDir, `${key}.json`), JSON.stringify(payload));
+    chapters.push({ key, order: ch.order, titleAr: payload.titleAr, titleEn: payload.titleEn, count: pub.length });
+    admin[`${man.volume}/${key}`] = adm;
     totalCards += pub.length;
     totalChapters++;
   }
 
-  volumes.push({
-    v: man.volume,
-    titleAr: man.title_ar ?? "",
-    titleEn: man.title_en ?? "",
-    chapters,
-  });
+  volumes.push({ v: man.volume, titleAr: man.title_ar ?? "", titleEn: man.title_en ?? "", chapters });
 }
 
 if (bad) {
@@ -100,12 +99,12 @@ if (bad) {
 }
 
 const ts = `/** مخرَج من scripts/build-encyclopedia.mjs — لا يُحرَّر باليد.
- *  المصدر: content/encyclopedia/vN/ (manifest.json + chNN/cards.json).
- *  source_ref مش موجود هنا خالص: بيتكتب في src/data/encyclopedia-admin.json للأدمن بس. */
+ *  فهرس المجلدات والفصول فقط. بطاقات كل فصل في public/data/encyclopedia/v<N>/<chapter>.json،
+ *  وsource_ref في src/data/encyclopedia-admin.json (للأدمن، مش مستورد في أي صفحة). */
 export type EncCardType = "concept" | "rule" | "number" | "example" | "mistake" | "check";
 export type EncCard = { id: string; type: EncCardType; title: string; body: string; figure?: string };
-export type EncChapter = { key: string; order: number; titleAr: string; titleEn: string; count: number; cards: EncCard[] };
-export type EncVolume = { v: number; titleAr: string; titleEn: string; chapters: EncChapter[] };
+export type EncChapterMeta = { key: string; order: number; titleAr: string; titleEn: string; count: number };
+export type EncVolume = { v: number; titleAr: string; titleEn: string; chapters: EncChapterMeta[] };
 
 export const volumes: EncVolume[] = ${JSON.stringify(volumes)};
 
@@ -114,11 +113,11 @@ export const encyclopediaStats = ${JSON.stringify({ volumes: volumes.length, cha
 export function volumeByNumber(v: number): EncVolume | undefined {
   return volumes.find((x) => x.v === v);
 }
-export function chapterOf(v: number, key: string): EncChapter | undefined {
+export function chapterMeta(v: number, key: string): EncChapterMeta | undefined {
   return volumeByNumber(v)?.chapters.find((c) => c.key === key);
 }
 `;
 
 fs.writeFileSync(path.join(ROOT, "src/data/encyclopedia.ts"), ts);
 fs.writeFileSync(path.join(ROOT, "src/data/encyclopedia-admin.json"), JSON.stringify(admin, null, 1) + "\n");
-console.log(`encyclopedia: ${volumes.length} مجلد · ${totalChapters} فصل · ${totalCards} بطاقة`);
+console.log(`encyclopedia: ${volumes.length} مجلد · ${totalChapters} فصل · ${totalCards} بطاقة · ملفات ${fs.readdirSync(OUT_DATA).length} مجلد في public/data/encyclopedia`);
