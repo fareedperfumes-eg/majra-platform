@@ -232,6 +232,27 @@ export const sources: SourceRecord[] = [
     note:
       "أغسطس 2010 · 369 صفحة PDF. صفحة الإشعار (iv) اتقرأت كصورة قبل أي كتابة. الملف مفيهوش بيان ملكية عامة صريح، فيه Notice وDisclaimer بس: التصنيف على أساس إنه تقرير مكتب بحث وتطوير تابع لـEPA. اتقرأ القسم 6.2.1.9 (MBBR) من صور الصفحتين المطبوعة 6-11 و6-12 (PDF 141–142)، وجدول 6-1 من صورة الصفحة 6-3 (PDF 133)، كله من صور الصفحات. MBR مذكور عابر + شكل 6-3 ص6-5…6-6، ما اتقرأش للاستشهاد.",
   },
+  {
+    srcId: "SRC-0013",
+    type: "standard",
+    typeLabel: "دليل رسمي",
+    title: "2012 Guidelines for Water Reuse (EPA/600/R-12/618)",
+    author: "U.S. Environmental Protection Agency · Office of Wastewater Management / Office of Water · Office of Research and Development، مع U.S. Agency for International Development (إعداد CDM Smith)",
+    authors: "U.S. Environmental Protection Agency · U.S. Agency for International Development",
+    publisher: "U.S. Environmental Protection Agency",
+    year: "2012",
+    pages: "4-7…4-11",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "نسخة PDF رسمية من موقع EPA (ملف محلي: epa-reuse-2012.pdf)",
+    access: "PARTIAL",
+    rights:
+      "عمل حكومي أمريكي (EPA مع USAID) · صفحة الإشعار (ii) فيها Notice بس: مفيش أي ادعاء حقوق ولا شرط إذن ولا إشعار حقوق طرف تالت · الإسناد المطلوب: U.S. Environmental Protection Agency, 2012 Guidelines for Water Reuse, EPA/600/R-12/618, September 2012",
+    tier: "A",
+    status: "VERIFIED",
+    note:
+      "سبتمبر 2012 · 643 صفحة PDF. صفحة الإشعار (ii) اتقرأت كصورة قبل أي كتابة. اتقرأ البند 4.4.1…4.4.3 والجدولان 4-3 و4-4 من صور الصفحات المطبوعة 4-7…4-11 (PDF 129–133)، كله من صور الصفحات مش من طبقة النص. المصدر ده بديل مفتوح لدرس 08-23 بعد ما كان مصدره الداخلي بس.",
+  },
 ];
 
 
