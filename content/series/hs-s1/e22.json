@@ -1,0 +1,379 @@
+{
+ "id": "hs-s1-e22",
+ "n": 22,
+ "title": {
+  "ar": "الأكيدكت: القناة تعدّي فوق المجرى",
+  "en": "The aqueduct: the canal passes over the stream"
+ },
+ "idea": {
+  "ar": "لما القناة تقابل مجرى طبيعي، فيه حل اسمه أكيدكت: القناة بتمشي فوق في حوض، والمجرى بيمشي تحت بين الدعامات. الحلقة بتشرح الفرق بين الأكيدكت والسحارة المقلوبة، وأقل نسبة تخنيق مسموحة، وميول الانتقالات، وطول الانتقال.",
+  "en": ""
+ },
+ "minutes": 11,
+ "units": [
+  {
+   "code": "14-15",
+   "title": "Aqueducts"
+  }
+ ],
+ "material": [
+  {
+   "n": 30,
+   "title": "NPTEL — Irrigation Engineering Principles — Module 3 Lecture 8 — 3.8 منشآت التقاطع (Aqueduct وSyphon Aqueduct)",
+   "topic": ""
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": "The episode's terms"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "الأكيدكت (aqueduct): منشأ بيعدّي مياه القناة فوق مجرى طبيعي في حوض محمول على دعامات.",
+     "en": ""
+    },
+    {
+     "ar": "السحارة المقلوبة (syphon aqueduct): نفس الفكرة بس منسوب الفيضان في المجرى أعلى من حوض القناة، فمياه المجرى بتعدّي تحت ضغط.",
+     "en": ""
+    },
+    {
+     "ar": "منسوب الإمداد الكامل (FSL): منسوب الماء في القناة عند التصرف التصميمي.",
+     "en": ""
+    },
+    {
+     "ar": "منسوب الفيضان الأعلى (HFL): أعلى منسوب بيوصله المجرى في الفيضان.",
+     "en": ""
+    },
+    {
+     "ar": "التخنيق (fluming): تضييق مقطع القناة عند المنشأ لتقليل التكلفة.",
+     "en": ""
+    },
+    {
+     "ar": "البرميل (barrel): ماسورة أو خلية عبور مياه المجرى تحت القناة.",
+     "en": ""
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "لما القناة تقابل مجرى طبيعي، المياه مش بتتخلطش: لازم منشأ تقاطع. والحل الأشهر لما القناة أعلى هو الأكيدكت.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "في الأكيدكت منسوب قاع القناة أعلى من منسوب قاع المجرى، فالقناة بتمشي في حوض (trough) محمول على دعامات، والمجرى بيمشي تحت بين الدعامات.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ولو منسوب الفيضان في المجرى أعلى من حوض القناة، المنشأ بيبقى سحارة مقلوبة: مياه المجرى بتعدّي تحت الحوض تحت ضغط، وأرضية المجرى بتتوطّى.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي الحالتين فيه شرط: منسوب الفيضان لازم يكون تحت قاع القناة في الأكيدكت، والفرق الحر فوق منسوب الفيضان هو اللي بيمنع تسريب مياه المجرى للقناة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والاختيار بين النوعين مش مزاج: النوع ذو الحوض (trough) مناسب لما المجرى كبير، والبرميل مناسب لما المجرى صغير، والاقتصاديات بتتحسب حالة بحالة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والقناة عند المنشأ بتتخنق: الكتاب بيقول التخنيق ما يقلش عن 75% من عرض القاع، والسبب إن الفقد في المنسوب لازم يبقى مسموح.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والانتقالات بين مقطع القناة الطبيعي والمقطع المخنوق بتتعمل بميول: 3 لأ 1 في الاتجاه اللي فوق، و5 لأ 1 في الاتجاه اللي تحت.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي حالة السحارة المقلوبة، برميل مياه المجرى بيمشي أفقي في الوسط، وبعدين بيطلع بميل 3 أفقي لأ 1 رأسي فوق، و4 أفقي لأ 1 رأسي تحت.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفيه حالة تصميمية لازم تتحسب: في الفيضان، مياه المجرى تحت الحوض بتبقى مضغوطة، والحوض بيستقبل قوة رفع لأعلى. أسوأ حالة هي إن القناة تكون ناشفة في الوقت ده، فالوزن الذاتي للحوض لازم يقاوم الرفع أو الحوض يتثبت في الدعامات.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وطول الانتقال مش بالعين: في طريقة شائعة الطول بيساوي مثلين الفرق بين عرض القناة الطبيعي وعرض المقطع المخنوق.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفيه طريقة تانية بتحسب منحنى الانتقال بمعادلة، وطول الانتقال فيها 2.35 في فرق العرض زائد 1.65 في ميل الجوانب في العمق الحرج.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "اللي الحلقة دي ما بتحلوش: تصميم حديد التسليح للحوض والدعامات، وحساب أحمال الفيضان بالتفصيل، وتصميم منشأ تقاطع بميل مشترك. الحلقة دي عن الأشكال والمعايير المطبوعة.",
+   "en": ""
+  }
+ ],
+ "rules": [
+  {
+   "rule": "الأكيدكت بيعدّي مياه القناة فوق مجرى طبيعي في حوض محمول على دعامات، والمجرى تحت بين الدعامات.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ الأكيدكت — ص14"
+  },
+  {
+   "rule": "لو منسوب الفيضان في المجرى أعلى من حوض القناة، المنشأ سحارة مقلوبة ومياه المجرى بتعدّي تحت ضغط.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ السحارة المقلوبة — ص14"
+  },
+  {
+   "rule": "النوع ذو الحوض مناسب للمجرى الكبير، والبرميل مناسب للمجرى الصغير، والاقتصاديات حالة بحالة.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ الأكيدكت — ص14"
+  },
+  {
+   "rule": "التخنيق لا يقل عن 75% من عرض القاع، بسبب الفقد المسموح في المنسوب.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع ذو الحوض — ص14"
+  },
+  {
+   "rule": "انتقالات النوع ذي الحوض: 3 لأ 1 في الاتجاه اللي فوق، و5 لأ 1 في الاتجاه اللي تحت.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع ذو الحوض — ص14"
+  },
+  {
+   "rule": "برميل السحارة المقلوبة أفقي في الوسط، وبيميل 3 أفقي لأ 1 رأسي فوق و4 أفقي لأ 1 رأسي تحت.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع البرميلي — ص15"
+  },
+  {
+   "rule": "أسوأ حالة رفع للحوض: المجرى في فيضان تحت الحوض والقناة ناشفة، فالوزن الذاتي لازم يقاوم الرفع أو الحوض يتثبت.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع ذو الحوض — ص14"
+  },
+  {
+   "rule": "طول الانتقال في الطريقة الشائعة = 2 × (عرض القناة الطبيعي − عرض المقطع المخنوق).",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٦ الانتقالات — ص20"
+  },
+  {
+   "rule": "معادلة طول الانتقال: L = 2.35 (Bc − Bf) + 1.65 m0 hc.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٦ الانتقالات — ص21"
+  },
+  {
+   "rule": "معامل منحنى الانتقال n = 0.8 − 0.26 × جذر m0.",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٦ الانتقالات — ص21"
+  }
+ ],
+ "numbers": [
+  {
+   "v": "75",
+   "what": "أقل نسبة تخنيق للقناة من عرض القاع (٪)",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع ذو الحوض — ص14",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p14.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "3",
+   "what": "ميل الانتقال في الاتجاه اللي فوق (أفقي إلى رأسي)",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع ذو الحوض — ص14",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p14.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "5",
+   "what": "ميل الانتقال في الاتجاه اللي تحت (أفقي إلى رأسي)",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع ذو الحوض — ص14",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p14.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "3",
+   "what": "ميل برميل السحارة المقلوبة فوق (أفقي إلى رأسي)",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع البرميلي — ص15",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p15.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "4",
+   "what": "ميل برميل السحارة المقلوبة تحت (أفقي إلى رأسي)",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٣ النوع البرميلي — ص15",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p15.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "2",
+   "what": "طول الانتقال بأمثال فرق العرض",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٦ الانتقالات — ص20",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p20.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "2.35",
+   "what": "معامل الحد الأول في معادلة طول الانتقال",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٦ الانتقالات — ص21",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p21.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "1.65",
+   "what": "معامل الحد التاني في معادلة طول الانتقال",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٦ الانتقالات — ص21",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p21.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "0.8",
+   "what": "الثابت في معادلة معامل المنحنى n",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٦ الانتقالات — ص21",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p21.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  },
+  {
+   "v": "0.26",
+   "what": "معامل التصحيح في معادلة معامل المنحنى n",
+   "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — ٣-٨-٦ الانتقالات — ص21",
+   "crop": "/downloads/page-crops/hs-s1/NPTEL-p21.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NPTEL-IITKGP-WRE"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 50,
+    "vo": "لما القناة تقابل مجرى طبيعي، المياه ما تتخلطش: لازم منشأ تقاطع.",
+    "screen": "قناة ومجرى متقاطعين."
+   },
+   {
+    "n": 2,
+    "dur": 50,
+    "vo": "الأكيدكت: القناة فوق في حوض على دعامات، والمجرى تحت بين الدعامات.",
+    "screen": "مقطع أكيدكت بحوض ودعامات."
+   },
+   {
+    "n": 3,
+    "dur": 50,
+    "vo": "ولو فيضان المجرى أعلى من الحوض، بقى سحارة مقلوبة: المجرى بيعدّي تحت ضغط.",
+    "screen": "مقارنة الأكيدكت والسحارة المقلوبة."
+   },
+   {
+    "n": 4,
+    "dur": 50,
+    "vo": "والاختيار: حوض للمجرى الكبير، وبرميل للمجرى الصغير، والاقتصاديات تحكم.",
+    "screen": "حوض مقابل برميل."
+   },
+   {
+    "n": 5,
+    "dur": 50,
+    "vo": "والقناة بتتخنق، والتخنيق ما يقلش عن 75% من عرض القاع.",
+    "screen": "75% على مقطع القناة."
+   },
+   {
+    "n": 6,
+    "dur": 50,
+    "vo": "والانتقالات 3 لأ 1 فوق و5 لأ 1 تحت.",
+    "screen": "3:1 و5:1."
+   },
+   {
+    "n": 7,
+    "dur": 50,
+    "vo": "وبرميل السحارة المقلوبة أفقي في الوسط، و3 أفقي لأ 1 رأسي فوق، و4 أفقي لأ 1 رأسي تحت.",
+    "screen": "ميل البرميل بالاتجاهين."
+   },
+   {
+    "n": 8,
+    "dur": 50,
+    "vo": "وأسوأ حالة: فيضان تحت الحوض والقناة ناشفة، فالحوض بيتعرض لرفع.",
+    "screen": "سهم رفع على الحوض."
+   },
+   {
+    "n": 9,
+    "dur": 50,
+    "vo": "والوزن الذاتي لازم يقاوم الرفع، أو الحوض يتثبت في الدعامات.",
+    "screen": "تثبيت الحوض."
+   },
+   {
+    "n": 10,
+    "dur": 50,
+    "vo": "وطول الانتقال: مثلين فرق العرض في الطريقة الشائعة.",
+    "screen": "L = 2 (Bc − Bf)."
+   },
+   {
+    "n": 11,
+    "dur": 50,
+    "vo": "وفي طريقة تانية: 2.35 في فرق العرض زائد 1.65 في الميل في العمق الحرج.",
+    "screen": "L = 2.35 (Bc − Bf) + 1.65 m0 hc."
+   },
+   {
+    "n": 12,
+    "dur": 50,
+    "vo": "اللي الحلقة دي ما بتحلوش: تسليح الحوض والدعامات، وأحمال الفيضان بالتفصيل، والمنشأ المشترك.",
+    "screen": "قايمة اللي ما اتحلش."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "أقل نسبة تخنيق للقناة من عرض القاع:",
+   "options": [
+    "50%",
+    "65%",
+    "75%",
+    "90%"
+   ],
+   "a": 2,
+   "why": "من ٣-٨-٣ ص14."
+  },
+  {
+   "q": "ميل الانتقال في الاتجاه اللي تحت:",
+   "options": [
+    "2 لأ 1",
+    "3 لأ 1",
+    "5 لأ 1",
+    "7 لأ 1"
+   ],
+   "a": 2,
+   "why": "من ٣-٨-٣ ص14."
+  },
+  {
+   "q": "طول الانتقال في الطريقة الشائعة:",
+   "options": [
+    "فرق العرض",
+    "مثلين فرق العرض",
+    "3 أمثال فرق العرض",
+    "5 أمثال فرق العرض"
+   ],
+   "a": 1,
+   "why": "من ٣-٨-٦ ص20."
+  },
+  {
+   "q": "معامل الحد الأول في معادلة طول الانتقال:",
+   "options": [
+    "1.65",
+    "2.00",
+    "2.35",
+    "3.00"
+   ],
+   "a": 2,
+   "why": "من ٣-٨-٦ ص21."
+  }
+ ],
+ "comes_from": {
+  "series": "hs-s1",
+  "ep": 21,
+  "title": "تقاطعات الطرق والسكك: القناة تعدّي تحت"
+ },
+ "leads_to": null
+}
