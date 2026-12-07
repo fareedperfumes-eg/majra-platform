@@ -6603,5 +6603,161 @@
       "crop_kind": "page",
       "source_id": "SRC/USBR-LIC"
     }
+  ],
+  "cl-s1-e12": [
+    {
+      "page": 33,
+      "v": "⁦0.014⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf46.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 33,
+      "v": "⁦0.016⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf46.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 33,
+      "v": "⁦0.017⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf46.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 33,
+      "v": "⁦0.014⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf46.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 33,
+      "v": "⁦0.015⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf46.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 33,
+      "v": "⁦8⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf46.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 33,
+      "v": "⁦10⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf46.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 33,
+      "v": "⁦20⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf46.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 34,
+      "v": "⁦5⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 34,
+      "v": "⁦5000⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 34,
+      "v": "⁦0.25⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 35,
+      "v": "⁦2⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf48.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 35,
+      "v": "⁦10⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf48.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 35,
+      "v": "⁦3⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf48.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 35,
+      "v": "⁦15⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf48.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 37,
+      "v": "⁦2⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf50.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 56,
+      "v": "⁦2⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf69.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 56,
+      "v": "⁦2.63⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf69.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 56,
+      "v": "⁦3⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf69.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 56,
+      "v": "⁦2.32⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf69.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 56,
+      "v": "⁦4.5⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf69.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "page": 56,
+      "v": "⁦3.14⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf69.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    }
   ]
 }
