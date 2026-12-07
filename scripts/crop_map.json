@@ -6033,5 +6033,81 @@
       "source_id": "SRC/EPA-832-F-00-038",
       "v": "⁦17⁩"
     }
+  ],
+  "fl-s1-e15": [
+    {
+      "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
+      "crop_kind": "page",
+      "page": 57,
+      "source_id": "SRC/USGS-TM-4A3",
+      "v": "⁦5.1⁩"
+    },
+    {
+      "crop": "/downloads/fl-s1-crops/05-14-p58-e15-2.png",
+      "crop_kind": "page",
+      "page": 58,
+      "source_id": "SRC/USGS-TM-4A3",
+      "v": "⁦12⁩"
+    }
+  ],
+  "fl-s1-e16": [
+    {
+      "crop": "/downloads/fl-s1-crops/05-15-p25-e16-1.png",
+      "crop_kind": "page",
+      "page": 25,
+      "source_id": "SRC/HEC-22",
+      "v": "⁦200⁩"
+    },
+    {
+      "crop": "/downloads/fl-s1-crops/05-15-p26-e16-2.png",
+      "crop_kind": "page",
+      "page": 26,
+      "source_id": "SRC/HEC-22",
+      "v": "⁦0.315⁩"
+    },
+    {
+      "crop": "/downloads/fl-s1-crops/05-15-p27-e16-3.png",
+      "crop_kind": "page",
+      "page": 27,
+      "source_id": "SRC/HEC-22",
+      "v": "⁦300⁩"
+    },
+    {
+      "crop": "/downloads/fl-s1-crops/05-15-p28-e16-4.png",
+      "crop_kind": "page",
+      "page": 28,
+      "source_id": "SRC/HEC-22",
+      "v": "⁦0.011⁩"
+    }
+  ],
+  "fl-s1-e17": [
+    {
+      "crop": "/downloads/fl-s1-crops/05-18-p8-1-e17-1.png",
+      "crop_kind": "page",
+      "page": 140,
+      "source_id": "SRC/FHWA-HEC-23",
+      "v": "⁦224⁩"
+    },
+    {
+      "crop": "/downloads/fl-s1-crops/05-18-p8-3-e17-2.png",
+      "crop_kind": "page",
+      "page": 141,
+      "source_id": "SRC/FHWA-HEC-23",
+      "v": "⁦45⁩"
+    },
+    {
+      "crop": "/downloads/fl-s1-crops/05-18-p355-e17-3.png",
+      "crop_kind": "page",
+      "page": 355,
+      "source_id": "SRC/HEC-RAS-REF-66",
+      "v": "⁦2.6⁩"
+    },
+    {
+      "crop": "/downloads/fl-s1-crops/05-18-p356-e17-4.png",
+      "crop_kind": "page",
+      "page": 356,
+      "source_id": "SRC/HEC-RAS-REF-66",
+      "v": "⁦0.5⁩"
+    }
   ]
 }
