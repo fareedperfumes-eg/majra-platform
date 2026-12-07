@@ -88,13 +88,34 @@ try {
 const chaptersOf = (v) => (chapterIndex[v.id]?.length ? chapterIndex[v.id] : (v.chapters ?? []));
 
 const volumes = fromTs("src/data/volumes.ts", "volumes");
+
+// رابط القارئ بيستخدم معرّف القارئ (ports-1) مش معرّف المجلد (vol-ports-1).
+const READERS = {};
+try {
+  const rs = read("src/data/readers.ts");
+  const re = /id:\s*"([^"]+)"[\s\S]{0,200}?volumeId:\s*"([^"]+)"/g;
+  let m;
+  while ((m = re.exec(rs))) READERS[m[2]] = m[1];
+} catch (e) {
+  console.warn("تخطي القرّاء", e.message.slice(0, 60));
+}
+const readUrl = (volumeId, page) => (READERS[volumeId] ? `/read/${READERS[volumeId]}/p/${page}/` : null);
+
 if (Array.isArray(volumes)) {
   for (const v of volumes) {
-    // مدخل المجلد بيفتح أول صفحة فيه في القارئ.
-    add(v.title?.ar, `مجلد · ${v.series?.ar ?? ""}`, `/read/${v.id}/p/1/`, "مجلد", `${v.track ?? ""} ${v.series?.en ?? ""}`);
+    // مدخل المجلد بيفتح أول صفحة فيه في القارئ، وإلا صفحة موسوعته.
+    add(
+      v.title?.ar,
+      `مجلد · ${v.series?.ar ?? ""}`,
+      readUrl(v.id, 1) ?? `/library/${v.track ?? ""}/`,
+      "مجلد",
+      `${v.track ?? ""} ${v.series?.en ?? ""}`,
+    );
     // وكل فصل مدخل لوحده، بيفتح صورة صفحته في القارئ.
     for (const c of chaptersOf(v)) {
-      add(c.ar, `${v.title?.ar ?? ""} · الفصل ${c.n}`, `/read/${v.id}/p/${c.page}/`, "فصل", `${v.series?.ar ?? ""} ${v.track ?? ""}`);
+      const url = readUrl(v.id, c.page);
+      if (!url) continue;
+      add(c.ar, `${v.title?.ar ?? ""} · الفصل ${c.n}`, url, "فصل", `${v.series?.ar ?? ""} ${v.track ?? ""}`);
     }
   }
 }
@@ -102,6 +123,50 @@ if (Array.isArray(volumes)) {
 const glossary = fromTs("src/data/glossary.ts", "glossary");
 if (Array.isArray(glossary)) {
   for (const g of glossary) add(g.en, g.ar.join(" · "), "/glossary/", "مسرد", `${g.ar.join(" ")} ${(g.topics ?? []).map((t) => t.id).join(" ")}`);
+}
+
+// فهارس صفحات المجلدات: كلمات كل صفحة، والنتيجة بتفتح صورة الصفحة في القارئ.
+// النص ده للبحث بس — مبيتعرضش كنص صفحة في أي مكان.
+try {
+  const dir = "content/search-index";
+  if (fs.existsSync(path.join(ROOT, dir))) {
+    let pageRows = 0;
+    for (const f of fs.readdirSync(path.join(ROOT, dir))) {
+      if (!f.endsWith(".jsonl")) continue;
+      const volumeId = f.replace(/\.jsonl$/, "");
+      const vol = (volumes ?? []).find((v) => v.id === volumeId);
+      const readerId = READERS[volumeId];
+      if (!vol || !readerId) {
+        console.warn("فهرس مجلد بلا سجل أو بلا قارئ", volumeId);
+        continue;
+      }
+      const lines = read(path.join(dir, f)).split("\n");
+      for (const line of lines) {
+        if (!line.trim()) continue;
+        let row;
+        try {
+          row = JSON.parse(line);
+        } catch {
+          continue;
+        }
+        const page = Number(row.p);
+        if (!page) continue;
+        // الغلاف بلا رقم مطبوع: بنعرض رقم PDF. غير كده الرقم المطبوع زي ما هو من الملف.
+        const shown = row.pp === null || row.pp === undefined ? page : Number(row.pp);
+        pageRows++;
+        items.push({
+          title: `صفحة ${shown} · ${String(vol.title?.ar ?? "").slice(0, 60)}`,
+          sub: `مجلد · ${vol.series?.ar ?? ""}`,
+          url: `/read/${readerId}/p/${page}/`,
+          kind: "صفحة",
+          keys: String((row.kw ?? []).join(" ")).replace(NO_DIGITS, " ").replace(/\s+/g, " ").trim().slice(0, 400),
+        });
+      }
+    }
+    console.log("صفحات المجلدات المفهرسة:", pageRows);
+  }
+} catch (e) {
+  console.warn("تخطي فهارس الصفحات", e.message.slice(0, 70));
 }
 
 try {
