@@ -68,7 +68,7 @@ if (Array.isArray(volumes)) {
 
 const glossary = fromTs("src/data/glossary.ts", "glossary");
 if (Array.isArray(glossary)) {
-  for (const g of glossary) add(g.en, g.ar.join(" · "), "/glossary/", "مسرد", g.ar.join(" ") + " " + (g.topics ?? []).map((t) => t.ar).join(" "));
+  for (const g of glossary) add(g.en, g.ar.join(" · "), "/glossary/", "مسرد", `${g.ar.join(" ")} ${(g.topics ?? []).map((t) => t.id).join(" ")}`);
 }
 
 try {

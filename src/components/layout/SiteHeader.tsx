@@ -19,7 +19,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur">
-      <div className="mx-auto flex h-[72px] max-w-shell items-center gap-4 px-4 md:px-6">
+      <div className="mx-auto flex h-[72px] max-w-shell items-center gap-3 px-4 md:px-6">
         <Link href="/" className="flex items-center gap-3" aria-label="مَجْرَى — الصفحة الرئيسية">
           <BrandMark size={42} />
           <span className="leading-tight">
@@ -33,9 +33,9 @@ export function SiteHeader() {
         </Link>
 
         <span className="mx-2 hidden h-8 w-px bg-line lg:block" aria-hidden />
-        <p className="hidden text-xs font-semibold text-muted lg:block">من الفكرة إلى التطبيق</p>
+        <p className="hidden whitespace-nowrap text-xs font-semibold text-muted xl:block">من الفكرة إلى التطبيق</p>
 
-        <nav aria-label="التنقل الرئيسي" className="ms-auto hidden items-center gap-1 md:flex">
+        <nav aria-label="التنقل الرئيسي" className="ms-auto hidden items-center gap-0.5 lg:flex">
           {primaryNav.map((item) => {
             const active = item.href === activeHref;
             return (
@@ -43,7 +43,7 @@ export function SiteHeader() {
                 key={item.id}
                 href={item.href!}
                 aria-current={active ? "page" : undefined}
-                className={`rounded-md px-3 py-2 text-sm font-semibold transition-colors ${
+                className={`whitespace-nowrap rounded-md px-2.5 py-2 text-[13px] font-semibold transition-colors ${
                   active ? "bg-surface-2 text-accent-strong" : "text-ink hover:bg-surface-2"
                 }`}
               >
@@ -53,7 +53,7 @@ export function SiteHeader() {
           })}
           {moreNav.length ? (
             <details className="relative">
-              <summary className="cursor-pointer list-none rounded-md px-3 py-2 text-sm font-semibold text-ink transition-colors hover:bg-surface-2">
+              <summary className="cursor-pointer list-none whitespace-nowrap rounded-md px-2.5 py-2 text-[13px] font-semibold text-ink transition-colors hover:bg-surface-2">
                 المزيد
               </summary>
               <div className="absolute end-0 z-50 mt-2 w-48 rounded-xl border border-line bg-surface p-1 shadow-lg">
@@ -73,7 +73,7 @@ export function SiteHeader() {
 
         <div className="ms-auto flex items-center gap-2 md:ms-2">
           <ThemeToggle />
-          <Link href="/lessons/manning-equation/" className="btn-primary hidden sm:inline-flex">
+          <Link href="/lessons/manning-equation/" className="btn-primary hidden whitespace-nowrap xl:inline-flex">
             ابدأ رحلتك
           </Link>
           <button
@@ -82,7 +82,7 @@ export function SiteHeader() {
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label="قائمة الأقسام"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-line bg-surface text-ink md:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-line bg-surface text-ink lg:hidden"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden>
               {open ? (
@@ -96,7 +96,7 @@ export function SiteHeader() {
       </div>
 
       {open ? (
-        <div id="mobile-nav" className="border-t border-line bg-surface md:hidden">
+        <div id="mobile-nav" className="border-t border-line bg-surface lg:hidden">
           <div className="mx-auto max-w-shell px-4 py-4">
             <SideNav onNavigate={() => setOpen(false)} />
           </div>

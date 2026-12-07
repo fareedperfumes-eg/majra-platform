@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { ar } from "@/lib/ar";
 
 interface Item {
   title: string;
@@ -97,7 +98,7 @@ export default function SearchClient() {
                 kind === k ? "border-accent bg-accent-soft text-accent-strong" : "border-line text-muted hover:border-accent"
               }`}
             >
-              {k} <span className="num opacity-70">{n}</span>
+              {k} <span className="num opacity-70">{ar(n)}</span>
             </button>
           ))}
         </div>
@@ -108,7 +109,7 @@ export default function SearchClient() {
 
       {all ? (
         <p className="text-[12px] text-muted">
-          {q ? `${hits.length} نتيجة` : `${kind === "الكل" ? all.length : hits.length} مدخلًا — اكتب كلمة للبحث`}
+          {q ? `${ar(hits.length)} نتيجة` : `${ar(kind === "الكل" ? all.length : hits.length)} مدخلًا — اكتب كلمة للبحث`}
         </p>
       ) : null}
 

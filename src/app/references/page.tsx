@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { references } from "@/lib/references";
+import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "المراجع",
@@ -19,16 +20,16 @@ export default function ReferencesPage() {
         <p className="eyebrow">المكتبة الهندسية</p>
         <h1 className="section-title mt-1">المراجع</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          {items.length} مرجعًا مسجّلًا بتخصصه ونوعه ولغته ورخصته ورابط مصدره. الرخصة والحقوق مكتوبة
+          {ar(items.length)} مرجعًا مسجّلًا بتخصصه ونوعه ولغته ورخصته ورابط مصدره. الرخصة والحقوق مكتوبة
           زي ما هي في السجل، والتحقق من الحقوق قبل أي إعادة نشر مسؤولية المحرر.
         </p>
         <p className="mt-1 text-[11px] text-muted">
-          {Object.entries(langs).map(([k, v]) => `${k}: ${v}`).join(" · ")}
+          {Object.entries(langs).map(([k, v]) => `${k}: ${ar(v)}`).join(" · ")}
         </p>
       </header>
       <div className="card overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[880px] text-right text-[12px]">
+          <table className="w-full min-w-[1020px] text-right text-[12px]">
             <thead>
               <tr className="border-b border-line bg-surface-2 text-[11px] font-bold text-muted">
                 <th className="px-3 py-2">#</th>
@@ -43,7 +44,7 @@ export default function ReferencesPage() {
             <tbody>
               {items.map((r, i) => (
                 <tr key={i} className="border-b border-line/70 last:border-0">
-                  <td className="num px-3 py-2 font-mono text-[10px] text-muted">{i + 1}</td>
+                  <td className="num px-3 py-2 font-mono text-[10px] text-muted">{ar(i + 1)}</td>
                   <td className="px-3 py-2">
                     <p className="font-semibold text-ink">{r.t}</p>
                     {r.au ? <p className="text-[10px] text-muted">{r.au}</p> : null}

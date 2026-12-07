@@ -1,0 +1,13 @@
+import puppeteer from "puppeteer-core";
+import { mkdirSync } from "node:fs";
+const B="https://fareedperfumes-eg.github.io/majra-platform", OUT="/downloads/majra-nav"; mkdirSync(OUT,{recursive:true});
+const br=await puppeteer.launch({executablePath:"/usr/bin/google-chrome",headless:"new",args:["--no-sandbox","--disable-dev-shm-usage","--force-color-profile=srgb"]});
+const p=await br.newPage(); await p.setViewport({width:1440,height:900,deviceScaleFactor:2});
+const fails=[]; p.on("response",r=>{if(r.status()>=400)fails.push(r.status()+" "+r.url())});
+await p.goto(B+"/",{waitUntil:"networkidle0"}); await p.evaluate(()=>document.fonts.ready); await new Promise(r=>setTimeout(r,600));
+await p.screenshot({path:OUT+"/header-1440.png",clip:{x:0,y:0,width:1440,height:200}});
+await p.screenshot({path:OUT+"/home-1440.png"});
+const m=await br.newPage(); await m.setViewport({width:390,height:844,deviceScaleFactor:2,isMobile:true});
+await m.goto(B+"/",{waitUntil:"networkidle0"}); await new Promise(r=>setTimeout(r,500));
+await m.screenshot({path:OUT+"/header-390.png",clip:{x:0,y:0,width:390,height:140}});
+await br.close(); console.log("fails",fails.length);

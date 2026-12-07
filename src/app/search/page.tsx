@@ -19,11 +19,15 @@ export default function SearchPage() {
         </p>
       </header>
       <SearchClient />
-      <p className="text-[11px] leading-6 text-muted">
-        المصدر: <code dir="ltr">public/data/search.json</code> — مولَّد آليًا من{" "}
-        <code dir="ltr">src/data</code> و<code dir="ltr">content/references.json</code> و
-        <code dir="ltr">public/data/exam.json</code> بأمر <code dir="ltr">node scripts/build-search.mjs</code>.
-      </p>
+      <div className="card p-3 text-[11px] leading-7 text-muted">
+        <p className="font-bold text-ink">سجل المصدر</p>
+        <ul className="mt-1 space-y-0.5">
+          <li>الفهرس: <code dir="ltr">public/data/search.json</code></li>
+          <li>من <code dir="ltr">src/data</code> (المنهج · المجلدات · المسرد · الموضوعات · الدروس)</li>
+          <li>ومن <code dir="ltr">content/references.json</code> (٤٣٣ مرجعًا) و<code dir="ltr">public/data/exam.json</code> (٩٩١ سؤالًا)</li>
+          <li>يُبنى بالأمر <code dir="ltr">node scripts/build-search.mjs</code> قبل كل نشر.</li>
+        </ul>
+      </div>
     </div>
   );
 }
