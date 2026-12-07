@@ -12,10 +12,12 @@ export type EpisodeNumber = { v: string; what: string; src: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
 export type EpisodeUnit = { code: string; title: string; part: boolean };
+export type EpisodeLink = { series: string; ep: number; title: string };
 
 export type Episode = {
   id: string; n: number; title: string; idea: string; minutes: number; topic: string;
   poster: string; video: string; status: string;
+  comes_from: EpisodeLink | null; leads_to: EpisodeLink | null;
   material: { n: number; title: string; topic: string }[];
   units: EpisodeUnit[];
   transcript: TranscriptBlock[];
@@ -48,6 +50,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 2,
@@ -246,6 +250,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 2,
@@ -460,6 +466,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 2,
@@ -654,6 +662,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 3,
@@ -843,6 +853,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 3,
@@ -1069,6 +1081,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 3,
@@ -1284,6 +1298,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 4,
@@ -1488,6 +1504,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 4,
@@ -1818,6 +1836,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 4,
@@ -2018,6 +2038,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 5,
@@ -2217,6 +2239,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 5,
@@ -2451,6 +2475,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 5,
@@ -2675,6 +2701,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 4,
@@ -2923,6 +2951,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 4,
@@ -3136,6 +3166,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 4,
@@ -3347,6 +3379,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 5,
@@ -3548,6 +3582,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 6,
@@ -3756,6 +3792,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 6,
@@ -3981,6 +4019,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 6,
@@ -4215,6 +4255,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 6,
@@ -4450,6 +4492,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 6,
@@ -4674,6 +4718,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 6,
@@ -4893,6 +4939,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 6,
@@ -5107,6 +5155,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 7,
@@ -5342,6 +5392,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 2,
@@ -5594,6 +5646,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 9,
@@ -5849,6 +5903,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 203,
@@ -6126,6 +6182,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 206,
@@ -6343,6 +6401,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 209,
@@ -6570,6 +6630,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 301,
@@ -6792,6 +6854,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 213,
@@ -7019,6 +7083,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 102,
@@ -7246,6 +7312,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 107,
@@ -7493,6 +7561,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 206,
@@ -7710,6 +7780,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 207,
@@ -7982,6 +8054,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 213,
@@ -8189,6 +8263,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 302,
@@ -8396,6 +8472,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 303,
@@ -8626,6 +8704,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 203,
@@ -8838,6 +8918,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 209,
@@ -9088,6 +9170,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 404,
@@ -9300,6 +9384,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 402,
@@ -9502,6 +9588,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 307,
@@ -9712,6 +9800,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 309,
@@ -9914,6 +10004,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 401,
@@ -10129,6 +10221,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 404,
@@ -10349,6 +10443,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 101,
@@ -10552,6 +10648,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 107,
@@ -10773,6 +10871,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 111,
@@ -10989,6 +11089,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 112,
@@ -11215,6 +11317,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 114,
@@ -11436,6 +11540,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 109,
@@ -11637,6 +11743,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 116,
@@ -11825,6 +11933,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 109,
@@ -12022,6 +12132,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 112,
@@ -12228,6 +12340,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 113,
@@ -12439,6 +12553,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 104,
@@ -12650,6 +12766,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 114,
@@ -12861,6 +12979,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 211,
@@ -13072,6 +13192,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 101,
@@ -13260,6 +13382,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 102,
@@ -13466,6 +13590,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 107,
@@ -13667,6 +13793,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 110,
@@ -13868,6 +13996,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 111,
@@ -14069,6 +14199,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 112,
@@ -14300,6 +14432,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 114,
@@ -14501,6 +14635,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 115,
@@ -14707,6 +14843,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 116,
@@ -14943,6 +15081,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 101,
@@ -15131,6 +15271,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 101,
@@ -15337,6 +15479,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 110,
@@ -15538,6 +15682,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 110,
@@ -15734,6 +15880,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 110,
@@ -15945,6 +16093,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 109,
@@ -16161,6 +16311,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 110,
@@ -16377,6 +16529,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 110,
@@ -16588,6 +16742,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 101,
@@ -16829,6 +16985,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 101,
@@ -17055,6 +17213,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 101,
@@ -17266,6 +17426,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 101,
@@ -17507,6 +17669,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 15,
@@ -17769,6 +17933,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 18,
@@ -18019,6 +18185,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 21,
@@ -18248,6 +18416,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 28,
@@ -18488,6 +18658,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 20,
@@ -18786,6 +18958,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 40,
@@ -19069,6 +19243,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 16,
@@ -19317,6 +19493,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 15,
@@ -19630,6 +19808,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 37,
@@ -19923,6 +20103,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 44,
@@ -20256,6 +20438,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 53,
@@ -20574,6 +20758,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 99,
@@ -20877,6 +21063,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 78,
@@ -21125,6 +21313,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 15,
@@ -21421,6 +21611,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 6,
@@ -21724,6 +21916,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 15,
@@ -21978,6 +22172,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 17,
@@ -22236,6 +22432,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 19,
@@ -22474,6 +22672,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 10,
@@ -22775,6 +22975,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 39,
@@ -23061,6 +23263,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 32,
@@ -23262,6 +23466,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 93,
@@ -23471,6 +23677,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 58,
@@ -23674,6 +23882,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 66,
@@ -23934,6 +24144,8 @@ export const seasons: Season[] = [
         "poster": "",
         "video": "",
         "status": "available",
+        "comes_from": null,
+        "leads_to": null,
         "material": [
           {
             "n": 89,
@@ -24196,6 +24408,2171 @@ export const seasons: Season[] = [
             ],
             "a": 0,
             "why": "مع الماسورة الرأسية والطارة الدوارة وماسورة الرجوع."
+          }
+        ]
+      },
+      {
+        "id": "wd-s1-e12",
+        "n": 12,
+        "title": "التسرب بيمشي مع جذر الضغط",
+        "idea": "التسرب مش رقم ثابت على الخريطة، ده تصرف بيعتمد على الضغط عند النقطة. الحلقة بتفكك معادلة المصدر الموزع اللي بتوصف التسرب، وتحسب الفرق بين ضغطين، وتوضح إن نزول الضغط بنسبة بينزّل التسرب بنسبة أكبر.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 16,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: المصادر الموزعة ومعادلة تصرف التسرب",
+            "topic": ""
+          },
+          {
+            "n": 17,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: معادلات الفقد في المواسير ومعاملات الخشونة",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "17-09",
+            "title": "التسرب وفواقد المياه",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "التسرب (leakage): مياه بتخرج من الشبكة من خلال شق أو وصلة تالفة.",
+              "المصدر الموزع (emitter): عنصر بيربط التصرف الخارج بالضغط عند النقطة.",
+              "معامل التصرف (discharge coefficient): رقم بيوصف مقاس الشق أو الفتحة.",
+              "أس الضغط (pressure exponent): الرقم اللي الضغط بيترفع له في المعادلة.",
+              "إدارة الضغط (pressure management): تنزيل ضغط التشغيل عشان تقليل التسرب."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "التسرب تصرف مش رقم"
+          },
+          {
+            "t": "p",
+            "ar": "لما بنقول الشبكة بتفقد نسبة من المياه، الرقم ده متوسط على مدار اليوم. الحقيقة إن كل شق وكل وصلة تالفة بتخرّج مياه بمعدل بيعتمد على الضغط عندها في اللحظة دي، فالتسرب بيتحرك مع الشبكة صعودًا وهبوطًا، مش ثابت."
+          },
+          {
+            "t": "h",
+            "ar": "المعادلة"
+          },
+          {
+            "t": "p",
+            "ar": "الدليل بيمثل التسرب بمصدر موزع عند العقدة، وتصرفه بيساوي معامل التصرف مضروب في الضغط مرفوعًا لأس. الأس المرجعي للرشاشات والفوهات نص، وده اللي بيستخدمه النموذج لما يحسب خروج المياه من فتحة."
+          },
+          {
+            "t": "h",
+            "ar": "مثال بالأرقام"
+          },
+          {
+            "t": "p",
+            "ar": "عندنا تسرب بمعامل تصرف نصف متر مكعب في الساعة لكل متر أس نص. على ضغط 30 متر، التصرف 2.74 متر مكعب في الساعة. ولو الضغط نزل لـ20 متر، التصرف ينزل لـ2.24 متر مكعب في الساعة."
+          },
+          {
+            "t": "h",
+            "ar": "التحويل لليوم"
+          },
+          {
+            "t": "p",
+            "ar": "على مدار 24 ساعة، الحالة الأولى بتفقد 65.76 متر مكعب في اليوم، والتانية 53.76 متر مكعب في اليوم. الفرق 12 متر مكعب في اليوم من نقطة تسرب واحدة بس."
+          },
+          {
+            "t": "h",
+            "ar": "الضغط بينزل أسرع"
+          },
+          {
+            "t": "p",
+            "ar": "الضغط نزل من 30 لـ20 متر، يعني نقص 33%. والتسرب نزل من 2.74 لـ2.24، يعني نقص 18%. العلاقة مش خط مستقيم، لكن اتجاهها واضح: كل خفض في الضغط بيرجّع جزء من المياه المفقودة من غير ما تقفل شق."
+          },
+          {
+            "t": "h",
+            "ar": "الأس مش دايماً نص"
+          },
+          {
+            "t": "p",
+            "ar": "الدليل بيحذّر إن الأس نص هو القيمة النظرية للرشاشات والفوهات، وإنه ممكن ما ينطبقش على تسرب المواسير، لأن شكل الشق بيتغير مع الضغط. عشان كده الأس بيتظبط على قياسات ميدانية، والنموذج بياخده كإعداد، مش كثابت."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتعمل مسح تسرب ميداني، ولا بتحسب معامل التصرف الحقيقي لشبكة قائمة، ولا بتظبط الأس من قياسات، ولا بتحسب التوفير المالي من إدارة الضغط، ولا بتحلل فواقد غير مرئية ولا سرقات. كل ده بيحتاج بيانات قياس ومحاسبة، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "0.5",
+            "what": "أس الضغط في معادلة تصرف المصدر الموزع، للرشاشات والفوهات",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — معادلة التصرف والضغط، والقيمة المرجعية للأس"
+          },
+          {
+            "v": "0.5",
+            "what": "معامل التصرف المعلن في مثال الحساب، م³/ساعة لكل متر أس نص",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: معامل تصرف معلن"
+          },
+          {
+            "v": "30",
+            "what": "ضغط التشغيل الأول في المثال، متر",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: ضغط معلن أول"
+          },
+          {
+            "v": "20",
+            "what": "ضغط التشغيل الثاني في المثال، متر",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: ضغط معلن ثانٍ"
+          },
+          {
+            "v": "2.74",
+            "what": "تصرف التسرب عند الضغط الأول، م³/ساعة",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: حاصل ضرب المعامل في جذر الضغط الأول"
+          },
+          {
+            "v": "2.24",
+            "what": "تصرف التسرب عند الضغط الثاني، م³/ساعة",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: حاصل ضرب المعامل في جذر الضغط الثاني"
+          },
+          {
+            "v": "24",
+            "what": "عدد ساعات اليوم المستخدمة في التحويل",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: تحويل التصرف إلى حجم يومي"
+          },
+          {
+            "v": "65.76",
+            "what": "حجم التسرب اليومي عند الضغط الأول، م³/يوم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: التصرف الأول مضروب في عدد ساعات اليوم"
+          },
+          {
+            "v": "53.76",
+            "what": "حجم التسرب اليومي عند الضغط الثاني، م³/يوم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: التصرف الثاني مضروب في عدد ساعات اليوم"
+          },
+          {
+            "v": "12",
+            "what": "الفرق في حجم التسرب اليومي بين الحالتين، م³/يوم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: فرق الحجمين اليوميين"
+          },
+          {
+            "v": "33",
+            "what": "نسبة نقص الضغط بين الحالتين، %",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: فرق الضغط مقسومًا على الضغط الأول"
+          },
+          {
+            "v": "18",
+            "what": "نسبة نقص التسرب بين الحالتين، %",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters) — مثال حساب التسرب: فرق التصرف مقسومًا على التصرف الأول"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "بنقول إن الشبكة بتفقد نسبة من المياه، وبنسيب الرقم كده كأنه ثابت. الحقيقة إن كل شق صغير في ماسورة بيعمل تصرف بيعتمد على الضغط اللي عليه في اللحظة دي، فلما الضغط يعلى التسرب يعلى معاه.",
+              "screen": "شق في ماسورة والمياه بتخرج منه بسرعة متغيرة."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "الدليل بيمثل التسرب بمصدر موزع عند العقدة. يعني النموذج مش بيحط رقم فقد ثابت في الجدول، بيحط عنصر تصرفه بيتحسب من الضغط في كل خطوة زمنية.",
+              "screen": "عقدة في الشبكة عليها سهم خروج، والضغط جنبها بيتغير."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "والمعادلة بسيطة: التصرف بيساوي معامل التصرف مضروب في الضغط مرفوعًا لأس. معامل التصرف بيوصف مقاس الفتحة، والأس بيوصف شكل العلاقة بين الضغط والتصرف.",
+              "screen": "المعادلة بتظهر والمتغيرين بيتظللوا واحد واحد."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "الأس المرجعي للرشاشات والفوهات نص. يعني الضغط بيتاخد جذره التربيعي. وده اللي بيخلي العلاقة منحنية مش خط مستقيم، وبيخلي خفض الضغط يرجّع جزء من المياه المفقودة.",
+              "screen": "منحنى منحني للعلاقة بين الضغط والتصرف."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "مثال: معامل تصرف نصف، وضغط 30 متر، التصرف 2.74 متر مكعب في الساعة. ولو الضغط نزل لـ20 متر، التصرف 2.24. على مدار يوم كامل، ده فرق 12 متر مكعب من نقطة واحدة.",
+              "screen": "الحالتين جنب بعض بالأرقام، والحجم اليومي تحت كل واحدة."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "الضغط نقص 33% والتسرب نقص 18%. عشان كده إدارة الضغط بتتحسب كأداة حقيقية لتقليل الفواقد، بس مش بديل عن إصلاح الشق نفسه، لأن الشق اللي مش متصلح بيفضل بيسرّب ولو الضغط قل.",
+              "screen": "سهمين لتحت: واحد للضغط وواحد للتسرب، وشق لسه موجود."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "تصرف التسرب عند عقدة بيتحسب من إيه؟",
+            "options": [
+              "الضغط عند النقطة ومعامل التصرف",
+              "قطر الماسورة بس",
+              "طول الخط بس",
+              "نوع التربة"
+            ],
+            "a": 0,
+            "why": "المعادلة تربط التصرف بالضغط ومعامل التصرف."
+          },
+          {
+            "q": "الأس المرجعي للرشاشات والفوهات:",
+            "options": [
+              "نص",
+              "واحد صحيح",
+              "اثنان",
+              "ثلاثة"
+            ],
+            "a": 0,
+            "why": "القيمة النظرية للرشاشات والفوهات في الدليل."
+          },
+          {
+            "q": "لما الضغط ينزل، التسرب:",
+            "options": [
+              "بينزل لكن مش بنفس نسبة الضغط",
+              "بيفضل ثابت",
+              "بيزيد",
+              "بيقف خالص"
+            ],
+            "a": 0,
+            "why": "العلاقة بالجذر التربيعي مش خط مستقيم."
+          },
+          {
+            "q": "الأس نص بينطبق على تسرب المواسير:",
+            "options": [
+              "مش بالضرورة، وبيتظبط من قياسات",
+              "دايماً وبالدقة",
+              "ممنوع استخدامه",
+              "بيتحسب من القطر"
+            ],
+            "a": 0,
+            "why": "الدليل بيحذّر إن الأس بيتغير مع شكل الشق."
+          }
+        ]
+      },
+      {
+        "id": "wd-s1-e13",
+        "n": 13,
+        "title": "النموذج بيختار معادلة، والأرقام بتتغير",
+        "idea": "برنامج النمذجة مش بيرسم شبكة، ده بيحل معادلات. وأول قرار فيه هو معادلة الفقد: تلات معادلات بأسس مختلفة، والفرق بينهم بيظهر في الأرقام. الحلقة بتفكك الاختيار ده وأثره.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 17,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: معادلات الفقد وأسس التصرف ومعاملات الخشونة",
+            "topic": ""
+          },
+          {
+            "n": 18,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: معامل الاحتكاك ونظام التدفق والفقد الموضعي",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "17-07",
+            "title": "EPANET ومبادئ النمذجة",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "هازن-ويليامز (Hazen-Williams): معادلة فقد شائعة للمياه في التدفق المضطرب.",
+              "دارسي-ويسباخ (Darcy-Weisbach): معادلة الفقد الأكثر أساسًا نظريًا.",
+              "مانينج (Chezy-Manning): معادلة أصلها القنوات المفتوحة.",
+              "معامل الخشونة (roughness coefficient): رقم بيوصف نعومة جدار الماسورة.",
+              "أس التصرف (flow exponent): الرقم اللي التصرف بيترفع له في معادلة الفقد.",
+              "رقم رينولدز (Reynolds number): رقم بيحدد نظام التدفق صفحي ولا مضطرب."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "النموذج معادلات مش رسمة"
+          },
+          {
+            "t": "p",
+            "ar": "لما بنفتح برنامج نمذجة، أول حاجة بنعملها إننا نرسم مواسير وعقد. الرسم ده مجرد طريقة ندخل بيها البيانات. اللي البرنامج بيعمله بعد كده إنه يبني منظومة معادلات ويحلها بالتكرار لحد ما الأرقام تستقر."
+          },
+          {
+            "t": "h",
+            "ar": "تلات معادلات للفقد"
+          },
+          {
+            "t": "p",
+            "ar": "الدليل بيدي تلات معادلات للفقد: هازن-ويليامز، ودارسي-ويسباخ، ومانينج. كلهم بنفس الشكل: الفقد بيساوي معامل مقاومة مضروب في التصرف مرفوعًا لأس. والفرق الحقيقي بينهم في الأس."
+          },
+          {
+            "t": "h",
+            "ar": "الأس بيفرق"
+          },
+          {
+            "t": "p",
+            "ar": "أس هازن-ويليامز 1.852، وأس دارسي-ويسباخ 2. يعني لو التصرف اتضاعف مرة واحدة، الفقد في الأولى بيتضرب في 3.6، وفي التانية في 4. نفس الماسورة ونفس التصرف، وفرق بيوصل لأكتر من عشرة في المية في الفقد."
+          },
+          {
+            "t": "h",
+            "ar": "معامل الخشونة بيتغير"
+          },
+          {
+            "t": "p",
+            "ar": "معامل الخشونة مش رقم أبدي. الحديد الزهر الجديد معامله بين 130 و140 في هازن-ويليامز، والدليل بيقول إن المعامل بيتغير كتير مع العمر. لو نزل من 140 لـ130 بس، الفقد بيزيد 15% على نفس التصرف."
+          },
+          {
+            "t": "h",
+            "ar": "نظام التدفق"
+          },
+          {
+            "t": "p",
+            "ar": "دارسي-ويسباخ مش معادلة واحدة: البرنامج بيختار طريقة حساب معامل الاحتكاك حسب نظام التدفق. تحت رقم رينولدز 2000 التدفق صفحي، وفوق 4000 مضطرب، وبينهم منطقة انتقالية بيستخدم فيها استقراء. يعني نفس الماسورة ممكن تتحسب بطريقتين حسب السرعة."
+          },
+          {
+            "t": "h",
+            "ar": "يعني إيه"
+          },
+          {
+            "t": "p",
+            "ar": "الخلاصة إن رقم النموذج مش حقيقة، ده نتيجة معادلة اتاختارت. عشان كده قبل ما تقرأ نتيجة أي نموذج، تسأل: أي معادلة فقد؟ وأي معامل خشونة؟ والمعامل ده جديد ولا بعد سنين تشغيل؟ من غير الإجابات دي الرقم مالوش معنى."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتعلّم خطوات إدخال الشبكة في البرنامج، ولا بتحسب الفقد لشبكة كاملة، ولا بتعاير النموذج على قياسات ميدانية، ولا بتحدد معامل خشونة مناسب لماسورة قائمة. المعايرة محتاجة بيانات ضغط وتصرف مقاسة، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "1.852",
+            "what": "أس التصرف في معادلة هازن-ويليامز",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — جدول معاملات المقاومة وأسس التصرف — جدول معاملات المقاومة وأسس التصرف"
+          },
+          {
+            "v": "2",
+            "what": "أس التصرف في معادلة دارسي-ويسباخ ومعادلة مانينج",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — جدول معاملات المقاومة وأسس التصرف — جدول معاملات المقاومة وأسس التصرف"
+          },
+          {
+            "v": "2",
+            "what": "مضاعفة التصرف في مثال الحساب",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: التصرف اتضاعف مرة واحدة"
+          },
+          {
+            "v": "3.6",
+            "what": "مضاعف الفقد في هازن-ويليامز عند مضاعفة التصرف",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: التصرف مرفوعًا لأس هازن-ويليامز"
+          },
+          {
+            "v": "4",
+            "what": "مضاعف الفقد في دارسي-ويسباخ عند مضاعفة التصرف",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: التصرف مرفوعًا لأس دارسي-ويسباخ"
+          },
+          {
+            "v": "140",
+            "what": "أعلى معامل خشونة للحديد الزهر الجديد في هازن-ويليامز",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — جدول معاملات المقاومة وأسس التصرف — جدول معاملات الخشونة للمواسير الجديدة"
+          },
+          {
+            "v": "130",
+            "what": "أقل معامل خشونة للحديد الزهر الجديد في هازن-ويليامز",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — جدول معاملات المقاومة وأسس التصرف — جدول معاملات الخشونة للمواسير الجديدة"
+          },
+          {
+            "v": "15",
+            "what": "نسبة زيادة الفقد لما ينزل المعامل من 140 إلى 130، %",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: نسبة المعاملين مرفوعة لأس هازن-ويليامز"
+          },
+          {
+            "v": "2000",
+            "what": "أعلى رقم رينولدز للتدفق الصفحي",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند معامل الاحتكاك ونظام التدفق: حد التدفق الصفحي"
+          },
+          {
+            "v": "4000",
+            "what": "أدنى رقم رينولدز للتدفق المضطرب",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند معامل الاحتكاك ونظام التدفق: حد التدفق المضطرب"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "لما بنفتح برنامج نمذجة، بنقعد نرسم مواسير وعقد ونحس إننا بنعمل صورة للشبكة. الحقيقة إن الرسم ده مجرد طريقة إدخال. اللي بيحصل بعديه إن البرنامج بيبني منظومة معادلات ويحلها بالتكرار.",
+              "screen": "شبكة بتترسم، وبعدها المعادلات بتطلع من العقد والمواسير."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "وأول قرار بيأثر في كل الأرقام هو معادلة الفقد. الدليل بيدي تلات معادلات: هازن-ويليامز، ودارسي-ويسباخ، ومانينج. كلهم بنفس الشكل، والفرق الحقيقي بينهم في الأس.",
+              "screen": "تلات معادلات جنب بعض، والأس متظلل في كل واحدة."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "أس هازن-ويليامز 1.852 وأس دارسي-ويسباخ 2. لو التصرف اتضاعف، الفقد في الأولى بيتضرب في 3.6، وفي التانية في 4. نفس الماسورة، ونتيجة مختلفة.",
+              "screen": "التصرف بيتضاعف، والنتيجتين بيتكتبوا جنب بعض."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "ومعامل الخشونة مش ثابت. الحديد الزهر الجديد بين 130 و140، والدليل بيقول إنه بيتغير كتير مع العمر. لو نزل من 140 لـ130، الفقد بيزيد 15% على نفس التصرف، وده فرق بيتراكم على طول الخط.",
+              "screen": "ماسورة جديدة ولمعة، وبعدها ماسورة قديمة ومعاملها أقل."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "ودارسي-ويسباخ مش معادلة واحدة. تحت رقم رينولدز 2000 التدفق صفحي، وفوق 4000 مضطرب، وبينهم منطقة انتقالية. يعني نفس الماسورة ممكن تتحسب بطريقتين حسب السرعة اللي فيها.",
+              "screen": "خط رينولدز بثلاث مناطق: صفحي، انتقالي، مضطرب."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "فالخلاصة: رقم النموذج مش حقيقة، ده نتيجة معادلة اتاختارت. قبل ما تقرأ أي نتيجة، اسأل: أي معادلة فقد، وأي معامل خشونة، والمعامل ده جديد ولا بعد سنين تشغيل. من غير الإجابات دي الرقم مالوش معنى.",
+              "screen": "شاشة نتيجة عليها ثلاث أسئلة قبل الرقم."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "الفرق الأساسي بين معادلات الفقد التلاتة:",
+            "options": [
+              "أس التصرف",
+              "طول الماسورة",
+              "نوع المياه",
+              "درجة الحرارة"
+            ],
+            "a": 0,
+            "why": "الشكل واحد والأس مختلف."
+          },
+          {
+            "q": "لو التصرف اتضاعف، الفقد في دارسي-ويسباخ بيتضرب في:",
+            "options": [
+              "4",
+              "3.6",
+              "2",
+              "1.852"
+            ],
+            "a": 0,
+            "why": "الأس اثنان."
+          },
+          {
+            "q": "معامل الخشونة للماسورة القائمة:",
+            "options": [
+              "بيقل مع العمر ويزود الفقد",
+              "بيفضل ثابت للأبد",
+              "بيزيد مع العمر ويقلل الفقد",
+              "مالوش علاقة بالفقد"
+            ],
+            "a": 0,
+            "why": "الدليل بيقول إنه بيتغير كتير مع العمر."
+          },
+          {
+            "q": "دارسي-ويسباخ بيغيّر طريقة حساب معامل الاحتكاك حسب:",
+            "options": [
+              "نظام التدفق ورقم رينولدز",
+              "نوع التربة",
+              "سماكة الماسورة",
+              "عمق الدفن"
+            ],
+            "a": 0,
+            "why": "صفحي ومضطرب ومنطقة انتقالية."
+          }
+        ]
+      },
+      {
+        "id": "wd-s1-e14",
+        "n": 14,
+        "title": "المياه بتقدم في الشبكة، والكلور بيروح معاها",
+        "idea": "الجودة في الشبكة مش كيمياء في المحطة وبس، دي زمن. المياه بتاخد وقت لحد ما توصل للعميل، وكل دقيقة في الشبكة بتقدّم المياه وتنزّل الكلور. الحلقة بتحسب الاتنين.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 30,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: تفاعلات الكتلة والجدار ومدى معامل التفاعل الجداري",
+            "topic": ""
+          },
+          {
+            "n": 31,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: عمر المياه وتتبع المصدر والنماذج الحركية",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "17-11",
+            "title": "جودة المياه داخل الشبكة",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "عمر المياه (water age): الزمن اللي قعدته كمية المياه في الشبكة.",
+              "الكلور المتبقي (chlorine residual): الكلور اللي فاضل في المياه بعد زمن الترحيل.",
+              "تحلل من الدرجة الأولى (first-order decay): نقص الكلور بمعدل متناسب مع تركيزه.",
+              "تفاعل الكتلة (bulk reaction): تفاعل بيحصل جوه جسم المياه.",
+              "تفاعل الجدار (wall reaction): تفاعل بيحصل عند سطح الماسورة.",
+              "تتبع المصدر (source tracing): نسبة المياه الواصلة لعقدة من مصدر معين."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "الجودة زمن"
+          },
+          {
+            "t": "p",
+            "ar": "المحطة بتطلع مياه بمواصفات، لكن المواصفة اللي بتهم العميل هي اللي في الحنفية. الفرق بينهم هو الزمن اللي المياه قعدته في الشبكة، والزمن ده بيتحول لعمر مياه (water age) بيتقاس بالساعات."
+          },
+          {
+            "t": "h",
+            "ar": "إزاي بيتحسب العمر"
+          },
+          {
+            "t": "p",
+            "ar": "الدليل بيعامل العمر كعنصر بينمو بسرعة ثابتة، والمياه الجديدة بتدخل الشبكة بعمر صفر. يعني العمر مش بيتحسب بمعادلة كيمياء، ده ببساطة عدّاد بيمشي مع مسار المياه في المواسير والخزانات."
+          },
+          {
+            "t": "h",
+            "ar": "زمن الرحلة"
+          },
+          {
+            "t": "p",
+            "ar": "مثال: ماسورة طولها 1500 متر والسرعة فيها 1 متر في الثانية، فزمن الرحلة 25 دقيقة. الرقم ده لوحده بيقولك إن أي كلور في أول الخط لازم يعدي على 25 دقيقة قبل ما يوصل لآخر الخط."
+          },
+          {
+            "t": "h",
+            "ar": "الكلور بيفقد"
+          },
+          {
+            "t": "p",
+            "ar": "الكلور بيتحلل من الدرجة الأولى، يعني معدل الفقد بيتناسب مع التركيز نفسه. بمعامل تحلل نصف لكل يوم وزمن رحلة 8 ساعات، الباقي من الكلور بيبقى 85%، يعني فقد 15% في المشوار ده لوحده."
+          },
+          {
+            "t": "h",
+            "ar": "الجدار بيزوّد"
+          },
+          {
+            "t": "p",
+            "ar": "وفيه تفاعل تاني عند سطح الماسورة. الدليل بيقول إن معامل التفاعل الجداري من الدرجة الأولى بيتراوح من صفر لحد 5 قدم في اليوم، وإن الماسورة القديمة اللي عليها ترسبات بتتفاعل أكتر مع الكلور، وبيسمح بربط المعامل بخشونة الماسورة."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتعاير معامل التحلل على قياسات كلور ميدانية، ولا بتحسب عمر المياه في شبكة كاملة بكل مساراتها، ولا بتحدد جرعة الكلور عند المحطة، ولا بتقيّم نواتج التفاعل الثانوية. كل ده بيحتاج نموذج معاير وبيانات معملية، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "1",
+            "what": "معدل نمو عمر المياه في المعالجة الداخلية (ثانية لكل ثانية)",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند عمر المياه وتتبع المصدر: عمر المياه بيتعامل كعنصر بينمو بسرعة ثابتة"
+          },
+          {
+            "v": "5",
+            "what": "أقصى معامل تفاعل جداري من الدرجة الأولى، قدم/يوم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند تفاعلات جدار الماسورة: مدى معامل التفاعل الجداري"
+          },
+          {
+            "v": "1500",
+            "what": "طول الماسورة في مثال زمن الرحلة، متر",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: طول ماسورة معلن"
+          },
+          {
+            "v": "1",
+            "what": "سرعة المياه في مثال زمن الرحلة، متر/ثانية",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: سرعة معلنة"
+          },
+          {
+            "v": "25",
+            "what": "زمن الرحلة في المثال، دقيقة",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: الطول مقسومًا على السرعة"
+          },
+          {
+            "v": "0.5",
+            "what": "معامل التحلل من الدرجة الأولى في مثال الكلور، لكل يوم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — جدول الحالات الخاصة للنماذج الحركية: نموذج التحلل من الدرجة الأولى"
+          },
+          {
+            "v": "8",
+            "what": "زمن الرحلة في مثال الكلور، ساعة",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: زمن رحلة معلن"
+          },
+          {
+            "v": "24",
+            "what": "عدد ساعات اليوم المستخدمة في التحويل",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: تحويل الزمن لأيام"
+          },
+          {
+            "v": "85",
+            "what": "نسبة الكلور المتبقي بعد الرحلة، %",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: الأس الطبيعي لمضروب المعامل في الزمن"
+          },
+          {
+            "v": "15",
+            "what": "نسبة الكلور المفقود بعد الرحلة، %",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — مثال الحساب: الباقي من الكلور الابتدائي"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "المحطة بتطلع مياه مطابقة للمواصفة، والعميل بياخد مياه من الحنفية. اللي بين الاتنين مش بس مواسير، ده زمن. المياه بتقعد في الشبكة ساعات، والزمن ده هو اللي بيحدد الجودة اللي بتوصل.",
+              "screen": "مياه بتتحرك من المحطة لخط طويل لحد الحنفية."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "البرنامج بيحسب عمر المياه على إنه عدّاد: المياه الجديدة بتدخل بعمر صفر، وكل ثانية بتعدي في الشبكة بتزيد العمر ثانية. مش كيمياء، ده زمن ترحيل بيتراكم على المسار.",
+              "screen": "عدّاد بيمشي مع المياه من المدخل لحد المخرج."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "وزمن الرحلة بسيط: الطول على السرعة. ماسورة 1500 متر وسرعة 1 متر في الثانية، زمن الرحلة 25 دقيقة. وكل ما السرعة تقل، الزمن يطول، والعمر يعلى.",
+              "screen": "الطول والسرعة والزمن في معادلة واحدة، والنتيجة بالدقايق."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "والكلور بيروح مع الزمن. التحلل من الدرجة الأولى معناه إن الفقد بيتناسب مع التركيز، فبمعامل نصف لكل يوم و8 ساعات في الشبكة، الباقي 85% وفقد 15%. وده في ماسورة واحدة مش في الشبكة كلها.",
+              "screen": "منحنى هبوط الكلور على مدار ساعات الرحلة."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "وفيه تفاعل تاني عند سطح الماسورة. معامله بيتراوح من صفر لحد 5 قدم في اليوم، والماسورة القديمة اللي عليها ترسبات بتتفاعل أكتر، فبتاكل الكلور أسرع من الماسورة الجديدة.",
+              "screen": "مقطع ماسورة قديمة عليها ترسبات، والكلور بينزل عند الجدار."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "فالجودة في الشبكة بتتحكم بحاجتين: مسار قصير وزمن قليل، وكلور كافي يغطي المشوار. عشان كده تصميم الشبكة مش بس ضغوط وتصرفات، ده كمان مسافات وزمن بقاء المياه فيها.",
+              "screen": "شبكة عليها أزمنة رحلة على المسارات، وكلور متبقٍ في آخر نقطة."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "عمر المياه معناه:",
+            "options": [
+              "الزمن اللي قعدته المياه في الشبكة",
+              "عدد سنوات تشغيل الماسورة",
+              "عمر المحطة",
+              "زمن خلط الكلور"
+            ],
+            "a": 0,
+            "why": "بيدخل بعمر صفر وبيزيد مع الزمن."
+          },
+          {
+            "q": "زمن الرحلة بيتحسب من:",
+            "options": [
+              "الطول على السرعة",
+              "الضغط على التصرف",
+              "القطر على الطول",
+              "الخشونة على السرعة"
+            ],
+            "a": 0,
+            "why": "المسافة مقسومة على السرعة."
+          },
+          {
+            "q": "الكلور في الشبكة:",
+            "options": [
+              "بيقل مع زمن الرحلة",
+              "بيفضل ثابت",
+              "بيزيد مع الزمن",
+              "بيختفي فورًا"
+            ],
+            "a": 0,
+            "why": "تحلل من الدرجة الأولى."
+          },
+          {
+            "q": "الماسورة القديمة اللي عليها ترسبات:",
+            "options": [
+              "بتفاعل أكتر مع الكلور",
+              "مالهاش تأثير على الكلور",
+              "بتقلل التفاعل",
+              "بتمنع التحلل"
+            ],
+            "a": 0,
+            "why": "الدليل بيربط التفاعل الجداري بخشونة الماسورة."
+          }
+        ]
+      },
+      {
+        "id": "wd-s1-e15",
+        "n": 15,
+        "title": "الشبكة بتشتغل بقواعد، مش بمهندس واقف",
+        "idea": "التشغيل مش قرار لحظي من مهندس، ده جمل مكتوبة بتغيّر حالة الروابط حسب منسوب خزان أو ضغط أو ساعة. الحلقة بتفكك أنواع التحكم البسيط الأربعة، وتحذّر من فخ في ضبط الضغط.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 25,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: التحكم البسيط وأمثلته",
+            "topic": ""
+          },
+          {
+            "n": 26,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: خطوة الزمن والتحكم بالقواعد",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "17-12",
+            "title": "التشغيل والصيانة",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "التحكم البسيط (simple control): جملة بتغيّر حالة رابط حسب شرط واحد.",
+              "التحكم بالقواعد (rule-based control): مجموعة شروط مجمعة بمنطق واحد.",
+              "نقطة الضبط (setpoint): القيمة اللي عندها بيتغير التشغيل.",
+              "السرعة النسبية (relative speed): نسبة سرعة الطلمبة من سرعتها التصميمية.",
+              "خطوة الزمن (time step): المدة بين حساب وحساب في المحاكاة."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "التشغيل جمل مكتوبة"
+          },
+          {
+            "t": "p",
+            "ar": "في شبكة حقيقية فيه طلمبات بتشتغل وتقف، ومحابس بتفتح وتقفل، ومحطات ضغط بتتظبط. كل حركة من دي بتتكتب كجملة تحكم، والجملة بتقول إيه اللي يحصل وإمتى. مفيش مهندس واقف على كل نقطة."
+          },
+          {
+            "t": "h",
+            "ar": "التحكم بالمستوى"
+          },
+          {
+            "t": "p",
+            "ar": "أشهر نوع: رابط بيتقفل لما منسوب المياه في الخزان يعلى عن حد، ويفتح لما ينزل. في مثال الدليل، رابط بيتقفل لما المنسوب يعدي 20 قدم. ولاحظ إن المنسوب هنا هو ارتفاع المياه فوق قاع الخزان، مش منسوب سطح المياه المطلق."
+          },
+          {
+            "t": "h",
+            "ar": "التحكم بالضغط"
+          },
+          {
+            "t": "p",
+            "ar": "النوع التاني بيشتغل على الضغط: رابط بيفتح لما الضغط عند عقدة معينة ينزل تحت حد، زي 30 رطل على البوصة المربعة. وده اللي بيحمي آخر الشبكة وقت الذروة، لكنه بيفتح الرابط مش بيزود المياه."
+          },
+          {
+            "t": "h",
+            "ar": "التحكم بالزمن"
+          },
+          {
+            "t": "p",
+            "ar": "النوع التالت والتاني على الزمن: تغيير سرعة طلمبة عند زمن معين من بداية المحاكاة، زي سرعة نسبية 1.5 عند الساعة 16، أو فتح وقفل بساعة اليوم زي 10 صباحًا و8 مساءً. النوع ده بيشتغل على الجدول، مش على القراءة."
+          },
+          {
+            "t": "h",
+            "ar": "خطوة الزمن"
+          },
+          {
+            "t": "p",
+            "ar": "المحاكاة الممتدة بتحسب الشبكة على فترات. خطوة الزمن الهيدروليكية النموذجية ساعة، والدليل بيقول إن القيمة دي بتتظبط حسب المشكلة. خطوة طويلة بتخفي تغيرات سريعة، وخطوة قصيرة بتحسّن الدقة على حساب الوقت."
+          },
+          {
+            "t": "h",
+            "ar": "الفخ"
+          },
+          {
+            "t": "p",
+            "ar": "الدليل بيحذّر من حاجة مهمة: لو ضبطت زوج تحكم على الضغط، واحد بيفتح وواحد بيقفل، والقيمتين قريبين من بعض، النظام ممكن يبقى غير مستقر ويترنح بين الفتح والقفل. الحل إنك توسّع الفرق بينهم أو تستخدم تحكم بالقواعد."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتحدد نقاط الضبط الصح لشبكة معينة، ولا بتحسب استجابة الشبكة لتغير السرعة، ولا بتصمم نظام تحكم كامل ولا تكامل مع أجهزة قياس حقيقية، ولا بتغطي أعمال الصيانة الوقائية وجداولها. ده كله بيحتاج بيانات تشغيل وقياسات، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "20",
+            "what": "منسوب المياه في الخزان اللي بيقفل الرابط في مثال التحكم، قدم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم البسيط وجدول أمثلة التحكم — جدول أمثلة التحكم البسيط: إغلاق رابط عند تجاوز منسوب الخزان"
+          },
+          {
+            "v": "30",
+            "what": "الضغط عند العقدة اللي بيفتح الرابط في مثال التحكم، رطل/بوصة²",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم البسيط وجدول أمثلة التحكم — جدول أمثلة التحكم البسيط: فتح رابط عند هبوط الضغط"
+          },
+          {
+            "v": "1.5",
+            "what": "السرعة النسبية للطلمبة في مثال التحكم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم البسيط وجدول أمثلة التحكم — جدول أمثلة التحكم البسيط: ضبط سرعة الطلمبة"
+          },
+          {
+            "v": "16",
+            "what": "الزمن من بداية المحاكاة اللي بتتغير عنده سرعة الطلمبة، ساعة",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم البسيط وجدول أمثلة التحكم — جدول أمثلة التحكم البسيط: ضبط السرعة عند زمن محدد"
+          },
+          {
+            "v": "10",
+            "what": "ساعة الإغلاق اليومية في مثال التحكم، صباحًا",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم البسيط وجدول أمثلة التحكم — جدول أمثلة التحكم البسيط: التحكم بساعة اليوم"
+          },
+          {
+            "v": "8",
+            "what": "ساعة الفتح اليومية في مثال التحكم، مساءً",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم البسيط وجدول أمثلة التحكم — جدول أمثلة التحكم البسيط: التحكم بساعة اليوم"
+          },
+          {
+            "v": "1",
+            "what": "خطوة الزمن الهيدروليكية النموذجية للمحاكاة الممتدة، ساعة",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند خطوة الزمن للمحاكاة الممتدة: القيمة النموذجية لخطوة الزمن"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "الشبكة فيها طلمبات بتشتغل وتقف، ومحابس بتفتح وتقفل، ومحطات ضغط بتتظبط. كل حركة من دي بتتكتب كجملة تحكم بسيطة، بتقول إيه اللي يحصل وإمتى، والجملة دي هي اللي بتشغّل الشبكة بدل ما حد يقف عليها.",
+              "screen": "طلمبة ومحبس وخزان، وجنب كل واحد جملة تحكم مكتوبة."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "أشهر نوع بيعتمد على منسوب المياه في الخزان. في مثال الدليل: رابط بيتقفل لما المنسوب يعدي 20 قدم. ولاحظ إن المنسوب ده ارتفاع المياه فوق قاع الخزان، مش منسوب سطح المياه المطلق، وده فرق بيغلط فيه ناس كتير.",
+              "screen": "خزان بمنسوب متغير، وخط عند 20 قدم بيقفل الرابط."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "والنوع التاني بيعتمد على الضغط: رابط بيفتح لما الضغط عند عقدة ينزل تحت 30 رطل على البوصة المربعة. ده بيحمي آخر الشبكة وقت الذروة، بس لازم تفتكر إنه بيفتح الرابط، مش بيخلق مياه.",
+              "screen": "مقياس ضغط بينزل تحت الحد، والرابط بيفتح."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "والنوعين الباقيين على الزمن: تغيير سرعة طلمبة عند زمن معين من بداية المحاكاة، زي سرعة نسبية 1.5 عند الساعة 16، أو فتح وقفل بساعة اليوم زي 10 صباحًا و8 مساءً. ده بيشتغل على الجدول، مش على قراءة.",
+              "screen": "خط زمني عليه 16 و10 و8، وسرعة الطلمبة بتتغير عنده."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "والمحاكاة بتحسب الشبكة على فترات، وخطوة الزمن الهيدروليكية النموذجية ساعة. خطوة طويلة بتخفي تغيرات سريعة، وخطوة قصيرة بتدّي دقة أعلى بس بتاخد وقت أطول في الحساب.",
+              "screen": "خطوة ساعة مقابل خطوة قصيرة، ومنحنى بيبان فيه الفرق."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "وفيه فخ: زوج تحكم على الضغط، واحد بيفتح وواحد بيقفل، والقيمتين قريبين من بعض، بيخلي النظام يترنح بين الفتح والقفل. الحل إنك توسّع الفرق بين القيمتين، أو تستخدم تحكم بالقواعد.",
+              "screen": "رابط بيفتح ويقفل بسرعة، وعلامة تحذير على القيمتين."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "التحكم البسيط بيتحدد بـ:",
+            "options": [
+              "منسوب خزان أو ضغط أو زمن",
+              "نوع التربة",
+              "سماكة الماسورة",
+              "لون الغطاء"
+            ],
+            "a": 0,
+            "why": "التلاتة دول شروط التحكم."
+          },
+          {
+            "q": "منسوب الخزان في التحكم بيتقاس من:",
+            "options": [
+              "قاع الخزان",
+              "منسوب سطح الأرض",
+              "منسوب المحطة",
+              "منسوب البحر"
+            ],
+            "a": 0,
+            "why": "الدليل بيحذّر إنه مش المنسوب المطلق."
+          },
+          {
+            "q": "زوج تحكم على الضغط بقيمتين متقاربتين:",
+            "options": [
+              "بيخلق ترنح وعدم استقرار",
+              "بيزود الدقة",
+              "بيوفر طاقة",
+              "مالوش تأثير"
+            ],
+            "a": 0,
+            "why": "الحل توسيع الفرق أو التحكم بالقواعد."
+          },
+          {
+            "q": "خطوة الزمن الهيدروليكية النموذجية:",
+            "options": [
+              "ساعة",
+              "دقيقة",
+              "يوم",
+              "أسبوع"
+            ],
+            "a": 0,
+            "why": "القيمة النموذجية للمحاكاة الممتدة."
+          }
+        ]
+      },
+      {
+        "id": "wd-s1-e16",
+        "n": 16,
+        "title": "التحكم الذكي شرطين في سطر واحد",
+        "idea": "الفرق بين تحكم بسيط وتحكم ذكي مش في الجهاز، ده في الجملة: شرطين مجمعين بمنطق، ونقطة ضبط بتتغير بالساعة. الحلقة بتفكك مثالين من الدليل وتوضح الفرق.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 26,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: أمثلة التحكم بالقواعد",
+            "topic": ""
+          },
+          {
+            "n": 27,
+            "title": "دليل EPANET 2.2 — الفصل الثالث: نموذج المحاكاة الهيدروليكية بعد حالة الشبكة الأولى",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "17-13",
+            "title": "SCADA والتحكم الذكي",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "التحكم بالقواعد (rule-based control): قواعد مكتوبة بشروط مجمعة وقرار.",
+              "التحكم الإشرافي (SCADA): طبقة بتجمع القراءات من الميدان وبتبعت الأوامر.",
+              "التخلف (hysteresis): فرق مقصود بين حد التشغيل وحد الإيقاف لمنع الترنح.",
+              "نقطة الضبط (setpoint): القيمة اللي عندها بيتخذ القرار.",
+              "خط التجاوز (by-pass): خط بديل بيشتغل بدل الوحدة الأساسية."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "الذكاء في الجملة"
+          },
+          {
+            "t": "p",
+            "ar": "لما بنقول تحكم ذكي، الناس بتفتكر جهاز غالي. الحقيقة إن الفرق بين تحكم بسيط وتحكم ذكي إن الأول بيشوف شرط واحد، والتاني بيجمع أكتر من شرط بمنطق ويطلع قرار واحد. الذكاء ده في الجملة المكتوبة، مش في الجهاز."
+          },
+          {
+            "t": "h",
+            "ar": "المثال الأول"
+          },
+          {
+            "t": "p",
+            "ar": "قاعدتين بيشتغلوا مع بعض: لو منسوب الخزان عدى 19.1 قدم، تقفل الطلمبة وتفتح خط التجاوز. ولو المنسوب نزل تحت 17.1 قدم، تعمل العكس. لاحظ إن فيه فرق 2 قدم بين الحدين، والفرق ده مقصود."
+          },
+          {
+            "t": "h",
+            "ar": "ليه الفرق"
+          },
+          {
+            "t": "p",
+            "ar": "لو الحدين كانوا واحد، الطلمبة هتشتغل وتقف على نفس الرقم مرارًا وتكرارًا، والنتيجة ترنح في التشغيل واستهلاك في العمر. الفرق بين حد الإيقاف وحد التشغيل هو التخلف (hysteresis)، وده أبسط شكل من أشكال الاستقرار في التحكم."
+          },
+          {
+            "t": "h",
+            "ar": "المثال التاني"
+          },
+          {
+            "t": "p",
+            "ar": "المثال التاني أغرب: نقطة الضبط نفسها بتتغير بالساعة. من 8 صباحًا لـ6 مساءً، الطلمبة بتشتغل لما المنسوب ينزل تحت 12 قدم. وبرة الفترة دي، بتشتغل لما ينزل تحت 14. يعني نفس الخزان بيتشغل على منسوبين مختلفين حسب الوقت."
+          },
+          {
+            "t": "h",
+            "ar": "ليه بنعمل كده"
+          },
+          {
+            "t": "p",
+            "ar": "عشان الطلب في الشبكة مش ثابت. في فترة معينة تحب تخلي الخزان يفضل أعلى شوية تحسبًا للذروة، وفي فترة تانية تسمح له ينزل عشان توفر طاقة الطلمبة. القاعدة بتخلي التشغيل يتبع الطلب بدل ما يتبع رقم واحد."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتصمم نظام SCADA، ولا بتختار أجهزة القياس ولا نقاط التركيب، ولا بتعمل ربط بين البرنامج وأجهزة الميدان، ولا بتحدد القواعد الصح لشبكة حقيقية، ولا بتحسب الوفر في الطاقة. كل ده بيحتاج تصميم تحكم وربط ميداني، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "19.1",
+            "what": "حد منسوب الخزان اللي بيقفل الطلمبة في مثال القاعدة الأولى، قدم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم بالقواعد وأمثلته — المثال الأول: إغلاق طلمبة وفتح خط تجاوز عند تجاوز المنسوب"
+          },
+          {
+            "v": "17.1",
+            "what": "حد منسوب الخزان اللي بيفتح الطلمبة في مثال القاعدة التانية، قدم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم بالقواعد وأمثلته — المثال الأول: فتح طلمبة وغلق خط التجاوز عند هبوط المنسوب"
+          },
+          {
+            "v": "2",
+            "what": "الفرق بين حدي الإغلاق والفتح في مثال القاعدة، قدم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم بالقواعد وأمثلته — المثال الأول: فرق حدي المنسوب"
+          },
+          {
+            "v": "12",
+            "what": "منسوب الخزان اللي بيشغّل الطلمبة نهارًا، قدم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم بالقواعد وأمثلته — المثال التاني: منسوب التشغيل نهارًا"
+          },
+          {
+            "v": "14",
+            "what": "منسوب الخزان اللي بيشغّل الطلمبة ليلًا، قدم",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم بالقواعد وأمثلته — المثال التاني: منسوب التشغيل ليلًا"
+          },
+          {
+            "v": "8",
+            "what": "ساعة بداية الفترة النهارية في مثال القاعدة، صباحًا",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم بالقواعد وأمثلته — المثال التاني: حد ساعة اليوم"
+          },
+          {
+            "v": "6",
+            "what": "ساعة بداية الفترة الليلية في مثال القاعدة، مساءً",
+            "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (EPANET 2.2 User Manual) — الفصل الثالث «نموذج الشبكة» — بند التحكم بالقواعد وأمثلته — المثال التاني: حد ساعة اليوم"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "لما بنقول تحكم ذكي، الناس بتفتكر جهاز غالي وبرنامج كبير. الحقيقة إن الفرق الحقيقي بين تحكم بسيط وتحكم ذكي حاجة واحدة: التحكم البسيط بيشوف شرط واحد، والذكي بيجمع أكتر من شرط ويطلع قرار واحد.",
+              "screen": "شرط واحد في مقابل شرطين بيتجمعوا بسهم واحد."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "المثال الأول من الدليل قاعدتين بيشتغلوا مع بعض. لو منسوب الخزان عدى 19.1 قدم، الطلمبة تقف وخط التجاوز يفتح. ولو المنسوب نزل تحت 17.1 قدم، الطلمبة تشتغل وخط التجاوز يقفل.",
+              "screen": "خزان والطلمبة وخط تجاوز، والقاعدتين مكتوبتين جنبه."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "بين الحدين فيه فرق 2 قدم، والفرق ده مش سهو. لو الحدين اتساووا، الطلمبة هتشتغل وتقف على نفس الرقم مرارًا وتكرارًا. الفرق المقصود اسمه تخلف، وهو أبسط شكل من أشكال استقرار التحكم.",
+              "screen": "الطلمبة بتترنح لما الحدين متساويين، وبتستقر لما فيه فرق."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "المثال التاني أغرب: نقطة الضبط نفسها بتتغير بالساعة. من 8 صباحًا لـ6 مساءً الطلمبة بتشتغل عند منسوب 12 قدم، وبرة الفترة دي عند 14 قدم. نفس الخزان، ومنسوبين مختلفين حسب الوقت.",
+              "screen": "ساعة يوم مقسومة لفترتين، ولكل فترة منسوب تشغيل مختلف."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "والسبب إن الطلب مش ثابت. في فترة تحب تخلي الخزان أعلى تحسبًا للذروة، وفي فترة تسمح له ينزل عشان توفر طاقة الطلمبة. القاعدة بتخلي التشغيل يتبع الطلب، بدل ما يتبع رقم واحد طول اليوم.",
+              "screen": "منحنى طلب يومي، ومنسوب الخزان بيتحرك معاه."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "وفوق القواعد دي فيه طبقة إشراف بتجمع القراءات من الميدان وتبعت الأوامر. الطبقة دي هي اللي بتخلي القاعدة تشتغل على شبكة حقيقية، لكنها مش بتغيّر المنطق: القرار لسه شرطين وقاعدة، والقاعدة محتاجة مراجعة كل ما الشبكة تتغير.",
+              "screen": "عقد قياس بتبعت قراءات لطبقة إشراف، وأوامر راجعة للميدان."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "الفرق بين التحكم البسيط والتحكم بالقواعد:",
+            "options": [
+              "القواعد بتجمع أكتر من شرط",
+              "القواعد أسرع",
+              "البسيط أدق",
+              "مفيش فرق"
+            ],
+            "a": 0,
+            "why": "القواعد بتجمع شروط بمنطق واحد."
+          },
+          {
+            "q": "الفرق بين حد الإيقاف وحد التشغيل مقصود عشان:",
+            "options": [
+              "منع ترنح التشغيل",
+              "زيادة التصرف",
+              "تقليل الضغط",
+              "تغيير نوع الماسورة"
+            ],
+            "a": 0,
+            "why": "التخلف بيستقر التشغيل."
+          },
+          {
+            "q": "في المثال التاني، منسوب تشغيل الطلمبة نهارًا:",
+            "options": [
+              "12 قدم",
+              "14 قدم",
+              "19.1 قدم",
+              "17.1 قدم"
+            ],
+            "a": 0,
+            "why": "الفترة النهارية على منسوب أقل."
+          },
+          {
+            "q": "منسوب التشغيل بيتغير بالساعة لأن:",
+            "options": [
+              "الطلب في الشبكة مش ثابت",
+              "الماسورة بتتغير",
+              "الخزان بيتحرك",
+              "الكلور بيقل"
+            ],
+            "a": 0,
+            "why": "القاعدة بتتبع الطلب."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ir-s1",
+    "n": 12,
+    "code": "10",
+    "curriculum": "أعمال الري وشبكات الترع",
+    "title": "شبكات الري من الكتاب",
+    "note": "الحلقات بتتسلسل على كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي للدكتور فاروق القنيتي، بأبوابه السبعة: تخطيط الشبكات، والاحتياجات المائية، والتحكم والإدارة، والري بالرش، والري بالتنقيط، والصرف الزراعي، وتبطين الترع. الكتاب بيطبع المعادلات والجداول من غير مثال محلول في أغلب المواضع، فكل مثال في السلسلة محسوب عندنا بالتعويض في المعادلة أو الجدول المذكور، والخطوات مكتوبة. وكل رقم في جدول الأرقام بيقول الباب والبند والجدول أو المعادلة أو إنه معطى معلن.",
+    "episodes": [
+      {
+        "id": "ir-s1-e1",
+        "n": 1,
+        "title": "الترعة مش اسم واحد",
+        "idea": "شبكة الري مش ترعة واحدة كبيرة، دي درجات متسلسلة من النيل لحد المسقى اللي بيدخل الحقل. الحلقة بتفكك الدرجات دي بالترتيب، وبتبيّن الفرق في الميل اللي بيخلي كل درجة تشتغل.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 22,
+            "title": "كتاب شبكات الري والصرف — الباب الأول: تصنيف درجات الترع",
+            "topic": ""
+          },
+          {
+            "n": 23,
+            "title": "كتاب شبكات الري والصرف — الباب الأول: الرياحات والترع الرئيسية والفرعية والتوزيع والمساقي",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "10-01",
+            "title": "منظومة الري وشبكة الترع",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "الرياح (rayah): ترعة صناعية كبيرة بتتفرع من النيل مباشرة.",
+              "الترعة الرئيسية (main canal): ترعة كبيرة بتخدم مساحة واسعة.",
+              "الترعة الفرعية (branch canal): ترعة بتتفرع من الرئيسية وتخدم زمام أصغر.",
+              "ترعة التوزيع (distributary): أصغر الترع العمومية.",
+              "المسقى (field canal): الترعة اللي بتوصل المياه للحقل مباشرة.",
+              "الحجز (reach): الجزء من الترعة اللي له نفس المقطع الهيدروليكي."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "السلسلة بتبدأ من النيل"
+          },
+          {
+            "t": "p",
+            "ar": "المياه بتبدأ من النيل، وبتتفرع منه ترع صناعية كبرى هي الرياحات، ومنها ترع رئيسية، ثم ترع فرعية، ثم ترع توزيع، وأخيرًا المساقي اللي بتغذي الحقول مباشرة. كل درجة بتاخد من اللي قبلها، والزمام بيصغر لحد ما يوصل للحقل."
+          },
+          {
+            "t": "h",
+            "ar": "الرياحات"
+          },
+          {
+            "t": "p",
+            "ar": "الرياحات أكبر الفروع الصناعية من النيل مباشرة. أربع منها بتتفرع أمام قناطر الدلتا، والرياح العباسي بيتفرع أمام قناطر زفتى. وميل سطح الماء فيها بين 3 و5 سم لكل كيلومتر، بينما في نهر النيل بين 7 و9 سم لكل كيلومتر."
+          },
+          {
+            "t": "h",
+            "ar": "الترع الرئيسية والفرعية"
+          },
+          {
+            "t": "p",
+            "ar": "الترع الرئيسية الكبرى بتستمد من النيل مباشرة أو من الرياحات، زي الإبراهيمية والإسماعيلية والشرقاوية والمحمودية والنوبارية وأسيوط. والترع الفرعية بتستمد غالبًا من أمام قناطر على الترع الرئيسية، وبتخدم الأراضي المجاورة لها مباشرة."
+          },
+          {
+            "t": "h",
+            "ar": "التوزيع والمساقي"
+          },
+          {
+            "t": "p",
+            "ar": "ترع التوزيع هي أصغر أنواع الترع العمومية، وبتخدم المساقي اللي بتوصل المياه للحقل. والمساقي نفسها بتتقسم لدرجات: مسقى أولى، ثم مسقى ثانية، لحد ما تنتهي بالمراوي. وكل درجة أصغر من اللي قبلها في التصرف والزمام."
+          },
+          {
+            "t": "h",
+            "ar": "الفكرة اللي بتتكرر"
+          },
+          {
+            "t": "p",
+            "ar": "اللي بيحكم السلسلة دي كلها حاجتين: الزمام اللي كل درجة بتخدمه، والميل اللي بيسمح للمياه توصل بسرعة مناسبة. وكل جزء من الترعة له نفس المقطع الهيدروليكي اسمه حجز، وده اللي بيتصمم لوحده."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتحدد تصرفات الترع ولا أبعاد قطاعاتها ولا مناسيبها، ولا بتعمل المخطط المائي ولا تحسب الاحتياجات المائية للزمام، ولا بتختار مسار الترعة على الخريطة. كل ده بيحتاج دراسات تفصيلية وحسابات، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "4",
+            "what": "عدد الرياحات اللي بتتفرع أمام قناطر الدلتا",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصنيف درجات الترع — البند ١-٤ — البند ١-٤-١: الرياحات وأنواعها"
+          },
+          {
+            "v": "3",
+            "what": "أقل ميل لسطح الماء في الرياحات، سم/كم",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصنيف درجات الترع — البند ١-٤ — البند ١-٤-١: ميل سطح الماء في الرياحات"
+          },
+          {
+            "v": "5",
+            "what": "أعلى ميل لسطح الماء في الرياحات، سم/كم",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصنيف درجات الترع — البند ١-٤ — البند ١-٤-١: ميل سطح الماء في الرياحات"
+          },
+          {
+            "v": "7",
+            "what": "أقل ميل لسطح الماء في نهر النيل، سم/كم",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصنيف درجات الترع — البند ١-٤ — البند ١-٤-١: ميل سطح الماء في نهر النيل"
+          },
+          {
+            "v": "9",
+            "what": "أعلى ميل لسطح الماء في نهر النيل، سم/كم",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصنيف درجات الترع — البند ١-٤ — البند ١-٤-١: ميل سطح الماء في نهر النيل"
+          },
+          {
+            "v": "10000",
+            "what": "أدنى مقياس رسم للخريطة الكنتورية في التخطيط المبدئي",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول — الفصل الأول: خطوات التخطيط المبدئي — البند ١-٥-١: إعداد الخريطة الكنتورية"
+          },
+          {
+            "v": "25000",
+            "what": "المقياس المناسب الغالب للخريطة الكنتورية",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول — الفصل الأول: خطوات التخطيط المبدئي — البند ١-٥-١: إعداد الخريطة الكنتورية"
+          },
+          {
+            "v": "1.0",
+            "what": "فاصل المناسيب المطلوب توضيحه على الخريطة، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول — الفصل الأول: خطوات التخطيط المبدئي — البند ١-٥-١: إعداد الخريطة الكنتورية"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "لما بنقول شبكة ري، الواحد بيتخيل ترعة واحدة كبيرة بتمشي في الأرض. الحقيقة إن اللي عندنا سلسلة درجات، كل درجة بتاخد من اللي قبلها وبتخدم مساحة أصغر، لحد ما توصل المياه لحقل واحد.",
+              "screen": "خريطة فيها فرع من النيل بيتفرع لترع أصغر فأصغر."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "أول درجة هي الرياحات: ترع صناعية كبيرة بتتفرع من النيل مباشرة. أربع منها بتتفرع أمام قناطر الدلتا، وفيه رياح خامس بيتفرع أمام قناطر زفتى. ودورها إنها تنقل المياه بعيد عن النيل.",
+              "screen": "نقطة تفرع رئيسية وأربع رياحات طالعة منها."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "وبعدها الترع الرئيسية الكبرى، بتستمد من النيل مباشرة أو من الرياحات، زي الإبراهيمية والإسماعيلية والشرقاوية والمحمودية والنوبارية وأسيوط. دي الترع اللي بتخدم مساحات واسعة وتعدي على مناطق مرتفعة.",
+              "screen": "ترع رئيسية بأسمائها على الخريطة."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "ثم الترع الفرعية، وبتستمد غالبًا من أمام قناطر على الترع الرئيسية، وبتخدم الأراضي المجاورة لها مباشرة. وبعدها ترع التوزيع، وهي أصغر أنواع الترع العمومية، وبتغذي المساقي.",
+              "screen": "قنطرة على ترعة رئيسية، ومنها ترعة فرعية، ومنها توزيع."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "وآخر درجة هي المساقي، اللي بتوصل المياه للحقل. والمساقي نفسها بتتقسم لدرجات: مسقى أولى، ثم مسقى ثانية، لحد ما تنتهي بالمراوي. كل درجة أصغر في التصرف والزمام من اللي قبلها.",
+              "screen": "مسقى بيتفرع لمسقى تاني أصغر لحد الحقل."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "والفرق بين الدرجات مش في الاسم بس. الرياحات ميلها بين 3 و5 سم لكل كيلومتر، والنيل بين 7 و9. والميل ده هو اللي بيخلي المياه توصل بسرعة مناسبة من غير ما تحفر القاع أو تملّي الترعة.",
+              "screen": "مقارنة ميل الرياحات وميل النيل على مقطع واحد."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "الرياح هو:",
+            "options": [
+              "ترعة صناعية كبيرة من النيل مباشرة",
+              "مسقى داخل الحقل",
+              "مصرف زراعي",
+              "خط طرد لمحطة رفع"
+            ],
+            "a": 0,
+            "why": "أكبر الفروع الصناعية من النيل."
+          },
+          {
+            "q": "ترتيب الدرجات من الأكبر للأصغر:",
+            "options": [
+              "رياح ثم رئيسية ثم فرعية ثم توزيع ثم مسقى",
+              "مسقى ثم توزيع ثم رئيسية",
+              "رئيسية ثم رياح ثم مسقى",
+              "توزيع ثم رياح ثم رئيسية"
+            ],
+            "a": 0,
+            "why": "السلسلة بتبدأ من النيل وتنتهي بالمسقى."
+          },
+          {
+            "q": "ميل سطح الماء في الرياحات أقل من النيل لأن:",
+            "options": [
+              "الرياحات مصممة بميل أهدأ",
+              "الرياحات أعمق",
+              "النيل أوسع",
+              "المياه في الرياحات أبطأ"
+            ],
+            "a": 0,
+            "why": "الكتاب بيقارن الميلين في نفس البند."
+          },
+          {
+            "q": "المساقي بتوصل المياه لـ:",
+            "options": [
+              "الحقول مباشرة",
+              "محطات الرفع",
+              "المصارف",
+              "قناطر الدلتا"
+            ],
+            "a": 0,
+            "why": "آخر درجة في السلسلة."
+          }
+        ]
+      },
+      {
+        "id": "ir-s1-e2",
+        "n": 2,
+        "title": "مقطع الترعة بيتحدد بتلات اختيارات",
+        "idea": "شكل مقطع الترعة مش ذوق: نسبة العرض للعمق بتيجي من درجة الترعة، والميول الجانبية من نوع التربة، والارتفاع الحر من التصرف. الحلقة بتفكك التلاتة وتحسب مقطع كامل.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 43,
+            "title": "كتاب شبكات الري والصرف — الباب الأول: الميول الجانبية ونسبة العرض للعمق",
+            "topic": ""
+          },
+          {
+            "n": 45,
+            "title": "كتاب شبكات الري والصرف — الباب الأول: رسم القطاعات العرضية والارتفاع الحر",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "10-05",
+            "title": "تصميم القطاعات والأبعاد",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "القطاع العرضي (cross section): شكل الترعة لو قطعتها بمستوى رأسي.",
+              "الميول الجانبية (side slope): ميل جسم الترعة على الجناب، ورمزه z.",
+              "الارتفاع الحر (freeboard): المسافة بين أعلى منسوب للمياه وأعلى جسم الترعة.",
+              "منسوب المسطح (berm level): المنسوب اللي بيقف عليه جسم الترعة من بره.",
+              "نسبة العرض للعمق (b/y): نسبة عرض القاع لعمق المياه."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "المقطع مش ذوق"
+          },
+          {
+            "t": "p",
+            "ar": "لما بتصمم ترعة، الشكل اللي بتشوفه في المقطع مش اختيار حر. الكتاب بيقول إن المقطع بيتحدد بثلاث حاجات: نسبة عرض القاع للعمق، والميول الجانبية، والارتفاع الحر. وكل واحدة منهم بتيجي من مصدر مختلف."
+          },
+          {
+            "t": "h",
+            "ar": "نسبة العرض للعمق"
+          },
+          {
+            "t": "p",
+            "ar": "النسبة بين عرض القاع والعمق بتتحدد بدرجة الترعة. ترعة توزيع بين 1 و2، وترعة فرعية بين 2 و4، وترعة رئيسية بين 4 و8، وترعة رئيسية كبرى أو رياح بين 8 و12. يعني كل ما الترعة تكبر، القاع بيوسع بالنسبة للعمق."
+          },
+          {
+            "t": "h",
+            "ar": "الميول الجانبية"
+          },
+          {
+            "t": "p",
+            "ar": "الميول الجانبية بتيجي من نوع التربة. الكتاب بيدي جدول لميول من 0.5 لحد 2 حسب التربة والعمق، وميول أكبر للمصارف. التربة المتماسكة بتسمح بميل أشد، والرملية بتحتاج ميل أهدأ عشان الجناب ما تنهارش."
+          },
+          {
+            "t": "h",
+            "ar": "الارتفاع الحر"
+          },
+          {
+            "t": "p",
+            "ar": "الارتفاع الحر بيتحدد بالتصرف: للترع المبطنة 0.45 متر عند تصرف نصف متر مكعب في الثانية، و0.50 عند متر مكعب، و0.70 عند 5، و0.90 عند 15، و1.00 عند 30. وبيزيد كمان لو فيه منحنى أو سكة حديد جنب الترعة."
+          },
+          {
+            "t": "h",
+            "ar": "مثال بالأرقام"
+          },
+          {
+            "t": "p",
+            "ar": "ترعة توزيع بعمق مياه 0.8 متر ونسبة عرض للعمق 2: عرض القاع 1.6 متر. بميل جانبي 1، عرض سطح المياه 3.2 متر. وبالارتفاع الحر 0.50 متر، العمق الكلي 1.30 متر."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتحسب التصرف من معادلة مانينج ولا بتختار الميل الطولي ولا بتحسب منسوب المياه في القطاع ولا بتصمم المنشآت ولا بترسم القطاع الطولي. الحساب الهيدروليكي الكامل بياخد الميل والخشونة والتصرف مع بعض، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "1",
+            "what": "أقل نسبة بين عرض القاع والعمق لترعة توزيع",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٤-١: تغير النسبة بين عرض القاع والعمق"
+          },
+          {
+            "v": "2",
+            "what": "أعلى نسبة لترعة توزيع وأقل نسبة لترعة فرعية",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٤-١: تغير النسبة بين عرض القاع والعمق"
+          },
+          {
+            "v": "4",
+            "what": "أعلى نسبة لترعة فرعية وأقل نسبة لترعة رئيسية",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٤-١: تغير النسبة بين عرض القاع والعمق"
+          },
+          {
+            "v": "8",
+            "what": "أعلى نسبة لترعة رئيسية وأقل نسبة للرياح",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٤-١: تغير النسبة بين عرض القاع والعمق"
+          },
+          {
+            "v": "12",
+            "what": "أعلى نسبة لترعة رئيسية كبرى أو رياح",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٤-١: تغير النسبة بين عرض القاع والعمق"
+          },
+          {
+            "v": "0.5",
+            "what": "أقل ميل جانبي في جدول الميول الجانبية",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٣-١: الميول الجانبية للمجاري المختلفة"
+          },
+          {
+            "v": "2",
+            "what": "أعلى ميل جانبي في جدول الميول الجانبية",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٣-١: الميول الجانبية للمجاري المختلفة"
+          },
+          {
+            "v": "5",
+            "what": "تصرف في جدول الارتفاع الحر، م³/ث",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٥-١: الارتفاع الحر للترع المبطنة"
+          },
+          {
+            "v": "15",
+            "what": "تصرف في جدول الارتفاع الحر، م³/ث",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٥-١: الارتفاع الحر للترع المبطنة"
+          },
+          {
+            "v": "30",
+            "what": "تصرف في جدول الارتفاع الحر، م³/ث",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٥-١: الارتفاع الحر للترع المبطنة"
+          },
+          {
+            "v": "0.45",
+            "what": "الارتفاع الحر لتصرف نصف متر مكعب في الثانية، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٥-١: الارتفاع الحر للترع المبطنة"
+          },
+          {
+            "v": "0.50",
+            "what": "الارتفاع الحر لتصرف متر مكعب واحد في الثانية، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٥-١: الارتفاع الحر للترع المبطنة"
+          },
+          {
+            "v": "0.70",
+            "what": "الارتفاع الحر لتصرف 5 متر مكعب في الثانية، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٥-١: الارتفاع الحر للترع المبطنة"
+          },
+          {
+            "v": "0.90",
+            "what": "الارتفاع الحر لتصرف 15 متر مكعب في الثانية، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٥-١: الارتفاع الحر للترع المبطنة"
+          },
+          {
+            "v": "1.00",
+            "what": "الارتفاع الحر لتصرف 30 متر مكعب في الثانية، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — جدول ٥-١: الارتفاع الحر للترع المبطنة"
+          },
+          {
+            "v": "0.8",
+            "what": "عمق المياه في مثال الحساب، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — مثال الحساب: عمق معلن"
+          },
+          {
+            "v": "1.6",
+            "what": "عرض القاع في مثال الحساب، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — مثال الحساب: النسبة مضروبة في العمق"
+          },
+          {
+            "v": "3.2",
+            "what": "عرض سطح المياه في مثال الحساب، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — مثال الحساب: عرض القاع زائد ضعف الميل في العمق"
+          },
+          {
+            "v": "1.30",
+            "what": "العمق الكلي مع الارتفاع الحر في المثال، متر",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول: تصميم القطاعات والأبعاد — البند ٨-١ — مثال الحساب: العمق زائد الارتفاع الحر"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "لما بتشوف مقطع ترعة في لوحة، بتلاقي شكل محدد: قاع بعرض معين، وجناب بميل، ومسافة فاضية فوق المياه. الشكل ده مش ذوق المهندس، ده ثلاث قرارات كل واحدة بتيجي من مصدر مختلف.",
+              "screen": "مقطع ترعة بعناصره: القاع والجناب والارتفاع الحر."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "القرار الأول نسبة عرض القاع للعمق، وبتتحدد بدرجة الترعة. ترعة توزيع بين 1 و2، وفرعية بين 2 و4، ورئيسية بين 4 و8، ورئيسية كبرى أو رياح بين 8 و12. كل ما الترعة تكبر القاع بيوسع.",
+              "screen": "أربع مقاطع بأربع درجات ونسب مختلفة."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "القرار التاني ميل الجناب، وبيجي من نوع التربة. الكتاب بيدي ميول من 0.5 لحد 2، والتربة المتماسكة بتسمح بميل أشد، والرملية بتحتاج ميل أهدأ عشان الجناب ما تنهارش مع الوقت.",
+              "screen": "مقطعان: جنب شديد في تربة متماسكة وجنب هادي في رملية."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "القرار التالت الارتفاع الحر، وبيتحدد بالتصرف. للترع المبطنة: 0.45 متر عند نصف متر مكعب في الثانية، و0.50 عند متر مكعب، و0.70 عند 5، و0.90 عند 15، و1.00 عند 30. التصرف الأكبر محتاج هامش أكبر.",
+              "screen": "جدول الارتفاع الحر بيتكشف صف صف."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "مثال: ترعة توزيع بعمق 0.8 متر ونسبة عرض للعمق 2، يبقى عرض القاع 1.6 متر. وبميل جانبي 1، عرض سطح المياه 3.2 متر. وبالارتفاع الحر 0.50 متر، العمق الكلي 1.30 متر.",
+              "screen": "الخطوات الأربع على المقطع نفسه بالأرقام."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "واللي بيفضل بعد كده هو التأكد إن المقطع ده بيعدي التصرف بالميل المتاح. لو مش بيعدي، بتغيّر النسبة أو الميل، وترجع تعيد الحساب. المقطع مش قرار واحد، ده حلقة بتتكرر لحد ما تظبط.",
+              "screen": "سهم راجع من التحقق للتصميم، ودورة بتتكرر."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "نسبة عرض القاع للعمق في ترعة رئيسية:",
+            "options": [
+              "من 4 إلى 8",
+              "من 1 إلى 2",
+              "من 8 إلى 12",
+              "من 2 إلى 4"
+            ],
+            "a": 0,
+            "why": "جدول نسب الدرجات."
+          },
+          {
+            "q": "الميول الجانبية بتتحدد بـ:",
+            "options": [
+              "نوع التربة",
+              "التصرف",
+              "طول الترعة",
+              "نوع المحصول"
+            ],
+            "a": 0,
+            "why": "الجدول مرتبط بالتربة والعمق."
+          },
+          {
+            "q": "الارتفاع الحر بيزيد لما:",
+            "options": [
+              "التصرف يزيد",
+              "التربة تبقى رملية",
+              "الترعة تقصر",
+              "العمق يقل"
+            ],
+            "a": 0,
+            "why": "الجدول مرتبط بالتصرف."
+          },
+          {
+            "q": "عرض سطح المياه بيتحسب من:",
+            "options": [
+              "عرض القاع والميل والعمق",
+              "التصرف لوحده",
+              "طول الترعة",
+              "نوع البطانة"
+            ],
+            "a": 0,
+            "why": "عرض القاع زائد ضعف الميل في العمق."
+          }
+        ]
+      },
+      {
+        "id": "ir-s1-e3",
+        "n": 3,
+        "title": "الزمام التصميمي بيتجمع على القناطر",
+        "idea": "كل قنطرة مأخذ بتتصمم على الزمام اللي وراها، مش على الزمام اللي عندها. والحساب بيمشي بالطرح من المأخذ الرئيسي لحد آخر فرع، مع نسبة أمان من الزمام المباشر. الحلقة بتمشي المثال خطوة خطوة.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 41,
+            "title": "كتاب شبكات الري والصرف — الباب الأول: حساب الزمامات التصميمية",
+            "topic": ""
+          },
+          {
+            "n": 42,
+            "title": "كتاب شبكات الري والصرف — الباب الأول: مثال حساب الزمامات لشبكة ترع",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "10-04",
+            "title": "حساب التصرفات التصميمية",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "الزمام (command area): المساحة اللي بترويها الترعة، بالفدان.",
+              "الزمام التصميمي (design command area): الزمام اللي بتتصمم عليه الترعة أو القنطرة.",
+              "قنطرة المأخذ (head regulator): المنشأة اللي بتبدأ منها الترعة الفرعية.",
+              "الزمام المباشر (direct command): مساحة بتروي مباشرة من الترعة من غير فرع.",
+              "معامل الأمان (safety factor): نسبة بتتضاف تحسبًا لعدم استخدام التصرف كله."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "الترعة بتتصمم على اللي وراها"
+          },
+          {
+            "t": "p",
+            "ar": "لما بنقف على قنطرة مأخذ ترعة فرعية، الترعة دي مش بتتصمم على الزمام اللي عند القنطرة، بتتصمم على الزمام اللي وراها لحد آخر نقطة. وكل ما نقرب من المأخذ الرئيسي، الزمام بيكبر لأن كل الفروع بتتجمع فيه."
+          },
+          {
+            "t": "h",
+            "ar": "الزمام المباشر ومعامل الأمان"
+          },
+          {
+            "t": "p",
+            "ar": "فيه أراضي بتروي مباشرة من الترعة من غير ما تدخل فرع. الكتاب بيضيف نسبة من الزمام المباشر كمعامل أمان في حالة عدم استخدام التصرف المخصص لها بالكامل، والنسبة دي 40% بتتكتب 0.4."
+          },
+          {
+            "t": "h",
+            "ar": "المثال: الشبكة"
+          },
+          {
+            "t": "p",
+            "ar": "المثال شبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع. الزمامات: الترعة أ 1200 فدان، وب 1000، وج 1100، ود 1200، وهـ 1300، وو 900. والزمام المباشر المباشر الأول 200 فدان والمباشر الثاني 250 فدان."
+          },
+          {
+            "t": "h",
+            "ar": "المثال: الطرح من المأخذ"
+          },
+          {
+            "t": "p",
+            "ar": "خلف قنطرة مأخذ الترعة الرئيسية الزمام التصميمي 7150 فدان. وبعد الترعتين أ و ب بينزل لـ4950. وبعد ج و د بينزل لـ2650. كل خطوة طرح للزمام اللي خرج من الفرع."
+          },
+          {
+            "t": "h",
+            "ar": "المثال: الإضافة"
+          },
+          {
+            "t": "p",
+            "ar": "وعند مأخذ المباشر الثاني، الزمام المباشر المباشر الثاني 250 فدان، وبيتضاف له 40% من زمام المباشر الأول يعني 80 فدان، فيبقى الزمام التصميمي 330 فدان. وعند نهاية الترعة الرئيسية، 40% من مجموع الزمامين المباشرين يبقى 180 فدان."
+          },
+          {
+            "t": "h",
+            "ar": "الفكرة"
+          },
+          {
+            "t": "p",
+            "ar": "اللي بيتغير من مأخذ لمأخذ هو الزمام، والتصرف بيتحسب بعد كده من الزمام والاحتياجات المائية للفدان. يعني القنطرة اللي في آخر الشبكة بتتصمم على مئات الأفدنة، واللي على المأخذ الرئيسي بتتصمم على آلاف."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتحول الزمام لتصرف، ولا بتحسب الاحتياجات المائية للفدان ولا كفاءة الري، ولا بتحدد أبعاد القنطرة ولا مناسيبها، ولا بتعمل المخطط المائي. التحويل لتصرف بيحتاج بيانات المحاصيل وكفاءة الشبكة، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "7150",
+            "what": "الزمام التصميمي خلف قنطرة مأخذ الترعة الرئيسية، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "1200",
+            "what": "زمام الترعة أ، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "1000",
+            "what": "زمام الترعة ب، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "4950",
+            "what": "الزمام التصميمي بعد الترعتين أ و ب، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "1100",
+            "what": "زمام الترعة ج، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "2650",
+            "what": "الزمام التصميمي بعد الترعتين ج و د، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "200",
+            "what": "الزمام المباشر المباشر الأول، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "250",
+            "what": "الزمام المباشر المباشر الثاني، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "1300",
+            "what": "زمام الترعة هـ، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "900",
+            "what": "زمام الترعة و، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "450",
+            "what": "مجموع الزمامين المباشرين، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "40",
+            "what": "نسبة الزمام المباشر اللي بتتضاف كمعامل أمان، %",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "0.4",
+            "what": "نسبة الزمام المباشر في صورة كسر عشري",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع"
+          },
+          {
+            "v": "80",
+            "what": "الجزء المضاف من الزمام المباشر المباشر الأول، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع: حاصل ضرب النسبة في الزمام المباشر"
+          },
+          {
+            "v": "330",
+            "what": "الزمام التصميمي عند مأخذ المباشر الثاني بعد الإضافة، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع: الزمام المباشر المباشر الثاني زائد الجزء المضاف"
+          },
+          {
+            "v": "180",
+            "what": "الجزء المحسوب عند نهاية الترعة الرئيسية، فدان",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٧-١ «حساب الزمامات التصميمية» — مثال ٤-١: حساب الزمامات التصميمية لشبكة من ترعة رئيسية وست ترع فرعية وترعتي توزيع: النسبة مضروبة في مجموع الزمامين المباشرين"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "لما بنقف على قنطرة مأخذ ترعة فرعية، أول سؤال هو: الترعة دي بتخدم كام فدان؟ والإجابة مش الزمام اللي عند القنطرة، الإجابة كل الأرض اللي وراها لحد آخر نقطة في الشبكة.",
+              "screen": "قنطرة مأخذ وشبكة فروع وراها على الخريطة."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "عشان كده الحساب بيمشي من المأخذ الرئيسي للآخر، بالطرح. خلف قنطرة المأخذ الرئيسي الزمام التصميمي 7150 فدان، لأنه بيخدم الشبكة كلها. وكل فرع بيخرج، الزمام بينزل بمقداره.",
+              "screen": "الزمام بيتناقص على خط الترعة الرئيسية."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "بعد الترعتين أ و ب، اللي زمامهم 1200 و1000 فدان، الزمام التصميمي بينزل لـ4950. وبعد ج و د، اللي زمامهم 1100 و1200، بينزل لـ2650. الأرقام دي هي اللي بتتصمم عليها القناطر بالترتيب.",
+              "screen": "أربع قناطر وأربع أرقام زمام جنب كل واحدة."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "وفيه أراضي بتروي مباشرة من الترعة من غير فرع. الكتاب بيضيف نسبة من الزمام المباشر كمعامل أمان، والنسبة 40% يعني 0.4، لأن التصرف المخصص مش مضمون إنه يتستخدم بالكامل.",
+              "screen": "زمام مباشر على جانب الترعة، ونسبة إضافية بتتحسب عليه."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "عند مأخذ المباشر الثاني: الزمام المباشر 250 فدان، وبيتضاف له 40% من زمام المباشر الأول اللي هو 200 فدان، يعني 80 فدان، فيبقى الزمام التصميمي 330 فدان. وعند نهاية الترعة الرئيسية 40% من مجموع 450 فدان يبقى 180 فدان.",
+              "screen": "الخطوتين بالتعويض ظاهرين بالأرقام."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "واللي بيتغير من قنطرة لقنطرة هو الزمام. التصرف بيتحسب بعد كده من الزمام والاحتياجات المائية للفدان. يعني قنطرة في آخر الشبكة بتتصمم على مئات الأفدنة، وقنطرة على المأخذ الرئيسي بتتصمم على آلاف.",
+              "screen": "سلم زمامات من المأخذ للآخر، والتصرف بيتحسب بعد كل درجة."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "الزمام التصميمي لقنطرة مأخذ يساوي:",
+            "options": [
+              "كل الزمام الواقع وراها",
+              "الزمام اللي عندها بس",
+              "زمام أول فرع",
+              "نصف الزمام الكلي"
+            ],
+            "a": 0,
+            "why": "الحساب بيمشي على اللي وراها."
+          },
+          {
+            "q": "معامل الأمان على الزمام المباشر:",
+            "options": [
+              "40% من الزمام المباشر",
+              "نسبة صغيرة من الزمام الكلي",
+              "نصف الزمام المباشر",
+              "مفيش معامل"
+            ],
+            "a": 0,
+            "why": "نسبة بيدّيها الكتاب كمعامل أمان."
+          },
+          {
+            "q": "الزمام التصميمي بينزل كل ما:",
+            "options": [
+              "فرع يخرج من الترعة",
+              "الترعة تقصر",
+              "التربة تتغير",
+              "المحصول يتغير"
+            ],
+            "a": 0,
+            "why": "بالطرح عند كل فرع."
+          },
+          {
+            "q": "التحويل من زمام لتصرف بيحتاج:",
+            "options": [
+              "الاحتياجات المائية للفدان وكفاءة الشبكة",
+              "طول الترعة بس",
+              "نوع البطانة بس",
+              "عمق المياه بس"
+            ],
+            "a": 0,
+            "why": "الحلقة بتقف عند الزمام."
+          }
+        ]
+      },
+      {
+        "id": "ir-s1-e4",
+        "n": 4,
+        "title": "لما ترعة تقابل طريق",
+        "idea": "أي تقاطع بين ترعة وطريق أو ترعة وترعة بيحتاج منشأة. الحلقة بتفكك الخيارات: عبارة أو كبري، سحارة أو بدالة، ومصبات ومفيضات للماء الزائد، وأغراض الهدار.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 18,
+            "title": "كتاب شبكات الري والصرف — الباب الأول: منشآت التقاطعات (العبارة والكبري والسحارة والبدالة)",
+            "topic": ""
+          },
+          {
+            "n": 20,
+            "title": "كتاب شبكات الري والصرف — الباب الأول: تصريف الماء الزائد والهدارات",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "10-17",
+            "title": "الانتقالات والممرات والتقاطعات",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "العبارة (culvert): ماسورة أو مقطع مغلق بيمر منه الماء تحت الطريق.",
+              "الكبري (bridge): منشأة بتمشي عليها الطريق فوق المجرى المائي.",
+              "السحارة (syphon): منشأة بتمشي فيها الترعة تحت مجرى تاني.",
+              "البدالة (aqueduct): منشأة بتمشي فيها الترعة فوق مجرى تاني.",
+              "المصرف الزائد (escape): منشأة بتصرّف الماء الزائد عن منسوب آمن.",
+              "الهدار (weir): سد صغير بيرفع منسوب الماء أو بيقيس تصرفه."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "التقاطع مش مشكلة، التقاطع قرار"
+          },
+          {
+            "t": "p",
+            "ar": "شبكة الري بتمشي في نفس الأرض اللي فيها طرق ومصارف وشبكات تانية. كل تقاطع بينهم لازم يتحل بمنشأة، والكتاب بيقسم الحل لثلاث عائلات: تقاطع مع طريق، وتقاطع مع مجرى مائي تاني، ومنشآت لتصريف الماء الزائد."
+          },
+          {
+            "t": "h",
+            "ar": "ترعة تحت طريق"
+          },
+          {
+            "t": "p",
+            "ar": "أول حل هو العبارة: مقطع مغلق بيمر منه الماء تحت الطريق، ومحوره عمودي على الطريق في الغالب. ومقطعه ممكن يكون دائري من حديد أو خرسانة مسلحة، أو مربع، أو مستطيل، وقديمًا كان ممكن يكون مبنى من الطوب بقبوات."
+          },
+          {
+            "t": "h",
+            "ar": "وكبري"
+          },
+          {
+            "t": "p",
+            "ar": "والحل التاني هو الكبري، وبيمشي على نفس الغرض: الطريق بيعبر المجرى المائي. والفرق إن الكبري بيفضل مستخدم لما يكون المجرى المائي عريض أو تصرفه كبير، لأن فتحة العبارة في الحالة دي بتكبر بشكل مش عملي."
+          },
+          {
+            "t": "h",
+            "ar": "ترعة تقابل ترعة"
+          },
+          {
+            "t": "p",
+            "ar": "لما ترعة تقابل مصرف أو ترعة تانية، الحل إما سحارة أو بدالة. السحارة بتنزّل تصرف أحد المجريين تحت قاع المجرى التاني من خلال ماسورة أو ممر، والبدالة بترفع تصرف أحد المجريين فوق سطح المياه التاني. والاختيار بينهم بيتوقف على التصرف والمناسيب النسبية وتكلفة الإنشاء."
+          },
+          {
+            "t": "h",
+            "ar": "الماء الزائد"
+          },
+          {
+            "t": "p",
+            "ar": "وباقي العائلة لمنشآت تصريف الماء الزائد. المصبات فيه منها 2: مصرف نهاية عند آخر الترعة، ومصرف وسطى في أي مكان مناسب على طولها. والمفيضات بتحمي المنشآت عن منسوب معين، زي خلف محطات الرفع أو أمام السدود."
+          },
+          {
+            "t": "h",
+            "ar": "الهدار بيشتغل في ست حاجات"
+          },
+          {
+            "t": "p",
+            "ar": "والهدار سد صغير بيقام بعرض المجرى، والكتاب بيذكر له 6 أغراض: تقليل سرعة التدفق في الأراضي شديدة الانحدار، وتوزيع المياه في الفيوم، والاستخدام في المفيضات والمصبات، وحماية القاع من النحر، والهدارات المساعدة خلف القناطر للمحافظة على الضاغط التصميمي، وقياس التصرفات في الترع الصغيرة."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتصمم أبعاد العبارة ولا السحارة ولا البدالة، ولا بتحسب سعة المصرف ولا معادلة الهدار ولا مناسيب الماء عنده، ولا بتحسب النحر ولا التكلفة. التصميم التفصيلي لكل منشأة بيحتاج حساب هيدروليكي وإنشائي، ومش هنا."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "2",
+            "what": "عدد أنواع المصبات المستخدمة لتصريف الماء الزائد",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٣-١ «المنشآت المطلوبة لشبكات الري والصرف» — البند ٣-٣-١: مصرف نهاية ومصرف وسطى"
+          },
+          {
+            "v": "6",
+            "what": "عدد أغراض الهدار المذكورة في الكتاب",
+            "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الأول «تخطيط شبكات الري والصرف» — الفصل الأول — البند ٣-١ «المنشآت المطلوبة لشبكات الري والصرف» — البند ٤-٣-١: أغراض الهدارات"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "شبكة الري بتمشي في نفس الأرض اللي فيها طرق ومصارف وشبكات تانية. وكل نقطة تتقاطع فيها ترعة مع طريق أو مع مجرى تاني، لازم يتحل فيها منشأة، وده اللي بنسميه منشآت التقاطعات.",
+              "screen": "خريطة فيها ترعة بتتقاطع مع طريق ومع مصرف."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "أول حل: العبارة. مقطع مغلق بيمر منه الماء تحت الطريق، ومحوره عمودي على الطريق في الغالب. مقطعه ممكن يكون دائري من حديد أو خرسانة مسلحة، أو مربع، أو مستطيل.",
+              "screen": "مقطع عرضي لعبارة تحت طريق، والماء بيمر منها."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "والحل التاني الكبري، وبيعمل نفس الغرض: الطريق بيعبر المجرى المائي. والفرق إن الكبري بيفضل مستخدم لما المجرى عريض أو تصرفه كبير، لأن فتحة العبارة بتكبر بشكل مش عملي.",
+              "screen": "مقارنة بين عبارة صغيرة وكبري على مجرى عريض."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "ولما ترعة تقابل ترعة أو مصرف، الحل إما سحارة أو بدالة. السحارة بتنزّل تصرف مجرى تحت قاع التاني، والبدالة بترفع تصرف مجرى فوق سطح المياه التاني. والاختيار بيتوقف على التصرف والمناسيب والتكلفة.",
+              "screen": "سحارة نازلة تحت وبدالة طالعة فوق، جنب بعض."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "وباقي العائلة لتصريف الماء الزائد. المصبات نوعين: مصرف نهاية عند آخر الترعة، ومصرف وسطى على طولها. والمفيضات بتحمي المنشآت عن منسوب معين، زي خلف محطات الرفع أو أمام السدود.",
+              "screen": "مصرف نهاية ومصرف وسطى على خط الترعة."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "والهدار سد صغير بعرض المجرى، وله ست أغراض: تقليل السرعة في الأراضي الشديدة الانحدار، وتوزيع المياه، والاستخدام في المفيضات، وحماية القاع من النحر، والمساعدة خلف القناطر، وقياس التصرفات في الترع الصغيرة.",
+              "screen": "هدار في ترعة، والأغراض الستة بتظهر حوله."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "العبارة بتمرر الماء:",
+            "options": [
+              "تحت الطريق",
+              "فوق الطريق",
+              "على سطح الطريق",
+              "في مصرف جانبي"
+            ],
+            "a": 0,
+            "why": "مقطع مغلق تحت الطريق."
+          },
+          {
+            "q": "السحارة بتنقل تصرف المجرى:",
+            "options": [
+              "تحت قاع المجرى التاني",
+              "فوق سطح المياه",
+              "على الكبري",
+              "داخل الهدار"
+            ],
+            "a": 0,
+            "why": "البدالة هي اللي بترفع فوق."
+          },
+          {
+            "q": "المصرف الوسطى مكانه:",
+            "options": [
+              "على طول الترعة",
+              "عند النهاية بس",
+              "أمام السد فقط",
+              "خلف محطة الرفع فقط"
+            ],
+            "a": 0,
+            "why": "مصرف النهاية هو اللي في الآخر."
+          },
+          {
+            "q": "من أغراض الهدار:",
+            "options": [
+              "قياس التصرفات وحماية القاع",
+              "زيادة التصرف",
+              "تقليل عدد الترع",
+              "تغيير نوع التربة"
+            ],
+            "a": 0,
+            "why": "من الأغراض المذكورة في الكتاب."
           }
         ]
       }

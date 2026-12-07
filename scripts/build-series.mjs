@@ -40,6 +40,8 @@ const legacySeason = (s) => ({
   })),
 });
 
+const asLink = (x) => x ? { series: String(x.series ?? ""), ep: Number(x.ep ?? 0), title: typeof x.title === "string" ? x.title : (x.title?.ar ?? "") } : null;
+
 const legacyHeader = `/* مخرَج من scripts/build-series.mjs — لا يُحرَّر باليد.
    المصدر: content/series/<id>/series.json + e<n>.json
    العنوان من المنهج، والترتيب قوس تعليمي، وكل رقم في الحلقة له صف في numbers بمصدره. */
@@ -80,6 +82,8 @@ const tsSeason = (s) => ({
     poster: ep.poster ?? "",
     video: ep.video ?? "",
     status: ep.status,
+    comes_from: asLink(ep.comes_from),
+    leads_to: asLink(ep.leads_to),
     material: (ep.material ?? []).map((m) => ({ n: m.n, title: m.title, topic: m.topic ?? "" })),
     units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
     transcript: flatBlocks(ep.transcript),
@@ -103,10 +107,12 @@ export type EpisodeNumber = { v: string; what: string; src: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
 export type EpisodeUnit = { code: string; title: string; part: boolean };
+export type EpisodeLink = { series: string; ep: number; title: string };
 
 export type Episode = {
   id: string; n: number; title: string; idea: string; minutes: number; topic: string;
   poster: string; video: string; status: string;
+  comes_from: EpisodeLink | null; leads_to: EpisodeLink | null;
   material: { n: number; title: string; topic: string }[];
   units: EpisodeUnit[];
   transcript: TranscriptBlock[];

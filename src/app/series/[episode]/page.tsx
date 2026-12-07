@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allEpisodes, episodeById, seasonOf } from "@/data/series";
+import { VideoFrame } from "@/components/series/VideoFrame";
 import { ar } from "@/lib/ar";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -24,6 +25,14 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const index = allEpisodes.findIndex((e) => e.id === ep.id);
   const prev = index > 0 ? allEpisodes[index - 1] : null;
   const next = index < allEpisodes.length - 1 ? allEpisodes[index + 1] : null;
+  const siblings = season ? season.episodes : allEpisodes;
+  const sIdx = siblings.findIndex((e) => e.id === ep.id);
+  const prevEp = sIdx > 0 ? siblings[sIdx - 1] : null;
+  const nextEp = sIdx >= 0 && sIdx < siblings.length - 1 ? siblings[sIdx + 1] : null;
+  const fromEp = ep.comes_from ?? (prevEp ? { series: "", ep: prevEp.n, title: prevEp.title } : null);
+  const toEp = ep.leads_to ?? (nextEp ? { series: "", ep: nextEp.n, title: nextEp.title } : null);
+  const fromId = ep.comes_from ? `${ep.comes_from.series}-e${ep.comes_from.ep}` : (prevEp ? prevEp.id : null);
+  const toId = ep.leads_to ? `${ep.leads_to.series}-e${ep.leads_to.ep}` : (nextEp ? nextEp.id : null);
   const videoSrc = ep.video ? `${BASE}/legacy/${ep.video}` : "";
   const posterSrc = ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
   const scenes = ep.script?.scenes ?? [];
@@ -47,12 +56,44 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         </p>
       </header>
 
-      {ep.idea ? (
-        <section className="card border-s-2 border-s-accent/50 p-4">
-          <p className="eyebrow">فكرة الحلقة</p>
-          <p className="mt-1 text-[13px] leading-8 text-ink">{ep.idea}</p>
-        </section>
-      ) : null}
+      <nav aria-label="مسار الحلقة في السلسلة" className="card p-3">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-[12px] leading-7">
+          <span className="eyebrow">جاي من</span>
+          {fromEp && fromId ? (
+            <Link href={`/series/${fromId}/`} className="link-underline">
+              <span className="num font-mono text-[11px] text-muted">{ar(fromEp.ep)}</span> {fromEp.title}
+            </Link>
+          ) : (
+            <span className="chip">بداية السلسلة</span>
+          )}
+          <span aria-hidden className="text-muted">←</span>
+          <span className="rounded bg-majra-navy px-2 py-0.5 font-bold text-majra-aqua">
+            <span className="num font-mono text-[11px]">{ar(ep.n)}</span> {ep.title}
+          </span>
+          <span aria-hidden className="text-muted">←</span>
+          <span className="eyebrow">رايح لـ</span>
+          {toEp && toId ? (
+            <Link href={`/series/${toId}/`} className="link-underline">
+              <span className="num font-mono text-[11px] text-muted">{ar(toEp.ep)}</span> {toEp.title}
+            </Link>
+          ) : (
+            <span className="chip">آخر السلسلة</span>
+          )}
+        </div>
+      </nav>
+
+      <div className="grid gap-4 md:grid-cols-[1fr_240px] md:items-start">
+        {ep.idea ? (
+          <section className="card border-s-2 border-s-accent/50 p-4">
+            <p className="eyebrow">فكرة الحلقة</p>
+            <p className="mt-1 text-[13px] leading-8 text-ink">{ep.idea}</p>
+          </section>
+        ) : null}
+        <VideoFrame
+          label={`فيديو الحلقة ${ep.n}: ${ep.title}`}
+          note="إطار رأسي ٩:١٦ — صامت بالكابشن العربي، وبضغطة الصوت بيفتح."
+        />
+      </div>
 
       <section className="card overflow-hidden">
         {videoSrc ? (
