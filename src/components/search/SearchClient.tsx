@@ -170,11 +170,20 @@ export default function SearchClient() {
 
       {all ? (
         <p className="text-[12px] text-muted">
-          {q
-            ? HAS_DIGITS.test(q) && hits.length === 0
-              ? "مفيش نتيجة رقمية — الفهرس للكلمات بس"
-              : `${ar(hits.length)} نتيجة`
-            : `${ar(kind === "الكل" ? all.length : hits.length)} مدخلًا — اكتب كلمة للبحث`}
+          {q ? (
+            HAS_DIGITS.test(q) && hits.length === 0 ? (
+              "مفيش نتيجة رقمية — الفهرس للكلمات بس"
+            ) : (
+              <>
+                <span className="num font-bold text-ink">{ar(hits.length)}</span> نتيجة
+              </>
+            )
+          ) : (
+            <>
+              <span className="num font-bold text-ink">{ar(kind === "الكل" ? all.length : hits.length)}</span>{" "}
+              مدخلًا — اكتب كلمة للبحث
+            </>
+          )}
         </p>
       ) : null}
 
