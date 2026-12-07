@@ -6,7 +6,7 @@ import { useState } from "react";
 import { BrandMark } from "./BrandMark";
 import { SideNav } from "./SideNav";
 import { ThemeToggle } from "./ThemeToggle";
-import { primaryNav } from "@/data/nav";
+import { moreNav, primaryNav } from "@/data/nav";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -51,6 +51,24 @@ export function SiteHeader() {
               </Link>
             );
           })}
+          {moreNav.length ? (
+            <details className="relative">
+              <summary className="cursor-pointer list-none rounded-md px-3 py-2 text-sm font-semibold text-ink transition-colors hover:bg-surface-2">
+                المزيد
+              </summary>
+              <div className="absolute end-0 z-50 mt-2 w-48 rounded-xl border border-line bg-surface p-1 shadow-lg">
+                {moreNav.map((item) => (
+                  <Link
+                    key={item.id}
+                    href={item.href!}
+                    className="block rounded-md px-3 py-2 text-sm font-semibold text-ink transition-colors hover:bg-surface-2"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            </details>
+          ) : null}
         </nav>
 
         <div className="ms-auto flex items-center gap-2 md:ms-2">
