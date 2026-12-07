@@ -63,6 +63,25 @@ const TOPIC = /\b[a-z]{2,}[a-z]*\d{3,}\b/;
 
 const argS = (() => { const i = process.argv.indexOf("--series"); return i > -1 ? process.argv[i + 1] : null; })();
 const seasonsAll = readSeasons();
+const OFFSETS = (() => {
+  const supPath = path.join(ROOT, "docs/superseded.json");
+  const superseded = fs.existsSync(supPath) ? JSON.parse(fs.readFileSync(supPath, "utf8")) : {};
+  const unverified = new Set();
+  const csvPath = path.join(ROOT, "docs/page-offsets.csv");
+  if (fs.existsSync(csvPath)) {
+    const lines = fs.readFileSync(csvPath, "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
+    const head = lines[0].split(",").map((h) => h.trim());
+    const iCode = head.indexOf("code"), iStatus = head.indexOf("status");
+    for (const line of lines.slice(1)) {
+      const cells = line.split(",");
+      const code = (cells[iCode] || "").trim().replace(/^0+/, "");
+      const status = (cells[iStatus] || "").trim();
+      if (code && status === "غير متحقق") unverified.add(code);
+    }
+  }
+  return { superseded, unverified };
+})();
+
 const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
 if (argS && !seasons.length) { console.log(`✗ مفيش سلسلة بالمعرّف ${argS}`); process.exit(2); }
 const ids = new Set();
@@ -285,6 +304,12 @@ for (const s of seasons) {
         if (!nums.some((n) => MANIFEST.has(n))) warn(`${tag}: تحذير — صف ${x.v} بلا كود مصدر في المانيفست (قاعدة تحت القياس، مش رفض)`);
         if (code && MANIFEST_INFO.nonCitable.has(code)) fails.push(`${tag}: صف ${x.v} بيستشهد بكود ${code} معلّم citable=no`);
       }
+      // بوابات على الأعمدة المهيكلة (codemod) — مش على النص الحر
+      const sCode = x.code != null ? String(Number(x.code)) : null;
+      if (sCode && OFFSETS.superseded[sCode]) fails.push(`${tag}: صف ${x.v} بيستشهد بكود ${sCode} مسحوب (superseded_by → ${OFFSETS.superseded[sCode]})`);
+      if (sCode && OFFSETS.unverified.has(sCode) && x.page != null) fails.push(`${tag}: صف ${x.v} كوده ${sCode} حالته «غير متحقق» وفيه رقم صفحة (${x.page})`);
+      if (x.page_source === 'verified') fails.push(`${tag}: صف ${x.v} page_source=verified مش مسموح — التحقق من حق المكتبة مش من الكومود`);
+      if (x.page != null && !x.page_source) fails.push(`${tag}: صف ${x.v} فيه page بلا page_source`);
       if (code && Number(code) >= 900 && Number(code) <= 999) {
         ok(SRCREG.has(code), `${tag}: صف ${x.v} كود ${code} في نطاق الكاتب ومش مسجّل في سجل-SRC`);
       }
