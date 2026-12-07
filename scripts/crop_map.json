@@ -5667,5 +5667,46 @@
       "source_id": "SRC/HEC-RAS-2D-66",
       "v": "⁦10⁩"
     }
+  ],
+  "rt-s1-e18": [
+    {
+      "page": 53,
+      "v": "⁦3⁩",
+      "crop": "/downloads/rt-s1-crops/22-18-p53-e18-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WWC-HANDBOOK-5"
+    },
+    {
+      "page": 54,
+      "v": "⁦0.25⁩",
+      "crop": "/downloads/rt-s1-crops/22-18-p54-e18-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WWC-HANDBOOK-5"
+    }
+  ],
+  "rt-s1-e19": [
+    {
+      "page": 135,
+      "v": "⁦9⁩",
+      "crop": "/downloads/rt-s1-crops/22-19-p135-e19-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    }
+  ],
+  "rt-s1-e20": [
+    {
+      "page": 95,
+      "v": "⁦6⁩",
+      "crop": "/downloads/rt-s1-crops/22-20-p95-e20-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    },
+    {
+      "page": 96,
+      "v": "⁦500,000⁩",
+      "crop": "/downloads/rt-s1-crops/22-20-p96-e20-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    }
   ]
 }
