@@ -132,12 +132,13 @@ export default function SearchClient() {
       {err ? <p className="text-sm text-warn">{err}</p> : null}
       {!all && !err ? <p className="text-sm text-muted">جارٍ تحميل الفهرس…</p> : null}
 
-      {HAS_DIGITS.test(q) ? (
+      {all && HAS_DIGITS.test(q) && hits.length === 0 ? (
         <div className="card border-s-2 border-s-warn/60 p-4 text-[12px] leading-8 text-ink">
-          <p className="font-bold">الأرقام مش مفهرسة.</p>
+          <p className="font-bold">الأرقام مش مفهرسة بعد.</p>
           <p className="mt-1 text-muted">
-            الفهرس للكلمات بس. لو بتدوّر على صفحة أو فصل برقمه، افتح المجلد من المكتبة أو من القارئ
-            وروح للصفحة نفسها — البحث بيوصلك لصورة الصفحة مش للأرقام.
+            البحث بالنص شغال عادي، لكن الفهرس ما فيهوش أرقام صفحات ولا أرقام فصول ولا أرقام أسئلة.
+            اكتب اسم الموضوع أو المصطلح بدل الرقم. ولو بتدوّر على صفحة بعينها، افتح المجلد من المكتبة
+            أو من القارئ وروح للصفحة نفسها.
           </p>
           <div className="mt-2 flex flex-wrap gap-2">
             <Link href="/read/" className="chip hover:text-accent">قارئ المجلدات</Link>
@@ -169,7 +170,11 @@ export default function SearchClient() {
 
       {all ? (
         <p className="text-[12px] text-muted">
-          {q ? `${ar(hits.length)} نتيجة` : `${ar(kind === "الكل" ? all.length : hits.length)} مدخلًا — اكتب كلمة للبحث`}
+          {q
+            ? HAS_DIGITS.test(q) && hits.length === 0
+              ? "مفيش نتيجة رقمية — الفهرس للكلمات بس"
+              : `${ar(hits.length)} نتيجة`
+            : `${ar(kind === "الكل" ? all.length : hits.length)} مدخلًا — اكتب كلمة للبحث`}
         </p>
       ) : null}
 
@@ -198,7 +203,7 @@ export default function SearchClient() {
         ))}
       </ul>
 
-      {all && q && hits.length === 0 ? (
+      {all && q && hits.length === 0 && !HAS_DIGITS.test(q) ? (
         <p className="card p-4 text-sm text-muted">
           لا نتيجة لهذه الكلمة في الفهرس. جرّب كلمة واحدة أقصر، أو ابحث بالإنجليزية (المصطلح المسجّل
           بالإنجليزية في المسرد يظهر أيضًا).

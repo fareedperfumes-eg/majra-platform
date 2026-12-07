@@ -183,8 +183,12 @@ const bzSbank = bzNum(bzSearchHtml, /([٠-٩٬,]+)(?:<!-- -->)?\s*سؤالًا �
 ok(bzSbank === bzBank.count, `البحث: «${bzSbank} سؤالًا في بنك الأسئلة» = ${bzBank.count} في bank.json`);
 const bzSearchIdx = JSON.parse(read("public/data/search.json"));
 const bzExamEntries = bzSearchIdx.items.filter((i) => i.kind === "امتحان").length;
-const bzSexam = bzNum(bzSearchHtml, /([٠-٩٬,]+)(?:<!-- -->)?\s*موضوعًا\s*بامتحان/);
-ok(bzSexam === bzExamEntries, `البحث: «${bzSexam} موضوعًا بامتحان» = ${bzExamEntries} مدخل امتحان في الفهرس`);
+const bzSexam = bzNum(bzSearchHtml, /([٠-٩٬,]+)(?:<!-- -->)?\s*منهم في الفهرس/);
+ok(bzSexam === bzExamEntries, `البحث: «${bzSexam} منهم في الفهرس» = ${bzExamEntries} مدخل امتحان في الفهرس`);
+ok(bzExamEntries === bzExam.count, `البحث: مدخلات الامتحان ${bzExamEntries} = ${bzExam.count} سؤالًا في exam.json (كل سؤال مفهرس)`);
+const bzExamUrls = bzSearchIdx.items.filter((i) => i.kind === "امتحان" && /^\/exam\/\?q=/.test(i.url));
+ok(bzExamUrls.length === bzExamEntries, `البحث: كل مدخل امتحان رابطه /exam/?q= (${bzExamUrls.length}/${bzExamEntries})`);
+ok(new Set(bzExamUrls.map((i) => i.url)).size === bzExamEntries, "البحث: روابط أسئلة الامتحان مش مكررة");
 
 if (fails.length) {
   console.error(`\nفشل ${fails.length} فحص أرقام`);

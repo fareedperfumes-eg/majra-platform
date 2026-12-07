@@ -31,8 +31,9 @@ export default function SearchPage() {
           فهرس واحد يغطي {ar(searchData.items.length)} مدخلًا: {ar(kindCount("موضوع"))} موضوعًا،
           و{ar(kindCount("مجلد"))} مجلدًا و{ar(kindCount("فصل"))} فصلًا و{ar(kindCount("صفحة"))} صفحة
           مجلد مفهرسة بالكلمات، و{ar(kindCount("مسرد"))} مصطلحًا في المسرد، و{ar(kindCount("منهج"))} سلسلة
-          و{ar(kindCount("مسار"))} مسارًا، و{ar(kindCount("مرجع"))} مرجعًا، و{ar(kindCount("امتحان"))} موضوعًا
-          بامتحان، و{ar(bank.count)} سؤالًا في بنك الأسئلة، و{arCount(kindCount("درس"), "درس", "دروس", "درسًا")}.
+          و{ar(kindCount("مسار"))} مسارًا، و{ar(kindCount("مرجع"))} مرجعًا، و{ar(bank.count)} سؤالًا في بنك
+          الأسئلة ({ar(kindCount("امتحان"))} منهم في الفهرس، وكل واحد بيفتح سؤاله)،
+          و{arCount(kindCount("درس"), "درس", "دروس", "درسًا")}.
           البحث يجري في متصفحك على الفهرس المحمَّل، فلا يحتاج خادمًا ولا يرسل كلماتك إلى أي جهة.
         </p>
       </header>

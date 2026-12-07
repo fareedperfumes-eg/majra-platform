@@ -189,14 +189,17 @@ try {
   console.warn("تخطي المراجع", e.message.slice(0, 60));
 }
 
+// كل سؤال في بنك الأسئلة له مدخل بحث خاص به، والرابط بيفتح السؤال نفسه في الامتحان.
 try {
   const exam = JSON.parse(read("public/data/exam.json")).items ?? [];
-  const seen = new Set();
+  let examRows = 0;
   for (const q of exam) {
-    if (seen.has(q.t)) continue;
-    seen.add(q.t);
-    add(q.tt || q.t, "بنك الأسئلة", "/exam/", "امتحان", `${q.t} ${q.q}`);
+    if (!q.i) continue;
+    add(q.q || q.tt || q.t, `بنك الأسئلة · ${q.tt || q.t}`, `/exam/?q=${q.i}`, "امتحان",
+      `${q.t} ${q.tt ?? ""} ${q.e ?? ""} ${(q.o ?? []).join(" ")} ${q.x ?? ""} ${q.tr ?? ""}`);
+    examRows++;
   }
+  console.log("أسئلة بنك الأسئلة المفهرسة:", examRows);
 } catch (e) {
   console.warn("تخطي بنك الأسئلة", e.message.slice(0, 60));
 }

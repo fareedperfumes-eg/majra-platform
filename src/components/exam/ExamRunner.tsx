@@ -20,6 +20,24 @@ export function ExamRunner() {
     try { setLast(localStorage.getItem(STORE)); } catch {}
   }, []);
 
+  // البحث بيوصل هنا بـ ?q=<معرّف السؤال>: نبدأ جولة فيها السؤال ده الأول، وباقي الجولة من موضوعه.
+  useEffect(() => {
+    if (!bank) return;
+    let id: string | null = null;
+    try { id = new URLSearchParams(window.location.search).get("q"); } catch {}
+    if (!id) return;
+    const q = bank.items.find((x) => x.i === id);
+    if (!q) return;
+    const rest = bank.items
+      .filter((x) => x.t === q.t && x.i !== q.i)
+      .sort(() => Math.random() - 0.5)
+      .slice(0, PER_ROUND - 1);
+    setTopic(q.t);
+    setRound([q, ...rest]);
+    setAnswers({});
+    setGraded(false);
+  }, [bank]);
+
   const topics = useMemo(() => {
     if (!bank) return [];
     const map = new Map<string, string>();
