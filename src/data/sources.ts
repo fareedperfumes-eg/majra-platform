@@ -190,6 +190,27 @@ export const sources: SourceRecord[] = [
     note:
       "سبتمبر ١٩٨٢. الترخيص اتأكد من الوثيقة نفسها: صفحة العنوان وصفحة DISCLAIMER فيها اعتماد للنشر ومفيش إشعار حقوق. الدرس مبني على الفصل 17 (ص 368–397) اللي اتقرأ من صورة صفحاته المطبوعة 368–373 (PDF 382–387) مش من طبقة النص، لأن الطبقة فيها أخطاء (4°C بتتقرا «40 C» وNa2S2O3 بتتقرا «Na 2s 2o36»).",
   },
+  {
+    srcId: "SRC-0011",
+    type: "standard",
+    typeLabel: "دليل هندسي رسمي",
+    title: "Domestic Wastewater Treatment (TM 5-814-3/AFM 88-11, Volume III)",
+    author: "Joint Departments of the Army and Air Force, USA · Office of the Chief of Engineers",
+    authors: "Joint Departments of the Army and Air Force, USA",
+    publisher: "U.S. Army / U.S. Air Force",
+    year: "1988",
+    pages: "4-2…4-5",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "مكتبة المنصة · مادة 180 · SRC-L185 (ملف محلي: 180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf)",
+    access: "PARTIAL",
+    rights:
+      "ملكية عامة (حكومة الولايات المتحدة) · صفحة REPRODUCTION AUTHORIZATION/RESTRICTIONS في الوثيقة نفسها: «prepared by or for the Government and is public property and not subject to copyright» · الإسناد المطلوب: Joint Departments of the Army and Air Force USA, Technical Manual TM 5-814-3/AFM 88-11, Volume 3, Domestic Wastewater Treatment, 31 August 1988",
+    tier: "A",
+    status: "VERIFIED",
+    note:
+      "31 أغسطس 1988. الترخيص اتأكد من صورة صفحة الحقوق (PDF 2) قبل كتابة أي حرف. اتقرأ الفصل 4 (Basic Design Considerations) البنود 4-3…4-7 من صور الصفحات المطبوعة 4-2…4-5 (PDF 32–35) مش من طبقة النص. نفس التحقق بيغطي الفصل 16 (الحمأة) لدرس 08-22.",
+  },
 ];
 
 
