@@ -27,6 +27,9 @@ export default function SeriesPage() {
         <p className="mt-2 text-[11px] leading-7 text-muted">
           التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪.
         </p>
+        <p className="mt-1 text-[10px] leading-6 text-muted">
+          {ar(coverage.total)} وحدة هي خطة المنهج كاملة، والمنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلاسل.
+        </p>
         <p className="mt-2 text-[11px] leading-7 text-warn">
           نطاق الصفحة: دي الحلقات المكتوبة فعلًا. المنهج فيه {ar(PLANNED_SERIES)} سلسلة مخططة بـ{ar(470)} وحدة،
           منهم {ar(zero)} سلسلة بصفر حلقات — مكتوبين في المنهج كخطة، ومش موجودين هنا لأنهم لسه ما اتكتبوش.

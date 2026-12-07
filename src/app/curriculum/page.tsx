@@ -37,6 +37,9 @@ export default function CurriculumPage() {
         <p className="mt-2 text-[11px] leading-7 text-muted">
           التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪.
         </p>
+        <p className="mt-1 text-[10px] leading-6 text-muted">
+          {ar(coverage.total)} وحدة هي خطة المنهج كاملة، والمنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلاسل.
+        </p>
       </header>
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">

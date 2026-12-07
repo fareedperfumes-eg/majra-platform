@@ -18,12 +18,16 @@ const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.index
 
 // ── الحساب المستقل من الملفات
 const covered = new Set();
+let episodes = 0;
+const seriesSet = new Set();
 const dir = path.join(ROOT, "content/series");
 for (const s of fs.readdirSync(dir)) {
   const d = path.join(dir, s);
   if (!fs.statSync(d).isDirectory()) continue;
   for (const f of fs.readdirSync(d)) {
     if (!/^e\d+\.json$/.test(f)) continue;
+    episodes++;
+    seriesSet.add(s);
     const ep = JSON.parse(fs.readFileSync(path.join(d, f), "utf8"));
     for (const u of ep.units ?? []) {
       const code = typeof u === "string" ? u : u.code;
@@ -42,6 +46,8 @@ const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), co
 // ── الرقم المطبوع في الصفحتين
 // React بيحط <!-- --> بين النص والأرقام، فبنشيله قبل المطابقة.
 const PAT = /التغطية:\s*([٠-٩]+)\s*من\s*([٠-٩]+)\s*وحدة\s*—\s*([٠-٩]+)٪/;
+// السطر التاني: «٤٧٠ وحدة هي خطة المنهج كاملة، والمنشور ١٠٢ حلقة في ١٠ سلاسل»
+const PAT2 = /([٠-٩]+) وحدة هي خطة المنهج كاملة، والمنشور ([٠-٩]+) حلقة في ([٠-٩]+) سلاسل/;
 for (const page of ["out/series/index.html", "out/curriculum/index.html"]) {
   if (!fs.existsSync(path.join(ROOT, page))) {
     fails.push(`${page} مش موجود`);
@@ -58,12 +64,23 @@ for (const page of ["out/series/index.html", "out/curriculum/index.html"]) {
   ok(c1 === covered.size, `${page}: المطبوع ${c1} = المحسوب ${covered.size}`);
   ok(t1 === total, `${page}: إجمالي ${t1} = ${total} وحدة في المنهج`);
   ok(p1 === percent, `${page}: النسبة ${p1}٪ = ${percent}٪`);
+  const m2 = read(page).replace(/<!-- -->/g, "").match(PAT2);
+  if (!m2) {
+    fails.push(`${page}: سطر «خطة المنهج» مش موجود`);
+    console.log("✗", `${page}: سطر «خطة المنهج» مش موجود`);
+    continue;
+  }
+  ok(toNum(m2[1]) === total, `${page}: سطر الخطة بيقول ${toNum(m2[1])} وحدة = ${total}`);
+  ok(toNum(m2[2]) === episodes, `${page}: سطر الخطة بيقول ${toNum(m2[2])} حلقة = ${episodes}`);
+  ok(toNum(m2[3]) === seriesSet.size, `${page}: سطر الخطة بيقول ${toNum(m2[3])} سلاسل = ${seriesSet.size}`);
 }
 
 // ── الملف المولَّد
 const json = JSON.parse(read("src/data/coverage.json"));
 ok(json.covered === covered.size && json.total === total && json.percent === percent,
   `coverage.json: ${json.covered}/${json.total} (${json.percent}٪) = المحسوب ${covered.size}/${total} (${percent}٪)`);
+ok(json.episodes === episodes && json.series === seriesSet.size,
+  `coverage.json: ${json.episodes} حلقة في ${json.series} سلاسل = المحسوب ${episodes} في ${seriesSet.size}`);
 
 if (fails.length) {
   console.error(`\nفشل فحص التغطية: ${fails.length}`);
