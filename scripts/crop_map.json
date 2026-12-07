@@ -4739,5 +4739,77 @@
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   }
+ ],
+ "gt-s1-e18": [
+  {
+   "page": 6,
+   "v": "⁦6×10⁻⁶⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p6-e18-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 21,
+   "v": "⁦30⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p21-e18-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 21,
+   "v": "⁦40⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p21-e18-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 21,
+   "v": "⁦15⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p21-e18-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 21,
+   "v": "⁦1⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p21-e18-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 21,
+   "v": "⁦3⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p21-e18-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 22,
+   "v": "⁦24⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p22-e18-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 22,
+   "v": "⁦36⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p22-e18-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 22,
+   "v": "⁦20⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p22-e18-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  },
+  {
+   "page": 22,
+   "v": "⁦40⁩",
+   "crop": "/downloads/gt-s1-crops/19-18-p22-e18-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-JOINTS"
+  }
  ]
 }
