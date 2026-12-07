@@ -10,6 +10,22 @@ import path from "node:path";
 import { ROOT, readSeasons } from "./lib-series.mjs";
 
 const seasons = readSeasons();
+
+// ── تنظيف الوصلات: أي comes_from/leads_to بيشاور على حلقة مش موجودة في الشجرة يتشال،
+//    عشان حذف حلقة مايكسرش التنقل ولا بوابة النشر.
+const existingEps = new Set();
+for (const s of seasons) for (const ep of s.episodes) existingEps.add(`${s.id}#${ep.n}`);
+for (const s of seasons) for (const ep of s.episodes) {
+  for (const k of ["comes_from", "leads_to"]) {
+    const l = ep[k];
+    if (!l) continue;
+    const target = `${String(l.series ?? s.id)}#${Number(l.ep ?? 0)}`;
+    if (!existingEps.has(target)) {
+      console.warn(`وصلة مكسورة اتشالت: ${ep.id}.${k} → ${target}`);
+      ep[k] = null;
+    }
+  }
+}
 const built = new Date().toISOString().slice(0, 10);
 
 // ── فحص دليل الكروبات: أي صف ليه crop لازم يبقى في crop_map بنفس source_id ──

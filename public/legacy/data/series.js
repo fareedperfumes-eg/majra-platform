@@ -39929,7 +39929,11 @@ window.SERIES = {
       "ep": 14,
       "title": "السحارة: أنبوب بيشتغل بالفرق مش بالمضخة"
      },
-     "leads_to": null,
+     "leads_to": {
+      "series": "hs-s1",
+      "ep": 17,
+      "title": "الانتقال: المكان اللي بتتغير فيه السرعة"
+     },
      "transcript": [
       {
        "t": "h",
@@ -40257,8 +40261,8 @@ window.SERIES = {
      "status": "available",
      "comes_from": {
       "series": "hs-s1",
-      "ep": 16,
-      "title": "الأكيدكت: لما القناة تعدّي فوق"
+      "ep": 15,
+      "title": "السحارة: أنبوب بيشتغل بالفرق مش بالمضخة"
      },
      "leads_to": null,
      "transcript": [
