@@ -130,6 +130,16 @@
     },
     {
       "t": "p",
+      "ar": "وقراءة الشكل بالخطوات: الخرسانة غير المسلحة بتبدأ بسماكة بوصتين، وعند سعة ميتين وخمسين قدم مكعبة في الثانية بتنتقل لاتنين ونص، وعند خمسمية بتنتقل لتلاتة وتفضل تلاتة بعد كده. والأسفلت الخرساني بيفضل تلاتة ونص لحد ألف وخمسمية قدم مكعبة في الثانية، وبعدها بيبقى أربع بوصات.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "والخرسانة المسلحة أغلى الخطوط: من سعة خمسمية قدم مكعبة في الثانية بتبقى أربع بوصات، وتفضل أربع لحد ألفين قدم مكعبة في الثانية، وبعدها بتزيد نص بوصة كمان، وده اللي بيخليها الخيار الغالي في الترع الكبيرة.",
+      "en": ""
+    },
+    {
+      "t": "p",
       "ar": "وخط الشوتكريت بيتحرك بخطوات ربع بوصة، وده مش تفصيلة رسم، ده انعكاس إن الشوتكريت بيترش بطبقات، فزيادته بتقف على أرقام محددة. والسماكة اللي تطلع من الشكل مش نهائية: التقرير بيقول تزيد في المناخات اللي فيها صقيع، لأن تدهور السطح بيزود الخشونة.",
       "en": ""
     },
@@ -280,6 +290,94 @@
     {
       "v": "⁦0.25⁩",
       "what": "خطوة الزيادة في سماكة الشوتكريت على الشكل 6 (بوصة)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦250⁩",
+      "what": "السعة اللي عندها الخرسانة غير المسلحة تنتقل من سماكة بوصتين لاتنين ونص (قدم مكعبة في الثانية)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦2.5⁩",
+      "what": "سماكة الخرسانة غير المسلحة بين سعة ميتين وخمسين وخمسمية قدم مكعبة في الثانية (بوصة)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦500⁩",
+      "what": "السعة اللي عندها الخرسانة غير المسلحة تنتقل من سماكة اتنين ونص لتلاتة (قدم مكعبة في الثانية)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦3⁩",
+      "what": "سماكة الخرسانة غير المسلحة من سعة خمسمية قدم مكعبة في الثانية وطالع (بوصة)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦3.5⁩",
+      "what": "سماكة الأسفلت الخرساني من سعة خمسمية لألف وخمسمية قدم مكعبة في الثانية (بوصة)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦1500⁩",
+      "what": "السعة اللي عندها الأسفلت الخرساني ينتقل من سماكة تلاتة ونص لأربع (قدم مكعبة في الثانية)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦4⁩",
+      "what": "سماكة الأسفلت الخرساني من سعة ألف وخمسمية قدم مكعبة في الثانية وطالع (بوصة)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦500⁩",
+      "what": "السعة اللي عندها الخرسانة المسلحة تبدأ بسماكة أربع بوصات (قدم مكعبة في الثانية)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦4⁩",
+      "what": "سماكة الخرسانة المسلحة من سعة خمسمية لألفين قدم مكعبة في الثانية (بوصة)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦2000⁩",
+      "what": "السعة اللي عندها الخرسانة المسلحة تنتقل من أربع بوصات لأربعة ونص (قدم مكعبة في الثانية)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦4.5⁩",
+      "what": "سماكة الخرسانة المسلحة من سعة ألفين قدم مكعبة في الثانية وطالع (بوصة)",
       "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf47.png",
       "crop_kind": "page",
@@ -458,7 +556,7 @@
         "n": 7,
         "dur": 60,
         "vo": "والسماكة بتتقري من سعة الترعة على الشكل: المحور الرأسي من صفر لخمسة بوصة، والأفقي لخمسة آلاف قدم مكعبة في الثانية، وخط لكل نوع تبطين.",
-        "screen": "الشكل البياني بخطوطه الأربعة."
+        "screen": "الشكل البياني بخطواته لكل نوع تبطين."
       },
       {
         "n": 8,
