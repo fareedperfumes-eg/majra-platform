@@ -3494,5 +3494,70 @@
       "crop_kind": "page",
       "source_id": "SRC/EM-2200"
     }
+  ],
+  "dm-s1-e11": [
+    {
+      "page": "195",
+      "v": "⁦10 إلى 20 قدم⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-240.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "195",
+      "v": "⁦10 إلى 30 قدم⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-240.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "196",
+      "v": "⁦5:1⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "196",
+      "v": "⁦10:1 إلى 0.8:1⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "196",
+      "v": "⁦2%⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "196",
+      "v": "⁦1½ بوصة⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "196",
+      "v": "⁦2 بوصة⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "196",
+      "v": "⁦18 بوصة إلى 5 قدم⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "196",
+      "v": "⁦24 ساعة⁩",
+      "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    }
   ]
 }
