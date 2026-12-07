@@ -11,16 +11,12 @@ import { Math } from "@/components/ui/Math";
 import { SrcChip, StatusBadge } from "@/components/ui/StatusBadge";
 import { LessonTabs, type LessonTab } from "@/components/lesson/LessonTabs";
 import { WatchPanel } from "@/components/lesson/WatchPanel";
-import { VideoFrame } from "@/components/series/VideoFrame";
-import { lessonVideo, lessonPoster } from "@/data/lesson-videos";
 import { QuizPanel } from "@/components/lesson/QuizPanel";
 import { CompleteButton } from "@/components/lesson/CompleteButton";
 import { ClaimsTable } from "@/components/lesson/ClaimsTable";
 import { LessonMindMap } from "@/components/mindmaps/LessonMindMap";
 import { ManningCalculator } from "@/components/calculators/ManningCalculator";
 import { Channel3D } from "@/components/3d/Channel3D";
-
-const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export function generateStaticParams() {
   return publishedLessons.map((lesson) => ({ slug: lesson.slug }));
@@ -236,18 +232,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
       id: "watch",
       label: "شاهد",
       hint: "الفصول والنص",
-      content: (
-        <div className="space-y-6">
-          {lessonVideo(lesson.slug) ? (
-            <VideoFrame
-              src={`${BASE}${lessonVideo(lesson.slug)}`}
-              poster={lessonPoster(lesson.slug) ? `${BASE}${lessonPoster(lesson.slug)}` : undefined}
-              label={lesson.title}
-            />
-          ) : null}
-          <WatchPanel chapters={lesson.watch.chapters} note={lesson.watch.note} />
-        </div>
-      ),
+      content: <WatchPanel chapters={lesson.watch.chapters} note={lesson.watch.note} />,
     },
     ...(showHydraulics
       ? [{ id: "try", label: "جرّب", hint: "حاسبة ومقطع 3D", content: tryPanel } as LessonTab]
@@ -283,9 +268,9 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
           </span>
         </div>
         <h1 className="mt-3 font-display text-2xl font-extrabold leading-snug text-ink md:text-[32px]">
-          {lesson.title}
+          {iso(lesson.title)}
         </h1>
-        <p className="mt-2 text-sm font-semibold text-accent-strong">{lesson.subtitle}</p>
+        <p className="mt-2 text-sm font-semibold text-accent-strong">{iso(lesson.subtitle)}</p>
         <div className="mt-4 flex flex-wrap items-center gap-3">
           <CompleteButton slug={lesson.slug} />
           {showHydraulics ? (
@@ -339,11 +324,6 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
               </dd>
             </div>
           </dl>
-          {primarySource.note ? (
-            <p className="mt-3 rounded border border-majra-gold/40 bg-majra-gold/10 p-3 text-[11px] leading-6 text-ink">
-              {primarySource.note}
-            </p>
-          ) : null}
         </section>
       ) : null}
     </div>

@@ -43,7 +43,7 @@ export function ProgressCard({
           <p className="mt-1 text-[11px] text-muted">محفوظ على جهازك، مش على سيرفر</p>
         </div>
         <span className="num rounded-md bg-surface-2 px-2 py-1 font-mono text-[11px] text-muted">
-          {formatPercent(completed, publishedLessons)}
+          <span dir="ltr">{formatPercent(completed, publishedLessons)}</span>
         </span>
       </div>
 

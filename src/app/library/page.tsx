@@ -5,6 +5,7 @@ import { lessons } from "@/data/lessons";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import { ar } from "@/lib/ar";
 import Link from "next/link";
+import { iso } from "@/lib/bidi";
 import { readers } from "@/data/readers";
 import { ACCESS_LABEL, STATUS_HINT, STATUS_LABEL, TIER_LABEL, type ContentStatus } from "@/lib/types";
 
@@ -197,7 +198,7 @@ export default function LibraryPage() {
               <span className="font-mono text-[11px] text-muted" dir="ltr">
                 {claim.id}
               </span>
-              <p className="min-w-[220px] flex-1 text-[13px] leading-6 text-ink">{claim.text}</p>
+              <p className="min-w-[220px] flex-1 text-[13px] leading-6 text-ink">{iso(claim.text)}</p>
               <a
                 href={`#${claim.srcId}`}
                 className="font-mono text-[11px] font-bold text-accent-strong hover:underline"

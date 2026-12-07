@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { iso } from "@/lib/bidi";
 import { readTopic, stripTags, topicIds } from "@/lib/topics";
 import TopicVisit from "@/components/topics/TopicVisit";
+
+/* كل نص في الصفحة دي بيمر على stripTags؛ بنعزله في نفس الخطوة. */
+const T = (x?: string | null) => iso(stripTags(x ?? ""));
 
 export function generateStaticParams() {
   return topicIds().map((id) => ({ id }));
@@ -22,7 +26,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
       <header>
         <p className="eyebrow">موضوع · <span className="font-mono" dir="ltr">{t.track}</span></p>
         <h1 className="section-title mt-1">{t.title?.ar ?? id}</h1>
-        {t.summary?.ar ? <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">{t.summary.ar}</p> : null}
+        {t.summary?.ar ? <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">{iso(t.summary.ar)}</p> : null}
       </header>
 
       {t.authored ? (
@@ -37,34 +41,34 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
             <span className="num rounded-lg bg-majra-navy px-2 py-0.5 font-mono text-[11px] font-bold text-majra-aqua">
               {lv.n}
             </span>
-            <p className="text-[11px] text-muted">{lv.kind}</p>
+            <p className="text-[11px] text-muted">{iso(lv.kind ?? "")}</p>
           </div>
-          {lv.goal?.ar ? <p className="mt-2 text-[13px] font-semibold leading-7 text-ink">{stripTags(lv.goal.ar)}</p> : null}
-          {lv.lesson?.intro?.ar ? <p className="mt-2 text-[12px] leading-8 text-muted">{stripTags(lv.lesson.intro.ar)}</p> : null}
+          {lv.goal?.ar ? <p className="mt-2 text-[13px] font-semibold leading-7 text-ink">{T(lv.goal.ar)}</p> : null}
+          {lv.lesson?.intro?.ar ? <p className="mt-2 text-[12px] leading-8 text-muted">{T(lv.lesson.intro.ar)}</p> : null}
           {(lv.lesson?.blocks ?? []).map((b, i) => (
             <div key={i} className="mt-3">
-              {b.t === "h" && b.ar ? <h2 className="font-display text-[15px] font-bold text-ink">{stripTags(b.ar)}</h2> : null}
+              {b.t === "h" && b.ar ? <h2 className="font-display text-[15px] font-bold text-ink">{T(b.ar)}</h2> : null}
               {b.t === "formula" && b.lines?.length ? (
                 <div className="rounded-lg border border-line bg-surface-2 px-4 py-3">
                   {b.lines.map((ln, k) => (
                     <p key={k} dir="ltr" className="font-mono text-[13px] leading-8 text-ink">{ln}</p>
                   ))}
-                  {stripTags(b.cap?.ar) ? <p className="mt-2 text-[11px] leading-7 text-muted">{stripTags(b.cap?.ar)}</p> : null}
+                  {stripTags(b.cap?.ar) ? <p className="mt-2 text-[11px] leading-7 text-muted">{T(b.cap?.ar)}</p> : null}
                 </div>
               ) : null}
               {b.t === "callout" && b.ar ? (
                 <div className="rounded-lg border-s-4 border-majra-aqua bg-surface-2 px-4 py-3">
-                  {b.title ? <p className="text-[12px] font-bold text-ink">{stripTags(b.title)}</p> : null}
-                  <p className="mt-1 text-[12px] leading-8 text-muted">{stripTags(b.ar)}</p>
+                  {b.title ? <p className="text-[12px] font-bold text-ink">{T(b.title)}</p> : null}
+                  <p className="mt-1 text-[12px] leading-8 text-muted">{T(b.ar)}</p>
                 </div>
               ) : null}
-              {b.t !== "h" && b.t !== "formula" && b.t !== "callout" && b.ar ? <p className="text-[12px] leading-8 text-muted">{stripTags(b.ar)}</p> : null}
+              {b.t !== "h" && b.t !== "formula" && b.t !== "callout" && b.ar ? <p className="text-[12px] leading-8 text-muted">{T(b.ar)}</p> : null}
               {b.items?.length ? (
                 <ul className="mt-1 space-y-1">
                   {b.items.map((it, j) => (
                     <li key={j} className="flex gap-2 text-[12px] leading-7 text-ink">
                       <span aria-hidden className="mt-2 h-1 w-1 shrink-0 rounded-full bg-majra-turquoise" />
-                      <span>{stripTags(it.ar ?? "")}</span>
+                      <span>{T(it.ar ?? "")}</span>
                     </li>
                   ))}
                 </ul>
@@ -83,8 +87,8 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
           <ol className="divide-y divide-line/70">
             {(t.bank ?? []).map((q, i) => (
               <li key={i} className="px-4 py-3">
-                <p className="text-[13px] font-semibold leading-7 text-ink">{stripTags(q.q?.ar ?? "")}</p>
-                <p className="mt-1 text-[12px] leading-7 text-muted">{stripTags(q.a?.ar ?? "")}</p>
+                <p className="text-[13px] font-semibold leading-7 text-ink">{T(q.q?.ar ?? "")}</p>
+                <p className="mt-1 text-[12px] leading-7 text-muted">{T(q.a?.ar ?? "")}</p>
               </li>
             ))}
           </ol>

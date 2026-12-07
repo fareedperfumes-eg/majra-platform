@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { iso } from "@/lib/bidi";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -16,7 +17,7 @@ export function richText(text: string, linkClass = "underline decoration-dotted 
   let k = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text)) !== null) {
-    if (m.index > last) out.push(text.slice(last, m.index));
+    if (m.index > last) out.push(iso(text.slice(last, m.index)));
     const label = m[1] ?? m[3];
     const target = m[2] ?? m[3];
     const external = /^https?:/i.test(target);
@@ -28,11 +29,11 @@ export function richText(text: string, linkClass = "underline decoration-dotted 
         className={linkClass}
         {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       >
-        {label}
+        {iso(label)}
       </a>
     );
     last = re.lastIndex;
   }
-  if (last < text.length) out.push(text.slice(last));
+  if (last < text.length) out.push(iso(text.slice(last)));
   return out;
 }

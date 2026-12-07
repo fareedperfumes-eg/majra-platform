@@ -2,6 +2,7 @@ import type { Claim } from "@/lib/types";
 import { sources } from "@/data/sources";
 import { EVIDENCE_LABEL } from "@/lib/types";
 import { SrcChip, StatusBadge } from "@/components/ui/StatusBadge";
+import { iso } from "@/lib/bidi";
 
 export function ClaimsTable({ claims }: { claims: Claim[] }) {
   return (
@@ -30,12 +31,12 @@ export function ClaimsTable({ claims }: { claims: Claim[] }) {
                 <td data-label="المعرّف" className="px-4 py-3 font-mono text-[11px] text-muted" dir="ltr">
                   {claim.id}
                 </td>
-                <td data-label="الادعاء" className="px-4 py-3 leading-6 text-ink">{claim.text}</td>
+                <td data-label="الادعاء" className="px-4 py-3 leading-6 text-ink">{iso(claim.text)}</td>
                 <td data-label="المصدر" className="px-4 py-3">
                   <SrcChip srcId={claim.srcId} />
                 </td>
                 <td data-label="الموضع والصفحات" className="px-4 py-3 text-[11px] leading-5 text-muted">
-                  {claim.locator}
+                  {iso(claim.locator)}
                   {claim.pages ? <span className="num"> · ص {claim.pages}</span> : null}
                 </td>
                 <td data-label="الدليل" className="px-4 py-3 text-[11px] leading-5">

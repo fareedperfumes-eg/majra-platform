@@ -15,7 +15,8 @@
     "deploy": "node scripts/deploy.mjs",
     "check:links": "node scripts/check-links.mjs",
     "predeploy": "node scripts/check-links.mjs",
-    "check:numbers": "node scripts/check-numbers.mjs"
+    "check:numbers": "node scripts/check-numbers.mjs",
+    "check:percent": "node scripts/check-percent-isolation.mjs"
   },
   "dependencies": {
     "katex": "^0.16.11",

@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { volumes, volumeByNumber, type EncCard } from "@/data/encyclopedia";
 import { ar } from "@/lib/ar";
+import { iso } from "@/lib/bidi";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const TYPE_AR: Record<string, string> = {
@@ -107,9 +108,9 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
                 {c.id} · {ar(i + 1)}
               </span>
             </div>
-            <h2 className="mt-2 font-display text-[15px] font-extrabold leading-8 text-ink">{title(c.title)}</h2>
+            <h2 className="mt-2 font-display text-[15px] font-extrabold leading-8 text-ink">{iso(title(c.title))}</h2>
             {c.body ? (
-              <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-[#1f2937]">{c.body}</p>
+              <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-[#1f2937]">{iso(c.body)}</p>
             ) : null}
             {c.figure ? (
               <img

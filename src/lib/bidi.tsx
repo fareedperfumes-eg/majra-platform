@@ -6,7 +6,10 @@ import type { ReactNode } from "react";
    التوكنات الملزوقة بحرف عربي (زي «ص2-27») بتتساب زي ما هي: بترندر صح أصلاً. */
 const TOKEN =
   /[A-Za-zµμ°][A-Za-z0-9µμ°%+\-–.,/\\:]*\d[A-Za-z0-9µμ°%+\-–.,/\\:]*|\d[A-Za-z0-9µμ°%+\-–.,/\\:]*/g;
-const AR = /[\u0600-\u06FF\u0750-\u077F]/;
+/* الحالة الوحيدة اللي بنسيب فيها الرقم من غير عزل: لما يكون ملزوق في «ص»
+   زي «ص2-27»، لأن ده بترندر صح أصلاً ولفّه بيلخبط الحرف عن الرقم.
+   أي حرف عربي تاني (واو العطف، أو التطويل في «لـ20%») مش سبب للتخطي. */
+const PAGE_PREFIX = /ص$/;
 
 export function iso(text: string): ReactNode {
   if (!text || !/\d/.test(text)) return text;
@@ -18,9 +21,8 @@ export function iso(text: string): ReactNode {
   while ((m = TOKEN.exec(text))) {
     const tok = m[0].replace(/[.,]+$/, "");
     if (!tok) continue;
-    const before = m.index > 0 ? text[m.index - 1] : "";
-    const after = text[m.index + tok.length] ?? "";
-    if (AR.test(before) || AR.test(after)) continue; // ملزوق بحرف عربي
+    const before = text.slice(Math.max(0, m.index - 1), m.index);
+    if (PAGE_PREFIX.test(before)) continue; // «ص2-27»
     if (m.index > last) out.push(text.slice(last, m.index));
     out.push(
       <bdi key={`b${i++}`} dir="ltr">

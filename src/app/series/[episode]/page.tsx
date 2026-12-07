@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { iso } from "@/lib/bidi";
 import { notFound } from "next/navigation";
 import { allEpisodes, episodeById, seasonOf } from "@/data/series";
 import { seriesVideo, seriesPoster } from "@/data/series-videos";
@@ -21,15 +22,15 @@ export async function generateMetadata({ params }: { params: Promise<{ episode: 
 
 function renderScreen(text: string) {
   const parts = text.split(/lim_\{([^}]*)\}/g);
-  if (parts.length === 1) return text;
+  if (parts.length === 1) return iso(text);
   return parts.map((part, i) =>
     i % 2 === 1 ? (
       <span key={i} className="mx-1 inline-flex flex-col items-center align-middle leading-none">
         <span className="text-[11px] font-bold">lim</span>
-        <span className="mt-0.5 text-[8.5px]">{part}</span>
+        <span className="mt-0.5 text-[8.5px]">{iso(part)}</span>
       </span>
     ) : (
-      <span key={i}>{part}</span>
+      <span key={i}>{iso(part)}</span>
     )
   );
 }
@@ -66,7 +67,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         </p>
         <h1 className="section-title mt-1 flex items-baseline gap-2">
           <span className="num shrink-0 rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[11px] font-bold text-majra-aqua" title="رقم الحلقة">{ar(ep.n)}</span>
-          <span>{ep.title}</span>
+          <span>{iso(ep.title)}</span>
         </h1>
         <p className="mt-2 text-[12px] text-muted">
           {ar(ep.minutes)} دقائق · {ar(ep.material.length)} مادة من الفهرس
@@ -116,7 +117,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         {ep.idea ? (
           <section className="card border-s-2 border-s-accent/50 p-4">
             <p className="eyebrow">فكرة الحلقة</p>
-            <p className="mt-1 text-[13px] leading-8 text-ink">{ep.idea}</p>
+            <p className="mt-1 text-[13px] leading-8 text-ink">{iso(ep.idea)}</p>
           </section>
         ) : null}
         <VideoFrame
@@ -139,7 +140,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
               />
             </div>
             <figcaption className="p-3">
-              <p className="text-[11px] leading-6 text-muted">{ep.videos[0].title}</p>
+              <p className="text-[11px] leading-6 text-muted">{iso(ep.videos[0].title)}</p>
               {ep.videos.length > 1 ? (
                 <ul className="mt-2 space-y-1">
                   {ep.videos.slice(1).map((v) => (
@@ -178,7 +179,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
       <section className="space-y-4">
         {ep.transcript.map((block, i) => {
           if (block.t === "h") {
-            return <h2 key={i} className="font-display text-base font-bold text-ink">{block.ar}</h2>;
+            return <h2 key={i} className="font-display text-base font-bold text-ink">{iso(block.ar)}</h2>;
           }
           if (block.t === "ul") {
             return (
@@ -193,14 +194,14 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                 <div className="space-y-1 text-center font-mono text-[13px] text-ink" dir="ltr">
                   {block.lines.map((l, j) => <div key={j}>{l}</div>)}
                 </div>
-                {block.note ? <figcaption className="mt-2 text-[11.5px] leading-7 text-muted">{block.note}</figcaption> : null}
+                {block.note ? <figcaption className="mt-2 text-[11.5px] leading-7 text-muted">{iso(block.note)}</figcaption> : null}
               </figure>
             );
           }
           if (block.t === "callout") {
             return (
               <aside key={i} className="card border-s-2 border-s-warn/60 p-4">
-                <p className="text-[12px] font-bold text-warn">{block.title}</p>
+                <p className="text-[12px] font-bold text-warn">{iso(block.title)}</p>
                 <p className="mt-1 text-[12px] leading-8 text-muted">{richText(block.ar)}</p>
               </aside>
             );
@@ -211,12 +212,12 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
 
       <nav aria-label="التنقل بين الحلقات" className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3 text-[12px]">
         {prevEp ? (
-          <Link href={`/series/${prevEp.id}/`} className="link-underline">→ السابقة: {prevEp.title}</Link>
+          <Link href={`/series/${prevEp.id}/`} className="link-underline">→ السابقة: {iso(prevEp.title)}</Link>
         ) : (
           <span className="text-muted">دي أول حلقة في السلسلة</span>
         )}
         {nextEp ? (
-          <Link href={`/series/${nextEp.id}/`} className="link-underline">التالية: {nextEp.title} ←</Link>
+          <Link href={`/series/${nextEp.id}/`} className="link-underline">التالية: {iso(nextEp.title)} ←</Link>
         ) : (
           <span className="text-muted">دي آخر حلقة منشورة</span>
         )}
@@ -228,7 +229,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <h2 className="font-display text-lg font-bold text-ink">قواعد الحلقة ومصادرها</h2>
             <p className="text-[11px] leading-6 text-muted">
               الحلقة دي مبنية على قواعد وأبعاد وتصنيفات منقولة كما هي من المصدر، وكل صف جنبه صفحته المطبوعة.
-              أرقام الصفحات هي أرقام الصفحات المطبوعة في الكتاب، مش أرقام صفحة ملف الـPDF.
+              أرقام الصفحات هي أرقام الصفحات المطبوعة في المرجع.
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -243,21 +244,30 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                 {ep.rules.map((r, i) => {
                   // رقم الصفحة = آخر رقم في النمط، مش أوله:
                   // «ص7.1-260» ← 260 · «ص7.1-259…288» ← 259 (بداية المدى) · «ص24» ← 24
-                  const pageNo = (() => {
-                    const m = r.src.match(/ص\s*([\u0660-\u0669\d][\u0660-\u0669\d.\-…]*)/);
+                  // خانة الصفحة: الرمز زي ما هو في المصدر، بفرق واحد:
+                  // «10-5» و«17–19» = فصل-صفحة أو مدى صفحات ← الرمز كامل.
+                  // «7.1-259» = قسم-صفحة ← الصفحة بس (259).
+                  // «634-1.4» = صفحة-قسم ← الصفحة بس (634).
+                  // أي شكل تاني (زي «6-5…6-6») بيتعرض زي ما هو، من غير قاعدة مخترعة.
+                  const code = (() => {
+                    const m = r.src.match(/ص\s*([\u0660-\u0669\d][\u0660-\u0669\d.\-–—…]*)/);
                     if (!m) return null;
-                    const raw = m[1].split("…")[0].replace(/[.\-]+$/, "");
-                    if (!raw.includes("-")) return raw;
-                    const parts = raw.split("-").filter(Boolean);
-                    return parts.length ? parts[parts.length - 1] : raw;
+                    const tok = m[1].replace(/[.\-–—…]+$/, "");
+                    const parts = tok.split(/[-–—]/);
+                    if (parts.length === 2) {
+                      const [a, b] = parts;
+                      if (a.includes(".") && !b.includes(".")) return b;
+                      if (b.includes(".") && !a.includes(".")) return a;
+                    }
+                    return tok;
                   })();
                   return (
                     <tr key={i}>
                       <td className="px-3 py-2 leading-7 text-ink">
-                        {r.rule}
-                        <span className="mt-1 block text-[10.5px] leading-5 text-muted">{r.src}</span>
+                        {iso(r.rule)}
+                        <span className="mt-1 block text-[10.5px] leading-5 text-muted">{iso(r.src)}</span>
                       </td>
-                      <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink">{pageNo ? `ص ${pageNo}` : "—"}</td>
+                      <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink">{code ? <>ص <span dir="ltr">{code}</span></> : "—"}</td>
                     </tr>
                   );
                 })}
@@ -273,7 +283,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <h2 className="font-display text-lg font-bold text-ink">أرقام الحلقة ومصادرها</h2>
             <p className="text-[11px] leading-6 text-muted">
               كل رقم في الحلقة له صف هنا، ومرجعه الكامل: المجلد والفصل واسم المثال المحلول اللي الرقم مطبوع فيه، والصفحة المطبوعة.
-              أرقام الصفحات هي أرقام الصفحات المطبوعة في الكتاب، مش أرقام صفحة ملف الـPDF.
+              أرقام الصفحات هي أرقام الصفحات المطبوعة في المرجع.
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -289,8 +299,8 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                 {ep.numbers.map((n, i) => (
                   <tr key={i}>
                     <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink" dir="ltr">{n.v}</td>
-                    <td className="px-3 py-2 leading-6 text-muted">{n.what}</td>
-                    <td className="px-3 py-2 leading-6 text-muted">{n.src}</td>
+                    <td className="px-3 py-2 leading-6 text-muted">{iso(n.what)}</td>
+                    <td className="px-3 py-2 leading-6 text-muted">{iso(n.src)}</td>
                   </tr>
                 ))}
               </tbody>
@@ -314,7 +324,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                   <span className="num rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[10px] font-bold text-majra-aqua">{ar(s.n)}</span>
                   <span className="text-[11px] text-muted">{ar(s.dur)} ثانية</span>
                 </div>
-                <p className="mt-1.5 text-[12.5px] leading-8 text-ink">{s.vo}</p>
+                <p className="mt-1.5 text-[12.5px] leading-8 text-ink">{iso(s.vo)}</p>
                 <p className="mt-1 text-[11.5px] leading-7 text-muted">
                   <span className="font-bold text-accent-strong">على الشاشة: </span>
                   {renderScreen(s.screen)}
@@ -333,19 +343,19 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
               <li key={i}>
                 <details className="rounded-lg border border-line/70 px-3 py-2">
                   <summary className="cursor-pointer text-[12.5px] font-semibold leading-8 text-ink">
-                    {ar(i + 1)}. {q.q}
+                    {ar(i + 1)}. {iso(q.q)}
                   </summary>
                   <ul className="mt-2 space-y-1">
                     {q.options.map((o, j) => (
                       <li key={j} className={`text-[12px] leading-7 ${j === q.a ? "font-bold text-accent-strong" : "text-muted"}`}>
                         {j === q.a ? "✓ " : "· "}
-                        {o}
+                        {iso(o)}
                       </li>
                     ))}
                   </ul>
                   <p className="mt-2 text-[11.5px] leading-7 text-muted">
                     <span className="font-bold text-ink">ليه: </span>
-                    {q.why}
+                    {iso(q.why)}
                   </p>
                 </details>
               </li>
@@ -360,7 +370,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <ul className="mt-2 space-y-1 text-[12px] text-muted">
             {ep.material.map((m) => (
               <li key={`${m.n}-${m.title}`}>
-                <span className="font-mono text-[10px]" dir="ltr">#{m.n}</span> {m.title}
+                <span className="font-mono text-[10px]" dir="ltr">#{m.n}</span> {iso(m.title)}
                 {m.topic ? (
                   <> · <Link href={`/topic/${m.topic}/`} className="link-underline font-mono text-[10px]" dir="ltr">{m.topic}</Link></>
                 ) : null}
@@ -376,7 +386,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             href={`/series/${prevEp.id}/`}
             className="inline-flex items-center gap-1 rounded-lg border border-line px-3 py-2 font-semibold text-ink transition-colors hover:border-accent hover:text-accent-strong"
           >
-            → السابقة: {prevEp.title}
+            → السابقة: {iso(prevEp.title)}
           </Link>
         ) : null}
         {nextEp ? (
@@ -384,7 +394,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             href={`/series/${nextEp.id}/`}
             className="ms-auto inline-flex items-center gap-1 rounded-lg border border-line px-3 py-2 font-semibold text-ink transition-colors hover:border-accent hover:text-accent-strong"
           >
-            التالية: {nextEp.title} ←
+            التالية: {iso(nextEp.title)} ←
           </Link>
         ) : null}
       </nav>

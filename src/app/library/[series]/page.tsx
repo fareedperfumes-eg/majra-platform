@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { volumes, VOLUME_STATUS_LABEL } from "@/data/volumes";
 import { readers } from "@/data/readers";
 import { ar } from "@/lib/ar";
+import { iso } from "@/lib/bidi";
 import chapterIndex from "@/data/volume-chapters.json";
 import floodChapters from "@/data/volume-chapters-floods.json";
 import fs from "node:fs";
@@ -156,7 +157,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                       ) : (
                         <span className="flex items-baseline gap-2 px-2 py-1 text-[12px] text-muted">
                           <span>{ar(c.n)}.</span>
-                          <span>{c.ar}</span>
+                          <span>{iso(c.ar)}</span>
                         </span>
                       )}
                     </li>
