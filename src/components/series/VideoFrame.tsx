@@ -16,7 +16,6 @@ type Props = {
  *  من غير أي زر تشغيل أو مثلث. */
 export function VideoFrame({ src, poster, captions, label, note, className = "" }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
-  const [muted, setMuted] = useState(true);
   const [resumed, setResumed] = useState(false);
   const lastSave = useRef(0);
   const storeKey = src ? `majra:video:${src}` : "";
@@ -63,14 +62,6 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
     };
   }, [storeKey]);
 
-  function toggleSound() {
-    const v = ref.current;
-    if (!v) return;
-    v.muted = !v.muted;
-    setMuted(v.muted);
-    if (!v.muted) void v.play().catch(() => undefined);
-  }
-
   return (
     <figure className={`card overflow-hidden ${className}`}>
       <div className="relative aspect-[9/16] w-full bg-majra-navy">
@@ -80,13 +71,10 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
               ref={ref}
               src={src}
               poster={poster}
-              autoPlay
-              muted
-              loop
+              controls
               playsInline
               preload="metadata"
-              onClick={toggleSound}
-              className="h-full w-full cursor-pointer object-cover"
+              className="h-full w-full bg-black object-contain"
             >
               {captions ? (
                 <track kind="captions" src={captions} srcLang="ar" label="العربي" default />
@@ -97,19 +85,11 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
                 كملت من آخر نقطة
               </p>
             ) : null}
-            <button
-              type="button"
-              onClick={toggleSound}
-              aria-pressed={!muted}
-              className="absolute bottom-3 end-3 rounded-full bg-majra-navy/85 px-3 py-1.5 text-[12px] font-bold text-majra-aqua"
-            >
-              {muted ? "الصوت مقفول · اضغط للتشغيل" : "الصوت شغّال · اضغط للكتم"}
-            </button>
           </>
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-3 px-4 text-center">
-            <p className="max-w-[24ch] text-[12px] font-bold leading-6 text-majra-aqua">
-              الفيديو الرأسي ٩:١٦ بيتجهّز — هيتحط هنا أول ما يخلص
+            <p className="max-w-[26ch] text-[12px] font-bold leading-6 text-majra-aqua">
+              الحلقة دي مكتوبة بالنص. الفيديو مش منشور عليها.
             </p>
           </div>
         )}

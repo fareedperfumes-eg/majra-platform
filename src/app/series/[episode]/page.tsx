@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allEpisodes, episodeById, seasonOf } from "@/data/series";
+import { seriesVideo, seriesPoster } from "@/data/series-videos";
 import { VideoFrame } from "@/components/series/VideoFrame";
 import { ar } from "@/lib/ar";
 
@@ -45,8 +46,10 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const toEp = ep.leads_to ?? (nextEp ? { series: "", ep: nextEp.n, title: nextEp.title } : null);
   const fromId = ep.comes_from ? `${ep.comes_from.series}-e${ep.comes_from.ep}` : (prevEp ? prevEp.id : null);
   const toId = ep.leads_to ? `${ep.leads_to.series}-e${ep.leads_to.ep}` : (nextEp ? nextEp.id : null);
-  const videoSrc = ep.video ? `${BASE}/legacy/${ep.video}` : "";
-  const posterSrc = ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
+  const ownVideo = seriesVideo(ep.id);
+  const ownPoster = seriesPoster(ep.id);
+  const videoSrc = ownVideo ? `${BASE}${ownVideo}` : ep.video ? `${BASE}/legacy/${ep.video}` : "";
+  const posterSrc = ownPoster ? `${BASE}${ownPoster}` : ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
   const scenes = ep.script?.scenes ?? [];
   const scriptSeconds = scenes.reduce((a, s) => a + s.dur, 0);
 
