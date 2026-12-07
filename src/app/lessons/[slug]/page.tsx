@@ -18,6 +18,8 @@ import { LessonMindMap } from "@/components/mindmaps/LessonMindMap";
 import { ManningCalculator } from "@/components/calculators/ManningCalculator";
 import { Channel3D } from "@/components/3d/Channel3D";
 
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export function generateStaticParams() {
   return publishedLessons.map((lesson) => ({ slug: lesson.slug }));
 }
@@ -236,8 +238,8 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
         <div className="space-y-6">
           {lessonVideo(lesson.slug) ? (
             <VideoFrame
-              src={lessonVideo(lesson.slug)}
-              poster={lessonPoster(lesson.slug)}
+              src={`${BASE}${lessonVideo(lesson.slug)}`}
+              poster={lessonPoster(lesson.slug) ? `${BASE}${lessonPoster(lesson.slug)}` : undefined}
               label={lesson.title}
               note="فيديو الدرس — بيتشغّل من زر التشغيل، والصوت من زر المتصفح."
             />
