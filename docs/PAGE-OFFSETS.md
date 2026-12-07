@@ -282,6 +282,8 @@
 
 | 86 FAO Irrigation and Drainage Paper 62 «Guidelines and computer programs for the planning and design of land drainage systems» | PDF = المطبوع + 20 | PDF 171 = ص151 (الفوتر: Annex 10 … 151) · PDF 157 = ص137 (الفوتر: Annex 7 – Leaching for salinity control … 137) | `160 FAO IDP 62 Land Drainage Systems.pdf` | — | 234 | `/downloads/page-crops/oc-s1/IDP62-p171.png` · `IDP62-p157.png` |
 
+| 902 USBR Design of Small Canal Structures (1978) | PDF = المطبوع + 23 | PDF 30 = ص7 (الفوتر: 7 · GENERAL REQUIREMENTS AND DESIGN CONSIDERATIONS) · PDF 200 = ص177 (REGULATING STRUCTURES) · PDF 400 = ص377 (PIPE AND PIPE APPURTENANCES) | `usbr-small-canal-structures.pdf` | 33,432,676 | 459 | `/downloads/page-crops/oc-s1/USBR-SCS-p30.png` · `USBR-SCS-p200.png` · `USBR-SCS-p400.png` |
+
 **تحديث بعد e3 (صفحات قُرئت بالعين واتأكدت من الفوتر):** 49 — ص26 (فوتر «– 26»، البند «Cross Section Subdivision for Conveyance Calculations»)، ص45 (فوتر «– 45»، مانينغ وشيزي)، ص124 (فوتر «– 124»، الجدول 3-1 لخشونة مانينغ). كلهم بنفس الإزاحة صفر. · FAO CANALS — ص7 (فوتر «Canals 7»، أول الفصل التالت)، ص8، ص9 (فوتر «9 · Discharge»)، ص10 (فوتر «10 · Discharge»)، ص18، ص19 (فوتر «Canals 19»)، ص20 (فوتر «20 · Discharge»). كلهم بنفس الإزاحة +11. صور الكروب على القرص باسم `RAS66-p26.png` · `RAS66-p45.png` · `RAS66-p124.png` · `FAO-CANALS-p18.png` … `FAO-CANALS-p31.png`.
 
 **ملاحظة على 49:** الميتاداتا الداخلية للملف عنوانها «HEC-RAS Technical Reference Manual»، بينما الفوتر المطبوع على كل صفحة واللينك الرسمي بيقولوا «Hydraulic Reference Manual». الشاهد الورقي هو الفوتر، والعنوان في كل صفوف السلسلة بيتكتب من الفوتر.
