@@ -5089,5 +5089,28 @@
       "crop_kind": "page",
       "source_id": "SRC/FHWA-HIF-23-008"
     }
+  ],
+  "rt-s1-e16": [
+    {
+      "page": 14,
+      "v": "⁦65⁩",
+      "crop": "/downloads/rt-s1-crops/22-16-p14-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    },
+    {
+      "page": 14,
+      "v": "⁦55⁩",
+      "crop": "/downloads/rt-s1-crops/22-16-p14-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    },
+    {
+      "page": 14,
+      "v": "⁦11⁩",
+      "crop": "/downloads/rt-s1-crops/22-16-p14-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    }
   ]
 }
