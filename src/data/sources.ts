@@ -289,11 +289,11 @@ export const sources: SourceRecord[] = [
     location: "مكتبة المنصة · مادة 181 · (ملف محلي: 181-Ten-States-Recommended-Standards-for-Water-Works-2012-1de88374.pdf)",
     access: "PARTIAL",
     rights:
-      "حقوق محفوظة + تصريح بإعادة نشر بالإسناد (ص3)، التصنيف ده من وصف المالك لسه، وصفحة الحقوق نفسها ما اتقرأتش كصورة. ما يُستشهدش بالمصدر ده في أي درس قبل قراءة الصفحة كصورة وتأكيد التصنيف.",
+      "حقوق محفوظة مع تصريح صريح بإعادة النشر بالإسناد · صفحة الحقوق (iii) في الوثيقة نفسها: «Copyright © 2012 by the Great Lakes - Upper Mississippi River Board of State and Provincial Public Health and Environmental Managers» و«This book, or portions thereof, may be reproduced without permission from the author if proper credit is given.» · الإسناد المطلوب: Great Lakes–Upper Mississippi River Board, Recommended Standards for Water Works, 2012 Edition, Health Research Inc.",
     tier: "A",
-    status: "NEEDS_VERIFICATION",
+    status: "VERIFIED",
     note:
-      "166 صفحة PDF. السجل اتفتح بناءً على طلب المالك (7:21 م) بتصنيفه المعلن، وحالة السجل «بحاجة لتحقق» لحد ما تتقرأ صفحة الحقوق (PDF 3) كصورة. مفيش درس بيستشهد بيه لحد الآن.",
+      "166 صفحة PDF. صفحة الحقوق (iii، PDF 3) اتقرأت كصورة وأكدت التصنيف: حقوق محفوظة مع تصريح بإعادة النشر بالإسناد. فهرس المحتويات اتقرأ (PDF 8–13) لتحديد الصفحات. مفيش درس بيستشهد بيه لحد الآن.",
   },
 ];
 
