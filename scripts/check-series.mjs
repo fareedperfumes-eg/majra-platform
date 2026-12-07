@@ -292,7 +292,7 @@ for (const s of seasons) {
       const pg = printedRaw ? String(printedRaw).replace(/[^\d\u0660-\u0669]/g, "") : null;
       const match = pg ? crows.find((c) => String(c.page) === pg) : null;
       if (!match) warn(`${tag}: تحذير — صف ${x.v} بلا كروب على صفحته ${pg || "?"}`);
-      else if (match.crop && !fs.existsSync(path.join(ROOT, match.crop))) warn(`${tag}: تحذير — كروب الصف ${x.v} مش على القرص (${match.crop})`);
+      else if (match.crop && !fs.existsSync(path.isAbsolute(match.crop) ? match.crop : path.join(ROOT, match.crop))) warn(`${tag}: تحذير — كروب الصف ${x.v} مش على القرص (${match.crop})`);
     }
     for (const { where, text } of proseStrings(ep)) {
       if (!text) continue;
