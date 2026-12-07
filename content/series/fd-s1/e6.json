@@ -19,12 +19,12 @@
   "material": [
     {
       "n": 20,
-      "title": "Stitz-Zeager Precalculus — §1.3 و§1.4 (الدالة والترميز والمجال)",
+      "title": "Stitz-Zeager Precalculus — ⁦§1.3⁩ و⁦§1.4⁩ (الدالة والترميز والمجال)",
       "topic": ""
     },
     {
       "n": 58,
-      "title": "Stitz-Zeager Precalculus — §1.6 و§1.7 (الرسم والسلوك والتحولات)",
+      "title": "Stitz-Zeager Precalculus — ⁦§1.6⁩ و⁦§1.7⁩ (الرسم والسلوك والتحولات)",
       "topic": ""
     }
   ],
@@ -137,104 +137,104 @@
   "rules": [
     {
       "rule": "الدالة علاقة كل إدخال فيها ليه إخراج واحد بس، واختبار الخط الرأسي هو اللي بيكشف ده على الرسم.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.3 البند Definition 1.6 وTheorem 1.1 — ص43"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Definition 1.6 وTheorem 1.1 — ص43"
     },
     {
       "rule": "المجال هو مجموعة الإحداثيات السينية، والمدى هو مجموعة الإحداثيات الصادية.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.3 البند Definition 1.7 — ص45"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Definition 1.7 — ص45"
     },
     {
       "rule": "الصيغة بتفرض قيود على المجال: ممنوع القسمة على صفر، وممنوع جذر زوجي لعدد سالب.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.3 — ص58"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.3 — ص58"
     },
     {
       "rule": "المجال التطبيقي بيتحدد من حدود الواقع مش من الصيغة، زي زمن رحلة الصاروخ.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4.1 البند Modeling with Functions — ص60"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4.1⁩ البند Modeling with Functions — ص60"
     },
     {
       "rule": "الرسم البياني للدالة هو كل النقط اللي بتحقق ⁦y = f(x)⁩.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Fundamental Graphing Principle — ص93"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Fundamental Graphing Principle — ص93"
     },
     {
       "rule": "أصفار الدالة هي حلول ⁦f(x) = 0⁩، وهي نفسها الإحداثيات السينية لنقط التقاطع مع المحور الأفقي.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Definition 1.9 — ص95"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Definition 1.9 — ص95"
     },
     {
       "rule": "التزايد والتناقص بيتقالوا على فترة من السينات، مش عند نقطة واحدة.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6.1 البند Definition 1.10 — ص101"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6.1⁩ البند Definition 1.10 — ص101"
     },
     {
       "rule": "القيمة العظمى المحلية والصغرى المحلية بتتقال عند نقطة، والقيمة العظمى والصغرى بتتقال على الدالة كلها.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6.1 البند Definition 1.11 — ص102"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6.1⁩ البند Definition 1.11 — ص102"
     },
     {
       "rule": "إضافة k للخرج بتحرك الرسم لفوق k، وبتحافظ على المجال وبتغيّر المدى.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.7 البند Theorem 1.2 — ص121"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.2 — ص121"
     },
     {
       "rule": "إضافة h للمدخل بتحرك الرسم لليسار، والطرح من المدخل بتحركه لليمين.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.7 البند Theorem 1.3 — ص123"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.3 — ص123"
     },
     {
       "rule": "ضرب الخرج في سالب واحد بيعكس الرسم حول محور السينات، وضرب المدخل في سالب واحد بيعكس حول محور الصادات.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.7 البند Theorem 1.4 — ص126"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.4 — ص126"
     }
   ],
   "numbers": [
     {
       "v": "⁦−3, 0, 4, 5⁩",
       "what": "مجال العلاقة في مثال المجال والمدى",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.3 البند Example 1.3.4 — ص45"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Example 1.3.4 — ص45"
     },
     {
       "v": "⁦1, 2⁩",
       "what": "مدى نفس العلاقة",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.3 البند Example 1.3.4 — ص45"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Example 1.3.4 — ص45"
     },
     {
       "v": "⁦−x² + 3x + 4⁩",
       "what": "صيغة الدالة في مثال الترميز",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.2 — ص56"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.2 — ص56"
     },
     {
       "v": "⁦4/3⁩",
       "what": "أكبر إدخال مسموح في مثال الجذر التربيعي",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.3 — ص58"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.3 — ص58"
     },
     {
       "v": "⁦−5t² + 100t⁩",
       "what": "صيغة ارتفاع الصاروخ في الزمن",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.4 — ص61"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
     },
     {
       "v": "⁦0 ≤ t ≤ 20⁩",
       "what": "الفترة الزمنية المسموحة في مثال الصاروخ",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.4 — ص61"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
     },
     {
       "v": "⁦10, 500⁩",
       "what": "الزمن بالثواني والارتفاع بالقدم عنده في المثال",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.4 — ص61"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
     },
     {
       "v": "⁦−2, 3⁩",
       "what": "صفرا الدالة التربيعية في مثال الرسم",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Example 1.6.1 — ص93"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.1 — ص93"
     },
     {
       "v": "⁦[−4, 4]⁩",
       "what": "مجال المنحنى في مثال قراءة الرسم",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Example 1.6.4 — ص103"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.4 — ص103"
     },
     {
       "v": "⁦[−3, 3]⁩",
       "what": "مدى نفس المنحنى",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Example 1.6.4 — ص103"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.4 — ص103"
     },
     {
       "v": "⁦[1, 5] → [3, 7]⁩",
       "what": "المدى قبل وبعد إزاحة رأسية بمقدار 2",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.7 البند Theorem 1.2 — ص121"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.2 — ص121"
     }
   ],
   "script": {
@@ -386,5 +386,9 @@
     "ep": 5,
     "title": "الزاوية والمثلث: من الدرجة للراديان لقانون الجيوب"
   },
-  "leads_to": null
+  "leads_to": {
+    "series": "fd-s1",
+    "ep": 7,
+    "title": "المشتقة: من معدل التغير اللحظي لقواعد الاشتقاق"
+  }
 }

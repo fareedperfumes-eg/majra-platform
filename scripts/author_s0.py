@@ -4,7 +4,7 @@ import importlib, json, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-MODULES = ["ps_s0_1","ps_s0_2","ps_s0_3","ps_s0_4","ps_s0_5","ps_s0_6"]
+MODULES = ["ps_s0_1","ps_s0_2","ps_s0_3","ps_s0_4","ps_s0_5","ps_s0_6","ps_s0_7"]
 OUT = HERE.parent / "content" / "series" / "fd-s1"
 SLUG = "fd-s1"
 UNIT_LINK = {}
@@ -62,6 +62,7 @@ def check(ep, rows):
     stray = set()
     for where, t in prose(ep):
         t = re.sub(r"(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*\S+", " ", t)
+        t = re.sub(r"→\s*0", " ", t)
         t = re.sub(r"\b\d{2}-\d{2}\b", " ", t)
         for d in toks(t):
             if round(d, 6) not in known:
@@ -115,6 +116,28 @@ def iso_signed(ep):
             q["why"] = f(q["why"])
 
 
+SECTION = re.compile(r"§\s*(\d+(?:\.\d+)*)")
+
+
+def iso_section(ep):
+    """§ حرف محايد: جوه سطر عربي بيتقذف شمال الرقم. نعزل المرجع كله LTR."""
+    def f(x):
+        return SECTION.sub(lambda m: "\u2066§" + m.group(1) + "\u2069", x)
+
+    def deep(o):
+        if isinstance(o, str):
+            return f(o)
+        if isinstance(o, list):
+            return [deep(v) for v in o]
+        if isinstance(o, dict):
+            return {k: deep(v) for k, v in o.items()}
+        return o
+
+    out = deep(ep)
+    ep.clear()
+    ep.update(out)
+
+
 def main():
     series, eps = load()
     for i, (ep, rows) in enumerate(eps):
@@ -134,6 +157,7 @@ def main():
             ep["leads_to"] = ref
     for ep, _ in eps:
         iso_signed(ep)
+        iso_section(ep)
     OUT.mkdir(parents=True, exist_ok=True)
     if series:
         (OUT / "series.json").write_text(json.dumps(series, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

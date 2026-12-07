@@ -19,7 +19,7 @@
   "material": [
     {
       "n": 7,
-      "title": "Stitz-Zeager Precalculus — §2.1 (الميل ومعدل التغير والتحويل)",
+      "title": "Stitz-Zeager Precalculus — ⁦§2.1⁩ (الميل ومعدل التغير والتحويل)",
       "topic": ""
     }
   ],
@@ -146,79 +146,79 @@
   "rules": [
     {
       "rule": "الميل هو نسبة: الفرق في الصادات على الفرق في السينات، ⁦m = (y₂ − y₁) / (x₂ − x₁)⁩، ووحدته وحدة الصادات على وحدة السينات.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
     },
     {
       "rule": "معدل التغير المتوسط للدالة على فترة هو الفرق في المخرجات على الفرق في المدخلات، وده تعميم الميل على أي منحنى مش خط مستقيم.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Definition 2.3 — ص160"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Definition 2.3 — ص160"
     },
     {
       "rule": "لما النسبة بين كميتين تفضل ثابتة، العلاقة بينهم خطية، والتناسب يبقى حالة خاصة من معادلة الخط المستقيم.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.7 — ص161"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.7 — ص161"
     },
     {
       "rule": "نسبة التغير بتتقرا بالوحدة: التغير في الحرارة على التغير في الزمن بيدي وحدة درجة لكل ساعة، والتغير في الإيراد على عدد الوحدات بيدي دولار لكل وحدة.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
     },
     {
       "rule": "نقطتين معروفتين في مقياسين مختلفين بتكفي لبناء معامل التحويل بينهم، لأن الميل بينهم هو نسبة الوحدتين.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
     },
     {
       "rule": "التحويل بين سيلزيوس وفهرنهايت مثال على تناسب بمعامل ثابت ونقطة مرجعية: الماء بيتجمد عند صفر و32، وبيغلي عند 100 و212.",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
     }
   ],
   "numbers": [
     {
       "v": "⁦6, 24 · 10, 32⁩",
       "what": "قراءتي الحرارة: الساعة 6 والدرجة 24، والساعة 10 والدرجة 32",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
     },
     {
       "v": "⁦2⁩",
       "what": "معدل التغير في الحرارة: درجة لكل ساعة",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
     },
     {
       "v": "⁦4, 36⁩",
       "what": "الزيادة المتوقعة في ساعتين، ودرجة الحرارة المتوقعة عند الظهر",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
     },
     {
       "v": "⁦33⁩",
       "what": "القراءة الفعلية اللي ذكرها الكتاب عند الظهر للمقارنة",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
     },
     {
       "v": "⁦100, 2, 50⁩",
       "what": "مثال متوسط السرعة: المسافة بالأميال، الزمن بالساعات، السرعة المتوسطة",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند معدل التغير المتوسط — ص161"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند معدل التغير المتوسط — ص161"
     },
     {
       "v": "⁦175, 25, −125⁩",
       "what": "معدلات التغير في الإيراد على التلات فترات: من صفر لخمسين، من خمسين لمية، من مية لمية وخمسين",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.7 — ص161"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.7 — ص161"
     },
     {
       "v": "⁦0, 32, 100, 212⁩",
       "what": "نقط التجمد والغليان في المقياسين: سيلزيوس وفهرنهايت",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
     },
     {
       "v": "⁦212 − 32⁩",
       "what": "الفرق بين نقطتي الغليان والتجمد في مقياس فهرنهايت",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
     },
     {
       "v": "⁦9/5⁩",
       "what": "معامل التحويل اللي بيطلع من فرق نقطتي التجمد والغليان",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
     },
     {
       "v": "⁦20, 110⁩",
       "what": "القيمتين المطلوب تحويلها في التمرين: 20 سيلزيوس و110 فهرنهايت",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
     }
   ],
   "script": {

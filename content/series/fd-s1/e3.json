@@ -29,7 +29,7 @@
     },
     {
       "n": 11,
-      "title": "NASA SE Handbook — §2.4 و§4.1–§4.4",
+      "title": "NASA SE Handbook — ⁦§2.4⁩ و⁦§4.1⁩–⁦§4.4⁩",
       "topic": ""
     }
   ],
@@ -155,19 +155,19 @@
   "rules": [
     {
       "rule": "توقعات أصحاب المصلحة بتحدد إيه اللي النظام لازم يعمله من وجهة نظر اللي هيستخدموه، مش من وجهة نظر اللي بيبنيه.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.1 Stakeholder Expectations Definition — ص53"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§4.1⁩ Stakeholder Expectations Definition — ص53"
     },
     {
       "rule": "المتطلبات الفنية هي تحويل التوقعات إلى متطلبات قابلة للقياس، كل متطلب ليه معيار قبول واضح.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.2 Technical Requirements Definition — ص63"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§4.2⁩ Technical Requirements Definition — ص63"
     },
     {
       "rule": "التفكيك المنطقي بيقسّم النظام إلى وظائف فرعية أصغر، عشان كل جزء يتصمم ويتحسب ويتاختبر لوحده.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.3 Logical Decomposition — ص73"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§4.3⁩ Logical Decomposition — ص73"
     },
     {
       "rule": "تعريف حل التصميم هو اختيار الحل اللي بيحقق المتطلبات، مع تسجيل البدائل اللي اترفضت وسبب الرفض.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.4 Design Solution Definition — ص77"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§4.4⁩ Design Solution Definition — ص77"
     },
     {
       "rule": "الوحدات الأساسية وأبعادها: الكتلة ⁦[M]⁩ والطول ⁦[L]⁩ والزمن ⁦[T]⁩، وأي كمية تانية بتتكوّن منهم.",
@@ -187,7 +187,7 @@
     },
     {
       "rule": "التحقق (verification) بيسأل: عملنا الحاجة صح؟ والتوكيد (validation) بيسأل: عملنا الحاجة الصح؟ والاتنين مش حاجة واحدة.",
-      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §2.4 Distinctions between Product Verification and Product Validation — ص11"
+      "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§2.4⁩ Distinctions between Product Verification and Product Validation — ص11"
     }
   ],
   "numbers": [

@@ -39398,92 +39398,92 @@ window.SERIES = {
       {
        "v": "⁦a = −1.5, b = 170, c = −150⁩",
        "what": "معاملات دالة الربح: a وb وc بإشاراتها",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Example 2.3.3 — ص196"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Example 2.3.3 — ص196"
       },
       {
        "v": "⁦−4ac, 2a⁩",
        "what": "حدود القانون العام: سالب أربعة a c تحت الجذر، وضِعف a في المقام",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Equation 2.5 — ص194"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Equation 2.5 — ص194"
       },
       {
        "v": "⁦0.89, 112.44⁩",
        "what": "أصفار دالة الربح الأسبوعي",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Example 2.3.3 — ص197"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Example 2.3.3 — ص197"
       },
       {
        "v": "⁦56.67, 4666.67⁩",
        "what": "إحداثيات رأس منحنى الربح",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Example 2.3.3 — ص197"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Example 2.3.3 — ص197"
       },
       {
        "v": "⁦1, 112⁩",
        "what": "حدود البيع الأسبوعي اللي بيطلع ربح",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Example 2.3.3 — ص197"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Example 2.3.3 — ص197"
       },
       {
        "v": "⁦−3/2, 1⁩",
        "what": "أصفار الطرف الأيسر في المثال المحلول: سالب واحد ونص، وواحد",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Example 2.4.4 — ص215"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Example 2.4.4 — ص215"
       },
       {
        "v": "⁦−2, 0, 2⁩",
        "what": "قيم الاختبار التلاتة على خط الأعداد",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Example 2.4.4 — ص215"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Example 2.4.4 — ص215"
       },
       {
        "v": "⁦3, −3, 7⁩",
        "what": "قيم الدالة عند قيم الاختبار التلاتة بالترتيب",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Example 2.4.4 — ص215"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Example 2.4.4 — ص215"
       },
       {
        "v": "⁦1 ± √2⁩",
        "what": "أصفار المثال التاني بالصيغة المضبوطة",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Example 2.4.4 — ص216"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Example 2.4.4 — ص216"
       },
       {
        "v": "⁦−0.4, 2.4⁩",
        "what": "تقريب أصفار المثال التاني",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Example 2.4.4 — ص216"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Example 2.4.4 — ص216"
       },
       {
        "v": "⁦−1, 0, 3⁩",
        "what": "قيم اختبار المثال التاني",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Example 2.4.4 — ص216"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Example 2.4.4 — ص216"
       },
       {
        "v": "⁦2, −1, 2⁩",
        "what": "قيم الدالة في المثال التاني بالترتيب",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Example 2.4.4 — ص216"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Example 2.4.4 — ص216"
       }
      ],
      "rules": [
       {
        "rule": "الدالة التربيعية شكلها ⁦f(x) = ax² + bx + c⁩ بشرط إن a ما يساويش صفر؛ ولو a بقى صفر الحد التربيعي بيختفي والدالة بتبقى خطية.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Definition 2.5 — ص188"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Definition 2.5 — ص188"
       },
       {
        "rule": "إحداثي x للرأس بيتحسب من المعاملات: ⁦x = −b / (2a)⁩، ومحور التماثل خط رأسي بيعدي من الرأس.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Equation 2.4 — ص194"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Equation 2.4 — ص194"
       },
       {
        "rule": "القانون العام بيحل أي معادلة تربيعية: ⁦x = (−b ± √(b² − 4ac)) / (2a)⁩، وعلامة ± هي اللي بتطلع حلين في أغلب الحالات.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Equation 2.5 — ص194"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Equation 2.5 — ص194"
       },
       {
        "rule": "المميز هو ⁦b² − 4ac⁩: سالب معناها مفيش حل حقيقي، وصفر معناها حل واحد مكرر، وموجب معناها حلين حقيقيين.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.3 البند Theorem 2.3 — ص195"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.3⁩ البند Theorem 2.3 — ص195"
       },
       {
        "rule": "لأي c أكبر من صفر: ⁦|x| < c⁩ تكافئ ⁦−c < x < c⁩، و⁦|x| ≤ c⁩ تكافئ ⁦−c ≤ x ≤ c⁩.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Theorem 2.4 — ص211"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Theorem 2.4 — ص211"
       },
       {
        "rule": "لأي c أكبر من أو يساوي صفر: ⁦|x| > c⁩ تكافئ ⁦x < −c⁩ أو ⁦x > c⁩، و⁦|x| ≥ c⁩ تكافئ ⁦x ≤ −c⁩ أو ⁦x ≥ c⁩.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Theorem 2.4 — ص211"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Theorem 2.4 — ص211"
       },
       {
        "rule": "خطوات حل متباينة تربيعية: صفر في طرف والمتباينة في الطرف التاني، بعدها أصفار الدالة على خط الأعداد، بعدها قيمة اختبار في كل فترة، بعدها إشارة الدالة عند كل قيمة، وأخيرًا اختيار الفترات اللي إشارتها هي المطلوبة.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.4 البند Steps for Solving a Quadratic Inequality — ص215"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.4⁩ البند Steps for Solving a Quadratic Inequality — ص215"
       }
      ],
      "script": {
@@ -39662,7 +39662,7 @@ window.SERIES = {
       },
       {
        "n": 11,
-       "title": "NASA SE Handbook — §2.4 و§4.1–§4.4",
+       "title": "NASA SE Handbook — ⁦§2.4⁩ و⁦§4.1⁩–⁦§4.4⁩",
        "topic": ""
       }
      ],
@@ -39815,19 +39815,19 @@ window.SERIES = {
      "rules": [
       {
        "rule": "توقعات أصحاب المصلحة بتحدد إيه اللي النظام لازم يعمله من وجهة نظر اللي هيستخدموه، مش من وجهة نظر اللي بيبنيه.",
-       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.1 Stakeholder Expectations Definition — ص53"
+       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§4.1⁩ Stakeholder Expectations Definition — ص53"
       },
       {
        "rule": "المتطلبات الفنية هي تحويل التوقعات إلى متطلبات قابلة للقياس، كل متطلب ليه معيار قبول واضح.",
-       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.2 Technical Requirements Definition — ص63"
+       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§4.2⁩ Technical Requirements Definition — ص63"
       },
       {
        "rule": "التفكيك المنطقي بيقسّم النظام إلى وظائف فرعية أصغر، عشان كل جزء يتصمم ويتحسب ويتاختبر لوحده.",
-       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.3 Logical Decomposition — ص73"
+       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§4.3⁩ Logical Decomposition — ص73"
       },
       {
        "rule": "تعريف حل التصميم هو اختيار الحل اللي بيحقق المتطلبات، مع تسجيل البدائل اللي اترفضت وسبب الرفض.",
-       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §4.4 Design Solution Definition — ص77"
+       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§4.4⁩ Design Solution Definition — ص77"
       },
       {
        "rule": "الوحدات الأساسية وأبعادها: الكتلة ⁦[M]⁩ والطول ⁦[L]⁩ والزمن ⁦[T]⁩، وأي كمية تانية بتتكوّن منهم.",
@@ -39847,7 +39847,7 @@ window.SERIES = {
       },
       {
        "rule": "التحقق (verification) بيسأل: عملنا الحاجة صح؟ والتوكيد (validation) بيسأل: عملنا الحاجة الصح؟ والاتنين مش حاجة واحدة.",
-       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — §2.4 Distinctions between Product Verification and Product Validation — ص11"
+       "src": "NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev2) — ⁦§2.4⁩ Distinctions between Product Verification and Product Validation — ص11"
       }
      ],
      "script": {
@@ -40016,7 +40016,7 @@ window.SERIES = {
      "material": [
       {
        "n": 7,
-       "title": "Stitz-Zeager Precalculus — §2.1 (الميل ومعدل التغير والتحويل)",
+       "title": "Stitz-Zeager Precalculus — ⁦§2.1⁩ (الميل ومعدل التغير والتحويل)",
        "topic": ""
       }
      ],
@@ -40154,78 +40154,78 @@ window.SERIES = {
       {
        "v": "⁦6, 24 · 10, 32⁩",
        "what": "قراءتي الحرارة: الساعة 6 والدرجة 24، والساعة 10 والدرجة 32",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
       },
       {
        "v": "⁦2⁩",
        "what": "معدل التغير في الحرارة: درجة لكل ساعة",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
       },
       {
        "v": "⁦4, 36⁩",
        "what": "الزيادة المتوقعة في ساعتين، ودرجة الحرارة المتوقعة عند الظهر",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
       },
       {
        "v": "⁦33⁩",
        "what": "القراءة الفعلية اللي ذكرها الكتاب عند الظهر للمقارنة",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
       },
       {
        "v": "⁦100, 2, 50⁩",
        "what": "مثال متوسط السرعة: المسافة بالأميال، الزمن بالساعات، السرعة المتوسطة",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند معدل التغير المتوسط — ص161"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند معدل التغير المتوسط — ص161"
       },
       {
        "v": "⁦175, 25, −125⁩",
        "what": "معدلات التغير في الإيراد على التلات فترات: من صفر لخمسين، من خمسين لمية، من مية لمية وخمسين",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.7 — ص161"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.7 — ص161"
       },
       {
        "v": "⁦0, 32, 100, 212⁩",
        "what": "نقط التجمد والغليان في المقياسين: سيلزيوس وفهرنهايت",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
       },
       {
        "v": "⁦212 − 32⁩",
        "what": "الفرق بين نقطتي الغليان والتجمد في مقياس فهرنهايت",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
       },
       {
        "v": "⁦9/5⁩",
        "what": "معامل التحويل اللي بيطلع من فرق نقطتي التجمد والغليان",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
       },
       {
        "v": "⁦20, 110⁩",
        "what": "القيمتين المطلوب تحويلها في التمرين: 20 سيلزيوس و110 فهرنهايت",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
       }
      ],
      "rules": [
       {
        "rule": "الميل هو نسبة: الفرق في الصادات على الفرق في السينات، ⁦m = (y₂ − y₁) / (x₂ − x₁)⁩، ووحدته وحدة الصادات على وحدة السينات.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
       },
       {
        "rule": "معدل التغير المتوسط للدالة على فترة هو الفرق في المخرجات على الفرق في المدخلات، وده تعميم الميل على أي منحنى مش خط مستقيم.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Definition 2.3 — ص160"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Definition 2.3 — ص160"
       },
       {
        "rule": "لما النسبة بين كميتين تفضل ثابتة، العلاقة بينهم خطية، والتناسب يبقى حالة خاصة من معادلة الخط المستقيم.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.7 — ص161"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.7 — ص161"
       },
       {
        "rule": "نسبة التغير بتتقرا بالوحدة: التغير في الحرارة على التغير في الزمن بيدي وحدة درجة لكل ساعة، والتغير في الإيراد على عدد الوحدات بيدي دولار لكل وحدة.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Example 2.1.2 — ص154"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Example 2.1.2 — ص154"
       },
       {
        "rule": "نقطتين معروفتين في مقياسين مختلفين بتكفي لبناء معامل التحويل بينهم، لأن الميل بينهم هو نسبة الوحدتين.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
       },
       {
        "rule": "التحويل بين سيلزيوس وفهرنهايت مثال على تناسب بمعامل ثابت ونقطة مرجعية: الماء بيتجمد عند صفر و32، وبيغلي عند 100 و212.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — §2.1 البند Exercise 35 — ص164"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 2 «Linear and Quadratic Functions» — ⁦§2.1⁩ البند Exercise 35 — ص164"
       }
      ],
      "script": {
@@ -40394,12 +40394,12 @@ window.SERIES = {
      "material": [
       {
        "n": 9,
-       "title": "Stitz-Zeager Precalculus — §10.1 (الزوايا والراديان والحركة الدائرية)",
+       "title": "Stitz-Zeager Precalculus — ⁦§10.1⁩ (الزوايا والراديان والحركة الدائرية)",
        "topic": ""
       },
       {
        "n": 4,
-       "title": "Stitz-Zeager Precalculus — §11.2 و§11.3 (قانون الجيوب وقانون جيوب التمام)",
+       "title": "Stitz-Zeager Precalculus — ⁦§11.2⁩ و⁦§11.3⁩ (قانون الجيوب وقانون جيوب التمام)",
        "topic": ""
       }
      ],
@@ -40533,91 +40533,91 @@ window.SERIES = {
       {
        "v": "⁦360, 180, 90⁩",
        "what": "الدورة الكاملة ونصها وربعها بالدرجات",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند قياس الزاوية بالدرجات — ص694"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند قياس الزاوية بالدرجات — ص694"
       },
       {
        "v": "⁦240, 30, 0⁩",
        "what": "أمثلة الكتاب: ثلثا الدورة، وواحد على 12 من الدورة، وبدون دوران",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند أمثلة الدوران — ص695"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند أمثلة الدوران — ص695"
       },
       {
        "v": "⁦2π, π, π/2⁩",
        "what": "الدورة الكاملة ونصها وربعها بالراديان",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند الراديان والدورة الكاملة — ص702"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند الراديان والدورة الكاملة — ص702"
       },
       {
        "v": "⁦60, π/3⁩",
        "what": "مثال التحويل من درجة لراديان",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند التحويل بين الدرجة والراديان — ص704"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند التحويل بين الدرجة والراديان — ص704"
       },
       {
        "v": "⁦3.14⁩",
        "what": "تقريب π المستخدم في الكتاب للمقارنة بين الراديان والدورة",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند تمثيل الزوايا بالراديان — ص705"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند تمثيل الزوايا بالراديان — ص705"
       },
       {
        "v": "⁦24⁩",
        "what": "زمن الدورة الكاملة في مثال الحركة الدائرية بالساعات",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1.1 البند الحركة الدائرية — ص707"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1.1⁩ البند الحركة الدائرية — ص707"
       },
       {
        "v": "⁦7, 4, √33⁩",
        "what": "وتر المثلث القائم وضلعه والضلع الناقص في المثال",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §11.2 البند Example 11.2.1 — ص896"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.2⁩ البند Example 11.2.1 — ص896"
       },
       {
        "v": "⁦55.15, 34.85⁩",
        "what": "زاويتي المثلث القائم بالدرجات في المثال",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §11.2 البند Example 11.2.1 — ص896"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.2⁩ البند Example 11.2.1 — ص896"
       },
       {
        "v": "⁦50, 7, 2, 5.92⁩",
        "what": "الزاوية المحصورة والضلعين والضلع الناتج في مثال قانون جيوب التمام",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §11.3 البند Example 11.3.1 — ص911"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Example 11.3.1 — ص911"
       },
       {
        "v": "⁦−2bc⁩",
        "what": "معامل الحد الأخير في قانون جيوب التمام",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §11.3 البند Theorem 11.5 — ص910"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Theorem 11.5 — ص910"
       },
       {
        "v": "⁦4, 7, 5⁩",
        "what": "أضلاع المثلث التاني في نفس المثال",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §11.3 البند Example 11.3.1 — ص911"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Example 11.3.1 — ص911"
       }
      ],
      "rules": [
       {
        "rule": "الزاوية بتتكوّن من شعاعين ليهم نفس نقطة البداية، وقياسها رقم بيعبّر عن مقدار الدوران بينهم.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند تعريف الزاوية — ص693"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند تعريف الزاوية — ص693"
       },
       {
        "rule": "الدورة الكاملة 360 درجة، ونص الدورة 180، وربعها 90، والزاوية الحادة بين صفر و90، والمنفرجة بين 90 و180.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند قياس الزاوية بالدرجات — ص694"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند قياس الزاوية بالدرجات — ص694"
       },
       {
        "rule": "الراديان بيتعرف كنسبة: قياس الزاوية بالراديان هو طول القوس على نصف القطر، وعشان كده هو كمية من غير وحدة.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند تعريف الراديان — ص701"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند تعريف الراديان — ص701"
       },
       {
        "rule": "الدورة الكاملة بالراديان 2π، ونصها π، وربعها π/2، وده اللي بيخلي التحويل بين النظامين تناسبًا بسيطًا.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند الراديان والدورة الكاملة — ص702"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند الراديان والدورة الكاملة — ص702"
       },
       {
        "rule": "التحويل من درجة لراديان بيتم بالضرب في π/180، والتحويل العكسي بالضرب في 180/π.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1 البند التحويل بين الدرجة والراديان — ص704"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند التحويل بين الدرجة والراديان — ص704"
       },
       {
        "rule": "طول القوس بيتحسب من نصف القطر والزاوية بالراديان: القوس يساوي نصف القطر في الزاوية، وسرعة الجسم على مسار دائري هي نصف القطر في السرعة الزاوية.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §10.1.1 البند الحركة الدائرية — ص707"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1.1⁩ البند الحركة الدائرية — ص707"
       },
       {
        "rule": "قانون الجيوب بيربط كل ضلع بالزاوية المقابلة ليه: نسبة جيب الزاوية للضلع المقابل ثابتة في نفس المثلث.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §11.2 البند Theorem 11.2 — ص897"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.2⁩ البند Theorem 11.2 — ص897"
       },
       {
        "rule": "قانون جيوب التمام بيعمم فيثاغورس: مربع الضلع بيساوي مجموع مربعي الضلعين التانيين ناقص ضعف حاصل ضربهم في جيب تمام الزاوية المحصورة، وعند زاوية 90 بيرجع فيثاغورس نفسه.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — §11.3 البند Theorem 11.5 — ص910"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Theorem 11.5 — ص910"
       }
      ],
      "script": {
@@ -40786,12 +40786,12 @@ window.SERIES = {
      "material": [
       {
        "n": 20,
-       "title": "Stitz-Zeager Precalculus — §1.3 و§1.4 (الدالة والترميز والمجال)",
+       "title": "Stitz-Zeager Precalculus — ⁦§1.3⁩ و⁦§1.4⁩ (الدالة والترميز والمجال)",
        "topic": ""
       },
       {
        "n": 58,
-       "title": "Stitz-Zeager Precalculus — §1.6 و§1.7 (الرسم والسلوك والتحولات)",
+       "title": "Stitz-Zeager Precalculus — ⁦§1.6⁩ و⁦§1.7⁩ (الرسم والسلوك والتحولات)",
        "topic": ""
       }
      ],
@@ -40805,7 +40805,11 @@ window.SERIES = {
       "ep": 5,
       "title": "الزاوية والمثلث: من الدرجة للراديان لقانون الجيوب"
      },
-     "leads_to": null,
+     "leads_to": {
+      "series": "fd-s1",
+      "ep": 7,
+      "title": "المشتقة: من معدل التغير اللحظي لقواعد الاشتقاق"
+     },
      "transcript": [
       {
        "t": "h",
@@ -40911,103 +40915,103 @@ window.SERIES = {
       {
        "v": "⁦−3, 0, 4, 5⁩",
        "what": "مجال العلاقة في مثال المجال والمدى",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.3 البند Example 1.3.4 — ص45"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Example 1.3.4 — ص45"
       },
       {
        "v": "⁦1, 2⁩",
        "what": "مدى نفس العلاقة",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.3 البند Example 1.3.4 — ص45"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Example 1.3.4 — ص45"
       },
       {
        "v": "⁦−x² + 3x + 4⁩",
        "what": "صيغة الدالة في مثال الترميز",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.2 — ص56"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.2 — ص56"
       },
       {
        "v": "⁦4/3⁩",
        "what": "أكبر إدخال مسموح في مثال الجذر التربيعي",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.3 — ص58"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.3 — ص58"
       },
       {
        "v": "⁦−5t² + 100t⁩",
        "what": "صيغة ارتفاع الصاروخ في الزمن",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.4 — ص61"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
       },
       {
        "v": "⁦0 ≤ t ≤ 20⁩",
        "what": "الفترة الزمنية المسموحة في مثال الصاروخ",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.4 — ص61"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
       },
       {
        "v": "⁦10, 500⁩",
        "what": "الزمن بالثواني والارتفاع بالقدم عنده في المثال",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.4 — ص61"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.4 — ص61"
       },
       {
        "v": "⁦−2, 3⁩",
        "what": "صفرا الدالة التربيعية في مثال الرسم",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Example 1.6.1 — ص93"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.1 — ص93"
       },
       {
        "v": "⁦[−4, 4]⁩",
        "what": "مجال المنحنى في مثال قراءة الرسم",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Example 1.6.4 — ص103"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.4 — ص103"
       },
       {
        "v": "⁦[−3, 3]⁩",
        "what": "مدى نفس المنحنى",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Example 1.6.4 — ص103"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Example 1.6.4 — ص103"
       },
       {
        "v": "⁦[1, 5] → [3, 7]⁩",
        "what": "المدى قبل وبعد إزاحة رأسية بمقدار 2",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.7 البند Theorem 1.2 — ص121"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.2 — ص121"
       }
      ],
      "rules": [
       {
        "rule": "الدالة علاقة كل إدخال فيها ليه إخراج واحد بس، واختبار الخط الرأسي هو اللي بيكشف ده على الرسم.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.3 البند Definition 1.6 وTheorem 1.1 — ص43"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Definition 1.6 وTheorem 1.1 — ص43"
       },
       {
        "rule": "المجال هو مجموعة الإحداثيات السينية، والمدى هو مجموعة الإحداثيات الصادية.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.3 البند Definition 1.7 — ص45"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.3⁩ البند Definition 1.7 — ص45"
       },
       {
        "rule": "الصيغة بتفرض قيود على المجال: ممنوع القسمة على صفر، وممنوع جذر زوجي لعدد سالب.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4 البند Example 1.4.3 — ص58"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4⁩ البند Example 1.4.3 — ص58"
       },
       {
        "rule": "المجال التطبيقي بيتحدد من حدود الواقع مش من الصيغة، زي زمن رحلة الصاروخ.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.4.1 البند Modeling with Functions — ص60"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.4.1⁩ البند Modeling with Functions — ص60"
       },
       {
        "rule": "الرسم البياني للدالة هو كل النقط اللي بتحقق ⁦y = f(x)⁩.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Fundamental Graphing Principle — ص93"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Fundamental Graphing Principle — ص93"
       },
       {
        "rule": "أصفار الدالة هي حلول ⁦f(x) = 0⁩، وهي نفسها الإحداثيات السينية لنقط التقاطع مع المحور الأفقي.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6 البند Definition 1.9 — ص95"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6⁩ البند Definition 1.9 — ص95"
       },
       {
        "rule": "التزايد والتناقص بيتقالوا على فترة من السينات، مش عند نقطة واحدة.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6.1 البند Definition 1.10 — ص101"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6.1⁩ البند Definition 1.10 — ص101"
       },
       {
        "rule": "القيمة العظمى المحلية والصغرى المحلية بتتقال عند نقطة، والقيمة العظمى والصغرى بتتقال على الدالة كلها.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.6.1 البند Definition 1.11 — ص102"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.6.1⁩ البند Definition 1.11 — ص102"
       },
       {
        "rule": "إضافة k للخرج بتحرك الرسم لفوق k، وبتحافظ على المجال وبتغيّر المدى.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.7 البند Theorem 1.2 — ص121"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.2 — ص121"
       },
       {
        "rule": "إضافة h للمدخل بتحرك الرسم لليسار، والطرح من المدخل بتحركه لليمين.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.7 البند Theorem 1.3 — ص123"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.3 — ص123"
       },
       {
        "rule": "ضرب الخرج في سالب واحد بيعكس الرسم حول محور السينات، وضرب المدخل في سالب واحد بيعكس حول محور الصادات.",
-       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — §1.7 البند Theorem 1.4 — ص126"
+       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — ⁦§1.7⁩ البند Theorem 1.4 — ص126"
       }
      ],
      "script": {
@@ -41152,6 +41156,374 @@ window.SERIES = {
        ],
        "a": 0,
        "why": "من نظرية الإزاحة الأفقية."
+      }
+     ]
+    },
+    {
+     "id": "fd-s1-e7",
+     "n": 7,
+     "title": {
+      "ar": "المشتقة: من معدل التغير اللحظي لقواعد الاشتقاق",
+      "en": "The derivative: from instantaneous rate of change to differentiation rules"
+     },
+     "idea": {
+      "ar": "الحلقة بتبني فكرة واحدة: المعدل اللحظي. بتبدأ من إن الميل بين نقطتين معدل متوسط، وإن المهندس عايز المعدل في اللحظة نفسها، فبتوصل للتعريف كنهاية. وبعدها بتقرا المشتقة كإشارة وسلوك: موجب يعني تزايد، سالب يعني تناقص، صفر يعني ساكنة. وفي الآخر قواعد الاشتقاق اللي بتخلي الحساب ممكن من غير نهايات: الجمع والثابت والقوة، وبعدها الضرب والقسمة.",
+      "en": ""
+     },
+     "minutes": 10,
+     "units": [
+      {
+       "code": "00-06",
+       "title": "التفاضل وتطبيقاته الهندسية"
+      }
+     ],
+     "material": [
+      {
+       "n": 7,
+       "title": "Paul's Online Math Notes — ⁦§3.1⁩ و⁦§3.2⁩ (التعريف والتفسير)",
+       "topic": ""
+      },
+      {
+       "n": 9,
+       "title": "Paul's Online Math Notes — ⁦§3.3⁩ و⁦§3.4⁩ (قواعد الاشتقاق والضرب والقسمة)",
+       "topic": ""
+      }
+     ],
+     "topic": "",
+     "poster": "",
+     "video": "",
+     "audio": "",
+     "status": "available",
+     "comes_from": {
+      "series": "fd-s1",
+      "ep": 6,
+      "title": "الدالة والرسم البياني: من القاعدة لقراءة المنحنى"
+     },
+     "leads_to": null,
+     "transcript": [
+      {
+       "t": "h",
+       "ar": "مصطلحات الحلقة",
+       "en": "The episode's terms"
+      },
+      {
+       "t": "ul",
+       "items": [
+        {
+         "ar": "المشتقة (derivative): معدل التغير اللحظي للدالة، وميل المماس عند النقطة.",
+         "en": ""
+        },
+        {
+         "ar": "معدل التغير اللحظي (instantaneous rate of change): المعدل عند لحظة واحدة، مش متوسط على فترة.",
+         "en": ""
+        },
+        {
+         "ar": "الخط المماس (tangent line): الخط اللي بيلمس المنحنى عند نقطة ويمشي في اتجاهه عندها.",
+         "en": ""
+        },
+        {
+         "ar": "قاعدة القوة (power rule): مشتقة x مرفوعة لأس ثابت.",
+         "en": ""
+        },
+        {
+         "ar": "قاعدة الضرب (product rule): مشتقة حاصل ضرب دالتين.",
+         "en": ""
+        },
+        {
+         "ar": "قاعدة القسمة (quotient rule): مشتقة قسمة دالتين.",
+         "en": ""
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "ar": "من المتوسط للحظة"
+      },
+      {
+       "t": "p",
+       "ar": "الميل بين نقطتين بيقيس تغير على فترة. لكن اللي بيحتاجه المهندس غالبًا هو المعدل في اللحظة نفسها، مش متوسط على فترة. الفرق بين الاتنين هو الفرق بين متوسط السرعة والسرعة اللي بيقراها من عداد العربية.",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "والحل الرياضي إن الفترة تصغر وتصغر، وتاخد النهاية. النهاية دي هي المشتقة، وهي دالة كاملة مش رقم واحد: بتديك معدل التغير عند أي نقطة.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "المشتقة كإشارة"
+      },
+      {
+       "t": "p",
+       "ar": "وأهم استخدام للمشتقة إنها بتقول اتجاه التغير: موجبة يعني الكمية بتزيد، سالبة يعني بتقل، وصفر يعني ساكنة في اللحظة دي. ومثال الكتاب خزان مياه حجمه دالة في الزمن، ومعدل التغير طلع سالب عند الدقيقة الأولى وموجب عند الخامسة.",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "والمشتقة كمان بتقيس سرعة التغير مش بس اتجاهه: الرقم الأكبر في المقدار يعني تغير أسرع، والإشارة لوحدها مش بتقول مين الأسرع.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "قواعد الاشتقاق"
+      },
+      {
+       "t": "p",
+       "ar": "الحساب بالنهاية في كل مرة مش عملي، ففيه قواعد: مشتقة المجموع مجموع المشتقات، والثابت المضروب بيتفضل برّه، ومشتقة أي ثابت صفر.",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "وقاعدة القوة بتقول إن الأس بينزل يتضرب في المعامل، وبعدها الأس بيقل واحد. والقاعدة دي هي اللي بتخلي اشتقاق كثيرات الحدود سطور قليلة بدل صفحات.",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "وللضرب والقسمة قاعدتين مختلفتين، وأهم حاجة فيهم إن مشتقة الضرب مش حاصل ضرب المشتقتين. الكتاب بيوري الفرق بمثال بسيط قبل ما يكتب القاعدة، وده اللي بيمنع أشهر غلط في الاشتقاق.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "اللي الحلقة دي ما بتحلوش"
+      },
+      {
+       "t": "p",
+       "ar": "الحلقة مش بتغطي المشتقات الجزئية للدوال اللي فيها أكتر من متغير، ولا التكامل، ولا إيجاد القيم العظمى والصغرى بالتفاضل. وكل دول وحدات تانية في نفس السلسلة.",
+       "en": ""
+      }
+     ],
+     "numbers": [
+      {
+       "v": "⁦2x² − 16x + 35⁩",
+       "what": "الدالة اللي اشتقها الكتاب من التعريف",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Example 1 — ص186"
+      },
+      {
+       "v": "⁦2t² − 16t + 35⁩",
+       "what": "حجم المياه في الخزان كدالة في الزمن",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193"
+      },
+      {
+       "v": "⁦4t − 16⁩",
+       "what": "معدل تغير حجم المياه في أي لحظة",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193"
+      },
+      {
+       "v": "⁦1, 5⁩",
+       "what": "الدقيقتين اللي الكتاب بيحسب عندهم المعدل في المثال",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194"
+      },
+      {
+       "v": "⁦−12⁩",
+       "what": "معدل التغير عند الدقيقة الأولى: الحجم بيتناقص",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194"
+      },
+      {
+       "v": "⁦4⁩",
+       "what": "معدل التغير عند الدقيقة الخامسة: الحجم بيتزايد",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194"
+      },
+      {
+       "v": "⁦15x¹⁰⁰ − 3x¹² + 5x − 46⁩",
+       "what": "دالة مثال قواعد الاشتقاق",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205"
+      },
+      {
+       "v": "⁦1500x⁹⁹ − 36x¹¹ + 5⁩",
+       "what": "مشتقة نفس الدالة",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205"
+      },
+      {
+       "v": "⁦2t⁶ + 7t⁻⁶⁩",
+       "what": "دالة مثال الأس السالب",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205"
+      },
+      {
+       "v": "⁦12t⁵ − 42t⁻⁷⁩",
+       "what": "مشتقة نفس الدالة",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205"
+      }
+     ],
+     "rules": [
+      {
+       "rule": "المشتقة هي نهاية معدل التغير على فترة صغيرة لما الفترة تقرب من صفر: ⁦f′(x) = lim (f(x + h) − f(x)) / h⁩ عند ⁦h → 0⁩.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Definition of the Derivative — ص186"
+      },
+      {
+       "rule": "المشتقة عند نقطة هي ميل الخط المماس لمنحنى الدالة عند النقطة دي، وهي نفسها السرعة اللحظية لو المتغير زمن.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند مقدمة القسم — ص186"
+      },
+      {
+       "rule": "إشارة المشتقة هي الحكاية: موجبة يعني الكمية بتزيد، سالبة يعني بتقل، وصفر يعني ساكنة في اللحظة دي.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Rate of Change — ص193"
+      },
+      {
+       "rule": "مشتقة مجموع أو فرق دالتين هي مجموع أو فرق المشتقتين، والثابت المضروب بيتفضل برّه.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Properties of the Derivative — ص203"
+      },
+      {
+       "rule": "مشتقة أي ثابت صفر، لأن الثابت مش بيتغير مع المتغير.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Some Derivative Formulas — ص204"
+      },
+      {
+       "rule": "قاعدة القوة: مشتقة ⁦xⁿ⁩ هي ⁦n·xⁿ⁻¹⁩ لأي أس ثابت n.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Power Rule — ص204"
+      },
+      {
+       "rule": "مشتقة حاصل الضرب: ⁦(f·g)′ = f′·g + f·g′⁩، يعني مشتقة الأولى في التانية زائد الأولى في مشتقة التانية.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.4⁩ البند Product Rule — ص212"
+      },
+      {
+       "rule": "مشتقة القسمة: ⁦(f/g)′ = (f′·g − f·g′) / g²⁩، البسط مشتقة البسط في المقام ناقص البسط في مشتقة المقام، والمقام مربع المقام.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.4⁩ البند Quotient Rule — ص213"
+      },
+      {
+       "rule": "مشتقة الضرب مش حاصل ضرب المشتقتين، ومشتقة القسمة مش قسمة المشتقتين: ⁦(f·g)′ ≠ f′·g′⁩.",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.4⁩ البند Product and Quotient Rule — ص212"
+      }
+     ],
+     "script": {
+      "scenes": [
+       {
+        "n": 1,
+        "dur": 50,
+        "vo": "الميل بين نقطتين معدل متوسط: بيقيس التغير على فترة. لكن اللي بيحتاجه المهندس غالبًا هو المعدل في اللحظة نفسها، مش متوسط على فترة. الفرق بين الاتنين هو الفرق بين متوسط السرعة والسرعة اللي بيقراها من عداد العربية في لحظة معينة.",
+        "screen": "متوسط على فترة ← لحظي عند نقطة"
+       },
+       {
+        "n": 2,
+        "dur": 50,
+        "vo": "والحل الرياضي إن الفترة تصغر وتصغر، وتاخد النهاية. النهاية دي اسمها المشتقة، وهي دالة كاملة مش رقم واحد: بتديك معدل التغير عند أي نقطة تحطها فيها. وده الفرق بين إنك تحسب مرة واحدة وإنك تمتلك أداة.",
+        "screen": "⁦f′(x) = lim_{h → 0} (f(x + h) − f(x)) / h⁩"
+       },
+       {
+        "n": 3,
+        "dur": 50,
+        "vo": "ومثال الكتاب بيشتق دالة تربيعية من التعريف نفسه، خطوة خطوة، وبينتج معدل تغير خطي. لاحظ إن الناتج أبسط من الدالة الأصلية: كل ما تشتق كثير حدود، الأس بيقل واحد، والدرجة بتنزل.",
+        "screen": "⁦2x² − 16x + 35⁩ ← ⁦4x − 16⁩"
+       },
+       {
+        "n": 4,
+        "dur": 55,
+        "vo": "وأهم تفسير للمشتقة إنها إشارة. خزان مياه حجمه دالة في الزمن، ومعدل تغير الحجم هو مشتقته. لو المشتقة موجبة، المياه بتزيد. لو سالبة، المياه بتقل. ولو صفر، المستوى ساكن في اللحظة دي، وده اللي بيهم اللي بيشغّل الطلمبة.",
+        "screen": "⁦V(t) = 2t² − 16t + 35⁩ · ⁦V′(t) = 4t − 16⁩"
+       },
+       {
+        "n": 5,
+        "dur": 50,
+        "vo": "وبتعويض الزمن في المشتقة بيطلع الرقم والإشارة مع بعض: عند الدقيقة الأولى المعدل سالب، يعني الحجم بيتناقص. وعند الخامسة المعدل موجب، يعني الحجم بيتزايد. نفس الخزان، نفس الدالة، وحالتين مختلفتين، والفرق كله في إشارة المشتقة.",
+        "screen": "⁦V′(1) = −12⁩ · ⁦V′(5) = 4⁩"
+       },
+       {
+        "n": 6,
+        "dur": 45,
+        "vo": "والسؤال اللي بيهم أي مشغّل: إمتى المستوى بيقف يتغير؟ لما المشتقة تساوي صفر. وده مش تفصيل رياضي، ده إشارة إن النظام في لحظة اتزان، واللي بعدها بيعتمد على الاتجاه اللي المشتقة هتاخده.",
+        "screen": "الحجم ساكن لما المشتقة تساوي صفر"
+       },
+       {
+        "n": 7,
+        "dur": 50,
+        "vo": "والحساب بالنهاية في كل مرة مش عملي، ففيه قواعد بتختصر الطريق. مشتقة مجموع دالتين هي مجموع المشتقتين، والثابت المضروب بيتفضل برّه زي ما هو. القواعد دي بسيطة، لكنها اللي بتحول الاشتقاق من تمرين طويل لسطر.",
+        "screen": "⁦(f ± g)′ = f′ ± g′⁩ · ⁦(c·f)′ = c·f′⁩"
+       },
+       {
+        "n": 8,
+        "dur": 55,
+        "vo": "وقاعدة القوة هي أهم قاعدة في الفصل. الأس بينزل يتضرب في المعامل، وبعدها الأس بيقل واحد. ومشتقة أي ثابت صفر، لأن الثابت مش بيتغير مع المتغير، ومعدل تغير اللي مش بيتغير صفر. القاعدتين دول مع بعض بيفتحوا اشتقاق كل كثيرات الحدود.",
+        "screen": "⁦(xⁿ)′ = n·xⁿ⁻¹⁩"
+       },
+       {
+        "n": 9,
+        "dur": 55,
+        "vo": "ومثال الكتاب بيطبق القاعدتين على دالة فيها أربع حدود. كل حد بيتعامل لوحده، وبعدها النواتج بتتجمع بإشاراتها. النتيجة بتطلع بمعاملات جديدة وأسس أقل بواحد، ومفيش أي حد في الناتج فضل زي ما هو غير الحد اللي مش فيه متغير.",
+        "screen": "⁦15x¹⁰⁰ − 3x¹² + 5x − 46⁩ ← ⁦1500x⁹⁹ − 36x¹¹ + 5⁩"
+       },
+       {
+        "n": 10,
+        "dur": 45,
+        "vo": "والأس السالب بيتعامل بنفس القاعدة، بس لازم تاخد بالك من الطرح: سالب ستة ناقص واحد بيساوي سالب سبعة، مش سالب خمسة. الغلطة دي بتتكرر كتير، والكتاب بيحذر منها بنفس الجملة تقريبًا.",
+        "screen": "⁦2t⁶ + 7t⁻⁶⁩ ← ⁦12t⁵ − 42t⁻⁷⁩"
+       },
+       {
+        "n": 11,
+        "dur": 55,
+        "vo": "وللضرب والقسمة قاعدتين مختلفتين، وأهم حاجة فيهم إن مشتقة الضرب مش حاصل ضرب المشتقتين. الكتاب بيوري الفرق بمثال بسيط قبل ما يكتب القاعدة: مشتقة الضرب فيها حدين مجموعين، ومشتقة القسمة فيها طرح ومقام مربع. أي تبسيط زيادة عن كده بيبقى غلط.",
+        "screen": "⁦(f·g)′ = f′·g + f·g′⁩ · ⁦(f/g)′ = (f′·g − f·g′) / g²⁩"
+       },
+       {
+        "n": 12,
+        "dur": 40,
+        "vo": "اللي الحلقة دي ما بتحلوش: المشتقات الجزئية للدوال اللي فيها أكتر من متغير، والتكامل، وإيجاد القيم العظمى والصغرى بالتفاضل. وكل دول وحدات تانية في نفس السلسلة، ولكل واحدة مصدرها وصفحاته.",
+        "screen": "اللي ما اتحلش: مشتقات جزئية · تكامل · قيم عظمى بالتفاضل"
+       }
+      ]
+     },
+     "quiz": [
+      {
+       "q": "المشتقة بتقيس إيه؟",
+       "options": [
+        "معدل التغير اللحظي",
+        "المتوسط على فترة",
+        "مساحة تحت المنحنى",
+        "قيمة الدالة عند صفر"
+       ],
+       "a": 0,
+       "why": "من تعريف المشتقة وتفسيرها."
+      },
+      {
+       "q": "لو المشتقة سالبة عند لحظة، الكمية بتعمل إيه؟",
+       "options": [
+        "بتقل",
+        "بتزيد",
+        "ساكنة",
+        "مش معروف"
+       ],
+       "a": 0,
+       "why": "من تفسير إشارة المشتقة في مثال الخزان."
+      },
+      {
+       "q": "المشتقة بتساوي صفر معناها إيه؟",
+       "options": [
+        "الكمية ساكنة في اللحظة دي",
+        "الكمية بتزيد بأقصى سرعة",
+        "الدالة غلط",
+        "المتغير بصفر"
+       ],
+       "a": 0,
+       "why": "من نفس المثال."
+      },
+      {
+       "q": "قاعدة القوة بتقول إن مشتقة x مرفوعة لأس n هي إيه؟",
+       "options": [
+        "n في x مرفوعة لـ n ناقص واحد",
+        "x مرفوعة لـ n زائد واحد",
+        "n في x",
+        "صفر"
+       ],
+       "a": 0,
+       "why": "من قاعدة القوة."
+      },
+      {
+       "q": "مشتقة حاصل ضرب دالتين هي إيه؟",
+       "options": [
+        "مشتقة الأولى في التانية زائد الأولى في مشتقة التانية",
+        "مشتقة الأولى في مشتقة التانية",
+        "مشتقة الأولى بس",
+        "الأولى في التانية"
+       ],
+       "a": 0,
+       "why": "من قاعدة الضرب."
+      },
+      {
+       "q": "مشتقة أي ثابت تساوي إيه؟",
+       "options": [
+        "صفر",
+        "واحد",
+        "الثابت نفسه",
+        "المتغير"
+       ],
+       "a": 0,
+       "why": "من قواعد الاشتقاق الأساسية."
       }
      ]
     }

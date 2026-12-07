@@ -17,6 +17,21 @@ export async function generateMetadata({ params }: { params: Promise<{ episode: 
   return ep ? { title: ep.title, description: `الحلقة ${ep.n}: ${ep.title}` } : { title: "حلقة" };
 }
 
+function renderScreen(text: string) {
+  const parts = text.split(/lim_\{([^}]*)\}/g);
+  if (parts.length === 1) return text;
+  return parts.map((part, i) =>
+    i % 2 === 1 ? (
+      <span key={i} className="mx-1 inline-flex flex-col items-center align-middle leading-none">
+        <span className="text-[11px] font-bold">lim</span>
+        <span className="mt-0.5 text-[8.5px]">{part}</span>
+      </span>
+    ) : (
+      <span key={i}>{part}</span>
+    )
+  );
+}
+
 export default async function EpisodePage({ params }: { params: Promise<{ episode: string }> }) {
   const { episode } = await params;
   const ep = episodeById(episode);
@@ -197,6 +212,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <h2 className="font-display text-lg font-bold text-ink">قواعد الحلقة ومصادرها</h2>
             <p className="text-[11px] leading-6 text-muted">
               الحلقة دي مبنية على قواعد وأبعاد وتصنيفات منقولة كما هي من المصدر، وكل صف جنبه صفحته المطبوعة.
+              أرقام الصفحات هي أرقام الصفحات المطبوعة في الكتاب، مش أرقام صفحة ملف الـPDF.
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -231,8 +247,8 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <div className="border-b border-line bg-surface-2 px-4 py-3">
             <h2 className="font-display text-lg font-bold text-ink">أرقام الحلقة ومصادرها</h2>
             <p className="text-[11px] leading-6 text-muted">
-              كل رقم في الحلقة له صف هنا، ومرجعه الكامل: المجلد والفصل واسم المثال المحلول اللي الرقم مطبوع فيه.
-              الفهرس عندنا بيسجل المجلد والفصل، ومش بيسجل رقم الصفحة، فالمرجع المسمّى هو التلاتة دول.
+              كل رقم في الحلقة له صف هنا، ومرجعه الكامل: المجلد والفصل واسم المثال المحلول اللي الرقم مطبوع فيه، والصفحة المطبوعة.
+              أرقام الصفحات هي أرقام الصفحات المطبوعة في الكتاب، مش أرقام صفحة ملف الـPDF.
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -276,7 +292,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                 <p className="mt-1.5 text-[12.5px] leading-8 text-ink">{s.vo}</p>
                 <p className="mt-1 text-[11.5px] leading-7 text-muted">
                   <span className="font-bold text-accent-strong">على الشاشة: </span>
-                  {s.screen}
+                  {renderScreen(s.screen)}
                 </p>
               </li>
             ))}
