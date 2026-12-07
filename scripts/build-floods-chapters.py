@@ -32,10 +32,12 @@ def toc_chapters(doc):
     lines = [l.strip() for l in text.split("\n") if l.strip()]
     out = []
     for i, l in enumerate(lines):
-        m = re.match(r"^(.*?)\.(\d{1,2})$", l)
+        # الفصل = عنوان + ".N" (رقم واحد). البند الفرعي ".N.M" بيتشال.
+        m = re.match(r"^(.*[^\d\.])\.(\d{1,2})$", l)
         if not m:
             continue
         title, num = m.group(1).strip(), int(m.group(2))
+        title = re.sub(r"\s*\d+$", "", title).strip()
         # بعد العنوان بييجي رقم الصفحة المطبوعة في السطر اللي بعده
         if i + 1 >= len(lines):
             continue

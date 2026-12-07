@@ -180,7 +180,7 @@ export const volumes: Volume[] = [
     series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
     n: 0,
     of: 7,
-    title: { ar: "الماستر: سبعة مجلدات في ملف واحد", en: "Master: all seven volumes in one file" },
+    title: { ar: "نسخة مجمعة من المجلدات ١–٧", en: "Master: all seven volumes in one file" },
     pages: 787,
     status: "received",
     track: "drinking-water",

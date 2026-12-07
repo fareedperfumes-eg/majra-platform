@@ -13,6 +13,7 @@ MAP = {
     "SRC-0741": "vol-gw-1", "SRC-0742": "vol-gw-2", "SRC-0743": "vol-gw-3",
     "SRC-0744": "vol-gw-4", "SRC-0745": "vol-gw-5",
     "SRC-0746": "vol-desal-5", "SRC-0747": "vol-desal-6",
+    "SRC-0748": "vol-wte-1", "SRC-0749": "vol-wte-2", "SRC-0750": "vol-wte-3", "SRC-0751": "vol-wte-4",
 }
 
 OUT = "/downloads/majra-platform/content/search-index"
@@ -34,4 +35,4 @@ for src, vid in MAP.items():
     rows += n
     print(vid, src, n)
 print("volumes:", len(MAP), "pages:", rows)
-print("مجلدات بلا فهرس:", [v for v in ["vol-wte-1", "vol-wte-2", "vol-wte-3", "vol-wte-4"]])
+print("مجلدات بلا فهرس:", [v for v in [] ])

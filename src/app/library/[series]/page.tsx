@@ -129,12 +129,12 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                   <p className="mt-1 text-[11px] text-muted">
                     مجلد {ar(v.n)} من {ar(v.of ?? items.length)} · {v.pages ? `${ar(v.pages)} صفحة` : "عدد الصفحات غير متاح"} ·{" "}
                     {VOLUME_STATUS_LABEL[v.status]}
-                    {readerId && !indexed.has(v.id) ? " · قيد الفهرسة" : ""}
+
                   </p>
                 </div>
                 {readerId && !indexed.has(v.id) ? (
                   <span className="chip text-muted" title="فهرس كلمات هذا المجلد لسه ما وصلش — الصفحات تُقرأ لكنها مش قابلة للبحث">
-                    قيد الفهرسة · اقرأ
+                    قيد الفهرسة
                   </span>
                 ) : null}
                 {readerId ? (
