@@ -5,4 +5,4 @@ Disallow: /legacy/admin-requests.html
 Disallow: /legacy/studio.html
 Disallow: /legacy/track-gate.html
 
-Sitemap: https://fareedperfumes-eg.github.io/sitemap.xml
+Sitemap: https://fareedperfumes-eg.github.io/majra-platform/sitemap.xml
