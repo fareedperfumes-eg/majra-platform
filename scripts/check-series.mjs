@@ -20,6 +20,12 @@ const ok = (cond, msg) => { if (!cond) fails.push(msg); };
 const warns = [];
 const warn = (msg) => { warns.push(msg); };
 
+/* وعد الحلقة الجاية بصيغه: «الحلقة الجاية/القادمة» · «الحلقات اللي بعدها» · «اللي جاية» · «بنكمّل».
+   الوعد كلام للمشاهد كالتزام، والفحص بيمنعه لأنه بيتولّد من ترتيب السلسلة.
+   وصف الشاشة مستثنى: «كارت الحلقة الجاية: …» حقيقة عن الفيديو، مش التزام. */
+const PROMISE = /(الحلق[ةه]\s*(الجاية|القادمة)|الحلقات?\s*اللي\s*(بعدها|جاية)|بنكمّل|بنكمل)/;
+const shortClosers = [];
+
 const curriculum = (() => {
   const s = fs.readFileSync(path.join(ROOT, "public/legacy/data/curriculum.js"), "utf8");
   const i = s.indexOf("window.CURRICULUM = ");
@@ -279,9 +285,20 @@ for (const s of seasons) {
     ok(scenes.length >= 4, `${tag}: مشاهد أقل من 4`);
     const total = scenes.reduce((a, x) => a + (x.dur ?? 0), 0);
     ok(total === ep.minutes * 60, `${tag}: مجموع المشاهد ${total} ثانية مش ${ep.minutes * 60}`);
-    for (const sc of scenes) {
+    for (const [si, sc] of scenes.entries()) {
       ok(!!sc.vo && !!sc.screen, `${tag}: مشهد ${sc.n} ناقص تعليق أو شاشة`);
-      ok((sc.vo ?? "").split(/\s+/).length >= 20, `${tag}: تعليق المشهد ${sc.n} قصير جداً`);
+      const words = (sc.vo ?? "").split(/\s+/).filter(Boolean).length;
+      // العتبة كانت ٢٠ لأن جملة «الحلقة الجاية» كانت بتعدّ في طول التعليق. الجملة اتشالت،
+      // فالعتبة بقت بتعدّ حشو. تعليق الإغلاق عتبته ٨ (مش فاضي)، وباقي المشاهد زي ما هي.
+      const isClosing = si === scenes.length - 1;
+      ok(words >= (isClosing ? 8 : 20), isClosing
+        ? `${tag}: تعليق إغلاق فاضي في المشهد ${sc.n} (${words} كلمة)`
+        : `${tag}: تعليق المشهد ${sc.n} قصير جداً (${words} كلمة)`);
+      if (isClosing && words >= 8 && words < 12) shortClosers.push(`${tag} مشهد ${sc.n}: ${words} كلمة`);
+    }
+    for (const { where, text } of proseStrings(ep)) {
+      if (/\.screen$/.test(where)) continue;
+      ok(!PROMISE.test(text), `${tag}: وعد مكتوب بالإيد في ${where} — السطر ده بيتولّد من ترتيب السلسلة، مش يتكتب`);
     }
 
     ok((ep.quiz ?? []).length >= 3, `${tag}: أسئلة أقل من 3`);
@@ -420,6 +437,10 @@ if (noCode.length) {
   const breakdown = Object.entries(per).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}: ${v}`).join(" · ");
   console.log(`\nℹ بلا كود: ${noCode.length} صف — صف source بلا كود مكتبة (code + code_source) ولا كود ٩٠٠–٩٩٩ مسجّل (مش متحقَّق، مش تفشيل)`);
   console.log(`   ${breakdown}`);
+}
+if (shortClosers.length) {
+  console.log(`\nℹ تعليقات إغلاق بين ٨ و١٢ كلمة (للمراجعة، مش فشل): ${shortClosers.length}`);
+  for (const c of shortClosers) console.log(" -", c);
 }
 if (fails.length) {
   console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
