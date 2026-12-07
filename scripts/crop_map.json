@@ -7347,6 +7347,71 @@
    "page": "2",
    "source_id": "SRC/TM-5-813-3",
    "v": "⁦36,000 إلى 360,000⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-p2-5.png",
+   "crop_kind": "page",
+   "page": "2",
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦90 إلى 50 إلى 30⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-p2-5.png",
+   "crop_kind": "page",
+   "page": "2",
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦2.0⁩"
+  }
+ ],
+ "wt-s1-e4": [
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-6.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦2.82⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-6.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦3⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-6.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦12⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-7.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦980⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-9.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦1.5⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-9.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦653⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-9.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦2160⁩"
   }
  ],
  "wt-s1-e8": [
