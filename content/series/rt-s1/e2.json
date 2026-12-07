@@ -205,24 +205,8 @@
    "source_id": "SRC/NASA-TM-100010"
   },
   {
-   "v": "⁦1.3722⁩",
-   "what": "قيمة الدالة P للتقريب من الرتبة الرابعة عند تردد صفر",
-   "src": "NASA TM 100010 «Lectures Series in Computational Fluid Dynamics» (Thompson 1987) — NTRS 19870019781 — الفصل 3 §3.6 — ص36",
-   "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TM-100010"
-  },
-  {
    "v": "⁦0.6963⁩",
    "what": "أقصى قيمة لـ κ في الخطوة الزمنية على مربع طول الخلية في حالة الانتشار الصافي",
-   "src": "NASA TM 100010 «Lectures Series in Computational Fluid Dynamics» (Thompson 1987) — NTRS 19870019781 — الفصل 3 §3.6 — ص36",
-   "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TM-100010"
-  },
-  {
-   "v": "⁦2.785⁩",
-   "what": "الحد الأدنى لقيمة لامبدا في شرط الاستقرار (−2.785 أصغر من أو يساوي لامبدا)",
    "src": "NASA TM 100010 «Lectures Series in Computational Fluid Dynamics» (Thompson 1987) — NTRS 19870019781 — الفصل 3 §3.6 — ص36",
    "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
    "crop_kind": "page",

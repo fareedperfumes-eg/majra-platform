@@ -219,46 +219,6 @@
    "source_id": "SRC/NASA-TURB-GUIDE"
   },
   {
-   "v": "⁦1.2980⁩",
-   "what": "متوسط الضغط في نافذة القياس الأولى",
-   "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
-   "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TURB-GUIDE"
-  },
-  {
-   "v": "⁦0.20586⁩",
-   "what": "الانحراف المعياري للضغط في نافذة القياس الأولى",
-   "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
-   "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TURB-GUIDE"
-  },
-  {
-   "v": "⁦0.33207⁩",
-   "what": "التواء توزيع الضغط في نافذة القياس الأولى",
-   "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
-   "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TURB-GUIDE"
-  },
-  {
-   "v": "⁦2.3974⁩",
-   "what": "تفرطح توزيع الضغط في نافذة القياس الأولى",
-   "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
-   "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TURB-GUIDE"
-  },
-  {
-   "v": "⁦433.63⁩",
-   "what": "تردد ذروة مستوى ضغط الصوت في نافذة القياس الأولى (هرتز)",
-   "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
-   "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TURB-GUIDE"
-  },
-  {
    "v": "⁦0.66⁩",
    "what": "أقصى خطأ في متوسط الضغط بين النوافذ (في المية)",
    "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
@@ -267,32 +227,8 @@
    "source_id": "SRC/NASA-TURB-GUIDE"
   },
   {
-   "v": "⁦1.71⁩",
-   "what": "أقصى خطأ في الانحراف المعياري بين النوافذ (في المية)",
-   "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
-   "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TURB-GUIDE"
-  },
-  {
    "v": "⁦14.23⁩",
    "what": "أقصى خطأ في التواء التوزيع بين النوافذ (في المية)",
-   "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
-   "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TURB-GUIDE"
-  },
-  {
-   "v": "⁦4.18⁩",
-   "what": "أقصى خطأ في التفرطح بين النوافذ (في المية)",
-   "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
-   "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NASA-TURB-GUIDE"
-  },
-  {
-   "v": "⁦3.88⁩",
-   "what": "أقصى خطأ في تردد ذروة الصوت بين النوافذ (في المية)",
    "src": "NASA «Turbulence Models and Their Application to Complex Flows» — R. H. Nichols، مراجعة 4.01 — الفصل 1 §1.3، جدول 1.2 — ص1-13",
    "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
    "crop_kind": "page",
