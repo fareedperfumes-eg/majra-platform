@@ -5470,5 +5470,21 @@
    "crop_kind": "page",
    "source_id": "SRC/EM-2104"
   }
+ ],
+ "gt-s1-e21": [
+  {
+   "page": 263,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-21-p263-e21-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  },
+  {
+   "page": 263,
+   "v": "⁦3⁩",
+   "crop": "/downloads/gt-s1-crops/19-21-p263-e21-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  }
  ]
 }
