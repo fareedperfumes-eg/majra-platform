@@ -209,7 +209,7 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "derived"
     },
     {
       "v": "⁦70 قدم⁩",
@@ -227,7 +227,7 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "derived"
     },
     {
       "v": "⁦1.2 قدم مكعب في الثانية⁩",
@@ -236,7 +236,7 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "derived"
     },
     {
       "v": "⁦12 قدم مكعب في الثانية⁩",
@@ -245,7 +245,7 @@
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS",
-      "type": "source"
+      "type": "derived"
     },
     {
       "v": "⁦100 قدم⁩",
