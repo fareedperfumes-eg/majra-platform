@@ -3568,5 +3568,35 @@
    "crop_kind": "page",
    "source_id": "SRC/USGS-WSP2254"
   }
+ ],
+ "fm-s1-e9": [
+  {
+   "page": "47",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fm-s1-crops/01-04-nn-p47-e9-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/INTECH-NONNEWTONIAN"
+  },
+  {
+   "page": "48",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/INTECH-NONNEWTONIAN"
+  },
+  {
+   "page": "48",
+   "v": "⁦2⁩",
+   "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/INTECH-NONNEWTONIAN"
+  },
+  {
+   "page": "48",
+   "v": "⁦1⁩",
+   "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/INTECH-NONNEWTONIAN"
+  }
  ]
 }
