@@ -5502,5 +5502,21 @@
       "crop_kind": "page",
       "source_id": "SRC/WWC-HANDBOOK-5"
     }
+  ],
+  "rt-s1-e19": [
+    {
+      "page": 135,
+      "v": "⁦9⁩",
+      "crop": "/downloads/rt-s1-crops/22-19-p135-e19-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    },
+    {
+      "page": 135,
+      "v": "⁦3⁩",
+      "crop": "/downloads/rt-s1-crops/22-19-p135-e19-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    }
   ]
 }
