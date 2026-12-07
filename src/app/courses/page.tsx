@@ -11,8 +11,19 @@ export const metadata: Metadata = {
 
 export default function CoursesPage() {
   const totalTopics = courses.reduce((a, c) => a + c.topics, 0);
-  const totalUnits = courses.reduce((a, c) => a + c.units, 0);
-  const totalLevels = courses.reduce((a, c) => a + c.levels.length, 0);
+  const seenSeries = new Set<string>();
+  const totalUnits = courses.reduce((a, c) => {
+    let n = 0;
+    for (const s of c.series) {
+      if (seenSeries.has(s.n)) continue;
+      seenSeries.add(s.n);
+      n += s.units;
+    }
+    return a + n;
+  }, 0);
+  const spineLevels = (c: (typeof courses)[number]) =>
+    c.levels.filter((l) => l.id !== "LIB" && l.id !== "TOOLS").length;
+  const totalLevels = courses.reduce((a, c) => a + spineLevels(c), 0);
 
   return (
     <div className="space-y-8">
@@ -48,7 +59,7 @@ export default function CoursesPage() {
                   </p>
                   <p className="mt-2 text-[12px] leading-7 text-muted">{c.tagline}</p>
                   <p className="mt-3 flex flex-wrap gap-1.5 text-[10px]">
-                    <span className="chip">{ar(c.levels.length)} مستوى</span>
+                    <span className="chip">{ar(spineLevels(c))} مستوى</span>
                     <span className="chip">{ar(c.topics)} موضوعًا</span>
                     <span className="chip">{ar(c.units)} وحدة</span>
                     <span className="chip">
@@ -84,7 +95,7 @@ export default function CoursesPage() {
         <p className="mt-3 font-bold text-ink">حالة المستويات</p>
         <p className="mt-1">
           المستويات السبعة عشر كلها من الهيكل المسجَّل: {ar(totalLevels)} منهم موزّعين على الكورسات
-          الستة. الكورسات اللي مستوياتها صفر ({ar(courses.filter((c) => c.levels.length === 0).length)}{" "}
+          الستة. الكورسات اللي مستوياتها صفر ({ar(courses.filter((c) => spineLevels(c) === 0).length)}{" "}
           كورسات) ليها سلاسلها ووحداتها في المنهج، بس مواضيعها وامتحاناتها لسه مش مربوطة في الهيكل —
           وده مكتوب على صفحة كل واحد منهم بالرقم.
         </p>

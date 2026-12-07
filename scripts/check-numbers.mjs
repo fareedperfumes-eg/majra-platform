@@ -113,7 +113,22 @@ for (const c of courseBody) {
   ok(html.includes("السعر يُحدَّد"), `الكورسات/${c.id}: مكتوب «السعر يُحدَّد» ومفيش رقم سعر`);
 }
 const courseTotals = courseBody.reduce((a, c) => a + c.topics, 0);
-ok(courseTotals === topics.length, `الكورسات: مجموع مواضيع الكورسات ${courseTotals} = ${topics.length}`);
+const authIds = topics.filter((t) => t.id.startsWith("auth-")).map((t) => t.id);
+const spineIds = topics.filter((t) => !t.id.startsWith("auth-")).map((t) => t.id);
+const levelIds = (c, lid) => c.levels.filter((l) => l.id === lid).flatMap((l) => l.topics.map((t) => t.id));
+const spinePlaced = courseBody.flatMap((c) => c.levels.filter((l) => l.id !== "LIB" && l.id !== "TOOLS").flatMap((l) => l.topics.map((t) => t.id)));
+ok(spinePlaced.length === new Set(spinePlaced).size, `الكورسات: مواضيع العمود الفقري متوزّعة مرة واحدة بلا تكرار (${spinePlaced.length} موضعًا)`);
+ok(spineIds.every((id) => spinePlaced.includes(id)) && new Set(spinePlaced).size === spineIds.length,
+  `الكورسات: ${new Set(spinePlaced).size} موضوعًا من العمود الفقري موزّعين = ${spineIds.length}`);
+const libPlaced = courseBody.flatMap((c) => levelIds(c, "LIB"));
+ok(libPlaced.length === authIds.length && authIds.every((id) => libPlaced.includes(id)),
+  `الكورسات: ${libPlaced.length} فصل مكتبة داخل كورس = ${authIds.length}`);
+const axisPlaced = courseBody.flatMap((c) => levelIds(c, "TOOLS"));
+const toolAxisData = JSON.parse(read("src/data/tool-topics.json"));
+ok(axisPlaced.length === toolAxisData.topics.length, `الكورسات: ${axisPlaced.length} موضوع محور برامج = ${toolAxisData.topics.length}`);
+ok(axisPlaced.every((id) => !allTopicIds.has(id)), "الكورسات: مواضيع محور البرامج مش مضافة لصفحة الموضوعات (مفيش رابط مكسور)");
+ok(courseTotals === spineIds.length + authIds.length + axisPlaced.length,
+  `الكورسات: مجموع مواضيع الكورسات ${courseTotals} = ${spineIds.length} عمود فقري + ${authIds.length} مكتبة + ${axisPlaced.length} محور برامج`);
 
 // ── اسأل المهندس ─────────────────────────────────────────────────────────
 const askHtml = read("out/ask/index.html");

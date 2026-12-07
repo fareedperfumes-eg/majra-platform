@@ -37,6 +37,7 @@ const topicById = new Map(topics.map((t) => [t.id, t]));
 
 // ── ربط الوحدات بالموضوعات: ملف مُنسَّق يدويًا، والبناء بيتحقق منه ────────────
 const unitLinks = JSON.parse(read("src/data/course-unit-links.json")).links;
+const toolAxis = JSON.parse(read("src/data/tool-topics.json"));
 for (const link of unitLinks) {
   if (!topicById.has(link.topicId)) fail(`ربط وحدة على موضوع مش موجود: ${link.topicId}`);
   const ser = curriculum.series.find((x) => x.n === link.series);
@@ -69,10 +70,21 @@ const plan = [
   { id: "software", levelIds: [], seriesNums: ["21"] },
   { id: "site", levelIds: [], seriesNums: ["20"] },
   { id: "research", levelIds: [], seriesNums: ["22"] },
+  { id: "software-tools", levelIds: [], seriesNums: ["21"], toolAxis: true },
 ];
 
 const tracks = read("src/data/tracks.ts");
 const trackBlock = (id) => {
+  if (id === "software-tools") {
+    return {
+      ar: toolAxis.track.ar,
+      en: toolAxis.track.en,
+      code: toolAxis.track.code,
+      tagline: "الأدوات اللي الوحدات بتسميها، كل واحدة بموضوعها",
+      description:
+        "محور البرامج والأدوات: كل أداة مذكورة بالحرف في وحدات «البرامج والنمذجة الهندسية» ليها موضوع بنفس بنية موضوعات المنصة — وصف، ومستوى، ومتطلبات سابقة، والوحدة المرتبطة.",
+    };
+  }
   const i = tracks.indexOf(`id: "${id}"`);
   if (i < 0) fail(`المسار ${id} مش في tracks.ts`);
   const seg = tracks.slice(i, tracks.indexOf("},", i));
@@ -95,6 +107,13 @@ const courses = plan.map((p) => {
   const t = trackBlock(p.id);
   if (!t.ar || !t.code) fail(`المسار ${p.id} ناقص اسم أو كود في tracks.ts`);
 
+  const libraryTopics = p.id === "university"
+    ? topics.filter((t) => t.id.startsWith("auth-")).map((t) => ({ id: t.id, ar: t.ar, linkable: true }))
+    : [];
+  const axisTopics = p.toolAxis
+    ? toolAxis.topics.map((t) => ({ id: t.id, ar: t.ar, linkable: false }))
+    : [];
+
   const levels = p.levelIds.map((lid) => {
     const lv = spine.levels[lid];
     if (!lv) fail(`المستوى ${lid} مش في spine.js`);
@@ -103,9 +122,27 @@ const courses = plan.map((p) => {
       ar: lv.ar,
       en: lv.en,
       sub: lv.sub?.ar ?? "",
-      topics: (lv.topics ?? []).map((tid) => ({ id: tid, ar: topicById.get(tid).ar })),
+      topics: (lv.topics ?? []).map((tid) => ({ id: tid, ar: topicById.get(tid).ar, linkable: true })),
     };
   });
+  if (libraryTopics.length) {
+    levels.push({
+      id: "LIB",
+      ar: "فصول المكتبة المكتوبة",
+      en: "Authored library chapters",
+      sub: "فصول مكتوبة على المنصة تغطي وحدات مالهاش فصل في المكتبة، ومعلَّمة في صفحتها إنها مكتوبة مش منقولة.",
+      topics: libraryTopics,
+    });
+  }
+  if (axisTopics.length) {
+    levels.push({
+      id: "TOOLS",
+      ar: toolAxis.track.ar,
+      en: toolAxis.track.en,
+      sub: "أدوات مذكورة بالحرف في وحدات سلسلة البرامج والنمذجة. لكل أداة موضوع بنفس بنية موضوعات المنصة.",
+      topics: axisTopics,
+    });
+  }
 
   const series = p.seriesNums.map((n) => {
     const s = seriesByN.get(n);

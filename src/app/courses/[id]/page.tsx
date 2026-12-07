@@ -156,12 +156,19 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
               <ul className="grid gap-1.5 border-t border-line px-4 py-3 md:grid-cols-2">
                 {l.topics.map((t) => (
                   <li key={t.id}>
-                    <Link
-                      href={`/topic/${t.id}/`}
-                      className="text-[12px] font-semibold text-ink hover:text-accent-strong"
-                    >
-                      {t.ar}
-                    </Link>
+                    {t.linkable === false ? (
+                      <span className="text-[12px] font-semibold text-ink">
+                        {t.ar}
+                        <span className="ms-1 text-[10px] font-normal text-muted">· صفحته لسه مش مبنية</span>
+                      </span>
+                    ) : (
+                      <Link
+                        href={`/topic/${t.id}/`}
+                        className="text-[12px] font-semibold text-ink hover:text-accent-strong"
+                      >
+                        {t.ar}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>
