@@ -3642,5 +3642,63 @@
    "crop_kind": "page",
    "source_id": "SRC/INTECH-FLUID-DYNAMICS"
   }
+ ],
+ "fm-s1-e11": [
+  {
+   "page": "64",
+   "v": "⁦6⁩",
+   "crop": "/downloads/fm-s1-crops/01-18-lab-p64-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/APPLIED-FLUID-LAB"
+  },
+  {
+   "page": "72",
+   "v": "⁦10⁩",
+   "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/APPLIED-FLUID-LAB"
+  },
+  {
+   "page": "72",
+   "v": "⁦4⁩",
+   "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/APPLIED-FLUID-LAB"
+  },
+  {
+   "page": "72",
+   "v": "⁦20⁩",
+   "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/APPLIED-FLUID-LAB"
+  },
+  {
+   "page": "72",
+   "v": "⁦40⁩",
+   "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/APPLIED-FLUID-LAB"
+  },
+  {
+   "page": "72",
+   "v": "⁦50⁩",
+   "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/APPLIED-FLUID-LAB"
+  },
+  {
+   "page": "72",
+   "v": "⁦90⁩",
+   "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/APPLIED-FLUID-LAB"
+  },
+  {
+   "page": "72",
+   "v": "⁦60⁩",
+   "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/APPLIED-FLUID-LAB"
+  }
  ]
 }
