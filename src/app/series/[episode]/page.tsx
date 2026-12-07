@@ -58,7 +58,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
 
       <nav aria-label="مسار الحلقة في السلسلة" className="card p-3">
         <div className="flex flex-wrap items-stretch gap-2 text-[12px] leading-7">
-          <div className="min-w-0 rounded-md border border-line bg-surface-2 px-3 py-2">
+          <div className="min-w-0 w-full rounded-md border border-line bg-surface-2 px-3 py-2 sm:w-auto">
             <p className="eyebrow">جاي من</p>
             {fromEp && fromId ? (
               <Link href={`/series/${fromId}/`} className="link-underline">
@@ -68,15 +68,15 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
               <span className="font-semibold text-muted">بداية السلسلة</span>
             )}
           </div>
-          <span aria-hidden className="self-center px-1 text-lg font-bold text-accent-strong">←</span>
-          <div className="min-w-0 rounded-md bg-majra-navy px-3 py-2 text-majra-aqua">
+          <span aria-hidden className="hidden self-center px-1 text-lg font-bold text-accent-strong sm:block">←</span>
+          <div className="min-w-0 w-full rounded-md bg-majra-navy px-3 py-2 text-majra-aqua sm:w-auto">
             <p className="eyebrow text-majra-aqua/80">الحلقة دي</p>
             <p className="font-bold">
               <span className="num font-mono text-[11px]">{ar(ep.n)}</span> {ep.title}
             </p>
           </div>
-          <span aria-hidden className="self-center px-1 text-lg font-bold text-accent-strong">←</span>
-          <div className="min-w-0 rounded-md border border-line bg-surface-2 px-3 py-2">
+          <span aria-hidden className="hidden self-center px-1 text-lg font-bold text-accent-strong sm:block">←</span>
+          <div className="min-w-0 w-full rounded-md border border-line bg-surface-2 px-3 py-2 sm:w-auto">
             <p className="eyebrow">رايح لـ</p>
             {toEp && toId ? (
               <Link href={`/series/${toId}/`} className="link-underline">
