@@ -6,6 +6,7 @@ import { fluidPropertiesLesson } from "@/data/lesson-fluid-properties";
 import { frictionLossLesson } from "@/data/lesson-friction-loss";
 import { minorLossLesson } from "@/data/lesson-minor-loss";
 import { samplingPreservationLesson } from "@/data/lesson-sampling-preservation";
+import { tricklingFiltersLesson } from "@/data/lesson-trickling-filters";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -20,6 +21,7 @@ export const lessons: Lesson[] = [
   frictionLossLesson,
   minorLossLesson,
   samplingPreservationLesson,
+  tricklingFiltersLesson,
   {
     slug: "manning-equation",
     trackId: "university",

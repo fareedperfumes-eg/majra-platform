@@ -75,11 +75,11 @@ export const sources: SourceRecord[] = [
     authors: "Great Lakes-Upper Mississippi River Board of State and Provincial Public Health and Environmental Managers",
     publisher: "Great Lakes-Upper Mississippi River Board",
     year: "2014",
-    pages: "70-1…70-6",
+    pages: "70-1…70-6 · 90-1…90-6",
     url: "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/pti/10wastewaterstandards-2014.pdf",
     evidence: "page",
     language: "الإنجليزية",
-    location: "وثيقة رسمية منشورة · نص الفصل 70 اتقرأ كامل",
+    location: "مكتبة المنصة · مادة 182 · SRC-L200 (ملف محلي: 182-Ten-States-Recommended-Standards-for-Wastewater-Facilities-2014.pdf)",
     access: "PARTIAL",
     rights:
       "حقوق محفوظة (Great Lakes–Upper Mississippi River Board) · صفحة الحقوق في الوثيقة بتسمح بإعادة النشر أو الاقتباس بلا إذن بشرط الإسناد للمجلس والوثيقة · مفيش رفع لصفحات ولا نقل حرفي",
