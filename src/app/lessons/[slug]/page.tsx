@@ -39,6 +39,10 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
   const track = trackById(lesson.trackId);
   const primarySource = sourceById(lesson.primarySrcId);
 
+  // خريطة مانينج وحاسبة القناة بتخص الدروس اللي بتشرح مانينج فعلاً؛
+  // مش معنى إن الصفحة بتاعة درس إن المعادلة تخصه.
+  const showHydraulics = JSON.stringify(lesson.read).includes("مانينج");
+
   const readPanel = (
     <div className="space-y-6">
       <p className="text-[15px] leading-9 text-ink">{lesson.read.intro}</p>
@@ -149,7 +153,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
         </div>
       </section>
 
-      <LessonMindMap />
+      {showHydraulics ? <LessonMindMap /> : null}
     </div>
   );
 
@@ -226,7 +230,9 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
       hint: "الفصول والنص",
       content: <WatchPanel chapters={lesson.watch.chapters} note={lesson.watch.note} />,
     },
-    { id: "try", label: "جرّب", hint: "حاسبة ومقطع 3D", content: tryPanel },
+    ...(showHydraulics
+      ? [{ id: "try", label: "جرّب", hint: "حاسبة ومقطع 3D", content: tryPanel } as LessonTab]
+      : []),
     { id: "solve", label: "حل", hint: "مثال بخطوات", content: solvePanel },
     { id: "test", label: "اختبر", hint: `${lesson.quiz.length} أسئلة`, content: <QuizPanel questions={lesson.quiz} /> },
   ];
