@@ -1,0 +1,16 @@
+import puppeteer from "puppeteer-core";
+const U=process.env.PU;
+const b=await puppeteer.launch({executablePath:"/usr/bin/google-chrome",headless:"new",args:["--no-sandbox","--disable-dev-shm-usage"]});
+const p=await b.newPage();
+await p.setViewport({width:390,height:900,deviceScaleFactor:2,isMobile:true,hasTouch:true});
+const errs=[]; p.on("pageerror",e=>errs.push(String(e).slice(0,100)));
+await p.goto(U,{waitUntil:"networkidle2",timeout:60000});
+await new Promise(r=>setTimeout(r,3000));
+const f=p.frames().find(x=>x!==p.mainFrame());
+const info=await f.evaluate(()=>({len:document.body.innerText.length,sw:document.documentElement.scrollWidth,cw:document.documentElement.clientWidth,h:document.documentElement.scrollHeight}));
+await p.screenshot({path:"/downloads/majra-audit/final-top.png"});
+await p.evaluate(()=>window.scrollTo(0,5900));
+await new Promise(r=>setTimeout(r,900));
+await p.screenshot({path:"/downloads/majra-audit/final-mid.png"});
+console.log(JSON.stringify(info),"errs",errs.length);
+await b.close();

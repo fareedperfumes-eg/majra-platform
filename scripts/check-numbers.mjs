@@ -159,6 +159,33 @@ ok(interviewN === askData.groups.interview, `اسأل المهندس: ${intervie
 ok(/mailto:[^"]+/.test(askHtml), "اسأل المهندس: زر السؤال mailto موجود في الصفحة");
 ok(askHtml.includes("الأسئلة بتوصل على البريد، والرد بيظهر هنا في الأرشيف"), "اسأل المهندس: الجملة الصريحة جنب الزر موجودة");
 
+// ── بنك الأسئلة والامتحانات: كل رقم محسوب من الملف، والبوابة بتقارن ──────
+const bzBank = JSON.parse(read("public/data/bank.json"));
+const bzExam = JSON.parse(read("public/data/exam.json"));
+const bzBankHtml = read("out/bank/index.html");
+const bzNum = (html, rx) => toNum((html.match(rx) ?? [])[1] ?? "");
+const bzHead = bzNum(bzBankHtml, /([٠-٩٬,]+)(?:<!-- -->)?\s*سؤالًا، كل واحد بإجابته/);
+ok(bzHead === bzBank.count, `بنك الأسئلة: العنوان ${bzHead} = ${bzBank.count} في public/data/bank.json`);
+const bzTopics = new Set(bzBank.items.map((i) => i.t)).size;
+const bzTopicsShown = bzNum(bzBankHtml, /على(?:<!-- -->|\s)*([٠-٩٬,]+)(?:<!-- -->|\s)*موضوعًا/);
+ok(bzTopicsShown === bzTopics, `بنك الأسئلة: «على ${bzTopicsShown} موضوعًا» = ${bzTopics} موضوعًا في الملف`);
+const bzExamLink = bzNum(bzBankHtml, /([٠-٩٬,]+)(?:<!-- -->)?\s*سؤالًا في \/exam\//);
+ok(bzExamLink === bzExam.count, `بنك الأسئلة: لينك الامتحان ${bzExamLink} = ${bzExam.count} في public/data/exam.json`);
+const BZ_WORDS = { concept: "سؤال مفهوم", interview: "مقابلة", field: "ميدان", calc: "حساب", decision: "قرار" };
+for (const [g, word] of Object.entries(BZ_WORDS)) {
+  const shown = bzNum(bzBankHtml, new RegExp("([٠-٩٬,]+)(?:<!-- -->)?\\s*" + word));
+  const real = bzBank.items.filter((i) => i.g === g).length;
+  ok(shown === real, `بنك الأسئلة: ${word} ${shown} = ${real}`);
+}
+ok(!bzBankHtml.includes("١٧١ موضوعًا"), "بنك الأسئلة: الرقم القديم «١٧١ موضوعًا» مش موجود في الصفحة");
+const bzSearchHtml = read("out/search/index.html");
+const bzSbank = bzNum(bzSearchHtml, /([٠-٩٬,]+)(?:<!-- -->)?\s*سؤالًا في بنك الأسئلة/);
+ok(bzSbank === bzBank.count, `البحث: «${bzSbank} سؤالًا في بنك الأسئلة» = ${bzBank.count} في bank.json`);
+const bzSearchIdx = JSON.parse(read("public/data/search.json"));
+const bzExamEntries = bzSearchIdx.items.filter((i) => i.kind === "امتحان").length;
+const bzSexam = bzNum(bzSearchHtml, /([٠-٩٬,]+)(?:<!-- -->)?\s*موضوعًا\s*بامتحان/);
+ok(bzSexam === bzExamEntries, `البحث: «${bzSexam} موضوعًا بامتحان» = ${bzExamEntries} مدخل امتحان في الفهرس`);
+
 if (fails.length) {
   console.error(`\nفشل ${fails.length} فحص أرقام`);
   process.exit(1);

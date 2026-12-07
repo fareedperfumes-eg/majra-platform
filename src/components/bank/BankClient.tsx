@@ -37,7 +37,7 @@ function norm(s: string): string {
     .trim();
 }
 
-export default function BankClient() {
+export default function BankClient({ total }: { total: number }) {
   const [data, setData] = useState<{ items: Item[]; topics: Record<string, { n: number; ar: string }>; groups: Record<string, number>; count: number } | null>(null);
   const [err, setErr] = useState("");
   const [q, setQ] = useState("");
@@ -73,7 +73,7 @@ export default function BankClient() {
   useEffect(() => setShown(PAGE), [q, group, topic]);
 
   if (err) return <p className="text-sm text-warn">{err}</p>;
-  if (!data) return <p className="text-sm text-muted">جارٍ تحميل {ar(3938)} سؤالًا…</p>;
+  if (!data) return <p className="text-sm text-muted">جارٍ تحميل {ar(total)} سؤالًا…</p>;
 
   return (
     <div className="space-y-4">
