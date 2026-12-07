@@ -223,5 +223,6 @@
 | USGS OFR 2014–1108 — Landsat and Water, Case Studies (96) | `96 USGS OFR 2014-1108 - Landsat and Water - Case Studies (73 ص).pdf` — 22,703,981 بايت — 73 صفحة | المطبوع = PDF − 12 (المقدمات بالترقيم الروماني) | PDF 15 = ص3 · PDF 19 = ص7 | eye |
 | Sensors 2024, 24:5846 — ML for water consumption, Kocaeli (22-12) | `22-12-ML-water-consumption-Kocaeli.pdf` — 2,986,604 بايت — 19 صفحة | المطبوع = PDF (بلا إزاحة) | PDF 12 = ص12 (الفوتر «12 of 19») | eye |
 | USGS TM 4-A3 — Statistical Methods in Water Resources, Helsel et al. 2020 (71) | `71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf` — 9,750,595 بايت — 484 صفحة | المطبوع = PDF − 24 | PDF 34 = ص10 (رأس الصفحة) | eye |
+| FHWA HIF-23-008 — Geohazards, Extreme Weather and Climate Resilience Manual (22-15) | `22-15-FHWA-HIF-23-008-resilience.pdf` — 6,438,065 بايت — 109 صفحة | المطبوع = PDF − 12 | PDF 46 = ص34 · PDF 48 = ص36 | eye |
 | Ramos et al., Water 2022, 14(8):1304 — Digital Twin in Water Distribution Networks (208) | `22-06-Ramos-2022-DT-water-networks.pdf` — 3,862,800 بايت — 17 صفحة | المطبوع = PDF (بلا إزاحة) | PDF 8 = ص8 · PDF 12 = ص12 (الفوتر «8 of 17» و«12 of 17») | eye |
 | HEC-HMS 4.12 User's Manual (48)، مقتطف الفصل 9 | `22-05-hydro-modeling-ebook-ef6d9a81.pdf` — 6,983,405 بايت — 171 صفحة | المطبوع = PDF + 254 | PDF 36 = ص290 | eye |

@@ -5045,5 +5045,49 @@
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-WG1-CH9"
     }
+  ],
+  "rt-s1-e15": [
+    {
+      "page": 36,
+      "v": "⁦2007⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦129⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦18⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦300⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦62⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦1.5⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    }
   ]
 }
