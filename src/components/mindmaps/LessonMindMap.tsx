@@ -75,7 +75,6 @@ export function LessonMindMap() {
             fill="var(--majra-aqua)"
             fontSize="18"
             fontWeight="700"
-            direction="rtl"
           >
             {center}
           </text>
@@ -103,7 +102,7 @@ export function LessonMindMap() {
                 fill="var(--ink)"
                 fontSize="14"
                 fontWeight="700"
-                direction="rtl"
+               
               >
                 {branch.title}
               </text>
@@ -123,7 +122,7 @@ export function LessonMindMap() {
                       textAnchor="middle"
                       fill="var(--muted)"
                       fontSize="13"
-                      direction="rtl"
+                     
                     >
                       {child}
                     </text>
@@ -174,6 +173,7 @@ export function LessonMindMap() {
           </div>
           <div
             ref={scrollRef}
+            dir="ltr"
             className="flex-1 overflow-auto rounded-xl bg-white"
             style={{ touchAction: "pan-x pan-y pinch-zoom" }}
           >
