@@ -5489,14 +5489,14 @@
  ],
  "wt-s1-e1": [
   {
-   "crop": "/downloads/wt-s1-crops/243-eq-p5.png",
+   "crop": "/downloads/wt-s1-crops/244-eq-p5.png",
    "crop_kind": "page",
    "page": "5",
    "source_id": "SRC/EPA-ISM02.3",
    "v": "⁦2.497⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/243-eq-p5.png",
+   "crop": "/downloads/wt-s1-crops/244-eq-p5.png",
    "crop_kind": "page",
    "page": "5",
    "source_id": "SRC/EPA-ISM02.3",
@@ -7068,6 +7068,50 @@
    "page": "17",
    "source_id": "SRC/TM-5-814-3",
    "v": "⁦8.0⁩"
+  }
+ ],
+ "wt-s1-e2": [
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-1.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦1000⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-1.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦3.3⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-6.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦2.82⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-6.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦3⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-9.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦1.5⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/242-wt-pB-9.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦653⁩"
   }
  ],
  "wt-s1-e20": [
