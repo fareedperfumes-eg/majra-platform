@@ -4,6 +4,8 @@ import { volumes, VOLUME_STATUS_LABEL } from "@/data/volumes";
 import { lessons } from "@/data/lessons";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import { ar } from "@/lib/ar";
+import Link from "next/link";
+import { readers } from "@/data/readers";
 import { ACCESS_LABEL, STATUS_HINT, STATUS_LABEL, TIER_LABEL, type ContentStatus } from "@/lib/types";
 
 export const metadata: Metadata = {
@@ -15,6 +17,7 @@ const statuses: ContentStatus[] = ["DRAFT", "NEEDS_VERIFICATION", "VERIFIED", "P
 const claims = lessons.flatMap((lesson) => lesson.claims);
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const READERS: Record<string, string> = Object.fromEntries(readers.map((r) => [r.volumeId, r.id]));
 
 const seriesGroups = Array.from(
   volumes.reduce((map, v) => {
@@ -82,6 +85,14 @@ export default function LibraryPage() {
                         >
                           نزّل الملف (PDF)
                         </a>
+                        {READERS[v.id] ? (
+                          <Link
+                            href={`/read/${READERS[v.id]}/`}
+                            className="text-[11px] font-bold text-ink underline decoration-dotted underline-offset-4"
+                          >
+                            اقرأ جوّه المنصة
+                          </Link>
+                        ) : null}
                         <span className="font-mono text-[10px] text-muted" dir="ltr">
                           {v.file}
                         </span>
