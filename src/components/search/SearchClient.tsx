@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { ar } from "@/lib/ar";
+import { iso } from "@/lib/bidi";
 import { SYNONYMS } from "@/data/synonyms";
 
 interface Item {
@@ -196,10 +197,10 @@ export default function SearchClient() {
               <span className="flex min-w-0 items-start gap-2">
                 <span className="num mt-0.5 shrink-0 font-mono text-[10px] text-muted">{ar(n + 1)}</span>
                 <span className="min-w-0">
-                  <span className="block truncate text-sm font-bold text-ink">{i.title}</span>
+                  <span className="block truncate text-sm font-bold text-ink">{iso(i.title)}</span>
                   <span className="mt-0.5 block truncate text-[11px] text-muted">
                     في قسم: {i.kind}
-                    {i.sub ? ` · ${i.sub}` : ""}
+                    {i.sub ? ` · ${iso(i.sub)}` : ""}
                   </span>
                 </span>
               </span>

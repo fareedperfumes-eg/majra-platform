@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { ar } from "@/lib/ar";
+import { iso } from "@/lib/bidi";
 
 interface Item {
   i: string;
@@ -143,7 +144,7 @@ export default function BankClient({ total }: { total: number }) {
                 {data.topics[it.t]?.ar ?? it.t}
               </Link>
             </div>
-            <p className="mt-2 text-[13px] font-bold leading-7 text-ink">{it.q}</p>
+            <p className="mt-2 text-[13px] font-bold leading-7 text-ink">{iso(it.q)}</p>
             {it.e ? (
               <p className="mt-1 text-[11px] leading-6 text-muted" dir="ltr">
                 {it.e}
@@ -153,10 +154,10 @@ export default function BankClient({ total }: { total: number }) {
               <summary className="cursor-pointer text-[11px] font-bold text-accent-strong">
                 الإجابة النموذجية
               </summary>
-              <p className="mt-2 text-[12px] leading-8 text-ink">{it.n}</p>
+              <p className="mt-2 text-[12px] leading-8 text-ink">{iso(it.n)}</p>
               {it.h ? (
                 <p className="mt-2 rounded-md bg-surface-2 p-2 text-[11px] leading-6 text-muted">
-                  معايير التقييم: {it.h}
+                  معايير التقييم: {iso(it.h)}
                 </p>
               ) : null}
             </details>

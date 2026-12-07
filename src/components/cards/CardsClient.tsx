@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { ar } from "@/lib/ar";
+import { iso } from "@/lib/bidi";
 
 interface Card {
   i: string;
@@ -95,9 +96,9 @@ export default function CardsClient() {
           <p className="text-[10px] font-bold uppercase tracking-widest text-muted">
             {SRC_AR[card.s] ?? card.s} · {data.topics[card.t] ?? card.t}
           </p>
-          <p className="mt-4 whitespace-pre-wrap text-[15px] font-bold leading-9 text-ink">{card.f}</p>
+          <p className="mt-4 whitespace-pre-wrap text-[15px] font-bold leading-9 text-ink">{iso(card.f)}</p>
           {flipped ? (
-            <p className="mt-4 whitespace-pre-wrap border-t border-line pt-4 text-[13px] leading-8 text-muted">{card.b}</p>
+            <p className="mt-4 whitespace-pre-wrap border-t border-line pt-4 text-[13px] leading-8 text-muted">{iso(card.b)}</p>
           ) : null}
           <div className="mt-6 flex flex-wrap gap-2">
             <button type="button" onClick={() => setFlipped((v) => !v)} className="btn-primary">
