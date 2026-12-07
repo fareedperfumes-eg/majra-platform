@@ -1,0 +1,357 @@
+{
+ "v": 1,
+ "videos": [
+  {
+   "file": "gw-s1-e1.mp4",
+   "mb": 7.5
+  },
+  {
+   "file": "gw-s1-e2.mp4",
+   "mb": 7.9
+  },
+  {
+   "file": "gw-s1-e3.mp4",
+   "mb": 6.8
+  }
+ ],
+ "images": [
+  {
+   "file": "aerial-farms-480.webp",
+   "kb": 31
+  },
+  {
+   "file": "aerial-farms-960.webp",
+   "kb": 116
+  },
+  {
+   "file": "aerial-farms.jpg",
+   "kb": 131
+  },
+  {
+   "file": "aerial-scheme-480.webp",
+   "kb": 22
+  },
+  {
+   "file": "aerial-scheme-960.webp",
+   "kb": 81
+  },
+  {
+   "file": "aerial-scheme.jpg",
+   "kb": 99
+  },
+  {
+   "file": "aquifer-block-480.webp",
+   "kb": 16
+  },
+  {
+   "file": "aquifer-block-960.webp",
+   "kb": 59
+  },
+  {
+   "file": "aquifer-block.jpg",
+   "kb": 82
+  },
+  {
+   "file": "canal-aerial-480.webp",
+   "kb": 27
+  },
+  {
+   "file": "canal-aerial-960.webp",
+   "kb": 76
+  },
+  {
+   "file": "canal-aerial.jpg",
+   "kb": 103
+  },
+  {
+   "file": "canal-desert-480.webp",
+   "kb": 30
+  },
+  {
+   "file": "canal-desert-960.webp",
+   "kb": 97
+  },
+  {
+   "file": "canal-desert.jpg",
+   "kb": 112
+  },
+  {
+   "file": "canal-weir-480.webp",
+   "kb": 23
+  },
+  {
+   "file": "canal-weir-960.webp",
+   "kb": 81
+  },
+  {
+   "file": "canal-weir.jpg",
+   "kb": 100
+  },
+  {
+   "file": "cfd-480.webp",
+   "kb": 22
+  },
+  {
+   "file": "cfd-960.webp",
+   "kb": 68
+  },
+  {
+   "file": "cfd.jpg",
+   "kb": 90
+  },
+  {
+   "file": "clarifier-480.webp",
+   "kb": 17
+  },
+  {
+   "file": "clarifier-960.webp",
+   "kb": 62
+  },
+  {
+   "file": "clarifier.jpg",
+   "kb": 75
+  },
+  {
+   "file": "dam-480.webp",
+   "kb": 20
+  },
+  {
+   "file": "dam-960.webp",
+   "kb": 64
+  },
+  {
+   "file": "dam.jpg",
+   "kb": 87
+  },
+  {
+   "file": "desal-plant-480.webp",
+   "kb": 50
+  },
+  {
+   "file": "desal-plant-960.webp",
+   "kb": 167
+  },
+  {
+   "file": "desal-plant.jpg",
+   "kb": 182
+  },
+  {
+   "file": "fields-480.webp",
+   "kb": 31
+  },
+  {
+   "file": "fields-960.webp",
+   "kb": 82
+  },
+  {
+   "file": "fields.jpg",
+   "kb": 102
+  },
+  {
+   "file": "flume-480.webp",
+   "kb": 19
+  },
+  {
+   "file": "flume-960.webp",
+   "kb": 55
+  },
+  {
+   "file": "flume.jpg",
+   "kb": 90
+  },
+  {
+   "file": "hero-canal-gate-480.webp",
+   "kb": 44
+  },
+  {
+   "file": "hero-canal-gate-960.webp",
+   "kb": 149
+  },
+  {
+   "file": "hero-canal-gate.jpg",
+   "kb": 160
+  },
+  {
+   "file": "lining-membrane-480.webp",
+   "kb": 39
+  },
+  {
+   "file": "lining-membrane-960.webp",
+   "kb": 134
+  },
+  {
+   "file": "lining-membrane.jpg",
+   "kb": 144
+  },
+  {
+   "file": "lining-panels-480.webp",
+   "kb": 29
+  },
+  {
+   "file": "lining-panels-960.webp",
+   "kb": 86
+  },
+  {
+   "file": "lining-panels.jpg",
+   "kb": 110
+  },
+  {
+   "file": "open-channel-480.webp",
+   "kb": 45
+  },
+  {
+   "file": "open-channel-960.webp",
+   "kb": 151
+  },
+  {
+   "file": "open-channel.jpg",
+   "kb": 183
+  },
+  {
+   "file": "pipe-gallery-480.webp",
+   "kb": 41
+  },
+  {
+   "file": "pipe-gallery-960.webp",
+   "kb": 119
+  },
+  {
+   "file": "pipe-gallery.jpg",
+   "kb": 143
+  },
+  {
+   "file": "section-drawing-480.webp",
+   "kb": 20
+  },
+  {
+   "file": "section-drawing-960.webp",
+   "kb": 66
+  },
+  {
+   "file": "section-drawing.jpg",
+   "kb": 102
+  },
+  {
+   "file": "spillway-480.webp",
+   "kb": 28
+  },
+  {
+   "file": "spillway-960.webp",
+   "kb": 74
+  },
+  {
+   "file": "spillway.jpg",
+   "kb": 98
+  },
+  {
+   "file": "waterworks-480.webp",
+   "kb": 28
+  },
+  {
+   "file": "waterworks-960.webp",
+   "kb": 79
+  },
+  {
+   "file": "waterworks.jpg",
+   "kb": 103
+  },
+  {
+   "file": "wwtp-480.webp",
+   "kb": 73
+  },
+  {
+   "file": "wwtp-960.webp",
+   "kb": 286
+  },
+  {
+   "file": "wwtp.jpg",
+   "kb": 280
+  }
+ ],
+ "baseImages": [
+  {
+   "file": "aerial-farms.jpg",
+   "kb": 131
+  },
+  {
+   "file": "aerial-scheme.jpg",
+   "kb": 99
+  },
+  {
+   "file": "aquifer-block.jpg",
+   "kb": 82
+  },
+  {
+   "file": "canal-aerial.jpg",
+   "kb": 103
+  },
+  {
+   "file": "canal-desert.jpg",
+   "kb": 112
+  },
+  {
+   "file": "canal-weir.jpg",
+   "kb": 100
+  },
+  {
+   "file": "cfd.jpg",
+   "kb": 90
+  },
+  {
+   "file": "clarifier.jpg",
+   "kb": 75
+  },
+  {
+   "file": "dam.jpg",
+   "kb": 87
+  },
+  {
+   "file": "desal-plant.jpg",
+   "kb": 182
+  },
+  {
+   "file": "fields.jpg",
+   "kb": 102
+  },
+  {
+   "file": "flume.jpg",
+   "kb": 90
+  },
+  {
+   "file": "hero-canal-gate.jpg",
+   "kb": 160
+  },
+  {
+   "file": "lining-membrane.jpg",
+   "kb": 144
+  },
+  {
+   "file": "lining-panels.jpg",
+   "kb": 110
+  },
+  {
+   "file": "open-channel.jpg",
+   "kb": 183
+  },
+  {
+   "file": "pipe-gallery.jpg",
+   "kb": 143
+  },
+  {
+   "file": "section-drawing.jpg",
+   "kb": 102
+  },
+  {
+   "file": "spillway.jpg",
+   "kb": 98
+  },
+  {
+   "file": "waterworks.jpg",
+   "kb": 103
+  },
+  {
+   "file": "wwtp.jpg",
+   "kb": 280
+  }
+ ]
+}
