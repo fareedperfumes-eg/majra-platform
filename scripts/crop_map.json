@@ -7169,5 +7169,672 @@
    "crop_kind": "page",
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL"
   }
+ ],
+ "ex-s1-e4": [
+  {
+   "page": 10,
+   "v": "⁦4⁩",
+   "crop": "20-04-pdf10-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 10,
+   "v": "⁦No.100⁩",
+   "crop": "20-04-pdf10-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 10,
+   "v": "⁦0.0059⁩",
+   "crop": "20-04-pdf10-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 10,
+   "v": "⁦5⁩",
+   "crop": "20-04-pdf10-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 10,
+   "v": "⁦4⁩",
+   "crop": "20-04-pdf10-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦10⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦1.9⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦420⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦3.2⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦1.7⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦400⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦1.4⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦1.2⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦260⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦400⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦1.5⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦340⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦120⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦1.0⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦240⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦2.1⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦2100⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦7380⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 11,
+   "v": "⁦1.5⁩",
+   "crop": "20-04-pdf11-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 12,
+   "v": "⁦2⁩",
+   "crop": "20-04-pdf12-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 12,
+   "v": "⁦6⁩",
+   "crop": "20-04-pdf12-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 12,
+   "v": "⁦3⁩",
+   "crop": "20-04-pdf12-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 12,
+   "v": "⁦0.02⁩",
+   "crop": "20-04-pdf12-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 16,
+   "v": "⁦55⁩",
+   "crop": "20-04-pdf16-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦125⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦135⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦95⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦120⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦80⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦105⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦75⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦100⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦20⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 17,
+   "v": "⁦50⁩",
+   "crop": "20-04-pdf17-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 18,
+   "v": "⁦6⁩",
+   "crop": "20-04-pdf18-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 18,
+   "v": "⁦24⁩",
+   "crop": "20-04-pdf18-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 18,
+   "v": "⁦1⁩",
+   "crop": "20-04-pdf18-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 18,
+   "v": "⁦3⁩",
+   "crop": "20-04-pdf18-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 19,
+   "v": "⁦1⁩",
+   "crop": "20-04-pdf19-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 19,
+   "v": "⁦95⁩",
+   "crop": "20-04-pdf19-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 19,
+   "v": "⁦4⁩",
+   "crop": "20-04-pdf19-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 19,
+   "v": "⁦5⁩",
+   "crop": "20-04-pdf19-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 19,
+   "v": "⁦200⁩",
+   "crop": "20-04-pdf19-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 21,
+   "v": "⁦25⁩",
+   "crop": "20-04-pdf21-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 21,
+   "v": "⁦12⁩",
+   "crop": "20-04-pdf21-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 21,
+   "v": "⁦18⁩",
+   "crop": "20-04-pdf21-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 25,
+   "v": "⁦100⁩",
+   "crop": "20-04-pdf25-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 25,
+   "v": "⁦15,000⁩",
+   "crop": "20-04-pdf25-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 25,
+   "v": "⁦6⁩",
+   "crop": "20-04-pdf25-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦10⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦8⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦12⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦15⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦4⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦4⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦90⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦95⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦100⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 26,
+   "v": "⁦95⁩",
+   "crop": "20-04-pdf26-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦90⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦95⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦75⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦85⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦2⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦5⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦12⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦8⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦6⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦4⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦8⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦10⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦3⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦18,000⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦25,000⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦80⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦100⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦20,000⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦6.5⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦250⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦500⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦7⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦10⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 27,
+   "v": "⁦16⁩",
+   "crop": "20-04-pdf27-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 28,
+   "v": "⁦6⁩",
+   "crop": "20-04-pdf28-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 28,
+   "v": "⁦15⁩",
+   "crop": "20-04-pdf28-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 28,
+   "v": "⁦18⁩",
+   "crop": "20-04-pdf28-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 28,
+   "v": "⁦40⁩",
+   "crop": "20-04-pdf28-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 28,
+   "v": "⁦25⁩",
+   "crop": "20-04-pdf28-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 28,
+   "v": "⁦50⁩",
+   "crop": "20-04-pdf28-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  },
+  {
+   "page": 31,
+   "v": "⁦12⁩",
+   "crop": "20-04-pdf31-e192.png",
+   "crop_kind": "page",
+   "source_id": "SRC/192-USACE-TM-5-818-4"
+  }
  ]
 }
