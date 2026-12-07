@@ -37,6 +37,10 @@ export const sections: NavItem[] = [
   { id: "references", label: "المراجع", href: "/references/", phase: 1 },
   { id: "projects", label: "المشروعات", href: "/projects/", phase: 1 },
   { id: "ask", label: "اسأل المهندس", href: "/ask/", phase: 2 },
+  { id: "progress", label: "تحليل نقاط الضعف", href: "/progress/", phase: 2 },
+  { id: "teacher", label: "شاشة المدرّس", href: "/teacher/", phase: 2 },
+  { id: "admin", label: "شاشة الأدمن", href: "/admin/", phase: 2 },
+  { id: "account", label: "الحساب المحلي", href: "/account/", phase: 2 },
 ];
 
 // حارس وقت البناء: بند بلا مسار، أو مسار مكرر، بيفشّل البناء بدل ما يظهر ساكت في القايمة.
