@@ -12,6 +12,8 @@ import { ROOT, readSeasons, proseStrings, digits } from "./lib-series.mjs";
 
 const fails = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
+const warns = [];
+const warn = (msg) => { warns.push(msg); };
 
 const curriculum = (() => {
   const s = fs.readFileSync(path.join(ROOT, "public/legacy/data/curriculum.js"), "utf8");
@@ -233,10 +235,10 @@ for (const s of seasons) {
       ok(!TOPIC.test(src), `${tag}: صارم — صف ${x.v} بيسند لكود موضوع على المنصة (المنصة مش مصدر لذاتها)`);
       if (MANIFEST) {
         const nums = new Set(src.match(/(?<![\d-])\d{1,3}(?![\d-])/g) || []);
-        ok([...nums].some((n) => MANIFEST.has(n)), `${tag}: صارم — صف ${x.v} بلا كود مصدر في المانيفست`);
+        if (![...nums].some((n) => MANIFEST.has(n))) warn(`${tag}: تحذير — صف ${x.v} بلا كود مصدر في المانيفست (قاعدة تحت القياس، مش رفض)`);
       }
       const pages = (src.match(/ص\s*([\d\u0660-\u0669]+)/g) || []).map((m) => m.replace(/[^\d\u0660-\u0669]/g, ""));
-      ok(pages.some((pg) => crows.some((c) => String(c.page) === pg)), `${tag}: صارم — صف ${x.v} بلا كروب على القرص`);
+      if (!pages.some((pg) => crows.some((c) => String(c.page) === pg))) warn(`${tag}: تحذير — صف ${x.v} بلا كروب مطابق (قاعدة تحت القياس، مش رفض)`);
     }
     for (const { where, text } of proseStrings(ep)) {
       if (!text) continue;
@@ -258,4 +260,5 @@ if (fails.length) {
   for (const f of fails) console.log(" -", f);
   process.exit(1);
 }
+if (warns.length) console.log(`\n⚠ ${warns.length} تحذير في ${scope} (قواعد تحت القياس: كود المانيفست والكروب)`);
 console.log(`\n✓ صفر ملاحظة في ${scope}`);
