@@ -4227,5 +4227,98 @@
    "crop_kind": "page",
    "source_id": "SRC/CEM-II-4"
   }
+ ],
+ "co-s1-e5": [
+  {
+   "page": "",
+   "v": "1.56",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "23.4",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "144",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "9.60",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "0.29",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "0.86",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "1.14",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "0.98",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "16.8",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "28.2",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "1.39",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "1.18",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  },
+  {
+   "page": "",
+   "v": "0.8",
+   "crop": "/downloads/page-crops/co-s1/CEM-II-3-pII-3-14-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/CEM-II-3"
+  }
  ]
 }
