@@ -192,7 +192,7 @@
   {
    "v": "⁦0⁩",
    "what": "أدنى قيمة لنسبة توصيل الرسوبيات",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176",
    "crop": "/downloads/rn-s1-crops/16-14-p176-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -200,7 +200,7 @@
   {
    "v": "⁦1⁩",
    "what": "أقصى قيمة لنسبة توصيل الرسوبيات",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176",
    "crop": "/downloads/rn-s1-crops/16-14-p176-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -208,7 +208,7 @@
   {
    "v": "⁦0.2⁩",
    "what": "أس تغيّر نسبة التوصيل مع مساحة الحوض",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176",
    "crop": "/downloads/rn-s1-crops/16-14-p176-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -216,7 +216,7 @@
   {
    "v": "⁦0.001⁩",
    "what": "مساحة الحوض المرجعي في الميل المربع المقابلة لنسبة توصيل 1.0",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176",
    "crop": "/downloads/rn-s1-crops/16-14-p176-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -224,7 +224,7 @@
   {
    "v": "⁦1.0⁩",
    "what": "نسبة التوصيل عند الحوض المرجعي",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176",
    "crop": "/downloads/rn-s1-crops/16-14-p176-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -232,7 +232,7 @@
   {
    "v": "⁦95⁩",
    "what": "معامل معادلة الفقدان المعدّلة (MUSLE)",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176",
    "crop": "/downloads/rn-s1-crops/16-14-p176-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -240,7 +240,7 @@
   {
    "v": "⁦0.56⁩",
    "what": "أس حد الجريان في معادلة الفقدان المعدّلة",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176",
    "crop": "/downloads/rn-s1-crops/16-14-p176-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -248,7 +248,7 @@
   {
    "v": "⁦0.8⁩",
    "what": "النقص السنوي في سعة الخزانات عالميًا بسبب الترسيب، بالنسبة المئوية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346",
    "crop": "/downloads/rn-s1-crops/16-14-p346-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -256,7 +256,7 @@
   {
    "v": "⁦21⁩",
    "what": "التكلفة السنوية لتأثيرات الرسوبيات على الخزانات، بمليارات الدولارات",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346",
    "crop": "/downloads/rn-s1-crops/16-14-p346-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -264,7 +264,7 @@
   {
    "v": "⁦37⁩",
    "what": "نسبة تكلفة تأثيرات الرسوبيات من إجمالي الإنفاق السنوي على الخزانات، بالنسبة المئوية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346",
    "crop": "/downloads/rn-s1-crops/16-14-p346-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -272,7 +272,7 @@
   {
    "v": "⁦57⁩",
    "what": "إجمالي الإنفاق السنوي على الاستثمار والتشغيل والصيانة، بمليارات الدولارات",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346",
    "crop": "/downloads/rn-s1-crops/16-14-p346-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -280,7 +280,7 @@
   {
    "v": "⁦5⁩",
    "what": "نسبة السدود الفيدرالية من إجمالي عدد السدود، بالنسبة المئوية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346",
    "crop": "/downloads/rn-s1-crops/16-14-p346-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -288,7 +288,7 @@
   {
    "v": "⁦61⁩",
    "what": "نسبة سعة التخزين اللي بتحتفظ بها السدود الفيدرالية، بالنسبة المئوية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346",
    "crop": "/downloads/rn-s1-crops/16-14-p346-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -296,7 +296,7 @@
   {
    "v": "⁦383⁩",
    "what": "عدد الخزانات اللي بتتدار في المحفظة المذكورة",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347",
    "crop": "/downloads/rn-s1-crops/16-14-p347-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -304,7 +304,7 @@
   {
    "v": "⁦700⁩",
    "what": "عدد المنشآت في برنامج سلامة السدود المذكور",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347",
    "crop": "/downloads/rn-s1-crops/16-14-p347-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -312,7 +312,7 @@
   {
    "v": "⁦95⁩",
    "what": "نسبة السدود الأقدم من 30 سنة، بالنسبة المئوية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347",
    "crop": "/downloads/rn-s1-crops/16-14-p347-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -320,7 +320,7 @@
   {
    "v": "⁦30⁩",
    "what": "العمر بالسنوات اللي بتتجاوزه 95 في المية من السدود",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347",
    "crop": "/downloads/rn-s1-crops/16-14-p347-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -328,7 +328,7 @@
   {
    "v": "⁦52⁩",
    "what": "نسبة السدود اللي وصلت أو عدّت عمر التصميم، بالنسبة المئوية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347",
    "crop": "/downloads/rn-s1-crops/16-14-p347-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -336,7 +336,7 @@
   {
    "v": "⁦50⁩",
    "what": "عمر التصميم بالسنوات اللي وصلته أو عدّته نسبة السدود المذكورة",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347",
    "crop": "/downloads/rn-s1-crops/16-14-p347-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -344,7 +344,7 @@
   {
    "v": "⁦100⁩",
    "what": "الحد الأعلى لعمر المشروع بالسنوات في التحليلات التاريخية",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347",
    "crop": "/downloads/rn-s1-crops/16-14-p347-e14-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110"
@@ -353,19 +353,19 @@
  "rules": [
   {
    "rule": "معادلة الفقدان بتحسب التعرية من سطح الحوض بس، ومفيش فيها دالة نقل، فلازم تتضرب في نسبة توصيل من 0 لـ1 للحصول على إنتاج الرسوبيات، والنسبة بتقل مع زيادة مساحة الحوض بأس 0.2.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
   },
   {
    "rule": "معادلة الفقدان المعدّلة بتحسب الحدث: الإنتاج بيساوي 95 في (حجم الجريان × معدل الذروة) مرفوع لأس 0.56 مضروبًا في عوامل التربة والغطاء والممارسات، فمش محتاجة نسبة توصيل.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6 — ص176"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 6، ص176"
   },
   {
    "rule": "الترسيب بيقلل سعة الخزانات عالميًا بحوالي 0.8 في المية سنويًا، وتكلفة تأثيره حوالي 37 في المية من إجمالي الإنفاق السنوي على الخزانات، فالمشكلة اقتصادية مش هيدروليكية بس.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص346"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص346"
   },
   {
    "rule": "معظم المحفظة عدّت عمر التصميم المفترض (50 سنة) — 52 في المية منها — و95 في المية أقدم من 30 سنة، فإدارة الرسوبيات بقت قرار تشغيل وصيانة مش قرار تصميم.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8 §8-1 — ص347"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 8، القسم 8-1، ص347"
   }
  ],
  "script": {
@@ -404,7 +404,7 @@
     "n": 6,
     "dur": 60,
     "vo": "في الخزان الرقم اللي بيحكم هو 0.8 في المية في السنة: نسبة نقص السعة العالمية بسبب الترسيب. صغيرة في السنة، وكبيرة جدًا على عمر مشروع.",
-    "screen": "منحنى نقص السعة مع السنين و0.8% كل سنة."
+    "screen": "منحنى نقص السعة مع السنين و0.8 في المية كل سنة."
    },
    {
     "n": 7,

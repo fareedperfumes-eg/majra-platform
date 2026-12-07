@@ -178,7 +178,7 @@
   {
    "v": "⁦0.692⁩",
    "what": "المعامل في معادلة إسباش القياسية لحساب مقاس الرباط الصخري",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3، معادلة 5.1",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3، معادلة 5.1",
    "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -186,7 +186,7 @@
   {
    "v": "⁦2.65⁩",
    "what": "الكثافة النوعية المعتادة للصخر المستخدم في الرباط",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
    "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -194,7 +194,7 @@
   {
    "v": "⁦1.0⁩",
    "what": "القيمة الأساسية لمعامل الاضطراب K في معادلة إسباش",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
    "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -202,7 +202,7 @@
   {
    "v": "⁦2.0⁩",
    "what": "أقصى قيمة موصى بها لمعامل الاضطراب في حالة الدعامات الدائرية",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
    "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -210,7 +210,7 @@
   {
    "v": "⁦1.5⁩",
    "what": "قيمة معامل الاضطراب الموصى بها في دليل التصميم للدعامات الدائرية",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
    "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -218,7 +218,7 @@
   {
    "v": "⁦1.7⁩",
    "what": "قيمة معامل الاضطراب الموصى بها في دليل التصميم للدعامات المربعة",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
    "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -226,7 +226,7 @@
   {
    "v": "⁦1.44⁩",
    "what": "الحد الأدنى لنطاق معامل الاضطراب عند بارولا حسب شكل الدعامة والقاعدة وزاوية الهجوم",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
    "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -234,7 +234,7 @@
   {
    "v": "⁦1.90⁩",
    "what": "الحد الأعلى لنطاق معامل الاضطراب عند بارولا",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5 §5.2.3 — ص5.3",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
    "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -243,23 +243,23 @@
  "rules": [
   {
    "rule": "معادلة إسباش القياسية بتحسب المقاس المتوسط للرباط الصخري من مربع السرعة مضروبًا في معامل، مقسومًا على الوزن النوعي النسبي للصخر، فالحجم بيكبر مع مربع السرعة والكثافة النوعية المعتادة للصخر 2.65.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.3 — ص5.3، معادلة 5.1"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.3، ص5.3، معادلة 5.1"
   },
   {
    "rule": "معامل الاضطراب بيبدأ من 1.0 وبيترفع مع الاضطراب، وفي الدعامات الدائرية التوصية باستخدام السرعة المحلية فوق الدعامة وقيم للمعامل لحد 2.0، ومقدار الزيادة ده بيعادل زيادة إجهاد القص بأربع مرات.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.3 — ص5.3"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.3، ص5.3"
   },
   {
    "rule": "في أدلة التصميم القيم الموصى بها لمعامل الاضطراب 1.5 للدعامات الدائرية و1.7 للمربعة، وفي مرجع تاني بتتراوح من 1.44 لـ1.90 حسب شكل الدعامة والقاعدة وزاوية هجوم الجريان.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.3 — ص5.3"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.3، ص5.3"
   },
   {
    "rule": "حدود منظومة الحماية بتتصمم بحيث مايحصلش تنحير من تحت: الحد أو الرجل بيتدق لمنسوب أعمق من مجموع نحر التضييق المتوقع ونحر التدهور طويل المدى، ولو الحفر مش عملي بيستخدم رصيف إطلاق.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.7 — ص5.5"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.7، ص5.5"
   },
   {
    "rule": "المقاس بيتكتب كمقاس تمثيلي أدنى زي المقاس اللي عنده نص الوزن أصغر أو اللي عنده تلاتين في المية أصغر، والشكل بيتوصف بتلات محاور: الطول والعرض والسماكة.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5 §5.2.8 — ص5.5"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 5، القسم 5.2.8، ص5.5"
   }
  ],
  "script": {

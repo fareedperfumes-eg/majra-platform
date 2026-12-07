@@ -273,7 +273,7 @@
   {
    "v": "⁦20.2⁩",
    "what": "معامل معادلة السرعة القاعية الكافية في النظام المتري (مقاس التدريع بالمليمتر لكل مربع سرعة بالمتر على الثانية)",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — معادلة (3). النسخة الإنجليزية في نفس الصفحة بمعامل 1.88 لوحدات بوصة-رطل",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — معادلة (3). النسخة الإنجليزية في نفس الصفحة بمعامل 1.88 لوحدات بوصة-رطل",
    "crop": "/downloads/rn-s1-crops//downloads/rn-s1-crops/16-09-p10-e9-1.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -281,7 +281,7 @@
   {
    "v": "⁦0.7⁩",
    "what": "نسبة السرعة القاعية الكافية للسرعة المتوسطة في القناة",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — Competent Bottom Velocity",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — Competent Bottom Velocity",
    "crop": "/downloads/rn-s1-crops//downloads/rn-s1-crops/16-09-p10-e9-1.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -289,7 +289,7 @@
   {
    "v": "⁦1⁩",
    "what": "الوزن النوعي للماء في النظام المتري بالطن على المتر المكعب المستخدم في معادلة قوة الجر",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — معادلة (4). النسخة الإنجليزية في نفس الصفحة 62.4 رطل على القدم المكعب",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — معادلة (4). النسخة الإنجليزية في نفس الصفحة 62.4 رطل على القدم المكعب",
    "crop": "/downloads/rn-s1-crops//downloads/rn-s1-crops/16-09-p10-e9-1.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -297,7 +297,7 @@
   {
    "v": "⁦0.0216⁩",
    "what": "معامل معادلة مقاس التدريع في النظام المتري (Dc = 0.0216 Vcr²)",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص14 — معادلة (8). النسخة الإنجليزية في نفس الصفحة 0.00659",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص14 — معادلة (8). النسخة الإنجليزية في نفس الصفحة 0.00659",
    "crop": "/downloads/rn-s1-crops/16-09-p14-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -305,7 +305,7 @@
   {
    "v": "⁦0.000293⁩",
    "what": "معامل K في معادلة شوكلتش للميل المستقر في النظام المتري",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص18 — معادلة (13). النسخة الإنجليزية 0.00174",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص18 — معادلة (13). النسخة الإنجليزية 0.00174",
    "crop": "/downloads/rn-s1-crops/16-09-p18-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -313,7 +313,7 @@
   {
    "v": "⁦0.058⁩",
    "what": "معامل K في معادلة ماير-بيتر مولر للميل المستقر في النظام المتري",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص18 — معادلة (14). النسخة الإنجليزية 0.19",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص18 — معادلة (14). النسخة الإنجليزية 0.19",
    "crop": "/downloads/rn-s1-crops/16-09-p18-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -321,7 +321,7 @@
   {
    "v": "⁦2.65⁩",
    "what": "الوزن النوعي (الكتلي) لحبيبات الرسوبيات بالطن على المتر المكعب",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — معادلة (16). النسخة الإنجليزية 165.4 رطل على القدم المكعب",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — معادلة (16). النسخة الإنجليزية 165.4 رطل على القدم المكعب",
    "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -329,7 +329,7 @@
   {
    "v": "⁦9.81⁩",
    "what": "عجلة الجاذبية بالمتر على الثانية تربيع في حساب سرعة القص",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — معادلة (15). النسخة الإنجليزية 32.2 قدم على الثانية تربيع",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — معادلة (15). النسخة الإنجليزية 32.2 قدم على الثانية تربيع",
    "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -337,7 +337,7 @@
   {
    "v": "⁦100⁩",
    "what": "عدد السنين الافتراضي لعمر المشروع في حساب حجم التدهور في معظم دراسات المكتب",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص17 — معادلة (12)",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص17 — معادلة (12)",
    "crop": "/downloads/rn-s1-crops/16-09-p17-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -345,7 +345,7 @@
   {
    "v": "⁦22.1⁩",
    "what": "التصريف السائد في المثال المحلول للميل المستقر، بالمتر المكعب على الثانية",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — بداية المثال المحلول",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — بداية المثال المحلول",
    "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -353,7 +353,7 @@
   {
    "v": "⁦0.32⁩",
    "what": "متوسط عمق الماء في المثال المحلول، بالمتر",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — بداية المثال المحلول",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — بداية المثال المحلول",
    "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -361,7 +361,7 @@
   {
    "v": "⁦0.0014⁩",
    "what": "ميل خط الطاقة في المثال المحلول",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص19 — بداية المثال المحلول",
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص19 — بداية المثال المحلول",
    "crop": "/downloads/rn-s1-crops/16-09-p19-e9-2.png",
    "crop_kind": "page",
    "source_id": "SRC/USBR-DEGRADATION"
@@ -370,47 +370,47 @@
  "rules": [
   {
    "rule": "التغير في حجم الرسوبيات داخل مقطع بيحصل لما إمداد الرسوبيات الداخل ما يساويش قدرة النقل للخارج، ولو الإمداد أقل من قدرة النقل بيحصل تدهور، ولو أكبر بيحصل تعالٍ.",
-   "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 §2.4 — ص2.23 و2.24"
+   "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2، القسم 2.4، ص2.23 و2.24"
   },
   {
    "rule": "الأنشطة البشرية هي السبب الرئيسي لتغيرات منسوب القاع، وأشهرها تعديل المجرى والتجريف والسدود والخزانات وتغير استخدام الأراضي، وإنشاء الطرق والجسور بيأثر على الاستقرار الرأسي محليًا.",
-   "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 §2.4.3 — ص2.23"
+   "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2، القسم 2.4.3، ص2.23"
   },
   {
    "rule": "التضييق في مجرى نهر بيكبّر السرعات وقدرة النقل في المقطع المضيّق، فالتدهور ممكن يكون محلي أو يمتد لمسافة كبيرة، والتضييق ممكن يعمل تعالي محلي عند المسافة اللي تحت.",
-   "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 §2.4.3 — ص2.23"
+   "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2، القسم 2.4.3، ص2.23"
   },
   {
    "rule": "التشعب بيحصل مع زيادة الرسوبيات فبيحصل ترسيب وتعالي وارتفاع في الميل وتكوّن قنوات متعددة، وفي التفرع الجانبي القنوات بتتقسم بجزر وبتفضل أطول عمرًا وأكبر تصريفًا من قنوات التشعب.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 3 §3.4 — ص3.11"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 3، القسم 3.4، ص3.11"
   },
   {
    "rule": "التبطين لوحده مش وسيلة ناجحة ضد التدهور، وسدود التحكم والدرجات هي الأنجح في وقف التدهور في المجاري الصغيرة والمتوسطة، والدكات الطولية أو دكات الحماية عند الرجل هي أفضل حماية لجوانب المجاري شديدة الحركة أو المتدهورة.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 3 §3.5.1 — ص3.12"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 3، القسم 3.5.1، ص3.12"
   },
   {
    "rule": "مقاس التدريع بالمليمتر بيساوي 20.2 في مربع السرعة المتوسطة بالمتر على الثانية في النظام المتري، والسرعة القاعية الكافية تقريبًا 0.7 من السرعة المتوسطة، فالمقاس بيكبر مع مربع السرعة.",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — معادلة (3) (النسخة الإنجليزية بمعامل 1.88 لوحدات بوصة-رطل)"
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — معادلة (3) (النسخة الإنجليزية بمعامل 1.88 لوحدات بوصة-رطل)"
   },
   {
    "rule": "قوة الجر الحرجة بتساوي الوزن النوعي للماء في عمق الماء في الميل، والوزن النوعي للماء في النظام المتري 1 طن على المتر المكعب، وبعد حسابها تتقرا على المنحنى اللي بيربطها بحجم الحبيبة عشان تطلع أقل حجم مادة مش قابلة للنقل.",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص10 — معادلة (4) (النسخة الإنجليزية 62.4 رطل على القدم المكعب)"
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص10 — معادلة (4) (النسخة الإنجليزية 62.4 رطل على القدم المكعب)"
   },
   {
    "rule": "معادلة لِين للاتزان: تصريف مادة القاع في القطر الفعال لمخلوط مادة القاع يساوي ثابت في تصريف الماء وميل المجرى، وأي تغير في متغير لازم يقابله تعديل في غيره لحد ما يرجع الاتزان، والمعادلة بتدي تقييم مقارن ومش بتحسب العمق.",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص2، معادلة (1)"
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص2، معادلة (1)"
   },
   {
    "rule": "الميل المستقر بيتحسب بأربع طرق: شوكلتش لصفر نقل، وماير-بيتر مولر لبداية النقل، ومخطط شيلدز لعدم الحركة، وعلاقة لِين لقوة الجر الحرجة، والمعامل في النظام المتري 0.000293 لشوكلتش و0.058 لماير-بيتر مولر.",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص18، معادلة (13) و(14)"
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص18، معادلة (13) و(14)"
   },
   {
    "rule": "عمق التدهور قبل التدرع بيتحسب من سماكة طبقة التدريع ونسبة المادة الأكبر من مقاس التدريع في القاع، ومقاس التدريع في النظام المتري بمعامل 0.0216 في مربع السرعة الحرجة.",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص14، معادلة (8) إلى (11)"
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص14، معادلة (8) إلى (11)"
   },
   {
    "rule": "حجم التعرية الكلي على عمر المشروع بيساوي المعدل السنوي لحجم المادة المتنحرة في عدد السنين، والافتراضي في معظم دراسات المكتب 100 سنة، والوزن النوعي للرسوبيات 2.65 طن على المتر المكعب وعجلة الجاذبية 9.81.",
-   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة) — ص17 معادلة (12) · ص19"
+   "src": "USBR Computing Degradation and Local Scour (Technical Guideline, 1984) — الفصل: الكتيب كامل (٥٥ صفحة)، ص17 معادلة (12) · ص19"
   }
  ],
  "script": {

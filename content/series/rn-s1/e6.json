@@ -165,7 +165,7 @@
   {
    "v": "⁦0.1⁩",
    "what": "الحد الأدنى لحجم الحبيبات اللي عنده السرعة الحرجة أقل ما يمكن، بالمليمتر",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص117",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص117",
    "crop": "/downloads/rn-s1-crops/16-06-p117-e6-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -173,7 +173,7 @@
   {
    "v": "⁦0.2⁩",
    "what": "الحد الأعلى لنطاق الحجم اللي عنده السرعة الحرجة أقل ما يمكن، بالمليمتر",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص117",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص117",
    "crop": "/downloads/rn-s1-crops/16-06-p117-e6-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -181,7 +181,7 @@
   {
    "v": "⁦0.22⁩",
    "what": "المعامل الأول في معادلة منحنى شيلدز لمعامل شيلدز",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص118، معادلة 5-1",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص118، معادلة 5-1",
    "crop": "/downloads/rn-s1-crops/16-06-p118-e6-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -189,7 +189,7 @@
   {
    "v": "⁦0.06⁩",
    "what": "المعامل التاني في معادلة منحنى شيلدز",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص118، معادلة 5-1",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص118، معادلة 5-1",
    "crop": "/downloads/rn-s1-crops/16-06-p118-e6-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -197,7 +197,7 @@
   {
    "v": "⁦7.7⁩",
    "what": "معامل الأس في الحد الأسي لمعادلة منحنى شيلدز",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص118، معادلة 5-1",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص118، معادلة 5-1",
    "crop": "/downloads/rn-s1-crops/16-06-p118-e6-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -205,7 +205,7 @@
   {
    "v": "⁦0.6⁩",
    "what": "الأس السالب في تعريف بيتا في معادلة شيلدز",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics» §5-2 — ص118، معادلة 5-2",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 «Sediment Transport Mechanics»، القسم 5-2، ص118، معادلة 5-2",
    "crop": "/downloads/rn-s1-crops/16-06-p118-e6-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM1110-2-4000"
@@ -214,19 +214,19 @@
  "rules": [
   {
    "rule": "عتبة حركة الرواسب غير المتماسكة بتتحسب بقيم متوسطة للخصائص الهيدروليكية لو خصائص المائع والراسب معروفة: كثافة ولزوجة المائع، وحجم وشكل وكثافة الحبيبة وموضعها وسط الحبيبات.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-2 — ص117"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-2، ص117"
   },
   {
    "rule": "السرعة الحرجة الدنيا للحبيبات الكوارتزية بتقع بين 0.1 و0.2 mm، وللأصغر منها بتزيد السرعة الحرجة بسبب خشونة القاع الأقل وتماسك الحبيبات.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-2 — ص117"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-2، ص117"
   },
   {
    "rule": "منحنى شيلدز المستخدم في المصدر معرّف بمعادلة: معامل شيلدز يساوي 0.22 في بيتا زائد 0.06 في عشرة مرفوعة لأس سالب 7.7 بيتا، وبيتا بيتحسب من الحجم والكثافة واللزوجة بأس سالب 0.6.",
-   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5 §5-2 — ص118، معادلة 5-1"
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 5، القسم 5-2، ص118، معادلة 5-1"
   },
   {
    "rule": "متوسط إجهاد القص عند حدود القناة في الجريان المنتظم بيتحدد بتطبيق حفظ الكتلة والزخم على حجم تحكم، فهو ناتج موازنة مش رقم مفترض.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 §2.4.4 — ص2.24"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.4.4، ص2.24"
   }
  ],
  "script": {

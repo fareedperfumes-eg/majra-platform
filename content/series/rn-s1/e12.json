@@ -217,7 +217,7 @@
   {
    "v": "⁦4⁩",
    "what": "معامل معادلة النحر عند رأس منشأة عرضية (نسبة عمق النحر لعمق الجريان تساوي 4 × فرود^0.33)",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.6",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.6",
    "crop": "/downloads/rn-s1-crops/16-12-p4.6-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -225,7 +225,7 @@
   {
    "v": "⁦0.33⁩",
    "what": "أس رقم فرود في معادلة النحر عند رأس المنشأة العرضية",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.6",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.6",
    "crop": "/downloads/rn-s1-crops/16-12-p4.6-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -233,7 +233,7 @@
   {
    "v": "⁦25⁩",
    "what": "نسبة طول المنشأة العرضية لعمق الجريان اللي بتفصل بين المعادلتين",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.7",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7",
    "crop": "/downloads/rn-s1-crops/16-12-p4.7-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -241,7 +241,7 @@
   {
    "v": "⁦1.1⁩",
    "what": "معامل المعادلة البديلة للنحر عند المنشأة العرضية القصيرة",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.7",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7",
    "crop": "/downloads/rn-s1-crops/16-12-p4.7-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -249,7 +249,7 @@
   {
    "v": "⁦0.4⁩",
    "what": "أس نسبة الطول للعمق في المعادلة البديلة",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.7",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7",
    "crop": "/downloads/rn-s1-crops/16-12-p4.7-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -257,7 +257,7 @@
   {
    "v": "⁦0.97⁩",
    "what": "أقصى إجهاد قص على القاع كنسبة من المتوسط في مقطع متساوي الخشونة",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.7",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7",
    "crop": "/downloads/rn-s1-crops/16-12-p4.7-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -265,7 +265,7 @@
   {
    "v": "⁦0.76⁩",
    "what": "أقصى إجهاد قص على الجانب كنسبة من المتوسط",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.7",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7",
    "crop": "/downloads/rn-s1-crops/16-12-p4.7-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -273,7 +273,7 @@
   {
    "v": "⁦1.6⁩",
    "what": "أقصى إجهاد قص قاسته التجارب كنسبة من المتوسط",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.7",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7",
    "crop": "/downloads/rn-s1-crops/16-12-p4.7-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -281,7 +281,7 @@
   {
    "v": "⁦0.73⁩",
    "what": "الثابت الأول في معادلة النحر عند جدار رأسي بزاوية اصطدام",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
    "crop": "/downloads/rn-s1-crops/16-12-p4.9-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -289,7 +289,7 @@
   {
    "v": "⁦0.14⁩",
    "what": "الثابت الثاني في نفس المعادلة مضروبًا في ط ومربع فرود",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
    "crop": "/downloads/rn-s1-crops/16-12-p4.9-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -297,7 +297,7 @@
   {
    "v": "⁦71⁩",
    "what": "أقصى زاوية انحراف ممكنة بين اتجاه الجريان والجدار، بالدرجات",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
    "crop": "/downloads/rn-s1-crops/16-12-p4.9-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -305,7 +305,7 @@
   {
    "v": "⁦3.5⁩",
    "what": "نسبة عرض الوادي غير المقيّد لعرض القناة اللي بتدي أقصى زاوية",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
    "crop": "/downloads/rn-s1-crops/16-12-p4.9-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -313,7 +313,7 @@
   {
    "v": "⁦14⁩",
    "what": "طول موجة النهر كنسبة من عرض القناة في الافتراض المستخدم",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.9",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
    "crop": "/downloads/rn-s1-crops/16-12-p4.9-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -321,7 +321,7 @@
   {
    "v": "⁦0.3⁩",
    "what": "أدنى عامل أمان يُضاف لعمق النحر عند تصميم عمق دفن جدار رأسي، بالمتر",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.10",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.10",
    "crop": "/downloads/rn-s1-crops/16-12-p4.10-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -329,7 +329,7 @@
   {
    "v": "⁦1.8⁩",
    "what": "المعامل الثابت في معادلة ماينارد لنحر المنحنى",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10",
    "crop": "/downloads/rn-s1-crops/16-12-p4.10-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -337,7 +337,7 @@
   {
    "v": "⁦0.051⁩",
    "what": "المعامل المطروح في معادلة ماينارد على نسبة نصف قطر المنحنى للعرض",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10",
    "crop": "/downloads/rn-s1-crops/16-12-p4.10-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -345,7 +345,7 @@
   {
    "v": "⁦0.0084⁩",
    "what": "المعامل المضاف في معادلة ماينارد على نسبة العرض لعمق المعبر",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10",
    "crop": "/downloads/rn-s1-crops/16-12-p4.10-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -353,7 +353,7 @@
   {
    "v": "⁦215⁩",
    "what": "عدد نقاط البيانات في تحليل الانحدار اللي بنيت عليه معادلة نحر المنحنى",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10",
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10",
    "crop": "/downloads/rn-s1-crops/16-12-p4.10-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
@@ -361,7 +361,7 @@
   {
    "v": "⁦2.5⁩",
    "what": "نسبة المحور الأكبر للمحور الأصغر في الشكل الموصى به لدليل الجسر",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.10 — ص6.19",
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.10، ص6.19",
    "crop": "/downloads/rn-s1-crops/16-12-p6.19-e12-1.png",
    "crop_kind": "page",
    "source_id": "SRC/HDS-6"
@@ -370,19 +370,19 @@
  "rules": [
   {
    "rule": "المنشآت العرضية بتقطع الجريان الراجع للقناة الرئيسية، وتقدير النحر عند رأسها هو شرط التصميم الناجح، والمعادلة تتغير حسب نسبة طول المنشأة لعمق الجريان.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.3 — ص4.6"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.6"
   },
   {
    "rule": "إجهاد القص حول محيط المقطع مش منتظم: أقصى قيمة على القاع حوالي 0.97 من المتوسط وعلى الجانب حوالي 0.76، والقياسات بتوصل لـ1.6 مرة المتوسط، والتوزيع بيبقى أكثر انتظامًا كلما زادت نسبة العرض للعمق.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.4 — ص4.7"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7"
   },
   {
    "rule": "نحر المنحنى بيتقدّر بمعادلة انحدار على 215 نقطة بيانات، ولازم يتضاف عامل أمان مش أقل من 0.3 متر على عمق النحر المحسوب عند تصميم عمق دفن جدار رأسي.",
-   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4 §4.3.5 — ص4.10"
+   "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10"
   },
   {
    "rule": "دليل الجسر شكله ربع بيضاوي بنسبة 2.5 بين المحور الأكبر والأصغر، والمحور الأكبر موازي للجريان الرئيسي، ومنسوبه أعلى من فيضان التصميم بحيث مايتعداش عليه الجريان.",
-   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6 §6.4.10 — ص6.19"
+   "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.10، ص6.19"
   }
  ],
  "script": {
