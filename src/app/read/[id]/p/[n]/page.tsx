@@ -19,7 +19,6 @@ export default async function ReaderPage({ params }: { params: Promise<{ id: str
   if (!r || !Number.isInteger(page) || page < 1 || page > r.pages) notFound();
   const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const chapter = r.chapters.find((c) => page >= c.from && page <= c.to);
-  const pad = String(page).padStart(2, "0");
 
   return (
     <div className="space-y-4">
@@ -38,7 +37,7 @@ export default async function ReaderPage({ params }: { params: Promise<{ id: str
       <div className="card overflow-hidden bg-white p-2">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`${BASE}/read/${r.id}/p-${pad}.webp`}
+          src={`${BASE}/read/${r.id}/p-${page}.webp`}
           alt={`${r.ar} — صفحة ${page}`}
           className="mx-auto block h-auto w-full max-w-[820px]"
         />

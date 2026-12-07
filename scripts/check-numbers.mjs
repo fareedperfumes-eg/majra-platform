@@ -32,7 +32,8 @@ const rows = [...proj.matchAll(/<li class="flex flex-wrap items-center gap-3 px-
 const cases = [...proj.matchAll(/text-\[11px\] leading-6 text-muted">([^<]{20,})</g)].map((m) => m[1].trim());
 const dupes = cases.length - new Set(cases).size;
 const maxRepeat = cases.reduce((m, c) => Math.max(m, cases.filter((x) => x === c).length), 0);
-ok(rows === topics.length, `المشروعات: ${rows} صفًا = ${topics.length} موضوعًا`);
+const projectable = topics.filter((t) => (t.levels ?? 0) >= 3).length;
+ok(rows === projectable, `المشروعات: ${rows} صفًا = ${projectable} موضوعًا بمستويات ٣+ من ${topics.length}`);
 ok(maxRepeat <= 3, `المشروعات: أقصى تكرار لنفس نص الحالة ${maxRepeat} (لازم ≤ ٣)`);
 ok(dupes < cases.length / 2, `المشروعات: ${cases.length - dupes} نصًا مختلفًا من ${cases.length}`);
 
@@ -114,7 +115,8 @@ for (const c of courseBody) {
 }
 const courseTotals = courseBody.reduce((a, c) => a + c.topics, 0);
 const authIds = topics.filter((t) => t.id.startsWith("auth-")).map((t) => t.id);
-const spineIds = topics.filter((t) => !t.id.startsWith("auth-")).map((t) => t.id);
+// محور البرامج بقى له صفحات موضوعات، فهو مش من العمود الفقري ولا من فصول المكتبة.
+const spineIds = topics.filter((t) => !t.id.startsWith("auth-") && !t.id.startsWith("tool-")).map((t) => t.id);
 const levelIds = (c, lid) => c.levels.filter((l) => l.id === lid).flatMap((l) => l.topics.map((t) => t.id));
 const spinePlaced = courseBody.flatMap((c) => c.levels.filter((l) => l.id !== "LIB" && l.id !== "TOOLS").flatMap((l) => l.topics.map((t) => t.id)));
 ok(spinePlaced.length === new Set(spinePlaced).size, `الكورسات: مواضيع العمود الفقري متوزّعة مرة واحدة بلا تكرار (${spinePlaced.length} موضعًا)`);
@@ -126,7 +128,7 @@ ok(libPlaced.length === authIds.length && authIds.every((id) => libPlaced.includ
 const axisPlaced = courseBody.flatMap((c) => levelIds(c, "TOOLS"));
 const toolAxisData = JSON.parse(read("src/data/tool-topics.json"));
 ok(axisPlaced.length === toolAxisData.topics.length, `الكورسات: ${axisPlaced.length} موضوع محور برامج = ${toolAxisData.topics.length}`);
-ok(axisPlaced.every((id) => !allTopicIds.has(id)), "الكورسات: مواضيع محور البرامج مش مضافة لصفحة الموضوعات (مفيش رابط مكسور)");
+ok(axisPlaced.every((id) => allTopicIds.has(id)), "الكورسات: كل موضوع في محور البرامج له صفحة في فهرس الموضوعات");
 ok(courseTotals === spineIds.length + authIds.length + axisPlaced.length,
   `الكورسات: مجموع مواضيع الكورسات ${courseTotals} = ${spineIds.length} عمود فقري + ${authIds.length} مكتبة + ${axisPlaced.length} محور برامج`);
 

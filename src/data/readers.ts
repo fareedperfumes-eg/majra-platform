@@ -327,7 +327,7 @@ export const readers: Reader[] = [
     id: "floods-1", volumeId: "vol-floods-1",
     ar: "المجلد الأول: الهيدرولوجيا والأرصاد وأساسيات تصريف الأمطار",
     series: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي",
-    pages: 150, pdf: "Flood_Encyclopedia_Vol1_cmapfix.pdf",
+    pages: 150, pdf: "Flood_Encyclopedia_Vol1.pdf",
     chapters: [
       { n: 1, ar: "هيتوغرافان بنفس العمق ( 50مم) ومدة مختلفة :الذروة تتغير أربعة أضعاف والحجم ثابت. 3.2", from: 3, to: 3 },
       { n: 2, ar: "مقطع في مقياس مطر ذي دلو مقلوب :القمع ،والدلو ذو الحجرتين ،والمغناطيس الذي يغلق مفتاحًا عند كل … 4.1", from: 4, to: 4 },
@@ -387,7 +387,7 @@ export const readers: Reader[] = [
     id: "floods-3", volumeId: "vol-floods-3",
     ar: "المجلد الثالث: هيدرولوجيا الفيضان وتقدير فيضان التصميم",
     series: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي",
-    pages: 86, pdf: "Flood_Encyclopedia_Vol3_cmapfix.pdf",
+    pages: 86, pdf: "Flood_Encyclopedia_Vol3.pdf",
     chapters: [
       { n: 1, ar: "صفحات 1–10", from: 1, to: 10 },
       { n: 2, ar: "صفحات 11–20", from: 11, to: 20 },
@@ -404,7 +404,7 @@ export const readers: Reader[] = [
     id: "floods-4", volumeId: "vol-floods-4",
     ar: "المجلد الرابع: التطبيقات الصناعية والمشروعات",
     series: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي",
-    pages: 154, pdf: "Flood_Encyclopedia_Vol4_cmapfix.pdf",
+    pages: 154, pdf: "Flood_Encyclopedia_Vol4.pdf",
     chapters: [
       { n: 1, ar: "SCADA 4.7.10والأتمتة", from: 60, to: 109 },
       { n: 2, ar: "أ 2.معادلات التدفق والاسترجاع", from: 110, to: 113 },

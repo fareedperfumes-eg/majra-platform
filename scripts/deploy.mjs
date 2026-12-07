@@ -29,7 +29,8 @@ if (process.env.SKIP_BUILD === "1") {
 }
 if (!fs.existsSync(path.join(OUT, "index.html"))) throw new Error("البناء لم ينتج out/index.html");
 
-console.log("▸ 2/3 تجهيز مجلد النشر");
+console.log("// بوابة الروابط: كل لينك داخلي لازم يرجّع 200 قبل الدفع.
+▸ 2/3 تجهيز مجلد النشر");
 fs.rmSync(DEPLOY, { recursive: true, force: true });
 fs.cpSync(OUT, DEPLOY, { recursive: true });
 fs.writeFileSync(path.join(DEPLOY, ".nojekyll"), "");

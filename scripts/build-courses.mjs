@@ -111,7 +111,13 @@ const courses = plan.map((p) => {
     ? topics.filter((t) => t.id.startsWith("auth-")).map((t) => ({ id: t.id, ar: t.ar, linkable: true }))
     : [];
   const axisTopics = p.toolAxis
-    ? toolAxis.topics.map((t) => ({ id: t.id, ar: t.ar, linkable: false }))
+    ? toolAxis.topics.map((t) => {
+        // كل أداة لازم يكون لها صفحة موضوع حقيقية — لو مش موجودة البناء يفشل.
+        if (!fs.existsSync(path.join(ROOT, "content", "topics", `${t.id}.json`))) {
+          fail(`موضوع الأداة ${t.id} ماله صفحة في content/topics`);
+        }
+        return { id: t.id, ar: t.ar, linkable: true };
+      })
     : [];
 
   const levels = p.levelIds.map((lid) => {

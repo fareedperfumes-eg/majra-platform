@@ -196,7 +196,7 @@ export const volumes: Volume[] = [
     pages: 150,
     status: "received",
     track: "floods",
-    file: "Flood_Encyclopedia_Vol1_cmapfix.pdf",
+    file: "Flood_Encyclopedia_Vol1.pdf",
     chapters: [],
   },
   {
@@ -220,7 +220,7 @@ export const volumes: Volume[] = [
     pages: 86,
     status: "received",
     track: "floods",
-    file: "Flood_Encyclopedia_Vol3_cmapfix.pdf",
+    file: "Flood_Encyclopedia_Vol3.pdf",
     chapters: [],
   },
   {
@@ -232,7 +232,7 @@ export const volumes: Volume[] = [
     pages: 154,
     status: "received",
     track: "floods",
-    file: "Flood_Encyclopedia_Vol4_cmapfix.pdf",
+    file: "Flood_Encyclopedia_Vol4.pdf",
     chapters: [],
   },
   {

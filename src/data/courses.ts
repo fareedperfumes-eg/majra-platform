@@ -2831,77 +2831,77 @@ export const courses: Course[] = [
      {
       "id": "tool-excel",
       "ar": "Excel: الحساب الهندسي والجداول",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-autocad",
       "ar": "AutoCAD: الرسم الهندسي وإخراج اللوحات",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-civil3d",
       "ar": "Civil 3D: المسارات والمناسيب والحجوم",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-gis",
       "ar": "GIS: QGIS وArcGIS في مشروعات المياه",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-hec-hms",
       "ar": "HEC-HMS: النمذجة الهيدرولوجية للحوض",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-hec-ras-1d",
       "ar": "HEC-RAS 1D: السريان في القناة والنهر",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-hec-ras-2d",
       "ar": "HEC-RAS 2D: السريان على السطح",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-epanet",
       "ar": "EPANET: شبكات التوزيع والضغوط",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-swmm",
       "ar": "SWMM: شبكات الصرف ومياه الأمطار",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-hy8",
       "ar": "HY-8: تصميم العبارات وتقييمها",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-modflow",
       "ar": "MODFLOW: نمذجة الخزان الجوفي",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-watercad",
       "ar": "WaterCAD وWaterGEMS: بدائل EPANET التجارية",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-revit-bim",
       "ar": "Revit وBIM: نموذج معلومات المنشأ",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-python",
       "ar": "Python: حساب وتكرار وأتمتة",
-      "linkable": false
+      "linkable": true
      },
      {
       "id": "tool-matlab",
       "ar": "MATLAB: الحسابات العددية والمصفوفات",
-      "linkable": false
+      "linkable": true
      }
     ]
    }
