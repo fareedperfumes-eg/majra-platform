@@ -58332,7 +58332,8 @@ window.SERIES = {
      "units": [
       {
        "code": "19-18",
-       "title": "الفواصل والـWaterstops"
+       "title": "الفواصل والـWaterstops",
+       "part": true
       }
      ],
      "material": [

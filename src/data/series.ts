@@ -51909,7 +51909,7 @@ export const seasons: Season[] = [
           {
             "code": "19-18",
             "title": "الفواصل والـWaterstops",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
