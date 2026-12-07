@@ -4935,82 +4935,397 @@
   ],
   "rt-s1-e1": [
     {
+      "page": 2,
+      "v": "⁦5⁩",
       "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
       "crop_kind": "page",
-      "page": 2,
-      "source_id": "SRC/USGS-TM6A55",
-      "v": "⁦5⁩"
+      "source_id": "SRC/USGS-TM6A55"
     },
     {
+      "page": 2,
+      "v": "⁦9⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦7⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦225⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦6⁩",
       "crop": "/downloads/rt-s1-crops/22-01-p2-6-e1-2.png",
       "crop_kind": "page",
-      "page": 2,
-      "source_id": "SRC/USGS-TM6A55",
-      "v": "⁦6⁩"
+      "source_id": "SRC/USGS-TM6A55"
     },
     {
+      "page": 2,
+      "v": "⁦180⁩",
       "crop": "/downloads/rt-s1-crops/22-01-p2-2-e1-3.png",
       "crop_kind": "page",
-      "page": 2,
-      "source_id": "SRC/USGS-TM6A55",
-      "v": "⁦180⁩"
+      "source_id": "SRC/USGS-TM6A55"
     }
   ],
   "rt-s1-e2": [
     {
+      "page": 36,
+      "v": "⁦2.828⁩",
       "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
       "crop_kind": "page",
-      "page": 36,
-      "source_id": "SRC/NASA-TM-100010",
-      "v": "⁦2.828⁩"
+      "source_id": "SRC/NASA-TM-100010"
     },
     {
+      "page": 36,
+      "v": "⁦2.0612⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 36,
+      "v": "⁦0.6963⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 36,
+      "v": "⁦1⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.3⁩",
       "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
       "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
       "page": 66,
-      "source_id": "SRC/NASA-TM-100010",
-      "v": "⁦0.3⁩"
+      "v": "⁦60⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.265⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.5⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.23⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦3⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦10⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦365⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.614⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.35⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
     }
   ],
   "rt-s1-e3": [
     {
+      "page": 1,
+      "v": "⁦10⁻⁶⁩",
       "crop": "/downloads/rt-s1-crops/22-03-p1-4-e3-1.png",
       "crop_kind": "page",
-      "page": 1,
-      "source_id": "SRC/NASA-TURB-GUIDE",
-      "v": "⁦10⁻⁶⁩"
+      "source_id": "SRC/NASA-TURB-GUIDE"
     },
     {
+      "page": 1,
+      "v": "⁦10¹⁸⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-4-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦18⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-4-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦0.66⁩",
       "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
       "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
       "page": 1,
-      "source_id": "SRC/NASA-TURB-GUIDE",
-      "v": "⁦1.2980⁩"
+      "v": "⁦14.23⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
     }
   ],
   "rt-s1-e4": [
     {
+      "page": 527,
+      "v": "⁦30⁩",
       "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
       "crop_kind": "page",
-      "page": 527,
-      "source_id": "SRC/USACE-EM-1110-2-4000",
-      "v": "⁦30⁩"
+      "source_id": "SRC/USACE-EM-1110-2-4000"
     },
     {
+      "page": 527,
+      "v": "⁦90⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦100⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦80⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦640⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦87⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦70⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦490⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦577⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦79⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦50⁩",
       "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
       "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
       "page": 566,
-      "source_id": "SRC/USACE-EM-1110-2-4000",
-      "v": "⁦50⁩"
+      "v": "⁦150⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦200⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦120⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦60⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦1.3⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦1.2⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
     }
   ],
   "rt-s1-e5": [
     {
+      "page": 290,
+      "v": "⁦2000⁩",
       "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
       "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
       "page": 290,
-      "source_id": "SRC/HEC-HMS-412",
-      "v": "⁦2000⁩"
+      "v": "⁦10000⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦10⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦100⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦29⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦30⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦96⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦23⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦1093⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦1031⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦791⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
     }
   ],
   "dm-s1-e16": [
@@ -5295,8 +5610,92 @@
       "source_id": "SRC/WATER-2022-1304"
     },
     {
+      "page": 12,
+      "v": "⁦55.2⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦6267⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦1498⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦24⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦1272⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦226⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 12,
+      "v": "⁦15⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p12-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
       "page": 8,
       "v": "⁦350000⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦2500000⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦4.30⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦34000⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦200⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WATER-2022-1304"
+    },
+    {
+      "page": 8,
+      "v": "⁦100⁩",
       "crop": "/downloads/rt-s1-crops/22-06-ramos-p8-e6-2.png",
       "crop_kind": "page",
       "source_id": "SRC/WATER-2022-1304"
@@ -5318,9 +5717,51 @@
       "source_id": "SRC/EM-1110-2-3105-2020"
     },
     {
-      "page": 269,
-      "v": "⁦22⁩",
-      "crop": "/downloads/rt-s1-crops/22-08-p269-e8-2.png",
+      "page": 275,
+      "v": "⁦127⁩",
+      "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1110-2-3105-2020"
+    },
+    {
+      "page": 275,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1110-2-3105-2020"
+    },
+    {
+      "page": 275,
+      "v": "⁦4⁩",
+      "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1110-2-3105-2020"
+    },
+    {
+      "page": 275,
+      "v": "⁦20⁩",
+      "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1110-2-3105-2020"
+    },
+    {
+      "page": 275,
+      "v": "⁦15⁩",
+      "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1110-2-3105-2020"
+    },
+    {
+      "page": 275,
+      "v": "⁦2.31⁩",
+      "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1110-2-3105-2020"
+    },
+    {
+      "page": 275,
+      "v": "⁦34.65⁩",
+      "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
       "crop_kind": "page",
       "source_id": "SRC/EM-1110-2-3105-2020"
     }
@@ -5341,6 +5782,41 @@
       "source_id": "SRC/NIST-SP-1108R4"
     },
     {
+      "page": 41,
+      "v": "⁦700000⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦200000⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦400⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦12⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
+      "page": 41,
+      "v": "⁦8⁩",
+      "crop": "/downloads/rt-s1-crops/22-07-p41-e7-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-SP-1108R4"
+    },
+    {
       "page": 44,
       "v": "⁦500⁩",
       "crop": "/downloads/rt-s1-crops/22-07-p44-e7-3.png",
@@ -5355,6 +5831,41 @@
       "crop": "/downloads/rt-s1-crops/22-09-p12-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/SENSORS-2021-4175"
+    },
+    {
+      "page": 12,
+      "v": "⁦44290⁩",
+      "crop": "/downloads/rt-s1-crops/22-09-p12-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2021-4175"
+    },
+    {
+      "page": 12,
+      "v": "⁦52279⁩",
+      "crop": "/downloads/rt-s1-crops/22-09-p12-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2021-4175"
+    },
+    {
+      "page": 12,
+      "v": "⁦46⁩",
+      "crop": "/downloads/rt-s1-crops/22-09-p12-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2021-4175"
+    },
+    {
+      "page": 12,
+      "v": "⁦91⁩",
+      "crop": "/downloads/rt-s1-crops/22-09-p12-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2021-4175"
+    },
+    {
+      "page": 12,
+      "v": "⁦9⁩",
+      "crop": "/downloads/rt-s1-crops/22-09-p12-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2021-4175"
     }
   ],
   "rt-s1-e10": [
@@ -5366,8 +5877,57 @@
       "source_id": "SRC/USGS-OFR-2014-1108"
     },
     {
+      "page": 3,
+      "v": "⁦500000⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p3-e10-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 3,
+      "v": "⁦1370000⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p3-e10-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
       "page": 7,
       "v": "⁦330000⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 7,
+      "v": "⁦17000⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 7,
+      "v": "⁦2000⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 7,
+      "v": "⁦1500000⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 7,
+      "v": "⁦16⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 7,
+      "v": "⁦8⁩",
       "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108"
@@ -5377,6 +5937,69 @@
     {
       "page": 50,
       "v": "⁦1852⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦2011⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦2010⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦2007⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦13⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦29⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦951⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦1326⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦75⁩",
       "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108"
@@ -5393,6 +6016,76 @@
     {
       "page": 12,
       "v": "⁦0.881⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.872⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.853⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.809⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.318⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.280⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.205⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.132⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.616⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.607⁩",
+      "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2024-5846"
+    },
+    {
+      "page": 12,
+      "v": "⁦0.439⁩",
       "crop": "/downloads/rt-s1-crops/22-12-p12-e12-1.png",
       "crop_kind": "page",
       "source_id": "SRC/SENSORS-2024-5846"
@@ -5421,12 +6114,117 @@
       "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦2⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦3.804759⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦42.65699⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦12⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦120⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
     }
   ],
   "rt-s1-e14": [
     {
       "page": 1261,
       "v": "⁦0.11⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦0.20⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦0.61⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦1.29⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦2300⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦7⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦3⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦3.5⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦2⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦400⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦10⁩",
       "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-WG1-CH9"
@@ -5439,12 +6237,54 @@
       "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
       "crop_kind": "page",
       "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦129⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦18⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦300⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦62⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    },
+    {
+      "page": 36,
+      "v": "⁦1.5⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
     }
   ],
   "rt-s1-e16": [
     {
       "page": 14,
       "v": "⁦65⁩",
+      "crop": "/downloads/rt-s1-crops/22-16-p14-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    },
+    {
+      "page": 14,
+      "v": "⁦55⁩",
       "crop": "/downloads/rt-s1-crops/22-16-p14-e16-1.png",
       "crop_kind": "page",
       "source_id": "SRC/ORI-RCR-INTRO"
@@ -5468,13 +6308,6 @@
     {
       "page": 146,
       "v": "⁦4⁩",
-      "crop": "/downloads/rt-s1-crops/22-17-p146-e17-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/WWC-HANDBOOK-5"
-    },
-    {
-      "page": 146,
-      "v": "⁦12⁩",
       "crop": "/downloads/rt-s1-crops/22-17-p146-e17-2.png",
       "crop_kind": "page",
       "source_id": "SRC/WWC-HANDBOOK-5"
@@ -5506,13 +6339,6 @@
   "rt-s1-e19": [
     {
       "page": 135,
-      "v": "⁦9⁩",
-      "crop": "/downloads/rt-s1-crops/22-19-p135-e19-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/ORI-RCR-INTRO"
-    },
-    {
-      "page": 135,
       "v": "⁦3⁩",
       "crop": "/downloads/rt-s1-crops/22-19-p135-e19-1.png",
       "crop_kind": "page",
@@ -5520,13 +6346,6 @@
     }
   ],
   "rt-s1-e20": [
-    {
-      "page": 95,
-      "v": "⁦6⁩",
-      "crop": "/downloads/rt-s1-crops/22-20-p95-e20-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/ORI-RCR-INTRO"
-    },
     {
       "page": 96,
       "v": "⁦500,000⁩",

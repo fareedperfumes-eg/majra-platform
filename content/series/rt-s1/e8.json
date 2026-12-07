@@ -238,14 +238,6 @@
    "crop": "/downloads/rt-s1-crops/22-08-p275-e8-1.png",
    "crop_kind": "page",
    "source_id": "SRC/EM-1110-2-3105-2020"
-  },
-  {
-   "v": "⁦22⁩",
-   "what": "رقم الفصل اللي فيه معدات التحكم في المصدر",
-   "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 — ص269",
-   "crop": "/downloads/rt-s1-crops/22-08-p269-e8-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/EM-1110-2-3105-2020"
   }
  ],
  "rules": [

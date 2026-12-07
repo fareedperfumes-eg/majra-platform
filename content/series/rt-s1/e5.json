@@ -195,14 +195,6 @@
    "source_id": "SRC/HEC-HMS-412"
   },
   {
-   "v": "⁦500⁩",
-   "what": "أحد أحجام الخلايا المدعومة بين الألف والمية (متر)",
-   "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» — الفصل 9 §9.4.1 — ص290",
-   "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
-   "crop_kind": "page",
-   "source_id": "SRC/HEC-HMS-412"
-  },
-  {
    "v": "⁦100⁩",
    "what": "أحد أحجام الخلايا المدعومة للدراسات التفصيلية (متر)",
    "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» — الفصل 9 §9.4.1 — ص290",
