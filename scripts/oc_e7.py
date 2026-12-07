@@ -4,7 +4,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "content/series/oc-s1")
 OLD = json.load(open(os.path.join(OUT, "e7.json"), encoding="utf-8"))
 RAS = "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Applications of the Momentum Equation»"
-SCS = "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة"
+SCS = "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة"
 CROPS = "/downloads/page-crops/oc-s1"
 L, R = "\u2066", "\u2069"
 def iso(v): return L + str(v) + R
@@ -15,7 +15,7 @@ def rrow(v, what, page, pdfpage):
 def srow(v, what, page, pdfpage):
     return {"v": iso(v), "what": what, "src": f"{SCS} — ص {page} (PDF {pdfpage}، الإزاحة +23)",
             "crop": f"{CROPS}/USBR-SCS-p{pdfpage}.png", "crop_kind": "page",
-            "source_id": "SRC/902", "printed_page": page, "kind": "source"}
+            "source_id": "SRC/72", "printed_page": page, "kind": "source"}
 def h(t): return {"t": "h", "ar": t, "en": ""}
 def p(t): return {"t": "p", "ar": t, "en": ""}
 def ul(items): return {"t": "ul", "items": [{"ar": i, "en": ""} for i in items]}
@@ -126,7 +126,7 @@ ep = {
     "units": OLD["units"],
     "material": [
         {"n": 49, "title": "HEC-RAS Hydraulic Reference Manual v6.6 — Ch.4 «Applications of the Momentum Equation» — ص 36–37 (إزاحة صفر)", "topic": ""},
-        {"n": 902, "title": "USBR Design of Small Canal Structures (1978) — Ch.2 «Conveyance Structures»: حوض التهدئة والموجات — ص 108 (الإزاحة +23)", "topic": ""},
+        {"n": 72, "title": "USBR Design of Small Canal Structures (1978) — Ch.2 «Conveyance Structures»: حوض التهدئة والموجات — ص 108 (الإزاحة +23)", "topic": ""},
     ],
     "topic": "", "poster": "", "video": "", "audio": "", "status": "draft",
     "transcript": transcript, "numbers": numbers,

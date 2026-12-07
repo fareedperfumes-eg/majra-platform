@@ -18,7 +18,7 @@
   ],
   "material": [
     {
-      "n": 902,
+      "n": 72,
       "title": "USBR Design of Small Canal Structures (1978) — الفصل 5 «Water Measurement Structures»: 5-1 أنواع منشآت القياس، و5-2 إلى 5-4 فلومات بارشال — ص 243–245 (الإزاحة +23)",
       "topic": ""
     }
@@ -173,100 +173,100 @@
     {
       "v": "⁦0.01⁩",
       "what": "أدنى تصرف ممكن قياسه بالبارشال (قدم مكعبة/ثانية) — تحته المنشأ مش بيقيس",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦3,000⁩",
       "what": "أقصى تصرف مطبوع للبارشال (قدم مكعبة/ثانية) — فوقه لازم نوع تاني",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦0.05⁩",
       "what": "أدنى تصرف في نطاق الفلومات الصغيرة اللي بيغطيه المرجع (قدم مكعبة/ثانية)",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦139.5⁩",
       "what": "أقصى تصرف في نطاق الفلومات الصغيرة (قدم مكعبة/ثانية) — الحد اللي بعده الفلوم مش «صغير»",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦6⁩",
       "what": "أصغر عرض رقبة في النطاق المغطى (بوصة) — دقته وحدة الغمر بتختلف عن العروض الكبيرة",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦8⁩",
       "what": "أكبر عرض رقبة في النطاق المغطى (قدم)",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦60⁩",
       "what": "أقصى درجة غمر للتدفق الحر في عروق 6 و9 بوصة (في المية) — فوقها لازم قراءتين",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦70⁩",
       "what": "أقصى درجة غمر للتدفق الحر في عروق من 1 لـ8 أقدام (في المية) — الحد بيختلف مع العرض، ولو خدت حد واحد للكل، قراءاتك تغلط",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦2⁩",
       "what": "دقة القياس في التدفق الحر (في المية) — الرقم ده هو اللي بتقارن بيه أي منشأ تاني",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     },
     {
       "v": "⁦5⁩",
       "what": "دقة القياس في التدفق المغمور (في المية) — الفرق عن 2% هو تمن القراءة التانية",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
       "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p268.png",
       "crop_kind": "page",
-      "source_id": "SRC/902",
+      "source_id": "SRC/72",
       "printed_page": 245,
       "kind": "source"
     }
@@ -414,23 +414,23 @@
   "rules": [
     {
       "rule": "البارشال بيقيس من 0.01 لـ3000 قدم مكعبة/ثانية، والنطاق المغطى في المرجع من 0.05 لـ139.5 بعروق 6 بوصة لـ8 أقدام.",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
     },
     {
       "rule": "أقصى درجة غمر للتدفق الحر 60% لعروق 6 و9 بوصة و70% لعروق 1–8 أقدام، وبعدها التدفق مغمور ويحتاج قراءتين.",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
     },
     {
       "rule": "الدقة المتوقعة حوالي 2% في التدفق الحر و5% في المغمور.",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
     },
     {
       "rule": "صفر القراءتين مضبوط على منسوب عتبة الفلوم، مش على أرضية القناة.",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
     },
     {
       "rule": "هندسة البارشال ثابتة بمقاسات قياسية: أي تعديل في الأبعاد بيلغي المعايرة والقراءة بتبقى رقم مش قياس.",
-      "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+      "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
     }
   ],
   "symbols": [

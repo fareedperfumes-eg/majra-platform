@@ -3,14 +3,14 @@ import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "content/series/oc-s1")
 OLD = json.load(open(os.path.join(OUT, "e8.json"), encoding="utf-8"))
-SCS = "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes)"
+SCS = "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes)"
 CROPS = "/downloads/page-crops/oc-s1"
 L, R = "\u2066", "\u2069"
 def iso(v): return L + str(v) + R
 def srow(v, what, page, pdfpage):
     return {"v": iso(v), "what": what, "src": f"{SCS} — ص {page} (PDF {pdfpage}، الإزاحة +23)",
             "crop": f"{CROPS}/USBR-SCS-p{pdfpage}.png", "crop_kind": "page",
-            "source_id": "SRC/902", "printed_page": page, "kind": "source"}
+            "source_id": "SRC/72", "printed_page": page, "kind": "source"}
 def h(t): return {"t": "h", "ar": t, "en": ""}
 def p(t): return {"t": "p", "ar": t, "en": ""}
 def ul(items): return {"t": "ul", "items": [{"ar": i, "en": ""} for i in items]}
@@ -116,7 +116,7 @@ ep = {
     "minutes": 7,
     "units": OLD["units"],
     "material": [
-        {"n": 902, "title": "USBR Design of Small Canal Structures (1978) — الفصل 5 «Water Measurement Structures»: 5-1 أنواع منشآت القياس، و5-2 إلى 5-4 فلومات بارشال — ص 243–245 (الإزاحة +23)", "topic": ""},
+        {"n": 72, "title": "USBR Design of Small Canal Structures (1978) — الفصل 5 «Water Measurement Structures»: 5-1 أنواع منشآت القياس، و5-2 إلى 5-4 فلومات بارشال — ص 243–245 (الإزاحة +23)", "topic": ""},
     ],
     "topic": "", "poster": "", "video": "", "audio": "", "status": "draft",
     "transcript": transcript, "numbers": numbers,

@@ -8967,7 +8967,7 @@ export const seasons: Season[] = [
             "topic": ""
           },
           {
-            "n": 902,
+            "n": 72,
             "title": "USBR Design of Small Canal Structures (1978) — Ch.2 «Conveyance Structures»: حوض التهدئة والموجات — ص 108 (الإزاحة +23)",
             "topic": ""
           }
@@ -9107,42 +9107,42 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أقل طول لحوض التهدئة = أربعة أمثال العمق بعد القفزة في منشآت القنوات — أقصر من كده الحوض مش بيستوعب القفزة",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
           },
           {
             "v": "⁦3⁩",
             "what": "أقل طول للمصارف والمجاري ذات التدفق المتقطع = تلاتة أمثال العمق — الرقم أقل لأن التدفق مش مستمر",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
           },
           {
             "v": "⁦20⁩",
             "what": "نسبة تخفيض معامل الخشونة عند حساب العمق في قناة متحكم فيها (في المية) — بيغيّر خط الطاقة تحت وبالتالي طول الحوض",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
           },
           {
             "v": "⁦2:1⁩",
             "what": "ميل الوش العلوي للسد النهائي — الوش التاني رأسي، والميل ده بيحمي السد من النحر",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
           },
           {
             "v": "⁦200⁩",
             "what": "أقل طول منحدر بتظهر عنده الموجات (قدم) — فوقه الحوض مش مبدد فعّال",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
           },
           {
             "v": "⁦20⁩",
             "what": "أقصى ميل منحدر بتظهر عنده الموجات (درجة) — أشد من كده الموجات مش هي القيد",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
           },
           {
             "v": "⁦2⁩",
             "what": "أقصى ارتفاع موجة متوقع = ضعف العمق الطبيعي — لو الحوائط متصممة على العمق بس، المية بتعليها",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
           },
           {
             "v": "⁦2⁩",
             "what": "أقصى سعة دفق انزلاقي = ضعف السعة الطبيعية — بيحدد سعة المنحدر مش سعة القناة العادية",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)"
           }
         ],
         "rules": [
@@ -9156,19 +9156,19 @@ export const seasons: Season[] = [
           },
           {
             "rule": "أقل طول لحوض التهدئة = 4 أمثال العمق بعد القفزة في القنوات، و3 أمثال في المصارف والمجاري ذات التدفق المتقطع.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108"
           },
           {
             "rule": "يجب توازن القفزة مع خط الطاقة في القناة تحت؛ ولو مش متوازن يُعاد التصميم بمنسوب أو عرض جديد، والتشيك على ثلث التصرف.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108"
           },
           {
             "rule": "السد النهائي عند غياب الانتقال الخرساني: ميل 2:1 في اتجاه المية ووش رأسي، ومعامل الخشونة تحت مخفّض 20% في القناة المتحكم فيها.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108"
           },
           {
             "rule": "المنحدرات الأطول من 200 قدم بميول أقل من 20 درجة بتعمل موجات ودفق انزلاقي (ضعف العمق والسعة الطبيعية)، والحوض مش مبدد فعّال فيها.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108"
           }
         ],
         "script": {
@@ -9327,7 +9327,7 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 902,
+            "n": 72,
             "title": "USBR Design of Small Canal Structures (1978) — الفصل 5 «Water Measurement Structures»: 5-1 أنواع منشآت القياس، و5-2 إلى 5-4 فلومات بارشال — ص 243–245 (الإزاحة +23)",
             "topic": ""
           }
@@ -9446,74 +9446,74 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.01⁩",
             "what": "أدنى تصرف ممكن قياسه بالبارشال (قدم مكعبة/ثانية) — تحته المنشأ مش بيقيس",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦3,000⁩",
             "what": "أقصى تصرف مطبوع للبارشال (قدم مكعبة/ثانية) — فوقه لازم نوع تاني",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦0.05⁩",
             "what": "أدنى تصرف في نطاق الفلومات الصغيرة اللي بيغطيه المرجع (قدم مكعبة/ثانية)",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦139.5⁩",
             "what": "أقصى تصرف في نطاق الفلومات الصغيرة (قدم مكعبة/ثانية) — الحد اللي بعده الفلوم مش «صغير»",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦6⁩",
             "what": "أصغر عرض رقبة في النطاق المغطى (بوصة) — دقته وحدة الغمر بتختلف عن العروض الكبيرة",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦8⁩",
             "what": "أكبر عرض رقبة في النطاق المغطى (قدم)",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦60⁩",
             "what": "أقصى درجة غمر للتدفق الحر في عروق 6 و9 بوصة (في المية) — فوقها لازم قراءتين",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦70⁩",
             "what": "أقصى درجة غمر للتدفق الحر في عروق من 1 لـ8 أقدام (في المية) — الحد بيختلف مع العرض، ولو خدت حد واحد للكل، قراءاتك تغلط",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦2⁩",
             "what": "دقة القياس في التدفق الحر (في المية) — الرقم ده هو اللي بتقارن بيه أي منشأ تاني",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           },
           {
             "v": "⁦5⁩",
             "what": "دقة القياس في التدفق المغمور (في المية) — الفرق عن 2% هو تمن القراءة التانية",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)"
           }
         ],
         "rules": [
           {
             "rule": "البارشال بيقيس من 0.01 لـ3000 قدم مكعبة/ثانية، والنطاق المغطى في المرجع من 0.05 لـ139.5 بعروق 6 بوصة لـ8 أقدام.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
           },
           {
             "rule": "أقصى درجة غمر للتدفق الحر 60% لعروق 6 و9 بوصة و70% لعروق 1–8 أقدام، وبعدها التدفق مغمور ويحتاج قراءتين.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
           },
           {
             "rule": "الدقة المتوقعة حوالي 2% في التدفق الحر و5% في المغمور.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
           },
           {
             "rule": "صفر القراءتين مضبوط على منسوب عتبة الفلوم، مش على أرضية القناة.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
           },
           {
             "rule": "هندسة البارشال ثابتة بمقاسات قياسية: أي تعديل في الأبعاد بيلغي المعايرة والقراءة بتبقى رقم مش قياس.",
-            "src": "USBR Design of Small Canal Structures (1978) (كود 902) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
+            "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245"
           }
         ],
         "script": {
