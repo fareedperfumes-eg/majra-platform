@@ -11,72 +11,74 @@
 
 **قاعدة:** فرق الصفحة بيتقاس من جديد **لكل فصل**، مش لكل كتاب بس. أي فصل جديد: اقرا رقم الصفحة المطبوع في رأس أول صفحة قبل ما ترندر.
 
-| المصدر | الفرق | ملاحظة | الحالة |
+| المصدر | الفرق | ملاحظة |
 | --- | --- | --- |
-| King — Handbook of Hydraulics 1918 (203) | PDF = printed + 20 |  | غير متحقق |
-| USBR Engineering Monograph No. 41 (206) | PDF = printed + 14 | الاتجاه معكوس عن اللي كان مسجّل قبل كده | غير متحقق |
-| NACA TM 1217 — Boundary Layer Theory Part 1 (209) | PDF = printed + 4 |  | غير متحقق |
-| NACA TM 1218 — Boundary Layer Theory Part 2 (210) | PDF = printed − 2 |  | غير متحقق |
-| OpenStax University Physics Vol. 1 (202) | PDF = printed + 10 | ch.14 | غير متحقق |
-| OpenStax College Physics ch.11 (137) | PDF = printed − 410 |  | غير متحقق |
-| InTechOpen Basics of Fluid Dynamics (201) | PDF = printed + 0 | **مصحّح 2026-12-07:** كان مسجّل +46 والصح صفر (اتكشف في مراجعة) | غير متحقق |
-| Applied Fluid Mechanics Lab Manual (199) | PDF = printed − 4 |  | غير متحقق |
-| USGS WSP 2254 (225) | PDF = printed + 11 |  | غير متحقق |
-| TPW Fleming (125) | PDF = printed + 8 |  | غير متحقق |
-| FAO Irrigation & Drainage Paper 26 (26) | يختلف بالفصل | يُقاس كل فصل | غير متحقق |
+| King — Handbook of Hydraulics 1918 (203) | PDF = printed + 20 | |
+| USBR Engineering Monograph No. 41 (206) | PDF = printed + 14 | الاتجاه معكوس عن اللي كان مسجّل قبل كده |
+| NACA TM 1217 — Boundary Layer Theory Part 1 (209) | PDF = printed + 4 | |
+| NACA TM 1218 — Boundary Layer Theory Part 2 (210) | PDF = printed − 2 | |
+| OpenStax University Physics Vol. 1 (202) | PDF = printed + 10 | ch.14 |
+| OpenStax College Physics ch.11 (137) | PDF = printed − 410 | |
+| InTechOpen Basics of Fluid Dynamics (201) | PDF = printed + 0 | **مصحّح 2026-12-07:** كان مسجّل +46 والصح صفر (اتكشف في مراجعة) |
+| Applied Fluid Mechanics Lab Manual (199) | PDF = printed − 4 | |
+| USGS WSP 2254 (225) | PDF = printed + 11 | |
+| TPW Fleming (125) | PDF = printed + 8 | |
+| FAO Irrigation & Drainage Paper 26 (26) | يختلف بالفصل | يُقاس كل فصل |
 
 ## سلسلة 16 — الأنهار والرسوبيات (rn-s1)
 
 نفس القاعدة: الفرق بيتقاس لكل فصل. عمود `confidence`: **eye** = الفوتر المطبوع اتقرا بالعين على صفحة فعلية · **index** = بداية الفصل من الفهرس أو من استخراج نص، ولسه محتاج تأكيد بالعين قبل أول استخدام.
 
-| المصدر | الفصل | الفرق | مثال التحقق | confidence | الحالة |
+| المصدر | الفصل | الفرق | مثال التحقق | confidence |
 | --- | --- | --- | --- | --- |
-| CEM Part III | Ch.1 | PDF = المطبوع + 4 | PDF 5 = ص1 | eye | متحقق |
-| CEM Part III | Ch.2 | PDF = المطبوع + 6 | PDF 7 = ص1 | eye | متحقق |
-| CEM Part III | Ch.5 | PDF = المطبوع + 5 | PDF 6 = ص1 | eye | متحقق |
-| CEM Part V | Ch.3 | PDF = المطبوع + 6 | PDF 7 = ص1 | eye | متحقق |
-| CEM Part V | Ch.5 | PDF = المطبوع + 8 | PDF 9 = ص1 | eye | متحقق |
-| CEM Part VI | Ch.2 | PDF = المطبوع + 7 | PDF 8 = ص1 | eye | متحقق |
-| CEM Part VI | Ch.5 | PDF = المطبوع + 15 | PDF 16 = ص1 | eye | متحقق |
-| CEM Part II | Ch.6 | PDF = المطبوع + 6 | PDF 7 = ص1 | eye | متحقق |
-| CEM Part II | Ch.7 | PDF = المطبوع + 6 | PDF 7 = ص1 | eye | متحقق |
-| CEM Part I | Ch.2 «Coastal Diversity» | PDF = المطبوع + 3 | PDF ص16 = I-2-13 | eye | غير متحقق |
-| CEM Part II | Ch.1 «Water Wave Mechanics» | PDF = المطبوع + 6 | PDF ص14 = II-1-8 | eye | غير متحقق |
-| CEM Part II | Ch.5 «Water Levels and Long Waves» | PDF = المطبوع + 5 | PDF ص21 = II-5-16 | eye | غير متحقق |
-| IPCC AR6 WG1 Ch.9 — الجزء 3 من 3 | — | PDF = المطبوع − 1315 | PDF ص1 = 1316 | eye | غير متحقق |
-| IPCC AR6 WG1 Ch.9 — الجزء 2 من 3 | — | PDF = المطبوع − 1265 | PDF ص37 = 1302 | eye | غير متحقق |
-| InTechOpen Non-Newtonian (200) | — | PDF = المطبوع + 46 | — |  | غير متحقق |
-| 108 FHWA HDS-6 — الجزء 1 | 1 | PDF = المطبوع + 62 | §1.2 ص1.4–1.7 (e1) | eye | غير متحقق |
-| 108 FHWA HDS-6 — الجزء 1 | 2 | PDF = المطبوع + 84 | §2.4.4 ص2.24 = PDF 108 · §2.14 ص2.68 = PDF 152 | eye | متحقق |
-| 108 FHWA HDS-6 — الجزء 1 | 5 | PDF = المطبوع + 296 | §5.4.5–5.4.6 ص5.23 (e4) | eye | غير متحقق |
-| 108 FHWA HDS-6 — الجزء 2 | 6 | PDF = المطبوع + 42 | PDF 56 = ص6.14 · PDF 58 = ص6.16 · PDF 54 = ص6.12 · PDF 61 = ص6.19 | eye | متحقق |
-| 108 FHWA HDS-6 — الجزء 2 | 7 | PDF = المطبوع + 116 | §7.2 ص7.4 = PDF 120 · §7.6.1 ص7.12 = PDF 128 · §7.7.4 ص7.19 = PDF 135 | eye | متحقق |
-| 79 FHWA HEC-20 | 2 | PDF = المطبوع + 52 | ص2.23 = PDF 75 · ص2.24 = PDF 76 · الفصل 2 يبدأ PDF 53 | eye | متحقق |
-| 79 FHWA HEC-20 | 3 | PDF = المطبوع + 80 | الفصل 3 يبدأ عند PDF 81 | index | غير متحقق |
-| 79 FHWA HEC-20 — الفصل 4 فقط | 4 | PDF = المطبوع + 104 | الفصل 4 يبدأ عند PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108 | eye | متحقق |
-| 79 FHWA HEC-20 | 5 | PDF = المطبوع + 128 | §5.3.2 ص5.12 = PDF 140 · جدول 5.2 ص5.14 = PDF 142 | eye | متحقق |
-| 79 FHWA HEC-20 | 6 | PDF = المطبوع + 170 | PDF 176 = ص6.6 · PDF 177 = ص6.7 (متحقق بالعين) | eye | متحقق |
-| 111 FHWA HEC-23 — الجزء 1 | 1 | يبدأ عند PDF 40 | فهرس الملف | index | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 1 | 2 | PDF = المطبوع + 45 | PDF 46 = ص2.1 (متحقق بالعين من الفوتر) | eye | متحقق |
-| 111 FHWA HEC-23 — الجزء 1 | 3 | PDF = المطبوع + 63 | ص3.11 = PDF 74 · ص3.12 = PDF 75 · ص3.13 = PDF 76 | eye | متحقق |
-| 111 FHWA HEC-23 — الجزء 1 | 4 | PDF = المطبوع + 81 | الفصل 4 يبدأ عند PDF 82 = ص4.1 · PDF 88 = ص4.7 (متحقق بالعين) | eye | متحقق |
-| 111 FHWA HEC-23 — الجزء 1 | 5 | PDF = المطبوع + 93 | ص5.2 = PDF 95 · ص5.3 = PDF 96 · ص5.5 = PDF 98 | eye | متحقق |
-| 111 FHWA HEC-23 — الجزء 1 | 6 | يبدأ عند PDF 122 | فهرس الملف | index | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 2 | 7 | يبدأ عند PDF 9 | فهرس الملف | index | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 2 | 8 | يبدأ عند PDF 13 | فهرس الملف (PDF 140 = ص8.1) | index | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 2 | 9 | يبدأ عند PDF 33 | فهرس الملف | index | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 2 | 10 | يبدأ عند PDF 73 | فهرس الملف | index | غير متحقق |
-| 107 USACE EM 1110-2-4000 — الجزء 1 قسم 1 | متسلسل | PDF = المطبوع + 26 | الفصل 3 ص44 = PDF 70 · الفصل 5 ص114 = PDF 140 | index | متحقق |
-| 168 USACE EM 1110-2-4000 — الملف الكامل (4 Aug 2025) | متسلسل | PDF = المطبوع + 26 | ص344 = PDF 370 · ص356 = PDF 382 · ص370 = PDF 396 · ص427 = PDF 453 · ص436 = PDF 462 — الملف: `168-EM-1110-2-4000-Sedimentation-2025.pdf` · 58,657,940 بايت · 1156 صفحة | eye | متحقق |
-| 167 FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) | I: **+9** · II: **+16** · III: **+40** · H: **+66** | **مسح كامل ٨ ديسمبر لكل صفحات الملف (١–٧٣):** صI-1 = PDF 10 · صI-7 = PDF 16 · صII-1 = PDF 17 · صII-24 = PDF 40 · صIII-1 = PDF 41 · صIII-3 = PDF 43 · صH-1 = PDF 67 · صH-3 = PDF 69 — الملف: `167-FEMA-P64-EAP-Dams.pdf` · 3,528,868 بايت · 73 صفحة | eye | متحقق |
-| 156 USBR Embankment Dam Instrumentation Manual (1987) | الفصل I | PDF = المطبوع + 18 | ص1 = PDF 19 · ص5 = PDF 23 · ص10 = PDF 28 — الملف: `156-instrumentation-screen-56523fe4.pdf` · 16,874,766 بايت · 269 صفحة | eye | متحقق |
-| 169 USBR DS-13(10) Chapter 10: Embankment Construction (May 2012) | الفصل 10 (ترقيم فصل-صفحة) | PDF = المطبوع + 14 | ص10-43 = PDF 57 · ص10-41 = PDF 55 · ص10-7 = PDF 21 · **و٨ ديسمبر على ٤ صفحات متباعدة: PDF 25 = ص10-11 · PDF 45 = ص10-31 · PDF 70 = ص10-56 · PDF 100 = ص10-86** — الملف: `169-USBR-DS13-10-Embankment-Construction.pdf` · 4,766,946 بايت · 110 صفحة · **التحميل محتاج User-Agent متصفح وإلا الموقع بيرجّع HTML** | eye | متحقق |
-| 171 USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) | **ترقيم فصلي — إزاحة لكل فصل** (مفيش إزاحة واحدة للوثيقة) | **لكل فصل إزاحته:** ف٢ **+6** · ف٧ **+28** · ملحق B **+36** | ص2-5 = PDF 11 · ص7-1 = PDF 29 · صB-10 = PDF 46 — الغلاف: «Engineering and Design — DAM SAFETY PREPAREDNESS» — الملف: `171-USACE-EP-1110-2-13-Dam-Safety-Assurance.pdf` · 319,407 بايت · 58 صفحة | eye | متحقق |
-| 107 — الجزء 1 قسم 2 | متسلسل | PDF = المطبوع − 174 | PDF 2 = ص176 · PDF 172 = ص346 · PDF 173 = ص347 (متحقق بالعين، e14) | eye | متحقق |
-| 107 — الجزء 2 | متسلسل | PDF = المطبوع − 374 | يبدأ عند ص375 = PDF 1 · الفصل 9 ص495 = PDF 121 | index | متحقق |
-| 107 — الجزء 3 قسم 1 | متسلسل | PDF = المطبوع − 774 | يبدأ عند ص775 = PDF 1 | index | متحقق |
-| 107 — الجزء 3 قسم 2 | متسلسل | PDF = المطبوع − 952 | يبدأ عند ص953 = PDF 1 | index | متحقق |
-| 218 USBR Computing Degradation and Local Scour (1984) | الكتيب كامل (55 صفحة) | PDF = المطبوع + 6 | ص2 = PDF 8 · ص10 = PDF 16 · ص14 = PDF 20 | eye | متحقق |
+| CEM Part III | Ch.1 | PDF = المطبوع + 4 | PDF 5 = ص1 | eye |
+| CEM Part III | Ch.2 | PDF = المطبوع + 6 | PDF 7 = ص1 | eye |
+| CEM Part III | Ch.5 | PDF = المطبوع + 5 | PDF 6 = ص1 | eye |
+| CEM Part V | Ch.3 | PDF = المطبوع + 6 | PDF 7 = ص1 | eye |
+| CEM Part V | Ch.5 | PDF = المطبوع + 8 | PDF 9 = ص1 | eye |
+| CEM Part VI | Ch.2 | PDF = المطبوع + 7 | PDF 8 = ص1 | eye |
+| CEM Part VI | Ch.5 | PDF = المطبوع + 15 | PDF 16 = ص1 | eye |
+| CEM Part II | Ch.6 | PDF = المطبوع + 6 | PDF 7 = ص1 | eye |
+| CEM Part II | Ch.7 | PDF = المطبوع + 6 | PDF 7 = ص1 | eye |
+| CEM Part I | Ch.2 «Coastal Diversity» | PDF = المطبوع + 3 | PDF ص16 = I-2-13 | eye |
+| CEM Part II | Ch.1 «Water Wave Mechanics» | PDF = المطبوع + 6 | PDF ص14 = II-1-8 | eye |
+| CEM Part II | Ch.5 «Water Levels and Long Waves» | PDF = المطبوع + 5 | PDF ص21 = II-5-16 | eye |
+| IPCC AR6 WG1 Ch.9 — الجزء 3 من 3 | — | PDF = المطبوع − 1315 | PDF ص1 = 1316 | eye |
+| IPCC AR6 WG1 Ch.9 — الجزء 2 من 3 | — | PDF = المطبوع − 1265 | PDF ص37 = 1302 | eye |
+| InTechOpen Non-Newtonian (200) | — | PDF = المطبوع + 46 | — |  |
+| 108 FHWA HDS-6 — الجزء 1 | 1 | PDF = المطبوع + 62 | §1.2 ص1.4–1.7 (e1) | eye |
+| 108 FHWA HDS-6 — الجزء 1 | 2 | PDF = المطبوع + 84 | §2.4.4 ص2.24 = PDF 108 · §2.14 ص2.68 = PDF 152 | eye |
+| 108 FHWA HDS-6 — الجزء 1 | 5 | PDF = المطبوع + 296 | §5.4.5–5.4.6 ص5.23 (e4) | eye |
+| 108 FHWA HDS-6 — الجزء 2 | 6 | PDF = المطبوع + 42 | PDF 56 = ص6.14 · PDF 58 = ص6.16 · PDF 54 = ص6.12 · PDF 61 = ص6.19 | eye |
+| 108 FHWA HDS-6 — الجزء 2 | 7 | PDF = المطبوع + 116 | §7.2 ص7.4 = PDF 120 · §7.6.1 ص7.12 = PDF 128 · §7.7.4 ص7.19 = PDF 135 | eye |
+| 108 FHWA HDS-6 — الجزء 2 | بدايات | الجزء 2 يبدأ عند ص5.35 = PDF 1 · الفصل 9 = PDF 157 · الفصل 10 = PDF 197 · الفصل 11 = PDF 245 | ترويسة الجزء 2 | eye |
+| 79 FHWA HEC-20 | 2 | PDF = المطبوع + 52 | ص2.23 = PDF 75 · ص2.24 = PDF 76 · الفصل 2 يبدأ PDF 53 | eye |
+| 79 FHWA HEC-20 | 3 | PDF = المطبوع + 80 | الفصل 3 يبدأ عند PDF 81 | index |
+| 79 FHWA HEC-20 — الفصل 4 فقط | 4 | PDF = المطبوع + 104 | الفصل 4 يبدأ عند PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108 | eye |
+| 79 FHWA HEC-20 | 5 | PDF = المطبوع + 128 | §5.3.2 ص5.12 = PDF 140 · جدول 5.2 ص5.14 = PDF 142 | eye |
+| 79 FHWA HEC-20 | 6 | PDF = المطبوع + 170 | PDF 176 = ص6.6 · PDF 177 = ص6.7 (متحقق بالعين) | eye |
+| 111 FHWA HEC-23 — الجزء 1 | 1 | يبدأ عند PDF 40 | فهرس الملف | index |
+| 111 FHWA HEC-23 — الجزء 1 | 2 | PDF = المطبوع + 45 | PDF 46 = ص2.1 (متحقق بالعين من الفوتر) | eye |
+| 111 FHWA HEC-23 — الجزء 1 | 3 | PDF = المطبوع + 63 | ص3.11 = PDF 74 · ص3.12 = PDF 75 · ص3.13 = PDF 76 | eye |
+| 111 FHWA HEC-23 — الجزء 1 | 4 | PDF = المطبوع + 81 | الفصل 4 يبدأ عند PDF 82 = ص4.1 · PDF 88 = ص4.7 (متحقق بالعين) | eye |
+| 111 FHWA HEC-23 — الجزء 1 | 5 | PDF = المطبوع + 93 | ص5.2 = PDF 95 · ص5.3 = PDF 96 · ص5.5 = PDF 98 | eye |
+| 111 FHWA HEC-23 — الجزء 1 | 6 | يبدأ عند PDF 122 | فهرس الملف | index |
+| 111 FHWA HEC-23 — الجزء 2 | 7 | يبدأ عند PDF 9 | فهرس الملف | index |
+| 111 FHWA HEC-23 — الجزء 2 | 8 | يبدأ عند PDF 13 | فهرس الملف (PDF 140 = ص8.1) | index |
+| 111 FHWA HEC-23 — الجزء 2 | 9 | يبدأ عند PDF 33 | فهرس الملف | index |
+| 111 FHWA HEC-23 — الجزء 2 | 10 | يبدأ عند PDF 73 | فهرس الملف | index |
+| 107 USACE EM 1110-2-4000 — الجزء 1 قسم 1 | متسلسل | PDF = المطبوع + 26 | الفصل 3 ص44 = PDF 70 · الفصل 5 ص114 = PDF 140 | index |
+| 168 USACE EM 1110-2-4000 — الملف الكامل (4 Aug 2025) | متسلسل | PDF = المطبوع + 26 | ص344 = PDF 370 · ص356 = PDF 382 · ص370 = PDF 396 · ص427 = PDF 453 · ص436 = PDF 462 — الملف: `168-EM-1110-2-4000-Sedimentation-2025.pdf` · 58,657,940 بايت · 1156 صفحة | eye |
+| 167 FEMA P-64 Emergency Action Planning for Dams (2013) | I · II · H | I: +9 · II: +16 · H: +66 | صI-1 = PDF 10 · صII-2 = PDF 18 · صII-6 = PDF 22 · صII-19 = PDF 35 · صH-1 = PDF 67 — الملف: `167-FEMA-P64-EAP-Dams.pdf` · 3,528,868 بايت · 73 صفحة | eye |
+| 156 USBR Embankment Dam Instrumentation Manual (1987) | الفصل I | PDF = المطبوع + 18 | ص1 = PDF 19 · ص5 = PDF 23 · ص10 = PDF 28 — الملف: `156-instrumentation-screen-56523fe4.pdf` · 16,874,766 بايت · 269 صفحة | eye |
+| 169 USBR DS-13(10) Chapter 10: Embankment Construction (May 2012) | الفصل 10 (ترقيم فصل-صفحة) | PDF = المطبوع + 14 | ص10-43 = PDF 57 · ص10-41 = PDF 55 · ص10-7 = PDF 21 — الملف: `169-USBR-DS13-10-Embankment-Construction.pdf` · 4,766,946 بايت · 110 صفحة · **التحميل محتاج User-Agent متصفح وإلا الموقع بيرجّع HTML** | eye |
+| 171 USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) | ترقيم فصل-صفحة | مفيش إزاحة رقمية — يُستشهد بالفصل والصفحة الفرعية | ص5-1 = PDF 19 · Ch.5 = PDF 19–22 · الغلاف: «Engineering and Design — DAM SAFETY PREPAREDNESS» — الملف: `171-USACE-EP-1110-2-13-Dam-Safety-Assurance.pdf` · 319,407 بايت · 58 صفحة | eye |
+| 107 — الجزء 1 قسم 2 | متسلسل | PDF = المطبوع − 174 | PDF 2 = ص176 · PDF 172 = ص346 · PDF 173 = ص347 (متحقق بالعين، e14) | eye |
+| 107 — الجزء 2 | متسلسل | PDF = المطبوع − 374 | يبدأ عند ص375 = PDF 1 · الفصل 9 ص495 = PDF 121 | index |
+| 107 — الجزء 3 قسم 1 | متسلسل | PDF = المطبوع − 774 | يبدأ عند ص775 = PDF 1 | index |
+| 107 — الجزء 3 قسم 2 | متسلسل | PDF = المطبوع − 952 | يبدأ عند ص953 = PDF 1 | index |
+| 218 USBR Computing Degradation and Local Scour (1984) | الكتيب كامل (55 صفحة) | PDF = المطبوع + 6 | ص2 = PDF 8 · ص10 = PDF 16 · ص14 = PDF 20 | eye |
+| 109 USGS TWRI 3-C2 | — | متسلسل بترويسة غير منتظمة: يُقاس لكل صفحة عند الاستخدام | مفيش قاعدة ثابتة | index |
 
 **قاعدة العمل:** أي حلقة اتبنت على إزاحة `index` ومحدش أكدها بالعين، الحلقة مش خضراء حتى لو البناء نجح.
 
@@ -84,19 +86,34 @@
 
 الفحص: كل صف فيه مثال محفوظ، اتحسبت منه الإزاحة (PDF − المطبوع) وقارنتها بالمكتوب. الصفوف دي الاتنين مش متطابقين، فمفيش واحد فيهم يتعتمد قبل تأكيد الكاتب.
 
-| الملف | الفصل | المكتوب | اللي المثال بيقوله | مثال التحقق | الحالة |
+| الملف | الفصل | المكتوب | اللي المثال بيقوله | مثال التحقق |
 | --- | --- | --- | --- | --- |
 
 **ملاحظة على الأربعة بتوع 107:** لو الصفحة المطبوعة 175 = PDF 1، فالإزاحة سالبة (PDF = المطبوع − 174). الرقم المكتوب بيقول العكس. **ده تعارض جوهري مش خطأ إشارة في الكتابة**، ومحتاج الكاتب يحدد أي قراءة صح قبل أي اقتباس من الكتاب ده.
 
 ## لسه محتاجة تحقق — صفوف من غير مثال محفوظ
 الصفوف دي فيها إزاحة مكتوبة بس مفيش مثال صفحة يتحقق منه. متعتمدهاش كمرجع نهائي لحد ما حد يقيسها بالعين ويسجّل المثال.
-| الملف | الفصل | الإزاحة | confidence | الحالة |
+| الملف | الفصل | الإزاحة | confidence |
 | --- | --- | --- | --- |
-| CEM Part I | Ch.2 «Coastal Diversity» | PDF = المطبوع + 3 | eye | غير متحقق |
-| CEM Part II | Ch.1 «Water Wave Mechanics» | PDF = المطبوع + 6 | eye | غير متحقق |
-| CEM Part II | Ch.5 «Water Levels and Long Waves» | PDF = المطبوع + 5 | eye | غير متحقق |
-| InTechOpen Non-Newtonian (200) | — | PDF = المطبوع + 46 |  | غير متحقق |
+| CEM Part I | Ch.2 «Coastal Diversity» | PDF = المطبوع + 3 | eye |
+| CEM Part II | Ch.1 «Water Wave Mechanics» | PDF = المطبوع + 6 | eye |
+| CEM Part II | Ch.5 «Water Levels and Long Waves» | PDF = المطبوع + 5 | eye |
+| InTechOpen Non-Newtonian (200) | — | PDF = المطبوع + 46 |  |
+| 108 FHWA HDS-6 — الجزء 1 | 1 | PDF = المطبوع + 62 | eye |
+| 108 FHWA HDS-6 — الجزء 1 | 5 | PDF = المطبوع + 296 | eye |
+| 108 FHWA HDS-6 — الجزء 2 | بدايات | الجزء 2 يبدأ عند ص5.35 = PDF 1 · الفصل 9 = PDF 157 · الفصل 10 = PDF 197 · الفصل 11 = PDF 245 | eye |
+| 79 FHWA HEC-20 | 3 | PDF = المطبوع + 80 | index |
+| 111 FHWA HEC-23 — الجزء 1 | 1 | يبدأ عند PDF 40 | index |
+| 111 FHWA HEC-23 — الجزء 1 | 6 | يبدأ عند PDF 122 | index |
+| 111 FHWA HEC-23 — الجزء 2 | 7 | يبدأ عند PDF 9 | index |
+| 111 FHWA HEC-23 — الجزء 2 | 9 | يبدأ عند PDF 33 | index |
+| 111 FHWA HEC-23 — الجزء 2 | 10 | يبدأ عند PDF 73 | index |
+| 109 USGS TWRI 3-C2 | — | متسلسل بترويسة غير منتظمة: يُقاس لكل صفحة عند الاستخدام | index |
+| 79 FHWA HEC-20 | 4 | PDF = المطبوع + 101 | الفصل 4 يبدأ عند PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108 |
+| 107 USACE EM 1110-2-4000 — الجزء 1 قسم 2 | متسلسل | PDF = المطبوع + 174 | PDF 2 = ص176 · PDF 172 = ص346 · PDF 173 = ص347 |
+| 107 — الجزء 2 | متسلسل | PDF = المطبوع + 374 | يبدأ عند ص375 = PDF 1 · الفصل 9 ص495 = PDF 121 |
+| 107 — الجزء 3 قسم 1 | متسلسل | PDF = المطبوع + 774 | يبدأ عند ص775 = PDF 1 |
+| 107 — الجزء 3 قسم 2 | متسلسل | PDF = المطبوع + 952 | يبدأ عند ص953 = PDF 1 |
 
 ## سلسلة 19 — صفوف الإزاحات من كاتب السلسلة (بانل e01–e11)
 
@@ -113,22 +130,22 @@
 
 **USBR Design of Small Dams (3rd ed.) — الإزاحة بتتغير بالفصل، مش رقم واحد للكتاب:**
 
-| المصدر | الفصل | الفرق | مثال التحقق | confidence | الحالة |
+| المصدر | الفصل | الفرق | مثال التحقق | confidence |
 |---|---|---|---|---|
-| USBR Design of Small Dams (3rd ed.) | الفصل 6 | PDF = المطبوع + 45 | ص203 = PDF 248 · ص204 = PDF 249 | eye | متحقق |
-| USBR Design of Small Dams (3rd ed.) | الفصل 9 | PDF = المطبوع + 44 | ص341 = PDF 385 · ص344–347 = PDF 388–391 | eye | متحقق |
+| USBR Design of Small Dams (3rd ed.) | الفصل 6 | PDF = المطبوع + 45 | ص203 = PDF 248 · ص204 = PDF 249 | eye |
+| USBR Design of Small Dams (3rd ed.) | الفصل 9 | PDF = المطبوع + 44 | ص341 = PDF 385 · ص344–347 = PDF 388–391 | eye |
 
 رقم واحد للكتاب كله مرفوض: الفصل ٩ مزحزح بمقدار صفحة عن الفصل ٦، والاتنين مقاسين بالعين على صفحات فعلية.
 
 وفي المكتبة خمسة مقاطع:
 
-| المقطع | أول صفحة مطبوعة فيه | صفحة الملف المقابلة | إزاحة المقطع | الحالة |
+| المقطع | أول صفحة مطبوعة فيه | صفحة الملف المقابلة | إزاحة المقطع |
 | --- | --- | --- |
-| p1-181 | 1 | 46 (أول 45 صفحة في الملف مقدمات قبل الترقيم) | +45 | غير متحقق |
-| p182-362 | 137 | 1 | −136 | غير متحقق |
-| p363-543 | 319 | 1 | −318 | غير متحقق |
-| p544-724 | 499 | 1 | −498 | غير متحقق |
-| p725-904 | 680 | 1 | −679 | غير متحقق |
+| p1-181 | 1 | 46 (أول 45 صفحة في الملف مقدمات قبل الترقيم) | +45 |
+| p182-362 | 137 | 1 | −136 |
+| p363-543 | 319 | 1 | −318 |
+| p544-724 | 499 | 1 | −498 |
+| p725-904 | 680 | 1 | −679 |
 
 المقطع التالت اتقاس بالعين: PDF ص1 = مطبوع ص319 (يعني الإزاحة −318، مش −317 المحسوبة). الصفان الأخيران (p544-724 وp725-904) لسه **محسوبين من القاعدة وما اتقاسوش**.
 
@@ -136,19 +153,19 @@
 
 ## الجدول
 
-| المصدر | الإزاحة | المثال اللي اتقاس | الثقة | الحالة |
+| المصدر | الإزاحة | المثال اللي اتقاس | الثقة |
 | --- | --- | --- | --- |
-| USACE EM 1110-2-2104 | +6 | PDF ص18 = مطبوع ص12 · PDF ص24 = مطبوع ص18 · PDF ص100 = مطبوع ص94 · PDF ص102 = مطبوع ص96 | عين | غير متحقق |
-| USBR Joint Spacing for Concrete Structures (2016) | +5 | PDF ص11 = مطبوع ص6 · PDF ص13 = مطبوع ص8 | عين | غير متحقق |
-| USACE EM 1110-1-1905 (2025) | +15 | PDF ص108 = مطبوع ص93 (أول صفحة في الفصل 5) | عين | غير متحقق |
-| USBR Design of Small Dams — مقطع p1-181 | +45 | PDF ص104 = مطبوع ص59 | عين | غير متحقق |
-| USBR Design of Small Dams — مقطع p182-362 | −136 | PDF ص83 = مطبوع ص219 · PDF ص1 = مطبوع ص137 | عين | غير متحقق |
-| USBR Design of Small Dams — مقطع p363-543 (**ملف مقتطف الفصل 8**) | −318 | PDF ص1 = مطبوع ص319 | عين | غير متحقق |
-| Caltrans Geosynthetics module (May 2013) | 0 | PDF ص3 = مطبوع «Page 3 of 12» (الموديول 12 صفحة، مفيش فصول مرقّمة) | عين | غير متحقق |
-| FHWA GEC 012 / NHI-16-009 — Driven Pile Foundations Vol I (2016) | +46 | PDF ص47 = مطبوع ص1 (أول صفحة في الفصل 1) | عين | غير متحقق |
-| NAVFAC DM 7.01 الجزء 3 — **الفصل 7.1 فقط** | −237 | PDF ص25 = 7.1-262 · PDF ص51 = 7.1-288 | عين | غير متحقق |
-| USACE EM 1110-2-2504 — **الفصل 3 فقط** | +16 (ملف = ترتيب الصفحة في الفصل + 16) | PDF ص18 = مطبوع 3-2 · PDF ص19 = مطبوع 3-3 | عين | غير متحقق |
-| USACE EM 1110-2-2200 — **الفصول 1 و3 و4** | فصل 1: +5 · فصل 3: +11 · فصل 4: +21 | PDF ص6 = مطبوع 1-1 · PDF ص12 = مطبوع 3-1 · PDF ص22 = مطبوع 4-1 · PDF ص25 = مطبوع 4-4 | عين | غير متحقق |
+| USACE EM 1110-2-2104 | +6 | PDF ص18 = مطبوع ص12 · PDF ص24 = مطبوع ص18 · PDF ص100 = مطبوع ص94 · PDF ص102 = مطبوع ص96 | عين |
+| USBR Joint Spacing for Concrete Structures (2016) | +5 | PDF ص11 = مطبوع ص6 · PDF ص13 = مطبوع ص8 | عين |
+| USACE EM 1110-1-1905 (2025) | +15 | PDF ص108 = مطبوع ص93 (أول صفحة في الفصل 5) | عين |
+| USBR Design of Small Dams — مقطع p1-181 | +45 | PDF ص104 = مطبوع ص59 | عين |
+| USBR Design of Small Dams — مقطع p182-362 | −136 | PDF ص83 = مطبوع ص219 · PDF ص1 = مطبوع ص137 | عين |
+| USBR Design of Small Dams — مقطع p363-543 (**ملف مقتطف الفصل 8**) | −318 | PDF ص1 = مطبوع ص319 | عين |
+| Caltrans Geosynthetics module (May 2013) | 0 | PDF ص3 = مطبوع «Page 3 of 12» (الموديول 12 صفحة، مفيش فصول مرقّمة) | عين |
+| FHWA GEC 012 / NHI-16-009 — Driven Pile Foundations Vol I (2016) | +46 | PDF ص47 = مطبوع ص1 (أول صفحة في الفصل 1) | عين |
+| NAVFAC DM 7.01 الجزء 3 — **الفصل 7.1 فقط** | −237 | PDF ص25 = 7.1-262 · PDF ص51 = 7.1-288 | عين |
+| USACE EM 1110-2-2504 — **الفصل 3 فقط** | +16 (ملف = ترتيب الصفحة في الفصل + 16) | PDF ص18 = مطبوع 3-2 · PDF ص19 = مطبوع 3-3 | عين |
+| USACE EM 1110-2-2200 — **الفصول 1 و3 و4** | فصل 1: +5 · فصل 3: +11 · فصل 4: +21 | PDF ص6 = مطبوع 1-1 · PDF ص12 = مطبوع 3-1 · PDF ص22 = مطبوع 4-1 · PDF ص25 = مطبوع 4-4 | عين |
 
 **صف EM 1110-2-2200 كمان ما ينفعش يتعمم:** نفس النمط (فصل-صفحة)، وكل فصل ليه إزاحته. المقيس: فصل 1 = +5، فصل 3 = +11، فصل 4 = +21، وباقي الفصول (2، 5، 6، 7، 8، 9) لسه ما اتقاستش.
 
@@ -178,195 +195,142 @@
 
 **جاية من ملف الكاتب زي ما هي. لسه ما اتحققتش بالعين هنا.**
 
-| المصدر | الفصل | الفرق | confidence | مثال التحقق | الحالة |
+| المصدر | الفصل | الفرق | confidence | مثال التحقق |
 |---|---|---|---|---|
-| USBR Linings for Irrigation Canals (1976) (75) | Ch IV «Exposed Linings» (§19 إلى §32) | PDF = المطبوع + 13 | eye | PDF ص42 = المطبوع 29 (أول صفحة الفصل، مقيسة بالعين على الكروب) | متحقق |
-| USBR Linings for Irrigation Canals (1976) (75) | Ch V «Buried Membrane Linings» (§35 إلى §42) لحد ص87 | PDF = المطبوع + 13 | eye | PDF ص100 = المطبوع 87 | متحقق |
-| USBR Linings for Irrigation Canals (1976) (75) | نفس الفصل، بعد ص87 | PDF = المطبوع + 11 | eye | PDF ص102 = المطبوع 91 — الصفحتين 88 و89 مش موجودين في ملف الـPDF، فالإزاحة بتتغير في النص | متحقق |
-| USBR Drainage Manual (1978 · revised reprint 1993 SI) (78) | كل المتن | PDF = المطبوع **+19** | eye | PDF ص20 = المطبوع 1 · PDF ص114 = المطبوع 95 · PDF ص219 = المطبوع 200 — الرقم في **الرأس** مش الفوتر. (الصف القديم كان مكتوب +18 وأدلته نفسها بتقول +19: PDF 80 = ص61 · PDF 86 = ص67 — اتصلّح ٨ ديسمبر) | مصحح |
-| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 1 | بيبدأ عند PDF 40 |  |  | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 2 | بيبدأ عند PDF 46 |  | جدول 2.x في نطاق PDF 46 إلى 51 | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 3 | بيبدأ عند PDF 64 |  |  | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 4 | بيبدأ عند PDF 82 |  |  | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 5 | بيبدأ عند PDF 94 |  |  | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 6 | بيبدأ عند PDF 122 |  |  | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 2 (ص128 إلى 255) | الفصل 7 | بيبدأ عند PDF 9 |  |  | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 2 (ص128 إلى 255) | الفصل 8 | بيبدأ عند PDF 13 |  |  | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 2 (ص128 إلى 255) | الفصل 9 | بيبدأ عند PDF 33 |  |  | غير متحقق |
-| 111 FHWA HEC-23 — الجزء 2 (ص128 إلى 255) | الفصل 10 | بيبدأ عند PDF 73 |  |  | غير متحقق |
-| 109 USGS TWRI 3-C2 |  | ترقيم متسلسل بترويسة غير منتظمة — يُقاس لكل صفحة عند الاستخدام |  |  | غير متحقق |
+| USBR Linings for Irrigation Canals (1976) (75) | Ch IV «Exposed Linings» (§19 إلى §32) | PDF = المطبوع + 13 | eye | PDF ص42 = المطبوع 29 (أول صفحة الفصل، مقيسة بالعين على الكروب) |
+| USBR Linings for Irrigation Canals (1976) (75) | Ch V «Buried Membrane Linings» (§35 إلى §42) لحد ص87 | PDF = المطبوع + 13 | eye | PDF ص100 = المطبوع 87 |
+| USBR Linings for Irrigation Canals (1976) (75) | نفس الفصل، بعد ص87 | PDF = المطبوع + 11 | eye | PDF ص102 = المطبوع 91 — الصفحتين 88 و89 مش موجودين في ملف الـPDF، فالإزاحة بتتغير في النص |
+| USBR Drainage Manual (1978) (78) | Ch III (§3-1 و§3-2، الشكل 3-4) | PDF = المطبوع + 18 | eye | PDF ص80 = المطبوع 61 · PDF ص86 = المطبوع 67 |
+| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 1 | بيبدأ عند PDF 40 |  |  |
+| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 2 | بيبدأ عند PDF 46 |  | جدول 2.x في نطاق PDF 46 إلى 51 |
+| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 3 | بيبدأ عند PDF 64 |  |  |
+| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 4 | بيبدأ عند PDF 82 |  |  |
+| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 5 | بيبدأ عند PDF 94 |  |  |
+| 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 6 | بيبدأ عند PDF 122 |  |  |
+| 111 FHWA HEC-23 — الجزء 2 (ص128 إلى 255) | الفصل 7 | بيبدأ عند PDF 9 |  |  |
+| 111 FHWA HEC-23 — الجزء 2 (ص128 إلى 255) | الفصل 8 | بيبدأ عند PDF 13 |  |  |
+| 111 FHWA HEC-23 — الجزء 2 (ص128 إلى 255) | الفصل 9 | بيبدأ عند PDF 33 |  |  |
+| 111 FHWA HEC-23 — الجزء 2 (ص128 إلى 255) | الفصل 10 | بيبدأ عند PDF 73 |  |  |
+| 109 USGS TWRI 3-C2 |  | ترقيم متسلسل بترويسة غير منتظمة — يُقاس لكل صفحة عند الاستخدام |  |  |
 
 ## صفوف إضافية من كاتب سلسلة 15
 
 **جاية من ملف الكاتب زي ما هي. لسه ما اتحققتش بالعين هنا.**
 
-| المصدر | الفرق | ملاحظة | الحالة |
+| المصدر | الفرق | ملاحظة |
 |---|---|---|
-| USBR Design of Arch Dams 1977 (135) | PDF = printed + 43 | اتقاس بالعين في نسخة a: PDF 46 رأسها فيه «3» (الفصل 1، Sec. 1-4) فـPDF 44 = ص1 · نفس الإزاحة لحد ص3 على الأقل | متحقق |
+| USBR Design of Arch Dams 1977 (135) | PDF = printed + 43 | اتقاس بالعين في نسخة a: PDF 46 رأسها فيه «3» (الفصل 1، Sec. 1-4) فـPDF 44 = ص1 · نفس الإزاحة لحد ص3 على الأقل |
 
 ## سلسلة 22 — النمذجة المتقدمة والبحث العلمي (rt-s1)
 
 الفرق اتقاس بالعين من فوتر الصفحة نفسها. الملف مكتوب بالحرف وحجمه بالبايت وعدد صفحاته.
 
-| المصدر | الملف | الفرق | مثال التحقق | confidence | الحالة |
+| المصدر | الملف | الفرق | مثال التحقق | confidence |
 | --- | --- | --- | --- | --- |
-| USGS TM 6-A55 — MODFLOW 6 Documentation (52) | `52 MODFLOW 6 - Documentation (USGS TM 6-A55).pdf` — 16,928,930 بايت — 197 صفحة | ترقيم فصلي: المطبوع = PDF − 25 | PDF 30 = 2-5 · PDF 31 = 2-6 | eye | غير متحقق |
-| NASA TM 100010 — CFD Lectures (168)، مقتطف §3–§4 | `22-02-NASA-CFD-s1-s3-s4-8e1e05ee.pdf` — 1,993,794 بايت — 47 صفحة (الأصل 4,763,242 بايت / 116 صفحة) | المطبوع = PDF − 8 | PDF 7 = ص29 · PDF 14 = ص36 · PDF 44 = ص66 | eye | غير متحقق |
-| NASA — Turbulence Models, Nichols (166)، مقتطف §1 §3 | `22-03-NASA-turbulence-s1-s3-fd5fbdc1.pdf` — 904,416 بايت — 35 صفحة (الأصل 5,497,771 بايت / 214 صفحة) | ترقيم فصلي، بلا إزاحة داخل المقتطف | PDF 4 = 1-4 · PDF 13 = 1-13 · PDF 26 = 3-2 | eye | غير متحقق |
-| USACE EM 1110-2-4000 — Sedimentation (107)، مقتطف | `22-04-sedimentation-a796a855.pdf` — 17,253,283 بايت — 281 صفحة | **إزاحتان في ملف واحد:** مقطع الجزء 1 = المطبوع − 26 · مقطع الجزء 2 = المطبوع + 387 | مقتطف 140 = ص527 · مقتطف 179 = ص566 | eye | غير متحقق |
-| HEC-HMS 4.12 User's Manual (48)، مقتطف الفصل 9 | `22-05-hydro-modeling-ebook-ef6d9a81.pdf` — 6,983,405 بايت — 171 صفحة | المطبوع = PDF + 254 | PDF 36 = ص290 | eye | غير متحقق |
+| USGS TM 6-A55 — MODFLOW 6 Documentation (52) | `52 MODFLOW 6 - Documentation (USGS TM 6-A55).pdf` — 16,928,930 بايت — 197 صفحة | ترقيم فصلي: المطبوع = PDF − 25 | PDF 30 = 2-5 · PDF 31 = 2-6 | eye |
+| NASA TM 100010 — CFD Lectures (168)، مقتطف §3–§4 | `22-02-NASA-CFD-s1-s3-s4-8e1e05ee.pdf` — 1,993,794 بايت — 47 صفحة (الأصل 4,763,242 بايت / 116 صفحة) | المطبوع = PDF − 8 | PDF 7 = ص29 · PDF 14 = ص36 · PDF 44 = ص66 | eye |
+| NASA — Turbulence Models, Nichols (166)، مقتطف §1 §3 | `22-03-NASA-turbulence-s1-s3-fd5fbdc1.pdf` — 904,416 بايت — 35 صفحة (الأصل 5,497,771 بايت / 214 صفحة) | ترقيم فصلي، بلا إزاحة داخل المقتطف | PDF 4 = 1-4 · PDF 13 = 1-13 · PDF 26 = 3-2 | eye |
+| USACE EM 1110-2-4000 — Sedimentation (107)، مقتطف | `22-04-sedimentation-a796a855.pdf` — 17,253,283 بايت — 281 صفحة | **إزاحتان في ملف واحد:** مقطع الجزء 1 = المطبوع − 26 · مقطع الجزء 2 = المطبوع + 387 | مقتطف 140 = ص527 · مقتطف 179 = ص566 | eye |
+| HEC-HMS 4.12 User's Manual (48)، مقتطف الفصل 9 | `22-05-hydro-modeling-ebook-ef6d9a81.pdf` — 6,983,405 بايت — 171 صفحة | المطبوع = PDF + 254 | PDF 36 = ص290 | eye |
 
 ## سلسلة 21 — النمذجة وإدارة البيانات الهندسية (bm-s1)
 
 **قاعدة السلسلة:** كل صف إزاحة بيذكر **اسم الملف وحجمه بالبايت وعدد صفحاته**، والفرق اتقاس بالعين من رقم الصفحة المطبوع على **صفحتين مختلفتين** في نفس الملف. الصورة هي الدليل مش الرقم: مسار الكروب مذكور في العمود الأخير.
 
-| المصدر | الفرق | مثال التحقق (PDF = المطبوع) | الملف | البايت | الصفحات | صورة الدليل | الحالة |
+| المصدر | الفرق | مثال التحقق (PDF = المطبوع) | الملف | البايت | الصفحات | صورة الدليل |
 | --- | --- | --- | --- | --- | --- | --- |
-| 213 VA BIM Manual v2.2 (Rev. November 1, 2023) | PDF = المطبوع + 4 | PDF 9 = ص5 · PDF 10 = ص6 | `va-bim-manual.pdf` | 2,673,124 | 40 | `/downloads/bm-s1-crops/213-va-p5.png` · `213-va-p6.png` | متحقق |
-| 212 ERDC/ITL SR-24-3 A/E/C CAD Standard R6.2 | PDF = المطبوع + 8 | PDF 13 = ص5 · PDF 36 = ص28 | `erdc-cad-r62.pdf` | 1,587,939 | 117 | `/downloads/bm-s1-crops/212-erdc-p5.png` · `212-erdc-p28.png` | متحقق |
-| 216 NIST AMS 100-10 | PDF = المطبوع + 5 | PDF 14 = ص9 · PDF 40 = ص35 | `nist-ams100-10.pdf` | 6,909,236 | 92 | `/downloads/bm-s1-crops/216-ams-p9.png` · `216-ams-p35.png` | متحقق |
-| 215 NISTIR 7749 | PDF = المطبوع + 3 | PDF 7 = ص4 · PDF 8 = ص5 | `nistir7749.pdf` | 3,266,660 | 103 | `/downloads/bm-s1-crops/215-n7749-p4.png` · `215-n7749-p5.png` | متحقق |
-| 214 NISTIR 7796 | PDF = المطبوع + 2 | PDF 3 = ص1 · PDF 4 = ص2 | `nistir7796.pdf` | 489,960 | 10 | `/downloads/bm-s1-crops/214-n7796-p1.png` · `214-n7796-p2.png` | متحقق |
-| 194 FGDC-STD-001-1998 | PDF = المطبوع + 12 | PDF 14 = ص2 · PDF 15 = ص3 | `fgdc-csdgm.pdf` | 220,566 | 90 | `/downloads/bm-s1-crops/194-fgdc-p2.png` · `194-fgdc-p3.png` | متحقق |
-| 71 USGS TM 4-A3 Statistical Methods in Water Resources | PDF = المطبوع + 24 | PDF 70 = ص46 · PDF 100 = ص76 | `usgs-tm4a3.pdf` | 9,750,595 | 484 | `/downloads/bim/offsets/t4-70.png` · `t4-100.png` | متحقق |
-| 51 EPA SWMM 5.2 User's Manual | PDF = المطبوع + 2 | PDF 170 = ص168 · PDF 200 = ص198 | `epa-swmm52.pdf` | 9,914,366 | 424 | `/downloads/bim/offsets/sw-170.png` · `sw-200.png` | متحقق |
+| 213 VA BIM Manual v2.2 (Rev. November 1, 2023) | PDF = المطبوع + 4 | PDF 9 = ص5 · PDF 10 = ص6 | `va-bim-manual.pdf` | 2,673,124 | 40 | `/downloads/bm-s1-crops/213-va-p5.png` · `213-va-p6.png` |
+| 212 ERDC/ITL SR-24-3 A/E/C CAD Standard R6.2 | PDF = المطبوع + 8 | PDF 13 = ص5 · PDF 36 = ص28 | `erdc-cad-r62.pdf` | 1,587,939 | 117 | `/downloads/bm-s1-crops/212-erdc-p5.png` · `212-erdc-p28.png` |
+| 216 NIST AMS 100-10 | PDF = المطبوع + 5 | PDF 14 = ص9 · PDF 40 = ص35 | `nist-ams100-10.pdf` | 6,909,236 | 92 | `/downloads/bm-s1-crops/216-ams-p9.png` · `216-ams-p35.png` |
+| 215 NISTIR 7749 | PDF = المطبوع + 3 | PDF 7 = ص4 · PDF 8 = ص5 | `nistir7749.pdf` | 3,266,660 | 103 | `/downloads/bm-s1-crops/215-n7749-p4.png` · `215-n7749-p5.png` |
+| 214 NISTIR 7796 | PDF = المطبوع + 2 | PDF 3 = ص1 · PDF 4 = ص2 | `nistir7796.pdf` | 489,960 | 10 | `/downloads/bm-s1-crops/214-n7796-p1.png` · `214-n7796-p2.png` |
+| 194 FGDC-STD-001-1998 | PDF = المطبوع + 12 | PDF 14 = ص2 · PDF 15 = ص3 | `fgdc-csdgm.pdf` | 220,566 | 90 | `/downloads/bm-s1-crops/194-fgdc-p2.png` · `194-fgdc-p3.png` |
+| 71 USGS TM 4-A3 Statistical Methods in Water Resources | PDF = المطبوع + 24 | PDF 70 = ص46 · PDF 100 = ص76 | `usgs-tm4a3.pdf` | 9,750,595 | 484 | `/downloads/bim/offsets/t4-70.png` · `t4-100.png` |
+| 51 EPA SWMM 5.2 User's Manual | PDF = المطبوع + 2 | PDF 170 = ص168 · PDF 200 = ص198 | `epa-swmm52.pdf` | 9,914,366 | 424 | `/downloads/bim/offsets/sw-170.png` · `sw-200.png` |
 
 **طبعتان داخليتان (إزاحة صفر بالتعريف، والرقم اللي بيتكتب هو صفحة الطبعة نفسها):**
 
-| المصدر | الفرق | مثال التحقق | الملف | البايت | الصفحات | صورة الدليل | الحالة |
+| المصدر | الفرق | مثال التحقق | الملف | البايت | الصفحات | صورة الدليل |
 | --- | --- | --- | --- | --- | --- | --- |
-| 221 توثيق Python 3.15.2 (csv) + openpyxl 3.1.3 | صفر | ص1 من الطبعة، فوترها `1/11` | `221-Python-csv-openpyxl-docs-e0845cb3.pdf` | 362,611 | 20 | `/downloads/bm-s1-crops/221-py-p1.png` | غير متحقق |
-| 222 توثيق SciPy v1.18.0 | صفر | ص1 من الطبعة، فوترها `1/4` | `222-SciPy-reference-integrate-interpolate-linalg-optimize-984518ca.pdf` | 732,630 | 33 | `/downloads/bm-s1-crops/222-sp-p1.png` | غير متحقق |
+| 221 توثيق Python 3.15.2 (csv) + openpyxl 3.1.3 | صفر | ص1 من الطبعة، فوترها `1/11` | `221-Python-csv-openpyxl-docs-e0845cb3.pdf` | 362,611 | 20 | `/downloads/bm-s1-crops/221-py-p1.png` |
+| 222 توثيق SciPy v1.18.0 | صفر | ص1 من الطبعة، فوترها `1/4` | `222-SciPy-reference-integrate-interpolate-linalg-optimize-984518ca.pdf` | 732,630 | 33 | `/downloads/bm-s1-crops/222-sp-p1.png` |
 
 **مقيس ومتأكَّد بالعين (الستة اللي كانت ناقصة):** كلهم اتقاسوا على صفحتين، والكروب في `/downloads/bim/offsets/`:
 
-| المصدر | الفرق | مثال التحقق (PDF = المطبوع) | الملف | البايت | الصفحات | صورة الدليل | الحالة |
+| المصدر | الفرق | مثال التحقق (PDF = المطبوع) | الملف | البايت | الصفحات | صورة الدليل |
 | --- | --- | --- | --- | --- | --- | --- |
-| 138 Mathematics for Machine Learning (Draft 2024-01-15) | PDF = المطبوع + 6 | PDF 60 = ص54 · PDF 200 = ص194 | `mml-book.pdf` | 17,565,898 | 417 | `/downloads/bim/offsets/mml-60.png` · `mml-200.png` | متحقق |
-| 53 QGIS Desktop 3.44 User Guide | PDF = المطبوع + 14 | PDF 60 = ص46 · PDF 200 = ص186 | `qgis-344-guide.pdf` | 93,319,096 | 1,667 | `/downloads/bim/offsets/qgis-60.png` · `qgis-200.png` | متحقق |
-| 49 HEC-RAS Hydraulic Reference Manual 6.6 | صفر | PDF 60 = ص60 (الفوتر: HEC-RAS Hydraulic Reference Manual– 60) · PDF 200 = ص200 | `hec-ras-ref-v66.pdf` | 24,462,936 | 482 | `/downloads/bim/offsets/rasref-60.png` · `rasref-200.png` | غير متحقق |
-| 50 HEC-RAS 2D User's Manual 6.6 | صفر | PDF 60 = ص60 · PDF 200 = ص200 | `hec-ras-2d-v66.pdf` | 58,983,993 | 286 | `/downloads/bim/offsets/ras2d-60.png` · `ras2d-200.png` | غير متحقق |
-| 48 HEC-HMS User's Manual 4.12 | صفر | PDF 60 = ص60 (الفوتر: Introduction – 60) · PDF 200 = ص200 | `hec-hms-v412.pdf` | 37,231,778 | 1,069 | `/downloads/bim/offsets/hms-60.png` · `hms-200.png` | غير متحقق |
-| 52 USGS TM 6-A55 MODFLOW 6 | ترقيم بالفصل | PDF 60 = «3–15» · PDF 150 = «7–27» | `usgs-tm6a55.pdf` | 16,928,930 | 197 | `/downloads/bim/offsets/mf6-60.png` · `mf6-150.png` | غير متحقق |
+| 138 Mathematics for Machine Learning (Draft 2024-01-15) | PDF = المطبوع + 6 | PDF 60 = ص54 · PDF 200 = ص194 | `mml-book.pdf` | 17,565,898 | 417 | `/downloads/bim/offsets/mml-60.png` · `mml-200.png` |
+| 53 QGIS Desktop 3.44 User Guide | PDF = المطبوع + 14 | PDF 60 = ص46 · PDF 200 = ص186 | `qgis-344-guide.pdf` | 93,319,096 | 1,667 | `/downloads/bim/offsets/qgis-60.png` · `qgis-200.png` |
+| 49 HEC-RAS Hydraulic Reference Manual 6.6 | صفر | PDF 60 = ص60 (الفوتر: HEC-RAS Hydraulic Reference Manual– 60) · PDF 200 = ص200 | `hec-ras-ref-v66.pdf` | 24,462,936 | 482 | `/downloads/bim/offsets/rasref-60.png` · `rasref-200.png` |
+| 50 HEC-RAS 2D User's Manual 6.6 | صفر | PDF 60 = ص60 · PDF 200 = ص200 | `hec-ras-2d-v66.pdf` | 58,983,993 | 286 | `/downloads/bim/offsets/ras2d-60.png` · `ras2d-200.png` |
+| 48 HEC-HMS User's Manual 4.12 | صفر | PDF 60 = ص60 (الفوتر: Introduction – 60) · PDF 200 = ص200 | `hec-hms-v412.pdf` | 37,231,778 | 1,069 | `/downloads/bim/offsets/hms-60.png` · `hms-200.png` |
+| 52 USGS TM 6-A55 MODFLOW 6 | ترقيم بالفصل | PDF 60 = «3–15» · PDF 150 = «7–27» | `usgs-tm6a55.pdf` | 16,928,930 | 197 | `/downloads/bim/offsets/mf6-60.png` · `mf6-150.png` |
 
 **قاعدة 52 MODFLOW 6:** الكتاب مش بترقيم متصل، الصفحة مطبوعة «الفصل–الصفحة» (مثال: `3–15`، `7–27`). أي إحالة على 52 لازم تتكتب بصيغة الفصل والصفحة، وممنوع تتحول لرقم متصل.
 
 
 **ملاحظة على 49 (مصحّحة بعد قراءة الفوتر):** ميتاداتا الملف عنوانها «HEC-RAS Technical Reference Manual»، بينما **الفوتر المطبوع على الصفحة نفسها** بيقول «HEC-RAS Hydraulic Reference Manual– 60»، واسم اللينك الرسمي برضه Hydraulic. يعني الشاهد الورقي (الفوتر) مع اللينك، ضد ميتاداتا الملف. البطاقة بتسجّل العنوان من الفوتر، وميتاداتا الملف تتذكر كملاحظة.
 
-## سلسلة 02 — هيدروليكا الأنابيب والشبكات
+## سلسلة 03 — الهيدروليكا والقنوات المفتوحة (oc-s1)
 
-| المصدر | الفرق | ملاحظة | الحالة |
-| --- | --- | --- |
-| 177 NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf | PDF = مطبوع 634-4.N + 5 | 76 صفحة · 11,118,024 بايت · الفوتر مقروء بالعين: PDF 8 = «634-4.3» · PDF 30 = «634-4.25» · PDF 31 = «634-4.26» · PDF 34 = «634-4.29» · PDF 35 = «634-4.30» | غير متحقق |
-| 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل | غير متحقق |
-| 151 UFC 3-230-01 Water Storage and Distribution (2018 c3) | PDF = مطبوع + 10 | 54 صفحة · 522,198 بايت · الفوتر بالعين: PDF 30 = «20» · PDF 33 = «23» · PDF 36 = «26» | غير متحقق |
-| 130 EPA 816-R-10-019 Water Losses (2010) | الفصل 2: PDF = 2-N + 20 · الفصل 4: PDF = 4-N + 52 | 176 صفحة · 2,922,105 بايت · الفوتر بالعين: PDF 30 = «2-10» · PDF 31 = «2-11» · PDF 65 = «4-13» · الترقيم بالفصل والصفحة | غير متحقق |
+**قاعدة السلسلة:** كل صف بذكر اسم الملف وحجمه بالبايت وعدد صفحاته، والفرق مقيس بالعين من **الفوتر المطبوع** على صفحتين مختلفتين، وصورة الكروب هي الدليل.
 
-**قاعدة: الإزاحة لكل فصل، مش لكل وثيقة.** الوثيقة الواحدة ساعات ليها أكتر من إزاحة لأن الترقيم بيتصفّر مع كل فصل أو ملحق. أمثلة من سلسلة 02: **130 EPA 816-R-10-019** الفصل 2 = PDF − 20 والفصل 4 = PDF − 52؛ **245 TM 3-34.70** الملحق D = +224 والملحق E = +234، والفصول التانية ليها إزاحات مختلفة تمامًا (ف١ +12 · ف٦ +114 · ف١٢ +198). **ممنوع** تاخد إزاحة مسجّلة لوثيقة وتستخدمها على فصل تاني منها؛ قيس الإزاحة من فوتر الصفحة اللي بتستشهد بيها.
+| المصدر | الفرق | مثال التحقق (PDF = المطبوع) | الملف | البايت | الصفحات | صورة الدليل |
+| --- | --- | --- | --- | --- | --- | --- |
+| 49 HEC-RAS Hydraulic Reference Manual 6.6 | صفر | PDF 24 = ص24 (الفوتر: HEC-RAS Hydraulic Reference Manual– 24) · PDF 31 = ص31 · PDF 133 = ص133 | `hec-ras-ref-v66.pdf` | 24,462,936 | 482 | `/downloads/page-crops/oc-s1/RAS66-p24.png` · `RAS66-p31.png` · `RAS66-p133.png` |
+| FAO Training manual no. 7 «CANALS» | PDF = المطبوع + 11 | PDF 30 = ص19 (الفوتر: 19 · Canals) · PDF 45 = ص34 (الفوتر: 34 · Maintenance and repair works) | `fao-ai585e.pdf` | 7,838,432 | 91 | `/downloads/page-crops/oc-s1/FAO-CANALS-p30.png` · `FAO-CANALS-p45.png` |
 
-### 177 — NRCS NEH Part 634 Ch4 (إعادة تأكيد ٧ ديسمبر ٢٠٢٦)
-الإزاحة PDF = المطبوع + 5، اتأكدت بالعين على فوتر الصفحتين المستخدمتين في e5: PDF 22 = «634-4.17» · PDF 23 = «634-4.18». الترقيم في الفصل ده على شكل «634-4.N» — الرقم اللي بيتسجّل في `crop_map` هو **634** (أول رقم بعد «ص»)، والصفحة المطبوعة بتتكتب في حقل `printed`.
+| 86 FAO Irrigation and Drainage Paper 62 «Guidelines and computer programs for the planning and design of land drainage systems» | PDF = المطبوع + 20 | PDF 171 = ص151 (الفوتر: Annex 10 … 151) · PDF 157 = ص137 (الفوتر: Annex 7 – Leaching for salinity control … 137) | `160 FAO IDP 62 Land Drainage Systems.pdf` | — | 234 | `/downloads/page-crops/oc-s1/IDP62-p171.png` · `IDP62-p157.png` |
 
-## إضافة ٧ ديسمبر — ترقيم مستقل
+| 72 USBR Design of Small Canal Structures (1978) | PDF = المطبوع + 23 | PDF 30 = ص7 (الفوتر: 7 · GENERAL REQUIREMENTS AND DESIGN CONSIDERATIONS) · PDF 200 = ص177 (REGULATING STRUCTURES) · PDF 400 = ص377 (PIPE AND PIPE APPURTENANCES) | `usbr-small-canal-structures.pdf` | 33,432,676 | 459 | `/downloads/page-crops/oc-s1/USBR-SCS-p30.png` · `USBR-SCS-p200.png` · `USBR-SCS-p400.png` |
 
-# إضافة مقترحة لـ`docs/PAGE-OFFSETS.md` — ٧ ديسمبر ٢٠٢٦
+**تحديث بعد e3 (صفحات قُرئت بالعين واتأكدت من الفوتر):** 49 — ص26 (فوتر «– 26»، البند «Cross Section Subdivision for Conveyance Calculations»)، ص45 (فوتر «– 45»، مانينغ وشيزي)، ص124 (فوتر «– 124»، الجدول 3-1 لخشونة مانينغ). كلهم بنفس الإزاحة صفر. · FAO CANALS — ص7 (فوتر «Canals 7»، أول الفصل التالت)، ص8، ص9 (فوتر «9 · Discharge»)، ص10 (فوتر «10 · Discharge»)، ص18، ص19 (فوتر «Canals 19»)، ص20 (فوتر «20 · Discharge»). كلهم بنفس الإزاحة +11. صور الكروب على القرص باسم `RAS66-p26.png` · `RAS66-p45.png` · `RAS66-p124.png` · `FAO-CANALS-p18.png` … `FAO-CANALS-p31.png`.
 
-## تلات قواعد
+**ملاحظة على 49:** الميتاداتا الداخلية للملف عنوانها «HEC-RAS Technical Reference Manual»، بينما الفوتر المطبوع على كل صفحة واللينك الرسمي بيقولوا «Hydraulic Reference Manual». الشاهد الورقي هو الفوتر، والعنوان في كل صفوف السلسلة بيتكتب من الفوتر.
 
-1. **الإزاحة تتبع الملف، مش الكتاب.** نفس الكتاب بنسختين أو مقتطع = إزاحتين. مثال: USBR *Design of Small Dams* (كود ٧٤) الأصل **+44** (PDF 500 = 456)، والمقتطع PDF 529–569 إزاحته **+484** (PDF 2 = 486). اللي ياخد المقتطع ويستخدم +44 يطلع صفحة غلط.
-2. **الإزاحة بتتغير بالفصل جوه نفس الملف.** مفيش «إزاحة الملف» في الوثائق ذات الترقيم الفصلي. أمثلة مقيسة: كود **١٨٩** (TM 5-813-3): ف٢ **+4** · ف٦ **+40** · ملحق B **+46** · ملحق E **+65**. كود **٧٥** (USBR Linings): **+13** في الجزء الأول (PDF 20–88) و**+11** في المتن (PDF 104–160). كود **١٩٢**: ف١ +3 · ف٢ +4 · ف٦ +29 · ملحق B +42.
-3. **الصفحة اللي الفاحص بيتحقق منها تيجي من `printed` مش من `src`.** كود الاستشهاد زي `634-4.17`: آخر رقم فيه **١٧** هو الصفحة، مش 634 ولا 4. أي استخراج آلي بياخد آخر رقم في الكود لازم يقرا `printed` المسجّلة جنبه، مش يعيد اشتقاقها.
+**مصدر اترفض للسلسلة دي:** 111 HEC-23 Vol 1 (`hec23-vol1.pdf` — 23,741,397 بايت — 255 صفحة). الـTOC كامل عن تدابير مقاومة النحر عند الكباري وعدم استقرار المجرى (Plan of Action ومصفوفة التدابير)، مفيش باب عن تشغيل القنوات وإعادة تأهيلها. اترفض لوحدة 03-20 قبل أي كتابة.
 
-4. **قبل ما تقيس إزاحة، شوف الرقم في الرأس ولا الفوتر.** أدلة USBR Drainage Manual (كود ٧٨) وFAO IDP 62 (كود ٨٦) بتحطّ الترقيم في **الرأس (running head)** — يمين أو شمال — والفوتر فاضي. القارئ الآلي اللي بيدوّر في آخر سطر بيرجع نص مش رقم، ويظن الصفحة بلا ترقيم.
+**حالة الحلقات القديمة (e1–e8):** ٧٢ صف رقم، كلهم بلا صفحة مطبوعة وبلا صورة كروب، والمصدر مكتوب باسم الفصل بس. كل حلقة ٦ مشاهد و٧ دقايق. القرار: تتكتب من جديد على مصدر مطبوع لاحقًا، مش تتصلح صفوفها.
 
-## الوثائق اللي فيها ترقيم مستقل (متحسبش إزاحة واحدة عليها)
+**المصدر 79 — HEC-20 (ترقيم فصلي، إزاحة لكل فصل):** `79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012)-ee6e4fc2.pdf` — 10,778,351 بايت — 328 صفحة. الصفحة مطبوعة بصيغة «الفصل-الصفحة»، وممنوع تتحول لرقم متصل.
 
-| الكود | الوثيقة | نوع الترقيم | الحالة |
-|---|---|---|
-| **٧٥** | USBR Linings for Irrigation Canals (1976) | المتن +11، والملاحق بترجع ترقّم من ص2 | غير متحقق |
-| **١٥٥** | EPA QA/QC Waste Containment 600/R-93/182 | مقدمات رومانية (iii · v · x) قبل المتن (+20) | غير متحقق |
-| **١٠٣** | USACE EM 1110-1-1905 (2025) | قسم-صفحة (`8–2`)، والفوتر فيه رقم الوثيقة مش الصفحة | غير متحقق |
-| **١٥٣** | USACE Contractor's Guide (2002) | قسم-صفحة (`Page 2-4`) في الرأس | غير متحقق |
-| **١٩١** | TM 5-818-5 Dewatering (1983) | صفحات بلا فوتر رقمي جوه الفصول | غير متحقق |
-| **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد | غير متحقق |
-| **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) | غير متحقق |
-| **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي | غير متحقق |
-| **٢٣٢ · ٢٣٣ · ٢٤٠** | EPA fact sheets | مفيش أرقام صفحات مطبوعة ⇒ الاستشهاد بعناوين الأقسام | غير متحقق |
-| **١٥٨** | USDA NEH 630 Ch.10 | ترقيمين: `10–n` (+6) و`10A–n` (+28) | غير متحقق |
-| **٧٩** | FHWA HEC-20 (2012) | كل فصل إزاحته لوحده: ف١ +44 · ف٢ +52 · ف٣ +80 · ف٤ +104 · ف٥ +128 · ف٦ +170 | متحقق (ف٢ وف٤ وف٥ وف٦ بأزواج مقاسة · ف١ وف٣ بلا دليل) |
-| **٧٦** | USBR Joint Spacing (2016) | +5 ثابت | غير متحقق |
-| **٢٤٣** | USBR Smart Controllers 6th ed (2018) | +10 ثابت | غير متحقق |
-| **٢٤٤** | EPA ISM02.3 Equations (2015) | صفر (رقم واحد مطبوع فقط على ص15) | غير متحقق |
-| **١٩٧** | USGS WSP 2254 (Hem 1985) | +11 ثابت | غير متحقق |
-| **٢٤٦** | NYSDOT CAM Sect 91 | مفيش أرقام صفحات ⇒ الاستشهاد بعناوين البنود | غير متحقق |
-| **١٤٤** | FAO Irrigation Manual Module 13 | +8 ثابت | غير متحقق |
-| **٢٢٤** | USACE EM 1110-2-3105 (2020) | +4 ثابت | غير متحقق |
+| الفصل | الفرق | مثال التحقق | صورة الدليل |
+| --- | --- | --- | --- |
+| 1 | PDF = المطبوع + 44 | PDF 45 = 1-1 · PDF 48 = 1-4 | — |
+| 2 | PDF = المطبوع + 52 | PDF 53 = 2-1 · PDF 73 = 2-21 | — |
+| 3 | PDF = المطبوع + 80 | PDF 81 = 3-1 · PDF 93 = 3-13 | — |
+| 4 | PDF = المطبوع + 104 | PDF 105 = 4-1 · PDF 125 = 4-21 | — |
+| 5 | PDF = المطبوع + 128 | PDF 129 = 5-1 · PDF 149 = 5-21 | — |
+| 6 | PDF = المطبوع + 170 | PDF 204 = 6-34 · PDF 206 = 6-36 | `/downloads/page-crops/oc-s1/HEC20-p204.png` · `HEC20-p206.png` |
+| 7 | يبدأ PDF 217 | — | — |
+| 8 | يبدأ PDF 229 | — | — |
+| 9 | يبدأ PDF 245 | — | — |
 
-**القاعدة العملية:** أي ملف بيتسجل، **أول حاجة تتقاس فيه الفووتر على ٣ صفحات مختلفة على الأقل في أكتر من فصل**، والقيمة اللي تتسجل هي **وصف** (ثابت/فصلي/بلا أرقام)، مش رقم واحد أعمى.
+**مصيدة في 79 لازم تتكتب صريح:** صفحة 1-2 المطبوعة من غير رقم — الـPDF 46 وفوتره مكتوب فيه «Inspection & Maintenance» بدل الرقم. أي إسناد على 1-2 يتكتب «PDF 46» صريح، لأن أي عدّ آلي هيزحّ ويطلع على صفحة تانية.
 
-## إضافة ٨ ديسمبر — كود ٧٨ و٨٦ (قِيسوا على صور الصفحات بالعين)
+### 03-09 «أفضل المقاطع الهيدروليكية» — تغطية جزئية معلنة
 
-| الكود | الملف | البايت | الصفحات | الإزاحة | الشهود | الحالة |
-|---|---|---|---|---|---|
-| **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 | **+19** | PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق |
-| **٨٦** | `160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf` | 2,500,880 | 250 | **+20** | الترقيم في **الرأس** مش الفوتر · المقدمة روماني (xi = PDF 13) · **ص140 المطبوعة غايبة: PDF 160 فاضي تمامًا** ⇒ أي إسناد عليها يتكتب «PDF 160 فاضي» مش رقم | غير متحقق |
+الحلقة e5 مكتوبة من FAO CANALS ص 12 (الميل الجانبي من المادة + المساحة الحرة كقاعدة تقريبية)، ص 19 (فقد 40% من السعة عند الإهمال)، ص 20 (الجدول 1: أبعاد استرشادية لكل سعة + حدود الصلاحية). كل الأرقام دي مقروءة بالعين من الفوتر المطبوع، والإزاحة +11.
 
-**⚠️ نسخة تانية على موقع FAO بـ233 صفحة وترقيم مختلف — متستشهدش بيها. النسخة الصح هي اللي فوق.**
+**اللي مش مغطى:** الاشتقاق الرياضي للمقطع الأمثل (أقصى R عند أقل P)، ونسبة b/h الناتجة منه، والمقطع الدائري، والسرعة المسموحة ضد النحر والترسيب، وتكلفة التبطين. أول بند منهم مش موجود في أي مصدر مطبوع عندنا (اتدوّر في FAO CANALS · USBR 72 · HEC-23 · IDP 62). فالوحدة **مغطاة جزئيًا مش كاملة**، وده مسجل هنا وفي تقرير السلسلة، والحلقة نفسها بتسمّي البند في «اللي الحلقة دي مش بتحله».
 
-**⚠️ كود ٧٨: صفحة العنوان فيها السطرين مع بعض — FIRST PRINTING 1978 وREVISED REPRINT 1993 · SI METRIC. الاتنين صح: ١٩٧٨ سنة الأصل، و١٩٩٣ SI هي النسخة اللي عندنا.**
+**e7 (03-13) — شواهد إضافية مقروءة بالعين:** 72 USBR Design of Small Canal Structures ص 108 = PDF 131 (الإزاحة +23، تأكيد تالت)، و49 HEC-RAS ص 36 و37 (إزاحة صفر). الأرقام المطبوعة المستخدمة: 4 و3 أمثال العمق بعد القفزة، تخفيض الخشونة 20%، ميل السد النهائي 2:1، 200 قدم و20 درجة للموجات، ضعف العمق وضعف السعة؛ ومن 49: حد الميل 1:10 ومعامل 0.995 و1.0.
 
-**تدقيق ٨ ديسمبر — مطابقة كل صف إزاحته لأدلته:** اتفحص ٦٩ زوج دليل مكتوب في الملف (PDF x = صفحة y). **صفين كانوا متعارضين واتصلحوا:** كود **٧٨** (كان +18 وأدلته +19) وكود **٧٩ / الفصل 4** (كان +101 وأدلته +104، واتأكد على الملف نفسه). الباقي مطابق.
+**e8 (03-19) — شواهد مقروءة بالعين:** 72 USBR SCS ص 243 = PDF 266، ص 244 = PDF 267، ص 245 = PDF 268 (الإزاحة +23، تأكيد رابع على صفحات متباعدة). الأرقام: 0.01–3000 قدم³/ث (المدى الكلي)، 0.05–139.5 (نطاق الفلومات الصغيرة)، عروق 6 بوصة–8 أقدام، حد الغمر 60% لعروق 6 و9 بوصة و70% لعروق 1–8 أقدام، الدقة 2% حر و5% مغمور، وصفر القراءتين على منسوب العتبة.
 
-## تدقيق كامل — ٨ ديسمبر ٢٠٢٦
+**e9 (03-10) — شواهد مقروءة بالعين:** 49 HEC-RAS ص 24 و25 و27 (إزاحة صفر). الأرقام: 97 مجموعة بيانات · 2048 مقطع · حدث 1% · 47.5% جوه 0.10 قدم · 71% جوه 0.20 · 94.4% جوه 0.4 · 99.4% جوه 1.0 · أقصى فرق 2.75 قدم (0.84 م). ومقارنة الطريقتين محسوبة على تقسيم التصرف عند نقاط تغيّر الخشونة.
 
-**اتفحص كل صف في كل جداول الملف: ١٦٠ صف.**
+### قواعد عمل ملزمة لكل كاتب في السلسلة
 
-| البند | العدد | الحالة |
-|---|---|
-| صفوف الملف | ١٦٠ | غير متحقق |
-| صف إزاحته متطابقة مع زوج دليل مكتوب | ٥٣ | غير متحقق |
-| صف متعارض مع دليله واتصلح | ٦ | مصحح |
-| صف بلا دليل مكتوب (محتاج شاهد) | ١٠١ | غير متحقق |
+1. **الوحدات بتتسحب من `units` في `content/series/oc-s1/eN.json` ومن `src/data/curriculum.ts` قبل كتابة أي حلقة — مش من تقارير سابقة ولا من الذاكرة.** (خطأ تحريري في تقرير سابق نسب 03-12 لـe6 وهو 03-08؛ التصحيح اتسجل والسلسلة سليمة.)
+2. رقم الصفحة بيتقري بالعين من الفوتر المطبوع، والإزاحة بتتسجل في `docs/سجل-SRC.csv` قبل الاستخدام.
+3. أي مصدر بيتدوّر فيه ويترفض بيتسجل بسببه، والسببين الوحيدين المقبولين: مش بيغطي البند، أو الحقوق مش واضحة.
+4. اللي الحلقة مش بتحله بيتسمى بالاسم جوه الحلقة، مش في التقرير بس.
 
-**الصفوف الستة اللي كانت متعارضة واتصلحت:**
+**e10 (03-11) — شواهد مقروءة بالعين:** 49 HEC-RAS ص 137 (إزاحة صفر، الفوتر مطبوع «– 137»). الصفحة فيها: الصيغ الخمس للفقد الاحتكاكي (13 متوسط التصرف افتراضيًا · 14 الميل الاحتكاكي المتوسط لـM1 · 15 المتوسط الهندسي في WSPRO · 16 المتوسط التوافقي لـM2)، والجدول 4-1 لاختيار الصيغة مقطع بمقطع، والتصريح بأن الاختيار الأوتوماتيك مش موثوق في الوصلات ذات التوسع الجانبي الكبير.
 
-| # | الصف | كان | بقى | الدليل | الحالة |
-|---|---|---|---|---|
-| ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** | PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق |
-| ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** | PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق |
+**تصحيح كود المصدر (مهم):** USBR Design of Small Canal Structures مسجّل في المكتبة بكود **72**، وهو نفس ملف 902 بايت-ببايت (نفس الحجم 33,432,676 ونفس sha256)، فـ902 كان تكرارًا. كل الاستشهادات في e7 وe8 وe10 اتعدّلت لـ**72**، والإزاحة +23 ما اتغيرتش (مقيسة بالعين على 11 صفحة).
 
-**عن الترقيم فصل-صفحة:** الإزاحة بتتحسب من **الصفحة** (آخر رقم في الكود: `6.14` ← ١٤)، مش من رقم الفصل. الصف الوحيد اللي كان محسوب غلط بالطريقة دي هو HEC-20 الفصل 4 (105 − 4 = 101 بدل 105 − 1 = 104) واتصلح. باقي صفوف الترقيم الفصلي-الصفحي (HDS-6 · HEC-23 · HEC-20 · 634) مطابقة لما هو مكتوب.
+**e11 (03-12) — شواهد مقروءة بالعين:** 49 HEC-RAS ص 134 (إزاحة صفر، الفوتر «– 134»): أنواع شروط الحدود، وتحذير الخطأ في جوار الحد، واختبار مناسيب البداية المتعددة، وزيادة المقاطع حسب نظام التدفق (تحت حرج ← تحت الحد السفلي، فوق حرج ← فوق، مختلط ← الاتجاهين)، ومنع تغيير التصرف وسط منشأ.
 
-**الـ١٠١ صف اللي بلا دليل** محتاجين شاهد مقاس قبل الاعتماد عليهم — دول مش أخطاء، دول غير متحققين.
-
-## قياسات ٨ ديسمبر — وثائق dm-s1/dr-s1 (٣ صفحات متباعدة لكل واحدة)
-
-| الكود | الملف | الإزاحة | الأزواج المقاسة |
-|---|---|---|---|
-| **156** | `156-instrumentation-screen-56523fe4.pdf` | **+18** | PDF 120 = ص102 · PDF 240 = ص222 · PDF 134 = ص116 |
-| **168** | `168-EM-1110-2-4000-Sedimentation-2025.pdf` | **+26** | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 |
-| **169** | `169-USBR-DS13-10-Embankment-Construction.pdf` | **+14** | PDF 25 = ص10-11 · PDF 45 = ص10-31 · PDF 70 = ص10-56 · PDF 100 = ص10-86 |
-| **162** | `162-Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-2020-3f919259.pdf` | **+5** | PDF 6 = ص1 · PDF 15 = ص10 · PDF 24 = ص19 |
-
-**✅ 167 FEMA P-64 اتحل:** الترقيم (`I-3` · `II-19` · `H-1`) طلع **سطر لوحده** مش في الفوتر — البحث النصّي اللي بيدوّر في آخر سطر ما كانش بيشوفه. مسح كامل للملف أكد I +9 · II +16 · H +66، **وكشف ملحق III بإزاحة +40 مش مسجّل قبل كده**.
-**⚠️ 171 EP 1110-2-13:** ترقيم فصل-صفحة (`2-5` = PDF 11 · `7-1` = PDF 29 · `B-10` = PDF 46) ⇒ مفيش إزاحة واحدة، ولكل فصل إزاحته.
-
-## إزاحات فصلية مقاسة بالعين — ٨ ديسمبر (وثائق بترقيم فصل-صفحة)
-
-**القاعدة: الوثيقة الأم بتاخد صف «ترقيم فصلي — إزاحة لكل فصل»، ومفيش صف واحد بإزاحة واحدة عليها.**
-
-| الكود | الملف | الفصل | الإزاحة | الزوج المقاس |
-|---|---|---|---|---|
-| **171** | `171-USACE-EP-1110-2-13-Dam-Safety-Assurance.pdf` | ف٢ | **+6** | PDF 11 = ص2-5 |
-| **171** | نفسه | ف٧ | **+28** | PDF 29 = ص7-1 |
-| **171** | نفسه | ملحق B | **+36** | PDF 46 = صB-10 |
-| **93** | `93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)-4de993d7.pdf` | ف٣ | **+11** | PDF 17 = ص3-6 |
-| **93** | نفسه | ف٨ | **+43** | PDF 44 = ص8-1 |
-| **93** | نفسه | ملحق C | **+69** | PDF 70 = صC-1 |
-| **110** | `110 USACE EM 1110-2-1902 - Slope Stability (208 ص)-e023f46f.pdf` | ف٤ | **+28** | PDF 41 = ص4-13 |
-| **110** | نفسه | ملحق D | **+97** | PDF 104 = صD-7 |
-| **110** | نفسه | ملحق F | **+150** | PDF 166 = صF-16 |
-
-**⚠️ 170 EM 1110-2-1911 — الملفين تالفين:** `170-USACE-EM-1110-2-1911.pdf` و`170-USACE-EM-1110-2-1911-Construction-Control.pdf` **٤٨٣ بايت كل واحد، وجواهم صفحة HTML «Access Denied»** مش PDF. يعني الملف اللي في المكتبة مش الوثيقة أصلاً (نفس مشكلة التحميل بتاعة ١٦٩: الموقع بيرفض من غير User-Agent متصفح). **مفيش صف ليه في الملف، فمفيش إزاحة اتسجلت عليه بالغلط — بس لازم يتحمّل من جديد قبل أي استشهاد.**
-**⚠️ 161 FEMA 541:** الصفحات الممسوحة **بلا رقم مطبوع** (اتأكدت بالعين على PDF 167: نص مطبعي بلا فوتر ولا رأس مرقّم). أي استشهاد عليه لازم يكون بعنوان القسم مش برقم صفحة، أو بإزاحة متقاسة من صفحة فيها رقم.
+**e12 (03-14 + 03-15) — شواهد مقروءة بالعين:** 49 HEC-RAS ص 38 (حدود معادلة كمية الحركة: γ·A·d للضغط بمركز المساحة · γ·A·L·S0 للوزن · τ·P·L = γ·A·R·Sf للاحتكاك · ρ·Q·ΔV) وص 40 (افتراضات النموذج الأربعة واستثناء المنشآت · حد التهوية بالهواء عند رقم فروود 8.2 · الثابت 2.718282 · حد الميل 1:10). إزاحة صفر.
