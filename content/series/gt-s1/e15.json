@@ -1,6 +1,6 @@
 {
- "id": "gt-s1-e6",
- "n": 6,
+ "id": "gt-s1-e15",
+ "n": 15,
  "title": {
   "ar": "الأحمال على المنشآت المائية: إيه اللي بيشيله المنشأ، وإمتى بنضرب في معامل",
   "en": "Loads on hydraulic structures: what the structure carries, and when a factor applies"
@@ -166,7 +166,7 @@
    "v": "⁦10⁩",
    "what": "أقصى فترة رجوع (سنة) للحمل المعتاد",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — البند 3-2d(1) Usual — ص15",
-   "crop": "/downloads/gt-s1-crops/19-15-p15-e6-3.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p15-e15-3.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -174,7 +174,7 @@
    "v": "⁦0.10⁩",
    "what": "احتمال التجاوز السنوي المقابل للحمل المعتاد",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — البند 3-2d(1) Usual — ص15",
-   "crop": "/downloads/gt-s1-crops/19-15-p15-e6-3.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p15-e15-3.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -182,7 +182,7 @@
    "v": "⁦750⁩",
    "what": "أقصى فترة رجوع (سنة) للحمل غير المعتاد في المنشآت الحرجة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — البند 3-2d(2) Unusual — ص15",
-   "crop": "/downloads/gt-s1-crops/19-15-p15-e6-3.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p15-e15-3.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -190,7 +190,7 @@
    "v": "⁦0.0013⁩",
    "what": "احتمال التجاوز السنوي المقابل لحد الحمل غير المعتاد في المنشآت الحرجة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — البند 3-2d(2) Unusual — ص15",
-   "crop": "/downloads/gt-s1-crops/19-15-p15-e6-3.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p15-e15-3.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -198,7 +198,7 @@
    "v": "⁦300⁩",
    "what": "أقصى فترة رجوع (سنة) للحمل غير المعتاد في المنشآت العادية",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — البند 3-2d(2) Unusual — ص15",
-   "crop": "/downloads/gt-s1-crops/19-15-p15-e6-3.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p15-e15-3.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -206,7 +206,7 @@
    "v": "⁦0.0033⁩",
    "what": "احتمال التجاوز السنوي المقابل لحد الحمل غير المعتاد في المنشآت العادية",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — البند 3-2d(2) Unusual — ص15",
-   "crop": "/downloads/gt-s1-crops/19-15-p15-e6-3.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p15-e15-3.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -214,7 +214,7 @@
    "v": "⁦10⁩",
    "what": "أقل فترة رجوع (سنة) مسموحة للأحمال المؤقتة والديناميكية المرافقة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — البند 3-2c(2) Companion load — ص15",
-   "crop": "/downloads/gt-s1-crops/19-15-p15-e6-3.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p15-e15-3.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -222,7 +222,7 @@
    "v": "⁦1.2⁩",
    "what": "معامل الحمل الأعلى للوزن الذاتي في حالة حد المقاومة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — الجدول هـ-3 Load combinations for an inland floodwall، العمود Strength — ص94",
-   "crop": "/downloads/gt-s1-crops/19-15-p94-e6-4.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p94-e15-4.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -230,7 +230,7 @@
    "v": "⁦0.9⁩",
    "what": "معامل الحمل الأدنى للوزن الذاتي في حالة حد المقاومة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — الجدول هـ-3 Load combinations for an inland floodwall، العمود Strength — ص94",
-   "crop": "/downloads/gt-s1-crops/19-15-p94-e6-4.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p94-e15-4.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -238,7 +238,7 @@
    "v": "⁦1.5⁩",
    "what": "معامل الحمل الأعلى لضغط التربة الجانبي في حالة حد المقاومة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — الجدول هـ-3 Load combinations for an inland floodwall، العمود Strength — ص94",
-   "crop": "/downloads/gt-s1-crops/19-15-p94-e6-4.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p94-e15-4.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -246,7 +246,7 @@
    "v": "⁦0.5⁩",
    "what": "معامل الحمل الأدنى لضغط التربة الجانبي في حالة حد المقاومة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — الجدول هـ-3 Load combinations for an inland floodwall، العمود Strength — ص94",
-   "crop": "/downloads/gt-s1-crops/19-15-p94-e6-4.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p94-e15-4.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -254,7 +254,7 @@
    "v": "⁦1.35⁩",
    "what": "معامل الحمل الأعلى لوزن التربة في حالة حد المقاومة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — الجدول هـ-3 Load combinations for an inland floodwall، العمود Strength — ص94",
-   "crop": "/downloads/gt-s1-crops/19-15-p94-e6-4.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p94-e15-4.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -262,7 +262,7 @@
    "v": "⁦1.6⁩",
    "what": "معامل حمل أحمال البناء في حالة حد المقاومة",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — الجدول هـ-3 Load combinations for an inland floodwall، الحالة 3 Construction — ص94",
-   "crop": "/downloads/gt-s1-crops/19-15-p94-e6-4.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p94-e15-4.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   },
@@ -270,7 +270,7 @@
    "v": "⁦1.0⁩",
    "what": "معامل الحمل في حالة الزلزال الأقصى التصميمي (كل الأحمال بمعامل واحد صحيح)",
    "src": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 «Strength and Serviceability Requirements» — الجدول هـ-3 Load combinations for an inland floodwall، الحالة 2B Earthquake MDE — ص94",
-   "crop": "/downloads/gt-s1-crops/19-15-p94-e6-4.png",
+   "crop": "/downloads/gt-s1-crops/19-15-p94-e15-4.png",
    "crop_kind": "page",
    "source_id": "SRC/USACE-EM-2104"
   }
@@ -330,7 +330,7 @@
     "screen": "مقارنة منشأين: عادي وحرج، وأمام كل واحد فترته."
    },
    {
-    "n": 6,
+    "n": 15,
     "dur": 60,
     "vo": "وفي كل توليفة فيه حمل رئيسي واحد بيحكم، والباقي مرافق. الرئيسي بياخد المعامل الكامل، والمرافق أقل، لأن اجتماع أقصى قيمة لكل الأحمال في نفس اللحظة احتمال ضعيف. وشرط مهم: الحمل المرافق المؤقت لازم تكون فترة رجوعه عشر سنين على الأقل.",
     "screen": "توليفة واحدة وفيها حمل رئيسي بمعامل كامل وحملين مرافقين بمعامل أقل."
