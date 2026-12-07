@@ -4059,32 +4059,426 @@
       "source_id": "SRC/USBR-DS13-10"
     },
     {
-      "page": "10-43",
-      "v": "⁦من 8 إلى 12⁩",
-      "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DS13-10"
-    },
-    {
-      "page": "10-43",
-      "v": "⁦4 بوصات⁩",
-      "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DS13-10"
-    },
-    {
       "page": "5-1",
       "v": "⁦برنامجين⁩",
       "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
       "crop_kind": "page",
       "source_id": "SRC/USACE-EP-1110-2-13"
+    }
+  ],
+  "bm-s1-e1": [
+    {
+      "crop": "/downloads/bm-s1-crops/213-va-p1.png",
+      "crop_kind": "page",
+      "page": 1,
+      "source_id": "SRC/VA-BIM-MANUAL",
+      "v": "⁦2009⁩"
     },
     {
-      "page": "5-1",
-      "v": "⁦فئتين⁩",
-      "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
+      "crop": "/downloads/bm-s1-crops/213-va-p2.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EP-1110-2-13"
+      "page": 2,
+      "source_id": "SRC/VA-BIM-MANUAL",
+      "v": "⁦5⁩"
+    }
+  ],
+  "bm-s1-e10": [
+    {
+      "crop": "/downloads/bm-s1-crops/216-ams-p9.png",
+      "crop_kind": "page",
+      "page": 9,
+      "source_id": "SRC/NIST-AMS-100-10",
+      "v": "⁦11⁩"
+    }
+  ],
+  "bm-s1-e11": [
+    {
+      "crop": "/downloads/bm-s1-crops/215-n7749-p4.png",
+      "crop_kind": "page",
+      "page": 4,
+      "source_id": "SRC/NISTIR-7749",
+      "v": "⁦4⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/215-n7749-p6.png",
+      "crop_kind": "page",
+      "page": 6,
+      "source_id": "SRC/NISTIR-7749",
+      "v": "⁦25⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/215-n7749-p9.png",
+      "crop_kind": "page",
+      "page": 9,
+      "source_id": "SRC/NISTIR-7749",
+      "v": "⁦2⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/215-n7749-p7.png",
+      "crop_kind": "page",
+      "page": 7,
+      "source_id": "SRC/NISTIR-7749",
+      "v": "⁦4⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/215-n7749-p5.png",
+      "crop_kind": "page",
+      "page": 5,
+      "source_id": "SRC/NISTIR-7749",
+      "v": "⁦18⁩"
+    }
+  ],
+  "bm-s1-e12": [
+    {
+      "crop": "/downloads/bm-s1-crops/216-ams-p35.png",
+      "crop_kind": "page",
+      "page": 35,
+      "source_id": "SRC/NIST-AMS-100-10",
+      "v": "⁦9⁩"
+    }
+  ],
+  "bm-s1-e13": [
+    {
+      "crop": "/downloads/bm-s1-crops/194-fgdc-p2.png",
+      "crop_kind": "page",
+      "page": 2,
+      "source_id": "SRC/FGDC-STD-001-1998",
+      "v": "⁦14⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/194-fgdc-p3.png",
+      "crop_kind": "page",
+      "page": 3,
+      "source_id": "SRC/FGDC-STD-001-1998",
+      "v": "⁦4⁩"
+    }
+  ],
+  "bm-s1-e14": [
+    {
+      "crop": "/downloads/bm-s1-crops/221-py-p1.png",
+      "crop_kind": "page",
+      "page": 1,
+      "source_id": "SRC/PY-CSV-DOCS",
+      "v": "⁦4180⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/221-xl-p12.png",
+      "crop_kind": "page",
+      "page": 12,
+      "source_id": "SRC/OPENPYXL-DOCS",
+      "v": "⁦1⁩"
+    }
+  ],
+  "bm-s1-e15": [
+    {
+      "crop": "/downloads/bm-s1-crops/222-sp-p1.png",
+      "crop_kind": "page",
+      "page": 1,
+      "source_id": "SRC/SCIPY-DOCS",
+      "v": "⁦11⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/222-sp-p5.png",
+      "crop_kind": "page",
+      "page": 5,
+      "source_id": "SRC/SCIPY-DOCS",
+      "v": "⁦8⁩"
+    }
+  ],
+  "bm-s1-e16": [
+    {
+      "crop": "/downloads/bm-s1-crops/214-n7796-p3.png",
+      "crop_kind": "page",
+      "page": 3,
+      "source_id": "SRC/NISTIR-7796",
+      "v": "⁦10303⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/214-n7796-p4.png",
+      "crop_kind": "page",
+      "page": 4,
+      "source_id": "SRC/NISTIR-7796",
+      "v": "⁦4⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/215-n7749-p6.png",
+      "crop_kind": "page",
+      "page": 6,
+      "source_id": "SRC/NISTIR-7749",
+      "v": "⁦3⁩"
+    }
+  ],
+  "bm-s1-e17": [
+    {
+      "crop": "/downloads/bim/offsets/t4-55.png",
+      "crop_kind": "page",
+      "page": 31,
+      "source_id": "SRC/USGS-TM4A3",
+      "v": "⁦1895⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/t4-83.png",
+      "crop_kind": "page",
+      "page": 59,
+      "source_id": "SRC/USGS-TM4A3",
+      "v": "⁦10⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/mml-178.png",
+      "crop_kind": "page",
+      "page": 172,
+      "source_id": "SRC/MML",
+      "v": "⁦3⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/sw-163.png",
+      "crop_kind": "page",
+      "page": 161,
+      "source_id": "SRC/EPA-SWMM52",
+      "v": "⁦9⁩"
+    }
+  ],
+  "bm-s1-e18": [
+    {
+      "crop": "/downloads/bim/offsets/ras2d-270.png",
+      "crop_kind": "page",
+      "page": 270,
+      "source_id": "SRC/HEC-RAS-2D",
+      "v": "⁦13⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/rasref-61.png",
+      "crop_kind": "page",
+      "page": 61,
+      "source_id": "SRC/HEC-RAS-REF",
+      "v": "⁦4⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/mf6-26.png",
+      "crop_kind": "page",
+      "page": 2,
+      "source_id": "SRC/MODFLOW6",
+      "v": "⁦3⁩"
+    }
+  ],
+  "bm-s1-e19": [
+    {
+      "crop": "/downloads/bim/offsets/qgis-761.png",
+      "crop_kind": "page",
+      "page": 747,
+      "source_id": "SRC/QGIS-344",
+      "v": "⁦18⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/sw-189.png",
+      "crop_kind": "page",
+      "page": 187,
+      "source_id": "SRC/EPA-SWMM52",
+      "v": "⁦10⁩"
+    }
+  ],
+  "bm-s1-e2": [
+    {
+      "crop": "/downloads/bm-s1-crops/213-va-p3.png",
+      "crop_kind": "page",
+      "page": 3,
+      "source_id": "SRC/VA-BIM-MANUAL",
+      "v": "⁦27⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/213-va-p4.png",
+      "crop_kind": "page",
+      "page": 4,
+      "source_id": "SRC/VA-BIM-MANUAL",
+      "v": "⁦5⁩"
+    }
+  ],
+  "bm-s1-e20": [
+    {
+      "crop": "/downloads/bim/offsets/qgis-435.png",
+      "crop_kind": "page",
+      "page": 421,
+      "source_id": "SRC/QGIS-344",
+      "v": "⁦80⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/qgis-509.png",
+      "crop_kind": "page",
+      "page": 495,
+      "source_id": "SRC/QGIS-344",
+      "v": "⁦23⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/qgis-667.png",
+      "crop_kind": "page",
+      "page": 653,
+      "source_id": "SRC/QGIS-344",
+      "v": "⁦16⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/ras2d-15.png",
+      "crop_kind": "page",
+      "page": 15,
+      "source_id": "SRC/HEC-RAS-2D",
+      "v": "⁦3⁩"
+    }
+  ],
+  "bm-s1-e21": [
+    {
+      "crop": "/downloads/bim/offsets/sw-413.png",
+      "crop_kind": "page",
+      "page": 411,
+      "source_id": "SRC/EPA-SWMM52",
+      "v": "⁦9⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/hms-63.png",
+      "crop_kind": "page",
+      "page": 63,
+      "source_id": "SRC/HEC-HMS",
+      "v": "⁦3⁩"
+    }
+  ],
+  "bm-s1-e22": [
+    {
+      "crop": "/downloads/bim/offsets/ras2d-270.png",
+      "crop_kind": "page",
+      "page": 270,
+      "source_id": "SRC/HEC-RAS-2D",
+      "v": "⁦13⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/ras2d-274.png",
+      "crop_kind": "page",
+      "page": 274,
+      "source_id": "SRC/HEC-RAS-2D",
+      "v": "⁦10000⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/mf6-20.png",
+      "crop_kind": "page",
+      "page": 1,
+      "source_id": "SRC/MODFLOW6",
+      "v": "⁦3⁩"
+    },
+    {
+      "crop": "/downloads/bim/offsets/sw-413.png",
+      "crop_kind": "page",
+      "page": 411,
+      "source_id": "SRC/EPA-SWMM52",
+      "v": "⁦9⁩"
+    }
+  ],
+  "bm-s1-e3": [
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p6.png",
+      "crop_kind": "page",
+      "page": 6,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦3⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p10.png",
+      "crop_kind": "page",
+      "page": 10,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦3⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p7.png",
+      "crop_kind": "page",
+      "page": 7,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦1:1⁩"
+    }
+  ],
+  "bm-s1-e4": [
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p11.png",
+      "crop_kind": "page",
+      "page": 11,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦20⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p13.png",
+      "crop_kind": "page",
+      "page": 13,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦2⁩"
+    }
+  ],
+  "bm-s1-e5": [
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p5.png",
+      "crop_kind": "page",
+      "page": 5,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦0.3048000⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p6.png",
+      "crop_kind": "page",
+      "page": 6,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦0⁩"
+    }
+  ],
+  "bm-s1-e6": [
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p33.png",
+      "crop_kind": "page",
+      "page": 33,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦2⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p35.png",
+      "crop_kind": "page",
+      "page": 35,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦13⁩"
+    }
+  ],
+  "bm-s1-e7": [
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p28.png",
+      "crop_kind": "page",
+      "page": 28,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦8⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p31.png",
+      "crop_kind": "page",
+      "page": 31,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦60⁩"
+    }
+  ],
+  "bm-s1-e8": [
+    {
+      "crop": "/downloads/bm-s1-crops/212-erdc-p36.png",
+      "crop_kind": "page",
+      "page": 36,
+      "source_id": "SRC/ERDC-CAD-R62",
+      "v": "⁦4⁩"
+    }
+  ],
+  "bm-s1-e9": [
+    {
+      "crop": "/downloads/bm-s1-crops/213-va-p5.png",
+      "crop_kind": "page",
+      "page": 5,
+      "source_id": "SRC/VA-BIM-MANUAL",
+      "v": "⁦1⁩"
+    },
+    {
+      "crop": "/downloads/bm-s1-crops/213-va-p6.png",
+      "crop_kind": "page",
+      "page": 6,
+      "source_id": "SRC/VA-BIM-MANUAL",
+      "v": "⁦9⁩"
     }
   ]
 }
