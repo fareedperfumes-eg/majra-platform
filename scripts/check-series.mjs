@@ -35,6 +35,16 @@ const clean = (t) =>
     .toString()
     .replace(/(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*[\d٠-٩]+/g, " ")
     .replace(/\b\d{2}-\d{2}\b/g, " ");
+/** رموز معلنة في الحلقة (زي A1 · yb · ACAP85) بتتشال قبل عدّ الأرقام: رموز مش مقادير. */
+const stripSymbols = (t, symbols) => {
+  let s = String(t);
+  for (const sym of [...symbols].sort((a, b) => String(b).length - String(a).length)) {
+    if (!sym) continue;
+    const esc = String(sym).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    s = s.replace(new RegExp(esc, "g"), " ");
+  }
+  return s;
+};
 
 // حالة اختبار للفاحص نفسه: اللينك بيعدّي، والرقم اللي جوّه نص اللينك بيترصد.
 {
@@ -48,6 +58,15 @@ const clean = (t) =>
       console.error(`✗ حالة اختبار الفاحص فشلت: «${c.t}» → ${JSON.stringify(got)} بدل ${JSON.stringify(c.expect)}`);
       process.exit(3);
     }
+  }
+}
+
+// حالة اختبار لتخطي الرموز المعلنة: الرمز بيتخطى، والرقم اللي برّه الرمز لسه بيترصد.
+{
+  const got = digits(stripSymbols(clean("V = A1 + yb × ACAP85 عند 12.5 متر"), ["A1", "yb", "ACAP85"]));
+  if (JSON.stringify(got) !== JSON.stringify(["12.5"])) {
+    console.error(`✗ حالة اختبار الرموز فشلت: ${JSON.stringify(got)} بدل ["12.5"]`);
+    process.exit(3);
   }
 }
 
@@ -113,6 +132,7 @@ for (const s of seasons) {
       ok(!!r.rule && !!r.src, `${tag}: صف قاعدة بلا نص أو مصدر`);
       ok(/(الفصل|الباب)/.test(r.src) && /ص\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
     }
+    const symbols = (ep.symbols ?? []).filter((x) => typeof x === "string" && x.trim());
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
     for (const x of numbers) {
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
@@ -120,7 +140,7 @@ for (const s of seasons) {
     }
     for (const { where, text } of proseStrings(ep)) {
       if (!text) continue;
-      const t = clean(text);
+      const t = stripSymbols(clean(text), symbols);
       if (DASH.test(t)) fails.push(`${tag}: شرطة بين رقمين في ${where}: ${text.slice(0, 60)}`);
       for (const d of digits(t)) if (!known.has(d)) fails.push(`${tag}: رقم ${d} في ${where} بلا صف مصدر — «${text.slice(0, 70)}»`);
     }
