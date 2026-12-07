@@ -3571,134 +3571,141 @@
   ],
   "fm-s1-e9": [
     {
-      "page": 47,
-      "v": "⁦3⁩",
-      "crop": "/downloads/fm-s1-crops/01-04-nn-p47-e9-1.png",
+      "page": 50,
+      "v": "⁦0.9⁩",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"
     },
     {
-      "page": 48,
-      "v": "⁦3⁩",
-      "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
+      "page": 50,
+      "v": "⁦0.28⁩",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"
     },
     {
-      "page": 48,
-      "v": "⁦2⁩",
-      "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
+      "page": 50,
+      "v": "⁦0.24⁩",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"
     },
     {
-      "page": 48,
+      "page": 50,
+      "v": "⁦0.07⁩",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-NONNEWTONIAN"
+    },
+    {
+      "page": 50,
+      "v": "⁦0.004 Pa·sⁿ⁩",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-NONNEWTONIAN"
+    },
+    {
+      "page": 50,
+      "v": "⁦120 Pa·sⁿ⁩",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-NONNEWTONIAN"
+    },
+    {
+      "page": 49,
       "v": "⁦1⁩",
-      "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf3-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"
     }
   ],
   "fm-s1-e10": [
     {
+      "page": 10,
+      "v": "⁦9⁩",
+      "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+    },
+    {
+      "page": 10,
+      "v": "⁦1⁩",
+      "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+    },
+    {
+      "page": 10,
+      "v": "⁦2⁩",
+      "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+    },
+    {
       "page": 12,
       "v": "⁦3⁩",
-      "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
-    },
-    {
-      "page": 12,
-      "v": "⁦13⁩",
-      "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
-    },
-    {
-      "page": 12,
-      "v": "⁦42⁩",
-      "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
-    },
-    {
-      "page": 12,
-      "v": "⁦43⁩",
-      "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
-    },
-    {
-      "page": 11,
-      "v": "⁦5⁩",
-      "crop": "/downloads/fm-s1-crops/01-10-cont-p11-e10-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
-    },
-    {
-      "page": 12,
-      "v": "⁦6⁩",
-      "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
+      "crop": "/downloads/fm-s1-crops/01-12-intech201-12.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS"
     }
   ],
   "fm-s1-e11": [
     {
-      "page": 64,
-      "v": "⁦6⁩",
-      "crop": "/downloads/fm-s1-crops/01-18-lab-p64-e11-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/APPLIED-FLUID-LAB"
-    },
-    {
       "page": 72,
       "v": "⁦10⁩",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/APPLIED-FLUID-LAB"
-    },
-    {
-      "page": 72,
-      "v": "⁦4⁩",
-      "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/APPLIED-FLUID-LAB"
+      "source_id": "SRC/AFML"
     },
     {
       "page": 72,
       "v": "⁦20⁩",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/APPLIED-FLUID-LAB"
+      "source_id": "SRC/AFML"
     },
     {
       "page": 72,
       "v": "⁦40⁩",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/APPLIED-FLUID-LAB"
+      "source_id": "SRC/AFML"
     },
     {
       "page": 72,
       "v": "⁦50⁩",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/APPLIED-FLUID-LAB"
+      "source_id": "SRC/AFML"
     },
     {
       "page": 72,
-      "v": "⁦90⁩",
+      "v": "⁦4⁩",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/APPLIED-FLUID-LAB"
+      "source_id": "SRC/AFML"
     },
     {
       "page": 72,
-      "v": "⁦60⁩",
+      "v": "⁦90°⁩",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/APPLIED-FLUID-LAB"
+      "source_id": "SRC/AFML"
+    },
+    {
+      "page": 72,
+      "v": "⁦60°⁩",
+      "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/AFML"
+    },
+    {
+      "page": 72,
+      "v": "⁦15°⁩",
+      "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/AFML"
     }
   ],
   "fm-s1-e6": [
