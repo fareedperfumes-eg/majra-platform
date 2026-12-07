@@ -3816,28 +3816,7 @@
     },
     {
       "page": "ل)",
-      "v": "⁦1976⁩",
-      "crop": "/downloads/dm-s1-crops/15-14-p64b-10.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FEMA-P64"
-    },
-    {
-      "page": "ل)",
-      "v": "⁦5 مكونات⁩",
-      "crop": "/downloads/dm-s1-crops/15-14-p64b-10.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FEMA-P64"
-    },
-    {
-      "page": "ل)",
       "v": "⁦جزئين⁩",
-      "crop": "/downloads/dm-s1-crops/15-14-p64b-18.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FEMA-P64"
-    },
-    {
-      "page": "ل)",
-      "v": "⁦8 أقسام⁩",
       "crop": "/downloads/dm-s1-crops/15-14-p64b-18.png",
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64"
@@ -3862,6 +3841,92 @@
       "crop": "/downloads/dm-s1-crops/15-14-p64c-16.png",
       "crop_kind": "page",
       "source_id": "SRC/FEMA-P64"
+    }
+  ],
+  "fi-s1-e4": [
+    {
+      "page": 3,
+      "v": "⁦0.2⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p3-e4-09.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 4,
+      "v": "⁦0.8⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p4-e4-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 5,
+      "v": "⁦5⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p5-e4-11.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 6,
+      "v": "⁦90⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p6-e4-12.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 9,
+      "v": "⁦4.3⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p9-e4-15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 10,
+      "v": "⁦55⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p10-e4-16.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 11,
+      "v": "⁦630⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p11-e4-17.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 12,
+      "v": "⁦45,870⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p12-e4-18.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 13,
+      "v": "⁦25.7⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p13-e4-19.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 16,
+      "v": "⁦5.83⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p16-e4-22.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 18,
+      "v": "⁦80⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p18-e4-24.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
+    },
+    {
+      "page": 19,
+      "v": "⁦88⁩",
+      "crop": "/downloads/ir-s1-crops/11-04-p19-e4-25.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-MODULE4-2002"
     }
   ]
 }
