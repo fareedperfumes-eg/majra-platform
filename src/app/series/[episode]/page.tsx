@@ -131,8 +131,8 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <div className="border-b border-line bg-surface-2 px-4 py-3">
             <h2 className="font-display text-lg font-bold text-ink">أرقام الحلقة ومصادرها</h2>
             <p className="text-[11px] leading-6 text-muted">
-              كل رقم في الحلقة له صف هنا. اللي مكتوب جنبه «يتطلب تحققاً» معناه إن الرقم مطبوع في الفصل
-              لكن رقم صفحته مش مسجّل في الفهرس بعد، فمينفعش يُنشر كمرجع مقروء.
+              كل رقم في الحلقة له صف هنا، ومرجعه الكامل: المجلد والفصل واسم المثال المحلول اللي الرقم مطبوع فيه.
+              الفهرس عندنا بيسجل المجلد والفصل، ومش بيسجل رقم الصفحة، فالمرجع المسمّى هو التلاتة دول.
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -142,7 +142,6 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                   <th className="px-3 py-2 text-start font-normal">القيمة</th>
                   <th className="px-3 py-2 text-start font-normal">أين تظهر</th>
                   <th className="px-3 py-2 text-start font-normal">المصدر</th>
-                  <th className="px-3 py-2 text-start font-normal">الصفحة</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-line/70">
@@ -151,7 +150,6 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                     <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink" dir="ltr">{n.v}</td>
                     <td className="px-3 py-2 leading-6 text-muted">{n.what}</td>
                     <td className="px-3 py-2 leading-6 text-muted">{n.src}</td>
-                    <td className={`whitespace-nowrap px-3 py-2 ${n.page === "يتطلب تحققاً" ? "text-warn" : "text-muted"}`}>{n.page}</td>
                   </tr>
                 ))}
               </tbody>

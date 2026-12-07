@@ -23,7 +23,6 @@ const unitsOf = (code) => curriculum.series.find((s) => s.n === code)?.units ?? 
 
 const seasons = readSeasons();
 const ids = new Set();
-const pageOk = (p) => p === "يتطلب تحققاً" || /ص\s*\d+/.test(p ?? "");
 const DASH = /[\d٠-٩]\s*[-–—]\s*[\d٠-٩]/;
 /** أرقام المراجع (الوحدة 15، الفصل 4، كود 01-15) مراجع مش مقادير. */
 const clean = (t) =>
@@ -91,7 +90,7 @@ for (const s of seasons) {
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
     for (const x of numbers) {
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
-      ok(pageOk(x.page), `${tag}: صف الرقم ${x.v} بلا رقم صفحة ولا «يتطلب تحققاً»`);
+      ok(/الفصل/.test(x.src) && x.src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
     }
     for (const { where, text } of proseStrings(ep)) {
       if (!text) continue;

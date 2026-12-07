@@ -114,10 +114,10 @@
     if (e.numbers && e.numbers.length) {
       out += '<section class="block"><h2>' + ar("أرقام الحلقة ومصادرها") + "</h2>" +
         '<div class="table-wrap"><table class="tbl"><thead><tr>' +
-        "<th>" + ar("القيمة") + "</th><th>" + ar("أين تظهر") + "</th><th>" + ar("المصدر") + "</th><th>" + ar("الصفحة") + "</th>" +
+        "<th>" + ar("القيمة") + "</th><th>" + ar("أين تظهر") + "</th><th>" + ar("المرجع") + "</th>" +
         "</tr></thead><tbody>";
       e.numbers.forEach(function (n) {
-        out += '<tr><td class="mono" dir="ltr">' + App.esc(n.v) + "</td><td>" + ar(n.what) + "</td><td>" + ar(n.src) + "</td><td>" + ar(n.page) + "</td></tr>";
+        out += '<tr><td class="mono" dir="ltr">' + App.esc(n.v) + "</td><td>" + ar(n.what) + "</td><td>" + ar(n.src) + "</td></tr>";
       });
       out += "</tbody></table></div></section>";
     }

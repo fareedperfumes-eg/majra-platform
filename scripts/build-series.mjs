@@ -83,7 +83,7 @@ const tsSeason = (s) => ({
     material: (ep.material ?? []).map((m) => ({ n: m.n, title: m.title, topic: m.topic ?? "" })),
     units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
     transcript: flatBlocks(ep.transcript),
-    numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, src: x.src, page: x.page })),
+    numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, src: x.src })),
     script: { scenes: (ep.script?.scenes ?? []).map((sc) => ({ n: sc.n, dur: sc.dur, vo: sc.vo, screen: sc.screen })) },
     quiz: (ep.quiz ?? []).map((q) => ({ q: q.q, options: q.options ?? [], a: q.a ?? 0, why: q.why ?? "" })),
   })),
@@ -91,7 +91,7 @@ const tsSeason = (s) => ({
 
 const ts = `/** مخرَج من scripts/build-series.mjs — لا يُحرَّر باليد.
  *  المصدر: content/series/<id>/*.json. كل حلقة فكرة واحدة، ومادتها من فصول الفهرس،
- *  وكل رقم فيها له صف في numbers بمصدره ورقم صفحته أو «يتطلب تحققاً». */
+ *  وكل رقم فيها له صف في numbers بمرجعه الكامل: المجلد والفصل واسم المثال. */
 export type TranscriptBlock =
   | { t: "h"; ar: string }
   | { t: "p"; ar: string }
@@ -99,7 +99,7 @@ export type TranscriptBlock =
   | { t: "formula"; lines: string[]; note: string }
   | { t: "callout"; kind: string; title: string; ar: string };
 
-export type EpisodeNumber = { v: string; what: string; src: string; page: string };
+export type EpisodeNumber = { v: string; what: string; src: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
 export type EpisodeUnit = { code: string; title: string; part: boolean };
