@@ -282,3 +282,14 @@
 **قاعدة 180:** الكتاب مش بترقيم متصل، الصفحة مطبوعة «الفصل–الصفحة» (مثال: `10-3`، `11-4`، `12-5`، `13-2`). كل فصل بيبدأ من `-1`، وممنوع تحويلها لرقم متصل.
 
 **ملاحظة على 149:** نسخة الـPDF عليها علامة مائية قطرية «CANCELLED» من جهة التوزيع، مع إن الغلاف مكتوب عليه APPROVED FOR PUBLIC RELEASE؛ الاستشهاد بالبند والصفحة المطبوعين.
+
+| 232 EPA GAC Fact Sheet (832-F-00-017، سبتمبر 2000) | **مفيش ترقيم مطبوع** | الورقة 7 صفحات ومفيهاش أي رقم صفحة في الفوتر؛ الإحالة بترتيب الورقة في الملف | `232-EPA-GAC-Fact-Sheet-EPA832-F-00-017.pdf` | 74,485 | 7 | `/downloads/wt-s1-crops/232-gac-4.png` · `232-gac-5.png` |
+| 233 EPA Membrane Filtration Guidance Manual (815-R-06-009، نوفمبر 2005) | ترقيم بالفصل: الفصل 2 → PDF = المطبوع + 46 · الفصل 7 → PDF = المطبوع + 233 | PDF 49 = 2-3 · PDF 60 = 2-14 · PDF 245 = 7-12 · PDF 246 = 7-13 | `233-EPA-Membrane-Filtration-Guidance-Manual-EPA815-R-06-009.pdf` | 2,596,143 | 332 | `/downloads/wt-s1-crops/233-mem-p2-3.png` · `233-mem-p2-4.png` · `233-mem-p7-13.png` |
+
+**قاعدة 233:** كل فصل ليه إزاحة مختلفة (الفصل 2 = +46، الفصل 7 = +233)، فممنوع تعميم إزاحة فصل على فصل تاني. الفوتر بيقول «Membrane Filtration Guidance Manual» وجنبه رقم الفصل-الصفحة.
+
+| 235 EPA Sequencing Batch Reactors fact sheet (932-F-99-073، سبتمبر 1999) | **مفيش ترقيم مطبوع** | 9 صفحات بدون أي رقم في الفوتر؛ الإحالة بترتيب الورقة في الملف | `235-EPA-Sequencing-Batch-Reactors-Fact-Sheet.pdf` | 236,614 | 9 | `/downloads/wt-s1-crops/235-sbr-p3.png` · `235-sbr-p6.png` |
+| 236 EPA Membrane Bioreactors fact sheet (832-F-00-038، يناير 2008) | PDF = المطبوع (ترقيم متصل) | PDF 2 = ص2 · PDF 5 = ص5 · PDF 7 = ص7 | `236-EPA-Membrane-Bioreactors-Fact-Sheet.pdf` | 300,026 | 9 | `/downloads/wt-s1-crops/236-mbr-p3.png` · `236-mbr-p5.png` · `236-mbr-p7.png` |
+| 238 EPA Municipal Nutrient Removal Technologies Reference Document (2008) | ترقيم بالفصل | PDF 69 = ص2-15 · PDF 71 = ص2-17 · PDF 68 = ص2-14 | `238-EPA-Municipal-Nutrient-Removal-Technologies-2008.pdf` | 14,530,524 | 449 | `/downloads/wt-s1-crops/238-nr-p2-15.png` · `238-nr-p2-17.png` |
+
+**ملاحظة:** كل ورقة من أوراق EPA التقنية (232 · 235) ليها ترتيب صفحات خاص بها ومفيش ترقيم مطبوع عليها؛ الإحالة ليها بترتيب الورقة مع تصريح صريح في الحلقة، والكروب على القرص هو الشاهد.
