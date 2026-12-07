@@ -172,7 +172,7 @@
       "v": "⁦50⁩",
       "what": "نسبة المصارف اللي بتتركب في أول خمسة عشر سنة من تشغيل المشروع (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-7(د) — ص 9",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p9-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p9-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -181,7 +181,7 @@
       "v": "⁦15⁩",
       "what": "عدد السنين اللي بتتركب فيها النسبة الأكبر من المصارف (سنة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-7(د) — ص 9",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p9-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p9-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -190,7 +190,7 @@
       "v": "⁦30⁩",
       "what": "عدد السنين اللي بعدها تركيب المصارف بيكتمل فعليًا (سنة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-7(د) — ص 9",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p9-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p9-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -199,7 +199,7 @@
       "v": "⁦1⁩",
       "what": "أقل عمق لماء أرضي بيدي أقوى نمو في تجربة البرسيم الحجازي (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5، شكل 1-2 — ص 6",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p6-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p6-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -208,7 +208,7 @@
       "v": "⁦0.6⁩",
       "what": "عمق ماء أرضي في أول حالة من حالات تجربة البرسيم (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5، شكل 1-2 — ص 6",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p6-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p6-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -217,7 +217,7 @@
       "v": "⁦0.3⁩",
       "what": "عمق ماء أرضي في تاني حالة من حالات تجربة البرسيم (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5، شكل 1-2 — ص 6",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p6-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p6-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -226,7 +226,7 @@
       "v": "⁦0.1⁩",
       "what": "عمق ماء أرضي في تالت حالة من حالات تجربة البرسيم (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل I §1-5، شكل 1-2 — ص 6",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p6-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p6-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"

@@ -52755,8 +52755,8 @@ export const seasons: Season[] = [
           },
           {
             "v": "⁦1.56⁩",
-            "what": "ملوحة مية الري في المثال: ألف مقسومة على ستمية وأربعين (ميليمهوز على السنتيمتر) — حسابنا من معادلة التحويل",
-            "type": "source",
+            "what": "ملوحة مية الري في المثال = 1000 ÷ 640 (ميليمهوز على السنتيمتر) — الرقم 1.56 مش مطبوع، ده ناتج القسمة اللي الصفحة نفسها بتشرحها",
+            "type": "derived",
             "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل II §2-5(b) — ص 30"
           },
           {
@@ -56606,8 +56606,8 @@ export const seasons: Season[] = [
           },
           {
             "v": "⁦10000⁩",
-            "what": "المعامل في معادلة تكلفة الإنشاء للهكتار",
-            "type": "source",
+            "what": "١٠٬٠٠٠ م² في الهكتار: طول المجاري للهكتار = 10000 ÷ تباعد المجاري — الرقم مش مطبوع في الصفحة، ده تحويل وحدة على معادلة الصفحة (C وCu وL)",
+            "type": "derived",
             "src": "FAO IDP 62 — «Guidelines and computer programs for the planning and design of land drainage systems» — الفصل 7 — المعادلة 10 — ص 96"
           },
           {
@@ -90134,7 +90134,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.212⁩",
             "what": "الميل الهيدروليكي i = h/L في المثال",
-            "type": "source",
+            "type": "derived",
             "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
@@ -90146,19 +90146,19 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.012 قدم مكعب في الثانية⁩",
             "what": "التسرب لكل قدم عرض من السد في المثال",
-            "type": "source",
+            "type": "derived",
             "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦1.2 قدم مكعب في الثانية⁩",
             "what": "التسرب لعرض 100 قدم من السد",
-            "type": "source",
+            "type": "derived",
             "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦12 قدم مكعب في الثانية⁩",
             "what": "التسرب لعرض 1,000 قدم من السد",
-            "type": "source",
+            "type": "derived",
             "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
@@ -91912,49 +91912,49 @@ export const seasons: Season[] = [
             "v": "⁦14 شخصًا⁩",
             "what": "عدد الوفيات في فشل سد Teton في أيداهو أثناء أول ملء له",
             "type": "source",
-            "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
+            "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
           },
           {
             "v": "⁦1976⁩",
             "what": "سنة فشل سد Teton في أيداهو أثناء أول ملء له",
             "type": "source",
-            "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
+            "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
           },
           {
             "v": "⁦5 مكونات⁩",
             "what": "مكونات خطة الطوارئ الخمسة: إجراءات المالك لتخفيف المشكلة، وإجراءات الاستجابة مع جهات الطوارئ، وإجراءات الإنذار المبكر، وخرائط الغمر، وتوزيع المسؤوليات",
             "type": "source",
-            "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
+            "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
           },
           {
             "v": "⁦جزئين⁩",
             "what": "الخطة بتتقسم لجزئين: معلومات الطوارئ الأساسية، والملاحق الداعمة",
             "type": "source",
-            "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-2 (ص2 من الفصل)"
+            "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-2 (ص2 من الفصل)"
           },
           {
             "v": "⁦8 أقسام⁩",
             "what": "أقسام الجزء الأول من الخطة، من القسم I لحد القسم VIII",
             "type": "source",
-            "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-2 (ص2 من الفصل)"
+            "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-2 (ص2 من الفصل)"
           },
           {
             "v": "⁦4 خطوات⁩",
             "what": "خطوات عملية الاستجابة: اكتشاف الحادث وتقييمه وتحديد مستوى الطوارئ، والإنذار والتواصل، وإجراءات الطوارئ، وإنهاء الحادث والمتابعة",
             "type": "source",
-            "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-6 (ص6 من الفصل)"
+            "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-6 (ص6 من الفصل)"
           },
           {
             "v": "⁦7 أنواع⁩",
             "what": "أنواع التمارين السبعة المعرّفة في برنامج HSEEP لتمارين الأمن الداخلي",
             "type": "source",
-            "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II (الملحق H)، صH-1 (ص1 من الملحق)"
+            "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II (الملحق H)، صH-1 (ص1 من الملحق)"
           },
           {
             "v": "⁦سنويًا⁩",
             "what": "مراجعة الخطة مرة على الأقل كل سنة للتأكد من كفايتها",
             "type": "source",
-            "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-7 (ص7 من الفصل)"
+            "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-7 (ص7 من الفصل)"
           }
         ],
         "rules": [

@@ -235,7 +235,7 @@
       "v": "⁦259⁩",
       "what": "مساحة المنطقة في مثال المحطة (هكتار)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -244,7 +244,7 @@
       "v": "⁦183⁩",
       "what": "تباعد المصارف في مثال المحطة (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -253,7 +253,7 @@
       "v": "⁦0.37⁩",
       "what": "التوصيل الهيدروليكي في مثال المحطة (متر في اليوم)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -262,7 +262,7 @@
       "v": "⁦5.5⁩",
       "what": "العمق المكافئ لهوغودت في مثال المحطة (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -271,7 +271,7 @@
       "v": "⁦1.5⁩",
       "what": "أقصى مسافة بين المصرف ومنطقة الجذور في المثال (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -280,7 +280,7 @@
       "v": "⁦6.25⁩",
       "what": "عمق الجريان المتوسط في المثال (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -289,7 +289,7 @@
       "v": "⁦0.6⁩",
       "what": "المعامل C في معادلة تصرف المحطة",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -298,7 +298,7 @@
       "v": "⁦0.01186⁩",
       "what": "أقصى تصرف داخل البئر في المثال (متر مكعب في الثانية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -307,7 +307,7 @@
       "v": "⁦11.86⁩",
       "what": "أقصى تصرف داخل البئر في المثال (لتر في الثانية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -316,7 +316,7 @@
       "v": "⁦8⁩",
       "what": "أدنى زمن دورة يعطي كفاءة قريبة من التشغيل المستمر (دقيقة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -325,7 +325,7 @@
       "v": "⁦12⁩",
       "what": "زمن الدورة المعتمد في التصميم العام (دقيقة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -334,7 +334,7 @@
       "v": "⁦5⁩",
       "what": "عدد الدورات في الساعة المقابل لدورة 12 دقيقة",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -343,7 +343,7 @@
       "v": "⁦6⁩",
       "what": "زمن التشغيل (والوقوف) في الدورة عند أقصى تصرف (دقيقة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -352,7 +352,7 @@
       "v": "⁦3⁩",
       "what": "أدنى زمن تشغيل مقبول للمحطة (دقيقة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 243",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p243-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -361,7 +361,7 @@
       "v": "⁦4270⁩",
       "what": "حجم التخزين المحسوب في المثال (لتر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 244",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p244-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -370,7 +370,7 @@
       "v": "⁦4.27⁩",
       "what": "حجم التخزين المحسوب في المثال (متر مكعب)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 244",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p244-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -379,7 +379,7 @@
       "v": "⁦23.7⁩",
       "what": "معدل الضخ المحسوب في المثال (لتر في الثانية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 244",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p244-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -388,7 +388,7 @@
       "v": "⁦0.6⁩",
       "what": "أدنى مسافة بين منسوب التشغيل الأدنى وقاع البئر (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 244",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p244-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -397,7 +397,7 @@
       "v": "⁦1.2⁩",
       "what": "أعلى قيمة في مدى منسوب التشغيل الأدنى فوق القاع (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 244",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p244-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -406,7 +406,7 @@
       "v": "⁦3⁩",
       "what": "عمق دخول ماسورة المصرف تحت سطح الأرض في المثال (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 244",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p244-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -415,7 +415,7 @@
       "v": "⁦0.7854⁩",
       "what": "المعامل في معادلة قطر البئر الأسطواني",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 244",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p244-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -424,7 +424,7 @@
       "v": "⁦3.01⁩",
       "what": "قطر البئر المحسوب في المثال (متر)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-49 — ص 244",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p244-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"

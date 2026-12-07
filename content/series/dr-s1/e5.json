@@ -177,7 +177,7 @@
       "v": "⁦10⁩",
       "what": "أقصى ميل في المئة بتشتغل عليه طريقة الحساب اللي بيستخدمها الدليل (في المية)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-2 — ص 148",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p148-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p148-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -186,7 +186,7 @@
       "v": "⁦0.10⁩",
       "what": "الحد الأدنى لنسبة المسافة بين المصرف والطبقة قليلة النفاذية إلى ارتفاع المنسوب، وتحته تُحسب المصارف كأنها على الطبقة (نسبة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-4(و) — ص 154",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p154-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p154-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
@@ -195,7 +195,7 @@
       "v": "⁦0.80⁩",
       "what": "الحد الأعلى لنفس النسبة، وفوقه تُحسب المصارف كأنها فوق الطبقة (نسبة)",
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-4(و) — ص 154",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p154-full.png",
+      "crop": "/downloads/dr-s1-crops/USBR-DM-p154-full.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-DM",
       "type": "source"
