@@ -5062,5 +5062,105 @@
    "crop_kind": "page",
    "source_id": "SRC/GEC-012"
   }
+ ],
+ "gt-s1-e14": [
+  {
+   "page": "3-2",
+   "v": "⁦25⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p3-2-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-2504"
+  },
+  {
+   "page": "3-2",
+   "v": "⁦45⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p3-2-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-2504"
+  },
+  {
+   "page": "3-3",
+   "v": "⁦15⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p3-3-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-2504"
+  },
+  {
+   "page": "3-3",
+   "v": "⁦4⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p3-3-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-2504"
+  },
+  {
+   "page": "3-3",
+   "v": "⁦28⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p3-3-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-2504"
+  },
+  {
+   "page": "3-3",
+   "v": "⁦51⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p3-3-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-2504"
+  },
+  {
+   "page": "3-3",
+   "v": "⁦41⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p3-3-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-2504"
+  },
+  {
+   "page": 128,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p128-e14-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  },
+  {
+   "page": 128,
+   "v": "⁦1⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p128-e14-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦0.1⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p130-e14-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦2⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p130-e14-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦6⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p130-e14-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦0.5⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p130-e14-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦1.5⁩",
+   "crop": "/downloads/gt-s1-crops/19-14-p130-e14-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM-1905"
+  }
  ]
 }
