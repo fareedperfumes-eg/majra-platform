@@ -94,6 +94,14 @@
    "en": ""
   },
   {
+   "t": "formula",
+   "lines": [
+    "Vmid = 1.17 sqrt(g · Hrms,b) · sin(ab) · cos(ab)",
+    "Hb = gb · db"
+   ],
+   "note": "معادلة II-4-40 (ص 23) ومعادلة II-4-12 (ص 4) — CEM Part II-4"
+  },
+  {
    "t": "h",
    "ar": "الاحتكاك بيقلل السرعة",
    "en": ""

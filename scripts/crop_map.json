@@ -2160,5 +2160,165 @@
       "crop_kind": "page",
       "source_id": "SRC/HDS-6"
     }
+  ],
+  "co-s1-e6": [
+    {
+      "page": "",
+      "v": "4.76",
+      "crop": "/downloads/page-crops/co-s1/CEM-III-1-pIII-1-8-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-III-1"
+    },
+    {
+      "page": "",
+      "v": "356",
+      "crop": "/downloads/page-crops/co-s1/CEM-III-2-pIII-2-8-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-III-2"
+    }
+  ],
+  "co-s1-e7": [
+    {
+      "page": "",
+      "v": "1,020",
+      "crop": "/downloads/page-crops/co-s1/CEM-III-5-pIII-5-2-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-III-5"
+    },
+    {
+      "page": "",
+      "v": "4",
+      "crop": "/downloads/page-crops/co-s1/CEM-III-5-pIII-5-20-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-III-5"
+    }
+  ],
+  "co-s1-e9": [
+    {
+      "page": "",
+      "v": "15",
+      "crop": "/downloads/page-crops/co-s1/CEM-VI-5-pVI-5-97-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-VI-5"
+    }
+  ],
+  "co-s1-e8": [
+    {
+      "page": "",
+      "v": "0.8",
+      "crop": "/downloads/page-crops/co-s1/CEM-VI-5-pVI-5-50-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-VI-5"
+    },
+    {
+      "page": "",
+      "v": "0.79",
+      "crop": "/downloads/page-crops/co-s1/CEM-VI-5-pVI-5-43-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-VI-5"
+    },
+    {
+      "page": "",
+      "v": "200",
+      "crop": "/downloads/page-crops/co-s1/CEM-VI-5-pVI-5-24-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-VI-5"
+    }
+  ],
+  "co-s1-e10": [
+    {
+      "page": "",
+      "v": "2.0",
+      "crop": "/downloads/page-crops/co-s1/CEM-V-3-pV-3-54-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-V-3"
+    }
+  ],
+  "co-s1-e11": [
+    {
+      "page": "",
+      "v": "0.2",
+      "crop": "/downloads/page-crops/co-s1/CEM-II-7-pII-7-57-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-II-7"
+    }
+  ],
+  "co-s1-e12": [
+    {
+      "page": "",
+      "v": "1.05",
+      "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-48-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-II-6"
+    },
+    {
+      "page": "",
+      "v": "150",
+      "crop": "/downloads/page-crops/co-s1/CEM-II-6-pII-6-52-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-II-6"
+    },
+    {
+      "page": "",
+      "v": "28.60",
+      "crop": "/downloads/page-crops/co-s1/CEM-V-5-pV-5-9-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-V-5"
+    },
+    {
+      "page": "",
+      "v": "2.6",
+      "crop": "/downloads/page-crops/co-s1/CEM-V-5-pV-5-25-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-V-5"
+    },
+    {
+      "page": "",
+      "v": "0.9",
+      "crop": "/downloads/page-crops/co-s1/CEM-V-5-pV-5-34-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-V-5"
+    }
+  ],
+  "co-s1-e13": [
+    {
+      "page": "",
+      "v": "5.0",
+      "crop": "/downloads/page-crops/co-s1/CEM-VI-5-pVI-5-92-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/CEM-VI-5"
+    }
+  ],
+  "co-s1-e14": [
+    {
+      "page": "",
+      "v": "0.38",
+      "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1302-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-CH9"
+    },
+    {
+      "page": "",
+      "v": "165",
+      "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1309-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-CH9"
+    }
+  ],
+  "co-s1-e15": [
+    {
+      "page": "",
+      "v": "19",
+      "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1312-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-CH9"
+    },
+    {
+      "page": "",
+      "v": "65",
+      "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1316-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-CH9"
+    }
   ]
 }
