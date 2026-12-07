@@ -4701,5 +4701,56 @@
    "crop_kind": "page",
    "source_id": "SRC/HEC-23"
   }
+ ],
+ "rn-s1-e11": [
+  {
+   "page": "6.14",
+   "v": "⁦3⁩",
+   "crop": "/downloads/rn-s1-crops/16-11-p6.14-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HDS-6"
+  },
+  {
+   "page": "6.14",
+   "v": "⁦20⁩",
+   "crop": "/downloads/rn-s1-crops/16-11-p6.14-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HDS-6"
+  },
+  {
+   "page": "6.16",
+   "v": "⁦45⁩",
+   "crop": "/downloads/rn-s1-crops/16-11-p6.16-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HDS-6"
+  },
+  {
+   "page": "6.16",
+   "v": "⁦70⁩",
+   "crop": "/downloads/rn-s1-crops/16-11-p6.16-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HDS-6"
+  },
+  {
+   "page": "6.16",
+   "v": "⁦15⁩",
+   "crop": "/downloads/rn-s1-crops/16-11-p6.16-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HDS-6"
+  },
+  {
+   "page": "6.16",
+   "v": "⁦75⁩",
+   "crop": "/downloads/rn-s1-crops/16-11-p6.16-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HDS-6"
+  },
+  {
+   "page": "6.16",
+   "v": "⁦30⁩",
+   "crop": "/downloads/rn-s1-crops/16-11-p6.16-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HDS-6"
+  }
  ]
 }
