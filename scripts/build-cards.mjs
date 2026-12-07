@@ -102,6 +102,10 @@ for (const f of files) {
     const body = isolate(String(c.body).trim());
     const title = isolate(String(c.title).trim());
     if (body.length < 20) fail(`${where}: الجسم قصير أوي (${body.length} حرف)`);
+    const lam = String(c.body).match(/لـ\s*[A-Za-z]/);
+    if (lam) {
+      fail(`${where}: «${lam[0]}» — لام + تطويل قبل حرف لاتيني بتتقري «g» في الحجم الصغير. استخدم «من» أو مسافة`);
+    }
     const comp = String(c.body).match(COMPOSITE);
     if (comp) {
       fail(
