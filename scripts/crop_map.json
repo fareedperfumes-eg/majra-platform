@@ -5951,79 +5951,44 @@
   ],
   "oc-s1-e13": [
     {
-      "page": "",
-      "v": "0.1",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
+      "page": 336,
+      "v": "0.4",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p359.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/72"
     },
     {
-      "page": "",
-      "v": "0.3",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
+      "page": 336,
+      "v": "0.7",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p359.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/72"
     },
     {
-      "page": "",
+      "page": 336,
       "v": "0.5",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p359.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/72"
     },
     {
-      "page": "",
-      "v": "0.6",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
-      "crop_kind": "page",
-      "source_id": "SRC/49"
-    },
-    {
-      "page": "",
-      "v": "0.8",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
-      "crop_kind": "page",
-      "source_id": "SRC/49"
-    },
-    {
-      "page": "",
+      "page": 336,
       "v": "1.0",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p359.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/72"
     },
     {
-      "page": "",
-      "v": "0.01",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
+      "page": 336,
+      "v": "1/6",
+      "crop": "/downloads/page-crops/oc-s1/USBR-SCS-p359.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/72"
     },
     {
-      "page": "",
-      "v": "0.03",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
-      "crop_kind": "page",
-      "source_id": "SRC/49"
-    },
-    {
-      "page": "",
-      "v": "0.05",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
-      "crop_kind": "page",
-      "source_id": "SRC/49"
-    },
-    {
-      "page": "",
-      "v": "0.2",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p131.png",
-      "crop_kind": "page",
-      "source_id": "SRC/49"
-    },
-    {
-      "page": "",
-      "v": "5",
-      "crop": "/downloads/page-crops/oc-s1/RAS66-p27.png",
+      "page": 335,
+      "v": "3",
+      "crop": "/downloads/page-crops/oc-s1/RAS66-p335.png",
       "crop_kind": "page",
       "source_id": "SRC/49"
     }
