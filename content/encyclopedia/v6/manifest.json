@@ -1,0 +1,205 @@
+{
+ "volume": 6,
+ "title_ar": "النمذجة الهيدرولوجية والهيدروليكية",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v6/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check"
+ ],
+ "chapter_count": 22,
+ "card_count": 1455,
+ "figures_dir": "figures/",
+ "chapters": [
+  {
+   "order": 0,
+   "path": "ch00/",
+   "file": "ch00/cards.json",
+   "title_ar": "المقدمة",
+   "title_en": "Front Matter",
+   "count": 19
+  },
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "مدخل إلى النمذجة: المفاهيم والاختيار",
+   "title_en": "Introduction to Modelling: Concepts and Selection",
+   "count": 74
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "HEC-HMS: الإعداد والمشروع",
+   "title_en": "HEC-HMS: Setup and Project",
+   "count": 72
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "HEC-HMS: نموذج الحوض وعناصره",
+   "title_en": "HEC-HMS: Basin Model",
+   "count": 65
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "HEC-HMS: الطرائق الهيدرولوجية",
+   "title_en": "HEC-HMS: Hydrologic Methods",
+   "count": 74
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "HEC-HMS: الأرصاد ومواصفات التحكم",
+   "title_en": "HEC-HMS: Meteorologic Model and Control",
+   "count": 67
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "HEC-HMS: التشغيل والمعايرة والتحقق",
+   "title_en": "HEC-HMS: Running, Calibration and Validation",
+   "count": 67
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "HEC-HMS: الحساسية والسيناريوهات والتقارير",
+   "title_en": "HEC-HMS: Sensitivity, Scenarios and Reporting",
+   "count": 68
+  },
+  {
+   "order": 8,
+   "path": "ch08/",
+   "file": "ch08/cards.json",
+   "title_ar": "دراسة الحالة A: حوض صحراوي مصري",
+   "title_en": "Case A: Egyptian Desert Watershed in HEC-HMS",
+   "count": 82
+  },
+  {
+   "order": 9,
+   "path": "ch09/",
+   "file": "ch09/cards.json",
+   "title_ar": "HEC-RAS: الأساسيات والهندسة",
+   "title_en": "HEC-RAS: Basics and Geometry",
+   "count": 71
+  },
+  {
+   "order": 10,
+   "path": "ch10/",
+   "file": "ch10/cards.json",
+   "title_ar": "HEC-RAS: الجسور والعبارات والمنشآت",
+   "title_en": "HEC-RAS: Bridges, Culverts and Structures",
+   "count": 70
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "HEC-RAS ⁦1⁩D: مستقر وغير مستقر",
+   "title_en": "HEC-RAS ⁦1⁩D: Steady and Unsteady",
+   "count": 71
+  },
+  {
+   "order": 12,
+   "path": "ch12/",
+   "file": "ch12/cards.json",
+   "title_ar": "HEC-RAS ⁦2⁩D: الشبكة وخطوط الكسر",
+   "title_en": "HEC-RAS ⁦2⁩D: Mesh and Breaklines",
+   "count": 70
+  },
+  {
+   "order": 13,
+   "path": "ch13/",
+   "file": "ch13/cards.json",
+   "title_ar": "HEC-RAS ⁦2⁩D: التضاريس والأمطار على الشبكة والفواقد",
+   "title_en": "HEC-RAS ⁦2⁩D: Terrain, Rain-on-Grid and Infiltration",
+   "count": 68
+  },
+  {
+   "order": 14,
+   "path": "ch14/",
+   "file": "ch14/cards.json",
+   "title_ar": "HEC-RAS: كسر السدود",
+   "title_en": "HEC-RAS: Dam Breach",
+   "count": 66
+  },
+  {
+   "order": 15,
+   "path": "ch15/",
+   "file": "ch15/cards.json",
+   "title_ar": "RAS Mapper والخرائط",
+   "title_en": "RAS Mapper and Mapping",
+   "count": 68
+  },
+  {
+   "order": 16,
+   "path": "ch16/",
+   "file": "ch16/cards.json",
+   "title_ar": "الاستقرار والموازنة الكتلية والأخطاء",
+   "title_en": "Stability, Mass Balance and Errors",
+   "count": 66
+  },
+  {
+   "order": 17,
+   "path": "ch17/",
+   "file": "ch17/cards.json",
+   "title_ar": "دراسة الحالة B: حوض وادٍ غير مقيس",
+   "title_en": "Case Study B: An Ungauged Wadi Basin",
+   "count": 64
+  },
+  {
+   "order": 18,
+   "path": "ch18/",
+   "file": "ch18/cards.json",
+   "title_ar": "EPA SWMM: نمذجة شبكات التصريف الحضري",
+   "title_en": "EPA SWMM: Urban Drainage Networks",
+   "count": 67
+  },
+  {
+   "order": 19,
+   "path": "ch19/",
+   "file": "ch19/cards.json",
+   "title_ar": "البرامج الأخرى: MIKE وTUFLOW وInfoWorks والمفتوحة",
+   "title_en": "Other Software: MIKE, TUFLOW, InfoWorks and Open Tools",
+   "count": 60
+  },
+  {
+   "order": 20,
+   "path": "ch20/",
+   "file": "ch20/cards.json",
+   "title_ar": "أدوات مساندة: GIS والارتفاع الرقمي والسكربتات",
+   "title_en": "Supporting Tools: GIS, DEM, Scripts and Visualisation",
+   "count": 61
+  },
+  {
+   "order": 21,
+   "path": "ch21/",
+   "file": "ch21/cards.json",
+   "title_ar": "QA/QC ومراجعة دراسات الفيضان",
+   "title_en": "QA/QC and Review of Flood Studies",
+   "count": 65
+  }
+ ],
+ "figure_count": 21
+}

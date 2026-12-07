@@ -1,0 +1,26 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="250" fill="#fbfdfd"/>
+  <g stroke="#c9d6dc" stroke-width="0.6">
+    <line x1="40" y1="30" x2="680" y2="30"/><line x1="40" y1="70" x2="680" y2="70"/>
+    <line x1="40" y1="110" x2="680" y2="110"/><line x1="40" y1="150" x2="680" y2="150"/>
+  </g>
+  
+  <path d="M60,150 C160,140 220,110 300,105 C380,100 440,125 520,132 C600,139 640,145 670,147"
+        fill="none" stroke="#16697f" stroke-width="2"/>
+  
+  <path d="M60,150 C160,140 220,110 300,105 L300,72 L340,72 L340,105 C380,100 400,86 412,86 C424,86 428,100 440,102
+           C470,108 500,120 520,124 L520,96 L556,96 L556,124 C600,131 640,145 670,147"
+        fill="none" stroke="#c9a227" stroke-width="2" stroke-dasharray="5 3"/>
+  <g font-size="8.6" fill="#33474f">
+    <text x="300" y="66" text-anchor="middle">مبنى</text>
+    <text x="418" y="80" text-anchor="middle">شجرة</text>
+  </g>
+  <g font-family="Noto Kufi Arabic" font-size="9">
+    <text x="676" y="143" text-anchor="end" fill="#16697f">DTM سطح الأرض</text>
+    <text x="676" y="118" text-anchor="end" fill="#8a6d10">DSM سطح السطح</text>
+  </g>
+  <line x1="556" y1="96" x2="556" y2="124" stroke="#0d3b4a" stroke-width="1"/>
+  <text x="566" y="114" font-size="8.4" fill="#0d3b4a">⁦CHM = DSM − DTM⁩</text>
+  <line x1="40" y1="150" x2="680" y2="150" stroke="#5d6f78" stroke-width="1"/>
+  <text x="60" y="168" font-size="8.4" fill="#5d6f78">منسوب مرجعي</text>
+</svg>

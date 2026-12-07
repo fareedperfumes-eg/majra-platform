@@ -1,0 +1,149 @@
+{
+ "volume": 7,
+ "title_ar": "خطر الفيضان والمخاطر والمناخ والإنذار المبكر وإدارة الكوارث",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v7/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check"
+ ],
+ "chapter_count": 15,
+ "card_count": 870,
+ "figures_dir": "figures/",
+ "chapters": [
+  {
+   "order": 0,
+   "path": "ch00/",
+   "file": "ch00/cards.json",
+   "title_ar": "المقدمة",
+   "title_en": "Front Matter",
+   "count": 18
+  },
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "المفاهيم: الخطر والتعرض والهشاشة والعواقب والمخاطر",
+   "title_en": "Hazard, Exposure, Vulnerability, Consequence and Risk",
+   "count": 82
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "تصنيف الخطر ومصفوفة العمق×السرعة",
+   "title_en": "Hazard Classification and the Depth-Velocity Matrix",
+   "count": 75
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "خرائط الخطر لعدة فترات عودة",
+   "title_en": "Multi-Return-Period Hazard Mapping",
+   "count": 66
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "تعرض البنية التحتية الحيوية",
+   "title_en": "Critical Infrastructure Exposure",
+   "count": 63
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "التقييم متعدد المعايير في GIS",
+   "title_en": "Multi-Criteria Assessment in GIS",
+   "count": 66
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "المناخ: النماذج والتنزيل والتصحيح",
+   "title_en": "Climate: Models, Downscaling and Bias Correction",
+   "count": 57
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "التقييم غير الساكن والتصميم المتوائم",
+   "title_en": "Non-Stationary EVA and Climate-Resilient Design",
+   "count": 56
+  },
+  {
+   "order": 8,
+   "path": "ch08/",
+   "file": "ch08/cards.json",
+   "title_ar": "الإنذار المبكر: البنية والبيانات والتنبؤ",
+   "title_en": "Early Warning: Architecture, Data and Forecasting",
+   "count": 65
+  },
+  {
+   "order": 9,
+   "path": "ch09/",
+   "file": "ch09/cards.json",
+   "title_ar": "نشر التحذير والاستجابة",
+   "title_en": "Warning Dissemination and Response",
+   "count": 55
+  },
+  {
+   "order": 10,
+   "path": "ch10/",
+   "file": "ch10/cards.json",
+   "title_ar": "الإدارة المتكاملة للفيضان والتدابير",
+   "title_en": "Integrated Flood Management and Measures",
+   "count": 52
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "تقسيم مناطق الفيضان وخطط الطوارئ",
+   "title_en": "Floodplain Zoning and Emergency Plans",
+   "count": 55
+  },
+  {
+   "order": 12,
+   "path": "ch12/",
+   "file": "ch12/cards.json",
+   "title_ar": "تقييم ما بعد الفيضان",
+   "title_en": "Post-Flood Assessment",
+   "count": 52
+  },
+  {
+   "order": 13,
+   "path": "ch13/",
+   "file": "ch13/cards.json",
+   "title_ar": "اقتصاد الفيضان",
+   "title_en": "Flood Economics",
+   "count": 51
+  },
+  {
+   "order": 14,
+   "path": "ch14/",
+   "file": "ch14/cards.json",
+   "title_ar": "الحوكمة والمؤسسات والتشريعات",
+   "title_en": "Governance, Institutions and Regulation",
+   "count": 57
+  }
+ ],
+ "figure_count": 12
+}

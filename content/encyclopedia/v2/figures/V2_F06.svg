@@ -1,0 +1,17 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="10">
+  <rect x="0" y="0" width="720" height="230" fill="#fbfdfd"/>
+  <path d="M60,30 C170,20 300,35 380,60 C450,82 480,140 450,190 C420,215 250,212 160,190
+           C90,172 62,110 60,30 Z" fill="#eef4f6" stroke="#16697f" stroke-width="1.4"/>
+  
+  <line x1="120" y1="60" x2="430" y2="185" stroke="#c9a227" stroke-width="1.6" stroke-dasharray="6 3"/>
+  
+  <path d="M120,60 L170,78 L205,96 L250,110 L300,128 L340,150 L380,168 L430,185"
+        fill="none" stroke="#16697f" stroke-width="1.8"/>
+  <circle cx="430" cy="185" r="4" fill="#0d3b4a"/>
+  <g font-size="9.5" fill="#0d3b4a">
+    <text x="442" y="200">المخرج (OUTLET)</text>
+    <text x="150" y="52">البداية (START)</text>
+    <text x="300" y="104">المسار (PATH)</text>
+    <text x="330" y="196">مستقيم (STRAIGHT)</text>
+  </g>
+</svg>

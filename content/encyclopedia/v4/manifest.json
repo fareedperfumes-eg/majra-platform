@@ -1,0 +1,149 @@
+{
+ "volume": 4,
+ "title_ar": "التطبيقات الصناعية والمشروعات العملية والتأهيل المهني والقاموس الهندسي الشامل",
+ "title_en": "Water Desalination Engineering",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v4/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check"
+ ],
+ "chapter_count": 12,
+ "card_count": 1736,
+ "figures_dir": "figures/",
+ "chapter_numbering": {
+  "mode": "position-derived",
+  "note": "كل الـchap-kicker في المصدر مكتوبة «الفصل الرابع» (٩ مرات)، فالفصل مأخوذ من الاصطلاح ٤.١–٤.٩ بالترتيب بموافقة المالك، لا من الكلمة.",
+  "appendix_keys": [
+   "apxA",
+   "apxB"
+  ]
+ },
+ "exceptions": [
+  {
+   "id": "appendix-without-chapter-number",
+   "count": 2,
+   "files": [
+    "apxA",
+    "apxB"
+   ],
+   "reason": "ملحقان بلا رقم فصل في المصدر"
+  }
+ ],
+ "chapters": [
+  {
+   "order": 0,
+   "path": "ch00/",
+   "file": "ch00/cards.json",
+   "title_ar": "المقدمة",
+   "title_en": "Front Matter",
+   "count": 16
+  },
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "التحلية الحرارية: من الحرارة إلى ماء عذب",
+   "title_en": "Thermal Desalination in Depth",
+   "count": 74
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "إدارة المحلول الملحي والهندسة البيئية",
+   "title_en": "Brine Management and Environmental Engineering",
+   "count": 73
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "حالات صناعية حقيقية موثقة",
+   "title_en": "Documented Industrial Case Studies",
+   "count": 81
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "مشروع تصميم محطة تناضح عكسي تعليمي كامل",
+   "title_en": "A Complete Educational SWRO Design Project",
+   "count": 104
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "أحدث الابتكارات وتقنيات المستقبل",
+   "title_en": "Recent Innovations and Future Technologies",
+   "count": 64
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "التطوير المهني للمهندس",
+   "title_en": "Professional Development for the Engineer",
+   "count": 65
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "التحضير للمقابلات الفنية",
+   "title_en": "Technical Interview Preparation",
+   "count": 187
+  },
+  {
+   "order": 8,
+   "path": "ch08/",
+   "file": "ch08/cards.json",
+   "title_ar": "القاموس الهندسي الشامل عربي-إنجليزي",
+   "title_en": "Comprehensive Bilingual Engineering Glossary",
+   "count": 600
+  },
+  {
+   "order": 9,
+   "path": "ch09/",
+   "file": "ch09/cards.json",
+   "title_ar": "المكتبة المرجعية الموحدة",
+   "title_en": "Unified Reference Library",
+   "count": 101
+  },
+  {
+   "order": 10,
+   "path": "apxA/",
+   "file": "apxA/cards.json",
+   "title_ar": "كتيّب المعادلات",
+   "title_en": "Formula Handbook",
+   "count": 221,
+   "appendix": true,
+   "note": "ملحق بلا رقم فصل في المصدر"
+  },
+  {
+   "order": 11,
+   "path": "apxB/",
+   "file": "apxB/cards.json",
+   "title_ar": "أطلس الأشكال",
+   "title_en": "Atlas of Figures",
+   "count": 150,
+   "appendix": true,
+   "note": "ملحق بلا رقم فصل في المصدر"
+  }
+ ],
+ "figure_count": 44
+}

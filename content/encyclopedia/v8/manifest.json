@@ -1,0 +1,133 @@
+{
+ "volume": 8,
+ "title_ar": "التطبيقات والمشروعات والممارسة المهنية",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v8/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check"
+ ],
+ "chapter_count": 13,
+ "card_count": 1448,
+ "figures_dir": "figures/",
+ "chapters": [
+  {
+   "order": 0,
+   "path": "ch00/",
+   "file": "ch00/cards.json",
+   "title_ar": "المقدمة",
+   "title_en": "Front Matter",
+   "count": 22
+  },
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "الحالات المصرية الموثقة",
+   "title_en": "Documented Egyptian Cases",
+   "count": 125
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "الحالات الإقليمية",
+   "title_en": "Regional Cases",
+   "count": 91
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "الحالات الدولية ومقارنة فلسفات التصميم",
+   "title_en": "International Cases and Design Philosophies",
+   "count": 96
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "المشروع ١: دراسة جدوى هندسية لوادٍ مصري ١٥٠ كم²",
+   "title_en": "Project ⁦1⁩: Feasibility Study of a ⁦150⁩ km² Egyptian Wadi",
+   "count": 133
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "المشروع ٢: حماية مجتمع وطريق، ١٢٠ كم²",
+   "title_en": "Project ⁦2⁩: Protecting a Community and Highway, ⁦120⁩ km²",
+   "count": 145
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "المشروع ٣: إدارة وحصاد على مستوى وادٍ",
+   "title_en": "Project ⁦3⁩: Wadi-Scale Management and Harvesting",
+   "count": 144
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "الممارسة المهنية: التحقيق والمراجعة والإشراف",
+   "title_en": "Professional Practice: Investigation, Review, Supervision",
+   "count": 115
+  },
+  {
+   "order": 8,
+   "path": "ch08/",
+   "file": "ch08/cards.json",
+   "title_ar": "وثائق المناقصات والمطالبات",
+   "title_en": "Tender Documents and Claims",
+   "count": 125
+  },
+  {
+   "order": 9,
+   "path": "ch09/",
+   "file": "ch09/cards.json",
+   "title_ar": "المسار المهني",
+   "title_en": "Career Roadmap",
+   "count": 98
+  },
+  {
+   "order": 10,
+   "path": "ch10/",
+   "file": "ch10/cards.json",
+   "title_ar": "أسئلة المقابلات والإجابات النموذجية",
+   "title_en": "Interview Questions and Model Answers",
+   "count": 110
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "السلامة والصحة المهنية في الميدان",
+   "title_en": "Field HSE",
+   "count": 101
+  },
+  {
+   "order": 12,
+   "path": "ch12/",
+   "file": "ch12/cards.json",
+   "title_ar": "الملاحق والقوالب",
+   "title_en": "Appendices and Templates",
+   "count": 143
+  }
+ ],
+ "figure_count": 11
+}

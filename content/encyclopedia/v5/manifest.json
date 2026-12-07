@@ -1,0 +1,173 @@
+{
+ "volume": 5,
+ "title_ar": "منشآت الحماية والتصريف الحضري والتصميم",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v5/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check"
+ ],
+ "chapter_count": 18,
+ "card_count": 1347,
+ "figures_dir": "figures/",
+ "chapters": [
+  {
+   "order": 0,
+   "path": "ch00/",
+   "file": "ch00/cards.json",
+   "title_ar": "المقدمة",
+   "title_en": "Front Matter",
+   "count": 18
+  },
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "فلسفة التصميم ومعايير الاختيار",
+   "title_en": "Design Philosophy and Selection Criteria",
+   "count": 42
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "الجسور والحوائط الساترة والسدود الترابية",
+   "title_en": "Dikes, Levees, Flood Walls and Embankments",
+   "count": 47
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "قنوات التحويل والتجاوز وقنوات الأودية",
+   "title_en": "Diversion, Bypass and Wadi Channels",
+   "count": 44
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "أحواض الاحتجاز والاحتباس",
+   "title_en": "Detention and Retention Basins",
+   "count": 41
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "السدود: ترابية وصخرية وجابيون وRCC وبناء",
+   "title_en": "Dams: Earth, Rockfill, Gabion, RCC and Masonry",
+   "count": 42
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "السدود التحققية والسلاسل",
+   "title_en": "Check Dams and Cascades",
+   "count": 38
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "المسيلات: الأنواع والتصميم",
+   "title_en": "Spillways: Types and Design",
+   "count": 80
+  },
+  {
+   "order": 8,
+   "path": "ch08/",
+   "file": "ch08/cards.json",
+   "title_ar": "مبددات الطاقة وأحواض التهدئة",
+   "title_en": "Energy Dissipators and Stilling Basins",
+   "count": 109
+  },
+  {
+   "order": 9,
+   "path": "ch09/",
+   "file": "ch09/cards.json",
+   "title_ar": "العبارات: التصميم والانسداد",
+   "title_en": "Culverts: Design and Blockage",
+   "count": 101
+  },
+  {
+   "order": 10,
+   "path": "ch10/",
+   "file": "ch10/cards.json",
+   "title_ar": "الجسور والمعابر الأيرلندية",
+   "title_en": "Bridges and Irish Crossings (Drifts)",
+   "count": 94
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "الحواجز والحطام وأحواض الحطام",
+   "title_en": "Trash Racks, Debris Basins and Sediment Traps",
+   "count": 84
+  },
+  {
+   "order": 12,
+   "path": "ch12/",
+   "file": "ch12/cards.json",
+   "title_ar": "الردم الصخري والجابيون والجيو-تكسايل",
+   "title_en": "Riprap, Gabion and Geotextile Works",
+   "count": 80
+  },
+  {
+   "order": 13,
+   "path": "ch13/",
+   "file": "ch13/cards.json",
+   "title_ar": "الجيوتقنية: التسلل والرفع والاستقرار",
+   "title_en": "Geotechnics: Seepage, Uplift and Stability",
+   "count": 91
+  },
+  {
+   "order": 14,
+   "path": "ch14/",
+   "file": "ch14/cards.json",
+   "title_ar": "شبكات تصريف الأمطار: المزاريب والمداخل والمواسير والغرف",
+   "title_en": "Stormwater Networks: Gutters, Inlets, Pipes and Manholes",
+   "count": 120
+  },
+  {
+   "order": 15,
+   "path": "ch15/",
+   "file": "ch15/cards.json",
+   "title_ar": "التصريف المستدام: SuDS وLID",
+   "title_en": "SuDS, LID and Sustainable Drainage",
+   "count": 100
+  },
+  {
+   "order": 16,
+   "path": "ch16/",
+   "file": "ch16/cards.json",
+   "title_ar": "الحصاد المائي والتغذية الاصطناعية",
+   "title_en": "Water Harvesting and Managed Aquifer Recharge",
+   "count": 95
+  },
+  {
+   "order": 17,
+   "path": "ch17/",
+   "file": "ch17/cards.json",
+   "title_ar": "التصميم الكامل والرسومات وجدول الكميات",
+   "title_en": "Complete Design, Drawings and BOQ",
+   "count": 121
+  }
+ ],
+ "figure_count": 33
+}

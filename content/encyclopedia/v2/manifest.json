@@ -1,0 +1,189 @@
+{
+ "volume": 2,
+ "title_ar": "تحديد الأحواض ونظم المعلومات الجغرافية والاستشعار عن بعد",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v2/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check"
+ ],
+ "chapter_count": 20,
+ "card_count": 1384,
+ "figures_dir": "figures/",
+ "chapters": [
+  {
+   "order": 0,
+   "path": "ch00/",
+   "file": "ch00/cards.json",
+   "title_ar": "المقدمة",
+   "title_en": "Front Matter",
+   "count": 18
+  },
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "لماذا GIS في هيدرولوجيا السيول",
+   "title_en": "Why GIS in Flood Hydrology",
+   "count": 84
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "نماذج الارتفاع الرقمي: المصادر والدقة",
+   "title_en": "Digital Elevation Models: Sources and Accuracy",
+   "count": 89
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "معالجة نموذج الارتفاع قبل التحديد",
+   "title_en": "DEM Conditioning Before Delineation",
+   "count": 81
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "تحديد الحوض وشبكة التصريف",
+   "title_en": "Catchment and Drainage Network Delineation",
+   "count": 79
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "أطول مسار جريان وزمن التركيز",
+   "title_en": "Longest Flow Path and Time of Concentration",
+   "count": 77
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "المورفومترية: أرقام تصف الحوض",
+   "title_en": "Morphometry: Numbers That Describe a Catchment",
+   "count": 86
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "QGIS: المسار المفتوح من النموذج إلى الخريطة",
+   "title_en": "QGIS: The Open Path from DEM to Map",
+   "count": 72
+  },
+  {
+   "order": 8,
+   "path": "ch08/",
+   "file": "ch08/cards.json",
+   "title_ar": "ArcGIS Pro وArcHydro: المسار المؤسسي",
+   "title_en": "ArcGIS Pro and ArcHydro: The Institutional Path",
+   "count": 73
+  },
+  {
+   "order": 9,
+   "path": "ch09/",
+   "file": "ch09/cards.json",
+   "title_ar": "WhiteboxTools وGRASS: الأدوات التي تُدار من سطر أمر",
+   "title_en": "WhiteboxTools and GRASS: Tools Run from the Command Line",
+   "count": 71
+  },
+  {
+   "order": 10,
+   "path": "ch10/",
+   "file": "ch10/cards.json",
+   "title_ar": "Earth Engine: الحساب في السحابة",
+   "title_en": "Earth Engine: Computing in the Cloud",
+   "count": 67
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "HEC-GeoHMS: من الشبكة إلى نموذج جاهز",
+   "title_en": "HEC-GeoHMS: From the Network to a Ready Model",
+   "count": 72
+  },
+  {
+   "order": 12,
+   "path": "ch12/",
+   "file": "ch12/cards.json",
+   "title_ar": "بايثون: حين يصبح العمل سكربتاً",
+   "title_en": "Python: When the Work Becomes a Script",
+   "count": 68
+  },
+  {
+   "order": 13,
+   "path": "ch13/",
+   "file": "ch13/cards.json",
+   "title_ar": "الاستشعار عن بعد: العين التي ترى الحوض قبل المطر",
+   "title_en": "Remote Sensing: Seeing the Basin Before the Rain",
+   "count": 69
+  },
+  {
+   "order": 14,
+   "path": "ch14/",
+   "file": "ch14/cards.json",
+   "title_ar": "أمطار الأقمار: مطر مُقدَّر لا مطر مقيس",
+   "title_en": "Satellite Rainfall: An Estimate, Not a Measurement",
+   "count": 65
+  },
+  {
+   "order": 15,
+   "path": "ch15/",
+   "file": "ch15/cards.json",
+   "title_ar": "امتداد الفيضان: كيف تتحرك الموجة وتضعف",
+   "title_en": "Flood Routing: How the Wave Moves and Fades",
+   "count": 61
+  },
+  {
+   "order": 16,
+   "path": "ch16/",
+   "file": "ch16/cards.json",
+   "title_ar": "الطبقات المساندة: البيانات التي لا تُحسب لكنها تُقرر",
+   "title_en": "Supporting Layers: The Data That Decides Without Being Calculated",
+   "count": 59
+  },
+  {
+   "order": 17,
+   "path": "ch17/",
+   "file": "ch17/cards.json",
+   "title_ar": "إخراج الخرائط: من الأرقام إلى ورقة تُقرأ وتُسلَّم",
+   "title_en": "Map Output: Turning Numbers into a Sheet That Is Read and Delivered",
+   "count": 66
+  },
+  {
+   "order": 18,
+   "path": "ch18/",
+   "file": "ch18/cards.json",
+   "title_ar": "تمرين شامل: من رقم المطر إلى ورقة تُسلَّم",
+   "title_en": "A Comprehensive Exercise: From Rainfall to a Delivered Map",
+   "count": 62
+  },
+  {
+   "order": 19,
+   "path": "ch19/",
+   "file": "ch19/cards.json",
+   "title_ar": "حالة الفن والفجوات البحثية",
+   "title_en": "State of the Art and Research Gaps",
+   "count": 65
+  }
+ ],
+ "figure_count": 19
+}

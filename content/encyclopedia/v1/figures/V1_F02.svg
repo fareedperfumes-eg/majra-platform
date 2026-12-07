@@ -1,0 +1,40 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="13">
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#16697f"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="340" fill="#fbfdfd"/>
+  
+  <rect x="20" y="18" width="680" height="96" fill="#eaf2f6" stroke="#cfd9de"/>
+  <text x="350" y="42" text-anchor="middle" fill="#0d3b4a" font-family="Noto Kufi Arabic" font-size="13">الغلاف الجوي — بخار ماء وسحب</text>
+  
+  <ellipse cx="250" cy="78" rx="58" ry="20" fill="#ffffff" stroke="#b9c9d1"/>
+  <ellipse cx="290" cy="70" rx="44" ry="17" fill="#ffffff" stroke="#b9c9d1"/>
+  <ellipse cx="520" cy="80" rx="66" ry="21" fill="#ffffff" stroke="#b9c9d1"/>
+  <ellipse cx="560" cy="72" rx="42" ry="16" fill="#ffffff" stroke="#ffffff"/>
+  
+  <g stroke="#16697f" stroke-width="2">
+    <line x1="238" y1="100" x2="228" y2="126"/><line x1="262" y1="100" x2="252" y2="126"/>
+    <line x1="286" y1="100" x2="276" y2="126"/><line x1="508" y1="102" x2="498" y2="128"/>
+    <line x1="532" y1="102" x2="522" y2="128"/><line x1="556" y1="102" x2="546" y2="128"/>
+  </g>
+  
+  <path d="M20 210 L120 190 L200 214 L300 196 L400 218 L500 198 L600 216 L700 200 L700 250 L20 250 Z" fill="#efe6d2" stroke="#c9b98f"/>
+  
+  <path d="M700 236 C 600 244, 520 230, 430 240 S 260 232, 150 244 L 20 246" fill="none" stroke="#16697f" stroke-width="4"/>
+  <text x="600" y="268" fill="#16697f" font-size="12">قاع الوادي — جريان سطحي</text>
+  
+  <line x1="640" y1="206" x2="640" y2="140" stroke="#16697f" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="655" y="176" fill="#16697f" font-size="12">تبخر</text>
+  <line x1="120" y1="196" x2="120" y2="140" stroke="#16697f" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="60" y="176" fill="#16697f" font-size="12">نتح</text>
+  <line x1="380" y1="200" x2="380" y2="238" stroke="#3f7a4e" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="392" y="226" fill="#3f7a4e" font-size="12">تسلل</text>
+  
+  <rect x="20" y="286" width="680" height="36" fill="#dfeef2" stroke="#bcd6dd"/>
+  <text x="350" y="309" text-anchor="middle" fill="#0d3b4a" font-size="12">الخزان الجوفي — ترشيح عميق وتخزين بطيء</text>
+  <line x1="380" y1="252" x2="380" y2="284" stroke="#3f7a4e" stroke-width="2" marker-end="url(#ar)" stroke-dasharray="5,3"/>
+  <text x="470" y="150" fill="#5d6f78" font-size="11">اعتراض وتخزين سطحي</text>
+  <line x1="470" y1="156" x2="430" y2="196" stroke="#93a4ac" stroke-width="1.2" marker-end="url(#ar)"/>
+</svg>

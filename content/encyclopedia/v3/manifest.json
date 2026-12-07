@@ -1,0 +1,157 @@
+{
+ "volume": 3,
+ "title_ar": "تحديد الأحواض ونظم المعلومات الجغرافية والاستشعار عن بعد",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v3/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check"
+ ],
+ "chapter_count": 16,
+ "card_count": 876,
+ "figures_dir": "figures/",
+ "chapters": [
+  {
+   "order": 0,
+   "path": "ch00/",
+   "file": "ch00/cards.json",
+   "title_ar": "المقدمة",
+   "title_en": "Front Matter",
+   "count": 16
+  },
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "مفهوم فيضان التصميم والقرار القائم على المخاطر",
+   "title_en": "Design Flood and Risk-Based Selection",
+   "count": 79
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "جمع البيانات وتدقيقها",
+   "title_en": "Data Collection and Quality Control",
+   "count": 60
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "التجانس وفحص السلاسل",
+   "title_en": "Homogeneity and Series Testing",
+   "count": 52
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "منحنى التصريف والمنسوب-تصريف",
+   "title_en": "Stage-Discharge Rating Curves",
+   "count": 55
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "تحليل التكرار: الأساس النظري",
+   "title_en": "Flood Frequency Analysis: Theory",
+   "count": 55
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "تحليل التكرار: عدم اليقين وطول السجل",
+   "title_en": "Flood Frequency Analysis: Uncertainty and Record Length",
+   "count": 53
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "الأمطار الشديدة وتحليلها",
+   "title_en": "Extreme Rainfall Analysis and Design Storms",
+   "count": 50
+  },
+  {
+   "order": 8,
+   "path": "ch08/",
+   "file": "ch08/cards.json",
+   "title_ar": "الاحتمال الأقصى: PMP وPMF",
+   "title_en": "Probable Maximum Precipitation and Flood",
+   "count": 50
+  },
+  {
+   "order": 9,
+   "path": "ch09/",
+   "file": "ch09/cards.json",
+   "title_ar": "النماذج الهيدرولوجية لتقدير الفيضان",
+   "title_en": "Hydrological Models for Flood Estimation",
+   "count": 60
+  },
+  {
+   "order": 10,
+   "path": "ch10/",
+   "file": "ch10/cards.json",
+   "title_ar": "الطرق التجريبية والمناطقية",
+   "title_en": "Empirical and Regional Methods",
+   "count": 47
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "المقارنة بين طرق التقدير وحل التعارض",
+   "title_en": "Comparing Estimation Methods and Resolving Conflict",
+   "count": 52
+  },
+  {
+   "order": 12,
+   "path": "ch12/",
+   "file": "ch12/cards.json",
+   "title_ar": "التعديل المناخي وعدم الثبات",
+   "title_en": "Climate Adjustment and Non-stationarity",
+   "count": 47
+  },
+  {
+   "order": 13,
+   "path": "ch13/",
+   "file": "ch13/cards.json",
+   "title_ar": "اختيار حدث التصميم وهامش الأمان",
+   "title_en": "Design Event Selection and Freeboard",
+   "count": 70
+  },
+  {
+   "order": 14,
+   "path": "ch14/",
+   "file": "ch14/cards.json",
+   "title_ar": "التحقق والمقارنة والمراجعة النقدية للدراسات",
+   "title_en": "Verification, Comparison and Critical Review",
+   "count": 58
+  },
+  {
+   "order": 15,
+   "path": "ch15/",
+   "file": "ch15/cards.json",
+   "title_ar": "الأمثلة المحلولة والحالة المصرية",
+   "title_en": "Worked Examples and the Egyptian Case",
+   "count": 72
+  }
+ ],
+ "figure_count": 15
+}
