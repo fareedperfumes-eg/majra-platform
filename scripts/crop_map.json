@@ -3932,5 +3932,533 @@
    "crop_kind": "page",
    "source_id": "SRC/OPENSTAX-UP1"
   }
+ ],
+ "gt-s1-e1": [
+  {
+   "page": 68,
+   "v": "⁦40⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p68-e1-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 68,
+   "v": "⁦100⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p68-e1-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 69,
+   "v": "⁦2.5⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p69-e1-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 69,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p69-e1-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 69,
+   "v": "⁦5⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p69-e1-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 74,
+   "v": "⁦120⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p74-e1-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 74,
+   "v": "⁦1.5⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p74-e1-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 78,
+   "v": "⁦400⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p78-e1-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 78,
+   "v": "⁦1⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p78-e1-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 78,
+   "v": "⁦12⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p78-e1-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 78,
+   "v": "⁦50⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p78-e1-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 84,
+   "v": "⁦2⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p84-e1-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 84,
+   "v": "⁦3⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p84-e1-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 84,
+   "v": "⁦24⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p84-e1-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 84,
+   "v": "⁦6⁩",
+   "crop": "/downloads/gt-s1-crops/19-01-p84-e1-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  }
+ ],
+ "gt-s1-e2": [
+  {
+   "page": 28,
+   "v": "⁦200⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 28,
+   "v": "⁦3⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 28,
+   "v": "⁦5⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 28,
+   "v": "⁦4⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 29,
+   "v": "⁦6⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p29-e2-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 28,
+   "v": "⁦1⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 29,
+   "v": "⁦12⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p29-e2-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 29,
+   "v": "⁦4⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p29-e2-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 29,
+   "v": "⁦7⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p29-e2-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 31,
+   "v": "⁦50⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p31-e2-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 37,
+   "v": "⁦220⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p37-e2-7.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 37,
+   "v": "⁦140⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p37-e2-7.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 28,
+   "v": "⁦60⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 28,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 28,
+   "v": "⁦30⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p28-e2-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM701"
+  },
+  {
+   "page": 34,
+   "v": "⁦40⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p34-e2-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 34,
+   "v": "⁦80⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p34-e2-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 34,
+   "v": "⁦28⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p34-e2-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 34,
+   "v": "⁦20⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p34-e2-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 35,
+   "v": "⁦36⁩",
+   "crop": "/downloads/gt-s1-crops/19-02-p35-e2-6.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  }
+ ],
+ "gt-s1-e3": [
+  {
+   "page": 130,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦2⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦6⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦0.5⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 130,
+   "v": "⁦1.5⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p130-e3-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 126,
+   "v": "⁦1⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p126-e3-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 126,
+   "v": "⁦3⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p126-e3-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 126,
+   "v": "⁦2.0⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p126-e3-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 126,
+   "v": "⁦8.0⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p126-e3-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 139,
+   "v": "⁦0.3360⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p139-e3-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 139,
+   "v": "⁦0.2165⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p139-e3-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 139,
+   "v": "⁦0.7008⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p139-e3-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 139,
+   "v": "⁦0.4647⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p139-e3-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 144,
+   "v": "⁦1.76⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p144-e3-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 144,
+   "v": "⁦5⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p144-e3-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  },
+  {
+   "page": 124,
+   "v": "⁦62.4⁩",
+   "crop": "/downloads/gt-s1-crops/19-03-p124-e3-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USACE-EM-1905"
+  }
+ ],
+ "gt-s1-e4": [
+  {
+   "page": 25,
+   "v": "⁦1/2⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p25-e4-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 25,
+   "v": "⁦2/3⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p25-e4-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 25,
+   "v": "⁦2⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p25-e4-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 24,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p24-e4-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 41,
+   "v": "⁦0.4⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p41-e4-8.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 41,
+   "v": "⁦0.50⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p41-e4-8.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 41,
+   "v": "⁦0.20⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p41-e4-8.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 41,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p41-e4-8.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 41,
+   "v": "⁦50⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p41-e4-8.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 51,
+   "v": "⁦2×10⁻⁶⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p51-e4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 51,
+   "v": "⁦4⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p51-e4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 51,
+   "v": "⁦6⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p51-e4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 51,
+   "v": "⁦0.05⁩",
+   "crop": "/downloads/gt-s1-crops/19-04-p51-e4-9.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  }
+ ],
+ "gt-s1-e5": [
+  {
+   "page": 260,
+   "v": "⁦6⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p260-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 260,
+   "v": "⁦15⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p260-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 260,
+   "v": "⁦50⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p260-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 260,
+   "v": "⁦0.02⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p260-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 260,
+   "v": "⁦0.4⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p260-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 262,
+   "v": "⁦1/2⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p262-e5-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 262,
+   "v": "⁦2/3⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p262-e5-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 261,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p261-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVFAC-DM-701-p3"
+  },
+  {
+   "page": 217,
+   "v": "⁦3⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p217-e5-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 217,
+   "v": "⁦10⁩",
+   "crop": "/downloads/gt-s1-crops/19-05-p217-e5-5.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  }
  ]
 }
