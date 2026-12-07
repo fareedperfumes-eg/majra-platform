@@ -52,6 +52,27 @@ export default function SeriesPage() {
                 <p className="mt-1 text-[12px] leading-7 text-ink">{season.note}</p>
               </div>
             ) : null}
+            {season.referrals?.length ? (
+              <div className="mt-2 space-y-2">
+                {season.referrals.map((r) => (
+                  <div key={r.code} className="rounded-lg border border-accent/30 bg-accent/5 px-3 py-2">
+                    <p className="text-[11px] font-bold text-accent-strong">
+                      الوحدة <span className="font-mono" dir="ltr">{r.code}</span> متغطّاة بالإحالة
+                    </p>
+                    <p className="mt-1 text-[12px] leading-7 text-ink">{r.ar}</p>
+                    {r.links.length ? (
+                      <p className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-[11.5px] leading-7">
+                        {r.links.map((l) => (
+                          <Link key={l.id} href={`/series/${l.id}/`} className="font-bold text-accent-strong hover:underline">
+                            الحلقة {ar(l.n)}: {l.title}
+                          </Link>
+                        ))}
+                      </p>
+                    ) : null}
+                  </div>
+                ))}
+              </div>
+            ) : null}
           </div>
           <ul className="grid gap-2">
             {season.episodes.map((ep) => (

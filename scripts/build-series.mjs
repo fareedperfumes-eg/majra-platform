@@ -54,6 +54,7 @@ const legacySeason = (s) => ({
   curriculum: s.curriculum,
   title: s.title,
   note: s.note,
+  referrals: seasonRefs(s),
   episodes: s.episodes.map((ep) => ({
     id: ep.id,
     n: ep.n,
@@ -76,6 +77,16 @@ const legacySeason = (s) => ({
     quiz: ep.quiz,
   })),
 });
+
+const seasonRefs = (s) =>
+  (s.referrals ?? []).map((r) => ({
+    code: String(r.code ?? ""),
+    ar: String(r.ar ?? ""),
+    links: (r.eps ?? []).map((n) => {
+      const target = seasons.find((x) => x.id === r.series)?.episodes.find((e) => e.n === Number(n));
+      return { id: target?.id ?? `${r.series}-e${n}`, n: Number(n), title: target?.title?.ar ?? "" };
+    }),
+  }));
 
 const asLink = (x) => x ? { series: String(x.series ?? ""), ep: Number(x.ep ?? 0), title: typeof x.title === "string" ? x.title : (x.title?.ar ?? "") } : null;
 
@@ -109,6 +120,7 @@ const tsSeason = (s) => ({
   curriculum: s.curriculum?.ar ?? "",
   title: s.title.ar,
   note: s.note?.ar ?? "",
+  referrals: seasonRefs(s),
   episodes: s.episodes.map((ep) => ({
     id: ep.id,
     n: ep.n,
@@ -162,8 +174,11 @@ export type Episode = {
   quiz: EpisodeQuiz[];
 };
 
+export type SeasonReferral = { code: string; ar: string; links: { id: string; n: number; title: string }[] };
+
 export type Season = {
   id: string; n: number; code: string; curriculum: string; title: string; note: string;
+  referrals: SeasonReferral[];
   episodes: Episode[];
 };
 
