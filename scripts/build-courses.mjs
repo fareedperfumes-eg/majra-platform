@@ -34,6 +34,20 @@ const curriculum = buriedJson(read("src/data/curriculum.ts"));
 const topics = JSON.parse(read("src/data/topics-index.json"));
 
 const topicById = new Map(topics.map((t) => [t.id, t]));
+
+// ── ربط الوحدات بالموضوعات: ملف مُنسَّق يدويًا، والبناء بيتحقق منه ────────────
+const unitLinks = JSON.parse(read("src/data/course-unit-links.json")).links;
+for (const link of unitLinks) {
+  if (!topicById.has(link.topicId)) fail(`ربط وحدة على موضوع مش موجود: ${link.topicId}`);
+  const ser = curriculum.series.find((x) => x.n === link.series);
+  if (!ser) fail(`ربط وحدة على سلسلة مش موجودة: ${link.series}`);
+  if (!ser.units.includes(link.unit)) fail(`نص الوحدة مش مطابق في السلسلة ${link.series}: ${link.unit}`);
+}
+const linksBySeries = new Map();
+for (const link of unitLinks) {
+  if (!linksBySeries.has(link.series)) linksBySeries.set(link.series, new Map());
+  linksBySeries.get(link.series).set(link.unit, link);
+}
 const seriesByN = new Map(curriculum.series.map((s) => [s.n, s]));
 
 // ── المستويات: كل معرّف موضوع في spine لازم يكون موجود في فهرس الموضوعات ──────
@@ -96,7 +110,20 @@ const courses = plan.map((p) => {
   const series = p.seriesNums.map((n) => {
     const s = seriesByN.get(n);
     if (!s) fail(`السلسلة ${n} مش في curriculum.ts`);
-    return { n: s.n, ar: s.ar, hours: s.hours, units: s.units.length, prereq: s.prereq, level: s.level };
+    const linked = linksBySeries.get(s.n) ?? new Map();
+    return {
+      n: s.n,
+      ar: s.ar,
+      hours: s.hours,
+      units: s.units.length,
+      prereq: s.prereq,
+      level: s.level,
+      unitList: s.units.map((u) => {
+        const l = linked.get(u);
+        return l ? { t: u, topicId: l.topicId, why: l.why } : { t: u };
+      }),
+      linkedUnits: s.units.filter((u) => linked.has(u)).length,
+    };
   });
 
   let hMin = 0;
@@ -119,6 +146,7 @@ const courses = plan.map((p) => {
     hoursMin: hMin,
     hoursMax: hMax,
     units: series.reduce((a, s) => a + s.units, 0),
+    linkedUnits: series.reduce((a, s) => a + s.linkedUnits, 0),
     topics: levels.reduce((a, l) => a + l.topics.length, 0),
   };
 });
@@ -146,7 +174,8 @@ const header = `/* مولَّد آليًا — scripts/build-courses.mjs — ل�
 
 export interface CourseTopic { id: string; ar: string }
 export interface CourseLevel { id: string; ar: string; en: string; sub: string; topics: CourseTopic[] }
-export interface CourseSeries { n: string; ar: string; hours: string; units: number; prereq: string; level: string }
+export interface CourseUnit { t: string; topicId?: string; why?: string }
+export interface CourseSeries { n: string; ar: string; hours: string; units: number; prereq: string; level: string; unitList: CourseUnit[]; linkedUnits: number }
 export interface Course {
   id: string;
   code: string;
@@ -159,6 +188,7 @@ export interface Course {
   hoursMin: number;
   hoursMax: number;
   units: number;
+  linkedUnits: number;
   topics: number;
 }
 
@@ -180,5 +210,5 @@ fs.writeFileSync(path.join(ROOT, "src/data/courses.ts"), header + body, "utf8");
 
 console.log(`✓ ${courses.length} كورسات · ${assigned.size} موضوعًا · ${courseUnits} وحدة في الكورسات من ${totalUnits}`);
 for (const c of courses) {
-  console.log(`  ${c.code} ${c.ar} — ${c.levels.length} مستوى · ${c.topics} موضوعًا · ${c.series.length} سلسلة · ${c.units} وحدة · ${c.hoursMin}–${c.hoursMax} ساعة`);
+  console.log(`  ${c.code} ${c.ar} — ${c.levels.length} مستوى · ${c.topics} موضوعًا · ${c.series.length} سلسلة · ${c.units} وحدة (${c.linkedUnits} مربوطة بموضوع) · ${c.hoursMin}–${c.hoursMax} ساعة`);
 }

@@ -45,6 +45,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
   const bankInterview = bankAll.filter((q) => q.g === "interview").length;
   const courseLessons = lessons.filter((l) => l.trackId === c.id && l.published);
   const prereqs = [...new Set(c.series.map((s) => s.prereq.trim()).filter(Boolean))];
+  const topicsTotal = new Set(courses.flatMap((x) => x.levels.flatMap((l) => l.topics.map((t) => t.id)))).size;
 
   return (
     <article className="space-y-8">
@@ -62,12 +63,13 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">{c.description}</p>
       </header>
 
-      <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
         {[
           { key: "levels", n: c.levels.length, label: "مستوى في الهيكل" },
           { key: "topics", n: c.topics, label: "موضوعًا مسجَّلًا" },
           { key: "units", n: c.units, label: "وحدة في المنهج" },
           { key: "mcq", n: mcq, label: "سؤال اختيار من متعدد" },
+          { key: "linked", n: c.linkedUnits, label: "وحدة مربوطة بموضوع" },
         ].map((s) => (
           <div key={s.key} className="card p-4">
             <p className="num font-display text-3xl font-extrabold text-ink" data-stat={s.key}>
@@ -218,19 +220,53 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         </div>
         <ul className="divide-y divide-line/70">
           {c.series.map((s) => (
-            <li key={s.n} className="flex flex-wrap items-center gap-3 px-4 py-3">
-              <span
-                className="num inline-flex h-8 w-9 items-center justify-center rounded-lg bg-majra-navy font-mono text-[11px] font-bold text-majra-aqua"
-                dir="ltr"
-              >
-                {s.n}
-              </span>
-              <p className="min-w-[180px] flex-1 text-[13px] font-semibold text-ink">{s.ar}</p>
-              <p className="text-[11px] text-muted">{ar(s.units)} وحدة</p>
-              <p className="text-[11px] text-muted">{s.hours}</p>
+            <li key={s.n} className="px-4 py-3">
+              <details className="group">
+                <summary className="flex cursor-pointer list-none flex-wrap items-center gap-3">
+                  <span
+                    className="num inline-flex h-8 w-9 items-center justify-center rounded-lg bg-majra-navy font-mono text-[11px] font-bold text-majra-aqua"
+                    dir="ltr"
+                  >
+                    {s.n}
+                  </span>
+                  <p className="min-w-[180px] flex-1 text-[13px] font-semibold text-ink">{s.ar}</p>
+                  <p className="text-[11px] text-muted">{ar(s.units)} وحدة</p>
+                  <p className="text-[11px] text-muted">{s.hours}</p>
+                  <span className="chip text-[10px]">{ar(s.linkedUnits)} مربوطة</span>
+                </summary>
+                <ol className="mt-2 space-y-1 ps-2">
+                  {s.unitList.map((u, k) => (
+                    <li key={u.t} className="flex flex-wrap items-baseline gap-2 text-[12px] leading-7">
+                      <span className="num w-6 shrink-0 font-mono text-[10px] text-muted" dir="ltr">
+                        {ar(k + 1)}
+                      </span>
+                      {u.topicId ? (
+                        <>
+                          <Link
+                            href={`/topic/${u.topicId}/`}
+                            className="font-semibold text-accent-strong hover:underline"
+                          >
+                            {u.t}
+                          </Link>
+                          <span className="text-[10px] text-muted">→ {u.why}</span>
+                        </>
+                      ) : (
+                        <span className="text-muted">{u.t}</span>
+                      )}
+                    </li>
+                  ))}
+                </ol>
+              </details>
             </li>
           ))}
         </ul>
+        <p className="border-t border-line px-4 py-3 text-[11px] leading-7 text-muted">
+          {ar(c.linkedUnits)} من {ar(c.units)} وحدة مربوطة بموضوع من الـ{ar(topicsTotal)} موضوعًا.
+          الوحدة اللي بدون رابط مالهاش موضوع في المنصة: موضوعات المنصة الـ{ar(topicsTotal)} كلها
+          موضوعات مادة (مياه شرب، تحلية، جوفية، سيول، علوم مياه، تبطين وري)، والوحدات دي شغل مهني أو
+          برامج أو منهج بحث — محور تاني. الربط مكتوب بمراجعة يدوية، والسكربت بيفشل لو معرّف موضوع مش
+          موجود.
+        </p>
       </section>
 
       <p className="text-[10px] leading-6 text-muted">
