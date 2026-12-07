@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { curriculum } from "@/data/curriculum";
+import { seasons } from "@/data/series";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "المنهج الأكاديمي",
@@ -8,6 +10,20 @@ export const metadata: Metadata = {
 };
 
 const c = curriculum;
+
+const episodesByUnit = (() => {
+  const map = new Map<string, { id: string; title: string }[]>();
+  for (const season of seasons) {
+    for (const ep of season.episodes ?? []) {
+      for (const u of ep.units ?? []) {
+        const list = map.get(u.code) ?? [];
+        list.push({ id: ep.id, title: ep.title });
+        map.set(u.code, list);
+      }
+    }
+  }
+  return map;
+})();
 
 export default function CurriculumPage() {
   return (
@@ -105,12 +121,26 @@ export default function CurriculumPage() {
                   <div>
                     <p className="text-[11px] font-bold text-muted">الوحدات</p>
                     <ol className="mt-1 grid gap-1 text-[12px] leading-6 text-ink md:grid-cols-2">
-                      {s.units.map((u, i) => (
-                        <li key={`${s.n}-${i}`} className="flex gap-2">
-                          <span className="num font-mono text-[10px] text-muted">{i + 1}.</span>
-                          <span>{u}</span>
-                        </li>
-                      ))}
+                      {s.units.map((u, i) => {
+                        const code = `${s.n}-${String(i + 1).padStart(2, "0")}`;
+                        const eps = episodesByUnit.get(code) ?? [];
+                        return (
+                          <li key={`${s.n}-${i}`} id={`u-${code}`} className="flex flex-wrap gap-2 scroll-mt-24">
+                            <span className="num font-mono text-[10px] text-muted">{i + 1}.</span>
+                            <span>{u}</span>
+                            {eps.map((e) => (
+                              <Link
+                                key={e.id}
+                                href={`/series/${e.id}/`}
+                                className="chip hover:text-accent"
+                                title="الحلقة اللي بتشرح الوحدة دي"
+                              >
+                                حلقة: {e.title}
+                              </Link>
+                            ))}
+                          </li>
+                        );
+                      })}
                     </ol>
                   </div>
                 ) : null}

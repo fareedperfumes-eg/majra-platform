@@ -84,7 +84,10 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             {ep.units.map((u) => (
               <li key={u.code} className="flex flex-wrap items-baseline gap-2">
                 <span className="num rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[10px] font-bold text-majra-aqua" dir="ltr">{u.code}</span>
-                <span>{u.title}</span>
+                <Link href={`/curriculum/#u-${u.code}`} className="text-ink underline decoration-dotted hover:text-accent-strong">
+                  {u.title}
+                </Link>
+                <span className="text-[10px] text-muted">في المسار</span>
                 {u.part ? <span className="chip border-warn/40 bg-warn/10 text-warn">جزئي</span> : null}
               </li>
             ))}
