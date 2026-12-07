@@ -166,3 +166,10 @@
   .cards-in-next, .cards-in-prev { animation: none; }
   .cards-progress > span { transition: none; }
 }
+
+@media (max-width: 640px) {
+  .cards-stage { min-height: 0; }
+  .cards-card { min-height: 0; padding: 1.2rem 1rem; }
+  .cards-h { font-size: 1.1em; }
+  .cards-p, .cards-ul li { line-height: 1.95; }
+}
