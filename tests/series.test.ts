@@ -46,7 +46,7 @@ describe("series data", () => {
         }
       }
       for (const n of ep.numbers) {
-        expect(n.src ?? "".length).toBeGreaterThan(5);
+        expect((n.src ?? "").length).toBeGreaterThan(5);
         expect(n.src ?? "").toMatch(/الفصل/);
       }
     }
