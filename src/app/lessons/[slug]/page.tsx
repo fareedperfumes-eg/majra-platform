@@ -125,6 +125,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
         </ul>
       </section>
 
+      {lesson.read.symbols.length ? (
       <section>
         <h2 className="mb-2 font-display text-lg font-bold text-ink">الرموز والوحدات</h2>
         <div className="overflow-x-auto rounded-md border border-line">
@@ -152,6 +153,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
           </table>
         </div>
       </section>
+      ) : null}
 
       {showHydraulics ? <LessonMindMap /> : null}
     </div>
@@ -223,7 +225,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
   );
 
   const tabs: LessonTab[] = [
-    { id: "read", label: "اقرأ", hint: "الشرح والمعادلة", content: readPanel },
+    { id: "read", label: "اقرأ", hint: "الشرح والقراءة", content: readPanel },
     {
       id: "watch",
       label: "شاهد",
@@ -269,9 +271,11 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
         <p className="mt-2 text-sm font-semibold text-accent-strong">{lesson.subtitle}</p>
         <div className="mt-4 flex flex-wrap items-center gap-3">
           <CompleteButton slug={lesson.slug} />
-          <Link href="/calculators/" className="btn-ghost">
-            الحاسبة الكاملة
-          </Link>
+          {showHydraulics ? (
+            <Link href="/calculators/" className="btn-ghost">
+              الحاسبة الكاملة
+            </Link>
+          ) : null}
           <span className="text-[11px] text-muted">
             المصدر الأساسي: <SrcChip srcId={lesson.primarySrcId} />
           </span>
@@ -280,7 +284,13 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
 
       <LessonTabs tabs={tabs} />
 
-      <ClaimsTable claims={lesson.claims} />
+      {lesson.claims.length ? (
+        <ClaimsTable claims={lesson.claims} />
+      ) : (
+        <section className="card p-4 text-[12px] leading-6 text-muted">
+          لا يوجد سجل ادعاءات لهذا الدرس بعد.
+        </section>
+      )}
 
       {primarySource ? (
         <section className="card p-5">

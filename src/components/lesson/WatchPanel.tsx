@@ -10,6 +10,14 @@ interface Chapter {
 
 export function WatchPanel({ chapters, note }: { chapters: Chapter[]; note: string }) {
   const [active, setActive] = useState(0);
+  // درس من غير فصول مفيش ليه مشغّل؛ لازم نرجع النص بس بدل ما نقرا فصل مش موجود.
+  if (!chapters.length) {
+    return (
+      <div className="rounded-lg border border-line bg-surface-2 p-4 text-[13px] leading-7 text-ink">
+        {note}
+      </div>
+    );
+  }
   const chapter = chapters[active];
   const progress = ((active + 1) / chapters.length) * 100;
 
