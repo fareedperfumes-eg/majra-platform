@@ -5489,6 +5489,20 @@
  ],
  "wt-s1-e1": [
   {
+   "crop": "/downloads/wt-s1-crops/189-wt-pB-1.png",
+   "crop_kind": "page",
+   "page": null,
+   "source_id": "SRC/TM-5-813-3",
+   "v": "⁦1000⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/901-wsp-p165.png",
+   "crop_kind": "page",
+   "page": "165",
+   "source_id": "SRC/USGS-WSP-2254",
+   "v": "⁦0.55 إلى 0.75⁩"
+  },
+  {
    "crop": "/downloads/wt-s1-crops/244-eq-p5.png",
    "crop_kind": "page",
    "page": "5",
@@ -7116,182 +7130,182 @@
  ],
  "wt-s1-e20": [
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦10⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦10⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦2⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦2⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦100⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦1⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦6.0⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦9.0⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦50⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦15⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦100⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦30⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦30⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦30⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦200⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦300⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦90⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦15⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-10.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-10.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦500⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-10.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-10.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦150⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-11.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦6⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-11.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦2⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-11.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦2⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-11.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦2⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-11.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",
    "v": "⁦6.5⁩"
   },
   {
-   "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+   "crop": "/downloads/wt-s1-crops/190-reuse-p4-11.png",
    "crop_kind": "page",
    "page": "4",
    "source_id": "SRC/EPA-600-R-12-618",

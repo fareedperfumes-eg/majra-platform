@@ -9453,7 +9453,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "المحطة مش بتبدأ من التصميم، بتبدأ من المصدر. نهر أو ترعة أو بئر أو بحيرة: كل واحد فيهم بيدخل بجودة مختلفة وبعكارة متغيرة، والمحطة اللي بتتصمم على متوسط المصدر بتفشل في أسوأ يوم فيه. عشان كده أول خطوة مش كيماويات، أول خطوة رقم.",
+       "ar": "المحطة مش بتبدأ من التصميم، بتبدأ من المصدر. نهر أو ترعة أو بئر أو بحيرة: كل واحد فيهم بيدخل بجودة مختلفة وبعكارة متغيرة، والمحطة اللي بتتصمم على متوسط المصدر بتفشل في أسوأ يوم فيه. عشان كده أول خطوة مش كيماويات، أول خطوة رقم. وفي مثال تصميم مطبوع، مياه نهر عكارتها بتتعدى 1000 وحدة نادرًا، وده اللي بيحدد المعالجة اللي بعدها.",
        "en": ""
       },
       {
@@ -9473,7 +9473,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "التوصيل الكهربي 800 µS/cm بيتحول لأملاح ذائبة بمعامل من 0.55 إلى 0.7، وأخذنا 0.6 فطلع 480 mg/L. والعسر من الكالسيوم والماغنسيوم: 60 mg/L و18 mg/L بمعاملي التحويل المطبوعين 2.497 للكالسيوم و4.118 للماغنسيوم، والاتنين من معادلة العسر في صفحة مطبوعة، فطلع 223.9 mg/L as CaCO3. والقلوية من البيكربونات والكربونات: 180 mg/L و12 mg/L في المعادلة المطبوعة، فطلعت 167.5 mg/L as CaCO3.",
+       "ar": "التوصيل الكهربي 800 µS/cm بيتحول لأملاح ذائبة بمعامل منشور من 0.55 إلى 0.75، وأخذنا 0.6 كاختيار توضيحي جوه النطاق فطلع 480 mg/L. والعسر من الكالسيوم والماغنسيوم: 60 mg/L و18 mg/L بمعاملي التحويل المطبوعين 2.497 للكالسيوم و4.118 للماغنسيوم، والاتنين من معادلة العسر في صفحة مطبوعة، فطلع 223.9 mg/L as CaCO3. والقلوية من البيكربونات والكربونات: 180 mg/L و12 mg/L في المعادلة المطبوعة، فطلعت 167.5 mg/L as CaCO3.",
        "en": ""
       },
       {
@@ -9488,6 +9488,16 @@ window.SERIES = {
       }
      ],
      "numbers": [
+      {
+       "v": "⁦1000⁩",
+       "what": "أقصى عكارة لمياه النهر المصدر في مثال التصميم المطبوع (وحدة عكارة)، ونادرًا ما بتتعداها",
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) وصف مياه المصدر — صB-1"
+      },
+      {
+       "v": "⁦0.55 إلى 0.75⁩",
+       "what": "نطاق نسبة الأملاح الذائبة إلى التوصيل الكهربي في المياه العادية (ملجم/لتر لكل ميكرومهوس/سم)",
+       "src": "[901] USGS Water-Supply Paper 2254 «Study and Interpretation of the Chemical Characteristics of Natural Water» (Hem) — الباب «Organization and Study of Water-Analysis Data» — ص165"
+      },
       {
        "v": "⁦2.497⁩",
        "what": "معامل تحويل الكالسيوم إلى عسر كربونات كالسيوم في معادلة العسر المطبوعة (EQ. 10)",
@@ -9536,11 +9546,6 @@ window.SERIES = {
       {
        "v": "0.6",
        "what": "معامل التحويل من التوصيل إلى الأملاح الذائبة، معطى داخل النطاق المطبوع",
-       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
-      },
-      {
-       "v": "0.55 إلى 0.7",
-       "what": "النطاق المطبوع لمعامل TDS/EC",
        "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
@@ -17126,132 +17131,132 @@ window.SERIES = {
       {
        "v": "⁦10⁩",
        "what": "أقصى BOD في مياه الاستخدام الحضري غير المقيّد والمحاصيل الغذائية (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted / Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted / Food Crops — ص4-9"
       },
       {
        "v": "⁦10⁩",
        "what": "أقصى BOD في مياه الاستخدام الحضري غير المقيّد والمحاصيل الغذائية (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9"
       },
       {
        "v": "⁦2⁩",
        "what": "أقصى عكارة قبل التطهير (NTU)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦2⁩",
        "what": "أقصى عكارة في الزراعي للمحاصيل الغذائية (NTU)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9"
       },
       {
        "v": "⁦100⁩",
        "what": "حجم العينة المرجعي لعدّ الكوليفورم البرازي (ملليمتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦1⁩",
        "what": "أقل كلور متبقي (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦6.0⁩",
        "what": "الحد الأدنى للأس الهيدروجيني",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦9.0⁩",
        "what": "الحد الأقصى للأس الهيدروجيني",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦50⁩",
        "what": "مسافة الأمان لآبار مياه الشرب في الاستخدام غير المقيّد (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦15⁩",
        "what": "مسافة الأمان نفسها بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦100⁩",
        "what": "مسافة الأمان لآبار مياه الشرب في وسط مسامي (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦30⁩",
        "what": "مسافة الأمان في الوسط المسامي بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦30⁩",
        "what": "أقصى BOD في الاستخدام المقيّد والمحاصيل غير الغذائية (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted / Non-Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted / Non-Food Crops — ص4-9"
       },
       {
        "v": "⁦30⁩",
        "what": "أقصى مواد صلبة معلقة في الاستخدام المقيّد (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
       },
       {
        "v": "⁦200⁩",
        "what": "أقصى كوليفورم برازي في الاستخدام المقيّد (في 100 ملليمتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
       },
       {
        "v": "⁦300⁩",
        "what": "مسافة الأمان لآبار مياه الشرب في الاستخدام المقيّد (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
       },
       {
        "v": "⁦90⁩",
        "what": "مسافة الأمان في الاستخدام المقيّد بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
       },
       {
        "v": "⁦15⁩",
        "what": "مدة منع رعي الحيوانات الحلّابة بعد وقف الري (يوم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Non-Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Non-Food Crops — ص4-9"
       },
       {
        "v": "⁦500⁩",
        "what": "مسافة الأمان لآبار الشرب من خزان مفتوح غير مبطن (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10"
       },
       {
        "v": "⁦150⁩",
        "what": "مسافة الأمان نفسها بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10"
       },
       {
        "v": "⁦6⁩",
        "what": "أقل عمق للمياه الجوفية عند أعلى نقطة تراكم في التغذية بالرشح (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦2⁩",
        "what": "أقل عمق للمياه الجوفية بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦2⁩",
        "what": "أقل مدة احتجاز تحت الأرض قبل السحب (شهر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦2⁩",
        "what": "أقصى كربون عضوي كلي من أصل مياه صرف (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦6.5⁩",
        "what": "الحد الأدنى للأس الهيدروجيني في تغذية المياه الجوفية",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦8.5⁩",
        "what": "الحد الأقصى للأس الهيدروجيني في تغذية المياه الجوفية",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       }
      ],
      "rules": [
