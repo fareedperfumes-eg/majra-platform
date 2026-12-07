@@ -3805,5 +3805,63 @@
       "crop_kind": "page",
       "source_id": "SRC/FAO-MODULE4-2002"
     }
+  ],
+  "dm-s1-e14": [
+    {
+      "page": "ل)",
+      "v": "⁦14 شخصًا⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64b-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "ل)",
+      "v": "⁦1976⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64b-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "ل)",
+      "v": "⁦5 مكونات⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64b-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "ل)",
+      "v": "⁦جزئين⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64b-18.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "ل)",
+      "v": "⁦8 أقسام⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64b-18.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "ل)",
+      "v": "⁦4 خطوات⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64d-22.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "1 من الملحق)",
+      "v": "⁦7 أنواع⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64c-67.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    },
+    {
+      "page": "ل)",
+      "v": "⁦سنويًا⁩",
+      "crop": "/downloads/dm-s1-crops/15-14-p64c-16.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FEMA-P64"
+    }
   ]
 }
