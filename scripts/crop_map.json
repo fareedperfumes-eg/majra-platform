@@ -5518,5 +5518,21 @@
       "crop_kind": "page",
       "source_id": "SRC/ORI-RCR-INTRO"
     }
+  ],
+  "rt-s1-e20": [
+    {
+      "page": 95,
+      "v": "⁦6⁩",
+      "crop": "/downloads/rt-s1-crops/22-20-p95-e20-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    },
+    {
+      "page": 96,
+      "v": "⁦500,000⁩",
+      "crop": "/downloads/rt-s1-crops/22-20-p96-e20-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    }
   ]
 }
