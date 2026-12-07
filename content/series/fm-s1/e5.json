@@ -169,7 +169,7 @@
     {
       "v": "⁦1.3/6⁩",
       "what": "معامل صيغة الشد في الجدار الأسطواني (12): S = (1.3/6)·h·d",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18",
       "crop": "/downloads/fm-s1-crops/01-07-king-p18-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -177,7 +177,7 @@
     {
       "v": "⁦1.3/12⁩",
       "what": "معامل صيغة الشد في السطح الكروي (13): S = (1.3/12)·h·d",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19",
       "crop": "/downloads/fm-s1-crops/01-07-king-p19-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -185,7 +185,7 @@
     {
       "v": "⁦0.5756 r⁩",
       "what": "عمق مركز مساحة نصف الدايرة من قاعدتها (r نصف القطر)",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
       "crop": "/downloads/fm-s1-crops/01-07-king-p14-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -193,7 +193,7 @@
     {
       "v": "⁦0.0987 r²⁩",
       "what": "مربع نصف قطر العزم لنصف الدايرة",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
       "crop": "/downloads/fm-s1-crops/01-07-king-p14-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -201,7 +201,7 @@
     {
       "v": "⁦a/2⁩",
       "what": "عمق مركز مساحة المستطيل من قاعدته (a الارتفاع)",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
       "crop": "/downloads/fm-s1-crops/01-07-king-p14-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -209,7 +209,7 @@
     {
       "v": "⁦a²/12⁩",
       "what": "مربع نصف قطر العزم للمستطيل",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
       "crop": "/downloads/fm-s1-crops/01-07-king-p14-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -217,7 +217,7 @@
     {
       "v": "⁦a/3⁩",
       "what": "عمق مركز مساحة المثلث اللي رأسه لفوق",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
       "crop": "/downloads/fm-s1-crops/01-07-king-p14-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -225,7 +225,7 @@
     {
       "v": "⁦2a/3⁩",
       "what": "عمق مركز مساحة المثلث المقلوب",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
       "crop": "/downloads/fm-s1-crops/01-07-king-p14-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -233,7 +233,7 @@
     {
       "v": "⁦r²/4⁩",
       "what": "مربع نصف قطر العزم للدايرة",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
       "crop": "/downloads/fm-s1-crops/01-07-king-p14-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -241,7 +241,7 @@
     {
       "v": "⁦a²/4⁩",
       "what": "مربع نصف قطر العزم للقطع الناقص",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14",
       "crop": "/downloads/fm-s1-crops/01-07-king-p14-e5-1.png",
       "crop_kind": "page",
       "source_id": "SRC/KING-1918"
@@ -277,7 +277,7 @@
         "n": 5,
         "dur": 54,
         "vo": "دلوقتي الأسطوانة. الضغط على كل نقطة عمودي على السطح، والضغطين على طرفي أي قطر متساويين ومتضادين، فالنتيجة مش قوة تدفع الأسطوانة، النتيجة شد في محيطها.",
-        "screen": "شكل 7 وشكل 8: أسهم ضغط داخلي وأسهم ضغط خارجي."
+        "screen": "الشكلين: أسهم ضغط داخلي وأسهم ضغط خارجي."
       },
       {
         "n": 6,
@@ -295,7 +295,7 @@
         "n": 8,
         "dur": 58,
         "vo": "ولو الضغط مش منتظم على السطح الأسطواني، زي خزان قاعدته قطاع من أسطوانة، الشد بيتحسب من وزن المية والمادة فوق القطاع مقسوم على جيب الزاوية اللي نصف القطر بيعملها مع الرأسي.",
-        "screen": "شكل 9: خزان بقاعدة أسطوانية والزاوية θ مرسومة."
+        "screen": "الشكل: خزان بقاعدة أسطوانية والزاوية θ مرسومة."
       },
       {
         "n": 9,
@@ -349,27 +349,27 @@
   "rules": [
     {
       "rule": "الضغط على أي نقطة في محيط الأسطوانة عمودي على السطح، والضغوط على طرفي أي قطر متساوية ومتضادة، فالنتيجة شد في اتجاه مماسي للمحيط.",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18، شكل 7 وشكل 8"
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18، شكل 7 وشكل 8"
     },
     {
       "rule": "شد الجدار الأسطواني S = (1.3/6)·h·d، وh عمق الماء حتى مركز الأنبوب، وd القطر؛ والصيغة تنفع للأنابيب المضغوطة والخزانات الأسطوانية المحور والسدود القوسية الرقيقة.",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18، معادلة 12"
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18، معادلة 12"
     },
     {
       "rule": "للسطح الكروي تحت ضغط منتظم S = (1.3/12)·h·d، وتنفع للأسطح الجزئية زي ما تنفع للكرة الكاملة.",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19، معادلة 13"
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19، معادلة 13"
     },
     {
       "rule": "للضغط غير المنتظم على سطح أسطواني، الشد لكل بوصة طولية S = W على جيب الزاوية θ، وW وزن الماء والمادة فوق القطاع.",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19، معادلة 14"
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19، معادلة 14"
     },
     {
       "rule": "عمق مركز الضغط على سطح مائل x = y + (k²·cos²θ)/y، حيث y عمق مركز المساحة وk² مربع نصف قطر العزم حول المحور الأفقي المار بمركز المساحة.",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14، معادلة 5"
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14، معادلة 5"
     },
     {
       "rule": "تحليل ضغوط السدود بيشمل تلاتة بنود: الضغط الساكن على الوشين · الضغط لأعلى على القاعدة · وضغط الفراغ تحت الشلال في السدود الهادمة.",
-      "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14، «Hydrostatic Pressures against Dams»"
+      "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14، «Hydrostatic Pressures against Dams»"
     }
   ]
 }

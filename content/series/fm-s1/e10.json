@@ -146,26 +146,26 @@
   "rules": [
     {
       "rule": "معادلة الزخم: مجموع القوى على حجم التحكم = معدل تغيّر الزخم.",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
     },
     {
       "rule": "القوة الصافية على وحدة الحجم = ميلة الضغط + تفاضلات إجهاد القص + حد المصدر.",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
     },
     {
       "rule": "إشارة حد الضغط معاكسة لإشارة الإجهاد العمودي في نفس الاتجاه، لأن الضغط ضاغط.",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
     },
     {
       "rule": "شكل نقل رينولدز بيحوّل معدل تغيّر الخاصية داخل الحجم لكميات على سطحه.",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص16"
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص16"
     }
   ],
   "numbers": [
     {
       "v": "⁦3⁩",
       "what": "عدد معادلات الزخم (اتجاه X وY وZ)",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12",
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12",
       "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS"
@@ -173,7 +173,7 @@
     {
       "v": "⁦13⁩",
       "what": "عدد المعادلات في اشتقاق الزخم (من 34 إلى 46)",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12",
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12",
       "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS"
@@ -181,7 +181,7 @@
     {
       "v": "⁦42⁩",
       "what": "رقم معادلة القوة الصافية على وحدة الحجم في اتجاه X",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12",
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12",
       "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS"
@@ -189,7 +189,7 @@
     {
       "v": "⁦43⁩",
       "what": "رقم معادلة حفظ الزخم العامة",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12",
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12",
       "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS"
@@ -197,7 +197,7 @@
     {
       "v": "⁦5⁩",
       "what": "رقم الشكل التوضيحي لعنصر المائع مع إجهادات القص",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص11",
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص11",
       "crop": "/downloads/fm-s1-crops/01-10-cont-p11-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS"
@@ -205,7 +205,7 @@
     {
       "v": "⁦6⁩",
       "what": "رقم الشكل التوضيحي لعنصر المائع مع الضغط والقص",
-      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12",
+      "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12",
       "crop": "/downloads/fm-s1-crops/01-10-cont-p12-e10-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS"

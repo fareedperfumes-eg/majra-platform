@@ -3750,6 +3750,27 @@
       "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 689,
+      "v": "⁦7.86×10³ kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 710,
+      "v": "⁦0.970⁩",
+      "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 689,
+      "v": "⁦4 °C⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
     }
   ],
   "fm-s1-e4": [
@@ -4345,6 +4366,41 @@
       "crop": "/downloads/fm-s1-crops/206-pdf40-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-MONO-41"
+    },
+    {
+      "page": 724,
+      "v": "⁦20 °C⁩",
+      "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 729,
+      "v": "⁦0.09 m⁩",
+      "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 729,
+      "v": "⁦2⁩",
+      "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 26,
+      "v": "⁦من −10 إلى 40 °C⁩",
+      "crop": "/downloads/fm-s1-crops/206-pdf40-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-MONO-41"
+    },
+    {
+      "page": 4,
+      "v": "⁦4/5⁩",
+      "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NACA-TM-1218"
     }
   ]
 }

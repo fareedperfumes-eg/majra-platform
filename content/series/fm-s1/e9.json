@@ -144,26 +144,26 @@
   "rules": [
     {
       "rule": "المائع النيوتوني: علاقة خطية بين إجهاد القص ومعدل القص تمر بنقطة الأصل، ومعامل التناسب هو اللزوجة.",
-      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص47"
+      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص47"
     },
     {
       "rule": "غير النيوتوني تلات فئات: مستقلة عن الزمن، ومعتمدة على الزمن، وبلاستيكية لزجة.",
-      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص47"
+      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص47"
     },
     {
       "rule": "المستقلة عن الزمن تلات أنواع: مخلخل القص، ومكثّف القص، وبلاستيك بينغهام.",
-      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48"
+      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48"
     },
     {
       "rule": "مخلخل القص: اللزوجة الظاهرية بتقل مع زيادة معدل القص، وله لزوجة عند القص الصفري ولزوجة عند القص اللانهائي.",
-      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48"
+      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48"
     }
   ],
   "numbers": [
     {
       "v": "⁦3⁩",
       "what": "عدد فئات الموائع غير النيوتونية",
-      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص47",
+      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص47",
       "crop": "/downloads/fm-s1-crops/01-04-nn-p47-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"
@@ -171,7 +171,7 @@
     {
       "v": "⁦3⁩",
       "what": "عدد أنواع الموائع المستقلة عن الزمن",
-      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48",
+      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48",
       "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"
@@ -179,7 +179,7 @@
     {
       "v": "⁦2⁩",
       "what": "عدد حدّي اللزوجة الظاهرية (قص صفري وقص لانهائي)",
-      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48",
+      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48",
       "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"
@@ -187,7 +187,7 @@
     {
       "v": "⁦1⁩",
       "what": "رقم معادلة العلاقة التأسيسية في المصدر",
-      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48",
+      "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48",
       "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"

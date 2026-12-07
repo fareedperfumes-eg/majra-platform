@@ -256,42 +256,42 @@ export const seasons: Season[] = [
           {
             "v": "⁦62.4 lb/ft³⁩",
             "what": "الوزن النوعي للمية المستخدم في الحسابات الهندسية العادية (وزن القدم المكعب)",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           },
           {
             "v": "⁦62.424 lb/ft³⁩",
             "what": "وزن القدم المكعب من المية المقطّرة عند 39.3 °F — أقصى كثافة",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           },
           {
             "v": "⁦59.843 lb/ft³⁩",
             "what": "وزن القدم المكعب عند 212 °F — أقصى درجة في الجدول",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           },
           {
             "v": "⁦1.00000⁩",
             "what": "الكثافة النسبية للمية عند 39.3 °F (المرجع = 1)",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           },
           {
             "v": "⁦0.99907⁩",
             "what": "الكثافة النسبية عند 60 °F",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           },
           {
             "v": "⁦0.95865⁩",
             "what": "الكثافة النسبية عند 212 °F",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           },
           {
             "v": "⁦39.3 °F⁩",
             "what": "درجة الحرارة اللي عندها كثافة المية أقصى ما تكون",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           },
           {
             "v": "⁦0.01603 ft³/lb⁩",
             "what": "الحجم النوعي للمية = مقلوب الوزن النوعي 62.4 — قيمة محسوبة",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           }
         ],
         "rules": [
@@ -313,15 +313,15 @@ export const seasons: Season[] = [
           },
           {
             "rule": "الوزن النوعي هو وزن وحدة الحجم، ورمز المية في الحسابات الهندسية العادية 62.4 رطل لكل قدم مكعب، وهو قريب بما يكفي للشغل الهندسي.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11"
           },
           {
             "rule": "كثافة المية القصوى عند 39.3 °F، ومن النقطة دي الكثافة بتقل سواء الحرارة زادت أو قلت.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11"
           },
           {
             "rule": "الكثافة النسبية = كثافة المادة على كثافة المرجع (المية عند أقصى كثافة = 1.00000)، والحجم النوعي = مقلوب الكثافة.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص11، جدول 7"
           }
         ],
         "script": {
@@ -601,22 +601,47 @@ export const seasons: Season[] = [
           {
             "v": "⁦من 3 إلى 5 ×10⁵⁩",
             "what": "رقم رينولدز الحرج على صفيحة مستوية (U₀x/ν)",
-            "src": "NACA TM 1218 — Boundary Layer Theory Part 2 — ص4"
+            "src": "NACA TM 1218 — الفصل XIII — ص4"
           },
           {
             "v": "⁦2500⁩",
             "what": "رقم رينولدز الحرج للصفيحة مبني على سمك الطبقة (U₀δ/ν)",
-            "src": "NACA TM 1218 — Boundary Layer Theory Part 2 — ص4"
+            "src": "NACA TM 1218 — الفصل XIII — ص4"
           },
           {
             "v": "⁦2300⁩",
             "what": "رقم رينولدز الحرج للماسورة (ūd/ν)",
-            "src": "NACA TM 1218 — Boundary Layer Theory Part 2 — ص4"
+            "src": "NACA TM 1218 — الفصل XIII — ص4"
           },
           {
             "v": "⁦من 0.065 إلى 0.085 N/m⁩",
             "what": "الشد السطحي للماء بين −10 °C و40 °C",
-            "src": "USBR Engineering Monograph No. 41 (Air-Water Flow in Hydraulic Structures) — ص26"
+            "src": "USBR Engineering Monograph No. 41 — الفصل: Air-Water Flow Parameters — ص26"
+          },
+          {
+            "v": "⁦20 °C⁩",
+            "what": "حرارة الهواء في جدول 14.4 وفي المثال المحلول",
+            "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — جدول 14.4 — ص724"
+          },
+          {
+            "v": "⁦0.09 m⁩",
+            "what": "نصف قطر الماسورة في المثال المحلول 14.9",
+            "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729"
+          },
+          {
+            "v": "⁦2⁩",
+            "what": "المعامل 2 في تعريف رقم رينولدز للماسورة N_R = 2ρvr/η",
+            "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — معادلة 14.20 — ص729"
+          },
+          {
+            "v": "⁦من −10 إلى 40 °C⁩",
+            "what": "مدى الحرارة اللي عليه منحنى الشد السطحي",
+            "src": "USBR Engineering Monograph No. 41 — الفصل: Air-Water Flow Parameters — ص26"
+          },
+          {
+            "v": "⁦4/5⁩",
+            "what": "أس نمو سمك الطبقة الحدية في الجريان المضطرب",
+            "src": "NACA TM 1218 — الفصل XIII — ص4"
           }
         ],
         "rules": [
@@ -630,19 +655,19 @@ export const seasons: Season[] = [
           },
           {
             "rule": "رقم فرود F = V/(g·d)^½ بيقارن قوى القصور بالجاذبية، وهو اللي بيحكم الموجة والسطح الحر.",
-            "src": "USBR Engineering Monograph No. 41 (Air-Water Flow in Hydraulic Structures) — ص26"
+            "src": "USBR Engineering Monograph No. 41 — الفصل: Air-Water Flow Parameters — ص26"
           },
           {
             "rule": "رقم ويبر W = V/(σ/(q_w·d))^½ بيقارن قوى القصور بالشد السطحي، وبيبان لما الحجم صغير والشد السطحي يبقى مؤثر.",
-            "src": "USBR Engineering Monograph No. 41 (Air-Water Flow in Hydraulic Structures) — ص26"
+            "src": "USBR Engineering Monograph No. 41 — الفصل: Air-Water Flow Parameters — ص26"
           },
           {
             "rule": "سمك الطبقة الحدية على صفيحة مستوية δ = 5√(νx/U₀)، وبيكبر مع الجذر التربيعي للمسافة في الجريان الصفحي، ومع الأس 4/5 في المضطرب فبيتخن أسرع بكتير.",
-            "src": "NACA TM 1218 — Boundary Layer Theory Part 2 — ص4 — معادلة 13.3"
+            "src": "NACA TM 1218 — الفصل XIII — ص4 — معادلة 13.3"
           },
           {
             "rule": "نقطة التحول من صفحي لمضطرب على الصفيحة عند رقم رينولدز من 3 إلى 5 ×10⁵، وفي الماسورة عند 2300 مقارنة بالسرعة المتوسطة.",
-            "src": "NACA TM 1218 — Boundary Layer Theory Part 2 — ص4 — معادلة 13.2"
+            "src": "NACA TM 1218 — الفصل XIII — ص4 — معادلة 13.2"
           }
         ],
         "script": {
@@ -656,13 +681,13 @@ export const seasons: Season[] = [
             {
               "n": 2,
               "dur": 54,
-              "vo": "دي اللزوجة. مقاومة بين طبقات السائل. ولو قسمتها على الكثافة تبقى اللزوجة الحركية، وهي اللي بتدخل في تصنيف الجريان.",
+              "vo": "دي اللزوجة. مقاومة بين طبقات السائل. ولو قسمتها على الكثافة تبقى اللزوجة الحركية، وهي اللي بتدخل في تصنيف الجريان. والسهم بيقيس الفرق بين سرعة الطبقة اللي تحت وسرعة الطبقة اللي فوق، وده تعريف اللزوجة بالضبط.",
               "screen": "سهم على طبقات أفقية في كوباية، الطبقة اللي تحت واقفة واللي فوق بتتحرك، والسهم بيقيس الفرق."
             },
             {
               "n": 3,
               "dur": 45,
-              "vo": "الهواء كمان ليه لزوجة وكثافة. 0.0181 mPa·s و1.23 kg/m³ عند 20 °C.",
+              "vo": "الهواء كمان ليه لزوجة وكثافة. 0.0181 mPa·s و1.23 kg/m³ عند 20 °C. والقيمتين دول هما اللي بيدخلوا في حساب رقم رينولدز بعد كده على طول.",
               "screen": "جدول صغير على الشاشة بقيمتين، وجنبه صورة ماسورة هواء."
             },
             {
@@ -674,7 +699,7 @@ export const seasons: Season[] = [
             {
               "n": 5,
               "dur": 64,
-              "vo": "رقم رينولدز بيقارن القصور باللزوجة. تحت 2000 صفحي، فوق 3000 مضطرب، وبينهم من 2000 إلى 3000 الجريان غير مستقر.",
+              "vo": "رقم رينولدز بيقارن القصور باللزوجة. تحت 2000 صفحي، فوق 3000 مضطرب، وبينهم من 2000 إلى 3000 الجريان غير مستقر. والعلامة بتتحرك على الشريط حسب الرقم اللي الحساب طلعه، مش حسب الإحساس.",
               "screen": "شريط أفقي متدرج: منطقة زرقاء هادية، منطقة وسطى متعرجة، منطقة حمراء مضطربة، والعلامة بتتحرك."
             },
             {
@@ -704,7 +729,7 @@ export const seasons: Season[] = [
             {
               "n": 10,
               "dur": 46,
-              "vo": "اللي الحلقة دي ما بتحلوش: رقم أويلر محتاج مرجع تنفيس حر، واشتقاق معادلات الطبقة الحدية من نافير-ستوكس مش هنا.",
+              "vo": "اللي الحلقة دي ما بتحلوش: رقم أويلر محتاج مرجع تنفيس حر، واشتقاق معادلات الطبقة الحدية من نافير-ستوكس مش هنا. والقايمة دي هي اللي بتقولك إيه اللي محتاج حلقة تانية وإيه اللي خلص هنا.",
               "screen": "شاشة نهاية بقايمة قصيرة، والكاميرا ثابتة."
             }
           ]
@@ -737,7 +762,7 @@ export const seasons: Season[] = [
             "options": [
               "بخط مستقيم مع المسافة",
               "مع الجذر التربيعي للمسافة",
-              "مع الأس 4/5 للمسافة",
+              "أسرع من الجذر التربيعي بكتير",
               "ما بيكبرش"
             ],
             "a": 1,
@@ -900,57 +925,57 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.0728 N/m⁩",
             "what": "الشد السطحي للماء عند 20 °C",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص415"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص415"
           },
           {
             "v": "⁦0.0589 N/m⁩",
             "what": "الشد السطحي للماء عند 100 °C",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص415"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص415"
           },
           {
             "v": "⁦0.465 N/m⁩",
             "what": "الشد السطحي للزئبق",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص415"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص415"
           },
           {
             "v": "⁦0.0370 N/m⁩",
             "what": "الشد السطحي للماء الصابوني",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص415"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص415"
           },
           {
             "v": "⁦2.00×10⁻⁴ m⁩",
             "what": "نصف قطر فقاعة الصابون في المثال 11.11",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص415"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص415"
           },
           {
             "v": "⁦740 Pa⁩",
             "what": "فرق الضغط داخل فقاعة الصابون في المثال",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص415"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص415"
           },
           {
             "v": "⁦5.56 mm Hg⁩",
             "what": "نفس فرق الضغط بوحدة ملليمتر زئبق",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص415"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص415"
           },
           {
             "v": "⁦140°⁩",
             "what": "زاوية التلامس بين الزئبق والزجاج",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص418"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص418"
           },
           {
             "v": "⁦107°⁩",
             "what": "زاوية التلامس بين الماء والبارافين",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص418"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص418"
           },
           {
             "v": "⁦26°⁩",
             "what": "زاوية التلامس بين الكيروسين والزجاج",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص418"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص418"
           },
           {
             "v": "⁦0°⁩",
             "what": "زاوية التلامس بين الماء والزجاج",
-            "src": "OpenStax College Physics — ch.11 §11.8 — ص418"
+            "src": "OpenStax College Physics — الفصل 11 §11.8 — ص418"
           }
         ],
         "rules": [
@@ -1506,78 +1531,78 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.3/6⁩",
             "what": "معامل صيغة الشد في الجدار الأسطواني (12): S = (1.3/6)·h·d",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18"
           },
           {
             "v": "⁦1.3/12⁩",
             "what": "معامل صيغة الشد في السطح الكروي (13): S = (1.3/12)·h·d",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19"
           },
           {
             "v": "⁦0.5756 r⁩",
             "what": "عمق مركز مساحة نصف الدايرة من قاعدتها (r نصف القطر)",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
           },
           {
             "v": "⁦0.0987 r²⁩",
             "what": "مربع نصف قطر العزم لنصف الدايرة",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
           },
           {
             "v": "⁦a/2⁩",
             "what": "عمق مركز مساحة المستطيل من قاعدته (a الارتفاع)",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
           },
           {
             "v": "⁦a²/12⁩",
             "what": "مربع نصف قطر العزم للمستطيل",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
           },
           {
             "v": "⁦a/3⁩",
             "what": "عمق مركز مساحة المثلث اللي رأسه لفوق",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
           },
           {
             "v": "⁦2a/3⁩",
             "what": "عمق مركز مساحة المثلث المقلوب",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
           },
           {
             "v": "⁦r²/4⁩",
             "what": "مربع نصف قطر العزم للدايرة",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
           },
           {
             "v": "⁦a²/4⁩",
             "what": "مربع نصف قطر العزم للقطع الناقص",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14"
           }
         ],
         "rules": [
           {
             "rule": "الضغط على أي نقطة في محيط الأسطوانة عمودي على السطح، والضغوط على طرفي أي قطر متساوية ومتضادة، فالنتيجة شد في اتجاه مماسي للمحيط.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18، شكل 7 وشكل 8"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18، شكل 7 وشكل 8"
           },
           {
             "rule": "شد الجدار الأسطواني S = (1.3/6)·h·d، وh عمق الماء حتى مركز الأنبوب، وd القطر؛ والصيغة تنفع للأنابيب المضغوطة والخزانات الأسطوانية المحور والسدود القوسية الرقيقة.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18، معادلة 12"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص18، معادلة 12"
           },
           {
             "rule": "للسطح الكروي تحت ضغط منتظم S = (1.3/12)·h·d، وتنفع للأسطح الجزئية زي ما تنفع للكرة الكاملة.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19، معادلة 13"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19، معادلة 13"
           },
           {
             "rule": "للضغط غير المنتظم على سطح أسطواني، الشد لكل بوصة طولية S = W على جيب الزاوية θ، وW وزن الماء والمادة فوق القطاع.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19، معادلة 14"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص19، معادلة 14"
           },
           {
             "rule": "عمق مركز الضغط على سطح مائل x = y + (k²·cos²θ)/y، حيث y عمق مركز المساحة وk² مربع نصف قطر العزم حول المحور الأفقي المار بمركز المساحة.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14، معادلة 5"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14، معادلة 5"
           },
           {
             "rule": "تحليل ضغوط السدود بيشمل تلاتة بنود: الضغط الساكن على الوشين · الضغط لأعلى على القاعدة · وضغط الفراغ تحت الشلال في السدود الهادمة.",
-            "src": "King — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14، «Hydrostatic Pressures against Dams»"
+            "src": "King — الفصل: خواص المية — Handbook of Hydraulics (1918)، Ch. II «Hydrostatics» — ص14، «Hydrostatic Pressures against Dams»"
           }
         ],
         "script": {
@@ -1817,6 +1842,21 @@ export const seasons: Season[] = [
             "v": "⁦1.36×10⁴ kg/m³⁩",
             "what": "كثافة الزئبق — أعلى كثافة سائل في جدول 14.1",
             "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — جدول 14.1 — ص689"
+          },
+          {
+            "v": "⁦7.86×10³ kg/m³⁩",
+            "what": "كثافة الحديد عند 0 °C من جدول 14.1",
+            "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — جدول 14.1 — ص689"
+          },
+          {
+            "v": "⁦0.970⁩",
+            "what": "الكسر المغمور في صورة عدد عشري (97.0%)",
+            "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.4 — ص710"
+          },
+          {
+            "v": "⁦4 °C⁩",
+            "what": "حرارة أقصى كثافة للماء في جدول 14.2",
+            "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — جدول 14.2 — ص689"
           }
         ],
         "rules": [
@@ -1846,49 +1886,49 @@ export const seasons: Season[] = [
             {
               "n": 1,
               "dur": 42,
-              "vo": "مسمار حديد بيغرق، وسفينة حديد بتطفو. نفس المادة، ونتيجة مختلفة.",
+              "vo": "مسمار حديد بيغرق، وسفينة حديد بتطفو. نفس المادة، ونتيجة مختلفة. والقرب من السطح هو اللي بيوضح إن النتيجة واحدة مهما كان شكل الجسم.",
               "screen": "مسمار بينزل في كوباية، وسفينة كبيرة على وش المية في نفس الكادر."
             },
             {
               "n": 2,
               "dur": 47,
-              "vo": "الضغط على قاع الجسم المغمور أعلى من الضغط على قمته، لأن القاع أعمق. المحصلة لفوق هي قوة الطفو.",
+              "vo": "الضغط على قاع الجسم المغمور أعلى من الضغط على قمته، لأن القاع أعمق. المحصلة لفوق هي قوة الطفو. والأسهم بتكبر كل ما ننزل تحت، وده اللي بيولّد المحصلة لفوق.",
               "screen": "مكعب مغمور، أسهم ضغط على القمة لتحت وأسهم أكبر على القاع لفوق."
             },
             {
               "n": 3,
               "dur": 47,
-              "vo": "وقوة الطفو بتساوي وزن السائل المُزاح. مش وزن الجسم، وزن السائل اللي اتزاح.",
+              "vo": "وقوة الطفو بتساوي وزن السائل المُزاح. مش وزن الجسم، وزن السائل اللي اتزاح. والميزان بيقرا نفس الوزن قبل وبعد، لأن السائل اللي اتزاح ليه وزن.",
               "screen": "مكعب بيتشال من المية وسائل بيملا مكانه، والميزان بيقرا نفس الوزن."
             },
             {
               "n": 4,
               "dur": 47,
-              "vo": "الكثافة هي الحكم: أقل من السائل بيطفو، أعلى بيغرق، متساوية بيبقى معلّق.",
+              "vo": "الكثافة هي الحكم: أقل من السائل بيطفو، أعلى بيغرق، متساوية بيبقى معلّق. والفرق بين التلاتة هو نسبة كثافة الجسم لكثافة السائل وبس.",
               "screen": "تلات كور: واحدة عايمة، واحدة غرقانة، واحدة واقفة في النص."
             },
             {
               "n": 5,
               "dur": 47,
-              "vo": "والكسر المغمور = كثافة الجسم ÷ كثافة السائل. الرقم ده بيقولك الجسم هينزل قد إيه.",
+              "vo": "والكسر المغمور = كثافة الجسم ÷ كثافة السائل. الرقم ده بيقولك الجسم هينزل قد إيه. والكسر ده هو اللي بيقولك الجسم هينزل في المية قد إيه بالظبط.",
               "screen": "جسم طافي، والجزء المغمور محدد بخط متقطع، والكسر مكتوب جنبه."
             },
             {
               "n": 6,
               "dur": 52,
-              "vo": "مثال: 60 كيلوجرام، و97% من الحجم مغمور في ماء عذب. الكثافة المتوسطة = 0.970 في 10³ = 970 كيلوجرام على متر مكعب. أقل من الماء، فبيطفو.",
+              "vo": "مثال: 60.0 كيلوجرام، و97.0% من الحجم مغمور في ماء عذب. الكثافة المتوسطة = 0.970 في 10³ = 970 كيلوجرام على متر مكعب. أقل من الماء، فبيطفو.",
               "screen": "الخطوات بتظهر واحدة ورا التانية، والناتج 970 kg/m³ بيكبر على الشاشة."
             },
             {
               "n": 7,
               "dur": 47,
-              "vo": "والماء شاذ: 1.000×10³ عند 4 درجة، والجليد 9.17×10². الجليد أخف فبيطفو، والبحيرة بتتجمد من فوق.",
+              "vo": "والماء شاذ: 1.000×10³ عند 4 °C، والجليد 9.17×10². الجليد أخف فبيطفو، والبحيرة بتتجمد من فوق. والكاميرا بتقرب على السطح عشان تشوف الطبقة اللي فوق والطبقة اللي تحتها.",
               "screen": "بحيرة، طبقة تلج فوق، وسهم بيوضح إن التلج أخف."
             },
             {
               "n": 8,
               "dur": 47,
-              "vo": "والوزن الظاهري: علّق الجسم في ميزان وغمُره، القراءة بتقل بمقدار وزن السائل المُزاح.",
+              "vo": "والوزن الظاهري: علّق الجسم في ميزان وغمُره، القراءة بتقل بمقدار وزن السائل المُزاح. والفرق بين القراءتين هو قوة الطفو، ومنه بنطلع حجم الجسم.",
               "screen": "ميزان معلّق فيه جسم، وبعدين كوباية سائل بتترفع تحته، والقراءة بتنزل."
             },
             {
@@ -1901,15 +1941,15 @@ export const seasons: Season[] = [
         },
         "quiz": [
           {
-            "q": "جسم كثافته المتوسطة 970 kg/m³ عايم في ماء كثافته 10³ kg/m³. الكسر المغمور كام؟",
+            "q": "جسم كثافته المتوسطة 970 kg/m³ عايم في ماء كثافته 10³ kg/m³. الكسر المغمور بيطلع إيه؟",
             "options": [
-              "0.03",
-              "0.97",
-              "1.03",
-              "0.50"
+              "أقل من الواحد بشوية",
+              "أكبر من الواحد",
+              "يساوي الواحد بالظبط",
+              "صفر"
             ],
-            "a": 1,
-            "why": "الكسر المغمور = كثافة الجسم ÷ كثافة السائل = 970 ÷ 1000 = 0.97."
+            "a": 0,
+            "why": "الكسر المغمور = كثافة الجسم ÷ كثافة السائل = 970 ÷ 10³ = 0.970، أقل من الواحد فبيطفو."
           },
           {
             "q": "قوة الطفو بتساوي إيه بالظبط؟",
@@ -2569,40 +2609,40 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد فئات الموائع غير النيوتونية",
-            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص47"
+            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص47"
           },
           {
             "v": "⁦3⁩",
             "what": "عدد أنواع الموائع المستقلة عن الزمن",
-            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48"
+            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48"
           },
           {
             "v": "⁦2⁩",
             "what": "عدد حدّي اللزوجة الظاهرية (قص صفري وقص لانهائي)",
-            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48"
+            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48"
           },
           {
             "v": "⁦1⁩",
             "what": "رقم معادلة العلاقة التأسيسية في المصدر",
-            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48"
+            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48"
           }
         ],
         "rules": [
           {
             "rule": "المائع النيوتوني: علاقة خطية بين إجهاد القص ومعدل القص تمر بنقطة الأصل، ومعامل التناسب هو اللزوجة.",
-            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص47"
+            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص47"
           },
           {
             "rule": "غير النيوتوني تلات فئات: مستقلة عن الزمن، ومعتمدة على الزمن، وبلاستيكية لزجة.",
-            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص47"
+            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص47"
           },
           {
             "rule": "المستقلة عن الزمن تلات أنواع: مخلخل القص، ومكثّف القص، وبلاستيك بينغهام.",
-            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48"
+            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48"
           },
           {
             "rule": "مخلخل القص: اللزوجة الظاهرية بتقل مع زيادة معدل القص، وله لزوجة عند القص الصفري ولزوجة عند القص اللانهائي.",
-            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — ص48"
+            "src": "InTechOpen — Incompressible Non-Newtonian Fluid Flows (2012) — الفصل — ص48"
           }
         ],
         "script": {
@@ -2806,50 +2846,50 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد معادلات الزخم (اتجاه X وY وZ)",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
           },
           {
             "v": "⁦13⁩",
             "what": "عدد المعادلات في اشتقاق الزخم (من 34 إلى 46)",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
           },
           {
             "v": "⁦42⁩",
             "what": "رقم معادلة القوة الصافية على وحدة الحجم في اتجاه X",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
           },
           {
             "v": "⁦43⁩",
             "what": "رقم معادلة حفظ الزخم العامة",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
           },
           {
             "v": "⁦5⁩",
             "what": "رقم الشكل التوضيحي لعنصر المائع مع إجهادات القص",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص11"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص11"
           },
           {
             "v": "⁦6⁩",
             "what": "رقم الشكل التوضيحي لعنصر المائع مع الضغط والقص",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
           }
         ],
         "rules": [
           {
             "rule": "معادلة الزخم: مجموع القوى على حجم التحكم = معدل تغيّر الزخم.",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
           },
           {
             "rule": "القوة الصافية على وحدة الحجم = ميلة الضغط + تفاضلات إجهاد القص + حد المصدر.",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
           },
           {
             "rule": "إشارة حد الضغط معاكسة لإشارة الإجهاد العمودي في نفس الاتجاه، لأن الضغط ضاغط.",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص12"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص12"
           },
           {
             "rule": "شكل نقل رينولدز بيحوّل معدل تغيّر الخاصية داخل الحجم لكميات على سطحه.",
-            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — ص16"
+            "src": "InTechOpen — Basics of Fluid Dynamics (Worku 2021) — الفصل — ص16"
           }
         ],
         "script": {
@@ -3055,60 +3095,60 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "عدد أعمدة جدول النتائج في تجربة رينولدز",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص64"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص64"
           },
           {
             "v": "⁦10⁩",
             "what": "عدد اللفات في القياس الأول للسرعة الزاوية",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           },
           {
             "v": "⁦4⁩",
             "what": "عدد بروفيلات الدوامة المطلوبة",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           },
           {
             "v": "⁦20⁩",
             "what": "عدد اللفات في القياس الثاني",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           },
           {
             "v": "⁦40⁩",
             "what": "عدد اللفات في القياس الثالث",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           },
           {
             "v": "⁦50⁩",
             "what": "عدد اللفات في القياس الرابع",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           },
           {
             "v": "⁦90⁩",
             "what": "الزاوية بين ذراع قياس قطر الدوامة والذراع الرئيسي (°)",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           },
           {
             "v": "⁦60⁩",
             "what": "زاوية فتحات دخول الماء إلى الوعاء (°)",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           }
         ],
         "rules": [
           {
             "rule": "البيانات الخام بتتسجل الأول (نظام الجريان بالعين · الحجم باللتر · الزمن بالثانية · درجة الحرارة) قبل أي حساب.",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص64"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص64"
           },
           {
             "rule": "جدول النتائج ستة أعمدة: النظام المشاهد · التصرف · السرعة · اللزوجة الحركية · رقم رينولدز · النظام المحدد من الرقم.",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص64"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص64"
           },
           {
             "rule": "السرعة الزاوية بتتحسب بقسمة عدد اللفات على الزمن، والعداد بيتغير مع التصرف (عشرين ثم أربعين ثم خمسين لفة).",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           },
           {
             "rule": "مستوى الماء لازم يفضل ثابت أثناء القياس، وذراع قياس قطر الدوامة عمودي على الذراع الرئيسي.",
-            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+            "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
           }
         ],
         "script": {

@@ -141,26 +141,26 @@
   "rules": [
     {
       "rule": "البيانات الخام بتتسجل الأول (نظام الجريان بالعين · الحجم باللتر · الزمن بالثانية · درجة الحرارة) قبل أي حساب.",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص64"
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص64"
     },
     {
       "rule": "جدول النتائج ستة أعمدة: النظام المشاهد · التصرف · السرعة · اللزوجة الحركية · رقم رينولدز · النظام المحدد من الرقم.",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص64"
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص64"
     },
     {
       "rule": "السرعة الزاوية بتتحسب بقسمة عدد اللفات على الزمن، والعداد بيتغير مع التصرف (عشرين ثم أربعين ثم خمسين لفة).",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
     },
     {
       "rule": "مستوى الماء لازم يفضل ثابت أثناء القياس، وذراع قياس قطر الدوامة عمودي على الذراع الرئيسي.",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72"
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72"
     }
   ],
   "numbers": [
     {
       "v": "⁦6⁩",
       "what": "عدد أعمدة جدول النتائج في تجربة رينولدز",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص64",
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص64",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p64-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
@@ -168,7 +168,7 @@
     {
       "v": "⁦10⁩",
       "what": "عدد اللفات في القياس الأول للسرعة الزاوية",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72",
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
@@ -176,7 +176,7 @@
     {
       "v": "⁦4⁩",
       "what": "عدد بروفيلات الدوامة المطلوبة",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72",
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
@@ -184,7 +184,7 @@
     {
       "v": "⁦20⁩",
       "what": "عدد اللفات في القياس الثاني",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72",
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
@@ -192,7 +192,7 @@
     {
       "v": "⁦40⁩",
       "what": "عدد اللفات في القياس الثالث",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72",
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
@@ -200,7 +200,7 @@
     {
       "v": "⁦50⁩",
       "what": "عدد اللفات في القياس الرابع",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72",
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
@@ -208,7 +208,7 @@
     {
       "v": "⁦90⁩",
       "what": "الزاوية بين ذراع قياس قطر الدوامة والذراع الرئيسي (°)",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72",
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
@@ -216,7 +216,7 @@
     {
       "v": "⁦60⁩",
       "what": "زاوية فتحات دخول الماء إلى الوعاء (°)",
-      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — ص72",
+      "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
