@@ -203,7 +203,7 @@ export default function CurriculumPage() {
             <h2 className="font-display text-lg font-bold text-ink">المتطلبات السابقة</h2>
             <p className="text-[11px] text-muted">{c.prereqIntro}</p>
           </div>
-          <table className="w-full text-right text-[12px]">
+          <table className="w-full text-right text-[12px]" data-mobile="cards">
             <thead>
               <tr className="border-b border-line text-[11px] font-bold text-muted">
                 <th className="px-4 py-2">السلسلة</th>
@@ -213,8 +213,8 @@ export default function CurriculumPage() {
             <tbody>
               {c.prereqMatrix.map((row) => (
                 <tr key={row.series} className="border-b border-line/70 last:border-0">
-                  <td className="px-4 py-2 font-semibold text-ink">{row.series}</td>
-                  <td className="px-4 py-2 text-muted">{row.reqs}</td>
+                  <td data-label="السلسلة" className="px-4 py-2 font-semibold text-ink">{row.series}</td>
+                  <td data-label="تتطلب" className="px-4 py-2 text-muted">{row.reqs}</td>
                 </tr>
               ))}
             </tbody>
@@ -231,7 +231,7 @@ export default function CurriculumPage() {
           <p className="text-[11px] text-muted">{c.overlapNote}</p>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[680px] text-right text-[12px]">
+          <table className="w-full min-w-[680px] text-right text-[12px]" data-mobile="cards">
             <thead>
               <tr className="border-b border-line text-[11px] font-bold text-muted">
                 <th className="px-4 py-2">الموضوع</th>
@@ -242,9 +242,9 @@ export default function CurriculumPage() {
             <tbody>
               {c.overlap.map((row) => (
                 <tr key={row.topic} className="border-b border-line/70 last:border-0">
-                  <td className="px-4 py-2 font-semibold text-ink">{row.topic}</td>
-                  <td className="px-4 py-2 text-muted">{row.home}</td>
-                  <td className="px-4 py-2 text-muted">{row.also}</td>
+                  <td data-label="الموضوع" className="px-4 py-2 font-semibold text-ink">{row.topic}</td>
+                  <td data-label="موطنه الأساسي" className="px-4 py-2 text-muted">{row.home}</td>
+                  <td data-label="يُشار إليه في" className="px-4 py-2 text-muted">{row.also}</td>
                 </tr>
               ))}
             </tbody>

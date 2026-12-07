@@ -81,7 +81,7 @@ export default function CalculatorsPage() {
           </p>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[720px] text-right text-sm">
+          <table className="w-full min-w-[720px] text-right text-sm" data-mobile="cards">
             <thead>
               <tr className="border-b border-line text-[11px] font-bold text-muted">
                 <th className="px-4 py-2">الحاسبة</th>
@@ -93,14 +93,14 @@ export default function CalculatorsPage() {
             <tbody>
               {referenceCases.map((row) => (
                 <tr key={row.calc} className="border-b border-line/70 last:border-0">
-                  <td className="px-4 py-3 font-semibold text-ink">{row.calc}</td>
-                  <td className="px-4 py-3 font-mono text-[11px] text-muted" dir="ltr">
+                  <td data-label="الحاسبة" className="px-4 py-3 font-semibold text-ink">{row.calc}</td>
+                  <td data-label="المدخلات" className="px-4 py-3 font-mono text-[11px] text-muted" dir="ltr">
                     {row.input}
                   </td>
-                  <td className="num px-4 py-3 font-mono text-[12px] text-accent-strong" dir="ltr">
+                  <td data-label="الناتج المتوقع" className="num px-4 py-3 font-mono text-[12px] text-accent-strong" dir="ltr">
                     {row.output}
                   </td>
-                  <td className="px-4 py-3 text-[11px] leading-5 text-muted">{row.why}</td>
+                  <td data-label="ليه الرقم ده" className="px-4 py-3 text-[11px] leading-5 text-muted">{row.why}</td>
                 </tr>
               ))}
             </tbody>

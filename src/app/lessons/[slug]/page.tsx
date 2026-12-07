@@ -82,7 +82,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
       <section>
         <h2 className="mb-2 font-display text-lg font-bold text-ink">الرموز والوحدات</h2>
         <div className="overflow-x-auto rounded-md border border-line">
-          <table className="w-full min-w-[520px] text-right text-sm">
+          <table className="w-full min-w-[520px] text-right text-sm" data-mobile="cards">
             <thead className="bg-surface-2">
               <tr className="text-[11px] font-bold text-muted">
                 <th className="px-4 py-2">الرمز</th>
@@ -93,11 +93,11 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
             <tbody>
               {lesson.read.symbols.map((symbol) => (
                 <tr key={symbol.symbol} className="border-t border-line/70">
-                  <td className="px-4 py-2 font-mono text-[13px] font-bold text-accent-strong" dir="ltr">
+                  <td data-label="الرمز" className="px-4 py-2 font-mono text-[13px] font-bold text-accent-strong" dir="ltr">
                     {symbol.symbol}
                   </td>
-                  <td className="px-4 py-2 text-[13px] text-ink">{symbol.meaning}</td>
-                  <td className="px-4 py-2 font-mono text-[11px] text-muted" dir="ltr">
+                  <td data-label="المعنى" className="px-4 py-2 text-[13px] text-ink">{symbol.meaning}</td>
+                  <td data-label="الوحدة" className="px-4 py-2 font-mono text-[11px] text-muted" dir="ltr">
                     {symbol.unit}
                   </td>
                 </tr>
