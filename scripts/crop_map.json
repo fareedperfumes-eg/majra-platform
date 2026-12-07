@@ -3078,5 +3078,112 @@
    "crop_kind": "page",
    "source_id": "SRC/OPENSTAX-UP1"
   }
+ ],
+ "fd-s1-e17": [
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦8.5 × 11.0⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦17.0 × 22.0⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦34.0 × 44.0⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦0.38⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦من 22.5 إلى 90.0⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦25.4⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-13-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦7.62⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-13-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-13-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦من 4H إلى 6H⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-21-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦1/4⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-21-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦45⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-25-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦من 30 إلى 60⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-25-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p3-25-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦6⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p5-6-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  },
+  {
+   "page": "age-crops/00-14",
+   "v": "⁦45⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-14-p5-6-e17-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NAVEDTRA-14069"
+  }
  ]
 }
