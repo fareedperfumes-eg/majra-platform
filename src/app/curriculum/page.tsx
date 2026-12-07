@@ -135,7 +135,7 @@ export default function CurriculumPage() {
                         return (
                           <li key={`${s.n}-${i}`} id={`u-${code}`} className="flex flex-wrap gap-2 scroll-mt-24">
                             <span className="num font-mono text-[10px] text-muted">{i + 1}.</span>
-                            <span>{u}</span>
+                            <Link href={`/unit/${code}/`} className="link-underline">{u}</Link>
                             {eps.map((e) => (
                               <Link
                                 key={e.id}
