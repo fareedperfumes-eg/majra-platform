@@ -3928,5 +3928,30 @@
       "crop_kind": "page",
       "source_id": "SRC/FAO-MODULE4-2002"
     }
+  ],
+  "gt-s1-e20": [
+    {
+      "page": 4,
+      "v": "⁦1.5⁩",
+      "crop": "/downloads/gt-s1-crops/19-20-p4-e20-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-2104"
+    },
+    {
+      "page": 5,
+      "v": "⁦2.5⁩",
+      "crop": "/downloads/gt-s1-crops/19-20-p5-e20-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-2104"
+    }
+  ],
+  "gt-s1-e21": [
+    {
+      "page": 263,
+      "v": "⁦10⁩",
+      "crop": "/downloads/gt-s1-crops/19-21-p263-e21-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1905"
+    }
   ]
 }
