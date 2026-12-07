@@ -28,6 +28,19 @@ const fail = (m) => {
 };
 const warn = (m) => console.warn(`! ${m}`);
 
+// ── عزل الأرقام والوحدات LTR
+// في نص عربي، «0.0206 م³/ث» بيتقلب ترتيبه. بنلف كل رقم مع وحدته في
+// U+2066 (LRI) … U+2069 (PDI) وقت البناء، فالصفحة بتعرضه بالترتيب الصح.
+const UNITS = ["كجم/م³", "م³/ث", "م²/ث", "م/ث", "م³", "م²", "مم", "سم", "كجم", "%", "ث"];
+const esc = (u) => u.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const NUM_RE = new RegExp(`([0-9]+(?:[.,][0-9]+)?)(\\s?)(${UNITS.map(esc).join("|")})`, "g");
+function isolate(text) {
+  const s = String(text);
+  if (s.includes("\u2066")) return s; // متعمول قبل كده
+  // لفة واحدة بس: رقم + وحدته مع بعض. مفيش لفة تانية عشان ما يحصلش تعشيش.
+  return s.replace(NUM_RE, (m) => `\u2066${m}\u2069`);
+}
+
 // ── الوحدات من المنهج
 const cur = (() => {
   const src = fs.readFileSync(path.join(ROOT, "src/data/curriculum.ts"), "utf8");
@@ -84,10 +97,11 @@ for (const f of files) {
     if (kind === "all-rights-reserved" && c.quote_ok !== false) {
       fail(`${where}: مصدر all-rights-reserved لازم quote_ok = false`);
     }
-    const body = String(c.body).trim();
+    const body = isolate(String(c.body).trim());
+    const title = isolate(String(c.title).trim());
     if (body.length < 20) fail(`${where}: الجسم قصير أوي (${body.length} حرف)`);
-    list.push({ id: c.id, type: c.type, title: String(c.title).trim(), body });
-    admin.push({ id: c.id, unit: code, type: c.type, title: String(c.title).trim(), body, source: c.source, quote_ok: c.quote_ok });
+    list.push({ id: c.id, type: c.type, title, body });
+    admin.push({ id: c.id, unit: code, type: c.type, title, body, source: c.source, quote_ok: c.quote_ok });
   }
   publicCards[code] = list;
   adminCards[code] = admin;
