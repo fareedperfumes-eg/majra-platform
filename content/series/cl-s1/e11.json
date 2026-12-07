@@ -110,7 +110,7 @@
     },
     {
       "t": "p",
-      "ar": "وفي تجربة ياكيما، الكلورات اتشطفت من التربة خلال سبع سنين، والأعشاب طلعت من تحت التبطين في القطاع اللي اتعالج بالكلورات لوحده. الدرس: المبيد جزء من التصميم، ومدة فعاليته بتتحسب.",
+      "ar": "وفي قناة ياكيما، التبطين اتعمل سنة ألف وتسعمية وتسعة وتلاتين بعمالة الحفاظ المدني في تلات قطاعات، وكلها كانت متعالجة بمبيدات قبل التبطين. وبعد سبع سنين، الكلورات اتشطفت من التربة، والأعشاب طلعت من تحت التبطين في القطاع اللي اتعالج بالكلورات لوحده. الدرس: المبيد جزء من التصميم، ومدة فعاليته بتتحسب.",
       "en": ""
     },
     {
@@ -279,6 +279,30 @@
       "what": "أعلى سماكة اتجربت في القطعة الأسفلتية على بويسي (بوصة)",
       "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(d) Experimental Mixes — ص 38",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf51.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦1939⁩",
+      "what": "سنة تبطين قناة ياكيما بالأسفلت الخرساني بعمالة الحفاظ المدني (سنة)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(e) Field Performance، قناة ياكيما — ص 39",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf52.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦3⁩",
+      "what": "عدد القطاعات اللي اتقسمت ليها قناة ياكيما وقت التبطين (قطاع)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(e) Field Performance، قناة ياكيما — ص 39",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf52.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC"
+    },
+    {
+      "v": "⁦7⁩",
+      "what": "عدد السنين اللي بعدها اتشطفت الكلورات من التربة وطلعت الأعشاب من تحت التبطين (سنة)",
+      "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(a) Subgrade Problems و§21(b) Weed Problems — ص 37",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf53.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-LIC"
     },
