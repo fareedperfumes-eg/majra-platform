@@ -4966,5 +4966,84 @@
       "crop_kind": "page",
       "source_id": "SRC/USGS-TM-4A3"
     }
+  ],
+  "rt-s1-e14": [
+    {
+      "page": 1261,
+      "v": "⁦0.11⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦0.20⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦0.61⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦1.29⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦2300⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦7⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦3⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦3.5⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦2⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦400⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    },
+    {
+      "page": 1261,
+      "v": "⁦10⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    }
   ]
 }
