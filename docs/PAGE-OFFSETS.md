@@ -278,6 +278,7 @@
 | المصدر | الفرق | مثال التحقق (PDF = المطبوع) | الملف | البايت | الصفحات | صورة الدليل |
 | --- | --- | --- | --- | --- | --- | --- |
 | 49 HEC-RAS Hydraulic Reference Manual 6.6 | صفر | PDF 24 = ص24 (الفوتر: HEC-RAS Hydraulic Reference Manual– 24) · PDF 31 = ص31 · PDF 133 = ص133 | `hec-ras-ref-v66.pdf` | 24,462,936 | 482 | `/downloads/page-crops/oc-s1/RAS66-p24.png` · `RAS66-p31.png` · `RAS66-p133.png` |
+| FAO Training manual no. 7 «CANALS» | PDF = المطبوع + 11 | PDF 30 = ص19 (الفوتر: 19 · Canals) · PDF 45 = ص34 (الفوتر: 34 · Maintenance and repair works) | `fao-ai585e.pdf` | 7,838,432 | 91 | `/downloads/page-crops/oc-s1/FAO-CANALS-p30.png` · `FAO-CANALS-p45.png` |
 
 **ملاحظة على 49:** الميتاداتا الداخلية للملف عنوانها «HEC-RAS Technical Reference Manual»، بينما الفوتر المطبوع على كل صفحة واللينك الرسمي بيقولوا «Hydraulic Reference Manual». الشاهد الورقي هو الفوتر، والعنوان في كل صفوف السلسلة بيتكتب من الفوتر.
 
