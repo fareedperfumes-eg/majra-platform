@@ -8295,12 +8295,12 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.497⁩",
             "what": "معامل تحويل الكالسيوم إلى عسر كربونات كالسيوم في معادلة العسر المطبوعة (EQ. 10)",
-            "src": "[243] EPA «Equations Utilized In Conjunction With ISM02.3» — القسم Exhibit D — البند EQ. 10 حساب العسر الكلي في العينات المائية — ص5"
+            "src": "EPA «Equations Utilized In Conjunction With ISM02.3» (EPA Office of Solid Waste, Exhibit D, EQ. 10) — القسم Exhibit D — البند EQ. 10 حساب العسر الكلي في العينات المائية — ص5 (ترقيم متصل، الفوتر «ISM02.3 Equations 5») — الكود في المكتبة لسه مش مسجّل"
           },
           {
             "v": "⁦4.118⁩",
             "what": "معامل تحويل الماغنسيوم إلى عسر كربونات كالسيوم في معادلة العسر المطبوعة (EQ. 10)",
-            "src": "[243] EPA «Equations Utilized In Conjunction With ISM02.3» — القسم Exhibit D — البند EQ. 10 حساب العسر الكلي في العينات المائية — ص5"
+            "src": "EPA «Equations Utilized In Conjunction With ISM02.3» (EPA Office of Solid Waste, Exhibit D, EQ. 10) — القسم Exhibit D — البند EQ. 10 حساب العسر الكلي في العينات المائية — ص5 (ترقيم متصل، الفوتر «ISM02.3 Equations 5») — الكود في المكتبة لسه مش مسجّل"
           },
           {
             "v": "250,000 نسمة",
