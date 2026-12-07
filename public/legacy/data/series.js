@@ -12908,7 +12908,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "المحطة مش بتبدأ من التصميم، بتبدأ من المصدر. نهر أو ترعة أو بئر أو بحيرة: كل واحد فيهم بيدخل بجودة مختلفة وبعكارة متغيرة، والمحطة اللي بتتصمم على متوسط المصدر بتفشل في أسوأ يوم فيه. عشان كده أول خطوة مش كيماويات، أول خطوة رقم.",
+       "ar": "المحطة مش بتبدأ من التصميم، بتبدأ من المصدر. نهر أو ترعة أو بئر أو بحيرة: كل واحد فيهم بيدخل بجودة مختلفة وبعكارة متغيرة، والمحطة اللي بتتصمم على متوسط المصدر بتفشل في أسوأ يوم فيه. عشان كده أول خطوة مش كيماويات، أول خطوة رقم. وفي مثال تصميم مطبوع، مياه نهر عكارتها بتتعدى 1000 وحدة نادرًا، وده اللي بيحدد المعالجة اللي بعدها.",
        "en": ""
       },
       {
@@ -12928,7 +12928,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "التوصيل الكهربي 800 µS/cm بيتحول لأملاح ذائبة بمعامل من 0.55 إلى 0.7، وأخذنا 0.6 فطلع 480 mg/L. والعسر من الكالسيوم والماغنسيوم: 60 mg/L و18 mg/L بمعاملي التحويل المطبوعين 2.497 للكالسيوم و4.118 للماغنسيوم، والاتنين من معادلة العسر في صفحة مطبوعة، فطلع 223.9 mg/L as CaCO3. والقلوية من البيكربونات والكربونات: 180 mg/L و12 mg/L في المعادلة المطبوعة، فطلعت 167.5 mg/L as CaCO3.",
+       "ar": "التوصيل الكهربي 800 µS/cm بيتحول لأملاح ذائبة بمعامل منشور من 0.55 إلى 0.75، وأخذنا 0.6 كاختيار توضيحي جوه النطاق فطلع 480 mg/L. والعسر من الكالسيوم والماغنسيوم: 60 mg/L و18 mg/L بمعاملي التحويل المطبوعين 2.497 للكالسيوم و4.118 للماغنسيوم، والاتنين من معادلة العسر في صفحة مطبوعة، فطلع 223.9 mg/L as CaCO3. والقلوية من البيكربونات والكربونات: 180 mg/L و12 mg/L في المعادلة المطبوعة، فطلعت 167.5 mg/L as CaCO3.",
        "en": ""
       },
       {
@@ -12943,6 +12943,16 @@ window.SERIES = {
       }
      ],
      "numbers": [
+      {
+       "v": "⁦1000⁩",
+       "what": "أقصى عكارة لمياه النهر المصدر في مثال التصميم المطبوع (وحدة عكارة)، ونادرًا ما بتتعداها",
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) وصف مياه المصدر — صB-1"
+      },
+      {
+       "v": "⁦0.55 إلى 0.75⁩",
+       "what": "نطاق نسبة الأملاح الذائبة إلى التوصيل الكهربي في المياه العادية (ملجم/لتر لكل ميكرومهوس/سم)",
+       "src": "[901] USGS Water-Supply Paper 2254 «Study and Interpretation of the Chemical Characteristics of Natural Water» (Hem) — الباب «Organization and Study of Water-Analysis Data» — ص165"
+      },
       {
        "v": "⁦2.497⁩",
        "what": "معامل تحويل الكالسيوم إلى عسر كربونات كالسيوم في معادلة العسر المطبوعة (EQ. 10)",
@@ -12991,11 +13001,6 @@ window.SERIES = {
       {
        "v": "0.6",
        "what": "معامل التحويل من التوصيل إلى الأملاح الذائبة، معطى داخل النطاق المطبوع",
-       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
-      },
-      {
-       "v": "0.55 إلى 0.7",
-       "what": "النطاق المطبوع لمعامل TDS/EC",
        "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
@@ -13279,32 +13284,32 @@ window.SERIES = {
       {
        "v": "⁦1000⁩",
        "what": "أقصى عكارة للمياه الخام في مثال التصميم المطبوع (وحدة عكارة)، ونادرًا ما بتتعداها",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) مياه المصدر — صB-1"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) مياه المصدر — صB-1"
       },
       {
        "v": "⁦3.3⁩",
        "what": "أقصى طاقة ضخ في مثال التصميم المطبوع (مليون جالون في اليوم)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) تقسيم التصرف — صB-1"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) تقسيم التصرف — صB-1"
       },
       {
        "v": "⁦2.82⁩",
        "what": "سعة تصميم النظام الكلية في المثال المطبوع (مليون جالون في اليوم)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(c) سعة التصميم — صB-6"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(c) سعة التصميم — صB-6"
       },
       {
        "v": "⁦3⁩",
        "what": "زمن المكث في حوض الترسيب الأولي عند تصرف التصميم (ساعة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(e) المعالجة الأولية — صB-6"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(e) المعالجة الأولية — صB-6"
       },
       {
        "v": "⁦1.5⁩",
        "what": "أقصى معدل صعود في منطقة فصل الحمأة (جالون لكل قدم مربع في الدقيقة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(j) معدل الصعود — صB-9"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(j) معدل الصعود — صB-9"
       },
       {
        "v": "⁦653⁩",
        "what": "أقل مساحة حوض عند مستوى فصل الحمأة في المثال المطبوع (قدم مربع)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(j) مساحة الحوض — صB-9"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(j) مساحة الحوض — صB-9"
       },
       {
        "v": "1.96",
@@ -13593,37 +13598,37 @@ window.SERIES = {
       {
        "v": "⁦10 إلى 30⁩",
        "what": "زمن مكث الخلط السريع في التصميم (ثانية)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
       },
       {
        "v": "⁦0.25 إلى 1.0⁩",
        "what": "قدرة الخلاط المركّبة في الخلط السريع (حصان لكل مليون جالون في اليوم)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
       },
       {
        "v": "⁦500 إلى 1000⁩",
        "what": "نطاق تدرج السرعة في الخلط السريع (في الثانية)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
       },
       {
        "v": "⁦1000⁩",
        "what": "تدرج السرعة عند قدرة حصان واحد لكل مليون جالون وزمن عشر ثواني (في الثانية)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
       },
       {
        "v": "⁦30 إلى 60⁩",
        "what": "زمن مكث التلبيد في التصميم (دقيقة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
       },
       {
        "v": "⁦20 إلى 100⁩",
        "what": "نطاق تدرج السرعة في التلبيد (في الثانية)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
       },
       {
        "v": "⁦36,000 إلى 360,000⁩",
        "what": "نطاق حاصل التدرج في الزمن للتلبيد",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
       },
       {
        "v": "30 mg/L",
@@ -13733,12 +13738,12 @@ window.SERIES = {
       {
        "v": "⁦90 إلى 50 إلى 30⁩",
        "what": "التدرج المتدرّج في التلبيد: بينزل من قيمته العليا لوسطانية لسفلية (في الثانية)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(f) Slow mix — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(f) Slow mix — ص2-5"
       },
       {
        "v": "⁦2.0⁩",
        "what": "أقصى سرعة محيطية لوحدات الخلط عند استخدام الشب أو أملاح الحديد (قدم في الثانية)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(f) Slow mix — ص2-5"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(f) Slow mix — ص2-5"
       }
      ],
      "script": {
@@ -13957,37 +13962,37 @@ window.SERIES = {
       {
        "v": "⁦2.82⁩",
        "what": "سعة تصميم النظام الكلية في مثال التصميم المطبوع (مليون جالون في اليوم)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(c) سعة التصميم — صB-6"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(c) سعة التصميم — صB-6"
       },
       {
        "v": "⁦3⁩",
        "what": "زمن مكث حوض الترسيب الأولي عند تصرف التصميم (ساعة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(e) المعالجة الأولية — صB-6"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(e) المعالجة الأولية — صB-6"
       },
       {
        "v": "⁦12⁩",
        "what": "عمق الماء الجانبي في حوض الترسيب الأولي (قدم)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(e) المعالجة الأولية — صB-6"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(e) المعالجة الأولية — صB-6"
       },
       {
        "v": "⁦980⁩",
        "what": "تصرف الوحدة الواحدة عند تقسيم تصرف المحطة على وحدتين (جالون في الدقيقة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(g) أحواض التلامس الصلبة — صB-7"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(g) أحواض التلامس الصلبة — صB-7"
       },
       {
        "v": "⁦1.5⁩",
        "what": "أقصى معدل صعود عند مستوى فصل الحمأة (جالون لكل قدم مربع في الدقيقة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) معدل الصعود — صB-9"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) معدل الصعود — صB-9"
       },
       {
        "v": "⁦653⁩",
        "what": "أقل مساحة حوض عند مستوى فصل الحمأة (قدم مربع)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) مساحة الحوض — صB-9"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) مساحة الحوض — صB-9"
       },
       {
        "v": "⁦2160⁩",
        "what": "نفس المعدل بوحدة جالون لكل قدم مربع في اليوم",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) معدل الصعود — صB-9"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) معدل الصعود — صB-9"
       },
       {
        "v": "71,500 m³/day",
@@ -14266,27 +14271,27 @@ window.SERIES = {
       {
        "v": "⁦15⁩",
        "what": "عمق خلية المرشح الكلي في مثال التصميم المطبوع (قدم)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
       },
       {
        "v": "⁦2⁩",
        "what": "معدل الترشيح لكل مرشح من الأربعة (جالون لكل قدم مربع في الدقيقة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
       },
       {
        "v": "⁦20⁩",
        "what": "سماكة طبقة الأنثراسيت في وسط المرشح (بوصة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
       },
       {
        "v": "⁦15⁩",
        "what": "معدل غسيل المرشحين اللي بيتغسلوا في نفس الوقت (جالون لكل قدم مربع في الدقيقة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
       },
       {
        "v": "⁦0.5 إلى 2.0⁩",
        "what": "نطاق معدلات الترشيح في الترشيح السريع (جالون لكل قدم مربع في الدقيقة)",
-       "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(h) Filtration — 2-4(h) — ص2-12"
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(h) Filtration — 2-4(h) — ص2-12"
       },
       {
        "v": "71,500 m³/day",
@@ -14548,58 +14553,108 @@ window.SERIES = {
        "t": "p",
        "ar": "نفس التطهير اللي بيقتل الميكروب بيكوّن نواتج ثانوية مع المواد العضوية، والحلقة دي بتحسب الجانب الأول ومش بتحكم على الثاني. الاختيار بين كلور وأوزون وأشعة فوق بنفسجية بيحتاج بيانات المصدر ونواتج التطهير المتوقعة، ودي وحدة تانية.",
        "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "أرقام منشورة في التطهير",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "الأرقام اللي في التطهير بتيجي من الوثائق، مش من الإحساس. ورقة EPA للمنشآت الصغيرة بتحدد مدى تصرف المنشآت اللي بتتكلم عنها: من 3.8 إلى 76 متر مكعب في اليوم، يعني من 1,000 إلى 20,000 جالون في اليوم. وفي الأشعة فوق البنفسجية، المصباح القياسي منخفض الضغط قدرته 65 واط، وبيطلع 40 في المية من ضوئه عند طول موجي 253.7 نانومتر، وهو المدى اللي بيضرب الحمض النووي للبكتيريا. وفي الأوزون، دليل التطهير بيقول إن أقل زمن تماس موصى به 6 دقايق. ومهم: الأرقام دي قيم مرجعية من الوثائق دي، مش حدود قانونية عالمية. الـCT والجرعات بتتغير باللوائح والبلد، واللي بياخد رقم EPA كأنه قانون في بلد تانية بيصمّم غلط.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "حدود الدرس",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "الأرقام في الحلقة تلات أنواع: أرقام منشورة في صفحة مطبوعة أو في ورقة موثقة ومعاها موضعها، ومعطيات المثال اللي إحنا اخترناها توضيحيًا، ونتايج حساب مشتقة من المعادلات المكتوبة في النص. المعطيات اختيار توضيحي مش قيمة تصميم، والنتايج تقدر تعيدها بخطواتها. وأي حد تطهير في بلد معين بيجي من لائحته، والوثائق هنا بتوري المنطق والأرقام المرجعية مش بتشريع. والتصرف التصميمي نفسه بيمشي معانا من أول السلسلة، فمش رقم جديد كل حلقة.",
+       "en": ""
       }
      ],
      "numbers": [
       {
+       "v": "⁦3.8 إلى 76⁩",
+       "what": "مدى تصرف المنشآت الصغيرة اللي بيخدمها الدليل (متر مكعب في اليوم)",
+       "src": "[240] EPA «Wastewater Technology Fact Sheet: Disinfection for Small Systems» (EPA 832-F-03-024) — القسم «DESCRIPTION» — الورقة 1 من الملف (PDF 1) — الوثيقة بدون ترقيم مطبوع، فالإحالة بعنوان القسم وترتيب الورقة — تصرف المنشآت الصغيرة"
+      },
+      {
+       "v": "⁦1,000 إلى 20,000⁩",
+       "what": "نفس المدى بوحدة جالون في اليوم",
+       "src": "[240] EPA «Wastewater Technology Fact Sheet: Disinfection for Small Systems» (EPA 832-F-03-024) — القسم «DESCRIPTION» — الورقة 1 من الملف (PDF 1) — الوثيقة بدون ترقيم مطبوع، فالإحالة بعنوان القسم وترتيب الورقة — تصرف المنشآت الصغيرة"
+      },
+      {
+       "v": "⁦65⁩",
+       "what": "قدرة المصباح القياسي منخفض الضغط ومنخفض الشدة (واط)",
+       "src": "[240] EPA «Wastewater Technology Fact Sheet: Disinfection for Small Systems» (EPA 832-F-03-024) — القسم «DESCRIPTION» — الورقة 1 من الملف (PDF 1) — الوثيقة بدون ترقيم مطبوع، فالإحالة بعنوان القسم وترتيب الورقة — خواص نظام الأشعة فوق البنفسجية"
+      },
+      {
+       "v": "⁦40⁩",
+       "what": "نسبة خرج المصباح عند الطول الموجي الجرثومي (في المية)",
+       "src": "[240] EPA «Wastewater Technology Fact Sheet: Disinfection for Small Systems» (EPA 832-F-03-024) — القسم «DESCRIPTION» — الورقة 1 من الملف (PDF 1) — الوثيقة بدون ترقيم مطبوع، فالإحالة بعنوان القسم وترتيب الورقة — خواص نظام الأشعة فوق البنفسجية"
+      },
+      {
+       "v": "⁦253.7⁩",
+       "what": "الطول الموجي الجرثومي المثالي لتعطيل البكتيريا (نانومتر)",
+       "src": "[240] EPA «Wastewater Technology Fact Sheet: Disinfection for Small Systems» (EPA 832-F-03-024) — القسم «DESCRIPTION» — الورقة 1 من الملف (PDF 1) — الوثيقة بدون ترقيم مطبوع، فالإحالة بعنوان القسم وترتيب الورقة — خواص نظام الأشعة فوق البنفسجية"
+      },
+      {
+       "v": "⁦6⁩",
+       "what": "أقل زمن تماس موصى به في تطهير الأوزون (دقيقة)",
+       "src": "[239] EPA «Design Manual: Municipal Wastewater Disinfection» (EPA 625/1-86/021، أكتوبر 1986) — الباب 6 «Ozone» — قسم زمن التماس في فصل الأوزون — ص135"
+      },
+      {
        "v": "1.5 mg/L",
        "what": "تركيز الكلور المتبقي، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 303 «CT والتعطيل وأحواض التماس» — معادلة CT، والتركيز معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "30 min",
        "what": "زمن التلامس، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 303 «CT والتعطيل وأحواض التماس» — معادلة CT، وزمن التلامس معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "45 mg·min/L",
        "what": "قيمة CT الناتجة",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 303 «CT والتعطيل وأحواض التماس» — ناتج التعويض في CT = C × T، والخطوات على الصفحة"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "0.1 L/mg·min",
        "what": "ثابت سرعة التعطيل، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 301 «أساسيات التطهير» — معادلة التعطيل الأسي، والثابت معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "4.5",
        "what": "اللوغاريتم الطبيعي لنسبة البقاء، ناتج",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 301 «أساسيات التطهير» — ناتج التعويض في ln(N0 / N) = k × C × t، والخطوات على الصفحة"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "1.95",
        "what": "التعطيل بالوحدات اللوغاريتمية العشرية",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 301 «أساسيات التطهير» — تحويل اللوغاريتم الطبيعي إلى عشري في Log = log10(N0 / N)، والخطوات على الصفحة"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "0.6",
        "what": "معامل التصحيح BF، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 303 «CT والتعطيل وأحواض التماس» — معادلة t₁₀، والمعامل معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "120 m³",
        "what": "حجم حوض التماس، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 303 «CT والتعطيل وأحواض التماس» — معادلة t₁₀، والحجم معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "0.828 m³/s",
        "what": "التصرف بالثانية، ناتج تحويل",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 303 «CT والتعطيل وأحواض التماس» — تحويل التصرف اليومي إلى ثانية قبل التعويض، والخطوات على الصفحة"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "87.0 s",
        "what": "زمن التلامس الفعلي t₁₀",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 303 «CT والتعطيل وأحواض التماس» — ناتج التعويض في t₁₀ = BF × (V / Q)، والخطوات على الصفحة"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       }
      ],
      "script": {
@@ -14806,48 +14861,98 @@ window.SERIES = {
        "t": "p",
        "ar": "الحلقة بتحسب جرعة ومنسوب، ومش بتحكم على كفاية القطار كله لكل ملوث. الحكم ده محتاج حواجز متعددة واعتمادات إزالة لكل ملوث، ودي وحدة تانية في نفس السلسلة.",
        "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "مثال تصميم مطبوع: المحطة كوحدة واحدة",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "مثال التصميم المطبوع في دليل مياه الشرب بيوري إن المحطة ورقة واحدة مش أجزاء: الحوض لازم يبقى بعيد عن مصدر مياه الشرب بمسافة 50 قدم على الأقل، وخزان مياه الغسيل بيمتلئ في 4 ساعات، والتخزين الكيميائي بيتحسب بمدة 30 يوم عند متوسط الاستهلاك، فالشب أقل حجم تخزين ليه 15,000 جالون، وكثافته 50 رطل لكل قدم مكعب، فمكان التخزين 330 قدم مكعب. اللي تاخده: الجرعة والهيدروليكا والتخزين بيتحسبوا من نفس التصرف، وأي تغيير في واحد بيغيّر التلاتة.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "حدود الدرس",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "الأرقام في الحلقة تلات أنواع: أرقام منشورة في صفحة مطبوعة ومعاها صفحتها، ومعطيات المثال اللي إحنا اخترناها توضيحيًا، ونتايج حساب مشتقة من المعادلات المكتوبة في النص. المعطيات اختيار توضيحي مش قيمة تصميم، والنتايج تقدر تعيدها بخطواتها. وأرقام التخزين والمسافات دي من مثال تصميم أمريكي، واللوائح المحلية بتحكمها. والتصرف التصميمي نفسه بيمشي معانا من أول السلسلة.",
+       "en": ""
       }
      ],
      "numbers": [
       {
+       "v": "⁦50⁩",
+       "what": "أقل مسافة بين الحوض ومصدر مياه الشرب في المثال المطبوع (قدم)",
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(n) موقع الحوض — صB-4"
+      },
+      {
+       "v": "⁦4⁩",
+       "what": "الزمن اللي بيتاخده خزان مياه الغسيل ليمتلئ (ساعة)",
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(q) خزان مياه الغسيل — صB-5"
+      },
+      {
+       "v": "⁦30⁩",
+       "what": "مدة التخزين الكيميائي الموصى بها عند متوسط الاستهلاك (يوم)",
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(r) التخزين الكيميائي — صB-5"
+      },
+      {
+       "v": "⁦15,000⁩",
+       "what": "أقل حجم تخزين للشب في المثال المطبوع (جالون)",
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(r) التخزين الكيميائي — صB-5"
+      },
+      {
+       "v": "⁦50⁩",
+       "what": "كثافة تخزين الشب في الأكياس (رطل لكل قدم مكعب)",
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(r) التخزين الكيميائي — صB-5"
+      },
+      {
+       "v": "⁦330⁩",
+       "what": "أقل حجم مكان لتخزين أكياس الشب (قدم مكعب)",
+       "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(r) التخزين الكيميائي — صB-5"
+      },
+      {
        "v": "30 mg/L",
        "what": "الجرعة المطلوبة، معطاة",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 213 «أنظمة جرعات الكيماويات» — معادلة تصرف المضخة، والجرعة معطاة معلنة"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "71,500 m³/day",
        "what": "تصرف المحطة، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 213 «أنظمة جرعات الكيماويات» — معادلة تصرف المضخة، والتصرف معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "50,000 mg/L",
        "what": "تركيز المحلول التجاري، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 213 «أنظمة جرعات الكيماويات» — معادلة تصرف المضخة، وتركيز المحلول معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "42,900 L/day",
        "what": "تصرف محلول الجرعة المطلوب في اليوم",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 213 «أنظمة جرعات الكيماويات» — ناتج التعويض في Q_feed = (Dose × Q × 1000) / C_product، والخطوات على الصفحة"
+       "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة"
       },
       {
        "v": "8.5 m",
        "what": "المنسوب الداخل للمحطة، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 214 «البروفيل الهيدروليكي للمحطة» — معادلة المنسوب المتاح، والمنسوب الداخل معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "5.2 m",
        "what": "مجموع الفواقد الهيدروليكية، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 214 «البروفيل الهيدروليكي للمحطة» — معادلة المنسوب المتاح، والفواقد معطاة معلنة"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "1.0 m",
        "what": "المنسوب المطلوب عند الخروج، معطى",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 214 «البروفيل الهيدروليكي للمحطة» — معادلة المنسوب المتاح، والمنسوب الخارج معطى معلن"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       },
       {
        "v": "2.3 m",
        "what": "المنسوب المتاح للمحطة",
-       "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 214 «البروفيل الهيدروليكي للمحطة» — ناتج التعويض في H_available = H_in - Σh_losses - H_out، والخطوات على الصفحة"
+       "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
       }
      ],
      "script": {
@@ -20481,132 +20586,132 @@ window.SERIES = {
       {
        "v": "⁦10⁩",
        "what": "أقصى BOD في مياه الاستخدام الحضري غير المقيّد والمحاصيل الغذائية (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted / Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted / Food Crops — ص4-9"
       },
       {
        "v": "⁦10⁩",
        "what": "أقصى BOD في مياه الاستخدام الحضري غير المقيّد والمحاصيل الغذائية (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9"
       },
       {
        "v": "⁦2⁩",
        "what": "أقصى عكارة قبل التطهير (NTU)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦2⁩",
        "what": "أقصى عكارة في الزراعي للمحاصيل الغذائية (NTU)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9"
       },
       {
        "v": "⁦100⁩",
        "what": "حجم العينة المرجعي لعدّ الكوليفورم البرازي (ملليمتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦1⁩",
        "what": "أقل كلور متبقي (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦6.0⁩",
        "what": "الحد الأدنى للأس الهيدروجيني",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦9.0⁩",
        "what": "الحد الأقصى للأس الهيدروجيني",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦50⁩",
        "what": "مسافة الأمان لآبار مياه الشرب في الاستخدام غير المقيّد (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦15⁩",
        "what": "مسافة الأمان نفسها بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦100⁩",
        "what": "مسافة الأمان لآبار مياه الشرب في وسط مسامي (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦30⁩",
        "what": "مسافة الأمان في الوسط المسامي بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9"
       },
       {
        "v": "⁦30⁩",
        "what": "أقصى BOD في الاستخدام المقيّد والمحاصيل غير الغذائية (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted / Non-Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted / Non-Food Crops — ص4-9"
       },
       {
        "v": "⁦30⁩",
        "what": "أقصى مواد صلبة معلقة في الاستخدام المقيّد (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
       },
       {
        "v": "⁦200⁩",
        "what": "أقصى كوليفورم برازي في الاستخدام المقيّد (في 100 ملليمتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
       },
       {
        "v": "⁦300⁩",
        "what": "مسافة الأمان لآبار مياه الشرب في الاستخدام المقيّد (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
       },
       {
        "v": "⁦90⁩",
        "what": "مسافة الأمان في الاستخدام المقيّد بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9"
       },
       {
        "v": "⁦15⁩",
        "what": "مدة منع رعي الحيوانات الحلّابة بعد وقف الري (يوم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Non-Food Crops — ص4-9"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Non-Food Crops — ص4-9"
       },
       {
        "v": "⁦500⁩",
        "what": "مسافة الأمان لآبار الشرب من خزان مفتوح غير مبطن (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10"
       },
       {
        "v": "⁦150⁩",
        "what": "مسافة الأمان نفسها بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10"
       },
       {
        "v": "⁦6⁩",
        "what": "أقل عمق للمياه الجوفية عند أعلى نقطة تراكم في التغذية بالرشح (قدم)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦2⁩",
        "what": "أقل عمق للمياه الجوفية بالمتر",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦2⁩",
        "what": "أقل مدة احتجاز تحت الأرض قبل السحب (شهر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦2⁩",
        "what": "أقصى كربون عضوي كلي من أصل مياه صرف (ملجم/لتر)",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦6.5⁩",
        "what": "الحد الأدنى للأس الهيدروجيني في تغذية المياه الجوفية",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       },
       {
        "v": "⁦8.5⁩",
        "what": "الحد الأقصى للأس الهيدروجيني في تغذية المياه الجوفية",
-       "src": "[230] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
+       "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11"
       }
      ],
      "rules": [
