@@ -1,0 +1,48 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { extraLegacy, tools } from "@/data/tools";
+
+export const metadata: Metadata = {
+  title: "أدوات المنصة",
+  description: "أدوات رافد بمحركها القديم كما هو: لوحة الطالب، الاستوديو، المعلم، الإدارة، التحليلات، البطاقات، بنك الأسئلة، الامتحانات، البحث.",
+};
+
+export default function ToolsPage() {
+  return (
+    <div className="space-y-6">
+      <header>
+        <p className="eyebrow">الأدوات</p>
+        <h1 className="section-title mt-1">{tools.length} أداة، بمحركها القديم كما هو</h1>
+        <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
+          كل أداة بتفتح جوه المنصة بمحركها الأصلي: حالتها وحساباتها وتخزينها في المتصفح زي ما كانت.
+          المحتوى المحلي (تقدّمك، ملاحظاتك، بطاقاتك) محفوظ في متصفحك أنت، مش على سيرفر.
+        </p>
+      </header>
+
+      <ul className="grid gap-2 md:grid-cols-2">
+        {tools.map((tool) => (
+          <li key={tool.slug} className="card card-hover px-4 py-3">
+            <Link href={`/tools/${tool.slug}/`} className="font-display text-[14px] font-bold text-ink hover:text-accent-strong">
+              {tool.title}
+            </Link>
+            <p className="mt-1 text-[11px] leading-6 text-muted">{tool.blurb}</p>
+          </li>
+        ))}
+      </ul>
+
+      <section className="card p-4">
+        <h2 className="font-display text-[14px] font-bold text-ink">صفحات قديمة أخرى تعمل</h2>
+        <p className="mt-1 text-[11px] text-muted">صفحات من النسخة القديمة بتفتح زي ما هي، بلا معرّف في الرابط.</p>
+        <ul className="mt-2 flex flex-wrap gap-1.5">
+          {extraLegacy.map((item) => (
+            <li key={item.file}>
+              <a href={`/legacy/${item.file}`} className="chip hover:border-line-strong hover:text-accent-strong">
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  );
+}
