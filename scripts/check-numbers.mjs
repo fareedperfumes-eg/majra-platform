@@ -41,6 +41,12 @@ const cards = read("out/cards/index.html");
 const cardsN = toNum((cards.match(/([٠-٩]+)(?:<!-- -->)?\s*بطاقة على/) ?? [])[1] ?? "");
 ok(cardsN === counts.count, `الكروت: العنوان ${cardsN} = ${counts.count}`);
 
+const cardSum = Object.entries(counts.counts)
+  .filter(([k]) => k !== "skipped")
+  .reduce((a, [, n]) => a + n, 0);
+ok(cardSum === counts.count, `الكروت: مجموع الأنواع في البيانات ${cardSum} = ${counts.count}`);
+ok(!/skipped/i.test(cards), "الكروت: مفيش شريحة تقنية باسم skipped في الصفحة");
+
 // ── الرف ────────────────────────────────────────────────────────────────
 const shelf = JSON.parse(read("src/data/shelf-static.json"));
 const shelfHtml = read("out/shelf/index.html");
@@ -52,8 +58,8 @@ const bank = JSON.parse(read("public/data/bank.json"));
 const bankHtml = read("out/bank/index.html");
 const bankN = toNum((bankHtml.match(/([٠-٩]+)(?:<!-- -->)?\s*سؤالًا، كل واحد/) ?? [])[1] ?? "");
 ok(bankN === bank.count, `البنك: العنوان ${bankN} = ${bank.count}`);
-const bankChips = [...bankHtml.matchAll(/<span class="num opacity-70">([٠-٩]+)<\/span>/g)].map((m) => toNum(m[1]));
-ok(bankChips.length === 0 || bankChips.slice(0, 6).reduce((a, b) => a + b, 0) === bank.count * 2, `البنك: شرائح الأنواع (${bankChips.slice(0, 6).join("+")})`);
+const bankSum = Object.entries(bank.groups).reduce((a, [, n]) => a + n, 0);
+ok(bankSum === bank.count, `البنك: مجموع الأنواع في البيانات ${bankSum} = ${bank.count}`);
 
 if (fails.length) {
   console.error(`\nفشل ${fails.length} فحص أرقام`);

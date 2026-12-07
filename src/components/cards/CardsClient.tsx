@@ -13,6 +13,9 @@ interface Card {
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const SRC_AR: Record<string, string> = { bank: "بنك الأسئلة", terms: "مصطلح", map: "خريطة", formula: "معادلة" };
+// الأنواع اللي عندها بطاقات فعلية بس؛ أي نوع بعدّاد صفر أو نوع تقني (skipped) مش بيتعرض.
+const shownSources = (counts: Record<string, number>) =>
+  Object.entries(counts).filter(([k, n]) => n > 0 && k !== "skipped");
 
 export default function CardsClient() {
   const [data, setData] = useState<{ cards: Card[]; topics: Record<string, string>; counts: Record<string, number> } | null>(null);
@@ -55,7 +58,7 @@ export default function CardsClient() {
           <button type="button" onClick={() => setSrc("all")} className={`chip ${src === "all" ? "border-accent text-accent-strong" : ""}`}>
             الكل <span className="num opacity-70">{ar(data.cards.length)}</span>
           </button>
-          {Object.entries(data.counts).map(([k, n]) => (
+          {shownSources(data.counts).map(([k, n]) => (
             <button key={k} type="button" onClick={() => setSrc(k)} className={`chip ${src === k ? "border-accent text-accent-strong" : ""}`}>
               {SRC_AR[k] ?? k} <span className="num opacity-70">{ar(n)}</span>
             </button>
