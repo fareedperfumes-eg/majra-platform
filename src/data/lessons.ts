@@ -24,6 +24,7 @@ import { waterTreatmentSystemsLesson } from "@/data/lesson-water-treatment-syste
 import { rapidSandFiltersLesson } from "@/data/lesson-rapid-sand-filters";
 import { filterOperationLesson } from "@/data/lesson-filter-operation";
 import { disinfectionLesson } from "@/data/lesson-disinfection";
+import { chlorinationPracticeLesson } from "@/data/lesson-chlorination-practice";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -56,6 +57,7 @@ export const lessons: Lesson[] = [
   rapidSandFiltersLesson,
   filterOperationLesson,
   disinfectionLesson,
+  chlorinationPracticeLesson,
   {
     slug: "manning-equation",
     trackId: "university",
