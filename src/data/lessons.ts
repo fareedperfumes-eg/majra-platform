@@ -14,6 +14,7 @@ import { primaryTreatmentLesson } from "@/data/lesson-primary-treatment";
 import { screeningGritLesson } from "@/data/lesson-screening-grit";
 import { nutrientRemovalLesson } from "@/data/lesson-nutrient-removal";
 import { tertiaryDisinfectionLesson } from "@/data/lesson-tertiary-disinfection";
+import { sbrLesson } from "@/data/lesson-sbr";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -36,6 +37,7 @@ export const lessons: Lesson[] = [
   screeningGritLesson,
   nutrientRemovalLesson,
   tertiaryDisinfectionLesson,
+  sbrLesson,
   {
     slug: "manning-equation",
     trackId: "university",
