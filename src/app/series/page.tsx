@@ -3,6 +3,7 @@ import { ar } from "@/lib/ar";
 import Link from "next/link";
 import { allEpisodes, episodesWithVideo, episodesWithoutVideo, seasons } from "@/data/series";
 import coverage from "@/data/coverage.json";
+import { iso } from "@/lib/bidi";
 
 export const metadata: Metadata = {
   title: "السلاسل",
@@ -96,7 +97,7 @@ export default function SeriesPage() {
                   {ep.material.length} مادة من الفهرس
                   {ep.material.length ? ` · ${ep.material.map((m) => m.title).join(" · ")}` : ""}
                 </p>
-                {ep.idea ? <p className="mt-1 text-[11.5px] leading-7 text-ink/80">{ep.idea}</p> : null}
+                {ep.idea ? <p className="mt-1 text-[11.5px] leading-7 text-ink/80">{iso(ep.idea)}</p> : null}
               </li>
             ))}
           </ul>
