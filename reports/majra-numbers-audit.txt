@@ -1,14 +1,12 @@
 صفحات فيها أرقام: 242 من 323
-متحقق آليًا: 5
-غير متحقق: 237
+متحقق آليًا: 9
+غير متحقق: 233
 
 الصفحات غير المتحققة (بعدد الأرقام المطبوعة):
-439	/references/
 18	/topic/ir-et/
 17	/topic/dw-loss/
 17	/topic/fl-peak/
 17	/topic/gw-darcy/
-16	/search/
 15	/topic/dsl-ro/
 11	/topic/cl-seepage/
 9	/curriculum/
@@ -16,16 +14,15 @@
 9	/lessons/manning-equation/
 9	/media/
 7	/exam/
+7	/series/
 4	/about/
 4	//
 4	/legacy/design/demo
 4	/library/
 4	/sims/
-4	/topics/
 3	/404/
 3	/404
 3	/calculators/
-3	/glossary/
 3	/lab3d/dam/
 3	/lab3d/drain/
 3	/lab3d/hero/
@@ -42,7 +39,6 @@
 3	/series/gw-s1-e6/
 3	/series/gw-s1-e7/
 3	/series/gw-s1-e8/
-3	/series/
 3	/sims/bernoulli/
 3	/sims/canal-seepage/
 3	/sims/channel-design/

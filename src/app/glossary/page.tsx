@@ -1,3 +1,4 @@
+import { ar } from "@/lib/ar";
 import type { Metadata } from "next";
 import { glossary, glossaryStats } from "@/data/glossary";
 
@@ -13,7 +14,7 @@ export default function GlossaryPage() {
         <p className="eyebrow">المسرد</p>
         <h1 className="section-title mt-1">المسرد ثنائي اللغة</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          {glossaryStats.terms} مصطلحًا، منها {glossaryStats.linked} مربوط بموضعه في {glossaryStats.topics} موضوعًا.
+          {ar(glossaryStats.terms)} مصطلحًا، منها {ar(glossaryStats.linked)} مربوط بموضعه في {ar(glossaryStats.topics)} موضوعًا.
         </p>
       </header>
       <ul className="grid gap-2 md:grid-cols-2">

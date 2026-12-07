@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "out");
-const VERIFIED = ["lectures", "projects", "cards", "shelf", "bank"];
+const VERIFIED = ["lectures", "projects", "cards", "shelf", "bank", "references", "glossary", "topics", "search"];
 
 const pages = [];
 (function walk(dir) {

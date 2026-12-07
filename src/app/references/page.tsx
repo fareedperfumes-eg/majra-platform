@@ -23,6 +23,11 @@ export default function ReferencesPage() {
           {ar(items.length)} مرجعًا مسجّلًا بتخصصه ونوعه ولغته ورخصته ورابط مصدره. الرخصة والحقوق مكتوبة
           زي ما هي في السجل، والتحقق من الحقوق قبل أي إعادة نشر مسؤولية المحرر.
         </p>
+        <p className="mt-2 max-w-3xl text-[11px] leading-7 text-warn">
+          كل صف معلَّم «غير متحقق»: العنوان والنوع والرخصة والرابط منقولين من سجل المصدر كما هم، ومحدش
+          راجع المصدر نفسه ولا صحّة أرقام الصفحات والطبعات. العلامة دي جزء من السجل مش زينة — أي مرجع
+          يتراجع فعليًا تتغيّر علامته.
+        </p>
         <p className="mt-1 text-[11px] text-muted">
           {Object.entries(langs).map(([k, v]) => `${k}: ${ar(v)}`).join(" · ")}
         </p>
@@ -39,6 +44,7 @@ export default function ReferencesPage() {
                 <th className="px-3 py-2">اللغة</th>
                 <th className="px-3 py-2">الرخصة</th>
                 <th className="px-3 py-2">المصدر</th>
+                <th className="px-3 py-2">التحقق</th>
               </tr>
             </thead>
             <tbody>
@@ -67,6 +73,11 @@ export default function ReferencesPage() {
                     ) : (
                       "—"
                     )}
+                  </td>
+                  <td className="px-3 py-2">
+                    <span className="whitespace-nowrap rounded border border-majra-gold/50 px-1.5 py-0.5 text-[10px] font-bold text-muted">
+                      غير متحقق
+                    </span>
                   </td>
                 </tr>
               ))}

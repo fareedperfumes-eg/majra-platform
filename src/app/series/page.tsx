@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ar } from "@/lib/ar";
 import Link from "next/link";
 import { allEpisodes, episodesWithVideo, seasons } from "@/data/series";
 
@@ -14,9 +15,13 @@ export default function SeriesPage() {
         <p className="eyebrow">السلاسل</p>
         <h1 className="section-title mt-1">حلقات السلسلة، من أولها لآخرها</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          {allEpisodes.length} حلقة في موسم واحد، بترتيب القوس التعليمي لا بترتيب الفهرس.
+          {ar(allEpisodes.length)} حلقة في موسم واحد، بترتيب القوس التعليمي لا بترتيب الفهرس.
           {" "}
           {episodesWithVideo} منها بفيديو حقيقي، والباقي نصّه كامل وبلا فيديو.
+        </p>
+        <p className="mt-2 text-[11px] leading-7 text-warn">
+          نطاق الصفحة: دي الحلقات المكتوبة فعلًا. المنهج فيه ٢٤ سلسلة مخططة بـ٤٧٠ وحدة، منهم ٢٣ سلسلة
+          بصفر حلقات لحد الآن — مكتوبين في المنهج كخطة، ومش موجودين هنا لأنهم لسه ما اتكتبوش.
         </p>
       </header>
 
