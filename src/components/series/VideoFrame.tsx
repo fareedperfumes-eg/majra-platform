@@ -56,9 +56,11 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
             </button>
           </>
         ) : (
-          <div className="flex flex-col items-center justify-center gap-2 px-4 py-6 text-center">
-            <p className="font-display text-[13px] font-bold text-ink">الفيديو لسه بيتجهّز</p>
-            <p className="max-w-[34ch] text-[11px] leading-6 text-muted">هيوصل في تحديث. مفيش حاجة مطلوبة منك.</p>
+          <div className="flex h-full w-full flex-col items-center justify-center gap-3 px-4 text-center">
+            <p className="max-w-[24ch] text-[12px] font-bold leading-6 text-majra-aqua">
+              الفيديو الرأسي 9:16 بيتجهّز — هيتحط هنا أول ما يخلص
+            </p>
+
           </div>
         )}
       </div>

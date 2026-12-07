@@ -4,7 +4,7 @@ import importlib, json, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-MODULES = ["ps_s0_1", "ps_s0_2", "ps_s0_3", "ps_s0_4", "ps_s0_5"]
+MODULES = ["ps_s0_1","ps_s0_2","ps_s0_3","ps_s0_4","ps_s0_5","ps_s0_6"]
 OUT = HERE.parent / "content" / "series" / "fd-s1"
 SLUG = "fd-s1"
 UNIT_LINK = {}

@@ -48,7 +48,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           {season && season.curriculum && season.curriculum !== season.title ? <> · {season.curriculum}</> : null}
         </p>
         <h1 className="section-title mt-1 flex items-baseline gap-2">
-          <span className="num font-mono text-base text-muted">{ar(ep.n)}</span>
+          <span className="num shrink-0 rounded bg-majra-navy px-1.5 py-0.5 font-mono text-[11px] font-bold text-majra-aqua" title="رقم الحلقة">{ar(ep.n)}</span>
           <span>{ep.title}</span>
         </h1>
         <p className="mt-2 text-[12px] text-muted">
@@ -287,7 +287,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 className="font-display text-lg font-bold text-ink">سكربت الفيديو</h2>
             <p className="text-[11px] text-muted">
-              {ar(scenes.length)} مشاهد · {ar(Math.round(scriptSeconds / 60))} دقائق تعليق صوتي
+              {ar(scenes.length)} مشاهد · {ar(Math.round(scriptSeconds / 60))} دقائق فيديو
             </p>
           </div>
           <ol className="mt-3 space-y-3">
