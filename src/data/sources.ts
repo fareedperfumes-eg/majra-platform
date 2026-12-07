@@ -75,7 +75,7 @@ export const sources: SourceRecord[] = [
     authors: "Great Lakes-Upper Mississippi River Board of State and Provincial Public Health and Environmental Managers",
     publisher: "Great Lakes-Upper Mississippi River Board",
     year: "2014",
-    pages: "70-1…70-6 · 90-1…90-6",
+    pages: "70-1…70-6 · 90-1…90-15",
     url: "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/pti/10wastewaterstandards-2014.pdf",
     evidence: "page",
     language: "الإنجليزية",
