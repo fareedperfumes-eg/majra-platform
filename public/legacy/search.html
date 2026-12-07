@@ -50,7 +50,7 @@
    page stays usable until it lands: a state, never an empty screen. */
 (function () {
   var started = false, waiting = [];
-  window.rafidEnsureSearchData = function (cb) {
+  window.majraEnsureSearchData = function (cb) {
     if (window.SEARCH_UNIFIED) { if (cb) cb(); return; }
     if (cb) waiting.push(cb);
     if (started) return;

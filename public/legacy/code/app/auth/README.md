@@ -17,7 +17,7 @@ logic never touches the page; the page never hashes anything.
 ## The store adapter is the seam
 
 ```js
-var auth = RafidAuth.create({ store: RafidAuth.localStore("rafid.auth.v1") });
+var auth = MajraAuth.create({ store: MajraAuth.localStore("rafid.auth.v1") });
 ```
 
 `store` needs `read(key)` and `write(key, value)`, both async. Today that is

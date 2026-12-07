@@ -2,12 +2,12 @@
 "use strict";
 var test = require("node:test");
 var assert = require("node:assert");
-var RafidAuth = require("../auth.js");
+var MajraAuth = require("../auth.js");
 
 function fresh(opts) {
   var clock = { t: Date.parse("2026-12-06T09:00:00Z") };
-  var store = RafidAuth.memoryStore();
-  var auth = RafidAuth.create({
+  var store = MajraAuth.memoryStore();
+  var auth = MajraAuth.create({
     store: store,
     now: function () { return clock.t; },
     key: "db"
@@ -132,7 +132,7 @@ test("eight wrong tries lock the account for fifteen minutes", async function ()
 test("the session survives a reload of the same store", async function () {
   var f = fresh();
   await f.auth.register(good);
-  var again = RafidAuth.create({ store: f.store, now: function () { return f.clock.t; }, key: "db" });
+  var again = MajraAuth.create({ store: f.store, now: function () { return f.clock.t; }, key: "db" });
   var u = await again.current();
   assert.ok(u, "a second instance over the same storage sees the session");
   assert.equal(u.email, good.email);
@@ -200,15 +200,15 @@ test("the iteration count is the one the constant promises", async function () {
   var f = fresh();
   var u = await f.auth.register(good);
   var db = JSON.parse(f.store.raw().db);
-  assert.equal(db.users[0].iterations, RafidAuth.create({ store: f.store }).constants.ITERATIONS);
+  assert.equal(db.users[0].iterations, MajraAuth.create({ store: f.store }).constants.ITERATIONS);
   assert.ok(db.users[0].iterations >= 200000);
   assert.ok(u);
 });
 
 test("the age is computed from the birth year, and rolls over in August", function () {
-  assert.equal(RafidAuth.ageFrom(1993, Date.parse("2026-12-06T09:00:00Z")), 33);
-  assert.equal(RafidAuth.ageFrom(1993, Date.parse("2026-03-01T09:00:00Z")), 32);
-  assert.equal(RafidAuth.ageFrom(null), null);
+  assert.equal(MajraAuth.ageFrom(1993, Date.parse("2026-12-06T09:00:00Z")), 33);
+  assert.equal(MajraAuth.ageFrom(1993, Date.parse("2026-03-01T09:00:00Z")), 32);
+  assert.equal(MajraAuth.ageFrom(null), null);
 });
 
 test("specialty is optional, the identity fields are carried, and the email starts unverified", async function () {

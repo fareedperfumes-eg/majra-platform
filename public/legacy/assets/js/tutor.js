@@ -1208,7 +1208,7 @@
           out.innerHTML = '<div class="tutor-wait" role="status">' +
             T("بنجهّز الفهرس… سؤالك هيتنفّذ أول ما يوصل.", "Preparing the index… your question runs as soon as it arrives.") + "</div>";
           window.__tutorPending = q;
-          if (window.rafidEnsureTutorData) window.rafidEnsureTutorData(function () { Tutor.__flush(); });
+          if (window.majraEnsureTutorData) window.majraEnsureTutorData(function () { Tutor.__flush(); });
           return;
         }
         run(q);
@@ -1234,7 +1234,7 @@
 
       function want() {
         if (Tutor.__loaded) return;
-        if (window.rafidEnsureTutorData) window.rafidEnsureTutorData(function () { Tutor.__flush(); });
+        if (window.majraEnsureTutorData) window.majraEnsureTutorData(function () { Tutor.__flush(); });
       }
       if (input) {
         input.addEventListener("pointerdown", function () {

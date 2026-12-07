@@ -5,7 +5,7 @@
    the same code runs against device storage today and against a server
    adapter when one exists, and the tests run it against memory.
 
-     var auth = RafidAuth.create({ store: RafidAuth.localStore("rafid.auth.v1") });
+     var auth = MajraAuth.create({ store: MajraAuth.localStore("rafid.auth.v1") });
      await auth.register({ name, age, email, password });
      await auth.login(email, password);
      auth.current();            // the signed-in user, or null
@@ -19,7 +19,7 @@
 (function (root, factory) {
   var api = factory();
   if (typeof module === "object" && module.exports) module.exports = api;
-  else root.RafidAuth = api;
+  else root.MajraAuth = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
 

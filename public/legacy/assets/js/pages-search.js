@@ -28,9 +28,9 @@
     return window.SEARCH_UNIFIED || { docs: [], types: {}, count: 0 };
   }
   /* The index is fetched lazily by the page loader; merge as soon as it lands. */
-  if (typeof window.rafidEnsureSearchData === "function") {
-    var _ensure = window.rafidEnsureSearchData;
-    window.rafidEnsureSearchData = function (cb) {
+  if (typeof window.majraEnsureSearchData === "function") {
+    var _ensure = window.majraEnsureSearchData;
+    window.majraEnsureSearchData = function (cb) {
       _ensure(function () { mergeSeriesDocs(); if (cb) cb(); });
     };
   }
@@ -246,7 +246,7 @@
       }
       function want() {
         if (hasData()) { ensureIndex(); return; }
-        if (window.rafidEnsureSearchData) window.rafidEnsureSearchData(function () {
+        if (window.majraEnsureSearchData) window.majraEnsureSearchData(function () {
           INDEX = null; GLOSSARY = null;
           if (window.rafidSearchRepaint) window.rafidSearchRepaint();
         });

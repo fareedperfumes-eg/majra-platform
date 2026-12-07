@@ -4,7 +4,7 @@
    A chapter belongs to a track. When that track is closed to the person
    reading, the chapter file is never requested: App.boot() asks here before it
    creates the <script src="data/topic-<id>.js">, so the lesson is absent from
-   the DOM, not hidden with CSS. The verdict is left on window.__rafidGate for
+   the DOM, not hidden with CSS. The verdict is left on window.__majraGate for
    the page to read.
 
    GATE_MODE is the whole policy, and it is one word:
@@ -113,7 +113,7 @@
   /* the one call App.boot() makes: true means "load the chapter file" */
   async function guard(topicId) {
     var v = await check(topicId);
-    root.__rafidGate = v;
+    root.__majraGate = v;
     return v.allowed;
   }
 

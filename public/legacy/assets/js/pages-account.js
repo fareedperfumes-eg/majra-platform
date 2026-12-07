@@ -13,7 +13,7 @@
   var auth = null, me = null, tab = "login", notice = null, certLevelId = null;
 
   function engine() {
-    if (!auth) auth = window.RafidAuth.create({ store: window.RafidAuth.localStore("rafid.auth.v1") });
+    if (!auth) auth = window.MajraAuth.create({ store: window.MajraAuth.localStore("rafid.auth.v1") });
     return auth;
   }
 

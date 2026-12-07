@@ -5,7 +5,7 @@
      if (!open) return;          // the host now carries the lock, not the lesson
 
    It reads the same state machine the admin panel writes (RafidAccess), the
-   signed-in student from RafidAuth, and the core progress from the spine. The
+   signed-in student from MajraAuth, and the core progress from the spine. The
    decision is made before a single lesson node is created, so a locked page is
    locked in the DOM, not hidden with CSS.
    ========================================================================== */
@@ -37,8 +37,8 @@
   }
 
   async function student() {
-    if (!root.RafidAuth) return null;
-    var auth = root.RafidAuth.create({ store: root.RafidAuth.localStore("rafid.auth.v1") });
+    if (!root.MajraAuth) return null;
+    var auth = root.MajraAuth.create({ store: root.MajraAuth.localStore("rafid.auth.v1") });
     return await auth.current();
   }
 

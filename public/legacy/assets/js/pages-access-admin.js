@@ -18,7 +18,7 @@
   var state = null, me = null, users = [], note = "", loaded = false;
   var q = "", statusFilter = "pending";
 
-  function auth() { return window.RafidAuth.create({ store: window.RafidAuth.localStore("rafid.auth.v1") }); }
+  function auth() { return window.MajraAuth.create({ store: window.MajraAuth.localStore("rafid.auth.v1") }); }
   async function load() {
     me = await auth().current();
     state = await window.RafidGate.loadState();

@@ -48,7 +48,7 @@
    question box; a question sent before it lands waits in one slot, not lost. */
 (function () {
   var started = false, waiting = [];
-  window.rafidEnsureTutorData = function (cb) {
+  window.majraEnsureTutorData = function (cb) {
     if (window.TUTOR_INDEX) { if (cb) cb(); return; }
     if (cb) waiting.push(cb);
     if (started) return;
