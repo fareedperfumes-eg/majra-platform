@@ -3703,37 +3703,51 @@
   ],
   "fm-s1-e6": [
     {
-      "page": "707",
-      "v": "⁦3⁩",
-      "crop": "/downloads/fm-s1-crops/01-08-p707-e6-1.png",
+      "page": 710,
+      "v": "⁦60.0 kg⁩",
+      "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
     },
     {
-      "page": "707",
-      "v": "⁦3⁩",
-      "crop": "/downloads/fm-s1-crops/01-08-p707-e6-1.png",
+      "page": 710,
+      "v": "⁦97.0%⁩",
+      "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
     },
     {
-      "page": "708",
-      "v": "⁦2⁩",
-      "crop": "/downloads/fm-s1-crops/01-08-p708-e6-1.png",
+      "page": 710,
+      "v": "⁦10³ kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
     },
     {
-      "page": "708",
-      "v": "⁦14.20⁩",
-      "crop": "/downloads/fm-s1-crops/01-08-p708-e6-1.png",
+      "page": 710,
+      "v": "⁦970 kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
     },
     {
-      "page": "708",
-      "v": "⁦14.21⁩",
-      "crop": "/downloads/fm-s1-crops/01-08-p708-e6-1.png",
+      "page": 689,
+      "v": "⁦1.000×10³ kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 689,
+      "v": "⁦9.17×10² kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 689,
+      "v": "⁦1.36×10⁴ kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
     }
