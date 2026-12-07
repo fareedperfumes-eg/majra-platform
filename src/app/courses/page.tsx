@@ -6,7 +6,7 @@ import { ar } from "@/lib/ar";
 export const metadata: Metadata = {
   title: "الكورسات",
   description:
-    "ستة كورسات، واحد لكل مسار: التأسيس والجامعي والمهني والبرمجيات والموقع والمكتب الفني والبحث المتقدم — كل كورس بمستوياته ومواضيعه وامتحانه.",
+    "سبعة كورسات: التأسيس والجامعي والمهني والبرمجيات والموقع والمكتب الفني والبحث المتقدم والبرامج والأدوات الهندسية — كل كورس بمستوياته ومواضيعه وامتحانه.",
 };
 
 export default function CoursesPage() {
@@ -23,21 +23,36 @@ export default function CoursesPage() {
   }, 0);
   const spineLevels = (c: (typeof courses)[number]) =>
     c.levels.filter((l) => l.id !== "LIB" && l.id !== "TOOLS").length;
-  const totalLevels = courses.reduce((a, c) => a + spineLevels(c), 0);
+  const spineLevelSum = courses.reduce((a, c) => a + spineLevels(c), 0);
+  const allLevels = courses.reduce((a, c) => a + c.levels.length, 0);
+  const libTopics = courses.reduce(
+    (a, c) => a + c.levels.filter((l) => l.id === "LIB").reduce((b, l) => b + l.topics.length, 0),
+    0,
+  );
+  const axisTopics = courses.reduce(
+    (a, c) => a + c.levels.filter((l) => l.id === "TOOLS").reduce((b, l) => b + l.topics.length, 0),
+    0,
+  );
+  const spineTopics = totalTopics - libTopics - axisTopics;
 
   return (
     <div className="space-y-8">
       <header>
         <p className="eyebrow">الكورسات</p>
-        <h1 className="section-title mt-1">ستة كورسات، واحد لكل مسار</h1>
+        <h1 className="section-title mt-1">سبعة كورسات، كل واحد بمستوياته ومواضيعه وامتحانه</h1>
         <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">
           الكورس هنا مسار تعليمي مركّب من اللي عندنا فعلًا: مسار ← مستوياته ← مواضيعه ← دروسه ←
           امتحانه. مفيش اسم كورس مخترع، ومفيش محتوى موعود مكانه فاضي: كل رقم في الصفحة دي محسوب من
           بيانات المنهج والموضوعات وقت البناء.
         </p>
         <p className="mt-2 max-w-3xl text-[12px] leading-7 text-muted">
-          المجموع: {ar(totalLevels)} مستوى، و{ar(totalTopics)} موضوعًا، و{ar(totalUnits)} وحدة في{" "}
+          المجموع: {ar(allLevels)} مستوى، و{ar(totalTopics)} موضوعًا، و{ar(totalUnits)} وحدة في{" "}
           {ar(courses.length)} كورسات.
+        </p>
+        <p className="mt-2 max-w-3xl text-[12px] leading-7 text-muted">
+          الموضوعات: {ar(spineTopics)} من العمود الفقري، و{ar(libTopics)} فصل مكتبة مكتوب على المنصة،
+          و{ar(axisTopics)} موضوع في محور البرامج والأدوات ليهم صفحات لسه مش مبنية ومكتوب ده عليهم في
+          كورسهم.
         </p>
       </header>
 
@@ -59,7 +74,7 @@ export default function CoursesPage() {
                   </p>
                   <p className="mt-2 text-[12px] leading-7 text-muted">{c.tagline}</p>
                   <p className="mt-3 flex flex-wrap gap-1.5 text-[10px]">
-                    <span className="chip">{ar(spineLevels(c))} مستوى</span>
+                    <span className="chip">{ar(c.levels.length)} مستوى</span>
                     <span className="chip">{ar(c.topics)} موضوعًا</span>
                     <span className="chip">{ar(c.units)} وحدة</span>
                     <span className="chip">
@@ -89,13 +104,14 @@ export default function CoursesPage() {
         </p>
         <p className="mt-3 font-bold text-ink">مشروع التخرج</p>
         <p className="mt-1">
-          سلسلة «{capstone.ar}» ({capstone.hours}) واقفة فوق الستة: بتاخد سلسلة أو أكتر من
+          سلسلة «{capstone.ar}» ({capstone.hours}) واقفة فوق السبعة: بتاخد سلسلة أو أكتر من
           التخصصات المرتبطة، و{ar(capstone.units)} وحدة مسجّلة فيها لحد الآن.
         </p>
         <p className="mt-3 font-bold text-ink">حالة المستويات</p>
         <p className="mt-1">
-          المستويات السبعة عشر كلها من الهيكل المسجَّل: {ar(totalLevels)} منهم موزّعين على الكورسات
-          الستة. الكورسات اللي مستوياتها صفر ({ar(courses.filter((c) => spineLevels(c) === 0).length)}{" "}
+          المستويات السبعة عشر كلها من الهيكل المسجَّل: {ar(spineLevelSum)} منهم موزّعين على الكورسات
+          السبعة. وفوقهم مستويين مضافين جوه الكورسات: «فصول المكتبة المكتوبة» في كورس الجامعي، ومستوى
+          محور البرامج والأدوات في كورسه — فالمجموع اللي فوق {ar(allLevels)} مستوى. الكورسات اللي مستوياتها صفر ({ar(courses.filter((c) => spineLevels(c) === 0).length)}{" "}
           كورسات) ليها سلاسلها ووحداتها في المنهج، بس مواضيعها وامتحاناتها لسه مش مربوطة في الهيكل —
           وده مكتوب على صفحة كل واحد منهم بالرقم.
         </p>
