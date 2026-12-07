@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { LocalBanner } from "./LocalBanner";
 import { examHistory, weakness } from "@/lib/local";
+import { formatDateTimeAr } from "@/lib/format";
 
 const MIN = 3;
 
@@ -86,12 +87,20 @@ export function WeaknessPanel() {
         </ul>
       </section>
 
+      {data.stats.length > 0 && data.stats.every((s) => s.total < MIN) ? (
+        <p className="rounded-md border border-accent/40 bg-accent-soft px-3 py-2 text-[11px] leading-6 text-ink">
+          <span className="font-bold">اقرأ الرقم ده صح:</span> الإصابة {pct}% جاية من جولة واحدة، وكل
+          موضوع فيها عليه سؤال واحد. الأسئلة دي مش كفاية تحكم على مستواك في أي موضوع، عشان كده كل
+          موضوع مكتوب عليه «محتاج أسئلة أكتر» مش «ضعيف». حل جولتين تلاتة زيادة والتحليل يبقى له معنى.
+        </p>
+      ) : null}
+
       <section className="card p-4">
         <p className="text-[12px] font-bold text-ink">آخر الجولات</p>
         <ul className="mt-2 space-y-1 text-[11px] text-muted">
           {rounds.map((r) => (
             <li key={r.ts} className="flex flex-wrap justify-between gap-2">
-              <span className="num">{new Date(r.ts).toLocaleString("ar-EG")}</span>
+              <span className="num">{formatDateTimeAr(r.ts)}</span>
               <span>
                 <span className="num font-bold text-ink">{r.correct}</span>/<span className="num">{r.total}</span>
               </span>

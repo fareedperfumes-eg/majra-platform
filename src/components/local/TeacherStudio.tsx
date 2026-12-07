@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { LocalBanner } from "./LocalBanner";
+import { formatDateAr } from "@/lib/format";
 import { saveTeacher, teacher, uid, type LocalTeacher } from "@/lib/local";
 
 export function TeacherStudio({ topics }: { topics: { id: string; ar: string }[] }) {
@@ -116,7 +117,7 @@ export function TeacherStudio({ topics }: { topics: { id: string; ar: string }[]
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <div>
                   <p className="text-[12px] font-bold text-ink">{l.title}</p>
-                  <p className="text-[10px] text-muted">{topicName(l.topic)} · <span className="num">{new Date(l.createdAt).toLocaleDateString("ar-EG")}</span></p>
+                  <p className="text-[10px] text-muted">{topicName(l.topic)} · <span className="num">{formatDateAr(l.createdAt)}</span></p>
                   <p className="mt-1 text-[11px] leading-6 text-muted">{l.body.slice(0, 160)}{l.body.length > 160 ? "…" : ""}</p>
                 </div>
                 <button

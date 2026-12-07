@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { LocalBanner } from "./LocalBanner";
+import { formatDateTimeAr } from "@/lib/format";
 import {
   backup,
   getAccount,
@@ -128,8 +129,8 @@ export function AccountPanel() {
         <div className="card p-4">
           <p className="text-[13px] font-bold text-ink">داخل باسم {who.name}</p>
           <p className="mt-1 text-[11px] leading-6 text-muted">
-            {who.email ? who.email + " · " : ""}اتعمل في{" "}
-            <span className="num">{who.created ? new Date(who.created).toLocaleString("ar-EG") : "—"}</span>
+            {who.email ? who.email + " · " : ""}الحساب اتعمل في{" "}
+            <span className="num">{formatDateTimeAr(who.created)}</span>
           </p>
           <button
             className="btn-primary mt-3"

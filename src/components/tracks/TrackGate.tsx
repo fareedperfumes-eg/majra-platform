@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { formatDateAr } from "@/lib/format";
 
 /**
  * بوابة التخصص — سلوك track-gate.html منقولًا كما هو (بلا صفحته):
@@ -80,7 +81,7 @@ export default function TrackGate({ trackId, name }: { trackId: string; name: st
       </p>
       {pending ? (
         <p className="mt-2 text-[11px] text-accent-strong">
-          طلبك معلّق من {new Date(pending.at).toLocaleDateString("ar-EG")} ومستني قرار مشرف.
+          طلبك معلّق من {formatDateAr(pending.at)} ومستني قرار مشرف.
         </p>
       ) : (
         <div className="mt-2 space-y-2">

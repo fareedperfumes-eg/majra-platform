@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { LocalBanner } from "./LocalBanner";
+import { formatDateAr } from "@/lib/format";
 import {
   admin,
   completedLessons,
@@ -93,7 +94,7 @@ export function AdminPanel({ courses }: { courses: Course[] }) {
             <li className="flex flex-wrap justify-between gap-2 rounded-md border border-line px-2 py-1.5">
               <span className="font-bold text-ink">{account.name}</span>
               <span dir="ltr">{account.email || "غير مذكور"}</span>
-              <span className="num">{new Date(account.createdAt).toLocaleDateString("ar-EG")}</span>
+              <span className="num">{formatDateAr(account.createdAt)}</span>
               <span>{signed ? "داخل الآن" : "خارج"}</span>
             </li>
           </ul>
@@ -143,6 +144,10 @@ export function AdminPanel({ courses }: { courses: Course[] }) {
           <input type="date" value={start} onChange={(e) => setStart(e.target.value)} className="rounded-lg border border-line bg-surface px-3 py-2 text-[12px] text-ink" />
           <input type="date" value={end} onChange={(e) => setEnd(e.target.value)} className="rounded-lg border border-line bg-surface px-3 py-2 text-[12px] text-ink" />
         </div>
+        <p className="mt-2 text-[11px] text-muted">
+          المدة: <span className="font-bold text-ink">{formatDateAr(start)}</span> إلى{" "}
+          <span className="font-bold text-ink">{formatDateAr(end)}</span>
+        </p>
         <button className="btn-primary mt-3" onClick={addSub}>أضف سجل اشتراك</button>
         {msg ? <p className="mt-2 text-[11px] font-bold text-accent-strong">{msg}</p> : null}
         <ul className="mt-3 space-y-1">
@@ -150,7 +155,7 @@ export function AdminPanel({ courses }: { courses: Course[] }) {
             <li key={s.id} className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-line px-2 py-1.5 text-[11px]">
               <span className="font-bold text-ink">{s.student}</span>
               <span className="text-muted">{s.plan}</span>
-              <span className="num text-muted" dir="ltr">{s.start} → {s.end}</span>
+              <span className="num text-muted">{formatDateAr(s.start)} ← {formatDateAr(s.end)}</span>
               <span className={s.status === "نشط" ? "text-accent-strong" : "text-muted"}>{s.status}</span>
               <button
                 className="rounded-md border border-line bg-surface px-2 py-1 font-bold text-ink"
