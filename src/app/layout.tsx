@@ -31,6 +31,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
+        {["ibmplexsansarabic-400-arabic.woff2", "notokufiarabic-400-arabic.woff2", "readexpro-400-arabic.woff2"].map((f) => (
+          <link key={f} rel="preload" href={`${basePath}/fonts/${f}`} as="font" type="font/woff2" crossOrigin="anonymous" />
+        ))}
         <link rel="icon" href={`${basePath}/icon.svg`} type="image/svg+xml" />
         <link rel="icon" href={`${basePath}/icon-192.png`} sizes="192x192" type="image/png" />
         <link rel="apple-touch-icon" href={`${basePath}/apple-touch-icon.png`} />

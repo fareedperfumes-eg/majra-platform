@@ -23,6 +23,9 @@ const DEFAULTS: Custom = { accent: "#17B8B3", page: "#F1F6F8", ink: "#0B1F33", s
 const FONTS: { id: string; label: string; stack: string }[] = [
   { id: "cairo", label: "Cairo", stack: '"Cairo", system-ui, sans-serif' },
   { id: "tajawal", label: "Tajawal", stack: '"Tajawal", system-ui, sans-serif' },
+  { id: "plex", label: "IBM Plex Sans Arabic", stack: '"IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif' },
+  { id: "kufi", label: "Noto Kufi Arabic", stack: '"Noto Kufi Arabic", "Cairo", system-ui, sans-serif' },
+  { id: "readex", label: "Readex Pro", stack: '"Readex Pro", "Cairo", system-ui, sans-serif' },
   { id: "system", label: "خط النظام", stack: "system-ui, -apple-system, 'Segoe UI', sans-serif" },
 ];
 
