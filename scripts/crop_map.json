@@ -5487,6 +5487,22 @@
    "v": "⁦96569⁩"
   }
  ],
+ "wt-s1-e1": [
+  {
+   "crop": "/downloads/wt-s1-crops/240-eq-p5.png",
+   "crop_kind": "page",
+   "page": "5",
+   "source_id": "SRC/EPA-ISM02.3",
+   "v": "⁦2.497⁩"
+  },
+  {
+   "crop": "/downloads/wt-s1-crops/240-eq-p5.png",
+   "crop_kind": "page",
+   "page": "5",
+   "source_id": "SRC/EPA-ISM02.3",
+   "v": "⁦4.118⁩"
+  }
+ ],
  "wt-s1-e10": [
   {
    "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
