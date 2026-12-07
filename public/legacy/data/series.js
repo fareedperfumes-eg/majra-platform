@@ -77718,42 +77718,42 @@ window.SERIES = {
       {
        "v": "⁦14 شخصًا⁩",
        "what": "عدد الوفيات في فشل سد Teton في أيداهو أثناء أول ملء له",
-       "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
+       "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
       },
       {
        "v": "⁦1976⁩",
        "what": "سنة فشل سد Teton في أيداهو أثناء أول ملء له",
-       "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
+       "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
       },
       {
        "v": "⁦5 مكونات⁩",
        "what": "مكونات خطة الطوارئ الخمسة: إجراءات المالك لتخفيف المشكلة، وإجراءات الاستجابة مع جهات الطوارئ، وإجراءات الإنذار المبكر، وخرائط الغمر، وتوزيع المسؤوليات",
-       "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
+       "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-1 (ص1 من الفصل)"
       },
       {
        "v": "⁦جزئين⁩",
        "what": "الخطة بتتقسم لجزئين: معلومات الطوارئ الأساسية، والملاحق الداعمة",
-       "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-2 (ص2 من الفصل)"
+       "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-2 (ص2 من الفصل)"
       },
       {
        "v": "⁦8 أقسام⁩",
        "what": "أقسام الجزء الأول من الخطة، من القسم I لحد القسم VIII",
-       "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-2 (ص2 من الفصل)"
+       "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-2 (ص2 من الفصل)"
       },
       {
        "v": "⁦4 خطوات⁩",
        "what": "خطوات عملية الاستجابة: اكتشاف الحادث وتقييمه وتحديد مستوى الطوارئ، والإنذار والتواصل، وإجراءات الطوارئ، وإنهاء الحادث والمتابعة",
-       "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-6 (ص6 من الفصل)"
+       "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II، صII-6 (ص6 من الفصل)"
       },
       {
        "v": "⁦7 أنواع⁩",
        "what": "أنواع التمارين السبعة المعرّفة في برنامج HSEEP لتمارين الأمن الداخلي",
-       "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II (الملحق H)، صH-1 (ص1 من الملحق)"
+       "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل II (الملحق H)، صH-1 (ص1 من الملحق)"
       },
       {
        "v": "⁦سنويًا⁩",
        "what": "مراجعة الخطة مرة على الأقل كل سنة للتأكد من كفايتها",
-       "src": "FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-7 (ص7 من الفصل)"
+       "src": "SRC-P64 · FEMA P-64 Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (2013) — الفصل I، صI-7 (ص7 من الفصل)"
       }
      ],
      "rules": [
