@@ -1,0 +1,10 @@
+import puppeteer from "puppeteer-core";
+const B="https://fareedperfumes-eg.github.io/majra-platform";
+const br=await puppeteer.launch({executablePath:"/usr/bin/google-chrome",headless:"new",args:["--no-sandbox","--disable-dev-shm-usage"]});
+const p=await br.newPage(); const fails=[]; p.on("response",r=>{if(r.status()>=400)fails.push(r.status()+" "+r.url())});
+await p.setViewport({width:1440,height:1000,deviceScaleFactor:2});
+await p.goto(B+"/search/",{waitUntil:"networkidle0"});
+await p.type("#q","هيدروليكا"); await new Promise(r=>setTimeout(r,700));
+const t=await p.evaluate(()=>[...document.querySelectorAll("ul li")].slice(0,3).map(li=>li.innerText.replace(/\n/g," | ")));
+await p.screenshot({path:"/downloads/majra-search/search-numbered-1440.png",clip:{x:0,y:0,width:1440,height:900}});
+await br.close(); console.log(JSON.stringify({t,fails:fails.length}));
