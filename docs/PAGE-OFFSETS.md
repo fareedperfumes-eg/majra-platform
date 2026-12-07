@@ -292,3 +292,5 @@
 | 91 FAO Irrigation Manual — Module 10 | الفصلان 5 و6 «Pressure and water flow control» و«Speciality items» | PDF = المطبوع + 14 | ص54 = PDF 68 · ص55 = PDF 69 · ص59 = PDF 73 · ص60 = PDF 74 — نفس الملف · 1,737,119 بايت · 82 صفحة | eye |
 
 **ملاحظة على إزاحة 91:** اتأكدت على ست صفحات من فصلين مختلفين (3 و4) وصفحتين من الفصل 6، والفرق ثابت +14 في كلهم. الفوتَر مكتوب بصيغتين: `Module 10 – 24` و`54 – Module 10`، والاتنين بنفس الرقم المطبوع.
+| 89 FAO Irrigation Manual — Module 7 | الفصل 5 §5.2 «Design of pipelines» | PDF = المطبوع + 18 | ص59 = PDF 77 · ص60 = PDF 78 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
+| 92 FAO Irrigation Manual — Module 4 | الفصل 9 §9.1.2 «The use of tensiometers» | PDF = المطبوع + 10 | ص98 = PDF 108 · ص99 = PDF 109 · ص100 = PDF 110 · ص101 = PDF 111 — الملف: `92 FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والجداول (132 ص).pdf` · 1,386,411 بايت · 132 صفحة | eye |
