@@ -2706,5 +2706,91 @@
    "crop_kind": "page",
    "source_id": "SRC/USBR-DSOD-1973"
   }
+ ],
+ "hs-s1-e30": [
+  {
+   "page": 517,
+   "v": "0",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p517-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 517,
+   "v": "من 1 إلى 6",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p517-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 517,
+   "v": "أكثر من 6",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p517-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 514,
+   "v": "3",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p514-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 514,
+   "v": "6",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p514-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 512,
+   "v": "5",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p512-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 518,
+   "v": "30",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p518-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 518,
+   "v": "2",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p518-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 517,
+   "v": "من 11 مساءً إلى 6 صباحًا",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p517-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 517,
+   "v": "3",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p517-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 517,
+   "v": "من 1 إلى 2",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p517-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  },
+  {
+   "page": 518,
+   "v": "3",
+   "crop": "/downloads/page-crops/hs-s1/DSOD-p518-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSOD-1973"
+  }
  ]
 }
