@@ -4425,5 +4425,21 @@
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412"
     }
+  ],
+  "rt-s1-e6": [
+    {
+      "page": 13,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-p13-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-IR-8356-2025"
+    },
+    {
+      "page": 13,
+      "v": "⁦7⁩",
+      "crop": "/downloads/rt-s1-crops/22-06-p13-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NIST-IR-8356-2025"
+    }
   ]
 }
