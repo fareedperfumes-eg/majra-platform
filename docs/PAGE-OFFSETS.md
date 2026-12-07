@@ -62,6 +62,8 @@
 | 168 USACE EM 1110-2-4000 — الملف الكامل (4 Aug 2025) | متسلسل | PDF = المطبوع + 26 | ص344 = PDF 370 · ص356 = PDF 382 · ص370 = PDF 396 · ص427 = PDF 453 · ص436 = PDF 462 — الملف: `168-EM-1110-2-4000-Sedimentation-2025.pdf` · 58,657,940 بايت · 1156 صفحة | eye |
 | 167 FEMA P-64 Emergency Action Planning for Dams (2013) | I · II · H | I: +9 · II: +16 · H: +66 | صI-1 = PDF 10 · صII-2 = PDF 18 · صII-6 = PDF 22 · صII-19 = PDF 35 · صH-1 = PDF 67 — الملف: `167-FEMA-P64-EAP-Dams.pdf` · 3,528,868 بايت · 73 صفحة | eye |
 | 156 USBR Embankment Dam Instrumentation Manual (1987) | الفصل I | PDF = المطبوع + 18 | ص1 = PDF 19 · ص5 = PDF 23 · ص10 = PDF 28 — الملف: `156-instrumentation-screen-56523fe4.pdf` · 16,874,766 بايت · 269 صفحة | eye |
+| 169 USBR DS-13(10) Chapter 10: Embankment Construction (May 2012) | الفصل 10 (ترقيم فصل-صفحة) | PDF = المطبوع + 14 | ص10-43 = PDF 57 · ص10-41 = PDF 55 · ص10-7 = PDF 21 — الملف: `169-USBR-DS13-10-Embankment-Construction.pdf` · 4,766,946 بايت · 110 صفحة · **التحميل محتاج User-Agent متصفح وإلا الموقع بيرجّع HTML** | eye |
+| 171 USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) | ترقيم فصل-صفحة | مفيش إزاحة رقمية — يُستشهد بالفصل والصفحة الفرعية | ص5-1 = PDF 19 · Ch.5 = PDF 19–22 · الغلاف: «Engineering and Design — DAM SAFETY PREPAREDNESS» — الملف: `171-USACE-EP-1110-2-13-Dam-Safety-Assurance.pdf` · 319,407 بايت · 58 صفحة | eye |
 | 107 — الجزء 1 قسم 2 | متسلسل | PDF = المطبوع − 174 | PDF 2 = ص176 · PDF 172 = ص346 · PDF 173 = ص347 (متحقق بالعين، e14) | eye |
 | 107 — الجزء 2 | متسلسل | PDF = المطبوع − 374 | يبدأ عند ص375 = PDF 1 · الفصل 9 ص495 = PDF 121 | index |
 | 107 — الجزء 3 قسم 1 | متسلسل | PDF = المطبوع − 774 | يبدأ عند ص775 = PDF 1 | index |
