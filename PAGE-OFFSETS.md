@@ -30,3 +30,5 @@
 | Part II Ch.7 | II-7-1 | 7 | PDF − 6 |
 
 | Part II Ch.6 | II-6-1 | 7 | PDF − 6 |
+
+| IPCC AR6 Ch.9 | p 1316 (جزء 3) | 1 | PDF + 1315 |
