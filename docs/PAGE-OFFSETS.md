@@ -200,7 +200,7 @@
 | USBR Linings for Irrigation Canals (1976) (75) | Ch IV «Exposed Linings» (§19 إلى §32) | PDF = المطبوع + 13 | eye | PDF ص42 = المطبوع 29 (أول صفحة الفصل، مقيسة بالعين على الكروب) |
 | USBR Linings for Irrigation Canals (1976) (75) | Ch V «Buried Membrane Linings» (§35 إلى §42) لحد ص87 | PDF = المطبوع + 13 | eye | PDF ص100 = المطبوع 87 |
 | USBR Linings for Irrigation Canals (1976) (75) | نفس الفصل، بعد ص87 | PDF = المطبوع + 11 | eye | PDF ص102 = المطبوع 91 — الصفحتين 88 و89 مش موجودين في ملف الـPDF، فالإزاحة بتتغير في النص |
-| USBR Drainage Manual (1978) (78) | Ch III (§3-1 و§3-2، الشكل 3-4) | PDF = المطبوع + 18 | eye | PDF ص80 = المطبوع 61 · PDF ص86 = المطبوع 67 |
+| USBR Drainage Manual (1978) (78) | Ch III (§3-1 و§3-2، الشكل 3-4) | PDF = المطبوع + 19 | eye | PDF ص80 = المطبوع 61 · PDF ص86 = المطبوع 67 · PDF ص88 = المطبوع 69 (كان مكتوب + 18 وهو غلط: 80 − 61 = 19) |
 | 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 1 | بيبدأ عند PDF 40 |  |  |
 | 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 2 | بيبدأ عند PDF 46 |  | جدول 2.x في نطاق PDF 46 إلى 51 |
 | 111 FHWA HEC-23 — الجزء 1 (ص1 إلى 127) | الفصل 3 | بيبدأ عند PDF 64 |  |  |

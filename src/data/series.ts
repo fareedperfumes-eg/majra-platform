@@ -81310,173 +81310,173 @@ export const seasons: Season[] = [
             "v": "⁦2,570⁩",
             "what": "أميال التبطين منخفض التكلفة المنفذة في ستة عشر سنة من البرنامج (ميل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2 Principal Program Accomplishments — ص 1"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1"
           },
           {
             "v": "⁦16⁩",
             "what": "عدد سنوات العمل المنظم في برنامج التبطين منخفض التكلفة (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2 Principal Program Accomplishments — ص 1"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1"
           },
           {
             "v": "⁦1946⁩",
             "what": "سنة بدء برنامج تبطين الترع منخفض التكلفة في المكتب الفني للاستصلاح",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I «Lower Cost Canal Lining Program» §1 Purpose of Program — ص 1"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I «Lower Cost Canal Lining Program» §1 Purpose of Program — ص 1"
           },
           {
             "v": "⁦2,993.8⁩",
             "what": "إجمالي أميال التبطين في جدول الكميات، وهو رقم أكبر من أميال البرنامج لأنه بيشمل تبطينات خارج البرنامج (ميل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2 Principal Program Accomplishments — ص 1"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1"
           },
           {
             "v": "⁦419.9⁩",
             "what": "أميال الخرسانة المسلحة الداخلة في الإجمالي ومستبعدة من رقم البرنامج (ميل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2 Principal Program Accomplishments — ص 1"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1"
           },
           {
             "v": "⁦59,980,000⁩",
             "what": "إجمالي مساحة التبطين المنفذة على مشروعات المكتب (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
           },
           {
             "v": "⁦23,690,000⁩",
             "what": "مساحة الخرسانة غير المسلحة المصبوبة (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
           },
           {
             "v": "⁦12,152,000⁩",
             "what": "مساحة التربة المدكوكة السميكة (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
           },
           {
             "v": "⁦5,839,000⁩",
             "what": "مساحة الأسفلت المدفون المصبوب ساخن (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
           },
           {
             "v": "⁦276,000⁩",
             "what": "مساحة الأسفلت الخرساني المكشوف (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
           },
           {
             "v": "⁦42.0⁩",
             "what": "طول الأسفلت الخرساني المكشوف (ميل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2"
           },
           {
             "v": "⁦10⁩",
             "what": "أقل نسبة توفير من إلغاء حديد التسليح (بالمية من التكلفة الكلية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2(b) Elimination of Reinforcement — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) Elimination of Reinforcement — ص 2"
           },
           {
             "v": "⁦15⁩",
             "what": "أعلى نسبة توفير من إلغاء حديد التسليح (بالمية من التكلفة الكلية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2(b) Elimination of Reinforcement — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) Elimination of Reinforcement — ص 2"
           },
           {
             "v": "⁦2⁩",
             "what": "أقل عرض قاع في التوحيد القياسي لأشكال الترع (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2(c) Standardization of Canal Shapes — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) Standardization of Canal Shapes — ص 2"
           },
           {
             "v": "⁦6⁩",
             "what": "أعلى عرض قاع في التوحيد القياسي لأشكال الترع (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2(c) Standardization of Canal Shapes — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) Standardization of Canal Shapes — ص 2"
           },
           {
             "v": "⁦2.30⁩",
             "what": "تكلفة الياردة المربعة من الأسفلت الخرساني الساخن سمك 2 بوصة (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3"
           },
           {
             "v": "⁦2.11⁩",
             "what": "تكلفة الياردة المربعة من الخرسانة غير المسلحة سمك 2 بوصة (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3"
           },
           {
             "v": "⁦1.97⁩",
             "what": "تكلفة الياردة المربعة من الشوتكريت غير المسلح سمك نصف بوصة (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3"
           },
           {
             "v": "⁦0.25⁩",
             "what": "تكلفة الياردة المربعة من خاتم التربة المحمول بالماء (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3"
           },
           {
             "v": "⁦67⁩",
             "what": "متوسط الانخفاض الفوري في فواقد التسرب بعد المعالجة بالخواتم المحمولة بالماء (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2(e) Use of New Lining Materials — ص 4"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(e) Use of New Lining Materials — ص 4"
           },
           {
             "v": "⁦2,100⁩",
             "what": "أفدنة زراعة اتغرقت من التسرب واتسابت قبل التبطين (فدان)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §3 Some Direct Program Benefits — ص 4"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4"
           },
           {
             "v": "⁦24⁩",
             "what": "أقل قطر لمواسير خرسانية مصبوبة في الموقع بدل التبطين (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §3 Some Direct Program Benefits — ص 4"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4"
           },
           {
             "v": "⁦48⁩",
             "what": "أعلى قطر لمواسير خرسانية مصبوبة في الموقع بدل التبطين (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §3 Some Direct Program Benefits — ص 4"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4"
           }
         ],
         "rules": [
           {
             "rule": "التبطين مش منع كامل للتسرب، ده تقليل لنفاذية المقطع والجوانب لحد تكلفة مقبولة، والمية اللي بتفضل بتتسرب بند في الحساب مش خطأ.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §1 Purpose of Program — ص 1"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §1 Purpose of Program — ص 1"
           },
           {
             "rule": "برنامج التبطين منخفض التكلفة بدأ سنة 1946، وحصيلته بعد 16 سنة 2,570 ميل، من غير تبطينات المؤسسات اللي بتشتغل برة البرنامج.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2 — ص 1"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 — ص 1"
           },
           {
             "rule": "إلغاء حديد التسليح بيوفر من 10 إلى 15 بالمئة من التكلفة الكلية، ويُستثنى منه الحالات اللي الأمان الإنشائي فيها شرط.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2(b) — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) — ص 2"
           },
           {
             "rule": "توحيد أشكال الترع ومقاساتها في عرض قاع من 2 إلى 6 قدم هو اللي خلّى المعدات قياسية والتكلفة تنزل.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2(c) — ص 2"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) — ص 2"
           },
           {
             "rule": "قرار التبطين بيتقارن بالتكلفة الحقيقية: التكلفة الأصلية زائد تكلفة الصيانة طول العمر، والتقرير بيعترف إن بيانات الصيانة والعمر لسه ناقصة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §5 — ص 7"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §5 — ص 7"
           },
           {
             "rule": "اختيار نوع التبطين مسؤولية المخطط والمصمم مع جهاز التشغيل والصيانة، وبيتطلب تقدير قيمة الأرض والمية مستقبلًا مش سعرها الحالي.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §6 — ص 7"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §6 — ص 7"
           },
           {
             "rule": "المعالجة بخاتم محمول بالماء قللت فواقد التسرب فورًا بمتوسط 67 بالمئة، والفايدة بتقل مع الوقت فالنتيجة النهائية لسه تحت التقييم.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §2(e) — ص 4"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(e) — ص 4"
           },
           {
             "rule": "التبطين بيرفع سعة الترعة من غير توسيعها، فترعة رملية مش موصّلة المية لآخرها بتتحل بالتبطين مش بحفر مقطع أكبر.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل I §3 — ص 5"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 — ص 5"
           }
         ],
         "script": {
@@ -81732,69 +81732,69 @@ export const seasons: Season[] = [
             "v": "⁦12⁩",
             "what": "عدد العوامل اللي بتحكم في كمية التسرب من ترعة، من طبيعة المادة لحد كيمياء التربة والمية",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §16 Factors Affecting Seepage — ص 16"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §16 Factors Affecting Seepage — ص 16"
           },
           {
             "v": "⁦2⁩",
             "what": "مساحة قطعة أرض الترعة اللي بيعزلها كوب متر التسرب (قدم مربع)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III «Seepage Investigations» §15(c) Seepage Meter Method — ص 16"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III «Seepage Investigations» §15(c) Seepage Meter Method — ص 16"
           },
           {
             "v": "⁦4⁩",
             "what": "عدد المتطلبات اللي لازم المصمم يتوقعها قبل ما يختار نوع التبطين",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II «Planning» §6 Some Factors Affecting Lining Selection — ص 7"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II «Planning» §6 Some Factors Affecting Lining Selection — ص 7"
           },
           {
             "v": "⁦1⁩",
             "what": "نسبة مساحة حق الطريق للترع والترع الفرعية من إجمالي المساحة القابلة للري (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX «Economics of Canal Lining» §64 Location of Seepage — ص 130"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IX «Economics of Canal Lining» §64 Location of Seepage — ص 130"
           },
           {
             "v": "⁦3⁩",
             "what": "نسبة المساحة اللي مش بتتزرع بسبب الأركان والمساحات المحجوزة في شبكة التوزيع (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX «Economics of Canal Lining» §64 Location of Seepage — ص 130"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IX «Economics of Canal Lining» §64 Location of Seepage — ص 130"
           }
         ],
         "rules": [
           {
             "rule": "التسرب مش كله فاقد: المية اللي بتتسرب وترجع لمجرى أو ترعة على منسوب أقل بتبقى عائد للاستخدام، واللي بيتفقد فعلاً هو اللي بيتبخر أو بيوصل البحر.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX §65 Value of Water Saved — ص 131"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IX §65 Value of Water Saved — ص 131"
           },
           {
             "rule": "المية اللي بتتسرب ممكن تظهر بعيد جدًا عن مكان التسرب، فالحكم على ترعة إنها مش بتسرب من منسوب الأرض جنبها حكم غلط.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX §64 Location of Seepage — ص 130"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IX §64 Location of Seepage — ص 130"
           },
           {
             "rule": "قبل ما تقرر تبطين، لازم تفصل بين المية غير القابلة للاسترجاع والمية القابلة للاسترجاع، لأن الأولى خسارة كاملة والثانية مش سبب كافي لوحدها.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX §65 — ص 131"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IX §65 — ص 131"
           },
           {
             "rule": "اثنا عشر عامل بيحكموا في التسرب، أهمهم طبيعة المادة ونفاذيتها، وترسيب الطمي، وعمق المية، ومساحة السطح المبلول، ومنسوب المية الأرضية بالنسبة للترعة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §16 Factors Affecting Seepage — ص 16"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §16 Factors Affecting Seepage — ص 16"
           },
           {
             "rule": "ترسيب الطمي في قاع الترعة بيقلل التسرب مع الوقت، فالترعة القديمة بتسرب أقل من الجديدة بنفس التربة، وده بيلخبط أي مقارنة مش واخدة العمر في الحساب.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §16 — ص 16"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §16 — ص 16"
           },
           {
             "rule": "متر التسرب بيقيس بسرعة وبسعر قليل، بس دقته مش كفاية للحكم على كمية الفاقد، فاستخدامه الصح هو تحديد الأماكن اللي فيها تسرب عالي مش قياس الكمية.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §15(c) — ص 16"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §15(c) — ص 16"
           },
           {
             "rule": "الترعة اللي بتروي أراضي على منسوب أعلى منها بتستقبل مية تسرب من غيرها، فقياس صافي الفاقد فيها لازم يفرّق بين اللي طالع واللي داخل.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §16 — ص 16"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §16 — ص 16"
           },
           {
             "rule": "من غير ما تحدد مكان التسرب بدقة، هتبطّن أطوال أكبر من اللازم، والتكلفة بتزيد من غير فايدة مقابلة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX §64 — ص 130"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IX §64 — ص 130"
           },
           {
             "rule": "غمر الأرض بالمياه نتيجة التسرب مش بس خسارة مية، ده خسارة أرض؛ والتكلفة الحقيقية بتشمل تكلفة شبكة صرف كاملة لو التسرب اتساب.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX §66 Drainage Benefits — ص 131"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IX §66 Drainage Benefits — ص 131"
           }
         ],
         "script": {
@@ -82063,153 +82063,153 @@ export const seasons: Season[] = [
             "v": "⁦50⁩",
             "what": "سعة خزان المية في اختبار البئر اللي بيثبت المنسوب في البئر (جالون)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §14(a) Well-Permeameter — ص 13"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §14(a) Well-Permeameter — ص 13"
           },
           {
             "v": "⁦80⁩",
             "what": "قطر المثقاب الأول في اختبار الجورة (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(b) Equipment — ص 61"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(b) Equipment — ص 61"
           },
           {
             "v": "⁦110⁩",
             "what": "قطر المثقاب اللي بيعاد توسيع الجورة بيه لشيل طبقة السدادة (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(b) Equipment — ص 61"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(b) Equipment — ص 61"
           },
           {
             "v": "⁦1.5⁩",
             "what": "طول كل وصلة من وصلات المثقاب (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(b) Equipment — ص 61"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(b) Equipment — ص 61"
           },
           {
             "v": "⁦0.3⁩",
             "what": "العمق تحت سطح الأرض اللي بيتقاس عنده قطر الجورة (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 67"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(c) Procedure — ص 67"
           },
           {
             "v": "⁦10⁩",
             "what": "أقل مدة لتنفيذ اختبار الجورة بفريق مدرب (دقيقة)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 67"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(c) Procedure — ص 67"
           },
           {
             "v": "⁦15⁩",
             "what": "أعلى مدة لتنفيذ اختبار الجورة بفريق مدرب (دقيقة)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 67"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(c) Procedure — ص 67"
           },
           {
             "v": "⁦0.6⁩",
             "what": "عمق وقوف الجورة تحت المنسوب الساكن في التربة عالية النفاذية (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 68"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(c) Procedure — ص 68"
           },
           {
             "v": "⁦0.5⁩",
             "what": "نسبة الارتفاع الأصلي اللي لازم القراءات تخلص قبلها (من H)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 68"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(c) Procedure — ص 68"
           },
           {
             "v": "⁦102⁩",
             "what": "قطر الجورة في المثال المحسوب (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦0.051⁩",
             "what": "نصف قطر الجورة في المثال (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦2.74⁩",
             "what": "عمق الجورة من سطح الأرض للمنسوب الساكن في المثال (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦1.46⁩",
             "what": "عمق المية الساكنة تحت سطح الأرض في المثال (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦1.28⁩",
             "what": "العمق من المنسوب الساكن لقاع الجورة في المثال (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦0.96⁩",
             "what": "العمق اللي نزلت بيه المية في الجورة بعد السحب في المثال (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦0.0335⁩",
             "what": "متوسط التغير في منسوب المية لكل قراءة في المثال (متر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦390⁩",
             "what": "قيمة المعامل اللي بيتقرأ من الجدول البياني في المثال",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦1.31⁩",
             "what": "معامل التوصيل الهيدروليكي الناتج في المثال (متر في اليوم)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           },
           {
             "v": "⁦5.45⁩",
             "what": "نفس المعامل بالسنتيمتر في الساعة (سنتيمتر/ساعة)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69"
           }
         ],
         "rules": [
           {
             "rule": "التربة بتوصل المية بمعدل بيتحدد بخاصية واحدة اسمها معامل التوصيل الهيدروليكي، ولما تعرفها بتقدر تحسب معدل التسرب المتوقع لأي ترعة في نفس التربة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §14 — ص 15"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §14 — ص 15"
           },
           {
             "rule": "قرار التبطين مش لازم يستنى التنفيذ: لو النفاذية مش واضحة من شكل التربة، الاختبار الحقلي قبل التنفيذ هو اللي بيدي أساس تقدير الفاقد.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §14 — ص 13"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §14 — ص 13"
           },
           {
             "rule": "اختبار البئر بيثبت منسوب المية في بئر محفور في قاع الترعة، ويقيس التصرف الداخل اللازم لتثبيت المنسوب، ومنه يطلع معامل النفاذية.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §14(a) — ص 13"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §14(a) — ص 13"
           },
           {
             "rule": "اختبار الجورة بيقيس متوسط التوصيل الهيدروليكي الأفقي من المنسوب الساكن لحد قاع الجورة، فنتيجته متوسطة لطبقة مش رقم نقطة.",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(a) — ص 61"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(a) — ص 61"
           },
           {
             "rule": "إعادة توسيع الجورة بمثقاب أوسع بتشيل طبقة السدادة اللي بيعملها المثقاب الأول، ومن غير شيلها القراءات مش موثوقة.",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(b) — ص 62"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(b) — ص 62"
           },
           {
             "rule": "في التربة المتغيرة، الاختبار بيتكرر عند كل تغير في النسجة والتركيب واللون، لأن رقم واحد مش بيمثل بروفايل كامل.",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) — ص 68"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(c) — ص 68"
           },
           {
             "rule": "القراءات بتتقري في فترات زمنية متساوية، والاختبار بيقف لما المية ترجع بنسبة معروفة من العمق اللي نزلته، مش لما ترجع للمنسوب الأصلي.",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) — ص 68"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(c) — ص 68"
           },
           {
             "rule": "معامل التوصيل الهيدروليكي بيتحسب من ضرب معامل بياني في متوسط سرعة رجوع المية، والمعامل البياني بيتقرأ من نسبة المسافة على نصف قطر الجورة.",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) — ص 69"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(d) — ص 69"
           },
           {
             "rule": "نفس التربة ممكن تدّي معاملين مختلفين على عمقين، فالتصميم بياخد أسوأ طبقة في المسار مش متوسط البروفايل كله.",
-            "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) — ص 68"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل III §3-2(c) — ص 68"
           }
         ],
         "script": {
@@ -82478,187 +82478,187 @@ export const seasons: Season[] = [
             "v": "⁦1.312⁩",
             "what": "معدل تسرب المقطع غير المبطّن (مقطع ضبط) في ترعة ر-٤-س، مشروع شوشون (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 «Permeability of some typical canal linings» — ص 20"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 «Permeability of some typical canal linings» — ص 20"
           },
           {
             "v": "⁦0.162⁩",
             "what": "معدل تسرب نفس المقطع بعد غشاء أسفلتي مدفون بسماكة نصف إلى ثلاثة أرباع بوصة مع غطاء ترابي (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 «Permeability of some typical canal linings» — ص 20"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 «Permeability of some typical canal linings» — ص 20"
           },
           {
             "v": "⁦2.30⁩",
             "what": "معدل تسرب المقطع قبل التبطين في الترعة التجريبية سافاج (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 «Permeability of some typical canal linings» — ص 20"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 «Permeability of some typical canal linings» — ص 20"
           },
           {
             "v": "⁦0.05⁩",
             "what": "معدل تسرب نفس المقطع بعد غشاء أسفلتي مدفون بسماكة نصف بوصة مع غطاء ترابي (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 «Permeability of some typical canal linings» — ص 20"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 «Permeability of some typical canal linings» — ص 20"
           },
           {
             "v": "⁦0.07⁩",
             "what": "معدل تسرب الخرسانة غير المسلحة بسماكة 3.5 بوصة في ترعة فريانت-كيرن (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 (تكملة) — ص 21"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 (تكملة) — ص 21"
           },
           {
             "v": "⁦0.43⁩",
             "what": "معدل تسرب المقطع غير المبطّن المجاور في ترعة دي، مشروع بويسي (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 (تكملة) — ص 21"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 (تكملة) — ص 21"
           },
           {
             "v": "⁦0.20⁩",
             "what": "معدل تسرب نفس المقطع بعد تبطينه ببلاطات خرسانية (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 (تكملة) — ص 21"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 (تكملة) — ص 21"
           },
           {
             "v": "⁦0.03⁩",
             "what": "معدل تسرب الشوتكريت بسماكة بوصة ونصف في ترعة أ-٨-٩-ن، مشروع جيلا (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 (تكملة) — ص 21"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 (تكملة) — ص 21"
           },
           {
             "v": "⁦0.86⁩",
             "what": "أعلى معدل تسرب اتقاس بالغمر في منظومة نورث بلات (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "v": "⁦64⁩",
             "what": "عرض القاع في المقطع المبطّن بالتربة المدكوكة في ترعة فريانت-كيرن (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(c) Central Valley Project — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(c) Central Valley Project — ص 23"
           },
           {
             "v": "⁦36⁩",
             "what": "عرض القاع في المقطع المبطّن بالخرسانة في نفس الترعة (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(c) Central Valley Project — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(c) Central Valley Project — ص 23"
           },
           {
             "v": "⁦30⁩",
             "what": "نسبة زيادة الفاقد في المقطع الترابي عن المقطع الخرساني بنفس العمق تقريبًا (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(c) Central Valley Project — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(c) Central Valley Project — ص 23"
           },
           {
             "v": "⁦30,000⁩",
             "what": "التكلفة الكلية لاختبارات الغمر على طول 3 أميال من ترعة فريانت-كيرن (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "v": "⁦1,250⁩",
             "what": "أقل تكلفة لاختبار غمر في ترعة بعرض قاع من 6 إلى 16 قدم (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "v": "⁦2,500⁩",
             "what": "أعلى تكلفة لنفس الاختبار (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "v": "⁦0.69⁩",
             "what": "معدل التسرب قبل دمك قاع الترعة في مشروع ريفرتون (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(b) Riverton Project — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(b) Riverton Project — ص 23"
           },
           {
             "v": "⁦0.01⁩",
             "what": "معدل التسرب بعد دمك القاع في نفس المشروع (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(b) Riverton Project — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(b) Riverton Project — ص 23"
           },
           {
             "v": "⁦60⁩",
             "what": "نسبة الانخفاض في معدل التسرب عند عمق مية 6.5 قدم بعد الدمك (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(b) Riverton Project — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(b) Riverton Project — ص 23"
           },
           {
             "v": "⁦3.5⁩",
             "what": "سماكة الخرسانة غير المسلحة في المقطع المختبر بترعة فريانت-كيرن (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 (تكملة) — ص 21"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 (تكملة) — ص 21"
           },
           {
             "v": "⁦6.5⁩",
             "what": "عمق المية اللي اتقاس عنده انخفاض 60 بالمئة في معدل التسرب بعد الدمك (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(b) Riverton Project — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(b) Riverton Project — ص 23"
           },
           {
             "v": "⁦3⁩",
             "what": "طول المقطع اللي اتختبر بالغمر في ترعة فريانت-كيرن (ميل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "v": "⁦6⁩",
             "what": "أقل عرض قاع للترع اللي اتختبرت بالغمر (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "v": "⁦16⁩",
             "what": "أعلى عرض قاع للترع اللي اتختبرت بالغمر (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "v": "⁦0.25⁩",
             "what": "نسبة الفاقد بالتبخر من التصرف المار، في المتوسط، بواقع ربع واحد بالمئة (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III «Seepage Investigations» §15 Seepage Measurements After Construction — ص 15"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III «Seepage Investigations» §15 Seepage Measurements After Construction — ص 15"
           }
         ],
         "rules": [
           {
             "rule": "الغمر أدق طريقة معروفة لقياس التسرب، لأنها بتعزل مقطع محدد وتقيس نزول المنسوب في زمن معروف، لكنها بتتطلب إخراج الترعة من الخدمة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §15(a) — ص 15"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §15(a) — ص 15"
           },
           {
             "rule": "طريقة الداخل والخارج مش أدق من قياساتها: أي خطأ في قياس التصرف الداخل أو الخارج بينتقل زي ما هو لرقم الفاقد.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §15(b) — ص 15"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §15(b) — ص 15"
           },
           {
             "rule": "الفاقد بالتبخر صغير بالنسبة للتصرف المار، وفي المتوسط أقل من ربع واحد بالمئة، لكنه بيبقى مهم في اختبار مقطع مبطّن فاقده أصلاً صغير.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §15 — ص 15"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §15 — ص 15"
           },
           {
             "rule": "التبطين بيقلل التسرب بمقدار كبير ومقيس: مقاطع غير مبطنة سجلت معدلات أعلى من متر مدكوك أو غشاء بعشرات المرات في نفس الظروف.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 — ص 20"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 — ص 20"
           },
           {
             "rule": "التربة المدكوكة والخرسانة ممكن يوصلوا لنفس معدل التسرب تقريبًا، لكن المقطع الترابي بيحتاج عرض أكبر عشان يعدّي نفس التصرف.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(c) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(c) — ص 23"
           },
           {
             "rule": "دمك قاع الترعة لوحده بيقلل التسرب بمقدار كبير، ومش لازم تبطين كامل عشان تحصل على الفايدة دي.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(b) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(b) — ص 23"
           },
           {
             "rule": "ترسيب الطمي في قاع الترعة بيقلل التسرب مع الوقت، فالترعة القديمة ممكن تكون أقل تسربًا من الجديدة بنفس التربة والتصميم.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17، الجدول 4 — ص 22"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17، الجدول 4 — ص 22"
           },
           {
             "rule": "معدل التسرب مش مقياس كافي لخطورة التسرب: في نورث بلات كان معدل التسرب منخفض والأراضي المجاورة غرقانة، لأن الضرر بيعتمد على مكان المية مش على كميتها بس.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "rule": "اختبار الغمر مكلف على الترع الكبيرة، والتكلفة بتزيد مع عرض القاع وطول المقطع، فاختيار المقاطع اللي تتختبر قرار اقتصادي مش فني بس.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           },
           {
             "rule": "نتيجة القياس لازم تتصلح للعمق اللي اتقاس عنده، لأن معدل التسرب بيزيد مع عمق المية، ومقارنة قراءتين على عمقين مختلفين من غير تصحيح مقارنة غلط.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §17(a) — ص 23"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل III §17(a) — ص 23"
           }
         ],
         "script": {
@@ -82918,163 +82918,163 @@ export const seasons: Season[] = [
             "v": "⁦0.3048⁩",
             "what": "معامل تحويل قدم مكعب لكل قدم مربع في اليوم إلى متر مكعب لكل متر مربع في اليوم",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II «Basic Data» §2-4(a) Hydraulic conductivity، الجدول 2-1 «Conversion factors» — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II «Basic Data» §2-4(a) Hydraulic conductivity، الجدول 2-1 «Conversion factors» — ص 19"
           },
           {
             "v": "⁦7.4805⁩",
             "what": "معامل تحويل نفس الوحدة إلى جالون لكل قدم مربع في اليوم",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II «Basic Data» §2-4(a) Hydraulic conductivity، الجدول 2-1 «Conversion factors» — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II «Basic Data» §2-4(a) Hydraulic conductivity، الجدول 2-1 «Conversion factors» — ص 19"
           },
           {
             "v": "⁦1.270⁩",
             "what": "معامل تحويل نفس الوحدة إلى سنتيمتر مكعب لكل سنتيمتر مربع في الساعة",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II «Basic Data» §2-4(a) Hydraulic conductivity، الجدول 2-1 «Conversion factors» — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II «Basic Data» §2-4(a) Hydraulic conductivity، الجدول 2-1 «Conversion factors» — ص 19"
           },
           {
             "v": "⁦15.2⁩",
             "what": "قيمة التوصيل الهيدروليكي في المثال الأول بوحدة جالون لكل قدم مربع في اليوم",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
           },
           {
             "v": "⁦0.0407⁩",
             "what": "المعامل المستخدم في المثال الأول للتحويل إلى متر مكعب لكل متر مربع في اليوم",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
           },
           {
             "v": "⁦0.619⁩",
             "what": "ناتج تحويل المثال الأول (متر مكعب لكل متر مربع في اليوم)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
           },
           {
             "v": "⁦0.00393⁩",
             "what": "قيمة التوصيل الهيدروليكي في المثال التاني بوحدة سنتيمتر مكعب لكل سنتيمتر مربع في الثانية",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
           },
           {
             "v": "⁦2,834.6⁩",
             "what": "المعامل المستخدم في المثال التاني للتحويل إلى قدم مكعب لكل قدم مربع في اليوم",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
           },
           {
             "v": "⁦11.14⁩",
             "what": "ناتج تحويل المثال التاني (قدم مكعب لكل قدم مربع في اليوم)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a)، أمثلة التحويل على الجدول 2-1 — ص 19"
           },
           {
             "v": "⁦250⁩",
             "what": "الحد الفاصل بين الحصى والحجارة في تصنيف مقاسات الحبيبات (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
           },
           {
             "v": "⁦80⁩",
             "what": "الحد الأعلى للحصى الخشن في التصنيف (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
           },
           {
             "v": "⁦12.5⁩",
             "what": "الحد الأعلى للحصى الناعم في التصنيف (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
           },
           {
             "v": "⁦2.0⁩",
             "what": "الحد الأعلى للرمل الخشن جدًا في التصنيف (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
           },
           {
             "v": "⁦0.5⁩",
             "what": "الحد الفاصل بين الرمل الخشن والمتوسط في التصنيف (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
           },
           {
             "v": "⁦0.05⁩",
             "what": "الحد الأعلى للسلت في التصنيف (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
           },
           {
             "v": "⁦0.002⁩",
             "what": "الحد الفاصل بين السلت والطين في التصنيف (ملليمتر)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الجدول 2-2 «Particle size classification» — ص 20"
           },
           {
             "v": "⁦85⁩",
             "what": "أقل نسبة رمل في صنف الرمل على مثلث النسجة (بالمية)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الشكل 2-2 «Soil triangle» — ص 21"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الشكل 2-2 «Soil triangle» — ص 21"
           },
           {
             "v": "⁦23⁩",
             "what": "أقل نسبة رمل في صنف الطمي على مثلث النسجة (بالمية)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الشكل 2-2 «Soil triangle» — ص 21"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الشكل 2-2 «Soil triangle» — ص 21"
           },
           {
             "v": "⁦52⁩",
             "what": "أعلى نسبة رمل في صنف الطمي على مثلث النسجة (بالمية)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الشكل 2-2 «Soil triangle» — ص 21"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الشكل 2-2 «Soil triangle» — ص 21"
           },
           {
             "v": "⁦27⁩",
             "what": "أعلى نسبة طين في صنف الطمي على مثلث النسجة (بالمية)",
             "type": "source",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الشكل 2-2 «Soil triangle» — ص 21"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الشكل 2-2 «Soil triangle» — ص 21"
           }
         ],
         "rules": [
           {
             "rule": "معامل التوصيل الهيدروليكي بيتقاس بوحدات مختلفة، والتحويل بينها مش اختياري: لازم تحوّل للوحدة اللي المعادلة شغالة بيها قبل أي حساب.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a)، الجدول 2-1 — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a)، الجدول 2-1 — ص 19"
           },
           {
             "rule": "التربة عادة غير متجانسة وغير متماثلة الاتجاهات، فالدقة العالية في قيمة التوصيل الهيدروليكي على مساحة كبيرة مش متاحة أصلاً، والمطلوب أفضل تقدير ممكن مش رقم مثالي.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a) — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a) — ص 20"
           },
           {
             "rule": "في البروفايل المتعدد الطبقات، التوصيل الأفقي المتوسط الموزون بيتحسب بمجموع حاصل ضرب سماكة كل طبقة في معاملها مقسوم على السماكة الكلية.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a) — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a) — ص 19"
           },
           {
             "rule": "التوصيل الرأسي المتوسط بيتحسب بمقلوب مجموع نسب السماكة على المعاملات، فهو دايماً أقل من الأفقي في نفس البروفايل.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(a) — ص 19"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(a) — ص 19"
           },
           {
             "rule": "النسجة هي نسبة مقاسات الحبيبات في عينة التربة، وهي أهم خاصية للصرف لأنها مرتبطة مباشرة بالتوصيل الهيدروليكي والاحتفاظ بالماء.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b) — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b) — ص 20"
           },
           {
             "rule": "التربة الخشنة توصيلها أعلى واحتفاظها بالماء أقل من التربة الناعمة، فالتربة الرملية بتسرب أسرع لكنها مش بالضرورة الأخطر على الترعة.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b) — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b) — ص 20"
           },
           {
             "rule": "التصنيف المستخدم في الدليل هو تصنيف وزارة الزراعة الأمريكية لأنه مرتبط بالخواص الزراعية، ومش تصنيف كاساجراند أو التصنيف الموحد.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b) — ص 20"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b) — ص 20"
           },
           {
             "rule": "مثلث النسجة بيحوّل نتائج التحليل الحبيبي لاسم صنف، والأسماء دي مش ترف: كل صنف ليه مدى توصيل هيدروليكي متوقع.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(b)، الشكل 2-2 — ص 21"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(b)، الشكل 2-2 — ص 21"
           },
           {
             "rule": "التحريات قبل التنفيذ لازم تحدد الأتربة اللي بتتوسع أو بتترسب مع البلل، والأتربة اللي ممكن يحصل فيها نفاذ للمية، لأن دي الحالات اللي بتفشل فيها التبطينات.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §5 — ص 7"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §5 — ص 7"
           },
           {
             "rule": "لون التربة مؤشر مساعد مش رقم: اللون الغامق بيدي فكرة عن المحتوى العضوي والتصريف، ومينفعش يتحول لمعامل تصميم.",
-            "src": "USBR Drainage Manual (1978) — الفصل II §2-4(c) Color — ص 22"
+            "src": "مادة 78 «USBR Drainage Manual» — الفصل II §2-4(c) Color — ص 22"
           }
         ],
         "script": {
@@ -83351,167 +83351,167 @@ export const seasons: Season[] = [
             "v": "⁦8⁩",
             "what": "أعلى سرعة مسموحة في التبطين الخرساني غير المسلح بعمق مية كافي (قدم في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(a) Portland Cement Concrete — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(a) Portland Cement Concrete — ص 8"
           },
           {
             "v": "⁦1⁩",
             "what": "أقل سماكة للشوتكريت المسلح اللي بتتعمل بنفس تكلفة خرسانة غير مسلحة بسماكة الضعف (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(b) Shotcrete — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(b) Shotcrete — ص 8"
           },
           {
             "v": "⁦1.5⁩",
             "what": "أعلى سماكة للشوتكريت المسلح في نفس المقارنة (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(b) Shotcrete — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(b) Shotcrete — ص 8"
           },
           {
             "v": "⁦2⁩",
             "what": "السماكة اللي بعدها الشوتكريت مش اقتصادي (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(b) Shotcrete — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(b) Shotcrete — ص 8"
           },
           {
             "v": "⁦5⁩",
             "what": "أعلى سرعة مسموحة في التبطين الأسفلتي الخرساني (قدم في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(d) Asphaltic Concrete — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(d) Asphaltic Concrete — ص 9"
           },
           {
             "v": "⁦30⁩",
             "what": "سماكة ألواح المطاط البوتيل المستخدمة في التبطين المكشوف (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(g) Exposed Films of Plastic and Synthetic Rubber — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(g) Exposed Films of Plastic and Synthetic Rubber — ص 9"
           },
           {
             "v": "⁦60⁩",
             "what": "السماكة التانية لألواح المطاط البوتيل (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(g) Exposed Films of Plastic and Synthetic Rubber — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(g) Exposed Films of Plastic and Synthetic Rubber — ص 9"
           },
           {
             "v": "⁦1.5⁩",
             "what": "السماكة اللي عندها فيلم البلاستيك بيبقى محكم للمية (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
           },
           {
             "v": "⁦3⁩",
             "what": "أقل سماكة لأفلام البلاستيك اللي اتركبت كغشاء مدفون سنة 1953 (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
           },
           {
             "v": "⁦20⁩",
             "what": "أعلى سماكة لنفس الأفلام (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
           },
           {
             "v": "⁦1953⁩",
             "what": "السنة اللي اتركبت فيها أفلام البلاستيك المدفونة في مشروع هانتلي (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
           },
           {
             "v": "⁦6⁩",
             "what": "أقل سماكة لفيلم البلاستيك اللي يتحمل المناولة والتركيب (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
           },
           {
             "v": "⁦8⁩",
             "what": "السماكة المستخدمة فعليًا في أفلام البولي فينيل كلوريد السوداء (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9(c) Plastic and Synthetic Rubber Films — ص 10"
           },
           {
             "v": "⁦36⁩",
             "what": "العرض المعتاد لشرائح الأسفلت المدفون سابقة التجهيز (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9(b) Prefabricated Buried Asphaltic Membranes — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9(b) Prefabricated Buried Asphaltic Membranes — ص 10"
           },
           {
             "v": "⁦22⁩",
             "what": "أطول عمر خدمة مسجل لغشاء البنتونيت (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9 Buried Membrane Linings — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9 Buried Membrane Linings — ص 10"
           },
           {
             "v": "⁦1940⁩",
             "what": "سنة تركيب أول أغشية بنتونيت (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9 Buried Membrane Linings — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9 Buried Membrane Linings — ص 10"
           },
           {
             "v": "⁦13⁩",
             "what": "أقل عمر خدمة مسجل لأغشية الأسفلت المدفونة (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9 Buried Membrane Linings — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9 Buried Membrane Linings — ص 10"
           },
           {
             "v": "⁦15⁩",
             "what": "أعلى عمر خدمة مسجل لنفس الأغشية (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9 Buried Membrane Linings — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9 Buried Membrane Linings — ص 10"
           },
           {
             "v": "⁦9⁩",
             "what": "عمر الخدمة المسجل للتبطينات البلاستيكية المدفونة (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9 Buried Membrane Linings — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9 Buried Membrane Linings — ص 10"
           },
           {
             "v": "⁦12⁩",
             "what": "أعلى سماكة للتبطين الترابي الرقيق (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §10(b) Thin Compacted-Earth Linings — ص 11"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §10(b) Thin Compacted-Earth Linings — ص 11"
           }
         ],
         "rules": [
           {
             "rule": "الاختيار بين الأنظمة مش مسابقة قوة، كل نوع ليه شرط بيشتغل فيه: الخرسانة للسرعات العالية، والأسفلت لما الشغل في الجو البارد أو الترعة شغالة، والتربة لما المواد متاحة في الموقع.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8 — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8 — ص 8"
           },
           {
             "rule": "الخرسانة المسلحة أغلى أنواع التبطين السطحي، وبتتوصى بس لما الأمان الإنشائي يكون شرط أساسي.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(a) — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(a) — ص 8"
           },
           {
             "rule": "الخرسانة غير المسلحة بتسمح بسرعات لحد 8 قدم في الثانية مع عمق مية كافي، لكنها أقل مقاومة للضغط الرفعي من المسلحة، وبتتشقق بسرعة لو الضغط ده غير متوقع.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(a) — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(a) — ص 8"
           },
           {
             "rule": "أكبر عيب في التبطين الخرساني إنه مش بيتمدد، فبيتشقق مع الانكماش وتغير الحرارة، والمواد اللي بتعالج الشقوق دي لسه مش كاملة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8 — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8 — ص 8"
           },
           {
             "rule": "الشوتكريت بيتطبق على سطح خشن ومنحدرات مقطوعة، وده ميزته الأساسية، لكنه رقيق فبيتأثر بالضغط الرفعي والهبوط والتغيرات الحجمية أكتر من الخرسانة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(b) — ص 8"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(b) — ص 8"
           },
           {
             "rule": "الأسفلت الخرساني بيتفوق في حالتين: الشغل في الجو البارد، والترعة اللي لازم تفضل شغالة، لأن الخرسانة بتتوقف في درجات الحرارة المنخفضة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §8(d) — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §8(d) — ص 9"
           },
           {
             "rule": "الأغشية المدفونة أرخص من التبطين الصلب بكتير، لكن عيبها إن سرعة المية بتبقى محدودة عشان متأكلش الغطاء الترابي اللي بيحميها.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9 — ص 9"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9 — ص 9"
           },
           {
             "rule": "الغشاء المدفون بيحتاج غطاء ترابي أو حصوي، والغطاء ده بيقلل السرعة المسموحة، وبيخلق مشكلة أعشاب جذورها ممكن تخترق الغشاء.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9 — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9 — ص 10"
           },
           {
             "rule": "الأغشية الأسفلتية المصبوبة ساخنة أطول عمراً من سابقات التجهيز، لأن الشرائح سابقة التجهيز بتزيد فيها الوصلات وبتقل كفاءتها في منع التسرب.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §9(b) — ص 10"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §9(b) — ص 10"
           },
           {
             "rule": "التربة المدكوكة السميكة هي أرخص تبطين دائم على الترع الكبيرة لو المواد متاحة في الموقع، وبتستحمل الضغط الرفعي بسبب وزنها ومرونتها.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §10(a) — ص 11"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §10(a) — ص 11"
           },
           {
             "rule": "التبطين الترابي الرقيق عرضة للنحر والصقيع، والدليل بيقول إن المكتب قلل استخدامه في السنوات الأخيرة لهذا السبب.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل II §10(b) — ص 11"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §10(b) — ص 11"
           }
         ],
         "script": {
@@ -83801,225 +83801,225 @@ export const seasons: Season[] = [
             "v": "⁦40⁩",
             "what": "متوسط العمر التشغيلي لتبطين خرساني اتصمم واتنفذ واتصان صح (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(a) Service History — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(a) Service History — ص 47"
           },
           {
             "v": "⁦3⁩",
             "what": "أقل سماكة للتبطينات اللي اتعملت بين ألف وتسعمية وعشرة وألف وتسعمية وستاشر ولسه شغالة (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(a) Service History — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(a) Service History — ص 47"
           },
           {
             "v": "⁦4⁩",
             "what": "أعلى سماكة لنفس التبطينات (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(a) Service History — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(a) Service History — ص 47"
           },
           {
             "v": "⁦1910⁩",
             "what": "أول سنة اتعملت فيها التبطينات دي في مشروعات أوماتيلا وياكيما وبويسي (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(a) Service History — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(a) Service History — ص 47"
           },
           {
             "v": "⁦1916⁩",
             "what": "آخر سنة اتعملت فيها (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(a) Service History — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(a) Service History — ص 47"
           },
           {
             "v": "⁦1.5⁩",
             "what": "أشد ميل جانبي مُرضي في الترع الكبيرة، أفقي لكل واحد رأسي (أفقي لكل رأسي)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20 General Design Considerations — ص 29"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20 General Design Considerations — ص 29"
           },
           {
             "v": "⁦1⁩",
             "what": "أقل نسبة لعرض القاع لعمق المية في الترع المبطنة (نسبة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20 General Design Considerations — ص 29"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20 General Design Considerations — ص 29"
           },
           {
             "v": "⁦2⁩",
             "what": "أعلى نسبة لعرض القاع لعمق المية في الترع المبطنة (نسبة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20 General Design Considerations — ص 29"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20 General Design Considerations — ص 29"
           },
           {
             "v": "⁦10⁩",
             "what": "تباعد المجاري العرضية في بلاطة سماكتها بوصتين (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، الجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، الجدول 6 — ص 35"
           },
           {
             "v": "⁦15⁩",
             "what": "أعلى تباعد للمجاري العرضية في بلاطة سماكتها تلات بوصات (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، الجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، الجدول 6 — ص 35"
           },
           {
             "v": "⁦30⁩",
             "what": "محيط التبطين اللي فوقه بيتوصى بمجاري طولية وعرضية مع بعض (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، الجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، الجدول 6 — ص 35"
           },
           {
             "v": "⁦20⁩",
             "what": "مدة استخدام ماكينات السحب المحمولة على قضبان في العمل (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 49"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 49"
           },
           {
             "v": "⁦4000⁩",
             "what": "أقل تردد لهزاز الخرسانة في ماكينة السحب (دورة في الدقيقة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 51"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 51"
           },
           {
             "v": "⁦10⁩",
             "what": "أقل كمية تبطين لكل قدم طولي في الترع الكبيرة (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 51"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 51"
           },
           {
             "v": "⁦12⁩",
             "what": "أعلى كمية تبطين لكل قدم طولي في الترع الكبيرة (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 51"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 51"
           },
           {
             "v": "⁦1000⁩",
             "what": "الإنتاج اللي بتعديه ماكينات الترع الكبيرة في اليوم (قدم طولي)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 51"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(c) Construction Methods and Equipment, Large Canals — ص 51"
           },
           {
             "v": "⁦1915⁩",
             "what": "أول سنة استُخدمت فيها ماكينة السحب الموجهة على القاع في مشروع أوماتيلا (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 51"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 51"
           },
           {
             "v": "⁦40⁩",
             "what": "محيط التبطين اللي عنده ماكينة السحب الموجهة على القاع بتفقد جدواها (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
           },
           {
             "v": "⁦600⁩",
             "what": "إنتاج مشروع جيلا بالياردة المربعة في اليوم قبل الخلاطة المتنقلة (ياردة مربعة في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
           },
           {
             "v": "⁦4000⁩",
             "what": "إنتاج مشروع جيلا بالياردة المربعة في اليوم بعد الخلاطة المتنقلة (ياردة مربعة في اليوم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
           },
           {
             "v": "⁦1.25⁩",
             "what": "كمية التبطين لكل قدم طولي في ترع مشروع جيلا (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
           },
           {
             "v": "⁦1.5⁩",
             "what": "سماكة التبطين اللي اتعمل بالماكينة في ترع فينيكس (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(d) Construction Methods and Equipment, Small Canals and Farm Ditches — ص 52"
           },
           {
             "v": "⁦1⁩",
             "what": "فرق الهبوط في قوام الخلطة اللي بيعطّل الشغل وجودته (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(e) Concrete Mixes — ص 53"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(e) Concrete Mixes — ص 53"
           },
           {
             "v": "⁦5⁩",
             "what": "نسبة الهوا المحتجز اللي فوقها الانكماش الجاف بيزيد (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(k) Special Laboratory Investigations — ص 55"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(k) Special Laboratory Investigations — ص 55"
           },
           {
             "v": "⁦7⁩",
             "what": "نسبة الهوا المحتجز اللي عندها العينات بتتشقق أسرع من الخرسانة من غير هوا (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(k) Special Laboratory Investigations — ص 55"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(k) Special Laboratory Investigations — ص 55"
           },
           {
             "v": "⁦2.63⁩",
             "what": "إجمالي تكلفة الياردة المربعة من تبطين غير مسلح بسماكة بوصتين في تكساس هيل (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
           },
           {
             "v": "⁦3.14⁩",
             "what": "إجمالي تكلفة الياردة المربعة من تبطين غير مسلح بسماكة أربعة ونص في إسكاتزل (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
           },
           {
             "v": "⁦12.18⁩",
             "what": "إجمالي تكلفة الياردة المربعة من تبطين مسلح بسماكة أربع بوصات في أبر ميكر (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 7 لتكاليف التبطين المسلح — ص 55"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 7 لتكاليف التبطين المسلح — ص 55"
           },
           {
             "v": "⁦5.10⁩",
             "what": "إجمالي تكلفة الياردة المربعة من تبطين مسلح بسماكة أربع بوصات في روبلز كاسيتاس (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 7 لتكاليف التبطين المسلح — ص 55"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 7 لتكاليف التبطين المسلح — ص 55"
           }
         ],
         "rules": [
           {
             "rule": "التبطين الخرساني المصبوب في الموقع، لو اتصمم واتنفذ واتصان صح، متوسط عمره التشغيلي بيكسر الأربعين سنة، وده اللي بيخليه خط الأساس اللي كل نظام تبطين تاني بيتقاس عليه.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(a) — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(a) — ص 47"
           },
           {
             "rule": "أسباب فشل التبطين الخرساني كلها من تحت البلاطة أو من الخلطة: فقدان السند بالنحر الداخلي، وانتفاخ الطين، والضغط المية الساكن، والصقيع، وجودة خرسانة ضعيفة، وتصميم أو تنفيذ غلط.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(b) — ص 48"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(b) — ص 48"
           },
           {
             "rule": "في المناطق الباردة الصقيع هو أكبر عامل تدمير للتبطين الخرساني، وأقوى حماية منه هي الصرف الكافي تحت التبطين، مش زيادة السماكة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(b) — ص 49"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(b) — ص 49"
           },
           {
             "rule": "المقطع اللي محيطه أقل هو الأرخص، وأشد ميل جانبي مُرضي في الترع الكبيرة هو واحد ونص أفقي لكل واحد رأسي، والأنحف بيتسيب للترع الصغيرة اللي تربتها ثابتة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20 — ص 29"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20 — ص 29"
           },
           {
             "rule": "التبطين الخرساني مش بيتصمم إنه ما يتشقش، بيتصمم إن الشق يحصل في مجرى ضعيف بعمق حوالي تلت سماكة البلاطة، والتباعد بيتحدد من السماكة مش من السعر.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           },
           {
             "rule": "فوق محيط تبطين تلاتين قدم التقرير بيوصي بمجاري طولية وعرضية مع بعض، لأن البلاطة الكبيرة بتتحرك في الاتجاهين، والمجرى في اتجاه واحد بس مش كفاية.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           },
           {
             "rule": "الهزاز في ماكينة السحب لازم يشتغل بتردد أربعتلاف دورة في الدقيقة على الأقل، وأي نقص فيه بيخلي الخرسانة فيها فراغات وبتفقد مقاومتها.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(c) — ص 51"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(c) — ص 51"
           },
           {
             "rule": "ماكينة السحب الموجهة على القاع أنسب للترع الصغيرة، لكنها بتفقد جدواها لما محيط التبطين يقرب من أربعين قدم، وكمان مش بتشتغل مع التبطين المسلح لأنها بتمشي على القاع نفسه.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(d) — ص 52"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(d) — ص 52"
           },
           {
             "rule": "الخلطة لازم تكون طرية كفاية للترص وجامدة كفاية إنها تثبت على الميل، وفرق بوصة واحدة في الهبوط بيعطّل الشغل ويأثر على جودته.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(e) — ص 53"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(e) — ص 53"
           },
           {
             "rule": "الهوا المحتجز بيفيد في مقاومة الصقيع بس بيغلي: فوق الخمسة بالمية الانكماش الجاف بيزيد ومعامل المرونة بيقل، وسبعة بالمية أو أكتر بتخلّي العينات تتشقق أسرع.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(k) — ص 55"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(k) — ص 55"
           },
           {
             "rule": "مقارنة تكلفة التبطين المسلح بغير المسلح مش عدلة على طول، لأن الشغل المسلح بقى قليل الحجم وسماكته أكبر وسرعاته أعلى، فتكلفة الوحدة بتطلع عالية لأسباب مش كلها في الخرسانة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) — ص 55"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) — ص 55"
           },
           {
             "rule": "التشطيب الناعم مش هدف في نفسه: لو المية فيها طمي أو طحالب، السطح المصقول مش هيفرق في الكفاءة، والمطلوب سطح ناعم معقول من غير فراغات، مع معالجة رطبة والقاع مبلول قبل الصب.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(f) — ص 53"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(f) — ص 53"
           }
         ],
         "script": {
@@ -84300,171 +84300,171 @@ export const seasons: Season[] = [
             "v": "⁦1940⁩",
             "what": "أول سنة استُخدم فيها عمال الحفاظ المدني في تصنيع البلاطات لمشروعي يوما وكارلسباد (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 65"
           },
           {
             "v": "⁦1941⁩",
             "what": "آخر سنة لنفس الشغل (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 65"
           },
           {
             "v": "⁦6⁩",
             "what": "طول الترع الفرعية اللي اتبطنت ببلاطات سابقة الصب في مشروع يوما (ميل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 65"
           },
           {
             "v": "⁦4⁩",
             "what": "سماكة القاعدة المصبوبة في القاع تحت البلاطات في يوما (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 65"
           },
           {
             "v": "⁦4⁩",
             "what": "طول البلاطة سابقة الصب في يوما (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 65"
           },
           {
             "v": "⁦6⁩",
             "what": "عرض البلاطة سابقة الصب في يوما (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 65"
           },
           {
             "v": "⁦1.5⁩",
             "what": "سماكة بلاطة يوما سابقة الصب (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 65"
           },
           {
             "v": "⁦400⁩",
             "what": "طول القطعة التجريبية في تقسيمة روزا بمشروع ياكيما (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 66"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 66"
           },
           {
             "v": "⁦1946⁩",
             "what": "سنة تركيب القطعة التجريبية في روزا (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 66"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 66"
           },
           {
             "v": "⁦24⁩",
             "what": "ضلع البلاطة المربعة المستخدمة في القاع (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 66"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 66"
           },
           {
             "v": "⁦8⁩",
             "what": "عرض البلاطة الشريطية المستخدمة في الجوانب (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 66"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 66"
           },
           {
             "v": "⁦2.5⁩",
             "what": "سماكة البلاطة المربعة في القاع (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 66"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 66"
           },
           {
             "v": "⁦2⁩",
             "what": "سماكة بلاطة الجوانب (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience — ص 66"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience — ص 66"
           },
           {
             "v": "⁦0.32⁩",
             "what": "حجم البلاطة في التصميم المقترح في الشكل 29 (قدم مكعبة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31، الشكل 29 «Suggested designs for precast concrete slabs» — ص 67"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31، الشكل 29 «Suggested designs for precast concrete slabs» — ص 67"
           },
           {
             "v": "⁦43⁩",
             "what": "وزن البلاطة في التصميم المقترح في الشكل 29 (رطل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31، الشكل 29 «Suggested designs for precast concrete slabs» — ص 67"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31، الشكل 29 «Suggested designs for precast concrete slabs» — ص 67"
           },
           {
             "v": "⁦7.75⁩",
             "what": "عرض بلوكة المونة المصنوعة بماكينة بلوكات البناء (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
           },
           {
             "v": "⁦15.75⁩",
             "what": "طول بلوكة المونة (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
           },
           {
             "v": "⁦2.75⁩",
             "what": "سماكة بلوكة المونة (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
           },
           {
             "v": "⁦1400⁩",
             "what": "مساحة التبطين ببلوكات المونة في قناة دي لاين بمشروع بويسي (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
           },
           {
             "v": "⁦1947⁩",
             "what": "سنة تبطين قناة دي لاين بالبلوكات (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
           },
           {
             "v": "⁦17⁩",
             "what": "سعر البلوكة الواحدة عند التسليم للموقع (سنت)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
           },
           {
             "v": "⁦3.05⁩",
             "what": "إجمالي تكلفة الياردة المربعة من التبطين بالبلوكات شاملة تجهيز القاع (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) Field Experience، بلوكات المونة في قناة دي لاين — ص 68"
           }
         ],
         "rules": [
           {
             "rule": "البلاطات والبلوكات سابقة الصب ليها تطبيق محدود: بتنفع في الترع الصغيرة والترع الفرعية، وفي القطع القصيرة والإصلاح، مش في المشروعات الكبيرة الممتدة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31 — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31 — ص 65"
           },
           {
             "rule": "البلاطات سابقة الصب بتطلع اقتصادية لو فيه عمالة رخيصة متاحة أو عمالة احتياطية ممكن تشتغل، وغير كده البلوكات الصغيرة المصنوعة بماكينات بلوكات البناء هي الأرخص.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31 — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31 — ص 65"
           },
           {
             "rule": "التبطين ده مش محتاج مهارة خاصة ولا معدة كبيرة، وعشان كده مكانه الطبيعي عند فرق الصيانة الصغيرة والمزارع اللي بيبطن مصرفه بنفسه.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31 — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31 — ص 65"
           },
           {
             "rule": "البلوكات الصغيرة بتشتغل على المنحنيات، لكن البلاطات الكبيرة محصورة في المقاطع المستقيمة، لأن البلاطة المستقيمة مش بتلف مع المنحنى.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31 — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31 — ص 65"
           },
           {
             "rule": "الفواصل في النوعين لازم تتقفل بمونة أسمنتية أو بمواد أسفلتية لو التحكم في التسرب مهم، والا التبطين بيبقى شكل بس مش حاجز.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31 — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31 — ص 65"
           },
           {
             "rule": "العمالة اليدوية الكبيرة في تركيب البلوكات وقفل الفواصل بتخلي التبطين ده بطيء، وعشان كده تكلفته في معظم مناطق الولايات المتحدة عالية جداً للاستخدام الواسع.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31 — ص 65"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31 — ص 65"
           },
           {
             "rule": "في مشروع يوما، البلاطات اتصنعت في ورش المشروع واتنقلت للترع، والقاعدة الخرسانية المصبوبة في القاع اتعملت الأول بكتف على كل حرف يحمل البلاطات، والبلاطات اتظبطت على الكتفين بشناكل مؤقتة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) — ص 66"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) — ص 66"
           },
           {
             "rule": "بعد التركيب المية اتحبست في الترعة، وأي بلاطة اتحركت بسبب هبوط الردم اترفعت تاني وردم إضافي اتدك وراها، وده اختبار عملي للردم مش للبلاطة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) — ص 66"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) — ص 66"
           },
           {
             "rule": "البلوكات المصنوعة بمونة جافة خشنة بتكون مسامية وبتسرب في الأول، والتبطين بيقفل نفسه بعد أول موسم ري بالطمي اللي المية بتحمله وترسبه على السطح.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §31(a) — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §31(a) — ص 68"
           }
         ],
         "script": {
@@ -84701,153 +84701,153 @@ export const seasons: Season[] = [
             "v": "⁦5⁩",
             "what": "أقصى عرض لشرائح أو لفات الغشاء البلاستيكي اللي اتركبت في أول برنامج تبطين (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §32 Exposed Plastics and Synthetic Rubber — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §32 Exposed Plastics and Synthetic Rubber — ص 68"
           },
           {
             "v": "⁦3⁩",
             "what": "مقدار تراكب الشرائح المجاورة قبل لزقها (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §32 Exposed Plastics and Synthetic Rubber — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §32 Exposed Plastics and Synthetic Rubber — ص 68"
           },
           {
             "v": "⁦2⁩",
             "what": "تكلفة الياردة المربعة من البلاستيك المكشوف (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
           },
           {
             "v": "⁦2⁩",
             "what": "أقل مدة خدمة للبلاستيك المكشوف قبل ما تدهور حالته (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
           },
           {
             "v": "⁦4⁩",
             "what": "أعلى مدة خدمة للبلاستيك المكشوف قبل ما تدهور حالته (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
           },
           {
             "v": "⁦0.0175⁩",
             "what": "سماكة البولي إيثيلين اللي فشل في التبطين المكشوف (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
           },
           {
             "v": "⁦0.020⁩",
             "what": "السماكة التانية لنفس البولي إيثيلين (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
           },
           {
             "v": "⁦3⁩",
             "what": "مدة فشل البولي إيثيلين في التبطين المكشوف (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
           },
           {
             "v": "⁦12⁩",
             "what": "مدة خدمة الفايبرجلاس المطبق بالمطاط البوتيل كغشاء مكشوف (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68"
           },
           {
             "v": "⁦10⁩",
             "what": "سماكة البولي فينيل والبولي إيثيلين المدفونة في ألتوس وتوكومكاري (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V «Buried Membrane Linings» §41 Plastics and Synthetic Rubbers — ص 87"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §41 Plastics and Synthetic Rubbers — ص 87"
           },
           {
             "v": "⁦1961⁩",
             "what": "سنة تركيب أحدث الأغشية المدفونة في ألتوس وتوكومكاري (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V «Buried Membrane Linings» §41 Plastics and Synthetic Rubbers — ص 87"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §41 Plastics and Synthetic Rubbers — ص 87"
           },
           {
             "v": "⁦1947⁩",
             "what": "بداية الاختبارات المعملية المنظمة للبلاستيك في معامل المكتب (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
           },
           {
             "v": "⁦1⁩",
             "what": "أقل سماكة بين العينات المختبرة (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
           },
           {
             "v": "⁦25⁩",
             "what": "أعلى سماكة بين العينات المختبرة (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
           },
           {
             "v": "⁦10⁩",
             "what": "مدة الدفن في الكومبوست اللي بعدها لسه القوة والمرونة زي ما هما (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
           },
           {
             "v": "⁦1.5⁩",
             "what": "سماكة الفيلم اللي بيمنع المية فعلياً (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
           },
           {
             "v": "⁦6⁩",
             "what": "أقل سماكة تقاوم الثقب عند الفرش على قاع خشن (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
           },
           {
             "v": "⁦8⁩",
             "what": "أعلى سماكة تقاوم الثقب في نفس الحالة (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
           },
           {
             "v": "⁦8⁩",
             "what": "السماكة اللي نجميل بيخترقها (مل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91"
           }
         ],
         "rules": [
           {
             "rule": "الغشاء البلاستيكي بيمنع المية بسماكة رقيقة جداً، لكن السماكة اللي بتتقاس عليها مش المنع، هي مقاومة الثقب والمناولة، والا الغشاء بيوصل الترعة مثقوب.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
           },
           {
             "rule": "البلاستيك المكشوف فشل ميدانياً: أغشية بلاستيكية بتكلفة دولارين للياردة المربعة كانت في حالة سيئة بعد سنتين لأربع سنين، والسبب الشمس والجو والنحر.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
           },
           {
             "rule": "البولي إيثيلين بسماكة سبعتاشر ونص من الألف وخشرين من الألف بوصة فشل بعد تلات سنين، والبلاستيك الأنحف من كده بيتحلل أسرع مع التعرض للشمس.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
           },
           {
             "rule": "نفس البلاستيك لما بيتدفن تحت تراب أو حصى بيدي نتائج مُرضية جداً، والتقرير بيقول إن الأغشية المدفونة في سبع مشروعات كانت شغالة كويس.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 — ص 87"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 87"
           },
           {
             "rule": "المطاط المطبق على الفايبرجلاس أداؤه أحسن من البلاستيك المكشوف: تركيب في يوتا فضل صالح للخدمة بعد اتناشر سنة، والسعر العالي للمطاط الصناعي هو اللي بيحد استخدامه.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
           },
           {
             "rule": "الاختبارات المعملية من سنة ألف وتسعمية وسبعة وأربعين بتدفن العينات في كومبوست، وبعد عشر سنين دفن القوة والمرونة ما اتأثرتش تقريباً، يعني التحلل البكتيري مش هو المشكلة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
           },
           {
             "rule": "التعزيز بالورق أو الخيش أو القماش مش مرغوب فيه، لأن الألياف العضوية بتتاكل بالميكروبات إلا لو اتشبعت بالراتنج بالكامل، والتعزيز بالفيبرجلاس هو اللي بيتفضل.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
           },
           {
             "rule": "الأعشاب العادية مش بتخترق البلاستيك بالسماكات المستخدمة، لكن نجميل بيخترق فيلم بسماكة تمانية مل، وده بند تصميم مش بند صيانة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §41 — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
           },
           {
             "rule": "الشرائح بتتراكب وتتلزق، والتراكب واللزق هما نقطة الضعف في أي غشاء، لأن الفاصل هو المكان اللي المية بتلاقيه.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 — ص 68"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
           }
         ],
         "script": {
@@ -85109,169 +85109,169 @@ export const seasons: Season[] = [
             "v": "⁦1⁩",
             "what": "أقل سماكة لغشاء البنتونيت المفرود على القاع (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91"
           },
           {
             "v": "⁦2⁩",
             "what": "أعلى سماكة لنفس الغشاء في الاستخدام المعتاد (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91"
           },
           {
             "v": "⁦6⁩",
             "what": "أقل سماكة للغطاء الترابي أو الحصوي فوق غشاء البنتونيت (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91"
           },
           {
             "v": "⁦12⁩",
             "what": "أعلى سماكة لنفس الغطاء (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91"
           },
           {
             "v": "⁦30⁩",
             "what": "رقم المنخل اللي البنتونيت الأنعم منه مش محتاج تدرج (رقم منخل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، المواصفات والتدرج — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، المواصفات والتدرج — ص 92"
           },
           {
             "v": "⁦20⁩",
             "what": "أقصى محتوى رطوبة مسموح في البنتونيت عند التوريد (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، المواصفات والتدرج — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، المواصفات والتدرج — ص 92"
           },
           {
             "v": "⁦1940⁩",
             "what": "سنة أول تبطين بغشاء بنتونيت في مشروع فرنشتاون (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦2600⁩",
             "what": "مساحة التبطين بغشاء البنتونيت في فرنشتاون (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦0.5⁩",
             "what": "سماكة الغشاء في فرنشتاون (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦5⁩",
             "what": "سماكة الغطاء فوقه في فرنشتاون (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦7⁩",
             "what": "سنين التشغيل اللي بعدها الفاقد رجع زي ما كان قبل التبطين (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦1941⁩",
             "what": "آخر سنة لتبطين هانتلي بالبنتونيت (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦2⁩",
             "what": "سماكة غشاء البنتونيت في هانتلي (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦12⁩",
             "what": "سماكة الغطاء الترابي فوق غشاء هانتلي (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦8⁩",
             "what": "رقم المنخل اللي البنتونيت في هانتلي كان كله بيعديه (رقم منخل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦20⁩",
             "what": "نسبة البنتونيت اللي كانت بتعدي منخل رقم ٤٨ (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦5⁩",
             "what": "نسبة البنتونيت اللي كانت بتعدي منخل رقم ٢٠٠ (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦10⁩",
             "what": "الغطاء الإضافي اللي اتحط فوق تبطين هانتلي بعدين (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦1958⁩",
             "what": "سنة فحص تبطين هانتلي ومقارنته بحالته الأولى (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦157628⁩",
             "what": "مساحة تبطين البنتونيت في وحدة أنجوستورا بالعقد (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           },
           {
             "v": "⁦1.24⁩",
             "what": "متوسط تكلفة الياردة المربعة في أنجوستورا (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92"
           }
         ],
         "rules": [
           {
             "rule": "البنتونيت بيقفل التسرب لأنه بينتفخ ويبقى غير منفذ لما يتبل، فقيمته في إنه مادة ترابية محلية رخيصة، مش في إنه غشاء صناعي.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
           },
           {
             "rule": "نوع البنتونيت بيفرق: بنتونيت وايومنج عالي الانتفاخ بياخد مية أكتر وبيعمل حاجز أكفأ، والبنتونيت قليل الانتفاخ محتاج كمية أكبر بكتير لنفس تقليل التسرب.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
           },
           {
             "rule": "الغشاء بيتفرد بسماكة من بوصة لاتنين على القاع ويتغطى بغطاء من ستة لاتناشر بوصة، والغطاء مش رفاهية: هو اللي بيحمي الغشاء من المعدات والنحر ويحافظ عليه في مكانه.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 91"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
           },
           {
             "rule": "البنتونيت الناعم هو الأنسب لشغل الأغشية، والخشن أو اللي جاي من المحجر ينفع لو تدرجه كويس، بس بيكلف كمية أكبر لنفس النتيجة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
           },
           {
             "rule": "تحذير مهم في التقرير: الغشاء الجيلي اللي بيتكوّن مع الرطوبة ممكن يتسرب خلال قاع خشن جداً أو مشقق، فالتربة اللي تحت الغشاء جزء من التصميم.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
           },
           {
             "rule": "سماكة الغشاء بتزيد مع رطوبة البنتونيت: البنتونيت الأرطب محتاج سماكة أكبر عشان يفضل فيه مواد صلبة كفاية بعد الجفاف.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
           },
           {
             "rule": "تجربة فرنشتاون فشلت: غشاء بنص بوصة وغطاء بخمس بوصات، وبعد سبع سنين الفاقد رجع زي ما كان، والتقرير بيرجع السبب لسماكة الغشاء القليلة والغطاء غير الكافي.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
           },
           {
             "rule": "تجربة هانتلي نجحت: غشاء بسماكة بوصتين وغطاء باتناشر بوصة، والقاع اتعمله حفر زيادة وتسوية، والبنتونيت اتجفف واتطحن واتفرش بالإيد، وبعد سنين الفحص كان بنفس كفاءته الأولى.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
           },
           {
             "rule": "الغطاء ممكن يتحسن بعد التركيب: في هانتلي اتضاف غطاء إضافي بعشرة بوصات بمعدة، والتبطين كمّل شغل بنفس الكفاءة، وده أرخص من إعادة الغشاء.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
           },
           {
             "rule": "التكلفة بتوضح ليه النوع ده اتنشر: تبطين هانتلي كان بحدود تلاتين سنت للياردة، وأنجوستورا بالعقد بحوالي دولار وربع، وهي أرقام أقل من أي غشاء صناعي أو خرسانة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل V §42 — ص 92"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
           }
         ],
         "script": {
@@ -85527,197 +85527,197 @@ export const seasons: Season[] = [
             "v": "⁦330000⁩",
             "what": "إجمالي مساحة التبطين الأسفلتي الساخن اللي وضعها المكتب على مشروعاته (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
           },
           {
             "v": "⁦1939⁩",
             "what": "أول سنة لتركيب تبطين أسفلتي خرساني في مشروع كونترا كوستا (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
           },
           {
             "v": "⁦88000⁩",
             "what": "مساحة التبطين اللي اتحط في نظام باسكو سنة ألف وتسعمية وسبعة وأربعين (ياردة مربعة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
           },
           {
             "v": "⁦1947⁩",
             "what": "سنة استخدام أول ماكينة مخصصة لصب الأسفلت الخرساني (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
           },
           {
             "v": "⁦2⁩",
             "what": "أقل سماكة معتادة للأسفلت الخرساني لما يستخدم كإعادة سطح فوق خرسانة متدهورة (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §21 Hot-Mixed Asphaltic Concrete Linings — ص 37"
           },
           {
             "v": "⁦10⁩",
             "what": "تكلفة معالجة القاع بمبيد أعشاب قبل التبطين لكل ياردة مربعة (سنت)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(a) Subgrade Problems و§21(b) Weed Problems — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(a) Subgrade Problems و§21(b) Weed Problems — ص 38"
           },
           {
             "v": "⁦0.5⁩",
             "what": "كمية البولي بوركلورات المكافئة لتعقيم ياردة مربعة من القاع (رطل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(a) Subgrade Problems و§21(b) Weed Problems — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(a) Subgrade Problems و§21(b) Weed Problems — ص 38"
           },
           {
             "v": "⁦1943⁩",
             "what": "سنة التجربة اللي اتبطنت فيها قطعتين على مشروع بويسي (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(d) Experimental Mixes — ص 38"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(d) Experimental Mixes — ص 38"
           },
           {
             "v": "⁦15⁩",
             "what": "مدة خدمة التجربة قبل التقييم (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(d) Experimental Mixes — ص 38"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(d) Experimental Mixes — ص 38"
           },
           {
             "v": "⁦3⁩",
             "what": "أعلى سماكة اتجربت في القطعة الأسفلتية على بويسي (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(d) Experimental Mixes — ص 38"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(d) Experimental Mixes — ص 38"
           },
           {
             "v": "⁦1939⁩",
             "what": "سنة تبطين قناة ياكيما بالأسفلت الخرساني بعمالة الحفاظ المدني (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(e) Field Performance، قناة ياكيما — ص 39"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(e) Field Performance، قناة ياكيما — ص 39"
           },
           {
             "v": "⁦3⁩",
             "what": "عدد القطاعات اللي اتقسمت ليها قناة ياكيما وقت التبطين (قطاع)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(e) Field Performance، قناة ياكيما — ص 39"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(e) Field Performance، قناة ياكيما — ص 39"
           },
           {
             "v": "⁦7⁩",
             "what": "عدد السنين اللي بعدها اتشطفت الكلورات من التربة وطلعت الأعشاب من تحت التبطين (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(a) Subgrade Problems و§21(b) Weed Problems — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(a) Subgrade Problems و§21(b) Weed Problems — ص 40"
           },
           {
             "v": "⁦7⁩",
             "what": "أقل نسبة أسفلت في خلطة التبطين مقارنة بخلطات الطرق (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) Mix Design — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) Mix Design — ص 40"
           },
           {
             "v": "⁦10⁩",
             "what": "أعلى نسبة أسفلت في خلطة التبطين (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) Mix Design — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) Mix Design — ص 40"
           },
           {
             "v": "⁦92⁩",
             "what": "الكثافة المتوسطة اللي كانت مشروطة من الكثافة المعملية القياسية (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) Mix Design — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) Mix Design — ص 40"
           },
           {
             "v": "⁦96⁩",
             "what": "أعلى كثافة ممكنة مع المداحل الاهتزازية من غير زيادة في التكلفة (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) Mix Design — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) Mix Design — ص 40"
           },
           {
             "v": "⁦100⁩",
             "what": "أقل درجة اختراق للأسفلت المستخدم في التبطينات القديمة (وحدة اختراق)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) Mix Design — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) Mix Design — ص 40"
           },
           {
             "v": "⁦200⁩",
             "what": "أعلى درجة اختراق للأسفلت المستخدم في التبطينات القديمة (وحدة اختراق)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) Mix Design — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) Mix Design — ص 40"
           },
           {
             "v": "⁦50⁩",
             "what": "أقل درجة اختراق للأسفلت اللي الدراسات لقيته أنسب (وحدة اختراق)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) Mix Design — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) Mix Design — ص 40"
           },
           {
             "v": "⁦60⁩",
             "what": "أعلى درجة اختراق للأسفلت الأنسب (وحدة اختراق)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) Mix Design — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) Mix Design — ص 40"
           },
           {
             "v": "⁦325⁩",
             "what": "درجة حرارة الخلط في المحطة المركزية (فهرنهايت)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(g) Construction Methods and Equipment — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(g) Construction Methods and Equipment — ص 40"
           },
           {
             "v": "⁦2000⁩",
             "what": "أعلى حجم للدفعة الواحدة في المحطة (رطل)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(g) Construction Methods and Equipment — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(g) Construction Methods and Equipment — ص 40"
           },
           {
             "v": "⁦5⁩",
             "what": "عدد طبقات الخيش في تبطين الجوت الأسفلتي التجريبي (طبقة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §27 Other Exposed Asphalt Linings — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §27 Other Exposed Asphalt Linings — ص 47"
           },
           {
             "v": "⁦1⁩",
             "what": "تكلفة الياردة المربعة من تبطين الجوت بخمس طبقات (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §27 Other Exposed Asphalt Linings — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §27 Other Exposed Asphalt Linings — ص 47"
           }
         ],
         "rules": [
           {
             "rule": "الأسفلت الخرساني الساخن خلطة مضبوطة من أسمنت أسفلتي وركام متدرج، بتتخلط وتتحط على حرارة عالية، وبتستخدم كسطح تبطين أو كإعادة سطح فوق خرسانة متدهورة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21 — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21 — ص 37"
           },
           {
             "rule": "الأسفلت بيتحط بماكينات سحب موجهة على القاع أو على قضبان، والكثافة العالية هي اللي بتخلي التبطين يقفل، وعشان كده التقرير بيوصي بأعلى درجة دمك ممكنة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21 — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21 — ص 37"
           },
           {
             "rule": "الضغط المية الساكنة من برة مؤذية للأسفلت زيها زي أي تبطين صلب، والأسفلت بيتستخدم بحذر في الأتربة الطينية التقيلة اللي بتنتفخ مع البلل.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(a) — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(a) — ص 37"
           },
           {
             "rule": "الأعشاب خطر حقيقي على الأسفلت لأن السطح الأسود بيمتص الحرارة، والخطر بيبدأ من بذور أو ريزومات موجودة في القاع وقت التبطين، مش من فوق التبطين.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(b) — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(b) — ص 37"
           },
           {
             "rule": "معالجة القاع بمبيد أعشاب بتكلفة بسيطة لكل ياردة هي أرخص بكتير من معالجة أعشاب طلعت من تحت التبطين، والتقرير بيوصي بمركبات البورون مع الكلورات لأنها بتتشطف أبطأ.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(b) — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(b) — ص 40"
           },
           {
             "rule": "التسليح بالشبك السلكي في الأسفلت مش مفيد وقد يكون ضار، والتقرير مش بيوصي بيه، لأن الأسفلت بيتصرف بالمرونة والكثافة مش بالحديد.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(c) — ص 38"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(c) — ص 38"
           },
           {
             "rule": "التجربة على بويسي وضحت إن السماكة لوحدها مش كفاية: قطعة بوصة واحدة اترفع فيها صفصاف، والقطع الأنحف اتأثرت بالضغط المية الساكنة قرب رجل الميل.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(d) — ص 38"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(d) — ص 38"
           },
           {
             "rule": "خلطة التبطين بتصمم للمنع مش للقوة: نسبة الأسفلت فيها أعلى من خلطات الطرق، والمقايضة بين الطراوة لمنع الشقوق والصلابة لمقاومة النحر واستقرار الميل.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) — ص 40"
           },
           {
             "rule": "الأسفلت الأكثر صلابة (اختراق أقل) أنسب للتبطين: خلطة أكثر مقاومة للأعشاب وأثبت على الميل، وسمك الغشاء الأسفلتي على الركام أكبر فبيعيش أطول.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) — ص 40"
           },
           {
             "rule": "تصميم الخلطة لازم يتأكد في المعمل قبل التنفيذ، لأن كل تركيب له ركامه وأسفلته، والمواصفات بتتكتب على نتائج المعمل مش على خلطة جاهزة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21(f) — ص 40"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21(f) — ص 40"
           },
           {
             "rule": "الأنظمة البديلة (الأسفلت البارد والمونة الإسفلتية والماكادم والغشاء المسبق) هي عائلة واحدة، وكلها بتشترك في إنها بتشتغل بالرش أو بالفرش مش بالصب الثقيل، وعشان كده أنسب للترع الصغيرة والإصلاح.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §27 — ص 47"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §27 — ص 47"
           }
         ],
         "script": {
@@ -85983,241 +85983,241 @@ export const seasons: Season[] = [
             "v": "⁦0.014⁩",
             "what": "معامل الخشونة n للتبطين الخرساني الأسمنتي (معامل ماننج)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
           },
           {
             "v": "⁦0.016⁩",
             "what": "معامل الخشونة n للشوتكريت المشطف بالمسطرة الحديدية بعد شيل الرد (معامل ماننج)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
           },
           {
             "v": "⁦0.017⁩",
             "what": "معامل الخشونة n للشوتكريت في المتوسط (معامل ماننج)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
           },
           {
             "v": "⁦0.014⁩",
             "what": "معامل الخشونة n للأسفلت الخرساني المحطوط بالماكينة (معامل ماننج)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
           },
           {
             "v": "⁦0.015⁩",
             "what": "معامل الخشونة n للأسفلت المسبق التجهيز المكشوف (معامل ماننج)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
           },
           {
             "v": "⁦8⁩",
             "what": "أعلى سرعة مية في التبطين الخرساني غير المسلح (قدم في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
           },
           {
             "v": "⁦10⁩",
             "what": "نصف القطر الهيدروليكي اللي معامل الخشونة صفر فاصلة صفر واحد أربعة آمن عنده (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
           },
           {
             "v": "⁦20⁩",
             "what": "نصف القطر الهيدروليكي اللي فوقه لازم المعامل يزيد لصفر فاصلة صفر واحد ستة (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(f) Water Velocity و§20(g) Coefficient of Roughness — ص 33"
           },
           {
             "v": "⁦5⁩",
             "what": "أعلى سماكة على محور الشكل 6 (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦5000⁩",
             "what": "أعلى سعة ترعة على محور الشكل 6 (قدم مكعبة في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦0.25⁩",
             "what": "خطوة الزيادة في سماكة الشوتكريت على الشكل 6 (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦250⁩",
             "what": "السعة اللي عندها الخرسانة غير المسلحة تنتقل من سماكة بوصتين لاتنين ونص (قدم مكعبة في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦2.5⁩",
             "what": "سماكة الخرسانة غير المسلحة بين سعة ميتين وخمسين وخمسمية قدم مكعبة في الثانية (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦500⁩",
             "what": "السعة اللي عندها الخرسانة غير المسلحة تنتقل من سماكة اتنين ونص لتلاتة (قدم مكعبة في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦3⁩",
             "what": "سماكة الخرسانة غير المسلحة من سعة خمسمية قدم مكعبة في الثانية وطالع (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦3.5⁩",
             "what": "سماكة الأسفلت الخرساني من سعة خمسمية لألف وخمسمية قدم مكعبة في الثانية (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦1500⁩",
             "what": "السعة اللي عندها الأسفلت الخرساني ينتقل من سماكة تلاتة ونص لأربع (قدم مكعبة في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦4⁩",
             "what": "سماكة الأسفلت الخرساني من سعة ألف وخمسمية قدم مكعبة في الثانية وطالع (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦500⁩",
             "what": "السعة اللي عندها الخرسانة المسلحة تبدأ بسماكة أربع بوصات (قدم مكعبة في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦4⁩",
             "what": "سماكة الخرسانة المسلحة من سعة خمسمية لألفين قدم مكعبة في الثانية (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦2000⁩",
             "what": "السعة اللي عندها الخرسانة المسلحة تنتقل من أربع بوصات لأربعة ونص (قدم مكعبة في الثانية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦4.5⁩",
             "what": "سماكة الخرسانة المسلحة من سعة ألفين قدم مكعبة في الثانية وطالع (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) Thickness، والشكل 6 — ص 34"
           },
           {
             "v": "⁦2⁩",
             "what": "سماكة البلاطة اللي تباعد المجاري العرضية عندها عشرة قدم (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) Joints and Grooves، الجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) Joints and Grooves، الجدول 6 — ص 35"
           },
           {
             "v": "⁦10⁩",
             "what": "تباعد المجاري العرضية في بلاطة سماكتها بوصتين (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) Joints and Grooves، الجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) Joints and Grooves، الجدول 6 — ص 35"
           },
           {
             "v": "⁦3⁩",
             "what": "سماكة البلاطة اللي تباعد المجاري عندها من اتناشر لخمستاشر قدم (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) Joints and Grooves، الجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) Joints and Grooves، الجدول 6 — ص 35"
           },
           {
             "v": "⁦15⁩",
             "what": "أعلى تباعد للمجاري العرضية عند سماكة تلات بوصات (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) Joints and Grooves، الجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) Joints and Grooves، الجدول 6 — ص 35"
           },
           {
             "v": "⁦2⁩",
             "what": "أقل سماكة لإعادة السطح بالأسفلت الخرساني فوق خرسانة قديمة (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21 Hot-Mixed Asphaltic Concrete Linings، أقل سماكة لإعادة السطح — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21 Hot-Mixed Asphaltic Concrete Linings، أقل سماكة لإعادة السطح — ص 37"
           },
           {
             "v": "⁦2⁩",
             "what": "سماكة التبطين غير المسلح في تكساس هيل (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
           },
           {
             "v": "⁦2.63⁩",
             "what": "إجمالي تكلفة الياردة المربعة لسماكة بوصتين في تكساس هيل (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
           },
           {
             "v": "⁦3⁩",
             "what": "سماكة التبطين غير المسلح في بوتاه ساوث (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
           },
           {
             "v": "⁦2.32⁩",
             "what": "إجمالي تكلفة الياردة المربعة لسماكة تلات بوصات في بوتاه ساوث (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
           },
           {
             "v": "⁦4.5⁩",
             "what": "سماكة التبطين غير المسلح في إسكاتزل (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
           },
           {
             "v": "⁦3.14⁩",
             "what": "إجمالي تكلفة الياردة المربعة لسماكة أربعة ونص في إسكاتزل (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) Cost، الجدول 8 لتكاليف التبطين غير المسلح — ص 56"
           }
         ],
         "rules": [
           {
             "rule": "اختيار المادة مش اختيار قوة، هو اختيار معامل خشونة: كل نوع له معامل n بيدخل في معادلة ماننج، والمعامل ده بيحدد سعة الترعة عند نفس الميل ونفس العمق.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(g) — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(g) — ص 33"
           },
           {
             "rule": "معامل الخشونة يتاخد على السطح بعد سنين تشغيل، مش على تشطيب أول يوم، لأن الطمي والطحالب بيغيروا السطح أكتر من أي تشطيب.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(g) — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(g) — ص 33"
           },
           {
             "rule": "معامل الخشونة بيتعدل مع حجم المقطع: صفر فاصلة صفر واحد أربعة آمن للترع المبطنة بالخرسانة لما نصف القطر الهيدروليكي عشرة قدم أو أقل، ولازم يزيد لحد صفر فاصلة صفر واحد ستة لو نصف القطر عدى عشرين قدم.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(g) — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(g) — ص 33"
           },
           {
             "rule": "السرعة في التبطين غير المسلح تفضل أقل من تمانية قدم في الثانية، لأن رأس السرعة ممكن يتحول لضغط عند شق مايل ويقلع التبطين، وفيه فحص رياضي بمعامل أقل من التصميم بقيمة محددة عشان نتأكد إن العمق مش قريب من العمق الحرج.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(f) — ص 33"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(f) — ص 33"
           },
           {
             "rule": "السماكة بتتقري من سعة الترعة على الشكل 6، والشكل بيغطي من صفر لخمسة بوصة ومن صفر لخمسة آلاف قدم مكعبة في الثانية، والخطوات في الشوتكريت ربع بوصة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) — ص 34"
           },
           {
             "rule": "السماكة تزيد في المناخات اللي فيها صقيع، لأن تدهور السطح بيزود خشونته، والسماكة الزيادة بتعوض الخشونة وتحمي من أحمال التلج.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(h) — ص 34"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(h) — ص 34"
           },
           {
             "rule": "بعد ما تتحدد السماكة، بتتحدد معاها تفاصيلها: تباعد مجاري الانكماش بيتكبر مع سماكة البلاطة، فالسماكة مش رقم في جدول الكميات، هي اللي بتحدد تفاصيل التنفيذ.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           },
           {
             "rule": "التكلفة بتتقارن بالياردة المربعة مش بالمتر المكعب، لأن اللي بيدفعه المشروع هو مساحة تبطين مش حجم خرسانة، والمقارنة بالمتر المكعب بتخلي السماكة الأكبر تبان أرخص وهي مش كده.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) — ص 56"
           },
           {
             "rule": "التقيل في السماكة مش بيتضاعف مع السماكة: في جدول التكاليف، ياردة بسماكة تلات بوصات طلعت أرخص من ياردة بسماكة بوصتين، لأن التكلفة معظمها تجهيز وتشغيل مش مواد.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(j) — ص 56"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(j) — ص 56"
           },
           {
             "rule": "قرار السماكة قرارين: سماكة الإنشاء اللي بتتحمل الحمل والصقيع، وسماكة إعادة السطح لما التبطين القديم يتدهور، والتانية ليها حد أدنى مستقل عن الأولى.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §21 — ص 37"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §21 — ص 37"
           }
         ],
         "script": {
@@ -86455,163 +86455,163 @@ export const seasons: Season[] = [
             "v": "⁦1/3⁩",
             "what": "عمق مجرى الانكماش كنسبة من سماكة البلاطة (تلت السماكة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦30⁩",
             "what": "أقل محيط مبطّن يتحتم عنده عمل مجاري طولية وعرضية (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦2⁩",
             "what": "سماكة البلاطة الأولى في جدول أبعاد المجاري (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦0.25⁩",
             "what": "أقل عرض للمجرى عند سماكة بوصتين (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦0.375⁩",
             "what": "أعلى عرض للمجرى عند سماكة بوصتين (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦0.625⁩",
             "what": "أقل عمق للمجرى عند سماكة بوصتين (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦0.75⁩",
             "what": "أعلى عمق للمجرى عند سماكة بوصتين (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦10⁩",
             "what": "تباعد المجاري عند سماكة بوصتين واتنين ونص (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦2.5⁩",
             "what": "سماكة البلاطة التانية في جدول أبعاد المجاري (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦0.875⁩",
             "what": "أعلى عمق للمجرى عند سماكة اتنين ونص (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦3⁩",
             "what": "سماكة البلاطة التالتة في جدول أبعاد المجاري (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦0.5⁩",
             "what": "أعلى عرض للمجرى عند سماكة تلات بوصات وأكتر (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦1⁩",
             "what": "أقل عمق للمجرى عند سماكة تلات بوصات (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦1.125⁩",
             "what": "أعلى عمق للمجرى عند سماكة تلات بوصات (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦12⁩",
             "what": "أقل تباعد للمجاري عند سماكة تلات بوصات وأكتر (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦15⁩",
             "what": "أعلى تباعد للمجاري عند سماكة تلات بوصات وأكتر (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦3.5⁩",
             "what": "سماكة البلاطة الرابعة في جدول أبعاد المجاري (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦4⁩",
             "what": "سماكة البلاطة الخامسة في جدول أبعاد المجاري (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦1.375⁩",
             "what": "أعلى عمق للمجرى عند سماكة أربع بوصات (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦50⁩",
             "what": "درجة حرارة الجو اللي تحتها يحتاج الشوتكريت فواصل تمدد (فهرنهايت)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦1⁩",
             "what": "عرض فاصل التمدد في الشوتكريت (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           },
           {
             "v": "⁦100⁩",
             "what": "تباعد فواصل التمدد في الشوتكريت (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(i) Joints and Grooves in Portland Cement Concrete and Mortar، والجدول 6 — ص 35"
           }
         ],
         "rules": [
           {
             "rule": "الشق في التبطين الخرساني مش عيب تنفيذ، هو نتيجة متوقعة لشد الانكماش، والتحكم فيه بيبقى بحديد أو بفواصل انكماش، مش بتصميم البلاطة تقاوم الشق.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           },
           {
             "rule": "المكتب مش بيستخدم حديد التسليح للتحكم في الشق إلا في حالات خاصة زي قنوات السرعة العالية، فالطريقة الأساسية عنده هي المجرى الضعيف.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           },
           {
             "rule": "المجرى بيتعمل بعمق حوالي تلت سماكة البلاطة، وده اللي بيخليه أضعف مقطع في البلاطة، فالشق بيحصل عنده بدل ما يحصل عشوائي.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           },
           {
             "rule": "الجدول بيربط سماكة البلاطة بمقاس المجرى وبتباعده، فالتباعد مش رقم ثابت: عشرة قدم للبلاطات الأنحف، ومن اتناشر لخمستاشر للبلاطات الأتخن.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) والجدول 6 — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) والجدول 6 — ص 35"
           },
           {
             "rule": "المجاري الطولية والعرضية الاتنين مستحبة لما المحيط المبطّن يبقى تلاتين قدم أو أكتر، لأن البلاطة الكبيرة بتشق في الاتجاهين.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           },
           {
             "rule": "فواصل التمدد مش مطلوبة في الحالة العادية، ومكانها الأساسي عند تقاطع منشآت ثابتة مع الترعة، لأن المنشأ الثابت بيمنع البلاطة من الحركة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           },
           {
             "rule": "الشوتكريت اللي بيترش في جو بارد محتاج فواصل تمدد، والتقرير بيحط حد للحرارة وعرض الفاصل وتباعده، لأن التصلد في الجو البارد بيغير سلوك الطبقة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(i) — ص 35"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(i) — ص 35"
           }
         ],
         "script": {
@@ -86841,87 +86841,87 @@ export const seasons: Season[] = [
             "v": "⁦1956⁩",
             "what": "سنة تحقيق المكتب في حشوات الفواصل على ترعة نيو يورك، مشروع بويزي، أيداهو (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦2/3⁩",
             "what": "نصيب قاع الترعة اللي اتعمل من جديد بفواصل مشكّلة، مع الميل الشمال (نسبة من القاع)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦0.75⁩",
             "what": "أقل عرض اتوسعت بيه الشقوق القديمة قبل الحشو (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦1⁩",
             "what": "عمق الشق القديم بعد التوسيع قبل الحشو (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦14⁩",
             "what": "عدد المصانع اللي تبرعت بمواد الحشو للتجربة (مصنع)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦1957⁩",
             "what": "سنة وضع الحشوات في مارس، وأول تقييم في نفس السنة (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦1958⁩",
             "what": "سنة التقييم التانية للحشوات (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦1959⁩",
             "what": "سنة التقييم التالتة للحشوات (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦3⁩",
             "what": "سنين التعرض اللي بعدها اتقيمت الحشوات (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           },
           {
             "v": "⁦4⁩",
             "what": "عدد ماركات الحشو المطاطي الأسفلتي الجاهز اللي طلعت بحالة جيدة (ماركة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) Joint and Crack Fillers، وتجربة ترعة نيو يورك في مشروع بويزي بولاية أيداهو — ص 54"
           }
         ],
         "rules": [
           {
             "rule": "الفاصل مش نوع واحد: فاصل تمدد عند المنشآت الثابتة، وفاصل تنفيذ لما الشغل يتوقف ويتكمل، وفاصل انكماش بيتحط فيه الحشو المرن، وكل واحد له تفصيلة مختلفة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(h) — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(h) — ص 54"
           },
           {
             "rule": "الفرق بين فاصل التنفيذ وفاصل الانكماش هو الربط: فاصل التنفيذ بيتجهز عشان الخرسانة القديمة والجديدة تتلاصق، وفاصل الانكماش بيتدهن بمركب سد عشان الربط ما يحصلش أصلاً.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(h) — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(h) — ص 54"
           },
           {
             "rule": "فواصل الانكماش لازم تتملا بمادة مرنة، وتباعد المجاري نفسه جاي من الجدول اللي بيربطه بسماكة البلاطة، فالتفصيلة مش قرار موقع لحده.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(h) — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(h) — ص 54"
           },
           {
             "rule": "الحشو مش تفصيلة شكل: الحاجة لحشوات أفضل طلعت من فحص تبطينات قايمة، والتجربة اتعملت على تبطين قديم فيه شقوق حقيقية مش على عينات معمل.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) — ص 54"
           },
           {
             "rule": "التجربة قاست المادة على الشق اللي اتوسع، مش على شق رمزي: الشقوق القديمة اتوسعت بعرض وعمق محددين بمعدة قص خرسانة، وبعدها اتحطت مواد من مصانع مختلفة واتقيمت على سنين.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) — ص 54"
           },
           {
             "rule": "نتيجة التجربة بقت مواصفة: المواصفة الجديدة للمركبات المطاطية الباردة الجاهزة حلت محل الحشوات القديمة اللي كانت بتتخلط في الموقع، لأنها أدوم ومش محتاجة خلط وأسهل في التطبيق.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §28(i) — ص 54"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §28(i) — ص 54"
           }
         ],
         "script": {
@@ -87027,6 +87027,292 @@ export const seasons: Season[] = [
             ],
             "a": 1,
             "why": "المواصفة الجديدة للمركبات المطاطية الباردة الجاهزة حلت محل الحشوات القديمة، لأنها أدوم ومش محتاجة خلط وأسهل في التطبيق."
+          }
+        ]
+      },
+      {
+        "id": "cl-s1-e15",
+        "n": 15,
+        "title": "تجهيز التربة والدمك والفرشة: اللي تحت التبطين هو اللي بيشيله",
+        "idea": "الحلقة بتبدأ من التربة تحت التبطين كعنصر إنشائي: الطين الانتفاخي بضغط بيتفاوت من رطل لمية وخمسين، والحل حفر واستبدال. وبعدها الصخر والردم المدكوك بثلاث أرقام مقاسة (عمق التقليب وسماكة الطبقة والكثافة الجافة)، وتقفل على شرط موقع قاع الترعة بالنسبة لمستوى المية الجوفية في المناخ البارد.",
+        "minutes": 11,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "videos": [],
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 79,
+            "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(a) Subgrade و§20(b) Embankments (ص 30)، وموقع القاع بالنسبة للمية الجوفية — ص 31",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "09-15",
+            "title": "تجهيز التربة والدمك والفرشة",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "التربة الانتفاخية (expansive clay): طين بيزيد حجمه مع تغير الرطوبة، وبيضغط على التبطين من تحت.",
+              "الحفر بالعين (overexcavation): حفر أعمق من الخط المطلوب واستبدال المادة المحفورة بمادة مختارة مدكوكة.",
+              "الردم المدكوك (compacted embankment): ردم بيتحط برطوبة محددة وبيتدك على طبقات، وبيمسك التبطين ويحمله.",
+              "الكثافة الجافة (dry density): وزن وحدة الحجم من التربة بعد الدمك، وبتتقاس على أقصى كثافة معملية.",
+              "أقصى كثافة معملية (laboratory maximum density): أعلى كثافة ممكنة للمادة بتتحدد في المعمل بطريقة بروكتور.",
+              "مستوى المية الجوفية (ground-water table): المستوى اللي المية بتستقر عنده في التربة، وقربه من القاع بيغير سلوك التبطين."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "التربة اللي تحت التبطين مش أرض مستوية"
+          },
+          {
+            "t": "p",
+            "ar": "قبل ما التبطين يتكلم عن الخرسانة والأسفلت، لازم نتكلم عن اللي تحته. التقرير بيعامل التربة تحت التبطين كعنصر إنشائي له شروط، مش كأرض اتسوت وبس. وأول حالة بيوقف عندها هي الطين الانتفاخي."
+          },
+          {
+            "t": "p",
+            "ar": "الطين الانتفاخي بيزيد حجمه مع تغير الرطوبة، والضغط اللازم لمنع الانتفاخ بيتفاوت تفاوت ضخم بين الأنواع: من رطل واحد لكل بوصة مربعة في بعضها لحد مية وخمسين رطل في أنواع تانية. يعني الرقم مش ثابت، ولازم يتحدد من نوع الطين في الموقع."
+          },
+          {
+            "t": "p",
+            "ar": "ولما الطين يبقى طبقة رقيقة في تربة مناسبة، الحل المجرب إنك تحفر أعمق وتستبدله بحصى. والحفر لعمق أربعة وعشرين بوصة على الأقل كان الممارسة لحد تاريخ التقرير، والعمق النهائي بيتحدد من سماكة طبقة الطين ونوعها."
+          },
+          {
+            "t": "h",
+            "ar": "الصخر في المسار"
+          },
+          {
+            "t": "p",
+            "ar": "ولو المسار عدى على صخر أو جلاميد، التجهيز المعتاد هو حفر زيادة في الصخر وردم مدكوك بيتقطع على الخط المطلوب. وفيه شرط مسافة بين أسفل التبطين وأقرب نقطة صخر، ومتوسط حفر زيادة بيتحسب في التصميم."
+          },
+          {
+            "t": "p",
+            "ar": "واختيار مادة الردم فوق الصخر المتشقق مش اختياري: لازم تقاوم غسل النواعم في فراغات الصخر، وإلا التبطين يفقد سنده من تحت من غير ما يبان شق في السطح."
+          },
+          {
+            "t": "h",
+            "ar": "الدمك: تلات أرقام بتحدد الجودة"
+          },
+          {
+            "t": "p",
+            "ar": "الردم المدكوك هو اللي بيشيل التبطين. والتقرير بيحط شروط محددة للردم المدكوك: بعد ما يتشال اللي مش صالح، السطح كله بيتقلب لعمق ست بوصات على الأقل، ويترطب ويتدك. والمواد بتتحط برطوبة محددة وبتتدك لكثافة محددة في طبقات مش أتخن من ست بوصات بعد الدمك."
+          },
+          {
+            "t": "p",
+            "ar": "والنتيجة بتتقاس بكثافة جافة مش أقل من خمسة وتسعين في المية من أقصى كثافة معملية بطريقة بروكتور. يعني الدمك مش عدد دورات معدة، هو رقم كثافة بيتقاس ويترفض لو أقل من الحد."
+          },
+          {
+            "t": "h",
+            "ar": "المية الجوفية: شرط موقع مش شرط تنفيذ"
+          },
+          {
+            "t": "p",
+            "ar": "فيه شرط تاني مالوش علاقة بالدمك: موقع قاع الترعة بالنسبة لمستوى المية الجوفية. في المناخ البارد، القاع لازم يبقى فوق مستوى المية الجوفية بمسافة محددة عشان ما يحصلش انتفاخ من التجميد والصهر، والاستثناء الوحيد هو الحصى الحر التصريف."
+          },
+          {
+            "t": "p",
+            "ar": "والسبب إن التربة المشبعة لما تتجمد بتزيد حجمها وترفع التبطين، والتبطين مش بيتحمل الرفع ده. فالشرط ده بيتحقق في التصميم قبل التنفيذ، ولو مش متحقق بيتغير منسوب القاع أو المسار."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "تصنيف التربة واختبارات الانتفاخ نفسها: دي مادة ميكانيكا التربة والتحريات الجيوتقنية.",
+              "تصميم الردم الإنشائي وحساب الاستقرار: دي مادة السدود والمنشآت الترابية.",
+              "معالجة التربة بالكيماويات أو الجير: مش في المصدر اللي بأيدينا، ومكانها دليل معالجة التربة."
+            ]
+          },
+          {
+            "t": "p",
+            "ar": "اللي تاخده معاك: التربة تحت التبطين عنصر إنشائي بشروط، والطين الانتفاخي بيتعامل بالحفر والاستبدال، والردم المدكوك بيتقاس بثلاث أرقام (عمق التقليب وسماكة الطبقة والكثافة الجافة)، والمية الجوفية شرط موقع بيتحقق قبل التنفيذ."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "⁦1⁩",
+            "what": "أقل ضغط اتذكر لمنع انتفاخ التربة الطينية في بعض أنواعها (رطل لكل بوصة مربعة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) Subgrade: التربة الانتفاخية والصخر والردم — ص 30"
+          },
+          {
+            "v": "⁦150⁩",
+            "what": "أعلى ضغط اتذكر لمنع انتفاخ التربة الطينية في أنواع تانية (رطل لكل بوصة مربعة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) Subgrade: التربة الانتفاخية والصخر والردم — ص 30"
+          },
+          {
+            "v": "⁦24⁩",
+            "what": "أقل عمق حفر بالعين لإزالة طبقة الطين الانتفاخي واستبدالها بحصى (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) Subgrade: التربة الانتفاخية والصخر والردم — ص 30"
+          },
+          {
+            "v": "⁦4⁩",
+            "what": "عدد السنين اللي أثبت فيها حل ترعة جيتواي في مشروع ويبر بيسن بولاية يوتا فاعليته (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) Subgrade: التربة الانتفاخية والصخر والردم — ص 30"
+          },
+          {
+            "v": "⁦6⁩",
+            "what": "أقل عمق لازم تتقلب فيه التربة تحت الردم المدكوك قبل الدمك (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) Embankments: الردم المدكوك ومتطلبات الكثافة — ص 30"
+          },
+          {
+            "v": "⁦6⁩",
+            "what": "أعلى سماكة طبقة ردم بعد الدمك (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) Embankments: الردم المدكوك ومتطلبات الكثافة — ص 30"
+          },
+          {
+            "v": "⁦95⁩",
+            "what": "أقل كثافة جافة للتربة في الردم المدكوك كنسبة من أقصى كثافة معملية (بالمية)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) Embankments: الردم المدكوك ومتطلبات الكثافة — ص 30"
+          },
+          {
+            "v": "⁦3⁩",
+            "what": "أقل مسافة لازم يبقى فيها قاع الترعة فوق مستوى المية الجوفية في المناخ البارد (قدم)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20: موقع قاع الترعة بالنسبة لمستوى المية الجوفية — ص 31"
+          }
+        ],
+        "rules": [
+          {
+            "rule": "التربة الانتفاخية مش تفصيلة جيوتقنية بعيدة: الضغط اللازم لمنع انتفاخها بيتفاوت من رطل واحد لبوصة مربعة في بعض الأنواع لخمسة عشرماية ضعف الرقم ده في أنواع تانية، فالحل بيتحدد من نوع الطين مش من قاعدة واحدة.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) — ص 30"
+          },
+          {
+            "rule": "لما الطين الانتفاخي يبقى طبقة رقيقة في تربة مناسبة، الحل المجرب هو الحفر بالعين والاستبدال بالحصى، والحفر لعمق أربعة وعشرين بوصة على الأقل كان الممارسة لحد تاريخ التقرير.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) — ص 30"
+          },
+          {
+            "rule": "الصخر في مسار الترعة بيتعامل بحفر زيادة وردم مدكوك بيتقطع على الخط المطلوب، والمسافة بين أسفل التبطين وأقرب نقطة صخر شرط في التصميم مش تفصيلة تنفيذ.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) — ص 30"
+          },
+          {
+            "rule": "الردم المدكوك له تلات شروط مقاسة: تقليب التربة السفلية لعمق ست بوصات على الأقل قبل الدمك، وطبقات مش أتخن من ست بوصات بعد الدمك، وكثافة جافة مش أقل من خمسة وتسعين في المية من أقصى كثافة معملية.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) — ص 30"
+          },
+          {
+            "rule": "الدمك مش عدد دورات بالمعدة، هو رطوبة محددة وكثافة محددة وطبقة بسماكة محددة، والنتيجة بتتقاس على الكثافة الجافة مش على عدد المرات.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) — ص 30"
+          },
+          {
+            "rule": "موقع قاع الترعة بالنسبة لمستوى المية الجوفية شرط متانة في المناخ البارد: لازم يبقى فوق المستوى بمسافة محددة، إلا في الحصى الحر التصريف اللي مابيتجمدش فيه المية بنفس الطريقة.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20 — ص 31"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 60,
+              "vo": "قبل ما نتكلم عن الخرسانة والأسفلت، التقرير بيتكلم عن اللي تحتهم. التربة تحت التبطين عنصر إنشائي له شروط، وأول حالة بيوقف عندها هي الطين الانتفاخي اللي بيزيد حجمه مع الرطوبة.",
+              "screen": "مقطع تبطين وتحته طبقات تربة مختلفة."
+            },
+            {
+              "n": 2,
+              "dur": 60,
+              "vo": "والضغط اللازم لمنع الانتفاخ بيتفاوت تفاوت ضخم: من رطل واحد لكل بوصة مربعة في بعض أنواع الطين لحد مية وخمسين رطل في أنواع تانية، يعني الرقم بيتحدد من نوع الطين في الموقع.",
+              "screen": "مقياس ضغط بقيمتين متباعدتين لنوعين طين."
+            },
+            {
+              "n": 3,
+              "dur": 60,
+              "vo": "ولما الطين يبقى طبقة رقيقة في تربة مناسبة، الحل المجرب إنك تحفر أعمق وتستبدله بحصى، والحفر لعمق أربعة وعشرين بوصة على الأقل كان الممارسة لحد تاريخ التقرير.",
+              "screen": "حفر طبقة طين واستبدالها بحصى على طبقات."
+            },
+            {
+              "n": 4,
+              "dur": 60,
+              "vo": "ولو المسار عدى على صخر أو جلاميد، التجهيز المعتاد حفر زيادة وردم مدكوك بيتقطع على الخط المطلوب، وفيه شرط مسافة بين أسفل التبطين وأقرب نقطة صخر.",
+              "screen": "مقطع صخر بمسافة محددة تحت التبطين."
+            },
+            {
+              "n": 5,
+              "dur": 60,
+              "vo": "واختيار مادة الردم فوق الصخر المتشقق مش اختياري: لازم تقاوم غسل النواعم في فراغات الصخر، وإلا التبطين يفقد سنده من تحت من غير ما يبان شق في السطح.",
+              "screen": "نواعم بتتحرك في فراغات تحت التبطين."
+            },
+            {
+              "n": 6,
+              "dur": 60,
+              "vo": "الردم المدكوك هو اللي بيشيل التبطين، والتقرير بيحط شروط محددة: السطح بيتقلب لعمق ست بوصات على الأقل ويترطب ويتدك قبل ما الردم يتحط عليه.",
+              "screen": "تقليب التربة السفلية بمعدة قبل الدمك."
+            },
+            {
+              "n": 7,
+              "dur": 60,
+              "vo": "والمواد بتتحط برطوبة محددة وبتتدك لكثافة محددة في طبقات مش أتخن من ست بوصات بعد الدمك، فالسماكة شرط جودة مش تفضيل من المقاول.",
+              "screen": "طبقة ردم بسماكة محددة ومدحلة بتدك."
+            },
+            {
+              "n": 8,
+              "dur": 60,
+              "vo": "والنتيجة بتتقاس بكثافة جافة مش أقل من خمسة وتسعين في المية من أقصى كثافة معملية بطريقة بروكتور، يعني الدمك رقم بيتقاس ويترفض لو أقل من الحد.",
+              "screen": "قراءة كثافة جافة على تقرير اختبار."
+            },
+            {
+              "n": 9,
+              "dur": 60,
+              "vo": "وفيه شرط تاني مالوش علاقة بالدمك: موقع قاع الترعة بالنسبة لمستوى المية الجوفية. في المناخ البارد القاع لازم يبقى فوق المستوى بمسافة محددة، والاستثناء الحصى الحر التصريف.",
+              "screen": "مقطع ترعة ومستوى مية جوفية تحتها."
+            },
+            {
+              "n": 10,
+              "dur": 60,
+              "vo": "والسبب إن التربة المشبعة لما تتجمد بتزيد حجمها وترفع التبطين، والتبطين مش بيتحمل الرفع ده، فالشرط بيتحقق في التصميم قبل التنفيذ مش بعد ما التبطين يتكسر.",
+              "screen": "إنتفاخ تربة متجمدة تحت بلاطة."
+            },
+            {
+              "n": 11,
+              "dur": 60,
+              "vo": "اللي تاخده معاك: التربة عنصر إنشائي بشروط، والطين الانتفاخي بيتعامل بالحفر والاستبدال، والردم بيتقاس بعمق التقليب وسماكة الطبقة والكثافة الجافة، والمية الجوفية شرط موقع.",
+              "screen": "أربع نقاط على الشاشة بترتيب التنفيذ."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "ليه ضغط منع انتفاخ الطين مش رقم واحد؟",
+            "options": [
+              "لأن التقرير مش محدد",
+              "لأن أنواع الطين بتتفاوت من رطل لبوصة مربعة لحد مية وخمسين",
+              "لأن الضغط بيتقاس بالمتر",
+              "لأن الطين مش بيتأثر بالرطوبة"
+            ],
+            "a": 1,
+            "why": "التقرير بيقول إن الضغط المطلوب لمنع الانتفاخ ممكن يبقى أقل من رطل لكل بوصة مربعة في بعض الأنواع وبحد أقصى مية وخمسين في أنواع تانية."
+          },
+          {
+            "q": "إيه التلات شروط اللي بيتقاس بيها الردم المدكوك؟",
+            "options": [
+              "عدد الدورات ووقت الدمك ولون التربة",
+              "عمق تقليب السطح وسماكة الطبقة والكثافة الجافة",
+              "سماكة التبطين ونوع الأسمنت وتباعد الفواصل",
+              "الميل والطول والعرض"
+            ],
+            "a": 1,
+            "why": "التقرير بيطلب تقليب لعمق ست بوصات على الأقل، وطبقات مش أتخن من ست بوصات بعد الدمك، وكثافة جافة مش أقل من خمسة وتسعين في المية من أقصى كثافة معملية."
+          },
+          {
+            "q": "ليه قاع الترعة لازم يبقى فوق مستوى المية الجوفية في المناخ البارد؟",
+            "options": [
+              "عشان التصريف بس",
+              "عشان التربة المشبعة المتجمدة ترفع التبطين",
+              "عشان السعة تزيد",
+              "عشان التكلفة تقل"
+            ],
+            "a": 1,
+            "why": "التقرير بيربط بين قرب المستوى وبين الانتفاخ من التجميد والصهر، والشرط بيستثني الحصى الحر التصريف."
           }
         ]
       },
@@ -87167,169 +87453,169 @@ export const seasons: Season[] = [
             "v": "⁦6⁩",
             "what": "عمق الحرث المطلوب في سطح القاع قبل دمك الردم (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(b) Embankments — ص 30"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(b) Embankments — ص 30"
           },
           {
             "v": "⁦6⁩",
             "what": "أقصى سماكة للطبقة الواحدة بعد الدمك (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(b) Embankments — ص 30"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(b) Embankments — ص 30"
           },
           {
             "v": "⁦95⁩",
             "what": "أقل كثافة جافة للجزء الترابي كنسبة من الكثافة المعملية القصوى (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV «Exposed Linings» §20(b) Embankments — ص 30"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §20(b) Embankments — ص 30"
           },
           {
             "v": "⁦1.5⁩",
             "what": "قطر ثقب الحقن اللي بيتحفر في التبطين القديم (بوصة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
           },
           {
             "v": "⁦6⁩",
             "what": "أقل تباعد بين ثقوب الحقن (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
           },
           {
             "v": "⁦8⁩",
             "what": "أعلى تباعد بين ثقوب الحقن (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
           },
           {
             "v": "⁦5⁩",
             "what": "أقل مسافة بيوصلها الأسفلت من نقطة الحقن (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt — ص 120"
           },
           {
             "v": "⁦40⁩",
             "what": "أعلى مسافة بيوصلها الأسفلت من نقطة الحقن (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt — ص 120"
           },
           {
             "v": "⁦1952⁩",
             "what": "سنة حقن معلق البنتونيت في قناة كاسبر (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
           },
           {
             "v": "⁦1⁩",
             "what": "المدة اللي بعدها رجع التسرب في كاسبر (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII «Other Means of Seepage Control» §57 Undersealing Concrete Canal Linings — ص 120"
           },
           {
             "v": "⁦1949⁩",
             "what": "أول سنة لحقن الأسفلت تحت تبطين ياكيما ريدج (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
           },
           {
             "v": "⁦1950⁩",
             "what": "آخر سنة لنفس العملية (سنة)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
           },
           {
             "v": "⁦1000⁩",
             "what": "طول القطعة اللي اتعالجت في ياكيما ريدج (قدم)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
           },
           {
             "v": "⁦1⁩",
             "what": "أقل كمية أسفلت للحقن لكل ياردة مربعة (جالون)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
           },
           {
             "v": "⁦5⁩",
             "what": "أعلى كمية أسفلت للحقن لكل ياردة مربعة (جالون)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
           },
           {
             "v": "⁦1⁩",
             "what": "أقل تكلفة للحقن لكل ياردة مربعة شاملة الحفر والرش (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
           },
           {
             "v": "⁦2⁩",
             "what": "أعلى تكلفة للحقن لكل ياردة مربعة (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
           },
           {
             "v": "⁦0.085⁩",
             "what": "سعر جالون الأسفلت السايب المستخدم في الحقن (دولار)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) Asphalt، تجارب ياكيما وريفرتون والتكلفة — ص 121"
           },
           {
             "v": "⁦2⁩",
             "what": "نسبة البنتونيت في مونة الأسمنت المستخدمة في الحقن (بالمية)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(b) Portland Cement Slurries — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(b) Portland Cement Slurries — ص 121"
           },
           {
             "v": "⁦5⁩",
             "what": "أجزاء الرمل الناعم في خلطة المونة (أجزاء)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(b) Portland Cement Slurries — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(b) Portland Cement Slurries — ص 121"
           },
           {
             "v": "⁦3⁩",
             "what": "أجزاء التربة الطميية كبديل للرمل (أجزاء)",
             "type": "source",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(b) Portland Cement Slurries — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(b) Portland Cement Slurries — ص 121"
           }
         ],
         "rules": [
           {
             "rule": "الضغط الرفعي مش بييجي من الترعة، بييجي من منسوب مية أعلى من قاعها، ولما الترعة بتفضى أو ينزل منسوبها بسرعة الضغط تحت التبطين بيفضل زي ما هو والتبطين بيتشقق أو بيتشال.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(d) — ص 31"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) — ص 31"
           },
           {
             "rule": "الردم المدكوك تحت التبطين هو اللي بيحمل التبطين ويقاوم الحركة، وعشان كده التقرير بيشترط حرث سطح القاع قبل الدمك بعمق ستة بوصات على الأقل.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(b) — ص 30"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) — ص 30"
           },
           {
             "rule": "الدمك بيتعمل على طبقات بسماكة ستة بوصات بعد الدمك كحد أقصى، والكثافة الجافة للجزء الترابي مش أقل من خمسة وتسعين بالمية من الكثافة المعملية القصوى بطريقة بروكتور.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(b) — ص 30"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) — ص 30"
           },
           {
             "rule": "التربة اللي تحت التبطين لازم تكون قادرة على حمل حمل المية من غير فشل، ولو التربة غير مناسبة بتتشال وتتبدل، لأن أي هبوط فيها بيظهر في التبطين كشق.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(b) — ص 30"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) — ص 30"
           },
           {
             "rule": "الحقن تحت التبطين مش تبطين جديد، ده إصلاح: بيتحفر في التبطين القديم وبيضخ أسفلت أو مونة تحت ضغط معتدل عشان يملا الفواصل والقنوات تحت البلاطة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57 — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57 — ص 120"
           },
           {
             "rule": "الثقوب بتتحفر بقطر بوصة ونص على مسافات من ستة لتمانية قدم، والضغط لازم يفضل معتدل عشان ما يرفعش البلاطة ويعمل شقوق جديدة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57 — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57 — ص 120"
           },
           {
             "rule": "الأسفلت بيتحرك من نقطة الحقن لمسافة من خمسة لأربعين قدم، وده اللي بيحدد تباعد الثقوب، مش المسافة اللي بتريح المقاول.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) — ص 120"
           },
           {
             "rule": "حقن معلق البنتونيت لوحده مش حل: في كاسبر التسرب قل سنة وبعدها رجع، والتقرير بيرجع السبب لتفاعل كيميائي مع الجبس في التربة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57 — ص 120"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57 — ص 120"
           },
           {
             "rule": "مونة الأسمنت البديلة بتتعمل من جزء أسمنت مع خمسة أو ستة أجزاء رمل ناعم، أو من تلاتة لأربعة أجزاء تربة طميية منخولة، وبعض الخلطات فيها بنتونيت بنسبة بسيطة.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(b) — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(b) — ص 121"
           },
           {
             "rule": "الحقن بالأسفلت مفيد في الطوارئ لأنه بيبدأ ويخلص في ساعات، لأن التبطينات القديمة عادة قريبة من مصدر أسفلت، وده اللي بيميزه عن إعادة التبطين.",
-            "src": "USBR Linings for Irrigation Canals (1976) — الفصل VIII §57(a) — ص 121"
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VIII §57(a) — ص 121"
           }
         ],
         "script": {
@@ -87429,6 +87715,1237 @@ export const seasons: Season[] = [
             ],
             "a": 1,
             "why": "التقرير بيقول إن التسرب قل بعد الحقن بسنة وبعدها رجع، وبيرجعه لتفاعل كيميائي بين البنتونيت والجبس في التربة."
+          }
+        ]
+      },
+      {
+        "id": "cl-s1-e17",
+        "n": 17,
+        "title": "المصارف السفلية وتخفيف الضغط: إزاي التبطين يتخلص من مية تحتيه",
+        "idea": "الحلقة بتبدأ من إن ضرر التبطين في أرض بمية جوفية عالية بييجي من تحت: لما منسوب الترعة يوطى الضغط بيتقلب والتبطين يطفو أو يتكسر. وبعدها النوعين اللي المصدر بيذكرهم (مواسير في خنادق حصى بصناديق وصمامات قلابة، أو فرشة حصى نافذة بتصرف في القاع بمسافات محددة)، وتفاصيل الشكل 5 (قطر الماسورة والثقوب وتباعدها وقرص الصمام)، وتقفل على الفلتر المتدرج كشرط نجاح وشرط التشغيل في الجو البارد.",
+        "minutes": 11,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "videos": [],
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 75,
+            "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(d) Underdrains (ص 31) والشكل 5 (ص 32) وشرط التشغيل في الجو البارد",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "09-17",
+            "title": "المصارف السفلية وتخفيف الضغط",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "الصرف السفلي (underdrain): نظام بيسحب المية من تحت التبطين قبل ما ضغطها يضر التبطين.",
+              "الصمام القلاب (flap valve): صمام باتجاه واحد بيفتح بالضغط من تحت وبيقفل على مية الترعة.",
+              "الفلتر المتدرج (graded filter): طبقات حصى بمقاسات متدرجة بتمنع نواعم التربة إنها تعدي جوه الماسورة.",
+              "الضغط الساكن (hydrostatic pressure): ضغط المية اللي بيزيد مع العمق، ومن تحت التبطين بيشتغل عكس اتجاه الحمل.",
+              "الطفو (flotation): رفع التبطين لفوق لما الضغط من تحت يبقى أكبر من وزنه وحمله.",
+              "منسوب المية الجوفية (ground-water table): المستوى اللي المية بتستقر عنده في التربة حوالين الترعة."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "المية اللي بتيجي من تحت"
+          },
+          {
+            "t": "p",
+            "ar": "التبطين بيتحط عشان يمنع التسريب من الترعة للتربة. لكن في مناطق المية الجوفية الموسمية، المية بتيجي في الاتجاه العكسى: من التربة للترعة. طول ما منسوب الترعة عالي، ضغط المية من فوق بيسند التبطين. ولما الترعة تفضل فاضية أو منسوبها يوطى، الاتجاه بيتقلب."
+          },
+          {
+            "t": "p",
+            "ar": "ساعتها الضغط من تحت بيبقى لوحده، والنتيجة إن التبطين يتشال من مكانه بالطفو أو يتشقق. وفي المناطق اللي بيتجمد فيها الجو، التربة المشبعة المتجمدة بتزيد حجمها وترفع التبطين من تحته، فالضرر بيبقى أسرع."
+          },
+          {
+            "t": "h",
+            "ar": "نوعين من الصرف السفلي"
+          },
+          {
+            "t": "p",
+            "ar": "التقرير بيذكر نوعين. النوع الأول مواسير قطرها من أربع لست بوصات، في خنادق مليانة حصى، على واحد أو على الاتنين من أكتاف الميل الداخلي. المواسير دي إما بتوصل لمصارف عرضية بتصرف تحت الترعة أو لمصبات، أو بتعدي من خلال التبطين وتوصل لصناديق على قاع الترعة."
+          },
+          {
+            "t": "p",
+            "ar": "الصناديق دي فيها صمامات قلابة باتجاه واحد: بتفتح لما الضغط من تحت يزيد عن ضغط المية فوق القاع، وبتقفل لما العكس، فبتمنع رجوع مية الترعة للتربة. وده الفرق بين صرف سفلي شغال وصرف سفلي بيشتغل كمصدر تسريب."
+          },
+          {
+            "t": "p",
+            "ar": "النوع التاني فرشة حصى نافذة بمادة مختارة، أو جيوب رمل وحصى، بتتصرف في الترعة على مسافات من عشر لعشرين قدم من خلال صمامات قلابة في القاع. النوع ده مالوش مواسير، وبيشتغل بالفلتر نفسه."
+          },
+          {
+            "t": "h",
+            "ar": "الشكل 5: الصمام لوحده من غير ماسورة"
+          },
+          {
+            "t": "p",
+            "ar": "الشكل بيوضح صمام قلاب في تربة رملية وحصى ناعم، من غير ماسورة صرف. الماسورة قطرها بوصة ونص، وثقوبها قطرها نص بوصة، متبادلة على طولها بمسافة بوصة وبإزاحة خمسة وأربعين درجة. وقرص الصمام النحاسي قطره بوصتين، وسماكته مش أقل من تمن بوصة."
+          },
+          {
+            "t": "p",
+            "ar": "والفلتر حوالين الماسورة متدرج: طبقة حصى ناعم من مقاس رقم أربعة لتلاتة على تمانية، وطبقة حصى خشن من تلاتة أرباع بوصة لبوصة ونص، وكل طبقة بسماكة ست بوصات، والميل الجانبي للحصى واحد ونص لواحد. التدرج ده هو اللي بيخلي المية تعدي والتربة لأ."
+          },
+          {
+            "t": "h",
+            "ar": "الفلتر هو شرط النجاح"
+          },
+          {
+            "t": "p",
+            "ar": "الشرط اللي بيتنسى في التنفيذ: المواسير والفلتر لازم يتغلفوا بفلتر بيمنع غسل نواعم التربة جوه الماسورة أو من خلال الصمام. من غير الشرط ده، الصرف السفلي بيشتغل أول موسم وبعدين بيسد، أو بيسحب التربة من تحت التبطين ويعمل فراغ تحته."
+          },
+          {
+            "t": "p",
+            "ar": "ولاحظ إن الفلتر مش طبقة حصى واحدة: هو تدرج. كل طبقة لازم تبقى خشنة كفاية إنها ماتسحبش نواعم اللي جنبها، وناعمة كفاية إنها ماتسمحش للتربة إنها تعدي منها."
+          },
+          {
+            "t": "h",
+            "ar": "الشتا: شرط تصميم مش ملاحظة"
+          },
+          {
+            "t": "p",
+            "ar": "في المناطق اللي بيتجمد فيها الجو، النظام لازم يتصمم إنه يفضل شغال في البرد لو التجميد بيعمل ضغط خارجي. الصمام اللي بيتجمد أو ماسورة بتقف في الشتا معناها إن النظام موجود على الورق ومش موجود في يناير."
+          },
+          {
+            "t": "p",
+            "ar": "والتقرير بيطلب إن مواصفات الخط والمنسوب تبقى واسعة بقدر ما يسمح التصميم الجيد، لأن التشدد الزيادة في المنسوب بيخلي التنفيذ يعمل مصارف مش شغالة، والنظام اللي مش شغال مش بيبان غير لما التبطين يتكسر."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "تصميم شبكة الصرف وحساب التصرف المطلوب: دي مادة الصرف الزراعي وهيدرولوجيا المية الجوفية.",
+              "اختيار تدرج الفلتر بالتجربة المعملية: دي مادة ميكانيكا التربة واختبارات النفاذية.",
+              "مواصفات المواسير البلاستيك والصمامات: دي كتالوجات المصانع والمواصفات القياسية."
+            ]
+          },
+          {
+            "t": "p",
+            "ar": "اللي تاخده معاك: التبطين في أرض بمية جوفية عالية بيتضرر من تحت مش من فوق. والعلاج نوعين: مواسير في خنادق حصى بتصرف بره أو لصناديق على القاع، أو فرشة حصى نافذة بتصرف في الترعة بصمامات في القاع. والفلتر المتدرج هو اللي بيخلي النظام يعيش، وشرط الشتا جزء من التصميم."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "⁦4⁩",
+            "what": "أقل قطر لماسورة الصرف السفلي في النوع الأول (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains: أنواع الصرف السفلي والفلتر — ص 31"
+          },
+          {
+            "v": "⁦6⁩",
+            "what": "أكبر قطر لنفس المواسير (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains: أنواع الصرف السفلي والفلتر — ص 31"
+          },
+          {
+            "v": "⁦10⁩",
+            "what": "أقل مسافة بين الصمامات القلابة في قاع الترعة للنوع التاني (قدم)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains: أنواع الصرف السفلي والفلتر — ص 31"
+          },
+          {
+            "v": "⁦20⁩",
+            "what": "أكبر مسافة بين الصمامات القلابة في القاع (قدم)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains: أنواع الصرف السفلي والفلتر — ص 31"
+          },
+          {
+            "v": "⁦1.5⁩",
+            "what": "قطر ماسورة الصمام القلاب المفرد في الشكل 5 (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32"
+          },
+          {
+            "v": "⁦6⁩",
+            "what": "سماكة طبقة الحصى الناعم في فلتر الصمام (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32"
+          },
+          {
+            "v": "⁦0.75⁩",
+            "what": "أقل مقاس للحصى الخشن في الفلتر (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32"
+          },
+          {
+            "v": "⁦1.5⁩",
+            "what": "أكبر مقاس للحصى الخشن في الفلتر (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32"
+          },
+          {
+            "v": "⁦0.5⁩",
+            "what": "قطر ثقوب ماسورة الصرف في الشكل 5 (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32"
+          },
+          {
+            "v": "⁦1⁩",
+            "what": "المسافة بين ثقوب الماسورة على طولها (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32"
+          },
+          {
+            "v": "⁦2⁩",
+            "what": "قطر قرص الصمام النحاسي (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32"
+          },
+          {
+            "v": "⁦1/8⁩",
+            "what": "أقل سماكة لقرص الصمام النحاسي (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32"
+          }
+        ],
+        "rules": [
+          {
+            "rule": "الصرف السفلي مش تحسين اختياري: لما المية الجوفية تطلع لمستوى قريب من القاع، الضغط من تحت بيبقى أكبر من ضغط المية في الترعة وقت ما المنسوب يوطى، والنتيجة طفو التبطين أو تكسيره من غير أي حمل ظاهر من فوق.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) — ص 31"
+          },
+          {
+            "rule": "النوعان المذكوران مختلفان في الفكرة: مواسير في خنادق حصى بتنقل المية بره جسم الترعة أو لصناديق على القاع، وفرشة حصى نافذة أو جيوب رمل وحصى بتصرف المية في الترعة نفسها من خلال صمامات في القاع.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) — ص 31"
+          },
+          {
+            "rule": "الصمام القلاب اتجاه واحد بالتصميم: بيفتح لما الضغط الخارجي يزيد عن ضغط المية فوق القاع، وبيقفل لما العكس، فبيمنع رجوع مية الترعة للتربة. الصمام اللي بيقفل غلط بيخلي الصرف السفلي مصدر تسريب بدل ما يكون علاج.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) — ص 31"
+          },
+          {
+            "rule": "الفلتر هو شرط نجاح النظامين: المواسير والفلتر لازم يتغلفوا بفلتر بيمنع غسل نواعم التربة جوه الماسورة أو من خلال الصمام، ومن غيره النظام بيسد أو بيسحب التربة من تحت التبطين ويعمل فراغ.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) — ص 31"
+          },
+          {
+            "rule": "في المناطق اللي بيتجمد فيها الجو، النظام لازم يتصمم إنه يفضل شغال في البرد لو التجميد بيعمل ضغط خارجي، والصمام المتجمد بيحوّل النظام من علاج لمشكلة.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) — ص 32"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 60,
+              "vo": "التبطين بيتحط عشان يمنع التسريب من الترعة للتربة، لكن في أرض بمية جوفية عالية المية بتيجي في الاتجاه العكسى، ولما منسوب الترعة يوطى الضغط من تحت بيبقى لوحده.",
+              "screen": "مقطع ترعة فاضية ومية جوفية بترتفع تحتها."
+            },
+            {
+              "n": 2,
+              "dur": 60,
+              "vo": "والنتيجة مش شق صغير: التبطين بيتشال من مكانه بالطفو أو بيتكسر من غير أي حمل ظاهر من فوق، وفي مناطق التجميد التربة المشبعة المتجمدة بتزيد حجمها وترفع التبطين من تحته.",
+              "screen": "بلاطة تبطين مرفوعة من طرفها وتربة متجمدة تحتها."
+            },
+            {
+              "n": 3,
+              "dur": 60,
+              "vo": "التقرير بيذكر نوعين من العلاج. الأول مواسير في خنادق مليانة حصى على واحد أو على الاتنين من أكتاف الميل الداخلي، بقطر من أربع لست بوصات.",
+              "screen": "ماسورة في خندق حصى على كتف الميل."
+            },
+            {
+              "n": 4,
+              "dur": 60,
+              "vo": "والمواسير دي إما بتوصل لمصارف عرضية بتصرف تحت الترعة، أو بتعدي من خلال التبطين وتوصل لصناديق على القاع فيها صمامات قلابة باتجاه واحد.",
+              "screen": "صندوق على قاع الترعة وصمام قلاب مفتوح."
+            },
+            {
+              "n": 5,
+              "dur": 60,
+              "vo": "الصمام بيفتح لما الضغط من تحت يزيد عن ضغط المية فوق القاع وبيقفل لما العكس، وده الفرق بين نظام بيصرف ونظام بيشتغل كمصدر تسريب.",
+              "screen": "مقطع صمام في وضعين: فاتح وقافل."
+            },
+            {
+              "n": 6,
+              "dur": 60,
+              "vo": "النوع التاني مالوش مواسير: فرشة حصى نافذة أو جيوب رمل وحصى بتتصرف في الترعة على مسافات من عشر لعشرين قدم من خلال صمامات في القاع.",
+              "screen": "فرشة حصى متدرجة وصمامات على القاع بمسافات."
+            },
+            {
+              "n": 7,
+              "dur": 60,
+              "vo": "والشكل بيوضح صمام لوحده في تربة رملية: ماسورة قطرها بوصة ونص، وثقوب قطرها نص بوصة متبادلة بمسافة بوصة وبإزاحة خمسة وأربعين درجة، وقرص نحاسي بوصتين.",
+              "screen": "رسم مقطع للصمام والفلتر حواليه."
+            },
+            {
+              "n": 8,
+              "dur": 60,
+              "vo": "والفلتر حوالين الماسورة متدرج: حصى ناعم من رقم أربعة لتلاتة على تمانية، وحصى خشن من تلاتة أرباع لبوصة ونص، وكل طبقة بسماكة ست بوصات، والميل الجانبي واحد ونص لواحد.",
+              "screen": "ثلاث طبقات حصى بمقاسات متدرجة."
+            },
+            {
+              "n": 9,
+              "dur": 60,
+              "vo": "الشرط اللي بيتنسى: المواسير والفلتر لازم يتغلفوا بفلتر بيمنع غسل نواعم التربة جوه الماسورة أو من خلال الصمام، ومن غيره النظام بيسد أو بيسحب التربة ويعمل فراغ تحت التبطين.",
+              "screen": "نواعم تربة بتتحرك ناحية ثقوب ماسورة."
+            },
+            {
+              "n": 10,
+              "dur": 60,
+              "vo": "وفي المناطق اللي بيتجمد فيها الجو النظام لازم يفضل شغال في البرد، لأن الصمام المتجمد أو الماسورة اللي بتقف معناها نظام موجود على الورق ومش موجود في الشتا.",
+              "screen": "صمام متجمد وماسورة مغلقة بالجليد."
+            },
+            {
+              "n": 11,
+              "dur": 60,
+              "vo": "اللي تاخده معاك: التبطين بيتضرر من تحت لما المية الجوفية تعلى، والعلاج مواسير بفلتر أو فرشة حصى بصمامات في القاع، والفلتر المتدرج هو اللي بيخلي النظام يعيش.",
+              "screen": "أربع نقاط على الشاشة بترتيب النظام من التربة للقاع."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "إمتى الضغط من تحت التبطين يبقى أخطر؟",
+            "options": [
+              "لما منسوب المية في الترعة يعلى",
+              "لما الترعة تفضل فاضية أو منسوبها يوطى",
+              "لما التبطين يبقى خرسانة",
+              "لما الميل يبقى واحد لواحد"
+            ],
+            "a": 1,
+            "why": "التقرير بيربط الخطر بانخفاض منسوب الترعة أو فراغها، لأن الضغط من تحت ساعتها بيبقى غير متوازن وبيوصل لدرجة ترفع التبطين أو تكسره."
+          },
+          {
+            "q": "إيه وظيفة الصمام القلاب في صندوق على القاع؟",
+            "options": [
+              "يقيس التصرف",
+              "يفتح للضغط الخارجي ويقفل على مية الترعة",
+              "يخلط الحصى بالرمل",
+              "يزود منسوب الترعة"
+            ],
+            "a": 1,
+            "why": "الصمام باتجاه واحد: بيفتح لما الضغط الخارجي يزيد عن ضغط المية فوق القاع، وبيمنع رجوع مية الترعة للتربة."
+          },
+          {
+            "q": "ليه الفلتر حوالين الماسورة متدرج مش طبقة واحدة؟",
+            "options": [
+              "عشان الشكل",
+              "عشان يمنع غسل نواعم التربة جوه الماسورة",
+              "عشان يقلل التكلفة",
+              "عشان يزود وزن التبطين"
+            ],
+            "a": 1,
+            "why": "التقرير بيطلب إن النظامين يتغلفوا بفلتر بيمنع piping لنواعم التربة جوه الماسورة أو من خلال الصمام، والتدرج هو اللي بيعمل ده."
+          }
+        ]
+      },
+      {
+        "id": "cl-s1-e18",
+        "n": 18,
+        "title": "التشققات والانكماش والتغير الحراري: الفاصل بيحدد مكان الشرخ مش بيمنعه",
+        "idea": "الحلقة بتبدأ من إن الخرسانة بتنكمش من السطح أسرع من القلب، والتقييد بيحوّل الانكماش لشد وشرخ. وبعدها التمدد الحراري كحركة رايحة جاية، والنوعين المختلفين من الفواصل (انكماش وتمدد). وتقفل على الجدول اللي بيربط تصرف الترعة بسماكة البطانة وبمسافة الفاصل العرضي، والفاصل الطولي اللي بيبقى مطلوب فوق عرض قاع معين، والفرق بين البطانة المسلحة وغير المسلحة.",
+        "minutes": 11,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "videos": [],
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 76,
+            "title": "USBR Joint Spacing for Concrete Structures (2016) — القسم Reasons for Joints (ص 6) والشكل 5 (ص 14) والجدول 4 (ص 23)",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "09-18",
+            "title": "التشققات والانكماش والتغير الحراري",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "الانكماش بالجفاف (drying shrinkage): نقص حجم الخرسانة وهي بتنشف، وبيبدأ من السطح.",
+              "فاصل الانكماش (contraction joint): فاصل بيتعمل عشان يحدد مكان الشرخ الناتج عن الانكماش.",
+              "فاصل التمدد (expansion joint): فاصل بيستقبل حركة حرارية أو حركة بين منشأتين مختلفتين.",
+              "فاصل التنفيذ (construction joint): فاصل بين صبتين، ومش شرط إنه يستقبل حركة.",
+              "معامل التمدد الحراري (coefficient of thermal expansion): رقم بيحوّل فرق الحرارة لحركة في الطول.",
+              "التقييد (restraint): أي حاجة بتمنع الخرسانة إنها تنكمش بحرية، وبتولّد شد وشرخ."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "ليه الخرسانة بتتشرخ من نفسها"
+          },
+          {
+            "t": "p",
+            "ar": "الخرسانة بتنكمش وهي بتنشف. الانكماش بيبدأ من السطح، والسطح بينكمش أسرع من القلب، فالطبقات الداخلية بتقيد السطح وتمنعه، والنتيجة شد في السطح. ولما الشد يعدي مقاومة الخرسانة، بيحصل شرخ."
+          },
+          {
+            "t": "p",
+            "ar": "والتقرير بيسمي اللي بيقيد الحركة: الأجزاء المتصلة من الخرسانة، وطبقة الأساس تحت البلاطة، وحديد التسليح. كل واحد فيهم بيمنع الانكماش الحر ويحوّله لشد."
+          },
+          {
+            "t": "p",
+            "ar": "والحل مش إنك تمنع الانكماش، لأن كل الخرسانة بتنكمش. الحل إنك تحدد مكان الشرخ بفاصل، عشان يحصل في خط مستقيم معروف بدل ما يحصل عشوائي في وش البطانة."
+          },
+          {
+            "t": "h",
+            "ar": "التمدد الحراري: نفس الفكرة برقم"
+          },
+          {
+            "t": "p",
+            "ar": "معامل التمدد الحراري بيحوّل فرق الحرارة لحركة في الطول، والمعهد الأمريكي للخرسانة بيوصي بقيمة محددة للخرسانة لما تحسب الحركة. الفرق الحقيقي مش في الرقم، الفرق إن الحركة الحرارية بتروح وتيجي، والانكماش بيروح في اتجاه واحد."
+          },
+          {
+            "t": "p",
+            "ar": "وعشان كده في نوعين مختلفين من الفواصل: فاصل انكماش بيستقبل نقص في الطول، وفاصل تمدد بيستقبل زيادة فيه أو حركة بين منشأتين مختلفتين في الهبوط."
+          },
+          {
+            "t": "h",
+            "ar": "مسافة الفاصل مش رقم واحد"
+          },
+          {
+            "t": "p",
+            "ar": "التقرير بيحط جدول بيربط تصرف الترعة بسماكة البطانة، وبعدها بيربط كل سماكة بمسافة فاصل عرضي. الترعة الصغيرة بتبطانة رقيقة بتحتاج فواصل أقرب من الترعة الكبيرة ببطانة سميكة."
+          },
+          {
+            "t": "p",
+            "ar": "والمنطق الهندسي ورا الجدول بسيط: البطانة الرقيقة بتنكمش أقل في القيمة المطلقة، لكنها بتتشقق بسرعة لأن مقاومتها للشد أقل، فالمسافة بين الفواصل بتقصر. والبطانة السميكة بتستحمل شد أكبر، فالمسافة بتطول."
+          },
+          {
+            "t": "p",
+            "ar": "وفيه فاصل تاني غير العرضي: الفاصل الطولي. التقرير بيقول إنه بيبقى مطلوب لما عرض القاع يعدي حد معين، وساعتها بياخد نفس مسافة الفاصل العرضي. يعني مش كل ترعة محتاجة فاصل طولي."
+          },
+          {
+            "t": "h",
+            "ar": "الفواصل في البطانة المسلحة وغير المسلحة"
+          },
+          {
+            "t": "p",
+            "ar": "حديد التسليح بيغيّر الحساب. البطانة المسلحة ليها أقصى مسافة محددة لفواصل الانكماش، والبطانة غير المسلحة مسافتها بتتحسب من سماكتها ومن التصرف زي ما الجدول بيوضح."
+          },
+          {
+            "t": "p",
+            "ar": "وفواصل التمدد ليها أقصى مسافة تانية أطول بكتير، لأنها بتستقبل حركة مش انكماش. والخلط بين النوعين أخطر غلط في الموضوع ده: لو حسبت فاصل تمدد بمسافة انكماش، بتدفع تكلفة فواصل مش محتاجها، ولو العكس، البطانة بتتشرخ في مكان مش متوقع."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "تصميم خلطة الخرسانة ومعالجات الانكماش الكيماوية: دي مادة تكنولوجيا الخرسانة.",
+              "حساب الإجهادات الحرارية في البطانة: دي مادة تحليل إنشائي.",
+              "تفاصيل تنفيذ الفاصل نفسه (شكل المقطع ومادة الحشو): ليها مواصفات ورسومات تنفيذ."
+            ]
+          },
+          {
+            "t": "p",
+            "ar": "اللي تاخده معاك: الخرسانة بتنكمش والتمدد الحراري بيحركها، والفاصل بيحدد مكان الشرخ مش بيمنعه. والمسافة بين الفواصل بتتحدد من تصرف الترعة وسماكة البطانة، والفاصل الطولي مش دايمًا مطلوب، وفواصل التمدد مسافتها أطول بكتير من فواصل الانكماش."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "⁦6⁩",
+            "what": "معامل التمدد الحراري للخرسانة اللي بيوصي بيه المعهد الأمريكي للخرسانة (× عشرة أس سالب ستة لكل درجة فهرنهايت)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Reasons for Joints: Shrinkage وThermal Expansion or Contraction — ص 6"
+          },
+          {
+            "v": "⁦53⁩",
+            "what": "طول أكبر بلاطة صبت بمعالج انكماش حديث في سد إيكو (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Reasons for Joints: Shrinkage وThermal Expansion or Contraction — ص 6"
+          },
+          {
+            "v": "⁦5.5⁩",
+            "what": "سماكة نفس البلاطة في سد إيكو (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Reasons for Joints: Shrinkage وThermal Expansion or Contraction — ص 6"
+          },
+          {
+            "v": "⁦500⁩",
+            "what": "أقصى تصرف للترعة اللي تتغطى ببطانة سماكتها اتنين ونص بوصة (قدم مكعب لكل ثانية)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦1500⁩",
+            "what": "أقصى تصرف لسماكة تلاتة بوصات (قدم مكعب لكل ثانية)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦3500⁩",
+            "what": "أقصى تصرف لسماكة تلاتة ونص (قدم مكعب لكل ثانية)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦7500⁩",
+            "what": "أقصى تصرف لسماكة أربعة بوصات (قدم مكعب لكل ثانية)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦20000⁩",
+            "what": "أقصى تصرف لسماكة أربعة ونص (قدم مكعب لكل ثانية)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦10⁩",
+            "what": "مسافة الفاصل العرضي للبطانة اللي سماكتها اتنين ونص بوصة (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦12⁩",
+            "what": "مسافة الفاصل العرضي لسماكة تلاتة بوصات (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦14⁩",
+            "what": "مسافة الفاصل العرضي لسماكة تلاتة ونص (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦15⁩",
+            "what": "مسافة الفاصل العرضي لسماكة أربعة أو أربعة ونص (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦20⁩",
+            "what": "عرض القاع اللي فوقه الفاصل الطولي بياخد نفس مسافة الفاصل العرضي (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14"
+          },
+          {
+            "v": "⁦25⁩",
+            "what": "أقصى مسافة لفواصل الانكماش في البطانة الخرسانية المسلحة عند الاستصلاح (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Summary of Joint Spacing: الجدول 4 «Recommended Joint Spacing for Concrete Canal Lining» — ص 23"
+          },
+          {
+            "v": "⁦250⁩",
+            "what": "أقصى مسافة لفواصل التمدد عند الاستصلاح (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Summary of Joint Spacing: الجدول 4 «Recommended Joint Spacing for Concrete Canal Lining» — ص 23"
+          },
+          {
+            "v": "⁦7.5⁩",
+            "what": "أقل مسافة عرضية عند المعهد الأمريكي للخرسانة لبطانة سماكتها بوصتين (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Summary of Joint Spacing: الجدول 4 «Recommended Joint Spacing for Concrete Canal Lining» — ص 23"
+          },
+          {
+            "v": "⁦10⁩",
+            "what": "أعلى مسافة عرضية لنفس السماكة عند نفس المعهد (قدم)",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Summary of Joint Spacing: الجدول 4 «Recommended Joint Spacing for Concrete Canal Lining» — ص 23"
+          }
+        ],
+        "rules": [
+          {
+            "rule": "الشرخ في البطانة الخرسانية مش عيب تنفيذ بالضرورة: الخرسانة بتنكمش وهي بتنشف، والسطح بينكمش أسرع من القلب، فالسطح بيتشد على القلب ويتشرخ لو مفيش فاصل بيوجه الشرخ لمكان محدد.",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Reasons for Joints — ص 6"
+          },
+          {
+            "rule": "الفاصل مش حل للشرخ، هو تحديد لمكانه: الفاصل بيتعمل عشان الشرخ يحصل في خط مستقيم معروف بدل ما يحصل عشوائي في وش البطانة.",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints — ص 14"
+          },
+          {
+            "rule": "مسافة الفواصل مش رقم واحد في كل ترعة: بتتحدد من تصرف الترعة وسماكة البطانة، والجدول بيربط كل تصرف بسماكة، وكل سماكة بمسافة فاصل عرضي.",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 — ص 14"
+          },
+          {
+            "rule": "الفواصل الطولية مش دايمًا مطلوبة: بتبقى مطلوبة لما عرض القاع يعدي حد معين، وساعتها مسافتها بتاخد نفس مسافة الفاصل العرضي.",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 — ص 14"
+          },
+          {
+            "rule": "فواصل التمدد حاجة تانية خالص: مسافتها أطول بكتير من فواصل الانكماش، لأنها بتستقبل حركة حرارية مش انكماش جفاف، والخلط بين النوعين بيخلي التصميم غلط في الاتجاهين.",
+            "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — الجدول 4 — ص 23"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 60,
+              "vo": "الخرسانة بتنكمش وهي بتنشف، والسطح بينكمش أسرع من القلب، فالطبقات الداخلية بتقيده وتولّد فيه شد، ولما الشد يعدي مقاومتها بيحصل الشرخ.",
+              "screen": "سطح بلاطة بينكمش وقوس شد في المقطع."
+            },
+            {
+              "n": 2,
+              "dur": 60,
+              "vo": "والتقرير بيسمي اللي بيقيد الحركة: الخرسانة المتصلة، وطبقة الأساس تحت البلاطة، وحديد التسليح، وكلهم بيمنعوا الانكماش الحر ويحوّلوه لشد في الخرسانة نفسها.",
+              "screen": "ثلاثة مصادر تقييد تحت البلاطة الخرسانية: الخرسانة المتصلة نفسها، وطبقة الأساس اللي تحت البلاطة، وحديد التسليح جواها، وكلهم بيمنعوا الانكماش الحر."
+            },
+            {
+              "n": 3,
+              "dur": 60,
+              "vo": "الحل مش منع الانكماش، لأن كل الخرسانة بتنكمش، الحل إن الفاصل يحدد مكان الشرخ في خط مستقيم معروف بدل ما يحصل عشوائي في وش البطانة.",
+              "screen": "شرخ عشوائي مقابل فاصل مستقيم."
+            },
+            {
+              "n": 4,
+              "dur": 60,
+              "vo": "والتمدد الحراري بيفرق عن الانكماش في حاجة مهمة: الحركة الحرارية بتروح وتيجي مع الفصول، والانكماش بيروح في اتجاه واحد وبيستقر.",
+              "screen": "سهم حركة رايح جاي وسهم انكماش في اتجاه واحد."
+            },
+            {
+              "n": 5,
+              "dur": 60,
+              "vo": "وعشان كده فيه نوعين فواصل: فاصل انكماش بيستقبل نقص الطول، وفاصل تمدد بيستقبل الزيادة أو حركة بين منشأتين مختلفتين في الهبوط.",
+              "screen": "مقطع فاصلين بوصف كل واحد."
+            },
+            {
+              "n": 6,
+              "dur": 60,
+              "vo": "ومسافة الفاصل مش رقم واحد في كل ترعة: التقرير بيربط تصرف الترعة بسماكة البطانة، وبعدها بيربط كل سماكة بمسافة فاصل عرضي.",
+              "screen": "جدول التصرف والسماكة والمسافة."
+            },
+            {
+              "n": 7,
+              "dur": 60,
+              "vo": "الترعة الصغيرة ببطانة رقيقة فواصلها أقرب، لأن مقاومتها للشد أقل، والترعة الكبيرة ببطانة سميكة مسافتها بتطول لأنها بتستحمل شد أكبر.",
+              "screen": "ترعتين جنب بعض بمسافات فواصل مختلفة."
+            },
+            {
+              "n": 8,
+              "dur": 60,
+              "vo": "وفيه فاصل تاني غير العرضي: الطولي، وبيبقى مطلوب لما عرض القاع يعدي حد معين، وساعتها بياخد نفس مسافة الفاصل العرضي.",
+              "screen": "قاع عريض وفاصل طولي في النص."
+            },
+            {
+              "n": 9,
+              "dur": 60,
+              "vo": "وحديد التسليح بيغيّر الحساب: البطانة المسلحة ليها أقصى مسافة محددة، وغير المسلحة مسافتها بتتحسب من السماكة والتصرف مع بعض، مش من سماكة واحدة لوحدها.",
+              "screen": "بطانة بحديد تسليح وبطانة من غيره جنب بعض للمقارنة: الأولى مسافة فاصلها محددة برقم، والتانية مسافتها بتتحسب من سماكتها وتصرف الترعة."
+            },
+            {
+              "n": 10,
+              "dur": 60,
+              "vo": "وفواصل التمدد مسافتها أطول بكتير من فواصل الانكماش، والخلط بين النوعين بيكلف في اتجاهين: فواصل مش محتاجها، أو شرخ في مكان مش متوقع.",
+              "screen": "شريط طويل بعلامات فواصل متباعدة."
+            },
+            {
+              "n": 11,
+              "dur": 60,
+              "vo": "اللي تاخده معاك: الخرسانة بتنكمش والفاصل بيحدد مكان الشرخ، والمسافة بتتحدد من التصرف والسماكة، والفاصل الطولي مش دايمًا مطلوب، وفواصل التمدد مسافتها أطول.",
+              "screen": "أربع نقاط على الشاشة."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "ليه الفاصل بيتعمل في البطانة الخرسانية؟",
+            "options": [
+              "عشان يمنع الانكماش",
+              "عشان يحدد مكان الشرخ في خط معروف",
+              "عشان يزود مقاومة الخرسانة",
+              "عشان يقلل سماكة البطانة"
+            ],
+            "a": 1,
+            "why": "التقرير بيقول إن كل الخرسانة بتنكمش، والفاصل بيحدد مكان الشرخ الناتج عن الانكماش بدل ما يحصل عشوائي."
+          },
+          {
+            "q": "إيه اللي بيحدد مسافة الفاصل العرضي في البطانة غير المسلحة؟",
+            "options": [
+              "لون البطانة",
+              "تصرف الترعة وسماكة البطانة",
+              "عدد الفواصل الطولية",
+              "نوع الأسمنت"
+            ],
+            "a": 1,
+            "why": "الجدول بيربط تصرف الترعة بسماكة البطانة، وبعدها بيربط كل سماكة بمسافة فاصل عرضي."
+          },
+          {
+            "q": "إيه الفرق بين فاصل الانكماش وفاصل التمدد؟",
+            "options": [
+              "مفيش فرق",
+              "الانكماش بيستقبل نقص الطول والتمدد بيستقبل حركة حرارية أو حركة بين منشأتين",
+              "التمدد بيستقبل نقص الطول",
+              "الانكماش بيتعمل في المباني بس"
+            ],
+            "a": 1,
+            "why": "النوعين ليهم وظيفتين مختلفتين، ومسافة التمدد أطول بكتير من مسافة الانكماش."
+          }
+        ]
+      },
+      {
+        "id": "cl-s1-e19",
+        "n": 19,
+        "title": "المتانة والعمر الافتراضي: البطانة بتعيش قد إيه وليه",
+        "idea": "الحلقة بتبدأ من سؤال العمر الافتراضي وتربطه بتلات شروط مع بعض (تصميم وتنفيذ وصيانة) بدل رقم واحد. وبعدها الدليل الميداني: قطاعات بسماكة محددة اتصبت من عشرات السنين وفضلت بحالة جيدة، ودور البيئة في سرعة التدهور، والصيانة كجزء من حساب العمر (ومواد منع التسرب بعد سنين تعرض)، وتقفل على إعادة التبطين كشراء عمر جديد بشرط سلامة اللي تحتها.",
+        "minutes": 11,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "videos": [],
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 75,
+            "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV القسم 28(a) Service History (ص 47)، ومواد منع التسرب (ص 54)، وإعادة التبطين (ص 58 وص 59)",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "09-19",
+            "title": "المتانة والعمر الافتراضي",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "العمر التشغيلي (serviceable life): المدة اللي البطانة بتفضل فيها شغالة بوظيفتها مش مجرد موجودة.",
+              "الصيانة الوقائية (preventive maintenance): شغل بيتعمل قبل الفشل، وبيطول العمر بدل ما يصلحه.",
+              "إعادة التبطين (resurfacing): طبقة جديدة فوق القديمة، وعمرها مرتبط بحالة اللي تحتها.",
+              "التدهور (deterioration): فقد تدريجي في خواص البطانة بسبب التجميد والصهر والتفاعلات والاحتكاك.",
+              "مادة منع التسرب (joint sealant): مادة بتملا الفاصل أو الشرخ وتمنع نفاذ المية، وبتتقاس بعمرها في التعرض.",
+              "البيئة (exposure): التجميد والصهر والرطوبة والأملاح، وبتحدد سرعة التدهور أكتر من عمر البطانة نفسها."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "العمر مش رقم في كتالوج"
+          },
+          {
+            "t": "p",
+            "ar": "السؤال اللي بيتسأل في أي مقايسة هو: البطانة دي هتعيش كام سنة؟ والمصدر بيجاوب برقم، بس الرقم مش مطلق. البطانة الخرسانية اللي متصممة ومتنفذة ومتصانة صح ليها متوسط عمر تشغيلي بيعدي أربعين سنة."
+          },
+          {
+            "t": "p",
+            "ar": "والتلات شروط دول مش كلام إنشاء: لو التصميم غلط في السماكة أو الفواصل، أو التنفيذ غلط في الدمك والمعالجة، أو الصيانة اتأخرت، الرقم ده مش مضمون. والعمر الافتراضي في المقايسة بيتكتب على أساس الشروط دي كلها."
+          },
+          {
+            "t": "h",
+            "ar": "الدليل من الميدان مش من الحساب"
+          },
+          {
+            "t": "p",
+            "ar": "المصدر مش بيبني الرقم على حساب نظري. بيبني على مساحات كبيرة من البطانة الخرسانية اللي كانت موجودة وقتها، وعلى قطاعات بسماكة من تلاتة لأربعة بوصة اتصبت في الفترة من ألف وتسعمية وعشرة لألف وتسعمية وستاشر في مشروعات في ولايات مختلفة، وفضلت بحالة جيدة بصيانة قليلة."
+          },
+          {
+            "t": "p",
+            "ar": "والفرق مهم: البطانة الرقيقة اللي فضلت أربعين سنة في بيئة معتدلة مش دليل إن نفس السماكة هتعيش نفس المدة في بيئة بتجمد وتصهر كل شتا. البيئة بتحدد سرعة التدهور."
+          },
+          {
+            "t": "h",
+            "ar": "الصيانة بتشتري عمر"
+          },
+          {
+            "t": "p",
+            "ar": "الصيانة في المصدر جزء من الحساب مش تصليح بعد الفشل. البطانة اللي بتتصان بصيانة قليلة هتخدم سنين كتير زيادة، واللي بتسيب الشقوق مفتوحة بتخسر العمر ده بسرعة لأن المية بتوصل للتربة تحتها."
+          },
+          {
+            "t": "p",
+            "ar": "وفيه نوع صيانة بيطول العمر أكتر من الترقيع: مواد منع التسرب في الفواصل والشقوق. المصدر بيقيّمها بعد تلات سنين تعرض، والمواد اللي فضلت سليمة هي اللي بتتقبل، واللي ما استحملتش بتتشال."
+          },
+          {
+            "t": "h",
+            "ar": "إعادة التبطين: عمر جديد مش مشكلة محلولة"
+          },
+          {
+            "t": "p",
+            "ar": "لما البطانة تتدهور، إعادة التبطين بطبقة أسفلت ساخن بتشتري عمر جديد. المصدر بيذكر حذاء نصفي أسفلتي فضل بحالة جيدة بعد أربعتاشر سنة خدمة، وبطانة تانية فضلت بحالة جيدة بعد ست سنين، ومساحة كبيرة من التبطين الأسفلتي الساخن اتحطت كإصلاح لبطانة خرسانية."
+          },
+          {
+            "t": "p",
+            "ar": "بس ده مش سحر: الطبقة الجديدة شغالة لأن اللي تحتها لسه شايل. لو البطانة القديمة فاقدة قدرتها الإنشائية، الطبقة الجديدة بتتشقق معاها، والعمر اللي اشتريته بيبقى قصير."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "تقييم حالة بطانة قائمة واختبارات التدهور: دي مادة صيانة المنشآت المائية.",
+              "اختيار مواد الإصلاح والمواصفات: دي مادة مواد البناء والمواصفات.",
+              "حساب العمر الاقتصادي ومقارنة البدائل: دي مادة اقتصاديات المشروعات."
+            ]
+          },
+          {
+            "t": "p",
+            "ar": "اللي تاخده معاك: العمر الافتراضي بيتحسب بتلات شروط مع بعض (تصميم وتنفيذ وصيانة)، والدليل من مساحات خدمت عشرات السنين، والصيانة بتطول العمر مش بس بتصلح، وإعادة التبطين بتشتري عمر جديد بشرط إن اللي تحتها لسه شايل."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "⁦40⁩",
+            "what": "متوسط العمر التشغيلي للبطانة الخرسانية المصممة والمنفذة والصيانة صح (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47"
+          },
+          {
+            "v": "⁦3⁩",
+            "what": "أقل سماكة للبطانة اللي فضلت بحالة جيدة من صبات ألف وتسعمية وعشرة (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47"
+          },
+          {
+            "v": "⁦4⁩",
+            "what": "أعلى سماكة لنفس المجموعة (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47"
+          },
+          {
+            "v": "⁦1910⁩",
+            "what": "أول سنة صب في المجموعة اللي اتفحصت بعد عشرات السنين (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47"
+          },
+          {
+            "v": "⁦1916⁩",
+            "what": "آخر سنة صب في نفس المجموعة (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47"
+          },
+          {
+            "v": "⁦14⁩",
+            "what": "عدد سنين خدمة الحذاء النصفي الأسفلتي وهو لسه بحالة جيدة (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: إصلاح بطانة خرسانية قديمة بالأسفلت الساخن ومدة خدمته — ص 58"
+          },
+          {
+            "v": "⁦1944⁩",
+            "what": "سنة تنفيذ الإصلاح الأسفلتي في القناة الرئيسية لمشروع بويسي (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكل 25: عمر الخدمة بعد إعادة التبطين — ص 59"
+          },
+          {
+            "v": "⁦6⁩",
+            "what": "عدد سنين خدمة بطانة تانية بحالة جيدة وقت الفحص (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكل 25: عمر الخدمة بعد إعادة التبطين — ص 59"
+          },
+          {
+            "v": "⁦100000⁩",
+            "what": "مساحة التبطين الأسفلتي الساخن اللي اتحط كإصلاح لبطانة خرسانية (ياردة مربعة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكل 25: عمر الخدمة بعد إعادة التبطين — ص 59"
+          },
+          {
+            "v": "⁦3⁩",
+            "what": "مدة تعرض مواد منع التسرب في الفواصل قبل تقييمها (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: مواد منع التسرب في الفواصل والشقوق وتقييمها — ص 54"
+          }
+        ],
+        "rules": [
+          {
+            "rule": "العمر الافتراضي مش رقم في كتالوج: المصدر بيربطه بتلات شروط مع بعض — تصميم صح وتنفيذ صح وصيانة — وبعدهم بيقول إن المتوسط بيعدي أربعين سنة. أي واحد في التلاتة ناقص، الرقم ده مش مضمون.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(a) Service History — ص 47"
+          },
+          {
+            "rule": "الدليل مش حساب نظري: بطانة بسماكة من تلاتة لأربعة بوصة اتصبت في الفترة من ألف وتسعمية وعشرة لألف وتسعمية وستاشر، وفضلت بحالة جيدة بصيانة قليلة، وده اللي بيبني عليه المصدر تقديره للعمر.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(a) Service History — ص 47"
+          },
+          {
+            "rule": "الصيانة جزء من العمر مش تصليح بعد الفشل: المصدر بيعدّ البطانة اللي اتصانت بصيانة قليلة إنها هتخدم سنين كتير زيادة، يعني العمر بيتحسب بالصيانة اللي اتعملت مش بالسنة اللي اتصبت فيها بس.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(a) Service History — ص 47"
+          },
+          {
+            "rule": "إعادة التبطين بتشتري عمر جديد مش بتحل المشكلة الأصلية: طبقة أسفلت فوق بطانة خرسانية قديمة فضلت بحالة جيدة بعد أربعتاشر سنة، وبطانة تانية بعد ست سنين، لكن ده بيعتمد على إن البطانة القديمة نفسها لسه شايلة.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 — ص 58 وص 59"
+          },
+          {
+            "rule": "مواد منع التسرب في الفواصل بتتقاس بالسنين مش بالتركيب: التقييم اتعمل بعد تلات سنين تعرض، والمواد اللي فضلت سليمة هي اللي اتقبلت، واللي ما استحملتش اتشالت.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 — ص 54"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 60,
+              "vo": "السؤال في أي مقايسة هو البطانة دي هتعيش كام سنة، والمصدر بيجاوب برقم بيعدي أربعين سنة، بس الرقم مش مطلق لأنه مربوط بتلات شروط مع بعض.",
+              "screen": "جدول مقايسة وعمر افتراضي على الشاشة."
+            },
+            {
+              "n": 2,
+              "dur": 60,
+              "vo": "التلات شروط تصميم صح وتنفيذ صح وصيانة صح، ولو واحد فيهم ناقص الرقم مش مضمون، لأن التصميم الغلط في السماكة أو الفواصل بيقصر العمر من أول سنة.",
+              "screen": "ثلاث شروط على الشاشة وواحد منهم ناقص."
+            },
+            {
+              "n": 3,
+              "dur": 60,
+              "vo": "والمصدر مش بيبني الرقم على حساب نظري، بيبنيه على مساحات كبيرة من البطانة كانت موجودة وقتها واتفحصت بعد سنين خدمة طويلة في مشروعات مختلفة.",
+              "screen": "مساحات تبطين قديمة تحت الفحص."
+            },
+            {
+              "n": 4,
+              "dur": 60,
+              "vo": "قطاعات بسماكة من تلاتة لأربعة بوصة اتصبت في الفترة من ألف وتسعمية وعشرة لألف وتسعمية وستاشر وفضلت بحالة جيدة بصيانة قليلة، ودي الشهادة اللي الرقم واقف عليها.",
+              "screen": "مقطع بطانة قديمة بحالة جيدة."
+            },
+            {
+              "n": 5,
+              "dur": 60,
+              "vo": "بس نفس السماكة في بيئة بتجمد وتصهر كل شتا مش هتعيش نفس المدة، لأن البيئة بتحدد سرعة التدهور أكتر من عمر البطانة نفسها.",
+              "screen": "مقطع تجميد وصهر على وش بطانة."
+            },
+            {
+              "n": 6,
+              "dur": 60,
+              "vo": "والصيانة جزء من الحساب مش تصليح بعد الفشل: البطانة اللي بتتصان بصيانة قليلة هتخدم سنين زيادة، واللي بتسيب الشقوق مفتوحة بتخسر العمر ده بسرعة.",
+              "screen": "شق مفتوح ومية بتنزل تحته."
+            },
+            {
+              "n": 7,
+              "dur": 60,
+              "vo": "ومواد منع التسرب في الفواصل بتتقاس بالسنين: المصدر بيقيّمها بعد تلات سنين تعرض، واللي فضلت سليمة بتتقبل واللي ما استحملتش بتتشال.",
+              "screen": "مادة منع تسرب في فاصل قبل وبعد التعرض."
+            },
+            {
+              "n": 8,
+              "dur": 60,
+              "vo": "ولما البطانة تتدهور، إعادة التبطين بطبقة أسفلت ساخن بتشتري عمر جديد، والمصدر بيذكر طبقة فضلت بحالة جيدة بعد أربعتاشر سنة خدمة.",
+              "screen": "طبقة أسفلت جديدة فوق بطانة قديمة."
+            },
+            {
+              "n": 9,
+              "dur": 60,
+              "vo": "وبطانة تانية فضلت بحالة جيدة بعد ست سنين، ومساحة كبيرة من التبطين الأسفلتي الساخن اتحطت كإصلاح لبطانة خرسانية في مشروعات مختلفة.",
+              "screen": "مساحات إصلاح على خريطة المشروعات."
+            },
+            {
+              "n": 10,
+              "dur": 60,
+              "vo": "بس إعادة التبطين مش سحر: الطبقة الجديدة شغالة لأن اللي تحتها لسه شايل، ولو البطانة القديمة فاقدة قدرتها الإنشائية الطبقة الجديدة بتتشقق معاها.",
+              "screen": "طبقة جديدة بتتشقق فوق بطانة متهالكة."
+            },
+            {
+              "n": 11,
+              "dur": 60,
+              "vo": "اللي تاخده معاك: العمر بيتحسب بتلات شروط مع بعض، والدليل من مساحات خدمت عشرات السنين، والصيانة بتطول العمر، وإعادة التبطين بتشتري عمر بشرط إن اللي تحتها لسه شايل.",
+              "screen": "أربع نقاط على الشاشة."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "إيه الشروط اللي بيتحسب عليها العمر الافتراضي في المصدر؟",
+            "options": [
+              "السماكة بس",
+              "تصميم وتنفيذ وصيانة",
+              "نوع الأسمنت",
+              "عرض الترعة"
+            ],
+            "a": 1,
+            "why": "المصدر بيقول إن البطانة المتصممة والمتنفذة والمتصانة صح ليها متوسط عمر تشغيلي بيعدي أربعين سنة، وأي شرط ناقص بيسقط الرقم."
+          },
+          {
+            "q": "إيه دليل المصدر على العمر ده؟",
+            "options": [
+              "حساب نظري",
+              "قطاعات اتصبت من زمان وفضلت بحالة جيدة",
+              "رأي المصنع",
+              "تجربة معملية قصيرة"
+            ],
+            "a": 1,
+            "why": "المصدر بيبني على مساحات كبيرة من البطانة وقطاعات بسماكة من تلاتة لأربعة بوصة اتصبت في الفترة من ألف وتسعمية وعشرة لألف وتسعمية وستاشر وفضلت بحالة جيدة."
+          },
+          {
+            "q": "إمتى إعادة التبطين بتشتري عمر فعلاً؟",
+            "options": [
+              "دايمًا",
+              "لما البطانة القديمة لسه شايلة",
+              "لما الطبقة الجديدة تخينة",
+              "لما الترعة تفضل فاضية"
+            ],
+            "a": 1,
+            "why": "الطبقة الجديدة بتشتغل لأن اللي تحتها شايل، ولو البطانة القديمة فاقدة قدرتها الإنشائية الطبقة الجديدة بتتشقق معاها."
+          }
+        ]
+      },
+      {
+        "id": "cl-s1-e20",
+        "n": 20,
+        "title": "طرق التنفيذ والمعدات: الماكينة بتحدد شكل البطانة وجودتها",
+        "idea": "الحلقة بتبدأ من إن الماكينة هي اللي بتشكّل سطح البطانة، وإن الاختيار بينها بيتحدد من طول الترعة ومقطعها. وبعدها الدمك كتردد أدنى في المواصفات، والمعدل اليومي اللي لازم يتقري مع مساحة التبطين لكل قدم طولي، والسليب فورم الموجه بالقاع بحدوده (بيركب على التربة فمش بيستخدم مع المسلح، وجدواه بتقل مع كبر المحيط)، وتأثير طريقة تغذية الخرسانة على المعدل.",
+        "minutes": 11,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "videos": [],
+        "status": "available",
+        "comes_from": null,
+        "leads_to": null,
+        "material": [
+          {
+            "n": 75,
+            "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV القسم 28(c) و28(d) Construction Methods and Equipment (ص 49 · 51 · 52)",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "09-20",
+            "title": "طرق التنفيذ والمعدات",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "السليب فورم (slip-form): قالب متحرك بيشكّل سطح البطانة ويملسه وهو ماشي.",
+              "السليب فورم الموجه بالقاع (subgrade-guided): ماكينة بتمشي على التربة نفسها من غير قضبان.",
+              "الهزاز (vibrator): جهاز بيدخل الخرسانة في القالب بتردد محدد وبيطرد الفراغات.",
+              "معمل الخلط المتحرك (traveling plant mixer): وحدة خلط بتتحرك مع ماكينة التبطين وبتغذيها بالخرسانة الطازة.",
+              "مساحة التبطين لكل قدم طولي (square yards per linear foot): مقياس بيحوّل مقطع الترعة لمساحة سطح، وبيستخدم في حساب المعدل.",
+              "المساحة المشدودة بالواير (winch-drawn screed): بديل للماكينات في المسافات القصيرة، بمساحة بتتش د بالواير على الميل."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "الماكينة هي اللي بتشكّل السطح"
+          },
+          {
+            "t": "p",
+            "ar": "في التبطين الخرساني، الماكينة مش بتصب الخرسانة وخلاص. السليب فورم هو قالب متحرك بيشكّل السطح ويملسه وهو ماشي، فدقة حركته هي دقة السطح النهائي. أي عيب في الاستواء أو في الميل بيبان في البطانة كلها مش في متر واحد."
+          },
+          {
+            "t": "p",
+            "ar": "والاختيار بين الماكينات بيتحدد من طول الترعة ومقطعها. الترع الكبيرة الطويلة بتبرر ماكينة على قضبان على البنكين، أو ماكينة زحف على جنازير. والمسافات القصيرة من الترع الكبيرة ما بتبررش الماكينات دي، فبتنفذ بمساحة مشدودة بالواير بتشتغل عرضي على الميل."
+          },
+          {
+            "t": "h",
+            "ar": "الدمك: رقم في المواصفات مش إحساس"
+          },
+          {
+            "t": "p",
+            "ar": "الخرسانة في الماكينة بتتدك بهزاز، والهزاز ليه تردد أدنى في المواصفات. من غير التردد ده، الخرسانة بتفضل فيها فراغات مهما كان شكل السطح الخارجي حلو، والفراغات دي بتفتح الباب للتدهور بعد كام شتا."
+          },
+          {
+            "t": "p",
+            "ar": "والهزاز مركب في الماكينة قبل حد القالب بشوية، فبيشتغل على الخرسانة وهي لسه قابلة للتشكيل. الترتيب ده هو اللي بيفرق بين ماكينة تبطين وماكينة بتفرش خرسانة بس."
+          },
+          {
+            "t": "h",
+            "ar": "المعدل بيتقاس بمقياسين"
+          },
+          {
+            "t": "p",
+            "ar": "التقرير بيذكر معدلات التنفيذ، بس بيعرضها جنب مساحة التبطين لكل قدم طولي. السبب إن الرقم لوحده بيضلل: ترعة صغيرة بمقطع صغير بتقطع أمتار كتير في اليوم بمساحة قليلة، وترعة كبيرة بتقطع أقل بمساحة أكبر."
+          },
+          {
+            "t": "p",
+            "ar": "في الترع الكبيرة، التقرير بيقول إن المعدل بيتعدى حد معين من الأقدام الطولية في اليوم، وبيحدد مساحة التبطين لكل قدم طولي في الحالة دي. الاتنين مع بعض هما اللي بيقولوا حجم الشغل الحقيقي في اليوم."
+          },
+          {
+            "t": "h",
+            "ar": "الترع الصغيرة: معدة تانية ومنطق تاني"
+          },
+          {
+            "t": "p",
+            "ar": "في الترع الصغيرة والترع الزراعية، السليب فورم الموجه بالقاع بيمشي على التربة نفسها من غير قضبان. الفايدة إنه بيستغنى عن تجهيز القضبان، والعيب إنه بيركب على التربة فمش بيستخدم مع البطانة المسلحة، وبيقلل جدواه لما محيط المقطع يكبر."
+          },
+          {
+            "t": "p",
+            "ar": "ومعدلات التنفيذ في الحالة دي بتتغير بشكل كبير لما تتغير طريقة تغذية الخرسانة. التقرير بيذكر مشروع انتقل من معدل يومي متواضع لمعدل أعلى بكتير بعد ما استخدم معمل خلط متحرك، وفي ترع زراعية تانية المعدل وصل لميل في اليوم ببطانة رقيقة."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "اختيار ماكينة بموديل ومواصفات وسعر: دي كتالوجات المصنعين والمقارنة الفنية والاقتصادية.",
+              "تصميم الخلطة وضبط الرطوبة عند التشغيل: دي مادة تكنولوجيا الخرسانة.",
+              "برنامج التنفيذ وحساب مدة المشروع: دي مادة إدارة المشروعات."
+            ]
+          },
+          {
+            "t": "p",
+            "ar": "اللي تاخده معاك: الماكينة بتشكّل السطح وبتحدد جودته، والاختيار بيتحدد من الطول والمقطع مش من التفضيل، والدمك تردد أدنى في المواصفات، والمعدل لازم يتقري بمساحة التبطين لكل قدم طولي، والمعدة الموجهة بالقاع ليها حدود واضحة."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "⁦20⁩",
+            "what": "عدد السنين اللي كانت فيها ماكينات السليب فورم على قضبان مستخدمة بشكل عام وقت التقرير (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الترع الكبيرة وماكينات السليب فورم على قضبان — ص 49"
+          },
+          {
+            "v": "⁦4000⁩",
+            "what": "أقل تردد لهزاز الخرسانة في ماكينة التبطين (دورة في الدقيقة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51"
+          },
+          {
+            "v": "⁦10⁩",
+            "what": "أقل مساحة تبطين لكل قدم طولي في الترع الكبيرة (ياردة مربعة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51"
+          },
+          {
+            "v": "⁦12⁩",
+            "what": "أعلى مساحة تبطين لكل قدم طولي في الترع الكبيرة (ياردة مربعة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51"
+          },
+          {
+            "v": "⁦1000⁩",
+            "what": "أقل معدل تبطين يومي بيتحقق في الترع الكبيرة (قدم طولي في اليوم)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51"
+          },
+          {
+            "v": "⁦1915⁩",
+            "what": "سنة أول استخدام معروف للسليب فورم الموجه بالقاع في مشروع أوما تيلا (سنة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51"
+          },
+          {
+            "v": "⁦40⁩",
+            "what": "محيط التبطين اللي عنده السليب فورم الموجه بالقاع بيبقى أقل عملية (قدم)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52"
+          },
+          {
+            "v": "⁦600⁩",
+            "what": "معدل التبطين اليومي في مشروع جيلا قبل استخدام معمل الخلط المتحرك (ياردة مربعة في اليوم)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52"
+          },
+          {
+            "v": "⁦4000⁩",
+            "what": "المعدل اليومي في نفس المشروع بعد معمل الخلط المتحرك (ياردة مربعة في اليوم)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52"
+          },
+          {
+            "v": "⁦1.25⁩",
+            "what": "مساحة التبطين لكل قدم طولي في حالة مشروع جيلا (ياردة مربعة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52"
+          },
+          {
+            "v": "⁦1.5⁩",
+            "what": "سماكة البطانة اللي اتنفذت بماكينات في ترع فينيكس (بوصة)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52"
+          },
+          {
+            "v": "⁦1⁩",
+            "what": "معدل التبطين اليومي في ترع فينيكس (ميل في اليوم)",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52"
+          }
+        ],
+        "rules": [
+          {
+            "rule": "الماكينة مش تفصيلة تنفيذ، هي اللي بتحدد شكل البطانة: السليب فورم هو القالب المتحرك اللي بيشكّل السطح ويملسه، فدقته هي دقة السطح النهائي.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) — ص 49"
+          },
+          {
+            "rule": "اختيار الماكينة بيتحدد من طول الترعة ومقطعها مش من التفضيل: الترع الكبيرة الطويلة بتبرر ماكينة على قضبان أو زحف، والمسافات القصيرة مش بتبررها فبتنفذ بمساحات مشدودة بالواير.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) — ص 49"
+          },
+          {
+            "rule": "الدمك في الماكينة بيحصل بهزاز بتردد محدد، مش بمجرد مرور القالب: التردد الأدنى شرط في المواصفات، ومن غيره الخرسانة بتفضل فيها فراغات مهما كان شكل السطح حلو.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) — ص 51"
+          },
+          {
+            "rule": "معدل التنفيذ مش رقم دعائي، هو حاصل ضرب مساحة المقطع في سرعة التقدم: التقرير بيذكر مساحة التبطين لكل قدم طولي جنب المعدل اليومي، والاتنين بيتقاسوا مع بعض.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) — ص 51"
+          },
+          {
+            "rule": "السليب فورم الموجه بالقاع بيركب على التربة نفسها مش على قضبان، وده بيمنعه من الاستخدام مع البطانة المسلحة، وبيقلل جدواه لما محيط المقطع يكبر، فحدود المعدة جزء من قرار التصميم.",
+            "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) — ص 52"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 60,
+              "vo": "في التبطين الخرساني الماكينة مش بتصب وخلاص: السليب فورم قالب متحرك بيشكّل السطح ويملسه وهو ماشي، فدقة حركته هي دقة السطح النهائي.",
+              "screen": "قالب متحرك بيشكّل سطح البطانة."
+            },
+            {
+              "n": 2,
+              "dur": 60,
+              "vo": "والاختيار بين الماكينات بيتحدد من طول الترعة ومقطعها: الترع الكبيرة الطويلة بتبرر ماكينة على قضبان أو ماكينة زحف على جنازير.",
+              "screen": "ماكينة على قضبان على بنكي الترعة."
+            },
+            {
+              "n": 3,
+              "dur": 60,
+              "vo": "والمسافات القصيرة من الترع الكبيرة ما بتبررش الماكينات دي، فبتنفذ بمساحة مشدودة بالواير بتشتغل عرضي على الميل بدل ماكينة كاملة.",
+              "screen": "مساحة مشدودة بالواير على الميل."
+            },
+            {
+              "n": 4,
+              "dur": 60,
+              "vo": "والخرسانة في الماكينة بتتدك بهزاز ليه تردد أدنى في المواصفات، ومن غيره بتفضل فيها فراغات مهما كان شكل السطح الخارجي حلو.",
+              "screen": "هزاز جوه القالب وفراغات في الخرسانة."
+            },
+            {
+              "n": 5,
+              "dur": 60,
+              "vo": "والهزاز مركب قبل حد القالب بشوية فبيشتغل على الخرسانة وهي لسه قابلة للتشكيل، والترتيب ده هو اللي بيفرق بين ماكينة تبطين وماكينة بتفرش.",
+              "screen": "ترتيب الهزاز والقالب في الماكينة."
+            },
+            {
+              "n": 6,
+              "dur": 60,
+              "vo": "التقرير بيعرض معدل التنفيذ جنب مساحة التبطين لكل قدم طولي، لأن الرقم لوحده بيضلل: ترعة صغيرة بتقطع مسافة أكبر بمساحة أقل.",
+              "screen": "مقارنة ترعة صغيرة وترعة كبيرة في اليوم."
+            },
+            {
+              "n": 7,
+              "dur": 60,
+              "vo": "وفي الترع الكبيرة المعدل بيتعدى حد معين من الأقدام الطولية في اليوم، والمساحة لكل قدم طولي بتتحدد معاه، والاتنين بيعبّروا عن حجم الشغل الحقيقي.",
+              "screen": "معدل يومي ومساحة على لوحة متابعة."
+            },
+            {
+              "n": 8,
+              "dur": 60,
+              "vo": "وفي الترع الصغيرة السليب فورم الموجه بالقاع بيمشي على التربة من غير قضبان، فبيستغنى عن تجهيزها، بس بيركب على التربة فمش بيستخدم مع البطانة المسلحة.",
+              "screen": "ماكينة ماشية على التربة في ترعة صغيرة."
+            },
+            {
+              "n": 9,
+              "dur": 60,
+              "vo": "وجدواه بتقل لما محيط المقطع يكبر، فحدود المعدة جزء من قرار التصميم مش ملاحظة تنفيذ، والمصدر بيقول إن الحد النهائي ما اتحددش بشكل قاطع.",
+              "screen": "مقطع بيكبر وماكينة بتقف عند حد."
+            },
+            {
+              "n": 10,
+              "dur": 60,
+              "vo": "وطريقة تغذية الخرسانة بتغيّر المعدل بشكل كبير: مشروع انتقل من معدل متواضع لمعدل أعلى بكتير بعد معمل خلط متحرك، وترع زراعية تانية وصلت لميل في اليوم.",
+              "screen": "معمل خلط متحرك بيغذي الماكينة."
+            },
+            {
+              "n": 11,
+              "dur": 60,
+              "vo": "اللي تاخده معاك: الماكينة بتحدد شكل السطح وجودته، والاختيار من الطول والمقطع، والدمك تردد في المواصفات، والمعدل بيتقري بالمساحة لكل قدم طولي.",
+              "screen": "أربع نقاط على الشاشة."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "إيه وظيفة السليب فورم في التبطين؟",
+            "options": [
+              "يخلط الخرسانة",
+              "يشكّل السطح ويملسه وهو ماشي",
+              "يقيس الميل بس",
+              "ينقل الخرسانة"
+            ],
+            "a": 1,
+            "why": "السليب فورم قالب متحرك بيشكّل سطح البطانة ويملسه، فدقة حركته هي دقة السطح النهائي."
+          },
+          {
+            "q": "ليه معدل التنفيذ لازم يتقري مع مساحة التبطين لكل قدم طولي؟",
+            "options": [
+              "لأن الرقم لوحده بيضلل بين مقطع صغير ومقطع كبير",
+              "لأن المساحة بتحدد السعر",
+              "لأن الميل بيتحسب منها",
+              "لأنها شرط في العقد"
+            ],
+            "a": 0,
+            "why": "ترعة صغيرة بمقطع صغير بتقطع مسافة أكبر في اليوم بمساحة أقل من ترعة كبيرة، فالرقم لوحده مش بيوصف حجم الشغل."
+          },
+          {
+            "q": "إيه الحد اللي بيقلل جدوى السليب فورم الموجه بالقاع؟",
+            "options": [
+              "لون الخرسانة",
+              "إنه بيركب على التربة فمش بيستخدم مع البطانة المسلحة",
+              "عدد العمال",
+              "نوع الأسمنت"
+            ],
+            "a": 1,
+            "why": "المعدة بتمشي على التربة نفسها، فمش بتناسب البطانة المسلحة، وجدواها بتقل لما محيط المقطع يكبر."
           }
         ]
       }
