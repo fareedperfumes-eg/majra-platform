@@ -11,12 +11,14 @@ type Props = {
   className?: string;
 };
 
-/** إطار رأسي ٩:١٦ للفيديو. صامت وبيشتغل لوحده، وبضغطة واحدة الصوت بيفتح.
- *  الإطار محجوز دايمًا بنسبة ٩:١٦. لو مفيش فيديو لسه، بيفضل واقف بنص حالة —
- *  من غير أي زر تشغيل أو مثلث. */
+/** إطار الفيديو بنسبة الفيديو نفسه (intrinsic). الإطار بيبدأ ١٦:٩ لحد ما الميتاداتا
+ *  تجهز، وبعدها بياخد نسبة العرض/الطول الحقيقية من الملف. كده الفيديو العرضي
+ *  والطولي بيشتغلوا في نفس المكوّن من غير قص ولا أشرطة سودة.
+ *  لو مفيش فيديو لسه، بيفضل واقف بنص حالة — من غير أي زر تشغيل أو مثلث. */
 export function VideoFrame({ src, poster, captions, label, note, className = "" }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
   const [resumed, setResumed] = useState(false);
+  const [ratio, setRatio] = useState(16 / 9);
   const lastSave = useRef(0);
   const storeKey = src ? `majra:video:${src}` : "";
 
@@ -26,6 +28,9 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
     const v = ref.current;
     if (!v || !storeKey) return;
     const restore = () => {
+      const w = v.videoWidth;
+      const h = v.videoHeight;
+      if (w > 0 && h > 0) setRatio(w / h);
       try {
         const raw = localStorage.getItem(storeKey);
         const t = raw ? Number(raw) : 0;
@@ -53,6 +58,7 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
     v.addEventListener("seeked", save);
     v.addEventListener("pagehide", save);
     if (v.readyState >= 1) restore();
+    if (v.videoWidth > 0 && v.videoHeight > 0) setRatio(v.videoWidth / v.videoHeight);
     return () => {
       v.removeEventListener("loadedmetadata", restore);
       v.removeEventListener("timeupdate", onTime);
@@ -64,7 +70,7 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
 
   return (
     <figure className={`card overflow-hidden ${className}`}>
-      <div className="relative aspect-[9/16] w-full bg-majra-navy">
+      <div className="relative w-full bg-majra-navy" style={{ aspectRatio: ratio }}>
         {src ? (
           <>
             <video
