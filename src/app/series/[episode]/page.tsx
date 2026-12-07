@@ -90,8 +90,9 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <span aria-hidden className="hidden self-center px-1 text-lg font-bold text-accent-strong sm:block">←</span>
           <div className="min-w-0 w-full rounded-md bg-majra-navy px-3 py-2 text-majra-aqua sm:w-auto">
             <p className="eyebrow text-majra-aqua/80">الحلقة دي</p>
-            <p className="font-bold">
-              <span className="num font-mono text-[11px]">{ar(ep.n)}</span> {ep.title}
+            <p className="font-bold leading-7">
+              <span className="num me-1 inline-block shrink-0 rounded bg-majra-aqua/20 px-1 font-mono text-[10px] align-middle text-majra-aqua" title="رقم الحلقة">{ar(ep.n)}</span>
+              <span className="block">{ep.title}</span>
             </p>
           </div>
           <span aria-hidden className="hidden self-center px-1 text-lg font-bold text-accent-strong sm:block">←</span>

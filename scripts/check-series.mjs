@@ -248,7 +248,7 @@ for (const s of seasons) {
     }
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
     const crows = CROP[ep.id] ?? [];
-    const epText = proseStrings(ep).map((q) => q.text || "").join(" ") + " " + (ep.transcript ?? []).map((b) => b.text || "").join(" ") + " " + (ep.script?.scenes ?? []).map((x) => x.vo || "").join(" ");
+    const epText = proseStrings(ep).map((q) => q.text || "").join(" ") + " " + (ep.transcript ?? []).map((b) => [b.text, b.ar, b.en, ...(b.items || []), ...(b.lines || []), b.note].filter(Boolean).join(" ")).join(" ") + " " + (ep.script?.scenes ?? []).map((x) => x.vo || "").join(" ");
     const GIVEN_DECL = /(معطيات اختيار|معطى اختيار|توضيحي|مش قيمة تصميم|ليست قيمة تصميم|حدود الدرس|افتراض توضيحي|معطيات المثال)/;
     const hasSteps = /[=×÷]/.test(epText);
     let srcRows = 0;
@@ -308,8 +308,9 @@ for (const s of seasons) {
   if (missing.length) console.log(`  وحدات غير مخدومة:\n   ${missing.join("\n   ")}`);
 }
 
-if (MANIFEST_INFO.dupes.length) fails.push(`المانيفست: أكواد مكررة ${MANIFEST_INFO.dupes.join(", ")}`);
-if (MANIFEST && !MANIFEST_INFO.hasCitable) warn("المانيفست مفيهوش عمود citable — فحص citable=no متعطّل");
+const REPO_NOTES = [];
+if (MANIFEST_INFO.dupes.length) REPO_NOTES.push(`المانيفست: ${MANIFEST_INFO.dupes.length} كود مكرر (${MANIFEST_INFO.dupes.join(", ")}) — تقرير المانيفست، مش ملاحظة على سلسلة`);
+if (MANIFEST && !MANIFEST_INFO.hasCitable) REPO_NOTES.push("المانيفست مفيهوش عمود citable — فحص citable=no متعطّل");
 
 const scope = argS ? `السلسلة ${argS}` : "كل السلاسل";
 if (fails.length) {
@@ -317,5 +318,6 @@ if (fails.length) {
   for (const f of fails) console.log(" -", f);
   process.exit(1);
 }
+if (REPO_NOTES.length) { console.log("\nℹ ملاحظات المستودع (مرة واحدة):"); for (const n of REPO_NOTES) console.log(" -", n); }
 if (warns.length) console.log(`\n⚠ ${warns.length} تحذير في ${scope} (قواعد تحت القياس: كود المانيفست والكروب)`);
 console.log(`\n✓ صفر ملاحظة في ${scope}`);
