@@ -195,6 +195,22 @@
       "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "v": "⁦60 قدم⁩",
+      "what": "أقصى طول عرف على محور الشكل البياني لعلاقة سعة المفيض بالسعة الجانبية",
+      "src": "USBR Design of Small Dams — الفصل 9، ص346",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-390.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "v": "⁦4,000 قدم مكعب في الثانية⁩",
+      "what": "أقصى سعة مفيض على المحور الرأسي في نفس الشكل",
+      "src": "USBR Design of Small Dams — الفصل 9، ص346",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-390.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
     }
   ],
   "rules": [
