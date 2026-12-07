@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { lessonMindMap } from "@/data/mindmap";
 
 const BRANCH_POS = [
@@ -14,6 +14,13 @@ const CHILD_X = [70, 830, 70, 830];
 
 export function LessonMindMap() {
   const [open, setOpen] = useState(false);
+  const scrollRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!open || !el) return;
+    el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+    el.scrollTop = Math.max(0, (el.scrollHeight - el.clientHeight) / 2);
+  }, [open]);
   const { center, branches } = lessonMindMap;
   const cx = 460;
   const cy = 230;
@@ -162,6 +169,7 @@ export function LessonMindMap() {
             </button>
           </div>
           <div
+            ref={scrollRef}
             className="flex-1 overflow-auto rounded-xl bg-white"
             style={{ touchAction: "pan-x pan-y pinch-zoom" }}
           >
