@@ -7017,5 +7017,410 @@
       "crop_kind": "page",
       "source_id": "75"
     }
+  ],
+  "dr-s1-e1": [
+    {
+      "page": "1",
+      "v": "⁦48⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p1-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "4",
+      "v": "⁦5⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p4-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "5",
+      "v": "⁦3⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p5-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "28",
+      "v": "⁦0.15⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p28-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "30",
+      "v": "⁦25⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p30-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "33",
+      "v": "⁦80⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p33-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e10": [
+    {
+      "page": "194",
+      "v": "⁦3⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "199",
+      "v": "⁦5⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "200",
+      "v": "⁦0.6⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e11": [
+    {
+      "page": "243",
+      "v": "⁦259⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p243-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "244",
+      "v": "⁦4270⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p244-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e12": [
+    {
+      "page": "95",
+      "v": "⁦0.6⁩",
+      "crop": "/downloads/page-crops/dm-s1/IDP62-p95-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP62",
+      "generated_by": "verifier",
+      "pdf": "/downloads/160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf",
+      "pdf_bytes": 2500880,
+      "offset": 20
+    },
+    {
+      "page": "96",
+      "v": "⁦50⁩",
+      "crop": "/downloads/page-crops/dm-s1/IDP62-p96-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP62",
+      "generated_by": "verifier",
+      "pdf": "/downloads/160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf",
+      "pdf_bytes": 2500880,
+      "offset": 20
+    },
+    {
+      "page": "97",
+      "v": "⁦0.1⁩",
+      "crop": "/downloads/page-crops/dm-s1/IDP62-p97-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IDP62",
+      "generated_by": "verifier",
+      "pdf": "/downloads/160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf",
+      "pdf_bytes": 2500880,
+      "offset": 20
+    }
+  ],
+  "dr-s1-e13": [
+    {
+      "page": "36",
+      "v": "⁦24⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p36-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "37",
+      "v": "⁦4⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p37-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e14": [
+    {
+      "page": "224",
+      "v": "⁦50⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p224-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "225",
+      "v": "⁦25⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p225-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "226",
+      "v": "⁦0.3⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p226-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e15": [
+    {
+      "page": "268",
+      "v": "⁦5⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p268-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "269",
+      "v": "⁦3⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p269-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e16": [],
+  "dr-s1-e2": [
+    {
+      "page": "9",
+      "v": "⁦50⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p9-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "6",
+      "v": "⁦1⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p6-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e3": [
+    {
+      "page": "190",
+      "v": "⁦1.486⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p190-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e4": [
+    {
+      "page": "204",
+      "v": "⁦3⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p204-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e5": [
+    {
+      "page": "148",
+      "v": "⁦10⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p148-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "154",
+      "v": "⁦0.10⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p154-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e6": [
+    {
+      "page": "75",
+      "v": "⁦18⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p75-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "95",
+      "v": "⁦4⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p95-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e7": [
+    {
+      "page": "155",
+      "v": "⁦0.31⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p155-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e8": [
+    {
+      "page": "272",
+      "v": "⁦0.8⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p272-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
+  ],
+  "dr-s1-e9": [
+    {
+      "page": "212",
+      "v": "⁦0.002⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p212-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "213",
+      "v": "⁦0.05⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p213-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    },
+    {
+      "page": "237",
+      "v": "⁦0.015⁩",
+      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p237-full.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DM",
+      "generated_by": "verifier",
+      "pdf": "/downloads/USBR-Drainage-Manual.pdf",
+      "pdf_bytes": 18171460,
+      "offset": 19
+    }
   ]
 }
