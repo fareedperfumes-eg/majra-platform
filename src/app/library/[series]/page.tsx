@@ -52,6 +52,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
 
   const readable = items.filter((v) => READERS[v.id]);
   const firstReadable = readable[0] ?? items[0];
+  const firstReaderId = READERS[firstReadable.id];
   const totalPages = items.reduce((s, v) => s + (v.pages ?? 0), 0);
   const chapterCount = items.reduce((s, v) => s + (CHAPTERS[v.id]?.length ?? v.chapters.length), 0);
 
@@ -89,7 +90,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
         <div className="border-t border-line px-5 py-4">
           <p className="text-[13px] leading-8 text-ink">{TRACK_NOTE[track]}</p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <Link href={`/read/${firstReadable.id}/p/1/`} className="btn btn-accent text-[12px]">
+            <Link href={`/read/${firstReaderId}/p/1/`} className="btn btn-accent text-[12px]">
               ابدأ من المجلد الأول
             </Link>
             {firstReadable.file ? (
