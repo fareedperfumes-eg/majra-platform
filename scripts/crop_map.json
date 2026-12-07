@@ -4004,5 +4004,63 @@
    "crop_kind": "page",
    "source_id": "SRC/KING-1918"
   }
+ ],
+ "fm-s1-e7": [
+  {
+   "page": 714,
+   "v": "⁦3.14⁩",
+   "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": 714,
+   "v": "⁦0.900 cm⁩",
+   "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": 714,
+   "v": "⁦0.500 cm⁩",
+   "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": 714,
+   "v": "⁦0.500 L/s⁩",
+   "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": 714,
+   "v": "⁦1.96 m/s⁩",
+   "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": 715,
+   "v": "⁦v₂ = (0.900/0.250)² × 1.96 m/s⁩",
+   "crop": "/downloads/fm-s1-crops/01-10-p715-e7-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": 715,
+   "v": "⁦25.5 m/s⁩",
+   "crop": "/downloads/fm-s1-crops/01-10-p715-e7-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": 713,
+   "v": "⁦10⁻³ m³⁩",
+   "crop": "/downloads/fm-s1-crops/01-10-p713-e7-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  }
  ]
 }
