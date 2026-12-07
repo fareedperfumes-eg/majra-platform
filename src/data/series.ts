@@ -8595,32 +8595,32 @@ export const seasons: Season[] = [
           {
             "v": "⁦1000⁩",
             "what": "أقصى عكارة للمياه الخام في مثال التصميم المطبوع (وحدة عكارة)، ونادرًا ما بتتعداها",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) مياه المصدر — صB-1"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) مياه المصدر — صB-1"
           },
           {
             "v": "⁦3.3⁩",
             "what": "أقصى طاقة ضخ في مثال التصميم المطبوع (مليون جالون في اليوم)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) تقسيم التصرف — صB-1"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(b) تقسيم التصرف — صB-1"
           },
           {
             "v": "⁦2.82⁩",
             "what": "سعة تصميم النظام الكلية في المثال المطبوع (مليون جالون في اليوم)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(c) سعة التصميم — صB-6"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(c) سعة التصميم — صB-6"
           },
           {
             "v": "⁦3⁩",
             "what": "زمن المكث في حوض الترسيب الأولي عند تصرف التصميم (ساعة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(e) المعالجة الأولية — صB-6"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(e) المعالجة الأولية — صB-6"
           },
           {
             "v": "⁦1.5⁩",
             "what": "أقصى معدل صعود في منطقة فصل الحمأة (جالون لكل قدم مربع في الدقيقة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(j) معدل الصعود — صB-9"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(j) معدل الصعود — صB-9"
           },
           {
             "v": "⁦653⁩",
             "what": "أقل مساحة حوض عند مستوى فصل الحمأة في المثال المطبوع (قدم مربع)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(j) مساحة الحوض — صB-9"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1(j) مساحة الحوض — صB-9"
           },
           {
             "v": "1.96",
@@ -8879,37 +8879,37 @@ export const seasons: Season[] = [
           {
             "v": "⁦10 إلى 30⁩",
             "what": "زمن مكث الخلط السريع في التصميم (ثانية)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
           },
           {
             "v": "⁦0.25 إلى 1.0⁩",
             "what": "قدرة الخلاط المركّبة في الخلط السريع (حصان لكل مليون جالون في اليوم)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
           },
           {
             "v": "⁦500 إلى 1000⁩",
             "what": "نطاق تدرج السرعة في الخلط السريع (في الثانية)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
           },
           {
             "v": "⁦1000⁩",
             "what": "تدرج السرعة عند قدرة حصان واحد لكل مليون جالون وزمن عشر ثواني (في الثانية)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(e) — ص2-5"
           },
           {
             "v": "⁦30 إلى 60⁩",
             "what": "زمن مكث التلبيد في التصميم (دقيقة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
           },
           {
             "v": "⁦20 إلى 100⁩",
             "what": "نطاق تدرج السرعة في التلبيد (في الثانية)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
           },
           {
             "v": "⁦36,000 إلى 360,000⁩",
             "what": "نطاق حاصل التدرج في الزمن للتلبيد",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(e) Rapid mixing / 2-4(f) Slow mix — 2-4(f) — ص2-5"
           },
           {
             "v": "30 mg/L",
@@ -9019,12 +9019,12 @@ export const seasons: Season[] = [
           {
             "v": "⁦90 إلى 50 إلى 30⁩",
             "what": "التدرج المتدرّج في التلبيد: بينزل من قيمته العليا لوسطانية لسفلية (في الثانية)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(f) Slow mix — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(f) Slow mix — ص2-5"
           },
           {
             "v": "⁦2.0⁩",
             "what": "أقصى سرعة محيطية لوحدات الخلط عند استخدام الشب أو أملاح الحديد (قدم في الثانية)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(f) Slow mix — ص2-5"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(f) Slow mix — ص2-5"
           }
         ],
         "rules": [],
@@ -9211,37 +9211,37 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.82⁩",
             "what": "سعة تصميم النظام الكلية في مثال التصميم المطبوع (مليون جالون في اليوم)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(c) سعة التصميم — صB-6"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(c) سعة التصميم — صB-6"
           },
           {
             "v": "⁦3⁩",
             "what": "زمن مكث حوض الترسيب الأولي عند تصرف التصميم (ساعة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(e) المعالجة الأولية — صB-6"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(e) المعالجة الأولية — صB-6"
           },
           {
             "v": "⁦12⁩",
             "what": "عمق الماء الجانبي في حوض الترسيب الأولي (قدم)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(e) المعالجة الأولية — صB-6"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(e) المعالجة الأولية — صB-6"
           },
           {
             "v": "⁦980⁩",
             "what": "تصرف الوحدة الواحدة عند تقسيم تصرف المحطة على وحدتين (جالون في الدقيقة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(g) أحواض التلامس الصلبة — صB-7"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(g) أحواض التلامس الصلبة — صB-7"
           },
           {
             "v": "⁦1.5⁩",
             "what": "أقصى معدل صعود عند مستوى فصل الحمأة (جالون لكل قدم مربع في الدقيقة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) معدل الصعود — صB-9"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) معدل الصعود — صB-9"
           },
           {
             "v": "⁦653⁩",
             "what": "أقل مساحة حوض عند مستوى فصل الحمأة (قدم مربع)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) مساحة الحوض — صB-9"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) مساحة الحوض — صB-9"
           },
           {
             "v": "⁦2160⁩",
             "what": "نفس المعدل بوحدة جالون لكل قدم مربع في اليوم",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) معدل الصعود — صB-9"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(j) معدل الصعود — صB-9"
           },
           {
             "v": "71,500 m³/day",
@@ -9488,27 +9488,27 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "عمق خلية المرشح الكلي في مثال التصميم المطبوع (قدم)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
           },
           {
             "v": "⁦2⁩",
             "what": "معدل الترشيح لكل مرشح من الأربعة (جالون لكل قدم مربع في الدقيقة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
           },
           {
             "v": "⁦20⁩",
             "what": "سماكة طبقة الأنثراسيت في وسط المرشح (بوصة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
           },
           {
             "v": "⁦15⁩",
             "what": "معدل غسيل المرشحين اللي بيتغسلوا في نفس الوقت (جالون لكل قدم مربع في الدقيقة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(f) المرشحات — صB-3"
           },
           {
             "v": "⁦0.5 إلى 2.0⁩",
             "what": "نطاق معدلات الترشيح في الترشيح السريع (جالون لكل قدم مربع في الدقيقة)",
-            "src": "[242] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(h) Filtration — 2-4(h) — ص2-12"
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الفصل 2 «Water Treatment» — البند 2-4(h) Filtration — 2-4(h) — ص2-12"
           },
           {
             "v": "71,500 m³/day",
@@ -9790,7 +9790,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أقل زمن تماس موصى به في تطهير الأوزون (دقيقة)",
-            "src": "[239] EPA «Design Manual: Municipal Wastewater Disinfection» (EPA 625/1-86/021، أكتوبر 1986) — الباب 6 «Ozone» — البند 6.x زمن التماس — ص135"
+            "src": "[239] EPA «Design Manual: Municipal Wastewater Disinfection» (EPA 625/1-86/021، أكتوبر 1986) — الباب 6 «Ozone» — قسم زمن التماس في فصل الأوزون — ص135"
           },
           {
             "v": "1.5 mg/L",
@@ -10020,48 +10020,94 @@ export const seasons: Season[] = [
           {
             "t": "p",
             "ar": "الحلقة بتحسب جرعة ومنسوب، ومش بتحكم على كفاية القطار كله لكل ملوث. الحكم ده محتاج حواجز متعددة واعتمادات إزالة لكل ملوث، ودي وحدة تانية في نفس السلسلة."
+          },
+          {
+            "t": "h",
+            "ar": "مثال تصميم مطبوع: المحطة كوحدة واحدة"
+          },
+          {
+            "t": "p",
+            "ar": "مثال التصميم المطبوع في دليل مياه الشرب بيوري إن المحطة ورقة واحدة مش أجزاء: الحوض لازم يبقى بعيد عن مصدر مياه الشرب بمسافة 50 قدم على الأقل، وخزان مياه الغسيل بيمتلئ في 4 ساعات، والتخزين الكيميائي بيتحسب بمدة 30 يوم عند متوسط الاستهلاك، فالشب أقل حجم تخزين ليه 15,000 جالون، وكثافته 50 رطل لكل قدم مكعب، فمكان التخزين 330 قدم مكعب. اللي تاخده: الجرعة والهيدروليكا والتخزين بيتحسبوا من نفس التصرف، وأي تغيير في واحد بيغيّر التلاتة."
+          },
+          {
+            "t": "h",
+            "ar": "حدود الدرس"
+          },
+          {
+            "t": "p",
+            "ar": "الأرقام في الحلقة تلات أنواع: أرقام منشورة في صفحة مطبوعة ومعاها صفحتها، ومعطيات المثال اللي إحنا اخترناها توضيحيًا، ونتايج حساب مشتقة من المعادلات المكتوبة في النص. المعطيات اختيار توضيحي مش قيمة تصميم، والنتايج تقدر تعيدها بخطواتها. وأرقام التخزين والمسافات دي من مثال تصميم أمريكي، واللوائح المحلية بتحكمها. والتصرف التصميمي نفسه بيمشي معانا من أول السلسلة."
           }
         ],
         "numbers": [
           {
+            "v": "⁦50⁩",
+            "what": "أقل مسافة بين الحوض ومصدر مياه الشرب في المثال المطبوع (قدم)",
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(n) موقع الحوض — صB-4"
+          },
+          {
+            "v": "⁦4⁩",
+            "what": "الزمن اللي بيتاخده خزان مياه الغسيل ليمتلئ (ساعة)",
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(q) خزان مياه الغسيل — صB-5"
+          },
+          {
+            "v": "⁦30⁩",
+            "what": "مدة التخزين الكيميائي الموصى بها عند متوسط الاستهلاك (يوم)",
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(r) التخزين الكيميائي — صB-5"
+          },
+          {
+            "v": "⁦15,000⁩",
+            "what": "أقل حجم تخزين للشب في المثال المطبوع (جالون)",
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(r) التخزين الكيميائي — صB-5"
+          },
+          {
+            "v": "⁦50⁩",
+            "what": "كثافة تخزين الشب في الأكياس (رطل لكل قدم مكعب)",
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(r) التخزين الكيميائي — صB-5"
+          },
+          {
+            "v": "⁦330⁩",
+            "what": "أقل حجم مكان لتخزين أكياس الشب (قدم مكعب)",
+            "src": "[189] USACE TM 5-813-3 / AFM 88-10 Vol. 3 «Water Supply, Water Treatment» — الملحق B «Design Examples» — البند B-1 — B-1(r) التخزين الكيميائي — صB-5"
+          },
+          {
             "v": "30 mg/L",
             "what": "الجرعة المطلوبة، معطاة",
-            "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 213 «أنظمة جرعات الكيماويات» — معادلة تصرف المضخة، والجرعة معطاة معلنة"
+            "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
           },
           {
             "v": "71,500 m³/day",
             "what": "تصرف المحطة، معطى",
-            "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 213 «أنظمة جرعات الكيماويات» — معادلة تصرف المضخة، والتصرف معطى معلن"
+            "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
           },
           {
             "v": "50,000 mg/L",
             "what": "تركيز المحلول التجاري، معطى",
-            "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 213 «أنظمة جرعات الكيماويات» — معادلة تصرف المضخة، وتركيز المحلول معطى معلن"
+            "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
           },
           {
             "v": "42,900 L/day",
             "what": "تصرف محلول الجرعة المطلوب في اليوم",
-            "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 213 «أنظمة جرعات الكيماويات» — ناتج التعويض في Q_feed = (Dose × Q × 1000) / C_product، والخطوات على الصفحة"
+            "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة"
           },
           {
             "v": "8.5 m",
             "what": "المنسوب الداخل للمحطة، معطى",
-            "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 214 «البروفيل الهيدروليكي للمحطة» — معادلة المنسوب المتاح، والمنسوب الداخل معطى معلن"
+            "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
           },
           {
             "v": "5.2 m",
             "what": "مجموع الفواقد الهيدروليكية، معطى",
-            "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 214 «البروفيل الهيدروليكي للمحطة» — معادلة المنسوب المتاح، والفواقد معطاة معلنة"
+            "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
           },
           {
             "v": "1.0 m",
             "what": "المنسوب المطلوب عند الخروج، معطى",
-            "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 214 «البروفيل الهيدروليكي للمحطة» — معادلة المنسوب المتاح، والمنسوب الخارج معطى معلن"
+            "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
           },
           {
             "v": "2.3 m",
             "what": "المنسوب المتاح للمحطة",
-            "src": "مجلد معالجة مياه الشرب والصرف الصحي — الفصل 214 «البروفيل الهيدروليكي للمحطة» — ناتج التعويض في H_available = H_in - Σh_losses - H_out، والخطوات على الصفحة"
+            "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة"
           }
         ],
         "rules": [],
