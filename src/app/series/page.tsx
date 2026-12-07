@@ -13,7 +13,6 @@ const PLANNED_SERIES = 24;
 
 export default function SeriesPage() {
   const written = seasons.length;
-  const zero = PLANNED_SERIES - written;
   return (
     <div className="space-y-6">
       <header>
@@ -31,8 +30,7 @@ export default function SeriesPage() {
           {ar(coverage.total)} وحدة هي خطة المنهج كاملة، والمنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلاسل.
         </p>
         <p className="mt-2 text-[11px] leading-7 text-warn">
-          نطاق الصفحة: دي الحلقات المكتوبة فعلًا. المنهج فيه {ar(PLANNED_SERIES)} سلسلة مخططة بـ{ar(470)} وحدة،
-          منهم {ar(zero)} سلسلة بصفر حلقات — مكتوبين في المنهج كخطة، ومش موجودين هنا لأنهم لسه ما اتكتبوش.
+          نطاق الصفحة: دي الحلقات المكتوبة فعلًا. والباقي لسه ما اتكتبش، وكل سلسلة بتظهر هنا أول ما حلقتها الأولى تتنشر.
         </p>
       </header>
 

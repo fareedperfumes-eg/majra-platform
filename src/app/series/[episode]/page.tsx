@@ -98,6 +98,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         ) : null}
         <VideoFrame
           className="mx-auto w-full max-w-[280px] md:mx-0 md:max-w-none"
+          src={ep.video ? ep.video : undefined}
           label={`فيديو الحلقة ${ep.n}: ${ep.title}`}
           note="إطار رأسي ٩:١٦ — صامت بالكابشن العربي، وبضغطة الصوت بيفتح."
         />
