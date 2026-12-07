@@ -3,6 +3,7 @@ import { secondaryClarifierLesson } from "@/data/lesson-secondary-clarifier";
 import { hardyCrossLesson } from "@/data/lesson-hardy-cross";
 import { waterPlantBasisLesson } from "@/data/lesson-water-plant-basis";
 import { fluidPropertiesLesson } from "@/data/lesson-fluid-properties";
+import { frictionLossLesson } from "@/data/lesson-friction-loss";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -14,6 +15,7 @@ export const lessons: Lesson[] = [
   hardyCrossLesson,
   waterPlantBasisLesson,
   fluidPropertiesLesson,
+  frictionLossLesson,
   {
     slug: "manning-equation",
     trackId: "university",

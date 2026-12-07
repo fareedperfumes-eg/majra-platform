@@ -149,6 +149,27 @@ export const sources: SourceRecord[] = [
     note:
       "210-634-H، الطبعة الأولى فبراير 2022. اتقرأ كامل من طبقة نص الملف (20 صفحة). تفاوت داخلي في المصدر: الوزن النوعي للزئبق 846.14 في النص و846.16 في سطر الحساب، والناتج المطبوع 13.6 في الحالتين.",
   },
+  {
+    srcId: "SRC-0009",
+    type: "standard",
+    typeLabel: "دليل هندسي رسمي",
+    title: "National Engineering Handbook, Part 634 Hydraulics, Chapter 4: Pipe Flow",
+    author: "USDA Natural Resources Conservation Service (NRCS)",
+    authors: "USDA NRCS",
+    publisher: "USDA Natural Resources Conservation Service",
+    year: "2022",
+    pages: "634-4.1…634-4.76",
+    url: "https://directives.nrcs.usda.gov/sites/default/files2/1720463089/Chapter%204%20-%20Pipe%20Flow.pdf",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "مكتبة المنصة · مادة 182 · SRC-L182 (ملف محلي: nrcs-634-ch4.pdf)",
+    access: "FULL",
+    rights: "مصدر مفتوح · ملكية عامة (USDA NRCS) · يجوز الاقتباس بإسناد",
+    tier: "A",
+    status: "VERIFIED",
+    note:
+      "210-634-H، الطبعة الأولى فبراير 2022. الدرس اتقرأ من صورة الصفحات 634-4.6 و634-4.7 و634-4.8 (PDF 11–13) مش من OCR، لأن المعادلات صور. ملاحظة داخلية: الوثيقة بتطبع V = 3.7 ft/s (مقرّبة من 3.65) وبتحسب عليها Re = 58,347؛ بالسرعة غير المقرّبة الرقم 57,600 والتصنيف واحد.",
+  },
 ];
 
 
