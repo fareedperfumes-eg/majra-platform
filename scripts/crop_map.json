@@ -4558,5 +4558,63 @@
    "source_id": "SRC/HDS-6"
   }
  ],
- "rn-s1-e9": []
+ "rn-s1-e9": [],
+ "rn-s1-e10": [
+  {
+   "page": "5.3",
+   "v": "⁦0.692⁩",
+   "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HEC-23"
+  },
+  {
+   "page": "5.3",
+   "v": "⁦2.65⁩",
+   "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HEC-23"
+  },
+  {
+   "page": "5.3",
+   "v": "⁦1.0⁩",
+   "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HEC-23"
+  },
+  {
+   "page": "5.3",
+   "v": "⁦2.0⁩",
+   "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HEC-23"
+  },
+  {
+   "page": "5.3",
+   "v": "⁦1.5⁩",
+   "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HEC-23"
+  },
+  {
+   "page": "5.3",
+   "v": "⁦1.7⁩",
+   "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HEC-23"
+  },
+  {
+   "page": "5.3",
+   "v": "⁦1.44⁩",
+   "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HEC-23"
+  },
+  {
+   "page": "5.3",
+   "v": "⁦1.90⁩",
+   "crop": "/downloads/rn-s1-crops/16-10-p5.3-e10-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/HEC-23"
+  }
+ ]
 }
