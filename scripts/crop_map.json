@@ -6338,6 +6338,27 @@
       "page": "4",
       "source_id": "SRC/EPA-600-R-12-618",
       "v": "⁦6⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/190-reuse-p4-9.png",
+      "crop_kind": "page",
+      "page": "4",
+      "source_id": "SRC/EPA-600-R-12-618",
+      "v": "⁦10⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/190-reuse-p4-10.png",
+      "crop_kind": "page",
+      "page": "4",
+      "source_id": "SRC/EPA-600-R-12-618",
+      "v": "⁦500⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/190-reuse-p4-11.png",
+      "crop_kind": "page",
+      "page": "4",
+      "source_id": "SRC/EPA-600-R-12-618",
+      "v": "⁦6⁩"
     }
   ],
   "pp-s1-e9": [
@@ -6425,6 +6446,20 @@
       "page": "5",
       "source_id": "SRC/EPA-ISM02.3",
       "v": "⁦2.497⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-1.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦1000⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/901-wsp-p165.png",
+      "crop_kind": "page",
+      "page": "165",
+      "source_id": "SRC/USGS-WSP-2254",
+      "v": "⁦0.55 إلى 0.75⁩"
     }
   ],
   "wt-s1-e2": [
@@ -6448,11 +6483,39 @@
       "page": null,
       "source_id": "SRC/TM-5-813-3",
       "v": "⁦1.5⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-1.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦1000⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-6.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦2.82⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-9.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦1.5⁩"
     }
   ],
   "wt-s1-e3": [
     {
       "crop": "/downloads/wt-s1-crops/242-wt-p2-5.png",
+      "crop_kind": "page",
+      "page": "2",
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦10 إلى 30⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-p2-5.png",
       "crop_kind": "page",
       "page": "2",
       "source_id": "SRC/TM-5-813-3",
@@ -6480,6 +6543,27 @@
       "page": null,
       "source_id": "SRC/TM-5-813-3",
       "v": "⁦1.5⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-6.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦2.82⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-7.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦980⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-9.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦1.5⁩"
     }
   ],
   "wt-s1-e5": [
@@ -6496,6 +6580,59 @@
       "page": "2",
       "source_id": "SRC/TM-5-813-3",
       "v": "⁦0.5 إلى 2.0⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-3.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦15⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-p2-12.png",
+      "crop_kind": "page",
+      "page": "2",
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦0.5 إلى 2.0⁩"
+    }
+  ],
+  "wt-s1-e6": [
+    {
+      "crop": "/downloads/wt-s1-crops/240-dis-p1.png",
+      "crop_kind": "page",
+      "page": "1",
+      "source_id": "SRC/EPA-832-F-03-024",
+      "v": "⁦3.8 إلى 76⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/240-dis-p2.png",
+      "crop_kind": "page",
+      "page": "1",
+      "source_id": "SRC/EPA-832-F-03-024",
+      "v": "⁦65⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/239-dis-p151.png",
+      "crop_kind": "page",
+      "page": "135",
+      "source_id": "SRC/EPA-625-1-86-021",
+      "v": "⁦6⁩"
+    }
+  ],
+  "wt-s1-e7": [
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-4.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦50⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/189-wt-pB-5.png",
+      "crop_kind": "page",
+      "page": null,
+      "source_id": "SRC/TM-5-813-3",
+      "v": "⁦4⁩"
     }
   ]
 }
