@@ -140,7 +140,7 @@ export default function CurriculumPage() {
                               <Link
                                 key={e.id}
                                 href={`/series/${e.id}/`}
-                                className="chip hover:text-accent"
+                                className="chip inline-flex min-h-[44px] items-center hover:text-accent"
                                 title="الحلقة اللي بتشرح الوحدة دي"
                               >
                                 حلقة: {e.title}

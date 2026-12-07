@@ -87,14 +87,14 @@ export default function LibraryPage() {
                         <a
                           href={`${BASE}/files/${v.file}`}
                           download
-                          className="text-[11px] font-bold text-accent-strong underline decoration-dotted underline-offset-4"
+                          className="inline-flex min-h-[44px] items-center rounded-lg border border-line px-3 text-[13px] font-bold text-accent-strong hover:border-accent"
                         >
                           نزّل الملف (PDF)
                         </a>
                         {READERS[v.id] ? (
                           <Link
                             href={`/read/${READERS[v.id]}/`}
-                            className="text-[11px] font-bold text-ink underline decoration-dotted underline-offset-4"
+                            className="inline-flex min-h-[44px] items-center rounded-lg border border-line px-3 text-[13px] font-bold text-ink hover:border-accent"
                           >
                             اقرأ جوّه المنصة
                           </Link>
