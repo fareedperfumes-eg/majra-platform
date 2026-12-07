@@ -23,13 +23,8 @@
   "material": [
     {
       "n": 48,
-      "title": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.5 «Muskingum Routing» — ص393",
+      "title": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.5–11.1.6 — ص393–394",
       "topic": ""
-    },
-    {
-      "n": 112,
-      "title": "التوجيه والموازنة المائية",
-      "topic": "flvv112"
     }
   ],
   "topic": "flvv112",
@@ -149,6 +144,11 @@
     },
     {
       "t": "p",
+      "ar": "وفيه طريقة تانية في نفس البرنامج، ماسكينج-كونج، بتعيد حساب المعاملات كل خطوة من خواص المقطع بدل ما تاخدها ثابتة. وفي محرر العنصر في الدليل: طول 40665 قدم، وميل 0.004038، ومانينج 0.035 للقناة الرئيسية و0.075 للضفتين، وسرعة مؤشر 9.0 قدم في الثانية. ولأن الأرقام دي بتتغير كل خطوة، الحساب اليدوي فيها تقريبي، وده اللي بيفرّقها عن ماسكينج العادي.",
+      "en": ""
+    },
+    {
+      "t": "p",
       "ar": "ولو المنشأ صغير، المية بتتخزن قبله وبتزيد منسوبها، وساعتها بتحتاج حوض تهدئة أو تحويلة. الحماية مش مقاس أنبوب، هي نظام كامل.",
       "en": ""
     },
@@ -171,6 +171,10 @@
         {
           "ar": "تقدير K و X من قياسات: الحلقة بتاخدهم معطيين، وتقديرهم من هيدروغرافات مقاسة موضوع المعايرة.",
           "en": ""
+        },
+        {
+          "ar": "وأرقام المثال 2 و0.2 و1 و100 و50 و20 معطيات اختيار توضيحي، مش قيم تصميم.",
+          "en": ""
         }
       ]
     },
@@ -187,156 +191,173 @@
   ],
   "numbers": [
     {
-      "v": "⁦2⁩",
-      "what": "زمن الترحيل K في مثال الحلقة، بالساعات (تعريف K على نفس الصفحة)",
+      "v": "⁦0.5⁩",
+      "type": "source",
+      "what": "الحد الأقصى لمعامل الوزن X في ماسكينج (عنده مفيش توهين)",
       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
+      "source_id": "SRC-901",
       "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "page": 81,
+      "external_source": "SRC-901"
+    },
+    {
+      "v": "⁦40665⁩",
+      "type": "source",
+      "what": "طول المجرى في مثال محرر ماسكينج-كونج، بالقدم",
+      "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
+      "source_id": "48",
+      "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
+      "crop_kind": "page",
+      "page": 394
+    },
+    {
+      "v": "⁦0.004038⁩",
+      "type": "source",
+      "what": "ميل المجرى في نفس المثال",
+      "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
+      "source_id": "48",
+      "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
+      "crop_kind": "page",
+      "page": 394
+    },
+    {
+      "v": "⁦0.035⁩",
+      "type": "source",
+      "what": "معامل مانينج للقناة الرئيسية في المثال",
+      "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
+      "source_id": "48",
+      "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
+      "crop_kind": "page",
+      "page": 394
+    },
+    {
+      "v": "⁦9.0⁩",
+      "type": "source",
+      "what": "سرعة المؤشر في المثال، بالقدم في الثانية",
+      "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
+      "source_id": "48",
+      "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
+      "crop_kind": "page",
+      "page": 394
+    },
+    {
+      "v": "⁦0.075⁩",
+      "type": "source",
+      "what": "معامل مانينج للضفتين في المثال",
+      "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
+      "source_id": "48",
+      "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
+      "crop_kind": "page",
+      "page": 394
+    },
+    {
+      "v": "⁦2⁩",
+      "type": "given",
+      "what": "زمن الترحيل K في مثال الحلقة، بالساعات",
+      "decl": "معطى اختيار توضيحي في الحلقة — سطر الإعلان في حدود الدرس — مش قيمة تصميم ولا مقروء من صفحة"
     },
     {
       "v": "⁦0.2⁩",
-      "what": "معامل الوزن X في مثال الحلقة (المدى 0 لـ0.5 على نفس الصفحة)",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "type": "given",
+      "what": "معامل الوزن X في مثال الحلقة",
+      "decl": "معطى اختيار توضيحي في الحلقة — سطر الإعلان في حدود الدرس — مش قيمة تصميم ولا مقروء من صفحة"
     },
     {
       "v": "⁦1⁩",
-      "what": "خطوة الزمن في مثال الحلقة، بالساعة، والواحد الصحيح في (1 − X)",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦0.5⁩",
-      "what": "الحد الأقصى لمعامل الوزن X",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦3.2⁩",
-      "what": "حاصل 2 × K × (1 − X) = 2 × 2 × 0.8، وهو جزء المقام",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦4.2⁩",
-      "what": "المقام المشترك للتلات معاملات = 3.2 + 1",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦0.8⁩",
-      "what": "حاصل 2 × K × X = 2 × 2 × 0.2",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦0.0476⁩",
-      "what": "معامل المدخل الحالي = (1 − 0.8) ÷ 4.2",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦1.8⁩",
-      "what": "بسط معامل المدخل السابق = 1 + 0.8",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦0.4286⁩",
-      "what": "معامل المدخل السابق = 1.8 ÷ 4.2",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦2.2⁩",
-      "what": "بسط معامل المخرج السابق = 3.2 − 1",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
-    },
-    {
-      "v": "⁦0.5238⁩",
-      "what": "معامل المخرج السابق = 2.2 ÷ 4.2",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "type": "given",
+      "what": "خطوة الزمن في مثال الحلقة، بالساعة",
+      "decl": "معطى اختيار توضيحي في الحلقة — سطر الإعلان في حدود الدرس — مش قيمة تصميم ولا مقروء من صفحة"
     },
     {
       "v": "⁦100⁩",
-      "what": "المدخل في الخطوة الحالية، معطى في مثال الحلقة",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "type": "given",
+      "what": "المدخل في الخطوة الحالية في مثال الحلقة",
+      "decl": "معطى اختيار توضيحي في الحلقة — سطر الإعلان في حدود الدرس — مش قيمة تصميم ولا مقروء من صفحة"
     },
     {
       "v": "⁦50⁩",
-      "what": "المدخل في الخطوة السابقة، معطى في مثال الحلقة",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "type": "given",
+      "what": "المدخل في الخطوة السابقة في مثال الحلقة",
+      "decl": "معطى اختيار توضيحي في الحلقة — سطر الإعلان في حدود الدرس — مش قيمة تصميم ولا مقروء من صفحة"
     },
     {
       "v": "⁦20⁩",
-      "what": "المخرج في الخطوة السابقة، معطى في مثال الحلقة",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "type": "given",
+      "what": "المخرج في الخطوة السابقة في مثال الحلقة",
+      "decl": "معطى اختيار توضيحي في الحلقة — سطر الإعلان في حدود الدرس — مش قيمة تصميم ولا مقروء من صفحة"
+    },
+    {
+      "v": "⁦3.2⁩",
+      "type": "derived",
+      "what": "حاصل 2 × K × (1 − X) = 2 × 2 × 0.8",
+      "steps": "2 × 2 × 0.8 = 3.2"
+    },
+    {
+      "v": "⁦4.2⁩",
+      "type": "derived",
+      "what": "المقام = 3.2 + 1",
+      "steps": "3.2 + 1 = 4.2"
+    },
+    {
+      "v": "⁦0.8⁩",
+      "type": "derived",
+      "what": "حاصل 2 × K × X = 2 × 2 × 0.2",
+      "steps": "2 × 2 × 0.2 = 0.8"
+    },
+    {
+      "v": "⁦0.0476⁩",
+      "type": "derived",
+      "what": "معامل المدخل الحالي = (1 − 0.8) ÷ 4.2",
+      "steps": "(1 − 0.8) ÷ 4.2 = 0.2 ÷ 4.2 = 0.0476"
+    },
+    {
+      "v": "⁦1.8⁩",
+      "type": "derived",
+      "what": "بسط معامل المدخل السابق = 1 + 0.8",
+      "steps": "1 + 0.8 = 1.8"
+    },
+    {
+      "v": "⁦0.4286⁩",
+      "type": "derived",
+      "what": "معامل المدخل السابق = 1.8 ÷ 4.2",
+      "steps": "1.8 ÷ 4.2 = 0.4286"
+    },
+    {
+      "v": "⁦2.2⁩",
+      "type": "derived",
+      "what": "بسط معامل المخرج السابق = 3.2 − 1",
+      "steps": "3.2 − 1 = 2.2"
+    },
+    {
+      "v": "⁦0.5238⁩",
+      "type": "derived",
+      "what": "معامل المخرج السابق = 2.2 ÷ 4.2",
+      "steps": "2.2 ÷ 4.2 = 0.5238"
     },
     {
       "v": "⁦4.76⁩",
+      "type": "derived",
       "what": "حاصل 0.0476 × 100",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "steps": "0.0476 × 100 = 4.76"
     },
     {
       "v": "⁦21.43⁩",
+      "type": "derived",
       "what": "حاصل 0.4286 × 50",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "steps": "0.4286 × 50 = 21.43"
     },
     {
       "v": "⁦10.48⁩",
+      "type": "derived",
       "what": "حاصل 0.5238 × 20",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "steps": "0.5238 × 20 = 10.48"
     },
     {
       "v": "⁦36.67⁩",
-      "what": "المخرج المحسوب = 4.76 + 21.43 + 10.48، بالمتر المكعب في الثانية",
-      "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
-      "crop": "/downloads/fl-s1-crops/05-16-trm-p81-e6-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-TRM"
+      "type": "derived",
+      "what": "المخرج = 4.76 + 21.43 + 10.48، بالمتر المكعب في الثانية",
+      "steps": "4.76 + 21.43 + 10.48 = 36.67"
     }
   ],
   "script": {
