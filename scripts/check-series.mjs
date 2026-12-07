@@ -133,6 +133,7 @@ for (const s of seasons) {
       ok(/(الفصل|الباب)/.test(r.src) && /ص\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
     }
     const symbols = (ep.symbols ?? []).filter((x) => typeof x === "string" && x.trim());
+    if (symbols.length) console.log(`${tag}: رموز معلنة (بتتخطى في عدّ الأرقام): ${symbols.join(" · ")}`);
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
     for (const x of numbers) {
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
