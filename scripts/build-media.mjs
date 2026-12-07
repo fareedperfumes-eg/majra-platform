@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * scripts/build-media.mjs — ينقل وسائط المصدر (rafid/assets/media) إلى public/media
+ * scripts/build-media.mjs — ينقل وسائط المصدر (rafid/assets/media) إلى public/legacy/assets/media
+ * (المسار الوحيد للوسائط بعد دمج التكرار — صفحة /media/ تقرا منه مباشرة، مفيش نسخة تانية)
  * ويبني بيانًا بها: 3 فيديوهات + 63 صورة، لكل ملف مسار حقيقي على المنصة.
  */
 import fs from "node:fs";
@@ -9,7 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = process.env.RAFID_MEDIA ?? "/downloads/rafid-clone/assets/media";
-const DEST = path.join(ROOT, "public/media");
+const DEST = path.join(ROOT, "public/legacy/assets/media");
 
 fs.mkdirSync(path.join(DEST, "img"), { recursive: true });
 
