@@ -19,7 +19,7 @@
  ],
  "material": [
   {
-   "n": 301,
+   "n": 245,
    "title": "TM 3-34.70/MCRP 3-17.7E Plumbing, Pipe Fitting, and Sewerage (US Army, 2012) (ملكية عامة أمريكية) — الملحق D ص D-4 وD-5، والملحق E ص E-3 إلى E-5",
    "topic": ""
   }
@@ -63,6 +63,11 @@
      "en": ""
     }
    ],
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المصدر هنا دليل تمديدات وسباكة للجيش الأمريكي، وملاحقه فيها إجراءات تصميم شبكات التوزيع وأطوالها المكافئة؛ فالمادة اللي بنستخدمها هي ملاحق الدليل مش فصول السباكة.",
    "en": ""
   },
   {
@@ -197,168 +202,186 @@
   {
    "v": "⁦2.7⁩",
    "what": "الطول المكافئ لصمام بوابة قطر أربع بوصات (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
    "crop": "/downloads/pp-s1-crops/02-08-D4-e10-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦125⁩",
    "what": "الطول المكافئ لصمام جلوب قطر أربع بوصات (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
    "crop": "/downloads/pp-s1-crops/02-08-D4-e10-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦4.0⁩",
    "what": "الطول المكافئ لصمام بوابة قطر ستة بوصات (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
    "crop": "/downloads/pp-s1-crops/02-08-D5-e10-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦165⁩",
    "what": "الطول المكافئ لصمام جلوب قطر ستة بوصات (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
    "crop": "/downloads/pp-s1-crops/02-08-D5-e10-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦20.0⁩",
    "what": "الطول المكافئ لكوع قياسي بزاوية قائمة قطر ستة بوصات (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
    "crop": "/downloads/pp-s1-crops/02-08-D5-e10-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦9.00⁩",
    "what": "الطول المكافئ لمدخل عادي لقطر ستة بوصات (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
    "crop": "/downloads/pp-s1-crops/02-08-D5-e10-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦16.00⁩",
    "what": "الطول المكافئ لتمدد مفاجئ في ماسورة قطر ستة بوصات (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
    "crop": "/downloads/pp-s1-crops/02-08-D5-e10-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦1000⁩",
    "what": "المسافة بين الوصلات اللي فوقها الطول المكافئ بيبقى مهمل (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
    "crop": "/downloads/pp-s1-crops/02-08-E4-e10-4.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦230⁩",
    "what": "التصرف المطلوب في المثال (جالون في الدقيقة)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
    "crop": "/downloads/pp-s1-crops/02-08-E4-e10-4.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦8.14⁩",
    "what": "الضغط المتاح المسموح بفقد عند نقطة الخدمة في المثال (رطل/بوصة مربعة)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
    "crop": "/downloads/pp-s1-crops/02-08-E4-e10-4.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦1300⁩",
    "what": "طول الخط في المثال قبل إضافة الطول المكافئ (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
    "crop": "/downloads/pp-s1-crops/02-08-E4-e10-4.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦0.63⁩",
    "what": "الفقد المسموح لكل مية قدم بعد القسمة على طول الخط (رطل/بوصة مربعة)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
    "crop": "/downloads/pp-s1-crops/02-08-E5-e10-5.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦2.6⁩",
    "what": "السرعة عند اختيار قطر ستة بوصات (قدم/ثانية)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
    "crop": "/downloads/pp-s1-crops/02-08-E5-e10-5.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦0.29⁩",
    "what": "الفقد الفعلي لكل مية قدم عند القطر المختار (رطل/بوصة مربعة)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
    "crop": "/downloads/pp-s1-crops/02-08-E5-e10-5.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦230.5⁩",
    "what": "الطول المكافئ الإجمالي للوصلات في المثال (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
    "crop": "/downloads/pp-s1-crops/02-08-E5-e10-5.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦1530.5⁩",
    "what": "الطول الكلي اللي اتحسب عليه الفقد بعد إضافة الطول المكافئ (قدم)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
    "crop": "/downloads/pp-s1-crops/02-08-E5-e10-5.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦4.44⁩",
    "what": "الفقد الفعلي على الطول الكلي (رطل/بوصة مربعة)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
    "crop": "/downloads/pp-s1-crops/02-08-E5-e10-5.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   },
   {
    "v": "⁦23.7⁩",
    "what": "الضغط عند نقطة الخدمة بعد خصم الفقد الفعلي (رطل/بوصة مربعة)",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
    "crop": "/downloads/pp-s1-crops/02-08-E5-e10-5.png",
    "crop_kind": "page",
-   "source_id": "SRC/TM-3-34-70"
+   "source_id": "SRC/TM-3-34-70",
+   "kind": "source"
   }
  ],
  "rules": [
   {
    "rule": "الطول المكافئ هو طول ماسورة مستقيمة بيدي نفس فقد الوصلة أو الصمام، فبيتحوّل الفقد الموضعي لطول يتضاف لطول الخط.",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-6 (Definitions — Equivalent Length) — ص 3 (مطبوعة E-3)"
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-6 (Definitions — Equivalent Length) — ص 3 (مطبوعة E-3)"
   },
   {
    "rule": "الطول المكافئ بيتقرأ من جدول بدلالة القطر ونوع الوصلة؛ وعند نفس القطر صمام الجلوب أطول مكافئًا بكتير من صمام البوابة لأن مساره متعرّج.",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)"
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)"
   },
   {
    "rule": "المداخل وتغيّرات المقطع المفاجئة ليها أطوال مكافئة بالسنت من الجدول نفسه، والتمدد المفاجئ أطول مكافئًا من المدخل العادي عند نفس القطر.",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)"
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)"
   },
   {
    "rule": "الطول المكافئ بيبقى مهمل لو المسافة بين الوصلات 1000 قدم أو أكتر، لأن وصلة واحدة في خط طويل مش بتغيّر الفقد الكلي.",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)"
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)"
   },
   {
    "rule": "الفقد الفعلي بيتحسب على الطول الكلي (طول الخط زائد مجموع الأطوال المكافئة)؛ في المثال الطول الكلي 1530.5 قدم بدل 1300، والضغط عند الخدمة 23.7 رطل.",
-   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 301 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)"
+   "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)"
   }
  ],
  "script": {
