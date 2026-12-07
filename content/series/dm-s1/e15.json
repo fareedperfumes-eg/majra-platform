@@ -194,7 +194,8 @@
       "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370",
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-4000"
+      "source_id": "SRC/USACE-EM-4000",
+      "type": "source"
     },
     {
       "v": "⁦100 سنة⁩",
@@ -202,7 +203,8 @@
       "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370",
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-4000"
+      "source_id": "SRC/USACE-EM-4000",
+      "type": "source"
     },
     {
       "v": "⁦نص السعة الأصلية⁩",
@@ -210,7 +212,8 @@
       "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370",
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-4000"
+      "source_id": "SRC/USACE-EM-4000",
+      "type": "source"
     },
     {
       "v": "⁦6%⁩",
@@ -218,7 +221,8 @@
       "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370",
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-4000"
+      "source_id": "SRC/USACE-EM-4000",
+      "type": "source"
     },
     {
       "v": "⁦100%⁩",
@@ -226,7 +230,8 @@
       "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370",
       "crop": "/downloads/dm-s1-crops/15-15-em-0396.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-4000"
+      "source_id": "SRC/USACE-EM-4000",
+      "type": "source"
     },
     {
       "v": "⁦سعة الخزان⁩",
@@ -234,7 +239,8 @@
       "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص436",
       "crop": "/downloads/dm-s1-crops/15-15-em-0462.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EM-4000"
+      "source_id": "SRC/USACE-EM-4000",
+      "type": "source"
     }
   ],
   "rules": [

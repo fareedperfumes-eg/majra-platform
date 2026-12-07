@@ -167,7 +167,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص341",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-385.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦1 في 200⁩",
@@ -175,7 +176,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص341",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-385.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦1 قدم مكعب في الثانية⁩",
@@ -183,7 +185,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص342",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-386.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦12 ساعة⁩",
@@ -191,7 +194,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص342",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-386.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦0.1 قدم⁩",
@@ -199,7 +203,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص343",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-387.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦3,000 قدم مكعب في الثانية⁩",
@@ -207,7 +212,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص343",
       "crop": "/downloads/dm-s1-crops/15-07-sd-pdf-387.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     }
   ],
   "rules": [

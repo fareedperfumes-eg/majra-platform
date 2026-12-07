@@ -140,7 +140,8 @@
       "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1",
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf10.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-ACAP85"
+      "source_id": "SRC/USBR-ACAP85",
+      "type": "source"
     },
     {
       "v": "⁦2⁩",
@@ -148,7 +149,8 @@
       "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1",
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf10.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-ACAP85"
+      "source_id": "SRC/USBR-ACAP85",
+      "type": "source"
     },
     {
       "v": "⁦1975⁩",
@@ -156,7 +158,8 @@
       "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1",
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf10.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-ACAP85"
+      "source_id": "SRC/USBR-ACAP85",
+      "type": "source"
     },
     {
       "v": "⁦3⁩",
@@ -164,7 +167,8 @@
       "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2",
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-ACAP85"
+      "source_id": "SRC/USBR-ACAP85",
+      "type": "source"
     },
     {
       "v": "⁦1.0 قدم⁩",
@@ -172,7 +176,8 @@
       "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2",
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-ACAP85"
+      "source_id": "SRC/USBR-ACAP85",
+      "type": "source"
     },
     {
       "v": "⁦0.1 قدم⁩",
@@ -180,7 +185,8 @@
       "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2",
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-ACAP85"
+      "source_id": "SRC/USBR-ACAP85",
+      "type": "source"
     },
     {
       "v": "⁦0.01 قدم⁩",
@@ -188,7 +194,8 @@
       "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2",
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-ACAP85"
+      "source_id": "SRC/USBR-ACAP85",
+      "type": "source"
     },
     {
       "v": "⁦1.0 متر⁩",
@@ -196,7 +203,8 @@
       "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2",
       "crop": "/downloads/dm-s1-crops/15-06-acap-pdf42.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-ACAP85"
+      "source_id": "SRC/USBR-ACAP85",
+      "type": "source"
     }
   ],
   "rules": [

@@ -1,593 +1,625 @@
 {
- "id": "fi-s1-e14",
- "n": 14,
- "title": {
-  "ar": "التشغيل والصيانة — توزيع المية، وبرنامج الحشائش، ورأس التحكم",
-  "en": "Operation and maintenance: water distribution, the weed programme, and the control head"
- },
- "idea": {
-  "ar": "الحلقة بتفصل التشغيل عن الصيانة: التوزيع بين المزارعين، والصيانة بتلات أنواع، وبرنامج دوري للحشائش بأرقام أسابيع، وصيانة الفلاتر ورأس التحكم في الأنظمة المضغوطة. وبتخلص لمين المسؤولية مكتوبة فين.",
-  "en": ""
- },
- "minutes": 12,
- "units": [
-  {
-   "code": "11-14",
-   "title": "التشغيل والصيانة",
-   "part": false
-  }
- ],
- "material": [
-  {
-   "n": 89,
-   "title": "FAO Irrigation Manual — Module 7 «Surface irrigation systems»: الفصل 10 — تشغيل وصيانة أنظمة الري السطحي، وجدول السيفونات وجدول برنامج الحشائش (ص143–148)",
-   "topic": ""
+  "id": "fi-s1-e14",
+  "n": 14,
+  "title": {
+    "ar": "التشغيل والصيانة — توزيع المية، وبرنامج الحشائش، ورأس التحكم",
+    "en": "Operation and maintenance: water distribution, the weed programme, and the control head"
   },
-  {
-   "n": 91,
-   "title": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems»: الفصل 6 — رأس التحكم والفلترة والحقن الكيميائي (ص54–60)",
-   "topic": ""
-  }
- ],
- "topic": "",
- "poster": "",
- "video": "",
- "audio": "",
- "status": "available",
- "transcript": [
-  {
-   "t": "h",
-   "ar": "مصطلحات الحلقة"
+  "idea": {
+    "ar": "الحلقة بتفصل التشغيل عن الصيانة: التوزيع بين المزارعين، والصيانة بتلات أنواع، وبرنامج دوري للحشائش بأرقام أسابيع، وصيانة الفلاتر ورأس التحكم في الأنظمة المضغوطة. وبتخلص لمين المسؤولية مكتوبة فين.",
+    "en": ""
   },
-  {
-   "t": "ul",
-   "items": [
+  "minutes": 12,
+  "units": [
     {
-     "ar": "التوزيع بالدور (rotational water supply): كل مزارع بياخد مية في وقت محدد بدوره، والمية بتمشي في ترعة واحدة في المرة.",
-     "en": ""
-    },
-    {
-     "ar": "التوزيع عند الطلب (on-demand water delivery): المزارع بيطلب المية وقت ما يحتاجها، والنظام لازم يقدر يوفرها في أي وقت.",
-     "en": ""
-    },
-    {
-     "ar": "الصيانة الطارئة (special maintenance): إصلاح ناتج عن ضرر غير متوقع زي فيضان أو زلزال، من غير وقاية سابقة.",
-     "en": ""
-    },
-    {
-     "ar": "الصيانة المؤجلة (deferred maintenance): إصلاح بعد ما النظام يتهالك لمستوى معين، وهدفه إرجاع السعة التصميمية.",
-     "en": ""
-    },
-    {
-     "ar": "الصيانة الروتينية (routine maintenance): الشغل الدوري اللي بيحافظ على تشغيل النظام بشكل مُرضي، وبيتعمل سنويًا.",
-     "en": ""
-    },
-    {
-     "ar": "السيفون (siphon): أنبوب منحني بينقل المية من الترعة للحقل من غير ما يفتح فتحة في جسم الترعة.",
-     "en": ""
-    },
-    {
-     "ar": "رأس التحكم (irrigation control head): مجموعة الفلاتر والمحابس وعدادات الضغط والحقن عند مدخل الشبكة.",
-     "en": ""
-    },
-    {
-     "ar": "الغسيل العكسي (backwashing): مرور مية نظيفة في الفلتر في اتجاه معاكس لطرد العوالق المحتجزة.",
-     "en": ""
-    },
-    {
-     "ar": "كفاءة الإزالة (removal efficiency): نسبة العوالق اللي الفلتر بيشيلها، وبتتحسب من تركيز الداخل والخارج.",
-     "en": ""
+      "code": "11-14",
+      "title": "التشغيل والصيانة",
+      "part": false
     }
-   ]
-  },
-  {
-   "t": "p",
-   "ar": "التشغيل قرار يومي، والصيانة قرار سنوي. لو خلطت بينهم، هتلاقي نفسك بتصلح أعطال كان ممكن تتجنبها، وبتشغل نظام بيفقد سعة كل موسم."
-  },
-  {
-   "t": "h",
-   "ar": "التوزيع: مين بياخد المية وإمتى"
-  },
-  {
-   "t": "p",
-   "ar": "فيه تلات طرق: توزيع مستمر، وتوزيع بالدور، وتوزيع عند الطلب. في المشروعات الصغيرة التوزيع بالدور هو الأكثر استخدامًا لأنه أبسط، بس عيبه إن الجدول ثابت ومش متوافق مع تغير احتياج المحصول في مراحل النمو."
-  },
-  {
-   "t": "p",
-   "ar": "وحل مشكلة الجدول الثابت في جنوب أفريقيا كان بالبلوكات: المشروع بيتقسم لأربع بلوكات، بلوك لكل محصول رئيسي، وكل مزارع بياخد قطعة في كل بلوك، والدور بيلف على الأربع بلوكات. كده الجدول بقى أقرب لاحتياج المحصول، والتوزيع بقى أعدل."
-  },
-  {
-   "t": "p",
-   "ar": "وفيه مشكلة تانية في أي مشروع: مزارع أول الترعة بياخد أكتر من حاجته، ومزارع آخر الترعة بياخد أقل. الحل مش في الماسورة، الحل في التنظيم: تقليل عدد الترع المفتوحة في نفس الوقت، والري بالمجموعات من آخر الترعة لفوق، وجزاءات واضحة ومطبقة."
-  },
-  {
-   "t": "p",
-   "ar": "والسيفون هو أداة التوزيع في الحقل. تصرفه بيتحسب من القطر والفرق بين منسوب المية ومنسوب الحقل: سيفون بقطر 7.5 سنتيمتر وفرق 0.18 متر بيدي 4.55 لتر في الثانية. وترعة بتصرف 78.3 لتر في الثانية بتكفي 24 خط في نفس الوقت لو كل خط محتاج 3.31 لتر في الثانية. ولو الفرق 5 سنتيمتر بس، كل خط محتاج سيفونين، يعني 48 سيفون."
-  },
-  {
-   "t": "p",
-   "ar": "والدرس من الأرقام دي إن الفرق في المنسوب بيتحول لعدد سيفونات، وعدد السيفونات بيتحول لتكلفة وتشغيل. والحل الأرخص دايمًا هو تثبيت المنسوب مش زيادة السيفونات."
-  },
-  {
-   "t": "h",
-   "ar": "الصيانة: تلات أنواع مش نوع واحد"
-  },
-  {
-   "t": "p",
-   "ar": "الصيانة الطارئة شغل بعد الضرر، زي إصلاح ترعة اتكسرت من فيضان، ومفيش وقاية سبقته. والصيانة المؤجلة قرار إن النظام يتهالك لمستوى معين وبعدين يترجع لسعته التصميمية، وده اللي بيتحول لإعادة تأهيل بميزانية استثمار."
-  },
-  {
-   "t": "p",
-   "ar": "والصيانة الروتينية هي اللي بتتعمل كل سنة وبتحافظ على التشغيل: تنضيف الترع من الطمي، وإزالة الحشائش، وترميم الجسور، وتسوية الأرض كل موسمين لأربع مواسم، وصيانة المنشآت والمحابس."
-  },
-  {
-   "t": "h",
-   "ar": "برنامج الحشائش: أرقام أسابيع مش كلام عام"
-  },
-  {
-   "t": "p",
-   "ar": "الحشائش مش منظر. الحشيش بيقلل سعة الترعة، وبيحبس الطمي، وبيخبي القواقع. والبرنامج بيتكتب بأرقام: في الترعة الحقلية المبطنة، العزيق جوه الترعة بيفضل فعال لحد 4 أسابيع، وتقطيع الجوانب مرتين لتلات مرات في السنة بيدي فعالية 4 أسابيع للتقطيع و6 لـ8 أسابيع للعزيق."
-  },
-  {
-   "t": "p",
-   "ar": "وفي الترعة الرئيسية المبطنة، تقطيع الجوانب 3 مرات في السنة بيدي فعالية لحد 4 أسابيع. والخزانات الليلية محتاجة تنضيف طمي كل 5 سنين. والمصارف الحقلية بتتقطع بفعالية 4 أسابيع في الموسم المطير، والمصارف الرئيسية مرتين في السنة بفعالية 3 لـ4 شهور في الموسم الجاف، وبتعزيق وإعادة تشكيل مرة في السنة بفعالية 6 شهور، وبتوصل لسنة في حالات."
-  },
-  {
-   "t": "p",
-   "ar": "والخزان اللي بيفضل ناشف مدة طويلة بيتشقق في الطفلة، عشان كده التفريغ بيبقى لغرض التنضيف مش عادة، وتذبذب المنسوب نفسه بيساعد في التحكم في القواقع."
-  },
-  {
-   "t": "h",
-   "ar": "رأس التحكم في الأنظمة المضغوطة"
-  },
-  {
-   "t": "p",
-   "ar": "في الأنظمة المضغوطة، التشغيل والصيانة بيتمركزوا في رأس التحكم: فاصل الرمل الدوامي، وفلتر الشبكة، وفلتر الأقراص، وفلتر الوسائط، ومعدات الحقن. فاصل الرمل بيشيل لحد 98 بالمئة من حبيبات الرمل اللي كان فلتر 200 مش هيمسكها، والفرق الضغطي الموصى بيه 1.5 متر."
-  },
-  {
-   "t": "p",
-   "ar": "وفلتر الوسائط هو اللي بيشيل الأحمال العالية من الرمل الناعم والمواد العضوية، وكفاءته بتتحسب بمعادلة واحدة: لو الداخل 110 ملليجرام في اللتر والخارج 30، الكفاءة 72.7 بالمئة. والاختبار المعياري بيتم على تلات مستويات تحميل: مية نظيفة، و100 ملليجرام في اللتر، و300 ملليجرام في اللتر."
-  },
-  {
-   "t": "p",
-   "ar": "والغسيل العكسي هو صيانة الفلتر. بيتشغل لما فرق الضغط يوصل حد معين أو بمؤقت، وبيستخدم مية نظيفة من وعاء لتنضيف وعاء تاني. ولو الغسيل اتأخر، الفلتر بيتحول من حماية لخسارة ضغط."
-  },
-  {
-   "t": "p",
-   "ar": "والحقن الكيميائي ليه شرط ضغط. الحقن بنوع فينتوري صغير محتاج فرق ضغط 10.5 متر لسحب 120 لتر في الساعة، و5.6 متر لسحب 33 لتر في الساعة. يعني نفس الحقان بيحتاج فرق أكبر لما السحب يزيد، ولازم ده يتحسب في التصميم مش يتكتشف في الحقل."
-  },
-  {
-   "t": "p",
-   "ar": "وفي اختبار رأس التحكم: الضغط الاسمي بيتطبق 15 دقيقة من غير أي تسريب، وبعدها 1.6 ضعف الضغط لمدة 5 دقايق من غير أي تلف. الاختبار ده هو اللي بيثبت إن الرأس جاهز للتشغيل."
-  },
-  {
-   "t": "h",
-   "ar": "المسؤولية: مين بيعمل إيه"
-  },
-  {
-   "t": "p",
-   "ar": "في المشروعات الكبيرة، الوكالة بتشغل وتصون شبكة التوصيل والخزن، والمزارعين بيصونوا شبكة الحقل والمنشآت الصغيرة. والخط الفاصل بينهم مش واضح دايمًا، عشان كده لازم يتكتب في لوايح: مين بيعمل إيه، وبأي ميزانية، وإمتى."
-  },
-  {
-   "t": "h",
-   "ar": "اللي الحلقة دي ما بتحلوش"
-  },
-  {
-   "t": "ul",
-   "items": [
+  ],
+  "material": [
     {
-     "ar": "تصميم شبكة التوصيل نفسها: في حلقة تصميم الشبكات.",
-     "en": ""
+      "n": 89,
+      "title": "FAO Irrigation Manual — Module 7 «Surface irrigation systems»: الفصل 10 — تشغيل وصيانة أنظمة الري السطحي، وجدول السيفونات وجدول برنامج الحشائش (ص143–148)",
+      "topic": ""
     },
     {
-     "ar": "جدولة الري وحساب الاحتياج المائي: في حلقة الجدولة.",
-     "en": ""
-    },
-    {
-     "ar": "تحديث نظام قديم بالكامل: في حلقة تحديث أنظمة الري.",
-     "en": ""
+      "n": 91,
+      "title": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems»: الفصل 6 — رأس التحكم والفلترة والحقن الكيميائي (ص54–60)",
+      "topic": ""
     }
-   ]
+  ],
+  "topic": "",
+  "poster": "",
+  "video": "",
+  "audio": "",
+  "status": "available",
+  "transcript": [
+    {
+      "t": "h",
+      "ar": "مصطلحات الحلقة"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "التوزيع بالدور (rotational water supply): كل مزارع بياخد مية في وقت محدد بدوره، والمية بتمشي في ترعة واحدة في المرة.",
+          "en": ""
+        },
+        {
+          "ar": "التوزيع عند الطلب (on-demand water delivery): المزارع بيطلب المية وقت ما يحتاجها، والنظام لازم يقدر يوفرها في أي وقت.",
+          "en": ""
+        },
+        {
+          "ar": "الصيانة الطارئة (special maintenance): إصلاح ناتج عن ضرر غير متوقع زي فيضان أو زلزال، من غير وقاية سابقة.",
+          "en": ""
+        },
+        {
+          "ar": "الصيانة المؤجلة (deferred maintenance): إصلاح بعد ما النظام يتهالك لمستوى معين، وهدفه إرجاع السعة التصميمية.",
+          "en": ""
+        },
+        {
+          "ar": "الصيانة الروتينية (routine maintenance): الشغل الدوري اللي بيحافظ على تشغيل النظام بشكل مُرضي، وبيتعمل سنويًا.",
+          "en": ""
+        },
+        {
+          "ar": "السيفون (siphon): أنبوب منحني بينقل المية من الترعة للحقل من غير ما يفتح فتحة في جسم الترعة.",
+          "en": ""
+        },
+        {
+          "ar": "رأس التحكم (irrigation control head): مجموعة الفلاتر والمحابس وعدادات الضغط والحقن عند مدخل الشبكة.",
+          "en": ""
+        },
+        {
+          "ar": "الغسيل العكسي (backwashing): مرور مية نظيفة في الفلتر في اتجاه معاكس لطرد العوالق المحتجزة.",
+          "en": ""
+        },
+        {
+          "ar": "كفاءة الإزالة (removal efficiency): نسبة العوالق اللي الفلتر بيشيلها، وبتتحسب من تركيز الداخل والخارج.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "ar": "التشغيل قرار يومي، والصيانة قرار سنوي. لو خلطت بينهم، هتلاقي نفسك بتصلح أعطال كان ممكن تتجنبها، وبتشغل نظام بيفقد سعة كل موسم."
+    },
+    {
+      "t": "h",
+      "ar": "التوزيع: مين بياخد المية وإمتى"
+    },
+    {
+      "t": "p",
+      "ar": "فيه تلات طرق: توزيع مستمر، وتوزيع بالدور، وتوزيع عند الطلب. في المشروعات الصغيرة التوزيع بالدور هو الأكثر استخدامًا لأنه أبسط، بس عيبه إن الجدول ثابت ومش متوافق مع تغير احتياج المحصول في مراحل النمو."
+    },
+    {
+      "t": "p",
+      "ar": "وحل مشكلة الجدول الثابت في جنوب أفريقيا كان بالبلوكات: المشروع بيتقسم لأربع بلوكات، بلوك لكل محصول رئيسي، وكل مزارع بياخد قطعة في كل بلوك، والدور بيلف على الأربع بلوكات. كده الجدول بقى أقرب لاحتياج المحصول، والتوزيع بقى أعدل."
+    },
+    {
+      "t": "p",
+      "ar": "وفيه مشكلة تانية في أي مشروع: مزارع أول الترعة بياخد أكتر من حاجته، ومزارع آخر الترعة بياخد أقل. الحل مش في الماسورة، الحل في التنظيم: تقليل عدد الترع المفتوحة في نفس الوقت، والري بالمجموعات من آخر الترعة لفوق، وجزاءات واضحة ومطبقة."
+    },
+    {
+      "t": "p",
+      "ar": "والسيفون هو أداة التوزيع في الحقل. تصرفه بيتحسب من القطر والفرق بين منسوب المية ومنسوب الحقل: سيفون بقطر 7.5 سنتيمتر وفرق 0.18 متر بيدي 4.55 لتر في الثانية. وترعة بتصرف 78.3 لتر في الثانية بتكفي 24 خط في نفس الوقت لو كل خط محتاج 3.31 لتر في الثانية. ولو الفرق 5 سنتيمتر بس، كل خط محتاج سيفونين، يعني 48 سيفون."
+    },
+    {
+      "t": "p",
+      "ar": "والدرس من الأرقام دي إن الفرق في المنسوب بيتحول لعدد سيفونات، وعدد السيفونات بيتحول لتكلفة وتشغيل. والحل الأرخص دايمًا هو تثبيت المنسوب مش زيادة السيفونات."
+    },
+    {
+      "t": "h",
+      "ar": "الصيانة: تلات أنواع مش نوع واحد"
+    },
+    {
+      "t": "p",
+      "ar": "الصيانة الطارئة شغل بعد الضرر، زي إصلاح ترعة اتكسرت من فيضان، ومفيش وقاية سبقته. والصيانة المؤجلة قرار إن النظام يتهالك لمستوى معين وبعدين يترجع لسعته التصميمية، وده اللي بيتحول لإعادة تأهيل بميزانية استثمار."
+    },
+    {
+      "t": "p",
+      "ar": "والصيانة الروتينية هي اللي بتتعمل كل سنة وبتحافظ على التشغيل: تنضيف الترع من الطمي، وإزالة الحشائش، وترميم الجسور، وتسوية الأرض كل موسمين لأربع مواسم، وصيانة المنشآت والمحابس."
+    },
+    {
+      "t": "h",
+      "ar": "برنامج الحشائش: أرقام أسابيع مش كلام عام"
+    },
+    {
+      "t": "p",
+      "ar": "الحشائش مش منظر. الحشيش بيقلل سعة الترعة، وبيحبس الطمي، وبيخبي القواقع. والبرنامج بيتكتب بأرقام: في الترعة الحقلية المبطنة، العزيق جوه الترعة بيفضل فعال لحد 4 أسابيع، وتقطيع الجوانب مرتين لتلات مرات في السنة بيدي فعالية 4 أسابيع للتقطيع و6 لـ8 أسابيع للعزيق."
+    },
+    {
+      "t": "p",
+      "ar": "وفي الترعة الرئيسية المبطنة، تقطيع الجوانب 3 مرات في السنة بيدي فعالية لحد 4 أسابيع. والخزانات الليلية محتاجة تنضيف طمي كل 5 سنين. والمصارف الحقلية بتتقطع بفعالية 4 أسابيع في الموسم المطير، والمصارف الرئيسية مرتين في السنة بفعالية 3 لـ4 شهور في الموسم الجاف، وبتعزيق وإعادة تشكيل مرة في السنة بفعالية 6 شهور، وبتوصل لسنة في حالات."
+    },
+    {
+      "t": "p",
+      "ar": "والخزان اللي بيفضل ناشف مدة طويلة بيتشقق في الطفلة، عشان كده التفريغ بيبقى لغرض التنضيف مش عادة، وتذبذب المنسوب نفسه بيساعد في التحكم في القواقع."
+    },
+    {
+      "t": "h",
+      "ar": "رأس التحكم في الأنظمة المضغوطة"
+    },
+    {
+      "t": "p",
+      "ar": "في الأنظمة المضغوطة، التشغيل والصيانة بيتمركزوا في رأس التحكم: فاصل الرمل الدوامي، وفلتر الشبكة، وفلتر الأقراص، وفلتر الوسائط، ومعدات الحقن. فاصل الرمل بيشيل لحد 98 بالمئة من حبيبات الرمل اللي كان فلتر 200 مش هيمسكها، والفرق الضغطي الموصى بيه 1.5 متر."
+    },
+    {
+      "t": "p",
+      "ar": "وفلتر الوسائط هو اللي بيشيل الأحمال العالية من الرمل الناعم والمواد العضوية، وكفاءته بتتحسب بمعادلة واحدة: لو الداخل 110 ملليجرام في اللتر والخارج 30، الكفاءة 72.7 بالمئة. والاختبار المعياري بيتم على تلات مستويات تحميل: مية نظيفة، و100 ملليجرام في اللتر، و300 ملليجرام في اللتر."
+    },
+    {
+      "t": "p",
+      "ar": "والغسيل العكسي هو صيانة الفلتر. بيتشغل لما فرق الضغط يوصل حد معين أو بمؤقت، وبيستخدم مية نظيفة من وعاء لتنضيف وعاء تاني. ولو الغسيل اتأخر، الفلتر بيتحول من حماية لخسارة ضغط."
+    },
+    {
+      "t": "p",
+      "ar": "والحقن الكيميائي ليه شرط ضغط. الحقن بنوع فينتوري صغير محتاج فرق ضغط 10.5 متر لسحب 120 لتر في الساعة، و5.6 متر لسحب 33 لتر في الساعة. يعني نفس الحقان بيحتاج فرق أكبر لما السحب يزيد، ولازم ده يتحسب في التصميم مش يتكتشف في الحقل."
+    },
+    {
+      "t": "p",
+      "ar": "وفي اختبار رأس التحكم: الضغط الاسمي بيتطبق 15 دقيقة من غير أي تسريب، وبعدها 1.6 ضعف الضغط لمدة 5 دقايق من غير أي تلف. الاختبار ده هو اللي بيثبت إن الرأس جاهز للتشغيل."
+    },
+    {
+      "t": "h",
+      "ar": "المسؤولية: مين بيعمل إيه"
+    },
+    {
+      "t": "p",
+      "ar": "في المشروعات الكبيرة، الوكالة بتشغل وتصون شبكة التوصيل والخزن، والمزارعين بيصونوا شبكة الحقل والمنشآت الصغيرة. والخط الفاصل بينهم مش واضح دايمًا، عشان كده لازم يتكتب في لوايح: مين بيعمل إيه، وبأي ميزانية، وإمتى."
+    },
+    {
+      "t": "h",
+      "ar": "اللي الحلقة دي ما بتحلوش"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "تصميم شبكة التوصيل نفسها: في حلقة تصميم الشبكات.",
+          "en": ""
+        },
+        {
+          "ar": "جدولة الري وحساب الاحتياج المائي: في حلقة الجدولة.",
+          "en": ""
+        },
+        {
+          "ar": "تحديث نظام قديم بالكامل: في حلقة تحديث أنظمة الري.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "ar": "اللي تاخده معاك: التشغيل جدول، والصيانة برنامج بأرقام، والمسؤولية ورق مكتوب. النظام اللي بيتشغل من غير التلاتة دول بيفقد سعته قبل ما يقدم عمره."
+    }
+  ],
+  "numbers": [
+    {
+      "v": "4",
+      "what": "عدد البلوكات في نظام البلوكات للتوزيع بالدور",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10 — ص143",
+      "crop": "/downloads/ir-s1-crops/11-14-p143-e14-161.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "7.5",
+      "what": "قطر السيفون في المثال بالسنتيمتر",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2، جدول 50 — ص146",
+      "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "0.18",
+      "what": "فرق المنسوب في مثال السيفون بالمتر",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
+      "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "4.55",
+      "what": "تصرف السيفون في المثال باللتر في الثانية",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
+      "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "78.3",
+      "what": "تصرف الترعة في المثال باللتر في الثانية",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
+      "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "24",
+      "what": "عدد الخطوط اللي بتتري في نفس الوقت في المثال",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
+      "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "3.31",
+      "what": "تصرف الخط الواحد في المثال باللتر في الثانية",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
+      "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "5",
+      "what": "فرق المنسوب الصغير في المثال بالسنتيمتر",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2، جدول 50 — ص146",
+      "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "48",
+      "what": "عدد السيفونات المطلوبة في حالة الفرق الصغير",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
+      "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "2",
+      "what": "أقل عدد مرات تقطيع جوانب الترعة الحقلية في السنة",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
+      "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "3",
+      "what": "أعلى عدد مرات تقطيع جوانب الترعة الحقلية في السنة",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
+      "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "4",
+      "what": "فعالية العزيق داخل الترعة الحقلية المبطنة بالأسابيع",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
+      "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "6",
+      "what": "فعالية العزيق بالأسابيع في الحد الأدنى",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
+      "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "8",
+      "what": "فعالية العزيق بالأسابيع في الحد الأعلى",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
+      "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "5",
+      "what": "دورية تنضيف طمي الخزانات الليلية بالسنين",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
+      "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "4",
+      "what": "فعالية تقطيع المصارف الحقلية بالأسابيع في الموسم المطير",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
+      "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "3",
+      "what": "أقل فعالية لتقطيع المصارف الرئيسية بالشهور في الموسم الجاف",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
+      "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M7",
+      "type": "source"
+    },
+    {
+      "v": "98",
+      "what": "نسبة إزالة الرمل في فاصل الرمل الدوامي بالنسبة المئوية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.1 — ص54",
+      "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "200",
+      "what": "مقاس فلتر الشبكة المرجعي في مقارنة فاصل الرمل",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.1 — ص54",
+      "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "1.5",
+      "what": "الفرق الضغطي الموصى بيه لفاصل الرمل بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.1 — ص54",
+      "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "110",
+      "what": "تركيز العوالق عند مدخل الفلتر في المثال بالملليجرام في اللتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
+      "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "30",
+      "what": "تركيز العوالق عند مخرج الفلتر في المثال بالملليجرام في اللتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
+      "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "72.7",
+      "what": "كفاءة الإزالة في المثال بالنسبة المئوية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
+      "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "100",
+      "what": "مستوى التحميل الأوسط في اختبار فلتر الوسائط بالملليجرام في اللتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
+      "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "300",
+      "what": "مستوى التحميل الأعلى في اختبار فلتر الوسائط بالملليجرام في اللتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
+      "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "10.5",
+      "what": "فرق الضغط المطلوب لحقان فينتوري صغير لسحب 120 لتر في الساعة بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.3.1 — ص60",
+      "crop": "/downloads/ir-s1-crops/11-14-p60-e14-074.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "120",
+      "what": "معدل السحب في مثال الحقان باللتر في الساعة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.3.1 — ص60",
+      "crop": "/downloads/ir-s1-crops/11-14-p60-e14-074.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "5.6",
+      "what": "فرق الضغط المطلوب لنفس الحقان لسحب 33 لتر في الساعة بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.3.1 — ص60",
+      "crop": "/downloads/ir-s1-crops/11-14-p60-e14-074.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "33",
+      "what": "معدل السحب الأقل في مثال الحقان باللتر في الساعة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.3.1 — ص60",
+      "crop": "/downloads/ir-s1-crops/11-14-p60-e14-074.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "15",
+      "what": "مدة اختبار الضغط الاسمي لرأس التحكم بالدقايق",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.1.2 — ص54",
+      "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "1.6",
+      "what": "مضاعف الضغط في اختبار التحمل لرأس التحكم",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.1.2 — ص54",
+      "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "5",
+      "what": "مدة اختبار الضغط الأعلى بالدقايق",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.1.2 — ص54",
+      "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "التوزيع لازم يكون متوافق مع التصميم واحتياج المحصول، والعادل بين المزارعين.",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، ص147"
+    },
+    {
+      "rule": "الصيانة بتتقسم لتلات أنواع: طارئة، ومؤجلة، وروتينية سنوية.",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، ص147"
+    },
+    {
+      "rule": "برنامج الحشائش بيتكتب بدورية وفعالية بالأرقام، مش بكلمة لما نحتاج.",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، جدول 51، ص148"
+    },
+    {
+      "rule": "الخزان اللي بيفضل ناشف مدة طويلة بيتشقق، والتفريغ بيكون للتنضيف.",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، ص147"
+    },
+    {
+      "rule": "الغسيل العكسي بيتشغل على فرق ضغط أو مؤقت، وبدونه الفلتر بيبقى خسارة ضغط.",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6، ص59"
+    },
+    {
+      "rule": "فرق الضغط المطلوب للحقان بيتحسب في التصميم حسب معدل السحب.",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6، ص60"
+    },
+    {
+      "rule": "مسؤوليات التشغيل والصيانة لازم تتكتب في لوايح، لأن الخط الفاصل مش واضح.",
+      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، ص148"
+    }
+  ],
+  "script": {
+    "scenes": [
+      {
+        "n": 1,
+        "dur": 60,
+        "vo": "التشغيل حاجة والصيانة حاجة تانية. التشغيل قرار بيتاخد كل يوم: مين بياخد مية وإمتى وقد إيه. والصيانة برنامج بيتكتب قبل الموسم، وبيمشي على جدول مش على الأعطال.",
+        "screen": "تقويم فيه خانتين: تشغيل يومي وصيانة موسمية."
+      },
+      {
+        "n": 2,
+        "dur": 60,
+        "vo": "فيه تلات طرق للتوزيع: مستمر، وبالدور، وعند الطلب. المشروعات الصغيرة بتختار الدور لأنه أبسط، بس الجدول الثابت بيمشي على كل المزارعين بنفس المعدل مهما اختلف المحصول.",
+        "screen": "تلات رسومات للتوزيع، والمية بتمشي فيهم بشكل مختلف."
+      },
+      {
+        "n": 3,
+        "dur": 60,
+        "vo": "والحل اللي اتعمل في جنوب أفريقيا هو البلوكات. المشروع بيتقسم لأربع بلوكات، بلوك لكل محصول، وكل مزارع بياخد قطعة في كل بلوك، والدور بيلف عليهم.",
+        "screen": "مشروع مقسم لأربع بلوكات، والدور بيلف بسهم."
+      },
+      {
+        "n": 4,
+        "dur": 60,
+        "vo": "ومشكلة آخر الترعة مش مشكلة هندسية، هي مشكلة تنظيم. لما الترع المفتوحة تقل، والري يبدأ من آخر الترعة، والجزاءات تتطبق، المية بتوصل للجميع.",
+        "screen": "ترعة رئيسية وفروع، ومزارع أول الترعة وآخرها."
+      },
+      {
+        "n": 5,
+        "dur": 60,
+        "vo": "والسيفون هو أداة التوزيع في الحقل. تصرفه بيتحدد بالقطر وفرق المنسوب، ولما الفرق يقل، عدد السيفونات بيزيد. تثبيت المنسوب أرخص من مضاعفة السيفونات.",
+        "screen": "سيفون على ترعة، وفرق منسوب بيتغير، وعدد السيفونات بيتغير."
+      },
+      {
+        "n": 6,
+        "dur": 60,
+        "vo": "والصيانة تلات أنواع. طارئة بعد ضرر غير متوقع، ومؤجلة لما النظام يتهالك ونرجعه لسعته، وروتينية سنوية بتحافظ على التشغيل من غير ما تستنى عطل.",
+        "screen": "تلات بطاقات للصيانة، وكل واحدة بشرطها."
+      },
+      {
+        "n": 7,
+        "dur": 60,
+        "vo": "والحشائش بتتحسب بالأسابيع مش بالكلام. كل نوع ترعة ليه دورية وليه فعالية معروفة، والبرنامج بيمشي على الأرقام دي، مش على لما الحشيش يبان.",
+        "screen": "جدول برنامج الحشائش، والدورية والفعالية بالأرقام."
+      },
+      {
+        "n": 8,
+        "dur": 60,
+        "vo": "وفي الأنظمة المضغوطة الشغل كله في رأس التحكم. فاصل رمل، وفلتر شبكة أو أقراص أو وسائط، وحقن. الفلتر اللي مش بيتغسل بيتحول من حماية لخسارة ضغط.",
+        "screen": "رأس تحكم كامل بمكوناته، وسهم على الفلتر."
+      },
+      {
+        "n": 9,
+        "dur": 60,
+        "vo": "وكفاءة الفلتر بتتحسب برقم واحد من تركيز الداخل والخارج. الرقم ده هو اللي يقولك الفلتر شغال ولا بيعدي العوالق للشبكة والنقاطات.",
+        "screen": "معادلة كفاءة الإزالة، ومدخل ومخرج بتركيزين."
+      },
+      {
+        "n": 10,
+        "dur": 60,
+        "vo": "والحقن الكيميائي محتاج فرق ضغط. كل ما معدل السحب زاد، الفرق المطلوب زاد. لو الفرق مش موجود، الحقان بيسحب هوا أو ما بيسحبش خالص.",
+        "screen": "حقان فينتوري، وفرق ضغط بيتغير مع معدل السحب."
+      },
+      {
+        "n": 11,
+        "dur": 60,
+        "vo": "والمسؤولية لازم تكون مكتوبة. في المشروعات الكبيرة الوكالة بتصون شبكة التوصيل، والمزارعين بيصونوا شبكة الحقل، والخط الفاصل بينهم بيتكتب في لوايح مش بيتفق عليه كل موسم.",
+        "screen": "خط فاصل بين شبكة الوكالة وشبكة الحقل، ومكتوب في لوايح."
+      },
+      {
+        "n": 12,
+        "dur": 60,
+        "vo": "اللي تاخده معاك: تشغيل بجدول، وصيانة ببرنامج بأرقام، ومسؤولية مكتوبة. النظام اللي بيمشي من غير التلاتة بيفقد سعته قبل ما يخلص عمره التصميمي.",
+        "screen": "ثلاث أوراق: جدول تشغيل، برنامج صيانة، لوايح مسؤوليات."
+      }
+    ]
   },
-  {
-   "t": "p",
-   "ar": "اللي تاخده معاك: التشغيل جدول، والصيانة برنامج بأرقام، والمسؤولية ورق مكتوب. النظام اللي بيتشغل من غير التلاتة دول بيفقد سعته قبل ما يقدم عمره."
-  }
- ],
- "numbers": [
-  {
-   "v": "4",
-   "what": "عدد البلوكات في نظام البلوكات للتوزيع بالدور",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10 — ص143",
-   "crop": "/downloads/ir-s1-crops/11-14-p143-e14-161.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "7.5",
-   "what": "قطر السيفون في المثال بالسنتيمتر",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2، جدول 50 — ص146",
-   "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "0.18",
-   "what": "فرق المنسوب في مثال السيفون بالمتر",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
-   "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "4.55",
-   "what": "تصرف السيفون في المثال باللتر في الثانية",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
-   "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "78.3",
-   "what": "تصرف الترعة في المثال باللتر في الثانية",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
-   "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "24",
-   "what": "عدد الخطوط اللي بتتري في نفس الوقت في المثال",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
-   "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "3.31",
-   "what": "تصرف الخط الواحد في المثال باللتر في الثانية",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
-   "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "5",
-   "what": "فرق المنسوب الصغير في المثال بالسنتيمتر",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2، جدول 50 — ص146",
-   "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "48",
-   "what": "عدد السيفونات المطلوبة في حالة الفرق الصغير",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.1.2 — ص146",
-   "crop": "/downloads/ir-s1-crops/11-14-p146-e14-164.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "2",
-   "what": "أقل عدد مرات تقطيع جوانب الترعة الحقلية في السنة",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
-   "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "3",
-   "what": "أعلى عدد مرات تقطيع جوانب الترعة الحقلية في السنة",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
-   "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "4",
-   "what": "فعالية العزيق داخل الترعة الحقلية المبطنة بالأسابيع",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
-   "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "6",
-   "what": "فعالية العزيق بالأسابيع في الحد الأدنى",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
-   "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "8",
-   "what": "فعالية العزيق بالأسابيع في الحد الأعلى",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
-   "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "5",
-   "what": "دورية تنضيف طمي الخزانات الليلية بالسنين",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
-   "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "4",
-   "what": "فعالية تقطيع المصارف الحقلية بالأسابيع في الموسم المطير",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
-   "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "3",
-   "what": "أقل فعالية لتقطيع المصارف الرئيسية بالشهور في الموسم الجاف",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10.2.3، جدول 51 — ص148",
-   "crop": "/downloads/ir-s1-crops/11-14-p148-e14-166.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M7"
-  },
-  {
-   "v": "98",
-   "what": "نسبة إزالة الرمل في فاصل الرمل الدوامي بالنسبة المئوية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.1 — ص54",
-   "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "200",
-   "what": "مقاس فلتر الشبكة المرجعي في مقارنة فاصل الرمل",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.1 — ص54",
-   "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "1.5",
-   "what": "الفرق الضغطي الموصى بيه لفاصل الرمل بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.1 — ص54",
-   "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "110",
-   "what": "تركيز العوالق عند مدخل الفلتر في المثال بالملليجرام في اللتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
-   "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "30",
-   "what": "تركيز العوالق عند مخرج الفلتر في المثال بالملليجرام في اللتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
-   "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "72.7",
-   "what": "كفاءة الإزالة في المثال بالنسبة المئوية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
-   "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "100",
-   "what": "مستوى التحميل الأوسط في اختبار فلتر الوسائط بالملليجرام في اللتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
-   "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "300",
-   "what": "مستوى التحميل الأعلى في اختبار فلتر الوسائط بالملليجرام في اللتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.2.4 — ص59",
-   "crop": "/downloads/ir-s1-crops/11-14-p59-e14-073.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "10.5",
-   "what": "فرق الضغط المطلوب لحقان فينتوري صغير لسحب 120 لتر في الساعة بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.3.1 — ص60",
-   "crop": "/downloads/ir-s1-crops/11-14-p60-e14-074.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "120",
-   "what": "معدل السحب في مثال الحقان باللتر في الساعة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.3.1 — ص60",
-   "crop": "/downloads/ir-s1-crops/11-14-p60-e14-074.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "5.6",
-   "what": "فرق الضغط المطلوب لنفس الحقان لسحب 33 لتر في الساعة بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.3.1 — ص60",
-   "crop": "/downloads/ir-s1-crops/11-14-p60-e14-074.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "33",
-   "what": "معدل السحب الأقل في مثال الحقان باللتر في الساعة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.3.1 — ص60",
-   "crop": "/downloads/ir-s1-crops/11-14-p60-e14-074.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "15",
-   "what": "مدة اختبار الضغط الاسمي لرأس التحكم بالدقايق",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.1.2 — ص54",
-   "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "1.6",
-   "what": "مضاعف الضغط في اختبار التحمل لرأس التحكم",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.1.2 — ص54",
-   "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "5",
-   "what": "مدة اختبار الضغط الأعلى بالدقايق",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6.1.2 — ص54",
-   "crop": "/downloads/ir-s1-crops/11-14-p54-e14-068.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  }
- ],
- "rules": [
-  {
-   "rule": "التوزيع لازم يكون متوافق مع التصميم واحتياج المحصول، والعادل بين المزارعين.",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، ص147"
-  },
-  {
-   "rule": "الصيانة بتتقسم لتلات أنواع: طارئة، ومؤجلة، وروتينية سنوية.",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، ص147"
-  },
-  {
-   "rule": "برنامج الحشائش بيتكتب بدورية وفعالية بالأرقام، مش بكلمة لما نحتاج.",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، جدول 51، ص148"
-  },
-  {
-   "rule": "الخزان اللي بيفضل ناشف مدة طويلة بيتشقق، والتفريغ بيكون للتنضيف.",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، ص147"
-  },
-  {
-   "rule": "الغسيل العكسي بيتشغل على فرق ضغط أو مؤقت، وبدونه الفلتر بيبقى خسارة ضغط.",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6، ص59"
-  },
-  {
-   "rule": "فرق الضغط المطلوب للحقان بيتحسب في التصميم حسب معدل السحب.",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 6، ص60"
-  },
-  {
-   "rule": "مسؤوليات التشغيل والصيانة لازم تتكتب في لوايح، لأن الخط الفاصل مش واضح.",
-   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 10، ص148"
-  }
- ],
- "script": {
-  "scenes": [
-   {
-    "n": 1,
-    "dur": 60,
-    "vo": "التشغيل حاجة والصيانة حاجة تانية. التشغيل قرار بيتاخد كل يوم: مين بياخد مية وإمتى وقد إيه. والصيانة برنامج بيتكتب قبل الموسم، وبيمشي على جدول مش على الأعطال.",
-    "screen": "تقويم فيه خانتين: تشغيل يومي وصيانة موسمية."
-   },
-   {
-    "n": 2,
-    "dur": 60,
-    "vo": "فيه تلات طرق للتوزيع: مستمر، وبالدور، وعند الطلب. المشروعات الصغيرة بتختار الدور لأنه أبسط، بس الجدول الثابت بيمشي على كل المزارعين بنفس المعدل مهما اختلف المحصول.",
-    "screen": "تلات رسومات للتوزيع، والمية بتمشي فيهم بشكل مختلف."
-   },
-   {
-    "n": 3,
-    "dur": 60,
-    "vo": "والحل اللي اتعمل في جنوب أفريقيا هو البلوكات. المشروع بيتقسم لأربع بلوكات، بلوك لكل محصول، وكل مزارع بياخد قطعة في كل بلوك، والدور بيلف عليهم.",
-    "screen": "مشروع مقسم لأربع بلوكات، والدور بيلف بسهم."
-   },
-   {
-    "n": 4,
-    "dur": 60,
-    "vo": "ومشكلة آخر الترعة مش مشكلة هندسية، هي مشكلة تنظيم. لما الترع المفتوحة تقل، والري يبدأ من آخر الترعة، والجزاءات تتطبق، المية بتوصل للجميع.",
-    "screen": "ترعة رئيسية وفروع، ومزارع أول الترعة وآخرها."
-   },
-   {
-    "n": 5,
-    "dur": 60,
-    "vo": "والسيفون هو أداة التوزيع في الحقل. تصرفه بيتحدد بالقطر وفرق المنسوب، ولما الفرق يقل، عدد السيفونات بيزيد. تثبيت المنسوب أرخص من مضاعفة السيفونات.",
-    "screen": "سيفون على ترعة، وفرق منسوب بيتغير، وعدد السيفونات بيتغير."
-   },
-   {
-    "n": 6,
-    "dur": 60,
-    "vo": "والصيانة تلات أنواع. طارئة بعد ضرر غير متوقع، ومؤجلة لما النظام يتهالك ونرجعه لسعته، وروتينية سنوية بتحافظ على التشغيل من غير ما تستنى عطل.",
-    "screen": "تلات بطاقات للصيانة، وكل واحدة بشرطها."
-   },
-   {
-    "n": 7,
-    "dur": 60,
-    "vo": "والحشائش بتتحسب بالأسابيع مش بالكلام. كل نوع ترعة ليه دورية وليه فعالية معروفة، والبرنامج بيمشي على الأرقام دي، مش على لما الحشيش يبان.",
-    "screen": "جدول برنامج الحشائش، والدورية والفعالية بالأرقام."
-   },
-   {
-    "n": 8,
-    "dur": 60,
-    "vo": "وفي الأنظمة المضغوطة الشغل كله في رأس التحكم. فاصل رمل، وفلتر شبكة أو أقراص أو وسائط، وحقن. الفلتر اللي مش بيتغسل بيتحول من حماية لخسارة ضغط.",
-    "screen": "رأس تحكم كامل بمكوناته، وسهم على الفلتر."
-   },
-   {
-    "n": 9,
-    "dur": 60,
-    "vo": "وكفاءة الفلتر بتتحسب برقم واحد من تركيز الداخل والخارج. الرقم ده هو اللي يقولك الفلتر شغال ولا بيعدي العوالق للشبكة والنقاطات.",
-    "screen": "معادلة كفاءة الإزالة، ومدخل ومخرج بتركيزين."
-   },
-   {
-    "n": 10,
-    "dur": 60,
-    "vo": "والحقن الكيميائي محتاج فرق ضغط. كل ما معدل السحب زاد، الفرق المطلوب زاد. لو الفرق مش موجود، الحقان بيسحب هوا أو ما بيسحبش خالص.",
-    "screen": "حقان فينتوري، وفرق ضغط بيتغير مع معدل السحب."
-   },
-   {
-    "n": 11,
-    "dur": 60,
-    "vo": "والمسؤولية لازم تكون مكتوبة. في المشروعات الكبيرة الوكالة بتصون شبكة التوصيل، والمزارعين بيصونوا شبكة الحقل، والخط الفاصل بينهم بيتكتب في لوايح مش بيتفق عليه كل موسم.",
-    "screen": "خط فاصل بين شبكة الوكالة وشبكة الحقل، ومكتوب في لوايح."
-   },
-   {
-    "n": 12,
-    "dur": 60,
-    "vo": "اللي تاخده معاك: تشغيل بجدول، وصيانة ببرنامج بأرقام، ومسؤولية مكتوبة. النظام اللي بيمشي من غير التلاتة بيفقد سعته قبل ما يخلص عمره التصميمي.",
-    "screen": "ثلاث أوراق: جدول تشغيل، برنامج صيانة، لوايح مسؤوليات."
-   }
+  "quiz": [
+    {
+      "q": "إيه اللي بيميز الصيانة المؤجلة؟",
+      "options": [
+        "بتتعمل كل سنة",
+        "النظام بيتهالك لمستوى معين قبل الإصلاح",
+        "بتتعمل بعد فيضان"
+      ],
+      "a": 1,
+      "why": "المؤجلة قرار بالسماح بتهالك محدود ثم إرجاع السعة التصميمية."
+    },
+    {
+      "q": "ليه التوزيع بالبلوكات بيحسن الجدولة؟",
+      "options": [
+        "لأنه بيقلل عدد المزارعين",
+        "لأنه بيسمح بجدول أقرب لاحتياج كل محصول",
+        "لأنه بيلغي السيفونات"
+      ],
+      "a": 1,
+      "why": "كل بلوك لمحصول رئيسي، فالدور بيلف على احتياجات مختلفة."
+    },
+    {
+      "q": "إيه اللي بيشغل الغسيل العكسي في فلتر الوسائط؟",
+      "options": [
+        "فرق الضغط بين الداخل والخارج أو مؤقت",
+        "لون المية",
+        "درجة حرارة الجو"
+      ],
+      "a": 0,
+      "why": "فرق الضغط أو المؤقت هما اللي بيبدأوا الغسيل العكسي."
+    }
   ]
- },
- "quiz": [
-  {
-   "q": "إيه اللي بيميز الصيانة المؤجلة؟",
-   "options": [
-    "بتتعمل كل سنة",
-    "النظام بيتهالك لمستوى معين قبل الإصلاح",
-    "بتتعمل بعد فيضان"
-   ],
-   "a": 1,
-   "why": "المؤجلة قرار بالسماح بتهالك محدود ثم إرجاع السعة التصميمية."
-  },
-  {
-   "q": "ليه التوزيع بالبلوكات بيحسن الجدولة؟",
-   "options": [
-    "لأنه بيقلل عدد المزارعين",
-    "لأنه بيسمح بجدول أقرب لاحتياج كل محصول",
-    "لأنه بيلغي السيفونات"
-   ],
-   "a": 1,
-   "why": "كل بلوك لمحصول رئيسي، فالدور بيلف على احتياجات مختلفة."
-  },
-  {
-   "q": "إيه اللي بيشغل الغسيل العكسي في فلتر الوسائط؟",
-   "options": [
-    "فرق الضغط بين الداخل والخارج أو مؤقت",
-    "لون المية",
-    "درجة حرارة الجو"
-   ],
-   "a": 0,
-   "why": "فرق الضغط أو المؤقت هما اللي بيبدأوا الغسيل العكسي."
-  }
- ]
 }

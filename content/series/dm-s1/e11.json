@@ -156,7 +156,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص195",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-240.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦10 إلى 30 قدم⁩",
@@ -164,7 +165,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص195",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-240.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦5:1⁩",
@@ -172,7 +174,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦10:1 إلى 0.8:1⁩",
@@ -180,7 +183,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦2%⁩",
@@ -188,7 +192,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦1½ بوصة⁩",
@@ -196,7 +201,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦2 بوصة⁩",
@@ -204,7 +210,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦18 بوصة إلى 5 قدم⁩",
@@ -212,7 +219,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦24 ساعة⁩",
@@ -220,7 +228,8 @@
       "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196",
       "crop": "/downloads/dm-s1-crops/15-11-sd-pdf-241.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     }
   ],
   "rules": [

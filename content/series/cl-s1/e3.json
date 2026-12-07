@@ -209,7 +209,8 @@
       "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §14(a) Well-Permeameter — ص 13",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf26.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC"
+      "source_id": "SRC/USBR-LIC",
+      "type": "source"
     },
     {
       "v": "⁦80⁩",
@@ -217,7 +218,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(b) Equipment — ص 61",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf80.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦110⁩",
@@ -225,7 +227,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(b) Equipment — ص 61",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf80.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦1.5⁩",
@@ -233,7 +236,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(b) Equipment — ص 61",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf80.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦0.3⁩",
@@ -241,7 +245,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 67",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf86.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦10⁩",
@@ -249,7 +254,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 67",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf86.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦15⁩",
@@ -257,7 +263,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 67",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf86.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦0.6⁩",
@@ -265,7 +272,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 68",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf87.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦0.5⁩",
@@ -273,7 +281,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(c) Procedure — ص 68",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf87.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦102⁩",
@@ -281,7 +290,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦0.051⁩",
@@ -289,7 +299,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦2.74⁩",
@@ -297,7 +308,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦1.46⁩",
@@ -305,7 +317,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦1.28⁩",
@@ -313,7 +326,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦0.96⁩",
@@ -321,7 +335,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦0.0335⁩",
@@ -329,7 +344,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦390⁩",
@@ -337,7 +353,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦1.31⁩",
@@ -345,7 +362,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     },
     {
       "v": "⁦5.45⁩",
@@ -353,7 +371,8 @@
       "src": "USBR Drainage Manual (1978) — الفصل III §3-2(d) Calculations، الشكل 3-4 — ص 69",
       "crop": "/downloads/page-crops/cl-s1/DM-pdf88.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DRAIN"
+      "source_id": "SRC/USBR-DRAIN",
+      "type": "source"
     }
   ],
   "rules": [

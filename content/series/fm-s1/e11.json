@@ -164,7 +164,8 @@
       "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل 8 §8.2 — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/AFML"
+      "source_id": "SRC/AFML",
+      "type": "source"
     },
     {
       "v": "⁦20⁩",
@@ -172,7 +173,8 @@
       "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل 8 §8.2 — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/AFML"
+      "source_id": "SRC/AFML",
+      "type": "source"
     },
     {
       "v": "⁦40⁩",
@@ -180,7 +182,8 @@
       "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل 8 §8.2 — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/AFML"
+      "source_id": "SRC/AFML",
+      "type": "source"
     },
     {
       "v": "⁦50⁩",
@@ -188,7 +191,8 @@
       "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل 8 §8.2 — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/AFML"
+      "source_id": "SRC/AFML",
+      "type": "source"
     },
     {
       "v": "⁦4⁩",
@@ -196,7 +200,8 @@
       "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل 8 §8.2 — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/AFML"
+      "source_id": "SRC/AFML",
+      "type": "source"
     },
     {
       "v": "⁦90°⁩",
@@ -204,7 +209,8 @@
       "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل 8 §8.2 — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/AFML"
+      "source_id": "SRC/AFML",
+      "type": "source"
     },
     {
       "v": "⁦60°⁩",
@@ -212,7 +218,8 @@
       "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل 8 §8.2 — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/AFML"
+      "source_id": "SRC/AFML",
+      "type": "source"
     },
     {
       "v": "⁦15°⁩",
@@ -220,7 +227,8 @@
       "src": "Applied Fluid Mechanics Lab Manual (UT Arlington) — الفصل 8 §8.2 — ص72",
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/AFML"
+      "source_id": "SRC/AFML",
+      "type": "source"
     }
   ],
   "rules": [

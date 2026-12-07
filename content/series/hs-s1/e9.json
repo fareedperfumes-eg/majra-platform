@@ -206,7 +206,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند سرعة الماسورة — ص٢٠٧",
       "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DSCS-1978"
+      "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source"
     },
     {
       "v": "20",
@@ -214,7 +215,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند سرعة الماسورة — ص٢٠٧",
       "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DSCS-1978"
+      "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source"
     },
     {
       "v": "50",
@@ -222,7 +224,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند سرعة الماسورة — ص٢٠٧",
       "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DSCS-1978"
+      "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source"
     },
     {
       "v": "1.13",
@@ -230,7 +233,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند قطر الماسورة — ص٢٠٧",
       "source_id": "SRC/USBR-DSCS-1978",
       "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "type": "source"
     },
     {
       "v": "24",
@@ -238,7 +242,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند قطر الماسورة — ص٢٠٧",
       "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DSCS-1978"
+      "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source"
     },
     {
       "v": "3",
@@ -246,7 +251,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند قطر الماسورة — ص٢٠٧",
       "crop": "/downloads/page-crops/hs-s1/USBR-p207-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DSCS-1978"
+      "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source"
     },
     {
       "v": "0.6",
@@ -254,7 +260,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند هيدروليكا التحكم عند المدخل — ص٢٠٩",
       "crop": "/downloads/page-crops/hs-s1/USBR-p209-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DSCS-1978"
+      "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source"
     },
     {
       "v": "0.0433",
@@ -262,7 +269,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند هيدروليكا التحكم عند المدخل — ص٢٠٩",
       "source_id": "SRC/USBR-DSCS-1978",
       "crop": "/downloads/page-crops/hs-s1/USBR-p209-full.png",
-      "crop_kind": "page"
+      "crop_kind": "page",
+      "type": "source"
     },
     {
       "v": "2",
@@ -270,7 +278,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند هيدروليكا التحكم عند المدخل — ص٢٠٩",
       "crop": "/downloads/page-crops/hs-s1/USBR-p209-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DSCS-1978"
+      "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source"
     },
     {
       "v": "8, 3",
@@ -278,7 +287,8 @@
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «المنشآت الوقائية» — العبّارات — البند تحديد نوع التحكم — ص٢٠٩",
       "crop": "/downloads/page-crops/hs-s1/USBR-p209-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DSCS-1978"
+      "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source"
     }
   ],
   "script": {

@@ -156,7 +156,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.900 cm⁩",
@@ -164,7 +165,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.500 cm⁩",
@@ -172,7 +174,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.500 L/s⁩",
@@ -180,7 +183,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1.96 m/s⁩",
@@ -188,7 +192,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-10-p714-e7-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦v₂ = (0.900/0.250)² × 1.96 m/s⁩",
@@ -196,7 +201,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» §14.5 — ص715",
       "crop": "/downloads/fm-s1-crops/01-10-p715-e7-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦25.5 m/s⁩",
@@ -204,7 +210,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» §14.5 — ص715",
       "crop": "/downloads/fm-s1-crops/01-10-p715-e7-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦10⁻³ m³⁩",
@@ -212,7 +219,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» §14.5 — ص713",
       "crop": "/downloads/fm-s1-crops/01-10-p713-e7-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     }
   ],
   "script": {

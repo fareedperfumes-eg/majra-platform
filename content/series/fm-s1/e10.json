@@ -179,7 +179,8 @@
       "src": "Basics of Fluid Dynamics (Worku 2021) — الفصل 2 §2.3 — ص10",
       "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS",
+      "type": "source"
     },
     {
       "v": "⁦1⁩",
@@ -187,7 +188,8 @@
       "src": "Basics of Fluid Dynamics (Worku 2021) — الفصل 2 §2.3 — ص10",
       "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS",
+      "type": "source"
     },
     {
       "v": "⁦2⁩",
@@ -195,7 +197,8 @@
       "src": "Basics of Fluid Dynamics (Worku 2021) — الفصل 2 §2.3 — ص10",
       "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS",
+      "type": "source"
     },
     {
       "v": "⁦3⁩",
@@ -203,7 +206,8 @@
       "src": "Basics of Fluid Dynamics (Worku 2021) — الفصل 2 §2.3 — ص12",
       "crop": "/downloads/fm-s1-crops/01-12-intech201-12.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS",
+      "type": "source"
     }
   ],
   "rules": [

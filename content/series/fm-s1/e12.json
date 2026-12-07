@@ -157,7 +157,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690 — جدول 14.2",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦9.584×10²⁩",
@@ -165,7 +166,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690 — جدول 14.2",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1.670×10²⁩",
@@ -173,7 +175,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690 — جدول 14.2",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1.030×10³⁩",
@@ -181,7 +184,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690 — جدول 14.2",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦101.3 kPa⁩",
@@ -189,7 +193,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690 — جدول 14.2",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦20 °C⁩",
@@ -197,7 +202,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690 — جدول 14.2",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦100 °C⁩",
@@ -205,7 +211,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690 — جدول 14.2",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0 °C⁩",
@@ -213,7 +220,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690 — جدول 14.2",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦4.0 °C⁩",
@@ -221,7 +229,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 — ص690",
       "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     }
   ],
   "rules": [

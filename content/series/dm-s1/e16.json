@@ -179,7 +179,8 @@
       "src": "SRC-229 · USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43",
       "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DS13-10"
+      "source_id": "SRC/USBR-DS13-10",
+      "type": "source"
     },
     {
       "v": "⁦من 8 إلى 12⁩",
@@ -187,7 +188,8 @@
       "src": "SRC-229 · USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43",
       "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DS13-10"
+      "source_id": "SRC/USBR-DS13-10",
+      "type": "source"
     },
     {
       "v": "⁦4 بوصات⁩",
@@ -195,7 +197,8 @@
       "src": "SRC-229 · USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43",
       "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DS13-10"
+      "source_id": "SRC/USBR-DS13-10",
+      "type": "source"
     },
     {
       "v": "⁦برنامجين⁩",
@@ -203,7 +206,8 @@
       "src": "SRC-223 · USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1",
       "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EP-1110-2-13"
+      "source_id": "SRC/USACE-EP-1110-2-13",
+      "type": "source"
     },
     {
       "v": "⁦فئتين⁩",
@@ -211,7 +215,8 @@
       "src": "SRC-223 · USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1",
       "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
       "crop_kind": "page",
-      "source_id": "SRC/USACE-EP-1110-2-13"
+      "source_id": "SRC/USACE-EP-1110-2-13",
+      "type": "source"
     }
   ],
   "rules": [

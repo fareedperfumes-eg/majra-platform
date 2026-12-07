@@ -178,7 +178,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص57",
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦5⁩",
@@ -186,7 +187,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص57",
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦4.8⁩",
@@ -194,7 +196,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص57",
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦30⁩",
@@ -202,7 +205,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص57",
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦15⁩",
@@ -210,7 +214,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص57",
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦100⁩",
@@ -218,7 +223,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص57",
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦1,000⁩",
@@ -226,7 +232,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص57",
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦12⁩",
@@ -234,7 +241,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.2 — ص58",
       "crop": "/downloads/fl-s1-crops/05-14-p58-e15-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦90⁩",
@@ -242,7 +250,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.2 — ص58",
       "crop": "/downloads/fl-s1-crops/05-14-p58-e15-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦95⁩",
@@ -250,7 +259,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.1 — ص57",
       "crop": "/downloads/fl-s1-crops/05-14-p57-e15-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     },
     {
       "v": "⁦70⁩",
@@ -258,7 +268,8 @@
       "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.2 — ص58",
       "crop": "/downloads/fl-s1-crops/05-14-p58-e15-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/USGS-TM-4A3"
+      "source_id": "SRC/USGS-TM-4A3",
+      "type": "source"
     }
   ],
   "script": {

@@ -189,7 +189,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص1",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-019.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦4 أنواع⁩",
@@ -197,7 +198,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-023.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦14 خاصية⁩",
@@ -205,7 +207,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-023.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦مرتين شهريًا⁩",
@@ -213,7 +216,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦مرتين أسبوعيًا⁩",
@@ -221,7 +225,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦3 مرات أسبوعيًا⁩",
@@ -229,7 +234,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦شهر واحد بعد الإنجاز⁩",
@@ -237,7 +243,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦6 أشهر بعد الإنجاز⁩",
@@ -245,7 +252,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦كل 6 سنوات⁩",
@@ -253,7 +261,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦من 3 إلى 6 سنوات⁩",
@@ -261,7 +270,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦ربع سنوي⁩",
@@ -269,7 +279,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     },
     {
       "v": "⁦يوميًا⁩",
@@ -277,7 +288,8 @@
       "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/USBR-INSTRUMENTATION",
+      "type": "source"
     }
   ],
   "rules": [

@@ -25,16 +25,36 @@ const unitsOf = (code) => curriculum.series.find((s) => s.n === code)?.units ?? 
 
 
 /** المانيفست: أكواد المواد اللي مسموح الإسناد ليها. */
-const MANIFEST = (() => {
+const MANIFEST_INFO = (() => {
   const f = path.join(ROOT, "docs/source-manifest.csv");
-  if (!fs.existsSync(f)) return null;
+  if (!fs.existsSync(f)) return { codes: null, dupes: [], nonCitable: new Set(), hasCitable: false };
   const txt = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/);
-  const codes = new Set();
+  const header = (txt[0] || "").split(",").map((x) => x.trim());
+  const ciCitable = header.findIndex((h) => /citable/i.test(h));
+  const count = new Map();
+  const nonCitable = new Set();
   for (const line of txt.slice(1)) {
-    const c = (line.split(",")[0] || "").trim().replace(/^"|"$/g, "");
-    if (c) codes.add(c);
+    if (!line.trim()) continue;
+    const cols = line.split(",");
+    const c = (cols[0] || "").trim().replace(/^"|"$/g, "");
+    if (!c) continue;
+    count.set(c, (count.get(c) || 0) + 1);
+    if (ciCitable > -1 && /^(no|لا|false)$/i.test((cols[ciCitable] || "").trim())) nonCitable.add(c);
   }
-  return codes;
+  const dupes = [...count.entries()].filter(([, n]) => n > 1).map(([c]) => c);
+  return { codes: new Set(count.keys()), dupes, nonCitable, hasCitable: ciCitable > -1 };
+})();
+const MANIFEST = MANIFEST_INFO.codes;
+/** سجل مصادر الكتّاب (نطاق ٩٠٠–٩٩٩). */
+const SRCREG = (() => {
+  const f = path.join(ROOT, "docs/سجل-SRC.md");
+  const set = new Set();
+  if (!fs.existsSync(f)) return set;
+  for (const line of fs.readFileSync(f, "utf8").split(/\r?\n/)) {
+    const m = line.match(/^\|\s*(\d{3})\s*\|/);
+    if (m) set.add(String(Number(m[1])));
+  }
+  return set;
 })();
 const CROP = (() => {
   try { return JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/crop_map.json"), "utf8")); } catch { return {}; }
@@ -218,6 +238,8 @@ for (const s of seasons) {
     }
 
     const numbers = ep.numbers ?? [];
+    const srcCount = numbers.filter((x) => (x.type || (x.src || x.external_source ? "source" : "")) === "source").length;
+    if (srcCount > 0 && (CROP[ep.id] ?? []).length === 0) fails.push(`${tag}: الحلقة فيها ${srcCount} صف source ومفيش ولا صف ليها في crop_map.json`);
     const rules = ep.rules ?? [];
     ok(numbers.length > 0 || rules.length > 0, `${tag}: جدول الأرقام فاضي (ولا قواعد من المصدر)`);
     for (const r of rules) {
@@ -226,19 +248,51 @@ for (const s of seasons) {
     }
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
     const crows = CROP[ep.id] ?? [];
+    const epText = proseStrings(ep).map((q) => q.text || "").join(" ") + " " + (ep.transcript ?? []).map((b) => b.text || "").join(" ") + " " + (ep.script?.scenes ?? []).map((x) => x.vo || "").join(" ");
+    const GIVEN_DECL = /(معطيات اختيار|معطى اختيار|توضيحي|مش قيمة تصميم|ليست قيمة تصميم|حدود الدرس|افتراض توضيحي|معطيات المثال)/;
+    const hasSteps = /[=×÷]/.test(epText);
+    let srcRows = 0;
     for (const x of numbers) {
+      const xType = x.type || (x.src || x.external_source ? "source" : null);
+      if (!xType) { fails.push(`${tag}: صف ${x.v} بلا نوع (source/given/derived) وبلا مصدر`); continue; }
+      if (xType === "given") {
+        ok(!!x.what, `${tag}: صف given ${x.v} بلا شرح`);
+        ok(GIVEN_DECL.test(epText), `${tag}: صف given ${x.v} بلا سطر إعلان في الحلقة (معطيات اختيار توضيحي مش قيمة تصميم)`);
+        continue;
+      }
+      if (xType === "derived") {
+        ok(!!x.what, `${tag}: صف derived ${x.v} بلا شرح`);
+        ok(hasSteps, `${tag}: صف derived ${x.v} والمعادلة/التعويض مش في نص الحلقة`);
+        continue;
+      }
+      if (xType !== "source") { fails.push(`${tag}: صف ${x.v} نوع غير معروف «${xType}»`); continue; }
+      srcRows++;
+      if (!x.src && x.external_source) x.src = x.external_source;
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
       const src = String(x.src || "");
       ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(src) && src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
       // صارم: صفحة مطبوعة + كود في المانيفست + كروب + ممنوع الإسناد لكود موضوع على المنصة
       ok(/ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src), `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);
       ok(!TOPIC.test(src), `${tag}: صارم — صف ${x.v} بيسند لكود موضوع على المنصة (المنصة مش مصدر لذاتها)`);
-      if (MANIFEST) {
-        const nums = new Set(src.match(/(?<![\d-])\d{1,3}(?![\d-])/g) || []);
-        if (![...nums].some((n) => MANIFEST.has(n))) warn(`${tag}: تحذير — صف ${x.v} بلا كود مصدر في المانيفست (قاعدة تحت القياس، مش رفض)`);
+      const mSRC = src.match(/SRC-([^\s،,؛;)|]*)/);
+      let code = null;
+      if (mSRC) {
+        if (!/^\d+$/.test(mSRC[1])) { fails.push(`${tag}: صف ${x.v} كود غير صالح «SRC-${mSRC[1]}» (الأكواد أرقام بس)`); continue; }
+        code = String(Number(mSRC[1]));
       }
-      const pages = (src.match(/ص\s*([\d\u0660-\u0669]+)/g) || []).map((m) => m.replace(/[^\d\u0660-\u0669]/g, ""));
-      if (!pages.some((pg) => crows.some((c) => String(c.page) === pg))) warn(`${tag}: تحذير — صف ${x.v} بلا كروب مطابق (قاعدة تحت القياس، مش رفض)`);
+      if (MANIFEST) {
+        const nums = code ? [code] : (src.match(/(?<![\d-])\d{1,3}(?![\d-])/g) || []);
+        if (!nums.some((n) => MANIFEST.has(n))) warn(`${tag}: تحذير — صف ${x.v} بلا كود مصدر في المانيفست (قاعدة تحت القياس، مش رفض)`);
+        if (code && MANIFEST_INFO.nonCitable.has(code)) fails.push(`${tag}: صف ${x.v} بيستشهد بكود ${code} معلّم citable=no`);
+      }
+      if (code && Number(code) >= 900 && Number(code) <= 999) {
+        ok(SRCREG.has(code), `${tag}: صف ${x.v} كود ${code} في نطاق الكاتب ومش مسجّل في سجل-SRC`);
+      }
+      const printedRaw = x.printed ? String(x.printed) : ((src.match(/ص\s*([\d\u0660-\u0669][\d\u0660-\u0669.\-]*)/) || [])[1] || null);
+      const pg = printedRaw ? String(printedRaw).replace(/[^\d\u0660-\u0669]/g, "") : null;
+      const match = pg ? crows.find((c) => String(c.page) === pg) : null;
+      if (!match) warn(`${tag}: تحذير — صف ${x.v} بلا كروب على صفحته ${pg || "?"}`);
+      else if (match.crop && !fs.existsSync(path.join(ROOT, match.crop))) warn(`${tag}: تحذير — كروب الصف ${x.v} مش على القرص (${match.crop})`);
     }
     for (const { where, text } of proseStrings(ep)) {
       if (!text) continue;
@@ -253,6 +307,9 @@ for (const s of seasons) {
   console.log(`${s.id}: ${s.episodes.length} حلقة · وحدات مخدومة ${served.size} من ${units.length}`);
   if (missing.length) console.log(`  وحدات غير مخدومة:\n   ${missing.join("\n   ")}`);
 }
+
+if (MANIFEST_INFO.dupes.length) fails.push(`المانيفست: أكواد مكررة ${MANIFEST_INFO.dupes.join(", ")}`);
+if (MANIFEST && !MANIFEST_INFO.hasCitable) warn("المانيفست مفيهوش عمود citable — فحص citable=no متعطّل");
 
 const scope = argS ? `السلسلة ${argS}` : "كل السلاسل";
 if (fails.length) {

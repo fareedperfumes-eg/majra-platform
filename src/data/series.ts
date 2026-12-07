@@ -8,7 +8,7 @@ export type TranscriptBlock =
   | { t: "formula"; lines: string[]; note: string }
   | { t: "callout"; kind: string; title: string; ar: string };
 
-export type EpisodeNumber = { v: string; what: string; src: string };
+export type EpisodeNumber = { v: string; what: string; type?: "source" | "given" | "derived"; src?: string; printed?: string; external_source?: string };
 export type EpisodeRule = { rule: string; src: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };

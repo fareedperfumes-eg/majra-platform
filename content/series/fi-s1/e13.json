@@ -1,678 +1,725 @@
 {
- "id": "fi-s1-e13",
- "n": 13,
- "title": {
-  "ar": "اختيار الأنابيب والنقاطات والرشاشات — الفئة والضغط والانتظام",
-  "en": "Choosing pipes, emitters and sprinklers: class, pressure and uniformity"
- },
- "idea": {
-  "ar": "الحلقة بتفكك الاختيار لثلاث قطع: الماسورة بفئة ضغطها، والنقّاطة بفئة انتظامها ومعامل اختلافها، والرشاشة بفوهتها وضغطها وقطر انتشارها. وبتوضح إن الفئة مش رقم على الكتالوج، هي وعد بانتظام توزيع المية.",
-  "en": ""
- },
- "minutes": 11,
- "units": [
-  {
-   "code": "11-13",
-   "title": "اختيار الأنابيب والنقاطات والرشاشات",
-   "part": false
-  }
- ],
- "material": [
-  {
-   "n": 91,
-   "title": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems»: الفصل 3 — فئات ضغط مواسير uPVC ومواسير البولي إيثيلين، والفصل 4 — الرشاشات والنقاطات وأنابيب التنقيط (ص8–35)",
-   "topic": ""
-  }
- ],
- "topic": "",
- "poster": "",
- "video": "",
- "audio": "",
- "status": "available",
- "transcript": [
-  {
-   "t": "h",
-   "ar": "مصطلحات الحلقة"
+  "id": "fi-s1-e13",
+  "n": 13,
+  "title": {
+    "ar": "اختيار الأنابيب والنقاطات والرشاشات — الفئة والضغط والانتظام",
+    "en": "Choosing pipes, emitters and sprinklers: class, pressure and uniformity"
   },
-  {
-   "t": "ul",
-   "items": [
+  "idea": {
+    "ar": "الحلقة بتفكك الاختيار لثلاث قطع: الماسورة بفئة ضغطها، والنقّاطة بفئة انتظامها ومعامل اختلافها، والرشاشة بفوهتها وضغطها وقطر انتشارها. وبتوضح إن الفئة مش رقم على الكتالوج، هي وعد بانتظام توزيع المية.",
+    "en": ""
+  },
+  "minutes": 11,
+  "units": [
     {
-     "ar": "فئة الضغط (pressure class): رقم بيحدد أقصى ضغط تشغيل للماسورة عند درجة حرارة معينة، وكل فئة ليها سماكة جدار.",
-     "en": ""
-    },
-    {
-     "ar": "الضغط الاسمي (nominal pressure): رقم مرجعي للضغط بيتكتب على الماسورة، والتصميم بيتقارن بيه.",
-     "en": ""
-    },
-    {
-     "ar": "ضغط الانفجار (bursting pressure): الضغط اللي بتفشل عنده الماسورة في الاختبار، وبيبقى أعلى من ضغط التشغيل بمرات.",
-     "en": ""
-    },
-    {
-     "ar": "معامل الاختلاف (coefficient of variation): مقياس تشتت تصرفات عينة نقاطات حول متوسطها، وبيتحسب كنسبة مئوية.",
-     "en": ""
-    },
-    {
-     "ar": "فئة الانتظام (uniformity category): تصنيف للنقاطة أو أنبوب التنقيط حسب قربه من التصرف الاسمي وتشتته.",
-     "en": ""
-    },
-    {
-     "ar": "أس النقّاطة (emitter exponent): رقم بيوصف حساسية تصرف النقاطة لتغير الضغط.",
-     "en": ""
-    },
-    {
-     "ar": "فوهة الرشاشة (nozzle): الفتحة اللي بخرج منها المية، ومقاسها وضغطها هما اللي بيحددوا التصرف وقطر الانتشار.",
-     "en": ""
-    },
-    {
-     "ar": "قطر الانتشار (wetted radius): المسافة من الرشاشة لآخر نقطة بتوصلها المية، وبتتحسب على ارتفاع معين.",
-     "en": ""
+      "code": "11-13",
+      "title": "اختيار الأنابيب والنقاطات والرشاشات",
+      "part": false
     }
-   ]
-  },
-  {
-   "t": "p",
-   "ar": "الاختيار بين منتجين مش مقارنة أسعار. المنتجين ممكن يبقوا نفس المقاس ونفس اللون، والفرق بينهم في الفئة: واحد بيدي تصرف منتظم والتاني لأ. الحلقة دي بتعرفك تقرا الفئة."
-  },
-  {
-   "t": "h",
-   "ar": "الماسورة: الفئة بتقرر السماكة"
-  },
-  {
-   "t": "p",
-   "ar": "مواسير uPVC بتتصنف بفئات: 4 و6 و9 و12 و16 و20 و25. الفئة 4 بتدي أقصى ضغط تشغيل 400 كيلوباسكال، والفئة 25 بتدي 2500 كيلوباسكال، وده يعني عمود مية من 40 متر لـ250 متر."
-  },
-  {
-   "t": "p",
-   "ar": "ونفس القطر بيتغير سماكته مع الفئة. قطر 110 مللي في الفئة 4 سماكته من 2.2 لـ2.6 مللي، وفي الفئة 12 من 5.1 لـ5.8 مللي. يعني نفس الماسورة شكلها واحد من بره ومش واحدة من جوه."
-  },
-  {
-   "t": "p",
-   "ar": "والاختبار بيقول حاجة مهمة: ضغط الاختبار في المصنع ضعف ضغط التشغيل، وضغط الانفجار من 2.5 لـ4 أضعاف ضغط التشغيل حسب القطر. عشان كده الفئة مش رقم شكلي."
-  },
-  {
-   "t": "p",
-   "ar": "ومواسير uPVC بتيجي أطوال 6 متر، وبتتحمل مواد كيميائية كتير، بس الضرب والجر بيسبب خدوش وحفر بتحول لضعف في الجدار. والدفن بيحميها من الشمس."
-  },
-  {
-   "t": "h",
-   "ar": "البولي إيثيلين: الحرارة بتغير الاختيار"
-  },
-  {
-   "t": "p",
-   "ar": "مواسير البولي إيثيلين بتتصنف بسلاسل، والضغط الاسمي فيها 2.5 أو 4 أو 6 ميجاباسكال. والقاعدة إن الماسورة متوقعة تشتغل 1500 ساعة في السنة بضغط لحد الضغط الاسمي وحرارة لحد 45 درجة."
-  },
-  {
-   "t": "p",
-   "ar": "ولو الحرارة عدت 35 درجة لحد 45، الاختيار بيتنقل لسلسلة بسماكة أكبر، لأن الضغط اللي بتتحمله الماسورة بيقل مع الحرارة. وفي الاختبار في 80 درجة الماسورة بتتقاس 165 ساعة، وفي 20 درجة 100 ساعة."
-  },
-  {
-   "t": "h",
-   "ar": "النقّاطة: رقمين بيحكموا الاختيار"
-  },
-  {
-   "t": "p",
-   "ar": "أول رقم هو الانحراف عن التصرف الاسمي، والتاني هو معامل الاختلاف. الفئة A معناها انحراف لحد 5 بالمئة ومعامل اختلاف لحد 5 بالمئة، والفئة B انحراف لحد 10 بالمئة ومعامل اختلاف لحد 10 بالمئة. والاختبار على 25 نقاطة على الأقل."
-  },
-  {
-   "t": "p",
-   "ar": "وللنقاطة المنظمة فيه شرط تالت: أس النقّاطة لازم ما يعديش 0.2، وده اللي بيضمن إن التصرف يفضل شبه ثابت لما الضغط يتغير."
-  },
-  {
-   "t": "p",
-   "ar": "وأنابيب التنقيط ليها نفس التصنيف، بس تعريفها بيحدد التصرف بألا يزيد على 15 لتر في الساعة للوحدة الواحدة. والتسمية على الأنبوب بتقرا بالترتيب: القطر، ثم التصرف، ثم أقصى ضغط بوحدات 100 كيلوباسكال، ثم الفئة. والعلامات بتتكتب كل 5 متر."
-  },
-  {
-   "t": "h",
-   "ar": "الرشاشة: الفوهة والضغط والقطر"
-  },
-  {
-   "t": "p",
-   "ar": "جدول أداء رشاش مطرقي بفوهة مستقيمة: أربع فوهات من 1.98 لـ3.18 مللي، وضغط من 1.4 لـ4.1 بار. القطر بيتحرك من 9.4 متر لـ12.2 متر، والتصرف من 0.18 لـ0.78 متر مكعب في الساعة. والقياس اتعمل على ارتفاع 75 سنتيمتر وارتفاع شعاع 1.8 متر."
-  },
-  {
-   "t": "p",
-   "ar": "وفيه جدول تاني لنفس النوع بفوهتين: قطر الانتشار 24 لـ25 متر، ومسافة التركيب القصوى الموصى بها 12 متر. والفرق بين الجدولين هو الفوهة وطريقة القياس."
-  },
-  {
-   "t": "p",
-   "ar": "وارتفاع الفوهة فوق الجامع مش اختياري: 915 مللي للرشاش الدوار على قايم بحجم صغير، و1830 مللي للحجم الكبير، و460 مللي للرشاش الثابت. القياس على ارتفاع أقل بيدي قطر مختلف وانتظام مختلف."
-  },
-  {
-   "t": "p",
-   "ar": "والفوهة بتتآكل. الشوائب في المية بتغير مقاس الفوهة، وبيبان التغيير بعد سنة أو سنتين، عشان كده الفحص والتبديل السنوي جزء من الاختيار مش من الصيانة الطارئة."
-  },
-  {
-   "t": "h",
-   "ar": "اللي الحلقة دي ما بتحلوش"
-  },
-  {
-   "t": "ul",
-   "items": [
+  ],
+  "material": [
     {
-     "ar": "حساب الفواقد في الشبكة واختيار أقطارها: في فصل تصميم الشبكات.",
-     "en": ""
-    },
-    {
-     "ar": "الفلترة ومتطلباتها لكل نوع نقاطة: في فصل معالجة المية.",
-     "en": ""
-    },
-    {
-     "ar": "حساب الانتظام الكلي للنظام كله: في فصل التقييم.",
-     "en": ""
+      "n": 91,
+      "title": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems»: الفصل 3 — فئات ضغط مواسير uPVC ومواسير البولي إيثيلين، والفصل 4 — الرشاشات والنقاطات وأنابيب التنقيط (ص8–35)",
+      "topic": ""
     }
-   ]
+  ],
+  "topic": "",
+  "poster": "",
+  "video": "",
+  "audio": "",
+  "status": "available",
+  "transcript": [
+    {
+      "t": "h",
+      "ar": "مصطلحات الحلقة"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "فئة الضغط (pressure class): رقم بيحدد أقصى ضغط تشغيل للماسورة عند درجة حرارة معينة، وكل فئة ليها سماكة جدار.",
+          "en": ""
+        },
+        {
+          "ar": "الضغط الاسمي (nominal pressure): رقم مرجعي للضغط بيتكتب على الماسورة، والتصميم بيتقارن بيه.",
+          "en": ""
+        },
+        {
+          "ar": "ضغط الانفجار (bursting pressure): الضغط اللي بتفشل عنده الماسورة في الاختبار، وبيبقى أعلى من ضغط التشغيل بمرات.",
+          "en": ""
+        },
+        {
+          "ar": "معامل الاختلاف (coefficient of variation): مقياس تشتت تصرفات عينة نقاطات حول متوسطها، وبيتحسب كنسبة مئوية.",
+          "en": ""
+        },
+        {
+          "ar": "فئة الانتظام (uniformity category): تصنيف للنقاطة أو أنبوب التنقيط حسب قربه من التصرف الاسمي وتشتته.",
+          "en": ""
+        },
+        {
+          "ar": "أس النقّاطة (emitter exponent): رقم بيوصف حساسية تصرف النقاطة لتغير الضغط.",
+          "en": ""
+        },
+        {
+          "ar": "فوهة الرشاشة (nozzle): الفتحة اللي بخرج منها المية، ومقاسها وضغطها هما اللي بيحددوا التصرف وقطر الانتشار.",
+          "en": ""
+        },
+        {
+          "ar": "قطر الانتشار (wetted radius): المسافة من الرشاشة لآخر نقطة بتوصلها المية، وبتتحسب على ارتفاع معين.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "ar": "الاختيار بين منتجين مش مقارنة أسعار. المنتجين ممكن يبقوا نفس المقاس ونفس اللون، والفرق بينهم في الفئة: واحد بيدي تصرف منتظم والتاني لأ. الحلقة دي بتعرفك تقرا الفئة."
+    },
+    {
+      "t": "h",
+      "ar": "الماسورة: الفئة بتقرر السماكة"
+    },
+    {
+      "t": "p",
+      "ar": "مواسير uPVC بتتصنف بفئات: 4 و6 و9 و12 و16 و20 و25. الفئة 4 بتدي أقصى ضغط تشغيل 400 كيلوباسكال، والفئة 25 بتدي 2500 كيلوباسكال، وده يعني عمود مية من 40 متر لـ250 متر."
+    },
+    {
+      "t": "p",
+      "ar": "ونفس القطر بيتغير سماكته مع الفئة. قطر 110 مللي في الفئة 4 سماكته من 2.2 لـ2.6 مللي، وفي الفئة 12 من 5.1 لـ5.8 مللي. يعني نفس الماسورة شكلها واحد من بره ومش واحدة من جوه."
+    },
+    {
+      "t": "p",
+      "ar": "والاختبار بيقول حاجة مهمة: ضغط الاختبار في المصنع ضعف ضغط التشغيل، وضغط الانفجار من 2.5 لـ4 أضعاف ضغط التشغيل حسب القطر. عشان كده الفئة مش رقم شكلي."
+    },
+    {
+      "t": "p",
+      "ar": "ومواسير uPVC بتيجي أطوال 6 متر، وبتتحمل مواد كيميائية كتير، بس الضرب والجر بيسبب خدوش وحفر بتحول لضعف في الجدار. والدفن بيحميها من الشمس."
+    },
+    {
+      "t": "h",
+      "ar": "البولي إيثيلين: الحرارة بتغير الاختيار"
+    },
+    {
+      "t": "p",
+      "ar": "مواسير البولي إيثيلين بتتصنف بسلاسل، والضغط الاسمي فيها 2.5 أو 4 أو 6 ميجاباسكال. والقاعدة إن الماسورة متوقعة تشتغل 1500 ساعة في السنة بضغط لحد الضغط الاسمي وحرارة لحد 45 درجة."
+    },
+    {
+      "t": "p",
+      "ar": "ولو الحرارة عدت 35 درجة لحد 45، الاختيار بيتنقل لسلسلة بسماكة أكبر، لأن الضغط اللي بتتحمله الماسورة بيقل مع الحرارة. وفي الاختبار في 80 درجة الماسورة بتتقاس 165 ساعة، وفي 20 درجة 100 ساعة."
+    },
+    {
+      "t": "h",
+      "ar": "النقّاطة: رقمين بيحكموا الاختيار"
+    },
+    {
+      "t": "p",
+      "ar": "أول رقم هو الانحراف عن التصرف الاسمي، والتاني هو معامل الاختلاف. الفئة A معناها انحراف لحد 5 بالمئة ومعامل اختلاف لحد 5 بالمئة، والفئة B انحراف لحد 10 بالمئة ومعامل اختلاف لحد 10 بالمئة. والاختبار على 25 نقاطة على الأقل."
+    },
+    {
+      "t": "p",
+      "ar": "وللنقاطة المنظمة فيه شرط تالت: أس النقّاطة لازم ما يعديش 0.2، وده اللي بيضمن إن التصرف يفضل شبه ثابت لما الضغط يتغير."
+    },
+    {
+      "t": "p",
+      "ar": "وأنابيب التنقيط ليها نفس التصنيف، بس تعريفها بيحدد التصرف بألا يزيد على 15 لتر في الساعة للوحدة الواحدة. والتسمية على الأنبوب بتقرا بالترتيب: القطر، ثم التصرف، ثم أقصى ضغط بوحدات 100 كيلوباسكال، ثم الفئة. والعلامات بتتكتب كل 5 متر."
+    },
+    {
+      "t": "h",
+      "ar": "الرشاشة: الفوهة والضغط والقطر"
+    },
+    {
+      "t": "p",
+      "ar": "جدول أداء رشاش مطرقي بفوهة مستقيمة: أربع فوهات من 1.98 لـ3.18 مللي، وضغط من 1.4 لـ4.1 بار. القطر بيتحرك من 9.4 متر لـ12.2 متر، والتصرف من 0.18 لـ0.78 متر مكعب في الساعة. والقياس اتعمل على ارتفاع 75 سنتيمتر وارتفاع شعاع 1.8 متر."
+    },
+    {
+      "t": "p",
+      "ar": "وفيه جدول تاني لنفس النوع بفوهتين: قطر الانتشار 24 لـ25 متر، ومسافة التركيب القصوى الموصى بها 12 متر. والفرق بين الجدولين هو الفوهة وطريقة القياس."
+    },
+    {
+      "t": "p",
+      "ar": "وارتفاع الفوهة فوق الجامع مش اختياري: 915 مللي للرشاش الدوار على قايم بحجم صغير، و1830 مللي للحجم الكبير، و460 مللي للرشاش الثابت. القياس على ارتفاع أقل بيدي قطر مختلف وانتظام مختلف."
+    },
+    {
+      "t": "p",
+      "ar": "والفوهة بتتآكل. الشوائب في المية بتغير مقاس الفوهة، وبيبان التغيير بعد سنة أو سنتين، عشان كده الفحص والتبديل السنوي جزء من الاختيار مش من الصيانة الطارئة."
+    },
+    {
+      "t": "h",
+      "ar": "اللي الحلقة دي ما بتحلوش"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "حساب الفواقد في الشبكة واختيار أقطارها: في فصل تصميم الشبكات.",
+          "en": ""
+        },
+        {
+          "ar": "الفلترة ومتطلباتها لكل نوع نقاطة: في فصل معالجة المية.",
+          "en": ""
+        },
+        {
+          "ar": "حساب الانتظام الكلي للنظام كله: في فصل التقييم.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "ar": "اللي تاخده معاك: الفئة هي وعد بالانتظام. ماسورة بفئة أقل من الحمل هتفتح، ونقاطة بفئة B هتوزع بشكل مختلف، ورشاشة على ارتفاع غلط هتدي قطر مش بتاعها."
+    }
+  ],
+  "numbers": [
+    {
+      "v": "4",
+      "what": "فئة الضغط الأولى لمواسير uPVC، وأقل سماكة جدار لقطر 75 مللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 وجدول 7 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "25",
+      "what": "أعلى فئة ضغط لمواسير uPVC",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "400",
+      "what": "أقصى ضغط تشغيل للفئة 4 بالكيلوباسكال",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "2500",
+      "what": "أقصى ضغط تشغيل للفئة 25 بالكيلوباسكال",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "40",
+      "what": "عمود المية بالمتر للفئة 4",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "250",
+      "what": "عمود المية بالمتر للفئة 25",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "110",
+      "what": "القطر اللي بيوضح فرق السماكة بين الفئات بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "2.2",
+      "what": "أقل سماكة جدار لقطر 110 مللي في الفئة 4 بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "2.6",
+      "what": "أعلى سماكة جدار لقطر 110 مللي في الفئة 4 بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "5.1",
+      "what": "أقل سماكة جدار لقطر 110 مللي في الفئة 12 بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "5.8",
+      "what": "أعلى سماكة جدار لقطر 110 مللي في الفئة 12 بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "2.0",
+      "what": "نسبة ضغط الاختبار لضغط التشغيل في المصنع",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 5 — ص7",
+      "crop": "/downloads/ir-s1-crops/11-13-p7-e13-021.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "2.5",
+      "what": "أقل نسبة ضغط انفجار لضغط تشغيل للأقطار الكبيرة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 5 — ص7",
+      "crop": "/downloads/ir-s1-crops/11-13-p7-e13-021.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "4",
+      "what": "أعلى نسبة ضغط انفجار لضغط تشغيل للأقطار الصغيرة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 5 — ص7",
+      "crop": "/downloads/ir-s1-crops/11-13-p7-e13-021.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "6",
+      "what": "طول ماسورة uPVC بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "1500",
+      "what": "عدد ساعات التشغيل المتوقعة في السنة لماسورة الري",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4.1 — ص13",
+      "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "45",
+      "what": "أقصى حرارة مية للاختيار العادي بالدرجة المئوية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4.1 — ص13",
+      "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "35",
+      "what": "الحرارة اللي فوقها بيتغير اختيار سلسلة البولي إيثيلين بالدرجة المئوية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4.1 — ص13",
+      "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "100",
+      "what": "ساعات اختبار الحرارة المنخفضة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4 — ص13",
+      "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "165",
+      "what": "ساعات اختبار الحرارة العالية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4 — ص13",
+      "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "80",
+      "what": "حرارة الاختبار العالي بالدرجة المئوية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4 — ص13",
+      "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "5",
+      "what": "أقصى انحراف عن التصرف الاسمي للفئة A بالنسبة المئوية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.1، جدول 32 — ص33",
+      "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "10",
+      "what": "أقصى انحراف عن التصرف الاسمي للفئة B بالنسبة المئوية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.1، جدول 32 — ص33",
+      "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "25",
+      "what": "أقل عدد نقاطات في عينة حساب معامل الاختلاف",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.1 — ص33",
+      "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "0.2",
+      "what": "أقصى أس نقّاطة للنقاطة المنظمة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.1 — ص33",
+      "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "15",
+      "what": "أقصى تصرف لوحدة الإخراج في أنبوب التنقيط باللتر في الساعة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.2 — ص33",
+      "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "5",
+      "what": "المسافة بين علامات التعريف على أنبوب التنقيط بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.2 — ص34",
+      "crop": "/downloads/ir-s1-crops/11-13-p34-e13-048.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "1.98",
+      "what": "أصغر فوهة في جدول أداء الرشاش المطرقي بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "3.18",
+      "what": "أكبر فوهة في جدول أداء الرشاش المطرقي بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "1.4",
+      "what": "أقل ضغط في جدول أداء الرشاش بالبار",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "4.1",
+      "what": "أعلى ضغط في جدول أداء الرشاش بالبار",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "9.4",
+      "what": "أقل قطر انتشار في الجدول بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "12.2",
+      "what": "أكبر قطر انتشار في الجدول بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "0.18",
+      "what": "أقل تصرف في الجدول بالمتر المكعب في الساعة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "0.78",
+      "what": "أكبر تصرف في الجدول بالمتر المكعب في الساعة",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "75",
+      "what": "ارتفاع القايم المستخدم في قياس الجدول بالسنتيمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "1.8",
+      "what": "ارتفاع شعاع الرشاش في القياس بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
+      "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "24",
+      "what": "أقل قطر انتشار لرشاش بفوهتين بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 27 — ص26",
+      "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "12",
+      "what": "أقصى مسافة تركيب موصى بها لرشاش بفوهتين بالمتر",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1 — ص26",
+      "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "915",
+      "what": "أقل ارتفاع فوهة فوق الجامع للرشاش الدوار الصغير بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 28 — ص26",
+      "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "1830",
+      "what": "أقل ارتفاع فوهة فوق الجامع للرشاش الدوار الكبير بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 28 — ص26",
+      "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "460",
+      "what": "أقل ارتفاع فوهة فوق الجامع للرشاش الثابت بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 28 — ص26",
+      "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "100",
+      "what": "أقصى ضغط بوحدات الكيلوباسكال في تسمية أنبوب التنقيط",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.2 — ص34",
+      "crop": "/downloads/ir-s1-crops/11-13-p34-e13-048.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "16",
+      "what": "القطر الاسمي في مثال تسمية أنبوب التنقيط بالمللي",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.2 — ص34",
+      "crop": "/downloads/ir-s1-crops/11-13-p34-e13-048.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "9",
+      "what": "فئة ضغط من فئات مواسير uPVC",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "20",
+      "what": "أعلى فئة ضغط في جدول فئات مواسير uPVC",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
+      "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    },
+    {
+      "v": "20",
+      "what": "حرارة اختبار الشد الهيدروستاتيكي المنخفض بالدرجة المئوية",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، ص13",
+      "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M10",
+      "type": "source"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "اختيار الماسورة بيبدأ من أقصى ضغط تشغيل متوقع، مش من القطر بس.",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، ص7"
+    },
+    {
+      "rule": "الحرارة فوق 35 درجة بتحول اختيار ماسورة البولي إيثيلين لسلسلة بسماكة أكبر.",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، ص13"
+    },
+    {
+      "rule": "فئة الانتظام A ليها انحراف ومعامل اختلاف 5 بالمئة، والفئة B عشرة بالمئة.",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4، ص33"
+    },
+    {
+      "rule": "أس النقّاطة المنظمة لازم ما يعديش 0.2.",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4، ص33"
+    },
+    {
+      "rule": "أداء الرشاش مرتبط بارتفاع القايم المستخدم في القياس، والرقم من غير الارتفاع ناقص.",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4، ص24"
+    },
+    {
+      "rule": "الفوهة بتتآكل مع الشوائب، والفحص والتبديل السنوي جزء من الاختيار.",
+      "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4، ص23"
+    }
+  ],
+  "script": {
+    "scenes": [
+      {
+        "n": 1,
+        "dur": 60,
+        "vo": "لو بصيت على منتجين في السوق هتلاقيهم نفس المقاس ونفس اللون، والسعر مختلف. الفرق بينهم في الفئة، والفئة هي وعد بانتظام توزيع المية على الحقل طول الموسم.",
+        "screen": "منتجان متشابهان على الرف، وبطاقة الفئة بتظهر على كل واحد."
+      },
+      {
+        "n": 2,
+        "dur": 60,
+        "vo": "الماسورة بتتختار من الضغط. الفئة بتحدد سماكة الجدار، والسماكة هي اللي بتحدد الضغط اللي بتتحمله. نفس القطر بفئة أعلى بيبقى جدار أتخن.",
+        "screen": "مقطع ماسورة بفئتين، والسماكة بتتغير."
+      },
+      {
+        "n": 3,
+        "dur": 60,
+        "vo": "والفرق مش نظري. ضغط الاختبار في المصنع ضعف ضغط التشغيل، وضغط الانفجار ممكن يوصل أربع أضعاف. الفئة اللي أقل من الحمل بتفتح في نص الموسم.",
+        "screen": "مقياس ضغط بيطلع لحد الانفجار، والفئة الآمنة والخطرية."
+      },
+      {
+        "n": 4,
+        "dur": 60,
+        "vo": "ومواسير البولي إيثيلين ليها شرط إضافي: الحرارة. الماسورة اللي شغالة في مية دافية محتاجة سماكة أكبر من اللي شغالة في مية باردة بنفس الضغط.",
+        "screen": "ماسورتان تحت الشمس، وحرارة المية بتزيد، والاختيار بيتغير."
+      },
+      {
+        "n": 5,
+        "dur": 60,
+        "vo": "والنقّاطة ليها رقمين. الأول انحرافها عن التصرف الاسمي، والتاني تشتت عينة من تصرفاتها. الفئة A أضيق من الفئة B في الرقمين.",
+        "screen": "عينة نقاطات بتتقاس، والتصرفات بتترسم كمنحنى تشتت."
+      },
+      {
+        "n": 6,
+        "dur": 60,
+        "vo": "ولو النقّاطة منظمة، فيه شرط تالت: أس النقّاطة. الرقم ده بيوصف قد إيه التصرف بيفضل ثابت لما الضغط بيتغير. كل ما قل، النقاطة بقت أحسن.",
+        "screen": "منحنى تصرف مع الضغط لنقاطة منظمة وغير منظمة."
+      },
+      {
+        "n": 7,
+        "dur": 60,
+        "vo": "والرشاشة حكايتها مختلفة. التصرف وقطر الانتشار بيتحددوا بالفوهة والضغط، والقياس مرتبط بارتفاع القايم. رقم من غير ارتفاع قايم رقم ناقص.",
+        "screen": "رشاش على قايم بارتفاعات مختلفة، والقطر بيتغير."
+      },
+      {
+        "n": 8,
+        "dur": 60,
+        "vo": "والفوهة بتتآكل. الشوائب في المية بتحك في الفتحة، والمقاس بيكبر، والتصرف بيزيد، والتوزيع بيتلخبط. الفحص السنوي بيحل المشكلة دي بدري.",
+        "screen": "فوهة جديدة وفوهة متآكلة تحت تكبير، وأثرها على الرشة."
+      },
+      {
+        "n": 9,
+        "dur": 60,
+        "vo": "وفي الآخر الاختيار مش سعر. ماسورة بفئة أقل من الحمل، ونقاطة بفئة B، ورشاشة على ارتفاع غلط، كلهم بيوصلوا مية، بس مش هي اللي التصميم طلبه.",
+        "screen": "ثلاث بطاقات قرار: فئة، انتظام، ارتفاع."
+      },
+      {
+        "n": 10,
+        "dur": 60,
+        "vo": "اللي تاخده معاك: اقرا الفئة قبل السعر. الفئة هي اللي بتحدد الانتظام والعمر، والسعر اللي بيوفر جنيه في المتر بياخد أضعافه في أول موسم.",
+        "screen": "فاتورة مشروع بمقارنة فئتين، والفرق في التكلفة الإجمالية."
+      },
+      {
+        "n": 11,
+        "dur": 60,
+        "vo": "والقرار ده بيتاخد مرة واحدة في التصميم، ومش بيتعدل في الحقل. عشان كده الحلقة الجاية بتكمل على نفس الخط: إزاي القطع دي تتركب في شبكة واحدة.",
+        "screen": "خط تصميم من الفئة لشبكة كاملة."
+      }
+    ]
   },
-  {
-   "t": "p",
-   "ar": "اللي تاخده معاك: الفئة هي وعد بالانتظام. ماسورة بفئة أقل من الحمل هتفتح، ونقاطة بفئة B هتوزع بشكل مختلف، ورشاشة على ارتفاع غلط هتدي قطر مش بتاعها."
-  }
- ],
- "numbers": [
-  {
-   "v": "4",
-   "what": "فئة الضغط الأولى لمواسير uPVC، وأقل سماكة جدار لقطر 75 مللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 وجدول 7 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "25",
-   "what": "أعلى فئة ضغط لمواسير uPVC",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "400",
-   "what": "أقصى ضغط تشغيل للفئة 4 بالكيلوباسكال",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "2500",
-   "what": "أقصى ضغط تشغيل للفئة 25 بالكيلوباسكال",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "40",
-   "what": "عمود المية بالمتر للفئة 4",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "250",
-   "what": "عمود المية بالمتر للفئة 25",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "110",
-   "what": "القطر اللي بيوضح فرق السماكة بين الفئات بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "2.2",
-   "what": "أقل سماكة جدار لقطر 110 مللي في الفئة 4 بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "2.6",
-   "what": "أعلى سماكة جدار لقطر 110 مللي في الفئة 4 بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "5.1",
-   "what": "أقل سماكة جدار لقطر 110 مللي في الفئة 12 بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "5.8",
-   "what": "أعلى سماكة جدار لقطر 110 مللي في الفئة 12 بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 7 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "2.0",
-   "what": "نسبة ضغط الاختبار لضغط التشغيل في المصنع",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 5 — ص7",
-   "crop": "/downloads/ir-s1-crops/11-13-p7-e13-021.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "2.5",
-   "what": "أقل نسبة ضغط انفجار لضغط تشغيل للأقطار الكبيرة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 5 — ص7",
-   "crop": "/downloads/ir-s1-crops/11-13-p7-e13-021.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "4",
-   "what": "أعلى نسبة ضغط انفجار لضغط تشغيل للأقطار الصغيرة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 5 — ص7",
-   "crop": "/downloads/ir-s1-crops/11-13-p7-e13-021.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "6",
-   "what": "طول ماسورة uPVC بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "1500",
-   "what": "عدد ساعات التشغيل المتوقعة في السنة لماسورة الري",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4.1 — ص13",
-   "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "45",
-   "what": "أقصى حرارة مية للاختيار العادي بالدرجة المئوية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4.1 — ص13",
-   "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "35",
-   "what": "الحرارة اللي فوقها بيتغير اختيار سلسلة البولي إيثيلين بالدرجة المئوية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4.1 — ص13",
-   "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "100",
-   "what": "ساعات اختبار الحرارة المنخفضة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4 — ص13",
-   "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "165",
-   "what": "ساعات اختبار الحرارة العالية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4 — ص13",
-   "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "80",
-   "what": "حرارة الاختبار العالي بالدرجة المئوية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3.4 — ص13",
-   "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "5",
-   "what": "أقصى انحراف عن التصرف الاسمي للفئة A بالنسبة المئوية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.1، جدول 32 — ص33",
-   "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "10",
-   "what": "أقصى انحراف عن التصرف الاسمي للفئة B بالنسبة المئوية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.1، جدول 32 — ص33",
-   "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "25",
-   "what": "أقل عدد نقاطات في عينة حساب معامل الاختلاف",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.1 — ص33",
-   "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "0.2",
-   "what": "أقصى أس نقّاطة للنقاطة المنظمة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.1 — ص33",
-   "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "15",
-   "what": "أقصى تصرف لوحدة الإخراج في أنبوب التنقيط باللتر في الساعة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.2 — ص33",
-   "crop": "/downloads/ir-s1-crops/11-13-p33-e13-047.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "5",
-   "what": "المسافة بين علامات التعريف على أنبوب التنقيط بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.2 — ص34",
-   "crop": "/downloads/ir-s1-crops/11-13-p34-e13-048.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "1.98",
-   "what": "أصغر فوهة في جدول أداء الرشاش المطرقي بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "3.18",
-   "what": "أكبر فوهة في جدول أداء الرشاش المطرقي بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "1.4",
-   "what": "أقل ضغط في جدول أداء الرشاش بالبار",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "4.1",
-   "what": "أعلى ضغط في جدول أداء الرشاش بالبار",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "9.4",
-   "what": "أقل قطر انتشار في الجدول بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "12.2",
-   "what": "أكبر قطر انتشار في الجدول بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "0.18",
-   "what": "أقل تصرف في الجدول بالمتر المكعب في الساعة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "0.78",
-   "what": "أكبر تصرف في الجدول بالمتر المكعب في الساعة",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "75",
-   "what": "ارتفاع القايم المستخدم في قياس الجدول بالسنتيمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "1.8",
-   "what": "ارتفاع شعاع الرشاش في القياس بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 26 — ص24",
-   "crop": "/downloads/ir-s1-crops/11-13-p24-e13-038.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "24",
-   "what": "أقل قطر انتشار لرشاش بفوهتين بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 27 — ص26",
-   "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "12",
-   "what": "أقصى مسافة تركيب موصى بها لرشاش بفوهتين بالمتر",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1 — ص26",
-   "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "915",
-   "what": "أقل ارتفاع فوهة فوق الجامع للرشاش الدوار الصغير بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 28 — ص26",
-   "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "1830",
-   "what": "أقل ارتفاع فوهة فوق الجامع للرشاش الدوار الكبير بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 28 — ص26",
-   "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "460",
-   "what": "أقل ارتفاع فوهة فوق الجامع للرشاش الثابت بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.1.1، جدول 28 — ص26",
-   "crop": "/downloads/ir-s1-crops/11-13-p26-e13-040.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "100",
-   "what": "أقصى ضغط بوحدات الكيلوباسكال في تسمية أنبوب التنقيط",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.2 — ص34",
-   "crop": "/downloads/ir-s1-crops/11-13-p34-e13-048.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "16",
-   "what": "القطر الاسمي في مثال تسمية أنبوب التنقيط بالمللي",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4.3.2 — ص34",
-   "crop": "/downloads/ir-s1-crops/11-13-p34-e13-048.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "9",
-   "what": "فئة ضغط من فئات مواسير uPVC",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "20",
-   "what": "أعلى فئة ضغط في جدول فئات مواسير uPVC",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، جدول 6 — ص8",
-   "crop": "/downloads/ir-s1-crops/11-13-p8-e13-022.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  },
-  {
-   "v": "20",
-   "what": "حرارة اختبار الشد الهيدروستاتيكي المنخفض بالدرجة المئوية",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، ص13",
-   "crop": "/downloads/ir-s1-crops/11-13-p13-e13-027.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M10"
-  }
- ],
- "rules": [
-  {
-   "rule": "اختيار الماسورة بيبدأ من أقصى ضغط تشغيل متوقع، مش من القطر بس.",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، ص7"
-  },
-  {
-   "rule": "الحرارة فوق 35 درجة بتحول اختيار ماسورة البولي إيثيلين لسلسلة بسماكة أكبر.",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، ص13"
-  },
-  {
-   "rule": "فئة الانتظام A ليها انحراف ومعامل اختلاف 5 بالمئة، والفئة B عشرة بالمئة.",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4، ص33"
-  },
-  {
-   "rule": "أس النقّاطة المنظمة لازم ما يعديش 0.2.",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4، ص33"
-  },
-  {
-   "rule": "أداء الرشاش مرتبط بارتفاع القايم المستخدم في القياس، والرقم من غير الارتفاع ناقص.",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4، ص24"
-  },
-  {
-   "rule": "الفوهة بتتآكل مع الشوائب، والفحص والتبديل السنوي جزء من الاختيار.",
-   "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 4، ص23"
-  }
- ],
- "script": {
-  "scenes": [
-   {
-    "n": 1,
-    "dur": 60,
-    "vo": "لو بصيت على منتجين في السوق هتلاقيهم نفس المقاس ونفس اللون، والسعر مختلف. الفرق بينهم في الفئة، والفئة هي وعد بانتظام توزيع المية على الحقل طول الموسم.",
-    "screen": "منتجان متشابهان على الرف، وبطاقة الفئة بتظهر على كل واحد."
-   },
-   {
-    "n": 2,
-    "dur": 60,
-    "vo": "الماسورة بتتختار من الضغط. الفئة بتحدد سماكة الجدار، والسماكة هي اللي بتحدد الضغط اللي بتتحمله. نفس القطر بفئة أعلى بيبقى جدار أتخن.",
-    "screen": "مقطع ماسورة بفئتين، والسماكة بتتغير."
-   },
-   {
-    "n": 3,
-    "dur": 60,
-    "vo": "والفرق مش نظري. ضغط الاختبار في المصنع ضعف ضغط التشغيل، وضغط الانفجار ممكن يوصل أربع أضعاف. الفئة اللي أقل من الحمل بتفتح في نص الموسم.",
-    "screen": "مقياس ضغط بيطلع لحد الانفجار، والفئة الآمنة والخطرية."
-   },
-   {
-    "n": 4,
-    "dur": 60,
-    "vo": "ومواسير البولي إيثيلين ليها شرط إضافي: الحرارة. الماسورة اللي شغالة في مية دافية محتاجة سماكة أكبر من اللي شغالة في مية باردة بنفس الضغط.",
-    "screen": "ماسورتان تحت الشمس، وحرارة المية بتزيد، والاختيار بيتغير."
-   },
-   {
-    "n": 5,
-    "dur": 60,
-    "vo": "والنقّاطة ليها رقمين. الأول انحرافها عن التصرف الاسمي، والتاني تشتت عينة من تصرفاتها. الفئة A أضيق من الفئة B في الرقمين.",
-    "screen": "عينة نقاطات بتتقاس، والتصرفات بتترسم كمنحنى تشتت."
-   },
-   {
-    "n": 6,
-    "dur": 60,
-    "vo": "ولو النقّاطة منظمة، فيه شرط تالت: أس النقّاطة. الرقم ده بيوصف قد إيه التصرف بيفضل ثابت لما الضغط بيتغير. كل ما قل، النقاطة بقت أحسن.",
-    "screen": "منحنى تصرف مع الضغط لنقاطة منظمة وغير منظمة."
-   },
-   {
-    "n": 7,
-    "dur": 60,
-    "vo": "والرشاشة حكايتها مختلفة. التصرف وقطر الانتشار بيتحددوا بالفوهة والضغط، والقياس مرتبط بارتفاع القايم. رقم من غير ارتفاع قايم رقم ناقص.",
-    "screen": "رشاش على قايم بارتفاعات مختلفة، والقطر بيتغير."
-   },
-   {
-    "n": 8,
-    "dur": 60,
-    "vo": "والفوهة بتتآكل. الشوائب في المية بتحك في الفتحة، والمقاس بيكبر، والتصرف بيزيد، والتوزيع بيتلخبط. الفحص السنوي بيحل المشكلة دي بدري.",
-    "screen": "فوهة جديدة وفوهة متآكلة تحت تكبير، وأثرها على الرشة."
-   },
-   {
-    "n": 9,
-    "dur": 60,
-    "vo": "وفي الآخر الاختيار مش سعر. ماسورة بفئة أقل من الحمل، ونقاطة بفئة B، ورشاشة على ارتفاع غلط، كلهم بيوصلوا مية، بس مش هي اللي التصميم طلبه.",
-    "screen": "ثلاث بطاقات قرار: فئة، انتظام، ارتفاع."
-   },
-   {
-    "n": 10,
-    "dur": 60,
-    "vo": "اللي تاخده معاك: اقرا الفئة قبل السعر. الفئة هي اللي بتحدد الانتظام والعمر، والسعر اللي بيوفر جنيه في المتر بياخد أضعافه في أول موسم.",
-    "screen": "فاتورة مشروع بمقارنة فئتين، والفرق في التكلفة الإجمالية."
-   },
-   {
-    "n": 11,
-    "dur": 60,
-    "vo": "والقرار ده بيتاخد مرة واحدة في التصميم، ومش بيتعدل في الحقل. عشان كده الحلقة الجاية بتكمل على نفس الخط: إزاي القطع دي تتركب في شبكة واحدة.",
-    "screen": "خط تصميم من الفئة لشبكة كاملة."
-   }
+  "quiz": [
+    {
+      "q": "إيه اللي بيحدد فئة ماسورة uPVC؟",
+      "options": [
+        "القطر الخارجي",
+        "أقصى ضغط تشغيل وسماكة الجدار",
+        "طول الماسورة"
+      ],
+      "a": 1,
+      "why": "الفئة بتربط الضغط بسماكة الجدار، ونفس القطر بيتغير مع الفئة."
+    },
+    {
+      "q": "الفئة A للنقاطات معناها إيه؟",
+      "options": [
+        "انحراف ومعامل اختلاف لحد 5 بالمئة",
+        "تصرف أعلى من الاسمي",
+        "عمر أطول بس انتظام أقل"
+      ],
+      "a": 0,
+      "why": "الفئة A أضيق في الانحراف ومعامل الاختلاف من الفئة B."
+    },
+    {
+      "q": "ليه ارتفاع القايم مهم في جدول الرشاش؟",
+      "options": [
+        "لأنه بيغير لون الرشة",
+        "لأن القطر والانتظام بيتقاسوا على ارتفاع معين",
+        "لأنه بيقلل الضغط"
+      ],
+      "a": 1,
+      "why": "القياس على ارتفاع مختلف بيدي قطر مختلف، فالرقم بلا ارتفاع ناقص."
+    }
   ]
- },
- "quiz": [
-  {
-   "q": "إيه اللي بيحدد فئة ماسورة uPVC؟",
-   "options": [
-    "القطر الخارجي",
-    "أقصى ضغط تشغيل وسماكة الجدار",
-    "طول الماسورة"
-   ],
-   "a": 1,
-   "why": "الفئة بتربط الضغط بسماكة الجدار، ونفس القطر بيتغير مع الفئة."
-  },
-  {
-   "q": "الفئة A للنقاطات معناها إيه؟",
-   "options": [
-    "انحراف ومعامل اختلاف لحد 5 بالمئة",
-    "تصرف أعلى من الاسمي",
-    "عمر أطول بس انتظام أقل"
-   ],
-   "a": 0,
-   "why": "الفئة A أضيق في الانحراف ومعامل الاختلاف من الفئة B."
-  },
-  {
-   "q": "ليه ارتفاع القايم مهم في جدول الرشاش؟",
-   "options": [
-    "لأنه بيغير لون الرشة",
-    "لأن القطر والانتظام بيتقاسوا على ارتفاع معين",
-    "لأنه بيقلل الضغط"
-   ],
-   "a": 1,
-   "why": "القياس على ارتفاع مختلف بيدي قطر مختلف، فالرقم بلا ارتفاع ناقص."
-  }
- ]
 }

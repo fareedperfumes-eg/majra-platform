@@ -179,7 +179,8 @@
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — البند المستوى الإحداثي — ص6",
       "crop": "/downloads/fd-s1-page-crops/00-02-p6-e1-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/STITZ-ZEAGER-2014"
+      "source_id": "SRC/STITZ-ZEAGER-2014",
+      "type": "source"
     },
     {
       "v": "⁦2, 1, 4, 3, 0, 3⁩",
@@ -187,7 +188,8 @@
       "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — البند العلاقات — ص20",
       "crop": "/downloads/fd-s1-page-crops/00-02-p20-e1-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/STITZ-ZEAGER-2014"
+      "source_id": "SRC/STITZ-ZEAGER-2014",
+      "type": "source"
     }
   ],
   "script": {

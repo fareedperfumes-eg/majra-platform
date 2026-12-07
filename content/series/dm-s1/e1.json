@@ -155,7 +155,8 @@
       "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59",
       "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦3⁩",
@@ -163,7 +164,8 @@
       "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59",
       "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦2⁩",
@@ -171,7 +173,8 @@
       "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59",
       "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦2⁩",
@@ -179,7 +182,8 @@
       "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59",
       "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦3⁩",
@@ -187,7 +191,8 @@
       "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59",
       "crop": "/downloads/dm-s1-crops/15-01-sd-pdf104-p59.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦3⁩",
@@ -195,7 +200,8 @@
       "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص60",
       "crop": "/downloads/dm-s1-crops/15-01-sd-pdf105-p60.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦3⁩",
@@ -203,7 +209,8 @@
       "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص60",
       "crop": "/downloads/dm-s1-crops/15-01-sd-pdf105-p60.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     },
     {
       "v": "⁦3⁩",
@@ -211,7 +218,8 @@
       "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص61",
       "crop": "/downloads/dm-s1-crops/15-01-sd-pdf106-p61.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-SMALL-DAMS"
+      "source_id": "SRC/USBR-SMALL-DAMS",
+      "type": "source"
     }
   ],
   "rules": [

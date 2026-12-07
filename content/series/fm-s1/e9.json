@@ -145,7 +145,8 @@
       "src": "Continuum Mechanics — Progress in Fundamentals and Engineering Applications — الفصل 3 (Incompressible Non-Newtonian Fluid Flows) — جدول 1 — ص50",
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-NONNEWTONIAN"
+      "source_id": "SRC/INTECH-NONNEWTONIAN",
+      "type": "source"
     },
     {
       "v": "⁦0.28⁩",
@@ -153,7 +154,8 @@
       "src": "Continuum Mechanics — Progress in Fundamentals and Engineering Applications — الفصل 3 (Incompressible Non-Newtonian Fluid Flows) — جدول 1 — ص50",
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-NONNEWTONIAN"
+      "source_id": "SRC/INTECH-NONNEWTONIAN",
+      "type": "source"
     },
     {
       "v": "⁦0.24⁩",
@@ -161,7 +163,8 @@
       "src": "Continuum Mechanics — Progress in Fundamentals and Engineering Applications — الفصل 3 (Incompressible Non-Newtonian Fluid Flows) — جدول 1 — ص50",
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-NONNEWTONIAN"
+      "source_id": "SRC/INTECH-NONNEWTONIAN",
+      "type": "source"
     },
     {
       "v": "⁦0.07⁩",
@@ -169,7 +172,8 @@
       "src": "Continuum Mechanics — Progress in Fundamentals and Engineering Applications — الفصل 3 (Incompressible Non-Newtonian Fluid Flows) — جدول 1 — ص50",
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-NONNEWTONIAN"
+      "source_id": "SRC/INTECH-NONNEWTONIAN",
+      "type": "source"
     },
     {
       "v": "⁦0.004 Pa·sⁿ⁩",
@@ -177,7 +181,8 @@
       "src": "Continuum Mechanics — Progress in Fundamentals and Engineering Applications — الفصل 3 (Incompressible Non-Newtonian Fluid Flows) — جدول 1 — ص50",
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-NONNEWTONIAN"
+      "source_id": "SRC/INTECH-NONNEWTONIAN",
+      "type": "source"
     },
     {
       "v": "⁦120 Pa·sⁿ⁩",
@@ -185,7 +190,8 @@
       "src": "Continuum Mechanics — Progress in Fundamentals and Engineering Applications — الفصل 3 (Incompressible Non-Newtonian Fluid Flows) — جدول 1 — ص50",
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-NONNEWTONIAN"
+      "source_id": "SRC/INTECH-NONNEWTONIAN",
+      "type": "source"
     },
     {
       "v": "⁦1⁩",
@@ -193,7 +199,8 @@
       "src": "Continuum Mechanics — Progress in Fundamentals and Engineering Applications — الفصل 3 (Incompressible Non-Newtonian Fluid Flows) — ص49",
       "crop": "/downloads/fm-s1-crops/01-04-intech-pdf3-e9-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/INTECH-NONNEWTONIAN"
+      "source_id": "SRC/INTECH-NONNEWTONIAN",
+      "type": "source"
     }
   ],
   "rules": [

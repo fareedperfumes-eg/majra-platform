@@ -158,7 +158,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 6 «Projects and Control Specifications» §6.3.6 «Time Interval» — ص126",
       "crop": "/downloads/fl-s1-crops/05-10-p126-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦10⁩",
@@ -166,7 +167,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 6 §6.3.6 — ص126 · الفصل 14 «Meteorology Description» §14.4.1 — ص470",
       "crop": "/downloads/fl-s1-crops/05-10-p126-e11-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦4⁩",
@@ -174,7 +176,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 «Frequency Storm» — ص470",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦50⁩",
@@ -182,7 +185,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦1.14⁩",
@@ -190,7 +194,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦0.88⁩",
@@ -198,7 +203,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
       "crop": "/downloads/fl-s1-crops/05-10-p470-e11-4.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦0.2⁩",
@@ -206,7 +212,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 10 «Subbasin Elements» §10.5.7 — ص342",
       "crop": "/downloads/fl-s1-crops/05-10-p342-e11-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦1.0⁩",
@@ -214,7 +221,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 10 «Subbasin Elements» §10.5.7 — ص342",
       "crop": "/downloads/fl-s1-crops/05-10-p342-e11-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦0.0⁩",
@@ -222,7 +230,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.5 «Muskingum Routing» — ص394",
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦0.5⁩",
@@ -230,7 +239,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.5 — ص394",
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦40665⁩",
@@ -238,7 +248,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 «Muskingum-Cunge Routing» — ص394",
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦0.004038⁩",
@@ -246,7 +257,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦0.035⁩",
@@ -254,7 +266,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦9.0⁩",
@@ -262,7 +275,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦0.075⁩",
@@ -270,7 +284,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
       "crop": "/downloads/fl-s1-crops/05-10-p394-e11-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     }
   ],
   "script": {

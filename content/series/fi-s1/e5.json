@@ -1,468 +1,490 @@
 {
- "id": "fi-s1-e5",
- "n": 5,
- "title": {
-  "ar": "جدولة الري — إمتى تسقي وكام، من قراية البان ومعادلة التكرار",
-  "en": "Irrigation scheduling: when to irrigate and how much, from pan readings and the frequency equation"
- },
- "idea": {
-  "ar": "الحلقة بتفكك قرارين بس: ميعاد الريّة وكميتها. البان المتبخر ومعامل المحصول بيدّوا استهلاك يومي، والتنشيومتر بيدّي شد التربة، ومعادلة التكرار بتحوّل المخزون المتاح لعدد أيام. وآخر خطوة هي اللي بتفصل الجدول الورقي عن جدول قابل للتنفيذ: تقريب الفواصل، وإدخال المطر الفعال، وتحويل الصافي لإجمالي بكفاءة التطبيق.",
-  "en": ""
- },
- "minutes": 10,
- "units": [
-  {
-   "code": "11-05",
-   "title": "جدولة الري",
-   "part": false
-  }
- ],
- "material": [
-  {
-   "n": 92,
-   "title": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling»: الفصل 9 «Irrigation Scheduling» — البان والتنشيومتر ومعادلة التكرار وجداول المزارع (ص95–111)",
-   "topic": ""
-  }
- ],
- "topic": "",
- "poster": "",
- "video": "",
- "audio": "",
- "status": "available",
- "transcript": [
-  {
-   "t": "h",
-   "ar": "مصطلحات الحلقة"
+  "id": "fi-s1-e5",
+  "n": 5,
+  "title": {
+    "ar": "جدولة الري — إمتى تسقي وكام، من قراية البان ومعادلة التكرار",
+    "en": "Irrigation scheduling: when to irrigate and how much, from pan readings and the frequency equation"
   },
-  {
-   "t": "ul",
-   "items": [
+  "idea": {
+    "ar": "الحلقة بتفكك قرارين بس: ميعاد الريّة وكميتها. البان المتبخر ومعامل المحصول بيدّوا استهلاك يومي، والتنشيومتر بيدّي شد التربة، ومعادلة التكرار بتحوّل المخزون المتاح لعدد أيام. وآخر خطوة هي اللي بتفصل الجدول الورقي عن جدول قابل للتنفيذ: تقريب الفواصل، وإدخال المطر الفعال، وتحويل الصافي لإجمالي بكفاءة التطبيق.",
+    "en": ""
+  },
+  "minutes": 10,
+  "units": [
     {
-     "ar": "الجدولة (scheduling): تحديد ميعاد الريّة وكميتها من أرقام الحقل قبل ما المحصول يعطش.",
-     "en": ""
-    },
-    {
-     "ar": "حوض البان المتبخر (Class A pan): حوض معدني مفتوح بيتقاس بيه البخر من سطح الماء كل صباح.",
-     "en": ""
-    },
-    {
-     "ar": "معامل البان (pan coefficient): رقم بيحوّل البخر المقاس من البان لاستهلاك المحصول في نفس الفترة.",
-     "en": ""
-    },
-    {
-     "ar": "التنشيومتر (tensiometer): أنبوبة مية مقفولة بكبسولة سيراميك، بتقيس شد التربة للماء بالسنتيبار.",
-     "en": ""
-    },
-    {
-     "ar": "السعة المخزونة الكلية (SMta): الماء اللي التربة بتحتفظ بيه لكل متر عمق.",
-     "en": ""
-    },
-    {
-     "ar": "الاستنزاف المسموح (P): نسبة الماء المتاح اللي بنسمح للنبات يستهلكها قبل ما نروّي.",
-     "en": ""
-    },
-    {
-     "ar": "الماء المتاح بسهولة (SMra): المخزون اللي في متناول الجذر قبل ما الشد يبدأ.",
-     "en": ""
-    },
-    {
-     "ar": "تكرار الري (irrigation frequency): عدد الأيام بين ريّة وريّة عند أشد شهر في الموسم.",
-     "en": ""
-    },
-    {
-     "ar": "زمن التلامس (contact time): المدة اللي المية بتقعد فيها على سطح الحقل في الري السطحي.",
-     "en": ""
+      "code": "11-05",
+      "title": "جدولة الري",
+      "part": false
     }
-   ]
-  },
-  {
-   "t": "p",
-   "ar": "الحلقة دي عن قرارين بس: إمتى تسقي، وكام تسقي. كل حاجة تانية في الري بتتفرع من القرارين دول."
-  },
-  {
-   "t": "h",
-   "ar": "الجدولة حساب مش حاسة"
-  },
-  {
-   "t": "p",
-   "ar": "في التخطيط بنستخدم قيم محسوبة للاستهلاك، لكن الجدولة اليومية عايزة أرقام الحقل: بخر مقاس، ورطوبة مقاسة، وعمق جذور حقيقي. الفرق بين الاثنين هو الفرق بين خطة موسم وقرار يوم."
-  },
-  {
-   "t": "h",
-   "ar": "البان: تقيس البخر وتضرب في معامل المحصول"
-  },
-  {
-   "t": "p",
-   "ar": "البان بيتصفّر كل صباح الساعة 08.00، ونقطة الصفر بتتحط على عمق 50 ملليمتر من حرف الحوض، عشان الطير ما يشربش منها وما تتحركش منها مية لبرّه القراية."
-  },
-  {
-   "t": "p",
-   "ar": "القراية لوحدها مش استهلاك المحصول. كل محصول وكل مرحلة نمو له نسبة استهلاك للبخر، والمنحنى بيبدأ صغير ويطلع لقمة وبعدين ينزل. عند الفول السوداني في الأسبوع الأول النسبة 0.23، وفي القمة بتوصل 1.04، ومتوسط القطن في الجدول 0.7."
-  },
-  {
-   "t": "h",
-   "ar": "التنشيومتر: شد التربة بالسنتيبار"
-  },
-  {
-   "t": "p",
-   "ar": "التنشيومتر أنبوبة مية مقفولة بكبسولة سيراميك مدفونة عند الجذر. التربة لما تنشف بتسحب مية من الكبسولة، فيتكوّن تفريغ بيتقرا على المؤشر. التدريج من صفر لـ100 سنتيبار، والقراية الصالحة لحد 0.8 بار تقريبًا، لأن فوق كده عمود المية بيتقطع بالهوا."
-  },
-  {
-   "t": "p",
-   "ar": "ميزته إنه بيقيس الشد مش الرطوبة، فالملح مش بيغشه، وبيقرا في المدى الرطب بدقة. وعيبه إنه قراية نقطة واحدة، ومحتاج صيانة، وعمقه العملي في الحقل لحد 45 سنتيمتر."
-  },
-  {
-   "t": "h",
-   "ar": "معادلة التكرار: المخزون المتاح على الاستهلاك اليومي"
-  },
-  {
-   "t": "p",
-   "ar": "تكرار الري = الماء المتاح بسهولة ÷ الاستهلاك اليومي. والماء المتاح بسهولة = السعة المخزونة × عمق الجذور × نسبة الاستنزاف المسموح."
-  },
-  {
-   "t": "p",
-   "ar": "مثال من الدليل: بصل استهلاكه 3.86 ملليمتر في اليوم، والتربة سعتها 140 ملليمتر لكل متر، والجذور 0.45 متر، والاستنزاف المسموح نص. المخزون يطلع 31.5 ملليمتر، والتكرار 8.16 يوم — يعني 8 أيام في الجدول العملي."
-  },
-  {
-   "t": "h",
-   "ar": "المطر بيدخل الجدول — لكن مش كله"
-  },
-  {
-   "t": "p",
-   "ar": "مطر 20 ملليمتر مش معناه تأجيل 20 ملليمتر. الدليل بيحسب أول 5 ملليمتر غير فعالة، فالباقي 15 ملليمتر. في مثال الحلقة: الـ15 دول بيأجّلوا الطماطم يومين، والكرنب والكانولا 3 أيام، لأن استهلاكهم اليومي مختلف."
-  },
-  {
-   "t": "h",
-   "ar": "الجدول النهائي لازم يبقى قابل للتنفيذ"
-  },
-  {
-   "t": "p",
-   "ar": "الجدول اللي مش قابل للتنفيذ مش جدول. عشان كده بيتقرّب لفواصل ثابتة، ويتظبط على عدد المزارعين ومناوبتهم. وفي الري السطحي كفاءة التطبيق في المثال نص، فالصافي بيتضاعف لإجمالي قبل ما يتحول لزمن تلامس: فاصوليا كل 7 أيام بجرعة 42 ملليمتر وزمن تلامس 80 دقيقة."
-  },
-  {
-   "t": "h",
-   "ar": "اللي الحلقة دي ما بتحلوش"
-  },
-  {
-   "t": "ul",
-   "items": [
+  ],
+  "material": [
     {
-     "ar": "حساب الاستهلاك نفسه ومعاملات المحصول: في حلقتين تانيتين من السلسلة.",
-     "en": ""
-    },
-    {
-     "ar": "المطر الفعال بمنحنى رقم المنحنى: حلقة لوحدها.",
-     "en": ""
-    },
-    {
-     "ar": "ضبط الضغوط وتشغيل الشبكة: في حلقة التشغيل والصيانة.",
-     "en": ""
+      "n": 92,
+      "title": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling»: الفصل 9 «Irrigation Scheduling» — البان والتنشيومتر ومعادلة التكرار وجداول المزارع (ص95–111)",
+      "topic": ""
     }
-   ]
+  ],
+  "topic": "",
+  "poster": "",
+  "video": "",
+  "audio": "",
+  "status": "available",
+  "transcript": [
+    {
+      "t": "h",
+      "ar": "مصطلحات الحلقة"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "الجدولة (scheduling): تحديد ميعاد الريّة وكميتها من أرقام الحقل قبل ما المحصول يعطش.",
+          "en": ""
+        },
+        {
+          "ar": "حوض البان المتبخر (Class A pan): حوض معدني مفتوح بيتقاس بيه البخر من سطح الماء كل صباح.",
+          "en": ""
+        },
+        {
+          "ar": "معامل البان (pan coefficient): رقم بيحوّل البخر المقاس من البان لاستهلاك المحصول في نفس الفترة.",
+          "en": ""
+        },
+        {
+          "ar": "التنشيومتر (tensiometer): أنبوبة مية مقفولة بكبسولة سيراميك، بتقيس شد التربة للماء بالسنتيبار.",
+          "en": ""
+        },
+        {
+          "ar": "السعة المخزونة الكلية (SMta): الماء اللي التربة بتحتفظ بيه لكل متر عمق.",
+          "en": ""
+        },
+        {
+          "ar": "الاستنزاف المسموح (P): نسبة الماء المتاح اللي بنسمح للنبات يستهلكها قبل ما نروّي.",
+          "en": ""
+        },
+        {
+          "ar": "الماء المتاح بسهولة (SMra): المخزون اللي في متناول الجذر قبل ما الشد يبدأ.",
+          "en": ""
+        },
+        {
+          "ar": "تكرار الري (irrigation frequency): عدد الأيام بين ريّة وريّة عند أشد شهر في الموسم.",
+          "en": ""
+        },
+        {
+          "ar": "زمن التلامس (contact time): المدة اللي المية بتقعد فيها على سطح الحقل في الري السطحي.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "ar": "الحلقة دي عن قرارين بس: إمتى تسقي، وكام تسقي. كل حاجة تانية في الري بتتفرع من القرارين دول."
+    },
+    {
+      "t": "h",
+      "ar": "الجدولة حساب مش حاسة"
+    },
+    {
+      "t": "p",
+      "ar": "في التخطيط بنستخدم قيم محسوبة للاستهلاك، لكن الجدولة اليومية عايزة أرقام الحقل: بخر مقاس، ورطوبة مقاسة، وعمق جذور حقيقي. الفرق بين الاثنين هو الفرق بين خطة موسم وقرار يوم."
+    },
+    {
+      "t": "h",
+      "ar": "البان: تقيس البخر وتضرب في معامل المحصول"
+    },
+    {
+      "t": "p",
+      "ar": "البان بيتصفّر كل صباح الساعة 08.00، ونقطة الصفر بتتحط على عمق 50 ملليمتر من حرف الحوض، عشان الطير ما يشربش منها وما تتحركش منها مية لبرّه القراية."
+    },
+    {
+      "t": "p",
+      "ar": "القراية لوحدها مش استهلاك المحصول. كل محصول وكل مرحلة نمو له نسبة استهلاك للبخر، والمنحنى بيبدأ صغير ويطلع لقمة وبعدين ينزل. عند الفول السوداني في الأسبوع الأول النسبة 0.23، وفي القمة بتوصل 1.04، ومتوسط القطن في الجدول 0.7."
+    },
+    {
+      "t": "h",
+      "ar": "التنشيومتر: شد التربة بالسنتيبار"
+    },
+    {
+      "t": "p",
+      "ar": "التنشيومتر أنبوبة مية مقفولة بكبسولة سيراميك مدفونة عند الجذر. التربة لما تنشف بتسحب مية من الكبسولة، فيتكوّن تفريغ بيتقرا على المؤشر. التدريج من صفر لـ100 سنتيبار، والقراية الصالحة لحد 0.8 بار تقريبًا، لأن فوق كده عمود المية بيتقطع بالهوا."
+    },
+    {
+      "t": "p",
+      "ar": "ميزته إنه بيقيس الشد مش الرطوبة، فالملح مش بيغشه، وبيقرا في المدى الرطب بدقة. وعيبه إنه قراية نقطة واحدة، ومحتاج صيانة، وعمقه العملي في الحقل لحد 45 سنتيمتر."
+    },
+    {
+      "t": "h",
+      "ar": "معادلة التكرار: المخزون المتاح على الاستهلاك اليومي"
+    },
+    {
+      "t": "p",
+      "ar": "تكرار الري = الماء المتاح بسهولة ÷ الاستهلاك اليومي. والماء المتاح بسهولة = السعة المخزونة × عمق الجذور × نسبة الاستنزاف المسموح."
+    },
+    {
+      "t": "p",
+      "ar": "مثال من الدليل: بصل استهلاكه 3.86 ملليمتر في اليوم، والتربة سعتها 140 ملليمتر لكل متر، والجذور 0.45 متر، والاستنزاف المسموح نص. المخزون يطلع 31.5 ملليمتر، والتكرار 8.16 يوم — يعني 8 أيام في الجدول العملي."
+    },
+    {
+      "t": "h",
+      "ar": "المطر بيدخل الجدول — لكن مش كله"
+    },
+    {
+      "t": "p",
+      "ar": "مطر 20 ملليمتر مش معناه تأجيل 20 ملليمتر. الدليل بيحسب أول 5 ملليمتر غير فعالة، فالباقي 15 ملليمتر. في مثال الحلقة: الـ15 دول بيأجّلوا الطماطم يومين، والكرنب والكانولا 3 أيام، لأن استهلاكهم اليومي مختلف."
+    },
+    {
+      "t": "h",
+      "ar": "الجدول النهائي لازم يبقى قابل للتنفيذ"
+    },
+    {
+      "t": "p",
+      "ar": "الجدول اللي مش قابل للتنفيذ مش جدول. عشان كده بيتقرّب لفواصل ثابتة، ويتظبط على عدد المزارعين ومناوبتهم. وفي الري السطحي كفاءة التطبيق في المثال نص، فالصافي بيتضاعف لإجمالي قبل ما يتحول لزمن تلامس: فاصوليا كل 7 أيام بجرعة 42 ملليمتر وزمن تلامس 80 دقيقة."
+    },
+    {
+      "t": "h",
+      "ar": "اللي الحلقة دي ما بتحلوش"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "حساب الاستهلاك نفسه ومعاملات المحصول: في حلقتين تانيتين من السلسلة.",
+          "en": ""
+        },
+        {
+          "ar": "المطر الفعال بمنحنى رقم المنحنى: حلقة لوحدها.",
+          "en": ""
+        },
+        {
+          "ar": "ضبط الضغوط وتشغيل الشبكة: في حلقة التشغيل والصيانة.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "ar": "اللي تاخده معاك: الجدولة مش جدول بيتحفظ، هي حساب بيتكرر كل أسبوع بنفس الخطوات — قراية، ومعامل، ومعادلة، وتقريب."
+    }
+  ],
+  "numbers": [
+    {
+      "v": "08.00",
+      "what": "ميعاد قراية البان وتصفيرها كل صباح",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص97، جدول 59",
+      "crop": "/downloads/ir-s1-crops/11-05-p97-e5-107.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "50",
+      "what": "عمق نقطة الصفر في البان من حرف الحوض بالملليمتر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص97",
+      "crop": "/downloads/ir-s1-crops/11-05-p97-e5-107.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "0.23",
+      "what": "نسبة استهلاك الفول السوداني للبخر في الأسبوع الأول",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
+      "crop": "/downloads/ir-s1-crops/11-05-p96-e5-106.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "1.04",
+      "what": "أعلى نسبة استهلاك للبخر في منحنى المحصول",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
+      "crop": "/downloads/ir-s1-crops/11-05-p96-e5-106.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "0.7",
+      "what": "متوسط نسبة القطن للبخر في نفس الجدول",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
+      "crop": "/downloads/ir-s1-crops/11-05-p96-e5-106.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "100",
+      "what": "آخر تدريج على مؤشر التنشيومتر بالسنتيبار",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص98",
+      "crop": "/downloads/ir-s1-crops/11-05-p98-e5-108.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "0.8",
+      "what": "أقصى شد يقدر التنشيومتر يقراه بالبار",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص99",
+      "crop": "/downloads/ir-s1-crops/11-05-p99-e5-109.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "45",
+      "what": "أقصى عمق عملي لقراية التنشيومتر بالسنتيمتر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص99",
+      "crop": "/downloads/ir-s1-crops/11-05-p99-e5-109.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "3.86",
+      "what": "استهلاك البصل اليومي في المثال بالملليمتر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
+      "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "140",
+      "what": "السعة المخزونة للتربة في المثال بالملليمتر لكل متر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
+      "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "0.45",
+      "what": "عمق جذور البصل في المثال بالمتر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
+      "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "31.5",
+      "what": "الماء المتاح بسهولة الناتج في المثال بالملليمتر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
+      "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "8.16",
+      "what": "تكرار الري المحسوب للبصل بالأيام",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
+      "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "8",
+      "what": "تكرار الري بعد التقريب لعدد أيام صحيح",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
+      "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "20",
+      "what": "عمق المطر في مثال تأجيل الريّة بالملليمتر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
+      "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "5",
+      "what": "الجزء الأول من المطر اللي مش بيتحسب فعال",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
+      "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "15",
+      "what": "المطر الفعال المتبقي في المثال بالملليمتر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
+      "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "2",
+      "what": "عدد أيام تأجيل ريّة الطماطم بعد المطر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
+      "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "3",
+      "what": "عدد أيام تأجيل ريّة الكرنب والكانولا بعد المطر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
+      "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "7",
+      "what": "تكرار ريّ الفاصوليا في الجدول المبسّط بالأيام",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
+      "crop": "/downloads/ir-s1-crops/11-05-p111-e5-121.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "42",
+      "what": "الجرعة الإجمالية للفاصوليا في الجدول المبسّط بالملليمتر",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
+      "crop": "/downloads/ir-s1-crops/11-05-p111-e5-121.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    },
+    {
+      "v": "80",
+      "what": "زمن تلامس الفاصوليا في الجدول المبسّط بالدقائق",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
+      "crop": "/downloads/ir-s1-crops/11-05-p111-e5-121.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FAO-IM-M4",
+      "type": "source"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "الجدولة اليومية بتتبني على قرايات حقل، والتخطيط هو اللي بيتبني على قيم محسوبة.",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص95"
+    },
+    {
+      "rule": "البان بيتصفّر كل صباح قبل القراية، والقراية بتتحول لاستهلاك بمعامل المحصول مش بتتاخد كما هي.",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص97"
+    },
+    {
+      "rule": "التنشيومتر أداة مدى رطب: قرايته صالحة لحد شد 0.8 بار، وبعد كده بيتقطع عمود المية.",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص99"
+    },
+    {
+      "rule": "تكرار الري بيطلع من قسمة الماء المتاح بسهولة على الاستهلاك اليومي، وبعدها بيتقرّب لعدد أيام صحيح.",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص102"
+    },
+    {
+      "rule": "أول 5 ملليمتر من المطر مش بتتحسب فعالة في تأجيل الريّة، والباقي بيتوزع على استهلاك كل محصول.",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص110"
+    },
+    {
+      "rule": "الجدول بيتقرّب لفواصل ثابتة ويتظبط على المناوبة، وبيتحول لزمن تلامس بكفاءة التطبيق.",
+      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص111"
+    }
+  ],
+  "script": {
+    "scenes": [
+      {
+        "n": 1,
+        "dur": 55,
+        "vo": "لو سألت مزارع إمتى ريّتك الجاية، هيقولك لما التربة تنشف. ولو سألته كام، هيقولك لحد ما المية تغرق الحقل. الحلقة دي بتستبدل الحاستين بأرقام.",
+        "screen": "حقل مروي، ومزارع بيبص على التربة، والسؤال مكتوب على الشاشة."
+      },
+      {
+        "n": 2,
+        "dur": 60,
+        "vo": "الجدولة قرارين: ميعاد وكمية. الميعاد بيجي من معدل الاستهلاك اليومي، والكمية بتيجي من فرق الرطوبة بين الحالة اللي إحنا فيها والحالة اللي المفروض نوصلها.",
+        "screen": "شاشة فيها عمودين: «إمتى» و«كام»، وكل عمود بيغذيه مصدره."
+      },
+      {
+        "n": 3,
+        "dur": 60,
+        "vo": "نبدأ بالبان. حوض معدني مفتوح، نقطة صفره على عمق خمسين ملليمتر من الحرف، وبيتقرا كل صباح في نفس الميعاد. اللي بيتقاس هو البخر من سطح المية، مش استهلاك المحصول.",
+        "screen": "رسم للحوض والقاعدة والمسطرة، والساعة ثابتة على الصبح."
+      },
+      {
+        "n": 4,
+        "dur": 65,
+        "vo": "عشان تحوّل البخر لاستهلاك، بتضربه في معامل المحصول في نفس الأسبوع. الفول السوداني في أول أسبوع عنده معامل صغير، وفي القمة بيقرب من الواحد، والقطن متوسطه أقل من الواحد. المعامل بيتغير، والقراية هي اللي ثابتة.",
+        "screen": "منحنى معامل بيطلع من قيمة صغيرة لقمة ثم ينزل، مع المحورين."
+      },
+      {
+        "n": 5,
+        "dur": 60,
+        "vo": "لو عندك تنشيومتر، القراية أدق في المدى الرطب. أنبوبة مية بكبسولة سيراميك، والتربة بتسحب منها لما تنشف، فيطلع تفريغ على المؤشر. التدريج من صفر لمية سنتيبار.",
+        "screen": "مقطع للأنبوبة والكبسولة والمؤشر، والمؤشر بيتحرك مع نشوف التربة."
+      },
+      {
+        "n": 6,
+        "dur": 55,
+        "vo": "بس للتنشيومتر سقف. لما الشد يعدي حوالي ثمانية من عشرة بار، الهوا بيدخل والعمود بيتقطع، والقراية بتبقى كلام فاضي. وعمقه العملي في الحقل محدود كمان.",
+        "screen": "مؤشر بيطلع لحد السقف وبيقف، وتحذير مكتوب على الشاشة."
+      },
+      {
+        "n": 7,
+        "dur": 65,
+        "vo": "بعد ما تعرف الاستهلاك، بتقسم المخزون المتاح على الاستهلاك. المخزون المتاح هو السعة في عمق الجذور في نسبة الاستنزاف المسموح. ناتج القسمة هو عدد الأيام بين ريّة وريّة.",
+        "screen": "المعادلة بتتبني على الشاشة خطوة خطوة، والمتغيرات بتتملي بأرقام المثال."
+      },
+      {
+        "n": 8,
+        "dur": 60,
+        "vo": "مثال الدليل: بصل، والتربة سعتها مية وأربعين، والجذور خمسة وأربعين سنتيمتر، والاستنزاف نص. المخزون واحد وتلاتين ونص، والاستهلاك أقل من أربعة في اليوم، فالتكرار يطلع حوالي تمنية أيام.",
+        "screen": "جدول صغير بأرقام المثال، والنتيجة بتتقرّب لعدد صحيح."
+      },
+      {
+        "n": 9,
+        "dur": 60,
+        "vo": "بعد كده يجي المطر ويقلب الجدول. الدليل مش بيحسب المطر كله: أول خمسة ملليمتر بتضيع، والباقي هو اللي بيأجل الريّة، وكل محصول بيأجل بعدد أيام على قد استهلاكه.",
+        "screen": "مطر على الحقل، وشريط بيتقسم لجزء ضايع وجزء فعال، ثم جدول تأجيل لكل محصول."
+      },
+      {
+        "n": 10,
+        "dur": 60,
+        "vo": "آخر خطوة هي اللي بتخلي الجدول ينفع. تقرّب الفواصل، توزّع المناوبة على المزارعين، وتحوّل الصافي لإجمالي بكفاءة التطبيق، وتطلع بزمن تلامس لكل محصول. الجدول اللي مش قابل للتنفيذ مش جدول.",
+        "screen": "جدول نهائي فيه محصول وتكرار وجرعة وزمن تلامس، ومزارعين بيتناوبوا."
+      }
+    ]
   },
-  {
-   "t": "p",
-   "ar": "اللي تاخده معاك: الجدولة مش جدول بيتحفظ، هي حساب بيتكرر كل أسبوع بنفس الخطوات — قراية، ومعامل، ومعادلة، وتقريب."
-  }
- ],
- "numbers": [
-  {
-   "v": "08.00",
-   "what": "ميعاد قراية البان وتصفيرها كل صباح",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص97، جدول 59",
-   "crop": "/downloads/ir-s1-crops/11-05-p97-e5-107.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "50",
-   "what": "عمق نقطة الصفر في البان من حرف الحوض بالملليمتر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص97",
-   "crop": "/downloads/ir-s1-crops/11-05-p97-e5-107.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "0.23",
-   "what": "نسبة استهلاك الفول السوداني للبخر في الأسبوع الأول",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
-   "crop": "/downloads/ir-s1-crops/11-05-p96-e5-106.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "1.04",
-   "what": "أعلى نسبة استهلاك للبخر في منحنى المحصول",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
-   "crop": "/downloads/ir-s1-crops/11-05-p96-e5-106.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "0.7",
-   "what": "متوسط نسبة القطن للبخر في نفس الجدول",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
-   "crop": "/downloads/ir-s1-crops/11-05-p96-e5-106.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "100",
-   "what": "آخر تدريج على مؤشر التنشيومتر بالسنتيبار",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص98",
-   "crop": "/downloads/ir-s1-crops/11-05-p98-e5-108.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "0.8",
-   "what": "أقصى شد يقدر التنشيومتر يقراه بالبار",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص99",
-   "crop": "/downloads/ir-s1-crops/11-05-p99-e5-109.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "45",
-   "what": "أقصى عمق عملي لقراية التنشيومتر بالسنتيمتر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص99",
-   "crop": "/downloads/ir-s1-crops/11-05-p99-e5-109.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "3.86",
-   "what": "استهلاك البصل اليومي في المثال بالملليمتر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
-   "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "140",
-   "what": "السعة المخزونة للتربة في المثال بالملليمتر لكل متر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
-   "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "0.45",
-   "what": "عمق جذور البصل في المثال بالمتر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
-   "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "31.5",
-   "what": "الماء المتاح بسهولة الناتج في المثال بالملليمتر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
-   "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "8.16",
-   "what": "تكرار الري المحسوب للبصل بالأيام",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
-   "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "8",
-   "what": "تكرار الري بعد التقريب لعدد أيام صحيح",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
-   "crop": "/downloads/ir-s1-crops/11-05-p102-e5-112.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "20",
-   "what": "عمق المطر في مثال تأجيل الريّة بالملليمتر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
-   "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "5",
-   "what": "الجزء الأول من المطر اللي مش بيتحسب فعال",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
-   "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "15",
-   "what": "المطر الفعال المتبقي في المثال بالملليمتر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
-   "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "2",
-   "what": "عدد أيام تأجيل ريّة الطماطم بعد المطر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
-   "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "3",
-   "what": "عدد أيام تأجيل ريّة الكرنب والكانولا بعد المطر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
-   "crop": "/downloads/ir-s1-crops/11-05-p110-e5-120.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "7",
-   "what": "تكرار ريّ الفاصوليا في الجدول المبسّط بالأيام",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
-   "crop": "/downloads/ir-s1-crops/11-05-p111-e5-121.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "42",
-   "what": "الجرعة الإجمالية للفاصوليا في الجدول المبسّط بالملليمتر",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
-   "crop": "/downloads/ir-s1-crops/11-05-p111-e5-121.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  },
-  {
-   "v": "80",
-   "what": "زمن تلامس الفاصوليا في الجدول المبسّط بالدقائق",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
-   "crop": "/downloads/ir-s1-crops/11-05-p111-e5-121.png",
-   "crop_kind": "page",
-   "source_id": "SRC/FAO-IM-M4"
-  }
- ],
- "rules": [
-  {
-   "rule": "الجدولة اليومية بتتبني على قرايات حقل، والتخطيط هو اللي بيتبني على قيم محسوبة.",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص95"
-  },
-  {
-   "rule": "البان بيتصفّر كل صباح قبل القراية، والقراية بتتحول لاستهلاك بمعامل المحصول مش بتتاخد كما هي.",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص97"
-  },
-  {
-   "rule": "التنشيومتر أداة مدى رطب: قرايته صالحة لحد شد 0.8 بار، وبعد كده بيتقطع عمود المية.",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص99"
-  },
-  {
-   "rule": "تكرار الري بيطلع من قسمة الماء المتاح بسهولة على الاستهلاك اليومي، وبعدها بيتقرّب لعدد أيام صحيح.",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص102"
-  },
-  {
-   "rule": "أول 5 ملليمتر من المطر مش بتتحسب فعالة في تأجيل الريّة، والباقي بيتوزع على استهلاك كل محصول.",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص110"
-  },
-  {
-   "rule": "الجدول بيتقرّب لفواصل ثابتة ويتظبط على المناوبة، وبيتحول لزمن تلامس بكفاءة التطبيق.",
-   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9، ص111"
-  }
- ],
- "script": {
-  "scenes": [
-   {
-    "n": 1,
-    "dur": 55,
-    "vo": "لو سألت مزارع إمتى ريّتك الجاية، هيقولك لما التربة تنشف. ولو سألته كام، هيقولك لحد ما المية تغرق الحقل. الحلقة دي بتستبدل الحاستين بأرقام.",
-    "screen": "حقل مروي، ومزارع بيبص على التربة، والسؤال مكتوب على الشاشة."
-   },
-   {
-    "n": 2,
-    "dur": 60,
-    "vo": "الجدولة قرارين: ميعاد وكمية. الميعاد بيجي من معدل الاستهلاك اليومي، والكمية بتيجي من فرق الرطوبة بين الحالة اللي إحنا فيها والحالة اللي المفروض نوصلها.",
-    "screen": "شاشة فيها عمودين: «إمتى» و«كام»، وكل عمود بيغذيه مصدره."
-   },
-   {
-    "n": 3,
-    "dur": 60,
-    "vo": "نبدأ بالبان. حوض معدني مفتوح، نقطة صفره على عمق خمسين ملليمتر من الحرف، وبيتقرا كل صباح في نفس الميعاد. اللي بيتقاس هو البخر من سطح المية، مش استهلاك المحصول.",
-    "screen": "رسم للحوض والقاعدة والمسطرة، والساعة ثابتة على الصبح."
-   },
-   {
-    "n": 4,
-    "dur": 65,
-    "vo": "عشان تحوّل البخر لاستهلاك، بتضربه في معامل المحصول في نفس الأسبوع. الفول السوداني في أول أسبوع عنده معامل صغير، وفي القمة بيقرب من الواحد، والقطن متوسطه أقل من الواحد. المعامل بيتغير، والقراية هي اللي ثابتة.",
-    "screen": "منحنى معامل بيطلع من قيمة صغيرة لقمة ثم ينزل، مع المحورين."
-   },
-   {
-    "n": 5,
-    "dur": 60,
-    "vo": "لو عندك تنشيومتر، القراية أدق في المدى الرطب. أنبوبة مية بكبسولة سيراميك، والتربة بتسحب منها لما تنشف، فيطلع تفريغ على المؤشر. التدريج من صفر لمية سنتيبار.",
-    "screen": "مقطع للأنبوبة والكبسولة والمؤشر، والمؤشر بيتحرك مع نشوف التربة."
-   },
-   {
-    "n": 6,
-    "dur": 55,
-    "vo": "بس للتنشيومتر سقف. لما الشد يعدي حوالي ثمانية من عشرة بار، الهوا بيدخل والعمود بيتقطع، والقراية بتبقى كلام فاضي. وعمقه العملي في الحقل محدود كمان.",
-    "screen": "مؤشر بيطلع لحد السقف وبيقف، وتحذير مكتوب على الشاشة."
-   },
-   {
-    "n": 7,
-    "dur": 65,
-    "vo": "بعد ما تعرف الاستهلاك، بتقسم المخزون المتاح على الاستهلاك. المخزون المتاح هو السعة في عمق الجذور في نسبة الاستنزاف المسموح. ناتج القسمة هو عدد الأيام بين ريّة وريّة.",
-    "screen": "المعادلة بتتبني على الشاشة خطوة خطوة، والمتغيرات بتتملي بأرقام المثال."
-   },
-   {
-    "n": 8,
-    "dur": 60,
-    "vo": "مثال الدليل: بصل، والتربة سعتها مية وأربعين، والجذور خمسة وأربعين سنتيمتر، والاستنزاف نص. المخزون واحد وتلاتين ونص، والاستهلاك أقل من أربعة في اليوم، فالتكرار يطلع حوالي تمنية أيام.",
-    "screen": "جدول صغير بأرقام المثال، والنتيجة بتتقرّب لعدد صحيح."
-   },
-   {
-    "n": 9,
-    "dur": 60,
-    "vo": "بعد كده يجي المطر ويقلب الجدول. الدليل مش بيحسب المطر كله: أول خمسة ملليمتر بتضيع، والباقي هو اللي بيأجل الريّة، وكل محصول بيأجل بعدد أيام على قد استهلاكه.",
-    "screen": "مطر على الحقل، وشريط بيتقسم لجزء ضايع وجزء فعال، ثم جدول تأجيل لكل محصول."
-   },
-   {
-    "n": 10,
-    "dur": 60,
-    "vo": "آخر خطوة هي اللي بتخلي الجدول ينفع. تقرّب الفواصل، توزّع المناوبة على المزارعين، وتحوّل الصافي لإجمالي بكفاءة التطبيق، وتطلع بزمن تلامس لكل محصول. الجدول اللي مش قابل للتنفيذ مش جدول.",
-    "screen": "جدول نهائي فيه محصول وتكرار وجرعة وزمن تلامس، ومزارعين بيتناوبوا."
-   }
+  "quiz": [
+    {
+      "q": "قراية البان لوحدها بتديك إيه؟",
+      "options": [
+        "استهلاك المحصول مباشرة",
+        "البخر من سطح الماء، وبيتحول لاستهلاك بمعامل المحصول",
+        "شد التربة عند الجذر"
+      ],
+      "a": 1,
+      "why": "البان بيقيس البخر، والمعامل هو اللي بيحوّله لاستهلاك المحصول في نفس المرحلة."
+    },
+    {
+      "q": "ليه قراية التنشيومتر بتبقى غير صالحة فوق شد عالي؟",
+      "options": [
+        "لأن الكبسولة بتتسد بالملح",
+        "لأن عمود المية بيتقطع لما الهوا يدخل",
+        "لأن المؤشر بيتحرك ببطء"
+      ],
+      "a": 1,
+      "why": "فوق الشد الأقصى بيدخل هوا للنظام المغلق فيتقطع عمود المية، وده سبب المدى المحدود."
+    },
+    {
+      "q": "مطر 20 ملليمتر نزل بعد الريّة، إزاي بيدخل الجدول؟",
+      "options": [
+        "بيأجل الريّة بمقدار 20 ملليمتر كاملة",
+        "أول 5 ملليمتر مش بتتحسب فعالة والباقي بيتوزع على استهلاك المحصول",
+        "بيتلغي الجدول ويبدأ من الأول"
+      ],
+      "a": 1,
+      "why": "الدليل بيستبعد أول 5 ملليمتر من الحساب، والباقي بيتقسم على الاستهلاك اليومي لكل محصول."
+    }
   ]
- },
- "quiz": [
-  {
-   "q": "قراية البان لوحدها بتديك إيه؟",
-   "options": [
-    "استهلاك المحصول مباشرة",
-    "البخر من سطح الماء، وبيتحول لاستهلاك بمعامل المحصول",
-    "شد التربة عند الجذر"
-   ],
-   "a": 1,
-   "why": "البان بيقيس البخر، والمعامل هو اللي بيحوّله لاستهلاك المحصول في نفس المرحلة."
-  },
-  {
-   "q": "ليه قراية التنشيومتر بتبقى غير صالحة فوق شد عالي؟",
-   "options": [
-    "لأن الكبسولة بتتسد بالملح",
-    "لأن عمود المية بيتقطع لما الهوا يدخل",
-    "لأن المؤشر بيتحرك ببطء"
-   ],
-   "a": 1,
-   "why": "فوق الشد الأقصى بيدخل هوا للنظام المغلق فيتقطع عمود المية، وده سبب المدى المحدود."
-  },
-  {
-   "q": "مطر 20 ملليمتر نزل بعد الريّة، إزاي بيدخل الجدول؟",
-   "options": [
-    "بيأجل الريّة بمقدار 20 ملليمتر كاملة",
-    "أول 5 ملليمتر مش بتتحسب فعالة والباقي بيتوزع على استهلاك المحصول",
-    "بيتلغي الجدول ويبدأ من الأول"
-   ],
-   "a": 1,
-   "why": "الدليل بيستبعد أول 5 ملليمتر من الحساب، والباقي بيتقسم على الاستهلاك اليومي لكل محصول."
-  }
- ]
 }

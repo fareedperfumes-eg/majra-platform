@@ -152,7 +152,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 — ص713",
       "crop": "/downloads/fm-s1-crops/01-09-osx-p713-e13-723.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦10³ cm³⁩",
@@ -160,7 +161,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 — ص713",
       "crop": "/downloads/fm-s1-crops/01-09-osx-p713-e13-723.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1000⁩",
@@ -168,7 +170,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 — ص713",
       "crop": "/downloads/fm-s1-crops/01-09-osx-p713-e13-723.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     }
   ],
   "rules": [

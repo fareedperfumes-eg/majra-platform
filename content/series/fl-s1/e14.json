@@ -163,7 +163,8 @@
       "src": "HEC-RAS 2D 6.6 User's Manual — الفصل 7 «Viewing 2D or 1D/2D Output using RAS Mapper» — ص233",
       "crop": "/downloads/fl-s1-crops/05-13-p233-e14-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-RAS-2D-66"
+      "source_id": "SRC/HEC-RAS-2D-66",
+      "type": "source"
     },
     {
       "v": "⁦1.0⁩",
@@ -171,7 +172,8 @@
       "src": "HEC-RAS 2D 6.6 User's Manual — الفصل 7 «Viewing 2D or 1D/2D Output using RAS Mapper» — ص232 و233",
       "crop": "/downloads/fl-s1-crops/05-13-p233-e14-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-RAS-2D-66"
+      "source_id": "SRC/HEC-RAS-2D-66",
+      "type": "source"
     },
     {
       "v": "⁦4⁩",
@@ -179,7 +181,8 @@
       "src": "HEC-RAS 2D 6.6 User's Manual — الفصل 7 «Viewing 2D or 1D/2D Output using RAS Mapper» — ص233",
       "crop": "/downloads/fl-s1-crops/05-13-p233-e14-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-RAS-2D-66"
+      "source_id": "SRC/HEC-RAS-2D-66",
+      "type": "source"
     },
     {
       "v": "⁦10⁩",
@@ -187,7 +190,8 @@
       "src": "HEC-RAS 2D 6.6 User's Manual — الفصل 7 «Viewing 2D or 1D/2D Output using RAS Mapper» — ص241",
       "crop": "/downloads/fl-s1-crops/05-13-p241-e14-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-RAS-2D-66"
+      "source_id": "SRC/HEC-RAS-2D-66",
+      "type": "source"
     },
     {
       "v": "⁦3.0⁩",
@@ -195,7 +199,8 @@
       "src": "HEC-RAS 2D 6.6 User's Manual — الفصل 7 «Viewing 2D or 1D/2D Output using RAS Mapper» — ص241",
       "crop": "/downloads/fl-s1-crops/05-13-p241-e14-3.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-RAS-2D-66"
+      "source_id": "SRC/HEC-RAS-2D-66",
+      "type": "source"
     }
   ],
   "script": {

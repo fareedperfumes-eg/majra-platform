@@ -181,7 +181,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 39",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p39.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦1:10⁩",
@@ -189,7 +190,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 37",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p37.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦6⁩",
@@ -197,7 +199,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 37",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p37.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦0.995⁩",
@@ -205,7 +208,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 37",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p37.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦1.0⁩",
@@ -213,7 +217,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 37",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p37.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦1.6⁩",
@@ -221,7 +226,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 39",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p39.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦8.2⁩",
@@ -229,7 +235,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 39",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p39.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦0.906⁩",
@@ -237,7 +244,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 39",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p39.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦0.061⁩",
@@ -245,7 +253,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 4 «Theoretical Basis for One-Dimensional and Two-Dimensional Hydrodynamic Calculations» — ص 39",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p39.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     }
   ],
   "script": {

@@ -170,7 +170,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.4 — ص222",
       "crop": "/downloads/fd-s1-page-crops/00-11-p222-e12-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦49 m/s²⁩",
@@ -178,7 +179,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.4 — ص222",
       "crop": "/downloads/fd-s1-page-crops/00-11-p222-e12-2.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦650 N⁩",
@@ -186,7 +188,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.4 — ص222",
       "crop": "/downloads/fd-s1-page-crops/00-11-p222-e12-3.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦600.0 N⁩",
@@ -194,7 +197,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.6 — ص224",
       "crop": "/downloads/fd-s1-page-crops/00-11-p224-e12-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.2 m/s²⁩",
@@ -202,7 +206,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.6 — ص224",
       "crop": "/downloads/fd-s1-page-crops/00-11-p224-e12-2.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦3000 kg⁩",
@@ -210,7 +215,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.3⁩ البند Example 5.6 — ص224",
       "crop": "/downloads/fd-s1-page-crops/00-11-p224-e12-3.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦9.80 m/s²⁩",
@@ -218,7 +224,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.4⁩ البند Mass and Weight — ص228",
       "crop": "/downloads/fd-s1-page-crops/00-11-p228-e12-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1.00 kg⁩",
@@ -226,7 +233,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.4⁩ البند Mass and Weight — ص228",
       "crop": "/downloads/fd-s1-page-crops/00-11-p228-e12-2.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦9.80 N⁩",
@@ -234,7 +242,8 @@
       "src": "OpenStax — University Physics Volume 1 (ملف UniversityPhysicsVolume1-LR.pdf) — الفصل 5 ⁦§5.4⁩ البند Mass and Weight — ص228",
       "crop": "/downloads/fd-s1-page-crops/00-11-p228-e12-3.png",
       "crop_kind": "region",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     }
   ],
   "script": {

@@ -170,7 +170,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Example 1 — ص186",
       "crop": "/downloads/fd-s1-page-crops/00-06-p186-e7-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦2t² − 16t + 35⁩",
@@ -178,7 +179,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193",
       "crop": "/downloads/fd-s1-page-crops/00-06-p193-e7-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦4t − 16⁩",
@@ -186,7 +188,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193",
       "crop": "/downloads/fd-s1-page-crops/00-06-p193-e7-2.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦1, 5⁩",
@@ -194,7 +197,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
       "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦−12⁩",
@@ -202,7 +206,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
       "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-2.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦4⁩",
@@ -210,7 +215,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
       "crop": "/downloads/fd-s1-page-crops/00-06-p194-e7-3.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦15x¹⁰⁰ − 3x¹² + 5x − 46⁩",
@@ -218,7 +224,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
       "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦1500x⁹⁹ − 36x¹¹ + 5⁩",
@@ -226,7 +233,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
       "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-2.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦2t⁶ + 7t⁻⁶⁩",
@@ -234,7 +242,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
       "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-3.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦12t⁵ − 42t⁻⁷⁩",
@@ -242,7 +251,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
       "crop": "/downloads/fd-s1-page-crops/00-06-p205-e7-4.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     }
   ],
   "script": {

@@ -182,7 +182,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.0181 mPa·s⁩",
@@ -190,7 +191,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.15 m/s⁩",
@@ -198,7 +200,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729، المثال 14.9",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1835⁩",
@@ -206,7 +209,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729، المثال 14.9",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦من 2000 إلى 3000⁩",
@@ -214,7 +218,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦من 3 إلى 5 ×10⁵⁩",
@@ -222,7 +227,8 @@
       "src": "NACA TM 1218 — الفصل XIII — ص4",
       "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/NACA-TM-1218"
+      "source_id": "SRC/NACA-TM-1218",
+      "type": "source"
     },
     {
       "v": "⁦2500⁩",
@@ -230,7 +236,8 @@
       "src": "NACA TM 1218 — الفصل XIII — ص4",
       "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/NACA-TM-1218"
+      "source_id": "SRC/NACA-TM-1218",
+      "type": "source"
     },
     {
       "v": "⁦2300⁩",
@@ -238,7 +245,8 @@
       "src": "NACA TM 1218 — الفصل XIII — ص4",
       "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/NACA-TM-1218"
+      "source_id": "SRC/NACA-TM-1218",
+      "type": "source"
     },
     {
       "v": "⁦من 0.065 إلى 0.085 N/m⁩",
@@ -246,7 +254,8 @@
       "src": "USBR Engineering Monograph No. 41 — الفصل: Air-Water Flow Parameters — ص26",
       "crop": "/downloads/fm-s1-crops/206-pdf40-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-MONO-41"
+      "source_id": "SRC/USBR-MONO-41",
+      "type": "source"
     },
     {
       "v": "⁦20 °C⁩",
@@ -254,7 +263,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — جدول 14.4 — ص724",
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.09 m⁩",
@@ -262,7 +272,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦2⁩",
@@ -270,7 +281,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — معادلة 14.20 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦من −10 إلى 40 °C⁩",
@@ -278,7 +290,8 @@
       "src": "USBR Engineering Monograph No. 41 — الفصل: Air-Water Flow Parameters — ص26",
       "crop": "/downloads/fm-s1-crops/206-pdf40-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-MONO-41"
+      "source_id": "SRC/USBR-MONO-41",
+      "type": "source"
     },
     {
       "v": "⁦4/5⁩",
@@ -286,7 +299,8 @@
       "src": "NACA TM 1218 — الفصل XIII — ص4",
       "crop": "/downloads/fm-s1-crops/210-pdf6-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/NACA-TM-1218"
+      "source_id": "SRC/NACA-TM-1218",
+      "type": "source"
     }
   ],
   "rules": [

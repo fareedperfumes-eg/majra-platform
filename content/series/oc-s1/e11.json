@@ -149,7 +149,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 5 «Basic Data Requirements» — ص 133",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p133.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦1⁩",
@@ -157,7 +158,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 5 «Basic Data Requirements» — ص 134",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p134.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦200⁩",
@@ -165,7 +167,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 5 «Basic Data Requirements» — ص 117",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p117.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     },
     {
       "v": "⁦500⁩",
@@ -173,7 +176,8 @@
       "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 5 «Basic Data Requirements» — ص 117",
       "crop": "/downloads/page-crops/oc-s1/RAS66-p117.png",
       "crop_kind": "page",
-      "source_id": "SRC/49"
+      "source_id": "SRC/49",
+      "type": "source"
     }
   ],
   "script": {

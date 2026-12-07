@@ -179,7 +179,8 @@
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-2 — ص 148",
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p148-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DM"
+      "source_id": "SRC/USBR-DM",
+      "type": "source"
     },
     {
       "v": "⁦0.10⁩",
@@ -187,7 +188,8 @@
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-4(و) — ص 154",
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p154-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DM"
+      "source_id": "SRC/USBR-DM",
+      "type": "source"
     },
     {
       "v": "⁦0.80⁩",
@@ -195,7 +197,8 @@
       "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-4(و) — ص 154",
       "crop": "/downloads/page-crops/dm-s1/USBR-DM-p154-full.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-DM"
+      "source_id": "SRC/USBR-DM",
+      "type": "source"
     }
   ],
   "rules": [

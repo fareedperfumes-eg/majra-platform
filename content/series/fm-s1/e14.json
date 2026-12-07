@@ -152,7 +152,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 1 §1.4 — ص22",
       "crop": "/downloads/fm-s1-crops/01-14-osx-p022-e14-032.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦7⁩",
@@ -160,7 +161,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 1 §1.4 — جدول 1.3 — ص22",
       "crop": "/downloads/fm-s1-crops/01-14-osx-p022-e14-032.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1.486⁩",
@@ -168,7 +170,8 @@
       "src": "NRCS National Engineering Handbook — الفصل 634 §634.0103 — ص 634-1.4",
       "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
       "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634"
+      "source_id": "SRC/NRCS-NEH-634",
+      "type": "source"
     },
     {
       "v": "⁦1.0⁩",
@@ -176,7 +179,8 @@
       "src": "NRCS National Engineering Handbook — الفصل 634 §634.0103 — ص 634-1.4",
       "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
       "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634"
+      "source_id": "SRC/NRCS-NEH-634",
+      "type": "source"
     },
     {
       "v": "⁦2/3⁩",
@@ -184,7 +188,8 @@
       "src": "NRCS National Engineering Handbook — الفصل 634 §634.0103 — معادلة 1-3 — ص 634-1.4",
       "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
       "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634"
+      "source_id": "SRC/NRCS-NEH-634",
+      "type": "source"
     },
     {
       "v": "⁦9.806 m/s²⁩",
@@ -192,7 +197,8 @@
       "src": "NRCS National Engineering Handbook — الفصل 634 §634.0101 — ص 634-1.2",
       "crop": "/downloads/fm-s1-crops/01-14-neh-p4-e14-05.png",
       "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634"
+      "source_id": "SRC/NRCS-NEH-634",
+      "type": "source"
     },
     {
       "v": "⁦32.2 ft/s²⁩",
@@ -200,7 +206,8 @@
       "src": "NRCS National Engineering Handbook — الفصل 634 §634.0101 — ص 634-1.2",
       "crop": "/downloads/fm-s1-crops/01-14-neh-p4-e14-05.png",
       "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634"
+      "source_id": "SRC/NRCS-NEH-634",
+      "type": "source"
     }
   ],
   "rules": [

@@ -193,7 +193,8 @@
       "src": "USBR Linings for Irrigation Canals (1976) — الفصل III §16 Factors Affecting Seepage — ص 16",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf29.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC"
+      "source_id": "SRC/USBR-LIC",
+      "type": "source"
     },
     {
       "v": "⁦2⁩",
@@ -201,7 +202,8 @@
       "src": "USBR Linings for Irrigation Canals (1976) — الفصل III «Seepage Investigations» §15(c) Seepage Meter Method — ص 16",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf29.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC"
+      "source_id": "SRC/USBR-LIC",
+      "type": "source"
     },
     {
       "v": "⁦4⁩",
@@ -209,7 +211,8 @@
       "src": "USBR Linings for Irrigation Canals (1976) — الفصل II «Planning» §6 Some Factors Affecting Lining Selection — ص 7",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf20.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC"
+      "source_id": "SRC/USBR-LIC",
+      "type": "source"
     },
     {
       "v": "⁦1⁩",
@@ -217,7 +220,8 @@
       "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX «Economics of Canal Lining» §64 Location of Seepage — ص 130",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf141.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC"
+      "source_id": "SRC/USBR-LIC",
+      "type": "source"
     },
     {
       "v": "⁦3⁩",
@@ -225,7 +229,8 @@
       "src": "USBR Linings for Irrigation Canals (1976) — الفصل IX «Economics of Canal Lining» §64 Location of Seepage — ص 130",
       "crop": "/downloads/page-crops/cl-s1/LIC-pdf141.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC"
+      "source_id": "SRC/USBR-LIC",
+      "type": "source"
     }
   ],
   "rules": [

@@ -159,7 +159,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 «Standard Hydrologic Grid» — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦500⁩",
@@ -167,7 +168,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦100⁩",
@@ -175,7 +177,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦10⁩",
@@ -183,7 +186,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦96⁩",
@@ -191,7 +195,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦23⁩",
@@ -199,7 +204,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦121⁩",
@@ -207,7 +213,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦346⁩",
@@ -215,7 +222,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦242000⁩",
@@ -223,7 +231,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     },
     {
       "v": "⁦692000⁩",
@@ -231,7 +240,8 @@
       "src": "HEC-HMS 4.12 User's Manual — الفصل 9 «Geographic Information» §9.4.1 — ص290",
       "crop": "/downloads/fl-s1-crops/05-05-p290-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/HEC-HMS-412"
+      "source_id": "SRC/HEC-HMS-412",
+      "type": "source"
     }
   ],
   "script": {

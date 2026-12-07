@@ -163,7 +163,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-11-osx-p714-e8-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.900 cm⁩",
@@ -171,7 +172,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-11-osx-p714-e8-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦0.500 L/s⁩",
@@ -179,7 +181,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-11-osx-p714-e8-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1.96 m/s⁩",
@@ -187,7 +190,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 — ص714",
       "crop": "/downloads/fm-s1-crops/01-11-osx-p714-e8-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦25.5 m/s⁩",
@@ -195,7 +199,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 — ص715",
       "crop": "/downloads/fm-s1-crops/01-11-osx-p715-e8-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦3.84×10⁻³ m³/s⁩",
@@ -203,7 +208,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1.002 mPa·s⁩",
@@ -211,7 +217,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — جدول 14.4 — ص724",
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦2000⁩",
@@ -219,7 +226,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦3000⁩",
@@ -227,7 +235,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦20 °C⁩",
@@ -235,7 +244,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — جدول 14.4 — ص724",
       "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     },
     {
       "v": "⁦1835⁩",
@@ -243,7 +253,8 @@
       "src": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 — ص729",
       "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/OPENSTAX-UP1"
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source"
     }
   ],
   "rules": [

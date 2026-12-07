@@ -1,558 +1,580 @@
 {
- "id": "pp-s1-e11",
- "n": 11,
- "title": {
-  "ar": "الصمامات والتحكم: الهوا اللي بياخد من تصرفك",
-  "en": "Valves and control: air that eats your flow"
- },
- "idea": {
-  "ar": "الحلقة بتشرح صمامات الهوا والتحكم في الخطوط: إزاي جيوب الهوا بتقلل التصرف، وفين بيتحط الصمام بالضبط، وإزاي بيتحسب مقاسه من حالة التفريغ وحالة الملء، مع مثال تحجيم كامل وغرفة تهوية بأرقامها.",
-  "en": ""
- },
- "minutes": 12,
- "units": [
-  {
-   "code": "02-13",
-   "title": "الصمامات والتحكم في التدفق",
-   "part": false
-  }
- ],
- "material": [
-  {
-   "n": 177,
-   "title": "NRCS National Engineering Handbook, Part 634 Hydraulics, Chapter 4 «Pipe Flow» (USDA, 1st Ed., Feb 2022) (ملكية عامة أمريكية) — §634.0409 ص 634-4.38 إلى 634-4.45",
-   "topic": ""
-  }
- ],
- "topic": "",
- "poster": "",
- "video": "",
- "audio": "",
- "status": "available",
- "transcript": [
-  {
-   "t": "h",
-   "ar": "مصطلحات الحلقة",
-   "en": ""
+  "id": "pp-s1-e11",
+  "n": 11,
+  "title": {
+    "ar": "الصمامات والتحكم: الهوا اللي بياخد من تصرفك",
+    "en": "Valves and control: air that eats your flow"
   },
-  {
-   "t": "ul",
-   "items": [
+  "idea": {
+    "ar": "الحلقة بتشرح صمامات الهوا والتحكم في الخطوط: إزاي جيوب الهوا بتقلل التصرف، وفين بيتحط الصمام بالضبط، وإزاي بيتحسب مقاسه من حالة التفريغ وحالة الملء، مع مثال تحجيم كامل وغرفة تهوية بأرقامها.",
+    "en": ""
+  },
+  "minutes": 12,
+  "units": [
     {
-     "ar": "صمام التفريغ (air/vacuum valve): فتحة كبيرة بتدخّل هوا للخط وقت التفريغ عشان الماسورة متتسحقش.",
-     "en": ""
-    },
-    {
-     "ar": "صمام التحرير (air release valve): فتحة صغيرة بتطلّع الهوا المتجمع عند النقاط العالية وقت التشغيل.",
-     "en": ""
-    },
-    {
-     "ar": "الصمام المشترك (combination air valve): صمام واحد بفتحة كبيرة وفتحة صغيرة، بيعمل التفريغ والتحرير مع بعض.",
-     "en": ""
-    },
-    {
-     "ar": "ضغط الانهيار (collapse pressure): الضغط الخارجي اللي بيسحق الماسورة لما جواها يبقى فراغ.",
-     "en": ""
-    },
-    {
-     "ar": "صمام تنفيس الضغط (pressure relief valve): صمام بيفتح عند ضغط محدد ويطلّع مية عشان يحمي الخط.",
-     "en": ""
-    },
-    {
-     "ar": "غرفة التهوية (air vent chamber): حجرة على الخط بتجمّع الهوا المدخل وتطلّعه قبل ما يوصل للمضخة أو العدّاد.",
-     "en": ""
+      "code": "02-13",
+      "title": "الصمامات والتحكم في التدفق",
+      "part": false
     }
-   ],
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "الهوا في الخط مش مشكلة شكل، هو مشكلة تصرف. الحلقة دي بتفكك صمامات الهوا والتحكم في الشبكة، من فصل مطبوع في دليل هندسي حكومي، وبأرقام من مثال تحجيم كامل.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "الهوا اللي بياخد من التصرف",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "جيوب الهوا بتضيّق المقطع الفعلي للجريان وبتزوّد الاحتكاك. في الخطوط المدفوعة، التصرف بينزل من 5 إلى 15 في المية، وفي الجريان بالجاذبية منخفض الهيد بينزل لحد 50 في المية.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "وفي الحالة المعاكسة، غياب الهوا بيعمل مشكلة تانية: لو الخط اتفضى بسرعة من غير ما هوا يدخل ورا المية، الفراغ بيسحق الماسورة، فالصمام لازم يشتغل في الاتجاهين.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "فين بيتحط الصمام",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "النقاط العالية كلها بتاخد صمام، والتغيّرات اللي أقل من قطر واحد بتتجاهل، لأن الجريان بيكسح الهوا المتجمع وراها لتحت.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "وعلى الخطوط الطويلة الأفقية، صمام التحرير بيتحط كل 1250 قدم إلى 2500 قدم، والتبديل بين التحرير والصمام المشترك بيقلل احتمال إن نقطة تفضل محبوسة فيها هوا.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "وبعد المضخة، صمام هوا وتفريغ بيتحط قبل صمام عدم الرجوع، وعلى مسافة 11 ضعف القطر على الأقل، لأن المنطقة الأقرب من كده فيها اضطراب.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "والقطر بيحدد الحاجة: الأنابيب اللي أقل من 3 بوصة مش محتاجة صمام تفريغ للحماية من الانهيار، لكن البلاستيك منخفض الهيد والحديد اللي فوق 24 بوصة محتاجينه.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "تحجيم الصمام بالأرقام",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "المثال في الدليل: ماسورة 18 بوصة، والتصرف عند تفريغ الخط 37.34 قدم مكعب في التانية، وده اللي فتحة الصمام لازم تعدّيه.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "ضغط انهيار الأنبوب طلع 7 رطل على البوصة المربعة، والقاعدة بتاخد الأقل بينه وبين 5 رطل، فالحساب بيمشي على 5.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "وبمعادلة الفتحة، قطر الفتحة اللي بيفرّغ الهوا بالتصرف ده طلع 3.80 بوصة.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "ووقت الملء الحساب بيمشي بالعكس: التصرف اللي لازم يتطرد 1.76 قدم مكعب في التانية، وده بيدي فتحة 1.04 بوصة.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "ولو المضخة مش متحكم فيها والسرعة وصلت خمسة أضعاف، التصرف يطلع 5.89 قدم مكعب في التانية، والفتحة 1.91 بوصة.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "والمقارنة بتحسم الاختيار: لو صمام واحد بيعمل الوظيفتين بيتاخد بالمقاس الكبير، ولو صمامين منفصلين كل واحد بمقاسه.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "غرفة التهوية",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "في المآخذ اللي فيها هوا مدخل، الدليل بيحط غرفة تهوية: ماسورة 12 بوصة بتصرف 2.5 قدم مكعب في التانية، والسرعة فيها 3.18 قدم في التانية.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "ارتفاع الغرفة نص القطر، واللي في المثال طلع 6 بوصة، والمسافة من المأخذ 5.6 قدم.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "اللي الحلقة دي ما بتحلوش",
-   "en": ""
-  },
-  {
-   "t": "ul",
-   "items": [
+  ],
+  "material": [
     {
-     "ar": "المطرقة المائية والضغط العابر وحمايته: ليهم حلقتين في نفس السلسلة، والدليل نفسه بيحيل عليهم.",
-     "en": ""
-    },
-    {
-     "ar": "صمامات تنفيس الضغط وضبط نقطة الفتح: الدليل بيوصفها كوظيفة بس مش بيحسب ضبطها، والحلقة مش بتدّعي إنها بتحسبها.",
-     "en": ""
-    },
-    {
-     "ar": "كفاءة المضخات ومنحنى النظام ونقطة التشغيل: موضوع حلقة تانية.",
-     "en": ""
-    },
-    {
-     "ar": "اشتقاق معادلة الفتحة ومعاملات الهوا: مش هيتعاد هنا، مثال المصدر كفاية للتحقق.",
-     "en": ""
+      "n": 177,
+      "title": "NRCS National Engineering Handbook, Part 634 Hydraulics, Chapter 4 «Pipe Flow» (USDA, 1st Ed., Feb 2022) (ملكية عامة أمريكية) — §634.0409 ص 634-4.38 إلى 634-4.45",
+      "topic": ""
     }
-   ],
-   "en": ""
+  ],
+  "topic": "",
+  "poster": "",
+  "video": "",
+  "audio": "",
+  "status": "available",
+  "transcript": [
+    {
+      "t": "h",
+      "ar": "مصطلحات الحلقة",
+      "en": ""
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "صمام التفريغ (air/vacuum valve): فتحة كبيرة بتدخّل هوا للخط وقت التفريغ عشان الماسورة متتسحقش.",
+          "en": ""
+        },
+        {
+          "ar": "صمام التحرير (air release valve): فتحة صغيرة بتطلّع الهوا المتجمع عند النقاط العالية وقت التشغيل.",
+          "en": ""
+        },
+        {
+          "ar": "الصمام المشترك (combination air valve): صمام واحد بفتحة كبيرة وفتحة صغيرة، بيعمل التفريغ والتحرير مع بعض.",
+          "en": ""
+        },
+        {
+          "ar": "ضغط الانهيار (collapse pressure): الضغط الخارجي اللي بيسحق الماسورة لما جواها يبقى فراغ.",
+          "en": ""
+        },
+        {
+          "ar": "صمام تنفيس الضغط (pressure relief valve): صمام بيفتح عند ضغط محدد ويطلّع مية عشان يحمي الخط.",
+          "en": ""
+        },
+        {
+          "ar": "غرفة التهوية (air vent chamber): حجرة على الخط بتجمّع الهوا المدخل وتطلّعه قبل ما يوصل للمضخة أو العدّاد.",
+          "en": ""
+        }
+      ],
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "الهوا في الخط مش مشكلة شكل، هو مشكلة تصرف. الحلقة دي بتفكك صمامات الهوا والتحكم في الشبكة، من فصل مطبوع في دليل هندسي حكومي، وبأرقام من مثال تحجيم كامل.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "الهوا اللي بياخد من التصرف",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "جيوب الهوا بتضيّق المقطع الفعلي للجريان وبتزوّد الاحتكاك. في الخطوط المدفوعة، التصرف بينزل من 5 إلى 15 في المية، وفي الجريان بالجاذبية منخفض الهيد بينزل لحد 50 في المية.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "وفي الحالة المعاكسة، غياب الهوا بيعمل مشكلة تانية: لو الخط اتفضى بسرعة من غير ما هوا يدخل ورا المية، الفراغ بيسحق الماسورة، فالصمام لازم يشتغل في الاتجاهين.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "فين بيتحط الصمام",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "النقاط العالية كلها بتاخد صمام، والتغيّرات اللي أقل من قطر واحد بتتجاهل، لأن الجريان بيكسح الهوا المتجمع وراها لتحت.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "وعلى الخطوط الطويلة الأفقية، صمام التحرير بيتحط كل 1250 قدم إلى 2500 قدم، والتبديل بين التحرير والصمام المشترك بيقلل احتمال إن نقطة تفضل محبوسة فيها هوا.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "وبعد المضخة، صمام هوا وتفريغ بيتحط قبل صمام عدم الرجوع، وعلى مسافة 11 ضعف القطر على الأقل، لأن المنطقة الأقرب من كده فيها اضطراب.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "والقطر بيحدد الحاجة: الأنابيب اللي أقل من 3 بوصة مش محتاجة صمام تفريغ للحماية من الانهيار، لكن البلاستيك منخفض الهيد والحديد اللي فوق 24 بوصة محتاجينه.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "تحجيم الصمام بالأرقام",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "المثال في الدليل: ماسورة 18 بوصة، والتصرف عند تفريغ الخط 37.34 قدم مكعب في التانية، وده اللي فتحة الصمام لازم تعدّيه.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "ضغط انهيار الأنبوب طلع 7 رطل على البوصة المربعة، والقاعدة بتاخد الأقل بينه وبين 5 رطل، فالحساب بيمشي على 5.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "وبمعادلة الفتحة، قطر الفتحة اللي بيفرّغ الهوا بالتصرف ده طلع 3.80 بوصة.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "ووقت الملء الحساب بيمشي بالعكس: التصرف اللي لازم يتطرد 1.76 قدم مكعب في التانية، وده بيدي فتحة 1.04 بوصة.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "ولو المضخة مش متحكم فيها والسرعة وصلت خمسة أضعاف، التصرف يطلع 5.89 قدم مكعب في التانية، والفتحة 1.91 بوصة.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "والمقارنة بتحسم الاختيار: لو صمام واحد بيعمل الوظيفتين بيتاخد بالمقاس الكبير، ولو صمامين منفصلين كل واحد بمقاسه.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "غرفة التهوية",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "في المآخذ اللي فيها هوا مدخل، الدليل بيحط غرفة تهوية: ماسورة 12 بوصة بتصرف 2.5 قدم مكعب في التانية، والسرعة فيها 3.18 قدم في التانية.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "ارتفاع الغرفة نص القطر، واللي في المثال طلع 6 بوصة، والمسافة من المأخذ 5.6 قدم.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "اللي الحلقة دي ما بتحلوش",
+      "en": ""
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "المطرقة المائية والضغط العابر وحمايته: ليهم حلقتين في نفس السلسلة، والدليل نفسه بيحيل عليهم.",
+          "en": ""
+        },
+        {
+          "ar": "صمامات تنفيس الضغط وضبط نقطة الفتح: الدليل بيوصفها كوظيفة بس مش بيحسب ضبطها، والحلقة مش بتدّعي إنها بتحسبها.",
+          "en": ""
+        },
+        {
+          "ar": "كفاءة المضخات ومنحنى النظام ونقطة التشغيل: موضوع حلقة تانية.",
+          "en": ""
+        },
+        {
+          "ar": "اشتقاق معادلة الفتحة ومعاملات الهوا: مش هيتعاد هنا، مثال المصدر كفاية للتحقق.",
+          "en": ""
+        }
+      ],
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "اللي تاخده معاك: الهوا بياخد من تصرفك، والصمام بيتحط في المكان الصح قبل أي حساب، والمقاس بيتحسب على أسوأ حالة.",
+      "en": ""
+    }
+  ],
+  "numbers": [
+    {
+      "v": "⁦5⁩",
+      "what": "الحد الأدنى لنقص التصرف من جيوب الهوا في الخطوط المدفوعة (في المية)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-38-e11-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦15⁩",
+      "what": "الحد الأعلى لنقص التصرف من جيوب الهوا في الخطوط المدفوعة (في المية)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-38-e11-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦50⁩",
+      "what": "نقص التصرف في الجريان بالجاذبية منخفض الهيد (في المية)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-38-e11-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦1250⁩",
+      "what": "أقل مسافة بين صمامات الهوا على الخطوط الطويلة (قدم)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-39-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦2500⁩",
+      "what": "أكبر مسافة بين صمامات الهوا على الخطوط الطويلة (قدم)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-39-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦11⁩",
+      "what": "أقل مسافة لصمام الهوا بعد المضخة بوحدات القطر (11 ضعف القطر)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-40-e11-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦3⁩",
+      "what": "القطر اللي تحته مش محتاج صمام تفريغ للحماية من الانهيار (بوصة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-40-e11-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦24⁩",
+      "what": "القطر اللي فوقه صمام التفريغ مهم للحديد الكبير (بوصة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-40-e11-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦18⁩",
+      "what": "قطر الماسورة في مثال تحجيم صمام الهوا (بوصة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦37.34⁩",
+      "what": "التصرف المطلوب تفريغه عند تفريغ الخط (قدم مكعب/ثانية)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦7⁩",
+      "what": "ضغط انهيار ماسورة PVC المحسوب في المثال (رطل/بوصة مربعة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦5⁩",
+      "what": "الضغط المعتمد للتصميم: الأقل بين ضغط الانهيار المحسوب و5 رطل (رطل/بوصة مربعة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦3.80⁩",
+      "what": "قطر فتحة صمام التفريغ اللازمة للتصرف 37.34 قدم³/ث (بوصة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦1.76⁩",
+      "what": "تصرف الهوا اللي لازم يتطرد وقت الملء (قدم مكعب/ثانية)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-44-e11-5.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦1.04⁩",
+      "what": "قطر فتحة التحرير اللازمة وقت الملء (بوصة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-44-e11-5.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦5.89⁩",
+      "what": "تصرف الهوا وقت الملء لو المضخة مش متحكم فيها (قدم مكعب/ثانية)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-44-e11-5.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦1.91⁩",
+      "what": "قطر الفتحة البديل في حالة الملء السريع (بوصة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-44-e11-5.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦12⁩",
+      "what": "قطر الماسورة في مثال غرفة التهوية (بوصة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦2.5⁩",
+      "what": "التصرف في مثال غرفة التهوية (قدم مكعب/ثانية)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦3.18⁩",
+      "what": "السرعة المحسوبة في ماسورة مثال غرفة التهوية (قدم/ثانية)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦6⁩",
+      "what": "ارتفاع غرفة التهوية في المثال (بوصة)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    },
+    {
+      "v": "⁦5.6⁩",
+      "what": "أقل مسافة من المأخذ لغرفة التهوية في المثال (قدم)",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
+      "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634-CH4",
+      "kind": "source",
+      "type": "source"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "جيوب الهوا بتقلل التصرف من 5 إلى 15 في المية في الخطوط المدفوعة، ولحد 50 في المية في الجريان بالجاذبية منخفض الهيد؛ وغياب الهوا وقت التفريغ بيسحق الماسورة.",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38"
+    },
+    {
+      "rule": "صمامات الهوا بتتحط على كل نقطة عالية، والتغيّرات اللي أقل من قطر واحد بتتجاهل؛ وعلى الخطوط الطويلة الأفقية المسافة بين الصمامات من 1250 قدم إلى 2500 قدم.",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39"
+    },
+    {
+      "rule": "بعد المضخة بيتحط صمام هوا وتفريغ قبل صمام عدم الرجوع على مسافة 11 ضعف القطر على الأقل؛ وأقل من 3 بوصة مش محتاج حماية من الانهيار، والحديد فوق 24 بوصة محتاج.",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40"
+    },
+    {
+      "rule": "مقاس صمام الهوا بيتحسب لحالتين: التفريغ بالتصرف الكامل وضغط الأقل بين انهيار الأنبوب و5 رطل، والملء بالتصرف المسموح؛ ولو الصمام واحد بوظيفتين بيتاخد بالمقاس الأكبر.",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43"
+    },
+    {
+      "rule": "غرفة التهوية ارتفاعها نص قطر الماسورة، ومسافتها من المأخذ = 1.76 × السرعة × القطر؛ وفي المثال ارتفاعها 6 بوصة ومسافتها 5.6 قدم.",
+      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45"
+    }
+  ],
+  "script": {
+    "scenes": [
+      {
+        "n": 1,
+        "dur": 48,
+        "vo": "الهوا في الخط مش مشكلة شكل، هو مشكلة تصرف. الحلقة دي بتفكك صمامات الهوا والتحكم في الشبكة، من فصل مطبوع في دليل هندسي حكومي، وبأرقام من مثال تحجيم كامل.",
+        "screen": "صمام هوا على خط، وسهم للتصرف."
+      },
+      {
+        "n": 2,
+        "dur": 48,
+        "vo": "جيوب الهوا بتضيّق المقطع الفعلي للجريان وبتزوّد الاحتكاك. في الخطوط المدفوعة، التصرف بينزل من 5 إلى 15 في المية، والفقد ده مش هامشي في التصميم.",
+        "screen": "نسبة النقص على مقياس."
+      },
+      {
+        "n": 3,
+        "dur": 48,
+        "vo": "وفي الجريان بالجاذبية منخفض الهيد الحكاية أسوأ: التصرف ينقص لحد 50 في المية. يعني نص السعة بتاعتك ممكن تفضل محبوسة في جيب هوا واحد عند نقطة عالية.",
+        "screen": "جيب هوا عند قمة الخط."
+      },
+      {
+        "n": 4,
+        "dur": 48,
+        "vo": "وفي الحالة المعاكسة، غياب الهوا بيعمل مشكلة تانية. لو الخط اتفضى بسرعة من غير ما هوا يدخل ورا المية، الفراغ بيسحق الماسورة، والحماية هنا بتبقى صمام تفريغ.",
+        "screen": "ماسورة منطبقة تحت فراغ."
+      },
+      {
+        "n": 5,
+        "dur": 48,
+        "vo": "فالصمامات بتشتغل في الاتجاهين: صمام تفريغ بيدخّل هوا وقت التفريغ، وصمام تحرير بيطلّع هوا وقت التشغيل، والصمام المشترك بيعمل الاتنين بفتحتين مختلفتين.",
+        "screen": "فتحة كبيرة وفتحة صغيرة."
+      },
+      {
+        "n": 6,
+        "dur": 48,
+        "vo": "والمكان أهم من العدد. النقاط العالية كلها بتاخد صمام، والتغيّرات اللي أقل من قطر واحد بتتجاهل، لأن الجريان بيكسح الهوا المتجمع وراها لتحت.",
+        "screen": "نقاط عالية معلّمة على البروفايل."
+      },
+      {
+        "n": 7,
+        "dur": 48,
+        "vo": "وعلى الخطوط الطويلة الأفقية، التحرير كل 1250 قدم إلى 2500 قدم، والتبديل بين التحرير والصمام المشترك بيقلل احتمال إن نقطة تفضل محبوسة فيها هوا.",
+        "screen": "مسافات متساوية على خط أفقي."
+      },
+      {
+        "n": 8,
+        "dur": 48,
+        "vo": "وبعد المضخة، صمام هوا وتفريغ قبل صمام عدم الرجوع، وعلى مسافة 11 ضعف القطر على الأقل، لأن المنطقة الأقرب من كده فيها اضطراب ومش بتقرا ضغط ثابت.",
+        "screen": "مسافة مضاعفات القطر بعد المضخة."
+      },
+      {
+        "n": 9,
+        "dur": 48,
+        "vo": "والقطر بيحدد الحاجة. أقل من 3 بوصة مش محتاج حماية من الانهيار، لكن البلاستيك منخفض الهيد والحديد فوق 24 بوصة محتاجين صمام تفريغ فعلي.",
+        "screen": "مقارنة أقطار صغيرة وكبيرة."
+      },
+      {
+        "n": 10,
+        "dur": 48,
+        "vo": "والتحجيم مش تقديري، الدليل بيحسبه. ماسورة 18 بوصة، والتصرف عند تفريغ الخط 37.34 قدم مكعب في التانية، وده اللي الفتحة لازم تعدّيه.",
+        "screen": "تصرف التفريغ على عدّاد."
+      },
+      {
+        "n": 11,
+        "dur": 48,
+        "vo": "ضغط انهيار الأنبوب طلع 7 رطل على البوصة المربعة، والقاعدة بتاخد الأقل بينه وبين 5 رطل، فالحساب بيمشي على 5، وده اللي بيحدد الفتحة.",
+        "screen": "رقمين وقاعدة الأقل."
+      },
+      {
+        "n": 12,
+        "dur": 48,
+        "vo": "وبمعادلة الفتحة، قطر الفتحة اللي بيفرّغ الهوا بالتصرف ده طلع 3.80 بوصة. وده رقم كبير مقارنة بالفتحة اللي بتطلع في حالة الملء.",
+        "screen": "فتحة كبيرة على مقطع الصمام."
+      },
+      {
+        "n": 13,
+        "dur": 48,
+        "vo": "وقت الملء، التصرف اللي لازم يتطرد 1.76 قدم مكعب في التانية، وده بيدي فتحة 1.04 بوصة. ولو المضخة مش متحكم فيها والسرعة وصلت خمسة أضعاف، التصرف يطلع 5.89 والفتحة 1.91.",
+        "screen": "حالتين ملء بمقاسين."
+      },
+      {
+        "n": 14,
+        "dur": 48,
+        "vo": "والمقارنة بتحسم الاختيار: لو صمام واحد بيعمل الوظيفتين، بيتاخد بالمقاس الكبير. ولو صمامين منفصلين، كل واحد بمقاسه، وده اللي بيوفر فلوس ومكان.",
+        "screen": "صمام واحد مقابل صمامين."
+      },
+      {
+        "n": 15,
+        "dur": 48,
+        "vo": "اللي تاخده معاك: الهوا بياخد من تصرفك، والصمام بيتحط في المكان الصح قبل أي حساب، والمقاس بيتحسب على أسوأ حالة. الحلقة الجاية: المطرقة المائية.",
+        "screen": "كارت الحلقة القادمة."
+      }
+    ]
   },
-  {
-   "t": "p",
-   "ar": "اللي تاخده معاك: الهوا بياخد من تصرفك، والصمام بيتحط في المكان الصح قبل أي حساب، والمقاس بيتحسب على أسوأ حالة.",
-   "en": ""
-  }
- ],
- "numbers": [
-  {
-   "v": "⁦5⁩",
-   "what": "الحد الأدنى لنقص التصرف من جيوب الهوا في الخطوط المدفوعة (في المية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-38-e11-1.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦15⁩",
-   "what": "الحد الأعلى لنقص التصرف من جيوب الهوا في الخطوط المدفوعة (في المية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-38-e11-1.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦50⁩",
-   "what": "نقص التصرف في الجريان بالجاذبية منخفض الهيد (في المية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-38-e11-1.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦1250⁩",
-   "what": "أقل مسافة بين صمامات الهوا على الخطوط الطويلة (قدم)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-39-e11-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦2500⁩",
-   "what": "أكبر مسافة بين صمامات الهوا على الخطوط الطويلة (قدم)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-39-e11-2.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦11⁩",
-   "what": "أقل مسافة لصمام الهوا بعد المضخة بوحدات القطر (11 ضعف القطر)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-40-e11-3.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦3⁩",
-   "what": "القطر اللي تحته مش محتاج صمام تفريغ للحماية من الانهيار (بوصة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-40-e11-3.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦24⁩",
-   "what": "القطر اللي فوقه صمام التفريغ مهم للحديد الكبير (بوصة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-40-e11-3.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦18⁩",
-   "what": "قطر الماسورة في مثال تحجيم صمام الهوا (بوصة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦37.34⁩",
-   "what": "التصرف المطلوب تفريغه عند تفريغ الخط (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦7⁩",
-   "what": "ضغط انهيار ماسورة PVC المحسوب في المثال (رطل/بوصة مربعة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦5⁩",
-   "what": "الضغط المعتمد للتصميم: الأقل بين ضغط الانهيار المحسوب و5 رطل (رطل/بوصة مربعة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦3.80⁩",
-   "what": "قطر فتحة صمام التفريغ اللازمة للتصرف 37.34 قدم³/ث (بوصة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-43-e11-4.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦1.76⁩",
-   "what": "تصرف الهوا اللي لازم يتطرد وقت الملء (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-44-e11-5.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦1.04⁩",
-   "what": "قطر فتحة التحرير اللازمة وقت الملء (بوصة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-44-e11-5.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦5.89⁩",
-   "what": "تصرف الهوا وقت الملء لو المضخة مش متحكم فيها (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-44-e11-5.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦1.91⁩",
-   "what": "قطر الفتحة البديل في حالة الملء السريع (بوصة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-44-e11-5.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦12⁩",
-   "what": "قطر الماسورة في مثال غرفة التهوية (بوصة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦2.5⁩",
-   "what": "التصرف في مثال غرفة التهوية (قدم مكعب/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦3.18⁩",
-   "what": "السرعة المحسوبة في ماسورة مثال غرفة التهوية (قدم/ثانية)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦6⁩",
-   "what": "ارتفاع غرفة التهوية في المثال (بوصة)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  },
-  {
-   "v": "⁦5.6⁩",
-   "what": "أقل مسافة من المأخذ لغرفة التهوية في المثال (قدم)",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-   "crop": "/downloads/pp-s1-crops/02-13-p4-45-e11-6.png",
-   "crop_kind": "page",
-   "source_id": "SRC/NRCS-NEH-634-CH4",
-   "kind": "source"
-  }
- ],
- "rules": [
-  {
-   "rule": "جيوب الهوا بتقلل التصرف من 5 إلى 15 في المية في الخطوط المدفوعة، ولحد 50 في المية في الجريان بالجاذبية منخفض الهيد؛ وغياب الهوا وقت التفريغ بيسحق الماسورة.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38"
-  },
-  {
-   "rule": "صمامات الهوا بتتحط على كل نقطة عالية، والتغيّرات اللي أقل من قطر واحد بتتجاهل؛ وعلى الخطوط الطويلة الأفقية المسافة بين الصمامات من 1250 قدم إلى 2500 قدم.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39"
-  },
-  {
-   "rule": "بعد المضخة بيتحط صمام هوا وتفريغ قبل صمام عدم الرجوع على مسافة 11 ضعف القطر على الأقل؛ وأقل من 3 بوصة مش محتاج حماية من الانهيار، والحديد فوق 24 بوصة محتاج.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40"
-  },
-  {
-   "rule": "مقاس صمام الهوا بيتحسب لحالتين: التفريغ بالتصرف الكامل وضغط الأقل بين انهيار الأنبوب و5 رطل، والملء بالتصرف المسموح؛ ولو الصمام واحد بوظيفتين بيتاخد بالمقاس الأكبر.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43"
-  },
-  {
-   "rule": "غرفة التهوية ارتفاعها نص قطر الماسورة، ومسافتها من المأخذ = 1.76 × السرعة × القطر؛ وفي المثال ارتفاعها 6 بوصة ومسافتها 5.6 قدم.",
-   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45"
-  }
- ],
- "script": {
-  "scenes": [
-   {
-    "n": 1,
-    "dur": 48,
-    "vo": "الهوا في الخط مش مشكلة شكل، هو مشكلة تصرف. الحلقة دي بتفكك صمامات الهوا والتحكم في الشبكة، من فصل مطبوع في دليل هندسي حكومي، وبأرقام من مثال تحجيم كامل.",
-    "screen": "صمام هوا على خط، وسهم للتصرف."
-   },
-   {
-    "n": 2,
-    "dur": 48,
-    "vo": "جيوب الهوا بتضيّق المقطع الفعلي للجريان وبتزوّد الاحتكاك. في الخطوط المدفوعة، التصرف بينزل من 5 إلى 15 في المية، والفقد ده مش هامشي في التصميم.",
-    "screen": "نسبة النقص على مقياس."
-   },
-   {
-    "n": 3,
-    "dur": 48,
-    "vo": "وفي الجريان بالجاذبية منخفض الهيد الحكاية أسوأ: التصرف ينقص لحد 50 في المية. يعني نص السعة بتاعتك ممكن تفضل محبوسة في جيب هوا واحد عند نقطة عالية.",
-    "screen": "جيب هوا عند قمة الخط."
-   },
-   {
-    "n": 4,
-    "dur": 48,
-    "vo": "وفي الحالة المعاكسة، غياب الهوا بيعمل مشكلة تانية. لو الخط اتفضى بسرعة من غير ما هوا يدخل ورا المية، الفراغ بيسحق الماسورة، والحماية هنا بتبقى صمام تفريغ.",
-    "screen": "ماسورة منطبقة تحت فراغ."
-   },
-   {
-    "n": 5,
-    "dur": 48,
-    "vo": "فالصمامات بتشتغل في الاتجاهين: صمام تفريغ بيدخّل هوا وقت التفريغ، وصمام تحرير بيطلّع هوا وقت التشغيل، والصمام المشترك بيعمل الاتنين بفتحتين مختلفتين.",
-    "screen": "فتحة كبيرة وفتحة صغيرة."
-   },
-   {
-    "n": 6,
-    "dur": 48,
-    "vo": "والمكان أهم من العدد. النقاط العالية كلها بتاخد صمام، والتغيّرات اللي أقل من قطر واحد بتتجاهل، لأن الجريان بيكسح الهوا المتجمع وراها لتحت.",
-    "screen": "نقاط عالية معلّمة على البروفايل."
-   },
-   {
-    "n": 7,
-    "dur": 48,
-    "vo": "وعلى الخطوط الطويلة الأفقية، التحرير كل 1250 قدم إلى 2500 قدم، والتبديل بين التحرير والصمام المشترك بيقلل احتمال إن نقطة تفضل محبوسة فيها هوا.",
-    "screen": "مسافات متساوية على خط أفقي."
-   },
-   {
-    "n": 8,
-    "dur": 48,
-    "vo": "وبعد المضخة، صمام هوا وتفريغ قبل صمام عدم الرجوع، وعلى مسافة 11 ضعف القطر على الأقل، لأن المنطقة الأقرب من كده فيها اضطراب ومش بتقرا ضغط ثابت.",
-    "screen": "مسافة مضاعفات القطر بعد المضخة."
-   },
-   {
-    "n": 9,
-    "dur": 48,
-    "vo": "والقطر بيحدد الحاجة. أقل من 3 بوصة مش محتاج حماية من الانهيار، لكن البلاستيك منخفض الهيد والحديد فوق 24 بوصة محتاجين صمام تفريغ فعلي.",
-    "screen": "مقارنة أقطار صغيرة وكبيرة."
-   },
-   {
-    "n": 10,
-    "dur": 48,
-    "vo": "والتحجيم مش تقديري، الدليل بيحسبه. ماسورة 18 بوصة، والتصرف عند تفريغ الخط 37.34 قدم مكعب في التانية، وده اللي الفتحة لازم تعدّيه.",
-    "screen": "تصرف التفريغ على عدّاد."
-   },
-   {
-    "n": 11,
-    "dur": 48,
-    "vo": "ضغط انهيار الأنبوب طلع 7 رطل على البوصة المربعة، والقاعدة بتاخد الأقل بينه وبين 5 رطل، فالحساب بيمشي على 5، وده اللي بيحدد الفتحة.",
-    "screen": "رقمين وقاعدة الأقل."
-   },
-   {
-    "n": 12,
-    "dur": 48,
-    "vo": "وبمعادلة الفتحة، قطر الفتحة اللي بيفرّغ الهوا بالتصرف ده طلع 3.80 بوصة. وده رقم كبير مقارنة بالفتحة اللي بتطلع في حالة الملء.",
-    "screen": "فتحة كبيرة على مقطع الصمام."
-   },
-   {
-    "n": 13,
-    "dur": 48,
-    "vo": "وقت الملء، التصرف اللي لازم يتطرد 1.76 قدم مكعب في التانية، وده بيدي فتحة 1.04 بوصة. ولو المضخة مش متحكم فيها والسرعة وصلت خمسة أضعاف، التصرف يطلع 5.89 والفتحة 1.91.",
-    "screen": "حالتين ملء بمقاسين."
-   },
-   {
-    "n": 14,
-    "dur": 48,
-    "vo": "والمقارنة بتحسم الاختيار: لو صمام واحد بيعمل الوظيفتين، بيتاخد بالمقاس الكبير. ولو صمامين منفصلين، كل واحد بمقاسه، وده اللي بيوفر فلوس ومكان.",
-    "screen": "صمام واحد مقابل صمامين."
-   },
-   {
-    "n": 15,
-    "dur": 48,
-    "vo": "اللي تاخده معاك: الهوا بياخد من تصرفك، والصمام بيتحط في المكان الصح قبل أي حساب، والمقاس بيتحسب على أسوأ حالة. الحلقة الجاية: المطرقة المائية.",
-    "screen": "كارت الحلقة القادمة."
-   }
+  "quiz": [
+    {
+      "q": "الهوا في الخطوط المدفوعة بيقلل التصرف بكام؟",
+      "options": [
+        "من 5 إلى 15 في المية",
+        "لحد 50 في المية",
+        "مفيش تأثير على التصرف",
+        "بيزوّد التصرف"
+      ],
+      "a": 0,
+      "why": "الدليل بيدي المدى ده للخطوط المدفوعة، والـ50 في المية لحالة الجريان بالجاذبية منخفض الهيد."
+    },
+    {
+      "q": "فين بيتحط صمام الهوا بعد المضخة؟",
+      "options": [
+        "قبل صمام عدم الرجوع وعلى 11 ضعف القطر",
+        "بعد صمام عدم الرجوع",
+        "عند آخر الخط",
+        "على النقاط المنخفضة"
+      ],
+      "a": 0,
+      "why": "الدليل بيحدد المكان قبل صمام عدم الرجوع، والمسافة 11 ضعف القطر عشان يبعد عن منطقة الاضطراب."
+    },
+    {
+      "q": "المسافة المعتادة بين صمامات التحرير على الخطوط الطويلة الأفقية؟",
+      "options": [
+        "1250 قدم إلى 2500 قدم",
+        "عند كل تغيّر في المنسوب",
+        "عند بداية الخط فقط",
+        "قبل كل مضخة"
+      ],
+      "a": 0,
+      "why": "الدليل بيحدد المدى ده على الخطوط الطويلة، مع تبديل التحرير والصمام المشترك."
+    },
+    {
+      "q": "ليه الفتحة الكبيرة بتتحط لو الصمام واحد بوظيفتين؟",
+      "options": [
+        "لأنها اللي تعدّي تصرف التفريغ 37.34",
+        "لأنها أرخص",
+        "لأنها بتشتغل بضغط أعلى",
+        "لأنها بتقلل الفقد بالاحتكاك"
+      ],
+      "a": 0,
+      "why": "مقارنة الفتحات في المثال بتحسم إن فتحة التفريغ 3.80 بوصة هي اللي تتحط لو الصمام واحد."
+    }
   ]
- },
- "quiz": [
-  {
-   "q": "الهوا في الخطوط المدفوعة بيقلل التصرف بكام؟",
-   "options": [
-    "من 5 إلى 15 في المية",
-    "لحد 50 في المية",
-    "مفيش تأثير على التصرف",
-    "بيزوّد التصرف"
-   ],
-   "a": 0,
-   "why": "الدليل بيدي المدى ده للخطوط المدفوعة، والـ50 في المية لحالة الجريان بالجاذبية منخفض الهيد."
-  },
-  {
-   "q": "فين بيتحط صمام الهوا بعد المضخة؟",
-   "options": [
-    "قبل صمام عدم الرجوع وعلى 11 ضعف القطر",
-    "بعد صمام عدم الرجوع",
-    "عند آخر الخط",
-    "على النقاط المنخفضة"
-   ],
-   "a": 0,
-   "why": "الدليل بيحدد المكان قبل صمام عدم الرجوع، والمسافة 11 ضعف القطر عشان يبعد عن منطقة الاضطراب."
-  },
-  {
-   "q": "المسافة المعتادة بين صمامات التحرير على الخطوط الطويلة الأفقية؟",
-   "options": [
-    "1250 قدم إلى 2500 قدم",
-    "عند كل تغيّر في المنسوب",
-    "عند بداية الخط فقط",
-    "قبل كل مضخة"
-   ],
-   "a": 0,
-   "why": "الدليل بيحدد المدى ده على الخطوط الطويلة، مع تبديل التحرير والصمام المشترك."
-  },
-  {
-   "q": "ليه الفتحة الكبيرة بتتحط لو الصمام واحد بوظيفتين؟",
-   "options": [
-    "لأنها اللي تعدّي تصرف التفريغ 37.34",
-    "لأنها أرخص",
-    "لأنها بتشتغل بضغط أعلى",
-    "لأنها بتقلل الفقد بالاحتكاك"
-   ],
-   "a": 0,
-   "why": "مقارنة الفتحات في المثال بتحسم إن فتحة التفريغ 3.80 بوصة هي اللي تتحط لو الصمام واحد."
-  }
- ]
 }

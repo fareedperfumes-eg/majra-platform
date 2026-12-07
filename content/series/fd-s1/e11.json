@@ -171,7 +171,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1003",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1003-e11-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦4xy³⁩",
@@ -179,7 +180,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1004",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1004-e11-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦6x²y²⁩",
@@ -187,7 +189,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1004",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1004-e11-2.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦f_xx = −4cos(2x) − 2e^(5y)⁩",
@@ -195,7 +198,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1 — ص1018",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1018-e11-1.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     },
     {
       "v": "⁦f_xy = f_yx = −10x·e^(5y)⁩",
@@ -203,7 +207,8 @@
       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1 — ص1018",
       "crop": "/downloads/fd-s1-page-crops/00-10-p1018-e11-2.png",
       "crop_kind": "region",
-      "source_id": "SRC/PAUL-CALC"
+      "source_id": "SRC/PAUL-CALC",
+      "type": "source"
     }
   ],
   "script": {
