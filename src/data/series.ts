@@ -17,7 +17,7 @@ export type EpisodeLink = { series: string; ep: number; title: string };
 
 export type Episode = {
   id: string; n: number; title: string; idea: string; minutes: number; topic: string;
-  poster: string; video: string; status: string;
+  poster: string; video: string; videos: { id: string; title: string; url: string; channel: string }[]; status: string;
   comes_from: EpisodeLink | null; leads_to: EpisodeLink | null;
   material: { n: number; title: string; topic: string }[];
   units: EpisodeUnit[];
@@ -51,6 +51,7 @@ export const seasons: Season[] = [
         "topic": "wsgv102",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -252,6 +253,7 @@ export const seasons: Season[] = [
         "topic": "wsgv102",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -469,6 +471,7 @@ export const seasons: Season[] = [
         "topic": "wsgv102",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -666,6 +669,7 @@ export const seasons: Season[] = [
         "topic": "wsgv103",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -858,6 +862,7 @@ export const seasons: Season[] = [
         "topic": "wsgv103",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -1087,6 +1092,7 @@ export const seasons: Season[] = [
         "topic": "wsgv103",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -1305,6 +1311,7 @@ export const seasons: Season[] = [
         "topic": "wsgv104",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -1512,6 +1519,7 @@ export const seasons: Season[] = [
         "topic": "wsgv104",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -1845,6 +1853,7 @@ export const seasons: Season[] = [
         "topic": "wsgv105",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -2048,6 +2057,7 @@ export const seasons: Season[] = [
         "topic": "wsgv105",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -2250,6 +2260,7 @@ export const seasons: Season[] = [
         "topic": "wsgv105",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -2487,6 +2498,7 @@ export const seasons: Season[] = [
         "topic": "wsgv105",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -2714,6 +2726,7 @@ export const seasons: Season[] = [
         "topic": "wsgv104",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -2965,6 +2978,7 @@ export const seasons: Season[] = [
         "topic": "wsgv104",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -3181,6 +3195,7 @@ export const seasons: Season[] = [
         "topic": "wsgv105",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -3395,6 +3410,7 @@ export const seasons: Season[] = [
         "topic": "wsgv105",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -3599,6 +3615,7 @@ export const seasons: Season[] = [
         "topic": "wsgv106",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -3810,6 +3827,7 @@ export const seasons: Season[] = [
         "topic": "wsgv106",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -4038,6 +4056,7 @@ export const seasons: Season[] = [
         "topic": "wsgv106",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -4275,6 +4294,7 @@ export const seasons: Season[] = [
         "topic": "wsgv106",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -4513,6 +4533,7 @@ export const seasons: Season[] = [
         "topic": "wsgv106",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -4740,6 +4761,7 @@ export const seasons: Season[] = [
         "topic": "wsgv106",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -4962,6 +4984,7 @@ export const seasons: Season[] = [
         "topic": "wsgv106",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -5179,6 +5202,7 @@ export const seasons: Season[] = [
         "topic": "wsgv107",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -5417,6 +5441,7 @@ export const seasons: Season[] = [
         "topic": "dwtv103",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -5672,6 +5697,7 @@ export const seasons: Season[] = [
         "topic": "dwtv109",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -5930,6 +5956,7 @@ export const seasons: Season[] = [
         "topic": "dwtv203",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -6210,6 +6237,7 @@ export const seasons: Season[] = [
         "topic": "dwtv206",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -6430,6 +6458,7 @@ export const seasons: Season[] = [
         "topic": "dwtv209",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -6660,6 +6689,7 @@ export const seasons: Season[] = [
         "topic": "dwtv303",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -6885,6 +6915,7 @@ export const seasons: Season[] = [
         "topic": "dwtv214",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -7115,6 +7146,7 @@ export const seasons: Season[] = [
         "topic": "dsvv103",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -7345,6 +7377,7 @@ export const seasons: Season[] = [
         "topic": "dsvv107",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -7595,6 +7628,7 @@ export const seasons: Season[] = [
         "topic": "dsvv206",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -7815,6 +7849,7 @@ export const seasons: Season[] = [
         "topic": "dsvv207",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -8090,6 +8125,7 @@ export const seasons: Season[] = [
         "topic": "dsvv213",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -8300,6 +8336,7 @@ export const seasons: Season[] = [
         "topic": "dsvv302",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -8510,6 +8547,7 @@ export const seasons: Season[] = [
         "topic": "dsvv303",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -8743,6 +8781,7 @@ export const seasons: Season[] = [
         "topic": "dsvv203",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -8958,6 +8997,7 @@ export const seasons: Season[] = [
         "topic": "dsvv209",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -9211,6 +9251,7 @@ export const seasons: Season[] = [
         "topic": "dsvv404",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -9426,6 +9467,7 @@ export const seasons: Season[] = [
         "topic": "dsvv402",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -9631,6 +9673,7 @@ export const seasons: Season[] = [
         "topic": "dsvv307",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -9844,6 +9887,7 @@ export const seasons: Season[] = [
         "topic": "dsvv309",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -10049,6 +10093,7 @@ export const seasons: Season[] = [
         "topic": "dsvv401",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -10267,6 +10312,7 @@ export const seasons: Season[] = [
         "topic": "dsvv404",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -10489,7 +10535,45 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "gwvv101",
         "poster": "",
-        "video": "",
+        "video": "assets/media/gw-s1-e1.mp4",
+        "videos": [
+          {
+            "id": "p8B3uqF5unc",
+            "title": "ماهي المياه الجوفية؟ كيف تتكون — خزانات المياه الجوفية",
+            "url": "https://youtu.be/p8B3uqF5unc",
+            "channel": "—"
+          },
+          {
+            "id": "9kH1PfQvGLM",
+            "title": "المياه الجوفية — علوم أرض الصف التاسع",
+            "url": "https://youtu.be/9kH1PfQvGLM",
+            "channel": "—"
+          },
+          {
+            "id": "5fJ7n3O-Ies",
+            "title": "المياه الجوفية",
+            "url": "https://youtu.be/5fJ7n3O-Ies",
+            "channel": "—"
+          },
+          {
+            "id": "QhogrmoXcmw",
+            "title": "المياه الجوفية — الجيولوجيا مع عمرو سمير",
+            "url": "https://youtu.be/QhogrmoXcmw",
+            "channel": "—"
+          },
+          {
+            "id": "zkWOAknZIPo",
+            "title": "شرح المياه الجوفية — ماذا تعرف عنها (underground water)",
+            "url": "https://youtu.be/zkWOAknZIPo",
+            "channel": "—"
+          },
+          {
+            "id": "pSTfKySKE20",
+            "title": "الحلقة 11 (المياه الجوفية) — مقرر الجيولوجيا الهندسية",
+            "url": "https://youtu.be/pSTfKySKE20",
+            "channel": "—"
+          }
+        ],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -10695,7 +10779,15 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "gwvv107",
         "poster": "",
-        "video": "",
+        "video": "assets/media/gw-s1-e2.mp4",
+        "videos": [
+          {
+            "id": "FCd0w1A2Xb8",
+            "title": "[7] Introduction for Aquifer Hydraulic Properties",
+            "url": "https://www.youtube.com/watch?v=FCd0w1A2Xb8",
+            "channel": "Rani Fouad · CIVILSTRICT"
+          }
+        ],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -10919,7 +11011,15 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "gwvv111",
         "poster": "",
-        "video": "",
+        "video": "assets/media/gw-s1-e3.mp4",
+        "videos": [
+          {
+            "id": "8ZLurcj9kwo",
+            "title": "المياه الجوفية | ما هي؟ وكيف يتم استخراجها؟ وأنواع الطبقات الحاملة",
+            "url": "https://youtu.be/8ZLurcj9kwo",
+            "channel": "—"
+          }
+        ],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -11139,6 +11239,14 @@ export const seasons: Season[] = [
         "topic": "gwvv112",
         "poster": "",
         "video": "",
+        "videos": [
+          {
+            "id": "-PpVfgBGa7Y",
+            "title": "حركة المياه الجوفية Groundwater Movement",
+            "url": "https://youtu.be/-PpVfgBGa7Y",
+            "channel": "—"
+          }
+        ],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -11368,6 +11476,7 @@ export const seasons: Season[] = [
         "topic": "gwvv114",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -11592,6 +11701,7 @@ export const seasons: Season[] = [
         "topic": "gwvv109",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -11796,6 +11906,7 @@ export const seasons: Season[] = [
         "topic": "gwvv116",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -11987,6 +12098,7 @@ export const seasons: Season[] = [
         "topic": "gwvv109",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -12187,6 +12299,7 @@ export const seasons: Season[] = [
         "topic": "gwvv112",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -12396,6 +12509,7 @@ export const seasons: Season[] = [
         "topic": "gwvv113",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -12610,6 +12724,7 @@ export const seasons: Season[] = [
         "topic": "gwvv104",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -12824,6 +12939,7 @@ export const seasons: Season[] = [
         "topic": "gwvv114",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -13038,6 +13154,7 @@ export const seasons: Season[] = [
         "topic": "gwvv211",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -13252,6 +13369,7 @@ export const seasons: Season[] = [
         "topic": "flvv101",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -13443,6 +13561,7 @@ export const seasons: Season[] = [
         "topic": "flvv102",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -13652,6 +13771,7 @@ export const seasons: Season[] = [
         "topic": "flvv107",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -13856,6 +13976,7 @@ export const seasons: Season[] = [
         "topic": "flvv110",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -14060,6 +14181,7 @@ export const seasons: Season[] = [
         "topic": "flvv111",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -14264,6 +14386,7 @@ export const seasons: Season[] = [
         "topic": "flvv112",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -14498,6 +14621,7 @@ export const seasons: Season[] = [
         "topic": "flvv114",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -14702,6 +14826,7 @@ export const seasons: Season[] = [
         "topic": "flvv115",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -14911,6 +15036,7 @@ export const seasons: Season[] = [
         "topic": "flvv116",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -15150,6 +15276,7 @@ export const seasons: Season[] = [
         "topic": "wsgv101",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -15341,6 +15468,7 @@ export const seasons: Season[] = [
         "topic": "wsgv101",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -15550,6 +15678,7 @@ export const seasons: Season[] = [
         "topic": "wsgv110",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -15754,6 +15883,7 @@ export const seasons: Season[] = [
         "topic": "wsgv110",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -15953,6 +16083,7 @@ export const seasons: Season[] = [
         "topic": "wsgv110",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -16167,6 +16298,7 @@ export const seasons: Season[] = [
         "topic": "wsgv109",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -16386,6 +16518,7 @@ export const seasons: Season[] = [
         "topic": "wsgv110",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -16605,6 +16738,7 @@ export const seasons: Season[] = [
         "topic": "wsgv110",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -16819,6 +16953,7 @@ export const seasons: Season[] = [
         "topic": "wsgv110",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -17063,6 +17198,7 @@ export const seasons: Season[] = [
         "topic": "wsgv116",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -17292,6 +17428,7 @@ export const seasons: Season[] = [
         "topic": "wsgv101",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -17506,6 +17643,7 @@ export const seasons: Season[] = [
         "topic": "wsgv101",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -17750,6 +17888,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -18015,6 +18154,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -18268,6 +18408,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -18500,6 +18641,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -18743,6 +18885,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -19044,6 +19187,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -19330,6 +19474,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -19581,6 +19726,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -19897,6 +20043,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -20193,6 +20340,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -20529,6 +20677,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -20850,6 +20999,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -21156,6 +21306,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -21407,6 +21558,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -21706,6 +21858,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -22012,6 +22165,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -22269,6 +22423,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -22530,6 +22685,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -22771,6 +22927,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -23075,6 +23232,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -23364,6 +23522,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -23568,6 +23727,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -23780,6 +23940,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -23986,6 +24147,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -24249,6 +24411,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -24527,6 +24690,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -24780,6 +24944,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -25024,6 +25189,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -25260,6 +25426,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -25488,6 +25655,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": null,
@@ -25718,6 +25886,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": {
@@ -25948,6 +26117,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -26236,6 +26406,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -26517,6 +26688,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -26729,6 +26901,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -27007,6 +27180,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -27247,6 +27421,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -27504,6 +27679,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -27792,6 +27968,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -28059,6 +28236,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -28355,6 +28533,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -28603,6 +28782,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -28854,6 +29034,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -29077,6 +29258,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -29285,6 +29467,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -29503,6 +29686,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -29716,6 +29900,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -29932,6 +30117,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -30146,6 +30332,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -30364,6 +30551,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -30596,6 +30784,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "ir-s1",
@@ -30837,6 +31026,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": null,
         "leads_to": {
@@ -31048,6 +31238,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "hs-s1",
@@ -31056,8 +31247,8 @@ export const seasons: Season[] = [
         },
         "leads_to": {
           "series": "hs-s1",
-          "ep": 3,
-          "title": "البوابة: المية تعدي من فوق ولا من تحت"
+          "ep": 6,
+          "title": "معامل التصرف مش رقم واحد"
         },
         "material": [
           {
@@ -31306,6 +31497,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "hs-s1",
@@ -31562,6 +31754,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "hs-s1",
@@ -31775,6 +31968,7 @@ export const seasons: Season[] = [
         "topic": "",
         "poster": "",
         "video": "",
+        "videos": [],
         "status": "available",
         "comes_from": {
           "series": "hs-s1",
@@ -32007,6 +32201,328 @@ export const seasons: Season[] = [
             ],
             "a": 0,
             "why": "من بند أنواع البوابات الذاتية."
+          }
+        ]
+      },
+      {
+        "id": "hs-s1-e6",
+        "n": 6,
+        "title": "معامل التصرف مش رقم واحد",
+        "idea": "معامل التصرف بيتغير بشكل الفتحة ونوع الانقباض وحالة السريان، والمعايرة المصرية لهدار الفيوم ليها معادلتين مش واحدة. الحلقة تكمّل حلقة «حر ولا مغمور» وتورّي إن الرقم اللي بيتحط في المعادلة له أصل لازم يتقال.",
+        "minutes": 7,
+        "topic": "",
+        "poster": "",
+        "video": "",
+        "videos": [],
+        "status": "available",
+        "comes_from": {
+          "series": "hs-s1",
+          "ep": 2,
+          "title": "الهدار: حر ولا مغمور"
+        },
+        "leads_to": null,
+        "material": [
+          {
+            "n": 20,
+            "title": "FAO 26 — هدار الفيوم القياسي",
+            "topic": ""
+          },
+          {
+            "n": 21,
+            "title": "USBR Small Canal Structures — أنواع الهدارات ومعاملاتها",
+            "topic": ""
+          }
+        ],
+        "units": [
+          {
+            "code": "14-03",
+            "title": "الهدارات الحادة والعريضة",
+            "part": false
+          }
+        ],
+        "transcript": [
+          {
+            "t": "h",
+            "ar": "مصطلحات الحلقة"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "حادة القمة (sharp-crested): الفتحة قمتها رقيقة، والستارة بتفك عنها.",
+              "عريضة القمة (broad-crested): القمة أعرض، والسريان بيمر عليها بتحكم في المقطع.",
+              "الهدار المقموع (suppressed weir): جوانبه مطابقة لجوانب القناة، فمافيش انقباض جانبي للستارة.",
+              "الهدار المنكمش (contracted weir): الفتحة بعيدة عن الجوانب فبتنقبض الستارة عند الطرفين.",
+              "الستارة (nappe): طبقة المياه اللي بتفك من القمة وتعدي الهدار.",
+              "هدار الفيوم القياسي (Fayoum standard weir): هدار معاير في مصر بمعادلتين للتصرف.",
+              "نسبة الغمر (submergence ratio): عمق الماء الخلفي منسوبًا لعمق الماء أعلى القمة."
+            ]
+          },
+          {
+            "t": "h",
+            "ar": "الرقم اللي بيتحط في المعادلة"
+          },
+          {
+            "t": "p",
+            "ar": "في حلقة «حر ولا مغمور» وقفنا عند إن المعامل بيفرق. هنا السؤال: المعامل ده جاي منين، وليه مش رقم واحد لكل الهدارات؟"
+          },
+          {
+            "t": "h",
+            "ar": "أول حاجة: شكل الفتحة"
+          },
+          {
+            "t": "p",
+            "ar": "الهدارات بتتعرف بشكل فتحتها، والفتحة إما حادة القمة أو عريضة القمة. والأكثر استخدامًا في القياس تلاتة: المستطيل الحاد، وCipolletti شبه المنحرف، وV-notch بزاوية قائمة."
+          },
+          {
+            "t": "h",
+            "ar": "تاني حاجة: الانقباض"
+          },
+          {
+            "t": "p",
+            "ar": "لو جوانب الفتحة مطابقة لجوانب القناة، الستارة ما بتنقبضش جانبيًا، والهدار اسمه مقموع. ولو الفتحة بعيدة عن الجوانب والقاع، الستارة بتنقبض من الطرفين ومن تحت القمة، والهدار اسمه منكمش. الانقباض ده بيدخل في المعادلة كحد مطروح."
+          },
+          {
+            "t": "h",
+            "ar": "تالت حاجة: الستارة لازم تفك"
+          },
+          {
+            "t": "p",
+            "ar": "الستارة لازم تلاقي هوا يدور تحتها. في الهدار المقموع الجوانب بتمنع الهوا، فلازم تهوية تحت الستارة. والتدفق المغمور بيبدأ لما السطح الخلفي يعلى عن منسوب القمة، وساعتها الدقة بتقل."
+          },
+          {
+            "t": "h",
+            "ar": "حدود المستطيل"
+          },
+          {
+            "t": "p",
+            "ar": "الهدار المستطيل والـCipolletti ليهم حد أدنى للعمق: تحت الحد ده الستارة ما بتفكش فبيحصل خطأ. ولهم حد أعلى كمان: العمق ما يعديش ثلث طول القمة. والمعادلة الإنجليزية للهدار المنكمش بتحط الحد الأدنى ده كمعامل مطروح مع العمق، والعمق مرفوع لأس واحد ونصف."
+          },
+          {
+            "t": "h",
+            "ar": "V-notch بيحل مشكلة الأعماق الصغيرة"
+          },
+          {
+            "t": "p",
+            "ar": "الـV-notch تصرفه بيتحدد بعمق الماء على قاع الفتحة بس، ومحتاج عمق أكبر من المستطيل عشان يعدّي نفس التصرف. لكنه أدق في التصرفات الصغيرة، لأن الستارة بتفك عن القمة حتى عند الأعماق الصغيرة، بينما الستارة في الهدارات التانية بتلزق بالقمة."
+          },
+          {
+            "t": "h",
+            "ar": "المعايرة المصرية"
+          },
+          {
+            "t": "p",
+            "ar": "هدار الفيوم القياسي معايرة اتعملت في مصر، ومش معادلة واحدة: لحد عمق معين معادلة، وفوقه معادلة تانية بمعامل وحد تاني مضاف. الاتنين بيرجعوا لنفس المنشأة، والفرق إن سلوك الستارة بيتغير مع العمق."
+          },
+          {
+            "t": "h",
+            "ar": "حدود التشغيل"
+          },
+          {
+            "t": "p",
+            "ar": "هدار الفيوم ليه حدود تشغيل مكتوبة: أقل عمق وأقصى عمق، وأقل عرض وأقصى عرض، وارتفاع قياسي فوق قاع القناة. اللي يخرج عن الحدود دي بيسيب المعايرة، حتى لو المعادلة لسه بتطلع رقم."
+          },
+          {
+            "t": "h",
+            "ar": "اللي الحلقة دي ما بتحلوش"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة مش بتحسب أبعاد الهدار ولا تختار بين الأنواع على التكلفة، ومش بتدّي معامل الغمر للهدار المغمور. دي خطوات تصميم بتتعمل بعد ما نعرف منين بناخد المعامل."
+          }
+        ],
+        "numbers": [
+          {
+            "v": "3.33",
+            "what": "معامل معادلة الهدار المستطيل المنكمش بالوحدات الإنجليزية",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-20 علاقة المنسوب بالتصرف — ص ٢٧٢–٢٧٣"
+          },
+          {
+            "v": "0.2",
+            "what": "أقل عمق مسموح على الهدار المستطيل والـCipolletti (قدم)، وهو نفسه المعامل المطروح مع العمق في معادلة الهدار المنكمش",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-20 علاقة المنسوب بالتصرف — ص ٢٧٢–٢٧٣"
+          },
+          {
+            "v": "1.5",
+            "what": "أس العمق في معادلة الهدار المستطيل المنكمش (العمق مرفوع لأس واحد ونصف)",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-20 علاقة المنسوب بالتصرف — ص ٢٧٢–٢٧٣"
+          },
+          {
+            "v": "1.652",
+            "what": "معامل معادلة هدار الفيوم الحر حتى عمق ٠.١٤ م",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة"
+          },
+          {
+            "v": "1.54",
+            "what": "أس عمق الماء فوق القمة في المعادلة الأولى لهدار الفيوم",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة"
+          },
+          {
+            "v": "1.956",
+            "what": "معامل معادلة هدار الفيوم من عمق ٠.١٤ م إلى ١.٠٠ م",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة"
+          },
+          {
+            "v": "1.72",
+            "what": "أس عمق الماء فوق القمة في المعادلة التانية لهدار الفيوم",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة"
+          },
+          {
+            "v": "0.014",
+            "what": "الحد المضاف في المعادلة التانية لهدار الفيوم (متر مكعب لكل ثانية لكل متر عرض)",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة"
+          },
+          {
+            "v": "0.14",
+            "what": "عمق الماء فوق القمة اللي بتتغير عنده معادلة هدار الفيوم من الأولى للتانية (متر)",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة"
+          },
+          {
+            "v": "1.00",
+            "what": "أقصى عمق تشغيل لهدار الفيوم فوق القمة (متر)",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة"
+          },
+          {
+            "v": "0.01",
+            "what": "أقل عمق تشغيل لهدار الفيوم، وكذلك أقل عرض له (متر)",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة"
+          },
+          {
+            "v": "10",
+            "what": "أقصى عرض لهدار الفيوم (متر)",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة"
+          },
+          {
+            "v": "0.65",
+            "what": "الارتفاع القياسي لهدار الفيوم فوق قاع القناة (متر)",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل والتصميم — ص ٣٢٠ و٣٢٤ مطبوعة"
+          }
+        ],
+        "rules": [
+          {
+            "rule": "الهدارات بتتعرف بشكل فتحتها، والفتحة إما حادة القمة أو عريضة القمة؛ والأكثر استخدامًا في قياس المياه: المستطيل الحاد، وCipolletti شبه المنحرف، وV-notch بزاوية قائمة.",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-14 أنواع الهدارات — ص ٢٥٩–٢٦١"
+          },
+          {
+            "rule": "الهدار مقموع (suppressed) لو جوانب فتحته مطابقة لجوانب القناة وممتدة في اتجاه السريان، فالستارة ما بتنقبضش جانبيًا؛ ولو الفتحة بعيدة عن جوانب القناة وقاعها بتنقبض الستارة عند الطرفين وتحت القمة، والهدار ساعتها منكمش (contracted).",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-14 أنواع الهدارات — ص ٢٥٩–٢٦١"
+          },
+          {
+            "rule": "التصنيف التاني للتدفق: حر أو مغمور. التدفق الحر بيحصل لما السطح الخلفي واطي بما يكفي إن الهوا يدور بين الهدار وتحت الستارة؛ وفي الهدار المقموع الجوانب بتمنع دوران الهوا فلازم تُهوّى الستارة من تحتها. التدفق المغمور بيحصل لما السطح الخلفي يعلى عن منسوب القمة.",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-15 أنواع السريان — ص ٢٦١"
+          },
+          {
+            "rule": "الهدارات تتصمم تفرّغ حرًا مش مغمورًا، لأن دقة القياس في التدفق الحر أعلى؛ والقليل من الغمر ما بيأثرش على التصرف زي ما بيأثر نقص التهوية تحت الستارة.",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-15 أنواع السريان — ص ٢٦١"
+          },
+          {
+            "rule": "أقل عمق على الهدار المستطيل القياسي والـCipolletti ٠.٢ قدم؛ وتحته الستارة ما بتفكش عن القمة فبيحصل خطأ في القياس. وأقصى عمق على الهدار ثلث طول القمة.",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-20 علاقة المنسوب بالتصرف — ص ٢٧٢–٢٧٣"
+          },
+          {
+            "rule": "تصرف الهدار المستطيل المنكمش بالوحدات الإنجليزية: ⁦Q = 3.33 × (L − 0.2h) × h^1.5⁩، والحد ⁦0.2h⁩ بيمثل الانقباض عند طرفي القمة، والتصرف الناتج بالقدم المكعب لكل ثانية.",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-20 علاقة المنسوب بالتصرف — ص ٢٧٢–٢٧٣"
+          },
+          {
+            "rule": "في V-notch التصرف بيتحدد بعمق الماء على قاع الفتحة بس، والهدارات دي بتتحدد للتصرفات الصغيرة؛ ومحتاجة عمق أكبر من المستطيل عشان تعدّي نفس التصرف، لكنها أدق في التصرفات الصغيرة لأن الستارة بتفك عن القمة حتى عند الأعماق الصغيرة، بينما الستارة في الهدارات التانية بتلزق بالقمة.",
+            "src": "USBR — Small Canal Structures (1978) — الفصل الخامس «منشآت قياس المياه — الهدارات» — البند 5-20 علاقة المنسوب بالتصرف — ص ٢٧٢–٢٧٣"
+          },
+          {
+            "rule": "هدار الفيوم القياسي معايرة مصرية للهدار الحر، والتصرف فيه q لكل متر عرض بيتحسب بمعادلتين حسب عمق الماء فوق القمة: ⁦q = 1.652 × H^1.54⁩ حتى عمق ٠.١٤ م، و ⁦q = 1.956 × H^1.72 + 0.014⁩ من ٠.١٤ م إلى ١.٠٠ م.",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة"
+          },
+          {
+            "rule": "هدار الفيوم بيعمل من عمق ٠.٠١ م حتى ١.٠٠ م، ولعروض من ٠.٠١ م حتى ١٠ م، وارتفاعه القياسي ٠.٦٥ م فوق قاع القناة، ووشه الأمامي رأسي وميله الخلفي واحد لأتنين؛ وسرعة الاقتراب بتهمل عمليًا.",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل والتصميم — ص ٣٢٠ و٣٢٤ مطبوعة"
+          },
+          {
+            "rule": "في الهدار المغمور من نوع الفيوم بيتعرّف الغمر كنسبة من عمق الماء أعلى القمة (نسبة الغمر)، ولازم التمييز بين هدار مغمور مغذّى من حوض كبير وهدار مغمور جوّه قناة لازم كل التصرف يعدي عليها.",
+            "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.2 الهدار المغمور — ص ٣٢٥ مطبوعة"
+          }
+        ],
+        "script": {
+          "scenes": [
+            {
+              "n": 1,
+              "dur": 70,
+              "vo": "في الحلقة اللي فاتت عرفنا إن الهدار حر ولا مغمور. النهاردة سؤال أبسط وأهم: الرقم اللي بنحطه في المعادلة، جاي منين؟ ومين اللي بيغيّره؟",
+              "screen": "معادلة الهدار والرقم اللي جوّاها مضوّي."
+            },
+            {
+              "n": 2,
+              "dur": 70,
+              "vo": "أول حاجة بتغيّر المعامل شكل الفتحة: حادة القمة ولا عريضة، ومستطيل ولا شبه منحرف ولا V-notch. كل شكل ليه معامل ومعادلة، ومفيش معامل واحد يتحط في كل الحالات.",
+              "screen": "تلات فتحات: مستطيل، شبه منحرف، V-notch."
+            },
+            {
+              "n": 3,
+              "dur": 70,
+              "vo": "تاني حاجة الانقباض. لو الفتحة بعرض القناة بالظبط، الستارة ما بتنقبضش والهدار مقموع. ولو الفتحة أضيق، الستارة بتنقبض من الطرفين ومن تحت القمة، والانقباض بيدخل في المعادلة كحد مطروح مع العمق.",
+              "screen": "هدار مقموع وهدار منكمش جنب بعض."
+            },
+            {
+              "n": 4,
+              "dur": 70,
+              "vo": "تالت حاجة الهوا. الستارة لازم تلاقي هوا يدور تحتها. في الهدار المقموع لازم تهوية، ولو السطح الخلفي يعلى عن القمة يبقى التدفق مغمور والدقة بتقل.",
+              "screen": "مقطع الستارة والهوا تحتها، وبعدين غمر خلفي."
+            },
+            {
+              "n": 5,
+              "dur": 70,
+              "vo": "ولكل شكل حدوده: المستطيل والـCipolletti ليهم أقل عمق يخلّي الستارة تفك، وأقصى عمق ثلث طول القمة. والـV-notch أدق في التصرفات الصغيرة لأنه بيفك الستارة عند أعماق صغيرة.",
+              "screen": "شريط الحدود: أقل عمق، وأقصى عمق، ومقارنة V-notch."
+            },
+            {
+              "n": 6,
+              "dur": 70,
+              "vo": "وعندنا معايرة مصرية: هدار الفيوم بمعادلتين حسب العمق، وليه حدود تشغيل وعرض وارتفاع قياسي. اللي يخرج عن الحدود بيسيب المعايرة، حتى لو المعادلة لسه بتطلع رقم.",
+              "screen": "معادلتين على رسم واحد وتغيير عند عمق معين."
+            }
+          ]
+        },
+        "quiz": [
+          {
+            "q": "الهدار المقموع (suppressed) معناه إن:",
+            "options": [
+              "جوانب فتحته مطابقة لجوانب القناة فمافيش انقباض جانبي",
+              "الفتحة أضيق من القناة",
+              "المنسوب الخلفي أعلى من القمة",
+              "قمتة عريضة جدًا"
+            ],
+            "a": 0,
+            "why": "من بند أنواع الهدارات."
+          },
+          {
+            "q": "أقل عمق مسموح على الهدار المستطيل القياسي:",
+            "options": [
+              "٠.٢ قدم",
+              "ثلث طول القمة",
+              "نصف طول القمة",
+              "بدون حد أدنى"
+            ],
+            "a": 0,
+            "why": "من بند علاقة المنسوب بالتصرف."
+          },
+          {
+            "q": "معادلة هدار الفيوم بتتغير عند عمق الماء فوق القمة:",
+            "options": [
+              "٠.١٤ م",
+              "ربع متر",
+              "نصف متر",
+              "لا تتغير أبدًا"
+            ],
+            "a": 0,
+            "why": "من بند الهدار الحر في مرجع FAO."
+          },
+          {
+            "q": "الـV-notch أدق في التصرفات الصغيرة لأن:",
+            "options": [
+              "الستارة بتفك عن القمة حتى عند الأعماق الصغيرة",
+              "معامله ثابت",
+              "بيحتاج عمق أقل من المستطيل",
+              "بيشتغل مغمور دايمًا"
+            ],
+            "a": 0,
+            "why": "من بند علاقة المنسوب بالتصرف."
           }
         ]
       }

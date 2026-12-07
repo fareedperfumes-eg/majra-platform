@@ -34,6 +34,10 @@ function walk(dir, ext, acc = []) {
 
 const OUTSIDE = /^(mailto:|tel:|sms:|https?:|javascript:|about:|data:|blob:|file:|#|\/\/)/i;
 
+// ملفات ميديا: بتتحقق بالوجود في out/، مش كمسار صفحة.
+const MEDIA = /\.(mp4|webm|ogg|m4a|mp3|wav|vtt|srt|m3u8)$/i;
+const isMedia = (u) => MEDIA.test(u.split("#")[0].split("?")[0]);
+
 // الدومين بتاعنا: الـURL الكامل لنفس الموقع بيتحسب لينك داخلي، مش خارجي.
 const OWN_HOST = "fareedperfumes-eg.github.io";
 const TOP_LEVEL = new Set(fs.readdirSync(OUT));
@@ -123,9 +127,25 @@ const codePages = allPages.filter((f) => path.relative(OUT, f).split(path.sep).s
 const pages = allPages.filter((f) => !codePages.includes(f));
 for (const page of pages) {
   const html = fs.readFileSync(page, "utf8");
-  const urls = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
+  const all = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
   // fromFile = الصفحة نفسها، عشان أي مسار نسبي يتحلّ بالنسبة لمكانها زي المتصفح.
-  check("html", urls, "/" + path.relative(OUT, page).replace(/index\.html$/, ""), page);
+  check("html", all.filter((u) => !isMedia(u)), "/" + path.relative(OUT, page).replace(/index\.html$/, ""), page);
+  // ملفات الميديا: الهدف ملف في out/ مش صفحة — بنتأكد إنه موجود فعلًا.
+  const media = all.filter(isMedia).filter((u) => !OUTSIDE.test(u));
+  if (media.length) {
+    const r = report("media");
+    for (const u of new Set(media)) {
+      let rel = u.split("#")[0].split("?")[0].trim();
+      if (rel.startsWith(BASE + "/")) rel = rel.slice(BASE.length);
+      if (!rel.startsWith("/")) rel = "/" + path.relative(OUT, path.resolve(path.dirname(page), rel)).split(path.sep).join("/");
+      r.checked++;
+      r.targets.add(rel);
+      if (!fs.existsSync(path.join(OUT, rel.replace(/^\//, "")))) {
+        if (!r.missing.has(rel)) r.missing.set(rel, new Set());
+        r.missing.get(rel).add("/" + path.relative(OUT, page));
+      }
+    }
+  }
 }
 
 // ٢) ملفات بيانات JSON — كل نص شكله مسار داخلي.
@@ -194,7 +214,7 @@ if (process.argv.includes("--json")) {
 } else {
   console.log(`صفحات HTML: ${pages.length} (مستثنى أرشيف الكود out/legacy/code: ${codePages.length} صفحة)`);
   console.log(`ملفات بيانات مفحوصة: ${dataFiles.length} (مستثنى أرشيف out/legacy: ${legacyJson.length} ملف كود)`);
-  for (const kind of ["html", "data", "css", "sitemap"]) {
+  for (const kind of ["html", "data", "css", "media", "sitemap"]) {
     const s = summary[kind];
     if (!s) {
       console.log(`  ${kind}: مش موجود في البناء`);

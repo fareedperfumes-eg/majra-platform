@@ -84,6 +84,7 @@ const tsSeason = (s) => ({
     topic: ep.topic,
     poster: ep.poster ?? "",
     video: ep.video ?? "",
+    videos: (ep.videos ?? []).map((v) => ({ id: v.id, title: v.title ?? "", url: v.url ?? "", channel: v.channel ?? "" })),
     status: ep.status,
     comes_from: asLink(ep.comes_from),
     leads_to: asLink(ep.leads_to),
@@ -116,7 +117,7 @@ export type EpisodeLink = { series: string; ep: number; title: string };
 
 export type Episode = {
   id: string; n: number; title: string; idea: string; minutes: number; topic: string;
-  poster: string; video: string; status: string;
+  poster: string; video: string; videos: { id: string; title: string; url: string; channel: string }[]; status: string;
   comes_from: EpisodeLink | null; leads_to: EpisodeLink | null;
   material: { n: number; title: string; topic: string }[];
   units: EpisodeUnit[];

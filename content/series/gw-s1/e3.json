@@ -39,7 +39,7 @@
  ],
  "topic": "gwvv111",
  "poster": "",
- "video": "",
+ "video": "assets/media/gw-s1-e3.mp4",
  "audio": "",
  "status": "available",
  "transcript": [
@@ -240,6 +240,15 @@
    ],
    "a": 0,
    "why": "التدرج لازم يكون من الهيد، والأعماق مش بتعكس طاقة المية."
+  }
+ ],
+ "videos": [
+  {
+   "id": "8ZLurcj9kwo",
+   "title": "المياه الجوفية | ما هي؟ وكيف يتم استخراجها؟ وأنواع الطبقات الحاملة",
+   "url": "https://youtu.be/8ZLurcj9kwo",
+   "channel": "—",
+   "unit": "06-05"
   }
  ]
 }

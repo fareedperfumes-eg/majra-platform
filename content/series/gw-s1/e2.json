@@ -39,7 +39,7 @@
  ],
  "topic": "gwvv107",
  "poster": "",
- "video": "",
+ "video": "assets/media/gw-s1-e2.mp4",
  "audio": "",
  "status": "available",
  "transcript": [
@@ -245,6 +245,15 @@
    ],
    "a": 0,
    "why": "النفاذية خاصية تكوين، والتوصيل بيتأثر بخواص السائل من كثافة ولزوجة."
+  }
+ ],
+ "videos": [
+  {
+   "id": "FCd0w1A2Xb8",
+   "title": "[7] Introduction for Aquifer Hydraulic Properties",
+   "url": "https://www.youtube.com/watch?v=FCd0w1A2Xb8",
+   "channel": "Rani Fouad · CIVILSTRICT",
+   "unit": "06-04"
   }
  ]
 }

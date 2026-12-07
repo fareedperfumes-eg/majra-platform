@@ -39,7 +39,7 @@
  ],
  "topic": "gwvv101",
  "poster": "",
- "video": "",
+ "video": "assets/media/gw-s1-e1.mp4",
  "audio": "",
  "status": "available",
  "transcript": [
@@ -225,6 +225,50 @@
    ],
    "a": 0,
    "why": "جزء من المية يبقى ماسكًا على الحبيبات ولا يتصرف بالجاذبية، فالمسامية الفعالة أصغر."
+  }
+ ],
+ "videos": [
+  {
+   "id": "p8B3uqF5unc",
+   "title": "ماهي المياه الجوفية؟ كيف تتكون — خزانات المياه الجوفية",
+   "url": "https://youtu.be/p8B3uqF5unc",
+   "channel": "—",
+   "unit": "06-01"
+  },
+  {
+   "id": "9kH1PfQvGLM",
+   "title": "المياه الجوفية — علوم أرض الصف التاسع",
+   "url": "https://youtu.be/9kH1PfQvGLM",
+   "channel": "—",
+   "unit": "06-01"
+  },
+  {
+   "id": "5fJ7n3O-Ies",
+   "title": "المياه الجوفية",
+   "url": "https://youtu.be/5fJ7n3O-Ies",
+   "channel": "—",
+   "unit": "06-01"
+  },
+  {
+   "id": "QhogrmoXcmw",
+   "title": "المياه الجوفية — الجيولوجيا مع عمرو سمير",
+   "url": "https://youtu.be/QhogrmoXcmw",
+   "channel": "—",
+   "unit": "06-01"
+  },
+  {
+   "id": "zkWOAknZIPo",
+   "title": "شرح المياه الجوفية — ماذا تعرف عنها (underground water)",
+   "url": "https://youtu.be/zkWOAknZIPo",
+   "channel": "—",
+   "unit": "06-01"
+  },
+  {
+   "id": "pSTfKySKE20",
+   "title": "الحلقة 11 (المياه الجوفية) — مقرر الجيولوجيا الهندسية",
+   "url": "https://youtu.be/pSTfKySKE20",
+   "channel": "—",
+   "unit": "06-01"
   }
  ]
 }

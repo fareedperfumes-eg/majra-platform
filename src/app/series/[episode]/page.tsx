@@ -96,12 +96,42 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             <p className="mt-1 text-[13px] leading-8 text-ink">{ep.idea}</p>
           </section>
         ) : null}
+        {videoSrc || !ep.videos.length ? (
         <VideoFrame
           className="mx-auto w-full max-w-[280px] md:mx-0 md:max-w-none"
-          src={ep.video ? ep.video : undefined}
+          src={videoSrc || undefined}
           label={`فيديو الحلقة ${ep.n}: ${ep.title}`}
           note="إطار رأسي ٩:١٦ — صامت بالكابشن العربي، وبضغطة الصوت بيفتح."
         />
+        ) : null}
+        {ep.videos.length ? (
+          <figure className="card overflow-hidden">
+            <div className="relative aspect-video w-full bg-majra-navy">
+              <iframe
+                className="absolute inset-0 h-full w-full"
+                src={`https://www.youtube-nocookie.com/embed/${ep.videos[0].id}?rel=0&modestbranding=1&playsinline=1`}
+                title={ep.videos[0].title || `فيديو الحلقة ${ep.n}`}
+                loading="lazy"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                allowFullScreen
+              />
+            </div>
+            <figcaption className="p-3">
+              <p className="text-[11px] leading-6 text-muted">{ep.videos[0].title}</p>
+              {ep.videos.length > 1 ? (
+                <ul className="mt-2 space-y-1">
+                  {ep.videos.slice(1).map((v) => (
+                    <li key={v.id}>
+                      <a className="text-[11px] text-majra-aqua underline" href={`https://www.youtube-nocookie.com/embed/${v.id}`} target="_blank" rel="noreferrer">
+                        فيديو إضافي: {v.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+            </figcaption>
+          </figure>
+        ) : null}
       </div>
 
       <section className="card overflow-hidden">
