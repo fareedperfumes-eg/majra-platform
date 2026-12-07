@@ -7,6 +7,7 @@
 """
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SERIES = "co-s1"
@@ -58,6 +59,37 @@ def crop_path(source_id, printed, tag="full"):
     return os.path.join(CROPS, "%s-p%s-%s.png" % (short, printed, tag))
 
 
+def _merge_crops(old_rows, new_rows):
+    """دمج تراكمي لصفوف الكروب: يحدّث الموجود ويضيف الجديد، ومايحذفش صف ولا حقل.
+
+    المطابقة على (page, crop) وإلا (page, v). كل حقل مش موجود في الصف الجديد
+    (زي printed أو generated_by أو pdf) بيفضل زي ما هو من الصف القديم.
+    """
+    def _norm_v(v):
+        return re.sub(r"[\u2066-\u2069\s\u066b\u066c,]", "", str(v or ""))
+
+    def _base(p):
+        return os.path.basename(str(p or ""))
+
+    merged = [dict(r) for r in (old_rows or [])]
+    index = {}
+    for i, r in enumerate(merged):
+        index.setdefault((str(r.get("page")), _base(r.get("crop"))), i)
+        index.setdefault((str(r.get("page")), _norm_v(r.get("v"))), i)
+    added = 0
+    for nr in new_rows or []:
+        k1 = (str(nr.get("page")), _base(nr.get("crop")))
+        k2 = (str(nr.get("page")), _norm_v(nr.get("v")))
+        i = index.get(k1, index.get(k2))
+        if i is None:
+            merged.append(dict(nr))
+            index[k1] = len(merged) - 1
+            index.setdefault(k2, len(merged) - 1)
+            added += 1
+        else:
+            merged[i].update({k: v for k, v in nr.items() if v not in (None, "")})
+    return merged, added
+
 def write_episode(ep, crops=None):
     """يكتب الحلقة في content/series/co-s1/e<n>.json ويحدّث scripts/crop_map.json.
 
@@ -75,8 +107,17 @@ def write_episode(ep, crops=None):
         for row in ep.get("numbers", []):
             if not row.get("crop"):
                 continue
+            page = row.get("printed_page") or ""
+            if page == "":
+                m = re.search(r"ص\s*([\d\u0660-\u0669]+)", row.get("src") or "")
+                if m:
+                    page = m.group(1)
+            if page == "":
+                m = re.search(r"-p(\d+)-", os.path.basename(row["crop"]))
+                if m:
+                    page = m.group(1)
             crops.append({
-                "page": row.get("printed_page", ""),
+                "page": str(page),
                 "v": row["v"].strip("\u2066\u2069"),
                 "crop": row["crop"],
                 "crop_kind": row.get("crop_kind", "page"),
@@ -85,10 +126,20 @@ def write_episode(ep, crops=None):
     if crops:
         cmap_path = os.path.join(ROOT, "scripts", "crop_map.json")
         cmap = json.load(open(cmap_path, encoding="utf-8"))
-        cmap[ep["id"]] = crops
+        keys_before = len(cmap)
+        rows_before = sum(len(v) for v in cmap.values())
+        merged, added = _merge_crops(cmap.get(ep["id"]), crops)
+        cmap[ep["id"]] = merged
+        # بوابة: ممنوع أي إعادة كتابة تقلّل المفاتيح أو الصفوف
+        if len(cmap) < keys_before or sum(len(v) for v in cmap.values()) < rows_before:
+            raise SystemExit(
+                "crop_map: إعادة كتابة خاسرة — مفاتيح %d→%d · صفوف %d→%d"
+                % (keys_before, len(cmap), rows_before, sum(len(v) for v in cmap.values()))
+            )
         with open(cmap_path, "w", encoding="utf-8") as f:
             json.dump(cmap, f, ensure_ascii=False, indent=1)
             f.write("\n")
+        print("crop_map: %s — صفوف %d→%d (+%d جديد · صفر محذوف)" % (ep["id"], len(merged) - added, len(merged), added))
     return path
 
 
