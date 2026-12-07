@@ -119,6 +119,8 @@ for (const c of courseBody) {
   ok(topicLinks.every((t) => allowed.has(t)), `الكورسات/${c.id}: ${topicLinks.length} رابط موضوع، كلهم إما من مواضيعه أو من ربط وحداته`);
   ok(stat("linked") === c.linkedUnits, `الكورسات/${c.id}: ${stat("linked")} وحدة مربوطة = ${c.linkedUnits}`);
   ok([...unitTopicIds].every((t) => allTopicIds.has(t)), `الكورسات/${c.id}: كل موضوع مربوط بوحدة موجود في الـ${allTopicIds.size} موضوعًا`);
+  // قاعدة مؤقتة: مفيش رقم سعر في صفحات الكورسات لحد ما المستخدم يحدد أسعار المسارات.
+  // أول ما الأسعار تتحدد، الشرط ده بيتغيّر (مش قاعدة أبدية).
   ok(!/سعر[^<]{0,24}\d/.test(html), `الكورسات/${c.id}: فيه رقم سعر في الصفحة`);
 }
 const courseTotals = courseBody.reduce((a, c) => a + c.topics, 0);
