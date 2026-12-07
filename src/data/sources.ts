@@ -128,6 +128,27 @@ export const sources: SourceRecord[] = [
     note:
       "اتقرأ منه Problem 1 وProblem 7 (Table 1) والبندان 6 و7. جداول التكرار في الأشكال 1–7 غير مقروءة في المسح، فمفيش أي رقم تكرار في الدروس المبنيّة عليه.",
   },
+  {
+    srcId: "SRC-0008",
+    type: "standard",
+    typeLabel: "دليل هندسي رسمي",
+    title: "National Engineering Handbook, Part 634 Hydraulics, Chapter 1: General Concepts",
+    author: "USDA Natural Resources Conservation Service (NRCS)",
+    authors: "USDA NRCS",
+    publisher: "USDA Natural Resources Conservation Service",
+    year: "2022",
+    pages: "634-1.1…634-1.20",
+    url: "https://directives.nrcs.usda.gov/sites/default/files2/1712930683/33374.pdf",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "مكتبة المنصة · مادة 175 · SRC-L180 (ملف محلي: NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf)",
+    access: "FULL",
+    rights: "مصدر مفتوح · ملكية عامة (USDA NRCS) · يجوز الاقتباس بإسناد",
+    tier: "A",
+    status: "VERIFIED",
+    note:
+      "210-634-H، الطبعة الأولى فبراير 2022. اتقرأ كامل من طبقة نص الملف (20 صفحة). تفاوت داخلي في المصدر: الوزن النوعي للزئبق 846.14 في النص و846.16 في سطر الحساب، والناتج المطبوع 13.6 في الحالتين.",
+  },
 ];
 
 
