@@ -64540,42 +64540,42 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد التصنيفات العريضة اللي الكتاب بيبني عليها: الاستخدام، التصميم الهيدروليكي، المواد",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
           },
           {
             "v": "⁦3⁩",
             "what": "وظائف السدود الأساسية: تخزين، تحويل، احتجاز",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
           },
           {
             "v": "⁦2⁩",
             "what": "نوعا سد الاحتجاز (detention): تصريف محدود، أو تسريب لتغذية المياه الجوفية",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
           },
           {
             "v": "⁦2⁩",
             "what": "التصنيف الهيدروليكي: overflow و nonoverflow",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
           },
           {
             "v": "⁦3⁩",
             "what": "الاستخدامات اللي بتتجمع في المشروع متعدد الأغراض: تخزين وتحكم فيضان وترفيه",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص59"
           },
           {
             "v": "⁦3⁩",
             "what": "الأنواع الشائعة اللي الكتاب بيغطيها: earthfill و rockfill و concrete gravity",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص60"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص60"
           },
           {
             "v": "⁦3⁩",
             "what": "أنواع تانية بتتشرح باختصار من غير تصميم: concrete arch و concrete buttress و timber",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص60"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص60"
           },
           {
             "v": "⁦3⁩",
             "what": "تصنيفات الردم المدكوك (rolled-fill) الترابي: homogeneous و zoned و diaphragm",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص61"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 4 — ص61"
           }
         ],
         "rules": [
@@ -64872,47 +64872,47 @@ export const seasons: Season[] = [
           {
             "v": "⁦31 قدم⁩",
             "what": "أقصى ارتفاع لسد Crane Prairie الترابي",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
           },
           {
             "v": "⁦29,700 yd³⁩",
             "what": "حجم الردم في سد Crane Prairie",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
           },
           {
             "v": "⁦55 قدم⁩",
             "what": "أقصى ارتفاع لسد Fruitgrowers — أعلى من حد الطرق التجريبية",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
           },
           {
             "v": "⁦135,500 yd³⁩",
             "what": "حجم الردم في سد Fruitgrowers",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
           },
           {
             "v": "⁦1⁩",
             "what": "حد المليون ياردة مكعبة اللي فوقه السد بيبقى كبير في الكتاب",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص188"
           },
           {
             "v": "⁦10 قدم⁩",
             "what": "أقل عرض لنواة السد المنطّق عشان يتسمى zoned embankment",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص192"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 6 — ص192"
           },
           {
             "v": "⁦100⁩",
             "what": "عدد السنين اللي بقالها سدود الردم الصخري موجودة حسب الكتاب",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 7 — ص287"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 7 — ص287"
           },
           {
             "v": "⁦3⁩",
             "what": "عدد مجموعات سدود الردم الصخري حسب مكان الغشاء العازل",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 7 — ص287"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 7 — ص287"
           },
           {
             "v": "⁦1960⁩",
             "what": "السنة اللي بعدها رجع استخدام سدود الردم الصخري يزيد",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 7 — ص287"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 7 — ص287"
           }
         ],
         "rules": [
@@ -65174,57 +65174,57 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.2⁩",
             "what": "حد نسبة b/h اللي تحته السد القوسي بيتصنف رقيق (thin)",
-            "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص1"
+            "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص1"
           },
           {
             "v": "⁦0.3⁩",
             "what": "الحد اللي فوقه السد القوسي بيتصنف تخين (thick)، وما بينهم متوسط التخانة",
-            "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص1"
+            "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص1"
           },
           {
             "v": "⁦100 قدم⁩",
             "what": "أقصى ارتفاع للسد القوسي المنخفض إحصائيًا",
-            "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص1"
+            "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص1"
           },
           {
             "v": "⁦300 قدم⁩",
             "what": "الارتفاع اللي فوقه السد القوسي بيتصنف عالي",
-            "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص1"
+            "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص1"
           },
           {
             "v": "⁦2⁩",
             "what": "نسبة طول القمة للارتفاع اللي الوادي بتاعها مناسب للسد القوسي (حوالي 2 أو أقل)",
-            "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص3"
+            "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص3"
           },
           {
             "v": "⁦6⁩",
             "what": "عدد خطوط المراكز اللي ممكن يحتاجها سد تلات مراكز بأقواس متغيرة السماكة",
-            "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص3"
+            "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص3"
           },
           {
             "v": "⁦1 قدم⁩",
             "what": "المسافة بين المستويين اللي بيحددوا عنصر القوس وعنصر الكنتليفر في التحليل",
-            "src": "USBR Design of Arch Dams (1977) — الفصل 1 — ص2"
+            "src": "SRC-135 · USBR Design of Arch Dams (1977) — الفصل 1 — ص2"
           },
           {
             "v": "⁦2.0⁩",
             "what": "أقل معامل أمان للانزلاق في حالة التحميل الاعتيادي للسد الثقلي",
-            "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4"
           },
           {
             "v": "⁦1.7⁩",
             "what": "أقل معامل أمان للانزلاق في الحالة غير الاعتيادية",
-            "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4"
           },
           {
             "v": "⁦1.3⁩",
             "what": "أقل معامل أمان للانزلاق في الحالة القصوى",
-            "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4"
           },
           {
             "v": "⁦1.33⁩",
             "what": "أقصى مضاعف للضغط المسموح على الأساس في الحالة القصوى",
-            "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 — ص4-4"
           }
         ],
         "rules": [
@@ -65511,22 +65511,22 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "مراحل التحريات الثلاثة للسد: تقييمية (appraisal) ثم جدوى (feasibility) ثم تصميم (design)",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 5 — ص69"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 5 — ص69"
           },
           {
             "v": "⁦3⁩",
             "what": "جهات بيانات موجودة يستخدمها فريق الاستطلاع: USGS و SCS وجهات الولاية",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 5 — ص69"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 5 — ص69"
           },
           {
             "v": "⁦2⁩",
             "what": "اللي لازم تحققه تحريات مرحلة الجدوى: عمق الصخر تحت موقع السد، وطبيعة الصخر والتربة تحت السد والمنشآت الملحقة",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 5 — ص70"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 5 — ص70"
           },
           {
             "v": "⁦500 قدم⁩",
             "what": "المسافة بين خطوط القطاعات (أو أقل) في استكشاف مواد الاقتراض عشان تبان الحاجة لتحريات زيادة",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 5 — ص71"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 5 — ص71"
           }
         ],
         "rules": [
@@ -65809,52 +65809,52 @@ export const seasons: Season[] = [
           {
             "v": "⁦1 بوصة في ساعة⁩",
             "what": "تعريف وحدة الهيدروجراف: بوصة واحدة جريان سطحي فوق الحوض في ساعة، ودي الـ1-hour unit hydrograph",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28"
           },
           {
             "v": "⁦5⁩",
             "what": "عدد الزيادات في مثال العاصفة المركبة على شكل 3-2 (1.5 و1.2 و0.8 و0.6 و0.4 بوصة)",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28"
           },
           {
             "v": "⁦1932⁩",
             "what": "السنة اللي اقترح فيها Sherman طريقة وحدة الهيدروجراف",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28"
           },
           {
             "v": "⁦0.33⁩",
             "what": "قيمة الأس N في علاقة زمن التأخير بأبعاد الحوض، وثابتة مهما كان موقع الحوض",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص30"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص30"
           },
           {
             "v": "⁦26⁩",
             "what": "معامل C في علاقة زمن التأخير = 26 مضروب في K_n، و K_n هي متوسط قيمة Manning's n للشبكة المائية",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص30"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص30"
           },
           {
             "v": "⁦162⁩",
             "what": "عدد الهيدروجرافات المختارة من إعادة تركيب أحداث مُشاهدة لبناء العلاقات الصناعية",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
           },
           {
             "v": "⁦من 0.130 إلى 0.260⁩",
             "what": "مدى قيم K_n لبيانات العاصفة العامة (general storm) — المصدر بيسردها تنازليًا (0.260 ثم 0.130) والدرس بيسردها تصاعديًا للقراءة",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
           },
           {
             "v": "⁦0.160⁩",
             "what": "أقصى قيمة K_n يُستحسن استخدامها في تطوير هيدروجراف PMF لأن أغلب البيانات عواصف منخفضة الشدة",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
           },
           {
             "v": "⁦من 0.050 إلى 0.073⁩",
             "what": "مدى قيم K_n لبيانات عاصفة الرعد (thunderstorm)",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
           },
           {
             "v": "⁦100⁩",
             "what": "حدث المية سنة اللي بيحتاج قيم K_n أعلى من قيم PMF",
-            "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
+            "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31"
           }
         ],
         "rules": [
@@ -66121,42 +66121,42 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "عدد طرق الاستكمال في البرنامج: least squares (طريقة CARCAP) و cubic spline",
-            "src": "USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1"
+            "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1"
           },
           {
             "v": "⁦2⁩",
             "what": "عدد الحاجات اللي اتغيرت في تعديل 1975: التحويل لبرنامج تفاعلي، وإضافة طريقة cubic spline",
-            "src": "USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1"
+            "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1"
           },
           {
             "v": "⁦1975⁩",
             "what": "سنة التعديل الكبير اللي غيّر اسم البرنامج من CARCAP لـACAP",
-            "src": "USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1"
+            "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 1، ص1-1"
           },
           {
             "v": "⁦3⁩",
             "what": "عدد معاملات معادلة السعة: A1 و A2 و A3 بأبعاد 1³ و 1² و 1",
-            "src": "USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
+            "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
           },
           {
             "v": "⁦1.0 قدم⁩",
             "what": "زيادة المناسيب في جدول السعة الأساسي (Capacity Table, 1.0-foot increments)",
-            "src": "USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
+            "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
           },
           {
             "v": "⁦0.1 قدم⁩",
             "what": "زيادة أدق لجدول السعة (Capacity Table, 0.1-foot increments)",
-            "src": "USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
+            "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
           },
           {
             "v": "⁦0.01 قدم⁩",
             "what": "أدق زيادة في جدول السعة (Capacity Table, 0.01-foot increments)",
-            "src": "USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
+            "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
           },
           {
             "v": "⁦1.0 متر⁩",
             "what": "زيادة المناسيب في الجداول بالمتر (Area و Capacity Tables, 1.0-meter increments)",
-            "src": "USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
+            "src": "SRC-165 · USBR ACAP85 — Area-Capacity Computation Program, User Manual (1985) — الفصل 5، ص5-2"
           }
         ],
         "rules": [
@@ -66428,32 +66428,32 @@ export const seasons: Season[] = [
           {
             "v": "⁦1 في 50⁩",
             "what": "الحد الأدنى لمدى احتمال الفيضان اللي ممكن يُستخدم كـIDF لمنشأ صغير له سعة تخزين معتبرة (1 في 50)",
-            "src": "USBR Design of Small Dams — الفصل 9، ص341"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص341"
           },
           {
             "v": "⁦1 في 200⁩",
             "what": "الحد الأعلى لنفس المدى (1 في 200) — يعني فيضان بين هذين الاحتمالين",
-            "src": "USBR Design of Small Dams — الفصل 9، ص341"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص341"
           },
           {
             "v": "⁦1 قدم مكعب في الثانية⁩",
             "what": "وحدة التحويل: تصرف 1 ft³/s لمدة 12 ساعة = 1 acre-ft من الحجم",
-            "src": "USBR Design of Small Dams — الفصل 9، ص342"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص342"
           },
           {
             "v": "⁦12 ساعة⁩",
             "what": "مدة التحويل اللي عليها القاعدة السابقة (1 ft³/s × 12 h = 1 acre-ft)",
-            "src": "USBR Design of Small Dams — الفصل 9، ص342"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص342"
           },
           {
             "v": "⁦0.1 قدم⁩",
             "what": "الفرق المسموح بين منسوب الخزان التجريبي والمنسوب المحسوب قبل قبول نتيجة التوجيه",
-            "src": "USBR Design of Small Dams — الفصل 9، ص343"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص343"
           },
           {
             "v": "⁦3,000 قدم مكعب في الثانية⁩",
             "what": "مثال التقريب السريع: مفيض سعته 3,000 ft³/s وذروة منحنى التصرف الخارج بتاعه 3,000 ft³/s",
-            "src": "USBR Design of Small Dams — الفصل 9، ص343"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص343"
           }
         ],
         "rules": [
@@ -66728,27 +66728,27 @@ export const seasons: Season[] = [
           {
             "v": "⁦25 قدم⁩",
             "what": "طول عرف المفيض في مثال منحنى التصرف (overflow spillway crest length)",
-            "src": "USBR Design of Small Dams — الفصل 9، ص344"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص344"
           },
           {
             "v": "⁦3.2⁩",
             "what": "معامل التصرف C عند ارتفاع الماء فوق العرف 1 قدم في مثال منحنى التصرف",
-            "src": "USBR Design of Small Dams — الفصل 9، ص344"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص344"
           },
           {
             "v": "⁦3.8⁩",
             "what": "معامل التصرف C عند ارتفاع الماء فوق العرف 5 قدم في نفس المثال",
-            "src": "USBR Design of Small Dams — الفصل 9، ص344"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص344"
           },
           {
             "v": "⁦3/2⁩",
             "what": "أس ارتفاع الماء فوق العرف في معادلة تصرف المفيض الحر Q = C L H مرفوع للأس 3/2",
-            "src": "USBR Design of Small Dams — الفصل 9، ص344"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص344"
           },
           {
             "v": "⁦1,000 إلى 2,200⁩",
             "what": "مدى سعة الخزان في منحنى السعة المستخدم في مثال التوجيه (acre-feet)",
-            "src": "USBR Design of Small Dams — الفصل 9، ص344"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 9، ص344"
           }
         ],
         "rules": [
@@ -67032,57 +67032,57 @@ export const seasons: Season[] = [
           {
             "v": "⁦25,000 قدم في السنة⁩",
             "what": "معامل النفاذية k لأساس رمل-زلط في مثال حساب التسرب (25,000 ft/yr)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦0.00079 قدم في الثانية⁩",
             "what": "نفس المعامل محوَّلًا لوحدات ثانية (0.00079 ft/s)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦35 قدم⁩",
             "what": "فرق المنسوب المسبب للتسرب: من 210 إلى 175 (h = 35 ft)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦165 قدم⁩",
             "what": "طول مسار التسرب تحت السد في المثال (L = 165 ft)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦0.212⁩",
             "what": "الميل الهيدروليكي i = h/L في المثال",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦70 قدم⁩",
             "what": "عمق طبقة الأساس النفاذة من المنسوب 170 للمنسوب 100 (d = 70 ft)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦0.012 قدم مكعب في الثانية⁩",
             "what": "التسرب لكل قدم عرض من السد في المثال",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦1.2 قدم مكعب في الثانية⁩",
             "what": "التسرب لعرض 100 قدم من السد",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦12 قدم مكعب في الثانية⁩",
             "what": "التسرب لعرض 1,000 قدم من السد",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦100 قدم⁩",
             "what": "عرض السد في مثال التسرب اللي بيدّي 1.2 ft³/s",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           },
           {
             "v": "⁦1,000 قدم⁩",
             "what": "عرض السد في مثال التسرب اللي بيدّي 12 ft³/s",
-            "src": "USBR Design of Small Dams — الفصل 6، ص203"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203"
           }
         ],
         "rules": [
@@ -67377,72 +67377,72 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.0⁩",
             "what": "معامل أمان الانزلاق المطلوب لحالة التحميل العادية (Usual) في جدول معايير الثبات",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦1.7⁩",
             "what": "معامل أمان الانزلاق لحالة التحميل غير العادية (Unusual)",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦1.3⁩",
             "what": "معامل أمان الانزلاق للحالة القصوى (Extreme)",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦1/3⁩",
             "what": "الثلث الأوسط من القاعدة: المحصلة لازم تبقى جواه في حالة التحميل العادية",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦1/2⁩",
             "what": "النص الأوسط من القاعدة: المحصلة لازم تبقى جواه في الحالة غير العادية",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦1.33⁩",
             "what": "معامل الزيادة المسموح على ضغط تحمل الأساس في الحالة القصوى",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦0.3⁩",
             "what": "أقصى إجهاد ضغط مسموح في الخرسانة كنسبة من مقاومة الخرسانة للحالة العادية",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦0.5⁩",
             "what": "أقصى إجهاد ضغط مسموح في الخرسانة للحالة غير العادية",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦0.9⁩",
             "what": "أقصى إجهاد ضغط مسموح في الخرسانة للحالة القصوى",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦0.6⁩",
             "what": "أقصى إجهاد شد مسموح في الخرسانة للحالة غير العادية كنسبة من مقاومة الخرسانة",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦1.5⁩",
             "what": "أقصى إجهاد شد مسموح في الخرسانة للحالة القصوى",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦2/3⁩",
             "what": "الأس المستخدم في حد الشد المسموح في جدول معايير الثبات",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-4"
           },
           {
             "v": "⁦0.7⁩",
             "what": "أقل ميل لوجه السد الأسفل في المدى المعتاد: من 0.7 أفقي إلى 1 رأسي",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-3"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-3"
           },
           {
             "v": "⁦0.8⁩",
             "what": "أقصى ميل مسموح لوجه السد الأسفل في المدى المعتاد: 0.8 أفقي إلى 1 رأسي",
-            "src": "USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-3"
+            "src": "SRC-93 · USACE EM 1110-2-2200 (Gravity Dam Design) — الفصل 4، ص4-3"
           }
         ],
         "rules": [
@@ -67725,47 +67725,47 @@ export const seasons: Season[] = [
           {
             "v": "⁦10 إلى 20 قدم⁩",
             "what": "المسافة بين ثقوب الحقن على خط الستارة الواحد (10 to 20 feet on center)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص195"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص195"
           },
           {
             "v": "⁦10 إلى 30 قدم⁩",
             "what": "عمق الحقن السطحي بالشبكة (blanket grouting) في مناطق الصخر المتشقق",
-            "src": "USBR Design of Small Dams — الفصل 6، ص195"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص195"
           },
           {
             "v": "⁦5:1⁩",
             "what": "نسبة خلطة الأسمنت والماء اللي بيبدأ بيها الحقن",
-            "src": "USBR Design of Small Dams — الفصل 6، ص196"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196"
           },
           {
             "v": "⁦10:1 إلى 0.8:1⁩",
             "what": "مدى نسب الخلطات المستخدمة في الحقن من الأخف للأتقل",
-            "src": "USBR Design of Small Dams — الفصل 6، ص196"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196"
           },
           {
             "v": "⁦2%⁩",
             "what": "نسبة البنتونيت المضافة لوزن الأسمنت في بعض الخلطات (جوّه العزل)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص196"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196"
           },
           {
             "v": "⁦1½ بوصة⁩",
             "what": "قطر ثقب الحقن القياسي التجاري (EX)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص196"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196"
           },
           {
             "v": "⁦2 بوصة⁩",
             "what": "قطر ماسورة الحقن (grout nipple)",
-            "src": "USBR Design of Small Dams — الفصل 6، ص196"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196"
           },
           {
             "v": "⁦18 بوصة إلى 5 قدم⁩",
             "what": "طول ماسورة الحقن حسب ظروف الصخر",
-            "src": "USBR Design of Small Dams — الفصل 6، ص196"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196"
           },
           {
             "v": "⁦24 ساعة⁩",
             "what": "مدة الانتظار بين دورات الحقن لو الثقب بياخد كمية كبيرة",
-            "src": "USBR Design of Small Dams — الفصل 6، ص196"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص196"
           }
         ],
         "rules": [
@@ -68053,27 +68053,27 @@ export const seasons: Season[] = [
           {
             "v": "⁦20 قدم⁩",
             "what": "أقل عرض مسموح لقاع ساتر القطع (cutoff trench) عشان معدات الحفر والدمك تشتغل بكفاءة",
-            "src": "USBR Design of Small Dams — الفصل 6، ص206"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص206"
           },
           {
             "v": "⁦70 إلى 35 قدم⁩",
             "what": "مثال الدليل: تقليل عمق الطبقة النفاذة بالتمديد لـ35 قدم بدل 70 قدم — مش نص التسرب",
-            "src": "USBR Design of Small Dams — الفصل 6، ص206"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص206"
           },
           {
             "v": "⁦50%⁩",
             "what": "نسبة اختراق الساتر لمسافة الطبقة الصماء اللي بتقلل التسرب 25% بس",
-            "src": "USBR Design of Small Dams — الفصل 6، ص207"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص207"
           },
           {
             "v": "⁦25%⁩",
             "what": "نسبة تقليل التسرب عند اختراق 50% من المسافة للطبقة الصماء",
-            "src": "USBR Design of Small Dams — الفصل 6، ص207"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص207"
           },
           {
             "v": "⁦80%⁩",
             "what": "نسبة الاختراق المطلوبة لتقليل التسرب 50%",
-            "src": "USBR Design of Small Dams — الفصل 6، ص207"
+            "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص207"
           }
         ],
         "rules": [
@@ -68386,62 +68386,62 @@ export const seasons: Season[] = [
           {
             "v": "⁦4 مجموعات⁩",
             "what": "مجموعات أسباب الرصد: تشخيصية وتنبؤية وقانونية وبحثية",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص1"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص1"
           },
           {
             "v": "⁦4 أنواع⁩",
             "what": "أنواع البييزوميتر (piezometer) اللي بيقارنها جدول 1-1: ماسورة مفتوحة، وهيدروليكي، وهوائي، وسلك متذبذب",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5"
           },
           {
             "v": "⁦14 خاصية⁩",
             "what": "عدد الخصائص اللي بيتقارن بيها كل نوع في جدول 1-1 (زمن الاستخدام، الدقة، تأخر الاستجابة، التكلفة، التداخل، تعقيد التركيب، تعقيد القراءة، مشاكل التركيب، القراءة المركزية، قيودها، زمن القراءة، الضغوط السالبة، وملاحظات)",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص5"
           },
           {
             "v": "⁦مرتين شهريًا⁩",
             "what": "أقل تردد لقراءة البييزوميترات أثناء التنفيذ",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           },
           {
             "v": "⁦مرتين أسبوعيًا⁩",
             "what": "أقل تردد لقراءة البييزوميترات في أول ملء",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           },
           {
             "v": "⁦3 مرات أسبوعيًا⁩",
             "what": "أقل تردد لقراءة أجهزة قياس التسرب (weirs وflumes) في أول ملء",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           },
           {
             "v": "⁦شهر واحد بعد الإنجاز⁩",
             "what": "موعد أول قراءة لحساسات الهبوط الهوائية بعد الإنجاز، وبعدها سنويًا",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           },
           {
             "v": "⁦6 أشهر بعد الإنجاز⁩",
             "what": "موعد أول قراءة لأجهزة الحركة الداخلية الرأسية بعد الإنجاز",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           },
           {
             "v": "⁦كل 6 سنوات⁩",
             "what": "التردد المنتظم لقراءة أجهزة الحركة الداخلية الرأسية بعد السنة الأولى",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           },
           {
             "v": "⁦من 3 إلى 6 سنوات⁩",
             "what": "التردد المنتظم لقراءة نقاط القياس على جسم السد الترابي",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           },
           {
             "v": "⁦ربع سنوي⁩",
             "what": "التردد المنتظم لقراءة عدادات الميل (tiltmeters) ومؤشرات الضغط الهيدروستاتيكي",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           },
           {
             "v": "⁦يوميًا⁩",
             "what": "أقصى تردد ممكن تحتاجه بعض التركيبات: الجدول بيدي حد أدنى، والقراءات ممكن تتكرر لحد يوميًا",
-            "src": "USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
+            "src": "SRC-156 · USBR Embankment Dam Instrumentation Manual — الفصل 1، ص10"
           }
         ],
         "rules": [
@@ -69150,32 +69150,32 @@ export const seasons: Season[] = [
           {
             "v": "⁦3 مراحل⁩",
             "what": "مراحل التوازن الرسوبي في الخزان: مرحلة بيترسب فيها الراسب، ومرحلة بينتقل جزء منه، ومرحلة توازن كامل بين الداخل والخارج",
-            "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
+            "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
           },
           {
             "v": "⁦100 سنة⁩",
             "what": "المدة اللي صُمم سد Three Gorges على نهر اليانغتسي للوصول فيها لتوازن رسوبي كامل",
-            "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
+            "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
           },
           {
             "v": "⁦نص السعة الأصلية⁩",
             "what": "تعريف عمر النص (half-life): الزمن اللي بيحتاجه الراسب لملء نص سعة الخزان الأصلية",
-            "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
+            "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
           },
           {
             "v": "⁦6%⁩",
             "what": "نسبة فقد السعة اللي عندها ظهرت مشاكل رسوبية في سد Conemaugh واثنين من سدود التحكم في الفيضان التابعة للسلاح — أقل بكتير من نص السعة",
-            "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
+            "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
           },
           {
             "v": "⁦100%⁩",
             "what": "كفاءة احتجاز الحمولة الخشنة من مادة القاع: الخشنة بتتحجز كلها تقريبًا، والناعمة ممكن توصل للمخارج",
-            "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
+            "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص370"
           },
           {
             "v": "⁦سعة الخزان⁩",
             "what": "الكمية اللي بتترصد بالمساحة المائية (pool zone) في مسوحات السعة، وبتتكرر كل فترة عشان معدل النقص يتحسب",
-            "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص436"
+            "src": "SRC-107 · USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص436"
           }
         ],
         "rules": [
@@ -69489,27 +69489,27 @@ export const seasons: Season[] = [
           {
             "v": "⁦من 6 إلى 9 بوصة⁩",
             "what": "سمك الطبقة المدموكة للتربة الصماء وشبه الصماء، والحد الأقصى المسموح في المنطقة الصماء",
-            "src": "USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43"
+            "src": "SRC-229 · USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43"
           },
           {
             "v": "⁦من 8 إلى 12⁩",
             "what": "عدد مرات المرور بمدحلة أرجل الغنم أو المدحلة الوسادية لطبقة صماء بسمك 6 إلى 9 بوصة",
-            "src": "USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43"
+            "src": "SRC-229 · USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43"
           },
           {
             "v": "⁦4 بوصات⁩",
             "what": "أقصى سمك طبقة مدموكة عند استخدام دكّاكة يدوية في الأماكن الضيقة",
-            "src": "USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43"
+            "src": "SRC-229 · USBR Design Standards No. 13 — Chapter 10: Embankment Construction (May 2012) — الفصل 10، ص10-43"
           },
           {
             "v": "⁦برنامجين⁩",
             "what": "إعادة تأهيل سلامة السدود بتتم من خلال برنامجين: Major Rehabilitation وDam Safety Assurance",
-            "src": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1"
+            "src": "SRC-223 · USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1"
           },
           {
             "v": "⁦فئتين⁩",
             "what": "مشاكل السلامة اللي بيعالجها برنامج Dam Safety Assurance بتقع في فئتين: هيدرولوجية وزليزية",
-            "src": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1"
+            "src": "SRC-223 · USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1"
           }
         ],
         "rules": [
@@ -69826,77 +69826,77 @@ export const seasons: Season[] = [
           {
             "v": "⁦من 16 إلى 18 مايو 2020⁩",
             "what": "فترة المطر الغزير اللي ضربت وسط ميشيغان قبل الفشل",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦48 ساعة⁩",
             "what": "مدة المطر الغزير اللي سبق الفشل",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦من 6 إلى 8 بوصة⁩",
             "what": "مدى الأمطار محليًا خلال الفترة دي",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦19 مايو 2020⁩",
             "what": "تاريخ فشل سدي Edenville وSanford",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦5:30 مساءً⁩",
             "what": "توقيت فشل الجزء الترابي من سد Edenville",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦7:45 مساءً⁩",
             "what": "توقيت فوقان سد Sanford وفشله بعد ساعتين من الأول",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦20 مايو 2020⁩",
             "what": "تاريخ ذروة نهر Tittabawassee في Midland",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦35 قدمًا⁩",
             "what": "منسوب ذروة النهر في Midland",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦11,000 شخص⁩",
             "what": "أكتر من كده اتأمّنوا من الفيضان",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦2,500 مبنى⁩",
             "what": "عدد المباني اللي اتضررت",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦من 20 قدمًا إلى 4 أقدام⁩",
             "what": "ارتفاع مقدمة الموجة عند البداية، وارتفاعها عند مقياس Midland",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦250 مليون دولار⁩",
             "what": "تقدير الأضرار المبدئي",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦96 سنة⁩",
             "what": "عمر سد Edenville وقت الفشل",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦2018⁩",
             "what": "السنة اللي سُحبت فيها رخصة توليد الطاقة من Edenville",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: المقدمة، ص1"
           },
           {
             "v": "⁦4 بدائل⁩",
             "what": "عدد البدائل القابلة للتنفيذ اللي اتقيّمت لمعالجة وضع السد بعد الفشل",
-            "src": "Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: التحقيقات، ص3"
+            "src": "SRC-162 · Michigan EGLE — Preliminary Report on the Edenville Dam Failure, Response Efforts, and Program Reviews (31 Aug 2020) — الفصل: التحقيقات، ص3"
           }
         ],
         "rules": [

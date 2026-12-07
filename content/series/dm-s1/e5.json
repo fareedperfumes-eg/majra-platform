@@ -147,7 +147,7 @@
     {
       "v": "⁦1 بوصة في ساعة⁩",
       "what": "تعريف وحدة الهيدروجراف: بوصة واحدة جريان سطحي فوق الحوض في ساعة، ودي الـ1-hour unit hydrograph",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf73-p28.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -155,7 +155,7 @@
     {
       "v": "⁦5⁩",
       "what": "عدد الزيادات في مثال العاصفة المركبة على شكل 3-2 (1.5 و1.2 و0.8 و0.6 و0.4 بوصة)",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf73-p28.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -163,7 +163,7 @@
     {
       "v": "⁦1932⁩",
       "what": "السنة اللي اقترح فيها Sherman طريقة وحدة الهيدروجراف",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص28",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf73-p28.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -171,7 +171,7 @@
     {
       "v": "⁦0.33⁩",
       "what": "قيمة الأس N في علاقة زمن التأخير بأبعاد الحوض، وثابتة مهما كان موقع الحوض",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص30",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص30",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf75-p30.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -179,7 +179,7 @@
     {
       "v": "⁦26⁩",
       "what": "معامل C في علاقة زمن التأخير = 26 مضروب في K_n، و K_n هي متوسط قيمة Manning's n للشبكة المائية",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص30",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص30",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf75-p30.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -187,7 +187,7 @@
     {
       "v": "⁦162⁩",
       "what": "عدد الهيدروجرافات المختارة من إعادة تركيب أحداث مُشاهدة لبناء العلاقات الصناعية",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -195,7 +195,7 @@
     {
       "v": "⁦من 0.130 إلى 0.260⁩",
       "what": "مدى قيم K_n لبيانات العاصفة العامة (general storm) — المصدر بيسردها تنازليًا (0.260 ثم 0.130) والدرس بيسردها تصاعديًا للقراءة",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -203,7 +203,7 @@
     {
       "v": "⁦0.160⁩",
       "what": "أقصى قيمة K_n يُستحسن استخدامها في تطوير هيدروجراف PMF لأن أغلب البيانات عواصف منخفضة الشدة",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -211,7 +211,7 @@
     {
       "v": "⁦من 0.050 إلى 0.073⁩",
       "what": "مدى قيم K_n لبيانات عاصفة الرعد (thunderstorm)",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -219,7 +219,7 @@
     {
       "v": "⁦100⁩",
       "what": "حدث المية سنة اللي بيحتاج قيم K_n أعلى من قيم PMF",
-      "src": "USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
+      "src": "SRC-74 · USBR Design of Small Dams (3rd ed. 1987) — الفصل 3 — ص31",
       "crop": "/downloads/dm-s1-crops/15-05-sd-pdf76-p31.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"

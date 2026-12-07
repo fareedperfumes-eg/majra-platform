@@ -169,7 +169,7 @@
     {
       "v": "⁦25,000 قدم في السنة⁩",
       "what": "معامل النفاذية k لأساس رمل-زلط في مثال حساب التسرب (25,000 ft/yr)",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -177,7 +177,7 @@
     {
       "v": "⁦0.00079 قدم في الثانية⁩",
       "what": "نفس المعامل محوَّلًا لوحدات ثانية (0.00079 ft/s)",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -185,7 +185,7 @@
     {
       "v": "⁦35 قدم⁩",
       "what": "فرق المنسوب المسبب للتسرب: من 210 إلى 175 (h = 35 ft)",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -193,7 +193,7 @@
     {
       "v": "⁦165 قدم⁩",
       "what": "طول مسار التسرب تحت السد في المثال (L = 165 ft)",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -201,7 +201,7 @@
     {
       "v": "⁦0.212⁩",
       "what": "الميل الهيدروليكي i = h/L في المثال",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -209,7 +209,7 @@
     {
       "v": "⁦70 قدم⁩",
       "what": "عمق طبقة الأساس النفاذة من المنسوب 170 للمنسوب 100 (d = 70 ft)",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -217,7 +217,7 @@
     {
       "v": "⁦0.012 قدم مكعب في الثانية⁩",
       "what": "التسرب لكل قدم عرض من السد في المثال",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -225,7 +225,7 @@
     {
       "v": "⁦1.2 قدم مكعب في الثانية⁩",
       "what": "التسرب لعرض 100 قدم من السد",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -233,7 +233,7 @@
     {
       "v": "⁦12 قدم مكعب في الثانية⁩",
       "what": "التسرب لعرض 1,000 قدم من السد",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -241,7 +241,7 @@
     {
       "v": "⁦100 قدم⁩",
       "what": "عرض السد في مثال التسرب اللي بيدّي 1.2 ft³/s",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
@@ -249,7 +249,7 @@
     {
       "v": "⁦1,000 قدم⁩",
       "what": "عرض السد في مثال التسرب اللي بيدّي 12 ft³/s",
-      "src": "USBR Design of Small Dams — الفصل 6، ص203",
+      "src": "SRC-74 · USBR Design of Small Dams — الفصل 6، ص203",
       "crop": "/downloads/dm-s1-crops/15-09-sd-pdf-248.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
