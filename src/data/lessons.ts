@@ -1,6 +1,7 @@
 import type { Lesson } from "@/lib/types";
 import { secondaryClarifierLesson } from "@/data/lesson-secondary-clarifier";
 import { hardyCrossLesson } from "@/data/lesson-hardy-cross";
+import { waterPlantBasisLesson } from "@/data/lesson-water-plant-basis";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -10,6 +11,7 @@ import { hardyCrossLesson } from "@/data/lesson-hardy-cross";
 export const lessons: Lesson[] = [
   secondaryClarifierLesson,
   hardyCrossLesson,
+  waterPlantBasisLesson,
   {
     slug: "manning-equation",
     trackId: "university",
