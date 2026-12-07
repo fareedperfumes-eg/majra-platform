@@ -207,6 +207,19 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         })}
       </section>
 
+      <nav aria-label="التنقل بين الحلقات" className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3 text-[12px]">
+        {prevEp ? (
+          <Link href={`/series/${prevEp.id}/`} className="link-underline">→ السابقة: {prevEp.title}</Link>
+        ) : (
+          <span className="text-muted">دي أول حلقة في السلسلة</span>
+        )}
+        {nextEp ? (
+          <Link href={`/series/${nextEp.id}/`} className="link-underline">التالية: {nextEp.title} ←</Link>
+        ) : (
+          <span className="text-muted">دي آخر حلقة منشورة</span>
+        )}
+      </nav>
+
       {ep.rules?.length ? (
         <section className="card overflow-hidden">
           <div className="border-b border-line bg-surface-2 px-4 py-3">

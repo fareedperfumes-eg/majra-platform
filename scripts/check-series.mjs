@@ -36,6 +36,21 @@ const clean = (t) =>
     .replace(/(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*[\d٠-٩]+/g, " ")
     .replace(/\b\d{2}-\d{2}\b/g, " ");
 
+// حالة اختبار للفاحص نفسه: اللينك بيعدّي، والرقم اللي جوّه نص اللينك بيترصد.
+{
+  const cases = [
+    { t: "شوف [خواص الموائع](/series/fm-s1-e1/) الأول", expect: [] },
+    { t: "الطول [10.5 متر](/series/fm-s1-e1/) في الماسورة", expect: ["10.5"] },
+  ];
+  for (const c of cases) {
+    const got = digits(clean(c.t));
+    if (JSON.stringify(got) !== JSON.stringify(c.expect)) {
+      console.error(`✗ حالة اختبار الفاحص فشلت: «${c.t}» → ${JSON.stringify(got)} بدل ${JSON.stringify(c.expect)}`);
+      process.exit(3);
+    }
+  }
+}
+
 for (const s of seasons) {
   const units = unitsOf(s.code);
   ok(units.length > 0, `${s.id}: السلسلة ${s.code} مش موجودة في المنهج`);
