@@ -19,6 +19,8 @@ vm.runInContext(fs.readFileSync(SRC, "utf8"), ctx);
 const B = ctx.BANK_INDEX;
 if (!B?.items?.length) throw new Error("BANK_INDEX فاضي أو مش موجود");
 
+const ttById = new Map();
+for (const i of B.items) if (i.tt) ttById.set(i.t, i.tt);
 const items = B.items.map((i) => ({
   i: i.i,
   t: i.t,
@@ -33,7 +35,7 @@ const groups = {};
 const topics = {};
 for (const it of items) {
   groups[it.g] = (groups[it.g] ?? 0) + 1;
-  const t = (topics[it.t] ??= { n: 0, ar: it.tt });
+  const t = (topics[it.t] ??= { n: 0, ar: ttById.get(it.t) ?? it.t });
   t.n++;
 }
 
