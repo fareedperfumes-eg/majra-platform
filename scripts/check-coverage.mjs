@@ -72,6 +72,9 @@ const total = cur.series.reduce((a, s) => a + (s.units ?? []).length, 0);
 const percent = total ? Math.round((covered.size / total) * 100) : 0;
 
 const fails = [];
+const warnings = [];
+// --strict-pages: في CI بعد بناء مضمون، غياب صفحة = فشل. بره CI غياب out/ معناه «مفيش بناء»، مش «بيانات غلط».
+const STRICT = process.argv.includes("--strict-pages");
 fails.push(...fails0);
 const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), console.log("✗", msg)));
 
@@ -82,8 +85,8 @@ const PAT = /التغطية:\s*([٠-٩]+)\s*من\s*([٠-٩]+)\s*وحدة\s*—\s
 const PAT2 = /([٠-٩]+) وحدة هي خطة المنهج كاملة، والمنشور ([٠-٩]+) حلقة في ([٠-٩]+) سلاسل/;
 for (const page of ["out/series/index.html", "out/curriculum/index.html"]) {
   if (!fs.existsSync(path.join(ROOT, page))) {
-    fails.push(`${page} مش موجود`);
-    console.log("✗", `${page} مش موجود`);
+    const msg = `${page} مش موجود — مفيش بناء، اتخطّت مقارنة الصفحة`;
+    if (STRICT) { fails.push(msg); console.log("✗", msg); } else { warnings.push(msg); console.log("⚠", msg); }
     continue;
   }
   const m = read(page).replace(/<!-- -->/g, "").match(PAT);
@@ -117,5 +120,11 @@ ok(json.episodes === episodes && json.series === seriesSet.size,
 if (fails.length) {
   console.error(`\nفشل فحص التغطية: ${fails.length}`);
   process.exit(1);
+}
+if (warnings.length) {
+  console.log(`\n⚠ ${warnings.length} تحذير: مفيش بناء للموقع (out/)، فمقارنة الصفحتين اتخطّت. البيانات والملف المولَّد سليمين.`);
+  console.log(`  عشان تعمل المقارنة الكاملة: NEXT_PUBLIC_BASE_PATH=/majra-platform npm run build ثم نفس الأمر بـ--strict-pages.`);
+  console.log(`\nالتغطية ${covered.size} من ${total} وحدة (${percent}٪) — مطابقة في الملف المولَّد.`);
+  process.exit(0);
 }
 console.log(`\nالتغطية ${covered.size} من ${total} وحدة (${percent}٪) — مطابقة في الصفحتين وفي الملف.`);
