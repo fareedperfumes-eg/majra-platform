@@ -6190,5 +6190,28 @@
       "source_id": "SRC/TM-5-814-3",
       "v": "⁦40⁩"
     }
+  ],
+  "wt-s1-e20": [
+    {
+      "crop": "/downloads/wt-s1-crops/230-reuse-p4-9.png",
+      "crop_kind": "page",
+      "page": "4",
+      "source_id": "SRC/EPA-600-R-12-618",
+      "v": "⁦10⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/230-reuse-p4-10.png",
+      "crop_kind": "page",
+      "page": "4",
+      "source_id": "SRC/EPA-600-R-12-618",
+      "v": "⁦500⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/230-reuse-p4-11.png",
+      "crop_kind": "page",
+      "page": "4",
+      "source_id": "SRC/EPA-600-R-12-618",
+      "v": "⁦6⁩"
+    }
   ]
 }
