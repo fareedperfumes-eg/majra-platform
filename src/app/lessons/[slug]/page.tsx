@@ -82,6 +82,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
                         <td
                           key={`${row[0]}-${i}`}
                           data-label={section.table!.head[i]}
+                          dir={/[\u0600-\u06FF]/.test(cell) ? undefined : "ltr"}
                           className={
                             (i === 0
                               ? "border-b border-line px-3 py-2 text-start font-semibold text-ink"
