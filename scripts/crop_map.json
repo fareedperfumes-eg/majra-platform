@@ -5449,5 +5449,21 @@
       "crop_kind": "page",
       "source_id": "SRC/ORI-RCR-INTRO"
     }
+  ],
+  "rt-s1-e17": [
+    {
+      "page": 147,
+      "v": "⁦16⁩",
+      "crop": "/downloads/rt-s1-crops/22-17-p147-e17-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WWC-HANDBOOK-5"
+    },
+    {
+      "page": 146,
+      "v": "⁦4⁩",
+      "crop": "/downloads/rt-s1-crops/22-17-p146-e17-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/WWC-HANDBOOK-5"
+    }
   ]
 }
