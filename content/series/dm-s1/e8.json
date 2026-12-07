@@ -165,8 +165,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 344
+      "code_source": "src_dash"
     },
     {
       "v": "⁦3.2⁩",
@@ -177,8 +176,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 344
+      "code_source": "src_dash"
     },
     {
       "v": "⁦3.8⁩",
@@ -189,8 +187,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 344
+      "code_source": "src_dash"
     },
     {
       "v": "⁦3/2⁩",
@@ -201,8 +198,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 344
+      "code_source": "src_dash"
     },
     {
       "v": "⁦1,000 إلى 2,200⁩",
@@ -213,8 +209,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 344
+      "code_source": "src_dash"
     }
   ],
   "rules": [

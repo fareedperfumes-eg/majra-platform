@@ -186,8 +186,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦1968⁩",
@@ -198,8 +197,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦9.6 km⁩",
@@ -210,8 +208,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦50 percent⁩",
@@ -222,8 +219,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦84 years⁩",
@@ -234,8 +230,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦120 m⁩",
@@ -246,8 +241,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦25 mm⁩",
@@ -258,8 +252,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦7.6 m per 1,000 years⁩",
@@ -270,8 +263,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦76 mm per decade⁩",
@@ -282,8 +274,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦47 to 95 mm/km⁩",
@@ -294,8 +285,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦760 m/yr⁩",
@@ -306,8 +296,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦5,000 years⁩",
@@ -318,8 +307,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦3.2 to 9.7 km⁩",
@@ -330,8 +318,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦12 m/yr⁩",
@@ -342,8 +329,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦0.6 m/yr⁩",
@@ -354,8 +340,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦305 m/yr⁩",
@@ -366,8 +351,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦69 years⁩",
@@ -378,8 +362,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦15 m⁩",
@@ -390,8 +373,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦366 m⁩",
@@ -402,8 +384,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     }
   ],
   "rules": [

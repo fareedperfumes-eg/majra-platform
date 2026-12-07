@@ -184,7 +184,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.03⁩",
@@ -196,7 +197,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.10⁩",
@@ -208,7 +210,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.15⁩",
@@ -220,7 +223,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.50⁩",
@@ -232,7 +236,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦2.5⁩",
@@ -244,7 +249,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦13⁩",
@@ -256,7 +262,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
@@ -268,7 +275,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦8⁩",
@@ -280,7 +288,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 220
+      "page": 220,
+      "page_source": "prose"
     },
     {
       "v": "⁦6⁩",
@@ -292,7 +301,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     },
     {
       "v": "⁦4⁩",
@@ -304,7 +314,8 @@
       "type": "source",
       "code": "74",
       "code_source": "registry",
-      "page": 219
+      "page": 219,
+      "page_source": "prose"
     }
   ],
   "rules": [

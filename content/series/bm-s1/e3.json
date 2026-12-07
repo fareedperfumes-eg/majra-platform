@@ -183,7 +183,8 @@
       "type": "source",
       "code": "212",
       "code_source": "registry",
-      "page": 28
+      "page": 28,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.18⁩",
@@ -194,8 +195,7 @@
       "source_id": "SRC/ERDC-CAD-R62",
       "type": "source",
       "code": "212",
-      "code_source": "registry",
-      "page": 28
+      "code_source": "registry"
     },
     {
       "v": "⁦0.35⁩",
@@ -206,8 +206,7 @@
       "source_id": "SRC/ERDC-CAD-R62",
       "type": "source",
       "code": "212",
-      "code_source": "registry",
-      "page": 28
+      "code_source": "registry"
     },
     {
       "v": "⁦2.00⁩",
@@ -218,8 +217,7 @@
       "source_id": "SRC/ERDC-CAD-R62",
       "type": "source",
       "code": "212",
-      "code_source": "registry",
-      "page": 28
+      "code_source": "registry"
     },
     {
       "v": "⁦60⁩",
@@ -230,8 +228,7 @@
       "source_id": "SRC/ERDC-CAD-R62",
       "type": "source",
       "code": "212",
-      "code_source": "registry",
-      "page": 31
+      "code_source": "registry"
     },
     {
       "v": "⁦20⁩",
@@ -242,8 +239,7 @@
       "source_id": "SRC/ERDC-CAD-R62",
       "type": "source",
       "code": "212",
-      "code_source": "registry",
-      "page": 31
+      "code_source": "registry"
     },
     {
       "v": "⁦102⁩",
@@ -254,8 +250,7 @@
       "source_id": "SRC/ERDC-CAD-R62",
       "type": "source",
       "code": "212",
-      "code_source": "registry",
-      "page": 31
+      "code_source": "registry"
     }
   ],
   "rules": [

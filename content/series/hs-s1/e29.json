@@ -199,7 +199,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 642
+      "page": 642,
+      "page_source": "prose"
     },
     {
       "v": "12",
@@ -210,7 +211,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 642
+      "page": 642,
+      "page_source": "prose"
     },
     {
       "v": "8-9",
@@ -221,7 +223,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 642
+      "page": 642,
+      "page_source": "prose"
     },
     {
       "v": "6",
@@ -232,7 +235,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 642
+      "page": 642,
+      "page_source": "prose"
     },
     {
       "v": "44",
@@ -243,7 +247,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 654
+      "page": 654,
+      "page_source": "prose"
     },
     {
       "v": "18",
@@ -254,7 +259,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 654
+      "page": 654,
+      "page_source": "prose"
     },
     {
       "v": "95",
@@ -265,7 +271,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 657
+      "page": 657,
+      "page_source": "prose"
     },
     {
       "v": "98",
@@ -276,7 +283,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 657
+      "page": 657,
+      "page_source": "prose"
     },
     {
       "v": "92.5",
@@ -287,7 +295,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 657
+      "page": 657,
+      "page_source": "prose"
     },
     {
       "v": "90",
@@ -298,7 +307,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 657
+      "page": 657,
+      "page_source": "prose"
     },
     {
       "v": "من -2 إلى +2",
@@ -309,7 +319,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 657
+      "page": 657,
+      "page_source": "prose"
     },
     {
       "v": "75",
@@ -320,7 +331,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 657
+      "page": 657,
+      "page_source": "prose"
     }
   ],
   "script": {

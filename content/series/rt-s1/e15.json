@@ -184,7 +184,8 @@
       "source_id": "SRC/FHWA-HIF-23-008",
       "type": "source",
       "code": null,
-      "page": 36
+      "page": 36,
+      "page_source": "prose"
     },
     {
       "v": "⁦129⁩",
@@ -195,7 +196,8 @@
       "source_id": "SRC/FHWA-HIF-23-008",
       "type": "source",
       "code": null,
-      "page": 36
+      "page": 36,
+      "page_source": "prose"
     },
     {
       "v": "⁦18⁩",
@@ -206,7 +208,8 @@
       "source_id": "SRC/FHWA-HIF-23-008",
       "type": "source",
       "code": null,
-      "page": 36
+      "page": 36,
+      "page_source": "prose"
     },
     {
       "v": "⁦300⁩",
@@ -217,7 +220,8 @@
       "source_id": "SRC/FHWA-HIF-23-008",
       "type": "source",
       "code": null,
-      "page": 36
+      "page": 36,
+      "page_source": "prose"
     },
     {
       "v": "⁦62⁩",
@@ -228,7 +232,8 @@
       "source_id": "SRC/FHWA-HIF-23-008",
       "type": "source",
       "code": null,
-      "page": 36
+      "page": 36,
+      "page_source": "prose"
     },
     {
       "v": "⁦1.5⁩",
@@ -239,7 +244,8 @@
       "source_id": "SRC/FHWA-HIF-23-008",
       "type": "source",
       "code": null,
-      "page": 36
+      "page": 36,
+      "page_source": "prose"
     }
   ],
   "rules": [

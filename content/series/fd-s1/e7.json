@@ -173,7 +173,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 186
+      "page": 186,
+      "page_source": "prose"
     },
     {
       "v": "⁦2t² − 16t + 35⁩",
@@ -184,7 +185,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 193
+      "page": 193,
+      "page_source": "prose"
     },
     {
       "v": "⁦4t − 16⁩",
@@ -195,7 +197,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 193
+      "page": 193,
+      "page_source": "prose"
     },
     {
       "v": "⁦1, 5⁩",
@@ -206,7 +209,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 194
+      "page": 194,
+      "page_source": "prose"
     },
     {
       "v": "⁦−12⁩",
@@ -217,7 +221,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 194
+      "page": 194,
+      "page_source": "prose"
     },
     {
       "v": "⁦4⁩",
@@ -228,7 +233,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 194
+      "page": 194,
+      "page_source": "prose"
     },
     {
       "v": "⁦15x¹⁰⁰ − 3x¹² + 5x − 46⁩",
@@ -239,7 +245,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 205
+      "page": 205,
+      "page_source": "prose"
     },
     {
       "v": "⁦1500x⁹⁹ − 36x¹¹ + 5⁩",
@@ -250,7 +257,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 205
+      "page": 205,
+      "page_source": "prose"
     },
     {
       "v": "⁦2t⁶ + 7t⁻⁶⁩",
@@ -261,7 +269,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 205
+      "page": 205,
+      "page_source": "prose"
     },
     {
       "v": "⁦12t⁵ − 42t⁻⁷⁩",
@@ -272,7 +281,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 205
+      "page": 205,
+      "page_source": "prose"
     }
   ],
   "script": {

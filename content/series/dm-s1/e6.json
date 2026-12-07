@@ -143,8 +143,7 @@
       "source_id": "SRC/USBR-ACAP85",
       "type": "source",
       "code": "165",
-      "code_source": "src_dash",
-      "page": 1
+      "code_source": "src_dash"
     },
     {
       "v": "⁦2⁩",
@@ -155,8 +154,7 @@
       "source_id": "SRC/USBR-ACAP85",
       "type": "source",
       "code": "165",
-      "code_source": "src_dash",
-      "page": 1
+      "code_source": "src_dash"
     },
     {
       "v": "⁦1975⁩",
@@ -167,8 +165,7 @@
       "source_id": "SRC/USBR-ACAP85",
       "type": "source",
       "code": "165",
-      "code_source": "src_dash",
-      "page": 1
+      "code_source": "src_dash"
     },
     {
       "v": "⁦3⁩",
@@ -179,8 +176,7 @@
       "source_id": "SRC/USBR-ACAP85",
       "type": "source",
       "code": "165",
-      "code_source": "src_dash",
-      "page": 5
+      "code_source": "src_dash"
     },
     {
       "v": "⁦1.0 قدم⁩",
@@ -191,8 +187,7 @@
       "source_id": "SRC/USBR-ACAP85",
       "type": "source",
       "code": "165",
-      "code_source": "src_dash",
-      "page": 5
+      "code_source": "src_dash"
     },
     {
       "v": "⁦0.1 قدم⁩",
@@ -203,8 +198,7 @@
       "source_id": "SRC/USBR-ACAP85",
       "type": "source",
       "code": "165",
-      "code_source": "src_dash",
-      "page": 5
+      "code_source": "src_dash"
     },
     {
       "v": "⁦0.01 قدم⁩",
@@ -215,8 +209,7 @@
       "source_id": "SRC/USBR-ACAP85",
       "type": "source",
       "code": "165",
-      "code_source": "src_dash",
-      "page": 5
+      "code_source": "src_dash"
     },
     {
       "v": "⁦1.0 متر⁩",
@@ -227,8 +220,7 @@
       "source_id": "SRC/USBR-ACAP85",
       "type": "source",
       "code": "165",
-      "code_source": "src_dash",
-      "page": 5
+      "code_source": "src_dash"
     }
   ],
   "rules": [

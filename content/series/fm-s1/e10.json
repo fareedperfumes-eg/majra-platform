@@ -183,7 +183,8 @@
       "type": "source",
       "code": "201",
       "code_source": "registry",
-      "page": 10
+      "page": 10,
+      "page_source": "prose"
     },
     {
       "v": "⁦1⁩",
@@ -195,7 +196,8 @@
       "type": "source",
       "code": "201",
       "code_source": "registry",
-      "page": 10
+      "page": 10,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
@@ -207,7 +209,8 @@
       "type": "source",
       "code": "201",
       "code_source": "registry",
-      "page": 10
+      "page": 10,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -219,7 +222,8 @@
       "type": "source",
       "code": "201",
       "code_source": "registry",
-      "page": 12
+      "page": 12,
+      "page_source": "prose"
     }
   ],
   "rules": [

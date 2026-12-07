@@ -173,7 +173,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 33
+      "page": 33,
+      "page_source": "prose"
     },
     {
       "v": "25",
@@ -185,7 +186,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 33
+      "page": 33,
+      "page_source": "prose"
     },
     {
       "v": "600",
@@ -197,7 +199,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 37
+      "page": 37,
+      "page_source": "prose"
     },
     {
       "v": "من 3 إلى 4.5",
@@ -209,7 +212,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 37
+      "page": 37,
+      "page_source": "prose"
     },
     {
       "v": "1.60",
@@ -221,7 +225,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 49
+      "page": 49,
+      "page_source": "prose"
     },
     {
       "v": "1.63",
@@ -233,7 +238,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 49
+      "page": 49,
+      "page_source": "prose"
     },
     {
       "v": "0.0403",
@@ -245,7 +251,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 49
+      "page": 49,
+      "page_source": "prose"
     },
     {
       "v": "من 0.375 إلى 0.48",
@@ -257,7 +264,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 49
+      "page": 49,
+      "page_source": "prose"
     },
     {
       "v": "2.5",
@@ -269,7 +277,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 43
+      "page": 43,
+      "page_source": "prose"
     },
     {
       "v": "1.5000",
@@ -281,7 +290,8 @@
       "type": "source",
       "code": "73",
       "code_source": "registry",
-      "page": 44
+      "page": 44,
+      "page_source": "prose"
     }
   ],
   "script": {

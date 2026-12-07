@@ -203,8 +203,7 @@
       "source_id": "SRC/NASA-TURB-GUIDE",
       "type": "source",
       "code": "166",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦10¹⁸⁩",
@@ -215,8 +214,7 @@
       "source_id": "SRC/NASA-TURB-GUIDE",
       "type": "source",
       "code": "166",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦18⁩",
@@ -227,8 +225,7 @@
       "source_id": "SRC/NASA-TURB-GUIDE",
       "type": "source",
       "code": "166",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦0.66⁩",
@@ -239,8 +236,7 @@
       "source_id": "SRC/NASA-TURB-GUIDE",
       "type": "source",
       "code": "166",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦14.23⁩",
@@ -251,8 +247,7 @@
       "source_id": "SRC/NASA-TURB-GUIDE",
       "type": "source",
       "code": "166",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     }
   ],
   "rules": [

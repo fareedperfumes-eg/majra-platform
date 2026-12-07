@@ -176,7 +176,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 14
+      "page": 14,
+      "page_source": "prose"
     },
     {
       "v": "3",
@@ -187,7 +188,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 14
+      "page": 14,
+      "page_source": "prose"
     },
     {
       "v": "5",
@@ -198,7 +200,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 14
+      "page": 14,
+      "page_source": "prose"
     },
     {
       "v": "3",
@@ -209,7 +212,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 15
+      "page": 15,
+      "page_source": "prose"
     },
     {
       "v": "4",
@@ -220,7 +224,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 15
+      "page": 15,
+      "page_source": "prose"
     },
     {
       "v": "2",
@@ -231,7 +236,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 20
+      "page": 20,
+      "page_source": "prose"
     },
     {
       "v": "2.35",
@@ -242,7 +248,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 21
+      "page": 21,
+      "page_source": "prose"
     },
     {
       "v": "1.65",
@@ -253,7 +260,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 21
+      "page": 21,
+      "page_source": "prose"
     },
     {
       "v": "0.8",
@@ -264,7 +272,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 21
+      "page": 21,
+      "page_source": "prose"
     },
     {
       "v": "0.26",
@@ -275,7 +284,8 @@
       "source_id": "SRC/NPTEL-IITKGP-WRE",
       "type": "source",
       "code": null,
-      "page": 21
+      "page": 21,
+      "page_source": "prose"
     }
   ],
   "script": {

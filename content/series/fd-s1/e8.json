@@ -168,7 +168,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 411
+      "page": 411,
+      "page_source": "prose"
     },
     {
       "v": "⁦(1/5)x⁵ + (3/2)x² − 9x + c⁩",
@@ -179,7 +180,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 413
+      "page": 413,
+      "page_source": "prose"
     },
     {
       "v": "⁦5t³ − 10t⁻⁶ + 4⁩",
@@ -190,7 +192,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 419
+      "page": 419,
+      "page_source": "prose"
     },
     {
       "v": "⁦(5/4)t⁴ + 2t⁻⁵ + 4t + c⁩",
@@ -201,7 +204,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 419
+      "page": 419,
+      "page_source": "prose"
     },
     {
       "v": "⁦Δx = 2/n⁩",
@@ -212,7 +216,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 465
+      "page": 465,
+      "page_source": "prose"
     },
     {
       "v": "⁦[0, 2]⁩",
@@ -223,7 +228,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 465
+      "page": 465,
+      "page_source": "prose"
     },
     {
       "v": "⁦(b − a)/n⁩",
@@ -234,7 +240,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 465
+      "page": 465,
+      "page_source": "prose"
     }
   ],
   "script": {

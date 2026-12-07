@@ -184,7 +184,8 @@
       "source_id": "SRC/SENSORS-2021-4175",
       "type": "source",
       "code": null,
-      "page": 12
+      "page": 12,
+      "page_source": "prose"
     },
     {
       "v": "⁦44290⁩",
@@ -195,7 +196,8 @@
       "source_id": "SRC/SENSORS-2021-4175",
       "type": "source",
       "code": null,
-      "page": 12
+      "page": 12,
+      "page_source": "prose"
     },
     {
       "v": "⁦52279⁩",
@@ -206,7 +208,8 @@
       "source_id": "SRC/SENSORS-2021-4175",
       "type": "source",
       "code": null,
-      "page": 12
+      "page": 12,
+      "page_source": "prose"
     },
     {
       "v": "⁦46⁩",
@@ -217,7 +220,8 @@
       "source_id": "SRC/SENSORS-2021-4175",
       "type": "source",
       "code": null,
-      "page": 12
+      "page": 12,
+      "page_source": "prose"
     },
     {
       "v": "⁦91⁩",
@@ -228,7 +232,8 @@
       "source_id": "SRC/SENSORS-2021-4175",
       "type": "source",
       "code": null,
-      "page": 12
+      "page": 12,
+      "page_source": "prose"
     },
     {
       "v": "⁦9⁩",
@@ -239,7 +244,8 @@
       "source_id": "SRC/SENSORS-2021-4175",
       "type": "source",
       "code": null,
-      "page": 12
+      "page": 12,
+      "page_source": "prose"
     }
   ],
   "rules": [

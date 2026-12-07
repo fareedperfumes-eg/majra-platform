@@ -177,8 +177,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 206
+      "code_source": "src_dash"
     },
     {
       "v": "⁦70 إلى 35 قدم⁩",
@@ -189,8 +188,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 206
+      "code_source": "src_dash"
     },
     {
       "v": "⁦50%⁩",
@@ -201,8 +199,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 207
+      "code_source": "src_dash"
     },
     {
       "v": "⁦25%⁩",
@@ -213,8 +210,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 207
+      "code_source": "src_dash"
     },
     {
       "v": "⁦80%⁩",
@@ -225,8 +221,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 207
+      "code_source": "src_dash"
     }
   ],
   "rules": [

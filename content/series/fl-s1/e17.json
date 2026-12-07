@@ -181,8 +181,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦10⁩",
@@ -193,8 +192,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦3⁩",
@@ -205,8 +203,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦50⁩",
@@ -217,8 +214,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦15⁩",
@@ -229,8 +225,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦45⁩",
@@ -241,8 +236,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦70⁩",
@@ -253,8 +247,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦200⁩",
@@ -265,8 +258,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦75⁩",
@@ -277,8 +269,7 @@
       "source_id": "SRC/FHWA-HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 8
+      "code_source": "registry"
     },
     {
       "v": "⁦2.6⁩",
@@ -290,7 +281,8 @@
       "type": "source",
       "code": "49",
       "code_source": "registry",
-      "page": 355
+      "page": 355,
+      "page_source": "prose"
     },
     {
       "v": "⁦3.2⁩",
@@ -302,7 +294,8 @@
       "type": "source",
       "code": "49",
       "code_source": "registry",
-      "page": 355
+      "page": 355,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.5⁩",
@@ -313,8 +306,7 @@
       "source_id": "SRC/HEC-RAS-REF-66",
       "type": "source",
       "code": "49",
-      "code_source": "registry",
-      "page": 356
+      "code_source": "registry"
     },
     {
       "v": "⁦0.6⁩",
@@ -325,8 +317,7 @@
       "source_id": "SRC/HEC-RAS-REF-66",
       "type": "source",
       "code": "49",
-      "code_source": "registry",
-      "page": 356
+      "code_source": "registry"
     },
     {
       "v": "⁦3.3⁩",
@@ -337,8 +328,7 @@
       "source_id": "SRC/HEC-RAS-REF-66",
       "type": "source",
       "code": "49",
-      "code_source": "registry",
-      "page": 356
+      "code_source": "registry"
     },
     {
       "v": "⁦3.0⁩",
@@ -349,8 +339,7 @@
       "source_id": "SRC/HEC-RAS-REF-66",
       "type": "source",
       "code": "49",
-      "code_source": "registry",
-      "page": 356
+      "code_source": "registry"
     }
   ],
   "script": {

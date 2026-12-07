@@ -273,7 +273,8 @@
       "type": "source",
       "code": "125",
       "code_source": "registry",
-      "page": 263
+      "page": 263,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -285,7 +286,8 @@
       "type": "source",
       "code": "125",
       "code_source": "registry",
-      "page": 228
+      "page": 228,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
@@ -297,7 +299,8 @@
       "type": "source",
       "code": "125",
       "code_source": "registry",
-      "page": 58
+      "page": 58,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
@@ -309,7 +312,8 @@
       "type": "source",
       "code": "125",
       "code_source": "registry",
-      "page": 282
+      "page": 282,
+      "page_source": "prose"
     },
     {
       "v": "⁦6⁩",
@@ -320,8 +324,7 @@
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry",
-      "page": 3
+      "code_source": "registry"
     },
     {
       "v": "⁦5⁩",
@@ -332,8 +335,7 @@
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry",
-      "page": 3
+      "code_source": "registry"
     },
     {
       "v": "⁦3.89⁩",
@@ -345,7 +347,8 @@
       "type": "source",
       "code": "197",
       "code_source": "registry",
-      "page": 55
+      "page": 55,
+      "page_source": "prose"
     },
     {
       "v": "⁦7,000⁩",
@@ -357,7 +360,8 @@
       "type": "source",
       "code": "197",
       "code_source": "registry",
-      "page": 55
+      "page": 55,
+      "page_source": "prose"
     },
     {
       "v": "⁦7.00⁩",
@@ -369,7 +373,8 @@
       "type": "source",
       "code": "197",
       "code_source": "registry",
-      "page": 61
+      "page": 61,
+      "page_source": "prose"
     },
     {
       "v": "⁦1×10⁻⁷⁩",
@@ -381,7 +386,8 @@
       "type": "source",
       "code": "197",
       "code_source": "registry",
-      "page": 61
+      "page": 61,
+      "page_source": "prose"
     }
   ],
   "script": {

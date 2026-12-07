@@ -175,7 +175,7 @@
       "type": "source",
       "code": "222",
       "code_source": "registry",
-      "page": 1
+      "page_pdf": 1
     },
     {
       "v": "⁦8⁩",
@@ -187,7 +187,7 @@
       "type": "source",
       "code": "222",
       "code_source": "registry",
-      "page": 5
+      "page_pdf": 5
     },
     {
       "v": "⁦4⁩",
@@ -199,7 +199,7 @@
       "type": "source",
       "code": "222",
       "code_source": "registry",
-      "page": 1
+      "page_pdf": 1
     },
     {
       "v": "⁦7⁩",
@@ -211,7 +211,7 @@
       "type": "source",
       "code": "222",
       "code_source": "registry",
-      "page": 5
+      "page_pdf": 5
     }
   ],
   "rules": [

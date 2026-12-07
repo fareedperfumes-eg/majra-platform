@@ -176,8 +176,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦8.44×10³⁩",
@@ -188,8 +187,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦1.90×10³⁩",
@@ -200,8 +198,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦1.05×10³⁩",
@@ -212,8 +209,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦8.79×10²⁩",
@@ -224,8 +220,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦8.06×10²⁩",
@@ -236,8 +231,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦1.29×10⁰⁩",
@@ -248,8 +242,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦1.98×10⁰⁩",
@@ -260,8 +253,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦1.25×10⁰⁩",
@@ -272,8 +264,7 @@
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
-      "code_source": "registry",
-      "page": 688
+      "code_source": "registry"
     },
     {
       "v": "⁦1 g/cm³ = 1000 kg/m³⁩",
@@ -285,7 +276,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 688
+      "page": 688,
+      "page_source": "prose"
     },
     {
       "v": "⁦10³⁩",
@@ -297,7 +289,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 688
+      "page": 688,
+      "page_source": "prose"
     },
     {
       "v": "⁦62.4 lb/ft³⁩",
@@ -308,8 +301,7 @@
       "source_id": "SRC/KING-1918",
       "type": "source",
       "code": "203",
-      "code_source": "registry",
-      "page": 11
+      "code_source": "registry"
     },
     {
       "v": "⁦62.424 lb/ft³⁩",
@@ -320,8 +312,7 @@
       "source_id": "SRC/KING-1918",
       "type": "source",
       "code": "203",
-      "code_source": "registry",
-      "page": 11
+      "code_source": "registry"
     },
     {
       "v": "⁦59.843 lb/ft³⁩",
@@ -332,8 +323,7 @@
       "source_id": "SRC/KING-1918",
       "type": "source",
       "code": "203",
-      "code_source": "registry",
-      "page": 11
+      "code_source": "registry"
     },
     {
       "v": "⁦1.00000⁩",
@@ -344,8 +334,7 @@
       "source_id": "SRC/KING-1918",
       "type": "source",
       "code": "203",
-      "code_source": "registry",
-      "page": 11
+      "code_source": "registry"
     },
     {
       "v": "⁦0.99907⁩",
@@ -356,8 +345,7 @@
       "source_id": "SRC/KING-1918",
       "type": "source",
       "code": "203",
-      "code_source": "registry",
-      "page": 11
+      "code_source": "registry"
     },
     {
       "v": "⁦0.95865⁩",
@@ -368,8 +356,7 @@
       "source_id": "SRC/KING-1918",
       "type": "source",
       "code": "203",
-      "code_source": "registry",
-      "page": 11
+      "code_source": "registry"
     },
     {
       "v": "⁦39.3 °F⁩",
@@ -380,8 +367,7 @@
       "source_id": "SRC/KING-1918",
       "type": "source",
       "code": "203",
-      "code_source": "registry",
-      "page": 11
+      "code_source": "registry"
     },
     {
       "v": "⁦0.01603 ft³/lb⁩",
@@ -392,8 +378,7 @@
       "source_id": "SRC/KING-1918",
       "type": "source",
       "code": "203",
-      "code_source": "registry",
-      "page": 11
+      "code_source": "registry"
     }
   ],
   "script": {

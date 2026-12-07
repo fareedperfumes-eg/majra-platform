@@ -154,7 +154,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 28
+      "page": 28,
+      "page_source": "prose"
     },
     {
       "v": "⁦5⁩",
@@ -166,7 +167,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 28
+      "page": 28,
+      "page_source": "prose"
     },
     {
       "v": "⁦1932⁩",
@@ -178,7 +180,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 28
+      "page": 28,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.33⁩",
@@ -190,7 +193,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 30
+      "page": 30,
+      "page_source": "prose"
     },
     {
       "v": "⁦26⁩",
@@ -202,7 +206,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 30
+      "page": 30,
+      "page_source": "prose"
     },
     {
       "v": "⁦162⁩",
@@ -214,7 +219,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 31
+      "page": 31,
+      "page_source": "prose"
     },
     {
       "v": "⁦من 0.130 إلى 0.260⁩",
@@ -226,7 +232,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 31
+      "page": 31,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.160⁩",
@@ -238,7 +245,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 31
+      "page": 31,
+      "page_source": "prose"
     },
     {
       "v": "⁦من 0.050 إلى 0.073⁩",
@@ -250,7 +258,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 31
+      "page": 31,
+      "page_source": "prose"
     },
     {
       "v": "⁦100⁩",
@@ -262,7 +271,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 31
+      "page": 31,
+      "page_source": "prose"
     }
   ],
   "rules": [

@@ -209,7 +209,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 207,
+      "page_source": "prose"
     },
     {
       "v": "20",
@@ -220,7 +222,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 207,
+      "page_source": "prose"
     },
     {
       "v": "50",
@@ -231,7 +235,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 207,
+      "page_source": "prose"
     },
     {
       "v": "1.13",
@@ -242,7 +248,9 @@
       "crop_kind": "page",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 207,
+      "page_source": "prose"
     },
     {
       "v": "24",
@@ -253,7 +261,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 207,
+      "page_source": "prose"
     },
     {
       "v": "3",
@@ -264,7 +274,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 207,
+      "page_source": "prose"
     },
     {
       "v": "0.6",
@@ -275,7 +287,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 209,
+      "page_source": "prose"
     },
     {
       "v": "0.0433",
@@ -286,7 +300,9 @@
       "crop_kind": "page",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 209,
+      "page_source": "prose"
     },
     {
       "v": "2",
@@ -297,7 +313,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 209,
+      "page_source": "prose"
     },
     {
       "v": "8, 3",
@@ -308,7 +326,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 209,
+      "page_source": "prose"
     }
   ],
   "script": {

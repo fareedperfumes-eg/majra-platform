@@ -168,8 +168,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     },
     {
       "v": "⁦1.0⁩",
@@ -180,8 +179,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     },
     {
       "v": "⁦0.67⁩",
@@ -192,8 +190,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     },
     {
       "v": "⁦1.5⁩",
@@ -204,8 +201,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     },
     {
       "v": "⁦0.4⁩",
@@ -216,8 +212,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     },
     {
       "v": "⁦0.5⁩",
@@ -228,8 +223,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     },
     {
       "v": "⁦0.17⁩",
@@ -240,8 +234,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     },
     {
       "v": "⁦0.33⁩",
@@ -252,8 +245,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     },
     {
       "v": "⁦0.125⁩",
@@ -264,8 +256,7 @@
       "source_id": "SRC/CEM-V-3",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 54
+      "code_source": "registry"
     }
   ],
   "rules": [

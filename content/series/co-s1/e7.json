@@ -156,8 +156,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦1,100⁩",
@@ -168,8 +167,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦1,300⁩",
@@ -180,8 +178,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦1,500⁩",
@@ -192,8 +189,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦1,800⁩",
@@ -204,8 +200,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦2,200⁩",
@@ -216,8 +211,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦4⁩",
@@ -228,8 +222,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 20
+      "code_source": "registry"
     },
     {
       "v": "⁦5⁩",
@@ -240,8 +233,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 20
+      "code_source": "registry"
     },
     {
       "v": "⁦10⁩",
@@ -252,8 +244,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 20
+      "code_source": "registry"
     },
     {
       "v": "⁦20⁩",
@@ -264,8 +255,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 20
+      "code_source": "registry"
     },
     {
       "v": "⁦2.8⁩",
@@ -276,8 +266,7 @@
       "source_id": "SRC/CEM-III-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 20
+      "code_source": "registry"
     }
   ],
   "rules": [

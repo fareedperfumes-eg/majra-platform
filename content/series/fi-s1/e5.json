@@ -175,8 +175,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "50",
@@ -188,7 +187,8 @@
       "type": "source",
       "code": "92",
       "code_source": "registry",
-      "page": 97
+      "page": 97,
+      "page_source": "prose"
     },
     {
       "v": "0.23",
@@ -199,8 +199,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 96
+      "code_source": "registry"
     },
     {
       "v": "1.04",
@@ -211,8 +210,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 96
+      "code_source": "registry"
     },
     {
       "v": "0.7",
@@ -223,8 +221,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 96
+      "code_source": "registry"
     },
     {
       "v": "100",
@@ -236,7 +233,8 @@
       "type": "source",
       "code": "92",
       "code_source": "registry",
-      "page": 98
+      "page": 98,
+      "page_source": "prose"
     },
     {
       "v": "0.8",
@@ -248,7 +246,8 @@
       "type": "source",
       "code": "92",
       "code_source": "registry",
-      "page": 99
+      "page": 99,
+      "page_source": "prose"
     },
     {
       "v": "45",
@@ -260,7 +259,8 @@
       "type": "source",
       "code": "92",
       "code_source": "registry",
-      "page": 99
+      "page": 99,
+      "page_source": "prose"
     },
     {
       "v": "3.86",
@@ -271,8 +271,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 102
+      "code_source": "registry"
     },
     {
       "v": "140",
@@ -283,8 +282,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 102
+      "code_source": "registry"
     },
     {
       "v": "0.45",
@@ -295,8 +293,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 102
+      "code_source": "registry"
     },
     {
       "v": "31.5",
@@ -307,8 +304,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 102
+      "code_source": "registry"
     },
     {
       "v": "8.16",
@@ -319,8 +315,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 102
+      "code_source": "registry"
     },
     {
       "v": "8",
@@ -331,8 +326,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 102
+      "code_source": "registry"
     },
     {
       "v": "20",
@@ -343,8 +337,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 110
+      "code_source": "registry"
     },
     {
       "v": "5",
@@ -355,8 +348,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 110
+      "code_source": "registry"
     },
     {
       "v": "15",
@@ -367,8 +359,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 110
+      "code_source": "registry"
     },
     {
       "v": "2",
@@ -379,8 +370,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 110
+      "code_source": "registry"
     },
     {
       "v": "3",
@@ -391,8 +381,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 110
+      "code_source": "registry"
     },
     {
       "v": "7",
@@ -403,8 +392,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 111
+      "code_source": "registry"
     },
     {
       "v": "42",
@@ -415,8 +403,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 111
+      "code_source": "registry"
     },
     {
       "v": "80",
@@ -427,8 +414,7 @@
       "source_id": "SRC/FAO-IM-M4",
       "type": "source",
       "code": "92",
-      "code_source": "registry",
-      "page": 111
+      "code_source": "registry"
     }
   ],
   "rules": [

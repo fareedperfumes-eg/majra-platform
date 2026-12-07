@@ -180,7 +180,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 20
+      "page": 20,
+      "page_source": "prose"
     },
     {
       "v": "⁦1 km = 1000 m⁩",
@@ -192,7 +193,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 20
+      "page": 20,
+      "page_source": "prose"
     },
     {
       "v": "⁦80 m = 0.080 km⁩",
@@ -204,7 +206,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 20
+      "page": 20,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.50 mi/min⁩",
@@ -216,7 +219,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 20
+      "page": 20,
+      "page_source": "prose"
     },
     {
       "v": "⁦13 m/s⁩",
@@ -228,7 +232,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 21
+      "page": 21,
+      "page_source": "prose"
     },
     {
       "v": "⁦7.86 g/cm³⁩",
@@ -240,7 +245,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 21
+      "page": 21,
+      "page_source": "prose"
     },
     {
       "v": "⁦7.86 × 10³ kg/m³⁩",
@@ -252,7 +258,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 21
+      "page": 21,
+      "page_source": "prose"
     },
     {
       "v": "⁦1 L = 10⁻³ m³⁩",
@@ -264,7 +271,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 16
+      "page": 16,
+      "page_source": "prose"
     },
     {
       "v": "⁦1 lb = 4.45 N⁩",
@@ -276,7 +284,8 @@
       "type": "source",
       "code": "202",
       "code_source": "registry",
-      "page": 22
+      "page": 22,
+      "page_source": "prose"
     }
   ],
   "script": {

@@ -7,6 +7,29 @@ from collections import Counter, defaultdict
 ROWS = '/downloads/صفوف-المصادر-1857a10e7-08798133.csv'
 REG = '/downloads/src-registry-c99248b7.csv'
 TRUSTED = {'madda': 'madda', 'sid_num': 'sid_num', 'lib_code': 'lib_code', 'src_dash': 'src_dash'}
+AR_DIGITS = '٠١٢٣٤٥٦٧٨٩'
+EDITION_PHRASES = ('من الطبعة', 'طبعة PDF', 'ملف الـPDF', 'مفيش أرقام صفحات مطبوعة')
+TAIL_PAGE = re.compile(r'—\s*ص\s*(\d+)\s*$')
+LOCAL_NUM = re.compile(r'ص\s*\d+\s*[-–]\s*\d+|[IVX]+-\d+-\d+|ص\s*\d+\s*\(')
+PDF_PAGE = re.compile(r'ص\s*(\d+)\s*(?:في ملف الـPDF|من الطبعة|طبعة PDF)')
+
+
+def norm_digits(s):
+    return ''.join(str(AR_DIGITS.index(ch)) if ch in AR_DIGITS else ch for ch in s)
+
+
+def classify_page(src):
+    """يرجّع (page, page_source, page_pdf). صفحة بس لو الذيل «— ص <أرقام>» بالظبط."""
+    s = norm_digits(src or '')
+    if any(e in s for e in EDITION_PHRASES):
+        m = PDF_PAGE.search(s)
+        num = m.group(1) if m else (re.search(r'(\d{1,4})', s).group(1) if re.search(r'(\d{1,4})', s) else None)
+        return None, None, (int(num) if num else None)
+    m = TAIL_PAGE.search(s)
+    if m:
+        n = int(m.group(1))
+        return n, ('volume' if n > 999 else 'prose'), None
+    return None, None, None
 WRITE = '--write' in sys.argv
 
 def load():
@@ -68,7 +91,7 @@ def main():
                                   'text_code': code, 'registry_code': reg[sid], 'src_id': sid})
                 stats['conflict'] += 1
                 continue
-            page = ref['printed_page'].strip() or None
+            page, page_source, page_pdf = classify_page(row.get('src') or '')
             if code:
                 row['code'] = code; row['code_source'] = source
                 stats['code_' + source] += 1
@@ -79,10 +102,16 @@ def main():
                 nulls.append({'series': series, 'episode': ep, 'idx': i,
                               'notation': note or 'none', 'source_id': sid, 'src': (row.get('src') or '')[:120]})
                 per_series[series]['null'] += 1
-            if page and 'page' not in row and 'printed_page' not in row:
-                row['page'] = int(page) if page.isdigit() else page
-                stats['page'] += 1
+            if page is not None and 'page' not in row and 'printed_page' not in row:
+                row['page'] = page
+                row['page_source'] = page_source
+                stats['page_' + page_source] += 1
                 per_series[series]['page'] += 1
+            elif page is None and 'page' not in row and 'printed_page' not in row:
+                stats['page_null'] += 1
+            if page_pdf is not None:
+                row['page_pdf'] = page_pdf
+                stats['page_pdf'] += 1
             changed = True
         if changed and WRITE:
             raw = open(f, encoding='utf-8').read()

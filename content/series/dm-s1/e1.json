@@ -159,7 +159,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 59
+      "page": 59,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -171,7 +172,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 59
+      "page": 59,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
@@ -183,7 +185,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 59
+      "page": 59,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
@@ -195,7 +198,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 59
+      "page": 59,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -207,7 +211,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 59
+      "page": 59,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -219,7 +224,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 60
+      "page": 60,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -231,7 +237,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 60
+      "page": 60,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -243,7 +250,8 @@
       "type": "source",
       "code": "74",
       "code_source": "src_dash",
-      "page": 61
+      "page": 61,
+      "page_source": "prose"
     }
   ],
   "rules": [

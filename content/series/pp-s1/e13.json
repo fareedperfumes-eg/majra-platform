@@ -199,8 +199,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦9.81⁩",
@@ -212,8 +211,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦1⁩",
@@ -225,8 +223,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦300⁩",
@@ -238,8 +235,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦4⁩",
@@ -251,8 +247,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦0.785⁩",
@@ -264,8 +259,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦500⁩",
@@ -277,8 +271,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦24.43⁩",
@@ -290,8 +283,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦4.79⁩",
@@ -303,8 +295,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦3.1416⁩",
@@ -316,8 +307,7 @@
       "kind": "source",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     },
     {
       "v": "⁦524.43⁩",
@@ -330,8 +320,7 @@
       "source_id": "SRC/NRCS-NEH-634-CH4",
       "type": "source",
       "code": "177",
-      "code_source": "lib_code",
-      "page": 634
+      "code_source": "lib_code"
     }
   ],
   "rules": [

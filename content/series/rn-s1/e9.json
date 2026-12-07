@@ -279,8 +279,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 10
+      "code_source": "registry"
     },
     {
       "v": "⁦0.7⁩",
@@ -291,8 +290,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 10
+      "code_source": "registry"
     },
     {
       "v": "⁦1⁩",
@@ -303,8 +301,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 10
+      "code_source": "registry"
     },
     {
       "v": "⁦0.0216⁩",
@@ -315,8 +312,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 14
+      "code_source": "registry"
     },
     {
       "v": "⁦0.000293⁩",
@@ -327,8 +323,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 18
+      "code_source": "registry"
     },
     {
       "v": "⁦0.058⁩",
@@ -339,8 +334,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 18
+      "code_source": "registry"
     },
     {
       "v": "⁦2.65⁩",
@@ -351,8 +345,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 19
+      "code_source": "registry"
     },
     {
       "v": "⁦9.81⁩",
@@ -363,8 +356,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 19
+      "code_source": "registry"
     },
     {
       "v": "⁦100⁩",
@@ -375,8 +367,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 17
+      "code_source": "registry"
     },
     {
       "v": "⁦22.1⁩",
@@ -387,8 +378,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 19
+      "code_source": "registry"
     },
     {
       "v": "⁦0.32⁩",
@@ -399,8 +389,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 19
+      "code_source": "registry"
     },
     {
       "v": "⁦0.0014⁩",
@@ -411,8 +400,7 @@
       "source_id": "SRC/USBR-DEGRADATION",
       "type": "source",
       "code": "218",
-      "code_source": "registry",
-      "page": 19
+      "code_source": "registry"
     }
   ],
   "rules": [

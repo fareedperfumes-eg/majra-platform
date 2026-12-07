@@ -174,7 +174,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 1003
+      "page": 1003,
+      "page_source": "volume"
     },
     {
       "v": "⁦4xy³⁩",
@@ -185,7 +186,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 1004
+      "page": 1004,
+      "page_source": "volume"
     },
     {
       "v": "⁦6x²y²⁩",
@@ -196,7 +198,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 1004
+      "page": 1004,
+      "page_source": "volume"
     },
     {
       "v": "⁦f_xx = −4cos(2x) − 2e^(5y)⁩",
@@ -207,7 +210,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 1018
+      "page": 1018,
+      "page_source": "volume"
     },
     {
       "v": "⁦f_xy = f_yx = −10x·e^(5y)⁩",
@@ -218,7 +222,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 1018
+      "page": 1018,
+      "page_source": "volume"
     }
   ],
   "script": {

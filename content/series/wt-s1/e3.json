@@ -136,8 +136,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦0.25 إلى 1.0⁩",
@@ -149,8 +148,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦500 إلى 1000⁩",
@@ -162,8 +160,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦1000⁩",
@@ -175,8 +172,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦30 إلى 60⁩",
@@ -188,8 +184,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦20 إلى 100⁩",
@@ -201,8 +196,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦36,000 إلى 360,000⁩",
@@ -214,8 +208,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "30 mg/L",
@@ -395,8 +388,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦2.0⁩",
@@ -408,8 +400,7 @@
       "source_id": "SRC/TM-5-813-3",
       "type": "source",
       "code": "189",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     }
   ],
   "script": {

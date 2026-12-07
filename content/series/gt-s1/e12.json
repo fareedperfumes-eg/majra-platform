@@ -184,7 +184,8 @@
       "type": "source",
       "code": "81",
       "code_source": "registry",
-      "page": 3
+      "page": 3,
+      "page_source": "prose"
     },
     {
       "v": "⁦96⁩",
@@ -196,7 +197,8 @@
       "type": "source",
       "code": "81",
       "code_source": "registry",
-      "page": 3
+      "page": 3,
+      "page_source": "prose"
     },
     {
       "v": "⁦10⁩",
@@ -208,7 +210,8 @@
       "type": "source",
       "code": "81",
       "code_source": "registry",
-      "page": 3
+      "page": 3,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -220,7 +223,8 @@
       "type": "source",
       "code": "81",
       "code_source": "registry",
-      "page": 4
+      "page": 4,
+      "page_source": "prose"
     },
     {
       "v": "⁦1⁩",
@@ -232,7 +236,8 @@
       "type": "source",
       "code": "81",
       "code_source": "registry",
-      "page": 4
+      "page": 4,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
@@ -244,7 +249,8 @@
       "type": "source",
       "code": "81",
       "code_source": "registry",
-      "page": 4
+      "page": 4,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -256,7 +262,8 @@
       "type": "source",
       "code": "81",
       "code_source": "registry",
-      "page": 4
+      "page": 4,
+      "page_source": "prose"
     }
   ],
   "rules": [

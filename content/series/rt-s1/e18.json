@@ -183,7 +183,8 @@
       "source_id": "SRC/WWC-HANDBOOK-5",
       "type": "source",
       "code": null,
-      "page": 53
+      "page": 53,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.05⁩",
@@ -194,7 +195,8 @@
       "source_id": "SRC/WWC-HANDBOOK-5",
       "type": "source",
       "code": null,
-      "page": 53
+      "page": 53,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.25⁩",
@@ -205,7 +207,8 @@
       "source_id": "SRC/WWC-HANDBOOK-5",
       "type": "source",
       "code": null,
-      "page": 54
+      "page": 54,
+      "page_source": "prose"
     }
   ],
   "rules": [

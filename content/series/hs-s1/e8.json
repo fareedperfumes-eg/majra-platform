@@ -238,7 +238,9 @@
       "crop_kind": "page",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 104,
+      "page_source": "prose"
     },
     {
       "v": "3.375",
@@ -249,7 +251,9 @@
       "crop_kind": "page",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 104,
+      "page_source": "prose"
     },
     {
       "v": "30, 25",
@@ -260,7 +264,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 104,
+      "page_source": "prose"
     },
     {
       "v": "0.5",
@@ -271,7 +277,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 104,
+      "page_source": "prose"
     },
     {
       "v": "30",
@@ -282,7 +290,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 105,
+      "page_source": "prose"
     },
     {
       "v": "0.4",
@@ -293,7 +303,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 105,
+      "page_source": "prose"
     },
     {
       "v": "12",
@@ -304,7 +316,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 105,
+      "page_source": "prose"
     },
     {
       "v": "100",
@@ -315,7 +329,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 105,
+      "page_source": "prose"
     },
     {
       "v": "2.2",
@@ -326,7 +342,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 105,
+      "page_source": "prose"
     },
     {
       "v": "1.5, 3, 2, 6",
@@ -337,7 +355,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 105,
+      "page_source": "prose"
     },
     {
       "v": "35, 6.0, 2.40, 0.025, 0.00035, 1.5",
@@ -348,7 +368,9 @@
       "crop_kind": "page",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 116,
+      "page_source": "prose"
     },
     {
       "v": "23.04, 1.52, 0.04, 2.44, 3703.18, 3705.62",
@@ -359,7 +381,9 @@
       "crop_kind": "page",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 116,
+      "page_source": "prose"
     },
     {
       "v": "1.62, 4.86, 7.20, 0.80, 0.78",
@@ -370,7 +394,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 116,
+      "page_source": "prose"
     },
     {
       "v": "0.0033, 2.42, 0.15, 0.02, 3703.03, 3703.00",
@@ -381,7 +407,9 @@
       "crop_kind": "page",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 116,
+      "page_source": "prose"
     },
     {
       "v": "0.276, 1.00, 0.64, 2.16, 8.5, 10.0",
@@ -392,7 +420,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 116,
+      "page_source": "prose"
     },
     {
       "v": "0.50, 170.0, 0.08163, 13.88, 16.30",
@@ -403,7 +433,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 118,
+      "page_source": "prose"
     },
     {
       "v": "1.50, 23.33, 8.45, 0.0425, 7.23, 16.18",
@@ -414,7 +446,9 @@
       "crop_kind": "page",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 118,
+      "page_source": "prose"
     },
     {
       "v": "0.48, 0.10510, 24",
@@ -425,7 +459,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 118,
+      "page_source": "prose"
     },
     {
       "v": "25.0, 5, 0.60, 1.80, 19.44, 5.86",
@@ -436,7 +472,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 118,
+      "page_source": "prose"
     },
     {
       "v": "0.44, 1.78, 19.66, 6.00, 0.36",
@@ -447,7 +485,9 @@
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": 118,
+      "page_source": "prose"
     }
   ],
   "script": {

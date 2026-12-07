@@ -183,7 +183,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 6
+      "page": 6,
+      "page_source": "prose"
     },
     {
       "v": "⁦2, 1, 4, 3, 0, 3⁩",
@@ -195,7 +196,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 20
+      "page": 20,
+      "page_source": "prose"
     }
   ],
   "script": {

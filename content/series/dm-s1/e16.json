@@ -182,8 +182,7 @@
       "source_id": "SRC/USBR-DS13-10",
       "type": "source",
       "code": "229",
-      "code_source": "src_dash",
-      "page": 10
+      "code_source": "src_dash"
     },
     {
       "v": "⁦من 8 إلى 12⁩",
@@ -194,8 +193,7 @@
       "source_id": "SRC/USBR-DS13-10",
       "type": "source",
       "code": "229",
-      "code_source": "src_dash",
-      "page": 10
+      "code_source": "src_dash"
     },
     {
       "v": "⁦4 بوصات⁩",
@@ -206,8 +204,7 @@
       "source_id": "SRC/USBR-DS13-10",
       "type": "source",
       "code": "229",
-      "code_source": "src_dash",
-      "page": 10
+      "code_source": "src_dash"
     },
     {
       "v": "⁦برنامجين⁩",
@@ -218,8 +215,7 @@
       "source_id": "SRC/USACE-EP-1110-2-13",
       "type": "source",
       "code": "223",
-      "code_source": "src_dash",
-      "page": 5
+      "code_source": "src_dash"
     },
     {
       "v": "⁦فئتين⁩",
@@ -230,8 +226,7 @@
       "source_id": "SRC/USACE-EP-1110-2-13",
       "type": "source",
       "code": "223",
-      "code_source": "src_dash",
-      "page": 5
+      "code_source": "src_dash"
     }
   ],
   "rules": [

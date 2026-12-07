@@ -223,8 +223,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.33⁩",
@@ -235,8 +234,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦25⁩",
@@ -247,8 +245,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦1.1⁩",
@@ -259,8 +256,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.4⁩",
@@ -271,8 +267,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.97⁩",
@@ -283,8 +278,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.76⁩",
@@ -295,8 +289,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦1.6⁩",
@@ -307,8 +300,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.73⁩",
@@ -319,8 +311,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.14⁩",
@@ -331,8 +322,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦71⁩",
@@ -343,8 +333,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦3.5⁩",
@@ -355,8 +344,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦14⁩",
@@ -367,8 +355,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.3⁩",
@@ -379,8 +366,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦1.8⁩",
@@ -391,8 +377,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.051⁩",
@@ -403,8 +388,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦0.0084⁩",
@@ -415,8 +399,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦215⁩",
@@ -427,8 +410,7 @@
       "source_id": "SRC/HEC-23",
       "type": "source",
       "code": "111",
-      "code_source": "registry",
-      "page": 4
+      "code_source": "registry"
     },
     {
       "v": "⁦2.5⁩",
@@ -439,8 +421,7 @@
       "source_id": "SRC/HDS-6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 6
+      "code_source": "registry"
     }
   ],
   "rules": [

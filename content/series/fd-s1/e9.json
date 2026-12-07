@@ -181,7 +181,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 4
+      "page": 4,
+      "page_source": "prose"
     },
     {
       "v": "⁦y = x⁻³⁄²⁩",
@@ -192,7 +193,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 4
+      "page": 4,
+      "page_source": "prose"
     },
     {
       "v": "⁦y(4) = 1/8⁩",
@@ -203,7 +205,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 6
+      "page": 6,
+      "page_source": "prose"
     },
     {
       "v": "⁦y′(4) = −3/64⁩",
@@ -214,7 +217,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 6
+      "page": 6,
+      "page_source": "prose"
     },
     {
       "v": "⁦2t·y′ + 4y = 3⁩",
@@ -225,7 +229,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 6
+      "page": 6,
+      "page_source": "prose"
     },
     {
       "v": "⁦y(1) = −4⁩",
@@ -236,7 +241,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 6
+      "page": 6,
+      "page_source": "prose"
     },
     {
       "v": "⁦y² = t² − 3⁩",
@@ -247,7 +253,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 8
+      "page": 8,
+      "page_source": "prose"
     },
     {
       "v": "⁦v = 50⁩",
@@ -258,7 +265,8 @@
       "source_id": "SRC/PAUL-CALC",
       "type": "source",
       "code": null,
-      "page": 11
+      "page": 11,
+      "page_source": "prose"
     }
   ],
   "script": {

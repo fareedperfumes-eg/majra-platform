@@ -198,7 +198,8 @@
       "type": "source",
       "code": "50",
       "code_source": "registry",
-      "page": 270
+      "page": 270,
+      "page_source": "prose"
     },
     {
       "v": "⁦10000⁩",
@@ -210,7 +211,8 @@
       "type": "source",
       "code": "50",
       "code_source": "registry",
-      "page": 274
+      "page": 274,
+      "page_source": "prose"
     },
     {
       "v": "⁦8⁩",
@@ -222,7 +224,8 @@
       "type": "source",
       "code": "50",
       "code_source": "registry",
-      "page": 274
+      "page": 274,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -233,8 +236,7 @@
       "source_id": "SRC/MODFLOW6",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦4⁩",
@@ -245,8 +247,7 @@
       "source_id": "SRC/MODFLOW6",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦9⁩",
@@ -258,7 +259,8 @@
       "type": "source",
       "code": "51",
       "code_source": "registry",
-      "page": 411
+      "page": 411,
+      "page_source": "prose"
     }
   ],
   "rules": [

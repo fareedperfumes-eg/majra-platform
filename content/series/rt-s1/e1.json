@@ -213,8 +213,7 @@
       "source_id": "SRC/USGS-TM6A55",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦9⁩",
@@ -225,8 +224,7 @@
       "source_id": "SRC/USGS-TM6A55",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦5⁩",
@@ -237,8 +235,7 @@
       "source_id": "SRC/USGS-TM6A55",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦7⁩",
@@ -249,8 +246,7 @@
       "source_id": "SRC/USGS-TM6A55",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦225⁩",
@@ -261,8 +257,7 @@
       "source_id": "SRC/USGS-TM6A55",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦6⁩",
@@ -273,8 +268,7 @@
       "source_id": "SRC/USGS-TM6A55",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦180⁩",
@@ -285,8 +279,7 @@
       "source_id": "SRC/USGS-TM6A55",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     }
   ],
   "rules": [

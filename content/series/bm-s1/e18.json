@@ -173,7 +173,8 @@
       "type": "source",
       "code": "50",
       "code_source": "registry",
-      "page": 270
+      "page": 270,
+      "page_source": "prose"
     },
     {
       "v": "⁦41⁩",
@@ -185,7 +186,8 @@
       "type": "source",
       "code": "50",
       "code_source": "registry",
-      "page": 270
+      "page": 270,
+      "page_source": "prose"
     },
     {
       "v": "⁦4⁩",
@@ -197,7 +199,8 @@
       "type": "source",
       "code": "49",
       "code_source": "registry",
-      "page": 61
+      "page": 61,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
@@ -208,8 +211,7 @@
       "source_id": "SRC/MODFLOW6",
       "type": "source",
       "code": "52",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     }
   ],
   "rules": [

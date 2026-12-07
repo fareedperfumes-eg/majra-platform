@@ -158,7 +158,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦2120⁩",
@@ -170,7 +171,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦1⁩",
@@ -182,7 +184,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦6⁩",
@@ -194,7 +197,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦20⁩",
@@ -206,7 +210,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦75⁩",
@@ -218,7 +223,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦900⁩",
@@ -230,7 +236,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦10⁩",
@@ -242,7 +249,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦7.5⁩",
@@ -254,7 +262,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦48⁩",
@@ -266,7 +275,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦38⁩",
@@ -278,7 +288,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦60⁩",
@@ -290,7 +301,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     },
     {
       "v": "⁦7⁩",
@@ -302,7 +314,8 @@
       "type": "source",
       "code": "78",
       "code_source": "registry",
-      "page": 204
+      "page": 204,
+      "page_source": "prose"
     }
   ],
   "rules": [

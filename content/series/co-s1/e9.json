@@ -192,8 +192,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦20⁩",
@@ -204,8 +203,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦4⁩",
@@ -216,8 +214,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦5⁩",
@@ -228,8 +225,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦10⁩",
@@ -240,8 +236,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦20⁩",
@@ -252,8 +247,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦10⁩",
@@ -264,8 +258,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦30⁩",
@@ -276,8 +269,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦50⁩",
@@ -288,8 +280,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     },
     {
       "v": "⁦60⁩",
@@ -300,8 +291,7 @@
       "source_id": "SRC/CEM-VI-5",
       "type": "source",
       "code": "43",
-      "code_source": "registry",
-      "page": 97
+      "code_source": "registry"
     }
   ],
   "rules": [

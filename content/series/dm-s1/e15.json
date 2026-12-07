@@ -197,8 +197,7 @@
       "source_id": "SRC/USACE-EM-4000",
       "type": "source",
       "code": "107",
-      "code_source": "src_dash",
-      "page": 370
+      "code_source": "src_dash"
     },
     {
       "v": "⁦100 سنة⁩",
@@ -209,8 +208,7 @@
       "source_id": "SRC/USACE-EM-4000",
       "type": "source",
       "code": "107",
-      "code_source": "src_dash",
-      "page": 370
+      "code_source": "src_dash"
     },
     {
       "v": "⁦نص السعة الأصلية⁩",
@@ -221,8 +219,7 @@
       "source_id": "SRC/USACE-EM-4000",
       "type": "source",
       "code": "107",
-      "code_source": "src_dash",
-      "page": 370
+      "code_source": "src_dash"
     },
     {
       "v": "⁦6%⁩",
@@ -233,8 +230,7 @@
       "source_id": "SRC/USACE-EM-4000",
       "type": "source",
       "code": "107",
-      "code_source": "src_dash",
-      "page": 370
+      "code_source": "src_dash"
     },
     {
       "v": "⁦100%⁩",
@@ -245,8 +241,7 @@
       "source_id": "SRC/USACE-EM-4000",
       "type": "source",
       "code": "107",
-      "code_source": "src_dash",
-      "page": 370
+      "code_source": "src_dash"
     },
     {
       "v": "⁦سعة الخزان⁩",
@@ -257,8 +252,7 @@
       "source_id": "SRC/USACE-EM-4000",
       "type": "source",
       "code": "107",
-      "code_source": "src_dash",
-      "page": 436
+      "code_source": "src_dash"
     }
   ],
   "rules": [

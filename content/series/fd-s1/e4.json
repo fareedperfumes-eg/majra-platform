@@ -180,7 +180,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 154
+      "page": 154,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
@@ -192,7 +193,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 154
+      "page": 154,
+      "page_source": "prose"
     },
     {
       "v": "⁦4, 36⁩",
@@ -204,7 +206,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 154
+      "page": 154,
+      "page_source": "prose"
     },
     {
       "v": "⁦33⁩",
@@ -216,7 +219,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 154
+      "page": 154,
+      "page_source": "prose"
     },
     {
       "v": "⁦100, 2, 50⁩",
@@ -228,7 +232,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 161
+      "page": 161,
+      "page_source": "prose"
     },
     {
       "v": "⁦175, 25, −125⁩",
@@ -240,7 +245,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 161
+      "page": 161,
+      "page_source": "prose"
     },
     {
       "v": "⁦0, 32, 100, 212⁩",
@@ -252,7 +258,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 164
+      "page": 164,
+      "page_source": "prose"
     },
     {
       "v": "⁦212 − 32⁩",
@@ -264,7 +271,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 164
+      "page": 164,
+      "page_source": "prose"
     },
     {
       "v": "⁦9/5⁩",
@@ -276,7 +284,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 164
+      "page": 164,
+      "page_source": "prose"
     },
     {
       "v": "⁦20, 110⁩",
@@ -288,7 +297,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 164
+      "page": 164,
+      "page_source": "prose"
     }
   ],
   "script": {

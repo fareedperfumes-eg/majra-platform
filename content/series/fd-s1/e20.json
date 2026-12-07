@@ -188,8 +188,7 @@
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦2⁩",
@@ -200,8 +199,7 @@
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦8⁩",
@@ -212,8 +210,7 @@
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦3⁩",
@@ -224,8 +221,7 @@
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     },
     {
       "v": "⁦2⁩",
@@ -236,8 +232,7 @@
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry",
-      "page": 1
+      "code_source": "registry"
     }
   ],
   "script": {

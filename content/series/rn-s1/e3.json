@@ -180,8 +180,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦0.014⁩",
@@ -192,8 +191,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦0.020⁩",
@@ -204,8 +202,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦0.025 to 0.033⁩",
@@ -216,8 +213,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦0.033 to 0.045⁩",
@@ -228,8 +224,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦0.075 to 0.150⁩",
@@ -240,8 +235,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦0.040 to 0.050⁩",
@@ -252,8 +246,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     },
     {
       "v": "⁦0.030 to 0.050⁩",
@@ -264,8 +257,7 @@
       "source_id": "SRC/HDS6",
       "type": "source",
       "code": "108",
-      "code_source": "registry",
-      "page": 2
+      "code_source": "registry"
     }
   ],
   "rules": [

@@ -175,8 +175,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 203
+      "code_source": "src_dash"
     },
     {
       "v": "⁦0.00079 قدم في الثانية⁩",
@@ -187,8 +186,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 203
+      "code_source": "src_dash"
     },
     {
       "v": "⁦35 قدم⁩",
@@ -199,8 +197,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 203
+      "code_source": "src_dash"
     },
     {
       "v": "⁦165 قدم⁩",
@@ -211,8 +208,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 203
+      "code_source": "src_dash"
     },
     {
       "v": "⁦0.212⁩",
@@ -232,8 +228,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 203
+      "code_source": "src_dash"
     },
     {
       "v": "⁦0.012 قدم مكعب في الثانية⁩",
@@ -271,8 +266,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 203
+      "code_source": "src_dash"
     },
     {
       "v": "⁦1,000 قدم⁩",
@@ -283,8 +277,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 203
+      "code_source": "src_dash"
     }
   ],
   "rules": [

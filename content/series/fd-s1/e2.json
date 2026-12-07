@@ -193,7 +193,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 196
+      "page": 196,
+      "page_source": "prose"
     },
     {
       "v": "⁦−4ac, 2a⁩",
@@ -205,7 +206,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 194
+      "page": 194,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.89, 112.44⁩",
@@ -217,7 +219,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 197
+      "page": 197,
+      "page_source": "prose"
     },
     {
       "v": "⁦56.67, 4666.67⁩",
@@ -229,7 +232,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 197
+      "page": 197,
+      "page_source": "prose"
     },
     {
       "v": "⁦1, 112⁩",
@@ -241,7 +245,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 197
+      "page": 197,
+      "page_source": "prose"
     },
     {
       "v": "⁦−3/2, 1⁩",
@@ -253,7 +258,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 215
+      "page": 215,
+      "page_source": "prose"
     },
     {
       "v": "⁦−2, 0, 2⁩",
@@ -265,7 +271,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 215
+      "page": 215,
+      "page_source": "prose"
     },
     {
       "v": "⁦3, −3, 7⁩",
@@ -277,7 +284,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 215
+      "page": 215,
+      "page_source": "prose"
     },
     {
       "v": "⁦1 ± √2⁩",
@@ -289,7 +297,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 216
+      "page": 216,
+      "page_source": "prose"
     },
     {
       "v": "⁦−0.4, 2.4⁩",
@@ -301,7 +310,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 216
+      "page": 216,
+      "page_source": "prose"
     },
     {
       "v": "⁦−1, 0, 3⁩",
@@ -313,7 +323,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 216
+      "page": 216,
+      "page_source": "prose"
     },
     {
       "v": "⁦2, −1, 2⁩",
@@ -325,7 +336,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 216
+      "page": 216,
+      "page_source": "prose"
     }
   ],
   "script": {

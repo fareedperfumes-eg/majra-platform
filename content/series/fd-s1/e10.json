@@ -174,7 +174,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 567
+      "page": 567,
+      "page_source": "prose"
     },
     {
       "v": "⁦(1, 3/2, −1/2 | 1/2)⁩",
@@ -186,7 +187,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 569
+      "page": 569,
+      "page_source": "prose"
     },
     {
       "v": "⁦(0, −15, 4 | −3)⁩",
@@ -198,7 +200,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 569
+      "page": 569,
+      "page_source": "prose"
     },
     {
       "v": "⁦(0, −15, 4 | 3)⁩",
@@ -210,7 +213,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 569
+      "page": 569,
+      "page_source": "prose"
     },
     {
       "v": "⁦(−10)(2) = −20⁩",
@@ -222,7 +226,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 584
+      "page": 584,
+      "page_source": "prose"
     },
     {
       "v": "⁦3 × 4⁩",
@@ -234,7 +239,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 585
+      "page": 585,
+      "page_source": "prose"
     },
     {
       "v": "⁦2 × 4⁩",
@@ -246,7 +252,8 @@
       "type": "source",
       "code": "116",
       "code_source": "registry",
-      "page": 585
+      "page": 585,
+      "page_source": "prose"
     }
   ],
   "script": {

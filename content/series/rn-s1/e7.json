@@ -184,8 +184,7 @@
       "source_id": "SRC/EM1110-2-4000",
       "type": "source",
       "code": "107",
-      "code_source": "registry",
-      "page": 128
+      "code_source": "registry"
     },
     {
       "v": "⁦25⁩",
@@ -196,8 +195,7 @@
       "source_id": "SRC/EM1110-2-4000",
       "type": "source",
       "code": "107",
-      "code_source": "registry",
-      "page": 128
+      "code_source": "registry"
     },
     {
       "v": "⁦1.0⁩",
@@ -208,8 +206,7 @@
       "source_id": "SRC/EM1110-2-4000",
       "type": "source",
       "code": "107",
-      "code_source": "registry",
-      "page": 128
+      "code_source": "registry"
     },
     {
       "v": "⁦0.006⁩",
@@ -220,8 +217,7 @@
       "source_id": "SRC/EM1110-2-4000",
       "type": "source",
       "code": "107",
-      "code_source": "registry",
-      "page": 128
+      "code_source": "registry"
     },
     {
       "v": "⁦1.25⁩",
@@ -232,8 +228,7 @@
       "source_id": "SRC/EM1110-2-4000",
       "type": "source",
       "code": "107",
-      "code_source": "registry",
-      "page": 128
+      "code_source": "registry"
     },
     {
       "v": "⁦0.8⁩",
@@ -244,8 +239,7 @@
       "source_id": "SRC/EM1110-2-4000",
       "type": "source",
       "code": "107",
-      "code_source": "registry",
-      "page": 128
+      "code_source": "registry"
     }
   ],
   "rules": [

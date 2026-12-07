@@ -184,7 +184,8 @@
       "source_id": "SRC/NIST-SP-1108R4",
       "type": "source",
       "code": null,
-      "page": 42
+      "page": 42,
+      "page_source": "prose"
     },
     {
       "v": "⁦28⁩",
@@ -195,7 +196,8 @@
       "source_id": "SRC/NIST-SP-1108R4",
       "type": "source",
       "code": null,
-      "page": 41
+      "page": 41,
+      "page_source": "prose"
     },
     {
       "v": "⁦700000⁩",
@@ -206,7 +208,8 @@
       "source_id": "SRC/NIST-SP-1108R4",
       "type": "source",
       "code": null,
-      "page": 41
+      "page": 41,
+      "page_source": "prose"
     },
     {
       "v": "⁦200000⁩",
@@ -217,7 +220,8 @@
       "source_id": "SRC/NIST-SP-1108R4",
       "type": "source",
       "code": null,
-      "page": 41
+      "page": 41,
+      "page_source": "prose"
     },
     {
       "v": "⁦400⁩",
@@ -228,7 +232,8 @@
       "source_id": "SRC/NIST-SP-1108R4",
       "type": "source",
       "code": null,
-      "page": 41
+      "page": 41,
+      "page_source": "prose"
     },
     {
       "v": "⁦12⁩",
@@ -239,7 +244,8 @@
       "source_id": "SRC/NIST-SP-1108R4",
       "type": "source",
       "code": null,
-      "page": 41
+      "page": 41,
+      "page_source": "prose"
     },
     {
       "v": "⁦8⁩",
@@ -250,7 +256,8 @@
       "source_id": "SRC/NIST-SP-1108R4",
       "type": "source",
       "code": null,
-      "page": 41
+      "page": 41,
+      "page_source": "prose"
     },
     {
       "v": "⁦500⁩",
@@ -261,7 +268,8 @@
       "source_id": "SRC/NIST-SP-1108R4",
       "type": "source",
       "code": null,
-      "page": 44
+      "page": 44,
+      "page_source": "prose"
     }
   ],
   "rules": [

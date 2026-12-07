@@ -173,7 +173,8 @@
       "source_id": "SRC/ORI-RCR-INTRO",
       "type": "source",
       "code": null,
-      "page": 96
+      "page": 96,
+      "page_source": "prose"
     }
   ],
   "rules": [

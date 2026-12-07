@@ -179,7 +179,8 @@
       "source_id": "SRC/ORI-RCR-INTRO",
       "type": "source",
       "code": null,
-      "page": 14
+      "page": 14,
+      "page_source": "prose"
     },
     {
       "v": "⁦55⁩",
@@ -190,7 +191,8 @@
       "source_id": "SRC/ORI-RCR-INTRO",
       "type": "source",
       "code": null,
-      "page": 14
+      "page": 14,
+      "page_source": "prose"
     }
   ],
   "rules": [

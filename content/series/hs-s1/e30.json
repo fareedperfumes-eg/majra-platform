@@ -213,7 +213,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 517
+      "page": 517,
+      "page_source": "prose"
     },
     {
       "v": "من 1 إلى 6",
@@ -224,7 +225,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 517
+      "page": 517,
+      "page_source": "prose"
     },
     {
       "v": "أكثر من 6",
@@ -235,7 +237,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 517
+      "page": 517,
+      "page_source": "prose"
     },
     {
       "v": "3",
@@ -246,7 +249,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 514
+      "page": 514,
+      "page_source": "prose"
     },
     {
       "v": "6",
@@ -257,7 +261,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 514
+      "page": 514,
+      "page_source": "prose"
     },
     {
       "v": "5",
@@ -268,7 +273,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 512
+      "page": 512,
+      "page_source": "prose"
     },
     {
       "v": "30",
@@ -279,7 +285,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 518
+      "page": 518,
+      "page_source": "prose"
     },
     {
       "v": "2",
@@ -290,7 +297,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 518
+      "page": 518,
+      "page_source": "prose"
     },
     {
       "v": "من 11 مساءً إلى 6 صباحًا",
@@ -301,7 +309,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 517
+      "page": 517,
+      "page_source": "prose"
     },
     {
       "v": "3",
@@ -312,7 +321,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 517
+      "page": 517,
+      "page_source": "prose"
     },
     {
       "v": "من 1 إلى 2",
@@ -323,7 +333,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 517
+      "page": 517,
+      "page_source": "prose"
     },
     {
       "v": "3",
@@ -334,7 +345,8 @@
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
       "code": null,
-      "page": 518
+      "page": 518,
+      "page_source": "prose"
     }
   ],
   "script": {

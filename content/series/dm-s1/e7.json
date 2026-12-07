@@ -170,8 +170,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 341
+      "code_source": "src_dash"
     },
     {
       "v": "⁦1 في 200⁩",
@@ -182,8 +181,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 341
+      "code_source": "src_dash"
     },
     {
       "v": "⁦1 قدم مكعب في الثانية⁩",
@@ -194,8 +192,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 342
+      "code_source": "src_dash"
     },
     {
       "v": "⁦12 ساعة⁩",
@@ -206,8 +203,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 342
+      "code_source": "src_dash"
     },
     {
       "v": "⁦0.1 قدم⁩",
@@ -218,8 +214,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 343
+      "code_source": "src_dash"
     },
     {
       "v": "⁦3,000 قدم مكعب في الثانية⁩",
@@ -230,8 +225,7 @@
       "source_id": "SRC/USBR-SMALL-DAMS",
       "type": "source",
       "code": "74",
-      "code_source": "src_dash",
-      "page": 343
+      "code_source": "src_dash"
     }
   ],
   "rules": [
