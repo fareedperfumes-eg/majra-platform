@@ -65,7 +65,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
         {[
-          { key: "levels", n: c.levels.length, label: "مستوى في الهيكل" },
+          { key: "levels", n: c.levels.length, label: "مستوى في الكورس" },
           { key: "topics", n: c.topics, label: "موضوعًا مسجَّلًا" },
           { key: "units", n: c.units, label: "وحدة في المنهج" },
           { key: "mcq", n: mcq, label: "سؤال اختيار من متعدد" },
