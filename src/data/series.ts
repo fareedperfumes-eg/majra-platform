@@ -10061,52 +10061,52 @@ export const seasons: Season[] = [
           {
             "v": "⁦3.6⁩",
             "what": "عدد المعالين المضاف لكل وحدة إسكان عند حساب السكان المقيمين",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-1.2 Dependents and Others» — ص5"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-1.2 Dependents and Others» — ص5"
           },
           {
             "v": "⁦4⁩",
             "what": "عدد مصادر التصريف الواصلة للمحطة (منزلي وتسرب ودخول وصناعي)",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows» — ص5"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows» — ص5"
           },
           {
             "v": "⁦5⁩",
             "what": "عدد السنوات اللي بيتحسب لها سكان التصميم حسب خطط المنشأة",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-1.3 Capacity Considerations» — ص6"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-1.3 Capacity Considerations» — ص6"
           },
           {
             "v": "⁦1000⁩",
             "what": "عدد غير المقيمين في مثال حساب المتوسط الساعي",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
           },
           {
             "v": "⁦30⁩",
             "what": "معدل التصريف للفرد في اليوم في المثال (جالون لكل فرد)",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
           },
           {
             "v": "⁦30,000⁩",
             "what": "إجمالي الجالونات المتولدة في المثال",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
           },
           {
             "v": "⁦8⁩",
             "what": "عدد ساعات توليد التصريف الفعلية في المثال",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
           },
           {
             "v": "⁦3,750⁩",
             "what": "المتوسط الساعي الناتج في المثال (جالون في الساعة)",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.2 Average Hourly Flow» — ص7"
           },
           {
             "v": "⁦80⁩",
             "what": "النسبة المئوية من تصريف استخدامات مشابهة اللي بيتحسب عليها المتوسط اليومي في المواقع الباردة",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.4 Cold/Arctic Locations» — ص7"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.1.4 Cold/Arctic Locations» — ص7"
           },
           {
             "v": "⁦10⁩",
             "what": "عدد المصادر الصناعية النموذجية المذكورة في قايمة التصريف الصناعي",
-            "src": "UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.2 Industrial Wastewater Flows» — ص8"
+            "src": "[149] UFC 3-240-02 Domestic Wastewater Treatment (1 November 2012) — الفصل «Chapter 3 Wastewater Sources and Flows — 3-2.2 Industrial Wastewater Flows» — ص8"
           }
         ],
         "rules": [
@@ -10416,72 +10416,72 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "سرعة الاقتراب المطلوبة للمصفاة المنظفة باليد (قدم في التانية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b Design basis» — ص10-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b Design basis» — ص10-3"
           },
           {
             "v": "⁦3.0⁩",
             "what": "أقصى سرعة اقتراب للمصفاة الميكانيكية عند أقصى تصريف (قدم في التانية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b Design basis» — ص10-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b Design basis» — ص10-3"
           },
           {
             "v": "⁦1⁩",
             "what": "الفتحة الصافية المعتادة بين قضبان المصفاة (بوصة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b(1) Bar spacing» — ص10-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b(1) Bar spacing» — ص10-3"
           },
           {
             "v": "⁦2.0⁩",
             "what": "أقصى سرعة عبر قضبان المصفاة عند أقصى تصريف يومي (قدم في التانية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b Size of screen channel» — ص10-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b Size of screen channel» — ص10-3"
           },
           {
             "v": "⁦1.547⁩",
             "what": "معامل تحويل التصريف من مليون جالون في اليوم إلى قدم مكعب في التانية",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b Size of screen channel» — ص10-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b Size of screen channel» — ص10-3"
           },
           {
             "v": "⁦25⁩",
             "what": "طول الجزء المستقيم من القناة قبل المصفاة (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b(4) Channel configuration» — ص10-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b(4) Channel configuration» — ص10-3"
           },
           {
             "v": "⁦15⁩",
             "what": "ميل قضبان المصافي الميكانيكية عن الرأسي (درجة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b(4) Channel configuration» — ص10-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-2b(4) Channel configuration» — ص10-3"
           },
           {
             "v": "⁦1.0⁩",
             "what": "السرعة المتحكم فيها في حوض الرمل الأفقي عند متوسط التصريف (قدم في التانية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4b(1) Design basis» — ص10-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4b(1) Design basis» — ص10-9"
           },
           {
             "v": "⁦50⁩",
             "what": "نسبة الزيادة في طول حوض الرمل عن الطول النظري (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4b(2) Channel size» — ص10-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4b(2) Channel size» — ص10-9"
           },
           {
             "v": "⁦2.5⁩",
             "what": "حجم الرمل المتراكم اللي بيتساب له عمق في الحوض لكل مليون جالون (قدم مكعب)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4b(2) Channel size» — ص10-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4b(2) Channel size» — ص10-9"
           },
           {
             "v": "⁦8⁩",
             "what": "معدل الهوا في الحوض المهوّى لكل قدم من طول الحوض (قدم مكعب في الدقيقة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4c(1) Air rates» — ص10-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4c(1) Air rates» — ص10-9"
           },
           {
             "v": "⁦3⁩",
             "what": "زمن مكوث الحوض المهوّى عند أقصى تصريف (دقيقة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4c(2) Detention time» — ص10-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4c(2) Detention time» — ص10-9"
           },
           {
             "v": "⁦30⁩",
             "what": "تخزين الرمل لكل مليون جالون في الشبكة المختلطة (قدم مكعب)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4d(1) Combined sewer system» — ص10-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4d(1) Combined sewer system» — ص10-9"
           },
           {
             "v": "⁦10⁩",
             "what": "تخزين الرمل لكل مليون جالون في الشبكة المنفصلة (قدم مكعب)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4d(2) Separate sewer system» — ص10-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 10 Preliminary Treatment — 10-4d(2) Separate sewer system» — ص10-9"
           }
         ],
         "rules": [
@@ -10777,87 +10777,87 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "الحد الأدنى لنسبة إزالة العوالق العالقة في الترسيب الابتدائي (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2a Function» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2a Function» — ص11-1"
           },
           {
             "v": "⁦65⁩",
             "what": "الحد الأعلى لنسبة إزالة العوالق العالقة في الترسيب الابتدائي (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2a Function» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2a Function» — ص11-1"
           },
           {
             "v": "⁦25⁩",
             "what": "الحد الأدنى لنسبة إزالة الأكسجين الحيوي الممتص (في المية)، وهو نفسه الحد الأدنى لقطر الحوض الدايري (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2a Function» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2a Function» — ص11-1"
           },
           {
             "v": "⁦40⁩",
             "what": "الحد الأعلى لنسبة إزالة الأكسجين الحيوي الممتص في الترسيب الابتدائي (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2a Function» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2a Function» — ص11-1"
           },
           {
             "v": "⁦3.0⁩",
             "what": "معامل المتوسط الساعي المستخدم لما مفيش تصريفات ذروة موثقة",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b Design parameters» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b Design parameters» — ص11-1"
           },
           {
             "v": "⁦67⁩",
             "what": "أقصى نسبة من تصريف المحطة بيتصمم عليها الحوض الواحد (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b Design parameters» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b Design parameters» — ص11-1"
           },
           {
             "v": "⁦300⁩",
             "what": "معدل التحميل السطحي عند المتوسط لأصغر فئة محطات (جالون في اليوم لكل قدم مربع)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — Table 11-1» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — Table 11-1» — ص11-1"
           },
           {
             "v": "⁦500⁩",
             "what": "معدل التحميل السطحي عند الذروة لأصغر فئة محطات (جالون في اليوم لكل قدم مربع)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — Table 11-1» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — Table 11-1» — ص11-1"
           },
           {
             "v": "⁦800⁩",
             "what": "معدل التحميل السطحي عند المتوسط لفئة المحطات من مليون إلى عشرة ملايين جالون",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — Table 11-1» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — Table 11-1» — ص11-1"
           },
           {
             "v": "⁦1,200⁩",
             "what": "معدل التحميل السطحي عند الذروة لفئة المحطات من مليون إلى عشرة ملايين جالون",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — Table 11-1» — ص11-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — Table 11-1» — ص11-1"
           },
           {
             "v": "⁦2.5⁩",
             "what": "زمن المكوث المعتاد للحوض الابتدائي (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b(1)(a) Detention period» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b(1)(a) Detention period» — ص11-4"
           },
           {
             "v": "⁦1.5⁩",
             "what": "زمن المكوث لما الحوض الابتدائي بيسبق نظام حمأة منشطة (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b(1)(a) Detention period» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b(1)(a) Detention period» — ص11-4"
           },
           {
             "v": "⁦5,000⁩",
             "what": "أقصى حمل حافة في المحطات الصغيرة (جالون في اليوم لكل قدم طولي)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b(1)(b) Weir rate» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-2b(1)(b) Weir rate» — ص11-4"
           },
           {
             "v": "⁦2⁩",
             "what": "أقل سرعة مسموحة في قنوات دخول وخروج الحوض (قدم في التانية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-3 Sedimentation design features» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-3 Sedimentation design features» — ص11-4"
           },
           {
             "v": "⁦7⁩",
             "what": "العمق الأدنى للحوض المستطيل (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-3a Rectangular tanks» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-3a Rectangular tanks» — ص11-4"
           },
           {
             "v": "⁦9⁩",
             "what": "العمق الأدنى لأحواض الترسيب النهائية في محطات الحمأة المنشطة (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-3a Rectangular tanks» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-3a Rectangular tanks» — ص11-4"
           },
           {
             "v": "⁦10⁩",
             "what": "الطول الأدنى لمسار المياه في الحوض المستطيل (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-3a Rectangular tanks» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Primary Treatment — 11-3a Rectangular tanks» — ص11-4"
           }
         ],
         "rules": [
@@ -11137,67 +11137,67 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "الحد الأدنى لنسبة إرجاع الحمأة في التصميم التقليدي والتقسيمي (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2a Conventional activated sludge» — ص13-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2a Conventional activated sludge» — ص13-1"
           },
           {
             "v": "⁦50⁩",
             "what": "الحد الأعلى لنسبة إرجاع الحمأة في التصميم التقليدي والتقسيمي، والحد الأدنى في المختلط (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2a Conventional activated sludge» — ص13-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2a Conventional activated sludge» — ص13-1"
           },
           {
             "v": "⁦6⁩",
             "what": "الحد الأدنى لزمن التهوية في التصميم التقليدي (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — Figure 13-1» — ص13-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — Figure 13-1» — ص13-1"
           },
           {
             "v": "⁦8⁩",
             "what": "الحد الأعلى لزمن التهوية في التصميم التقليدي (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — Figure 13-1» — ص13-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — Figure 13-1» — ص13-1"
           },
           {
             "v": "⁦3⁩",
             "what": "الحد الأدنى لزمن التهوية في التصميم التقسيمي (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2b Step aeration» — ص13-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2b Step aeration» — ص13-1"
           },
           {
             "v": "⁦7⁩",
             "what": "الحد الأعلى لزمن التهوية في التصميم التقسيمي (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2b Step aeration» — ص13-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2b Step aeration» — ص13-1"
           },
           {
             "v": "⁦30⁩",
             "what": "الحد الأدنى للحمل العضوي المسموح (رطل لكل ألف قدم مكعب في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2b Step aeration» — ص13-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2b Step aeration» — ص13-1"
           },
           {
             "v": "⁦40⁩",
             "what": "الحد الأعلى للحمل العضوي في التصميم التقليدي (رطل لكل ألف قدم مكعب في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2b Step aeration» — ص13-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2b Step aeration» — ص13-1"
           },
           {
             "v": "⁦150⁩",
             "what": "الحد الأعلى لنسبة إرجاع الحمأة في التصميم المختلط تمامًا (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2d Completely-mixed activated sludge» — ص13-2"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2d Completely-mixed activated sludge» — ص13-2"
           },
           {
             "v": "⁦24⁩",
             "what": "زمن التهوية في التهوية الممتدة (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2e Extended aeration» — ص13-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2e Extended aeration» — ص13-3"
           },
           {
             "v": "⁦20⁩",
             "what": "الحد الأعلى للحمل العضوي في التهوية الممتدة (رطل لكل ألف قدم مكعب في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2e Extended aeration» — ص13-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2e Extended aeration» — ص13-3"
           },
           {
             "v": "⁦0.8⁩",
             "what": "الحد الأدنى لسرعة المياه في حوض الأكسدة (قدم في التانية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2f Oxidation ditch» — ص13-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2f Oxidation ditch» — ص13-3"
           },
           {
             "v": "⁦1.2⁩",
             "what": "الحد الأعلى لسرعة المياه في حوض الأكسدة (قدم في التانية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2f Oxidation ditch» — ص13-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 13 Activated Sludge Plants — 13-2f Oxidation ditch» — ص13-3"
           }
         ],
         "rules": [
@@ -11489,67 +11489,67 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "الحد الأدنى لعمق المرشح الحجري منخفض المعدل (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
           },
           {
             "v": "⁦7⁩",
             "what": "الحد الأعلى لعمق المرشح الحجري منخفض المعدل (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
           },
           {
             "v": "⁦3⁩",
             "what": "الحد الأدنى لعمق المرشح الحجري عالي المعدل (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
           },
           {
             "v": "⁦6⁩",
             "what": "الحد الأعلى لعمق المرشح الحجري عالي المعدل (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
           },
           {
             "v": "⁦10⁩",
             "what": "الحد الأدنى لعمق الوسط الصناعي المكدس (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
           },
           {
             "v": "⁦40⁩",
             "what": "الحد الأعلى لعمق الوسط الصناعي المكدس (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-a Filter depth» — ص12-3"
           },
           {
             "v": "⁦10⁩",
             "what": "أقل تحميل سطحي لازم يضمنه الإرجاع للجرعة المستمرة (مليون جالون لكل فدان في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-b Recirculation» — ص12-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-b Recirculation» — ص12-3"
           },
           {
             "v": "⁦2.0⁩",
             "what": "نسبة الإرجاع في المرحلة الواحدة عند أدنى فئة حمل عضوي في المياه الخام",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-2» — ص12-5"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-2» — ص12-5"
           },
           {
             "v": "⁦4.0⁩",
             "what": "نسبة الإرجاع في المرحلة الواحدة عند أعلى فئة حمل عضوي في المياه الخام",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-2» — ص12-5"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-2» — ص12-5"
           },
           {
             "v": "⁦15⁩",
             "what": "أقل مساحة فتحات في قوالب الصرف السفلي كنسبة من مساحة المرشح (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-d Ventilation» — ص12-5"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-d Ventilation» — ص12-5"
           },
           {
             "v": "⁦250⁩",
             "what": "مساحة سطح المرشح اللي بيقابلها قدم مربع واحد من شبك التهوية (قدم مربع)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-d Ventilation» — ص12-5"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-d Ventilation» — ص12-5"
           },
           {
             "v": "⁦1.035⁩",
             "what": "ثابت تصحيح كفاءة الإزالة مع الحرارة في معادلة المرشح",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-e Temperature» — ص12-5"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-e Temperature» — ص12-5"
           },
           {
             "v": "⁦20⁩",
             "what": "درجة الحرارة المرجعية لكفاءة الإزالة في معادلة التصحيح (مئوية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-e Temperature» — ص12-5"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-e Temperature» — ص12-5"
           }
         ],
         "rules": [
@@ -11833,117 +11833,117 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد ساعات الذروة اللي بيتصمم عليها الحوض (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
           },
           {
             "v": "⁦3⁩",
             "what": "معامل التصريف الأقصى عند غياب بيانات الذروة (أضعاف المتوسط)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
           },
           {
             "v": "⁦2⁩",
             "what": "عدد الأحواض بالتوازي فوق سعة 0.1 مليون جالون في اليوم",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
           },
           {
             "v": "⁦67⁩",
             "what": "نصيب كل حوض من تصريف التصميم (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
           },
           {
             "v": "⁦0.1⁩",
             "what": "السعة اللي فوقها لازم حوضين بالتوازي (مليون جالون في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8"
           },
           {
             "v": "⁦100⁩",
             "what": "معدل التحميل السطحي المتوسط لأصغر فئة محطات (جالون لكل قدم مربع في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
           },
           {
             "v": "⁦200⁩",
             "what": "معدل التحميل السطحي الأقصى لأصغر فئة محطات",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
           },
           {
             "v": "⁦400⁩",
             "what": "معدل التحميل السطحي المتوسط للفئة الوسطى (جالون لكل قدم مربع في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
           },
           {
             "v": "⁦600⁩",
             "what": "معدل التحميل السطحي الأقصى للفئة الوسطى",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
           },
           {
             "v": "⁦800⁩",
             "what": "معدل التحميل السطحي الأقصى لأكبر فئة محطات",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8"
           },
           {
             "v": "⁦2.5⁩",
             "what": "زمن المكوث المحدد للترسيب الابتدائي (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(a) Detention period» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(a) Detention period» — ص11-4"
           },
           {
             "v": "⁦1.5⁩",
             "what": "زمن المكوث قبل الحمأة المنشطة (ساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(a) Detention period» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(a) Detention period» — ص11-4"
           },
           {
             "v": "⁦7⁩",
             "what": "أقل عمق لحوض ترسيب (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4"
           },
           {
             "v": "⁦9⁩",
             "what": "أقل عمق للحوض النهائي في محطات الحمأة المنشطة (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4"
           },
           {
             "v": "⁦5000⁩",
             "what": "حد تحميل الهدار للمحطات الأقل من 0.1 مليون جالون (جالون لكل قدم طولي في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4"
           },
           {
             "v": "⁦10000⁩",
             "what": "حد تحميل الهدار للفئة من 0.1 إلى 1.0 مليون جالون (جالون لكل قدم طولي في اليوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4"
           },
           {
             "v": "⁦12000⁩",
             "what": "أقصى تحميل هدار للمحطات الأكبر من 1.0 مليون جالون",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4"
           },
           {
             "v": "⁦10⁩",
             "what": "أقل طول سريان في الحوض المستطيل (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4"
           },
           {
             "v": "⁦25⁩",
             "what": "أقل قطر للحوض الدائري (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6"
           },
           {
             "v": "⁦150⁩",
             "what": "أكبر قطر للحوض الدائري (قدم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6"
           },
           {
             "v": "⁦5⁩",
             "what": "أقل سرعة محيطية لكاشط الحمأة (قدم في الدقيقة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6"
           },
           {
             "v": "⁦8⁩",
             "what": "أعلى سرعة محيطية لكاشط الحمأة (قدم في الدقيقة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6"
           },
           {
             "v": "⁦1⁩",
             "what": "نسبة الطول إلى العرض في الحوض المستطيل (أقل نسبة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4"
           }
         ],
         "rules": [
@@ -12215,112 +12215,112 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل نسبة جوامد في الحمأة الابتدائية (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-1 General considerations» — ص16-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-1 General considerations» — ص16-1"
           },
           {
             "v": "⁦6⁩",
             "what": "أعلى نسبة جوامد في الحمأة الابتدائية (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-1 General considerations» — ص16-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-1 General considerations» — ص16-1"
           },
           {
             "v": "⁦10⁩",
             "what": "حد الجوامد اللي تحته تتحرك الحمأة في مواسير طرد (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
           },
           {
             "v": "⁦2⁩",
             "what": "نسبة الجوامد اللي فوقها الفواقد بالاحتكاك بتزيد (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
           },
           {
             "v": "⁦1.5⁩",
             "what": "أقل مضاعف لفواقد الاحتكاك مقارنة بالمياه",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
           },
           {
             "v": "⁦4⁩",
             "what": "أعلى مضاعف لفواقد الاحتكاك مقارنة بالمياه",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
           },
           {
             "v": "⁦2⁩",
             "what": "أقل سرعة مسموحة في ماسورة الحمأة (قدم في الثانية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1"
           },
           {
             "v": "⁦350⁩",
             "what": "أقل حرارة للتكييف الحراري (درجة فهرنهايت)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
           },
           {
             "v": "⁦390⁩",
             "what": "أعلى حرارة للتكييف الحراري (درجة فهرنهايت)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
           },
           {
             "v": "⁦30⁩",
             "what": "مدة التكييف الحراري (دقيقة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
           },
           {
             "v": "⁦180⁩",
             "what": "أقل ضغط للتكييف الحراري (رطل لكل بوصة مربعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
           },
           {
             "v": "⁦210⁩",
             "what": "أعلى ضغط للتكييف الحراري (رطل لكل بوصة مربعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
           },
           {
             "v": "⁦60⁩",
             "what": "أقل رطوبة مستهدفة بعد النزع (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
           },
           {
             "v": "⁦80⁩",
             "what": "أعلى رطوبة مستهدفة بعد النزع (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
           },
           {
             "v": "⁦35⁩",
             "what": "أقل نسبة جوامد في كعكة مكبس الترشيح (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
           },
           {
             "v": "⁦42⁩",
             "what": "أعلى نسبة جوامد في كعكة مكبس الترشيح (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
           },
           {
             "v": "⁦38⁩",
             "what": "أقل نسبة جوامد في كعكة المكبس الغشائي (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
           },
           {
             "v": "⁦47⁩",
             "what": "أعلى نسبة جوامد في كعكة المكبس الغشائي (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
           },
           {
             "v": "⁦15⁩",
             "what": "أقل نسبة جوامد من الطرد المركزي ذي الوعاء الصلب (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17"
           },
           {
             "v": "⁦21⁩",
             "what": "أعلى نسبة جوامد من الطرد المركزي ذي الوعاء الصلب (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17"
           },
           {
             "v": "⁦18⁩",
             "what": "نسبة الجوامد في المثال المقارن (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17"
           },
           {
             "v": "⁦40⁩",
             "what": "نسبة الجوامد في المثال المقارن (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
           }
         ],
         "rules": [
@@ -12610,127 +12610,127 @@ export const seasons: Season[] = [
           {
             "v": "⁦8.0⁩",
             "what": "أعلى نسبة جوامد من التكثيف بالترسيب للحمأة الابتدائية (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3 Sludge thickening» — ص16-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3 Sludge thickening» — ص16-3"
           },
           {
             "v": "⁦2.2⁩",
             "what": "أعلى نسبة جوامد من التكثيف بالترسيب للحمأة المنشطة (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3 Sludge thickening» — ص16-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3 Sludge thickening» — ص16-3"
           },
           {
             "v": "⁦2⁩",
             "what": "أقصى زمن بقاء للحمأة في طبقة الحمأة (يوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3a Gravity thickeners» — ص16-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3a Gravity thickeners» — ص16-3"
           },
           {
             "v": "⁦4⁩",
             "what": "نسبة الجوامد اللي فوقها يبقى التكثيف بالطفو مناسب للحمأة المنشطة (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3b Flotation thickening» — ص16-3"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3b Flotation thickening» — ص16-3"
           },
           {
             "v": "⁦6⁩",
             "what": "مدة تجفيف الحمأة على الأحواض في الصيف (أسبوع)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8b Sludge drying beds» — ص16-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8b Sludge drying beds» — ص16-9"
           },
           {
             "v": "⁦12⁩",
             "what": "مدة التجفيف نفسها في الشتا (أسبوع)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8b Sludge drying beds» — ص16-9"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8b Sludge drying beds» — ص16-9"
           },
           {
             "v": "⁦2⁩",
             "what": "أقل إنتاجية لفلتر التفريغ للحمأة المنشطة المهضومة (رطل لكل قدم مربع في الساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11"
           },
           {
             "v": "⁦10⁩",
             "what": "إنتاجية فلتر التفريغ للحمأة الابتدائية الخام (رطل لكل قدم مربع في الساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11"
           },
           {
             "v": "⁦15⁩",
             "what": "أعلى إنتاجية في مدى فلاتر التفريغ (رطل لكل قدم مربع في الساعة)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11"
           },
           {
             "v": "⁦15⁩",
             "what": "نسبة الاحتياطي في مساحة فلتر التفريغ للصيانة (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11"
           },
           {
             "v": "⁦12⁩",
             "what": "أعلى نسبة جوامد مقبولة لنزع المياه بالطرد السعلي في المثال (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Basket centrifuge» — ص16-11"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Basket centrifuge» — ص16-11"
           },
           {
             "v": "⁦60⁩",
             "what": "أقل نسبة تقليل في المواد المتطايرة بالهضم اللاهوائي (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23"
           },
           {
             "v": "⁦75⁩",
             "what": "أعلى نسبة تقليل في المواد المتطايرة (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23"
           },
           {
             "v": "⁦40⁩",
             "what": "أقل محتوى نهائي للمواد المتطايرة (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23"
           },
           {
             "v": "⁦50⁩",
             "what": "أعلى محتوى نهائي للمواد المتطايرة (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23"
           },
           {
             "v": "⁦8⁩",
             "what": "زمن المكوث في المرحلة الأولى للهضم التقليدي (يوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23"
           },
           {
             "v": "⁦22⁩",
             "what": "زمن المكوث في المرحلة التانية للهضم التقليدي (يوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23"
           },
           {
             "v": "⁦30⁩",
             "what": "أقل زمن مكوث كلي للهضم المسخّن (يوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23"
           },
           {
             "v": "⁦95⁩",
             "what": "درجة حرارة الهضم (فهرنهايت)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23"
           },
           {
             "v": "⁦10⁩",
             "what": "زمن المكوث في الحوض الأول مع نزع مياه ميكانيكي (يوم)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(4) High-rate digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(4) High-rate digestion» — ص16-23"
           },
           {
             "v": "⁦75⁩",
             "what": "نصيب الحوض الأول من الحجم الكلي للهضم (في المية)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(4) High-rate digestion» — ص16-23"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(4) High-rate digestion» — ص16-23"
           },
           {
             "v": "⁦6.6⁩",
             "what": "أقل pH مقبول في المفاعل",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(5) pH control» — ص16-24"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(5) pH control» — ص16-24"
           },
           {
             "v": "⁦7.4⁩",
             "what": "أعلى pH مقبول في المفاعل",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(5) pH control» — ص16-24"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(5) pH control» — ص16-24"
           },
           {
             "v": "⁦500⁩",
             "what": "أقل قيمة حرارية لغاز الحمأة (وحدة حرارية بريطانية لكل قدم مكعب)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(8) Gas utilization» — ص16-24"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(8) Gas utilization» — ص16-24"
           },
           {
             "v": "⁦700⁩",
             "what": "أعلى قيمة حرارية لغاز الحمأة (وحدة حرارية بريطانية لكل قدم مكعب)",
-            "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(8) Gas utilization» — ص16-24"
+            "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(8) Gas utilization» — ص16-24"
           }
         ],
         "rules": [
@@ -13027,177 +13027,177 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أقل زمن تماس معتاد للكربون النشط (دقيقة)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦35⁩",
             "what": "أعلى زمن تماس معتاد للكربون النشط (دقيقة)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦4⁩",
             "what": "أقل تحميل هيدروليكي للأعمدة الصاعدة (جالون لكل قدم مربع في الدقيقة)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦10⁩",
             "what": "أعلى تحميل هيدروليكي للأعمدة الصاعدة (جالون لكل قدم مربع في الدقيقة)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦3⁩",
             "what": "أقل تحميل هيدروليكي للأعمدة الهابطة (جالون لكل قدم مربع في الدقيقة)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦5⁩",
             "what": "أعلى تحميل هيدروليكي للأعمدة الهابطة (جالون لكل قدم مربع في الدقيقة)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦10⁩",
             "what": "أقل عمق لسرير الكربون (قدم)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦40⁩",
             "what": "أعلى عمق لسرير الكربون (قدم)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦400⁩",
             "what": "أقل جرعة كربون في مياه الصرف المحلية (رطل لكل مليون جالون)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦600⁩",
             "what": "أعلى جرعة كربون في مياه الصرف المحلية (رطل لكل مليون جالون)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦5.5⁩",
             "what": "متوسط الفواقد الطبيعية في تشغيل الكربون (في المية)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦50⁩",
             "what": "إزالة الـCOD بعد تجديد الكربون (في المية)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «PERFORMANCE» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «PERFORMANCE» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦25⁩",
             "what": "إزالة الـCOD لما الكربون يستنفد (في المية)",
-            "src": "EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «PERFORMANCE» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «PERFORMANCE» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦0.1⁩",
             "what": "أقل مسام للميكروترشيح (ميكرومتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
           },
           {
             "v": "⁦0.2⁩",
             "what": "أعلى مسام معتاد للميكروترشيح (ميكرومتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
           },
           {
             "v": "⁦10⁩",
             "what": "أقصى مسام متاح للميكروترشيح (ميكرومتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
           },
           {
             "v": "⁦0.01⁩",
             "what": "أقل مسام للترشيح الفائق (ميكرومتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
           },
           {
             "v": "⁦0.05⁩",
             "what": "أعلى مسام للترشيح الفائق (ميكرومتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
           },
           {
             "v": "⁦0.005⁩",
             "what": "الحد الأدنى لمسام الترشيح الفائق (ميكرومتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.1 Microfiltration and Ultrafiltration» — ص2-3"
           },
           {
             "v": "⁦200⁩",
             "what": "أقل وزن جزيئي قاطع للنانو (دالتون)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
           },
           {
             "v": "⁦1000⁩",
             "what": "أعلى وزن جزيئي قاطع للنانو (دالتون)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
           },
           {
             "v": "⁦100⁩",
             "what": "أعلى وزن جزيئي قاطع للتناضح العكسي (دالتون)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
           },
           {
             "v": "⁦10⁩",
             "what": "أقل وزن جزيئي قاطع للترشيح الفائق (ألف دالتون)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
           },
           {
             "v": "⁦500⁩",
             "what": "أعلى وزن جزيئي قاطع للترشيح الفائق (ألف دالتون)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
           },
           {
             "v": "⁦100⁩",
             "what": "الوزن الجزيئي القاطع الغالب لأغشية معالجة المياه (ألف دالتون)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
           },
           {
             "v": "⁦1⁩",
             "what": "الضغط الأسموزي التقريبي لكل 100 ملجم/لتر فرق في المواد الذائبة (رطل لكل بوصة مربعة)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «2 Overview of Membrane Filtration — 2.2.2 Nanofiltration and Reverse Osmosis» — ص2-4"
           },
           {
             "v": "⁦0.45⁩",
             "what": "قطر مسام فلتر قياس مؤشر كثافة الطمي (ميكرومتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — 7.3.2 Water Quality» — ص7-12"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — 7.3.2 Water Quality» — ص7-12"
           },
           {
             "v": "⁦47⁩",
             "what": "قطر ورقة الفلتر في قياس المؤشر (ملليمتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — 7.3.2 Water Quality» — ص7-12"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — 7.3.2 Water Quality» — ص7-12"
           },
           {
             "v": "⁦30⁩",
             "what": "ضغط قياس مؤشر كثافة الطمي (رطل لكل بوصة مربعة)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — 7.3.2 Water Quality» — ص7-12"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — 7.3.2 Water Quality» — ص7-12"
           },
           {
             "v": "⁦500⁩",
             "what": "حجم العينة في قياس المؤشر (ملليلتر)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — 7.3.2 Water Quality» — ص7-12"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — 7.3.2 Water Quality» — ص7-12"
           },
           {
             "v": "⁦2⁩",
             "what": "أقل قيمة لمؤشر كثافة الطمي في الصف الأول من جدول الفلوكس",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
           },
           {
             "v": "⁦4⁩",
             "what": "أعلى قيمة للمؤشر في الصف الأول (بلا وحدة)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
           },
           {
             "v": "⁦8⁩",
             "what": "أقل فلوكس متوقع عند المؤشر من 2 لـ4 (جالون لكل قدم مربع في اليوم)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
           },
           {
             "v": "⁦14⁩",
             "what": "أعلى فلوكس عند المؤشر من 2 لـ4 (جالون لكل قدم مربع في اليوم)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
           },
           {
             "v": "⁦18⁩",
             "what": "أعلى فلوكس عند المؤشر أقل من 2 (جالون لكل قدم مربع في اليوم)",
-            "src": "EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
+            "src": "[233] EPA 815-R-06-009 «Membrane Filtration Guidance Manual» (November 2005) — الفصل «7 Implementation Considerations — Table 7.3» — ص7-13"
           }
         ],
         "rules": [
@@ -13521,187 +13521,187 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أقصى تصريف معتاد للمفاعل الدفعي (مليون جالون في اليوم)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «APPLICABILITY» — ص2 (ورقة 2 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «APPLICABILITY» — ص2 (ورقة 2 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦400⁩",
             "what": "أقل تركيز أكسجين مطلوب يستدعي المفاعل الدفعي (ملجم/لتر)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «APPLICABILITY» — ص2 (ورقة 2 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «APPLICABILITY» — ص2 (ورقة 2 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦500⁩",
             "what": "أعلى تركيز أكسجين مطلوب في نفس البند (ملجم/لتر)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «APPLICABILITY» — ص2 (ورقة 2 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «APPLICABILITY» — ص2 (ورقة 2 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦0.15⁩",
             "what": "أقل نسبة غذاء إلى كتلة (في اليوم)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦0.4⁩",
             "what": "أعلى نسبة غذاء إلى كتلة (في اليوم)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦4⁩",
             "what": "زمن الدورة في التصميم (ساعة)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦2000⁩",
             "what": "أقل تركيز مواد صلبة عند أدنى منسوب (ملجم/لتر)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦2500⁩",
             "what": "أعلى تركيز مواد صلبة عند أدنى منسوب (ملجم/لتر)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦6⁩",
             "what": "أقل زمن مكوث هيدروليكي (ساعة)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦14⁩",
             "what": "أعلى زمن مكوث هيدروليكي (ساعة)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «Table 1 Key design parameters» — ص3 (ورقة 3 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦85⁩",
             "what": "أقل كفاءة إزالة للأكسجين المطلوب (في المية)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦95⁩",
             "what": "أعلى كفاءة إزالة للأكسجين المطلوب (في المية)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦10⁩",
             "what": "الخرج المتوقع للأكسجين المطلوب والمواد الصلبة (ملجم/لتر)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦5⁩",
             "what": "أقل نيتروجين كلي متوقع في الخرج (ملجم/لتر)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦8⁩",
             "what": "أعلى نيتروجين كلي متوقع في الخرج (ملجم/لتر)",
-            "src": "EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
+            "src": "[235] EPA 932-F-99-073 «Wastewater Technology Fact Sheet — Sequencing Batch Reactors» (September 1999) — الفصل «PERFORMANCE» — ص6 (ورقة 6 من الملف؛ الورقة مش بترقيم مطبوع)"
           },
           {
             "v": "⁦3⁩",
             "what": "أقل فتحة مصفاة ناعمة قبل المفاعل المتحرك (ملليمتر)",
-            "src": "EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-15"
+            "src": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-15"
           },
           {
             "v": "⁦6⁩",
             "what": "أكبر فتحة مصفاة ناعمة قبل المفاعل المتحرك (ملليمتر)",
-            "src": "EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-15"
+            "src": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-15"
           },
           {
             "v": "⁦8000⁩",
             "what": "أقل تركيز مواد صلبة في المفاعل المتحرك والغشائي (ملجم/لتر)",
-            "src": "EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
+            "src": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
           },
           {
             "v": "⁦18000⁩",
             "what": "أعلى تركيز مواد صلبة في المفاعل المتحرك والغشائي (ملجم/لتر)",
-            "src": "EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
+            "src": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
           },
           {
             "v": "⁦2000⁩",
             "what": "أقل تركيز مواد صلبة في النظام التقليدي (ملجم/لتر)",
-            "src": "EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
+            "src": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
           },
           {
             "v": "⁦5000⁩",
             "what": "أعلى تركيز مواد صلبة في النظام التقليدي (ملجم/لتر)",
-            "src": "EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
+            "src": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
           },
           {
             "v": "⁦2.8⁩",
             "what": "أقل نيتروجين كلي في خرج المفاعل المتحرك (ملجم/لتر)",
-            "src": "EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
+            "src": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
           },
           {
             "v": "⁦17⁩",
             "what": "أعلى نيتروجين كلي في خرج المفترك المتحرك (ملجم/لتر)",
-            "src": "EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
+            "src": "[238] EPA 832-R-08-009 «Municipal Nutrient Removal Technologies Reference Document» (September 2008) — الفصل «Chapter 2 Treatment Technologies» — ص2-17"
           },
           {
             "v": "⁦1⁩",
             "what": "حجم الجزيئات اللي بيمسكها الغشاء (ميكرومتر)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «MEMBRANE FILTRATION» — ص2"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «MEMBRANE FILTRATION» — ص2"
           },
           {
             "v": "⁦1.5⁩",
             "what": "أقل مضاعف للتصريف يستدعي باي باس (أضعاف التصميم المتوسط)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «DESIGN» — ص3"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «DESIGN» — ص3"
           },
           {
             "v": "⁦2⁩",
             "what": "أعلى مضاعف للتصريف يستدعي باي باس (أضعاف التصميم المتوسط)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «DESIGN» — ص3"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «DESIGN» — ص3"
           },
           {
             "v": "⁦1⁩",
             "what": "أقل فتحة مصفاة ناعمة قبل الأغشية (ملليمتر)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «DESIGN» — ص3"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «DESIGN» — ص3"
           },
           {
             "v": "⁦3⁩",
             "what": "أكبر فتحة مصفاة ناعمة قبل الأغشية (ملليمتر)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «DESIGN» — ص3"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «DESIGN» — ص3"
           },
           {
             "v": "⁦5⁩",
             "what": "أقصى مدة نبضة الغسيل العكسي في دورة التشغيل (دقيقة)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «OPERATION» — ص5"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «OPERATION» — ص5"
           },
           {
             "v": "⁦3⁩",
             "what": "أقل عمر غشاء مضمون عند بعض المصنّعين (سنة)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «OPERATION» — ص5"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «OPERATION» — ص5"
           },
           {
             "v": "⁦5⁩",
             "what": "أعلى عمر غشاء مضمون عند غيرهم (سنة)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «OPERATION» — ص5"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «OPERATION» — ص5"
           },
           {
             "v": "⁦0.35⁩",
             "what": "تصريف متوسط في حالة المنشأة المذكورة (مليون جالون في اليوم)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص5"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص5"
           },
           {
             "v": "⁦0.67⁩",
             "what": "تصريف تصميم نفس المنشأة (مليون جالون في اليوم)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص5"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص5"
           },
           {
             "v": "⁦17⁩",
             "what": "ذروة ساعية في الحالة التانية (مليون جالون في اليوم)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص7"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص7"
           },
           {
             "v": "⁦1800⁩",
             "what": "استهلاك الطاقة في مثال المستند (كيلوواط ساعة لكل مليون جالون)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «COSTS» — ص7"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «COSTS» — ص7"
           },
           {
             "v": "⁦7.1⁩",
             "what": "تصريف متوسط في الحالة التانية (مليون جالون في اليوم)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص7"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص7"
           },
           {
             "v": "⁦8.5⁩",
             "what": "أعلى تصريف شهري في الحالة التانية (مليون جالون في اليوم)",
-            "src": "EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص7"
+            "src": "[236] EPA 832-F-00-038 «Wastewater Management Fact Sheet — Membrane Bioreactors» (January 2008) — الفصل «CASE STUDY» — ص7"
           }
         ],
         "rules": [

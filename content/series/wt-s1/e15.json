@@ -192,7 +192,7 @@
   {
    "v": "⁦8.0⁩",
    "what": "أعلى نسبة جوامد من التكثيف بالترسيب للحمأة الابتدائية (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3 Sludge thickening» — ص16-3",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3 Sludge thickening» — ص16-3",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-3.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -200,7 +200,7 @@
   {
    "v": "⁦2.2⁩",
    "what": "أعلى نسبة جوامد من التكثيف بالترسيب للحمأة المنشطة (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3 Sludge thickening» — ص16-3",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3 Sludge thickening» — ص16-3",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-3.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -208,7 +208,7 @@
   {
    "v": "⁦2⁩",
    "what": "أقصى زمن بقاء للحمأة في طبقة الحمأة (يوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3a Gravity thickeners» — ص16-3",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3a Gravity thickeners» — ص16-3",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-3.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -216,7 +216,7 @@
   {
    "v": "⁦4⁩",
    "what": "نسبة الجوامد اللي فوقها يبقى التكثيف بالطفو مناسب للحمأة المنشطة (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3b Flotation thickening» — ص16-3",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-3b Flotation thickening» — ص16-3",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-3.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -224,7 +224,7 @@
   {
    "v": "⁦6⁩",
    "what": "مدة تجفيف الحمأة على الأحواض في الصيف (أسبوع)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8b Sludge drying beds» — ص16-9",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8b Sludge drying beds» — ص16-9",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-9.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -232,7 +232,7 @@
   {
    "v": "⁦12⁩",
    "what": "مدة التجفيف نفسها في الشتا (أسبوع)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8b Sludge drying beds» — ص16-9",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8b Sludge drying beds» — ص16-9",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-9.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -240,7 +240,7 @@
   {
    "v": "⁦2⁩",
    "what": "أقل إنتاجية لفلتر التفريغ للحمأة المنشطة المهضومة (رطل لكل قدم مربع في الساعة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-11.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -248,7 +248,7 @@
   {
    "v": "⁦10⁩",
    "what": "إنتاجية فلتر التفريغ للحمأة الابتدائية الخام (رطل لكل قدم مربع في الساعة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-11.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -256,7 +256,7 @@
   {
    "v": "⁦15⁩",
    "what": "أعلى إنتاجية في مدى فلاتر التفريغ (رطل لكل قدم مربع في الساعة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-11.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -264,7 +264,7 @@
   {
    "v": "⁦15⁩",
    "what": "نسبة الاحتياطي في مساحة فلتر التفريغ للصيانة (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Filter yields» — ص16-11",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-11.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -272,7 +272,7 @@
   {
    "v": "⁦12⁩",
    "what": "أعلى نسبة جوامد مقبولة لنزع المياه بالطرد السعلي في المثال (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Basket centrifuge» — ص16-11",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(1) Basket centrifuge» — ص16-11",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-11.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -280,7 +280,7 @@
   {
    "v": "⁦60⁩",
    "what": "أقل نسبة تقليل في المواد المتطايرة بالهضم اللاهوائي (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -288,7 +288,7 @@
   {
    "v": "⁦75⁩",
    "what": "أعلى نسبة تقليل في المواد المتطايرة (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -296,7 +296,7 @@
   {
    "v": "⁦40⁩",
    "what": "أقل محتوى نهائي للمواد المتطايرة (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -304,7 +304,7 @@
   {
    "v": "⁦50⁩",
    "what": "أعلى محتوى نهائي للمواد المتطايرة (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b Anaerobic sludge digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -312,7 +312,7 @@
   {
    "v": "⁦8⁩",
    "what": "زمن المكوث في المرحلة الأولى للهضم التقليدي (يوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -320,7 +320,7 @@
   {
    "v": "⁦22⁩",
    "what": "زمن المكوث في المرحلة التانية للهضم التقليدي (يوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -328,7 +328,7 @@
   {
    "v": "⁦30⁩",
    "what": "أقل زمن مكوث كلي للهضم المسخّن (يوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -336,7 +336,7 @@
   {
    "v": "⁦95⁩",
    "what": "درجة حرارة الهضم (فهرنهايت)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(3) Conventional digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -344,7 +344,7 @@
   {
    "v": "⁦10⁩",
    "what": "زمن المكوث في الحوض الأول مع نزع مياه ميكانيكي (يوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(4) High-rate digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(4) High-rate digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -352,7 +352,7 @@
   {
    "v": "⁦75⁩",
    "what": "نصيب الحوض الأول من الحجم الكلي للهضم (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(4) High-rate digestion» — ص16-23",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(4) High-rate digestion» — ص16-23",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-23.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -360,7 +360,7 @@
   {
    "v": "⁦6.6⁩",
    "what": "أقل pH مقبول في المفاعل",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(5) pH control» — ص16-24",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(5) pH control» — ص16-24",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-24.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -368,7 +368,7 @@
   {
    "v": "⁦7.4⁩",
    "what": "أعلى pH مقبول في المفاعل",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(5) pH control» — ص16-24",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(5) pH control» — ص16-24",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-24.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -376,7 +376,7 @@
   {
    "v": "⁦500⁩",
    "what": "أقل قيمة حرارية لغاز الحمأة (وحدة حرارية بريطانية لكل قدم مكعب)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(8) Gas utilization» — ص16-24",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(8) Gas utilization» — ص16-24",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-24.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -384,7 +384,7 @@
   {
    "v": "⁦700⁩",
    "what": "أعلى قيمة حرارية لغاز الحمأة (وحدة حرارية بريطانية لكل قدم مكعب)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(8) Gas utilization» — ص16-24",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-6b(8) Gas utilization» — ص16-24",
    "crop": "/downloads/wt-s1-crops/180-tm-p16-24.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"

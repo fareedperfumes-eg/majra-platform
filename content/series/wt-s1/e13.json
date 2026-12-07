@@ -191,7 +191,7 @@
   {
    "v": "⁦3⁩",
    "what": "عدد ساعات الذروة اللي بيتصمم عليها الحوض (ساعة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -199,7 +199,7 @@
   {
    "v": "⁦3⁩",
    "what": "معامل التصريف الأقصى عند غياب بيانات الذروة (أضعاف المتوسط)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -207,7 +207,7 @@
   {
    "v": "⁦2⁩",
    "what": "عدد الأحواض بالتوازي فوق سعة 0.1 مليون جالون في اليوم",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -215,7 +215,7 @@
   {
    "v": "⁦67⁩",
    "what": "نصيب كل حوض من تصريف التصميم (في المية)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -223,7 +223,7 @@
   {
    "v": "⁦0.1⁩",
    "what": "السعة اللي فوقها لازم حوضين بالتوازي (مليون جالون في اليوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — 12-4a Design philosophy» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -231,7 +231,7 @@
   {
    "v": "⁦100⁩",
    "what": "معدل التحميل السطحي المتوسط لأصغر فئة محطات (جالون لكل قدم مربع في اليوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "table",
    "source_id": "SRC/TM-5-814-3"
@@ -239,7 +239,7 @@
   {
    "v": "⁦200⁩",
    "what": "معدل التحميل السطحي الأقصى لأصغر فئة محطات",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "table",
    "source_id": "SRC/TM-5-814-3"
@@ -247,7 +247,7 @@
   {
    "v": "⁦400⁩",
    "what": "معدل التحميل السطحي المتوسط للفئة الوسطى (جالون لكل قدم مربع في اليوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "table",
    "source_id": "SRC/TM-5-814-3"
@@ -255,7 +255,7 @@
   {
    "v": "⁦600⁩",
    "what": "معدل التحميل السطحي الأقصى للفئة الوسطى",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "table",
    "source_id": "SRC/TM-5-814-3"
@@ -263,7 +263,7 @@
   {
    "v": "⁦800⁩",
    "what": "معدل التحميل السطحي الأقصى لأكبر فئة محطات",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 12 Trickling Filter Plants — Table 12-3» — ص12-8",
    "crop": "/downloads/wt-s1-crops/180-tm-p12-8.png",
    "crop_kind": "table",
    "source_id": "SRC/TM-5-814-3"
@@ -271,7 +271,7 @@
   {
    "v": "⁦2.5⁩",
    "what": "زمن المكوث المحدد للترسيب الابتدائي (ساعة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(a) Detention period» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(a) Detention period» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -279,7 +279,7 @@
   {
    "v": "⁦1.5⁩",
    "what": "زمن المكوث قبل الحمأة المنشطة (ساعة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(a) Detention period» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(a) Detention period» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -287,7 +287,7 @@
   {
    "v": "⁦7⁩",
    "what": "أقل عمق لحوض ترسيب (قدم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -295,7 +295,7 @@
   {
    "v": "⁦9⁩",
    "what": "أقل عمق للحوض النهائي في محطات الحمأة المنشطة (قدم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -303,7 +303,7 @@
   {
    "v": "⁦5000⁩",
    "what": "حد تحميل الهدار للمحطات الأقل من 0.1 مليون جالون (جالون لكل قدم طولي في اليوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -311,7 +311,7 @@
   {
    "v": "⁦10000⁩",
    "what": "حد تحميل الهدار للفئة من 0.1 إلى 1.0 مليون جالون (جالون لكل قدم طولي في اليوم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -319,7 +319,7 @@
   {
    "v": "⁦12000⁩",
    "what": "أقصى تحميل هدار للمحطات الأكبر من 1.0 مليون جالون",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-2b(1)(b) Weir rate» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -327,7 +327,7 @@
   {
    "v": "⁦10⁩",
    "what": "أقل طول سريان في الحوض المستطيل (قدم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -335,7 +335,7 @@
   {
    "v": "⁦25⁩",
    "what": "أقل قطر للحوض الدائري (قدم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-6.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -343,7 +343,7 @@
   {
    "v": "⁦150⁩",
    "what": "أكبر قطر للحوض الدائري (قدم)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-6.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -351,7 +351,7 @@
   {
    "v": "⁦5⁩",
    "what": "أقل سرعة محيطية لكاشط الحمأة (قدم في الدقيقة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-6.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -359,7 +359,7 @@
   {
    "v": "⁦8⁩",
    "what": "أعلى سرعة محيطية لكاشط الحمأة (قدم في الدقيقة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3b Circular tanks» — ص11-6",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-6.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
@@ -367,7 +367,7 @@
   {
    "v": "⁦1⁩",
    "what": "نسبة الطول إلى العرض في الحوض المستطيل (أقل نسبة)",
-   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 11 Sedimentation — 11-3a Rectangular tanks» — ص11-4",
    "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
    "crop_kind": "page",
    "source_id": "SRC/TM-5-814-3"
