@@ -119,7 +119,7 @@ for (const c of courseBody) {
   ok(topicLinks.every((t) => allowed.has(t)), `الكورسات/${c.id}: ${topicLinks.length} رابط موضوع، كلهم إما من مواضيعه أو من ربط وحداته`);
   ok(stat("linked") === c.linkedUnits, `الكورسات/${c.id}: ${stat("linked")} وحدة مربوطة = ${c.linkedUnits}`);
   ok([...unitTopicIds].every((t) => allTopicIds.has(t)), `الكورسات/${c.id}: كل موضوع مربوط بوحدة موجود في الـ${allTopicIds.size} موضوعًا`);
-  ok(html.includes("السعر يُحدَّد"), `الكورسات/${c.id}: مكتوب «السعر يُحدَّد» ومفيش رقم سعر`);
+  ok(!/سعر[^<]{0,24}\d/.test(html), `الكورسات/${c.id}: فيه رقم سعر في الصفحة`);
 }
 const courseTotals = courseBody.reduce((a, c) => a + c.topics, 0);
 const authIds = topics.filter((t) => t.id.startsWith("auth-")).map((t) => t.id);
