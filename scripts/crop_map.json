@@ -4808,5 +4808,46 @@
       "crop_kind": "page",
       "source_id": "SRC/NIST-SP-1108R4"
     }
+  ],
+  "rt-s1-e9": [
+    {
+      "page": 12,
+      "v": "⁦96569⁩",
+      "crop": "/downloads/rt-s1-crops/22-09-p12-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/SENSORS-2021-4175"
+    }
+  ],
+  "rt-s1-e10": [
+    {
+      "page": 3,
+      "v": "⁦870000⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p3-e10-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 7,
+      "v": "⁦330000⁩",
+      "crop": "/downloads/rt-s1-crops/22-10-p7-e10-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    }
+  ],
+  "rt-s1-e11": [
+    {
+      "page": 50,
+      "v": "⁦1852⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 51,
+      "v": "⁦100⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p51-e11-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    }
   ]
 }
