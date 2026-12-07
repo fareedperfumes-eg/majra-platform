@@ -14,6 +14,8 @@ export const metadata: Metadata = {
 const statuses: ContentStatus[] = ["DRAFT", "NEEDS_VERIFICATION", "VERIFIED", "PUBLISHED"];
 const claims = lessons.flatMap((lesson) => lesson.claims);
 
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 const seriesGroups = Array.from(
   volumes.reduce((map, v) => {
     const name = v.series?.ar ?? "مجلدات مستقلة";
@@ -72,10 +74,21 @@ export default function LibraryPage() {
                       {v.chapters.length ? ` · ${ar(v.chapters.length)} فصلًا مفهرسة من فهرسه المطبوع` : ""}
                     </p>
                     {v.file ? (
-                      <p className="mt-1 font-mono text-[10px] text-muted" dir="ltr">
-                        {v.file}
+                      <p className="mt-1 flex flex-wrap items-center gap-2">
+                        <a
+                          href={`${BASE}/files/${v.file}`}
+                          download
+                          className="text-[11px] font-bold text-accent-strong underline decoration-dotted underline-offset-4"
+                        >
+                          نزّل الملف (PDF)
+                        </a>
+                        <span className="font-mono text-[10px] text-muted" dir="ltr">
+                          {v.file}
+                        </span>
                       </p>
-                    ) : null}
+                    ) : (
+                      <p className="mt-1 text-[11px] text-muted">الملف مش على المنصة</p>
+                    )}
                   </div>
                   <span className="chip shrink-0">{VOLUME_STATUS_LABEL[v.status]}</span>
                 </li>
