@@ -3953,5 +3953,477 @@
       "crop_kind": "page",
       "source_id": "SRC/EM-1905"
     }
+  ],
+  "rt-s1-e1": [
+    {
+      "page": 2,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦9⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦7⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦225⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-5-e1-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦6⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-6-e1-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    },
+    {
+      "page": 2,
+      "v": "⁦180⁩",
+      "crop": "/downloads/rt-s1-crops/22-01-p2-2-e1-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM6A55"
+    }
+  ],
+  "rt-s1-e2": [
+    {
+      "page": 36,
+      "v": "⁦2.828⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 36,
+      "v": "⁦2.0612⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 36,
+      "v": "⁦1.3722⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 36,
+      "v": "⁦0.6963⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 36,
+      "v": "⁦2.785⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 36,
+      "v": "⁦1⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p36-e2-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.3⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦60⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.265⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.5⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.23⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦3⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦10⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦365⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.614⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦0.35⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    },
+    {
+      "page": 66,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-02-p66-e2-3.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TM-100010"
+    }
+  ],
+  "rt-s1-e3": [
+    {
+      "page": 1,
+      "v": "⁦10⁻⁶⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-4-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦10¹⁸⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-4-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦18⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-4-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦1.2980⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦0.20586⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦0.33207⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦2.3974⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦433.63⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦0.66⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦1.71⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦14.23⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦4.18⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    },
+    {
+      "page": 1,
+      "v": "⁦3.88⁩",
+      "crop": "/downloads/rt-s1-crops/22-03-p1-13-e3-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NASA-TURB-GUIDE"
+    }
+  ],
+  "rt-s1-e4": [
+    {
+      "page": 527,
+      "v": "⁦30⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦90⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦100⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦80⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦640⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦87⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦70⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦490⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦577⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 527,
+      "v": "⁦79⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p527-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦50⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦150⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦200⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦120⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦60⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦1.3⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    },
+    {
+      "page": 566,
+      "v": "⁦1.2⁩",
+      "crop": "/downloads/rt-s1-crops/22-04-p566-e4-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EM-1110-2-4000"
+    }
+  ],
+  "rt-s1-e5": [
+    {
+      "page": 290,
+      "v": "⁦2000⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦10000⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦10⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦500⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦100⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦29⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦30⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦96⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦23⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦1093⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦1031⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    },
+    {
+      "page": 290,
+      "v": "⁦791⁩",
+      "crop": "/downloads/rt-s1-crops/22-05-p290-e5-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/HEC-HMS-412"
+    }
   ]
 }
