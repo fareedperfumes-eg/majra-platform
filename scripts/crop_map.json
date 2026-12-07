@@ -4922,5 +4922,49 @@
       "crop_kind": "page",
       "source_id": "SRC/SENSORS-2024-5846"
     }
+  ],
+  "rt-s1-e13": [
+    {
+      "page": 10,
+      "v": "⁦7⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦2⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦3.804759⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦42.65699⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦12⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    },
+    {
+      "page": 10,
+      "v": "⁦120⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    }
   ]
 }
