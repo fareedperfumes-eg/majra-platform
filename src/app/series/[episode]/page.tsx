@@ -178,6 +178,41 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         })}
       </section>
 
+      {ep.rules?.length ? (
+        <section className="card overflow-hidden">
+          <div className="border-b border-line bg-surface-2 px-4 py-3">
+            <h2 className="font-display text-lg font-bold text-ink">قواعد الحلقة ومصادرها</h2>
+            <p className="text-[11px] leading-6 text-muted">
+              الحلقة دي مبنية على قواعد وأبعاد وتصنيفات منقولة كما هي من المصدر، وكل صف جنبه صفحته المطبوعة.
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-[11.5px]">
+              <thead>
+                <tr className="border-b border-line text-start text-[11px] text-muted">
+                  <th className="px-3 py-2 text-start font-normal">القاعدة كما في المصدر</th>
+                  <th className="whitespace-nowrap px-3 py-2 text-start font-normal">الصفحة</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line/70">
+                {ep.rules.map((r, i) => {
+                  const m = r.src.match(/ص\s*([\u0660-\u0669\d]+)/);
+                  return (
+                    <tr key={i}>
+                      <td className="px-3 py-2 leading-7 text-ink">
+                        {r.rule}
+                        <span className="mt-1 block text-[10.5px] leading-5 text-muted">{r.src}</span>
+                      </td>
+                      <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink">{m ? `ص ${m[1]}` : "—"}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ) : null}
+
       {ep.numbers.length ? (
         <section className="card overflow-hidden">
           <div className="border-b border-line bg-surface-2 px-4 py-3">

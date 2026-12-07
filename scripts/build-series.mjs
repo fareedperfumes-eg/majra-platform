@@ -37,6 +37,7 @@ const legacySeason = (s) => ({
     leads_to: asLink(ep.leads_to),
     transcript: ep.transcript,
     numbers: ep.numbers,
+    rules: ep.rules,
     script: ep.script,
     quiz: ep.quiz,
   })),
@@ -90,6 +91,7 @@ const tsSeason = (s) => ({
     units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
     transcript: flatBlocks(ep.transcript),
     numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, src: x.src })),
+    rules: (ep.rules ?? []).map((x) => ({ rule: x.rule, src: x.src })),
     script: { scenes: (ep.script?.scenes ?? []).map((sc) => ({ n: sc.n, dur: sc.dur, vo: sc.vo, screen: sc.screen })) },
     quiz: (ep.quiz ?? []).map((q) => ({ q: q.q, options: q.options ?? [], a: q.a ?? 0, why: q.why ?? "" })),
   })),
@@ -106,6 +108,7 @@ export type TranscriptBlock =
   | { t: "callout"; kind: string; title: string; ar: string };
 
 export type EpisodeNumber = { v: string; what: string; src: string };
+export type EpisodeRule = { rule: string; src: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
 export type EpisodeUnit = { code: string; title: string; part: boolean };
@@ -119,6 +122,7 @@ export type Episode = {
   units: EpisodeUnit[];
   transcript: TranscriptBlock[];
   numbers: EpisodeNumber[];
+  rules: EpisodeRule[];
   script: { scenes: ScriptScene[] };
   quiz: EpisodeQuiz[];
 };
