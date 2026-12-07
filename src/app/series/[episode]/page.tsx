@@ -5,6 +5,7 @@ import { allEpisodes, episodeById, seasonOf } from "@/data/series";
 import { seriesVideo, seriesPoster } from "@/data/series-videos";
 import { VideoFrame } from "@/components/series/VideoFrame";
 import { ar } from "@/lib/ar";
+import { richText } from "@/components/series/RichText";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -182,7 +183,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           if (block.t === "ul") {
             return (
               <ul key={i} className="list-inside list-disc space-y-1 text-[12.5px] leading-8 text-muted">
-                {block.items.map((item, j) => <li key={j}>{item}</li>)}
+                {block.items.map((item, j) => <li key={j}>{richText(item)}</li>)}
               </ul>
             );
           }
@@ -200,13 +201,26 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
             return (
               <aside key={i} className="card border-s-2 border-s-warn/60 p-4">
                 <p className="text-[12px] font-bold text-warn">{block.title}</p>
-                <p className="mt-1 text-[12px] leading-8 text-muted">{block.ar}</p>
+                <p className="mt-1 text-[12px] leading-8 text-muted">{richText(block.ar)}</p>
               </aside>
             );
           }
-          return <p key={i} className="text-[12.5px] leading-8 text-muted">{block.ar}</p>;
+          return <p key={i} className="text-[12.5px] leading-8 text-muted">{richText(block.ar)}</p>;
         })}
       </section>
+
+      <nav aria-label="التنقل بين الحلقات" className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3 text-[12px]">
+        {prevEp ? (
+          <Link href={`/series/${prevEp.id}/`} className="link-underline">→ السابقة: {prevEp.title}</Link>
+        ) : (
+          <span className="text-muted">دي أول حلقة في السلسلة</span>
+        )}
+        {nextEp ? (
+          <Link href={`/series/${nextEp.id}/`} className="link-underline">التالية: {nextEp.title} ←</Link>
+        ) : (
+          <span className="text-muted">دي آخر حلقة منشورة</span>
+        )}
+      </nav>
 
       {ep.rules?.length ? (
         <section className="card overflow-hidden">

@@ -1,5 +1,7 @@
 "use client";
 
+import { richText } from "@/components/series/RichText";
+
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 
@@ -206,11 +208,11 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
                 <span className="cards-brand-meta">{seriesTitle}</span>
               </div>
               {card.head ? <p className="cards-card-head">{card.head}</p> : null}
-              {card.body.t === "p" ? <p className="cards-p">{card.body.ar}</p> : null}
+              {card.body.t === "p" ? <p className="cards-p">{richText(card.body.ar)}</p> : null}
               {card.body.t === "ul" ? (
                 <ul className="cards-ul">
                   {card.body.items.map((it, k) => (
-                    <li key={k}>{it}</li>
+                    <li key={k}>{richText(it)}</li>
                   ))}
                 </ul>
               ) : null}

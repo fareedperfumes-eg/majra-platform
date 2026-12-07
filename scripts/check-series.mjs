@@ -21,26 +21,37 @@ const curriculum = (() => {
 })();
 const unitsOf = (code) => curriculum.series.find((s) => s.n === code)?.units ?? [];
 
-const seasons = readSeasons();
-/** --series <id>: افحص سلسلة واحدة بس، من غير قص للمخرجات. */
-const argSeries = (() => {
-  const i = process.argv.indexOf("--series");
-  return i > -1 ? process.argv[i + 1] : null;
-})();
-const scoped = argSeries ? seasons.filter((s) => s.id === argSeries) : seasons;
-if (argSeries && scoped.length === 0) {
-  console.log(`✗ مفيش سلسلة بالمعرّف ${argSeries}`);
-  process.exit(2);
-}
+const argS = (() => { const i = process.argv.indexOf("--series"); return i > -1 ? process.argv[i + 1] : null; })();
+const seasonsAll = readSeasons();
+const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
+if (argS && !seasons.length) { console.log(`✗ مفيش سلسلة بالمعرّف ${argS}`); process.exit(2); }
 const ids = new Set();
 const DASH = /[\d٠-٩]\s*[-–—]\s*[\d٠-٩]/;
+/** لينكات (ماركداون أو URL) بتتشال قبل عدّ الأرقام: لينكات مش مقادير. */
+const stripLinks = (t) => String(t).replace(/\[([^\]]*)\]\(([^)\s]+)\)/g, "$1").replace(/https?:\/\/\S+/g, " ");
 /** أرقام المراجع (الوحدة 15، الفصل 4، كود 01-15) مراجع مش مقادير. */
 const clean = (t) =>
-  String(t)
+  stripLinks(t)
+    .toString()
     .replace(/(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*[\d٠-٩]+/g, " ")
     .replace(/\b\d{2}-\d{2}\b/g, " ");
 
-for (const s of scoped) {
+// حالة اختبار للفاحص نفسه: اللينك بيعدّي، والرقم اللي جوّه نص اللينك بيترصد.
+{
+  const cases = [
+    { t: "شوف [خواص الموائع](/series/fm-s1-e1/) الأول", expect: [] },
+    { t: "الطول [10.5 متر](/series/fm-s1-e1/) في الماسورة", expect: ["10.5"] },
+  ];
+  for (const c of cases) {
+    const got = digits(clean(c.t));
+    if (JSON.stringify(got) !== JSON.stringify(c.expect)) {
+      console.error(`✗ حالة اختبار الفاحص فشلت: «${c.t}» → ${JSON.stringify(got)} بدل ${JSON.stringify(c.expect)}`);
+      process.exit(3);
+    }
+  }
+}
+
+for (const s of seasons) {
   const units = unitsOf(s.code);
   ok(units.length > 0, `${s.id}: السلسلة ${s.code} مش موجودة في المنهج`);
   ok(!!s.title?.ar, `${s.id}: عنوان السلسلة ناقص`);
@@ -121,20 +132,10 @@ for (const s of scoped) {
   if (missing.length) console.log(`  وحدات غير مخدومة:\n   ${missing.join("\n   ")}`);
 }
 
-const bySeries = new Map();
-for (const f of fails) {
-  const id = (f.match(/^([a-z]+-s\d+)/) || [, "غير معروف"])[1];
-  bySeries.set(id, (bySeries.get(id) || 0) + 1);
-}
-const top = [...bySeries.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5);
-console.log(`\nملخص: ${fails.length} ملاحظة في ${bySeries.size} سلسلة${argSeries ? " (مفحوصة: " + argSeries + ")" : ""}`);
-for (const [id, n] of top) console.log(`  ${id}: ${n}`);
-
+const scope = argS ? `السلسلة ${argS}` : "كل السلاسل";
 if (fails.length) {
-  const shown = argSeries ? fails : fails.slice(0, 90);
-  console.log(`\n✗ ${fails.length} ملاحظة${argSeries ? "" : " (أول 90)"}:`);
-  for (const f of shown) console.log(" -", f);
-  if (!argSeries && fails.length > 90) console.log(` ... و${fails.length - 90} غيرها`);
+  console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
+  for (const f of fails) console.log(" -", f);
   process.exit(1);
 }
-console.log("\n✓ كل قواعد السلسلة مستوفاة");
+console.log(`\n✓ صفر ملاحظة في ${scope}`);

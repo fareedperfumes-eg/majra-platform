@@ -1602,6 +1602,20 @@
       "crop": "/downloads/fm-s1-crops/01-04-nn-p48-e9-1.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-NONNEWTONIAN"
+    },
+    {
+      "page": 50,
+      "v": "⁦0.9⁩",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf4-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-NONNEWTONIAN"
+    },
+    {
+      "page": 49,
+      "v": "⁦1⁩",
+      "crop": "/downloads/fm-s1-crops/01-04-intech-pdf3-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-NONNEWTONIAN"
     }
   ],
   "fm-s1-e10": [
@@ -1616,6 +1630,20 @@
       "page": "11",
       "v": "⁦5⁩",
       "crop": "/downloads/fm-s1-crops/01-10-cont-p11-e10-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+    },
+    {
+      "page": 10,
+      "v": "⁦9⁩",
+      "crop": "/downloads/fm-s1-crops/01-12-intech201-10.png",
+      "crop_kind": "page",
+      "source_id": "SRC/INTECH-FLUID-DYNAMICS"
+    },
+    {
+      "page": 12,
+      "v": "⁦3⁩",
+      "crop": "/downloads/fm-s1-crops/01-12-intech201-12.png",
       "crop_kind": "page",
       "source_id": "SRC/INTECH-FLUID-DYNAMICS"
     }
@@ -1634,6 +1662,13 @@
       "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
       "crop_kind": "page",
       "source_id": "SRC/APPLIED-FLUID-LAB"
+    },
+    {
+      "page": 72,
+      "v": "⁦10⁩",
+      "crop": "/downloads/fm-s1-crops/01-18-lab-p72-e11-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/AFML"
     }
   ],
   "fm-s1-e6": [
@@ -1650,6 +1685,34 @@
       "crop": "/downloads/fm-s1-crops/01-08-p708-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 710,
+      "v": "⁦60.0 kg⁩",
+      "crop": "/downloads/fm-s1-crops/01-08-osx-p710-e6-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 689,
+      "v": "⁦1.000×10³ kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 38,
+      "v": "⁦7°⁩",
+      "crop": "/downloads/navpers_p38-046-48100e91.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NAVPERS-10788B"
+    },
+    {
+      "page": 45,
+      "v": "⁦37°⁩",
+      "crop": "/downloads/navpers_p45-053-9c4c0b42.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NAVPERS-10788B"
     }
   ],
   "fm-s1-e4": [
@@ -1673,6 +1736,34 @@
       "crop": "/downloads/fm-s1-crops/01-08-p707-e6-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 688,
+      "v": "⁦2.70×10³ kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p688-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 689,
+      "v": "⁦1.13×10⁴ kg/m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 698,
+      "v": "⁦14.7 psi⁩",
+      "crop": "/downloads/fm-s1-crops/01-05-osx-p698-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 701,
+      "v": "⁦1 Pa⁩",
+      "crop": "/downloads/fm-s1-crops/01-06-osx-p701-e4-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
     }
   ],
   "fm-s1-e8": [
@@ -1687,6 +1778,34 @@
       "page": "722",
       "v": "⁦6⁩",
       "crop": "/downloads/fm-s1-crops/01-11-p722-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 714,
+      "v": "⁦0.500 cm⁩",
+      "crop": "/downloads/fm-s1-crops/01-11-osx-p714-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 715,
+      "v": "⁦25.5 m/s⁩",
+      "crop": "/downloads/fm-s1-crops/01-11-osx-p715-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 729,
+      "v": "⁦3.84×10⁻³ m³/s⁩",
+      "crop": "/downloads/fm-s1-crops/01-15-osx-p729-e2-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 724,
+      "v": "⁦1.002 mPa·s⁩",
+      "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
     }
@@ -1772,6 +1891,20 @@
       "page": 418,
       "v": "⁦140°⁩",
       "crop": "/downloads/fm-s1-crops/01-03-cp137-p418-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/COLLEGE-PHYSICS"
+    },
+    {
+      "page": 413,
+      "v": "⁦4⁩",
+      "crop": "/downloads/fm-s1-crops/01-03-cp137-p411-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/COLLEGE-PHYSICS"
+    },
+    {
+      "page": 418,
+      "v": "⁦2⁩",
+      "crop": "/downloads/fm-s1-crops/01-03-cp137-p419-e3-1.png",
       "crop_kind": "page",
       "source_id": "SRC/COLLEGE-PHYSICS"
     }
@@ -1902,6 +2035,13 @@
       "crop": "/downloads/fm-s1-crops/206-pdf40-1.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-MONO-41"
+    },
+    {
+      "page": 724,
+      "v": "⁦20 °C⁩",
+      "crop": "/downloads/fm-s1-crops/01-03-osx-p724-e3-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
     }
   ],
   "co-s1-e4": [
@@ -2319,6 +2459,47 @@
       "crop": "/downloads/page-crops/co-s1/IPCC-AR6-CH9-p1316-full.png",
       "crop_kind": "page",
       "source_id": "SRC/IPCC-AR6-CH9"
+    }
+  ],
+  "fm-s1-e12": [
+    {
+      "page": 690,
+      "v": "⁦9.982×10²⁩",
+      "crop": "/downloads/fm-s1-crops/01-01-osx-p690-e12-700.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    }
+  ],
+  "fm-s1-e13": [
+    {
+      "page": 713,
+      "v": "⁦10⁻³ m³⁩",
+      "crop": "/downloads/fm-s1-crops/01-09-osx-p713-e13-723.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    }
+  ],
+  "fm-s1-e14": [
+    {
+      "page": 22,
+      "v": "⁦4.45 N⁩",
+      "crop": "/downloads/fm-s1-crops/01-14-osx-p022-e14-032.png",
+      "crop_kind": "page",
+      "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 634,
+      "v": "⁦1.486⁩",
+      "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634"
+    },
+    {
+      "page": 634,
+      "v": "⁦9.806 m/s²⁩",
+      "crop": "/downloads/fm-s1-crops/01-14-neh-p4-e14-05.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NRCS-NEH-634"
     }
   ]
 }
