@@ -1,0 +1,36 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="9">
+  <rect x="0" y="0" width="720" height="250" fill="#fbfdfd"/>
+  <text x="360" y="18" text-anchor="middle" font-size="10" fill="#17262d">Same wadi, two DEM resolutions</text>
+  <g>
+    <rect x="40" y="34" width="280" height="180" fill="#f2f7f9" stroke="#9fb3bc"/>
+    <text x="180" y="52" text-anchor="middle" font-size="9" fill="#17262d">SRTM 30 m</text>
+    <g stroke="#c3d3da" stroke-width="0.6">
+      <line x1="40" y1="70" x2="320" y2="70"/><line x1="40" y1="106" x2="320" y2="106"/>
+      <line x1="40" y1="142" x2="320" y2="142"/><line x1="40" y1="178" x2="320" y2="178"/>
+      <line x1="96" y1="60" x2="96" y2="214"/><line x1="152" y1="60" x2="152" y2="214"/>
+      <line x1="208" y1="60" x2="208" y2="214"/><line x1="264" y1="60" x2="264" y2="214"/>
+    </g>
+    <polygon points="60,210 130,150 200,120 290,70 300,86 208,136 138,166 68,222" fill="#cfe3ea" stroke="#5d8b9c" stroke-width="0.8"/>
+    <circle cx="124" cy="160" r="3" fill="#b03a2e"/>
+    <circle cx="236" cy="103" r="3" fill="#b03a2e"/>
+    <text x="128" y="152" font-size="8" fill="#b03a2e">cell centre on ridge</text>
+    <text x="60" y="232" font-size="8" fill="#33474f">channel narrower than one cell</text>
+  </g>
+  <g>
+    <rect x="400" y="34" width="280" height="180" fill="#f2f7f9" stroke="#9fb3bc"/>
+    <text x="540" y="52" text-anchor="middle" font-size="9" fill="#17262d">Stereo 2 m</text>
+    <g stroke="#c3d3da" stroke-width="0.4">
+      <line x1="400" y1="70" x2="680" y2="70"/><line x1="400" y1="88" x2="680" y2="88"/>
+      <line x1="400" y1="106" x2="680" y2="106"/><line x1="400" y1="124" x2="680" y2="124"/>
+      <line x1="400" y1="142" x2="680" y2="142"/><line x1="400" y1="160" x2="680" y2="160"/>
+      <line x1="400" y1="178" x2="680" y2="178"/><line x1="400" y1="196" x2="680" y2="196"/>
+      <line x1="440" y1="60" x2="440" y2="214"/><line x1="480" y1="60" x2="480" y2="214"/>
+      <line x1="520" y1="60" x2="520" y2="214"/><line x1="560" y1="60" x2="560" y2="214"/>
+      <line x1="600" y1="60" x2="600" y2="214"/><line x1="640" y1="60" x2="640" y2="214"/>
+    </g>
+    <polygon points="420,210 490,150 560,120 650,70 656,78 566,128 496,158 426,218" fill="#cfe3ea" stroke="#5d8b9c" stroke-width="0.8"/>
+    <circle cx="520" cy="150" r="3" fill="#2e6b4f"/>
+    <text x="524" y="144" font-size="8" fill="#2e6b4f">cell centre in channel</text>
+    <text x="420" y="232" font-size="8" fill="#33474f">channel is 3 to 4 cells wide</text>
+  </g>
+</svg>

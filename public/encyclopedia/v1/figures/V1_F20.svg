@@ -1,0 +1,20 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="300" fill="#fbfdfd"/>
+  <g stroke="#e3eaee" stroke-width="0.8">
+    <line x1="90" y1="250" x2="670" y2="250"/><line x1="90" y1="200" x2="670" y2="200"/>
+    <line x1="90" y1="150" x2="670" y2="150"/><line x1="90" y1="100" x2="670" y2="100"/><line x1="90" y1="50" x2="670" y2="50"/>
+  </g>
+  <g stroke="#9aaaaa" stroke-width="1"><line x1="90" y1="250" x2="670" y2="250"/><line x1="90" y1="250" x2="90" y2="45"/></g>
+  <polygon points="90,240 160,225 230,190 300,150 370,118 440,96 510,82 580,74 650,70 650,190 580,186 510,178 440,166 370,150 300,132 230,110 160,92 90,80" fill="#e8f1f4" stroke="none"/>
+  <polyline fill="none" stroke="#16697f" stroke-width="2.4" points="90,80 160,92 230,110 300,132 370,150 440,166 510,178 580,186 650,190"/>
+  <polyline fill="none" stroke="#16697f" stroke-width="2.4" points="90,240 160,225 230,190 300,150 370,118 440,96 510,82 580,74 650,70"/>
+  <polyline fill="none" stroke="#8a3b52" stroke-width="2.0" stroke-dasharray="7 5" points="90,160 160,158 230,150 300,141 370,134 440,131 510,130 580,130 650,130"/>
+  <g font-size="9" fill="#33474f">
+    <text x="96" y="72">upper</text>
+    <text x="96" y="252">lower</text>
+    <text x="560" y="122">central</text>
+    <text x="90" y="278">envelope widens with distance / with scenario spread</text>
+    <text x="12" y="150" transform="rotate(-90 20,150)">discharge</text>
+    <text x="640" y="268">distance</text>
+  </g>
+</svg>

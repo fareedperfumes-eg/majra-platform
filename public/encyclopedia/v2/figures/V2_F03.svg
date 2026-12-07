@@ -1,0 +1,25 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="230" fill="#fbfdfd"/>
+  
+  <path d="M40,170 L120,170 C160,170 180,110 220,110 C260,110 280,170 320,170 L680,170"
+        fill="none" stroke="#5d6f78" stroke-width="1.6"/>
+  
+  <g stroke="#16697f" stroke-width="1.1">
+    <line x1="180" y1="176" x2="180" y2="96"/><line x1="210" y1="176" x2="210" y2="96"/>
+    <line x1="240" y1="176" x2="240" y2="96"/><line x1="270" y1="176" x2="270" y2="96"/>
+  </g>
+  <g stroke="#c9a227" stroke-width="0.9" stroke-dasharray="4 2">
+    <line x1="180" y1="196" x2="180" y2="212"/><line x1="190" y1="196" x2="190" y2="212"/>
+    <line x1="200" y1="196" x2="200" y2="212"/><line x1="210" y1="196" x2="210" y2="212"/>
+    <line x1="220" y1="196" x2="220" y2="212"/><line x1="230" y1="196" x2="230" y2="212"/>
+    <line x1="240" y1="196" x2="240" y2="212"/><line x1="250" y1="196" x2="250" y2="212"/>
+    <line x1="260" y1="196" x2="260" y2="212"/><line x1="270" y1="196" x2="270" y2="212"/>
+  </g>
+  <g font-size="8.6" fill="#33474f">
+    <text x="225" y="88" text-anchor="middle">عرض الوادي ⁦120⁩ م</text>
+    <text x="150" y="212" text-anchor="end" fill="#16697f">⁦30⁩ م: ⁦4⁩ خلايا</text>
+    <text x="292" y="212" fill="#8a6d10">⁦10⁩ م: ⁦12⁩ خلية</text>
+  </g>
+  <line x1="180" y1="176" x2="300" y2="176" stroke="#0d3b4a" stroke-width="0.8"/>
+  <text x="240" y="188" text-anchor="middle" font-size="8.2" fill="#0d3b4a">⁦120⁩ م</text>
+</svg>

@@ -91,6 +91,17 @@ for (const dir of vols) {
   }
 
   volumes.push({ v: man.volume, titleAr: man.title_ar ?? "", titleEn: man.title_en ?? "", chapters });
+
+  // أشكال المجلد: نسخ كما هي (مش تحويل) لـ public/encyclopedia/v<N>/figures/
+  const figSrc = path.join(vdir, "figures");
+  if (fs.existsSync(figSrc)) {
+    const figOut = path.join(ROOT, "public/encyclopedia", `v${man.volume}`, "figures");
+    fs.rmSync(figOut, { recursive: true, force: true });
+    fs.mkdirSync(figOut, { recursive: true });
+    for (const f of fs.readdirSync(figSrc)) {
+      if (f.toLowerCase().endsWith(".svg")) fs.copyFileSync(path.join(figSrc, f), path.join(figOut, f));
+    }
+  }
 }
 
 if (bad) {

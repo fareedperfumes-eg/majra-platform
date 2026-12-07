@@ -1,0 +1,20 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="9">
+  <rect x="0" y="0" width="720" height="260" fill="#fbfdfd"/>
+  <text x="360" y="18" text-anchor="middle" font-size="10" fill="#17262d">IMERG final: MAE of simulated discharge, three wadis</text>
+  <line x1="90" y1="220" x2="660" y2="220" stroke="#5d6f78" stroke-width="0.8"/>
+  <line x1="90" y1="220" x2="90" y2="40" stroke="#5d6f78" stroke-width="0.8"/>
+  <text x="82" y="46" text-anchor="end" font-size="8" fill="#33474f">⁦2.5⁩</text>
+  <text x="82" y="118" text-anchor="end" font-size="8" fill="#33474f">⁦1.5⁩</text>
+  <text x="82" y="220" text-anchor="end" font-size="8" fill="#33474f">⁦0⁩</text>
+  <line x1="90" y1="118" x2="660" y2="118" stroke="#e3ecf0" stroke-width="0.6"/>
+  <rect x="150" y="148" width="90" height="72" fill="#9fc4d2" stroke="#5d8b9c"/>
+  <text x="195" y="140" text-anchor="middle" font-size="9" fill="#17262d">⁦1.5⁩</text>
+  <text x="195" y="238" text-anchor="middle" font-size="8" fill="#33474f">Wadi Ham</text>
+  <rect x="330" y="106" width="90" height="114" fill="#c98b6b" stroke="#8d5334"/>
+  <text x="375" y="98" text-anchor="middle" font-size="9" fill="#17262d">⁦2.37⁩</text>
+  <text x="375" y="238" text-anchor="middle" font-size="8" fill="#33474f">Wadi Taween</text>
+  <rect x="510" y="196" width="90" height="24" fill="#9fc4d2" stroke="#5d8b9c"/>
+  <text x="555" y="188" text-anchor="middle" font-size="9" fill="#17262d">⁦0.5⁩</text>
+  <text x="555" y="238" text-anchor="middle" font-size="8" fill="#33474f">Wadi Maidaq</text>
+  <text x="90" y="252" font-size="8" fill="#5d6f78">values as published by Hamouda et al. ⁦2023⁩, Remote Sensing ⁦15(16)⁩:⁦3991⁩</text>
+</svg>

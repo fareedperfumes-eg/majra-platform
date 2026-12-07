@@ -1,0 +1,33 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="9">
+  <rect x="0" y="0" width="720" height="240" fill="#fbfdfd"/>
+  <text x="360" y="18" text-anchor="middle" font-size="9.5" fill="#0d3b4a">mean DEM elevation after depression removal (m)</text>
+  
+  <line x1="250" y1="30" x2="250" y2="196" stroke="#8fa3ab" stroke-width="1"/>
+  <g font-size="8.4" fill="#5a6b73">
+    <text x="250" y="212" text-anchor="middle">⁦289.70⁩</text>
+    <text x="360" y="212" text-anchor="middle">⁦289.85⁩</text>
+    <text x="470" y="212" text-anchor="middle">⁦290.00⁩</text>
+    <text x="580" y="212" text-anchor="middle">⁦290.15⁩</text>
+    <text x="690" y="212" text-anchor="middle">⁦290.25⁩</text>
+  </g>
+  <g stroke="#dde7ea" stroke-width="1">
+    <line x1="250" y1="30" x2="250" y2="196"/><line x1="360" y1="30" x2="360" y2="196"/>
+    <line x1="470" y1="30" x2="470" y2="196"/><line x1="580" y1="30" x2="580" y2="196"/>
+  </g>
+  <g fill="#16697f">
+    <rect x="250" y="38" width="2" height="14"/><rect x="250" y="64" width="2" height="14"/>
+    <rect x="250" y="90" width="2" height="14"/><rect x="250" y="116" width="2" height="14"/>
+  </g>
+  <g fill="#c9a227">
+    <rect x="482" y="142" width="2" height="14"/><rect x="484" y="168" width="2" height="14"/>
+  </g>
+  <g font-size="8.4" fill="#0d3b4a">
+    <text x="244" y="48" text-anchor="end">DEM with sinks</text>
+    <text x="244" y="74" text-anchor="end">Planchon and Darboux (fill)</text>
+    <text x="244" y="100" text-anchor="end">Wang and Liu (combined)</text>
+    <text x="244" y="126" text-anchor="end">Wang and Liu XXL (combined)</text>
+    <text x="492" y="152" fill="#8a6d10">Conrad (carve)</text>
+    <text x="492" y="178" fill="#8a6d10">Jenson and Domingue (fill)</text>
+  </g>
+  <text x="360" y="230" text-anchor="middle" font-size="8.2" fill="#5a6b73">source: Samanovic et al. ⁦2022⁩, table ⁦2⁩; the two carve-family methods raise the mean and push the minimum below zero</text>
+</svg>

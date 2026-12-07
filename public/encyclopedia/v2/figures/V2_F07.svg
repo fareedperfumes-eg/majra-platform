@@ -1,0 +1,24 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="10">
+  <rect x="0" y="0" width="720" height="250" fill="#fbfdfd"/>
+  
+  <ellipse cx="180" cy="105" rx="92" ry="80" fill="#eef4f6" stroke="#16697f" stroke-width="1.6"/>
+  <g stroke="#16697f" stroke-width="1.2" fill="none" stroke-linecap="round">
+    <path d="M180,185 L180,95"/>
+    <path d="M180,140 L132,108"/><path d="M180,120 L228,92"/>
+    <path d="M180,168 L138,150"/><path d="M180,88 L222,150"/>
+  </g>
+  <circle cx="180" cy="185" r="4.5" fill="#0d3b4a"/>
+  <text x="180" y="214" text-anchor="middle" font-size="10" fill="#0d3b4a">⁦F = 0.46⁩</text>
+  <text x="180" y="230" text-anchor="middle" font-size="8.6" fill="#5a6b73">حوض مستدير، المخرج في الأسفل</text>
+  
+  <path d="M470,32 C500,58 508,110 505,152 C502,178 496,196 488,206 C480,196 470,176 462,150 C450,108 448,58 470,32 Z"
+        fill="#eef4f6" stroke="#c9a227" stroke-width="1.6"/>
+  <g stroke="#c9a227" stroke-width="1.2" fill="none" stroke-linecap="round">
+    <path d="M470,38 C472,80 482,150 488,202"/>
+    <path d="M470,86 L500,74"/><path d="M474,124 L500,110"/>
+    <path d="M478,166 L498,158"/>
+  </g>
+  <circle cx="488" cy="206" r="4.5" fill="#0d3b4a"/>
+  <text x="478" y="228" text-anchor="middle" font-size="10" fill="#8a6d10">⁦F = 0.16⁩</text>
+  <text x="478" y="242" text-anchor="middle" font-size="8.6" fill="#5a6b73">حوض ممدود، المساحة نفسها</text>
+</svg>
