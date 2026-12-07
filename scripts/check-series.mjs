@@ -21,6 +21,24 @@ const curriculum = (() => {
 })();
 const unitsOf = (code) => curriculum.series.find((s) => s.n === code)?.units ?? [];
 
+
+/** المانيفست: أكواد المواد اللي مسموح الإسناد ليها. */
+const MANIFEST = (() => {
+  const f = path.join(ROOT, "docs/source-manifest.csv");
+  if (!fs.existsSync(f)) return null;
+  const txt = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/);
+  const codes = new Set();
+  for (const line of txt.slice(1)) {
+    const c = (line.split(",")[0] || "").trim().replace(/^"|"$/g, "");
+    if (c) codes.add(c);
+  }
+  return codes;
+})();
+const CROP = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/crop_map.json"), "utf8")); } catch { return {}; }
+})();
+const TOPIC = /\b[a-z]{2,}[a-z]*\d{3,}\b/;
+
 const argS = (() => { const i = process.argv.indexOf("--series"); return i > -1 ? process.argv[i + 1] : null; })();
 const seasonsAll = readSeasons();
 const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
@@ -205,9 +223,20 @@ for (const s of seasons) {
       ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(r.src) && /(ص|PDF)\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
     }
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
+    const crows = CROP[ep.id] ?? [];
     for (const x of numbers) {
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
-      ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(x.src) && x.src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
+      const src = String(x.src || "");
+      ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(src) && src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
+      // صارم: صفحة مطبوعة + كود في المانيفست + كروب + ممنوع الإسناد لكود موضوع على المنصة
+      ok(/ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src), `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);
+      ok(!TOPIC.test(src), `${tag}: صارم — صف ${x.v} بيسند لكود موضوع على المنصة (المنصة مش مصدر لذاتها)`);
+      if (MANIFEST) {
+        const nums = new Set(src.match(/(?<![\d-])\d{1,3}(?![\d-])/g) || []);
+        ok([...nums].some((n) => MANIFEST.has(n)), `${tag}: صارم — صف ${x.v} بلا كود مصدر في المانيفست`);
+      }
+      const pages = (src.match(/ص\s*([\d\u0660-\u0669]+)/g) || []).map((m) => m.replace(/[^\d\u0660-\u0669]/g, ""));
+      ok(pages.some((pg) => crows.some((c) => String(c.page) === pg)), `${tag}: صارم — صف ${x.v} بلا كروب على القرص`);
     }
     for (const { where, text } of proseStrings(ep)) {
       if (!text) continue;
