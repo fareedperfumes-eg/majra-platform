@@ -140,12 +140,12 @@ var SIM = window.SIM = {
     ctx.clearRect(0,0,W,Hh);
     ctx.fillStyle='#fbfdfe'; ctx.fillRect(0,0,W,Hh);
     var x0=44, x1=W-14, y0=Hh-34, y1=34;
-    var wmin=4, wmax=30, gmin=13, gmax=24;
+    var wmin=4, wmax=30, gmin=13;var zavMax=P.Gs*9.81/(1+(wmin/100)*P.Gs);var gmax=Math.max(24, Math.ceil(zavMax*10)/10+0.4);
     function X(w){ return x0+(w-wmin)/(wmax-wmin)*(x1-x0); }
     function Y(g){ return y0-(g-gmin)/(gmax-gmin)*(y0-y1); }
     ctx.strokeStyle='#9aa9b0'; ctx.lineWidth=1.1;
     ctx.beginPath(); ctx.moveTo(x0,y0); ctx.lineTo(x1,y0); ctx.moveTo(x0,y0); ctx.lineTo(x0,y1); ctx.stroke();
-    for(var g=14;g<=24;g+=2){
+    for(var g=14;g<=gmax-1;g+=2){
       ctx.strokeStyle='#eef2f4'; ctx.beginPath(); ctx.moveTo(x0,Y(g)); ctx.lineTo(x1,Y(g)); ctx.stroke();
       G.tn(G.fmt(g,0), x0-5, Y(g), {align:'right', color:'#8fa0a8', size:9});
     }

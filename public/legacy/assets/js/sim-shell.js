@@ -186,7 +186,7 @@
     var l = document.createElement('span'); l.className = 'k'; l.textContent = o.label;
     var v = document.createElement('span'); v.className = 'v'; if (!o.text) v.dir = 'ltr';
     row.appendChild(l); row.appendChild(v); outHost.appendChild(row);
-    cells[o.key] = { el: v, spec: o };
+    cells[o.key] = { el: v, spec: o, lbl: l };
   });
 
   /* ---------- fit + draw ---------- */
@@ -212,6 +212,10 @@
     try { R = S.compute(P); } catch (e) { R = {}; }
     lastR = R;
     S.readouts.forEach(function (o) {
+      var c0 = cells[o.key];
+      if (c0 && o.labelIf) {
+        c0.lbl.textContent = (P[o.labelIf.key] === o.labelIf.eq) ? o.labelIf.label : o.label;
+      }
       var val = R[o.key];
       cells[o.key].el.textContent = o.text ? String(val === undefined ? '' : val)
         : (!isFinite(val) ? '—  (خارج المدى)'

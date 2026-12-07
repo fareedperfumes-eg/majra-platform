@@ -120,7 +120,7 @@ var SIM = window.SIM = {
     {key:'yc', label:'العمق الحرج', suffix:'m', digits:3},
     {key:'v2', label:'سرعة المقطع الضيق', suffix:'m/s', digits:2},
     {key:'Fr2', label:'رقم فرود بعد المنشأ', digits:2},
-    {key:'y2', label:'عمق المقطع الضيق y₂', suffix:'m', digits:3}
+    {key:'y2', label:'عمق المقطع الضيق y₂', labelIf:{key:'type',eq:'weir',label:'العمق الحرج y_c'}, suffix:'m', digits:3}
   ],
   compute: function(P){
     var g=9.81, b=P.b, Cd=P.Cd;
