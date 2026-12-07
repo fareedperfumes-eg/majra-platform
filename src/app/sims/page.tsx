@@ -15,7 +15,7 @@ export default function SimsPage() {
         <h1 className="section-title mt-1">{sims.length} محاكاة، كل واحدة تحسب أمامك</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           كل محاكاة صفحة مستقلة: تحرّك مدخلًا، فيتغيّر الرسم والأرقام من المعادلة المكتوبة على الصفحة نفسها.
-          المحاكيات منقولة من نسخة رافد بمحركها كما هو، مش معاد بناؤها.
+          المحاكيات منقولة من النسخة القديمة بمحركها كما هو، مش معاد بناؤها.
         </p>
       </header>
       <ul className="grid gap-2 md:grid-cols-2">

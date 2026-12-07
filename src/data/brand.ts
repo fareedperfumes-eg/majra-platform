@@ -1,4 +1,3 @@
-/* مولَّد آليًا من rafid/data/*.js — لا يُعدَّل يدويًا. المصدر: fareedperfumes-eg/rafid */
 export const brand = {
  "ar": "مَجْرَى",
  "en": "MAJRA | Irrigation & Hydraulics",

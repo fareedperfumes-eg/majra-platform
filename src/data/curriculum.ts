@@ -1,4 +1,3 @@
-/* مولَّد آليًا من rafid/data/*.js — لا يُعدَّل يدويًا. المصدر: fareedperfumes-eg/rafid */
 export const curriculum = {
  "v": 1,
  "built": "2026-12-06",

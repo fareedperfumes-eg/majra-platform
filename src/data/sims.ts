@@ -1,5 +1,5 @@
 /** المحاكيات التدريسية: ٢٢ محاكاة، كل واحدة صفحة مستقلة تعمل بلا سيرفر.
- *  المصدر: sims/index.html في موقع رافد، منقول بالعنوان والوصف كما هما. */
+ *  المصدر: sims/index.html في النسخة القديمة، منقول بالعنوان والوصف كما هما. */
 export type Sim = { slug: string; n: string; title: string; blurb: string };
 
 export const sims: Sim[] = [
