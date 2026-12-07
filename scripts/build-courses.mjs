@@ -1,0 +1,184 @@
+#!/usr/bin/env node
+/**
+ * scripts/build-courses.mjs — يبني src/data/courses.ts من بيانات موجودة، بلا أسماء مخترعة.
+ *
+ * المصادر:
+ *   public/legacy/data/spine.js   المستويات السبعة عشر ومواضيع كل مستوى (من النسخة القديمة)
+ *   src/data/curriculum.ts        السلاسل الأربع والعشرون: الوحدات والساعات والمتطلبات السابقة
+ *   src/data/tracks.ts            المسارات الستة (01–06) بأسمائها ووصفها
+ *   src/data/topics-index.json    عناوين الموضوعات الـ١٥٨
+ *
+ * القاعدة: لو رقم مش مطابق في المصادر، السكربت بيفشل. مفيش سلسلة ولا موضوع بيتخترع هنا.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
+const fail = (msg) => {
+  console.error("✗", msg);
+  process.exit(1);
+};
+
+/** JSON مدفون في ملف .js أو .ts بصيغة `window.X = {...}` أو `export const x = {...}` */
+function buriedJson(src) {
+  const i = src.indexOf("{");
+  const j = src.lastIndexOf("}");
+  if (i < 0 || j < 0) fail("مفيش كائن JSON في الملف");
+  return JSON.parse(src.slice(i, j + 1));
+}
+
+const spine = buriedJson(read("public/legacy/data/spine.js"));
+const curriculum = buriedJson(read("src/data/curriculum.ts"));
+const topics = JSON.parse(read("src/data/topics-index.json"));
+
+const topicById = new Map(topics.map((t) => [t.id, t]));
+const seriesByN = new Map(curriculum.series.map((s) => [s.n, s]));
+
+// ── المستويات: كل معرّف موضوع في spine لازم يكون موجود في فهرس الموضوعات ──────
+for (const [lid, lv] of Object.entries(spine.levels)) {
+  for (const tid of lv.topics ?? []) {
+    if (!topicById.has(tid)) fail(`المستوى ${lid} بيشاور على موضوع مش في الفهرس: ${tid}`);
+  }
+}
+
+// ── المسارات الستة: مستوياتها من spine، وسلاسلها من curriculum ───────────────
+// المسارات 01–03 ليها مستويات أساسية في spine (C1, C2, C3) — أسماءها مطابقة.
+// 04–06 مالهاش مستويات في spine لسه؛ سلاسلها من curriculum بأسماء مطابقة حرفيًا.
+const specialtyLevels = Object.keys(spine.levels).filter((id) => !["C1", "C2", "C3"].includes(id));
+
+const plan = [
+  { id: "foundation", levelIds: ["C1"], seriesNums: ["00"] },
+  { id: "university", levelIds: ["C2"], seriesNums: ["01", "02", "03", "04"] },
+  { id: "professional", levelIds: ["C3", ...specialtyLevels], seriesNums: Array.from({ length: 15 }, (_, k) => String(5 + k).padStart(2, "0")) },
+  { id: "software", levelIds: [], seriesNums: ["21"] },
+  { id: "site", levelIds: [], seriesNums: ["20"] },
+  { id: "research", levelIds: [], seriesNums: ["22"] },
+];
+
+const tracks = read("src/data/tracks.ts");
+const trackBlock = (id) => {
+  const i = tracks.indexOf(`id: "${id}"`);
+  if (i < 0) fail(`المسار ${id} مش في tracks.ts`);
+  const seg = tracks.slice(i, tracks.indexOf("},", i));
+  const grab = (key) => {
+    const m = seg.match(new RegExp(`${key}:\\s*\\n?\\s*"([^"]*)"`));
+    return m ? m[1] : "";
+  };
+  return { ar: grab("nameAr"), en: grab("nameEn"), code: grab("code"), tagline: grab("tagline"), description: grab("description") };
+};
+
+/** "180–240 ساعة." → [180, 240] — أي سلسلة ساعاتها مش قابلة للقراءة بتفشّل البناء. */
+function parseHours(str, where) {
+  const nums = String(str).match(/\d+/g) ?? [];
+  if (!nums.length) fail(`ساعات مش قابلة للقراءة في ${where}: ${JSON.stringify(str)}`);
+  const v = nums.map(Number);
+  return [Math.min(...v), Math.max(...v)];
+}
+
+const courses = plan.map((p) => {
+  const t = trackBlock(p.id);
+  if (!t.ar || !t.code) fail(`المسار ${p.id} ناقص اسم أو كود في tracks.ts`);
+
+  const levels = p.levelIds.map((lid) => {
+    const lv = spine.levels[lid];
+    if (!lv) fail(`المستوى ${lid} مش في spine.js`);
+    return {
+      id: lid,
+      ar: lv.ar,
+      en: lv.en,
+      sub: lv.sub?.ar ?? "",
+      topics: (lv.topics ?? []).map((tid) => ({ id: tid, ar: topicById.get(tid).ar })),
+    };
+  });
+
+  const series = p.seriesNums.map((n) => {
+    const s = seriesByN.get(n);
+    if (!s) fail(`السلسلة ${n} مش في curriculum.ts`);
+    return { n: s.n, ar: s.ar, hours: s.hours, units: s.units.length, prereq: s.prereq, level: s.level };
+  });
+
+  let hMin = 0;
+  let hMax = 0;
+  for (const s of series) {
+    const [a, b] = parseHours(s.hours, `السلسلة ${s.n}`);
+    hMin += a;
+    hMax += b;
+  }
+
+  return {
+    id: p.id,
+    code: t.code,
+    ar: t.ar,
+    en: t.en,
+    tagline: t.tagline,
+    description: t.description,
+    levels,
+    series,
+    hoursMin: hMin,
+    hoursMax: hMax,
+    units: series.reduce((a, s) => a + s.units, 0),
+    topics: levels.reduce((a, l) => a + l.topics.length, 0),
+  };
+});
+
+// ── فحوص التغطية: كل موضوع من ١٥٨ لازم يكون في كورس واحد بالضبط ──────────────
+const assigned = new Map();
+for (const c of courses) {
+  for (const l of c.levels) {
+    for (const tp of l.topics) {
+      if (assigned.has(tp.id)) fail(`الموضوع ${tp.id} في كورسين: ${assigned.get(tp.id)} و${c.id}`);
+      assigned.set(tp.id, c.id);
+    }
+  }
+}
+const missing = topics.filter((t) => !assigned.has(t.id)).map((t) => t.id);
+if (missing.length) fail(`موضوعات مش في أي كورس (${missing.length}): ${missing.slice(0, 8).join(", ")}`);
+
+const totalUnits = curriculum.series.reduce((a, s) => a + s.units.length, 0);
+const courseUnits = courses.reduce((a, c) => a + c.units, 0);
+
+const header = `/* مولَّد آليًا — scripts/build-courses.mjs — لا يُعدَّل يدويًا.
+   المصادر: public/legacy/data/spine.js (١٧ مستوى و${assigned.size} موضوعًا) ·
+   src/data/curriculum.ts (${curriculum.series.length} سلسلة، ${totalUnits} وحدة) ·
+   src/data/tracks.ts (${courses.length} مسارات). */
+
+export interface CourseTopic { id: string; ar: string }
+export interface CourseLevel { id: string; ar: string; en: string; sub: string; topics: CourseTopic[] }
+export interface CourseSeries { n: string; ar: string; hours: string; units: number; prereq: string; level: string }
+export interface Course {
+  id: string;
+  code: string;
+  ar: string;
+  en: string;
+  tagline: string;
+  description: string;
+  levels: CourseLevel[];
+  series: CourseSeries[];
+  hoursMin: number;
+  hoursMax: number;
+  units: number;
+  topics: number;
+}
+
+/** مشروع التخرج: سلسلة واحدة بلا وحدات مسجّلة، فوق الستة. */
+export const capstone = ${JSON.stringify(
+  (() => {
+    const s = seriesByN.get("23");
+    return { n: s.n, ar: s.ar, units: s.units.length, hours: s.hours, prereq: s.prereq };
+  })(),
+  null,
+  2
+)} as const;
+
+export const courses: Course[] = `;
+
+const body = JSON.stringify(courses, null, 1) + ";\n";
+
+fs.writeFileSync(path.join(ROOT, "src/data/courses.ts"), header + body, "utf8");
+
+console.log(`✓ ${courses.length} كورسات · ${assigned.size} موضوعًا · ${courseUnits} وحدة في الكورسات من ${totalUnits}`);
+for (const c of courses) {
+  console.log(`  ${c.code} ${c.ar} — ${c.levels.length} مستوى · ${c.topics} موضوعًا · ${c.series.length} سلسلة · ${c.units} وحدة · ${c.hoursMin}–${c.hoursMax} ساعة`);
+}

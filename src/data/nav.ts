@@ -1,24 +1,28 @@
 export interface NavItem {
   id: string;
   label: string;
-  href: string | null;
-  /** 1 = live in this build, 2 = planned for the next phase. */
+  /** كل بند ليه صفحة. مفيش بند بـnull: البند اللي مش مبني ليه صفحة بتقول كده. */
+  href: string;
+  /** 1 = جاهز في البناء ده، 2 = اتبنى في التوسعة ولسه محتاج محتوى. */
+  phase: 1 | 2;
   /** ظاهر في الشريط العلوي؛ الباقي بيدخل قائمة «المزيد». */
   primary?: boolean;
-  phase: 1 | 2;
 }
 
-/** The eleven sections agreed for the academy. Only phase-1 routes carry a link. */
+/**
+ * الأقسام الثلاثة والعشرون. القاعدة الملزمة: كل بند ظاهر في القايمة بيفتح صفحة
+ * موجودة فعلًا (٢٠٠ على الرابط الحيّ). الفحص الآلي: scripts/check-nav-live.mjs.
+ */
 export const sections: NavItem[] = [
   { primary: true, id: "home", label: "الرئيسية", href: "/", phase: 1 },
   { id: "start", label: "ابدأ رحلتك", href: "/lessons/manning-equation/", phase: 1 },
   { primary: true, id: "tracks", label: "المسارات التعليمية", href: "/lessons/", phase: 1 },
   { primary: true, id: "curriculum", label: "المنهج الأكاديمي", href: "/curriculum/", phase: 1 },
-  { id: "courses", label: "الكورسات", href: null, phase: 2 },
+  { id: "courses", label: "الكورسات", href: "/courses/", phase: 2 },
   { id: "lectures", label: "المحاضرات", href: "/lectures/", phase: 1 },
   { primary: true, id: "lab", label: "المختبر التفاعلي", href: "/calculators/", phase: 1 },
   { id: "questions", label: "بنك الأسئلة", href: "/bank/", phase: 1 },
-  { id: "exams", label: "الامتحانات", href: null, phase: 2 },
+  { id: "exams", label: "الامتحانات", href: "/exam/", phase: 1 },
   { primary: true, id: "topics", label: "الموضوعات", href: "/topics/", phase: 1 },
   { id: "sims", label: "المحاكيات", href: "/sims/", phase: 1 },
   { id: "series", label: "السلاسل", href: "/series/", phase: 1 },
@@ -32,9 +36,19 @@ export const sections: NavItem[] = [
   { id: "search", label: "البحث", href: "/search/", phase: 1 },
   { id: "references", label: "المراجع", href: "/references/", phase: 1 },
   { id: "projects", label: "المشروعات", href: "/projects/", phase: 1 },
-  { id: "ask", label: "اسأل المهندس", href: null, phase: 2 },
+  { id: "ask", label: "اسأل المهندس", href: "/ask/", phase: 2 },
 ];
 
-export const primaryNav = sections.filter((s) => s.phase === 1 && s.primary);
+// حارس وقت البناء: بند بلا مسار، أو مسار مكرر، بيفشّل البناء بدل ما يظهر ساكت في القايمة.
+const seen = new Set<string>();
+for (const item of sections) {
+  if (!item.href || !item.href.startsWith("/")) {
+    throw new Error(`nav: البند «${item.label}» مالوش مسار — كل بند لازم يفتح صفحة.`);
+  }
+  if (seen.has(item.href)) throw new Error(`nav: المسار ${item.href} مكرر في القايمة.`);
+  seen.add(item.href);
+}
 
-export const moreNav = sections.filter((s) => s.phase === 1 && !s.primary && s.id !== "home");
+export const primaryNav = sections.filter((s) => s.primary);
+
+export const moreNav = sections.filter((s) => !s.primary && s.id !== "home");

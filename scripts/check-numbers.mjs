@@ -79,6 +79,45 @@ ok(topicsN === topics.length, `الموضوعات: ${topicsN} = ${topics.length}
 const searchHtml = toNum((read("out/search/index.html").match(new RegExp("(" + NUM + ")(?:<!-- -->)?\\s*مدخلًا")) ?? [])[1] ?? "");
 ok(searchHtml === searchData.count, `البحث: ${searchHtml} = ${searchData.count} مدخلًا`);
 
+// ── الكورسات ─────────────────────────────────────────────────────────────
+// الأرقام المطبوعة على صفحة كل كورس لازم تساوي بيانات المنهج والموضوعات والامتحان.
+const courseSrc = read("src/data/courses.ts");
+const courseStart = courseSrc.indexOf("export const courses");
+const courseBody = JSON.parse(
+  courseSrc.slice(courseSrc.indexOf("= [", courseStart) + 2, courseSrc.lastIndexOf("]") + 1)
+);
+const examAll = JSON.parse(read("public/data/exam.json")).items;
+const bankAll = JSON.parse(read("public/data/bank.json")).items;
+const coursesIdx = read("out/courses/index.html");
+const courseLinks = [...coursesIdx.matchAll(/href="[^"]*\/courses\/([a-z-]+)\//g)].map((m) => m[1]);
+const uniqCourses = [...new Set(courseLinks)];
+ok(uniqCourses.length === courseBody.length, `الكورسات: ${uniqCourses.length} رابط كورس = ${courseBody.length} كورسًا`);
+
+for (const c of courseBody) {
+  const html = read(`out/courses/${c.id}/index.html`);
+  const ids = new Set(c.levels.flatMap((l) => l.topics.map((t) => t.id)));
+  const mcq = examAll.filter((q) => ids.has(q.t)).length;
+  const stat = (key) => toNum((html.match(new RegExp(`data-stat="${key}"[^>]*>([٠-٩]+)`)) ?? [])[1] ?? "");
+  const printedMcq = stat("mcq");
+  ok(printedMcq === mcq, `الكورسات/${c.id}: ${printedMcq} سؤال اختيار = ${mcq}`);
+  ok(stat("topics") === c.topics, `الكورسات/${c.id}: ${stat("topics")} موضوعًا = ${c.topics}`);
+  ok(stat("units") === c.units, `الكورسات/${c.id}: ${stat("units")} وحدة = ${c.units}`);
+  ok(stat("levels") === c.levels.length, `الكورسات/${c.id}: ${stat("levels")} مستوى = ${c.levels.length}`);
+  const topicLinks = [...new Set([...html.matchAll(/href="[^"]*\/topic\/([a-z0-9-]+)\//g)].map((m) => m[1]))];
+  ok(topicLinks.every((t) => ids.has(t)), `الكورسات/${c.id}: ${topicLinks.length} رابط موضوع كلهم من مواضيعه`);
+  ok(html.includes("السعر يُحدَّد"), `الكورسات/${c.id}: مكتوب «السعر يُحدَّد» ومفيش رقم سعر`);
+}
+const courseTotals = courseBody.reduce((a, c) => a + c.topics, 0);
+ok(courseTotals === topics.length, `الكورسات: مجموع مواضيع الكورسات ${courseTotals} = ${topics.length}`);
+
+// ── اسأل المهندس ─────────────────────────────────────────────────────────
+const askHtml = read("out/ask/index.html");
+const askData = JSON.parse(read("public/data/bank.json"));
+const interviewN = askData.items.filter((i) => i.g === "interview").length;
+ok(interviewN === askData.groups.interview, `اسأل المهندس: ${interviewN} سؤال مقابلة = groups.interview ${askData.groups.interview}`);
+ok(/mailto:[^"]+/.test(askHtml), "اسأل المهندس: زر السؤال mailto موجود في الصفحة");
+ok(askHtml.includes("الأسئلة بتوصل على البريد، والرد بيظهر هنا في الأرشيف"), "اسأل المهندس: الجملة الصريحة جنب الزر موجودة");
+
 if (fails.length) {
   console.error(`\nفشل ${fails.length} فحص أرقام`);
   process.exit(1);
