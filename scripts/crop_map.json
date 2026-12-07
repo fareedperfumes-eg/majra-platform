@@ -4049,5 +4049,42 @@
       "crop_kind": "page",
       "source_id": "SRC/HEC-HMS-412"
     }
+  ],
+  "dm-s1-e16": [
+    {
+      "page": "10-43",
+      "v": "⁦من 6 إلى 9 بوصة⁩",
+      "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DS13-10"
+    },
+    {
+      "page": "10-43",
+      "v": "⁦من 8 إلى 12⁩",
+      "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DS13-10"
+    },
+    {
+      "page": "10-43",
+      "v": "⁦4 بوصات⁩",
+      "crop": "/downloads/dm-s1-crops/15-16-ds-057.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-DS13-10"
+    },
+    {
+      "page": "5-1",
+      "v": "⁦برنامجين⁩",
+      "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EP-1110-2-13"
+    },
+    {
+      "page": "5-1",
+      "v": "⁦فئتين⁩",
+      "crop": "/downloads/dm-s1-crops/15-16-ep-19.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USACE-EP-1110-2-13"
+    }
   ]
 }
