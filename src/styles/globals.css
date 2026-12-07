@@ -205,3 +205,12 @@
   }
 }
 /* END mobile-font-floor */
+
+/* روابط المراجع الطويلة: تتكسر جوه السطر بدل ما تعمل تجاوز أفقي على الموبايل */
+main p,
+main li,
+main dd,
+main td,
+main blockquote {
+  overflow-wrap: break-word;
+}
