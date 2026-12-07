@@ -6390,5 +6390,196 @@
       "crop_kind": "page",
       "source_id": "SRC/49"
     }
+  ],
+  "oc-s1-e6": [
+    {
+      "page": 61,
+      "v": "0.30",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.56",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.20",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.36",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.90",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.30",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.18",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "10",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "35",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.29",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.75",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.22",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "39",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.15",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "0.45",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "1",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "1.20",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "1.43",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 61,
+      "v": "56",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p72.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 64,
+      "v": "80",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p75.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 64,
+      "v": "2.05",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p75.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 64,
+      "v": "1.45",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p75.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 64,
+      "v": "0.44",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p75.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 64,
+      "v": "0.22",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p75.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 64,
+      "v": "0.66",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p75.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 64,
+      "v": "0.10",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p75.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    },
+    {
+      "page": 64,
+      "v": "0.14",
+      "crop": "/downloads/page-crops/oc-s1/FAO-CANALS-p75.png",
+      "crop_kind": "page",
+      "source_id": "SRC/900"
+    }
   ]
 }
