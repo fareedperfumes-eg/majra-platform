@@ -262,7 +262,7 @@ export const sources: SourceRecord[] = [
     authors: "Joint Departments of the Army and Air Force, USA",
     publisher: "U.S. Army / U.S. Air Force",
     year: "1985",
-    pages: "1-1…1-3 · 2-1…2-3 · 5-1…5-3 · 6-1…6-3 · A-1…A-3",
+    pages: "1-1…1-3 · 2-1…2-3 · 5-1…5-4 · 6-1…6-3 · A-1…A-3",
     evidence: "page",
     language: "الإنجليزية",
     location: "مكتبة المنصة · مادة 189 · (ملف محلي: 189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf)",
