@@ -297,10 +297,6 @@
 | 89 FAO Irrigation Manual — Module 7 | الفصل 9 «Bill of quantities» | PDF = المطبوع + 18 | ص133 = PDF 151 · ص134 = PDF 152 · ص135 = PDF 153 · ص136 = PDF 154 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
 | 88 FAO Irrigation Manual — Module 1 | الفصل 6 §6.8 «Economic and financial analysis» | PDF = المطبوع + 14 | ص55 = PDF 69 · ص56 = PDF 70 — الملف: `88 FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص).pdf` · 1,139,667 بايت · 72 صفحة | eye |
 
-**مصادر بره المكتبة (نطاق الكاتب 900–999):**
+| 243 USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices» — 6th Edition, Revised December 2018 | الفصل «Soil Moisture-Based Control Product Features and Comparison Criteria» | PDF = المطبوع + 10 | ص99 = PDF 109 · ص102 = PDF 112 · ص103 = PDF 113 — الملف: `243-USBR-Weather-and-Soil-Moisture-Based-Landscape-Irrigation-Scheduling-Devices-6thEd-Dec2018-f4dc01b6.pdf` · 5,596,300 بايت · 150 صفحة | eye |
 
-| الكود | المصدر | الفرق | مثال التحقق | الملف | البايت | الصفحات | الترخيص |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 901 | USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices» — 6th Edition, Revised December 2018 | PDF = المطبوع + 10 | ص99 = PDF 109 · ص102 = PDF 112 · ص103 = PDF 113 — `243-USBR-Weather-and-Soil-Moisture-Based-Landscape-Irrigation-Scheduling-Devices-6thEd-Dec2018-f4dc01b6.pdf` | 5,596,300 | 150 | public domain |
-
-**ملاحظة على 901:** التقرير فيه جداول أسعار تجزئة مقترحة وقت إصداره — **ممنوع تتحول لسعر حالي أو تدخل أي حساب**. الحلقة بتذكرها كنص بس، ومفيش رقم سعر في أي صف.
+**ملاحظة على 243:** التقرير فيه جداول أسعار تجزئة مقترحة وقت إصداره — **ممنوع تتحول لسعر حالي أو تدخل أي حساب**. الحلقة بتذكرها كنص بس، ومفيش رقم سعر في أي صف.
