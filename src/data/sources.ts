@@ -275,6 +275,27 @@ export const sources: SourceRecord[] = [
       "16 سبتمبر 1985 · 70 صفحة PDF. صفحة الحقوق (PDF 2) اتقرأت كصورة قبل أي كتابة. اتقرأ الفصل 1 (البنود 1-1…1-3) من صورة الصفحة المطبوعة 1-1 (PDF 4)، والبند 2-1 من صورة 2-1 (PDF 5)، والملحق A كله (الجداول A-1…A-6 والمعايير البكتريولوجية وعدد العينات) من صور الصفحات المطبوعة A-1…A-3 (PDF 44–46)، كله من صور الصفحات مش من طبقة النص.",
   },
   {
+    srcId: "SRC-0016",
+    type: "book",
+    typeLabel: "مطبوعة حكومية",
+    title: "Study and Interpretation of the Chemical Characteristics of Natural Water (USGS Water-Supply Paper 2254)",
+    author: "John D. Hem",
+    authors: "Hem, John D. · U.S. Geological Survey",
+    publisher: "United States Government Printing Office",
+    year: "1985",
+    pages: "59 · 61 · 66 · 105",
+    evidence: "page",
+    language: "الإنجليزية",
+    location: "نسخة PDF (جزءان) · ملف محلي: hem_part-001-136-d62ecf7c.pdf و hem_part-137-272-71cc06bf.pdf",
+    access: "PARTIAL",
+    rights:
+      "مطبوعة حكومية أمريكية · صفحة العنوان بتقول UNITED STATES GOVERNMENT PRINTING OFFICE 1985 وبتحمل رقم Library of Congress Catalog Card 85-600603، ومفيش أي إشعار حقوق على الصفحات الأمامية · الإسناد المطلوب: Hem, J. D., 1985, Study and Interpretation of the Chemical Characteristics of Natural Water, 3rd edition: U.S. Geological Survey Water-Supply Paper 2254, U.S. Government Printing Office",
+    tier: "B",
+    status: "VERIFIED",
+    note:
+      "الطبعة الثالثة 1985 · 272 صفحة مطبوعة في جزئين. رقم الصفحة المطبوعة = رقم PDF ناقص 11 (اتأكد من تذييلات الصفحات). اتقرأ كصور: 59 (العوالق والغرويات) · 61 (pH وKw) · 66 (التوصيل النوعي والشكلان 8 و9) · 105 (القلويات والحموضة). باقي صفحات الخصائص (62–65 · 67–69 · 106–111 · 151–152 · 156–161) لسه ما اتقرأتش.",
+  },
+  {
     srcId: "SRC-0015",
     type: "standard",
     typeLabel: "معيار صناعي",
