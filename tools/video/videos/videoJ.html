@@ -1,0 +1,162 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e8',title:'منشآت التحكم الأمامي',en:'UPSTREAM CONTROL STRUCTURES',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الثالث',
+  src2:'منشآت التحكم · نظام التحكم الأمامي · نسبة الغمر',
+  next:{label:'الحلقة الجاية',title:'فتحات المواسير — التصميم والتصرف'}};
+
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  txt(ctx,META.title,984,196,{size:46,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=944; let size=62;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(38,Math.floor(size*maxW/w));
+  txt(ctx,t,540,1600,{size,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'تلات منشآت في أول الترعة', draw(p){
+   card(80,380,920,900,seg(p,0,0.28),GOLD);
+   term(540,460,'منشآت التحكم','control structures',seg(p,0.08,0.32));
+   card(110,520,240,300,seg(p,0.18,0.38),GOLD);
+   txt(ctx,'قنطرة المأخذ',230,600,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.20,0.40)});
+   txt(ctx,'أول الترعة',230,660,{size:22,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.22,0.42)});
+   num(ctx,'head regulator',230,700,{size:14,weight:600,color:'rgba(214,167,86,0.7)',alpha:seg(p,0.24,0.44),ls:1});
+   card(420,520,240,300,seg(p,0.26,0.44),TQ);
+   txt(ctx,'قنطرة الحجز',540,600,{size:26,weight:700,family:ARB,color:TQ,alpha:seg(p,0.28,0.46)});
+   txt(ctx,'عند التفرع',540,660,{size:22,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.30,0.48)});
+   num(ctx,'cross regulator',540,700,{size:14,weight:600,color:'rgba(79,195,192,0.7)',alpha:seg(p,0.32,0.50),ls:1});
+   card(730,520,240,300,seg(p,0.34,0.50),GOLD);
+   txt(ctx,'فتحات الري',850,600,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.36,0.52)});
+   txt(ctx,'بدايات التوزيع',850,660,{size:22,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.38,0.53)});
+   num(ctx,'irrigation intakes',850,700,{size:14,weight:600,color:'rgba(214,167,86,0.7)',alpha:seg(p,0.40,0.54),ls:1});
+   txt(ctx,'كلها في أول الترعة وقبل الزمام',540,900,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.56)});
+ }},
+ {caption:'المنسوب الثابت هو اللي بيحكم التصرف', draw(p){
+   card(80,380,920,900,seg(p,0,0.28));
+   term(540,470,'نظام التحكم الأمامي','upstream level control',seg(p,0.10,0.34));
+   txt(ctx,'منسوب المياه أمام المنشأة',540,580,{size:34,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.16,0.38)});
+   txt(ctx,'ثابت',540,700,{size:86,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.22,0.44)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.32,0.48)*0.55;sline(ctx,190,780,890,780,73,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'وبكده التصرف المار يتضبط',540,860,{size:32,weight:700,family:ARB,color:WH,alpha:seg(p,0.36,0.50)});
+   txt(ctx,'من غير ما نعتمد على فتحة البوابة لوحدها',540,930,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.42,0.54)});
+ }},
+ {caption:'نسبة الغمر من المنسوبين', draw(p){
+   card(80,380,920,900,seg(p,0,0.26));
+   term(540,455,'نسبة الغمر','submergence ratio',seg(p,0.08,0.30));
+   txt(ctx,'H₂',300,620,{size:34,weight:700,family:LA,color:TQ,alpha:seg(p,0.16,0.36)});
+   txt(ctx,'H₁',780,570,{size:34,weight:700,family:LA,color:GOLD,alpha:seg(p,0.18,0.38)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.20,0.40);
+   sline(ctx,120,700,960,700,11,{w:3,color:'rgba(246,243,236,0.55)',jit:0});
+   sline(ctx,120,650,470,650,13,{w:4,color:TQ,jit:0});
+   sline(ctx,600,600,960,600,17,{w:4,color:GOLD,jit:0});
+   sline(ctx,300,650,300,700,19,{w:2,color:'rgba(246,243,236,0.35)',jit:0});
+   sline(ctx,780,600,780,700,23,{w:2,color:'rgba(246,243,236,0.35)',jit:0});
+   ctx.restore();
+   txt(ctx,'منسوب الخلف',285,745,{size:22,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.26,0.44)});
+   txt(ctx,'منسوب الأمام',790,745,{size:22,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.28,0.46)});
+   txt(ctx,'عتب الهدار',540,780,{size:20,weight:600,family:ARB,color:'rgba(246,243,236,0.45)',alpha:seg(p,0.30,0.48)});
+   num(ctx,'S = H₂/H₁ × 100',540,920,{size:52,weight:700,color:WH,alpha:seg(p,0.38,0.52)});
+   txt(ctx,'فوق منسوب عتب الهدار',540,990,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.56)});
+ }},
+ {caption:'الغاطس: 75% غمر و1% فقد', draw(p){
+   card(80,380,920,900,seg(p,0,0.26));
+   term(540,455,'الهدار الغاطس','drowned weir',seg(p,0.08,0.30));
+   card(110,520,880,150,seg(p,0.16,0.36),TQ);
+   txt(ctx,'نسبة غمر',300,580,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.18,0.38)});
+   num(ctx,'75%',300,640,{size:44,weight:700,color:TQ,alpha:seg(p,0.20,0.40)});
+   txt(ctx,'انخفاض التصرف',700,580,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.22,0.42)});
+   num(ctx,'1%',700,640,{size:44,weight:700,color:WH,alpha:seg(p,0.24,0.44)});
+   card(110,700,880,150,seg(p,0.30,0.48),GOLD);
+   txt(ctx,'نسبة غمر',300,760,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.32,0.50)});
+   num(ctx,'85%',300,820,{size:44,weight:700,color:GOLD,alpha:seg(p,0.34,0.52)});
+   txt(ctx,'انخفاض التصرف',700,760,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.36,0.52)});
+   num(ctx,'4%',700,820,{size:44,weight:700,color:WH,alpha:seg(p,0.38,0.53)});
+   txt(ctx,'لحد الغمر ده الفقد في التصرف صغير',540,960,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.56)});
+ }},
+ {caption:'العبارة بتفضل على منسوب الأمام', draw(p){
+   card(80,380,920,900,seg(p,0,0.26));
+   term(540,455,'العبارات','flumes',seg(p,0.08,0.30));
+   txt(ctx,'نسبة غمر عالية',540,560,{size:32,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.14,0.36)});
+   num(ctx,'94%',540,720,{size:120,weight:700,color:TQ,alpha:seg(p,0.22,0.44)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.32,0.48)*0.55;sline(ctx,190,800,890,800,79,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'لحد هنا التصرف متوقف على منسوب الأمام',540,880,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.38,0.52)});
+   txt(ctx,'لوحده، من غير ما يتأثر بالخلف',540,945,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.56)});
+ }},
+ {caption:'أربع وسايل للتحكم', bridge:true, draw(p){
+   card(80,380,920,900,seg(p,0.02,0.26));
+   txt(ctx,'الوسيلة على الأرض',540,470,{size:38,weight:700,family:ARB,color:WH,alpha:seg(p,0.08,0.30)});
+   card(110,540,200,240,seg(p,0.18,0.38),GOLD);
+   txt(ctx,'بوابة',210,670,{size:30,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.20,0.40)});
+   card(330,540,200,240,seg(p,0.24,0.42),GOLD);
+   txt(ctx,'ماسورة',430,670,{size:30,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.26,0.44)});
+   card(550,540,200,240,seg(p,0.30,0.46),TQ);
+   txt(ctx,'هدار',650,670,{size:30,weight:700,family:ARB,color:TQ,alpha:seg(p,0.32,0.48)});
+   card(770,540,200,240,seg(p,0.36,0.50),GOLD);
+   txt(ctx,'عبارة',870,670,{size:30,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.38,0.52)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.42,0.54)*0.55;sline(ctx,190,860,890,860,89,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'واحدة من الأربعة في كل منشأة تحكم',540,950,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.44,0.56)});
+   txt(ctx,'والاختيار حسب التصرف والدقة المطلوبة',540,1020,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.56)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1624,{size:26,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  let bs=38; const bw=measure(ctx,META.next.title,bs,700,AR);
+  if(bw>750) bs=Math.floor(bs*750/bw);
+  txt(ctx,META.next.title,976,1682,{size:bs,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

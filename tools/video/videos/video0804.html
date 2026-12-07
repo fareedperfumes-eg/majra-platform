@@ -1,0 +1,247 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · المسار ٠٣ · معالجة المياه',ep:'08-04',title:'أنظمة معالجة المياه',en:'WATER TREATMENT SYSTEMS',
+  src:'الدرس: أنظمة معالجة المياه · مَجْرَى',
+  src2:'قرارات قبل الحساب — مفيش أرقام تصميم',
+  next:{label:'الحلقة الجاية',title:'التلبيد والتنديف'}};
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1920;off.height=1080;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(g){
+  g.fillStyle=BG;g.fillRect(0,0,1920,1080);
+  const rg=g.createRadialGradient(960,420,120,960,560,1300);
+  rg.addColorStop(0,'rgba(214,167,86,0.10)');rg.addColorStop(1,'rgba(11,22,34,0)');
+  g.fillStyle=rg;g.fillRect(0,0,1920,1080);
+  g.strokeStyle='rgba(214,167,86,0.07)';g.lineWidth=1;
+  for(let y=0;y<1080;y+=72){g.beginPath();g.moveTo(0,y);g.lineTo(1920,y);g.stroke();}
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function topBar(i,total){
+  txt(ctx,META.series,1840,64,{size:24,weight:600,family:ARB,color:SOFT,align:'right'});
+  ctx.save();ctx.beginPath();ctx.arc(96,80,42,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,96,90,{size:28,weight:700,color:WH});
+  let ts=46; const tw=measure(ctx,META.title,ts,700,AR); if(tw>980) ts=Math.floor(ts*980/tw);
+  txt(ctx,META.title,1840,164,{size:ts,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,1840,204,{size:18,weight:600,color:GOLD,align:'right',ls:5});
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=1700; let size=52;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(30,Math.floor(size*maxW/w));
+  txt(ctx,t,960,962,{size,weight:700,color:WH,alpha:a});
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:30,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+30,{size:19,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+function row(xr,y,text,color,a,size){
+  // right-aligned item inside the right column
+  txt(ctx,text,xr,y,{size:size||34,weight:700,family:AR,color:color||WH,align:'right',alpha:a});
+}
+function box(x,y,w,h,label,color,a,size){
+  card(x,y,w,h,a,color);
+  txt(ctx,label,x+w/2,y+h/2+((size||32)*0.35),{size:size||32,weight:700,family:AR,color:color||WH,alpha:a});
+}
+function divider(a){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.35;
+  ctx.beginPath();ctx.moveTo(975,300);ctx.lineTo(975,770);ctx.lineWidth=2;ctx.strokeStyle='rgba(214,167,86,0.8)';ctx.stroke();ctx.restore();
+}
+function chipL(x,y,w,h,label,color,a,size){
+  card(x,y,w,h,a,color);
+  txt(ctx,label,x+w/2,y+h/2+((size||26)*0.35),{size:size||26,weight:700,family:ARB,color:color||WH,alpha:a});
+}
+function downArrow(x,y1,y2,a,color){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  arrow(ctx,x,y1,x,y2,color||GOLD,4,14);ctx.restore();
+}
+function ring(x,y,r,color,a,lw){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);
+  ctx.lineWidth=lw||3;ctx.strokeStyle=color;ctx.stroke();ctx.restore();
+}
+const SCENES=[
+ {caption:'القرارات دي بتتحسم قبل ما يبدأ أي رقم في التصميم', draw(p){
+   card(80,232,1760,604,seg(p,0,0.26),GOLD);
+   divider(seg(p,0.10,0.34));
+   txt(ctx,'أنظمة معالجة المياه',1790,420,{size:56,weight:700,family:AR,color:WH,align:'right',alpha:seg(p,0.06,0.34)});
+   num(ctx,'WATER TREATMENT SYSTEMS',1790,472,{size:21,weight:600,color:'rgba(79,195,192,0.85)',align:'right',alpha:seg(p,0.14,0.38),ls:3});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.20,0.40)*0.6;sline(ctx,1290,514,1790,514,7,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'صفحتين في المرجع',1790,580,{size:28,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.26,0.44)});
+   txt(ctx,'مفيش فيهم رقم تصميم',1790,630,{size:28,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.32,0.48)});
+   // left: flow diagram
+   chipL(380,330,320,84,'قرارات',GOLD,seg(p,0.10,0.32),30);
+   downArrow(540,420,452,seg(p,0.20,0.40));
+   chipL(380,458,320,84,'تصميم',WH,seg(p,0.24,0.44),30);
+   downArrow(540,548,580,seg(p,0.32,0.48));
+   chipL(380,586,320,84,'أرقام',TQ,seg(p,0.38,0.52),30);
+   txt(ctx,'الترتيب مش قابل للعكس',540,726,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'المحطة مسؤولة عن جودة وكفاية، والخطر الصحي خط أحمر', draw(p){
+   card(80,232,1760,604,seg(p,0,0.26));
+   divider(seg(p,0.08,0.32));
+   box(1010,330,780,170,'جودة عالية',GOLD,seg(p,0.10,0.32),44);
+   box(1010,540,780,170,'كمية كافية',TQ,seg(p,0.20,0.40),44);
+   // left: drop + safety line
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.14,0.36);drop(ctx,540,400,110,TQ,1);ctx.restore();
+   txt(ctx,'خالية من الخطر',540,560,{size:36,weight:700,family:AR,color:WH,alpha:seg(p,0.26,0.44)});
+   txt(ctx,'في كل الأوقات — من غير استثناء',540,620,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.34,0.50)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.38,0.52)*0.7;sline(ctx,300,660,780,660,21,{w:3,color:GOLD,jit:1});ctx.restore();
+ }},
+ {caption:'المعالجة حلقة واحدة، والتخزين والتوزيع بيكمّلوها أو يضيّعوها', draw(p){
+   card(80,232,1760,604,seg(p,0,0.26));
+   divider(seg(p,0.08,0.32));
+   box(1010,320,780,130,'مياه خام',GOLD,seg(p,0.08,0.30),36);
+   box(1010,475,780,130,'تخزين',TQ,seg(p,0.16,0.36),36);
+   box(1010,630,780,130,'توزيع',WH,seg(p,0.24,0.44),36);
+   // left: chain diagram
+   ring(790,420,58,GOLD,seg(p,0.12,0.34));
+   txt(ctx,'خام',790,430,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.14,0.34)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.20,0.38);arrow(ctx,724,420,656,420,SOFT,4,14);ctx.restore();
+   ring(590,420,58,GOLD,seg(p,0.22,0.40),4);
+   txt(ctx,'معالجة',590,430,{size:26,weight:700,family:ARB,color:WH,alpha:seg(p,0.24,0.42)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.30,0.46);arrow(ctx,524,420,456,420,SOFT,4,14);ctx.restore();
+   ring(390,420,58,GOLD,seg(p,0.32,0.46));
+   txt(ctx,'صنبور',390,430,{size:26,weight:700,family:ARB,color:WH,alpha:seg(p,0.34,0.48)});
+   txt(ctx,'الجودة بتتحسم على طول السلسلة',540,570,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.40,0.53)});
+   txt(ctx,'مش عند المحطة بس',540,620,{size:30,weight:700,family:AR,color:GOLD,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'تسعة عناصر للتوثيق، بلا درجات ولا أوزان', draw(p){
+   card(80,232,1760,604,seg(p,0,0.26));
+   divider(seg(p,0.08,0.32));
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.08,0.30);
+   ctx.beginPath();ctx.arc(1712,404,50,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+   num(ctx,'9',1712,420,{size:48,weight:700,color:GOLD,alpha:seg(p,0.08,0.30)});
+   txt(ctx,'عناصر للاختيار',1630,420,{size:34,weight:700,family:AR,color:WH,align:'right',alpha:seg(p,0.12,0.32)});
+   box(1410,480,380,120,'المصدر',GOLD,seg(p,0.18,0.38),32);
+   box(1010,480,380,120,'المنطقة المخدومة',TQ,seg(p,0.24,0.42),26);
+   box(1410,630,380,120,'الغرق',WH,seg(p,0.30,0.46),32);
+   box(1010,630,380,120,'الكهربا',GOLD,seg(p,0.36,0.50),32);
+   // left: 3x3 dot grid
+   const xs=[360,540,720], ys=[350,450,550];
+   let k=0;
+   for(const yy of ys)for(const xx of xs){
+     const a=seg(p,0.16+k*0.035,0.34+k*0.035);
+     ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;ctx.beginPath();ctx.arc(xx,yy,16,0,Math.PI*2);ctx.fillStyle=GOLD;ctx.fill();ctx.restore();
+     k++;
+   }
+   txt(ctx,'عناصر للتوثيق — بلا درجات ولا أوزان',540,650,{size:30,weight:700,family:AR,color:WH,alpha:seg(p,0.40,0.52)});
+   num(ctx,'site selection',540,700,{size:20,weight:600,color:'rgba(154,176,194,0.85)',alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'الاختيار بيقارن التنفيذ والموثوقية والمرونة والاقتصاد', draw(p){
+   card(80,232,1760,604,seg(p,0,0.26));
+   divider(seg(p,0.08,0.32));
+   box(1410,330,380,170,'قابلية التنفيذ',GOLD,seg(p,0.08,0.30),32);
+   box(1410,540,380,170,'الموثوقية',TQ,seg(p,0.16,0.36),32);
+   box(1010,330,380,170,'المرونة',WH,seg(p,0.24,0.42),32);
+   box(1010,540,380,170,'الاقتصاد الكلي',GOLD,seg(p,0.32,0.48),30);
+   // left: decision loop
+   chipL(300,330,320,84,'اختيار',GOLD,seg(p,0.20,0.40),28);
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.28,0.46);arrow(ctx,620,372,700,372,SOFT,4,13);ctx.restore();
+   chipL(704,330,246,84,'تشغيل',WH,seg(p,0.30,0.46),28);
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.34,0.50);arrow(ctx,827,428,827,500,SOFT,4,13);ctx.restore();
+   chipL(704,506,246,84,'صيانة',TQ,seg(p,0.36,0.50),28);
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.40,0.54);arrow(ctx,700,548,624,548,SOFT,4,13);ctx.restore();
+   txt(ctx,'القرار بيلفّ على التشغيل والصيانة',540,680,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'كل عنصر أساسي ليه بديل، وإلا الصيانة بتوقف المحطة', draw(p){
+   card(80,232,1760,604,seg(p,0,0.26));
+   divider(seg(p,0.08,0.32));
+   num(ctx,'2+',1790,410,{size:80,weight:700,color:GOLD,align:'right',alpha:seg(p,0.08,0.30)});
+   txt(ctx,'من كل عنصر أساسي',1790,462,{size:34,weight:700,family:AR,color:WH,align:'right',alpha:seg(p,0.12,0.32)});
+   row(1790,548,'الطلمبات',WH,seg(p,0.20,0.38),31);
+   row(1790,606,'أحواض الترسيب',WH,seg(p,0.26,0.42),31);
+   row(1790,664,'المقلبات',WH,seg(p,0.32,0.46),31);
+   row(1790,722,'المرشحات',WH,seg(p,0.38,0.50),31);
+   row(1790,780,'مغذيات الكيماويات',WH,seg(p,0.42,0.54),31);
+   // left: two working + one standby
+   chipL(200,360,300,110,'يعمل',TQ,seg(p,0.24,0.42),30);
+   chipL(540,360,300,110,'يعمل',TQ,seg(p,0.30,0.46),30);
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.36,0.50);
+   rrect(ctx,200,510,640,110,18,'rgba(214,167,86,0.10)','rgba(214,167,86,0.85)',2.5);ctx.restore();
+   txt(ctx,'احتياطي جاهز',540,578,{size:30,weight:700,family:AR,color:GOLD,alpha:seg(p,0.38,0.52)});
+   txt(ctx,'واحد بيشتغل والتاني بيستقبل الصيانة',540,700,{size:25,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'الانتباه المتكرر يتجمّع، والكيماويات تقرب من نقطة الإضافة', draw(p){
+   card(80,232,1760,604,seg(p,0,0.26));
+   divider(seg(p,0.08,0.32));
+   txt(ctx,'يتجمّع في مكان واحد',1790,400,{size:38,weight:700,family:AR,color:GOLD,align:'right',alpha:seg(p,0.08,0.30)});
+   row(1790,490,'المرشحات',WH,seg(p,0.18,0.36),32);
+   row(1790,560,'المقلبات',WH,seg(p,0.24,0.42),32);
+   row(1790,630,'تغذية الكيماويات',WH,seg(p,0.30,0.46),32);
+   txt(ctx,'اللي بيحتاج انتباه متكرر',1790,710,{size:26,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.38,0.50)});
+   // left: site plan
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.20,0.40);
+   rrect(ctx,200,330,640,360,16,'rgba(19,36,55,0.6)','rgba(214,167,86,0.5)',2);ctx.restore();
+   chipL(600,360,210,80,'مرشحات',TQ,seg(p,0.26,0.44),26);
+   chipL(600,456,210,80,'مقلبات',TQ,seg(p,0.30,0.46),26);
+   chipL(600,552,210,80,'كيماويات',TQ,seg(p,0.34,0.48),26);
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.40,0.53);ctx.beginPath();ctx.arc(320,620,16,0,Math.PI*2);ctx.fillStyle=GOLD;ctx.fill();ctx.restore();
+   txt(ctx,'نقطة الإضافة',320,596,{size:22,weight:600,family:ARB,color:GOLD,alpha:seg(p,0.40,0.53)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.44,0.55);arrow(ctx,560,592,360,614,SOFT,3,12);ctx.restore();
+ }},
+ {caption:'الأرقام بتيجي بعد القرارات، مش قبلها', bridge:true, draw(p){
+   card(80,232,1760,604,seg(p,0.02,0.26));
+   divider(seg(p,0.08,0.32));
+   txt(ctx,'قرارات الأول',1790,420,{size:56,weight:700,family:AR,color:WH,align:'right',alpha:seg(p,0.06,0.30)});
+   txt(ctx,'أرقام بعدين',1790,500,{size:56,weight:700,family:AR,color:GOLD,align:'right',alpha:seg(p,0.14,0.36)});
+   txt(ctx,'الموقع · الموثوقية · التشغيل',1790,590,{size:30,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.24,0.44)});
+   // left: timeline
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.22,0.42);arrow(ctx,230,400,770,400,SOFT,4,16);ctx.restore();
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.28,0.44);ctx.beginPath();ctx.arc(300,400,14,0,Math.PI*2);ctx.fillStyle=WH;ctx.fill();ctx.restore();
+   txt(ctx,'قرارات',300,462,{size:26,weight:700,family:ARB,color:WH,alpha:seg(p,0.28,0.44)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.34,0.48);ctx.beginPath();ctx.arc(520,400,14,0,Math.PI*2);ctx.fillStyle=TQ;ctx.fill();ctx.restore();
+   txt(ctx,'تصميم',520,462,{size:26,weight:700,family:ARB,color:TQ,alpha:seg(p,0.34,0.48)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.40,0.53);ctx.beginPath();ctx.arc(740,400,14,0,Math.PI*2);ctx.fillStyle=GOLD;ctx.fill();ctx.restore();
+   txt(ctx,'أرقام',740,462,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.40,0.53)});
+   txt(ctx,'والترتيب مش قابل للعكس',540,560,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+   txt(ctx,'الرقم مش بديل عن القرار',540,616,{size:30,weight:700,family:AR,color:WH,alpha:seg(p,0.46,0.56)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.2,dur-2.7); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,130,520,780,112,20,GOLD,null,0);
+  txt(ctx,META.next.label,880,566,{size:21,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  let bs=34; const bw=measure(ctx,META.next.title,bs,700,AR);
+  if(bw>640) bs=Math.floor(bs*640/bw);
+  txt(ctx,META.next.title,880,612,{size:bs,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,170,576,230,576,BG,5,14);
+  ctx.restore();
+}
+function dots(idx,total,alpha){
+  const w=44,gap=12,tot=total*w+(total-1)*gap,x0=960-tot/2,y=1024;
+  for(let i=0;i<total;i++){ctx.save();ctx.globalAlpha=alpha*(i===idx?1:0.28);
+    rrect(ctx,x0+i*(w+gap),y,w,7,3.5,i<=idx?WH:SOFT,null);ctx.restore();}
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.2,dur-3.7)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  dots(i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

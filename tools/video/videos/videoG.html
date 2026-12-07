@@ -1,0 +1,151 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const L=s=>'\u2066'+s+'\u2069';
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e5',title:'الميول والعمق والارتفاع الحر',en:'SIDE SLOPES, DEPTH AND FREEBOARD',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الأول',
+  src2:'جدول ٣-١ · جدول ٥-١ · البند ٢-٨-١',
+  next:{label:'الحلقة الجاية',title:'المنوابات ومقننات الري'}};
+
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  txt(ctx,META.title,984,196,{size:46,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  txt(ctx,t,540,1600,{size:62,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'أربع أرقام ورا كل مقطع', draw(p){
+   card(90,400,900,760,seg(p,0,0.4),GOLD);
+   txt(ctx,'المقطع مش شكل',540,640,{size:64,weight:700,family:ARB,color:WH,alpha:seg(p,0.15,0.5)});
+   txt(ctx,'له أربع أرقام',540,740,{size:54,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.35,0.7)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.5,0.85)*0.55;sline(ctx,190,830,890,830,71,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'الميل · العمق',540,920,{size:36,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.4,0.6)});
+   txt(ctx,'الارتفاع الحر · المسطح',540,985,{size:36,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.45,0.65)});
+   term(540,1090,'قطاع الترعة','canal section',seg(p,0.45,0.65));
+ }},
+ {caption:'الميل بيحدده التربة والعمق', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   term(540,470,'الميل الجانبي','side slope',seg(p,0.1,0.4));
+   txt(ctx,'طينية متماسكة',540,560,{size:34,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.15,0.45)});
+   card(110,600,400,300,seg(p,0.2,0.55),TQ);
+   txt(ctx,'عمق أقل من 1.2 م',310,690,{size:26,weight:600,family:ARB,color:WH,alpha:seg(p,0.2,0.55)});
+   num(ctx,'0.5',310,780,{size:72,weight:700,color:TQ,alpha:seg(p,0.3,0.65)});
+   txt(ctx,'ميل الترعة',310,860,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.4,0.75)});
+   card(570,600,400,300,seg(p,0.35,0.7),GOLD);
+   txt(ctx,'عمق أكبر من 1.2 م',770,690,{size:26,weight:600,family:ARB,color:WH,alpha:seg(p,0.35,0.7)});
+   num(ctx,'1',770,780,{size:72,weight:700,color:GOLD,alpha:seg(p,0.45,0.8)});
+   txt(ctx,'ميل الترعة',770,860,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.55,0.9)});
+   txt(ctx,'z = الطول الأفقي لمتر ارتفاع',540,1010,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.55,0.80)});
+ }},
+ {caption:'المصرف أوسع من الترعة', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   term(540,470,'ميل المصارف','drain side slope',seg(p,0.1,0.4));
+   txt(ctx,'طينية متماسكة',900,600,{size:34,weight:600,family:ARB,color:WH,align:'right',alpha:seg(p,0.08,0.22)});
+   num(ctx,'1.5',200,606,{size:44,weight:700,color:GOLD,alpha:seg(p,0.10,0.25)});
+   txt(ctx,'طفلية طينية',900,710,{size:34,weight:600,family:ARB,color:WH,align:'right',alpha:seg(p,0.16,0.30)});
+   num(ctx,'2',200,716,{size:44,weight:700,color:GOLD,alpha:seg(p,0.18,0.33)});
+   txt(ctx,'طفل رملي',900,820,{size:34,weight:600,family:ARB,color:WH,align:'right',alpha:seg(p,0.24,0.38)});
+   num(ctx,'3',200,826,{size:44,weight:700,color:GOLD,alpha:seg(p,0.26,0.41)});
+   txt(ctx,'رملية',900,930,{size:34,weight:600,family:ARB,color:WH,align:'right',alpha:seg(p,0.32,0.46)});
+   num(ctx,'3',200,936,{size:44,weight:700,color:GOLD,alpha:seg(p,0.34,0.49)});
+   txt(ctx,'المصرف دائمًا أوسع استناد من الترعة',540,1060,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.58)});
+ }},
+ {caption:'الارتفاع الحر فوق الماء', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   term(540,470,'الارتفاع الحر','freeboard',seg(p,0.1,0.4));
+   txt(ctx,'الترع غير المبطنة',540,580,{size:30,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.10,0.30)});
+   txt(ctx,'من 0.25 لـ 0.50 م',540,650,{size:46,weight:700,family:ARB,color:WH,alpha:seg(p,0.15,0.35)});
+   txt(ctx,'الترع المبطنة',540,760,{size:30,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.22,0.42)});
+   num(ctx,'0.5',210,830,{size:30,weight:600,color:SOFT,alpha:seg(p,0.30,0.50)});
+   num(ctx,'1.0',395,830,{size:30,weight:600,color:SOFT,alpha:seg(p,0.33,0.53)});
+   num(ctx,'5.0',580,830,{size:30,weight:600,color:SOFT,alpha:seg(p,0.36,0.56)});
+   num(ctx,'15.0',765,830,{size:30,weight:600,color:SOFT,alpha:seg(p,0.39,0.59)});
+   num(ctx,'30.0',930,830,{size:30,weight:600,color:SOFT,alpha:seg(p,0.42,0.62)});
+   num(ctx,'0.45',210,900,{size:40,weight:700,color:GOLD,alpha:seg(p,0.32,0.46)});
+   num(ctx,'0.50',395,900,{size:40,weight:700,color:GOLD,alpha:seg(p,0.34,0.48)});
+   num(ctx,'0.70',580,900,{size:40,weight:700,color:GOLD,alpha:seg(p,0.36,0.50)});
+   num(ctx,'0.90',765,900,{size:40,weight:700,color:GOLD,alpha:seg(p,0.38,0.52)});
+   num(ctx,'1.00',930,900,{size:40,weight:700,color:GOLD,alpha:seg(p,0.40,0.54)});
+   txt(ctx,'التصرف م³/ث فوق ← الارتفاع الحر م تحت',540,1010,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.58)});
+ }},
+ {caption:'المسطح عند نهاية الميل', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   term(540,470,'المسطح','berm',seg(p,0.1,0.4));
+   txt(ctx,'شريط أفقي عند نهاية الميل',540,560,{size:30,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.15,0.45)});
+   card(110,600,400,300,seg(p,0.12,0.30),TQ);
+   txt(ctx,'ارتفاع الميل',310,690,{size:26,weight:600,family:ARB,color:WH,alpha:seg(p,0.14,0.30)});
+   txt(ctx,'أكبر من 3.0 م',310,765,{size:36,weight:700,family:ARB,color:TQ,alpha:seg(p,0.20,0.36)});
+   txt(ctx,'مسطح ثاني',310,845,{size:30,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.26,0.42)});
+   card(570,600,400,300,seg(p,0.30,0.48),GOLD);
+   txt(ctx,'سكة حديد جنب الترعة',770,690,{size:24,weight:600,family:ARB,color:WH,alpha:seg(p,0.32,0.48)});
+   txt(ctx,'عرض المسطح',770,760,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.38,0.54)});
+   txt(ctx,'ما يقلش عن 5.0 م',770,835,{size:32,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.44,0.58)});
+   txt(ctx,'ومراجعة اتزان الميول',540,1010,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.48,0.60)});
+ }},
+ {caption:'خط الرشح بحد أقصى', bridge:true, draw(p,t,dur){
+   card(80,380,920,780,seg(p,0.05,0.4));
+   term(540,470,'خط الرشح','seepage line',seg(p,0.1,0.4));
+   txt(ctx,'1.0 رأسية : 7.0 أفقية',540,650,{size:56,weight:700,family:ARB,color:WH,alpha:seg(p,0.15,0.32)});
+   txt(ctx,'أقصى ميل مسموح',540,750,{size:38,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.25,0.40)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.55,0.85)*0.55;sline(ctx,190,820,890,820,73,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'بيحدد المسافة بين الترعة وأقرب مصرف',540,900,{size:28,weight:600,family:ARB,color:TQ,alpha:seg(p,0.35,0.50)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1624,{size:26,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  txt(ctx,META.next.title,976,1682,{size:40,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

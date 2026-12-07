@@ -1,0 +1,162 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const L=s=>'\u2066'+s+'\u2069';
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e2',title:'مقطع الترعة بيتحدد بتلات اختيارات',en:'THREE INPUTS, ONE SECTION',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الأول، البند '+L('8-1'),
+  src2:'جداول '+L('3-1')+' و'+L('4-1')+' ص'+L('30')+' · جدول '+L('5-1')+' ص'+L('32'),
+  next:{label:'الحلقة الجاية',title:'الزمام التصميمي بيتجمع على القناطر'}};
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  txt(ctx,META.title,984,196,{size:46,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  txt(ctx,t,540,1600,{size:62,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'المقطع مش ذوق', draw(p){
+   card(90,400,900,760,seg(p,0,0.4),GOLD);
+   num(ctx,'3',270,760,{size:230,weight:700,color:GOLD,alpha:seg(p,0.1,0.45)});
+   txt(ctx,'مدخلات بتحدد المقطع',600,690,{size:52,weight:700,family:ARB,color:WH,alpha:seg(p,0.25,0.6)});
+   txt(ctx,'مش اختيار حر',600,775,{size:40,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.4,0.75)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.5,0.85)*0.55;sline(ctx,190,880,890,880,71,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   term(540,1010,'القطاع العرضي','cross section',seg(p,0.55,0.9));
+ }},
+ {caption:'النسبة من درجة الترعة', draw(p){
+   card(80,380,920,880,seg(p,0,0.3));
+   term(540,470,'نسبة عرض القاع للعمق','b / y ratio',seg(p,0.1,0.4));
+   const rows=[['توزيع','1 – 2'],['فرعية','2 – 4'],['رئيسية','4 – 8'],['رياح','8 – 12']];
+   rows.forEach((r,i)=>{
+     const a=eo(seg(p,0.25+i*0.13,0.5+i*0.13));
+     const y=640+i*140;
+     txt(ctx,r[0],880,y,{size:44,weight:700,family:ARB,color:WH,align:'right',alpha:a});
+     num(ctx,L(r[1]),320,y,{size:54,weight:700,color:GOLD,align:'left',alpha:a});
+     ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.5;sline(ctx,420,y+16,850,y+16,11+i,{w:2,color:SOFT,jit:0.8});ctx.restore();
+   });
+   txt(ctx,'جدول '+L('4-1')+' · ص'+L('30'),540,1190,{size:28,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.55,0.9)});
+ }},
+ {caption:'الميل من نوع التربة والعمق', draw(p){
+   card(80,400,920,860,seg(p,0,0.3));
+   term(540,600,'الميول الجانبية','side slope  z',seg(p,0.1,0.4));
+   num(ctx,'0.5',300,760,{size:84,weight:700,color:GOLD,alpha:seg(p,0.25,0.55)});
+   num(ctx,'2.0',740,760,{size:84,weight:700,color:GOLD,alpha:seg(p,0.35,0.65)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.3,0.6);sline(ctx,390,822,650,822,21,{w:4,color:TQ});ctx.restore();
+   txt(ctx,'للترع',540,878,{size:32,weight:700,family:ARB,color:TQ,alpha:seg(p,0.5,0.8)});
+   txt(ctx,'وللمصارف لحد 3.0',540,940,{size:30,weight:600,family:ARB,color:WH,alpha:seg(p,0.6,0.9)});
+   txt(ctx,'طينية ← أشد · رملية ← أهدأ',540,1000,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.65,0.95)});
+   txt(ctx,'جدول '+L('3-1')+' · ص'+L('30'),540,1080,{size:28,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.7,0.98)});
+ }},
+ {caption:'الارتفاع الحر من التصرف', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   const rows=[['0.5','0.45'],['1.0','0.50'],['5.0','0.70'],['15','0.90'],['30','1.00']];
+   rows.forEach((r,i)=>{
+     const a=eo(seg(p,0.2+i*0.1,0.45+i*0.1));
+     const y=520+i*112;
+     num(ctx,r[0],780,y,{size:46,weight:700,color:TQ,align:'right',alpha:a});
+     num(ctx,r[1],330,y,{size:46,weight:700,color:GOLD,align:'left',alpha:a});
+     ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.45;sline(ctx,420,y+12,690,y+12,31+i,{w:2,color:SOFT,jit:0.8});ctx.restore();
+   });
+   txt(ctx,'تصرف م³/ث',780,1135,{size:28,weight:700,family:ARB,color:TQ,alpha:seg(p,0.6,0.9)});
+   txt(ctx,'ارتفاع حر، م',330,1135,{size:28,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.6,0.9)});
+   txt(ctx,'جدول '+L('5-1')+' · ص'+L('32')+' · قيم USBR',540,1060,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.6,0.95)});
+ }},
+ {caption:'مثال: عمق كلي 1.30 متر', draw(p){
+   const a=seg(p,0.05,0.5);
+   const cx=540, top0=560, bw=250, yw=170;
+   const bedTop=top0+yw;
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+   ctx.beginPath();ctx.moveTo(cx-bw/2,bedTop);ctx.lineTo(cx+bw/2,bedTop);
+   ctx.lineTo(cx+bw/2+yw,top0);ctx.lineTo(cx-bw/2-yw,top0);ctx.closePath();
+   ctx.fillStyle='rgba(79,195,192,0.20)';ctx.fill();
+   ctx.strokeStyle=TQ;ctx.lineWidth=3;ctx.stroke();
+   sline(ctx,cx-bw/2-yw,top0,cx-bw/2-yw-34,top0-70,41,{w:3,color:GOLD});
+   sline(ctx,cx+bw/2+yw,top0,cx+bw/2+yw+34,top0-70,43,{w:3,color:GOLD});
+   sline(ctx,cx-bw/2-yw-34,top0-70,cx+bw/2+yw+34,top0-70,45,{w:3,color:GOLD});
+   ctx.restore();
+   txt(ctx,'عرض القمة 3.20 م',cx,top0-104,{size:34,weight:700,family:ARB,color:TQ,alpha:seg(p,0.3,0.65)});
+   txt(ctx,'عرض القاع 1.60 م',cx,bedTop+62,{size:34,weight:700,family:ARB,color:WH,alpha:seg(p,0.2,0.55)});
+   card(110,880,410,160,seg(p,0.55,0.85));
+   txt(ctx,'العمق الكلي',315,935,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.55,0.85)});
+   num(ctx,'1.30 م',315,1000,{size:46,weight:700,color:GOLD,alpha:seg(p,0.6,0.9)});
+   card(560,880,410,160,seg(p,0.65,0.95));
+   txt(ctx,'الارتفاع الحر',765,935,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.65,0.95)});
+   num(ctx,'0.50 م',765,1000,{size:46,weight:700,color:TQ,alpha:seg(p,0.7,0.98)});
+   txt(ctx,'عمق المياه 0.80 م · الميل z = 1 · نسبة b/y = 2',540,1130,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.15,0.5)});
+ }},
+ {caption:'تلات مدخلات، مخرج واحد', bridge:true, draw(p,t,dur){
+   const a=seg(p,0.05,0.45);
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+   const items=[['الدرجة','b / y'],['التربة','z'],['التصرف','discharge']];
+   items.forEach((it,i)=>{
+     const x=180+i*360;
+     card(x-140,500,280,230,1,GOLD);
+     txt(ctx,it[0],x,595,{size:36,weight:700,family:ARB,color:WH});
+     num(ctx,it[1],x,655,{size:26,weight:600,color:TQ});
+   });
+   txt(ctx,'ومنه يطلع الارتفاع الحر',540,790,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.3,0.6)});
+   sline(ctx,180,850,900,850,51,{w:3,color:GOLD});
+   sline(ctx,540,850,540,930,53,{w:3,color:GOLD});
+   rrect(ctx,340,930,400,210,20,CARD,GOLD,2.5);
+   txt(ctx,'العمق الكلي',540,995,{size:30,weight:700,family:ARB,color:WH});
+   num(ctx,'1.30',540,1072,{size:82,weight:700,color:GOLD});
+   txt(ctx,'متر',540,1122,{size:28,weight:600,family:ARB,color:WH});
+   ctx.restore();
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1624,{size:26,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  txt(ctx,META.next.title,976,1682,{size:40,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

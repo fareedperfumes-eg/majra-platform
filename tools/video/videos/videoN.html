@@ -1,0 +1,187 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e12',title:'التشغيل والتخزين الليلي',en:'OPERATION & NIGHT STORAGE',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الثالث',
+  src2:'إسلوب التشغيل والتخزين الليلي · ص 123 · 124',
+  next:{label:'الحلقة الجاية · الباب الرابع',title:'شبكات الري بالرش'}};
+
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  let ts=46; const tw=measure(ctx,META.title,ts,700,AR); if(tw>800) ts=Math.floor(ts*800/tw);
+  txt(ctx,META.title,984,196,{size:ts,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=944; let size=62;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(38,Math.floor(size*maxW/w));
+  txt(ctx,t,540,1600,{size,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'الترعة بتشتغل بالليل عشان النهار', draw(p){
+   card(80,430,920,560,seg(p,0,0.26),GOLD);
+   txt(ctx,'أسلوب التشغيل والتخزين الليلي',540,560,{size:46,weight:700,family:AR,color:WH,alpha:seg(p,0.10,0.34)});
+   num(ctx,'operation & night storage',540,615,{size:22,weight:600,color:'rgba(79,195,192,0.85)',alpha:seg(p,0.16,0.38),ls:3});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.24,0.44)*0.6;sline(ctx,220,680,860,680,9,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'تخزين بالليل · تصرف ثابت عند بداية الترعة',540,775,{size:30,weight:700,family:ARB,color:TQ,alpha:seg(p,0.28,0.48)});
+   txt(ctx,'وتغطية احتياج الذروة في النهار',540,845,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.36,0.52)});
+ }},
+ {caption:'تصرف ثابت، والمية بتتخزن بالليل', draw(p){
+   card(80,380,920,760,seg(p,0,0.26));
+   term(540,462,'افتراض التصميم','design assumption',seg(p,0.08,0.30));
+   card(560,520,410,150,seg(p,0.14,0.34),TQ);
+   txt(ctx,'تصرف ثابت',946,605,{size:32,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.16,0.36)});
+   txt(ctx,'عند بداية الترعة',946,650,{size:22,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.20,0.40)});
+   card(110,520,410,150,seg(p,0.22,0.40),TQ);
+   txt(ctx,'تخزين بالليل',496,605,{size:32,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.24,0.42)});
+   txt(ctx,'جوه الترعة نفسها',496,650,{size:22,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.28,0.46)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.34,0.48)*0.55;sline(ctx,170,740,910,740,13,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'يوفر التصرف المطلوب وقت الذروة',540,830,{size:32,weight:700,family:ARB,color:WH,alpha:seg(p,0.38,0.52)});
+   txt(ctx,'أقصى احتياجات النهار',540,900,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'التدفق المستمر بيقلل التصرف', draw(p){
+   card(80,380,920,800,seg(p,0,0.26));
+   term(540,462,'بعد التحول لنظام التدفق المستمر','after continuous flow',seg(p,0.08,0.30));
+   card(560,520,410,160,seg(p,0.14,0.34),TQ);
+   txt(ctx,'التدفق المستمر',946,600,{size:30,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.16,0.36)});
+   txt(ctx,'النظام الحالي',946,645,{size:22,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.20,0.40)});
+   card(110,520,410,160,seg(p,0.22,0.40),'rgba(154,176,194,0.4)');
+   txt(ctx,'المناوبة القديمة',496,600,{size:30,weight:600,family:ARB,color:'rgba(154,176,194,0.85)',align:'right',alpha:seg(p,0.24,0.42)});
+   txt(ctx,'قبل التحول',496,645,{size:22,weight:600,family:ARB,color:'rgba(154,176,194,0.7)',align:'right',alpha:seg(p,0.28,0.46)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.34,0.48)*0.55;sline(ctx,170,730,910,730,15,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'تصرفات الترع الفرعية وترع التوزيع',540,810,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.36,0.50)});
+   txt(ctx,'تنزل للنصف أو للثلث',540,880,{size:34,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.42,0.54)});
+   num(ctx,'50 – 67%',540,1000,{size:76,weight:700,color:TQ,alpha:seg(p,0.46,0.55)});
+   txt(ctx,'نقصان في التصرف',540,1060,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.50,0.55)});
+ }},
+ {caption:'التصرف قل، فالفراغ فوق المية كبر', draw(p){
+   card(80,380,920,820,seg(p,0,0.26));
+   term(540,462,'السعة التخزينية بتزيد','storage capacity rises',seg(p,0.08,0.30));
+   const L=200,R=880,TOP=560,BOT=940;
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.16,0.38);
+   ctx.strokeStyle='rgba(246,243,236,0.55)';ctx.lineWidth=3;ctx.strokeRect(L,TOP,R-L,BOT-TOP);
+   ctx.restore();
+   txt(ctx,'القطاع التصميمي',L+22,TOP+34,{size:22,weight:600,family:ARB,color:SOFT,align:'left',alpha:seg(p,0.20,0.40)});
+   const wl1=TOP+70, wl2=BOT-40;
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.30,0.48);
+   ctx.fillStyle='rgba(79,195,192,0.30)';ctx.fillRect(L+3,wl2,R-L-6,BOT-wl2-3);
+   ctx.strokeStyle=TQ;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(L+3,wl2);ctx.lineTo(R-3,wl2);ctx.stroke();
+   ctx.restore();
+   txt(ctx,'منسوب أعلى',R+16,TOP+70,{size:22,weight:600,family:ARB,color:SOFT,align:'left',alpha:seg(p,0.34,0.48)});
+   txt(ctx,'منسوب أقل',R+16,wl2+8,{size:22,weight:700,family:ARB,color:TQ,align:'left',alpha:seg(p,0.38,0.50)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.40,0.52);
+   ctx.fillStyle='rgba(214,167,86,0.30)';ctx.fillRect(L+3,wl1,R-L-6,wl2-wl1);
+   ctx.strokeStyle=GOLD;ctx.lineWidth=2.5;ctx.setLineDash([10,8]);ctx.strokeRect(L+3,wl1,R-L-6,wl2-wl1);ctx.setLineDash([]);
+   ctx.restore();
+   txt(ctx,'الفراغ المتاح للتخزين',540,(wl1+wl2)/2+10,{size:28,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.42,0.54)});
+   txt(ctx,'العمق بيقل والقطاع زي ما هو',540,1010,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.46,0.55)});
+   txt(ctx,'فالفراغ اللي فوق المية بيكبر',540,1075,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.50,0.55)});
+ }},
+ {caption:'جسور أعلى، والمية تعلو المسطح', draw(p){
+   card(80,380,920,820,seg(p,0,0.26));
+   term(540,462,'تخزين فوق الشريحة المثلثة','wedge storage',seg(p,0.08,0.30));
+   const L=190,R=890,BASE=900;
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.18,0.40);
+   ctx.fillStyle='rgba(79,195,192,0.30)';
+   ctx.beginPath();ctx.moveTo(L,720);ctx.lineTo(R,720);ctx.lineTo(R,BASE);ctx.closePath();ctx.fill();
+   ctx.strokeStyle='rgba(79,195,192,0.85)';ctx.lineWidth=3;
+   ctx.beginPath();ctx.moveTo(L,720);ctx.lineTo(R,720);ctx.stroke();
+   ctx.beginPath();ctx.moveTo(L,720);ctx.lineTo(R,BASE);ctx.stroke();
+   ctx.restore();
+   txt(ctx,'الشريحة المثلثة',R-30,858,{size:24,weight:700,family:ARB,color:'rgba(79,195,192,0.95)',align:'right',alpha:seg(p,0.24,0.42)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.32,0.46);
+   ctx.fillStyle='rgba(214,167,86,0.32)';ctx.fillRect(L,600,R-L,120);
+   ctx.strokeStyle=GOLD;ctx.lineWidth=2.5;ctx.setLineDash([10,8]);ctx.strokeRect(L,600,R-L,120);ctx.setLineDash([]);
+   ctx.restore();
+   txt(ctx,'التخزين فوقها',540,672,{size:28,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.36,0.50)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.38,0.50);
+   ctx.fillStyle='rgba(246,243,236,0.28)';ctx.fillRect(L-40,540,40,360);ctx.fillRect(R,540,40,360);
+   ctx.restore();
+   txt(ctx,'جسر',L-64,560,{size:22,weight:600,family:ARB,color:WH,align:'right',alpha:seg(p,0.40,0.52)});
+   txt(ctx,'جسر',R+64,560,{size:22,weight:600,family:ARB,color:WH,align:'left',alpha:seg(p,0.40,0.52)});
+   txt(ctx,'تعلية الجسور + تعديل مصبات النهاية',540,980,{size:30,weight:700,family:ARB,color:TQ,alpha:seg(p,0.44,0.54)});
+   txt(ctx,'عشان المية تطلع من غير ما تنزل على الأرض',540,1045,{size:25,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.48,0.55)});
+ }},
+ {caption:'مخزون الليل يغطي ذروة النهار', draw(p){
+   card(80,380,920,800,seg(p,0,0.26));
+   term(540,462,'تغطية احتياج الذروة','peak demand cover',seg(p,0.08,0.30));
+   card(560,520,410,150,seg(p,0.14,0.34),TQ);
+   txt(ctx,'مخزون الليل',946,605,{size:30,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.16,0.36)});
+   txt(ctx,'من غير زيادة تصرف',946,650,{size:21,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.20,0.40)});
+   card(110,520,410,150,seg(p,0.22,0.40),GOLD);
+   txt(ctx,'لو حصل عجز',496,605,{size:30,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.24,0.42)});
+   txt(ctx,'مياه الأحباس الأمامية',496,650,{size:21,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.28,0.46)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.34,0.48)*0.55;sline(ctx,170,730,910,730,13,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'بشرط: تخزين الترع الرئيسية يكفي كل الفروع',540,820,{size:27,weight:700,family:ARB,color:WH,alpha:seg(p,0.38,0.50)});
+   txt(ctx,'مثال: ترعة المحمودية',540,920,{size:28,weight:700,family:ARB,color:TQ,alpha:seg(p,0.42,0.52)});
+   txt(ctx,'إزالة المساطح + تبطين الجوانب',540,985,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.46,0.54)});
+   txt(ctx,'= قطاع أوسع',540,1050,{size:34,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.50,0.55)});
+ }},
+ {caption:'الليل بيشتغل لصالح النهار', bridge:true, draw(p){
+   card(80,420,920,620,seg(p,0.02,0.26));
+   term(540,500,'خلاصة الحلقة','recap',seg(p,0.08,0.30));
+   txt(ctx,'تصرف ثابت · تخزين بالليل · تغطية الذروة',540,600,{size:28,weight:700,family:ARB,color:TQ,alpha:seg(p,0.16,0.36)});
+   txt(ctx,'العمق بيقل فالقطاع بيشيل مية أكتر',540,680,{size:28,weight:700,family:ARB,color:WH,alpha:seg(p,0.24,0.42)});
+   txt(ctx,'والجسور بتتعلى عشان التخزين يكبر',540,760,{size:28,weight:700,family:ARB,color:WH,alpha:seg(p,0.32,0.46)});
+   txt(ctx,'من غير ما نزود تصرف الترع',540,860,{size:30,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.40,0.50)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1618,{size:22,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  let bs=38; const bw=measure(ctx,META.next.title,bs,700,AR);
+  if(bw>750) bs=Math.floor(bs*750/bw);
+  txt(ctx,META.next.title,976,1682,{size:bs,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

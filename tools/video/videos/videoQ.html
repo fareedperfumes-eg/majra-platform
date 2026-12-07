@@ -1,0 +1,161 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e15',title:'أنواع النظم التقليدية',en:'CONVENTIONAL SYSTEM TYPES',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الرابع',
+  src2:'أنواع النظم التقليدية · ص١٢٩',
+  next:{label:'الحلقة الجاية',title:'القواعد العامة لتخطيط نظام رش تقليدي نصف ثابت'}};
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  let ts=46; const tw=measure(ctx,META.title,ts,700,AR); if(tw>800) ts=Math.floor(ts*800/tw);
+  txt(ctx,META.title,984,196,{size:ts,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=944; let size=62;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(38,Math.floor(size*maxW/w));
+  txt(ctx,t,540,1600,{size,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'تلات أنواع للنظم التقليدية', draw(p){
+   card(80,430,920,600,seg(p,0,0.26),GOLD);
+   txt(ctx,'أنواع النظم التقليدية',540,530,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.04,0.26)});
+   txt(ctx,'تلات أنواع',540,625,{size:54,weight:700,family:AR,color:WH,alpha:seg(p,0.10,0.34)});
+   num(ctx,'CONVENTIONAL SYSTEM TYPES',540,680,{size:20,weight:600,color:'rgba(79,195,192,0.85)',alpha:seg(p,0.16,0.38),ls:3});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.24,0.44)*0.6;sline(ctx,230,740,850,740,9,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'ثابتة · نصف ثابتة · متنقلة',540,835,{size:34,weight:700,family:ARB,color:TQ,alpha:seg(p,0.28,0.48)});
+   txt(ctx,'زي ما الكتاب بيقسمها',540,905,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.36,0.52)});
+ }},
+ {caption:'ثابتة · نصف ثابتة · متنقلة', draw(p){
+   card(80,380,920,760,seg(p,0,0.26));
+   term(540,462,'التقسيم','the three types',seg(p,0.08,0.30));
+   card(560,540,410,150,seg(p,0.14,0.34),TQ);
+   txt(ctx,'ثابتة',946,625,{size:32,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.16,0.36)});
+   card(110,540,410,150,seg(p,0.22,0.40),GOLD);
+   txt(ctx,'نصف ثابتة',496,625,{size:32,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.24,0.42)});
+   card(560,720,410,150,seg(p,0.30,0.46),WH);
+   txt(ctx,'متنقلة',946,805,{size:32,weight:700,family:ARB,color:WH,align:'right',alpha:seg(p,0.32,0.48)});
+   txt(ctx,'والنصف ثابتة بتتسمى كمان النصف متنقلة',540,960,{size:27,weight:700,family:ARB,color:TQ,alpha:seg(p,0.40,0.52)});
+ }},
+ {caption:'الثابتة: كل الشبكة ثابتة', draw(p){
+   card(80,380,920,820,seg(p,0,0.26));
+   term(540,462,'النظم الثابتة','fixed systems',seg(p,0.08,0.30));
+   card(560,530,410,140,seg(p,0.14,0.34),TQ);
+   txt(ctx,'كل الشبكة ثابتة على الدوام',946,610,{size:27,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.16,0.36)});
+   card(560,700,410,140,seg(p,0.22,0.40),GOLD);
+   txt(ctx,'غالبًا مدفونة تحت الأرض',946,780,{size:27,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.24,0.42)});
+   card(560,870,410,140,seg(p,0.30,0.46),WH);
+   txt(ctx,'الرشاشات وحواملها فوق السطح',946,950,{size:25,weight:700,family:ARB,color:WH,align:'right',alpha:seg(p,0.32,0.48)});
+   txt(ctx,'للمحاصيل المستديمة مرتفعة القيمة والحدائق',540,1090,{size:25,weight:700,family:ARB,color:SOFT,alpha:seg(p,0.42,0.54)});
+ }},
+ {caption:'ثابتة لمحصول موسمى', draw(p){
+   card(80,420,920,660,seg(p,0,0.26));
+   term(540,505,'محصول موسمى','seasonal crop',seg(p,0.08,0.30));
+   txt(ctx,'الشبكة فوق الأرض',540,610,{size:36,weight:700,family:ARB,color:WH,alpha:seg(p,0.16,0.36)});
+   txt(ctx,'ما عدا الخط الرئيسي',540,685,{size:32,weight:700,family:ARB,color:TQ,alpha:seg(p,0.24,0.42)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.30,0.46)*0.6;sline(ctx,250,745,830,745,8,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'تترفع قبل الحصاد وتتخزن للموسم الجاي',540,825,{size:27,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.34,0.50)});
+ }},
+ {caption:'نصف الثابتة: خط واحد لأكتر من موضع', draw(p){
+   card(80,380,920,840,seg(p,0,0.26));
+   term(540,462,'النظم نصف الثابتة','semi-fixed',seg(p,0.08,0.30));
+   txt(ctx,'خط واحد · أكتر من موضع',540,570,{size:36,weight:700,family:ARB,color:WH,alpha:seg(p,0.14,0.34)});
+   card(560,630,410,130,seg(p,0.20,0.38),TQ);
+   txt(ctx,'ثابت زمن كافي للري',946,710,{size:26,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.22,0.40)});
+   card(560,790,410,130,seg(p,0.28,0.44),GOLD);
+   txt(ctx,'نقل بعد فك الوصلة',946,870,{size:26,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.30,0.46)});
+   card(560,950,410,130,seg(p,0.36,0.50),WH);
+   txt(ctx,'توفير في تكلفة الخطوط',946,1030,{size:26,weight:700,family:ARB,color:WH,align:'right',alpha:seg(p,0.38,0.52)});
+   txt(ctx,'نفس الخط بيروي أكتر من موضع',540,1150,{size:25,weight:700,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'طريقة نقل الخط', draw(p){
+   card(80,420,920,660,seg(p,0,0.26));
+   term(540,505,'النقل','how it moves',seg(p,0.08,0.30));
+   card(560,570,410,150,seg(p,0.14,0.34),TQ);
+   txt(ctx,'يدوي',946,640,{size:30,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.16,0.36)});
+   txt(ctx,'مع تفكيك الخط',946,690,{size:23,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.20,0.40)});
+   card(110,570,410,150,seg(p,0.24,0.42),GOLD);
+   txt(ctx,'عجلات كبيرة',496,640,{size:30,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.26,0.44)});
+   txt(ctx,'بمحركات كهربية',496,690,{size:23,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.30,0.46)});
+   txt(ctx,'والاتنين بيرفعوا الخط من موضع لموضع',540,830,{size:26,weight:700,family:ARB,color:WH,alpha:seg(p,0.38,0.52)});
+ }},
+ {caption:'المتنقلة: الشبكة كلها تتنقل', draw(p){
+   card(80,380,920,860,seg(p,0,0.26));
+   term(540,462,'النظم المتنقلة','portable systems',seg(p,0.08,0.30));
+   txt(ctx,'الشبكة كلها تتنقل بعد كل رية',540,570,{size:33,weight:700,family:ARB,color:WH,alpha:seg(p,0.14,0.34)});
+   card(560,630,410,130,seg(p,0.20,0.38),TQ);
+   txt(ctx,'المضخة ثابتة أو متنقلة',946,710,{size:26,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.22,0.40)});
+   card(560,790,410,130,seg(p,0.28,0.44),GOLD);
+   txt(ctx,'أقل عدد أنابيب',946,870,{size:26,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.30,0.46)});
+   card(560,950,410,130,seg(p,0.36,0.50),WH);
+   txt(ctx,'محدودة في المساحات الكبيرة',946,1030,{size:25,weight:700,family:ARB,color:WH,align:'right',alpha:seg(p,0.38,0.52)});
+   txt(ctx,'بسبب ساعات النقل الطويلة',540,1150,{size:25,weight:700,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'الحلقة الجاية: القواعد العامة', bridge:true, draw(p){
+   card(80,420,920,600,seg(p,0.02,0.26));
+   term(540,500,'خلاصة الحلقة','recap',seg(p,0.08,0.30));
+   txt(ctx,'تلات أنواع: ثابتة ونصف ثابتة ومتنقلة',540,610,{size:28,weight:700,family:ARB,color:TQ,alpha:seg(p,0.16,0.36)});
+   txt(ctx,'الثابتة كلها في مكانها',540,690,{size:27,weight:700,family:ARB,color:WH,alpha:seg(p,0.24,0.42)});
+   txt(ctx,'ونص الثابتة بتنقل الخط',540,760,{size:27,weight:700,family:ARB,color:WH,alpha:seg(p,0.30,0.46)});
+   txt(ctx,'والمتنقلة بتنقل الشبكة كلها',540,830,{size:27,weight:700,family:ARB,color:WH,alpha:seg(p,0.36,0.50)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1618,{size:22,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  let bs=38; const bw=measure(ctx,META.next.title,bs,700,AR);
+  if(bw>750) bs=Math.floor(bs*750/bw);
+  txt(ctx,META.next.title,976,1682,{size:bs,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

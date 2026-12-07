@@ -241,7 +241,6 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
               src={`${BASE}${lessonVideo(lesson.slug)}`}
               poster={lessonPoster(lesson.slug) ? `${BASE}${lessonPoster(lesson.slug)}` : undefined}
               label={lesson.title}
-              note="فيديو الدرس — بيتشغّل من زر التشغيل، والصوت من زر المتصفح."
             />
           ) : null}
           <WatchPanel chapters={lesson.watch.chapters} note={lesson.watch.note} />

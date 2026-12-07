@@ -1,0 +1,159 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e7',title:'نظم التحكم في توزيع المياه',en:'CONTROL SYSTEMS FOR WATER DISTRIBUTION',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الثالث',
+  src2:'نظم التحكم · التدفق المستمر · منشآت التحكم',
+  next:{label:'الحلقة الجاية',title:'منشآت التحكم الأمامي'}};
+
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  txt(ctx,META.title,984,196,{size:46,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=944; let size=62;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(38,Math.floor(size*maxW/w));
+  txt(ctx,t,540,1600,{size,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'من غير تحكم الميه بتوصل غلط', draw(p){
+   card(80,380,920,900,seg(p,0,0.30),GOLD);
+   term(540,470,'نظم التحكم','control systems',seg(p,0.10,0.34));
+   txt(ctx,'تقنين وضبط التصرفات',540,580,{size:46,weight:700,family:ARB,color:WH,alpha:seg(p,0.16,0.38)});
+   card(110,630,400,250,seg(p,0.24,0.42),GOLD);
+   txt(ctx,'تقنين التصرفات',310,720,{size:32,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.26,0.44)});
+   txt(ctx,'الميه تمشي بقد إيه',310,790,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.28,0.46)});
+   card(570,630,400,250,seg(p,0.30,0.48),TQ);
+   txt(ctx,'حفظ المناسيب',770,720,{size:32,weight:700,family:ARB,color:TQ,alpha:seg(p,0.32,0.50)});
+   txt(ctx,'الميه تقف على قد إيه',770,790,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.34,0.52)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.40,0.56)*0.55;sline(ctx,190,930,890,930,71,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   term(540,1010,'منشآت التحكم','control structures',seg(p,0.44,0.56));
+   txt(ctx,'الوسيلة اللي بتنفّذ الضبط على الأرض',540,1090,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.56)});
+ }},
+ {caption:'طريقتين: متقطع ومستمر', draw(p){
+   card(80,380,920,900,seg(p,0,0.30));
+   txt(ctx,'توزيع الميه على الترع',540,470,{size:38,weight:700,family:ARB,color:WH,alpha:seg(p,0.10,0.34)});
+   card(110,540,400,470,seg(p,0.20,0.44),GOLD);
+   txt(ctx,'التدفق المتقطع',310,630,{size:32,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.22,0.46)});
+   num(ctx,'intermittent flow',310,670,{size:17,weight:600,color:'rgba(214,167,86,0.7)',alpha:seg(p,0.24,0.46),ls:2});
+   txt(ctx,'بالمناوبات',310,760,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.28,0.50)});
+   txt(ctx,'أدوار فتح وغلق',310,830,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.32,0.52)});
+   card(570,540,400,470,seg(p,0.34,0.52),TQ);
+   txt(ctx,'التدفق المستمر',770,630,{size:32,weight:700,family:ARB,color:TQ,alpha:seg(p,0.36,0.54)});
+   num(ctx,'continuous flow',770,670,{size:17,weight:600,color:'rgba(79,195,192,0.7)',alpha:seg(p,0.38,0.54),ls:2});
+   txt(ctx,'الترعة بتجري على طول',770,760,{size:26,weight:700,family:ARB,color:WH,alpha:seg(p,0.42,0.56)});
+   txt(ctx,'من غير أدوار',770,830,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.56)});
+   txt(ctx,'الاختيار بيتوقف على الزمام والمحصول',540,1090,{size:26,weight:600,family:ARB,color:'rgba(214,167,86,0.9)',alpha:seg(p,0.48,0.58)});
+ }},
+ {caption:'المستمر بينصّف تصرف التوزيع والفرعية', draw(p){
+   card(80,380,920,900,seg(p,0,0.28));
+   term(540,470,'المقنن الحقلي','field duty',seg(p,0.10,0.34));
+   txt(ctx,'في التدفق المستمر',540,570,{size:34,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.16,0.38)});
+   txt(ctx,'يساوي البخر-نتح اليومي الأقصى',540,650,{size:40,weight:700,family:ARB,color:WH,alpha:seg(p,0.22,0.42)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.30,0.46)*0.55;sline(ctx,190,720,890,720,73,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   num(ctx,'1/2',540,880,{size:110,weight:700,color:TQ,alpha:seg(p,0.34,0.50)});
+   txt(ctx,'تصرف ترعة التوزيع والترعة الفرعية',540,960,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.38,0.52)});
+   txt(ctx,'مقارنة بطريقة المناوبات',540,1015,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.42,0.54)});
+ }},
+ {caption:'الرئيسية ثابتة في الطريقتين', draw(p){
+   card(80,380,920,900,seg(p,0,0.28));
+   txt(ctx,'تصرف الترعة الرئيسية',540,490,{size:40,weight:700,family:ARB,color:WH,alpha:seg(p,0.10,0.34)});
+   txt(ctx,'ثابت',540,690,{size:110,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.20,0.42)});
+   txt(ctx,'التدفق فيها مستمر في الطريقتين',540,790,{size:30,weight:600,family:ARB,color:WH,alpha:seg(p,0.28,0.48)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.34,0.50)*0.55;sline(ctx,190,860,890,860,79,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'اللي بيتغير',540,940,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.40,0.54)});
+   txt(ctx,'ترعة التوزيع والترعة الفرعية',540,1010,{size:32,weight:700,family:ARB,color:TQ,alpha:seg(p,0.44,0.56)});
+   txt(ctx,'مش الترعة الرئيسية',540,1075,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.56)});
+ }},
+ {caption:'وقت أقل بنفس الحجم يعني تصرف أعلى', draw(p){
+   card(80,380,920,900,seg(p,0,0.28));
+   txt(ctx,'ساعات التدفق',540,470,{size:34,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.10,0.32)});
+   card(110,520,400,280,seg(p,0.18,0.40),TQ);
+   txt(ctx,'الفعلية',310,600,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.20,0.42)});
+   num(ctx,'18',310,720,{size:92,weight:700,color:TQ,alpha:seg(p,0.24,0.46)});
+   txt(ctx,'ساعة',310,775,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.26,0.48)});
+   card(570,520,400,280,seg(p,0.30,0.48),GOLD);
+   txt(ctx,'اليوم كامل',770,600,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.32,0.50)});
+   num(ctx,'24',770,720,{size:92,weight:700,color:GOLD,alpha:seg(p,0.36,0.52)});
+   txt(ctx,'ساعة',770,775,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.38,0.54)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.42,0.54)*0.55;sline(ctx,190,870,890,870,83,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   num(ctx,'24/18',540,980,{size:64,weight:700,color:WH,alpha:seg(p,0.44,0.56)});
+   txt(ctx,'نسبة الزيادة في التصرفات المتوسطة',540,1055,{size:28,weight:600,family:ARB,color:WH,alpha:seg(p,0.46,0.56)});
+ }},
+ {caption:'الفتحة مش بتمرر اللي مكتوب عليها', bridge:true, draw(p){
+   card(80,380,920,900,seg(p,0.02,0.26));
+   txt(ctx,'اللي بيفرق في التصرف الفعلي',540,470,{size:36,weight:700,family:ARB,color:WH,alpha:seg(p,0.08,0.30)});
+   card(110,560,200,240,seg(p,0.18,0.38),GOLD);
+   txt(ctx,'القطر',210,670,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.20,0.40)});
+   card(330,560,200,240,seg(p,0.24,0.42),GOLD);
+   txt(ctx,'الخشونة',430,670,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.26,0.44)});
+   card(550,560,200,240,seg(p,0.30,0.46),TQ);
+   txt(ctx,'معامل الاحتكاك',650,660,{size:22,weight:700,family:ARB,color:TQ,alpha:seg(p,0.32,0.48)});
+   num(ctx,'friction coeff.',650,695,{size:13,weight:600,color:'rgba(79,195,192,0.75)',alpha:seg(p,0.34,0.50),ls:1});
+   card(770,560,200,240,seg(p,0.36,0.50),GOLD);
+   txt(ctx,'عمق التركيب',870,670,{size:24,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.38,0.52)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.42,0.54)*0.55;sline(ctx,190,900,890,900,89,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'الوسيلة: بوابة أو هدار أو ماسورة',540,990,{size:30,weight:700,family:ARB,color:TQ,alpha:seg(p,0.44,0.56)});
+   txt(ctx,'والتصرف الفعلي بيتحسب من الفتحة نفسها',540,1060,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.56)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1624,{size:26,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  let bs=38; const bw=measure(ctx,META.next.title,bs,700,AR);
+  if(bw>750) bs=Math.floor(bs*750/bw);
+  txt(ctx,META.next.title,976,1682,{size:bs,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

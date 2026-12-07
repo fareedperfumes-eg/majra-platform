@@ -1,0 +1,136 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const L=s=>'\u2066'+s+'\u2069';
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e4',title:'لما ترعة تقابل طريق',en:'WHEN A CANAL MEETS A ROAD',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الثالث',
+  src2:'البوابات · الهدارات · المصبات · فتحات المواسير',
+  next:{label:'الحلقة الجاية',title:'الميول والعمق والارتفاع الحر'}};
+
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  txt(ctx,META.title,984,196,{size:46,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  txt(ctx,t,540,1600,{size:62,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'التقاطع مش مشكلة، قرار', draw(p){
+   card(90,400,900,760,seg(p,0,0.4),GOLD);
+   txt(ctx,'كل تقاطع',540,690,{size:66,weight:700,family:ARB,color:WH,alpha:seg(p,0.15,0.5)});
+   txt(ctx,'بيتحل بمنشأة',540,790,{size:52,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.35,0.7)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.5,0.85)*0.55;sline(ctx,190,880,890,880,71,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   term(540,1010,'منشآت المجرى','canal structures',seg(p,0.6,0.95));
+ }},
+ {caption:'ترعة تحت طريق', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   term(540,470,'تحت الطريق','under the road',seg(p,0.1,0.4));
+   card(110,600,400,300,seg(p,0.2,0.55),TQ);
+   txt(ctx,'العبارة',310,700,{size:46,weight:700,family:ARB,color:WH,alpha:seg(p,0.2,0.55)});
+   num(ctx,'culvert',310,760,{size:24,weight:600,color:TQ,alpha:seg(p,0.3,0.65),ls:2});
+   txt(ctx,'مقطع مغلق',310,830,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.4,0.75)});
+   card(570,600,400,300,seg(p,0.35,0.7),GOLD);
+   txt(ctx,'الكبري',770,700,{size:46,weight:700,family:ARB,color:WH,alpha:seg(p,0.35,0.7)});
+   num(ctx,'bridge',770,760,{size:24,weight:600,color:GOLD,alpha:seg(p,0.45,0.8),ls:2});
+   txt(ctx,'الطريق فوق المجرى',770,830,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.55,0.9)});
+   txt(ctx,'مجرى عريض أو تصرف كبير ← كبري',540,1010,{size:30,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.65,0.95)});
+ }},
+ {caption:'ترعة تقابل ترعة', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   term(540,470,'مجرى يقابل مجرى','canal meets canal',seg(p,0.1,0.4));
+   card(110,600,400,300,seg(p,0.2,0.55),TQ);
+   txt(ctx,'السحارة',310,700,{size:46,weight:700,family:ARB,color:WH,alpha:seg(p,0.2,0.55)});
+   num(ctx,'syphon',310,760,{size:24,weight:600,color:TQ,alpha:seg(p,0.3,0.65),ls:2});
+   txt(ctx,'بتنزّل تحت القاع',310,830,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.4,0.75)});
+   card(570,600,400,300,seg(p,0.35,0.7),GOLD);
+   txt(ctx,'البدالة',770,700,{size:46,weight:700,family:ARB,color:WH,alpha:seg(p,0.35,0.7)});
+   num(ctx,'aqueduct',770,760,{size:24,weight:600,color:GOLD,alpha:seg(p,0.45,0.8),ls:2});
+   txt(ctx,'بترفع فوق السطح',770,830,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.55,0.9)});
+   txt(ctx,'الاختيار بالتصرف والمناسيب والتكلفة',540,1010,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.65,0.95)});
+ }},
+ {caption:'الماء الزائد له عائلة', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   term(540,470,'تصريف الماء الزائد','surplus disposal',seg(p,0.1,0.4));
+   card(110,600,400,300,seg(p,0.2,0.55),TQ);
+   txt(ctx,'المصب الزائد',310,700,{size:40,weight:700,family:ARB,color:WH,alpha:seg(p,0.2,0.55)});
+   num(ctx,'escape',310,760,{size:24,weight:600,color:TQ,alpha:seg(p,0.3,0.65),ls:2});
+   txt(ctx,'آخر الترعة أو وسطها',310,830,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.4,0.75)});
+   card(570,600,400,300,seg(p,0.35,0.7),GOLD);
+   txt(ctx,'المفيض',770,700,{size:46,weight:700,family:ARB,color:WH,alpha:seg(p,0.35,0.7)});
+   num(ctx,'relief',770,760,{size:24,weight:600,color:GOLD,alpha:seg(p,0.45,0.8),ls:2});
+   txt(ctx,'بيحمي عند منسوب معين',770,830,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.55,0.9)});
+   txt(ctx,'قبل محطات الرفع وأمام السدود',540,1010,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.65,0.95)});
+ }},
+ {caption:'الهدار سد صغير', draw(p){
+   card(80,380,920,860,seg(p,0,0.3));
+   term(540,470,'الهدار','weir',seg(p,0.1,0.4));
+   txt(ctx,'سد صغير بعرض المجرى',540,700,{size:48,weight:700,family:ARB,color:WH,alpha:seg(p,0.25,0.6)});
+   txt(ctx,'بيرفع المنسوب',540,810,{size:44,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.4,0.75)});
+   txt(ctx,'أو بيقيس التصرف',540,880,{size:44,weight:700,family:ARB,color:TQ,alpha:seg(p,0.55,0.9)});
+   txt(ctx,'في المفيضات والمصبات وأمام السدود',540,1000,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.7,0.98)});
+ }},
+ {caption:'الحلقة دي مش تصميم', bridge:true, draw(p,t,dur){
+   card(80,380,920,800,seg(p,0.05,0.4));
+   txt(ctx,'الحلقة دي بتوريك',540,620,{size:42,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.15,0.5)});
+   txt(ctx,'أي منشأة في أي تقاطع',540,730,{size:56,weight:700,family:ARB,color:WH,alpha:seg(p,0.3,0.65)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.45,0.8)*0.55;sline(ctx,190,810,890,810,73,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'مش أبعاد ولا سعة ولا تكلفة',540,900,{size:32,weight:600,family:ARB,color:TQ,alpha:seg(p,0.55,0.9)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1624,{size:26,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  txt(ctx,META.next.title,976,1682,{size:40,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

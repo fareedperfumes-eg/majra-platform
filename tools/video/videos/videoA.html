@@ -1,0 +1,163 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#F6F0E4}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · سلسلة مياه الشرب · wd-s1 · e1',code:'wd-s1 · e1',en:'DESIGN FOR THE WORST HOUR',title:'الشبكة بتتصمم على أسوأ ساعة',
+  src:'المصدر: الكود المصري 102-2010 — جدول ٣-١ وجدول ٤-١',
+  next:{label:'الحلقة الجاية',title:'الماسورة مش بتاكل مية، بتاكل طاقة'}};
+const BASE=1310, MAXH=780, MAXV=38880, SC=MAXH/MAXV;
+const BX=[160,410,660], BW=160;
+const BARV=[21600,32400,38880];
+const BARC=[PAL.sand,PAL.waterLt,PAL.water];
+const NAMES=['المتوسط','أقصى يوم','أقصى ساعة'];
+const SEC=['0.25 م³/ث','0.375 م³/ث','450 ل/ث'];
+
+function bar(x,v,p,color,seed){
+  const h=Math.max(0,v*SC*p); if(h<1)return;
+  const y=BASE-h;
+  ctx.save();
+  ctx.beginPath();ctx.rect(x-6,y-6,BW+12,h+12);ctx.clip();
+  ctx.fillStyle=color;ctx.globalAlpha=0.95;ctx.fillRect(x,y,BW,h);
+  ctx.globalAlpha=1;
+  ctx.strokeStyle='rgba(36,31,26,0.09)';ctx.lineWidth=1.5;
+  for(let i=-h;i<BW+h;i+=26){ctx.beginPath();ctx.moveTo(x+i,BASE);ctx.lineTo(x+i+h,y);ctx.stroke();}
+  ctx.restore();
+  sline(ctx,x,y,x+BW,y,seed,{w:5});
+  sline(ctx,x,y,x,BASE,seed+7,{w:5});
+  sline(ctx,x+BW,y,x+BW,BASE,seed+13,{w:5});
+}
+function axis(p){ctx.save();ctx.globalAlpha=0.9;sline(ctx,110,BASE,1000,BASE,41,{w:5});ctx.restore();}
+function lab(x,t,a){txt(ctx,t,x+BW/2,BASE+58,{size:34,weight:700,family:ARB,alpha:a});}
+function sec(x,t,a,c){txt(ctx,t,x+BW/2,BASE+104,{size:28,weight:600,family:ARB,color:c||PAL.water,alpha:a});}
+function val(v,x,a,size=50,color=PAL.ink){if(a<=0.01)return;num(ctx,Math.round(v).toLocaleString('en-US'),x,BASE-v*SC-30,{size,weight:700,color,alpha:a});}
+
+const SCENES=[
+ {caption:'المتوسط مش كفاية', draw(p){
+   const g=eo(seg(p,0,0.4));
+   bar(420,21600,g,PAL.sand,3);
+   lab(420,'المتوسط',g);
+   val(21600,420+BW/2,g*1,52);
+   const x0=120,x1=980, barTop=BASE-21600*SC;
+   const q=eo(seg(p,0.25,0.92));
+   ctx.save();ctx.beginPath();ctx.lineWidth=7;ctx.strokeStyle=PAL.accent;ctx.lineCap='round';
+   const N=150;
+   for(let i=0;i<=N*q;i++){
+     const t=i/N, x=lerp(x0,x1,t);
+     const y=BASE-(21600*SC)*(0.35+1.15*t*t)+Math.sin(t*13)*14;
+     i?ctx.lineTo(x,y):ctx.moveTo(x,y);
+   }
+   ctx.stroke();ctx.restore();
+   const xa=eo(seg(p,0.72,1));
+   if(xa>0){
+     const cx=766, cy=barTop-4, s=30;
+     ctx.save();ctx.globalAlpha=xa;
+     sline(ctx,cx-s,cy-s,cx+s,cy+s,5,{w:9,color:PAL.accent,jit:1});
+     sline(ctx,cx+s,cy-s,cx-s,cy+s,9,{w:9,color:PAL.accent,jit:1});
+     txt(ctx,'مية ناقصة',cx+150,cy-52,{size:34,weight:700,family:ARB,color:PAL.accent});
+     ctx.restore();
+   }
+ }},
+ {caption:'المتوسط اليومي للمدينة', chips:[{ar:'الاستهلاك المتوسط',en:'average demand',x:790,y:430,at:0.2}], draw(p){
+   axis(p);
+   const g=eo(seg(p,0.05,0.55));
+   bar(BX[0],BARV[0],g,BARC[0],3);
+   val(BARV[0]*eo(seg(p,0.15,0.55)),BX[0]+BW/2,seg(p,0.2,0.5));
+   lab(BX[0],NAMES[0],seg(p,0.3,0.6));
+   sec(BX[0],SEC[0],seg(p,0.55,0.8));
+   txt(ctx,'120,000 نسمة · 180 L/day',800,1010,{size:30,weight:600,family:ARB,color:PAL.inkSoft,alpha:seg(p,0.45,0.8)});
+ }},
+ {caption:'أقصى يوم في السنة', chips:[{ar:'معامل التصرف',en:'peaking factor',x:250,y:400,at:0.3}], draw(p){
+   axis(p);
+   bar(BX[0],BARV[0],1,BARC[0],3); lab(BX[0],NAMES[0],1); sec(BX[0],SEC[0],1);
+   val(BARV[0],BX[0]+BW/2,1,44);
+   const g=eo(seg(p,0.05,0.6));
+   bar(BX[1],BARV[1],g,BARC[1],17);
+   val(BARV[1]*eo(seg(p,0.2,0.6)),BX[1]+BW/2,seg(p,0.25,0.55));
+   lab(BX[1],NAMES[1],seg(p,0.35,0.65));
+   sec(BX[1],SEC[1],seg(p,0.6,0.85));
+   const a=seg(p,0.45,0.9);
+   ctx.save();ctx.globalAlpha=a;
+   const x0=640,y0=470,w=300;
+   rrect(ctx,x0,y0,w,18,9,'rgba(36,31,26,0.08)',PAL.inkSoft,3);
+   num(ctx,'1.2',x0-24,y0+58,{size:26,weight:600,color:PAL.inkSoft});
+   num(ctx,'1.8',x0+w+24,y0+58,{size:26,weight:600,color:PAL.inkSoft});
+   const nx=x0+w*((1.5-1.2)/0.6);
+   sline(ctx,nx,y0-30,nx,y0+50,77,{w:7,color:PAL.accent});
+   txt(ctx,'1.5',nx,y0-44,{size:30,weight:700,color:PAL.accent});
+   txt(ctx,'معامل أقصى يوم',x0+w/2,y0+96,{size:26,weight:600,family:ARB,color:PAL.inkSoft});
+   ctx.restore();
+ }},
+ {caption:'أقصى ساعة هي اللي بتحكم', chips:[{ar:'أقصى استهلاك ساعة',en:'maximum hourly demand',x:290,y:400,at:0.3}], draw(p){
+   axis(p);
+   bar(BX[0],BARV[0],1,BARC[0],3); bar(BX[1],BARV[1],1,BARC[1],17);
+   lab(BX[0],NAMES[0],1); lab(BX[1],NAMES[1],1);
+   val(BARV[0],BX[0]+BW/2,1,44); val(BARV[1],BX[1]+BW/2,1,44);
+   const g=eo(seg(p,0.05,0.6));
+   bar(BX[2],BARV[2],g,BARC[2],29);
+   val(BARV[2]*eo(seg(p,0.2,0.6)),BX[2]+BW/2,seg(p,0.25,0.55),44);
+   lab(BX[2],NAMES[2],seg(p,0.35,0.65));
+   const a=eo(seg(p,0.5,0.85));
+   if(a>0.01){
+     ctx.save();ctx.globalAlpha=a;
+     rrect(ctx,830,880,170,170,18,'rgba(255,252,245,0.96)',PAL.accent,4);
+     num(ctx,'450',915,975,{size:72,weight:700,color:PAL.accent});
+     txt(ctx,'لتر/ثانية',915,1014,{size:24,weight:600,family:ARB,color:PAL.accent});
+     ctx.restore();
+     arrow(ctx,826,965,790,965,PAL.accent,5,16);
+   }
+ }},
+ {caption:'المدينة الكبيرة قممها مش متزامنة', chips:[{ar:'معامل أقصى ساعة',en:'hourly peaking factor',x:540,y:400,at:0.15}], draw(p){
+   const panels=[{x:70,t:'مدينة كبيرة',many:true},{x:560,t:'مدينة صغيرة',many:false}];
+   panels.forEach((pn,pi)=>{
+     const x=pn.x,w=450,y0=560,y1=1230;
+     srect(ctx,x,y0,w,y1-y0,pi*31,{w:4,color:'rgba(36,31,26,0.30)'});
+     txt(ctx,pn.t,x+w/2,y0-26,{size:34,weight:700,family:ARB,alpha:seg(p,0.05,0.3)});
+     txt(ctx,'ساعات اليوم',x+w/2,y1+42,{size:24,weight:600,family:ARB,color:PAL.inkSoft,alpha:seg(p,0.2,0.5)});
+     const q=eo(seg(p,0.15+pi*0.05,0.85));
+     ctx.save();ctx.beginPath();ctx.lineWidth=6;ctx.strokeStyle=pn.many?PAL.water:PAL.accent;ctx.lineCap='round';ctx.lineJoin='round';
+     const N=180;
+     for(let i=0;i<=N*q;i++){
+       const t=i/N, xx=x+30+t*(w-60);
+       const yy= pn.many ? y1-160-Math.sin(t*Math.PI*7.5)*70-t*18
+                          : y1-100-Math.pow(Math.max(0,Math.sin(t*Math.PI)),2)*390;
+       i?ctx.lineTo(xx,yy):ctx.moveTo(xx,yy);
+     }
+     ctx.stroke();ctx.restore();
+   });
+ }},
+ {caption:'المواسير بتتصمم على أقصى ساعة', chips:[{ar:'التصرف التصميمي',en:'design flow',x:860,y:400,at:0.2}], bridge:true, draw(p,t,dur){
+   axis(p);
+   bar(BX[0],BARV[0],1,BARC[0],3); bar(BX[1],BARV[1],1,BARC[1],17); bar(BX[2],BARV[2],1,BARC[2],29);
+   lab(BX[0],NAMES[0],1); lab(BX[1],NAMES[1],1); lab(BX[2],NAMES[2],1);
+   val(BARV[0],BX[0]+BW/2,1,40); val(BARV[1],BX[1]+BW/2,1,40); val(BARV[2],BX[2]+BW/2,1,40);
+   sec(BX[2],'450 ل/ث',1,PAL.accent);
+ }},
+];
+
+function drawBridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=a;
+  rrect(ctx,64,1560,W-128,150,22,'#241F1A',null,0);
+  txt(ctx,META.next.label,W-104,1624,{size:26,weight:600,family:ARB,color:'rgba(255,252,245,0.62)',align:'right'});
+  txt(ctx,META.next.title,W-104,1682,{size:42,weight:700,family:AR,color:PAL.white,align:'right'});
+  arrow(ctx,116,1638,186,1638,PAL.white,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,W,H);
+  paper(ctx);
+  frameTop(ctx,META,i,SCENES.length);
+  txt(ctx,META.src,1004,1470,{size:20,weight:600,family:ARB,color:'rgba(36,31,26,0.38)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  rule(ctx,1500,1);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  caption(ctx,s.caption,capA,1572);
+  (s.chips||[]).forEach(ch=>{const a=eo(seg(t,ch.at,ch.at+0.45));chip(ctx,ch.x,ch.y,ch.ar,ch.en,ch.color||PAL.water,a,lerp(0.9,1,a));});
+  if(s.bridge) drawBridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

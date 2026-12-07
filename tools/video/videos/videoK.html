@@ -1,0 +1,176 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e9',title:'فتحات المواسير — التصميم والتصرف',en:'PIPE IRRIGATION INTAKES — DESIGN AND DISCHARGE',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الثالث',
+  src2:'معامل الاحتكاك · عمق التركيب · الأقطار · مثال التصميم',
+  next:{label:'الحلقة الجاية',title:'منشآت التحكم الخلفي'}};
+
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  let ts=46; const tw=measure(ctx,META.title,ts,700,AR); if(tw>800) ts=Math.floor(ts*800/tw);
+  txt(ctx,META.title,984,196,{size:ts,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=944; let size=62;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(38,Math.floor(size*maxW/w));
+  txt(ctx,t,540,1600,{size,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'اللي بيمر مش اللي مكتوب عليها', draw(p){
+   card(80,380,920,780,seg(p,0,0.26),GOLD);
+   term(540,462,'فتحة الري بالماسورة','pipe irrigation intake',seg(p,0.08,0.32));
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.14,0.36);
+   rrect(ctx,200,540,680,170,16,'rgba(11,22,34,0.55)',GOLD,3);
+   ctx.restore();
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.18,0.38)*0.85;
+   sline(ctx,250,625,830,625,31,{w:3,color:TQ,jit:1.2});
+   ctx.restore();
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.22,0.40);arrow(ctx,236,625,392,625,TQ,4,13);ctx.restore();
+   txt(ctx,'الماسورة',540,668,{size:22,weight:600,family:ARB,color:'rgba(246,243,236,0.55)',alpha:seg(p,0.22,0.40)});
+   txt(ctx,'أبسط وسيلة تحكم وأكترها شيوعًا',540,790,{size:34,weight:700,family:ARB,color:WH,alpha:seg(p,0.26,0.44)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.30,0.46)*0.55;sline(ctx,190,850,890,850,47,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'التصرف بيتحدد بمعامل الاحتكاك',540,940,{size:36,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.34,0.50)});
+   txt(ctx,'مش بشكل الفتحة ولا بمقاسها الظاهر',540,1010,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.40,0.54)});
+   num(ctx,'λ  friction factor',540,1090,{size:26,weight:700,color:'rgba(214,167,86,0.8)',alpha:seg(p,0.44,0.55),ls:2});
+ }},
+ {caption:'معامل الاحتكاك مش رقم ثابت', draw(p){
+   card(80,380,920,800,seg(p,0,0.26));
+   term(540,462,'معامل الاحتكاك','friction factor λ',seg(p,0.08,0.30));
+   card(110,520,860,150,seg(p,0.14,0.34),GOLD);
+   txt(ctx,'من مادة لمادة',860,600,{size:34,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.16,0.36)});
+   txt(ctx,'حديد · خرسانة · بلاستيك',280,600,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.20,0.40)});
+   card(110,690,860,150,seg(p,0.24,0.42),GOLD);
+   txt(ctx,'بين ماسورتين من نفس المادة',860,770,{size:32,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.26,0.44)});
+   txt(ctx,'التركيب والتنفيذ',280,770,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.30,0.46)});
+   card(110,860,860,150,seg(p,0.32,0.48),TQ);
+   txt(ctx,'ومع الزمن',860,940,{size:34,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.34,0.50)});
+   txt(ctx,'صدأ · تآكل · رسوب',280,940,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.38,0.52)});
+   txt(ctx,'يعني نفس الماسورة بتتغير مع السنين',540,1110,{size:28,weight:700,family:ARB,color:WH,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'عمق التركيب بيغيّر الحصة', draw(p){
+   card(80,380,920,800,seg(p,0,0.26));
+   term(540,462,'عمق التركيب','laying depth',seg(p,0.08,0.30));
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.14,0.36)*0.9;
+   sline(ctx,120,566,960,566,53,{w:3,color:TQ,jit:1.2});
+   ctx.restore();
+   txt(ctx,'سطح المياه',540,536,{size:24,weight:600,family:ARB,color:TQ,alpha:seg(p,0.16,0.38)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.22,0.42);
+   rrect(ctx,230,606,200,96,10,'rgba(11,22,34,0.55)',GOLD,3);
+   rrect(ctx,620,606,240,150,10,'rgba(11,22,34,0.55)',GOLD,3);
+   ctx.fillStyle='rgba(79,195,192,0.30)';
+   ctx.fillRect(233,609,194,26); ctx.fillRect(623,609,234,26);
+   ctx.restore();
+   txt(ctx,'قطر أصغر',330,800,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.26,0.44)});
+   txt(ctx,'قطر أكبر',740,800,{size:26,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.28,0.46)});
+   txt(ctx,'الرواسم العليا على عمق واحد',540,875,{size:30,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.32,0.48)});
+   txt(ctx,'الأكبر قطر بتسحب لمدة أطول',540,955,{size:36,weight:700,family:ARB,color:WH,alpha:seg(p,0.38,0.52)});
+   txt(ctx,'في الفتح والغلق بالمناوبات',540,1020,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'الأقطار بتزيد بحدود مرسومة', draw(p){
+   card(80,380,920,700,seg(p,0,0.26));
+   term(540,462,'الأقطار القياسية','standard diameters',seg(p,0.08,0.30));
+   card(110,520,860,160,seg(p,0.14,0.34),TQ);
+   txt(ctx,'أقل من 30 سم',860,585,{size:34,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.16,0.36)});
+   num(ctx,'+2.5 cm',250,600,{size:44,weight:700,color:WH,alpha:seg(p,0.20,0.40)});
+   card(110,710,860,160,seg(p,0.24,0.42),GOLD);
+   txt(ctx,'أكبر من 30 سم',860,775,{size:34,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.26,0.44)});
+   num(ctx,'+5 cm',250,790,{size:44,weight:700,color:WH,alpha:seg(p,0.30,0.46)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.36,0.50)*0.55;sline(ctx,190,920,890,920,61,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   txt(ctx,'القطر المختار بيعدّي تصرف أكبر',540,1000,{size:34,weight:700,family:ARB,color:WH,alpha:seg(p,0.40,0.53)});
+   txt(ctx,'وعلى حساب الفتحات التانية',540,1065,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.55)});
+ }},
+ {caption:'مثال: 360 فدان تطلع عُشر م³/ث', draw(p){
+   card(80,370,920,400,seg(p,0,0.24));
+   term(540,442,'مثال التصميم','design example 3-2',seg(p,0.06,0.28));
+   txt(ctx,'الزمام',880,510,{size:24,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.12,0.34)});
+   num(ctx,'360 feddan',640,512,{size:30,weight:700,color:WH,align:'right',alpha:seg(p,0.12,0.34)});
+   txt(ctx,'الضاغط',880,580,{size:24,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.18,0.38)});
+   num(ctx,'H = 0.2 m',640,582,{size:30,weight:700,color:WH,align:'right',alpha:seg(p,0.18,0.38)});
+   txt(ctx,'الطول',880,650,{size:24,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.24,0.42)});
+   num(ctx,'15 m',640,652,{size:30,weight:700,color:WH,align:'right',alpha:seg(p,0.24,0.42)});
+   txt(ctx,'المقنن',880,716,{size:24,weight:600,family:ARB,color:SOFT,align:'right',alpha:seg(p,0.28,0.44)});
+   num(ctx,'25 m³/feddan/day',640,716,{size:26,weight:700,color:WH,align:'right',alpha:seg(p,0.28,0.44)});
+   card(80,800,920,400,seg(p,0.30,0.46),GOLD);
+   num(ctx,'Q = (360 × 25) / (24 × 3600)',540,900,{size:44,weight:700,color:WH,alpha:seg(p,0.34,0.50)});
+   num(ctx,'= 0.104 ≈ 0.10 m³/s',540,1000,{size:56,weight:700,color:GOLD,alpha:seg(p,0.40,0.54)});
+   txt(ctx,'المصدر مطبوع فيه 3400 — وثواني اليوم 3600',540,1110,{size:21,weight:600,family:ARB,color:'rgba(154,176,194,0.85)',alpha:seg(p,0.46,0.55)});
+ }},
+ {caption:'القطر بيتحسب مش بيتختار', bridge:true, draw(p){
+   card(80,380,920,690,seg(p,0.02,0.26));
+   term(540,462,'حساب القطر','diameter from design',seg(p,0.08,0.30));
+   card(110,530,410,150,seg(p,0.16,0.36),TQ);
+   txt(ctx,'الزمام',496,604,{size:32,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.18,0.38)});
+   num(ctx,'command area',496,642,{size:18,weight:600,color:'rgba(79,195,192,0.7)',align:'right',alpha:seg(p,0.20,0.40),ls:1});
+   card(560,530,410,150,seg(p,0.22,0.40),TQ);
+   txt(ctx,'المقنن',946,604,{size:32,weight:700,family:ARB,color:TQ,align:'right',alpha:seg(p,0.24,0.42)});
+   num(ctx,'water duty',946,642,{size:18,weight:600,color:'rgba(79,195,192,0.7)',align:'right',alpha:seg(p,0.26,0.44),ls:1});
+   card(110,700,410,150,seg(p,0.28,0.44),GOLD);
+   txt(ctx,'الضاغط',496,774,{size:32,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.30,0.46)});
+   num(ctx,'head',496,812,{size:18,weight:600,color:'rgba(214,167,86,0.7)',align:'right',alpha:seg(p,0.32,0.48),ls:1});
+   card(560,700,410,150,seg(p,0.34,0.48),GOLD);
+   txt(ctx,'الخشونة',946,774,{size:32,weight:700,family:ARB,color:GOLD,align:'right',alpha:seg(p,0.36,0.50)});
+   num(ctx,'roughness',946,812,{size:18,weight:600,color:'rgba(214,167,86,0.7)',align:'right',alpha:seg(p,0.38,0.51),ls:1});
+   txt(ctx,'القطر نتيجة الحساب، مش اختيار بالعين',540,960,{size:36,weight:700,family:ARB,color:WH,alpha:seg(p,0.42,0.54)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1624,{size:26,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  let bs=38; const bw=measure(ctx,META.next.title,bs,700,AR);
+  if(bw>750) bs=Math.floor(bs*750/bw);
+  txt(ctx,META.next.title,976,1682,{size:bs,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

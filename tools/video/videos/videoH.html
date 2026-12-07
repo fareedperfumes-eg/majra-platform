@@ -1,0 +1,179 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const L=s=>'\u2066'+s+'\u2069';
+const META={series:'مَجْرَى · شبكات الري · ir-s1',ep:'e6',title:'المنوابات ومقننات الري',en:'ROTATION SCHEDULES AND WATER DUTIES',
+  src:'المصدر: شبكات الري والصرف — د. فاروق القنيتي — الباب الثالث',
+  src2:'المناوبات · المقنن · التصرف الفعلي · كفاءة التوصيل',
+  next:{label:'الحلقة الجاية',title:'نظم التحكم في توزيع المياه'}};
+
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1080;off.height=1920;
+  const d=off.getContext('2d'); darkBgDraw(d); _db=off; ctx.drawImage(off,0,0);
+}
+function darkBgDraw(ctx){
+  ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1920);
+  const g=ctx.createRadialGradient(540,700,100,540,900,1500);
+  g.addColorStop(0,'rgba(214,167,86,0.10)');g.addColorStop(1,'rgba(11,22,34,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,1080,1920);
+  ctx.strokeStyle='rgba(214,167,86,0.09)';ctx.lineWidth=1;
+  for(let y=0;y<1920;y+=80){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(1080,y);ctx.stroke();}
+}
+function topBar(idx,total){
+  txt(ctx,META.series,540,84,{size:24,weight:600,family:ARB,color:SOFT});
+  txt(ctx,META.title,984,196,{size:46,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,984,240,{size:19,weight:600,color:GOLD,align:'right',ls:5});
+  ctx.save();ctx.beginPath();ctx.arc(120,180,54,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep,120,192,{size:34,weight:700,color:WH});
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=944; let size=62;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(38,Math.floor(size*maxW/w));
+  txt(ctx,t,540,1600,{size,weight:700,color:WH,alpha:a});
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.6;sline(ctx,64,1508,1016,1508,7,{w:2.5,color:GOLD,jit:1});ctx.restore();
+}
+function term(x,y,ar,en,a){
+  if(a<=0.01)return;
+  txt(ctx,ar,x,y,{size:32,weight:700,family:ARB,color:TQ,alpha:a});
+  num(ctx,en,x,y+32,{size:20,weight:600,color:'rgba(79,195,192,0.7)',alpha:a,ls:3});
+}
+const SCENES=[
+ {caption:'الميه بتتقسم على أدوار', draw(p){
+   card(80,380,920,900,seg(p,0,0.30),GOLD);
+   term(540,470,'المناوبة','rotation',seg(p,0.10,0.34));
+   txt(ctx,'الزمام بيتقسم أدوار',540,580,{size:46,weight:700,family:ARB,color:WH,alpha:seg(p,0.16,0.38)});
+   card(110,630,400,250,seg(p,0.24,0.42),GOLD);
+   txt(ctx,'دور الفتح',310,720,{size:36,weight:700,family:ARB,color:GOLD,alpha:seg(p,0.26,0.44)});
+   txt(ctx,'الأرض بتاخد ميه',310,790,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.28,0.46)});
+   card(570,630,400,250,seg(p,0.30,0.48),TQ);
+   txt(ctx,'دور الغلق',770,720,{size:36,weight:700,family:ARB,color:TQ,alpha:seg(p,0.32,0.50)});
+   txt(ctx,'الأرض بتستريح',770,790,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.34,0.52)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.40,0.58)*0.55;sline(ctx,190,930,890,930,71,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   term(540,1010,'المقنن','water duty',seg(p,0.44,0.56));
+   txt(ctx,'نصيب الفدان في اليوم الواحد من أيام الفتح',540,1090,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.56)});
+   txt(ctx,'صافي من غير فواقد',540,1140,{size:26,weight:600,family:ARB,color:'rgba(154,176,194,0.75)',alpha:seg(p,0.48,0.56)});
+ }},
+ {caption:'الثنائية: عشرة أيام، خمسة وخمسة', draw(p){
+   card(80,380,920,900,seg(p,0,0.30));
+   term(540,470,'المناوبة الثنائية','binary rotation',seg(p,0.10,0.34));
+   txt(ctx,'الزمام بيتقسم دورين',540,560,{size:34,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.14,0.36)});
+   card(110,610,400,270,seg(p,0.22,0.44),GOLD);
+   txt(ctx,'دور الفتح',310,690,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.24,0.46)});
+   num(ctx,'5',310,790,{size:96,weight:700,color:GOLD,alpha:seg(p,0.26,0.48)});
+   txt(ctx,'أيام',310,845,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.28,0.50)});
+   card(570,610,400,270,seg(p,0.30,0.50),TQ);
+   txt(ctx,'دور الغلق',770,690,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.32,0.52)});
+   num(ctx,'5',770,790,{size:96,weight:700,color:TQ,alpha:seg(p,0.34,0.54)});
+   txt(ctx,'أيام',770,845,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.36,0.56)});
+   txt(ctx,'مدة المناوبة',540,970,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.56)});
+   num(ctx,'10',540,1050,{size:64,weight:700,color:WH,alpha:seg(p,0.46,0.56)});
+   txt(ctx,'يوم',540,1100,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.48,0.56)});
+   txt(ctx,'المدة مش ثابتة: تربة ومحصول',540,1200,{size:26,weight:600,family:ARB,color:'rgba(214,167,86,0.9)',alpha:seg(p,0.50,0.58)});
+ }},
+ {caption:'المدة بتتغير حسب المنطقة والمحصول', draw(p){
+   card(80,380,920,900,seg(p,0,0.28));
+   txt(ctx,'نفس الطريقة، مدة مختلفة',540,470,{size:36,weight:700,family:ARB,color:WH,alpha:seg(p,0.10,0.34)});
+   card(110,530,400,470,seg(p,0.18,0.40),TQ);
+   txt(ctx,'مناطق الإصلاح الجديدة',310,600,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.20,0.42)});
+   num(ctx,'6+6',310,700,{size:78,weight:700,color:TQ,alpha:seg(p,0.24,0.46)});
+   txt(ctx,'ستة فتح · ستة غلق',310,770,{size:24,weight:600,family:ARB,color:WH,alpha:seg(p,0.28,0.48)});
+   num(ctx,'12',310,900,{size:64,weight:700,color:WH,alpha:seg(p,0.32,0.50)});
+   txt(ctx,'يوم',310,945,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.34,0.52)});
+   card(570,530,400,470,seg(p,0.30,0.50),GOLD);
+   txt(ctx,'مناطق زراعة الأرز',770,600,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.32,0.52)});
+   num(ctx,'4+4',770,700,{size:78,weight:700,color:GOLD,alpha:seg(p,0.36,0.56)});
+   txt(ctx,'أربعة فتح · أربعة غلق',770,770,{size:24,weight:600,family:ARB,color:WH,alpha:seg(p,0.40,0.58)});
+   num(ctx,'8',770,900,{size:64,weight:700,color:WH,alpha:seg(p,0.42,0.58)});
+   txt(ctx,'أيام',770,945,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.58)});
+   txt(ctx,'مقسومة بالتساوي بين الدورين',540,1100,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.58)});
+ }},
+ {caption:'الثلاثية: خمسة فتح وعشرة غلق', draw(p){
+   card(80,380,920,900,seg(p,0,0.28));
+   term(540,470,'المناوبة الثلاثية','three-way rotation',seg(p,0.10,0.34));
+   txt(ctx,'الزمام تلات أدوار بدل دورين',540,560,{size:32,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.14,0.36)});
+   card(110,620,190,300,seg(p,0.22,0.44),GOLD);
+   txt(ctx,'فتح',205,690,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.24,0.46)});
+   num(ctx,'5',205,800,{size:72,weight:700,color:GOLD,alpha:seg(p,0.26,0.48)});
+   txt(ctx,'أيام',205,860,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.28,0.50)});
+   card(330,620,190,300,seg(p,0.30,0.50),TQ);
+   txt(ctx,'غلق',425,690,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.32,0.52)});
+   num(ctx,'5',425,800,{size:72,weight:700,color:TQ,alpha:seg(p,0.34,0.54)});
+   txt(ctx,'أيام',425,860,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.36,0.56)});
+   card(550,620,190,300,seg(p,0.38,0.54),TQ);
+   txt(ctx,'غلق',645,690,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.40,0.56)});
+   num(ctx,'5',645,800,{size:72,weight:700,color:TQ,alpha:seg(p,0.42,0.56)});
+   txt(ctx,'أيام',645,860,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.44,0.56)});
+   card(770,620,220,300,seg(p,0.44,0.56),'rgba(246,243,236,0.35)');
+   txt(ctx,'المدة',880,690,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.56)});
+   num(ctx,'15',880,800,{size:72,weight:700,color:WH,alpha:seg(p,0.48,0.56)});
+   txt(ctx,'يوم',880,860,{size:24,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.50,0.56)});
+   txt(ctx,'بتتطبق في المناطق الخالية من الأرز',540,1030,{size:26,weight:600,family:ARB,color:'rgba(214,167,86,0.9)',alpha:seg(p,0.48,0.58)});
+ }},
+ {caption:'الرئيسية نص الفرعية أو تلتها', draw(p){
+   card(80,380,920,900,seg(p,0,0.28));
+   term(540,470,'مقنن الترعة الرئيسية','main canal duty',seg(p,0.10,0.34));
+   txt(ctx,'بيتوقف على نوع المناوبة',540,560,{size:32,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.14,0.36)});
+   card(110,620,400,330,seg(p,0.22,0.44),GOLD);
+   txt(ctx,'في الثنائية',310,700,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.24,0.46)});
+   num(ctx,'1/2',310,810,{size:84,weight:700,color:GOLD,alpha:seg(p,0.26,0.48)});
+   txt(ctx,'من مقنن الفرعية',310,890,{size:26,weight:600,family:ARB,color:WH,alpha:seg(p,0.28,0.50)});
+   card(570,620,400,330,seg(p,0.32,0.52),TQ);
+   txt(ctx,'في الثلاثية',770,700,{size:28,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.34,0.54)});
+   num(ctx,'1/3',770,810,{size:84,weight:700,color:TQ,alpha:seg(p,0.36,0.56)});
+   txt(ctx,'من مقنن الفرعية',770,890,{size:26,weight:600,family:ARB,color:WH,alpha:seg(p,0.38,0.56)});
+   txt(ctx,'بشرط تساوي زمامات الأدوار',540,1050,{size:28,weight:600,family:ARB,color:'rgba(214,167,86,0.9)',alpha:seg(p,0.44,0.58)});
+ }},
+ {caption:'الفواقد على الطريق قبل الحقل', bridge:true, draw(p){
+   card(80,380,920,900,seg(p,0.02,0.26));
+   term(540,470,'كفاءة التوصيل','conveyance efficiency',seg(p,0.08,0.30));
+   card(110,530,360,230,seg(p,0.16,0.34),'rgba(246,243,236,0.35)');
+   txt(ctx,'اللي اتحجز',290,600,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.18,0.36)});
+   txt(ctx,'عند المأخذ',290,660,{size:30,weight:700,family:ARB,color:WH,alpha:seg(p,0.20,0.38)});
+   card(610,530,360,230,seg(p,0.26,0.44),TQ);
+   txt(ctx,'اللي بيوصل',790,600,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.28,0.46)});
+   txt(ctx,'عند الحقل',790,660,{size:30,weight:700,family:ARB,color:TQ,alpha:seg(p,0.30,0.48)});
+   arrow(ctx,500,645,580,645,TQ,5,16);
+   txt(ctx,'فواقد على الطريق',540,810,{size:28,weight:600,family:ARB,color:'rgba(214,167,86,0.9)',alpha:seg(p,0.34,0.50)});
+   ctx.save();ctx.globalAlpha=ctx.globalAlpha*seg(p,0.38,0.52)*0.55;sline(ctx,190,870,890,870,73,{w:2,color:GOLD,jit:0.8});ctx.restore();
+   term(540,950,'التصرف الفعلي','actual discharge',seg(p,0.42,0.54));
+   txt(ctx,'بيتحسب على ساعات الفتح بس',540,1030,{size:28,weight:600,family:ARB,color:WH,alpha:seg(p,0.44,0.55)});
+   txt(ctx,'لأن الترعة بتقفل باقي الأيام',540,1085,{size:26,weight:600,family:ARB,color:SOFT,alpha:seg(p,0.46,0.55)});
+ }},
+];
+function bridge(t,dur){
+  const a=seg(t,dur-3.0,dur-2.6); if(a<=0)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,64,1560,952,150,22,GOLD,null,0);
+  txt(ctx,META.next.label,976,1624,{size:26,weight:600,family:ARB,color:'rgba(11,22,34,0.65)',align:'right'});
+  txt(ctx,META.next.title,976,1682,{size:40,weight:700,family:AR,color:BG,align:'right'});
+  arrow(ctx,116,1638,186,1638,BG,5,16);
+  ctx.restore();
+}
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1080,1920);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1004,1440,{size:27,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1004,1478,{size:25,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  s.draw(clamp(t/dur),t,dur);
+  const capA=s.bridge?eo(seg(t,0.05,0.45))*(1-seg(t,dur-4.0,dur-3.5)):eo(seg(t,0.05,0.45));
+  cap(s.caption,capA);
+  if(s.bridge) bridge(t,dur);
+  progress(ctx,i,SCENES.length,1);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>
