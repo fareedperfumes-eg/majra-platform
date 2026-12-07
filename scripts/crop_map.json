@@ -6282,5 +6282,14 @@
       "source_id": "SRC/HEC-HMS-TRM",
       "v": "⁦2⁩"
     }
+  ],
+  "fl-s1-e7": [
+    {
+      "crop": "/downloads/fl-s1-crops/05-19-p90-e7-1.png",
+      "crop_kind": "page",
+      "page": 90,
+      "source_id": "SRC/HEC-22",
+      "v": "⁦46⁩"
+    }
   ]
 }
