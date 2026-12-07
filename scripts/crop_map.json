@@ -4480,5 +4480,112 @@
       "source_id": "SRC/VA-BIM-MANUAL",
       "v": "⁦9⁩"
     }
+  ],
+  "dm-s1-e17": [
+    {
+      "page": "1",
+      "v": "⁦من 16 إلى 18 مايو 2020⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦48 ساعة⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦من 6 إلى 8 بوصة⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦19 مايو 2020⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦5:30 مساءً⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦7:45 مساءً⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦20 مايو 2020⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦35 قدمًا⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦11,000 شخص⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦2,500 مبنى⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦من 20 قدمًا إلى 4 أقدام⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦250 مليون دولار⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦96 سنة⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "1",
+      "v": "⁦2018⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "3",
+      "v": "⁦4 بدائل⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-08.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    }
   ]
 }
