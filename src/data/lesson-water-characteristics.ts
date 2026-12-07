@@ -7,6 +7,7 @@ import type { Lesson } from "@/lib/types";
  */
 export const waterCharacteristicsLesson: Lesson = {
   slug: "natural-water-characteristics",
+  strand: "drinking",
   trackId: "professional",
   title: "خصائص المياه الطبيعية: العوالق والأس الهيدروجيني والتوصيل والقلويات",
   subtitle: "من USGS Water-Supply Paper 2254 (Hem 1985)",
