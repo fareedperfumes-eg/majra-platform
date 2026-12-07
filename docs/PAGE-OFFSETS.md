@@ -286,3 +286,9 @@
 **ملاحظة على 94:** الفوتَر في الملف ده مش بيتقرا من استخراج النص (حروفه متكسّرة: `%'` · `&` · `NEE`)، فالإزاحة اتقاست بالعين على الصورة المرندرة، مش من `pdftotext`.
 
 **ملاحظة على 91:** اسم الملف في المكتبة «المجلد الخامس»، لكن الصفحة الداخلية والفوتَر بيقولوا `Module 10 — Irrigation Equipment for Pressurized Systems`. أي اقتباس منه يتكتب Module 10.
+| 89 FAO Irrigation Manual — Module 7 | الفصل 5 «Design of canals and pipelines» | PDF = المطبوع + 18 | ص37 = PDF 55 · ص39 = PDF 57 · ص40 = PDF 58 · ص49 = PDF 67 · ص51 = PDF 69 — الملف: `89 FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص).pdf` · 2,757,175 بايت · 168 صفحة | eye |
+| 89 FAO Irrigation Manual — Module 7 | الفصل 10 «Operation and maintenance of surface irrigation systems» | PDF = المطبوع + 18 | ص143 = PDF 161 · ص145 = PDF 163 · ص147 = PDF 165 · ص148 = PDF 166 — نفس الملف · 2,757,175 بايت · 168 صفحة | eye |
+| 91 FAO Irrigation Manual — Module 10 | الفصلان 3 و4 «Pressure pipe systems» و«Water delivery devices» | PDF = المطبوع + 14 | ص8 = PDF 22 · ص13 = PDF 27 · ص24 = PDF 38 · ص26 = PDF 40 · ص33 = PDF 47 · ص34 = PDF 48 — الملف: `91 FAO Irrigation Manual - المجلد الخامس - معدات الأنظمة المضغوطة (82 ص).pdf` · 1,737,119 بايت · 82 صفحة | eye |
+| 91 FAO Irrigation Manual — Module 10 | الفصلان 5 و6 «Pressure and water flow control» و«Speciality items» | PDF = المطبوع + 14 | ص54 = PDF 68 · ص55 = PDF 69 · ص59 = PDF 73 · ص60 = PDF 74 — نفس الملف · 1,737,119 بايت · 82 صفحة | eye |
+
+**ملاحظة على إزاحة 91:** اتأكدت على ست صفحات من فصلين مختلفين (3 و4) وصفحتين من الفصل 6، والفرق ثابت +14 في كلهم. الفوتَر مكتوب بصيغتين: `Module 10 – 24` و`54 – Module 10`، والاتنين بنفس الرقم المطبوع.
