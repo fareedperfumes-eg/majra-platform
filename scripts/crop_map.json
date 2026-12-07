@@ -4841,5 +4841,35 @@
       "crop_kind": "page",
       "source_id": "SRC/USACE-EM-2200"
     }
+  ],
+  "dm-s1-e4": [
+    {
+      "page": "69",
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-04-sd-pdf114-p69.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "69",
+      "v": "⁦3⁩",
+      "crop": "/downloads/dm-s1-crops/15-04-sd-pdf114-p69.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "70",
+      "v": "⁦2⁩",
+      "crop": "/downloads/dm-s1-crops/15-04-sd-pdf115-p70.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "71",
+      "v": "⁦500 قدم⁩",
+      "crop": "/downloads/dm-s1-crops/15-04-sd-pdf116-p71.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    }
   ]
 }
