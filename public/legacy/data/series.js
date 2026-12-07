@@ -57,6 +57,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -292,6 +294,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -527,6 +531,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -757,6 +763,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -969,6 +977,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -1222,6 +1232,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -1467,6 +1479,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -1712,6 +1726,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -2082,6 +2098,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -2301,6 +2319,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -2530,6 +2550,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -2796,6 +2818,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -3050,6 +3074,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -3333,6 +3359,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -3577,6 +3605,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -3816,6 +3846,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -4056,6 +4088,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -4291,6 +4325,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -4551,6 +4587,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -4814,6 +4852,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -5075,6 +5115,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -5329,6 +5371,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -5578,6 +5622,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -5822,6 +5868,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -6111,6 +6159,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -6397,6 +6447,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -6679,6 +6731,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -6976,6 +7030,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -7228,6 +7284,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -7489,6 +7547,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -7745,6 +7805,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -8005,6 +8067,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -8261,6 +8325,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -8537,6 +8603,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -8783,6 +8851,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -9080,6 +9150,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -9312,6 +9384,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -9561,6 +9635,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -9825,6 +9901,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -10069,6 +10147,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -10349,6 +10429,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -10594,6 +10676,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -10829,6 +10913,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -11074,6 +11160,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -11313,6 +11401,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -11558,6 +11648,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -11826,6 +11918,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -12056,6 +12150,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -12306,6 +12402,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -12551,6 +12649,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -12806,6 +12906,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -13052,6 +13154,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -13287,6 +13391,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -13502,6 +13608,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -13723,6 +13831,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -13954,6 +14064,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -14199,6 +14311,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -14439,6 +14553,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -14675,6 +14791,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -14929,6 +15047,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -15140,6 +15260,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -15376,6 +15498,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -15611,6 +15735,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -15841,6 +15967,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -16071,6 +16199,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -16331,6 +16461,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -16557,6 +16689,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -16805,6 +16939,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -17065,6 +17201,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -17285,6 +17423,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -17520,6 +17660,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -17750,6 +17892,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -17975,6 +18119,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -18215,6 +18361,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -18456,6 +18604,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -18706,6 +18856,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -18950,6 +19102,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -19211,6 +19365,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -19467,6 +19623,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -19708,6 +19866,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -19988,6 +20148,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -20287,6 +20449,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -20571,6 +20735,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -20831,6 +20997,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -21105,6 +21273,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -21435,6 +21605,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -21755,6 +21927,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -22040,6 +22214,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -22394,6 +22570,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -22723,6 +22901,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -23088,6 +23268,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -23452,6 +23634,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -23787,6 +23971,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -24072,6 +24258,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -24411,6 +24599,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -24751,6 +24941,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -25036,6 +25228,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -25327,6 +25521,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -25598,6 +25794,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -25939,6 +26137,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -26260,6 +26460,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -26491,6 +26693,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -26732,6 +26936,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -26964,6 +27170,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -27260,6 +27468,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -27571,6 +27781,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -27857,6 +28069,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -28137,6 +28351,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -28407,6 +28623,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -28668,6 +28886,8 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": null,
      "transcript": [
       {
        "t": "h",
@@ -28938,6 +29158,12 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": null,
+     "leads_to": {
+      "series": "ir-s1",
+      "ep": 2,
+      "title": "مقطع الترعة بيتحدد بتلات اختيارات"
+     },
      "transcript": [
       {
        "t": "h",
@@ -29198,6 +29424,16 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": {
+      "series": "ir-s1",
+      "ep": 1,
+      "title": "الترعة مش اسم واحد"
+     },
+     "leads_to": {
+      "series": "ir-s1",
+      "ep": 3,
+      "title": "الزمام التصميمي بيتجمع على القناطر"
+     },
      "transcript": [
       {
        "t": "h",
@@ -29509,6 +29745,16 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": {
+      "series": "ir-s1",
+      "ep": 2,
+      "title": "مقطع الترعة بيتحدد بتلات اختيارات"
+     },
+     "leads_to": {
+      "series": "ir-s1",
+      "ep": 4,
+      "title": "لما ترعة تقابل طريق"
+     },
      "transcript": [
       {
        "t": "h",
@@ -29815,6 +30061,16 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": {
+      "series": "ir-s1",
+      "ep": 3,
+      "title": "الزمام التصميمي بيتجمع على القناطر"
+     },
+     "leads_to": {
+      "series": "ir-s1",
+      "ep": 5,
+      "title": "الميول والعمق والارتفاع الحر"
+     },
      "transcript": [
       {
        "t": "h",
@@ -30050,6 +30306,16 @@ window.SERIES = {
      "video": "",
      "audio": "",
      "status": "available",
+     "comes_from": {
+      "series": "ir-s1",
+      "ep": 4,
+      "title": "لما ترعة تقابل طريق"
+     },
+     "leads_to": {
+      "series": "ir-s1",
+      "ep": 6,
+      "title": "المنوابات ومقننات الري"
+     },
      "transcript": [
       {
        "t": "h",
@@ -30318,6 +30584,274 @@ window.SERIES = {
        ],
        "a": 0,
        "why": "شرط الكتاب عند تجاوز 3.0 متر."
+      }
+     ]
+    },
+    {
+     "id": "ir-s1-e6",
+     "n": 6,
+     "title": {
+      "ar": "المنوابات ومقننات الري",
+      "en": "Rotational turns and water duties"
+     },
+     "idea": {
+      "ar": "الماء مش بيوصل لكل ترعة في نفس الوقت، بيوصل بالمناوبة. والحلقة بتفكك نوعي المناوبة ومددها، وبعدها المقنن اللي بيحوّل عمق الري المطلوب إلى تصرف بيتصمم عليه الترعة.",
+      "en": ""
+     },
+     "minutes": 7,
+     "units": [
+      {
+       "code": "10-08",
+       "title": "التحكم في التصرفات والتوزيع"
+      }
+     ],
+     "material": [
+      {
+       "n": 18,
+       "title": "كتاب شبكات الري والصرف — الباب الثالث: المنوابات ومقننات الري",
+       "topic": ""
+      }
+     ],
+     "topic": "",
+     "poster": "",
+     "video": "",
+     "audio": "",
+     "status": "available",
+     "comes_from": {
+      "series": "ir-s1",
+      "ep": 5,
+      "title": "الميول والعمق والارتفاع الحر"
+     },
+     "leads_to": null,
+     "transcript": [
+      {
+       "t": "h",
+       "ar": "مصطلحات الحلقة",
+       "en": "The episode's terms"
+      },
+      {
+       "t": "ul",
+       "items": [
+        {
+         "ar": "المناوبة (rotation): توزيع الماء بين الترع بأدوار فتح وغلق متبادلة.",
+         "en": ""
+        },
+        {
+         "ar": "المقنن (water duty): حجم الماء اللازم لمساحة معينة في اليوم.",
+         "en": ""
+        },
+        {
+         "ar": "التصرف الفعلي (actual discharge): التصرف وقت الفتح الفعلي مش على مدار اليوم.",
+         "en": ""
+        },
+        {
+         "ar": "كفاءة التوصيل (conveyance efficiency): نسبة الماء الواصل إلى الماء المطلق.",
+         "en": ""
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "ar": "المناوبة الثنائية",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "في المناوبة الثنائية الترعة بتقسم لزمامين متساويين تقريبًا. بوابات قناطر المآخذ بتتفتح لزمامين في نفس الوقت، وفي نفس اللحظة بوابات المأخذ اللي بيغذي الزمام التاني بتتقفل، وبعدين بيتعكس الوضع.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "مدد المناوبة",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "ومدة المناوبة بتتغير بالتربة والمحصول والمناخ. المناوبة الثنائية بتاخد 5 أيام فتح و5 أيام غلق، يعني 10 أيام. وفي مناطق الإصلاح 6 أيام فتح و5 غلق، وفي الأرز 4 أيام فتح و4 غلق. والمناوبة الثلاثية 5 أيام فتح و10 أيام غلق.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "المناوبة الثلاثية",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "في الثلاثية الزمام بينقسم لتلاتة زمامات متساوية، وكل واحد بياخد دوره. الفرق إن بوابات الزمام اللي دوره جاي بتتقفل، واللي دوره جاي بعده بتتفتح، واللي دوره خلص بتفضل مقفولة لحد ما الدورة تكتمل.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "المقنن",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المقنن هو الماء اللازم لوحدة المساحة في وحدة الزمن. وبفرض إن الري بيمشي بانتظام على مدار اليوم، التصرف الثابت = المساحة × المقنن. والتحويل بيتحسب: العمق بالمليمتر × 10 بيدي متر مكعب للهكتار في اليوم، والعمق × 4.2 بيدي متر مكعب للفدان في اليوم.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "التصرف الفعلي",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "لكن الري مش على مدار اليوم. لو ساعات الفتح n₁ أقل من 24، التصرف الفعلي = التصرف المحسوب × 24 ÷ n₁. يعني نفس الحجم بيتوزع على ساعات أقل، فالتصرف وقت الفتح بيزيد.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "من الحقل للترعة الرئيسية",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "والمقنن بيتبني من تحت لفوق: مقنن الحقل الصافي، وبعده مقنن الترعة التوزيعية بعد إضافة فواقد الحقل والتوصيل، وبعده مقنن الترعة الفرعية، وأخيرًا مقنن الترعة الرئيسية. وفي المناوبة الثنائية مقنن الترعة الرئيسية حوالي نصف مقنن الترعة الفرعية، وفي الثلاثية حوالي ثلثه.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "اللي الحلقة دي ما بتحلوش",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "الحلقة مش بتحسب مقنن محصول معين من بيانات المناخ، ولا بتحسب كفاءات التوصيل ولا فواقد الشبكة، ولا بتصمم جدول مناوبات كامل لشبكة، ولا بتحسب تصرفات فروع متعددة. دي حسابات ليها حلقة لوحدها.",
+       "en": ""
+      }
+     ],
+     "numbers": [
+      {
+       "v": "10",
+       "what": "معامل تحويل العمق بالمليمتر إلى حجم بالمتر المكعب للهكتار في اليوم",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — معادلة مقنن الري"
+      },
+      {
+       "v": "4.2",
+       "what": "معامل تحويل العمق بالمليمتر إلى حجم بالمتر المكعب للفدان في اليوم",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — معادلة مقنن الري"
+      },
+      {
+       "v": "24",
+       "what": "عدد ساعات اليوم المستخدم في حساب التصرف الفعلي",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — المعادلة (3-1-c)"
+      },
+      {
+       "v": "5",
+       "what": "أيام الفتح في المناوبة الثنائية اللي مدتها 10 أيام",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — مدد المناوبات"
+      },
+      {
+       "v": "6",
+       "what": "أيام الفتح في المناوبة اللي مدتها 11 يومًا",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — مدد المناوبات"
+      },
+      {
+       "v": "4",
+       "what": "أيام الفتح في مناوبة الأرز اللي مدتها 8 أيام",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — مدد المناوبات"
+      },
+      {
+       "v": "10",
+       "what": "أيام الفتح في المناوبة الثلاثية اللي مدتها 15 يومًا",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — مدد المناوبات"
+      },
+      {
+       "v": "2",
+       "what": "نصيب الترعة الفرعية من مقنن الترعة الرئيسية في المناوبة الثنائية",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — مقنن الترعة الرئيسية"
+      },
+      {
+       "v": "3",
+       "what": "نصيب الترعة الفرعية من مقنن الترعة الرئيسية في المناوبة الثلاثية",
+       "src": "كتاب شبكات الري والصرف: التخطيط والتصميم الهندسي — د. فاروق القنيتي — الباب الثالث «التحكم والإدارة في توزيع مياه الري» — الفصل «نظم إمداد مياه الري» — البند ١-٢-٣ «طريقة التدفق المتقطع (المنوابات)» ومقننات الري — مقنن الترعة الرئيسية"
+      }
+     ],
+     "script": {
+      "scenes": [
+       {
+        "n": 1,
+        "dur": 70,
+        "vo": "الماء مش بيوصل لكل ترعة في نفس الوقت. بيوصل بالمناوبة: دور فتح ودور غلق، بيتعكسوا بالترتيب. والفكرة إن الحجم الكلي محفوظ، لكنه موزع على أدوار.",
+        "screen": "شبكة ترع، منها فاتح ومنها مقفول، والأدوار بتتبدل."
+       },
+       {
+        "n": 2,
+        "dur": 70,
+        "vo": "في المناوبة الثنائية الزمام بينقسم لزمامين متساويين. بوابات قناطر المآخذ بتتفتح للاتنين في نفس الوقت، وفي نفس اللحظة بوابات الزمام التاني بتتقفل، وبعدين الوضع بيتعكس.",
+        "screen": "ترعة رئيسية ومأخذين، واحد فاتح وواحد مقفول."
+       },
+       {
+        "n": 3,
+        "dur": 70,
+        "vo": "والمدة بتتغير بالتربة والمحصول. ثنائية 5 أيام فتح و5 غلق. في مناطق الإصلاح 6 أيام فتح و5 غلق. وفي الأرز 4 أيام فتح و4 غلق. والثلاثية 5 أيام فتح و10 أيام غلق.",
+        "screen": "جدول مدد المناوبات بأربع حالات."
+       },
+       {
+        "n": 4,
+        "dur": 70,
+        "vo": "والمقنن هو الماء اللازم لوحدة المساحة في اليوم. لو الري منتظم على مدار اليوم، التصرف = المساحة × المقنن. والتحويل: العمق بالمليمتر × 10 بيدي متر مكعب للهكتار، × 4.2 بيدي متر مكعب للفدان.",
+        "screen": "معادلة المقنن ومعاملي التحويل 10 و4.2."
+       },
+       {
+        "n": 5,
+        "dur": 70,
+        "vo": "بس الري مش على مدار اليوم. لو ساعات الفتح أقل من 24، التصرف الفعلي = التصرف المحسوب × 24 ÷ عدد ساعات الفتح. نفس الحجم على ساعات أقل معناه تصرف أعلى وقت الفتح.",
+        "screen": "مقارنة بين تصرف على مدار اليوم وتصرف مركز في ساعات الفتح."
+       },
+       {
+        "n": 6,
+        "dur": 70,
+        "vo": "والمقنن بيتبني من تحت لفوق: الحقل الصافي، فالترعة التوزيعية، فالفرعية، فالرئيسية. وفي الثنائية مقنن الرئيسية حوالي نصف مقنن الفرعية، وفي الثلاثية حوالي ثلثه.",
+        "screen": "سلسلة المقننات من الحقل للرئيسية، ونسب النصف والثلث."
+       }
+      ]
+     },
+     "quiz": [
+      {
+       "q": "المناوبة الثنائية في الأرز مدتها:",
+       "options": [
+        "4 أيام فتح و4 غلق",
+        "5 أيام فتح و5 غلق",
+        "6 أيام فتح و5 غلق",
+        "10 أيام فتح و5 غلق"
+       ],
+       "a": 0,
+       "why": "من مدد المناوبات في الكتاب."
+      },
+      {
+       "q": "تحويل العمق بالمليمتر إلى متر مكعب للفدان في اليوم بيستخدم:",
+       "options": [
+        "4.2",
+        "10",
+        "24",
+        "2"
+       ],
+       "a": 0,
+       "why": "للهكتار 10، وللفدان 4.2."
+      },
+      {
+       "q": "التصرف الفعلي لو ساعات الفتح أقل من اليوم:",
+       "options": [
+        "أكبر من التصرف المحسوب",
+        "أصغر منه",
+        "مساوي له",
+        "بيبقى صفر"
+       ],
+       "a": 0,
+       "why": "نفس الحجم على ساعات أقل."
+      },
+      {
+       "q": "مقنن الترعة الرئيسية في المناوبة الثلاثية حوالي:",
+       "options": [
+        "ثلث مقنن الفرعية",
+        "نصف مقنن الفرعية",
+        "ضعف مقنن الفرعية",
+        "مساوي لمقنن الفرعية"
+       ],
+       "a": 0,
+       "why": "في الثنائية النصف، وفي الثلاثية الثلث."
       }
      ]
     }
