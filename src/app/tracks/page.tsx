@@ -3,6 +3,7 @@ import Link from "next/link";
 import { tracks } from "@/data/tracks";
 import { curriculum } from "@/data/curriculum";
 import { lessons } from "@/data/lessons";
+import TrackGate from "@/components/tracks/TrackGate";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -26,6 +27,11 @@ export default function TracksPage() {
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           المسارات الستة هي العمود اللي المنصة ماشية عليه: من التأسيس للبحث المتقدم. وتحتهم اثنا عشر
           مسار بداية، كل واحد بيقول للطالب من فين يبدأ ويمشي في أي ترتيب حسب هدفه.
+        </p>
+        <p className="mt-2 max-w-3xl text-[12px] leading-7 text-muted">
+          كل مسار وراه بوابة: التخصص مقفول لحد ما يخلص الطالب المسار الأساسي، أو يفتحه مشرف بطلب.
+          البوابة هنا هي نفس شرط النسخة الأصلية (track-gate)، والحالة بتتحفظ في المتصفح لحد ما تيجي
+          الحسابات.
         </p>
       </header>
 
@@ -73,6 +79,7 @@ export default function TracksPage() {
                 </li>
               ))}
             </ul>
+            <TrackGate trackId={track.id} name={track.nameAr} />
           </article>
         ))}
       </section>
