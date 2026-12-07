@@ -642,6 +642,28 @@
       '<button class="btn" data-goto="' + next + '">' + App.esc(App.t("lvl_next_cta")) + "</button></div>";
   }
 
+  /* النص الكامل لفصل مكتوب على المنصة: ثلاثة مستويات، كل واحد بشرائحه. */
+  function authoredBody(t, C) {
+    var ar = App.lang === "ar";
+    var out = '<div class="wrap" style="padding-bottom:70px;max-width:1080px">';
+    LEVELS.forEach(function (L) {
+      var lv = levelOf(C, L.n);
+      if (!lv) return;
+      out += '<section class="block"><div class="block-head"><h2>' +
+        App.esc((ar ? "المستوى " : "Level ") + App.fmt(L.n)) + " · " + App.esc(App.t(L.key + "_t")) + "</h2>" +
+        '<span class="count">' + App.esc(App.t(L.key + "_s")) + "</span></div>" +
+        blockIntro(App.esc(lv.goal ? App.L(lv.goal) : "")) +
+        '<div class="deck" id="deckA' + L.n + '"></div></section>';
+    });
+    out += '<section class="block"><div class="panel sand"><h3>' +
+      App.esc(ar ? "اللي الفصل ده ما بيثبتوش" : "What this chapter does not carry") + "</h3><p>" +
+      App.esc(ar
+        ? "الفصل ده نص كامل ومثال محلول وخطوات مكتوبة، ومفيش معاه خريطة ذهنية ولا بنك أسئلة ولا امتحان رقمي ولا مجموعة مقابلة. الحاجات دي موجودة في الفصول اللي لها مصدر مكتبي، ومش هتتولد هنا بالشكل التلقائي."
+        : "This chapter is complete prose with worked steps. It carries no mind map, question bank, numeric exam or interview set; those belong to chapters with a library source and are not generated here.") +
+      "</p></div></section></div>";
+    return out;
+  }
+
   /* ================================================================ page */
   Pages.topic = {
     render: function () {
@@ -684,7 +706,7 @@
               : '<span class="chip outline">' + App.esc(App.t("status_outline")) + "</span>") +
           "<span><b>" + ((C && C.minutes) || t.min) + "</b> " + App.esc(App.t("read_min")) + "</span>" +
           (refs.length ? "<span><b>" + refs.length + "</b> " + App.esc(App.t(refs.length === 1 ? "ref_one" : "refs_count")) + "</span>" : "") +
-          (App.isDraft(id) ? "" : '<span id="headProg" style="min-width:150px;display:inline-flex;align-items:center;gap:9px">' + App.bar(pct) + "<b>" + pct + "%</b></span>") +
+          (App.isDraft(id) || (C && C.authored) ? "" : '<span id="headProg" style="min-width:150px;display:inline-flex;align-items:center;gap:9px">' + App.bar(pct) + "<b>" + pct + "%</b></span>") +
         "</div></div></div>";
 
       /* no prose yet: say so on the chapter itself and offer nothing to study */
@@ -708,6 +730,11 @@
           '<ul style="color:var(--ink-2);font-size:15px;line-height:1.9">' + outline + "</ul>" +
           '<a class="btn" href="topic.html?topic=cl-seepage">' + App.esc(App.t("not_built_cta")) + "</a></div></div>";
       }
+
+      /* فصول مكتوبة على المنصة: مفيش لها بنك أسئلة ولا خريطة ذهنية ولا امتحان
+         رقمي، فالصفحة بتعرض المستويات الثلاثة بنصّها وبس، وتقول الحدود دي
+         صريحة بدل ما تعرض أقسام فاضية. */
+      if (C && C.authored) return crumbs + head + authBanner + authoredBody(t, C) + authBanner;
 
       var want = parseInt(App.qs("level"), 10) || 1;
       if (want < 1 || want > 3) want = 1;
@@ -812,6 +839,15 @@
       var t = App.topic(id);
       var C = content(id);
       if (!t || !C || t.status !== "built") return;
+      if (C.authored) {
+        LEVELS.forEach(function (L) {
+          var aLv = levelOf(C, L.n);
+          var aEl = document.getElementById("deckA" + L.n);
+          if (!aEl || !aLv || !window.Deck) return;
+          window.Deck.create(aEl, window.Deck.buildSlides(aLv.lesson, L.n, { kicker: App.t(L.key + "_t") }), {});
+        });
+        return;
+      }
       var want = parseInt(App.qs("level"), 10) || 1;
       if (want < 1 || want > 3) want = 1;
       var activeLvl = App.levelOpen(id, want) ? want : 1;

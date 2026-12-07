@@ -229,6 +229,27 @@
     "</article>";
   }
 
+  /* مسار موجود في بيانات المنهج ومش في هيكل المسارات: الفصول المكتوبة على
+     المنصة. بنعرض فصوله بروابطها، وما بنقولهاش مستويات ولا قفل. */
+  function authoredTrack(tr) {
+    var ts = App.topicsOf(tr.id);
+    return '<div class="page-head"><div class="wrap">' +
+      '<nav class="crumbs"><a href="index.html">' + esc(App.t("crumbs_home")) + '</a><span class="sep">/</span>' +
+      '<a href="tracks.html">' + esc(T("المسارات", "Paths")) + '</a><span class="sep">/</span>' +
+      '<span class="here">' + esc(App.L(tr.title)) + "</span></nav>" +
+      "<h1>" + esc(App.L(tr.title)) + "</h1>" +
+      '<p class="lede">' + esc(App.L(tr.desc)) + "</p></div></div>" +
+      '<section class="section tight"><div class="wrap">' +
+        '<div class="spine-head"><h2>' + esc(T("الفصول", "Chapters")) + "</h2>" +
+        '<span class="spine-count">' + num(ts.length) + " " + esc(T("فصلًا", "chapters")) + "</span></div>" +
+        '<div class="topic-list">' + ts.map(function (t) {
+          return '<div class="topic-row"><div><h3><a href="topic.html?topic=' + t.id + '">' + esc(App.L(t.title)) + "</a></h3>" +
+            "<p>" + esc(App.L(t.summary)) + "</p></div>" +
+            '<div class="right"><span class="chip built dot">' + esc(App.t("status_built")) + "</span></div></div>";
+        }).join("") + "</div>" +
+      "</div></section>";
+  }
+
   /* ---------- pages ---------- */
   Pages.tracks = {
     render: function () {
@@ -236,6 +257,29 @@
       var built = S.specialties.filter(function (s) { return s.status === "built" && s.id !== "core"; });
       var shelves = S.specialties.filter(function (s) { return s.status === "shelf"; });
       var coreDone = S.core.filter(passed).length;
+      /* مسارات في بيانات المنهج ومش في هيكل المسارات: الفصول المكتوبة على المنصة.
+         قسم زيادة في آخر الصفحة، مش بديل عن أي قسم موجود. */
+      function extraSection() {
+        var known = S.specialties.map(function (s) { return s.id; });
+        var extra = (window.TRACKS || []).filter(function (t) {
+          if (known.indexOf(t.id) >= 0) return false;
+          return App.topicsOf(t.id).some(function (x) { return !!x.authored; });
+        });
+        if (!extra.length) return "";
+        return '<section class="section tight"><div class="wrap">' +
+          '<h2 class="lv6-h">' + esc(T("فصول مكتوبة على المنصة", "Chapters written on the platform")) + "</h2>" +
+          '<p class="muted lv6-p">' + esc(T(
+            "فصول اتكتبت هنا ومفيش لها فصل مقابل في المكتبة. بتتقرأ كنص كامل، ومفيش معاها بنك أسئلة ولا امتحان رقمي.",
+            "Chapters written here with no library counterpart. They read as complete text and carry no question bank or numeric exam.")) + "</p>" +
+          '<div class="sp-grid">' + extra.map(function (tr) {
+            var n = App.topicsOf(tr.id).length;
+            return '<article class="sp-card"><h3><a href="track.html?track=' + tr.id + '">' + esc(App.L(tr.title)) + "</a></h3>" +
+              '<p class="muted">' + esc(App.L(tr.short)) + "</p>" +
+              '<div class="sp-meta"><span>' + num(n) + " " + esc(T("فصلًا", "chapters")) + "</span></div>" +
+              '<div class="sp-act"><a class="mini-btn" href="track.html?track=' + tr.id + '">' + esc(T("افتح الفصول", "Open the chapters")) + "</a></div></article>";
+          }).join("") + "</div>" +
+        "</div></section>";
+      }
       return '<div class="page-head"><div class="wrap">' +
         "<h1>" + esc(T("المسارات التعليمية", "Learning paths")) + "</h1>" +
         '<p class="lede">' + esc(T(
@@ -256,7 +300,7 @@
           '<h2 class="lv6-h">' + esc(T("أماكن محفوظة", "Shelves kept")) + "</h2>" +
           '<p class="muted lv6-p">' + esc(T("تخصصات تعمل بها شعبة الري والهيدروليكا، مكانها ظاهر ولم تُبنَ مستوياتها بعد.", "Specialties the Irrigation and Hydraulics Department works in. The place is visible; the levels are not built yet.")) + "</p>" +
           '<div class="sp-grid">' + shelves.map(specialtyCard).join("") + "</div>" +
-        "</div></section>";
+        "</div></section>" + extraSection();
     }
   };
 
@@ -265,6 +309,8 @@
       var id = App.qs("track") || "";
       var sp = specialty(id);
       if (!sp) {
+        var tr0 = App.track(id);
+        if (tr0) return authoredTrack(tr0);
         return '<div class="page-head"><div class="wrap"><h1>404</h1><p class="lede"><a href="tracks.html">' +
           esc(T("كل المسارات", "All paths")) + "</a></p></div></div>";
       }
