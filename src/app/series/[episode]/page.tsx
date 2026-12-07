@@ -301,7 +301,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                   <tr key={i}>
                     <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink" dir="ltr">{n.v}</td>
                     <td className="px-3 py-2 leading-6 text-muted">{iso(n.what)}</td>
-                    <td className="px-3 py-2 leading-6 text-muted">{iso(n.src ?? (n.type === "given" ? "معطى توضيحي — اختيار الكاتب" : n.type === "derived" ? "ناتج حساب من خطوات الحلقة" : "—"))}</td>
+                    <td className="px-3 py-2 leading-6 text-muted">{iso(n.src ?? (n.type === "given" ? "معطى توضيحي، اختيار الكاتب" : n.type === "derived" ? "ناتج حساب من خطوات الحلقة" : "—"))}</td>
                   </tr>
                 ))}
               </tbody>
