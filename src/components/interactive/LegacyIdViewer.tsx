@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { LegacyFrame } from "./LegacyFrame";
 
-type Item = { id: string; label: string };
+type Item = { id: string; label: string; built?: boolean };
 
 type Props = {
   base: string;
@@ -53,7 +53,7 @@ export function LegacyIdViewer({ base, param, items, label }: Props) {
         >
           {items.map((item) => (
             <option key={item.id} value={item.id}>
-              {item.label}
+              {item.built === false ? `${item.label} · مخطط` : item.label}
             </option>
           ))}
         </select>
@@ -64,6 +64,9 @@ export function LegacyIdViewer({ base, param, items, label }: Props) {
       <p className="text-[11px] text-muted">
         <span className="font-mono" dir="ltr">{param}={id}</span>
         {current ? <> · {current.label}</> : null}
+        {current && current.built === false ? (
+          <> · <span className="font-bold text-ink">مخطط: الموضوع متسجل في المنهج ومحتواه لسه مش مكتوب</span></>
+        ) : null}
       </p>
       <LegacyFrame src={src} title={current ? current.label : label} minHeight={760} />
     </div>
