@@ -36,7 +36,7 @@ const legacySeason = (s) => ({
     comes_from: asLink(ep.comes_from),
     leads_to: asLink(ep.leads_to),
     transcript: ep.transcript,
-    numbers: ep.numbers,
+    numbers: (ep.numbers ?? []).map(({ v, what, src }) => ({ v, what, src })),
     rules: ep.rules,
     script: ep.script,
     quiz: ep.quiz,

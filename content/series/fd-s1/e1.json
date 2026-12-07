@@ -176,12 +176,16 @@
     {
       "v": "⁦2, −4⁩",
       "what": "إحداثيات نقطة مثال في الكتاب: الإحداثي السيني والإحداثي الصادي",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — البند المستوى الإحداثي — ص6"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — البند المستوى الإحداثي — ص6",
+      "crop": "/downloads/fd-s1-page-crops/00-02-p6-e1-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦2, 1, 4, 3, 0, 3⁩",
       "what": "مثال علاقة مكتوبة بالتعداد: نقط ثلاث بإحداثياتها",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — البند العلاقات — ص20"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصل 1 «Relations and Functions» — البند العلاقات — ص20",
+      "crop": "/downloads/fd-s1-page-crops/00-02-p20-e1-1.png",
+      "crop_kind": "region"
     }
   ],
   "script": {

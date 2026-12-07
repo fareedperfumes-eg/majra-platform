@@ -1,8 +1,8 @@
 {
- "covered": 201,
+ "covered": 205,
  "total": 470,
- "percent": 43,
- "episodes": 151,
+ "percent": 44,
+ "episodes": 155,
  "series": 13,
  "generated": "scripts/build-coverage.mjs"
 }

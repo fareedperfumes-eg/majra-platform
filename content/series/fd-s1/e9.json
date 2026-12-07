@@ -175,42 +175,58 @@
     {
       "v": "⁦4x²y″ + 12xy′ + 3y = 0⁩",
       "what": "المعادلة التفاضلية في مثال الحل الصريح",
-      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1 — ص4"
+      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1 — ص4",
+      "crop": "/downloads/fd-s1-page-crops/00-08-p4-e9-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦y = x⁻³⁄²⁩",
       "what": "الحل اللي الكتاب بيتحقق منه في نفس المثال",
-      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1 — ص4"
+      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1 — ص4",
+      "crop": "/downloads/fd-s1-page-crops/00-08-p4-e9-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦y(4) = 1/8⁩",
       "what": "الشرط الابتدائي الأول في مثال المسألة الابتدائية",
-      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3 — ص6"
+      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3 — ص6",
+      "crop": "/downloads/fd-s1-page-crops/00-08-p6-e9-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦y′(4) = −3/64⁩",
       "what": "الشرط الابتدائي التاني على المشتقة",
-      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3 — ص6"
+      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3 — ص6",
+      "crop": "/downloads/fd-s1-page-crops/00-08-p6-e9-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦2t·y′ + 4y = 3⁩",
       "what": "معادلة من الرتبة الأولى في مثال تاني",
-      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4 — ص6"
+      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4 — ص6",
+      "crop": "/downloads/fd-s1-page-crops/00-08-p6-e9-3.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦y(1) = −4⁩",
       "what": "شرطها الابتدائي الوحيد",
-      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4 — ص6"
+      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4 — ص6",
+      "crop": "/downloads/fd-s1-page-crops/00-08-p6-e9-4.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦y² = t² − 3⁩",
       "what": "حل ضمني للمعادلة ⁦y′ = t/y⁩ بشرط ابتدائي",
-      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 7 — ص8"
+      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 7 — ص8",
+      "crop": "/downloads/fd-s1-page-crops/00-08-p8-e9-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦v = 50⁩",
       "what": "سرعة التوازن في مثال السقوط بمقاومة الهواء — متر لكل ثانية",
-      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.2⁩ البند Direction Fields — ص11"
+      "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.2⁩ البند Direction Fields — ص11",
+      "crop": "/downloads/fd-s1-page-crops/00-08-p11-e9-1.png",
+      "crop_kind": "region"
     }
   ],
   "script": {
@@ -362,5 +378,9 @@
     "ep": 8,
     "title": "التكامل: من عكس الاشتقاق للمساحة تحت المنحنى"
   },
-  "leads_to": null
+  "leads_to": {
+    "series": "fd-s1",
+    "ep": 10,
+    "title": "المصفوفات: النظام كله في جدول واحد"
+  }
 }

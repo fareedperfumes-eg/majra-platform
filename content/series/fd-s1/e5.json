@@ -182,57 +182,79 @@
     {
       "v": "⁦360, 180, 90⁩",
       "what": "الدورة الكاملة ونصها وربعها بالدرجات",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند قياس الزاوية بالدرجات — ص694"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند قياس الزاوية بالدرجات — ص694",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p694-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦240, 30, 0⁩",
       "what": "أمثلة الكتاب: ثلثا الدورة، وواحد على 12 من الدورة، وبدون دوران",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند أمثلة الدوران — ص695"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند أمثلة الدوران — ص695",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p695-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦2π, π, π/2⁩",
       "what": "الدورة الكاملة ونصها وربعها بالراديان",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند الراديان والدورة الكاملة — ص702"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند الراديان والدورة الكاملة — ص702",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p702-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦60, π/3⁩",
       "what": "مثال التحويل من درجة لراديان",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند التحويل بين الدرجة والراديان — ص704"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند التحويل بين الدرجة والراديان — ص704",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p704-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦3.14⁩",
       "what": "تقريب π المستخدم في الكتاب للمقارنة بين الراديان والدورة",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند تمثيل الزوايا بالراديان — ص705"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1⁩ البند تمثيل الزوايا بالراديان — ص705",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p705-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦24⁩",
       "what": "زمن الدورة الكاملة في مثال الحركة الدائرية بالساعات",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1.1⁩ البند الحركة الدائرية — ص707"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§10.1.1⁩ البند الحركة الدائرية — ص707",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p707-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦7, 4, √33⁩",
       "what": "وتر المثلث القائم وضلعه والضلع الناقص في المثال",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.2⁩ البند Example 11.2.1 — ص896"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.2⁩ البند Example 11.2.1 — ص896",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p896-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦55.15, 34.85⁩",
       "what": "زاويتي المثلث القائم بالدرجات في المثال",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.2⁩ البند Example 11.2.1 — ص896"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.2⁩ البند Example 11.2.1 — ص896",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p896-e5-2.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦50, 7, 2, 5.92⁩",
       "what": "الزاوية المحصورة والضلعين والضلع الناتج في مثال قانون جيوب التمام",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Example 11.3.1 — ص911"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Example 11.3.1 — ص911",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p911-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦−2bc⁩",
       "what": "معامل الحد الأخير في قانون جيوب التمام",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Theorem 11.5 — ص910"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Theorem 11.5 — ص910",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p910-e5-1.png",
+      "crop_kind": "region"
     },
     {
       "v": "⁦4, 7, 5⁩",
       "what": "أضلاع المثلث التاني في نفس المثال",
-      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Example 11.3.1 — ص911"
+      "src": "Stitz-Zeager — Precalculus (كتاب مفتوح) — الفصلان 10 و11 «Trigonometry» — ⁦§11.3⁩ البند Example 11.3.1 — ص911",
+      "crop": "/downloads/fd-s1-page-crops/00-04-p911-e5-2.png",
+      "crop_kind": "region"
     }
   ],
   "script": {
