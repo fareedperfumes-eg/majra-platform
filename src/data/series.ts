@@ -8300,7 +8300,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.55 إلى 0.75⁩",
             "what": "نطاق نسبة الأملاح الذائبة إلى التوصيل الكهربي في المياه العادية (ملجم/لتر لكل ميكرومهوس/سم)",
-            "src": "[901] USGS Water-Supply Paper 2254 «Study and Interpretation of the Chemical Characteristics of Natural Water» (Hem) — الباب «Organization and Study of Water-Analysis Data» — ص165"
+            "src": "[197] USGS Water-Supply Paper 2254 «Study and Interpretation of the Chemical Characteristics of Natural Water» (Hem) — الباب «Organization and Study of Water-Analysis Data» — ص165"
           },
           {
             "v": "⁦2.497⁩",
