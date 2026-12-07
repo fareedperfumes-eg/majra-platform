@@ -11,6 +11,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const AR = "٠١٢٣٤٥٦٧٨٩";
 const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.indexOf(d))).replace(/[^\d]/g, ""));
+const NUM = "[٠-٩0-9٬,]+";
 
 const fails = [];
 const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), console.log("✗", msg)));
@@ -60,6 +61,23 @@ const bankN = toNum((bankHtml.match(/([٠-٩]+)(?:<!-- -->)?\s*سؤالًا، ك
 ok(bankN === bank.count, `البنك: العنوان ${bankN} = ${bank.count}`);
 const bankSum = Object.entries(bank.groups).reduce((a, [, n]) => a + n, 0);
 ok(bankSum === bank.count, `البنك: مجموع الأنواع في البيانات ${bankSum} = ${bank.count}`);
+
+// ── المراجع · المسرد · الموضوعات · البحث ────────────────────────────────
+const refs = JSON.parse(read("content/references.json")).items ?? [];
+const refHtml = read("out/references/index.html");
+const refRows = [...refHtml.matchAll(/<tbody[\s\S]*?<\/tbody>/g)][0]?.[0].match(/<tr/g)?.length ?? 0;
+ok(refRows === refs.length, `المراجع: ${refRows} صفًا = ${refs.length} مرجعًا`);
+
+const searchData = JSON.parse(read("out/data/search.json"));
+const gloss = searchData.items.filter((i) => i.kind === "مسرد").length;
+const glossN = toNum((read("out/glossary/index.html").match(new RegExp("(" + NUM + ")(?:<!-- -->)?\\s*مصطلح")) ?? [])[1] ?? "");
+ok(glossN === gloss, `المسرد: ${glossN} = ${gloss} مصطلحًا`);
+
+const topicsN = toNum((read("out/topics/index.html").match(/([٠-٩]+)(?:<!-- -->)?\s*موضوع/) ?? [])[1] ?? "");
+ok(topicsN === topics.length, `الموضوعات: ${topicsN} = ${topics.length}`);
+
+const searchHtml = toNum((read("out/search/index.html").match(new RegExp("(" + NUM + ")(?:<!-- -->)?\\s*مدخلًا")) ?? [])[1] ?? "");
+ok(searchHtml === searchData.count, `البحث: ${searchHtml} = ${searchData.count} مدخلًا`);
 
 if (fails.length) {
   console.error(`\nفشل ${fails.length} فحص أرقام`);
