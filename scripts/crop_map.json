@@ -5045,5 +5045,56 @@
       "crop_kind": "page",
       "source_id": "SRC/USBR-SMALL-DAMS"
     }
+  ],
+  "dm-s1-e8": [
+    {
+      "page": "344",
+      "v": "⁦25 قدم⁩",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "344",
+      "v": "⁦3.2⁩",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "344",
+      "v": "⁦3.8⁩",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "344",
+      "v": "⁦3/2⁩",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "344",
+      "v": "⁦1,000 إلى 2,200⁩",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-388.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "346",
+      "v": "⁦60 قدم⁩",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-390.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": "346",
+      "v": "⁦4,000 قدم مكعب في الثانية⁩",
+      "crop": "/downloads/dm-s1-crops/15-08-sd-pdf-390.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    }
   ]
 }
