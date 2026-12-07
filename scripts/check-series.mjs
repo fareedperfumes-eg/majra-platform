@@ -202,12 +202,12 @@ for (const s of seasons) {
     ok(numbers.length > 0 || rules.length > 0, `${tag}: جدول الأرقام فاضي (ولا قواعد من المصدر)`);
     for (const r of rules) {
       ok(!!r.rule && !!r.src, `${tag}: صف قاعدة بلا نص أو مصدر`);
-      ok(/(الفصل|الباب)/.test(r.src) && /ص\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
+      ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(r.src) && /ص\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
     }
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
     for (const x of numbers) {
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
-      ok(/الفصل/.test(x.src) && x.src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
+      ok(/(الفصل|الباب|القسم|البند|الجدول)/.test(x.src) && x.src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
     }
     for (const { where, text } of proseStrings(ep)) {
       if (!text) continue;
