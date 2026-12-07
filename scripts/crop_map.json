@@ -4862,5 +4862,84 @@
    "crop_kind": "page",
    "source_id": "SRC/CALTRANS-GEOSYN"
   }
+ ],
+ "gt-s1-e11": [
+  {
+   "page": 219,
+   "v": "⁦5⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦0.03⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦0.10⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦0.15⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦0.50⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦2.5⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦13⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦2⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 220,
+   "v": "⁦8⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p220-e11-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦6⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  },
+  {
+   "page": 219,
+   "v": "⁦4⁩",
+   "crop": "/downloads/gt-s1-crops/19-11-p219-e11-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DSD"
+  }
  ]
 }
