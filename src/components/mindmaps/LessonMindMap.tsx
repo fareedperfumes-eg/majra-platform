@@ -48,10 +48,12 @@ export function LessonMindMap() {
                 />
                 {branch.children.map((child, childIndex) => {
                   const offset = (childIndex - (branch.children.length - 1) / 2) * 40;
+                  // الخط بيقف عند النقطة البرتقالية، مش بيعدّي من تحت التسمية
+                  const dotX = childX + (index < 2 ? 96 : -96);
                   return (
                     <path
                       key={child}
-                      d={`M ${pos.x} ${pos.y} C ${(pos.x + childX) / 2} ${pos.y}, ${(pos.x + childX) / 2} ${pos.y + offset}, ${childX} ${pos.y + offset}`}
+                      d={`M ${pos.x} ${pos.y} C ${(pos.x + dotX) / 2} ${pos.y}, ${(pos.x + dotX) / 2} ${pos.y + offset}, ${dotX} ${pos.y + offset}`}
                     />
                   );
                 })}
@@ -122,7 +124,7 @@ export function LessonMindMap() {
                     <text
                       x={childX}
                       y={pos.y + offset + 5}
-                      textAnchor="middle"
+                      textAnchor={index < 2 ? "end" : "start"}
                       fill="var(--muted)"
                       fontSize="13"
                       style={{ unicodeBidi: "plaintext", fontFamily: "var(--font-arabic, system-ui)" }}
