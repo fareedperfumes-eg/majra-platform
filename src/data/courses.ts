@@ -1920,7 +1920,7 @@ export const courses: Course[] = [
     "hours": "110–160 ساعة.",
     "units": 17,
     "prereq": "00 و04 و06 و10",
-    "level": "",
+    "level": "A2 – C2",
     "unitList": [
      {
       "t": "التربة والمياه والنبات"
@@ -1982,7 +1982,7 @@ export const courses: Course[] = [
     "hours": "130–180 ساعة.",
     "units": 16,
     "prereq": "00 و04 و06 و10 و03",
-    "level": "",
+    "level": "B1 – C2",
     "unitList": [
      {
       "t": "مشكلات التغدق والملوحة"
@@ -2210,7 +2210,7 @@ export const courses: Course[] = [
     "hours": "160–220 ساعة.",
     "units": 17,
     "prereq": "04 و03 و14 و19",
-    "level": "",
+    "level": "B2 – E1",
     "unitList": [
      {
       "t": "وظائف السدود وتصنيفها"
@@ -2272,7 +2272,7 @@ export const courses: Course[] = [
     "hours": "140–200 ساعة.",
     "units": 15,
     "prereq": "03 و04 و05 و19",
-    "level": "",
+    "level": "B2 – E1",
     "unitList": [
      {
       "t": "خصائص الأنهار والمجاري الطبيعية"
@@ -2328,7 +2328,7 @@ export const courses: Course[] = [
     "hours": "120–170 ساعة.",
     "units": 14,
     "prereq": "02 و13 و08",
-    "level": "",
+    "level": "B1 – C2",
     "unitList": [
      {
       "t": "تخطيط منظومة الإمداد"
@@ -2437,7 +2437,7 @@ export const courses: Course[] = [
     "hours": "180–240 ساعة.",
     "units": 21,
     "prereq": "00 و01، ومبادئ ميكانيكا التربة ومقاومة المواد والخرسانة المسلحة",
-    "level": "",
+    "level": "B2 – E1",
     "unitList": [
      {
       "t": "استكشاف الموقع والتحريات"
@@ -2818,7 +2818,7 @@ export const courses: Course[] = [
     "hours": "140–220 ساعة.",
     "units": 20,
     "prereq": "دراسة تخصصية سابقة، رياضيات متقدمة، ومبادئ النمذجة.",
-    "level": "",
+    "level": "C1 – E1",
     "unitList": [
      {
       "t": "الطرق العددية المتقدمة"
