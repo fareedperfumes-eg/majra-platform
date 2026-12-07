@@ -4764,5 +4764,84 @@
       "crop_kind": "page",
       "source_id": "SRC/USGS-OFR-2014-1108"
     }
+  ],
+  "rt-s1-e11": [
+    {
+      "page": 50,
+      "v": "⁦1852⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦2011⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦2010⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦2007⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦13⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦29⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦951⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦1326⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦5⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 50,
+      "v": "⁦75⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p50-e11-2.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    },
+    {
+      "page": 51,
+      "v": "⁦100⁩",
+      "crop": "/downloads/rt-s1-crops/22-11-p51-e11-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-OFR-2014-1108"
+    }
   ]
 }
