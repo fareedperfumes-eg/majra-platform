@@ -4858,5 +4858,21 @@
       "crop_kind": "page",
       "source_id": "SRC/SENSORS-2024-5846"
     }
+  ],
+  "dm-s1-e17": [
+    {
+      "page": "1",
+      "v": "⁦من 16 إلى 18 مايو 2020⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-06.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    },
+    {
+      "page": "3",
+      "v": "⁦4 بدائل⁩",
+      "crop": "/downloads/dm-s1-crops/15-17-ev-08.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EGLE-EDENVILLE-2020"
+    }
   ]
 }
