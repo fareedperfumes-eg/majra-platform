@@ -57,9 +57,15 @@ export function EncSearch() {
       if (vol !== "all" && r.v !== Number(vol)) continue;
       if (type !== "all" && r.y !== type) continue;
       if (!words.every((w) => r.nt.includes(w) || r.nb.includes(w))) continue;
-      // العنوان أهم من الجسم ×٤، والعبارة كاملة في العنوان تطلع فوق أي حاجة
-      const nd = r.nt;
+      // بطاقة تعريفية: قاموس الفصل، أو مفهوم جسمه بيبدأ بالمصطلح بالحرف — دول فوق كل حاجة
+      const isGloss = /قاموس/.test(r.d || r.t);
+      const arabicTerm = norm((r.b.match(/المقابل العربي:\s*([^\n]{0,60})/) || [])[1] || "");
+      const defLike =
+        (isGloss && (arabicTerm.includes(needle) || r.nb.startsWith(needle))) ||
+        (r.y === "concept" && r.nb.startsWith(needle));
       let s = 0;
+      if (defLike) s += 3000;
+      const nd = r.nt;
       if (nd === needle) s += 2000;
       else if (nd.includes(needle)) s += Math.round((1000 * needle.length) / Math.max(nd.length, 1));
       if (nd.startsWith(needle)) s += 150;
