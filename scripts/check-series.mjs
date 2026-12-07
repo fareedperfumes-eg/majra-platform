@@ -21,7 +21,10 @@ const curriculum = (() => {
 })();
 const unitsOf = (code) => curriculum.series.find((s) => s.n === code)?.units ?? [];
 
-const seasons = readSeasons();
+const argS = (() => { const i = process.argv.indexOf("--series"); return i > -1 ? process.argv[i + 1] : null; })();
+const seasonsAll = readSeasons();
+const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
+if (argS && !seasons.length) { console.log(`✗ مفيش سلسلة بالمعرّف ${argS}`); process.exit(2); }
 const ids = new Set();
 const DASH = /[\d٠-٩]\s*[-–—]\s*[\d٠-٩]/;
 /** أرقام المراجع (الوحدة 15، الفصل 4، كود 01-15) مراجع مش مقادير. */
@@ -111,10 +114,10 @@ for (const s of seasons) {
   if (missing.length) console.log(`  وحدات غير مخدومة:\n   ${missing.join("\n   ")}`);
 }
 
+const scope = argS ? `السلسلة ${argS}` : "كل السلاسل";
 if (fails.length) {
-  console.log(`\n✗ ${fails.length} ملاحظة:`);
-  for (const f of fails.slice(0, 90)) console.log(" -", f);
-  if (fails.length > 90) console.log(` ... و${fails.length - 90} غيرها`);
+  console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
+  for (const f of fails) console.log(" -", f);
   process.exit(1);
 }
-console.log("\n✓ كل قواعد السلسلة مستوفاة");
+console.log(`\n✓ صفر ملاحظة في ${scope}`);
