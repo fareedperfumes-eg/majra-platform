@@ -9491,12 +9491,12 @@ window.SERIES = {
       {
        "v": "⁦2.497⁩",
        "what": "معامل تحويل الكالسيوم إلى عسر كربونات كالسيوم في معادلة العسر المطبوعة (EQ. 10)",
-       "src": "[240] EPA «Equations Utilized In Conjunction With ISM02.3» — القسم Exhibit D — البند EQ. 10 حساب العسر الكلي في العينات المائية — ص5"
+       "src": "[243] EPA «Equations Utilized In Conjunction With ISM02.3» — القسم Exhibit D — البند EQ. 10 حساب العسر الكلي في العينات المائية — ص5"
       },
       {
        "v": "⁦4.118⁩",
        "what": "معامل تحويل الماغنسيوم إلى عسر كربونات كالسيوم في معادلة العسر المطبوعة (EQ. 10)",
-       "src": "[240] EPA «Equations Utilized In Conjunction With ISM02.3» — القسم Exhibit D — البند EQ. 10 حساب العسر الكلي في العينات المائية — ص5"
+       "src": "[243] EPA «Equations Utilized In Conjunction With ISM02.3» — القسم Exhibit D — البند EQ. 10 حساب العسر الكلي في العينات المائية — ص5"
       },
       {
        "v": "250,000 نسمة",
