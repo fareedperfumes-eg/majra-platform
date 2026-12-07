@@ -3570,74 +3570,45 @@
       "source_id": "SRC/USBR-INSTRUMENTATION"
     },
     {
-      "page": "5",
-      "v": "⁦14 خاصية⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-023.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
-    },
-    {
       "page": "10",
       "v": "⁦مرتين شهريًا⁩",
       "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
       "crop_kind": "page",
       "source_id": "SRC/USBR-INSTRUMENTATION"
+    }
+  ],
+  "gt-s1-e8": [
+    {
+      "page": "3-2",
+      "v": "⁦1.3⁩",
+      "crop": "/downloads/gt-s1-crops/19-08-p3-2-e8-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-1902"
+    }
+  ],
+  "gt-s1-e9": [
+    {
+      "page": "5-1",
+      "v": "⁦10⁩",
+      "crop": "/downloads/gt-s1-crops/19-09-p5-1-e9-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/EM-2504"
     },
     {
-      "page": "10",
-      "v": "⁦مرتين أسبوعيًا⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
+      "page": "5-5",
+      "v": "⁦2.00⁩",
+      "crop": "/downloads/gt-s1-crops/19-09-p5-5-e9-2.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
-    },
+      "source_id": "SRC/EM-2504"
+    }
+  ],
+  "gt-s1-e10": [
     {
-      "page": "10",
-      "v": "⁦3 مرات أسبوعيًا⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
+      "page": 225,
+      "v": "⁦50⁩",
+      "crop": "/downloads/gt-s1-crops/19-10-p225-e10-1.png",
       "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
-    },
-    {
-      "page": "10",
-      "v": "⁦شهر واحد بعد الإنجاز⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
-    },
-    {
-      "page": "10",
-      "v": "⁦6 أشهر بعد الإنجاز⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
-    },
-    {
-      "page": "10",
-      "v": "⁦كل 6 سنوات⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
-    },
-    {
-      "page": "10",
-      "v": "⁦من 3 إلى 6 سنوات⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
-    },
-    {
-      "page": "10",
-      "v": "⁦ربع سنوي⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
-    },
-    {
-      "page": "10",
-      "v": "⁦يوميًا⁩",
-      "crop": "/downloads/dm-s1-crops/15-13-inst-pdf-028.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-INSTRUMENTATION"
+      "source_id": "SRC/DSD"
     }
   ]
 }
