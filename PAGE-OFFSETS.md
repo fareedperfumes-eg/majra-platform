@@ -28,3 +28,5 @@
 | Part V Ch.3 | V-3-1 | 7 | PDF − 6 |
 
 | Part II Ch.7 | II-7-1 | 7 | PDF − 6 |
+
+| Part II Ch.6 | II-6-1 | 7 | PDF − 6 |
