@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import type { QuizQuestion } from "@/lib/types";
+import { ar } from "@/lib/ar";
+import { iso } from "@/lib/bidi";
 
 export function QuizPanel({ questions }: { questions: QuizQuestion[] }) {
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -12,7 +14,7 @@ export function QuizPanel({ questions }: { questions: QuizQuestion[] }) {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-line bg-surface-2 px-4 py-3">
         <p className="text-sm font-semibold text-ink">
-          جاوبت {answered} من {questions.length} · صح {score}
+          جاوبت {ar(answered)} من {ar(questions.length)} أسئلة · صح {ar(score)}
         </p>
         <button
           type="button"
@@ -29,8 +31,8 @@ export function QuizPanel({ questions }: { questions: QuizQuestion[] }) {
         return (
           <div key={question.id} className="rounded-md border border-line bg-surface p-4">
             <p className="mb-3 text-sm font-bold text-ink">
-              <span className="num me-2 font-mono text-xs text-muted">{index + 1}.</span>
-              {question.prompt}
+              <span className="num me-2 font-mono text-xs text-muted">{ar(index + 1)}.</span>
+              {iso(question.prompt)}
             </p>
             <div className="grid gap-2">
               {question.options.map((option, optionIndex) => {
@@ -54,7 +56,7 @@ export function QuizPanel({ questions }: { questions: QuizQuestion[] }) {
                     <span className="font-mono text-[11px] text-muted">
                       {String.fromCharCode(0x0623 + optionIndex)}
                     </span>
-                    <span className="flex-1 text-ink">{option}</span>
+                    <span className="flex-1 text-ink">{iso(option)}</span>
                     {isAnswered && correct ? (
                       <span className="text-[11px] font-bold text-accent-strong">صح</span>
                     ) : null}
@@ -64,7 +66,7 @@ export function QuizPanel({ questions }: { questions: QuizQuestion[] }) {
             </div>
             {isAnswered ? (
               <p className="mt-3 rounded border border-line bg-surface-2 p-3 text-xs leading-6 text-muted">
-                {question.explain}
+                {iso(question.explain)}
               </p>
             ) : null}
           </div>
@@ -73,7 +75,7 @@ export function QuizPanel({ questions }: { questions: QuizQuestion[] }) {
 
       {answered === questions.length ? (
         <p className="rounded-md border border-accent/40 bg-accent/10 p-4 text-sm font-bold text-accent-strong">
-          خلصت الاختبار: {score} من {questions.length}. راجع اللي غلط قبل ما تعلّم الدرس كمكتمل.
+          خلصت الاختبار: {ar(score)} من {ar(questions.length)}. راجع اللي غلط قبل ما تعلّم الدرس كمكتمل.
         </p>
       ) : null}
     </div>

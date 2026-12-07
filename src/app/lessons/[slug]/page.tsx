@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { lessonBySlug, publishedLessons } from "@/data/lessons";
 import { sourceById } from "@/data/sources";
 import { formatDateAr } from "@/lib/format";
+import { ar } from "@/lib/ar";
+import { iso } from "@/lib/bidi";
 import { trackById } from "@/data/tracks";
 import { Math } from "@/components/ui/Math";
 import { SrcChip, StatusBadge } from "@/components/ui/StatusBadge";
@@ -49,17 +51,17 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
 
   const readPanel = (
     <div className="space-y-6">
-      <p className="text-[15px] leading-9 text-ink">{lesson.read.intro}</p>
+      <p className="text-[15px] leading-9 text-ink">{iso(lesson.read.intro)}</p>
 
       {lesson.read.sections.map((section) => (
         <section key={section.heading}>
           <div className="flex flex-wrap items-center gap-2">
-            <h2 className="font-display text-lg font-bold text-ink">{section.heading}</h2>
+            <h2 className="font-display text-lg font-bold text-ink">{iso(section.heading)}</h2>
             {section.srcId ? <SrcChip srcId={section.srcId} /> : null}
           </div>
           {section.body.map((paragraph) => (
             <p key={paragraph.slice(0, 24)} className="mt-2 text-[14px] leading-8 text-muted">
-              {paragraph}
+              {iso(paragraph)}
             </p>
           ))}
           {section.table ? (
@@ -72,7 +74,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
                         key={cell}
                         className="border-b border-line px-3 py-2 text-start font-bold text-ink"
                       >
-                        {cell}
+                        {iso(cell)}
                       </th>
                     ))}
                   </tr>
@@ -89,7 +91,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
                               : "num border-b border-line px-3 py-2 text-start text-muted"
                           }
                         >
-                          {cell}
+                          {iso(cell)}
                         </td>
                       ))}
                     </tr>
@@ -98,7 +100,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
               </table>
               {section.table.caption ? (
                 <figcaption className="border-t border-line px-3 py-2 text-[10px] leading-5 text-muted">
-                  {section.table.caption}
+                  {iso(section.table.caption)}
                 </figcaption>
               ) : null}
             </figure>
@@ -123,7 +125,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
           {lesson.limits.map((limit) => (
             <li key={limit.slice(0, 20)} className="flex gap-2">
               <span aria-hidden className="mt-1 text-majra-orange">•</span>
-              <span>{limit}</span>
+              <span>{iso(limit)}</span>
             </li>
           ))}
         </ul>
@@ -147,7 +149,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
                   <td data-label="الرمز" className="px-4 py-2 font-mono text-[13px] font-bold text-accent-strong" dir="ltr">
                     {symbol.symbol}
                   </td>
-                  <td data-label="المعنى" className="px-4 py-2 text-[13px] text-ink">{symbol.meaning}</td>
+                  <td data-label="المعنى" className="px-4 py-2 text-[13px] text-ink">{iso(symbol.meaning)}</td>
                   <td data-label="الوحدة" className="px-4 py-2 font-mono text-[11px] text-muted" dir="ltr">
                     {symbol.unit}
                   </td>
@@ -178,7 +180,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
     <div className="space-y-5">
       <div className="rounded-md border border-line bg-surface-2 p-4">
         <p className="text-[11px] font-bold text-muted">المسألة</p>
-        <p className="mt-1 text-[14px] leading-8 text-ink">{lesson.solve.problem}</p>
+        <p className="mt-1 text-[14px] leading-8 text-ink">{iso(lesson.solve.problem)}</p>
       </div>
 
       <div className="grid gap-2 sm:grid-cols-3 lg:grid-cols-5">
@@ -200,7 +202,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
               <span className="num rounded bg-brand px-1.5 py-0.5 font-mono text-[10px] text-on-brand">
                 {String(index + 1).padStart(2, "0")}
               </span>
-              <p className="text-sm font-bold text-ink">{step.title}</p>
+              <p className="text-sm font-bold text-ink">{iso(step.title)}</p>
             </div>
             {step.latex ? (
               <div className="mt-2 overflow-x-auto rounded border border-line bg-surface-2 px-3 py-2">
@@ -208,7 +210,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
               </div>
             ) : null}
             {step.note ? (
-              <p className="mt-2 text-[11px] leading-6 text-muted">{step.note}</p>
+              <p className="mt-2 text-[11px] leading-6 text-muted">{iso(step.note)}</p>
             ) : null}
           </li>
         ))}
@@ -251,7 +253,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
       ? [{ id: "try", label: "جرّب", hint: "حاسبة ومقطع 3D", content: tryPanel } as LessonTab]
       : []),
     { id: "solve", label: "حل", hint: "مثال بخطوات", content: solvePanel },
-    { id: "test", label: "اختبر", hint: `${lesson.quiz.length} أسئلة`, content: <QuizPanel questions={lesson.quiz} /> },
+    { id: "test", label: "اختبر", hint: `${ar(lesson.quiz.length)} أسئلة`, content: <QuizPanel questions={lesson.quiz} /> },
   ];
 
   return (
