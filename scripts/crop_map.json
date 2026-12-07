@@ -5465,5 +5465,106 @@
       "crop_kind": "page",
       "source_id": "SRC/WWC-HANDBOOK-5"
     }
+  ],
+  "wt-s1-e10": [
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p11-1.png",
+      "crop_kind": "page",
+      "page": "11-1",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦50⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p11-4.png",
+      "crop_kind": "page",
+      "page": "11-4",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦2.5⁩"
+    }
+  ],
+  "wt-s1-e11": [
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p13-1.png",
+      "crop_kind": "page",
+      "page": "13-1",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦25⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p13-2.png",
+      "crop_kind": "page",
+      "page": "13-2",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦150⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p13-3.png",
+      "crop_kind": "page",
+      "page": "13-3",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦24⁩"
+    }
+  ],
+  "wt-s1-e12": [
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p12-3.png",
+      "crop_kind": "page",
+      "page": "12-3",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦5⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p12-5.png",
+      "crop_kind": "page",
+      "page": "12-5",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦2.0⁩"
+    }
+  ],
+  "wt-s1-e8": [
+    {
+      "crop": "/downloads/wt-s1-crops/149-ufc-p5.png",
+      "crop_kind": "page",
+      "page": "5",
+      "source_id": "SRC/UFC-3-240-02",
+      "v": "⁦3.6⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/149-ufc-p6.png",
+      "crop_kind": "page",
+      "page": "6",
+      "source_id": "SRC/UFC-3-240-02",
+      "v": "⁦5⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/149-ufc-p7.png",
+      "crop_kind": "page",
+      "page": "7",
+      "source_id": "SRC/UFC-3-240-02",
+      "v": "⁦1000⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/149-ufc-p8.png",
+      "crop_kind": "page",
+      "page": "8",
+      "source_id": "SRC/UFC-3-240-02",
+      "v": "⁦10⁩"
+    }
+  ],
+  "wt-s1-e9": [
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p10-3.png",
+      "crop_kind": "page",
+      "page": "10-3",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦2⁩"
+    },
+    {
+      "crop": "/downloads/wt-s1-crops/180-tm-p10-9.png",
+      "crop_kind": "page",
+      "page": "10-9",
+      "source_id": "SRC/TM-5-814-3",
+      "v": "⁦1.0⁩"
+    }
   ]
 }
