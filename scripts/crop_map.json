@@ -6824,5 +6824,198 @@
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634-Ch4"
     }
+  ],
+  "cl-s1-e21": [
+    {
+      "page": 81,
+      "v": "⁦400⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf94.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 82,
+      "v": "⁦2⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf95.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 55,
+      "v": "⁦5⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf68.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    }
+  ],
+  "cl-s1-e22": [
+    {
+      "page": 44,
+      "v": "⁦1945⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf57.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 45,
+      "v": "⁦2⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf58.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    }
+  ],
+  "cl-s1-e23": [
+    {
+      "page": 58,
+      "v": "⁦14⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf71.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 59,
+      "v": "⁦2⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf72.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 61,
+      "v": "⁦37⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf74.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    }
+  ],
+  "cl-s1-e24": [
+    {
+      "page": 2,
+      "v": "⁦23690000⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 55,
+      "v": "⁦4604⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf68.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 66,
+      "v": "⁦889⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf79.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    }
+  ],
+  "cl-s1-e15": [
+    {
+      "page": 30,
+      "v": "⁦1⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf43.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 31,
+      "v": "⁦3⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf44.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    }
+  ],
+  "cl-s1-e17": [
+    {
+      "page": 31,
+      "v": "⁦4⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf44.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 32,
+      "v": "⁦1.5⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf45.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    }
+  ],
+  "cl-s1-e18": [
+    {
+      "page": 6,
+      "v": "⁦6⁩",
+      "crop": "/downloads/page-crops/cl-s1/J76-pdf11.png",
+      "crop_kind": "page",
+      "source_id": "76"
+    },
+    {
+      "page": 14,
+      "v": "⁦500⁩",
+      "crop": "/downloads/page-crops/cl-s1/J76-pdf19.png",
+      "crop_kind": "page",
+      "source_id": "76"
+    },
+    {
+      "page": 23,
+      "v": "⁦25⁩",
+      "crop": "/downloads/page-crops/cl-s1/J76-pdf28.png",
+      "crop_kind": "page",
+      "source_id": "76"
+    }
+  ],
+  "cl-s1-e19": [
+    {
+      "page": 47,
+      "v": "⁦40⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf60.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 58,
+      "v": "⁦14⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf71.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 59,
+      "v": "⁦1944⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf72.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 54,
+      "v": "⁦3⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf67.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    }
+  ],
+  "cl-s1-e20": [
+    {
+      "page": 49,
+      "v": "⁦20⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf62.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 51,
+      "v": "⁦4000⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf64.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    },
+    {
+      "page": 52,
+      "v": "⁦40⁩",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf65.png",
+      "crop_kind": "page",
+      "source_id": "75"
+    }
   ]
 }
