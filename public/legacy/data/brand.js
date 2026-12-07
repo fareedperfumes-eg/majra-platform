@@ -1,15 +1,15 @@
 /* ==========================================================================
-   مَجْرَى · MAJRA ACADEMY
+   مَجْرَى · MAJRA | Irrigation & Hydraulics
    Brand name lives here and nowhere else. Change these four values to rename
    the whole site (header, footer, page titles, search results).
    ========================================================================== */
 window.BRAND = {
   ar: "مَجْرَى",
-  en: "MAJRA ACADEMY",
+  en: "MAJRA | Irrigation & Hydraulics",
   tagAr: "من الفكرة إلى التطبيق",
   tagEn: "From idea to application",
   siteAr: "مَجْرَى · من الفكرة إلى التطبيق",
-  siteEn: "MAJRA ACADEMY · From idea to application",
+  siteEn: "MAJRA | Irrigation & Hydraulics",
   established: "٢٠٢٦"
 };
 

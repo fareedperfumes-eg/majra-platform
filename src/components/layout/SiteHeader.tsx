@@ -26,8 +26,8 @@ export function SiteHeader() {
             <span className="block font-display text-xl font-extrabold tracking-tight text-ink">
               مَجْرَى
             </span>
-            <span className="block font-mono text-[10px] tracking-[0.22em] text-muted" dir="ltr">
-              MAJRA ACADEMY
+            <span className="hidden font-mono text-[10px] tracking-[0.18em] text-muted lg:block" dir="ltr">
+              MAJRA | Irrigation &amp; Hydraulics
             </span>
           </span>
         </Link>

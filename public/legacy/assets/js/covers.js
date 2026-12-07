@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MAJRA ACADEMY covers: the photograph that belongs to each domain.
+   MAJRA | Irrigation & Hydraulics covers: the photograph that belongs to each domain.
 
    One map, used everywhere a domain is shown, so a picture never appears in
    the wrong place and never has to be repeated to fill a slot. Each entry says

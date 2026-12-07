@@ -9,9 +9,9 @@ export function SiteFooter() {
           <div className="flex items-center gap-3">
             <BrandMark size={40} />
             <div>
-              <p className="font-display text-lg font-extrabold text-ink">مَجْرَى</p>
-              <p className="font-mono text-[10px] tracking-[0.2em] text-muted" dir="ltr">
-                MAJRA ACADEMY
+              <p className="font-display text-lg font-extrabold text-ink">مَجْرَى | هندسة الري والهيدروليكا</p>
+              <p className="font-mono text-[10px] tracking-[0.16em] text-muted" dir="ltr">
+                MAJRA | Irrigation &amp; Hydraulics
               </p>
             </div>
           </div>

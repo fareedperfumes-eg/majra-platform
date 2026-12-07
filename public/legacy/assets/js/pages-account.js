@@ -139,10 +139,10 @@
     var score = pick("score");
     return '<div class="cert-sheet" id="certPrint" dir="' + (ar() ? "rtl" : "ltr") + '">' +
       '<div class="cs-frame">' +
-        '<p class="cs-brand">' + esc(ar() ? "منصة مَجْرَى" : "MAJRA ACADEMY") + "</p>" +
+        '<p class="cs-brand">' + esc(ar() ? "منصة مَجْرَى" : "MAJRA | Irrigation & Hydraulics") + "</p>" +
         '<p class="cs-tag">' + esc(ar() ? "حيث تصبح المياه هندسة" : "where water becomes engineering") + "</p>" +
         '<p class="cs-title">' + esc(ar() ? "شهادة إنجاز" : "Achievement") + "</p>" +
-        '<p class="cs-lead">' + esc(ar() ? "تشهد منصة مَجْرَى أن" : "MAJRA ACADEMY records that") + "</p>" +
+        '<p class="cs-lead">' + esc(ar() ? "تشهد منصة مَجْرَى أن" : "MAJRA | Irrigation & Hydraulics records that") + "</p>" +
         '<p class="cs-name">' + esc(cert.name) + "</p>" +
         '<p class="cs-mid">' + esc(ar() ? "اجتاز المستوى التالي في مساره التعليمي" : "passed the following level on their path") + "</p>" +
         '<p class="cs-level">' + esc(cert.levelName) + "</p>" +

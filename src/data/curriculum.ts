@@ -4,22 +4,22 @@ export const curriculum = {
  "built": "2026-12-06",
  "layers": [
   {
-   "en": "MAJRA ACADEMY FOUNDATION",
+   "en": "MAJRA FOUNDATION",
    "ar": "التأسيس العلمي والرياضي والهندسي",
    "tags": "رياضيات • فيزياء • رسم • مساحة • تربة • مبادئ هندسية"
   },
   {
-   "en": "MAJRA ACADEMY CORE ENGINEERING",
+   "en": "MAJRA CORE ENGINEERING",
    "ar": "العلوم الهندسية الأساسية",
    "tags": "ميكانيكا الموائع • الهيدروليكا • الهيدرولوجيا • القنوات • الشبكات"
   },
   {
-   "en": "MAJRA ACADEMY SPECIALIZATIONS",
+   "en": "MAJRA SPECIALIZATIONS",
    "ar": "التخصصات الهندسية المستقلة",
    "tags": "السيول • المياه الجوفية • التحلية • المعالجة • التبطين • المنشآت • الطلمبات وغيرها"
   },
   {
-   "en": "MAJRA ACADEMY PROFESSIONAL MASTERY",
+   "en": "MAJRA PROFESSIONAL MASTERY",
    "ar": "التطبيق والاحتراف والتخصص المتقدم",
    "tags": "التصميم • البرامج • التنفيذ • المكتب الفني • المشروعات • البحث العلمي"
   }

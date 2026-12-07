@@ -4,22 +4,22 @@ window.CURRICULUM = {
  "built": "2026-12-06",
  "layers": [
   {
-   "en": "MAJRA ACADEMY FOUNDATION",
+   "en": "MAJRA | Irrigation & Hydraulics FOUNDATION",
    "ar": "التأسيس العلمي والرياضي والهندسي",
    "tags": "رياضيات • فيزياء • رسم • مساحة • تربة • مبادئ هندسية"
   },
   {
-   "en": "MAJRA ACADEMY CORE ENGINEERING",
+   "en": "MAJRA | Irrigation & Hydraulics CORE ENGINEERING",
    "ar": "العلوم الهندسية الأساسية",
    "tags": "ميكانيكا الموائع • الهيدروليكا • الهيدرولوجيا • القنوات • الشبكات"
   },
   {
-   "en": "MAJRA ACADEMY SPECIALIZATIONS",
+   "en": "MAJRA | Irrigation & Hydraulics SPECIALIZATIONS",
    "ar": "التخصصات الهندسية المستقلة",
    "tags": "السيول • المياه الجوفية • التحلية • المعالجة • التبطين • المنشآت • الطلمبات وغيرها"
   },
   {
-   "en": "MAJRA ACADEMY PROFESSIONAL MASTERY",
+   "en": "MAJRA | Irrigation & Hydraulics PROFESSIONAL MASTERY",
    "ar": "التطبيق والاحتراف والتخصص المتقدم",
    "tags": "التصميم • البرامج • التنفيذ • المكتب الفني • المشروعات • البحث العلمي"
   }
