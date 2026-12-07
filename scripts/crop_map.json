@@ -3380,5 +3380,63 @@
    "crop_kind": "page",
    "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION"
   }
+ ],
+ "fd-s1-e21": [
+  {
+   "page": "age-crops/00-22",
+   "v": "⁦3⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-22-p3-e21-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "age-crops/00-22",
+   "v": "⁦4⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-22-p3-e21-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "age-crops/00-22",
+   "v": "⁦4⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-22-p138-e21-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "age-crops/00-22",
+   "v": "⁦5⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-22-p266-e21-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "age-crops/00-22",
+   "v": "⁦98⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-22-p138-e21-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "age-crops/00-22",
+   "v": "⁦4.9⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-22-p138-e21-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "age-crops/00-22",
+   "v": "⁦9.8⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-22-p138-e21-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  },
+  {
+   "page": "age-crops/00-22",
+   "v": "⁦1⁩",
+   "crop": "/downloads/fd-s1-page-crops/00-22-p138-e21-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/OPENSTAX-UP1"
+  }
  ]
 }
