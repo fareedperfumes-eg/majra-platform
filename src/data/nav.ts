@@ -38,6 +38,7 @@ export const sections: NavItem[] = [
   { id: "projects", label: "المشروعات", href: "/projects/", phase: 1 },
   { id: "ask", label: "اسأل المهندس", href: "/ask/", phase: 2 },
   { id: "my", label: "مساري", href: "/my/", phase: 2 },
+  { id: "status", label: "حالة المنصة", href: "/status/", phase: 2 },
   { id: "progress", label: "تحليل نقاط الضعف", href: "/progress/", phase: 2 },
   { id: "teacher", label: "شاشة المدرّس", href: "/teacher/", phase: 2 },
   { id: "admin", label: "شاشة الأدمن", href: "/admin/", phase: 2 },

@@ -1,4 +1,6 @@
 import type { Claim } from "@/lib/types";
+import { sources } from "@/data/sources";
+import { EVIDENCE_LABEL } from "@/lib/types";
 import { SrcChip, StatusBadge } from "@/components/ui/StatusBadge";
 
 export function ClaimsTable({ claims }: { claims: Claim[] }) {
@@ -17,7 +19,8 @@ export function ClaimsTable({ claims }: { claims: Claim[] }) {
               <th className="px-4 py-2 font-bold">المعرّف</th>
               <th className="px-4 py-2 font-bold">الادعاء</th>
               <th className="px-4 py-2 font-bold">المصدر</th>
-              <th className="px-4 py-2 font-bold">الموضع</th>
+              <th className="px-4 py-2 font-bold">الموضع والصفحات</th>
+              <th className="px-4 py-2 font-bold">الدليل</th>
               <th className="px-4 py-2 font-bold">الحالة</th>
             </tr>
           </thead>
@@ -31,7 +34,24 @@ export function ClaimsTable({ claims }: { claims: Claim[] }) {
                 <td data-label="المصدر" className="px-4 py-3">
                   <SrcChip srcId={claim.srcId} />
                 </td>
-                <td data-label="الموضع" className="px-4 py-3 text-[11px] leading-5 text-muted">{claim.locator}</td>
+                <td data-label="الموضع والصفحات" className="px-4 py-3 text-[11px] leading-5 text-muted">
+                  {claim.locator}
+                  {claim.pages ? <span className="num"> · ص {claim.pages}</span> : null}
+                </td>
+                <td data-label="الدليل" className="px-4 py-3 text-[11px] leading-5">
+                  {(() => {
+                    const src = sources.find((x) => x.srcId === claim.srcId);
+                    const ev = src?.evidence;
+                    if (claim.assumption || ev === "assumption") {
+                      return (
+                        <span className="rounded-full border border-warn/50 bg-surface-2 px-2 py-0.5 font-bold text-warn">
+                          افتراضي
+                        </span>
+                      );
+                    }
+                    return <span className="text-muted">{ev ? EVIDENCE_LABEL[ev] : "غير مذكور"}</span>;
+                  })()}
+                </td>
                 <td data-label="الحالة" className="px-4 py-3">
                   <StatusBadge status={claim.status} withHint />
                 </td>

@@ -32,6 +32,16 @@ export const ACCESS_LABEL: Record<AccessStatus, string> = {
   UNAVAILABLE: "غير متاح",
 };
 
+/** دليل المصدر: إيه اللي اتفتح فعلًا وقت كتابة الدرس. */
+export type EvidenceTier = "page" | "outside" | "link" | "assumption";
+
+export const EVIDENCE_LABEL: Record<EvidenceTier, string> = {
+  page: "صفحة مقروءة",
+  outside: "وثيقة رسمية برّه المكتبة",
+  link: "لينك بس",
+  assumption: "قيمة افتراضية",
+};
+
 export interface SourceRecord {
   /** SRC-0001 … the identifier every claim points at. */
   srcId: string;
@@ -47,6 +57,17 @@ export interface SourceRecord {
   tier: SourceTier;
   status: ContentStatus;
   note?: string;
+  /* ---- حقول سجل المصدر الموسّع (اختيارية، ما بتكسرش السجلات القديمة) ----
+     الشكل: { id, title, authors, publisher, year, pages, url, tier, crop }
+     - evidence: إيه اللي اتفتح فعلًا (صفحة / وثيقة برّه المكتبة / لينك / افتراض).
+     - pages: الصفحات بالنص زي ما هي في الوثيقة («70-1…70-6»، «9–11»).
+     - crop: مسار صورة الكروب اللي بتثبت الرقم — داخلي، مش بيتعرض للطالب. */
+  authors?: string;
+  publisher?: string;
+  pages?: string;
+  url?: string;
+  evidence?: EvidenceTier;
+  crop?: string;
 }
 
 export interface Track {
@@ -68,6 +89,10 @@ export interface Claim {
   srcId: string;
   locator: string;
   status: ContentStatus;
+  /** صفحات المصدر بالنص، زي ما هي في الوثيقة. */
+  pages?: string;
+  /** true لو الرقم افتراضي إحنا حاطينه — لازم يبان على الشاشة جنبه. */
+  assumption?: boolean;
 }
 
 export interface QuizQuestion {
