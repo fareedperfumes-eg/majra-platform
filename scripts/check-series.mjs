@@ -29,10 +29,23 @@ const ids = new Set();
 const DASH = /[\d٠-٩]\s*[-–—]\s*[\d٠-٩]/;
 /** لينكات (ماركداون أو URL) بتتشال قبل عدّ الأرقام: لينكات مش مقادير. */
 const stripLinks = (t) => String(t).replace(/\[([^\]]*)\]\(([^)\s]+)\)/g, "$1").replace(/https?:\/\/\S+/g, " ");
-/** أرقام المراجع (الوحدة 15، الفصل 4، كود 01-15) مراجع مش مقادير. */
+/**
+ * مراجع مش مقادير: «جدول 1-1» · «شكل 3-2» · «معادلة 4-5» · «Table 3-2» · «§2.14».
+ * الكلمة اللي قبل الرقم هي الفرق بين مرجع جدول ومدى عددي.
+ */
+const REF = /(?:جدول|شكل|معادلة|ملحق|Table|Figure|Eq\.?|Section|§)\s*[\d٠-٩]+(?:\s*[-–—.]\s*[\d٠-٩]+)*/gi;
+/**
+ * مراجع صفحات: «ص4-3» · «ص 4» · «صفحة 5». الصفحة اللي بتوجّه القارئ عنوان مش مقدار علمي،
+ * ومش مطلوب لها صف في جدول الأرقام.
+ */
+const PAGE = /(?<![\u0621-\u064A])(?:صفحة|ص)\s*[\d٠-٩]+(?:\s*[-–—]\s*[\d٠-٩]+)?/g;
+/** أرقام المراجع (الوحدة 15-16، الفصل 4، كود 01-15) مراجع مش مقادير. */
 const clean = (t) =>
   stripLinks(t)
     .toString()
+    .replace(REF, " ")
+    .replace(PAGE, " ")
+    .replace(/(?:الوحدة|رقم الوحدة)\s*(?:رقم\s*)?[\d٠-٩]{1,2}\s*-\s*[\d٠-٩]{1,2}/g, " ")
     .replace(/(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*[\d٠-٩]+/g, " ")
     .replace(/\b\d{2}-\d{2}\b/g, " ");
 /** رموز معلنة في الحلقة (زي A1 · yb · ACAP85) بتتشال قبل عدّ الأرقام: رموز مش مقادير. */
@@ -70,6 +83,42 @@ const stripSymbols = (t, symbols) => {
   }
 }
 
+// حالة اختبار للمراجع: الجدول والشكل والصفحة وكود الوحدة مش مقادير، والرقم اللي برّه المرجع لسه بيترصد.
+{
+  const cases = [
+    { t: "جدول 1-1 يوضح التوزيع", expect: [] },
+    { t: "شكل 3-2 يبين المنحنى", expect: [] },
+    { t: "معادلة 4-5 بتعطي الناتج", expect: [] },
+    { t: "المرجع §2.14 وقراءة 2.68 متر", expect: ["2.68"] },
+    { t: "ص3-11 فيها الرسم", expect: [] },
+    { t: "صفحة 5 تقول كذا", expect: [] },
+    { t: "الوحدة 15-16", expect: [] },
+    { t: "الوحدة رقم 15-16", expect: [] },
+    { t: "الوحدة 15-16 وبيطلع 3.5 متر", expect: ["3.5"] },
+    { t: "من 3-5 متر", expect: ["3", "5"] },
+  ];
+  for (const c of cases) {
+    const got = digits(clean(c.t));
+    if (JSON.stringify(got) !== JSON.stringify(c.expect)) {
+      console.error(`✗ حالة اختبار المرجع فشلت: «${c.t}» → ${JSON.stringify(got)} بدل ${JSON.stringify(c.expect)}`);
+      process.exit(3);
+    }
+  }
+  const dashCases = [
+    { t: "جدول 1-1 يوضح التوزيع", dash: false },
+    { t: "جدول 1-2 و جدول 1-1", dash: false },
+    { t: "ص3-11 فيها الرسم", dash: false },
+    { t: "من 3-5 متر", dash: true },
+  ];
+  for (const c of dashCases) {
+    const got = DASH.test(clean(c.t));
+    if (got !== c.dash) {
+      console.error(`✗ حالة اختبار الشرطة فشلت: «${c.t}» → ${got} بدل ${c.dash}`);
+      process.exit(3);
+    }
+  }
+}
+
 for (const s of seasons) {
   const units = unitsOf(s.code);
   ok(units.length > 0, `${s.id}: السلسلة ${s.code} مش موجودة في المنهج`);
@@ -79,8 +128,10 @@ for (const s of seasons) {
     const tag = `${ep.id}`;
     ok(!ids.has(ep.id), `${tag}: معرّف مكرر`);
     ids.add(ep.id);
+    const symbols = (ep.symbols ?? []).filter((x) => typeof x === "string" && x.trim());
+    if (symbols.length) console.log(`${tag}: رموز معلنة (بتتخطى في عدّ الأرقام): ${symbols.join(" · ")}`);
     for (const { where, text } of proseStrings(ep)) {
-      if (text && DASH.test(clean(text))) fails.push(`${tag}: شرطة بين رقمين في ${where}: ${text.slice(0, 60)}`);
+      if (text && DASH.test(stripSymbols(clean(text), symbols))) fails.push(`${tag}: شرطة بين رقمين في ${where}: ${text.slice(0, 60)}`);
     }
     if (s.legacy) continue;
     ok(!!ep.title?.ar?.trim(), `${tag}: عنوان ناقص`);
@@ -132,8 +183,6 @@ for (const s of seasons) {
       ok(!!r.rule && !!r.src, `${tag}: صف قاعدة بلا نص أو مصدر`);
       ok(/(الفصل|الباب)/.test(r.src) && /ص\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
     }
-    const symbols = (ep.symbols ?? []).filter((x) => typeof x === "string" && x.trim());
-    if (symbols.length) console.log(`${tag}: رموز معلنة (بتتخطى في عدّ الأرقام): ${symbols.join(" · ")}`);
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
     for (const x of numbers) {
       ok(!!x.what && !!x.src, `${tag}: صف رقم بلا شرح أو مصدر (${x.v})`);
