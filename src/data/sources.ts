@@ -75,7 +75,7 @@ export const sources: SourceRecord[] = [
     authors: "Great Lakes-Upper Mississippi River Board of State and Provincial Public Health and Environmental Managers",
     publisher: "Great Lakes-Upper Mississippi River Board",
     year: "2014",
-    pages: "60-1…60-9 · 70-1…70-6 · 90-1…90-17 · 110-1…110-4",
+    pages: "60-1…60-9 · 70-1…70-6 · 90-1…90-17 · 100-1…100-11 · 110-1…110-4",
     url: "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/pti/10wastewaterstandards-2014.pdf",
     evidence: "page",
     language: "الإنجليزية",
@@ -86,7 +86,7 @@ export const sources: SourceRecord[] = [
     tier: "A",
     status: "VERIFIED",
     note:
-      "الطبعة 2014. الترخيص اتأكد من صفحة الحقوق في الوثيقة نفسها: إشعار حقوق للمجلس + تصريح بإعادة النشر بشرط الإسناد. الفصول المقروءة: 60 (Screening/Grit/Equalization) ص 60-1…60-9، 70 (Settling) ص 70-1…70-6، 90 (Secondary Clarifiers + إزالة المغذيات) ص 90-1…90-17، 110 (Supplemental Treatment) ص 110-1…110-4. النصوص كلها اتقريت من صور الصفحات، والأرقام اتراجعت بالعين على الصورة مش من طبقة النص. ترقيم الصفحات المطبوعة بحسب الفصل: صفحة PDF 89 = 70-1، وكل إحالة في الدروس بالرقم المطبوع.",
+      "الطبعة 2014. الترخيص اتأكد من صفحة الحقوق في الوثيقة نفسها: إشعار حقوق للمجلس + تصريح بإعادة النشر بشرط الإسناد. الفصول المقروءة: 60 (Screening/Grit/Equalization) ص 60-1…60-9، 70 (Settling) ص 70-1…70-6، 90 (Secondary Clarifiers + إزالة المغذيات) ص 90-1…90-17، 100 (Disinfection) ص 100-1…100-11، 110 (Supplemental Treatment) ص 110-1…110-4. النصوص كلها اتقريت من صور الصفحات، والأرقام اتراجعت بالعين على الصورة مش من طبقة النص. ترقيم الصفحات المطبوعة بحسب الفصل: صفحة PDF 89 = 70-1، وكل إحالة في الدروس بالرقم المطبوع.",
   },
   {
     srcId: "SRC-0006",
@@ -199,7 +199,7 @@ export const sources: SourceRecord[] = [
     authors: "Joint Departments of the Army and Air Force, USA",
     publisher: "U.S. Army / U.S. Air Force",
     year: "1988",
-    pages: "4-2…4-5 · 16-1…16-25",
+    pages: "4-2…4-5 · 15-1…15-5 · 16-1…16-25",
     evidence: "page",
     language: "الإنجليزية",
     location: "مكتبة المنصة · مادة 180 · SRC-L185 (ملف محلي: 180-USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988.pdf)",
@@ -209,7 +209,7 @@ export const sources: SourceRecord[] = [
     tier: "A",
     status: "VERIFIED",
     note:
-      "31 أغسطس 1988. الترخيص اتأكد من صورة صفحة الحقوق (PDF 2) قبل كتابة أي حرف. اتقرأ الفصل 4 (Basic Design Considerations) البنود 4-3…4-7 من صور الصفحات المطبوعة 4-2…4-5 (PDF 32–35)، والفصل 16 (الحمأة) البنود 16-1…16-6 من صور الصفحات المطبوعة 16-1 و16-3 و16-4 و16-23…16-25 (PDF 144 و146 و147 و166–168)، كله من صور الصفحات مش من طبقة النص.",
+      "31 أغسطس 1988. الترخيص اتأكد من صورة صفحة الحقوق (PDF 2) قبل كتابة أي حرف. اتقرأ الفصل 4 (Basic Design Considerations) البنود 4-3…4-7 من صور الصفحات المطبوعة 4-2…4-5 (PDF 32–35)، والفصل 15 (المعالجة المتقدمة) البنود 15-1…15-4 والجدولان 15-1 و15-2 من صور الصفحات المطبوعة 15-1…15-5 (PDF 118–122)، والفصل 16 (الحمأة) البنود 16-1…16-6 من صور الصفحات المطبوعة 16-1 و16-3 و16-4 و16-23…16-25 (PDF 144 و146 و147 و166–168)، كله من صور الصفحات مش من طبقة النص.",
   },
 ];
 
