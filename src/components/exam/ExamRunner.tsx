@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { pushExam } from "@/lib/local";
 
 type Q = { i: string; t: string; g: string; q: string; e: string; o: string[]; a: number; x: string; tr: string; tt: string };
 type Bank = { v: number; count: number; items: Q[] };
@@ -63,6 +64,15 @@ export function ExamRunner() {
     setGraded(true);
     const text = `${score} من ${round.length}`;
     try { localStorage.setItem(STORE, text); setLast(text); } catch {}
+    // تحليل نقاط الضعف بيقرا من هنا: كل سؤال بيتسجل بموضوعه وبصحته.
+    try {
+      pushExam({
+        ts: new Date().toISOString(),
+        total: round.length,
+        correct: score,
+        items: round.map((q) => ({ t: q.t, tt: q.tt, ok: answers[q.i] === q.a })),
+      });
+    } catch {}
   };
 
   return (
