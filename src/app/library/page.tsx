@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { sources } from "@/data/sources";
-import { volumes } from "@/data/volumes";
+import { volumes, VOLUME_STATUS_LABEL } from "@/data/volumes";
 import { lessons } from "@/data/lessons";
 import { StatusBadge } from "@/components/ui/StatusBadge";
+import { ar } from "@/lib/ar";
 import { ACCESS_LABEL, STATUS_HINT, STATUS_LABEL, TIER_LABEL, type ContentStatus } from "@/lib/types";
 
 export const metadata: Metadata = {
@@ -12,6 +13,17 @@ export const metadata: Metadata = {
 
 const statuses: ContentStatus[] = ["DRAFT", "NEEDS_VERIFICATION", "VERIFIED", "PUBLISHED"];
 const claims = lessons.flatMap((lesson) => lesson.claims);
+
+const seriesGroups = Array.from(
+  volumes.reduce((map, v) => {
+    const name = v.series?.ar ?? "مجلدات مستقلة";
+    if (!map.has(name)) map.set(name, { name, items: [] as typeof volumes, pages: 0 });
+    const g = map.get(name)!;
+    g.items.push(v);
+    g.pages += v.pages ?? 0;
+    return map;
+  }, new Map<string, { name: string; items: typeof volumes; pages: number }>()),
+).map(([, g]) => g);
 
 export default function LibraryPage() {
   return (
@@ -29,37 +41,48 @@ export default function LibraryPage() {
       <section className="card overflow-hidden">
         <div className="border-b border-line bg-surface-2 px-4 py-3">
           <h2 className="font-display text-lg font-bold text-ink">مجلدات مَجْرَى</h2>
-          <p className="text-[11px] text-muted">
-            {volumes.length} مجلدًا · كتبنا اللي بنكتبها، مش المراجع الخارجية · قائمة الفصول
-            تُفرَّغ من الفهرس عند وصول الملف، وما بيتكتبش غير اللي موجود
+          <p className="text-[11px] leading-6 text-muted">
+            {ar(volumes.length)} مجلدًا في {ar(seriesGroups.length)} سلاسل · كل رقم صفحة هنا مقيس من
+            الملف نفسه بـpdfinfo، مفيش رقم مخمّن · الحالة المكتوبة هي الحالة الحقيقية، واللي ملفه مش
+            عندنا مكتوب كده صريح
           </p>
         </div>
-        <ul className="divide-y divide-line/70">
-          {volumes.map((v) => (
-            <li key={v.id} className="flex flex-wrap items-start gap-3 px-4 py-3">
-              <span
-                className="num mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-line bg-surface-2 font-mono text-[11px] font-bold text-accent-strong"
-                dir="ltr"
-              >
-                {v.n}
+        {seriesGroups.map((g) => (
+          <div key={g.name}>
+            <p className="border-b border-line/70 bg-surface-2/60 px-4 py-2 text-[11px] font-bold text-accent-strong">
+              {g.name}
+              <span className="ms-2 font-normal text-muted">
+                {ar(g.items.length)} مجلدًا · {ar(g.pages)} صفحة
               </span>
-              <div className="min-w-[240px] flex-1">
-                <p className="text-[13px] font-semibold text-ink">{v.title.ar}</p>
-                <p className="text-[11px] text-muted">
-                  {v.series.ar} · {(v.of ?? 0) > 1 ? `المجلد ${v.n} من ${v.of}` : "مجلد مستقل"}
-                  {v.pages ? ` · ${v.pages} صفحة` : ""} · مسار{" "}
-                  <span className="font-mono" dir="ltr">
-                    {v.track}
+            </p>
+            <ul className="divide-y divide-line/70">
+              {g.items.map((v) => (
+                <li key={v.id} className="flex flex-wrap items-start gap-3 px-4 py-3">
+                  <span
+                    className="num mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-line bg-surface-2 font-mono text-[11px] font-bold text-accent-strong"
+                    dir="ltr"
+                  >
+                    {v.n === 0 ? "—" : v.n}
                   </span>
-                </p>
-                <p className="mt-1 text-[11px] leading-6 text-muted">{v.summary.ar}</p>
-              </div>
-              <span className="chip shrink-0">
-                {v.status === "progress" ? "قيد الإنتاج" : v.status}
-              </span>
-            </li>
-          ))}
-        </ul>
+                  <div className="min-w-[240px] flex-1">
+                    <p className="text-[13px] font-semibold text-ink">{v.title.ar}</p>
+                    <p className="text-[11px] text-muted">
+                      {v.n > 0 && v.of ? `المجلد ${ar(v.n)} من ${ar(v.of)}` : "مجلد واحد"}
+                      {v.pages ? ` · ${ar(v.pages)} صفحة` : " · عدد الصفحات غير متاح"}
+                      {v.chapters.length ? ` · ${ar(v.chapters.length)} فصلًا مفهرسة من فهرسه المطبوع` : ""}
+                    </p>
+                    {v.file ? (
+                      <p className="mt-1 font-mono text-[10px] text-muted" dir="ltr">
+                        {v.file}
+                      </p>
+                    ) : null}
+                  </div>
+                  <span className="chip shrink-0">{VOLUME_STATUS_LABEL[v.status]}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </section>
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

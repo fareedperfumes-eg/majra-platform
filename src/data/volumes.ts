@@ -1,244 +1,364 @@
-/* مولَّد آليًا من rafid/data/*.js — لا يُعدَّل يدويًا. المصدر: fareedperfumes-eg/rafid */
-export const volumes = [
- {
-  "id": "vol-dw-1",
-  "series": {
-   "ar": "سلسلة مياه الشرب",
-   "en": "Drinking water series"
+/* سجل مجلدات المكتبة — مولَّد من الملفات المستلمة ومن جرد المستخدم.
+   كل رقم صفحة هنا مقيس من الملف نفسه بـpdfinfo، مفيش رقم مخمّن. */
+
+export type VolumeStatus = "received" | "offsite" | "unavailable";
+
+export interface VolumeChapter { n: number; ar: string; page: number }
+
+export interface Volume {
+  id: string;
+  series: { ar: string; en: string } | null;
+  n: number;
+  of: number | null;
+  title: { ar: string; en: string };
+  pages: number | null;
+  status: VolumeStatus;
+  track: string | null;
+  file: string | null;
+  chapters: VolumeChapter[];
+}
+
+export const volumes: Volume[] = [
+  {
+    id: "vol-ports-1",
+    series: { ar: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل", en: "Ports, marine structures and coasts" },
+    n: 1,
+    of: 6,
+    title: { ar: "المجلد الأول: أساسيات هندسة الموانئ والتخطيط والتصميم العام", en: "Volume 1: port engineering basics, planning and general design" },
+    pages: 76,
+    status: "received",
+    track: "ports",
+    file: "MAWRID_Vol1_Ports_Final.pdf",
+    chapters: [{ n: 1, ar: "مدخل إلى هندسة الموانئ والمنشآت", page: 9 }, { n: 2, ar: "تصنيف الموانئ والمنشآت المتخصصة", page: 16 }, { n: 3, ar: "مكونات الميناء والمناطق Fالوظيفية", page: 22 }, { n: 4, ar: "البضائع وأنظمة المناولة", page: 27 }, { n: 5, ar: "السفن وسفينة التصميم", page: 32 }, { n: 6, ar: "تخطيط الميناء الرئيسي والطلب", page: 37 }, { n: 7, ar: "المدخل والقناة والمناطق Fالملاحية في", page: 41 }, { n: 8, ar: "الأرصفة والساحات والسعة", page: 45 }, { n: 9, ar: "بدائل التخطيط وتقييمها ودراسات الجدوى", page: 50 }, { n: 10, ar: "البنية التحتية والمرافق", page: 55 }, { n: 11, ar: "الاعتبارات البيئية والتنظيمية", page: 59 }, { n: 12, ar: "دراسة حالة تخطيط ميناء مفاهيمي", page: 63 }],
   },
-  "n": 1,
-  "of": 2,
-  "title": {
-   "ar": "مياه الشرب · المجلد الأول",
-   "en": "Drinking Water · Volume 1"
+  {
+    id: "vol-ports-2",
+    series: { ar: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل", en: "Ports, marine structures and coasts" },
+    n: 2,
+    of: 6,
+    title: { ar: "المجلد الثاني: الهيدروديناميكا الساحلية والأمواج والمد والجزر والتيارات", en: "Volume 2: coastal hydrodynamics, waves, tides and currents" },
+    pages: 62,
+    status: "received",
+    track: "ports",
+    file: "MAWRID_Vol2_Coastal_Final.pdf",
+    chapters: [],
   },
-  "pages": 156,
-  "chapterCount": null,
-  "chapters": [],
-  "track": "drinking-water",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الأول من سلسلة مياه الشرب، 156 صفحة. يغذّي مسار مياه الشرب. قائمة فصوله تُفرَّغ من فهرس الكتاب عند وصول ملفه، وربط الموضوعات يُبنى على تلك القائمة.",
-   "en": "Volume 1 of the drinking water series, 156 pages. It feeds the drinking water track. Its chapter list is transcribed from the book's own table of contents when the file arrives, and topic links are built from that list."
+  {
+    id: "vol-ports-3",
+    series: { ar: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل", en: "Ports, marine structures and coasts" },
+    n: 3,
+    of: 6,
+    title: { ar: "المجلد الثالث: القنوات الملاحية والجيوتقنية البحرية وهندسة قاع البحر", en: "Volume 3: navigation channels, marine geotechnics and seabed engineering" },
+    pages: 74,
+    status: "received",
+    track: "ports",
+    file: "MAWRID_Vol3_Channels_Geotech_Fixed.pdf",
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-dw-2",
-  "series": {
-   "ar": "سلسلة مياه الشرب",
-   "en": "Drinking water series"
+  {
+    id: "vol-ports-4",
+    series: { ar: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل", en: "Ports, marine structures and coasts" },
+    n: 4,
+    of: 6,
+    title: { ar: "المجلد الرابع: كواسر الأمواج والحماية الساحلية وهندسة الشواطئ", en: "Volume 4: breakwaters, coastal protection and beach engineering" },
+    pages: 69,
+    status: "received",
+    track: "ports",
+    file: "MAWRID_Vol4_Breakwaters_Final.pdf",
+    chapters: [],
   },
-  "n": 2,
-  "of": 2,
-  "title": {
-   "ar": "مياه الشرب · المجلد الثاني",
-   "en": "Drinking Water · Volume 2"
+  {
+    id: "vol-ports-5",
+    series: { ar: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل", en: "Ports, marine structures and coasts" },
+    n: 5,
+    of: 6,
+    title: { ar: "المجلد الخامس: الأرصفة البحرية والأحواض والمنشآت الطرفية ومحطات الرسو", en: "Volume 5: berths, basins, terminal structures and mooring stations" },
+    pages: 44,
+    status: "received",
+    track: "ports",
+    file: "MAWRID_Vol5_Berths_Terminals_Fixed.pdf",
+    chapters: [],
   },
-  "pages": 118,
-  "chapterCount": null,
-  "chapters": [],
-  "track": "drinking-water",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الثاني من سلسلة مياه الشرب، 118 صفحة. يغذّي مسار مياه الشرب. الفصول والربط بالموضوعات بانتظار الفهرس.",
-   "en": "Volume 2 of the drinking water series, 118 pages. It feeds the drinking water track. Chapters and topic links await the table of contents."
+  {
+    id: "vol-ports-6",
+    series: { ar: "الموسوعة الهندسية الشاملة للموانئ والمنشآت البحرية والسواحل", en: "Ports, marine structures and coasts" },
+    n: 6,
+    of: 6,
+    title: { ar: "المجلد السادس: التكريك والردم والخرسانة البحرية والتنفيذ والإنشاءات", en: "Volume 6: dredging, reclamation, marine concrete and construction" },
+    pages: 49,
+    status: "received",
+    track: "ports",
+    file: "MAWRID_Vol6_Dredging_Construction_Final.pdf",
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-gw-2",
-  "series": {
-   "ar": "سلسلة المياه الجوفية",
-   "en": "Groundwater series"
+  {
+    id: "vol-wte-1",
+    series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
+    n: 1,
+    of: 7,
+    title: { ar: "المجلد الأول: جودة المياه والمصادر وأساسيات الصحة العامة", en: "Volume 1: water quality, sources and public health basics" },
+    pages: 176,
+    status: "received",
+    track: "drinking-water",
+    file: "WTE_V1_Water_Quality_Sources_AR.pdf",
+    chapters: [],
   },
-  "n": 2,
-  "of": null,
-  "title": {
-   "ar": "المياه الجوفية · المجلد الثاني",
-   "en": "Groundwater · Volume 2"
+  {
+    id: "vol-wte-2",
+    series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
+    n: 2,
+    of: 7,
+    title: { ar: "المجلد الثاني: المعالجة التقليدية للمياه السطحية", en: "Volume 2: conventional surface water treatment" },
+    pages: 119,
+    status: "received",
+    track: "drinking-water",
+    file: "WTE_V2_Conventional_Treatment_AR.pdf",
+    chapters: [],
   },
-  "pages": 163,
-  "chapterCount": null,
-  "chapters": [],
-  "track": "groundwater",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الثاني من سلسلة المياه الجوفية، 163 صفحة. يغذّي مسار المياه الجوفية. الفصول بانتظار الفهرس.",
-   "en": "Volume 2 of the groundwater series, 163 pages. It feeds the groundwater track. Chapters await the table of contents."
+  {
+    id: "vol-wte-3",
+    series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
+    n: 3,
+    of: 7,
+    title: { ar: "المجلد الثالث: التطهير وكيمياء المياه والاستقرار والملوثات الخاصة", en: "Volume 3: disinfection, water chemistry, stability and special contaminants" },
+    pages: 64,
+    status: "received",
+    track: "drinking-water",
+    file: "WTE_V3_Disinfection_Chemistry_AR.pdf",
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-fl-1",
-  "series": {
-   "ar": "سلسلة الفيضانات",
-   "en": "Flood series"
+  {
+    id: "vol-wte-4",
+    series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
+    n: 4,
+    of: 7,
+    title: { ar: "المجلد الرابع: الأغشية ومعالجة المياه الجوفية والعمليات المتقدمة", en: "Volume 4: membranes, groundwater treatment and advanced processes" },
+    pages: 112,
+    status: "received",
+    track: "drinking-water",
+    file: "WTE_V4_Membranes_Groundwater_AR.pdf",
+    chapters: [],
   },
-  "n": 1,
-  "of": null,
-  "title": {
-   "ar": "الفيضانات · المجلد الأول",
-   "en": "Floods · Volume 1"
+  {
+    id: "vol-wte-5",
+    series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
+    n: 5,
+    of: 7,
+    title: { ar: "المجلد الخامس: الضخ والتخزين وشبكات التوزيع", en: "Volume 5: pumping, storage and distribution networks" },
+    pages: 107,
+    status: "received",
+    track: "drinking-water",
+    file: "WTE_V5_Pumping_Storage_Networks_AR.pdf",
+    chapters: [],
   },
-  "pages": 127,
-  "chapterCount": 16,
-  "chapters": [],
-  "track": "floods",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الأول من سلسلة الفيضانات، 127 صفحة في ستة عشر فصلًا. يغذّي مسار الفيضانات ومياه الأمطار. أسماء الفصول تُنقل من الفهرس عند وصول الملف.",
-   "en": "Volume 1 of the flood series, 127 pages in sixteen chapters. It feeds the floods and stormwater track. Chapter titles are taken from the contents page when the file arrives."
+  {
+    id: "vol-wte-6",
+    series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
+    n: 6,
+    of: 7,
+    title: { ar: "المجلد السادس: القياس والتحكم والتشغيل والصيانة والمخلفات", en: "Volume 6: instrumentation, control, operation, maintenance and residuals" },
+    pages: 122,
+    status: "received",
+    track: "drinking-water",
+    file: "WTE_Vol6_v1r6_pipealign.pdf",
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-dsl-1",
-  "series": {
-   "ar": "سلسلة تحلية المياه",
-   "en": "Desalination series"
+  {
+    id: "vol-wte-7",
+    series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
+    n: 7,
+    of: 7,
+    title: { ar: "المجلد السابع: دراسات الحالة والمشروعات الكاملة والممارسة", en: "Volume 7: case studies, complete projects and practice" },
+    pages: 126,
+    status: "received",
+    track: "drinking-water",
+    file: "WTE_Vol7_v1r4_pipealign.pdf",
+    chapters: [],
   },
-  "n": 1,
-  "of": 4,
-  "title": {
-   "ar": "تحلية المياه · المجلد الأول",
-   "en": "Desalination · Volume 1"
+  {
+    id: "vol-wte-0",
+    series: { ar: "الموسوعة الهندسية الشاملة لمعالجة مياه الشرب ومحطات المياه", en: "Drinking water treatment" },
+    n: 0,
+    of: 7,
+    title: { ar: "الماستر: سبعة مجلدات في ملف واحد", en: "Master: all seven volumes in one file" },
+    pages: 787,
+    status: "received",
+    track: "drinking-water",
+    file: "WTE_Master_All7Vols_v2r2.pdf",
+    chapters: [],
   },
-  "pages": 104,
-  "chapterCount": null,
-  "chapters": [],
-  "track": "desalination",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الأول من سلسلة تحلية المياه، 104 صفحات. يغذّي مسار تحلية المياه. الفصول بانتظار الفهرس.",
-   "en": "Volume 1 of the desalination series, 104 pages. It feeds the desalination track. Chapters await the table of contents."
+  {
+    id: "vol-floods-1",
+    series: { ar: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي", en: "Floods, stormwater and water harvesting" },
+    n: 1,
+    of: 5,
+    title: { ar: "المجلد الأول: الهيدرولوجيا والأرصاد وأساسيات تصريف الأمطار", en: "Volume 1: hydrology, meteorology and stormwater basics" },
+    pages: 150,
+    status: "received",
+    track: "floods",
+    file: "Flood_Encyclopedia_Vol1_cmapfix.pdf",
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-dsl-2",
-  "series": {
-   "ar": "سلسلة تحلية المياه",
-   "en": "Desalination series"
+  {
+    id: "vol-floods-2",
+    series: { ar: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي", en: "Floods, stormwater and water harvesting" },
+    n: 2,
+    of: 5,
+    title: { ar: "المجلد الثاني: تحديد الأحواض ونظم المعلومات", en: "Volume 2: catchment delineation and information systems" },
+    pages: 133,
+    status: "received",
+    track: "floods",
+    file: "Flood_Encyclopedia_Vol2.pdf",
+    chapters: [],
   },
-  "n": 2,
-  "of": 4,
-  "title": {
-   "ar": "تحلية المياه · المجلد الثاني",
-   "en": "Desalination · Volume 2"
+  {
+    id: "vol-floods-3",
+    series: { ar: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي", en: "Floods, stormwater and water harvesting" },
+    n: 3,
+    of: 5,
+    title: { ar: "المجلد الثالث: هيدرولوجيا الفيضان وتقدير فيضان التصميم", en: "Volume 3: flood hydrology and design flood estimation" },
+    pages: 86,
+    status: "received",
+    track: "floods",
+    file: "Flood_Encyclopedia_Vol3_cmapfix.pdf",
+    chapters: [],
   },
-  "pages": 106,
-  "chapterCount": null,
-  "chapters": [],
-  "track": "desalination",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الثاني من سلسلة تحلية المياه، 106 صفحات. يغذّي مسار تحلية المياه. الفصول بانتظار الفهرس.",
-   "en": "Volume 2 of the desalination series, 106 pages. It feeds the desalination track. Chapters await the table of contents."
+  {
+    id: "vol-floods-4",
+    series: { ar: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي", en: "Floods, stormwater and water harvesting" },
+    n: 4,
+    of: 5,
+    title: { ar: "المجلد الرابع: التطبيقات الصناعية والمشروعات", en: "Volume 4: applied works and projects" },
+    pages: 154,
+    status: "received",
+    track: "floods",
+    file: "Flood_Encyclopedia_Vol4_cmapfix.pdf",
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-dsl-3",
-  "series": {
-   "ar": "سلسلة تحلية المياه",
-   "en": "Desalination series"
+  {
+    id: "vol-floods-5",
+    series: { ar: "الموسوعة الهندسية الشاملة للسيول وتصريف مياه الأمطار والحماية من الفيضانات والحصاد المائي", en: "Floods, stormwater and water harvesting" },
+    n: 5,
+    of: 5,
+    title: { ar: "المجلد الخامس: منشآت الحماية والتصريف الحضري", en: "Volume 5: protection structures and urban drainage" },
+    pages: 128,
+    status: "received",
+    track: "floods",
+    file: "Flood_Encyclopedia_Vol5.pdf",
+    chapters: [],
   },
-  "n": 3,
-  "of": 4,
-  "title": {
-   "ar": "تحلية المياه · المجلد الثالث",
-   "en": "Desalination · Volume 3"
+  {
+    id: "vol-gw-1",
+    series: { ar: "الموسوعة الهندسية الشاملة لهندسة المياه الجوفية والهيدروجيولوجيا", en: "Groundwater engineering and hydrogeology" },
+    n: 1,
+    of: 5,
+    title: { ar: "المجلد الأول: علوم الأرض والهيدروجيولوجيا وأساسيات المياه الجوفية", en: "Volume 1: earth science, hydrogeology and groundwater basics" },
+    pages: 201,
+    status: "received",
+    track: "groundwater",
+    file: "GW_Enc_Vol1_Earth_Science_Hydrogeology.pdf",
+    chapters: [],
   },
-  "pages": 109,
-  "chapterCount": null,
-  "chapters": [],
-  "track": "desalination",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الثالث من سلسلة تحلية المياه، 109 صفحات. يغذّي مسار تحلية المياه. الفصول بانتظار الفهرس.",
-   "en": "Volume 3 of the desalination series, 109 pages. It feeds the desalination track. Chapters await the table of contents."
+  {
+    id: "vol-gw-2",
+    series: { ar: "الموسوعة الهندسية الشاملة لهندسة المياه الجوفية والهيدروجيولوجيا", en: "Groundwater engineering and hydrogeology" },
+    n: 2,
+    of: 5,
+    title: { ar: "المجلد الثاني: الاستكشاف والجيوفيزياء والتحقيقات الحقلية", en: "Volume 2: exploration, geophysics and field investigation" },
+    pages: 152,
+    status: "received",
+    track: "groundwater",
+    file: "GW_Enc_Vol2_Exploration_Geophysics.pdf",
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-dsl-4",
-  "series": {
-   "ar": "سلسلة تحلية المياه",
-   "en": "Desalination series"
+  {
+    id: "vol-gw-3",
+    series: { ar: "الموسوعة الهندسية الشاملة لهندسة المياه الجوفية والهيدروجيولوجيا", en: "Groundwater engineering and hydrogeology" },
+    n: 3,
+    of: 5,
+    title: { ar: "المجلد الثالث: حفر الآبار وتصميمها وإنشاؤها والمضخات", en: "Volume 3: well drilling, design, construction and pumps" },
+    pages: 88,
+    status: "received",
+    track: "groundwater",
+    file: "GW_Enc_Vol3_Drilling_Design.pdf",
+    chapters: [],
   },
-  "n": 4,
-  "of": 4,
-  "title": {
-   "ar": "تحلية المياه · المجلد الرابع",
-   "en": "Desalination · Volume 4"
+  {
+    id: "vol-gw-4",
+    series: { ar: "الموسوعة الهندسية الشاملة لهندسة المياه الجوفية والهيدروجيولوجيا", en: "Groundwater engineering and hydrogeology" },
+    n: 4,
+    of: 5,
+    title: { ar: "المجلد الرابع: هيدروليكا الآبار واختبارات الضخ", en: "Volume 4: well hydraulics and pumping tests" },
+    pages: 106,
+    status: "received",
+    track: "groundwater",
+    file: "GW_Enc_Vol4_Well_Hydraulics.pdf",
+    chapters: [],
   },
-  "pages": 131,
-  "chapterCount": null,
-  "chapters": [],
-  "track": "desalination",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الرابع من سلسلة تحلية المياه، 131 صفحة. يغذّي مسار تحلية المياه. الفصول بانتظار الفهرس.",
-   "en": "Volume 4 of the desalination series, 131 pages. It feeds the desalination track. Chapters await the table of contents."
+  {
+    id: "vol-gw-5",
+    series: { ar: "الموسوعة الهندسية الشاملة لهندسة المياه الجوفية والهيدروجيولوجيا", en: "Groundwater engineering and hydrogeology" },
+    n: 5,
+    of: 5,
+    title: { ar: "المجلد الخامس: الهيدروكيمياء والنوعية والتلوث والمعالجة", en: "Volume 5: hydrochemistry, quality, contamination and treatment" },
+    pages: 75,
+    status: "received",
+    track: "groundwater",
+    file: "GW_Enc_Vol5_Hydrochemistry_Quality.pdf",
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-dsl-all",
-  "series": {
-   "ar": "سلسلة تحلية المياه",
-   "en": "Desalination series"
+  {
+    id: "vol-desal-5",
+    series: { ar: "الموسوعة الهندسية الشاملة لتحلية مياه البحر ومحطات إنتاج مياه الشرب", en: "Seawater desalination" },
+    n: 5,
+    of: 6,
+    title: { ar: "المجلد الخامس: تشغيل وصيانة محطات التحلية واقتصادياتها", en: "Volume 5: desalination plant operation, maintenance and economics" },
+    pages: 127,
+    status: "received",
+    track: "desalination",
+    file: "Desalination_Vol5_Operation_Economics.pdf",
+    chapters: [],
   },
-  "n": 0,
-  "of": 4,
-  "title": {
-   "ar": "تحلية المياه · المجلد الجامع",
-   "en": "Desalination · Collected Volume"
+  {
+    id: "vol-desal-6",
+    series: { ar: "الموسوعة الهندسية الشاملة لتحلية مياه البحر ومحطات إنتاج مياه الشرب", en: "Seawater desalination" },
+    n: 6,
+    of: 6,
+    title: { ar: "المجلد السادس: التحلية والطاقة المتجددة وإدارة المركز والاستدامة", en: "Volume 6: desalination, renewable energy, brine management and sustainability" },
+    pages: 123,
+    status: "received",
+    track: "desalination",
+    file: "Desalination_Vol6_Renewable_Energy_Sustainability.pdf",
+    chapters: [],
   },
-  "pages": 452,
-  "chapterCount": null,
-  "chapters": [],
-  "track": "desalination",
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "المجلد الجامع لسلسلة تحلية المياه: المجلدات الأربعة في ملف واحد، 452 صفحة. يغذّي مسار تحلية المياه.",
-   "en": "The collected desalination volume: the four volumes in one file, 452 pages. It feeds the desalination track."
+  {
+    id: "vol-desal-1-4",
+    series: { ar: "الموسوعة الهندسية الشاملة لتحلية مياه البحر ومحطات إنتاج مياه الشرب", en: "Seawater desalination" },
+    n: 0,
+    of: 6,
+    title: { ar: "المجلدات من الأول للرابع: ملف واحد مجمّع", en: "Volumes 1–4: one collected file" },
+    pages: null,
+    status: "offsite",
+    track: "desalination",
+    file: null,
+    chapters: [],
   },
-  "file": null
- },
- {
-  "id": "vol-umbrella",
-  "series": {
-   "ar": "المرجع الجامع",
-   "en": "Umbrella reference"
+  {
+    id: "vol-umbrella",
+    series: null,
+    n: 0,
+    of: null,
+    title: { ar: "المرجع الجامع للمنصة", en: "The platform's umbrella reference" },
+    pages: null,
+    status: "unavailable",
+    track: null,
+    file: null,
+    chapters: [],
   },
-  "n": 0,
-  "of": null,
-  "title": {
-   "ar": "المرجع الجامع للمنصة",
-   "en": "The platform's umbrella reference"
-  },
-  "pages": 33,
-  "chapterCount": 8,
-  "chapters": [],
-  "track": null,
-  "topics": [],
-  "status": "progress",
-  "summary": {
-   "ar": "مجلد قصير في ثمانية فصول و33 صفحة، يربط موضوعات المسارات التسعة ببعضها ويشرح الترتيب الذي تُدرَّس به. أسماء الفصول تُنقل من الفهرس عند وصول الملف.",
-   "en": "A short volume in eight chapters and 33 pages that links the topics of all nine tracks and explains the order they are taught in. Chapter titles are taken from the contents page when the file arrives."
-  },
-  "file": null
- }
-] as const;
-export type Volume = (typeof volumes)[number];
+];
+
+export const VOLUME_STATUS_LABEL: Record<VolumeStatus, string> = {
+  received: "مستلم — الملف عندنا ومقيس",
+  offsite: "مستلم عند المستخدم — الملف مش متاح للمنصة دلوقتي",
+  unavailable: "غير متاح",
+};
