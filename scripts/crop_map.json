@@ -4533,6 +4533,36 @@
    "v": "⁦36.67⁩"
   }
  ],
+ "fl-s1-e7": [
+  {
+   "crop": "/downloads/fl-s1-crops/05-19-p90-e7-1.png",
+   "crop_kind": "page",
+   "page": 90,
+   "source_id": "SRC/HEC-22",
+   "v": "⁦46⁩"
+  },
+  {
+   "crop": "/downloads/fl-s1-crops/05-19-p90-e7-1.png",
+   "crop_kind": "page",
+   "page": 90,
+   "source_id": "SRC/HEC-22",
+   "v": "⁦61⁩"
+  },
+  {
+   "crop": "/downloads/fl-s1-crops/05-19-p90-e7-1.png",
+   "crop_kind": "page",
+   "page": 90,
+   "source_id": "SRC/HEC-22",
+   "v": "⁦0.005⁩"
+  },
+  {
+   "crop": "/downloads/fl-s1-crops/05-19-p90-e7-1.png",
+   "crop_kind": "page",
+   "page": 90,
+   "source_id": "SRC/HEC-22",
+   "v": "⁦0.04⁩"
+  }
+ ],
  "fm-s1-e1": [
   {
    "crop": "/downloads/fm-s1-crops/01-02-p688-e1-1.png",
