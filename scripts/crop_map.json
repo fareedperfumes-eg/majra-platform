@@ -3771,6 +3771,34 @@
       "crop": "/downloads/fm-s1-crops/01-05-osx-p689-e4-1.png",
       "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1"
+    },
+    {
+      "page": 38,
+      "v": "⁦7°⁩",
+      "crop": "/downloads/navpers_p38-046-48100e91.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NAVPERS-10788B"
+    },
+    {
+      "page": 45,
+      "v": "⁦37°⁩",
+      "crop": "/downloads/navpers_p45-053-9c4c0b42.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NAVPERS-10788B"
+    },
+    {
+      "page": 45,
+      "v": "⁦53°⁩",
+      "crop": "/downloads/navpers_p45-053-9c4c0b42.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NAVPERS-10788B"
+    },
+    {
+      "page": 45,
+      "v": "⁦30°⁩",
+      "crop": "/downloads/navpers_p45-053-9c4c0b42.png",
+      "crop_kind": "page",
+      "source_id": "SRC/NAVPERS-10788B"
     }
   ],
   "fm-s1-e4": [
