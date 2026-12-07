@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/about/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://fareedperfumes-eg.github.io/majra-platform/account/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://fareedperfumes-eg.github.io/majra-platform/admin/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/ask/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/bank/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/calculators/</loc><lastmod>2026-12-07</lastmod></url>
@@ -178,6 +180,8 @@
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/library/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/library/ports/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/media/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://fareedperfumes-eg.github.io/majra-platform/my/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://fareedperfumes-eg.github.io/majra-platform/progress/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/projects/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/read/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/references/</loc><lastmod>2026-12-07</lastmod></url>
@@ -509,6 +513,8 @@
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/sims/settling-column/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/sims/soil-compaction/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/sims/specific-energy-jump/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://fareedperfumes-eg.github.io/majra-platform/status/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://fareedperfumes-eg.github.io/majra-platform/teacher/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/tools/account/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/tools/achievements/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fareedperfumes-eg.github.io/majra-platform/tools/admin/</loc><lastmod>2026-12-07</lastmod></url>
