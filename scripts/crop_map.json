@@ -5413,5 +5413,41 @@
       "crop_kind": "page",
       "source_id": "SRC/EGLE-EDENVILLE-2020"
     }
+  ],
+  "rt-s1-e13": [
+    {
+      "page": 10,
+      "v": "⁦7⁩",
+      "crop": "/downloads/rt-s1-crops/22-13-p10-e13-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USGS-TM-4A3"
+    }
+  ],
+  "rt-s1-e14": [
+    {
+      "page": 1261,
+      "v": "⁦0.11⁩",
+      "crop": "/downloads/rt-s1-crops/22-14-p1261-e14-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/IPCC-AR6-WG1-CH9"
+    }
+  ],
+  "rt-s1-e15": [
+    {
+      "page": 36,
+      "v": "⁦2007⁩",
+      "crop": "/downloads/rt-s1-crops/22-15-p36-e15-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/FHWA-HIF-23-008"
+    }
+  ],
+  "rt-s1-e16": [
+    {
+      "page": 14,
+      "v": "⁦65⁩",
+      "crop": "/downloads/rt-s1-crops/22-16-p14-e16-1.png",
+      "crop_kind": "page",
+      "source_id": "SRC/ORI-RCR-INTRO"
+    }
   ]
 }
