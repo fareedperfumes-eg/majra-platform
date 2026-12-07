@@ -24,7 +24,7 @@ export const viewport: Viewport = {
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
-const themeInit = `(function(){try{var t=localStorage.getItem("majra:theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})();`;
+const themeInit = `(function(){try{var sk=new URLSearchParams(location.search).get("skin");if(sk){document.documentElement.dataset.skin=sk;}var t=localStorage.getItem("majra:theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
