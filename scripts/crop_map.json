@@ -4639,5 +4639,70 @@
       "crop_kind": "page",
       "source_id": "SRC/NRCS-NEH-634"
     }
+  ],
+  "dm-s1-e2": [
+    {
+      "page": 188,
+      "v": "⁦31 قدم⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf233-233.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 188,
+      "v": "⁦29,700 yd³⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf233-233.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 188,
+      "v": "⁦55 قدم⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf233-233.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 188,
+      "v": "⁦135,500 yd³⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf233-233.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 188,
+      "v": "⁦1⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf233-233.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 192,
+      "v": "⁦10 قدم⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf237-237.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 287,
+      "v": "⁦100⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf-331.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 287,
+      "v": "⁦3⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf-331.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    },
+    {
+      "page": 287,
+      "v": "⁦1960⁩",
+      "crop": "/downloads/fm-s1-crops/15-02-sd-pdf-331.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-SMALL-DAMS"
+    }
   ]
 }
