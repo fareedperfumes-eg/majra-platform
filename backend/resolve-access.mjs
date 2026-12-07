@@ -109,7 +109,8 @@ if (process.argv[1] && process.argv[1].endsWith("resolve-access.mjs")) {
   const u2 = { id: "u2", groupIds: ["g-nov"] };
   const u3 = { id: "u3", groupIds: [] };
 
-  assert(resolveAccess({ rules, user: u1, ancestors, now }).state === "paid", "قاعدة الوحدة تغلب السلسلة (مجموعة paid)");
+  assert(resolveAccess({ rules, user: u2, ancestors, now }).state === "paid", "قاعدة الوحدة تغلب السلسلة (مجموعة paid)");
+  assert(resolveAccess({ rules, user: u1, ancestors, now }).state === "open", "خارج المجموعة: قاعدة المستخدم على السلسلة تغلب «كل الناس»");
   assert(resolveAccess({ rules: rules.filter((r) => r.id !== "r4"), user: u1, ancestors, now }).state === "open", "قاعدة المستخدم تغلب «كل الناس» على نفس السلسلة");
   assert(resolveAccess({ rules: rules.filter((r) => r.id !== "r4"), user: u3, ancestors, now }).state === "locked", "غير المستخدم يقع على قاعدة السلسلة المقفولة");
   assert(resolveAccess({ rules: [], user: u3, ancestors, now }).state === "open", "صفر قواعد = مفتوح");

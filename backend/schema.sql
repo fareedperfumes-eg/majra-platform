@@ -90,3 +90,31 @@ create table if not exists level_requirements (
   min_score int not null default 70 check (min_score between 0 and 100),
   require_certificate boolean not null default true
 );
+
+-- ============================================================
+-- بطاقات الوحدات (المخطط: unit_id · type · title · body · figure · source_ref)
+-- قواعد المحتوى:
+--   * جسم البطاقة بصياغة المنصة، ممنوع نقل جملة من مصدر all-rights-reserved.
+--   * quote_ok = true فقط لو المصدر public-domain (USBR · USACE · NRCS · FAO ·
+--     FHWA · NASA · USGS) أو من مجلدات الموسوعة. غير كده false.
+--   * source_ref للأدمن فقط — ممنوع يخرج في أي رد للطالب.
+-- ============================================================
+create table if not exists unit_cards (
+  id          text primary key,                 -- معرّف البطاقة (V8.0.001)
+  unit_id     text not null,                    -- كود الوحدة في المنهج (مثال 02-07)
+  type        text not null check (type in ('concept','rule','number','example','mistake','check')),
+  title       text not null,
+  body        text not null,
+  figure      jsonb,                            -- اختياري: {kind, ref, alt}
+  source_ref  jsonb not null,                   -- للأدمن فقط
+  quote_ok    boolean not null default false,
+  sort        int not null default 0,
+  created_at  timestamptz not null default now()
+);
+create index if not exists unit_cards_unit_idx on unit_cards (unit_id, sort);
+
+-- عرض الطالب: من غير source_ref
+create or replace view unit_cards_public as
+  select id, unit_id, type, title, body, figure, sort
+  from unit_cards
+  order by unit_id, sort;
