@@ -89,6 +89,11 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
         </div>
       </nav>
 
+      <div className="mb-3 flex flex-wrap items-center gap-2">
+        <Link href={`/series/${ep.id}/cards/`} className="chip inline-flex items-center gap-1">
+          اقرأها بطاقات
+        </Link>
+      </div>
       <div className="grid gap-4 md:grid-cols-[1fr_240px] md:items-start">
         {ep.idea ? (
           <section className="card border-s-2 border-s-accent/50 p-4">
