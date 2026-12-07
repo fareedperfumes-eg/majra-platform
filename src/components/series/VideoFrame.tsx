@@ -65,7 +65,7 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
         )}
       </div>
       <figcaption className="border-t border-line px-3 py-2 text-[11px] leading-6 text-muted">
-        {src ? note ?? label : "الإطار محجوز للفيديو — بيتجهّز"}
+        {src ? note ?? label : "إطار محجوز للفيديو"}
       </figcaption>
     </figure>
   );
