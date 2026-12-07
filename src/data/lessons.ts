@@ -19,6 +19,7 @@ import { reuseLesson } from "@/data/lesson-reuse";
 import { waterSourcesLesson } from "@/data/lesson-water-sources";
 import { coagulationLesson } from "@/data/lesson-water-coagulation";
 import { waterCharacteristicsLesson } from "@/data/lesson-water-characteristics";
+import { sedimentationLesson } from "@/data/lesson-water-sedimentation";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -46,6 +47,7 @@ export const lessons: Lesson[] = [
   waterSourcesLesson,
   coagulationLesson,
   waterCharacteristicsLesson,
+  sedimentationLesson,
   {
     slug: "manning-equation",
     trackId: "university",
