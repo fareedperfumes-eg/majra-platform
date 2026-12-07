@@ -75,7 +75,7 @@ export const sources: SourceRecord[] = [
     authors: "Great Lakes-Upper Mississippi River Board of State and Provincial Public Health and Environmental Managers",
     publisher: "Great Lakes-Upper Mississippi River Board",
     year: "2014",
-    pages: "70-1…70-6 · 90-1…90-15",
+    pages: "60-1…60-9 · 70-1…70-6 · 90-1…90-17 · 110-1…110-4",
     url: "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/pti/10wastewaterstandards-2014.pdf",
     evidence: "page",
     language: "الإنجليزية",
@@ -86,7 +86,7 @@ export const sources: SourceRecord[] = [
     tier: "A",
     status: "VERIFIED",
     note:
-      "الطبعة 2014. الترخيص اتأكد من صفحة الحقوق في الوثيقة نفسها: إشعار حقوق للمجلس + تصريح بإعادة النشر بشرط الإسناد. الفصل 70 (Settling) ص 70-1…70-6 منقول من طبقة نص رقمية في الملف مش OCR. ترقيم الصفحات المطبوعة بحسب الفصل: صفحة PDF 89 = 70-1، وكل إحالة في الدروس بالرقم المطبوع.",
+      "الطبعة 2014. الترخيص اتأكد من صفحة الحقوق في الوثيقة نفسها: إشعار حقوق للمجلس + تصريح بإعادة النشر بشرط الإسناد. الفصول المقروءة: 60 (Screening/Grit/Equalization) ص 60-1…60-9، 70 (Settling) ص 70-1…70-6، 90 (Secondary Clarifiers + إزالة المغذيات) ص 90-1…90-17، 110 (Supplemental Treatment) ص 110-1…110-4. النصوص كلها اتقريت من صور الصفحات، والأرقام اتراجعت بالعين على الصورة مش من طبقة النص. ترقيم الصفحات المطبوعة بحسب الفصل: صفحة PDF 89 = 70-1، وكل إحالة في الدروس بالرقم المطبوع.",
   },
   {
     srcId: "SRC-0006",

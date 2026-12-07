@@ -11,6 +11,8 @@ import { activatedSludgeLesson } from "@/data/lesson-activated-sludge";
 import { wastewaterCharacteristicsLesson } from "@/data/lesson-wastewater-characteristics";
 import { sludgeHandlingLesson } from "@/data/lesson-sludge-handling";
 import { primaryTreatmentLesson } from "@/data/lesson-primary-treatment";
+import { screeningGritLesson } from "@/data/lesson-screening-grit";
+import { nutrientRemovalLesson } from "@/data/lesson-nutrient-removal";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -30,6 +32,8 @@ export const lessons: Lesson[] = [
   wastewaterCharacteristicsLesson,
   sludgeHandlingLesson,
   primaryTreatmentLesson,
+  screeningGritLesson,
+  nutrientRemovalLesson,
   {
     slug: "manning-equation",
     trackId: "university",
