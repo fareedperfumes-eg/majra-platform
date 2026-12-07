@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { curriculum } from "@/data/curriculum";
 import { seasons } from "@/data/series";
 import Link from "next/link";
+import coverage from "@/data/coverage.json";
+import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "المنهج الأكاديمي",
@@ -32,6 +34,9 @@ export default function CurriculumPage() {
         <p className="eyebrow">المنهج الأكاديمي</p>
         <h1 className="section-title mt-1">المنهج كما وصل، بلا إضافة</h1>
         <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">{c.layersNote}</p>
+        <p className="mt-2 text-[11px] leading-7 text-muted">
+          التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪.
+        </p>
       </header>
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">

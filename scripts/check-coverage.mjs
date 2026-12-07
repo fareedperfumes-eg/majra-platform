@@ -1,0 +1,72 @@
+#!/usr/bin/env node
+/**
+ * scripts/check-coverage.mjs — بوابة التغطية.
+ * بتحسب التغطية من ملفات الحلقات نفسها (مش من أي رقم مكتوب)، وتقارنها بثلاث حاجات:
+ *   ١) الرقم المطبوع في out/series/index.html
+ *   ٢) الرقم المطبوع في out/curriculum/index.html
+ *   ٣) src/data/coverage.json (اللي البناء كتبه)
+ * أي اختلاف = فشل، والبناء يقف. كده الرقم ما يقدرش يكذب بعد أي دفعة حلقات.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
+const AR = "٠١٢٣٤٥٦٧٨٩";
+const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.indexOf(d))).replace(/[^\d]/g, ""));
+
+// ── الحساب المستقل من الملفات
+const covered = new Set();
+const dir = path.join(ROOT, "content/series");
+for (const s of fs.readdirSync(dir)) {
+  const d = path.join(dir, s);
+  if (!fs.statSync(d).isDirectory()) continue;
+  for (const f of fs.readdirSync(d)) {
+    if (!/^e\d+\.json$/.test(f)) continue;
+    const ep = JSON.parse(fs.readFileSync(path.join(d, f), "utf8"));
+    for (const u of ep.units ?? []) {
+      const code = typeof u === "string" ? u : u.code;
+      if (code) covered.add(code);
+    }
+  }
+}
+const src = read("src/data/curriculum.ts");
+const cur = JSON.parse(src.slice(src.indexOf("= {") + 2, src.lastIndexOf("}") + 1));
+const total = cur.series.reduce((a, s) => a + (s.units ?? []).length, 0);
+const percent = total ? Math.round((covered.size / total) * 100) : 0;
+
+const fails = [];
+const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), console.log("✗", msg)));
+
+// ── الرقم المطبوع في الصفحتين
+// React بيحط <!-- --> بين النص والأرقام، فبنشيله قبل المطابقة.
+const PAT = /التغطية:\s*([٠-٩]+)\s*من\s*([٠-٩]+)\s*وحدة\s*—\s*([٠-٩]+)٪/;
+for (const page of ["out/series/index.html", "out/curriculum/index.html"]) {
+  if (!fs.existsSync(path.join(ROOT, page))) {
+    fails.push(`${page} مش موجود`);
+    console.log("✗", `${page} مش موجود`);
+    continue;
+  }
+  const m = read(page).replace(/<!-- -->/g, "").match(PAT);
+  if (!m) {
+    fails.push(`${page}: جملة التغطية مش موجودة`);
+    console.log("✗", `${page}: جملة التغطية مش موجودة`);
+    continue;
+  }
+  const [c1, t1, p1] = [toNum(m[1]), toNum(m[2]), toNum(m[3])];
+  ok(c1 === covered.size, `${page}: المطبوع ${c1} = المحسوب ${covered.size}`);
+  ok(t1 === total, `${page}: إجمالي ${t1} = ${total} وحدة في المنهج`);
+  ok(p1 === percent, `${page}: النسبة ${p1}٪ = ${percent}٪`);
+}
+
+// ── الملف المولَّد
+const json = JSON.parse(read("src/data/coverage.json"));
+ok(json.covered === covered.size && json.total === total && json.percent === percent,
+  `coverage.json: ${json.covered}/${json.total} (${json.percent}٪) = المحسوب ${covered.size}/${total} (${percent}٪)`);
+
+if (fails.length) {
+  console.error(`\nفشل فحص التغطية: ${fails.length}`);
+  process.exit(1);
+}
+console.log(`\nالتغطية ${covered.size} من ${total} وحدة (${percent}٪) — مطابقة في الصفحتين وفي الملف.`);

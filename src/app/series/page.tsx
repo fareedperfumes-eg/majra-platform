@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ar } from "@/lib/ar";
 import Link from "next/link";
 import { allEpisodes, episodesWithVideo, episodesWithoutVideo, seasons } from "@/data/series";
+import coverage from "@/data/coverage.json";
 
 export const metadata: Metadata = {
   title: "السلاسل",
@@ -22,6 +23,9 @@ export default function SeriesPage() {
           {ar(allEpisodes.length)} حلقة في {ar(written)} سلاسل، بترتيب القوس التعليمي لا بترتيب الفهرس.
           {" "}
           {ar(episodesWithVideo)} منها بفيديو، و{ar(episodesWithoutVideo)} نصّها كامل وسكربت فيديوها جاهز.
+        </p>
+        <p className="mt-2 text-[11px] leading-7 text-muted">
+          التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪.
         </p>
         <p className="mt-2 text-[11px] leading-7 text-warn">
           نطاق الصفحة: دي الحلقات المكتوبة فعلًا. المنهج فيه {ar(PLANNED_SERIES)} سلسلة مخططة بـ{ar(470)} وحدة،
