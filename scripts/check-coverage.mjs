@@ -18,6 +18,7 @@ const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.index
 
 // ── الحساب المستقل من الملفات
 const covered = new Set();
+const fails0 = [];
 let episodes = 0;
 const seriesSet = new Set();
 const dir = path.join(ROOT, "content/series");
@@ -35,12 +36,36 @@ for (const s of fs.readdirSync(dir)) {
     }
   }
 }
+// وحدات متغطّاة بالإحالة: series.json بيفرّض referrals بكود الوحدة + السلسلة + أرقام الحلقات.
+// الوحدة بتتحسب مغطّاة لأنها مشروحة بالكامل في سلسلة تانية، من غير حلقة مكررة هنا.
+const referred = [];
+for (const s of fs.readdirSync(dir)) {
+  const d = path.join(dir, s);
+  if (!fs.statSync(d).isDirectory()) continue;
+  const metaPath = path.join(d, "series.json");
+  if (!fs.existsSync(metaPath)) continue;
+  const meta = JSON.parse(fs.readFileSync(metaPath, "utf8"));
+  for (const r of meta.referrals ?? []) {
+    if (!r?.code) continue;
+    const target = path.join(dir, String(r.series ?? ""));
+    for (const n of r.eps ?? []) {
+      const f = path.join(target, `e${n}.json`);
+      if (!fs.existsSync(f)) {
+        fails0.push(`${meta.id}: إحالة ${r.code} بتشاور على حلقة مش موجودة (${r.series} e${n})`);
+      }
+    }
+    if (!covered.has(r.code)) referred.push(`${meta.id}:${r.code}`);
+    covered.add(r.code);
+  }
+}
+
 const src = read("src/data/curriculum.ts");
 const cur = JSON.parse(src.slice(src.indexOf("= {") + 2, src.lastIndexOf("}") + 1));
 const total = cur.series.reduce((a, s) => a + (s.units ?? []).length, 0);
 const percent = total ? Math.round((covered.size / total) * 100) : 0;
 
 const fails = [];
+fails.push(...fails0);
 const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), console.log("✗", msg)));
 
 // ── الرقم المطبوع في الصفحتين

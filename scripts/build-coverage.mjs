@@ -30,6 +30,22 @@ for (const s of fs.readdirSync(seriesDir)) {
   }
 }
 
+// ── وحدات متغطّاة بالإحالة: series.json بيفرّض referrals (كود وحدة + سلسلة + حلقات)
+//    الوحدة بتتحسب مغطّاة لأنها مشروحة بالكامل في سلسلة تانية، والحلقة مش بتتكرر.
+let referred = 0;
+for (const s of fs.readdirSync(seriesDir)) {
+  const dir = path.join(seriesDir, s);
+  if (!fs.statSync(dir).isDirectory()) continue;
+  const metaPath = path.join(dir, "series.json");
+  if (!fs.existsSync(metaPath)) continue;
+  const meta = JSON.parse(fs.readFileSync(metaPath, "utf8"));
+  for (const r of meta.referrals ?? []) {
+    if (!r?.code) continue;
+    if (!covered.has(r.code)) referred++;
+    covered.add(r.code);
+  }
+}
+
 // ── إجمالي وحدات المنهج
 const src = read("src/data/curriculum.ts");
 const at = src.indexOf("= {");
@@ -43,8 +59,9 @@ const out = {
   total,
   percent,
   episodes,
+  referred,
   series: new Set(fs.readdirSync(seriesDir).filter((d) => fs.statSync(path.join(seriesDir, d)).isDirectory())).size,
   generated: "scripts/build-coverage.mjs",
 };
 fs.writeFileSync(path.join(ROOT, "src/data/coverage.json"), JSON.stringify(out, null, 1) + "\n");
-console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · ${episodes} حلقة في ${out.series} سلاسل`);
+console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة`);
