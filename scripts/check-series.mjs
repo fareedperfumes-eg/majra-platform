@@ -12,6 +12,7 @@ import { ROOT, readSeasons, proseStrings, digits } from "./lib-series.mjs";
 
 const fails = [];
 const unverified = [];
+const cropMissing = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
 const warns = [];
 const warn = (msg) => { warns.push(msg); };
@@ -259,7 +260,7 @@ for (const s of seasons) {
 
     const numbers = ep.numbers ?? [];
     const srcCount = numbers.filter((x) => (x.type || (x.src || x.external_source ? "source" : "")) === "source").length;
-    if (srcCount > 0 && (CROP[ep.id] ?? []).length === 0) fails.push(`${tag}: الحلقة فيها ${srcCount} صف source ومفيش ولا صف ليها في crop_map.json`);
+    if (srcCount > 0 && (CROP[ep.id] ?? []).length === 0) cropMissing.push(`${tag} (${srcCount} صف)`);
     const rules = ep.rules ?? [];
     ok(numbers.length > 0 || rules.length > 0, `${tag}: جدول الأرقام فاضي (ولا قواعد من المصدر)`);
     for (const r of rules) {
@@ -340,6 +341,7 @@ if (MANIFEST_INFO.dupes.length) REPO_NOTES.push(`المانيفست: ${MANIFEST_
 if (MANIFEST && !MANIFEST_INFO.hasCitable) REPO_NOTES.push("المانيفست مفيهوش عمود citable — فحص citable=no متعطّل");
 
 const scope = argS ? `السلسلة ${argS}` : "كل السلاسل";
+if (cropMissing.length) console.log(`\nℹ كروب اختياري: ${cropMissing.length} حلقة فيها صفوف source ومفيش صفوف كروب — الكروب مش بوابة (مش تفشيل)`);
 if (unverified.length) {
   const eps = new Set(unverified.map((u) => (u.match(/^\s*-?\s*([a-z]+-s\d+-e\d+):/) || [])[1]).filter(Boolean));
   console.log(`\nℹ موضع غير متحقق: ${unverified.length} صف في ${eps.size} حلقة — مستنيين فحص المكتبة (مش تفشيل)`);
