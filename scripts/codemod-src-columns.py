@@ -74,7 +74,26 @@ def main():
                 continue
             ref = rows.get((series, ep, i))
             if ref is None or (ref['src'] or '') != (row.get('src') or ''):
-                stats['row_not_matched'] += 1
+                code = None; source = None
+                m2 = re.search(r'SRC[\-/]0*(\d+)', str(row.get('source_id') or '')) or \
+                     re.search(r'SRC[\-/]0*(\d+)', str(row.get('src') or ''))
+                if m2:
+                    code = m2.group(1); source = 'src_dash'
+                page, page_source, page_pdf = classify_page(row.get('src') or '')
+                if code:
+                    row['code'] = code; row['code_source'] = source
+                    stats['code_src_dash'] += 1
+                else:
+                    row['code'] = None
+                    stats['code_null'] += 1
+                if page is not None and 'page' not in row:
+                    row['page'] = page; row['page_source'] = page_source
+                    stats['page_' + page_source] += 1
+                if page_pdf is not None:
+                    row['page_pdf'] = page_pdf
+                    stats['page_pdf'] += 1
+                stats['row_derived'] += 1
+                changed = True
                 continue
             code = None; source = None
             note = ref['code_notation'].strip()

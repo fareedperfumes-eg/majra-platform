@@ -260,7 +260,9 @@
    "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-5",
    "crop": "/downloads/ex-s1-crops/20-25-p4-5-e25-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/99"
+   "source_id": "SRC/99",
+   "code": "99",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦6⁩",
@@ -268,7 +270,9 @@
    "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-3",
    "crop": "/downloads/ex-s1-crops/20-25-p4-3-e25-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/99"
+   "source_id": "SRC/99",
+   "code": "99",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦1⁩",
@@ -276,7 +280,9 @@
    "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-5",
    "crop": "/downloads/ex-s1-crops/20-25-p4-5-e25-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/99"
+   "source_id": "SRC/99",
+   "code": "99",
+   "code_source": "src_dash"
   }
  ],
  "rules": [

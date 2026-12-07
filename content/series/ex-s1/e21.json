@@ -184,7 +184,11 @@
    "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تقدير مقارنة المشروعات — ص5",
    "crop": "/downloads/ex-s1-crops/20-21-p5-e21-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/146"
+   "source_id": "SRC/146",
+   "code": "146",
+   "code_source": "src_dash",
+   "page": 5,
+   "page_source": "prose"
   },
   {
    "v": "⁦40⁩",
@@ -192,7 +196,11 @@
    "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تقدير مقارنة المشروعات — ص5",
    "crop": "/downloads/ex-s1-crops/20-21-p5-e21-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/146"
+   "source_id": "SRC/146",
+   "code": "146",
+   "code_source": "src_dash",
+   "page": 5,
+   "page_source": "prose"
   },
   {
    "v": "⁦15⁩",
@@ -200,7 +208,11 @@
    "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تقدير المساحة — ص5",
    "crop": "/downloads/ex-s1-crops/20-21-p5-e21-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/146"
+   "source_id": "SRC/146",
+   "code": "146",
+   "code_source": "src_dash",
+   "page": 5,
+   "page_source": "prose"
   },
   {
    "v": "⁦35⁩",
@@ -208,7 +220,11 @@
    "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، التقدير البارامتري — ص5",
    "crop": "/downloads/ex-s1-crops/20-21-p5-e21-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/146"
+   "source_id": "SRC/146",
+   "code": "146",
+   "code_source": "src_dash",
+   "page": 5,
+   "page_source": "prose"
   },
   {
    "v": "⁦10⁩",
@@ -216,7 +232,11 @@
    "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، التقدير البارامتري وحصر الكميات — ص6",
    "crop": "/downloads/ex-s1-crops/20-21-p6-e21-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/146"
+   "source_id": "SRC/146",
+   "code": "146",
+   "code_source": "src_dash",
+   "page": 6,
+   "page_source": "prose"
   },
   {
    "v": "⁦7.5⁩",
@@ -224,7 +244,11 @@
    "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، حصر الكميات — ص6",
    "crop": "/downloads/ex-s1-crops/20-21-p6-e21-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/146"
+   "source_id": "SRC/146",
+   "code": "146",
+   "code_source": "src_dash",
+   "page": 6,
+   "page_source": "prose"
   },
   {
    "v": "⁦80⁩",
@@ -232,7 +256,11 @@
    "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تحليل بنود التنفيذ — ص6",
    "crop": "/downloads/ex-s1-crops/20-21-p6-e21-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/146"
+   "source_id": "SRC/146",
+   "code": "146",
+   "code_source": "src_dash",
+   "page": 6,
+   "page_source": "prose"
   },
   {
    "v": "⁦20⁩",
@@ -240,7 +268,11 @@
    "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تحليل بنود التنفيذ — ص6",
    "crop": "/downloads/ex-s1-crops/20-21-p6-e21-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/146"
+   "source_id": "SRC/146",
+   "code": "146",
+   "code_source": "src_dash",
+   "page": 6,
+   "page_source": "prose"
   }
  ],
  "rules": [

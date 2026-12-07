@@ -172,7 +172,9 @@
    "src": "USACE Contractor's Guide to Contract Administration (Sacramento District، يوليو 2002) — الفصل 2، المراسلات، البند 4 — ص2-7",
    "crop": "/downloads/ex-s1-crops/20-02-p2-7-e2-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   }
  ],
  "rules": [

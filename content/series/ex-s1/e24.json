@@ -205,7 +205,11 @@
    "src": "USBR Design of Small Dams (ط3) — ملف 74 المقتطع (Ch.11 end + Ch.12 O&M + Ch.13 start، PDF 529–569، 41 ص · 3,601,134 بايت، الإزاحة على المقتطع: المطبوع = PDF + 484) — الفصل 12، البند 12.1 برنامج التشغيل والصيانة — ص505",
    "crop": "/downloads/ex-s1-crops/20-24-p505-e24-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/74"
+   "source_id": "SRC/74",
+   "code": "74",
+   "code_source": "src_dash",
+   "page": 505,
+   "page_source": "prose"
   },
   {
    "v": "⁦6⁩",
@@ -213,7 +217,11 @@
    "src": "USBR Design of Small Dams (ط3) — ملف 74 المقتطع (Ch.11 end + Ch.12 O&M + Ch.13 start، PDF 529–569، 41 ص · 3,601,134 بايت، الإزاحة على المقتطع: المطبوع = PDF + 484) — الفصل 12، البند 12.1 — ص505",
    "crop": "/downloads/ex-s1-crops/20-24-p505-e24-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/74"
+   "source_id": "SRC/74",
+   "code": "74",
+   "code_source": "src_dash",
+   "page": 505,
+   "page_source": "prose"
   }
  ],
  "rules": [

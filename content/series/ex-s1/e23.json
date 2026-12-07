@@ -196,7 +196,11 @@
    "src": "OSHA 2202 Construction Industry Digest (2015، 80 ص) — ملف 100، القسم — قسم الحماية من السقوط — ص24",
    "crop": "/downloads/ex-s1-crops/20-23-p24-e23-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/100"
+   "source_id": "SRC/100",
+   "code": "100",
+   "code_source": "src_dash",
+   "page": 24,
+   "page_source": "prose"
   },
   {
    "v": "⁦5⁩",
@@ -204,7 +208,11 @@
    "src": "OSHA 2202 Construction Industry Digest (2015، 80 ص) — ملف 100، القسم — قسم الحفر والخنادق — ص21",
    "crop": "/downloads/ex-s1-crops/20-23-p21-e23-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/100"
+   "source_id": "SRC/100",
+   "code": "100",
+   "code_source": "src_dash",
+   "page": 21,
+   "page_source": "prose"
   },
   {
    "v": "⁦2⁩",
@@ -212,7 +220,11 @@
    "src": "OSHA 2202 Construction Industry Digest (2015، 80 ص) — ملف 100، القسم — قسم الحفر والخنادق — ص21",
    "crop": "/downloads/ex-s1-crops/20-23-p21-e23-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/100"
+   "source_id": "SRC/100",
+   "code": "100",
+   "code_source": "src_dash",
+   "page": 21,
+   "page_source": "prose"
   }
  ],
  "rules": [

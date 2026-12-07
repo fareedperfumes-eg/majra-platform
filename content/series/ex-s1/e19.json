@@ -201,7 +201,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفصيل التكلفة وطلب الدفع — ص2-14",
    "crop": "/downloads/ex-s1-crops/20-19-p2-14-e19-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦5⁩",
@@ -209,7 +211,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفصيل التكلفة وطلب الدفع — ص2-14",
    "crop": "/downloads/ex-s1-crops/20-19-p2-14-e19-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦1⁩",
@@ -217,7 +221,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
    "crop": "/downloads/ex-s1-crops/20-19-p2-55-e19-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦3⁩",
@@ -225,7 +231,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
    "crop": "/downloads/ex-s1-crops/20-19-p2-55-e19-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦2⁩",
@@ -233,7 +241,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
    "crop": "/downloads/ex-s1-crops/20-19-p2-55-e19-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   }
  ],
  "rules": [

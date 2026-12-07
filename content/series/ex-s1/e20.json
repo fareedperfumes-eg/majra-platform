@@ -196,7 +196,11 @@
    "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 4، قواعد الأنشطة: مُدد الأنشطة — ص60",
    "crop": "/downloads/ex-s1-crops/20-20-p60-e20-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/220"
+   "source_id": "SRC/220",
+   "code": "220",
+   "code_source": "src_dash",
+   "page": 60,
+   "page_source": "prose"
   },
   {
    "v": "⁦10⁩",
@@ -204,7 +208,11 @@
    "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 4، قواعد الأنشطة: علاقات الأنشطة — ص60",
    "crop": "/downloads/ex-s1-crops/20-20-p60-e20-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/220"
+   "source_id": "SRC/220",
+   "code": "220",
+   "code_source": "src_dash",
+   "page": 60,
+   "page_source": "prose"
   },
   {
    "v": "⁦30⁩",
@@ -212,7 +220,11 @@
    "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 5، مراجعة نظرة الثلاثين يوم — ص83",
    "crop": "/downloads/ex-s1-crops/20-20-p83-e20-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/220"
+   "source_id": "SRC/220",
+   "code": "220",
+   "code_source": "src_dash",
+   "page": 83,
+   "page_source": "prose"
   },
   {
    "v": "⁦5⁩",
@@ -220,7 +232,11 @@
    "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 5، التواريخ الفعلية — ص83",
    "crop": "/downloads/ex-s1-crops/20-20-p83-e20-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/220"
+   "source_id": "SRC/220",
+   "code": "220",
+   "code_source": "src_dash",
+   "page": 83,
+   "page_source": "prose"
   },
   {
    "v": "⁦100⁩",
@@ -228,7 +244,11 @@
    "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 5، المراجعة التفصيلية — ص83",
    "crop": "/downloads/ex-s1-crops/20-20-p83-e20-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/220"
+   "source_id": "SRC/220",
+   "code": "220",
+   "code_source": "src_dash",
+   "page": 83,
+   "page_source": "prose"
   }
  ],
  "rules": [

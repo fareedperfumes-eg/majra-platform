@@ -188,7 +188,11 @@
    "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: الضمانات — ص12",
    "crop": "/downloads/ex-s1-crops/20-22-p12-e22-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/143"
+   "source_id": "SRC/143",
+   "code": "143",
+   "code_source": "src_dash",
+   "page": 12,
+   "page_source": "prose"
   },
   {
    "v": "⁦10⁩",
@@ -196,7 +200,11 @@
    "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: الضمانات — ص12",
    "crop": "/downloads/ex-s1-crops/20-22-p12-e22-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/143"
+   "source_id": "SRC/143",
+   "code": "143",
+   "code_source": "src_dash",
+   "page": 12,
+   "page_source": "prose"
   },
   {
    "v": "⁦14⁩",
@@ -204,7 +212,11 @@
    "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد — ص12",
    "crop": "/downloads/ex-s1-crops/20-22-p12-e22-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/143"
+   "source_id": "SRC/143",
+   "code": "143",
+   "code_source": "src_dash",
+   "page": 12,
+   "page_source": "prose"
   },
   {
    "v": "⁦5⁩",
@@ -212,7 +224,11 @@
    "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد — ص12",
    "crop": "/downloads/ex-s1-crops/20-22-p12-e22-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/143"
+   "source_id": "SRC/143",
+   "code": "143",
+   "code_source": "src_dash",
+   "page": 12,
+   "page_source": "prose"
   },
   {
    "v": "⁦60⁩",
@@ -220,7 +236,11 @@
    "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: صلاحية العرض — ص12",
    "crop": "/downloads/ex-s1-crops/20-22-p12-e22-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/143"
+   "source_id": "SRC/143",
+   "code": "143",
+   "code_source": "src_dash",
+   "page": 12,
+   "page_source": "prose"
   },
   {
    "v": "⁦1⁩",
@@ -228,7 +248,11 @@
    "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: شرط الجزاء — ص12",
    "crop": "/downloads/ex-s1-crops/20-22-p12-e22-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/143"
+   "source_id": "SRC/143",
+   "code": "143",
+   "code_source": "src_dash",
+   "page": 12,
+   "page_source": "prose"
   },
   {
    "v": "⁦30⁩",
@@ -236,7 +260,11 @@
    "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: مدة الدفع — ص12",
    "crop": "/downloads/ex-s1-crops/20-22-p12-e22-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/143"
+   "source_id": "SRC/143",
+   "code": "143",
+   "code_source": "src_dash",
+   "page": 12,
+   "page_source": "prose"
   }
  ],
  "rules": [

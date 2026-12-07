@@ -205,7 +205,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفاصيل الإرسال ونوع الإرسال — ص2-24",
    "crop": "/downloads/ex-s1-crops/20-17-p2-24-e17-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦10⁩",
@@ -213,7 +215,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، نوع الإرسال — ص2-24",
    "crop": "/downloads/ex-s1-crops/20-17-p2-24-e17-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦9⁩",
@@ -221,7 +225,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، نوع الإرسال — ص2-24",
    "crop": "/downloads/ex-s1-crops/20-17-p2-24-e17-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   }
  ],
  "rules": [

@@ -180,7 +180,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-19",
    "crop": "/downloads/ex-s1-crops/20-15-p2-19-e15-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦3⁩",
@@ -188,7 +190,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
    "crop": "/downloads/ex-s1-crops/20-15-p2-15-e15-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦10⁩",
@@ -196,7 +200,9 @@
    "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
    "crop": "/downloads/ex-s1-crops/20-15-p2-15-e15-1.png",
    "crop_kind": "page",
-   "source_id": "SRC/153"
+   "source_id": "SRC/153",
+   "code": "153",
+   "code_source": "src_dash"
   }
  ],
  "rules": [

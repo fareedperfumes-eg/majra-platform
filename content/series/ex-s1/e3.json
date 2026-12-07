@@ -196,7 +196,9 @@
    "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ب) الأجهزة — ص3-2",
    "crop": "/downloads/ex-s1-crops/20-03-p3-2-e3-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/120"
+   "source_id": "SRC/120",
+   "code": "120",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦1⁩",
@@ -204,7 +206,9 @@
    "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ب) الأجهزة — ص3-2",
    "crop": "/downloads/ex-s1-crops/20-03-p3-2-e3-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/120"
+   "source_id": "SRC/120",
+   "code": "120",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦1:10000⁩",
@@ -212,7 +216,9 @@
    "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ب) الأجهزة — ص3-2",
    "crop": "/downloads/ex-s1-crops/20-03-p3-2-e3-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/120"
+   "source_id": "SRC/120",
+   "code": "120",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦100⁩",
@@ -220,7 +226,9 @@
    "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ج) التثبيت — ص3-2",
    "crop": "/downloads/ex-s1-crops/20-03-p3-2-e3-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/120"
+   "source_id": "SRC/120",
+   "code": "120",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦2⁩",
@@ -228,7 +236,9 @@
    "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ج) و(د) — ص3-2",
    "crop": "/downloads/ex-s1-crops/20-03-p3-2-e3-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/120"
+   "source_id": "SRC/120",
+   "code": "120",
+   "code_source": "src_dash"
   },
   {
    "v": "⁦0.01⁩",
@@ -236,7 +246,9 @@
    "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(د) التكرار — ص3-2",
    "crop": "/downloads/ex-s1-crops/20-03-p3-2-e3-2.png",
    "crop_kind": "page",
-   "source_id": "SRC/120"
+   "source_id": "SRC/120",
+   "code": "120",
+   "code_source": "src_dash"
   }
  ],
  "rules": [
