@@ -8,3 +8,5 @@ next-env.d.ts
 *.log
 .github/workflows/
 scripts/__pycache__/
+.deploy-closed
+.deploy
