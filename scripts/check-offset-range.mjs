@@ -7,6 +7,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 // --explain <كود>... يطبع كل بطاقة على الأكواد دي: نتيجتها وسببها بالنص.
 const EXPLAIN = process.argv.slice(2).filter((a) => /^\d+$/.test(a));
+console.log(`▶ بدء الفحص · ${new Date().toISOString()} · docs/page-offsets.csv`);
 const AR = (s) => s.replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660));
 function rangeOf(ch) {
   // خلية الباب ممكن تحمل أكتر من مدى («٣ أجزاء: PDF ١٦٦–١٧٢ · PDF ١٧٣–١٨٢ · PDF ١٨٣–٢٠٤»)
@@ -164,14 +165,17 @@ const KNOWN_CORRECTIONS = (() => {
 // دي مش غلطة بطاقة ولا غلطة صف، دي حاجة الوثيقة نفسها. بتتعدّ في خانتها.
 const DUP_PRINTED = (() => {
   const f = path.join(ROOT, "docs/duplicate-printed-pages.csv");
-  if (!fs.existsSync(f)) return new Map();
+  if (!fs.existsSync(f)) return new Set();
   const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
   const h = parseCsvLine(t[0]).map((x) => x.trim());
-  const ic = h.indexOf("code"), ip = h.indexOf("printed_page"), ik = h.indexOf("kind");
-  const map = new Map();
-  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) map.set(`${code}|${pg}`, (c[ik] || "").trim()); }
-  return map;
+  const ic = h.indexOf("code"), ip = h.indexOf("printed_page");
+  const set = new Set();
+  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) set.add(`${code}|${pg}`); }
+  return set;
 })();
+// صفحات الفهرس (المحتويات/الأشكال/الجداول): البطاقة اللي بتستشهد بيها بتطابق بالرقم
+// وبتفتكر إنها لقيت المحتوى. المطابقة الآلية لازم تستثنيها الأول. الملف بيتملي من المكتبة.
+let INDEX_STATS = { rows: 0, none: 0, kinds: {} };
 const INDEX_PAGES = (() => {
   const f = path.join(ROOT, "docs/index-pages.csv");
   if (!fs.existsSync(f)) return new Map();
@@ -179,7 +183,14 @@ const INDEX_PAGES = (() => {
   const h = parseCsvLine(t[0]).map((x) => x.trim());
   const ic = h.indexOf("code"), ip = h.indexOf("printed_page"), ik = h.indexOf("kind");
   const map = new Map();
-  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) map.set(`${code}|${pg}`, (c[ik] || "").trim()); }
+  let none = 0; const kinds = {};
+  for (const l of t.slice(1)) {
+    const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(), k = (c[ik] || "").trim();
+    if (!code || !pg) continue;
+    if (pg === "NONE") { none++; continue; }
+    map.set(`${code}|${pg}`, k); kinds[k] = (kinds[k] || 0) + 1;
+  }
+  INDEX_STATS = { rows: map.size, none, kinds };
   return map;
 })();
 const TEXT_FOUND_LATER = new Map(KNOWN_CORRECTIONS.filter((c) => c.field === "text_layer").map((c) => [c.code, `${c.old_value}→${c.new_value} · ${c.why}`]));
@@ -300,7 +311,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
         if (hitR.length === 1) {
           const ik = INDEX_PAGES.get(`${code}|${String(e.n)}`);
-          if (ik) { st.citedIndex = (st.citedIndex || 0) + 1; if (ik === "contents_start") st.citedIndexContents = (st.citedIndexContents || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
+          if (ik) { st.citedIndex = (st.citedIndex || 0) + 1; if (ik === "contents" || ik === "contents_start") st.citedIndexContents = (st.citedIndexContents || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
           if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++; st.byPrinted++; st.matchedCertain++;
           st.byRangeSrc["printed"] = (st.byRangeSrc["printed"] || 0) + 1;
           if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ${tok[1]} → داخل مدى مطبوع: صف ${hitR[0].ch || "?"} إزاحة ${hitR[0].off}`);
@@ -360,7 +371,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         if (rv) {
           // فوليو روماني: لو هو نفسه صفحة فهرس مسجّلة، دي استشهاد بفهرس مش استشهاد بمتن.
           const ikr = INDEX_PAGES.get(`${code}|${rom[1].toLowerCase()}`);
-          if (ikr) { st.citedIndex = (st.citedIndex || 0) + 1; if (ikr === "contents_start") st.citedIndexContents = (st.citedIndexContents || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
+          if (ikr) { st.citedIndex = (st.citedIndex || 0) + 1; if (ikr === "contents" || ikr === "contents_start") st.citedIndexContents = (st.citedIndexContents || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
           st.romanPage = (st.romanPage || 0) + 1; continue;
         }
       }
@@ -395,7 +406,13 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       let cand = rs.filter((r) => fam(r.scheme) === fam(scheme));
       // المفتاح المركّب (3.2) ابن للمفتاح 3: بطاقة بتستشهد «ص 3-5» لازم تلاقي الصف
       // اللي مفتاحه 3.2 كمان. المطابقة بالنص الكامل بترمي الصفوف الفرعية.
-      if (key) cand = cand.filter((r) => (r.key ? (r.key === key || r.key.startsWith(key + ".")) : r.ch.includes(key)));
+      // البادئة الرومانية جزء من رقم الباب مش من رقم الصفحة: «II.5-20» و«5-20» نفس الحاجة.
+      // التطبيع على الناحيتين — والمطابقة الكاملة الأول، والتطبيع لما تفشل.
+      const normK = (v) => String(v || "").replace(/^[IVXLC]+\./i, "");
+      if (key) cand = cand.filter((r) => {
+        if (!r.key) return r.ch.includes(key);
+        return r.key === key || r.key.startsWith(key + ".") || normK(r.key) === normK(key);
+      });
       if (!cand.length) {
         if (rs.some((r) => !r.col || r.col === "unclear")) {
           st.schemeUnverified++;
@@ -871,17 +888,20 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   const outsideDenom = st.cards - (reconSum - (st.paramVerified || 0));
   console.log(`تسوية الخانات: مجموعها ${reconSum} (منهم ${st.paramVerified || 0} خارج المقام: بلا صفحة) · بطاقات بكود وصفحة ${st.cards} · فرق ${outsideDenom}${outsideDenom === 0 ? " (الخانات بتجمع)" : " (بطاقات بره الخانات — لازم تفسير)"}`);
   {
+    // صفر نتيجة ≠ صفر غياب: القاعدة اللي اشتغلت على كل البطاقات ولقت صفر = VERIFIED_EMPTY،
+    // والقاعدة اللي مفيش مدخل بيوصلها = UNTESTED.
     const rules = [
-      ["cited_index_page", st.citedIndex || 0],
-      ["contents_start", st.citedIndexContents || 0],
-      ["ambiguous_ref", st.ambiguousRef || 0],
-      ["duplicate_printed_page", st.dupPrinted || 0],
-      ["partial_document_measured", (st.partial || []).length],
-      ["parameter_verified_no_page", st.paramVerified || 0],
-      ["known_corrections", KNOWN_CORRECTIONS.length],
-      ["known_key_conflicts", 1],
+      ["cited_index_page", st.citedIndex || 0, INDEX_PAGES.size ? "VERIFIED_EMPTY" : "UNTESTED"],
+      ["contents", st.citedIndexContents || 0, "UNTESTED"],
+      ["ambiguous_ref", st.ambiguousRef || 0, ""],
+      ["duplicate_printed_page", st.dupPrinted || 0, ""],
+      ["partial_document_measured", (st.partial || []).length, ""],
+      ["parameter_verified_no_page", st.paramVerified || 0, ""],
+      ["known_corrections", KNOWN_CORRECTIONS.length, ""],
+      ["known_key_conflicts", 1, ""],
     ];
-    console.log(`حالة كل قاعدة (صفر = UNTESTED): ${rules.map(([k, v]) => `${k}=${v}${v === 0 ? " UNTESTED" : ""}`).join(" · ")}`);
+    console.log(`صفحات الفهرس: قرأت ${INDEX_STATS.rows} صف · NONE=${INDEX_STATS.none} · أنواع: ${Object.entries(INDEX_STATS.kinds).map(([k, v]) => k + "=" + v).join(" · ")}`);
+    console.log(`حالة كل قاعدة: ${rules.map(([k, v, z]) => `${k}=${v}${v === 0 ? " " + (z || "UNTESTED") : ""}`).join(" · ")}`);
   }
   if (TEXT_FOUND_LATER.size) console.log(`  · وثائق كانت «بلا نص» واتلقت بعدين: ${[...TEXT_FOUND_LATER.entries()].map(([k, v]) => `${k} — ${v}`).join(" · ")}`);
   console.log(`توزيع ${st.cards} بطاقة بكود وصفحة: ${recon.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
@@ -967,3 +987,4 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     + ` · إحالة مسجّلة على صفحة مش في الوثيقة (جديدة): ${st.notInDocNew || 0}`);
   process.exit(fails ? 1 : 0);
 }
+console.log(`■ انتهى الفحص · ${new Date().toISOString()} · RESULT ${process.exitCode ? "FAIL" : "OK"}`);
