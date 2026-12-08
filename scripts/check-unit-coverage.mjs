@@ -10,6 +10,7 @@
  * أي اختلاف = فشل، والبناء يقف. الرقم اللي بيتحسب من علم بإيد مايقدش يبعد عن الفهرس بصمت.
  */
 import fs from "node:fs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -26,7 +27,7 @@ if (!fs.existsSync(IDX)) {
 const rows = new Map();
 {
   const lines = fs.readFileSync(IDX, "utf8").replace(/^\uFEFF/, "").split("\n");
-  const head = lines.shift().split(",");
+  const head = parseCsvLine(lines.shift());
   const ci = head.indexOf("كود الوحدة");
   const si = head.indexOf("الحالة في الفهرس");
   if (ci < 0 || si < 0) {
@@ -35,7 +36,7 @@ const rows = new Map();
   }
   for (const line of lines) {
     if (!line.trim()) continue;
-    const cells = line.split(",");
+    const cells = parseCsvLine(line);
     rows.set(cells[ci], cells[si]);
   }
 }

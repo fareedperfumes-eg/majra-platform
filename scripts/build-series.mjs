@@ -6,6 +6,7 @@
  * المصدر الوحيد للتأليف هو content/series/*.json، والملفان دول مخرجات.
  */
 import fs from "node:fs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { ROOT, readSeasons } from "./lib-series.mjs";
 
@@ -14,10 +15,10 @@ const UNVERIFIED_CODES = (() => {
   const set = new Set();
   if (fs.existsSync(f)) {
     const lines = fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').trim().split(/\r?\n/);
-    const head = lines[0].split(',').map((h) => h.trim());
+    const head = parseCsvLine(lines[0]).map((h) => h.trim());
     const iCode = head.indexOf('code'), iStatus = head.indexOf('status');
     for (const line of lines.slice(1)) {
-      const cells = line.split(',');
+      const cells = parseCsvLine(line);
       if ((cells[iStatus] || '').trim() === 'غير متحقق') {
         const raw = (cells[iCode] || '').trim();
         const ascii = raw.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
@@ -35,11 +36,11 @@ const seasons = readSeasons();
   const f = path.join(ROOT, 'docs/page-offsets.csv');
   if (!fs.existsSync(f)) return;
   const lines = fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').trim().split(/\r?\n/);
-  const head = lines[0].split(',').map((h) => h.trim());
+  const head = parseCsvLine(lines[0]).map((h) => h.trim());
   const iCode = head.indexOf('code'), iStatus = head.indexOf('status'), iChapter = head.indexOf('chapter');
   const byCode = new Map();
   for (const line of lines.slice(1)) {
-    const cells = line.split(',');
+    const cells = parseCsvLine(line);
     const raw = (cells[iCode] || '').trim();
     const code = raw.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/^0+/, '');
     if (!code) continue;

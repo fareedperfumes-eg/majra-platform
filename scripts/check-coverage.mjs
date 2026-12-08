@@ -13,6 +13,7 @@
 // القاعدة: قبل ما تحكم إن البوابة مش بتمسك، اتأكد إنك كسرت الحاجة الصح، واقرا سطر الحكم نفسه مش الـexit code بس.
 
 import fs from "node:fs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -129,12 +130,12 @@ ok(json.episodes === episodes && json.series === seriesSet.size,
   const idxStatus = new Map();
   if (fs.existsSync(IDX)) {
     const lines = read("docs/الوحدات-الناقصة.csv").replace(/^\uFEFF/, "").split("\n");
-    const head = lines.shift().split(",");
+    const head = parseCsvLine(lines.shift());
     const ci = head.indexOf("كود الوحدة");
     const si = head.indexOf("الحالة في الفهرس");
     for (const line of lines) {
       if (!line.trim()) continue;
-      const cells = line.split(",");
+      const cells = parseCsvLine(line);
       idxStatus.set(cells[ci], (cells[si] ?? "").trim());
     }
   }

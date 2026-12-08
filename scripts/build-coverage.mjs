@@ -6,6 +6,7 @@
  * الناتج: src/data/coverage.json — الصفحات بتقراه، ومحدش بيكتب الرقم بإيده.
  */
 import fs from "node:fs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -72,13 +73,13 @@ const referredUnits = [];
   const statuses = new Map();
   if (fs.existsSync(idxPath)) {
     const lines = fs.readFileSync(idxPath, "utf8").replace(/^\uFEFF/, "").split("\n");
-    const head = lines.shift().split(",");
+    const head = parseCsvLine(lines.shift());
     const ci = head.indexOf("كود الوحدة");
     const ti = head.indexOf("العنوان");
     const si = head.indexOf("الحالة في الفهرس");
     for (const line of lines) {
       if (!line.trim()) continue;
-      const cells = line.split(",");
+      const cells = parseCsvLine(line);
       if (ci < 0 || ti < 0) continue;
       titles.set(cells[ci], cells[ti]);
       statuses.set(cells[ci], (cells[si] ?? "").trim());

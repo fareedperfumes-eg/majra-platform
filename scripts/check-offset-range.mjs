@@ -2,6 +2,7 @@
 // السؤال: كل صفحة مطبوعة في البطاقة قابلة للوصول من صف إزاحة واحد بالظبط،
 // بعد ما نعرف صيغة ترقيمها: book_page / section_page / appendix_page / unclear.
 import fs from "node:fs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 const ROOT = process.cwd();
 // --explain <كود>... يطبع كل بطاقة على الأكواد دي: نتيجتها وسببها بالنص.
@@ -33,7 +34,7 @@ const rows = new Map();
 const secCodes = new Set();
 for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
   if (!line.trim() || line.startsWith("#")) continue;
-  const c = line.split(",");
+  const c = parseCsvLine(line);
   const code = (c[0] || "").trim().replace(/^0+(?=\d)/, "");
   if (!/^\d+$/.test(code)) continue;
   const off = AR((c[3] || "").trim()), ch = AR(c[2] || "");
@@ -224,7 +225,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   const raw = fs.readFileSync(new URL("../docs/page-offsets.csv", import.meta.url), "utf8").split("\n");
   const arabic = [];
   for (const line of raw) {
-    const code = (line.split(",")[0] || "").replace(/^"|"$/g, "").trim();
+    const code = (parseCsvLine(line)[0] || "").replace(/^"|"$/g, "").trim();
     if (!code || code.startsWith("#") || code === "code") continue;
     if (/[\u0660-\u0669]/.test(code)) arabic.push(code);
   }

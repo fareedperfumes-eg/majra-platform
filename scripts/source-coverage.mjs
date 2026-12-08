@@ -1,17 +1,18 @@
 #!/usr/bin/env node
 // تغطية المصادر الحقيقية لكل مجلد: البوابة تقيس شكل الإسناد، وهذا يقيس الوثيقة اللي وراه.
 import fs from "node:fs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 
 const root = process.cwd();
 const manifest = fs.readFileSync(path.join(root, "docs/source-manifest.csv"), "utf8")
   .replace(/^\uFEFF/, "").split("\n").slice(1).filter(l => l.trim())
-  .map(l => l.split(",")[0].trim());
+  .map(l => parseCsvLine(l)[0].trim());
 const manCodes = new Set(manifest);
 // كود في المانيفست وله ملف مسجّل (اسم ملف غير فاضي) = مصدر حقيقي
 const realCodes = new Set(fs.readFileSync(path.join(root, "docs/source-manifest.csv"), "utf8")
   .replace(/^\uFEFF/, "").split("\n").slice(1).filter(l => l.trim())
-  .map(l => l.split(",")).filter(r => r[0] && String(r[1] || "").trim())
+  .map(l => parseCsvLine(l)).filter(r => r[0] && String(r[1] || "").trim())
   .map(r => r[0].trim()));
 
 const vols = fs.readdirSync(path.join(root, "content/encyclopedia")).filter(v => /^v\d+$/.test(v)).sort((a, b) => +a.slice(1) - +b.slice(1));

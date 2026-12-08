@@ -3,6 +3,7 @@
 // الاستخدام: node scripts/check-encyclopedia.mjs v8/ch04
 // كل بند يطبع نتيجته، والملف يخرج بغير صفر عند أول فشل، وينتهي بـ RESULT: OK.
 import crypto from "node:crypto";
+import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -70,7 +71,7 @@ if (!argTarget || argTarget === "--all") {
   }
   // عدّاد الأكواد الوهمية أولًا: رقم واحد، ولو أكبر من صفر الفاحص يفشل.
   const manRaw = fsx.readFileSync(px.join(process.cwd(), "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "");
-  const manCodes = new Set(manRaw.split("\n").slice(1).map(l => l.split(",")[0].trim()).filter(Boolean));
+  const manCodes = new Set(manRaw.split("\n").slice(1).map(l => parseCsvLine(l)[0].trim()).filter(Boolean));
   const phantom = new Map();
   for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
@@ -86,7 +87,7 @@ if (!argTarget || argTarget === "--all") {
     const rows = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
     for (const line of rows.slice(1)) {
       if (!line.trim()) continue;
-      const cells = line.split(",");
+      const cells = parseCsvLine(line);
       const code = (cells[0] || "").trim().replace(/^0+(?=\d)/, "");
       if (!code) continue;
       // الكود اللي ترقيمه غير متصل أو فصل-صفحة: رقمه المطبوع فيه شرطة («ص 3-8»)، والرقم المجرد ترتيب ملف.
@@ -205,7 +206,7 @@ if (!argTarget || argTarget === "--all") {
   for (const line of manRaw.split("\n").slice(1)) {
     const m = /[0-9a-f]{64}/.exec(line);
     if (!m) continue;
-    const code = line.split(",")[0].trim().replace(/^0+(?=\d)/, "");
+    const code = parseCsvLine(line)[0].trim().replace(/^0+(?=\d)/, "");
     if (!shaSeen.has(m[0])) shaSeen.set(m[0], []);
     shaSeen.get(m[0]).push(code);
   }
@@ -220,7 +221,7 @@ if (!argTarget || argTarget === "--all") {
   {
     const offRaw = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
     for (const line of offRaw.slice(1)) {
-      const cells = line.split(",");
+      const cells = parseCsvLine(line);
       const code = (cells[0] || "").trim();
       const bytes = (cells[12] || "").trim();
       if (!code || !/^\d+$/.test(bytes)) continue;
@@ -309,7 +310,7 @@ const typesPath = path.join(root, "docs/chapter-types.csv");
 const chapterTypes = new Map();
 if (fs.existsSync(typesPath)) {
   for (const line of fs.readFileSync(typesPath, "utf8").split("\n").slice(1)) {
-    const [k, v] = line.split(",");
+    const [k, v] = parseCsvLine(line);
     if (k && v) chapterTypes.set(k.trim(), v.trim());
   }
 }
@@ -743,9 +744,9 @@ if (missingFiles.length) {
   const mf = path.join(root, "docs/missing-files.csv");
   const seen = new Set();
   const keep = fs.existsSync(mf)
-    ? fs.readFileSync(mf, "utf8").split("\n").filter(l => l.trim() && !l.startsWith("code,") && !seen.has(l.split(",")[0]) && seen.add(l.split(",")[0]))
+    ? fs.readFileSync(mf, "utf8").split("\n").filter(l => l.trim() && !l.startsWith("code,") && !seen.has(parseCsvLine(l)[0]) && seen.add(parseCsvLine(l)[0]))
     : [];
-  const merged = new Set(keep.map(l => l.split(",")[0]));
+  const merged = new Set(keep.map(l => parseCsvLine(l)[0]));
   for (const [c, d] of missingFiles) if (!merged.has(c)) { keep.push(`${c},"${d.replace(/"/g, "'")}"`); merged.add(c); }
   fs.writeFileSync(mf, "code,doc\n" + keep.join("\n") + "\n");
 }
@@ -756,7 +757,7 @@ idSoft.length && warn(6, `هوية مؤجلة (صف جزئي/غير متحقق):
 
 // ---------- ٦ب. بصمة المانيفست: مكررة أو فاضية ----------
 const manRows6 = fs.readFileSync(path.join(root, "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "")
-  .split("\n").slice(1).map(l => l.split(",")).filter(r => r[0] && r[0].trim());
+  .split("\n").slice(1).map(l => parseCsvLine(l)).filter(r => r[0] && r[0].trim());
 const bySha6 = new Map();
 let emptySha6 = 0;
 for (const r of manRows6) {

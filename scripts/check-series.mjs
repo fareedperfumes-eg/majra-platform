@@ -7,6 +7,7 @@
  * 5) أكواد الوحدات من وحدات السلسلة في المنهج.
  */
 import fs from "node:fs";
+import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { ROOT, readSeasons, proseStrings, digits } from "./lib-series.mjs";
 
@@ -40,13 +41,13 @@ const MANIFEST_INFO = (() => {
   const f = path.join(ROOT, "docs/source-manifest.csv");
   if (!fs.existsSync(f)) return { codes: null, dupes: [], nonCitable: new Set(), hasCitable: false };
   const txt = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/);
-  const header = (txt[0] || "").split(",").map((x) => x.trim());
+  const header = parseCsvLine(txt[0] || "").map((x) => x.trim());
   const ciCitable = header.findIndex((h) => /citable/i.test(h));
   const count = new Map();
   const nonCitable = new Set();
   for (const line of txt.slice(1)) {
     if (!line.trim()) continue;
-    const cols = line.split(",");
+    const cols = parseCsvLine(line);
     const c = (cols[0] || "").trim().replace(/^"|"$/g, "");
     if (!c) continue;
     count.set(c, (count.get(c) || 0) + 1);
@@ -86,10 +87,10 @@ const OFFSETS = (() => {
   const csvPath = path.join(ROOT, "docs/page-offsets.csv");
   if (fs.existsSync(csvPath)) {
     const lines = fs.readFileSync(csvPath, "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
-    const head = lines[0].split(",").map((h) => h.trim());
+    const head = parseCsvLine(lines[0]).map((h) => h.trim());
     const iCode = head.indexOf("code"), iStatus = head.indexOf("status");
     for (const line of lines.slice(1)) {
-      const cells = line.split(",");
+      const cells = parseCsvLine(line);
       const code = (cells[iCode] || "").trim().replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/^0+/, "");
       const status = (cells[iStatus] || "").trim();
       if (code && status === "غير متحقق") unverified.add(code);
