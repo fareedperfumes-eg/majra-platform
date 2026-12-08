@@ -37,6 +37,43 @@ type Chapter = { v: number; key: string; titleAr: string; titleEn: string; count
 
 // نص المصدر (source_ref) مش في الـpayload العام للموسوعة. بنقراه وقت البناء من ملف الأدمن
 // ونربطه بالبطاقة بالـid — من غير ما نغيّر الـpayload ولا نعيد صياغة النص.
+// تصنيف مصدر البطاقة من فهرس البطاقات (public/data/cards-index.json).
+// البطاقة اللي مصدرها مش وثيقة (تحرير · فجوة · قياس داخلي) ما تعرضش سطرها
+// بشكل استشهاد بوثيقة، لأن الشكل نفسه هو اللي بيوهم الطالب.
+let cardKinds: Map<string, string> | null = null;
+function sourceKind(id: string): string | undefined {
+  if (!cardKinds) {
+    cardKinds = new Map();
+    try {
+      const raw = fs.readFileSync(path.join(process.cwd(), "public/data/cards-index.json"), "utf8");
+      const all = JSON.parse(raw) as { cards?: Array<{ card_id: string; source_kind?: string }> };
+      for (const c of all.cards ?? []) if (c.source_kind) cardKinds.set(c.card_id, c.source_kind);
+    } catch {
+      // الفهرس مش موجود → الصفحة تشتغل بسطر المصدر زي ما هو.
+    }
+  }
+  return cardKinds.get(id);
+}
+
+const KIND_HEAD: Record<string, string> = {
+  authored: "مؤلَّف",
+  gap: "فجوة",
+  "internal-measurement": "قياس داخلي",
+};
+const KIND_LABEL: Record<string, string> = {
+  authored: "من تحرير المنصة",
+  gap: "مصدر مقترح — لم يُعتمد بعد",
+  "internal-measurement": "قياس داخلي على بيانات المنصة",
+};
+const AR_DIGITS = "٠١٢٣٤٥٦٧٨٩";
+// رقم الصفحة بيتعرض بصيغة الوثيقة (أرقام لاتينية) عشان الطالب يلاقيه في الكتاب.
+// البيانات نفسها ما تتلمسش — التغيير في العرض بس.
+function asciiPage(ref: string): string {
+  return ref.replace(/(ص\s+)([^\s·]+)/, (_m, p: string, page: string) =>
+    p + page.replace(/[٠-٩]/g, (d) => String(AR_DIGITS.indexOf(d))),
+  );
+}
+
 let srcRefs: Map<string, string> | null = null;
 function sourceRef(v: number, key: string, id: string): string | undefined {
   if (!srcRefs) {
@@ -53,6 +90,12 @@ function sourceRef(v: number, key: string, id: string): string | undefined {
   }
   const ref = srcRefs.get(`${v}/${key}|${id}`);
   if (!ref) return undefined;
+  // لو البطاقة مصدرها مش وثيقة، البادئة بتقول ده صريح بدل ما تبان استشهادًا.
+  const kind = sourceKind(id);
+  const head = kind ? KIND_HEAD[kind] : undefined;
+  const label = kind ? KIND_LABEL[kind] : undefined;
+  const labelled = head && label && ref.startsWith(head) ? ref.replace(head, label) : ref;
+  return asciiPage(labelled);
   // قرار المالك (٨ ديسمبر ٢٠٢٦): كل بطاقة عندها source_ref بتعرض سطرها.
   // الشكل الصارم بقى علمًا للمراجعة (data-ref-format="loose") مش بوابة بتخفي السطر.
   return ref;
