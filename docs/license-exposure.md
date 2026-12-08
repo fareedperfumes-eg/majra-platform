@@ -1,6 +1,6 @@
 # تقاطع الترخيص مع الاستشهاد المنشور
 
-**المسار:** مولَّد بمسار الترخيص — `scripts/gen-license-exposure.mjs` (ضمن `npm run license:sync`) — من الملف الحاكم `docs/inventory-license-classes-2026-12-08.csv` (٣٥٧ صف · بصمة `a02b6a290bf0…`) ومن `src/data/encyclopedia-admin.json` (`source_ref`). مبيقراش ولا بيكتب أي ملف من مسار الإزاحات (`page-offsets` · `range-*` · `offsets-work-state`).
+**المسار:** مولَّد بمسار الترخيص — `scripts/gen-license-exposure.mjs` (ضمن `npm run license:sync`) — من الملف الحاكم `docs/inventory-license-classes-2026-12-08.csv` (٣٥٧ صف · بصمة `d65e8795cb87…`) ومن `src/data/encyclopedia-admin.json` (`source_ref`). مبيقراش ولا بيكتب أي ملف من مسار الإزاحات (`page-offsets` · `range-*` · `offsets-work-state`).
 
 **٨٩ كود مستشهد به · ٥٧٧٣ إشارة · مقيس على `0f54801b26` (٢٠٢٦-١٢-٠٨).**
 

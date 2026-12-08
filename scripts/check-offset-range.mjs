@@ -96,7 +96,24 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
+// وثيقة صفحة واحدة: مفيش سلسلة صفحات، فإزاحة 0 مش «مدى مقيس» — صنف لوحده single_page
+const SINGLE_PAGE = (() => {
+  const set = new Set();
+  try {
+    const raw = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+    const h = parseCsvLine(raw[0]);
+    const ic = h.indexOf("code"), ip = h.indexOf("file_page_to"), isch = h.indexOf("scheme");
+    for (const l of raw.slice(1)) {
+      const c = parseCsvLine(l);
+      const code = (c[ic] || "").trim();
+      if (!code) continue;
+      const last = (c[ip] || "").trim(), sch = (c[isch] || "").trim();
+      if (last === "1" || sch === "single_page") set.add(code);
+    }
+  } catch (e) {}
+  return set;
+})();
+const st = { singlePage: 0, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -133,7 +150,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         const hitR = prRows.filter((r) => r.pfPre === e.pre && e.n >= r.pfN && e.n <= r.ptN);
         const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
         if (hitR.length === 1) {
-          st.ok++; st.byPrinted++; st.matchedCertain++;
+          if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++; st.byPrinted++; st.matchedCertain++;
           st.byRangeSrc["printed"] = (st.byRangeSrc["printed"] || 0) + 1;
           if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ${tok[1]} → داخل مدى مطبوع: صف ${hitR[0].ch || "?"} إزاحة ${hitR[0].off}`);
         } else if (hitR.length === 0) {
@@ -198,7 +215,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const dupOk = hits.length > 1 && hits.every((r) => r.dup);
       const n = dupOk ? 1 : hits.length;
       if (n === 1) {
-        st.ok++;
+        if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++;
         const h0 = hits[0];
         { const k = h0 && h0.src ? h0.src : "?"; st.byRangeSrc[k] = (st.byRangeSrc[k] || 0) + 1; }
         if (h0 && chapterHasEvidence(h0.ch)) st.matchedCertain++;
@@ -561,10 +578,11 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
 }
 // النتيجة لازم تفرّق المقيس من اللي ماتقاسش: صفوف بلا مدى مطبوع مش «عدّت»، هي NOT_MEASURED.
 {
-  const fails = st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length;
+  let fails = st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length;
   const measured = st.rangedRows || 0, skipped = st.noRangeRows || 0;
   const recon = [
     ["داخل مدى مقيس", st.ok],
+    ["وثيقة من صفحة واحدة (single_page)", st.singlePage],
     ["بره المدى المقيس وجوّه الوثيقة", st.none.length],
     ["بره الوثيقة", st.outsideDoc.length],
     ["مطابقة لأكتر من صف", st.two.length],
@@ -580,6 +598,31 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   console.log(`توزيع ${st.cards} بطاقة بكود وصفحة: ${recon.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
   if (reconSum !== st.cards) { fails += 1; console.log(`FAIL التوزيع: ${reconSum} ≠ ${st.cards} — خانة ناقصة أو مكرّرة`); }
   console.log(`كل البطاقات ${st.seen} = ${st.cards} مقاسة + ${st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage} متخطاة قبل الفحص (بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة ${st.skipLetterPage})`);
+  // مفتاح الفصل ميتكررش في نفس الكود: صفين لنفس الفصل = بطاقة بتطابق الاتنين.
+  {
+    const gv = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+    const gh = parseCsvLine(gv[0]);
+    const gi = { code: gh.indexOf("code"), ch: gh.indexOf("chapter") };
+    const seen = new Map();
+    for (const l of gv.slice(1)) {
+      const c = parseCsvLine(l);
+      const code = (c[gi.code] || "").trim();
+      const ch = (c[gi.ch] || "").trim();
+      const chNoCode = ch.replace(new RegExp("(^|\\D)" + code + "(?=\\D|$)", "g"), "$1 ");
+      const m = /(\d+(?:\.\d+)*[A-Za-z]?)/.exec(chNoCode);
+      if (!m) continue;            // صف بلا رقم فصل (زي «متسلسل» أو «متن») مش داخل الفحص ده
+      const k = m[1];
+      if (!code) continue;
+      const kk = code + "|" + k;
+      if (!seen.has(kk)) seen.set(kk, []);
+      seen.get(kk).push(ch || "(فاضي)");
+    }
+    const dups = [...seen.entries()].filter(([, v]) => v.length > 1);
+    if (dups.length) {
+      fails += 1;
+      console.log(`FAIL تكرار مفتاح الفصل: ${dups.length} مفتاح — ${dups.slice(0, 8).map(([kk, v]) => `كود ${kk.split("|")[0]} فصل ${kk.split("|")[1]} (${v.length} صفوف: ${v.map((x) => x.slice(0, 22)).join(" || ")})`).join(" · ")}`);
+    } else console.log("OK مفتاح الفصل فريد في كل كود");
+  }
   console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · NOT_MEASURED ${skipped} صف بلا مدى مطبوع (من ${skipped + measured})`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
     + ` · إحالة مسجّلة على صفحة مش في الوثيقة: ${st.notInDocNew || 0}`);
