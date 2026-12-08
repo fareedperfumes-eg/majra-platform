@@ -2,6 +2,7 @@
 // بوابة فحص فصل موسوعة — أحد عشر بنداً مأخوذة من كتالوج الأخطاء (المجلد التاسع).
 // الاستخدام: node scripts/check-encyclopedia.mjs v8/ch04
 // كل بند يطبع نتيجته، والملف يخرج بغير صفر عند أول فشل، وينتهي بـ RESULT: OK.
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -615,5 +616,11 @@ if (unavailable.length) bad("F", `عبارة «مصدر غير متاح»: ${una
 
 for (const n of notes) console.log(`📌 ${n}`);
 console.log("");
-if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")}`); process.exit(1); }
-console.log("RESULT: OK");
+// بصمة الأداة مع الحكم: «عدّى» بلا هوية أداة جملة مش قابلة للتحقق.
+let selfSha = "غير معروف";
+try {
+  selfSha = crypto.createHash("sha256").update(fs.readFileSync(process.argv[1])).digest("hex").slice(0, 16);
+} catch {}
+const stamp = `(الفاحص ${selfSha})`;
+if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")} ${stamp}`); process.exit(1); }
+console.log(`RESULT: OK ${stamp}`);
