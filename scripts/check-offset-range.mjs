@@ -463,31 +463,39 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     console.log("🔴 الحاكم مافيهوش عمودي page_from/page_to — فحص تداخل المدى مش مقيس.");
     st.dupClash = 1;
   } else {
+    // الحد بيتكتب بصيغة الوثيقة نفسها: «6-1» أو «II.5» أو «374». البادئة جزء من الهوية،
+    // فالمقارنة بتحصل جوّه نفس البادئة بس — «6-14» مش «14».
+    const parseEdge = (v) => {
+      const m = /^(.*?)(\d+)$/.exec((v || "").trim());
+      return m ? { pre: m[1].replace(/\s+/g, ""), n: +m[2] } : null;
+    };
     const groups = new Map();
-    let ranged = 0, noRange = 0;
+    let ranged = 0, noRange = 0, badPrefix = 0;
     for (const l of lines.slice(1)) {
       if (l.startsWith("#")) continue;
       const c = parseCsvLine(l);
       const code = (c[IC] || "").trim();
       if (!code) continue;
       const a = (c[IA] || "").trim(), b = (c[IB] || "").trim();
-      if (!/^\d+$/.test(a) || !/^\d+$/.test(b)) { noRange++; continue; }
+      const pa = parseEdge(a), pb = parseEdge(b);
+      if (!pa || !pb) { noRange++; continue; }
+      if (pa.pre !== pb.pre || pa.n > pb.n) { badPrefix++; continue; }
       ranged++;
       const key = [code, (c[IS] || "").trim(), (c[IH] || "").trim(), (c[IF] || "").trim(), (c[IP] || "").trim()].join(" · ");
       if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push({ a: +a, b: +b, off: (c[IO] || "").trim() });
+      groups.get(key).push({ pre: pa.pre, a: pa.n, b: pb.n, off: (c[IO] || "").trim(), raw: `${a}–${b}` });
     }
     const clash = [], same = [];
     for (const [key, rs] of groups) {
       for (let i = 0; i < rs.length; i++) for (let j = i + 1; j < rs.length; j++) {
         const x = rs[i], y = rs[j];
-        if (Math.max(x.a, y.a) <= Math.min(x.b, y.b)) {
-          if (x.off !== y.off) clash.push(`${key} = ${x.off} [${x.a}–${x.b}] / ${y.off} [${y.a}–${y.b}]`);
+        if (x.pre === y.pre && Math.max(x.a, y.a) <= Math.min(x.b, y.b)) {
+          if (x.off !== y.off) clash.push(`${key} = ${x.off} [${x.raw}] / ${y.off} [${y.raw}]`);
           else same.push(key);
         }
       }
     }
-    console.log(`مدى مطبوع في الحاكم: ${ranged} صف · بلا مدى مطبوع (متخطّى في الفحص): ${noRange} صف`);
+    console.log(`مدى مطبوع في الحاكم: ${ranged} صف · بلا مدى مطبوع (متخطّى في الفحص): ${noRange} صف · حد بادئته مش مطابقة لآخره: ${badPrefix}`);
     if (same.length) console.log(`⚠️ نفس الإزاحة على مدى متداخل: ${same.length} زوج (مش خطأ) — ${same.slice(0, 3).join(" · ")}`);
     if (clash.length) console.log(`🔴 مدى متداخل بإزاحتين مختلفتين: ${clash.length} — ${clash.slice(0, 5).join(" · ")}`);
     else console.log("المدى المطبوع: مفيش مدى متداخل بإزاحتين مختلفتين.");
