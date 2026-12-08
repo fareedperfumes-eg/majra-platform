@@ -322,8 +322,9 @@
    "type": "rule",
    "title": "من أين تأتي التوصيلية والخزن",
    "body": "بعد المطابقة تُحسب التوصيلية من إزاحة المحور الرأسي، ومعامل الخزن من إزاحة المحور الأفقي، عند نقطة مطابقة واحدة.",
-   "source_ref": "كود 55 · ص 6"
-  },
+   "source_ref": "كود 55 · ص 4",
+
+   "quote": "An arbitrary point is selected anywhere on the overlapping [part] of the sheets and the coordinates of this common point are recorded … These data are then used with equations 3 and 4 to solve for T and S."  },
   {
    "unit_id": "V9.5.046",
    "type": "mistake",
