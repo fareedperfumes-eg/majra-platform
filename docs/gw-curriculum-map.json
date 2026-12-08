@@ -1,0 +1,2233 @@
+{
+  "specialty": "المياه الجوفية",
+  "version": "1.2-phase1",
+  "generated_at": "2026-12-08",
+  "basis": "مواصفة المستخدم — الجزء 5 (PART 5)، عشرة موديولات",
+  "sources": {
+    "104": "USBR Ground Water Manual — 2nd ed. 1995 (3 ملفات = ص1–662 مطبوع)",
+    "57": "USGS TWRI 3-B2 — Introduction to Ground-Water Hydraulics (Bennett 1976) · 191 ص",
+    "58": "USGS TWRI 3-B3 — Type Curves for Flow to Wells in Confined Aquifers (Reed 1980) · 118 ص",
+    "55": "USGS TWRI 3-B1 — Aquifer-Test Design, Observation and Data Analysis (Stallman 1971) · 31 ص",
+    "56": "USGS TWRI 3-B6 — Superposition in Ground-Water Hydraulics (Reilly et al.) · 35 ص",
+    "59": "USGS TWRI 3-B4 — Regression Modeling of Ground-Water Flow (Cooley & Naff 1990) · 252 ص",
+    "61": "USGS TWRI 3-B5 — Boundary and Initial Conditions (Franke et al. 1987) · 22 ص",
+    "63": "USGS TWRI 3-B8 — System and Boundary Conceptualization (Reilly 2001) · 38 ص",
+    "62": "USGS TWRI 3-B7 — Analytical Solutions for Solute Transport (Wexler 1992) · 196 ص",
+    "60": "USGS TWRI 2-F1 — Drilling, Coring and Sampling (Shuter & Teasdale 1989) · 106 ص",
+    "64": "USGS TWRI 4-D1 — Stream Depletion by Wells (Jenkins 1968) · 21 ص",
+    "65": "USGS TWRI 1-D2 — Collection and Field Analysis of Ground-Water Samples (Wood 1976) · 29 ص",
+    "66": "USGS TWRI 5-A6 — Quality Assurance Practices (Friedman & Erdmann 1982) · 164 ص",
+    "52": "USGS TM 6-A55 — MODFLOW 6 Documentation · 197 ص",
+    "78": "USBR Drainage Manual (1978) · 341 ص",
+    "71": "USGS TM 4-A3 — Statistical Methods in Water Resources (Helsel et al. 2020) · 485 ص",
+    "80": "USBR Engineering Geology (Technical Service Center) · 58 ص",
+    "223": "طرق نزح المياه — Dewatering (مذكرة تدريس، د. مؤمن السيد، هندسة الأزهر بقنا) · 26 ص",
+    "41": "Freeze & Cherry — Groundwater (1979) · جزآن · 624 ص مطبوع (جزء1 ص1–300 · جزء2 ص283–624)",
+    "186": "USGS WSP 2220 — Basic Ground-Water Hydrology (Heath 1984/2004) · 91 ص · 45 قسم · سكان OCR (يُقرأ بالعين)",
+    "191": "USACE TM 5-818-5 / NAVFAC P-418 — Dewatering and Groundwater Control (1983) · 158 ص · ملكية عامة",
+    "2-D1": "USGS TWRI Book 2 Ch D1 — Application of Surface Geophysics to Ground-Water Investigations (Zohdy, Eaton, Mabey) · 123 ص · بلا كود في المانيفست",
+    "159": "FAO Irrigation and Drainage Paper 29 Rev.1 — Water Quality for Agriculture (Ayers & Westcot 1985) · 192 ص · كل الحقوق محفوظة (قيم فقط بإسناد، صفر اقتباس)",
+    "WHO": "WHO Guidelines for Drinking-water Quality · الط4 (2022) + تصحيحات 2023 · 614 ص · CC BY-NC-SA 3.0 IGO · القيم الرقمية فقط بإسناد",
+    "5-A1": "USGS TWRI Book 5 Ch A1 — Methods for Determination of Inorganic Substances in Water and Fluvial Sediments (Fishman & Friedman) · 560 ص · ملكية عامة · 126 طريقة لـ70 مكوّن"
+  },
+  "status_legend": {
+    "verified": "متحقَّق: المصدر على Drive وفتحته وقرأت صفحاته",
+    "missing_source": "مصدر ناقص: الموضوع في المنهج ومفيش مصدر متحقَّق يغطيه",
+    "proposed": "مقترح: يُكتب بترابط بين الوحدات ويحتاج مرجعاً"
+  },
+  "modules": [
+    {
+      "n": 1,
+      "title_ar": "مدخل إلى المياه الجوفية",
+      "units": [
+        {
+          "id": "1.1",
+          "title_ar": "تعريف المياه الجوفية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "1–7",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "1",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.2",
+          "title_ar": "الدورة الهيدرولوجية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "1–7",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "5",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "3",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.3",
+          "title_ar": "تواجد المياه الجوفية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "1–10",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "2",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.4",
+          "title_ar": "توزيع الماء تحت سطح الأرض",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "8",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "4",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "44",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.5",
+          "title_ar": "رطوبة التربة",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "8",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "39",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.6",
+          "title_ar": "النطاق غير المشبع (Vadose zone)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "8، 182",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "16",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "44",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.7",
+          "title_ar": "النطاق المشبع",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "8",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "44",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.8",
+          "title_ar": "منسوب الماء الأرضي (Water table)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "6، 8، 10",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "4",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "39",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.9",
+          "title_ar": "الخزانات الجوفية (Aquifers)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "6–10",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "6",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "47",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.10",
+          "title_ar": "الطبقات شبه المنفذة (Aquitard)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "148، 191، 193، 415",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "6",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "47",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.11",
+          "title_ar": "الطبقات الصمّاء (Aquiclude)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "8، 115، 118",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "47",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "1.12",
+          "title_ar": "الطبقات عديمة النفاذية (Aquifuge)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "8",
+              "confidence": "term"
+            }
+          ],
+          "note": "المصطلح ورد مرة واحدة فقط — يحتاج مصدراً تدريسياً مسانداً عند الكتابة"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_ar": "الجيولوجيا والهيدروجيولوجيا",
+      "units": [
+        {
+          "id": "2.1",
+          "title_ar": "التكوينات الجيولوجية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "80",
+              "pages": "الكتاب كامل (58 ص)",
+              "confidence": "chapter"
+            },
+            {
+              "code": "104",
+              "pages": "7–10",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "144–166",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "2.2",
+          "title_ar": "أنواع الصخور",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "7–10",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "145–163",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "2.3",
+          "title_ar": "المسامية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "64، 112–124",
+              "confidence": "term"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "36",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "7",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "2.4",
+          "title_ar": "المسامية الفعالة",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "7–9",
+              "confidence": "term"
+            }
+          ],
+          "note": "لم يُتحقَّق بند صفحة محددة — يحتاج تثبيت عند الكتابة"
+        },
+        {
+          "id": "2.5",
+          "title_ar": "النفاذية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "7–10، 20، 60، 64",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "2.6",
+          "title_ar": "التوصيلية الهيدروليكية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "128–131، 137–143",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "2.7",
+          "title_ar": "الخزانات المكسّرة",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "6، 10، 35، 146",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "73",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "158",
+              "confidence": "chapter"
+            }
+          ],
+          "note": "تغطية جزئية — مفيش مرجع متخصص في الخزانات المكسّرة في المكتبة"
+        },
+        {
+          "id": "2.8",
+          "title_ar": "الخزانات الكارستية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "41",
+              "pages": "154",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "254–267",
+              "confidence": "chapter"
+            }
+          ],
+          "note": "كارست: مغطّى الآن بـ Freeze & Cherry ch4 ص154 (صخور كربوناتية) و§7.3 ص254–267، مع 104 ص7 (cavernous limestones)"
+        },
+        {
+          "id": "2.9",
+          "title_ar": "الخزانات الحرة (Unconfined)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "8، 10، 54، 58، 60",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "2.10",
+          "title_ar": "الخزانات المحصورة (Confined)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "6، 8، 10، 43، 54، 58",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "2.11",
+          "title_ar": "الخزانات نصف المحصورة (Leaky)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "134، 148–153",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "2.12",
+          "title_ar": "هندسة الخزان وشكله",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "60، 66–68",
+              "confidence": "chapter"
+            }
+          ],
+          "note": "يحتاج تدعيماً بمصدر جيولوجي متخصص"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_ar": "سريان المياه الجوفية",
+      "units": [
+        {
+          "id": "3.1",
+          "title_ar": "قانون دارسي",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "127–129",
+              "confidence": "term"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "16",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.2",
+          "title_ar": "التدرج الهيدروليكي",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "127–131",
+              "confidence": "chapter"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "10",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.3",
+          "title_ar": "المنسوب الهيدروليكي (Head)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "104",
+              "pages": "127–131",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "18",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "10",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.4",
+          "title_ar": "سرعة السريان",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "127–154",
+              "confidence": "chapter"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.5",
+          "title_ar": "سرعة الترشيح الفعلية (Seepage velocity)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "70",
+              "confidence": "term"
+            }
+          ],
+          "note": "يحتاج تثبيت صفحة"
+        },
+        {
+          "id": "3.6",
+          "title_ar": "المعاملية (Transmissivity)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "131",
+              "confidence": "term"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "26",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "58",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.7",
+          "title_ar": "معامل التخزين (Storage coefficient)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "41، 43–44، 309",
+              "confidence": "term"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "28",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "58",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.8",
+          "title_ar": "الإنتاج النوعي (Specific yield)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "131، 136–137، 275، 406",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "8",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "61",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.9",
+          "title_ar": "التخزين النوعي (Specific storage)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "58",
+              "confidence": "term"
+            }
+          ],
+          "note": "المصطلح مش موجود في 104 — الاعتماد على 57 و58"
+        },
+        {
+          "id": "3.10",
+          "title_ar": "شبكات السريان (Flow nets)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "303–305، 314، 581",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "167–191",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "21",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.11",
+          "title_ar": "فرضيات دوبوي",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "138، 141، 155",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "188",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "3.12",
+          "title_ar": "معادلات سريان المياه الجوفية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "127–154",
+              "confidence": "chapter"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "56",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "63",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_ar": "استكشاف الخزان",
+      "units": [
+        {
+          "id": "4.1",
+          "title_ar": "المسوحات الجيولوجية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "80",
+              "pages": "الكتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "104",
+              "pages": "29–72",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "4.2",
+          "title_ar": "الخرائط الهيدروجيولوجية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "80",
+              "pages": "الكتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "306",
+              "confidence": "term"
+            }
+          ],
+          "note": "تغطية عامة — مفيش مرجع خرائط هيدروجيولوجية"
+        },
+        {
+          "id": "4.3",
+          "title_ar": "الاستكشاف الجيوفيزيائي",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "111–126",
+              "confidence": "chapter"
+            },
+            {
+              "code": "2-D1",
+              "pages": "1–123",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "4.4",
+          "title_ar": "المقاومة الكهربائية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "111–118، 122–123",
+              "confidence": "term"
+            },
+            {
+              "code": "2-D1",
+              "pages": "8–55",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "4.5",
+          "title_ar": "الطرق السيزمية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "112–114، 120–121، 125–126",
+              "confidence": "term"
+            },
+            {
+              "code": "2-D1",
+              "pages": "67–123",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "4.6",
+          "title_ar": "تسجيل الآبار (Borehole logging)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "191",
+              "confidence": "term"
+            },
+            {
+              "code": "60",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "54",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "4.7",
+          "title_ar": "الحفر الاستكشافي",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "60",
+              "pages": "كتاب كامل (106 ص)",
+              "confidence": "term"
+            },
+            {
+              "code": "104",
+              "pages": "493–536",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "4.8",
+          "title_ar": "آبار المراقبة",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "92–95، 317، 483–487",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "4.9",
+          "title_ar": "أخذ عينات المياه الجوفية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "65",
+              "pages": "كتاب كامل (29 ص)",
+              "confidence": "term"
+            },
+            {
+              "code": "66",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_ar": "اختبارات الخزان",
+      "units": [
+        {
+          "id": "5.1",
+          "title_ar": "اختبارات الضخ",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "197–220",
+              "confidence": "chapter"
+            },
+            {
+              "code": "55",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "34",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "343",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.2",
+          "title_ar": "اختبار التدريج (Step-drawdown)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "299، 390–392، 603–604",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.3",
+          "title_ar": "اختبار التصرف الثابت",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "221–316",
+              "confidence": "chapter"
+            },
+            {
+              "code": "58",
+              "pages": "5، 18",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.4",
+          "title_ar": "اختبار الاسترجاع (Recovery)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "221–316",
+              "confidence": "term"
+            },
+            {
+              "code": "55",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.5",
+          "title_ar": "اختبار القذف (Slug test)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "366–375، 415–416",
+              "confidence": "term"
+            },
+            {
+              "code": "58",
+              "pages": "آخر حلول الكتاب",
+              "confidence": "term"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "42",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.6",
+          "title_ar": "طريقة Cooper–Jacob",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "58",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "55",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "347",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.7",
+          "title_ar": "طريقة Theis",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "131، 144، 149",
+              "confidence": "term"
+            },
+            {
+              "code": "58",
+              "pages": "5",
+              "confidence": "term"
+            },
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "317",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.8",
+          "title_ar": "معادلة Thiem",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "57",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "55",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "61",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.9",
+          "title_ar": "طرق Hantush",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "145، 152، 231، 268، 294، 300",
+              "confidence": "term"
+            },
+            {
+              "code": "58",
+              "pages": "18، 25",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "320",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "5.10",
+          "title_ar": "تفسير بيانات الاختبارات",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "55",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "71",
+              "pages": "فصول الإحصاء والانحدار",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "36–40",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "343–349",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_ar": "هندسة الآبار",
+      "units": [
+        {
+          "id": "6.1",
+          "title_ar": "أنواع الآبار",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "419–536",
+              "confidence": "chapter"
+            },
+            {
+              "code": "60",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "52",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.2",
+          "title_ar": "اختيار موقع البئر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "421–447",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.3",
+          "title_ar": "تصميم البئر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "421–447",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "56",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.4",
+          "title_ar": "قطر البئر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "421–447",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.5",
+          "title_ar": "تصميم المصفاة (Screen)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "445–447",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.6",
+          "title_ar": "الحصى المرشح (Gravel pack)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "427–429، 452",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.7",
+          "title_ar": "تطوير البئر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "493، 505–511",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.8",
+          "title_ar": "اختيار المضخة",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "585–612",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.9",
+          "title_ar": "كفاءة البئر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "172، 175–176، 445، 616، 623",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "58",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.10",
+          "title_ar": "السعة النوعية (Specific capacity)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "146، 148، 164–166، 169، 197، 299",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "60",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.11",
+          "title_ar": "فواقد البئر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "171–176",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "6.12",
+          "title_ar": "تأهيل البئر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "623–624",
+              "confidence": "term"
+            }
+          ],
+          "note": "تغطية قصيرة (صفحتان) — يحتاج مصدراً أوسع للتأهيل"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title_ar": "نمذجة المياه الجوفية",
+      "units": [
+        {
+          "id": "7.1",
+          "title_ar": "النماذج التصورية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "63",
+              "pages": "كتاب كامل (38 ص)",
+              "confidence": "term"
+            },
+            {
+              "code": "61",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "7.2",
+          "title_ar": "النمذجة العددية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "52",
+              "pages": "الفصول 1–8",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "352–358",
+              "confidence": "chapter"
+            }
+          ],
+          "note": "الفجوة معلنة: مرجع النمذجة هو كود 59 (تقدير المعاملات وتحليل الحساسية). F&C §8.8 ص352–358 يضيف FD/FE ومعايرة، لكنه مش كتاب نمذجة شامل"
+        },
+        {
+          "id": "7.3",
+          "title_ar": "الشروط الحدية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "61",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "52",
+              "pages": "الفصول 6–7",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "7.4",
+          "title_ar": "الشروط الابتدائية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "61",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "52",
+              "pages": "الفصل 5",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "7.5",
+          "title_ar": "معايرة النموذج",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "59",
+              "pages": "كتاب كامل (252 ص)",
+              "confidence": "term"
+            },
+            {
+              "code": "52",
+              "pages": "فصول الحل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "356",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "7.6",
+          "title_ar": "التحقق من النموذج",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "59",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "7.7",
+          "title_ar": "مفاهيم MODFLOW",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "52",
+              "pages": "الفصول 2–8",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "7.8",
+          "title_ar": "تفسير نتائج النموذج",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "59",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "63",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "7.9",
+          "title_ar": "تحليل الحساسية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "59",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "52",
+              "pages": "فصول الحل",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "7.10",
+          "title_ar": "تحليل عدم اليقين",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "59",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "71",
+              "pages": "فصول الإحصاء",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title_ar": "جودة المياه الجوفية",
+      "units": [
+        {
+          "id": "8.1",
+          "title_ar": "المعايير الفيزيائية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "17–19",
+              "confidence": "chapter"
+            },
+            {
+              "code": "66",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "64",
+              "confidence": "term"
+            },
+            {
+              "code": "5-A1",
+              "pages": "1–6",
+              "confidence": "chapter"
+            },
+            {
+              "code": "WHO",
+              "pages": "191",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.2",
+          "title_ar": "المعايير الكيميائية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "11–19",
+              "confidence": "chapter"
+            },
+            {
+              "code": "65",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "82–143",
+              "confidence": "chapter"
+            },
+            {
+              "code": "5-A1",
+              "pages": "7–30",
+              "confidence": "chapter"
+            },
+            {
+              "code": "WHO",
+              "pages": "191",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.3",
+          "title_ar": "الأملاح الذائبة الكلية TDS",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "13",
+              "confidence": "term"
+            },
+            {
+              "code": "5-A1",
+              "pages": "فهرس الطرق (ص 1–6)",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.4",
+          "title_ar": "التوصيل الكهربائي EC",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "115، 117",
+              "confidence": "term"
+            },
+            {
+              "code": "5-A1",
+              "pages": "فهرس الطرق (ص 1–6)",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.5",
+          "title_ar": "الأس الهيدروجيني pH",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "11–19",
+              "confidence": "chapter"
+            },
+            {
+              "code": "5-A1",
+              "pages": "فهرس الطرق (ص 1–6)",
+              "confidence": "chapter"
+            }
+          ],
+          "note": "لم يُتحقَّق بند صفحة محدد"
+        },
+        {
+          "id": "8.6",
+          "title_ar": "العسر (Hardness)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "5-A1",
+              "pages": "فهرس الطرق (ص 1–6)",
+              "confidence": "chapter"
+            },
+            {
+              "code": "WHO",
+              "pages": "191",
+              "confidence": "term"
+            },
+            {
+              "code": "159",
+              "pages": "تصنيف مياه الري",
+              "confidence": "chapter"
+            }
+          ],
+          "note": "العسر: مغطّى بمرجع التحليل (TWRI 5-A1) وبالقيمة الإرشادية عند WHO، وتصنيف مياه الري عند FAO 29 — الفجوة اتقفلت"
+        },
+        {
+          "id": "8.7",
+          "title_ar": "الملوحة",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "19، 40، 123، 179، 480",
+              "confidence": "term"
+            },
+            {
+              "code": "78",
+              "pages": "28–37",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "237–302",
+              "confidence": "chapter"
+            },
+            {
+              "code": "159",
+              "pages": "تصنيف مياه الري (EC وSAR)",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.8",
+          "title_ar": "النترات",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "11، 13",
+              "confidence": "term"
+            },
+            {
+              "code": "WHO",
+              "pages": "191",
+              "confidence": "term"
+            },
+            {
+              "code": "5-A1",
+              "pages": "فهرس الطرق",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.9",
+          "title_ar": "الفلوريد",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "11، 13",
+              "confidence": "term"
+            },
+            {
+              "code": "WHO",
+              "pages": "191",
+              "confidence": "term"
+            },
+            {
+              "code": "5-A1",
+              "pages": "فهرس الطرق",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.10",
+          "title_ar": "الحديد والمنجنيز",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "12–13، 16، 189، 427، 630–631",
+              "confidence": "term"
+            },
+            {
+              "code": "WHO",
+              "pages": "191 + تصحيح 2023 ص527",
+              "confidence": "term"
+            },
+            {
+              "code": "5-A1",
+              "pages": "فهرس الطرق",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.11",
+          "title_ar": "المعادن الثقيلة",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "188، 527",
+              "confidence": "term"
+            },
+            {
+              "code": "WHO",
+              "pages": "191",
+              "confidence": "term"
+            },
+            {
+              "code": "5-A1",
+              "pages": "فهرس الطرق",
+              "confidence": "chapter"
+            }
+          ],
+          "note": "تغطية عابرة — ناقص مرجع تحاليل"
+        },
+        {
+          "id": "8.12",
+          "title_ar": "تلوث المياه الجوفية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "17–19",
+              "confidence": "chapter"
+            },
+            {
+              "code": "62",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "383–460",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "8.13",
+          "title_ar": "أخذ العينات والتحليل",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "65",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "66",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            },
+            {
+              "code": "5-A1",
+              "pages": "7–8 (ضبط الجودة)",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title_ar": "إدارة المياه الجوفية",
+      "units": [
+        {
+          "id": "9.1",
+          "title_ar": "الإنتاج المستدام",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "78، 144",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "364",
+              "confidence": "term"
+            }
+          ],
+          "note": "المصطلحان safe/perennial yield وردا مرتين فقط — ناقص مرجع إدارة"
+        },
+        {
+          "id": "9.2",
+          "title_ar": "التغذية الجوفية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "4–5، 19، 25–27",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "9.3",
+          "title_ar": "التغذية الاصطناعية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "4–5، 19، 25–27، 73، 76",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "367",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "9.4",
+          "title_ar": "إدارة تغذية الخزان (MAR)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "179–193",
+              "confidence": "chapter"
+            },
+            {
+              "code": "41",
+              "pages": "367",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "9.5",
+          "title_ar": "حماية الخزان",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "17–19",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "9.6",
+          "title_ar": "السحب الجائر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "179–193",
+              "confidence": "chapter"
+            },
+            {
+              "code": "64",
+              "pages": "كتاب كامل",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "9.7",
+          "title_ar": "تسرب المياه المالحة",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "1، 19، 40، 123، 179، 480",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "375",
+              "confidence": "term"
+            },
+            {
+              "code": "186",
+              "pages": "68",
+              "confidence": "term"
+            }
+          ],
+          "note": "تسرب المياه المالحة: مغطّى بـ F&C §8.13 ص375 وHeath ص68 — الفجوة اتقفلت"
+        },
+        {
+          "id": "9.8",
+          "title_ar": "هبوط الأرض (Subsidence)",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "1، 19، 25، 35، 66، 73، 179–193",
+              "confidence": "term"
+            },
+            {
+              "code": "41",
+              "pages": "370",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "9.9",
+          "title_ar": "مراقبة المياه الجوفية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "92–95، 317، 483–487",
+              "confidence": "term"
+            },
+            {
+              "code": "65",
+              "pages": "كتاب كامل",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "9.10",
+          "title_ar": "الإدارة المتكاملة للمياه",
+          "status": "proposed",
+          "sources": [],
+          "note": "تغطية جزئية جداً في 104 — يُكتب بترابط بين الوحدات، ويحتاج مرجع إدارة مياه"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title_ar": "التطبيقات المهنية",
+      "units": [
+        {
+          "id": "10.1",
+          "title_ar": "المياه الجوفية للري",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "78",
+              "pages": "الفصلان I–II",
+              "confidence": "chapter"
+            },
+            {
+              "code": "104",
+              "pages": "537–550",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "10.2",
+          "title_ar": "الإمداد البلدي",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "73–110، 537–550",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "62",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "10.3",
+          "title_ar": "السحب الصناعي",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "73–110",
+              "confidence": "chapter"
+            }
+          ],
+          "note": "تغطية ضعيفة"
+        },
+        {
+          "id": "10.4",
+          "title_ar": "نزح المياه للإنشاءات",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "551–584",
+              "confidence": "term"
+            },
+            {
+              "code": "191",
+              "pages": "الكتاب كامل (158 ص)",
+              "confidence": "chapter"
+            },
+            {
+              "code": "غير مسجّلة",
+              "file": "223_طرق نزح المياة الجوفية — Dewatering System شرح مصور (26 ص)",
+              "pages": "—",
+              "confidence": "unregistered",
+              "note": "غير مسجّلة في docs/source-manifest.csv — لا تُستشهد. الكود 223 في الملف مخصص لـ USACE EP 1110-2-13 (Dam Safety Preparedness). تُسجَّل لاحقًا بكود جديد بعد التحقق من الترخيص."
+            }
+          ],
+          "note": "مذكرة النزح العربية غير مسجّلة في المانيفست؛ الوحدتان مبنيتان على 191 و104 فقط."
+        },
+        {
+          "id": "10.5",
+          "title_ar": "سند جوانب الحفر",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "551–584",
+              "confidence": "chapter"
+            },
+            {
+              "code": "191",
+              "pages": "الكتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "غير مسجّلة",
+              "file": "223_طرق نزح المياة الجوفية — Dewatering System شرح مصور (26 ص)",
+              "pages": "—",
+              "confidence": "unregistered",
+              "note": "غير مسجّلة في docs/source-manifest.csv — لا تُستشهد. الكود 223 في الملف مخصص لـ USACE EP 1110-2-13 (Dam Safety Preparedness). تُسجَّل لاحقًا بكود جديد بعد التحقق من الترخيص."
+            }
+          ],
+          "note": "مذكرة النزح العربية غير مسجّلة في المانيفست؛ الوحدتان مبنيتان على 191 و104 فقط."
+        },
+        {
+          "id": "10.6",
+          "title_ar": "التسرب تحت الأساسات",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "551–584",
+              "confidence": "chapter"
+            },
+            {
+              "code": "78",
+              "pages": "الفصلان I–II",
+              "confidence": "chapter"
+            },
+            {
+              "code": "191",
+              "pages": "الكتاب كامل",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "10.7",
+          "title_ar": "التحكم في المياه الجوفية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "104",
+              "pages": "551–584",
+              "confidence": "chapter"
+            },
+            {
+              "code": "191",
+              "pages": "الكتاب كامل",
+              "confidence": "chapter"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "10.8",
+          "title_ar": "حالات دراسية مصرية",
+          "status": "missing_source",
+          "sources": [],
+          "note": "الحالات المصرية: صفر مصدر مصري رسمي (فحص نهائي من المكتبة). أي حالة تتعلّم «غير متحقَّقة» ومتتنشرش"
+        },
+        {
+          "id": "10.9",
+          "title_ar": "التقارير الفنية",
+          "status": "verified",
+          "sources": [
+            {
+              "code": "80",
+              "pages": "الكتاب كامل",
+              "confidence": "chapter"
+            },
+            {
+              "code": "104",
+              "pages": "29–72",
+              "confidence": "chapter"
+            },
+            {
+              "code": "186",
+              "pages": "80",
+              "confidence": "term"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "modules": 10,
+    "units": 109,
+    "verified": 107,
+    "missing_source": 1,
+    "proposed": 1
+  },
+  "licensing_notes": {
+    "WHO": "CC BY-NC-SA 3.0 IGO — المنصة تجارية، فممنوع نقل نص أو جدول أو شكل. المسموح: القيمة الرقمية مع إسناد واضح.",
+    "WHO_corrigenda_2023": "لازم تُقرأ مع الأصل: ص93 (صياغة consistently)، ص191 جدول 8.8 (قيمة مرجعية 0.3 إلى 0.03 mg/l)، ص527 جدول A3.3 سطر المنجنيز مقلوب في الأصل والصح 0.08 mg/l = 80 µg/l، وسطر البنتاكلوروفينول والبيركلورات.",
+    "159": "FAO 29 Rev.1 (1985) كل الحقوق محفوظة — قيم وتصنيفات بإسناد، صفر اقتباس حرفي أو إعادة رسم، وسكان بلا طبقة نص: يُقرأ بالعين.",
+    "5-A1": "ملكية عامة — استخدام حر مع الإسناد.",
+    "2-D1": "TWRI 2-D1 الكود لسه مش مسجّل في المانيفست — يُذكر بالاسم والرابط ورقم الصفحة المطبوعة، وcode يفضل فاضي."
+  }
+}
