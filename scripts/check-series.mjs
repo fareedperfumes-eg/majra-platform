@@ -13,6 +13,7 @@ import { ROOT, readSeasons, proseStrings, digits } from "./lib-series.mjs";
 const fails = [];
 const unverified = [];
 const unheld = [];
+const noCode = [];
 const cropMissing = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
 const warns = [];
@@ -88,6 +89,14 @@ const OFFSETS = (() => {
 const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
 if (argS && !seasons.length) { console.log(`✗ مفيش سلسلة بالمعرّف ${argS}`); process.exit(2); }
 const ids = new Set();
+// عيب نشر: مسار خط بلا بادئة النشر = الخطوط واقعة على الموقع المنشور. فاشل، مش سطل — الملف مولّد والتصحيح سطر.
+(() => {
+  const f = path.join(ROOT, "src/styles/fonts.css");
+  if (!fs.existsSync(f)) return;
+  const css = fs.readFileSync(f, "utf8");
+  const bad = [...css.matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/g)].map((m) => m[1]).filter((u) => !u.startsWith("/majra-platform/"));
+  ok(bad.length === 0, `fonts.css: ${bad.length} مسار خط بلا بادئة /majra-platform/ (${bad.slice(0, 3).join(" · ")})`);
+})();
 const DASH = /[\d٠-٩]\s*[-–—]\s*[\d٠-٩]/;
 /** لينكات (ماركداون أو URL) بتتشال قبل عدّ الأرقام: لينكات مش مقادير. */
 const stripLinks = (t) => String(t).replace(/\[([^\]]*)\]\(([^)\s]+)\)/g, "$1").replace(/https?:\/\/\S+/g, " ");
@@ -339,6 +348,9 @@ for (const s of seasons) {
       const sCode = x.code != null ? String(Number(x.code)) : null;
       if (sCode && OFFSETS.superseded[sCode]) fails.push(`${tag}: صف ${x.v} بيستشهد بكود ${sCode} مسحوب (superseded_by → ${OFFSETS.superseded[sCode].by})`);
       if (sCode && !x.code_source) fails.push(`${tag}: صف ${x.v} فيه كود ${sCode} بلا code_source`);
+      // صف source بلا كود مكتبة: سطل محسوب، مش تفشيل — بس مش متحقَّق أبدًا.
+      const writerCode = code && Number(code) >= 900 && Number(code) <= 999 && SRCREG.has(code);
+      if (!sCode && !writerCode) noCode.push(`${tag}: صف ${x.v}`);
       if (sCode && OFFSETS.unverified.has(sCode) && x.page != null) unverified.push(`${tag}: صف ${x.v} كوده ${sCode} حالته «غير متحقق» وفيه رقم صفحة (${x.page})`);
       if (x.page_source === 'verified') fails.push(`${tag}: صف ${x.v} page_source=verified مش مسموح — التحقق من حق المكتبة مش من الكومود`);
       if (x.page != null && !x.page_source) fails.push(`${tag}: صف ${x.v} فيه page بلا page_source`);
@@ -381,6 +393,13 @@ if (warns.length) {
   if (process.argv.includes("--warns")) for (const w of warns) console.log(" -", w);
 }
 if (unheld.length) console.log(`\nℹ unheld: ${unheld.length} صف — مراجع مطبوعة مش عندنا كنسخة رقمية، إحالة بالباب والفصل (مش متحقَّق)`);
+if (noCode.length) {
+  const per = {};
+  for (const n of noCode) { const k = (n.match(/^\s*-?\s*([a-z]+-s\d+)-e\d+:/) || [])[1] || "?"; per[k] = (per[k] || 0) + 1; }
+  const breakdown = Object.entries(per).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}: ${v}`).join(" · ");
+  console.log(`\nℹ بلا كود: ${noCode.length} صف — صف source بلا كود مكتبة (code + code_source) ولا كود ٩٠٠–٩٩٩ مسجّل (مش متحقَّق، مش تفشيل)`);
+  console.log(`   ${breakdown}`);
+}
 if (fails.length) {
   console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
   for (const f of fails) console.log(" -", f);
