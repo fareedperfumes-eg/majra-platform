@@ -102,7 +102,22 @@ for (const row of offsets) {
   else if (row.some(cell => String(cell).trim() === "بلا ترقيم مطبوع")) offsetUnmeasured.add(code);
 }
 const srcShape = /^كود\s+(\d+)\s+·\s+ص\s+\S.*$/;
-const shapeBad = cards.filter(c => !srcShape.test(c.source_ref || "")).map(c => c.unit_id);
+// استثناء الفصول المؤلَّفة: بثلاثة شروط مجتمعة، والقائمة في الريبو لا في الفاحص.
+const authoredPath = path.join(root, "docs/authored-chapters.txt");
+const authoredList = fs.existsSync(authoredPath)
+  ? new Set(fs.readFileSync(authoredPath, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")))
+  : new Set();
+const AUTHORED_REF = "مؤلَّف · بلا إسناد";
+const authoredCards = cards.filter(c => String(c.source_ref || "").trim() === AUTHORED_REF);
+const firstDeclares = cards.length > 0
+  && String(cards[0].source_ref || "").trim() === AUTHORED_REF
+  && String(cards[0].body || "").includes("مؤلَّف");
+const authoredZeroDigits = authoredCards.every(c => !/[0-9\u0660-\u0669]/.test(String(c.title || "") + String(c.body || "")));
+const authoredOK = authoredList.has(target) && firstDeclares && authoredZeroDigits && authoredCards.length > 0;
+if (authoredOK) notes.push(`استثناء فصل مؤلَّف (${authoredCards.length} بطاقة · صفر أرقام · معلن في أول بطاقة)`);
+else if (authoredCards.length && authoredList.has(target)) bad(4, `فصل في قائمة المؤلَّفة لكن شرط الاستثناء ناقص: ${!firstDeclares ? "أول بطاقة لا تعلن التأليف" : ""}${!authoredZeroDigits ? " فيه أرقام في بطاقة مؤلَّفة" : ""}`);
+const shapeCards = authoredOK ? cards.filter(c => String(c.source_ref || "").trim() !== AUTHORED_REF) : cards;
+const shapeBad = shapeCards.filter(c => !srcShape.test(c.source_ref || "")).map(c => c.unit_id);
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
 shapeBad.length
