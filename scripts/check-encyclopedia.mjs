@@ -533,6 +533,20 @@ for (const c of cards) {
 }
 numBad.length ? bad(8, numBad.join(" | ")) : ok(8, "لا أرقام بالكلمات ولا شرطة بين رقمين في العنوان أو الجسم");
 
+// ---------- ادعاء ممارسة مسند لدليل برنامج (تقرير WARN، مش حكم) ----------
+// دليل البرنامج بيوصف اللي البرنامج بيعمله، مش اللي المهندسين بيعملوه. الكود والصفحة صح والكلام مش فيه.
+const SOFTWARE_CODES = new Set(["49", "50", "51"]);
+const PRACTICE_WORDS = /الممارسة|يُتَّبع|يتبع|المعتاد|عادةً|في التصميم|يُصمَّم/;
+const practiceWarn = [];
+for (const c of cards) {
+  const ref = String(c.source_ref || "");
+  const m = ref.match(/كود\s+(\d+)/);
+  if (!m || !SOFTWARE_CODES.has(m[1])) continue;
+  const text = `${c.title} ${c.body}`;
+  if (PRACTICE_WORDS.test(text)) practiceWarn.push(`${c.unit_id}: ادعاء ممارسة على دليل برنامج (كود ${m[1]})`);
+}
+if (practiceWarn.length) notes.push(`ادعاء ممارسة مسند لدليل برنامج (تقرير، مش حكم): ${practiceWarn.join(" | ")}`);
+
 // ---------- ٩. نص الشكل يُقرأ نصاً ----------
 const figBad = [];
 for (const c of cards) {
