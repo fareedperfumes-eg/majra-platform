@@ -16,6 +16,12 @@ const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 // ── الوحدات المتغطّاة
 const covered = new Set();
 const partial = new Set();
+// تصنيف الجزئي: `part: true` لوحده مش كفاية — الوحدة ممكن تكون جزئية لأن حدودها معلنة
+// أو لأن مصدرها مش عندنا، مش لأن فيه شغل ناقص. القيم التلاتة معروفة، وأي قيمة تانية توقف البناء.
+const KNOWN_PART_STATUS = new Set(["missing_work", "declared_boundary", "source_not_held"]);
+const partDeclaredBoundary = new Set();
+const partSourceNotHeld = new Set();
+const badPartStatus = [];
 const seriesDir = path.join(ROOT, "content/series");
 let episodes = 0;
 for (const s of fs.readdirSync(seriesDir)) {
@@ -28,13 +34,18 @@ for (const s of fs.readdirSync(seriesDir)) {
     for (const u of ep.units ?? []) {
       const code = typeof u === "string" ? u : u.code;
       if (!code) continue;
-      if (typeof u === "object" && u.part === true) partial.add(code);
+      const st = typeof u === "object" ? String(u.part_status || "").trim() : "";
+      if (st && !KNOWN_PART_STATUS.has(st)) { badPartStatus.push(`${ep.id || f}: ${code} «${st}»`); continue; }
+      const isPart = typeof u === "object" && u.part === true;
+      if (st === "declared_boundary") partDeclaredBoundary.add(code);
+      else if (st === "source_not_held") partSourceNotHeld.add(code);
+      else if (isPart || st === "missing_work") partial.add(code);
       else covered.add(code);
     }
   }
 }
 // الوحدة اللي ليها حلقة كاملة مابتتحسبش جزئية
-for (const code of covered) partial.delete(code);
+for (const code of covered) { partial.delete(code); partDeclaredBoundary.delete(code); partSourceNotHeld.delete(code); }
 
 // ── وحدات متغطّاة بالإحالة: series.json بيفرّض referrals (كود وحدة + سلسلة + حلقات)
 //    الوحدة بتتحسب مغطّاة لأنها مشروحة بالكامل في سلسلة تانية، والحلقة مش بتتكرر.
@@ -119,6 +130,8 @@ const out = {
   percentDedicated,
   wideCovered: wideSet.size,
   percentWide,
+  partialDeclaredBoundary: partDeclaredBoundary.size,
+  partialSourceNotHeld: partSourceNotHeld.size,
   basis: "الرقم المعتمد = الحكم المكتوب في الحلقات (part: true = جزئية). الحلقة المخصّصة مؤشر وجود، مش تغطية.",
   episodes,
   referred,
@@ -127,4 +140,8 @@ const out = {
   generated: "scripts/build-coverage.mjs",
 };
 fs.writeFileSync(path.join(ROOT, "src/data/coverage.json"), JSON.stringify(out, null, 1) + "\n");
-console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · حلقة مخصّصة: ${out.dedicated}/${out.total} (${percentDedicated}%) · المعيار الأوسع: ${out.wideCovered}/${out.total} (${out.percentWide}%) · ${partial.size} وحدة جزئي · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
+console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · حلقة مخصّصة: ${out.dedicated}/${out.total} (${percentDedicated}%) · المعيار الأوسع: ${out.wideCovered}/${out.total} (${out.percentWide}%) · ${partial.size} وحدة جزئي (شغل ناقص) · ${partDeclaredBoundary.size} حدودها معلنة · ${partSourceNotHeld.size} مصدرها مش عندنا · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
+if (badPartStatus.length) {
+  console.error(`FAIL: part_status بقيمة مش معروفة (${badPartStatus.length}): ${badPartStatus.slice(0, 8).join(" · ")} — القيم المسموحة: missing_work · declared_boundary · source_not_held`);
+  process.exit(1);
+}
