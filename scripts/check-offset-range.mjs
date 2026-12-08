@@ -129,7 +129,7 @@ const SINGLE_PAGE = (() => {
   } catch (e) {}
   return set;
 })();
-const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
+const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], printedShapes: {}, printedEx: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -158,7 +158,8 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const prRows = rsAll.filter((r) => typeof r.pfPre === "string");
       if (prRows.length && !partTokEarly) {
         const pres = [...new Set(prRows.map((r) => r.pfPre))].sort((a, b) => b.length - a.length);
-        const tok = /ص\s*([0-9A-Za-z\u0621-\u064A]+(?:[-.][0-9A-Za-z\u0621-\u064A]+)*)/.exec(ref);
+        // «ص» لازم تكون كلمة لوحدها — «الفصل» فيها ص، وكانت بتقرا التوكن «ل» (٥٤٩ بطاقة).
+        const tok = /(?:^|[\s·,|(])ص\s*([0-9A-Za-z\u0621-\u064A]+(?:[-.][0-9A-Za-z\u0621-\u064A]+)*)/.exec(ref);
         let e = null;
         if (tok) {
           const T = normPre(tok[1]);
@@ -166,7 +167,13 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           if (P) e = { pre: P, n: +T.slice(P.length) };
           else { const m = /^(\d+)/.exec(T); if (m) e = { pre: "", n: +m[1] }; }
         }
-        if (!e) { st.skipPrinted++; continue; }
+        if (!e) {
+          st.skipPrinted++;
+          const shp = (tok ? tok[1] : "?").replace(/[\u0660-\u0669]/g, "N").replace(/\d+/g, "N").replace(/[A-Za-z]+/g, "X").replace(/[\u0621-\u064A]+/g, "A");
+          st.printedShapes[shp] = (st.printedShapes[shp] || 0) + 1;
+          if (st.printedEx.length < 3) st.printedEx.push(`${card.unit_id} كود ${code} «${String(ref).slice(0, 50)}»`);
+          continue;
+        }
         const hitR = prRows.filter((r) => r.pfPre === e.pre && e.n >= r.pfN && e.n <= r.ptN);
         const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
         if (hitR.length === 1) {
@@ -636,6 +643,12 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   const reconSum = recon.reduce((a, [, v]) => a + v, 0);
   console.log(`توزيع ${st.cards} بطاقة بكود وصفحة: ${recon.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
   if (reconSum !== st.cards) { fails += 1; console.log(`FAIL التوزيع: ${reconSum} ≠ ${st.cards} — خانة ناقصة أو مكرّرة`); }
+  {
+    const sh = Object.entries(st.printedShapes).sort((a, b) => b[1] - a[1]);
+    const top = sh.slice(0, 5), cov = top.reduce((a, [, v]) => a + v, 0);
+    console.log(`أشكال المرجع غير المقروء (${st.skipPrinted}): ${sh.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
+    console.log(`  أعلى ٥ أشكال بتغطي ${cov} من ${st.skipPrinted} — أمثلة: ${st.printedEx.join(" · ")}`);
+  }
   console.log(`كل البطاقات ${st.seen} = ${st.cards} مقاسة + ${st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage} متخطاة قبل الفحص (بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة ${st.skipLetterPage})`);
   // مفتاح الفصل ميتكررش في نفس الكود: صفين لنفس الفصل = بطاقة بتطابق الاتنين.
   {
