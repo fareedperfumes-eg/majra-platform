@@ -167,7 +167,7 @@
     },
     {
       "t": "p",
-      "ar": "ومن A لـB، خط العرض 255.96، فالمنسوب Y بيطلع 998.30 قدم.",
+      "ar": "ومن A لـB، خط العرض هو الفرق بين إحداثيي Y بتاع المحطتين، فالمنسوب Y للمحطة B بيطلع 998.30 قدم.",
       "en": ""
     },
     {
@@ -238,144 +238,157 @@
       "v": "⁦360°⁩",
       "what": "مجموع الزاوية وزاوية الإغلاق المطلوب للتحقق",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Preliminaries to Computations — ص7-4",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-4-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-4",
+      "page_pdf": 118,
+      "page_source": "prose"
     },
     {
       "v": "⁦79° 01′⁩",
       "what": "زاوية الانحراف في المثال اللي لازم تتحقق",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Preliminaries to Computations — ص7-4",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-4-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-4",
+      "page_pdf": 118,
+      "page_source": "prose"
     },
     {
       "v": "⁦من 0 إلى 45⁩",
       "what": "مدى الميل اللي بتغطيه جداول التصحيح (بالدرجات)",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Indirect Leveling — ص7-4",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-4-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-4",
+      "page_pdf": 118,
+      "page_source": "prose"
     },
     {
       "v": "⁦100⁩",
       "what": "طول الشريط في جداول تصحيح الميل (قدم)",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Indirect Leveling — ص7-4",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-4-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-4",
+      "page_pdf": 118,
+      "page_source": "prose"
     },
     {
       "v": "⁦179° 57′⁩",
       "what": "مجموع الزوايا الداخلية المقيس في المثال",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Level Computations — ص7-5",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-5-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-5",
+      "page_pdf": 119,
+      "page_source": "prose"
     },
     {
       "v": "⁦03′⁩",
       "what": "الخطأ الزاوي في المثال",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Level Computations — ص7-5",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-5-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-5",
+      "page_pdf": 119,
+      "page_source": "prose"
     },
     {
       "v": "⁦01′⁩",
       "what": "التصحيح المضاف لكل زاوية",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Level Computations — ص7-5",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-5-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-5",
+      "page_pdf": 119,
+      "page_source": "prose"
     },
     {
       "v": "⁦591.64⁩",
       "what": "خط العرض بين D وA في المثال (قدم)",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-14-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-14",
+      "page_pdf": 128,
+      "page_source": "prose"
     },
     {
       "v": "⁦742.34⁩",
       "what": "الإحداثي Y للمحطة A (قدم)",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-14-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-14",
+      "page_pdf": 128,
+      "page_source": "prose"
     },
     {
       "v": "⁦998.30⁩",
       "what": "الإحداثي Y للمحطة B (قدم)",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-14-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-14",
+      "page_pdf": 128,
+      "page_source": "prose"
     },
     {
       "v": "⁦153.53⁩",
       "what": "خط العرض بين B وC (قدم)",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-14-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-14",
+      "page_pdf": 128,
+      "page_source": "prose"
     },
     {
       "v": "⁦844.77⁩",
       "what": "الإحداثي Y للمحطة C (قدم)",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-14-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-14",
+      "page_pdf": 128,
+      "page_source": "prose"
     },
     {
       "v": "⁦556.30⁩",
       "what": "الإحداثي X للمحطة D (قدم)",
       "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
-      "crop": "/downloads/fd-s1-page-crops/00-16-p7-14-e19-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14337",
       "type": "source",
       "code": "196",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "7-14",
+      "page_pdf": 128,
+      "page_source": "prose"
     }
   ],
   "script": {

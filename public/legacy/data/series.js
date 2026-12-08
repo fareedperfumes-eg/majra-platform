@@ -99079,10 +99079,10 @@ window.SERIES = {
       {
        "q": "معامل الاحتكاك الانزلاقي المستخدم في حساب الثبات:",
        "options": [
-        "0.9",
-        "9",
+        "ضعف القيمة المعتمدة",
+        "نص القيمة المعتمدة",
         "0.35",
-        "0.0018"
+        "قيمة من ملحق تاني"
        ],
        "a": 2,
        "why": "من بند اعتبارات متفرقة ص304."
@@ -100005,10 +100005,10 @@ window.SERIES = {
       {
        "q": "أقل قطر مسموح في شبكة ري مفتوحة:",
        "options": [
+        "أقل من 12 بوصة",
         "12 بوصة",
-        "48 بوصة",
-        "51 بوصة",
-        "54 بوصة"
+        "أكتر من 12 بوصة",
+        "مفيش حد أدنى"
        ],
        "a": 1,
        "why": "من بند عام ص349."
@@ -100016,10 +100016,10 @@ window.SERIES = {
       {
        "q": "الجدول محسوب على معامل خشونة:",
        "options": [
+        "أقل من 0.013",
         "0.013",
-        "0.59",
-        "1.486",
-        "3.50"
+        "أكتر من 0.013",
+        "مش محدد"
        ],
        "a": 1,
        "why": "من بند فقد الشد ص353."
@@ -100576,9 +100576,9 @@ window.SERIES = {
        "q": "سرعة فوقها مطلوب حوض تهدئة:",
        "options": [
         "3.5 قدم/ث",
+        "5 قدم/ث",
         "10 قدم/ث",
-        "22.5 قدم/ث",
-        "27.5 قدم/ث"
+        "سرعة أعلى بكتير"
        ],
        "a": 2,
        "why": "من بند نحر القناة ص342."
@@ -101138,12 +101138,12 @@ window.SERIES = {
       {
        "q": "لو تصرف المأخذ عدّى ربع سعة القناة الأم، المنشأ بيبقى إيه؟",
        "options": [
-        "منشأ تقسيم",
         "مأخذ عادي",
+        "منشأ تقسيم",
         "هدار قياس",
         "منشأ تحكم"
        ],
-       "a": 0,
+       "a": 1,
        "why": "من البند ٣-١، مقدمة ص33: أكتر من 25% من سعة القناة الأم يبقى منشأ تقسيم (الفصل الرابع)."
       },
       {
@@ -101723,12 +101723,12 @@ window.SERIES = {
       {
        "q": "أقصى درجة غمر للسريان الحر في فلوم 6 بوصة:",
        "options": [
+        "نص السعة",
         "60%",
-        "70%",
-        "2%",
-        "5%"
+        "تلت السعة",
+        "ضعف السعة"
        ],
-       "a": 0,
+       "a": 1,
        "why": "من البند ٥-٢، ص245."
       },
       {
@@ -102148,12 +102148,12 @@ window.SERIES = {
       {
        "q": "أرضية المنصة أعلى من متوسط عمق القناة الأم بـ:",
        "options": [
-        "عُشر عمق القناة",
         "خُمس عمق القناة",
+        "عُشر عمق القناة",
         "ربع عمق القناة",
         "نص عمق القناة"
        ],
-       "a": 0,
+       "a": 1,
        "why": "من البند ٣-٣-٢، ص57."
       },
       {
@@ -102655,10 +102655,10 @@ window.SERIES = {
       {
        "q": "أقصى سرعة في الماسورة بانتقال ترابي:",
        "options": [
+        "سرعة أقل",
         "3.5 قدم/ث",
-        "5 قدم/ث",
-        "2.7 قدم/ث",
-        "6.1 قدم/ث"
+        "5.0 قدم/ث",
+        "سرعة أعلى بكتير"
        ],
        "a": 1,
        "why": "من جدول اختيار القطر ص20."
@@ -103024,12 +103024,12 @@ window.SERIES = {
       {
        "q": "أقل نسبة تخنيق للقناة من عرض القاع:",
        "options": [
-        "75% من عرض القاع",
         "نص عرض القاع",
         "ربع عرض القاع",
+        "75% من عرض القاع",
         "ضعف عرض القاع"
        ],
-       "a": 0,
+       "a": 2,
        "why": "من البند ٣-٨-٣، ص14."
       },
       {
@@ -103037,8 +103037,8 @@ window.SERIES = {
        "options": [
         "2 لأ 1",
         "3 لأ 1",
-        "4 لأ 1",
-        "5 لأ 1"
+        "5 لأ 1",
+        "4 لأ 1"
        ],
        "a": 2,
        "why": "من البند ٣-٨-٣، ص14."
@@ -103058,11 +103058,11 @@ window.SERIES = {
        "q": "معامل الحد الأول في معادلة طول الانتقال:",
        "options": [
         "1.65",
-        "2.35",
         "0.8",
+        "2.35",
         "0.26"
        ],
-       "a": 1,
+       "a": 2,
        "why": "من البند ٣-٨-٦، ص21."
       }
      ]
@@ -103709,10 +103709,10 @@ window.SERIES = {
       {
        "q": "أقصى نسبة لتدفقات مداخل الصرف من سعة القناة:",
        "options": [
-        "20%",
-        "20%",
         "50%",
-        "120%"
+        "20%",
+        "120%",
+        "مفيش حد أقصى"
        ],
        "a": 1,
        "why": "من البند ٤-٤، ص181."
@@ -103731,10 +103731,10 @@ window.SERIES = {
       {
        "q": "أقصى تخفيض لمنسوب القناة في الساعة:",
        "options": [
-        "6 بوصات",
-        "6 بوصات",
-        "1 قدم",
-        "1 قدم"
+        "قدم واحدة",
+        "ست بوصات",
+        "قدمين",
+        "مفيش حد"
        ],
        "a": 1,
        "why": "من البند ٤-٥، ص182."
@@ -103744,8 +103744,8 @@ window.SERIES = {
        "options": [
         "25%",
         "50%",
-        "50%",
-        "100%"
+        "100%",
+        "مفيش حد"
        ],
        "a": 1,
        "why": "من البند ٤-٧، ص182."
@@ -104178,12 +104178,12 @@ window.SERIES = {
       {
        "q": "معامل الانزلاق المسموح في المنشآت الصغيرة:",
        "options": [
+        "ربع",
         "0.35",
-        "2.5",
-        "5",
-        "45"
+        "نص",
+        "تلات أرباع"
        ],
-       "a": 0,
+       "a": 1,
        "why": "من البند ١-١٢، ص9."
       },
       {
@@ -105323,7 +105323,7 @@ window.SERIES = {
       {
        "q": "أقصى مسافة بين جسات منشآت الملحقات:",
        "options": [
-        "40",
+        "مفيش حد أقصى",
         "100 قدم",
         "200 قدم",
         "500 قدم"
@@ -105334,10 +105334,10 @@ window.SERIES = {
       {
        "q": "الجسة لازم تنزل تحت الأساس بكام مثل عرض القاعدة؟",
        "options": [
-        "0.002",
-        "0.075",
+        "نص",
+        "واحد",
         "1.5",
-        "100"
+        "اتنين ونص"
        ],
        "a": 2,
        "why": "من البند ٥-٢، ص70."
@@ -105347,7 +105347,7 @@ window.SERIES = {
        "options": [
         "10 أقدام",
         "25 قدم",
-        "40",
+        "أكتر من 100 قدم",
         "100 قدم"
        ],
        "a": 1,
@@ -106027,11 +106027,11 @@ window.SERIES = {
        "q": "الفاصل الكنتوري العادي في خرائط مواقع الخزانات:",
        "options": [
         "5 أقدام",
-        "20 قدم",
         "100 قدم",
+        "20 قدم",
         "2,000 قدم"
        ],
-       "a": 1,
+       "a": 2,
        "why": "من البند ٥-٩، ص80."
       },
       {
@@ -106617,23 +106617,23 @@ window.SERIES = {
       {
        "q": "سمك الطبقة المرصوصة في الجهد القياسي:",
        "options": [
-        "6 بوصة",
         "8 بوصة",
+        "6 بوصة",
         "9 بوصة",
         "12 بوصة"
        ],
-       "a": 0,
+       "a": 1,
        "why": "من هـ-٢ ص642."
       },
       {
        "q": "حدود الرطوبة المسموحة حول الرطوبة المثلى:",
        "options": [
-        "اتنين زيادة أو نقصان",
         "زيادة بس من غير نقصان",
+        "اتنين زيادة أو نقصان",
         "نقصان بس من غير زيادة",
         "مفيش أي حد خالص"
        ],
-       "a": 0,
+       "a": 1,
        "why": "من جدول هـ-١ ص657."
       },
       {
@@ -107199,43 +107199,43 @@ window.SERIES = {
         "صفر",
         "من 1 إلى 6",
         "أكثر من 6",
-        "من 6 إلى 11"
+        "مفيش خسائر بشرية متوقعة"
        ],
-       "a": 1,
-       "why": "من جدول ١٣-١ ص517."
+       "a": 2,
+       "why": "جدول ١٣-١ ص517: الخطر العالي = أكثر من 6 وفيات، والمنخفض صفر، والمعتبر من 1 إلى 6."
       },
       {
        "q": "عدد سنوات بين الفحوص الرسمية الشاملة (SEED):",
        "options": [
-        "1",
         "3",
+        "سنة واحدة",
         "6",
-        "11"
+        "مفيش فحص دوري"
        ],
-       "a": 1,
-       "why": "من البند ١٣-٩، ص514."
+       "a": 2,
+       "why": "ص514: الفحص الرسمي الشامل (SEED) كل 6 سنين، والفحص الميداني كل 3 سنين."
       },
       {
        "q": "أقل زمن لتكوّن فتحة كاملة في سد ترابي:",
        "options": [
-        "30 دقيقة",
         "ساعتين",
+        "30 دقيقة",
         "3 ساعات",
         "6 ساعات"
        ],
-       "a": 0,
-       "why": "من البند ١٣-١٢، ص518."
+       "a": 1,
+       "why": "ص518: الاختراق الكامل ممكن يحصل في أقل من 30 دقيقة أو أكتر من ساعتين."
       },
       {
        "q": "كم درجة في تقييم احتمال فشل العنصر الأساسي؟",
        "options": [
-        "3 سنين",
-        "6 سنين",
-        "11 سنة",
-        "30 سنة"
+        "تلاتة",
+        "أربعة",
+        "خمسة",
+        "ستة"
        ],
-       "a": 0,
-       "why": "من البند ١٣-٣، ص512."
+       "a": 2,
+       "why": "ص512: خمس درجات لتقييم احتمال الفشل — negligible وlow وmoderate وhigh وurgent."
       }
      ]
     }
@@ -108074,7 +108074,7 @@ window.SERIES = {
      "units": [
       {
        "code": "00-01",
-       "title": "مقدمة في التصميم الهندسي"
+       "title": "مدخل إلى الهندسة وطريقة التفكير الهندسي"
       }
      ],
      "material": [
@@ -108157,6 +108157,10 @@ window.SERIES = {
        ]
       },
       {
+       "t": "p",
+       "ar": "والمراجع اللي عندنا منها نسخة رقمية الإحالة فيها بالصفحة، واللي مش عندنا الإحالة فيه بالملف."
+      },
+      {
        "t": "h",
        "ar": "من الحاجة للمتطلب"
       },
@@ -108228,24 +108232,33 @@ window.SERIES = {
        "v": "⁦1 N = 1 kg·m/s²⁩",
        "what": "تعريف النيوتن بوحدات الأساس",
        "type": "source",
-       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
-       "code": null,
+       "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
+       "code": "903",
+       "code_source": "registry",
+       "page": null,
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦N/m²⁩",
        "what": "وحدة الضغط ووحدة الإجهاد",
        "type": "source",
-       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
-       "code": null,
+       "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
+       "code": "903",
+       "code_source": "registry",
+       "page": null,
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦[ L T⁻¹ ], [ L T⁻² ]⁩",
        "what": "أبعاد السرعة والعجلة بوحدات الأساس",
        "type": "source",
-       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
-       "code": null,
+       "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
+       "code": "903",
+       "code_source": "registry",
+       "page": null,
+       "page_pdf": 4,
        "unverified": false
       }
      ],
@@ -108268,19 +108281,19 @@ window.SERIES = {
       },
       {
        "rule": "الوحدات الأساسية وأبعادها: الكتلة ⁦[M]⁩ والطول ⁦[L]⁩ والزمن ⁦[T]⁩، وأي كمية تانية بتتكوّن منهم.",
-       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 3 — الوحدات والأبعاد"
+       "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Units and Dimensions» · PDF 3 (السلايدات بلا ترقيم مطبوع)"
       },
       {
        "rule": "الوحدات المشتقة: القوة ⁦N = kg·m/s²⁩، والضغط والإجهاد ⁦N/m²⁩، وقاعدة الملف: راجع الوحدات دايمًا.",
-       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة"
+       "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)"
       },
       {
        "rule": "التصميم عملية تكرارية: العب، ارسم، اعمل موديل، فصّل، ابنِ، اختبر — وبعدها ترجع تبدأ من جديد بعدد دورات أكبر.",
-       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Engineering design — شريحة 3 — FUNdaMENTALs of Design"
+       "src": "MIT 2.00AJ — Engineering design (المصدر غير متاح عندنا · الإحالة بالملف مش بالصفحة)"
       },
       {
        "rule": "رسم الجسم الحر بيجاوب على سؤال واحد: القوى بتأثر فين بالظبط؟ وبيترسم في دفتر التصميم قبل أي حساب.",
-       "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 5 — Free Body Diagrams"
+       "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Free Body Diagrams» · PDF 5 (السلايدات بلا ترقيم مطبوع)"
       },
       {
        "rule": "التحقق (verification) بيسأل: عملنا الحاجة صح؟ والتوكيد (validation) بيسأل: عملنا الحاجة الصح؟ والاتنين مش حاجة واحدة.",
@@ -109869,6 +109882,10 @@ window.SERIES = {
        ]
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة فيه بالفصل مش بالصفحة."
+      },
+      {
        "t": "h",
        "ar": "من المتوسط للحظة"
       },
@@ -109929,101 +109946,71 @@ window.SERIES = {
       {
        "v": "⁦2x² − 16x + 35⁩",
        "what": "الدالة اللي اشتقها الكتاب من التعريف",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Example 1 — ص186",
-       "code": null,
-       "page": 186,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦2t² − 16t + 35⁩",
        "what": "حجم المياه في الخزان كدالة في الزمن",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193",
-       "code": null,
-       "page": 193,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦4t − 16⁩",
        "what": "معدل تغير حجم المياه في أي لحظة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص193",
-       "code": null,
-       "page": 193,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦1, 5⁩",
        "what": "الدقيقتين اللي الكتاب بيحسب عندهم المعدل في المثال",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
-       "code": null,
-       "page": 194,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦−12⁩",
        "what": "معدل التغير عند الدقيقة الأولى: الحجم بيتناقص",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
-       "code": null,
-       "page": 194,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "معدل التغير عند الدقيقة الخامسة: الحجم بيتزايد",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1 — ص194",
-       "code": null,
-       "page": 194,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦15x¹⁰⁰ − 3x¹² + 5x − 46⁩",
        "what": "دالة مثال قواعد الاشتقاق",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
-       "code": null,
-       "page": 205,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦1500x⁹⁹ − 36x¹¹ + 5⁩",
        "what": "مشتقة نفس الدالة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
-       "code": null,
-       "page": 205,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦2t⁶ + 7t⁻⁶⁩",
        "what": "دالة مثال الأس السالب",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
-       "code": null,
-       "page": 205,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦12t⁵ − 42t⁻⁷⁩",
        "what": "مشتقة نفس الدالة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1 — ص205",
-       "code": null,
-       "page": 205,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
        "unverified": false
       }
      ],
@@ -110077,7 +110064,7 @@ window.SERIES = {
         "n": 2,
         "dur": 50,
         "vo": "والحل الرياضي إن الفترة تصغر وتصغر، وتاخد النهاية. النهاية دي اسمها المشتقة، وهي دالة كاملة مش رقم واحد: بتديك معدل التغير عند أي نقطة تحطها فيها. وده الفرق بين إنك تحسب مرة واحدة وإنك تمتلك أداة.",
-        "screen": "⁦f′(x) = lim_{h → 0} (f(x + h) − f(x)) / h⁩"
+        "screen": "⁦f′(x) = lim_{h → صفر} (f(x + h) − f(x)) / h⁩"
        },
        {
         "n": 3,
@@ -110291,6 +110278,10 @@ window.SERIES = {
        ]
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة فيه بالفصل مش بالصفحة."
+      },
+      {
        "t": "h",
        "ar": "الاتجاه المعاكس"
       },
@@ -110346,71 +110337,50 @@ window.SERIES = {
       {
        "v": "⁦x⁴ + 3x − 9⁩",
        "what": "الدالة اللي بيدور التكامل على أصلها",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 1 — ص411",
-       "code": null,
-       "page": 411,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦(1/5)x⁵ + (3/2)x² − 9x + c⁩",
        "what": "عائلة الدوال اللي مشتقتها الدالة دي",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 2 — ص413",
-       "code": null,
-       "page": 413,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 2",
        "unverified": false
       },
       {
        "v": "⁦5t³ − 10t⁻⁶ + 4⁩",
        "what": "دالة مثال التكامل المباشر",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1 — ص419",
-       "code": null,
-       "page": 419,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦(5/4)t⁴ + 2t⁻⁵ + 4t + c⁩",
        "what": "تكامل نفس الدالة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1 — ص419",
-       "code": null,
-       "page": 419,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦Δx = 2/n⁩",
        "what": "عرض الجزء الواحد في تجزئة الفترة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1 — ص465",
-       "code": null,
-       "page": 465,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦[0, 2]⁩",
        "what": "الفترة اللي الكتاب بيجزّئها في المثال",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1 — ص465",
-       "code": null,
-       "page": 465,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦(b − a)/n⁩",
        "what": "قانون عرض الجزء لأي فترة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1 — ص465",
-       "code": null,
-       "page": 465,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1",
        "unverified": false
       }
      ],
@@ -110682,6 +110652,10 @@ window.SERIES = {
        ]
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة فيه بالفصل مش بالصفحة."
+      },
+      {
        "t": "h",
        "ar": "مجهولها دالة"
       },
@@ -110746,81 +110720,57 @@ window.SERIES = {
       {
        "v": "⁦4x²y″ + 12xy′ + 3y = 0⁩",
        "what": "المعادلة التفاضلية في مثال الحل الصريح",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1 — ص4",
-       "code": null,
-       "page": 4,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦y = x⁻³⁄²⁩",
        "what": "الحل اللي الكتاب بيتحقق منه في نفس المثال",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1 — ص4",
-       "code": null,
-       "page": 4,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦y(4) = 1/8⁩",
        "what": "الشرط الابتدائي الأول في مثال المسألة الابتدائية",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3 — ص6",
-       "code": null,
-       "page": 6,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3",
        "unverified": false
       },
       {
        "v": "⁦y′(4) = −3/64⁩",
        "what": "الشرط الابتدائي التاني على المشتقة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3 — ص6",
-       "code": null,
-       "page": 6,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3",
        "unverified": false
       },
       {
        "v": "⁦2t·y′ + 4y = 3⁩",
        "what": "معادلة من الرتبة الأولى في مثال تاني",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4 — ص6",
-       "code": null,
-       "page": 6,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4",
        "unverified": false
       },
       {
        "v": "⁦y(1) = −4⁩",
        "what": "شرطها الابتدائي الوحيد",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4 — ص6",
-       "code": null,
-       "page": 6,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4",
        "unverified": false
       },
       {
        "v": "⁦y² = t² − 3⁩",
        "what": "حل ضمني للمعادلة ⁦y′ = t/y⁩ بشرط ابتدائي",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 7 — ص8",
-       "code": null,
-       "page": 8,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 7",
        "unverified": false
       },
       {
        "v": "⁦v = 50⁩",
        "what": "سرعة التوازن في مثال السقوط بمقاومة الهواء — متر لكل ثانية",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.2⁩ البند Direction Fields — ص11",
-       "code": null,
-       "page": 11,
-       "page_source": "prose",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.2⁩ البند Direction Fields",
        "unverified": false
       }
      ],
@@ -111022,7 +110972,7 @@ window.SERIES = {
      "units": [
       {
        "code": "00-09",
-       "title": "المصفوفات"
+       "title": "المصفوفات والجبر الخطي"
       }
      ],
      "material": [
@@ -111421,7 +111371,7 @@ window.SERIES = {
      "units": [
       {
        "code": "00-10",
-       "title": "المشتقات الجزئية والمفاهيم العددية"
+       "title": "المشتقات الجزئية والمفاهيم العددية التمهيدية"
       }
      ],
      "material": [
@@ -111477,6 +111427,10 @@ window.SERIES = {
          "en": ""
         }
        ]
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة فيه بالفصل مش بالصفحة."
       },
       {
        "t": "h",
@@ -111552,51 +111506,36 @@ window.SERIES = {
       {
        "v": "⁦f(x, y) = 2x²y³⁩",
        "what": "الدالة اللي الكتاب بيشتقها جزئيًا في المثال",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1003",
-       "code": null,
-       "page": 1003,
-       "page_source": "volume",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
        "unverified": false
       },
       {
        "v": "⁦4xy³⁩",
        "what": "المشتقة الجزئية بالنسبة لـx لنفس الدالة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1004",
-       "code": null,
-       "page": 1004,
-       "page_source": "volume",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
        "unverified": false
       },
       {
        "v": "⁦6x²y²⁩",
        "what": "المشتقة الجزئية بالنسبة لـy لنفس الدالة",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1004",
-       "code": null,
-       "page": 1004,
-       "page_source": "volume",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
        "unverified": false
       },
       {
        "v": "⁦f_xx = −4cos(2x) − 2e^(5y)⁩",
        "what": "المشتقة التانية بالنسبة لـx في مثال الرتب الأعلى",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1 — ص1018",
-       "code": null,
-       "page": 1018,
-       "page_source": "volume",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1",
        "unverified": false
       },
       {
        "v": "⁦f_xy = f_yx = −10x·e^(5y)⁩",
        "what": "المشتقة المختلطة: الاتنين متساويين",
-       "type": "source",
-       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1 — ص1018",
-       "code": null,
-       "page": 1018,
-       "page_source": "volume",
+       "type": "source_unheld",
+       "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1",
        "unverified": false
       }
      ],
@@ -111794,7 +111733,7 @@ window.SERIES = {
      "units": [
       {
        "code": "00-11",
-       "title": "الفيزياء الميكانيكية"
+       "title": "الفيزياء الميكانيكية والحركة والقوى والطاقة"
       }
      ],
      "material": [
@@ -112215,7 +112154,7 @@ window.SERIES = {
      "units": [
       {
        "code": "00-12",
-       "title": "الوحدات وتحليل الأبعاد"
+       "title": "الوحدات والنظام الدولي وتحليل الأبعاد"
       }
      ],
      "material": [
@@ -112955,6 +112894,246 @@ window.SERIES = {
        "page": 32,
        "page_source": "prose",
        "unverified": false
+      },
+      {
+       "v": "⁦5⁩",
+       "what": "حجم كيس التفاح في المثال (رطل)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص30",
+       "code": "202",
+       "code_source": "registry",
+       "page": 30,
+       "page_pdf": 40,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦100⁩",
+       "what": "معامل التحويل إلى نسبة مئوية في قانون نسبة عدم اليقين",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص30",
+       "code": "202",
+       "code_source": "registry",
+       "page": 30,
+       "page_pdf": 40,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦4.00⁩",
+       "what": "طول الأرضية في المثال (متر)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦3.00⁩",
+       "what": "عرض الأرضية في المثال (متر)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦12.0⁩",
+       "what": "مساحة الأرضية (متر مربع)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦0.4⁩",
+       "what": "عدم اليقين في المساحة بعد التقريب (متر مربع)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦36.71⁩",
+       "what": "قراءة المسطرة الأدق للعود (سم)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦10.053⁩",
+       "what": "مثال الأصفار المعنوية بين رقمين (خمسة أرقام معنوية)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦1300⁩",
+       "what": "العدد الملتبس في عدد أرقامه المعنوية",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦1.3⁩",
+       "what": "كتابة 1300 بالأس العلمي برقمين معنويين",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦1.30⁩",
+       "what": "كتابة 1300 بالأس العلمي بتلاتة أرقام معنوية",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦1.300⁩",
+       "what": "كتابة 1300 بالأس العلمي بأربعة أرقام معنوية",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦1.2⁩",
+       "what": "نصف قطر الدايرة في مثال المساحة (متر)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦4.5238934⁩",
+       "what": "ناتج مساحة الدايرة بالحاسبة قبل التقريب (متر مربع)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦7.56⁩",
+       "what": "وزن البطاطس المقيس (كجم)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦6.052⁩",
+       "what": "الكمية المخصومة من البطاطس (كجم)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦13.7⁩",
+       "what": "الكمية المضافة للبطاطس (كجم)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦10⁩",
+       "what": "أساس الأس العلمي في كتابة الأعداد (10³)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص31",
+       "code": "202",
+       "code_source": "registry",
+       "page": 31,
+       "page_pdf": 41,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦15.208⁩",
+       "what": "ناتج جمع البطاطس قبل التقريب (كجم)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص32",
+       "code": "202",
+       "code_source": "registry",
+       "page": 32,
+       "page_pdf": 42,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦0.1⁩",
+       "what": "أقل مرتبة عشرية في القياس الأقل دقة (كجم)",
+       "type": "source",
+       "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص32",
+       "code": "202",
+       "code_source": "registry",
+       "page": 32,
+       "page_pdf": 42,
+       "page_source": "prose",
+       "unverified": false
       }
      ],
      "rules": [
@@ -113007,61 +113186,61 @@ window.SERIES = {
       "scenes": [
        {
         "n": 1,
-        "dur": 50,
+        "dur": 51,
         "vo": "القياس مش رقم، القياس رقم وشك.",
         "screen": "مسطرة ورقم."
        },
        {
         "n": 2,
-        "dur": 50,
+        "dur": 51,
         "vo": "الدقة قرب من المرجع، والضبط اتفاق التكرار.",
         "screen": "هدف برصاصات."
        },
        {
         "n": 3,
-        "dur": 50,
+        "dur": 51,
         "vo": "الضبط مش محتاج قيمة مرجعية، الدقة محتاجة.",
         "screen": "مقارنة الحالتين."
        },
        {
         "n": 4,
-        "dur": 50,
+        "dur": 51,
         "vo": "عدم اليقين: المدى = أكبر ناقص أصغر.",
         "screen": "مدى القياسات."
        },
        {
         "n": 5,
-        "dur": 50,
+        "dur": 51,
         "vo": "كيس تفاح 5.1 رطل بعدم يقين 0.2 رطل.",
         "screen": "5.1 ± 0.2."
        },
        {
         "n": 6,
-        "dur": 50,
+        "dur": 51,
         "vo": "نسبة عدم اليقين 3.9% وتتقرّب 4%.",
         "screen": "0.2 ÷ 5.1 × 100%."
        },
        {
         "n": 7,
-        "dur": 50,
+        "dur": 51,
         "vo": "في الضرب: اجمع النسب. أرضية 2% و1% → 3%.",
         "screen": "2% + 1% = 3%."
        },
        {
         "n": 8,
-        "dur": 50,
+        "dur": 51,
         "vo": "والقاعدة: آخر رقم مكتوب هو أول رقم فيه شك.",
         "screen": "36.7 سم."
        },
        {
         "n": 9,
-        "dur": 50,
+        "dur": 51,
         "vo": "الأصفار: 0.053 رقمان، و10.053 خمسة.",
         "screen": "0.053 / 10.053."
        },
        {
         "n": 10,
-        "dur": 50,
+        "dur": 51,
         "vo": "1300 غامضة، اكتبها 1.3 × 10³.",
         "screen": "الأس العلمي."
        },
@@ -113123,9 +113302,9 @@ window.SERIES = {
        "q": "مساحة دايرة بنصف قطر 1.2 متر تُكتب:",
        "options": [
         "4.5238934 متر مربع",
-        "4.52 متر مربع",
+        "12.0 متر مربع",
         "4.5 متر مربع",
-        "5 متر مربع"
+        "36.7 متر مربع"
        ],
        "a": 2,
        "why": "من ⁦§1.6⁩ ص31."
@@ -113290,7 +113469,8 @@ window.SERIES = {
        "what": "رقم المنخل اللي بيتحدد عليه حد السيولة (الحد الأعلى للرمل الناعم)",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113300,7 +113480,8 @@ window.SERIES = {
        "what": "قطر خيط التربة في اختبار حد اللدونة (بوصة)",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113310,7 +113491,8 @@ window.SERIES = {
        "what": "النسبة المئوية لمقاس D60 في معامل الانتظام",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — التدرج — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113320,7 +113502,8 @@ window.SERIES = {
        "what": "النسبة المئوية لمقاس D10 في معامل الانتظام",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — التدرج — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113330,7 +113513,8 @@ window.SERIES = {
        "what": "النسبة المئوية لمقاس D30 في معامل التقوس",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — التدرج — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113340,7 +113524,8 @@ window.SERIES = {
        "what": "قيمة معامل اللدونة في التربة غير اللدنة",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113350,7 +113535,8 @@ window.SERIES = {
        "what": "رقم المنخل الفاصل بين الزلط والرمل (والكتاب بيقول إنه اعتباطي)",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٦ خواص مكونات التربة — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113360,7 +113546,8 @@ window.SERIES = {
        "what": "عدد حالات القوام للتربة الناعمة",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113370,7 +113557,8 @@ window.SERIES = {
        "what": "عدد اختبارات اليد للتفريق بين الطمي والطين",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 88,
        "page_source": "prose",
        "unverified": false
@@ -113380,7 +113568,8 @@ window.SERIES = {
        "what": "أقل نسبة نواعم أنعم من منخل 200 اللي ممكن تخلي التربة شبه عديمة النفاذية (%)",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٦ خواص مكونات التربة — الطمي والطين — ص90",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
        "page": 90,
        "page_source": "prose",
        "unverified": false
@@ -113390,7 +113579,19 @@ window.SERIES = {
        "what": "نسبة النواعم اللي بتسبب انتفاخ صقيعي في الرمل والزلط (%)",
        "type": "source",
        "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٦ خواص مكونات التربة — الطمي والطين — ص90",
-       "code": null,
+       "code": "74",
+       "code_source": "registry",
+       "page": 90,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦200⁩",
+       "what": "رقم المنخل اللي النواعم الأنعم منه بتخلي التربة شبه عديمة النفاذية",
+       "type": "source",
+       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٦ نسبة النواعم — ص90",
+       "code": "74",
+       "code_source": "registry",
        "page": 90,
        "page_source": "prose",
        "unverified": false
@@ -113446,73 +113647,73 @@ window.SERIES = {
       "scenes": [
        {
         "n": 1,
-        "dur": 50,
+        "dur": 55,
         "vo": "التربة خليط، وبنوصفها بأحجام حبيباتها وبسلوكها مع الماء.",
         "screen": "حبيبات وماء."
        },
        {
         "n": 2,
-        "dur": 50,
+        "dur": 55,
         "vo": "تدرج جيد: كل الأحجام موجودة. رديء: حجم واحد أو فجوة.",
         "screen": "منحنى تدرج."
        },
        {
         "n": 3,
-        "dur": 50,
+        "dur": 55,
         "vo": "معامل الانتظام: الـ60% على الـ10%.",
         "screen": "Cu = D60/D10."
        },
        {
         "n": 4,
-        "dur": 50,
+        "dur": 55,
         "vo": "ومعامل التقوس بيقيس شكل المنحنى.",
         "screen": "Cc."
        },
        {
         "n": 5,
-        "dur": 50,
+        "dur": 55,
         "vo": "وبعد الحجم: الزاوية والشكل.",
         "screen": "مدوّرة وزاوية."
        },
        {
         "n": 6,
-        "dur": 50,
+        "dur": 55,
         "vo": "وتلات حالات قوام: سائلة ولدنة وصلبة.",
         "screen": "تلات حالات."
        },
        {
         "n": 7,
-        "dur": 50,
+        "dur": 55,
         "vo": "حد السيولة بيتحدد على الأنعم من منخل 40.",
         "screen": "منخل رقم 40."
        },
        {
         "n": 8,
-        "dur": 50,
+        "dur": 55,
         "vo": "وحد اللدونة: خيوط لحد ثُمن بوصة.",
         "screen": "1/8 بوصة."
        },
        {
         "n": 9,
-        "dur": 50,
+        "dur": 55,
         "vo": "والفرق بينهم معامل اللدونة، وغير اللدنة = صفر.",
         "screen": "PI = LL − PL."
        },
        {
         "n": 10,
-        "dur": 50,
+        "dur": 55,
         "vo": "وتلات اختبارات يد تفرّق في الموقع.",
         "screen": "رج / جفاف / صلابة."
        },
        {
         "n": 11,
-        "dur": 50,
+        "dur": 55,
         "vo": "و10% نواعم بتغيّر كل حاجة: شبه عديمة النفاذية وانتفاخ صقيعي.",
         "screen": "10%."
        },
        {
         "n": 12,
-        "dur": 50,
+        "dur": 55,
         "vo": "اللي الحلقة دي ما بتحلوش: قدرة التحمل، والتصنيف الكامل، وتصميم الردم.",
         "screen": "قايمة اللي ما اتحلش."
        }
@@ -113528,7 +113729,7 @@ window.SERIES = {
         "رقم 200"
        ],
        "a": 2,
-       "why": "من ٥-١٥ ص88."
+       "why": "من البند ٥-١٥، ص88."
       },
       {
        "q": "معامل اللدونة =",
@@ -113539,29 +113740,29 @@ window.SERIES = {
         "حد السيولة ÷ حد اللدونة"
        ],
        "a": 1,
-       "why": "من ٥-١٥ ص88."
+       "why": "من البند ٥-١٥، ص88."
       },
       {
        "q": "قطر خيط التربة في اختبار حد اللدونة:",
        "options": [
-        "1/16 بوصة",
+        "نص بوصة",
         "1/8 بوصة",
-        "1/4 بوصة",
-        "1/2 بوصة"
+        "ربع بوصة",
+        "بوصة كاملة"
        ],
        "a": 1,
-       "why": "من ٥-١٥ ص88."
+       "why": "من البند ٥-١٥، ص88."
       },
       {
        "q": "نسبة النواعم الأنعم من منخل 200 اللي ممكن تخلي التربة شبه عديمة النفاذية:",
        "options": [
-        "5%",
+        "خمسة في المية",
         "10%",
-        "25%",
-        "50%"
+        "خمسة وعشرين في المية",
+        "خمسين في المية"
        ],
        "a": 1,
-       "why": "من ٥-١٦ ص90."
+       "why": "من البند ٥-١٦، ص90."
       }
      ]
     },
@@ -113619,7 +113820,7 @@ window.SERIES = {
          "en": ""
         },
         {
-         "ar": "الوزن النوعي (specific gravity): نسبة كثافة المادة لكثافة الماء عند 4 درجات.",
+         "ar": "الوزن النوعي (specific gravity): نسبة كثافة المادة لكثافة الماء.",
          "en": ""
         },
         {
@@ -113682,7 +113883,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "والوزن النوعي بيرفع الوحدات من الطريق: نسبة كثافة المادة لكثافة الماء عند 4 درجات، وهي 1000 كيلوجرام على المتر المكعب.",
+       "ar": "والوزن النوعي بيرفع الوحدات من الطريق: نسبة كثافة المادة لكثافة الماء، والماء كثافته 1000 كيلوجرام على المتر المكعب، وده اللي بيخليه المرجع اللي كل حاجة بتتقاس عليه.",
        "en": ""
       },
       {
@@ -113692,7 +113893,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "والضغط الجوي عنده أكتر من اسم. الضغط الجوي القياسي 1.013 × 10⁵ باسكال، وده نفسه 760 ملليمتر زئبق، ونفسه 1013 ملي بار، ونفسه 1 ضغط جوي.",
+       "ar": "والضغط الجوي عنده أكتر من اسم. الضغط الجوي القياسي 1.013 × 10⁵ باسكال، وده نفسه 760 ملليمتر زئبق، ونفسه 1013 ملي بار، ونفسه ضغط جوي واحد.",
        "en": ""
       },
       {
@@ -113966,6 +114167,72 @@ window.SERIES = {
        "page": 729,
        "page_source": "prose",
        "unverified": false
+      },
+      {
+       "v": "⁦1013⁩",
+       "what": "ملي بار في ضغط جوي واحد",
+       "type": "source",
+       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.2⁩ جدول 14.3 — ص702",
+       "code": "202",
+       "code_source": "registry",
+       "page": 702,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦8⁩",
+       "what": "معامل قانون بوازييه للمقاومة (8 في اللزوجة في الطول على π في نصف القطر أس 4)",
+       "type": "source",
+       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ معادلة 14.18 — ص726",
+       "code": "202",
+       "code_source": "registry",
+       "page": 726,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦2⁩",
+       "what": "أساس الأس الرابع في قانون بوازييه (2⁴ = 16)",
+       "type": "source",
+       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ — ص726",
+       "code": "202",
+       "code_source": "registry",
+       "page": 726,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦2⁩",
+       "what": "معامل رقم رينولدز (2 في الكثافة في السرعة في نصف القطر على اللزوجة)",
+       "type": "source",
+       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ معادلة 14.20 — ص729",
+       "code": "202",
+       "code_source": "registry",
+       "page": 729,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦20⁩",
+       "what": "درجة الحرارة اللي عندها كثافة الماء في جدول 14.2",
+       "type": "source",
+       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.1⁩ جدول 14.2 — ص690",
+       "code": "202",
+       "code_source": "registry",
+       "page": 690,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦0.900⁩",
+       "what": "نصف قطر الخرطوم في مثال 14.5 (سم)",
+       "type": "source",
+       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.5⁩ مثال 14.5 — ص714",
+       "code": "202",
+       "code_source": "registry",
+       "page": 714,
+       "page_source": "prose",
+       "unverified": false
       }
      ],
      "rules": [
@@ -114026,85 +114293,85 @@ window.SERIES = {
       "scenes": [
        {
         "n": 1,
-        "dur": 60,
+        "dur": 51,
         "vo": "المائع بياخد شكل الوعاء: سوائل وغازات.",
         "screen": "سائل + غاز."
        },
        {
         "n": 2,
-        "dur": 60,
+        "dur": 51,
         "vo": "الكثافة: الكتلة على الحجم.",
         "screen": "ρ = m/V."
        },
        {
         "n": 3,
-        "dur": 60,
+        "dur": 51,
         "vo": "الماء 9.982 × 10²، وماء البحر 1.030 × 10³.",
         "screen": "جدول 14.2."
        },
        {
         "n": 4,
-        "dur": 60,
+        "dur": 51,
         "vo": "الضغط: قوة على مساحة، ووحدته الباسكال.",
         "screen": "p = F/A."
        },
        {
         "n": 5,
-        "dur": 60,
+        "dur": 51,
         "vo": "ضغط جوي = 760 مم زئبق = 1.013 × 10⁵ باسكال.",
         "screen": "جدول 14.3."
        },
        {
         "n": 6,
-        "dur": 60,
+        "dur": 51,
         "vo": "مبدأ باسكال: الضغط ينتقل بالكامل.",
         "screen": "مكبس هيدروليكي."
        },
        {
         "n": 7,
-        "dur": 60,
+        "dur": 51,
         "vo": "قوة أكبر، بس شغل مش أكبر.",
         "screen": "F₁/A₁ = F₂/A₂."
        },
        {
         "n": 8,
-        "dur": 60,
+        "dur": 51,
         "vo": "أرخميدس: الطفو = وزن المائع المزاح.",
         "screen": "جسم مغمور."
        },
        {
         "n": 9,
-        "dur": 60,
+        "dur": 52,
         "vo": "التصرف = مساحة × سرعة.",
         "screen": "Q = Av."
        },
        {
         "n": 10,
-        "dur": 60,
+        "dur": 52,
         "vo": "الاستمرارية: المقطع يضيق، السرعة تزيد.",
         "screen": "A₁v₁ = A₂v₂."
        },
        {
         "n": 11,
-        "dur": 60,
+        "dur": 52,
         "vo": "برنولي: ضغط + حركة + ارتفاع = ثابت.",
         "screen": "معادلة برنولي."
        },
        {
         "n": 12,
-        "dur": 60,
+        "dur": 52,
         "vo": "بوازييه: المقاومة بتحب نصف القطر بالأس الرابع.",
         "screen": "R = 8ηl/πr⁴."
        },
        {
         "n": 13,
-        "dur": 60,
+        "dur": 52,
         "vo": "رقم رينولدز: تحت 2000 صفحي، فوق 3000 مضطرب.",
         "screen": "2000 / 3000."
        },
        {
         "n": 14,
-        "dur": 60,
+        "dur": 52,
         "vo": "اللي الحلقة دي ما بتحلوش: الفقد بالاحتكاك، والشبكات، والقنوات المفتوحة.",
         "screen": "قايمة اللي ما اتحلش."
        }
@@ -114116,8 +114383,8 @@ window.SERIES = {
        "options": [
         "760 مم زئبق و1.013 × 10⁵ باسكال",
         "760 مم زئبق و133.3 باسكال",
-        "1013 مم زئبق و1.013 × 10⁵ باسكال",
-        "760 باسكال و1 ضغط جوي"
+        "1013 ملي بار و760 باسكال",
+        "760 باسكال وضغط جوي واحد"
        ],
        "a": 0,
        "why": "جدول 14.3 ص702."
@@ -114149,7 +114416,7 @@ window.SERIES = {
        "options": [
         "تقل للنص",
         "تقل لـ16 مرة",
-        "تزيد 4 مرات",
+        "تزيد 16 مرة",
         "ما تتغيرش"
        ],
        "a": 1,
@@ -114409,6 +114676,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
        "code": "195",
        "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114418,6 +114688,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
        "code": "195",
        "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114427,6 +114700,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
        "code": "195",
        "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114436,6 +114712,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
        "code": "195",
        "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114445,6 +114724,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
        "code": "195",
        "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114454,6 +114736,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Title Block، شكل 3-16 — ص3-13",
        "code": "195",
        "code_source": "registry",
+       "page": "3-13",
+       "page_pdf": 97,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114463,6 +114748,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Title Block، شكل 3-16 — ص3-13",
        "code": "195",
        "code_source": "registry",
+       "page": "3-13",
+       "page_pdf": 97,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114472,6 +114760,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Title Block — ص3-13",
        "code": "195",
        "code_source": "registry",
+       "page": "3-13",
+       "page_pdf": 97,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114481,6 +114772,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Construction Lines — ص3-21",
        "code": "195",
        "code_source": "registry",
+       "page": "3-21",
+       "page_pdf": 105,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114490,6 +114784,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Center Lines — ص3-21",
        "code": "195",
        "code_source": "registry",
+       "page": "3-21",
+       "page_pdf": 105,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114499,6 +114796,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Section Lines — ص3-25",
        "code": "195",
        "code_source": "registry",
+       "page": "3-25",
+       "page_pdf": 109,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114508,6 +114808,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Section Lines — ص3-25",
        "code": "195",
        "code_source": "registry",
+       "page": "3-25",
+       "page_pdf": 109,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114517,6 +114820,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Cutting Plane Lines — ص3-25",
        "code": "195",
        "code_source": "registry",
+       "page": "3-25",
+       "page_pdf": 109,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114526,6 +114832,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 5 — Arrangement of Views — ص5-6",
        "code": "195",
        "code_source": "registry",
+       "page": "5-6",
+       "page_pdf": 158,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114535,6 +114844,57 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 5 — Use of a Miter Line — ص5-6",
        "code": "195",
        "code_source": "registry",
+       "page": "5-6",
+       "page_pdf": 158,
+       "page_source": "prose",
+       "unverified": true
+      },
+      {
+       "v": "⁦100⁩",
+       "what": "رقم المعيار DoD-STD-100C المذكور في ص3-11",
+       "type": "source",
+       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Drawing Formats، Sheet Sizes — ص3-11",
+       "code": "195",
+       "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
+       "unverified": true
+      },
+      {
+       "v": "⁦1006⁩",
+       "what": "رقم الدليل MIL-HDBK-1006/1 المذكور في ص3-11",
+       "type": "source",
+       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Drawing Formats، Sheet Sizes — ص3-11",
+       "code": "195",
+       "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
+       "unverified": true
+      },
+      {
+       "v": "⁦14.1⁩",
+       "what": "رقم المعيار ANSI Y14.1 المذكور في ص3-11",
+       "type": "source",
+       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Drawing Formats، Sheet Sizes — ص3-11",
+       "code": "195",
+       "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
+       "unverified": true
+      },
+      {
+       "v": "⁦0.25⁩",
+       "what": "هامش V للورقة A (بوصة) في جدول Figure 3-14",
+       "type": "source",
+       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Drawing Formats، Sheet Sizes — ص3-11",
+       "code": "195",
+       "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
        "unverified": true
       }
      ],
@@ -114596,79 +114956,79 @@ window.SERIES = {
       "scenes": [
        {
         "n": 1,
-        "dur": 60,
+        "dur": 55,
         "vo": "الرسم الهندسي لغة، وليها معايير.",
         "screen": "DoD-STD-100C / ANSI Y14.1."
        },
        {
         "n": 2,
-        "dur": 60,
+        "dur": 55,
         "vo": "مقاسات الورق: A هو 8.5 × 11.0، وE هو 34.0 × 44.0.",
         "screen": "شكل 3-14."
        },
        {
         "n": 3,
-        "dur": 60,
+        "dur": 55,
         "vo": "والهوامش جزء من المقاس: 0.38 و0.25 لورق A.",
         "screen": "هوامش الشيت."
        },
        {
         "n": 4,
-        "dur": 60,
+        "dur": 55,
         "vo": "بلوك العنوان في الركن الأيمن السفلي.",
         "screen": "شكل 3-16."
        },
        {
         "n": 5,
-        "dur": 60,
+        "dur": 55,
         "vo": "الخط المرئي سميك، والمخفي شرطات، والمركز شرطات طويلة وقصيرة.",
         "screen": "أنواع الخطوط."
        },
        {
         "n": 6,
-        "dur": 60,
+        "dur": 55,
         "vo": "خطوط الإنشاء من 4H إلى 6H، وخط المركز بيمتد ربع بوصة.",
         "screen": "1/4 بوصة."
        },
        {
         "n": 7,
-        "dur": 60,
+        "dur": 55,
         "vo": "المسقط: مستوى وخطوط نظر.",
         "screen": "خطوط النظر."
        },
        {
         "n": 8,
-        "dur": 60,
+        "dur": 55,
         "vo": "الزاوية التالتة: العلوي فوق، والجانبي يمين.",
         "screen": "شكل 5-8."
        },
        {
         "n": 9,
-        "dur": 60,
+        "dur": 56,
         "vo": "ستة مساقط بالترتيب الأمريكي.",
         "screen": "ستة مساقط."
        },
        {
         "n": 10,
-        "dur": 60,
+        "dur": 56,
         "vo": "وخط المايتر 45 درجة بينقل الامتداد.",
         "screen": "شكل 5-10."
        },
        {
         "n": 11,
-        "dur": 60,
+        "dur": 56,
         "vo": "والقطاع بيكشف اللي جوه: تخطيط 45 درجة.",
         "screen": "قطاع A-A."
        },
        {
         "n": 12,
-        "dur": 60,
+        "dur": 56,
         "vo": "كامل وجزئي ومزاح.",
         "screen": "تلات أنواع."
        },
        {
         "n": 13,
-        "dur": 60,
+        "dur": 56,
         "vo": "اللي الحلقة دي ما بتحلوش: الرسم بالحاسب، والإسقاط المساعد، والتفصيلات، والأبعاد.",
         "screen": "قايمة اللي ما اتحلش."
        }
@@ -114692,7 +115052,7 @@ window.SERIES = {
         "30 درجة",
         "45 درجة",
         "60 درجة",
-        "90 درجة"
+        "بلا زاوية محددة"
        ],
        "a": 1,
        "why": "DoD-STD-100C، ص3-25."
@@ -114711,10 +115071,10 @@ window.SERIES = {
       {
        "q": "خط المركز بيمتد خارج الجسم مسافة:",
        "options": [
-        "1/8 بوصة",
-        "1/4 بوصة",
-        "1/2 بوصة",
-        "1 بوصة"
+        "نص بوصة",
+        "ربع بوصة",
+        "بوصة كاملة",
+        "تلت بوصة"
        ],
        "a": 1,
        "why": "ص3-21."
@@ -114859,7 +115219,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "وفيه تفاصيل صغيرة بتفرق في القراءة: خط البعد بيمتد من 2 لـ3 ملليمتر ورا رأس السهم، والفراغ الظاهر بين الجسم وخط البعد من 1 لـ2 ملليمتر.",
+       "ar": "وفيه تفاصيل صغيرة بتفرق في القراءة: خط البعد بيمتد شوية ورا رأس السهم، وبيسيب فراغ ظاهر بينه وبين الجسم عشان الأرقام تبان.",
        "en": ""
       },
       {
@@ -114931,6 +115291,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Order of Drawings — ص10-5",
        "code": "195",
        "code_source": "registry",
+       "page": "10-5",
+       "page_pdf": 325,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114940,6 +115303,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Order of Drawings — ص10-5",
        "code": "195",
        "code_source": "registry",
+       "page": "10-5",
+       "page_pdf": 325,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114949,6 +115315,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Drawing Sheet Size and Format — ص10-5",
        "code": "195",
        "code_source": "registry",
+       "page": "10-5",
+       "page_pdf": 325,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114958,6 +115327,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Drawing Sheet Size and Format — ص10-5",
        "code": "195",
        "code_source": "registry",
+       "page": "10-5",
+       "page_pdf": 325,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114967,24 +115339,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Drawing Sheet Size and Format — ص10-5",
        "code": "195",
        "code_source": "registry",
-       "unverified": true
-      },
-      {
-       "v": "⁦من 2 إلى 3⁩",
-       "what": "امتداد خط البعد ورا رأس السهم بالملليمتر",
-       "type": "source",
-       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Application of Dimensions، شكل 10-4 — ص10-7",
-       "code": "195",
-       "code_source": "registry",
-       "unverified": true
-      },
-      {
-       "v": "⁦من 1 إلى 2⁩",
-       "what": "الفراغ الظاهر بين الجسم وخط البعد بالملليمتر",
-       "type": "source",
-       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Application of Dimensions، شكل 10-4 — ص10-7",
-       "code": "195",
-       "code_source": "registry",
+       "page": "10-5",
+       "page_pdf": 325,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -114994,6 +115351,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Units of Measure، شكل 10-3 — ص10-7",
        "code": "195",
        "code_source": "registry",
+       "page": "10-7",
+       "page_pdf": 327,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115003,6 +115363,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Sections، شكل 10-22 — ص10-27",
        "code": "195",
        "code_source": "registry",
+       "page": "10-27",
+       "page_pdf": 347,
+       "page_source": "prose",
        "unverified": true
       }
      ],
@@ -115143,10 +115506,10 @@ window.SERIES = {
       {
        "q": "قطاعات الحوائط بتترسم بمقياس:",
        "options": [
-        "1/4 بوصة = 1 قدم",
-        "1/2 بوصة = 1 قدم",
+        "مقياس تعسفي مش قياسي",
+        "مقياس المسقط نفسه",
         "3/4 بوصة = 1 قدم",
-        "1 بوصة = 1 قدم"
+        "مقياس تفصيلي مكبّر"
        ],
        "a": 2,
        "why": "ص10-27."
@@ -115350,7 +115713,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "ومن A لـB، خط العرض 255.96، فالمنسوب Y بيطلع 998.30 قدم.",
+       "ar": "ومن A لـB، خط العرض هو الفرق بين إحداثيي Y بتاع المحطتين، فالمنسوب Y للمحطة B بيطلع 998.30 قدم.",
        "en": ""
       },
       {
@@ -115382,6 +115745,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Preliminaries to Computations — ص7-4",
        "code": "196",
        "code_source": "registry",
+       "page": "7-4",
+       "page_pdf": 118,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115391,6 +115757,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Preliminaries to Computations — ص7-4",
        "code": "196",
        "code_source": "registry",
+       "page": "7-4",
+       "page_pdf": 118,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115400,6 +115769,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Indirect Leveling — ص7-4",
        "code": "196",
        "code_source": "registry",
+       "page": "7-4",
+       "page_pdf": 118,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115409,6 +115781,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Indirect Leveling — ص7-4",
        "code": "196",
        "code_source": "registry",
+       "page": "7-4",
+       "page_pdf": 118,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115418,6 +115793,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Level Computations — ص7-5",
        "code": "196",
        "code_source": "registry",
+       "page": "7-5",
+       "page_pdf": 119,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115427,6 +115805,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Level Computations — ص7-5",
        "code": "196",
        "code_source": "registry",
+       "page": "7-5",
+       "page_pdf": 119,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115436,6 +115817,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Level Computations — ص7-5",
        "code": "196",
        "code_source": "registry",
+       "page": "7-5",
+       "page_pdf": 119,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115445,6 +115829,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
        "code": "196",
        "code_source": "registry",
+       "page": "7-14",
+       "page_pdf": 128,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115454,6 +115841,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
        "code": "196",
        "code_source": "registry",
+       "page": "7-14",
+       "page_pdf": 128,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115463,6 +115853,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
        "code": "196",
        "code_source": "registry",
+       "page": "7-14",
+       "page_pdf": 128,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115472,6 +115865,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
        "code": "196",
        "code_source": "registry",
+       "page": "7-14",
+       "page_pdf": 128,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115481,6 +115877,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
        "code": "196",
        "code_source": "registry",
+       "page": "7-14",
+       "page_pdf": 128,
+       "page_source": "prose",
        "unverified": true
       },
       {
@@ -115490,6 +115889,9 @@ window.SERIES = {
        "src": "NAVEDTRA 14337 — Engineering Aid 2 (المساحة) — الفصل 7 — Plane Coordinates — ص7-14",
        "code": "196",
        "code_source": "registry",
+       "page": "7-14",
+       "page_pdf": 128,
+       "page_source": "prose",
        "unverified": true
       }
      ],
@@ -115814,6 +116216,9 @@ window.SERIES = {
        "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Inspector's Daily Report — ص1.3",
        "code": "97",
        "code_source": "registry",
+       "page": "1.3",
+       "page_pdf": 21,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -115823,6 +116228,9 @@ window.SERIES = {
        "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Inspector's Daily Report — ص1.3",
        "code": "97",
        "code_source": "registry",
+       "page": "1.3",
+       "page_pdf": 21,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -115832,6 +116240,9 @@ window.SERIES = {
        "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Fundamental Requirements of a Good Inspector — ص1.2",
        "code": "97",
        "code_source": "registry",
+       "page": "1.2",
+       "page_pdf": 20,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -115841,6 +116252,9 @@ window.SERIES = {
        "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Fundamental Requirements of a Good Inspector — ص1.2",
        "code": "97",
        "code_source": "registry",
+       "page": "1.2",
+       "page_pdf": 20,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -115850,6 +116264,33 @@ window.SERIES = {
        "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Inspector's Daily Report / Contractor's Input — ص1.4",
        "code": "97",
        "code_source": "registry",
+       "page": "1.4",
+       "page_pdf": 22,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦1.1⁩",
+       "what": "رقم نموذج التقرير اليومي للمراقب",
+       "type": "source",
+       "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Inspector's Daily Report — ص1.3",
+       "code": "97",
+       "code_source": "registry",
+       "page": "1.3",
+       "page_pdf": 21,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦1.2⁩",
+       "what": "رقم نموذج سجل مدخلات المقاول",
+       "type": "source",
+       "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Daily Record of Contractor's Input — ص1.4",
+       "code": "97",
+       "code_source": "registry",
+       "page": "1.4",
+       "page_pdf": 22,
+       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -115895,61 +116336,61 @@ window.SERIES = {
       "scenes": [
        {
         "n": 1,
-        "dur": 50,
+        "dur": 60,
         "vo": "التقرير سجل، مش ورق للأرشيف.",
         "screen": "تقرير المراقب."
        },
        {
         "n": 2,
-        "dur": 50,
+        "dur": 60,
         "vo": "سجل قريب للأحداث، ومرجع بعدين.",
         "screen": "سجل."
        },
        {
         "n": 3,
-        "dur": 50,
+        "dur": 60,
         "vo": "كل المعلومات، بتفصيل يخلي البند مفهوم.",
         "screen": "تفصيل."
        },
        {
         "n": 4,
-        "dur": 50,
+        "dur": 60,
         "vo": "والتنسيق ثابت عشان التقارير تتقارن.",
         "screen": "بنود ثابتة."
        },
        {
         "n": 5,
-        "dur": 50,
+        "dur": 60,
         "vo": "تسعة بنود: من تقدم العمل لتأخر البرنامج.",
         "screen": "9 بنود."
        },
        {
         "n": 6,
-        "dur": 50,
+        "dur": 60,
         "vo": "نموذج 1.1: تاريخ وجو ومشروع وتفصيل وتوقيعين.",
         "screen": "Form 1.1."
        },
        {
         "n": 7,
-        "dur": 50,
+        "dur": 60,
         "vo": "نسختين: واحدة للمستلم وواحدة للمراقب.",
         "screen": "2 نسخ."
        },
        {
         "n": 8,
-        "dur": 50,
+        "dur": 60,
         "vo": "ونموذج 1.2 بيعدّ المعدات والعمالة والمواد.",
         "screen": "Form 1.2."
        },
        {
         "n": 9,
-        "dur": 50,
+        "dur": 60,
         "vo": "التقرير بيحكي، والسجل بيعدّ.",
         "screen": "فرق."
        },
        {
         "n": 10,
-        "dur": 50,
+        "dur": 60,
         "vo": "اللي الحلقة دي ما بتحلوش: المطالبات، والتقارير الفنية الطويلة، وتحليل التأخيرات.",
         "screen": "قايمة اللي ما اتحلش."
        }
@@ -115987,7 +116428,7 @@ window.SERIES = {
         "الحوادث"
        ],
        "a": 1,
-       "why": "ص1.4."
+       "why": "من الفصل الأول، نموذج 1.2."
       },
       {
        "q": "خانة «استلمه» في التقرير بتتوقع من:",
@@ -116169,7 +116610,7 @@ window.SERIES = {
        "v": "⁦3⁩",
        "what": "عدد أجزاء حل المثال (استراتيجية، حل، دلالة)",
        "type": "source",
-       "src": "OpenStax — University Physics Volume 1 — المقدمة — Assessments That Reinforce Key Concepts — ص3",
+       "src": "OpenStax — University Physics Volume 1 — الفصل: المقدمة — Assessments That Reinforce Key Concepts — ص3",
        "code": "202",
        "code_source": "registry",
        "page": 3,
@@ -116180,7 +116621,7 @@ window.SERIES = {
        "v": "⁦4⁩",
        "what": "عدد فئات تمارين آخر الفصل",
        "type": "source",
-       "src": "OpenStax — University Physics Volume 1 — المقدمة — Assessments That Reinforce Key Concepts — ص3",
+       "src": "OpenStax — University Physics Volume 1 — الفصل: المقدمة — Assessments That Reinforce Key Concepts — ص3",
        "code": "202",
        "code_source": "registry",
        "page": 3,
@@ -116257,23 +116698,23 @@ window.SERIES = {
      "rules": [
       {
        "rule": "المثال في الكتاب بيتحل بتلاتة أجزاء بالترتيب: استراتيجية، حل، دلالة.",
-       "src": "OpenStax — University Physics Volume 1 — المقدمة — Assessments That Reinforce Key Concepts — ص3"
+       "src": "OpenStax — University Physics Volume 1 — الفصل: المقدمة — Assessments That Reinforce Key Concepts — ص3"
       },
       {
        "rule": "استراتيجيات حل المسائل بتتكرر في كل فصل كخطوات مرقمة بتقود الطالب.",
-       "src": "OpenStax — University Physics Volume 1 — المقدمة — Assessments That Reinforce Key Concepts — ص3"
+       "src": "OpenStax — University Physics Volume 1 — الفصل: المقدمة — Assessments That Reinforce Key Concepts — ص3"
       },
       {
        "rule": "تمارين آخر الفصل أربع فئات: أسئلة مفاهيمية، ومسائل حسب الأقسام، ومسائل إضافية، ومسائل تحدٍّ.",
-       "src": "OpenStax — University Physics Volume 1 — المقدمة — Assessments That Reinforce Key Concepts — ص3"
+       "src": "OpenStax — University Physics Volume 1 — الفصل: المقدمة — Assessments That Reinforce Key Concepts — ص3"
       },
       {
        "rule": "جوه المسائل الإضافية تمارين «نتائج غير معقولة» بتطلب تفسير سبب عدم معقولية الناتج والافتراض الساقط.",
-       "src": "OpenStax — University Physics Volume 1 — المقدمة — Assessments That Reinforce Key Concepts — ص3"
+       "src": "OpenStax — University Physics Volume 1 — الفصل: المقدمة — Assessments That Reinforce Key Concepts — ص3"
       },
       {
        "rule": "الإجابات موجودة في مفتاح إجابات آخر الكتاب.",
-       "src": "OpenStax — University Physics Volume 1 — المقدمة — Assessments That Reinforce Key Concepts — ص3"
+       "src": "OpenStax — University Physics Volume 1 — الفصل: المقدمة — Assessments That Reinforce Key Concepts — ص3"
       },
       {
        "rule": "استراتيجية السقوط الحر أربع خطوات: إشارة العجلة، ثم رسمة، ثم تسجيل المعلوم والمجهول، ثم اختيار المعادلات.",
@@ -116382,7 +116823,7 @@ window.SERIES = {
         "3",
         "4",
         "5",
-        "6"
+        "ست"
        ],
        "a": 2,
        "why": "الفصل 6 ص266."
@@ -116727,67 +117168,67 @@ window.SERIES = {
       "scenes": [
        {
         "n": 1,
-        "dur": 55,
+        "dur": 60,
         "vo": "Excel دفتر حسابات، مش آلة حاسبة.",
         "screen": "خلايا مترابطة."
        },
        {
         "n": 2,
-        "dur": 55,
+        "dur": 60,
         "vo": "الصيغة بتبدأ بـ=، والدالة ليها اسم ومدى.",
         "screen": "=SUM(range)."
        },
        {
         "n": 3,
-        "dur": 55,
+        "dur": 60,
         "vo": "أربع دوال إحصائية: مجموع ومتوسط وأصغر وأكبر.",
         "screen": "SUM/AVERAGE/MIN/MAX."
        },
        {
         "n": 4,
-        "dur": 55,
+        "dur": 60,
         "vo": "والمرجع المطلق بيثبّت الخلية وقت النسخ.",
-        "screen": "$B$1."
+        "screen": "علامة الدولار بتثبّت العمود والصف."
        },
        {
         "n": 5,
-        "dur": 55,
+        "dur": 60,
         "vo": "والشرط: نجاح من 70% أو أكتر.",
         "screen": "IF."
        },
        {
         "n": 6,
-        "dur": 55,
+        "dur": 60,
         "vo": "والبحث الرأسي بيجيب التقدير من جدول.",
         "screen": "VLOOKUP."
        },
        {
         "n": 7,
-        "dur": 55,
+        "dur": 60,
         "vo": "والتنسيق الشرطي بيخلي الغلط يبان.",
         "screen": "conditional formatting."
        },
        {
         "n": 8,
-        "dur": 55,
+        "dur": 60,
         "vo": "وقبل أي رسم: رسالة، ثم نوع، ثم محورين، ثم رسمة على ورق.",
         "screen": "3 نقاط."
        },
        {
         "n": 9,
-        "dur": 55,
+        "dur": 60,
         "vo": "خط للزمن، عمود للتكرار، دائري للنسبة، متراكم للتغير.",
         "screen": "أنواع الرسوم."
        },
        {
         "n": 10,
-        "dur": 55,
+        "dur": 60,
         "vo": "والجداول بتسمح بالفرز والتصفية والإجمالي.",
         "screen": "Table."
        },
        {
         "n": 11,
-        "dur": 55,
+        "dur": 60,
         "vo": "اللي الحلقة دي ما بتحلوش: الماكرو، وVBA، وتحليل البيانات المتقدم.",
         "screen": "قايمة اللي ما اتحلش."
        }
@@ -116855,7 +117296,7 @@ window.SERIES = {
      "units": [
       {
        "code": "00-19",
-       "title": "الإنجليزية الهندسية"
+       "title": "اللغة الإنجليزية الهندسية والمصطلحات"
       }
      ],
      "material": [
@@ -117077,10 +117518,11 @@ window.SERIES = {
        "v": "⁦7⁩",
        "what": "عدد معايير الكتابة الفنية (7 C's)",
        "type": "source",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص263",
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0) — Chapter 8 — القسم 8.1 Communicating with Precision — ص263",
        "code": "125",
        "code_source": "registry",
        "page": 263,
+       "page_pdf": 271,
        "page_source": "prose",
        "unverified": false
       },
@@ -117088,10 +117530,11 @@ window.SERIES = {
        "v": "⁦3⁩",
        "what": "عدد فئات الوصف الفني",
        "type": "source",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص228",
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0) — Chapter 7 — القسم 7.2 Technical Descriptions — ص228",
        "code": "125",
        "code_source": "registry",
        "page": 228,
+       "page_pdf": 236,
        "page_source": "prose",
        "unverified": false
       },
@@ -117099,10 +117542,11 @@ window.SERIES = {
        "v": "⁦2⁩",
        "what": "عدد الأسئلة اللي بتحدد مستوى التقنية",
        "type": "source",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص58",
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0) — Chapter 2 — القسم 2.9 Determining Appropriate Levels of Technicality — ص58",
        "code": "125",
        "code_source": "registry",
        "page": 58,
+       "page_pdf": 66,
        "page_source": "prose",
        "unverified": false
       },
@@ -117110,10 +117554,11 @@ window.SERIES = {
        "v": "⁦2⁩",
        "what": "عدد صوتي الفعل الإنجليزي (معلوم/مجهول)",
        "type": "source",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص282",
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0) — Chapter 8 — القسم 8.6 Active vs. Passive Voice — ص282",
        "code": "125",
        "code_source": "registry",
        "page": 282,
+       "page_pdf": 290,
        "page_source": "prose",
        "unverified": false
       },
@@ -117121,25 +117566,31 @@ window.SERIES = {
        "v": "⁦6⁩",
        "what": "عدد مقاسات الورق المسطحة (A إلى F)",
        "type": "source",
-       "src": "NAVEDTRA 14069 Engineering Aid 3 — ص3-11",
+       "src": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 — القسم SHEET SIZES — ص3-11",
        "code": "195",
        "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
        "unverified": true
       },
       {
-       "v": "⁦5⁩",
-       "what": "عدد مقاسات الورق الملفوفة (G إلى K)",
+       "v": "⁦4⁩",
+       "what": "عدد مقاسات الورق الملفوفة (G وH وJ وK)",
        "type": "source",
-       "src": "NAVEDTRA 14069 Engineering Aid 3 — ص3-11",
+       "src": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 — القسم SHEET SIZES — ص3-11",
        "code": "195",
        "code_source": "registry",
+       "page": "3-11",
+       "page_pdf": 95,
+       "page_source": "prose",
        "unverified": true
       },
       {
        "v": "⁦3.89⁩",
        "what": "درجة الحرارة (°C) اللي عندها افتراض اللتر = كيلوجرام صحيح تمامًا",
        "type": "source",
-       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص55",
+       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Weight-Per-Volume Units — ص55",
        "code": "197",
        "code_source": "registry",
        "page": 55,
@@ -117150,7 +117601,7 @@ window.SERIES = {
        "v": "⁦7,000⁩",
        "what": "حد المواد الصلبة الذائبة (mg/L) اللي بعده لازم تصحيح الكثافة",
        "type": "source",
-       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص55",
+       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Weight-Per-Volume Units — ص55",
        "code": "197",
        "code_source": "registry",
        "page": 55,
@@ -117161,7 +117612,7 @@ window.SERIES = {
        "v": "⁦7.00⁩",
        "what": "رقم pH التعادل عند 25°C",
        "type": "source",
-       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص61",
+       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Hydrogen-Ion Activity (pH) — ص61",
        "code": "197",
        "code_source": "registry",
        "page": 61,
@@ -117172,7 +117623,18 @@ window.SERIES = {
        "v": "⁦1×10⁻⁷⁩",
        "what": "تركيز أيون الهيدروجين (مول/لتر) عند pH = 7",
        "type": "source",
-       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص61",
+       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Hydrogen-Ion Activity (pH) — ص61",
+       "code": "197",
+       "code_source": "registry",
+       "page": 61,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦25⁩",
+       "what": "درجة الحرارة اللي عندها ثابت تفكك الماء ونقطة التعادل pH = 7.00",
+       "type": "source",
+       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Hydrogen-Ion Activity (pH) — ص61",
        "code": "197",
        "code_source": "registry",
        "page": 61,
@@ -117183,112 +117645,112 @@ window.SERIES = {
      "rules": [
       {
        "rule": "سبع معايير للكتابة الفنية: واضح ومترابط وموجز وملموس وصحيح وكامل ومهذب.",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص263"
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 8 — القسم 8.1 COMMUNICATING WITH PRECISION — ص263"
       },
       {
        "rule": "الإيجاز: احذف الكلمات اللي مالهاش وظيفة؛ الجملة الزايدة زي الماكينة بأجزاء زيادة.",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص266"
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 8 — القسم 8.2 CONCISENESS — ص266"
       },
       {
        "rule": "مستوى التقنية بيتحدد بسؤالين: قد إيه تفاصيل القارئ محتاج، وأي مفردات يفهمها وتفيده.",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص58"
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 2 — القسم 2.9 DETERMINING APPROPRIATE LEVELS OF TECHNICALITY — ص58"
       },
       {
        "rule": "خلي المبني للمجهول في أضيق حد؛ الفاعل المخفي في التقرير هروب من المسؤولية.",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص282"
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 8 — القسم 8.6 ACTIVE VS. PASSIVE VOICE — ص282"
       },
       {
        "rule": "الوصف الفني تلات فئات: وصف الآلية، ووصف العملية، والتعريفات.",
-       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص228"
+       "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 7 — القسم 7.2 TECHNICAL DESCRIPTIONS — ص228"
       },
       {
        "rule": "مصطلحات ورقة الرسم: drawing format وsheet sizes وflat sizes وroll sizes وmargin، والمقاسات بالبوصة حسب معيار الورقة.",
-       "src": "NAVEDTRA 14069 Engineering Aid 3 — ص3-11"
+       "src": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 — القسم SHEET SIZES — ص3-11"
       },
       {
        "rule": "في المساحة: HI = قراءة القامة + الفرق في المنسوب + منسوب النقطة؛ والقامة ليها قراءة خلف backsight وقراءة أمام foresight.",
-       "src": "NAVEDTRA 14337 Engineering Aid 2 — ص7-4"
+       "src": "NAVEDTRA 14337 Engineering Aid 2 — الفصل 7 — القسم TRIGONOMETRIC LEVELING — ص7-4"
       },
       {
        "rule": "مليجرام لكل لتر = جزء في المليون مبني على افتراض إن لتر الماء وزنه كيلوجرام، ولازم تصحيح الكثافة فوق حد المواد الصلبة الذائبة.",
-       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص55"
+       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Weight-Per-Volume Units — ص55"
       },
       {
        "rule": "pH = السالب للوغاريتم العشري لنشاط أيون الهيدروجين بالمول لكل لتر، ورقم التعادل بيتغير مع درجة الحرارة.",
-       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص61"
+       "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Hydrogen-Ion Activity (pH) — ص61"
       }
      ],
      "script": {
       "scenes": [
        {
         "n": 1,
-        "dur": 55,
+        "dur": 65,
         "vo": "المصدر إنجليزي، فالمصطلح بيتقرا من سياقه.",
         "screen": "term in context."
        },
        {
         "n": 2,
-        "dur": 55,
+        "dur": 65,
         "vo": "ورقة الرسم: format وsheet sizes وflat وroll وmargin.",
         "screen": "drawing format."
        },
        {
         "n": 3,
-        "dur": 55,
+        "dur": 65,
         "vo": "وفي المساحة: ارتفاع الجهاز وقراءة الخلف وقراءة الأمام.",
         "screen": "HI = RB + DE + Elev."
        },
        {
         "n": 4,
-        "dur": 55,
+        "dur": 65,
         "vo": "وفي المياه: مليجرام لكل لتر مش دايما جزء في المليون.",
         "screen": "mg/L = ppm?"
        },
        {
         "n": 5,
-        "dur": 55,
+        "dur": 65,
         "vo": "وpH سالب لوغاريتم نشاط أيون الهيدروجين.",
         "screen": "pH definition."
        },
        {
         "n": 6,
-        "dur": 55,
+        "dur": 65,
         "vo": "والتعادل بيتحرك مع درجة الحرارة.",
         "screen": "Kw at 25°C."
        },
        {
         "n": 7,
-        "dur": 55,
+        "dur": 65,
         "vo": "سبع معايير للكتابة الفنية.",
         "screen": "7 C's."
        },
        {
         "n": 8,
-        "dur": 55,
+        "dur": 65,
         "vo": "والإيجاز مش اختصار مخل.",
         "screen": "conciseness."
        },
        {
         "n": 9,
-        "dur": 55,
+        "dur": 65,
         "vo": "ومستوى التقنية بسؤالين.",
         "screen": "audience questions."
        },
        {
         "n": 10,
-        "dur": 55,
+        "dur": 65,
         "vo": "والمبني للمجهول بيخفي الفاعل.",
         "screen": "active vs passive."
        },
        {
         "n": 11,
-        "dur": 55,
+        "dur": 65,
         "vo": "والوصف الفني: آلية، عملية، تعريف.",
         "screen": "3 categories."
        },
        {
         "n": 12,
-        "dur": 55,
+        "dur": 65,
         "vo": "اللي الحلقة دي ما بتحلوش: النحو الكامل والكتابة الأكاديمية والترجمة الأدبية.",
         "screen": "قايمة اللي ما اتحلش."
        }

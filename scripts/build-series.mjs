@@ -224,7 +224,7 @@ export type EpisodeNumber = {
   v: string; what: string; type?: "source" | "given" | "derived" | "source_unheld"; src?: string; printed?: string; external_source?: string;
   code?: string | number | null;
   code_source?: "registry" | "madda" | "lib_code" | "src_dash" | "sid_num" | "manifest_id";
-  page?: number | null;
+  page?: string | number | null;
   page_pdf?: number | null;
   page_source?: "prose" | "volume" | "writer" | "verified" | "image";
   unverified?: boolean;

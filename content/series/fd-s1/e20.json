@@ -183,117 +183,146 @@
       "v": "⁦9⁩",
       "what": "عدد بنود محتوى التقرير اليومي",
       "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Inspector's Daily Report — ص1.3",
-      "crop": "/downloads/fd-s1-page-crops/00-21-p1.3-e20-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "1.3",
+      "page_pdf": 21,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
       "what": "أقل عدد نسخ من التقرير",
       "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Inspector's Daily Report — ص1.3",
-      "crop": "/downloads/fd-s1-page-crops/00-21-p1.3-e20-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "1.3",
+      "page_pdf": 21,
+      "page_source": "prose"
     },
     {
       "v": "⁦8⁩",
       "what": "عدد مهارات المراقب المذكورة في الفصل",
       "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Fundamental Requirements of a Good Inspector — ص1.2",
-      "crop": "/downloads/fd-s1-page-crops/00-21-p1.2-e20-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "1.2",
+      "page_pdf": 20,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
       "what": "عدد بنود المعرفة الأساسية للمراقب",
       "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Fundamental Requirements of a Good Inspector — ص1.2",
-      "crop": "/downloads/fd-s1-page-crops/00-21-p1.2-e20-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "1.2",
+      "page_pdf": 20,
+      "page_source": "prose"
     },
     {
       "v": "⁦2⁩",
       "what": "عدد النماذج المذكورة (1.1 و1.2)",
       "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Inspector's Daily Report / Contractor's Input — ص1.4",
-      "crop": "/downloads/fd-s1-page-crops/00-21-p1.4-e20-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/WB-CONSTRUCTION-SUPERVISION",
       "type": "source",
       "code": "97",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "1.4",
+      "page_pdf": 22,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1.1⁩",
+      "what": "رقم نموذج التقرير اليومي للمراقب",
+      "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Inspector's Daily Report — ص1.3",
+      "source_id": "SRC/WB-RWSS",
+      "type": "source",
+      "code": "97",
+      "code_source": "registry",
+      "page": "1.3",
+      "page_pdf": 21,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1.2⁩",
+      "what": "رقم نموذج سجل مدخلات المقاول",
+      "src": "World Bank — Rural Water Supply Construction Supervision Manual (2012) — الفصل 1 — Daily Record of Contractor's Input — ص1.4",
+      "source_id": "SRC/WB-RWSS",
+      "type": "source",
+      "code": "97",
+      "code_source": "registry",
+      "page": "1.4",
+      "page_pdf": 22,
+      "page_source": "prose"
     }
   ],
   "script": {
     "scenes": [
       {
         "n": 1,
-        "dur": 50,
+        "dur": 60,
         "vo": "التقرير سجل، مش ورق للأرشيف.",
         "screen": "تقرير المراقب."
       },
       {
         "n": 2,
-        "dur": 50,
+        "dur": 60,
         "vo": "سجل قريب للأحداث، ومرجع بعدين.",
         "screen": "سجل."
       },
       {
         "n": 3,
-        "dur": 50,
+        "dur": 60,
         "vo": "كل المعلومات، بتفصيل يخلي البند مفهوم.",
         "screen": "تفصيل."
       },
       {
         "n": 4,
-        "dur": 50,
+        "dur": 60,
         "vo": "والتنسيق ثابت عشان التقارير تتقارن.",
         "screen": "بنود ثابتة."
       },
       {
         "n": 5,
-        "dur": 50,
+        "dur": 60,
         "vo": "تسعة بنود: من تقدم العمل لتأخر البرنامج.",
         "screen": "9 بنود."
       },
       {
         "n": 6,
-        "dur": 50,
+        "dur": 60,
         "vo": "نموذج 1.1: تاريخ وجو ومشروع وتفصيل وتوقيعين.",
         "screen": "Form 1.1."
       },
       {
         "n": 7,
-        "dur": 50,
+        "dur": 60,
         "vo": "نسختين: واحدة للمستلم وواحدة للمراقب.",
         "screen": "2 نسخ."
       },
       {
         "n": 8,
-        "dur": 50,
+        "dur": 60,
         "vo": "ونموذج 1.2 بيعدّ المعدات والعمالة والمواد.",
         "screen": "Form 1.2."
       },
       {
         "n": 9,
-        "dur": 50,
+        "dur": 60,
         "vo": "التقرير بيحكي، والسجل بيعدّ.",
         "screen": "فرق."
       },
       {
         "n": 10,
-        "dur": 50,
+        "dur": 60,
         "vo": "اللي الحلقة دي ما بتحلوش: المطالبات، والتقارير الفنية الطويلة، وتحليل التأخيرات.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -331,7 +360,7 @@
         "الحوادث"
       ],
       "a": 1,
-      "why": "ص1.4."
+      "why": "من الفصل الأول، نموذج 1.2."
     },
     {
       "q": "خانة «استلمه» في التقرير بتتوقع من:",

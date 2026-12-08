@@ -219,8 +219,6 @@
       "v": "⁦4⁩",
       "what": "عدد الدوال الإحصائية الأساسية (SUM, AVERAGE, MIN, MAX)",
       "src": "Beginning Excel (eCampusOntario / Open Oregon, CC BY) — الفصل 2 — Mathematical Computations — ص3",
-      "crop": "/downloads/fd-s1-page-crops/00-20-p3-e22-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
       "type": "source",
       "code": "139",
@@ -232,8 +230,6 @@
       "v": "⁦9⁩",
       "what": "عدد المهارات المذكورة في فصل الصيغ والدوال",
       "src": "Beginning Excel (eCampusOntario / Open Oregon, CC BY) — الفصل 3 — Formulas, Functions — ص5",
-      "crop": "/downloads/fd-s1-page-crops/00-20-p5-e22-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
       "type": "source",
       "code": "139",
@@ -245,8 +241,6 @@
       "v": "⁦70⁩",
       "what": "نسبة النجاح في مثال دفتر الدرجات (%)",
       "src": "Beginning Excel (eCampusOntario / Open Oregon, CC BY) — الفصل 3 — Formulas, Functions — ص5",
-      "crop": "/downloads/fd-s1-page-crops/00-20-p5-e22-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
       "type": "source",
       "code": "139",
@@ -258,8 +252,6 @@
       "v": "⁦8⁩",
       "what": "عدد أهداف التعلم في قسم اختيار نوع الرسم",
       "src": "Beginning Excel (eCampusOntario / Open Oregon, CC BY) — الفصل 4 — Choosing a Chart Type — ص9",
-      "crop": "/downloads/fd-s1-page-crops/00-20-p9-e22-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
       "type": "source",
       "code": "139",
@@ -271,8 +263,6 @@
       "v": "⁦3⁩",
       "what": "عدد النقاط الأساسية قبل إنشاء أي رسم",
       "src": "Beginning Excel (eCampusOntario / Open Oregon, CC BY) — الفصل 4 — Choosing a Chart Type — ص9",
-      "crop": "/downloads/fd-s1-page-crops/00-20-p9-e22-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
       "type": "source",
       "code": "139",
@@ -284,8 +274,6 @@
       "v": "⁦4⁩",
       "what": "رقم فصل الرسوم",
       "src": "Beginning Excel (eCampusOntario / Open Oregon, CC BY) — الفصل 4 — Choosing a Chart Type — ص9",
-      "crop": "/downloads/fd-s1-page-crops/00-20-p9-e22-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
       "type": "source",
       "code": "139",
@@ -297,8 +285,6 @@
       "v": "⁦2⁩",
       "what": "عدد محاور الرسم (X وY)",
       "src": "Beginning Excel (eCampusOntario / Open Oregon, CC BY) — الفصل 4 — Choosing a Chart Type — ص9",
-      "crop": "/downloads/fd-s1-page-crops/00-20-p9-e22-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
       "type": "source",
       "code": "139",
@@ -310,8 +296,6 @@
       "v": "⁦5⁩",
       "what": "رقم فصل الجداول",
       "src": "Beginning Excel (eCampusOntario / Open Oregon, CC BY) — الفصل 5 — Tables — ص83",
-      "crop": "/downloads/fd-s1-page-crops/00-20-p83-e22-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/BEGINNING-EXCEL",
       "type": "source",
       "code": "139",
@@ -324,67 +308,67 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 55,
+        "dur": 60,
         "vo": "Excel دفتر حسابات، مش آلة حاسبة.",
         "screen": "خلايا مترابطة."
       },
       {
         "n": 2,
-        "dur": 55,
+        "dur": 60,
         "vo": "الصيغة بتبدأ بـ=، والدالة ليها اسم ومدى.",
         "screen": "=SUM(range)."
       },
       {
         "n": 3,
-        "dur": 55,
+        "dur": 60,
         "vo": "أربع دوال إحصائية: مجموع ومتوسط وأصغر وأكبر.",
         "screen": "SUM/AVERAGE/MIN/MAX."
       },
       {
         "n": 4,
-        "dur": 55,
+        "dur": 60,
         "vo": "والمرجع المطلق بيثبّت الخلية وقت النسخ.",
-        "screen": "$B$1."
+        "screen": "علامة الدولار بتثبّت العمود والصف."
       },
       {
         "n": 5,
-        "dur": 55,
+        "dur": 60,
         "vo": "والشرط: نجاح من 70% أو أكتر.",
         "screen": "IF."
       },
       {
         "n": 6,
-        "dur": 55,
+        "dur": 60,
         "vo": "والبحث الرأسي بيجيب التقدير من جدول.",
         "screen": "VLOOKUP."
       },
       {
         "n": 7,
-        "dur": 55,
+        "dur": 60,
         "vo": "والتنسيق الشرطي بيخلي الغلط يبان.",
         "screen": "conditional formatting."
       },
       {
         "n": 8,
-        "dur": 55,
+        "dur": 60,
         "vo": "وقبل أي رسم: رسالة، ثم نوع، ثم محورين، ثم رسمة على ورق.",
         "screen": "3 نقاط."
       },
       {
         "n": 9,
-        "dur": 55,
+        "dur": 60,
         "vo": "خط للزمن، عمود للتكرار، دائري للنسبة، متراكم للتغير.",
         "screen": "أنواع الرسوم."
       },
       {
         "n": 10,
-        "dur": 55,
+        "dur": 60,
         "vo": "والجداول بتسمح بالفرز والتصفية والإجمالي.",
         "screen": "Table."
       },
       {
         "n": 11,
-        "dur": 55,
+        "dur": 60,
         "vo": "اللي الحلقة دي ما بتحلوش: الماكرو، وVBA، وتحليل البيانات المتقدم.",
         "screen": "قايمة اللي ما اتحلش."
       }

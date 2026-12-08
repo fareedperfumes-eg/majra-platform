@@ -119,7 +119,7 @@
     },
     {
       "t": "p",
-      "ar": "وفيه تفاصيل صغيرة بتفرق في القراءة: خط البعد بيمتد من 2 لـ3 ملليمتر ورا رأس السهم، والفراغ الظاهر بين الجسم وخط البعد من 1 لـ2 ملليمتر.",
+      "ar": "وفيه تفاصيل صغيرة بتفرق في القراءة: خط البعد بيمتد شوية ورا رأس السهم، وبيسيب فراغ ظاهر بينه وبين الجسم عشان الأرقام تبان.",
       "en": ""
     },
     {
@@ -234,100 +234,85 @@
       "v": "⁦60⁩",
       "what": "أقل عدد رسومات لازم معاه ورقة عنوان وفهرس منفصلة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Order of Drawings — ص10-5",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "10-5",
+      "page_pdf": 325,
+      "page_source": "prose"
     },
     {
       "v": "⁦9⁩",
       "what": "عدد بنود ترتيب طقم اللوحات",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Order of Drawings — ص10-5",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "10-5",
+      "page_pdf": 325,
+      "page_source": "prose"
     },
     {
       "v": "⁦17 × 22⁩",
       "what": "مقاس الشيت C بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Drawing Sheet Size and Format — ص10-5",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "10-5",
+      "page_pdf": 325,
+      "page_source": "prose"
     },
     {
       "v": "⁦22 × 34⁩",
       "what": "مقاس الشيت D بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Drawing Sheet Size and Format — ص10-5",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "10-5",
+      "page_pdf": 325,
+      "page_source": "prose"
     },
     {
       "v": "⁦28 × 40⁩",
       "what": "مقاس الشيت F بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Drawing Sheet Size and Format — ص10-5",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-5-e18-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦من 2 إلى 3⁩",
-      "what": "امتداد خط البعد ورا رأس السهم بالملليمتر",
-      "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Application of Dimensions، شكل 10-4 — ص10-7",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-7-e18-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source",
-      "code": "195",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦من 1 إلى 2⁩",
-      "what": "الفراغ الظاهر بين الجسم وخط البعد بالملليمتر",
-      "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Application of Dimensions، شكل 10-4 — ص10-7",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-7-e18-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NAVEDTRA-14069",
-      "type": "source",
-      "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "10-5",
+      "page_pdf": 325,
+      "page_source": "prose"
     },
     {
       "v": "⁦25° 15′⁩",
       "what": "مثال كتابة زاوية بالدرجات والدقائق",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Units of Measure، شكل 10-3 — ص10-7",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-7-e18-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "10-7",
+      "page_pdf": 327,
+      "page_source": "prose"
     },
     {
       "v": "⁦3/4 بوصة = 1 قدم⁩",
       "what": "مقياس قطاعات الحوائط",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 10 — Sections، شكل 10-22 — ص10-27",
-      "crop": "/downloads/fd-s1-page-crops/00-15-p10-27-e18-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "10-27",
+      "page_pdf": 347,
+      "page_source": "prose"
     }
   ],
   "script": {
@@ -421,10 +406,10 @@
     {
       "q": "قطاعات الحوائط بتترسم بمقياس:",
       "options": [
-        "1/4 بوصة = 1 قدم",
-        "1/2 بوصة = 1 قدم",
+        "مقياس تعسفي مش قياسي",
+        "مقياس المسقط نفسه",
         "3/4 بوصة = 1 قدم",
-        "1 بوصة = 1 قدم"
+        "مقياس تفصيلي مكبّر"
       ],
       "a": 2,
       "why": "ص10-27."

@@ -195,131 +195,131 @@
       "v": "⁦40⁩",
       "what": "رقم المنخل اللي بيتحدد عليه حد السيولة (الحد الأعلى للرمل الناعم)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦1/8⁩",
       "what": "قطر خيط التربة في اختبار حد اللدونة (بوصة)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦60⁩",
       "what": "النسبة المئوية لمقاس D60 في معامل الانتظام",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — التدرج — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦10⁩",
       "what": "النسبة المئوية لمقاس D10 في معامل الانتظام",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — التدرج — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦30⁩",
       "what": "النسبة المئوية لمقاس D30 في معامل التقوس",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — التدرج — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦0⁩",
       "what": "قيمة معامل اللدونة في التربة غير اللدنة",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦4⁩",
       "what": "رقم المنخل الفاصل بين الزلط والرمل (والكتاب بيقول إنه اعتباطي)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٦ خواص مكونات التربة — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦3⁩",
       "what": "عدد حالات القوام للتربة الناعمة",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦3⁩",
       "what": "عدد اختبارات اليد للتفريق بين الطمي والطين",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٥ رطوبة التربة — ص88",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p88-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 88,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦10⁩",
       "what": "أقل نسبة نواعم أنعم من منخل 200 اللي ممكن تخلي التربة شبه عديمة النفاذية (%)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٦ خواص مكونات التربة — الطمي والطين — ص90",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p90-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 90,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "⁦10⁩",
       "what": "نسبة النواعم اللي بتسبب انتفاخ صقيعي في الرمل والزلط (%)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٦ خواص مكونات التربة — الطمي والطين — ص90",
-      "crop": "/downloads/fd-s1-page-crops/00-17-p90-e15-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
+      "page": 90,
+      "page_source": "prose",
+      "code_source": "registry"
+    },
+    {
+      "v": "⁦200⁩",
+      "what": "رقم المنخل اللي النواعم الأنعم منه بتخلي التربة شبه عديمة النفاذية",
+      "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٦ نسبة النواعم — ص90",
+      "source_id": "SRC/DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
       "page": 90,
       "page_source": "prose"
     }
@@ -328,73 +328,73 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 50,
+        "dur": 55,
         "vo": "التربة خليط، وبنوصفها بأحجام حبيباتها وبسلوكها مع الماء.",
         "screen": "حبيبات وماء."
       },
       {
         "n": 2,
-        "dur": 50,
+        "dur": 55,
         "vo": "تدرج جيد: كل الأحجام موجودة. رديء: حجم واحد أو فجوة.",
         "screen": "منحنى تدرج."
       },
       {
         "n": 3,
-        "dur": 50,
+        "dur": 55,
         "vo": "معامل الانتظام: الـ60% على الـ10%.",
         "screen": "Cu = D60/D10."
       },
       {
         "n": 4,
-        "dur": 50,
+        "dur": 55,
         "vo": "ومعامل التقوس بيقيس شكل المنحنى.",
         "screen": "Cc."
       },
       {
         "n": 5,
-        "dur": 50,
+        "dur": 55,
         "vo": "وبعد الحجم: الزاوية والشكل.",
         "screen": "مدوّرة وزاوية."
       },
       {
         "n": 6,
-        "dur": 50,
+        "dur": 55,
         "vo": "وتلات حالات قوام: سائلة ولدنة وصلبة.",
         "screen": "تلات حالات."
       },
       {
         "n": 7,
-        "dur": 50,
+        "dur": 55,
         "vo": "حد السيولة بيتحدد على الأنعم من منخل 40.",
         "screen": "منخل رقم 40."
       },
       {
         "n": 8,
-        "dur": 50,
+        "dur": 55,
         "vo": "وحد اللدونة: خيوط لحد ثُمن بوصة.",
         "screen": "1/8 بوصة."
       },
       {
         "n": 9,
-        "dur": 50,
+        "dur": 55,
         "vo": "والفرق بينهم معامل اللدونة، وغير اللدنة = صفر.",
         "screen": "PI = LL − PL."
       },
       {
         "n": 10,
-        "dur": 50,
+        "dur": 55,
         "vo": "وتلات اختبارات يد تفرّق في الموقع.",
         "screen": "رج / جفاف / صلابة."
       },
       {
         "n": 11,
-        "dur": 50,
+        "dur": 55,
         "vo": "و10% نواعم بتغيّر كل حاجة: شبه عديمة النفاذية وانتفاخ صقيعي.",
         "screen": "10%."
       },
       {
         "n": 12,
-        "dur": 50,
+        "dur": 55,
         "vo": "اللي الحلقة دي ما بتحلوش: قدرة التحمل، والتصنيف الكامل، وتصميم الردم.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -410,7 +410,7 @@
         "رقم 200"
       ],
       "a": 2,
-      "why": "من ٥-١٥ ص88."
+      "why": "من البند ٥-١٥، ص88."
     },
     {
       "q": "معامل اللدونة =",
@@ -421,29 +421,29 @@
         "حد السيولة ÷ حد اللدونة"
       ],
       "a": 1,
-      "why": "من ٥-١٥ ص88."
+      "why": "من البند ٥-١٥، ص88."
     },
     {
       "q": "قطر خيط التربة في اختبار حد اللدونة:",
       "options": [
-        "1/16 بوصة",
+        "نص بوصة",
         "1/8 بوصة",
-        "1/4 بوصة",
-        "1/2 بوصة"
+        "ربع بوصة",
+        "بوصة كاملة"
       ],
       "a": 1,
-      "why": "من ٥-١٥ ص88."
+      "why": "من البند ٥-١٥، ص88."
     },
     {
       "q": "نسبة النواعم الأنعم من منخل 200 اللي ممكن تخلي التربة شبه عديمة النفاذية:",
       "options": [
-        "5%",
+        "خمسة في المية",
         "10%",
-        "25%",
-        "50%"
+        "خمسة وعشرين في المية",
+        "خمسين في المية"
       ],
       "a": 1,
-      "why": "من ٥-١٦ ص90."
+      "why": "من البند ٥-١٦، ص90."
     }
   ],
   "comes_from": {

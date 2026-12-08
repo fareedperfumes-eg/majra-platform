@@ -46,7 +46,7 @@
           "en": ""
         },
         {
-          "ar": "الوزن النوعي (specific gravity): نسبة كثافة المادة لكثافة الماء عند 4 درجات.",
+          "ar": "الوزن النوعي (specific gravity): نسبة كثافة المادة لكثافة الماء.",
           "en": ""
         },
         {
@@ -109,7 +109,7 @@
     },
     {
       "t": "p",
-      "ar": "والوزن النوعي بيرفع الوحدات من الطريق: نسبة كثافة المادة لكثافة الماء عند 4 درجات، وهي 1000 كيلوجرام على المتر المكعب.",
+      "ar": "والوزن النوعي بيرفع الوحدات من الطريق: نسبة كثافة المادة لكثافة الماء، والماء كثافته 1000 كيلوجرام على المتر المكعب، وده اللي بيخليه المرجع اللي كل حاجة بتتقاس عليه.",
       "en": ""
     },
     {
@@ -119,7 +119,7 @@
     },
     {
       "t": "p",
-      "ar": "والضغط الجوي عنده أكتر من اسم. الضغط الجوي القياسي 1.013 × 10⁵ باسكال، وده نفسه 760 ملليمتر زئبق، ونفسه 1013 ملي بار، ونفسه 1 ضغط جوي.",
+      "ar": "والضغط الجوي عنده أكتر من اسم. الضغط الجوي القياسي 1.013 × 10⁵ باسكال، وده نفسه 760 ملليمتر زئبق، ونفسه 1013 ملي بار، ونفسه ضغط جوي واحد.",
       "en": ""
     },
     {
@@ -287,8 +287,6 @@
       "v": "⁦1000⁩",
       "what": "كيلوجرام في المتر المكعب لكل 1 جم/سم³",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.1⁩ الكثافة — ص688",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p688-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -300,8 +298,6 @@
       "v": "⁦1.29⁩",
       "what": "كثافة الهوا عند صفر درجة (كجم/م³)",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.1⁩ جدول 14.1 — ص688",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p688-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -313,8 +309,6 @@
       "v": "⁦9.982 × 10²⁩",
       "what": "كثافة الماء عند 20 درجة (كجم/م³)",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.1⁩ جدول 14.2 — ص690",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p690-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -326,8 +320,6 @@
       "v": "⁦1.030 × 10³⁩",
       "what": "كثافة ماء البحر عند صفر درجة (كجم/م³)",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.1⁩ جدول 14.2 — ص690",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p690-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -339,8 +331,6 @@
       "v": "⁦1.013 × 10⁵⁩",
       "what": "الباسكال في ضغط جوي واحد",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.2⁩ جدول 14.3 — ص702",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p702-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -352,8 +342,6 @@
       "v": "⁦760⁩",
       "what": "ملليمتر زئبق في ضغط جوي واحد",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.2⁩ جدول 14.3 — ص702",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p702-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -365,8 +353,6 @@
       "v": "⁦133.3⁩",
       "what": "الباسكال في تور واحد",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.2⁩ جدول 14.3 — ص702",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p702-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -378,8 +364,6 @@
       "v": "⁦2.50⁩",
       "what": "قطر أسطوانة العجل في مثال الفرامل (سم)",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.3⁩ تطبيقات مبدأ باسكال — ص707",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p707-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -391,8 +375,6 @@
       "v": "⁦1.25 × 10⁴⁩",
       "what": "القوة اللي بتطلعها كل أسطوانة عجل (نيوتن)",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.3⁩ تطبيقات مبدأ باسكال — ص707",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p707-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -404,8 +386,6 @@
       "v": "⁦0.500⁩",
       "what": "التصرف في مثال الخرطوم (لتر/ث)",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.5⁩ مثال 14.5 — ص714",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p714-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -417,8 +397,6 @@
       "v": "⁦1.96⁩",
       "what": "سرعة الماء في الخرطوم (م/ث)",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.5⁩ مثال 14.5 — ص714",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p714-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -430,8 +408,6 @@
       "v": "⁦16⁩",
       "what": "معامل نقصان المقاومة لما نصف القطر يتضاعف (2⁴)",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ قانون بوازييه — ص726",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p726-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -443,8 +419,6 @@
       "v": "⁦2000⁩",
       "what": "حد رقم رينولدز اللي تحته التدفق صفحي",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ رقم رينولدز — ص729",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p729-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -456,8 +430,6 @@
       "v": "⁦3000⁩",
       "what": "حد رقم رينولدز اللي فوقه التدفق مضطرب",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ رقم رينولدز — ص729",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p729-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
@@ -469,99 +441,163 @@
       "v": "⁦1835⁩",
       "what": "رقم رينولدز في مثال مجرى التكييف",
       "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ مثال 14.9 — ص729",
-      "crop": "/downloads/fd-s1-page-crops/00-18-p729-e16-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/OPENSTAX-UP1",
       "type": "source",
       "code": "202",
       "code_source": "registry",
       "page": 729,
       "page_source": "prose"
+    },
+    {
+      "v": "⁦1013⁩",
+      "what": "ملي بار في ضغط جوي واحد",
+      "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.2⁩ جدول 14.3 — ص702",
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page_source": "prose",
+      "page": 702
+    },
+    {
+      "v": "⁦8⁩",
+      "what": "معامل قانون بوازييه للمقاومة (8 في اللزوجة في الطول على π في نصف القطر أس 4)",
+      "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ معادلة 14.18 — ص726",
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page_source": "prose",
+      "page": 726
+    },
+    {
+      "v": "⁦2⁩",
+      "what": "أساس الأس الرابع في قانون بوازييه (2⁴ = 16)",
+      "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ — ص726",
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page_source": "prose",
+      "page": 726
+    },
+    {
+      "v": "⁦2⁩",
+      "what": "معامل رقم رينولدز (2 في الكثافة في السرعة في نصف القطر على اللزوجة)",
+      "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.7⁩ معادلة 14.20 — ص729",
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page_source": "prose",
+      "page": 729
+    },
+    {
+      "v": "⁦20⁩",
+      "what": "درجة الحرارة اللي عندها كثافة الماء في جدول 14.2",
+      "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.1⁩ جدول 14.2 — ص690",
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page_source": "prose",
+      "page": 690
+    },
+    {
+      "v": "⁦0.900⁩",
+      "what": "نصف قطر الخرطوم في مثال 14.5 (سم)",
+      "src": "OpenStax — University Physics Volume 1 — الفصل 14 «Fluid Mechanics» — ⁦§14.5⁩ مثال 14.5 — ص714",
+      "source_id": "SRC/OPENSTAX-UP1",
+      "type": "source",
+      "code": "202",
+      "code_source": "registry",
+      "page_source": "prose",
+      "page": 714
     }
   ],
   "script": {
     "scenes": [
       {
         "n": 1,
-        "dur": 60,
+        "dur": 51,
         "vo": "المائع بياخد شكل الوعاء: سوائل وغازات.",
         "screen": "سائل + غاز."
       },
       {
         "n": 2,
-        "dur": 60,
+        "dur": 51,
         "vo": "الكثافة: الكتلة على الحجم.",
         "screen": "ρ = m/V."
       },
       {
         "n": 3,
-        "dur": 60,
+        "dur": 51,
         "vo": "الماء 9.982 × 10²، وماء البحر 1.030 × 10³.",
         "screen": "جدول 14.2."
       },
       {
         "n": 4,
-        "dur": 60,
+        "dur": 51,
         "vo": "الضغط: قوة على مساحة، ووحدته الباسكال.",
         "screen": "p = F/A."
       },
       {
         "n": 5,
-        "dur": 60,
+        "dur": 51,
         "vo": "ضغط جوي = 760 مم زئبق = 1.013 × 10⁵ باسكال.",
         "screen": "جدول 14.3."
       },
       {
         "n": 6,
-        "dur": 60,
+        "dur": 51,
         "vo": "مبدأ باسكال: الضغط ينتقل بالكامل.",
         "screen": "مكبس هيدروليكي."
       },
       {
         "n": 7,
-        "dur": 60,
+        "dur": 51,
         "vo": "قوة أكبر، بس شغل مش أكبر.",
         "screen": "F₁/A₁ = F₂/A₂."
       },
       {
         "n": 8,
-        "dur": 60,
+        "dur": 51,
         "vo": "أرخميدس: الطفو = وزن المائع المزاح.",
         "screen": "جسم مغمور."
       },
       {
         "n": 9,
-        "dur": 60,
+        "dur": 52,
         "vo": "التصرف = مساحة × سرعة.",
         "screen": "Q = Av."
       },
       {
         "n": 10,
-        "dur": 60,
+        "dur": 52,
         "vo": "الاستمرارية: المقطع يضيق، السرعة تزيد.",
         "screen": "A₁v₁ = A₂v₂."
       },
       {
         "n": 11,
-        "dur": 60,
+        "dur": 52,
         "vo": "برنولي: ضغط + حركة + ارتفاع = ثابت.",
         "screen": "معادلة برنولي."
       },
       {
         "n": 12,
-        "dur": 60,
+        "dur": 52,
         "vo": "بوازييه: المقاومة بتحب نصف القطر بالأس الرابع.",
         "screen": "R = 8ηl/πr⁴."
       },
       {
         "n": 13,
-        "dur": 60,
+        "dur": 52,
         "vo": "رقم رينولدز: تحت 2000 صفحي، فوق 3000 مضطرب.",
         "screen": "2000 / 3000."
       },
       {
         "n": 14,
-        "dur": 60,
+        "dur": 52,
         "vo": "اللي الحلقة دي ما بتحلوش: الفقد بالاحتكاك، والشبكات، والقنوات المفتوحة.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -573,8 +609,8 @@
       "options": [
         "760 مم زئبق و1.013 × 10⁵ باسكال",
         "760 مم زئبق و133.3 باسكال",
-        "1013 مم زئبق و1.013 × 10⁵ باسكال",
-        "760 باسكال و1 ضغط جوي"
+        "1013 ملي بار و760 باسكال",
+        "760 باسكال وضغط جوي واحد"
       ],
       "a": 0,
       "why": "جدول 14.3 ص702."
@@ -606,7 +642,7 @@
       "options": [
         "تقل للنص",
         "تقل لـ16 مرة",
-        "تزيد 4 مرات",
+        "تزيد 16 مرة",
         "ما تتغيرش"
       ],
       "a": 1,

@@ -13,7 +13,7 @@
   "units": [
     {
       "code": "00-19",
-      "title": "الإنجليزية الهندسية"
+      "title": "اللغة الإنجليزية الهندسية والمصطلحات"
     }
   ],
   "material": [
@@ -227,122 +227,118 @@
   "rules": [
     {
       "rule": "سبع معايير للكتابة الفنية: واضح ومترابط وموجز وملموس وصحيح وكامل ومهذب.",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص263"
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 8 — القسم 8.1 COMMUNICATING WITH PRECISION — ص263"
     },
     {
       "rule": "الإيجاز: احذف الكلمات اللي مالهاش وظيفة؛ الجملة الزايدة زي الماكينة بأجزاء زيادة.",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص266"
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 8 — القسم 8.2 CONCISENESS — ص266"
     },
     {
       "rule": "مستوى التقنية بيتحدد بسؤالين: قد إيه تفاصيل القارئ محتاج، وأي مفردات يفهمها وتفيده.",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص58"
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 2 — القسم 2.9 DETERMINING APPROPRIATE LEVELS OF TECHNICALITY — ص58"
     },
     {
       "rule": "خلي المبني للمجهول في أضيق حد؛ الفاعل المخفي في التقرير هروب من المسؤولية.",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص282"
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 8 — القسم 8.6 ACTIVE VS. PASSIVE VOICE — ص282"
     },
     {
       "rule": "الوصف الفني تلات فئات: وصف الآلية، ووصف العملية، والتعريفات.",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص228"
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — Chapter 7 — القسم 7.2 TECHNICAL DESCRIPTIONS — ص228"
     },
     {
       "rule": "مصطلحات ورقة الرسم: drawing format وsheet sizes وflat sizes وroll sizes وmargin، والمقاسات بالبوصة حسب معيار الورقة.",
-      "src": "NAVEDTRA 14069 Engineering Aid 3 — ص3-11"
+      "src": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 — القسم SHEET SIZES — ص3-11"
     },
     {
       "rule": "في المساحة: HI = قراءة القامة + الفرق في المنسوب + منسوب النقطة؛ والقامة ليها قراءة خلف backsight وقراءة أمام foresight.",
-      "src": "NAVEDTRA 14337 Engineering Aid 2 — ص7-4"
+      "src": "NAVEDTRA 14337 Engineering Aid 2 — الفصل 7 — القسم TRIGONOMETRIC LEVELING — ص7-4"
     },
     {
       "rule": "مليجرام لكل لتر = جزء في المليون مبني على افتراض إن لتر الماء وزنه كيلوجرام، ولازم تصحيح الكثافة فوق حد المواد الصلبة الذائبة.",
-      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص55"
+      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Weight-Per-Volume Units — ص55"
     },
     {
       "rule": "pH = السالب للوغاريتم العشري لنشاط أيون الهيدروجين بالمول لكل لتر، ورقم التعادل بيتغير مع درجة الحرارة.",
-      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص61"
+      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Hydrogen-Ion Activity (pH) — ص61"
     }
   ],
   "numbers": [
     {
       "v": "⁦7⁩",
       "what": "عدد معايير الكتابة الفنية (7 C's)",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص263",
-      "crop": "/downloads/fd-s1-page-crops/00-19-tpw-p263-e23-1.png",
-      "crop_kind": "page",
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0) — Chapter 8 — القسم 8.1 Communicating with Precision — ص263",
       "source_id": "SRC/TPW-FLEMING",
       "type": "source",
       "code": "125",
       "code_source": "registry",
       "page": 263,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 271
     },
     {
       "v": "⁦3⁩",
       "what": "عدد فئات الوصف الفني",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص228",
-      "crop": "/downloads/fd-s1-page-crops/00-19-tpw-p228-e23-1.png",
-      "crop_kind": "page",
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0) — Chapter 7 — القسم 7.2 Technical Descriptions — ص228",
       "source_id": "SRC/TPW-FLEMING",
       "type": "source",
       "code": "125",
       "code_source": "registry",
       "page": 228,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 236
     },
     {
       "v": "⁦2⁩",
       "what": "عدد الأسئلة اللي بتحدد مستوى التقنية",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص58",
-      "crop": "/downloads/fd-s1-page-crops/00-19-tpw-p58-e23-1.png",
-      "crop_kind": "page",
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0) — Chapter 2 — القسم 2.9 Determining Appropriate Levels of Technicality — ص58",
       "source_id": "SRC/TPW-FLEMING",
       "type": "source",
       "code": "125",
       "code_source": "registry",
       "page": 58,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 66
     },
     {
       "v": "⁦2⁩",
       "what": "عدد صوتي الفعل الإنجليزي (معلوم/مجهول)",
-      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 — ص282",
-      "crop": "/downloads/fd-s1-page-crops/00-19-tpw-p282-e23-1.png",
-      "crop_kind": "page",
+      "src": "TPW: Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0) — Chapter 8 — القسم 8.6 Active vs. Passive Voice — ص282",
       "source_id": "SRC/TPW-FLEMING",
       "type": "source",
       "code": "125",
       "code_source": "registry",
       "page": 282,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 290
     },
     {
       "v": "⁦6⁩",
       "what": "عدد مقاسات الورق المسطحة (A إلى F)",
-      "src": "NAVEDTRA 14069 Engineering Aid 3 — ص3-11",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
-      "crop_kind": "page",
+      "src": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 — القسم SHEET SIZES — ص3-11",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
     },
     {
-      "v": "⁦5⁩",
-      "what": "عدد مقاسات الورق الملفوفة (G إلى K)",
-      "src": "NAVEDTRA 14069 Engineering Aid 3 — ص3-11",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
-      "crop_kind": "page",
+      "v": "⁦4⁩",
+      "what": "عدد مقاسات الورق الملفوفة (G وH وJ وK)",
+      "src": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 — القسم SHEET SIZES — ص3-11",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
     },
     {
       "v": "⁦3.89⁩",
       "what": "درجة الحرارة (°C) اللي عندها افتراض اللتر = كيلوجرام صحيح تمامًا",
-      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص55",
-      "crop": "/downloads/fd-s1-page-crops/00-19-hem-p55-e23-1.png",
-      "crop_kind": "page",
+      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Weight-Per-Volume Units — ص55",
       "source_id": "SRC/USGS-WSP2254",
       "type": "source",
       "code": "197",
@@ -353,9 +349,7 @@
     {
       "v": "⁦7,000⁩",
       "what": "حد المواد الصلبة الذائبة (mg/L) اللي بعده لازم تصحيح الكثافة",
-      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص55",
-      "crop": "/downloads/fd-s1-page-crops/00-19-hem-p55-e23-1.png",
-      "crop_kind": "page",
+      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Weight-Per-Volume Units — ص55",
       "source_id": "SRC/USGS-WSP2254",
       "type": "source",
       "code": "197",
@@ -366,9 +360,7 @@
     {
       "v": "⁦7.00⁩",
       "what": "رقم pH التعادل عند 25°C",
-      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص61",
-      "crop": "/downloads/fd-s1-page-crops/00-19-hem-p61-e23-1.png",
-      "crop_kind": "page",
+      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Hydrogen-Ion Activity (pH) — ص61",
       "source_id": "SRC/USGS-WSP2254",
       "type": "source",
       "code": "197",
@@ -379,9 +371,18 @@
     {
       "v": "⁦1×10⁻⁷⁩",
       "what": "تركيز أيون الهيدروجين (مول/لتر) عند pH = 7",
-      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — ص61",
-      "crop": "/downloads/fd-s1-page-crops/00-19-hem-p61-e23-1.png",
-      "crop_kind": "page",
+      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Hydrogen-Ion Activity (pH) — ص61",
+      "source_id": "SRC/USGS-WSP2254",
+      "type": "source",
+      "code": "197",
+      "code_source": "registry",
+      "page": 61,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦25⁩",
+      "what": "درجة الحرارة اللي عندها ثابت تفكك الماء ونقطة التعادل pH = 7.00",
+      "src": "Hem 1985 — USGS Water-Supply Paper 2254 — القسم Hydrogen-Ion Activity (pH) — ص61",
       "source_id": "SRC/USGS-WSP2254",
       "type": "source",
       "code": "197",
@@ -394,73 +395,73 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 55,
+        "dur": 65,
         "vo": "المصدر إنجليزي، فالمصطلح بيتقرا من سياقه.",
         "screen": "term in context."
       },
       {
         "n": 2,
-        "dur": 55,
+        "dur": 65,
         "vo": "ورقة الرسم: format وsheet sizes وflat وroll وmargin.",
         "screen": "drawing format."
       },
       {
         "n": 3,
-        "dur": 55,
+        "dur": 65,
         "vo": "وفي المساحة: ارتفاع الجهاز وقراءة الخلف وقراءة الأمام.",
         "screen": "HI = RB + DE + Elev."
       },
       {
         "n": 4,
-        "dur": 55,
+        "dur": 65,
         "vo": "وفي المياه: مليجرام لكل لتر مش دايما جزء في المليون.",
         "screen": "mg/L = ppm?"
       },
       {
         "n": 5,
-        "dur": 55,
+        "dur": 65,
         "vo": "وpH سالب لوغاريتم نشاط أيون الهيدروجين.",
         "screen": "pH definition."
       },
       {
         "n": 6,
-        "dur": 55,
+        "dur": 65,
         "vo": "والتعادل بيتحرك مع درجة الحرارة.",
         "screen": "Kw at 25°C."
       },
       {
         "n": 7,
-        "dur": 55,
+        "dur": 65,
         "vo": "سبع معايير للكتابة الفنية.",
         "screen": "7 C's."
       },
       {
         "n": 8,
-        "dur": 55,
+        "dur": 65,
         "vo": "والإيجاز مش اختصار مخل.",
         "screen": "conciseness."
       },
       {
         "n": 9,
-        "dur": 55,
+        "dur": 65,
         "vo": "ومستوى التقنية بسؤالين.",
         "screen": "audience questions."
       },
       {
         "n": 10,
-        "dur": 55,
+        "dur": 65,
         "vo": "والمبني للمجهول بيخفي الفاعل.",
         "screen": "active vs passive."
       },
       {
         "n": 11,
-        "dur": 55,
+        "dur": 65,
         "vo": "والوصف الفني: آلية، عملية، تعريف.",
         "screen": "3 categories."
       },
       {
         "n": 12,
-        "dur": 55,
+        "dur": 65,
         "vo": "اللي الحلقة دي ما بتحلوش: النحو الكامل والكتابة الأكاديمية والترجمة الأدبية.",
         "screen": "قايمة اللي ما اتحلش."
       }

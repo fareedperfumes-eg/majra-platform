@@ -13,7 +13,7 @@
   "units": [
     {
       "code": "00-01",
-      "title": "مقدمة في التصميم الهندسي"
+      "title": "مدخل إلى الهندسة وطريقة التفكير الهندسي"
     }
   ],
   "material": [
@@ -84,6 +84,10 @@
           "en": ""
         }
       ]
+    },
+    {
+      "t": "p",
+      "ar": "والمراجع اللي عندنا منها نسخة رقمية الإحالة فيها بالصفحة، واللي مش عندنا الإحالة فيه بالملف."
     },
     {
       "t": "h",
@@ -171,19 +175,19 @@
     },
     {
       "rule": "الوحدات الأساسية وأبعادها: الكتلة ⁦[M]⁩ والطول ⁦[L]⁩ والزمن ⁦[T]⁩، وأي كمية تانية بتتكوّن منهم.",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 3 — الوحدات والأبعاد"
+      "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Units and Dimensions» · PDF 3 (السلايدات بلا ترقيم مطبوع)"
     },
     {
       "rule": "الوحدات المشتقة: القوة ⁦N = kg·m/s²⁩، والضغط والإجهاد ⁦N/m²⁩، وقاعدة الملف: راجع الوحدات دايمًا.",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة"
+      "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)"
     },
     {
       "rule": "التصميم عملية تكرارية: العب، ارسم، اعمل موديل، فصّل، ابنِ، اختبر — وبعدها ترجع تبدأ من جديد بعدد دورات أكبر.",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Engineering design — شريحة 3 — FUNdaMENTALs of Design"
+      "src": "MIT 2.00AJ — Engineering design (المصدر غير متاح عندنا · الإحالة بالملف مش بالصفحة)"
     },
     {
       "rule": "رسم الجسم الحر بيجاوب على سؤال واحد: القوى بتأثر فين بالظبط؟ وبيترسم في دفتر التصميم قبل أي حساب.",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 5 — Free Body Diagrams"
+      "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Free Body Diagrams» · PDF 5 (السلايدات بلا ترقيم مطبوع)"
     },
     {
       "rule": "التحقق (verification) بيسأل: عملنا الحاجة صح؟ والتوكيد (validation) بيسأل: عملنا الحاجة الصح؟ والاتنين مش حاجة واحدة.",
@@ -194,23 +198,32 @@
     {
       "v": "⁦1 N = 1 kg·m/s²⁩",
       "what": "تعريف النيوتن بوحدات الأساس",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
+      "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
       "type": "source",
-      "code": null
+      "code": "903",
+      "code_source": "registry",
+      "page": null,
+      "page_pdf": 4
     },
     {
       "v": "⁦N/m²⁩",
       "what": "وحدة الضغط ووحدة الإجهاد",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
+      "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
       "type": "source",
-      "code": null
+      "code": "903",
+      "code_source": "registry",
+      "page": null,
+      "page_pdf": 4
     },
     {
       "v": "⁦[ L T⁻¹ ], [ L T⁻² ]⁩",
       "what": "أبعاد السرعة والعجلة بوحدات الأساس",
-      "src": "MIT 2.00AJ — Exploring Sea, Space and Earth: Fundamentals of Engineering Design (مادة مفتوحة) — ملف Intro to Engineering Analysis — شريحة 4 — الوحدات المشتقة",
+      "src": "MIT OCW 2.00AJ · «Exploring Earth, Sea & Space: FUNdaMENTALs of Design — Intro. To Engineering Analysis» (lec02) · Section «Derived Units» · PDF 4 (السلايدات بلا ترقيم مطبوع)",
       "type": "source",
-      "code": null
+      "code": "903",
+      "code_source": "registry",
+      "page": null,
+      "page_pdf": 4
     }
   ],
   "script": {

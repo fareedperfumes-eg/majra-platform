@@ -69,6 +69,10 @@
       ]
     },
     {
+      "t": "p",
+      "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة فيه بالفصل مش بالصفحة."
+    },
+    {
       "t": "h",
       "ar": "الاتجاه المعاكس"
     },
@@ -162,86 +166,51 @@
     {
       "v": "⁦x⁴ + 3x − 9⁩",
       "what": "الدالة اللي بيدور التكامل على أصلها",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 1 — ص411",
-      "crop": "/downloads/fd-s1-page-crops/00-07-p411-e8-1.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 1",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 411,
-      "page_source": "prose"
+      "type": "source_unheld"
     },
     {
       "v": "⁦(1/5)x⁵ + (3/2)x² − 9x + c⁩",
       "what": "عائلة الدوال اللي مشتقتها الدالة دي",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 2 — ص413",
-      "crop": "/downloads/fd-s1-page-crops/00-07-p413-e8-1.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 2",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 413,
-      "page_source": "prose"
+      "type": "source_unheld"
     },
     {
       "v": "⁦5t³ − 10t⁻⁶ + 4⁩",
       "what": "دالة مثال التكامل المباشر",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1 — ص419",
-      "crop": "/downloads/fd-s1-page-crops/00-07-p419-e8-1.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 419,
-      "page_source": "prose"
+      "type": "source_unheld"
     },
     {
       "v": "⁦(5/4)t⁴ + 2t⁻⁵ + 4t + c⁩",
       "what": "تكامل نفس الدالة",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1 — ص419",
-      "crop": "/downloads/fd-s1-page-crops/00-07-p419-e8-2.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 419,
-      "page_source": "prose"
+      "type": "source_unheld"
     },
     {
       "v": "⁦Δx = 2/n⁩",
       "what": "عرض الجزء الواحد في تجزئة الفترة",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1 — ص465",
-      "crop": "/downloads/fd-s1-page-crops/00-07-p465-e8-1.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 465,
-      "page_source": "prose"
+      "type": "source_unheld"
     },
     {
       "v": "⁦[0, 2]⁩",
       "what": "الفترة اللي الكتاب بيجزّئها في المثال",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1 — ص465",
-      "crop": "/downloads/fd-s1-page-crops/00-07-p465-e8-2.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 465,
-      "page_source": "prose"
+      "type": "source_unheld"
     },
     {
       "v": "⁦(b − a)/n⁩",
       "what": "قانون عرض الجزء لأي فترة",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1 — ص465",
-      "crop": "/downloads/fd-s1-page-crops/00-07-p465-e8-3.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.6⁩ البند Example 1",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 465,
-      "page_source": "prose"
+      "type": "source_unheld"
     }
   ],
   "script": {

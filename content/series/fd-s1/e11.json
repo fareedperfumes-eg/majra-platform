@@ -13,7 +13,7 @@
   "units": [
     {
       "code": "00-10",
-      "title": "المشتقات الجزئية والمفاهيم العددية"
+      "title": "المشتقات الجزئية والمفاهيم العددية التمهيدية"
     }
   ],
   "material": [
@@ -59,6 +59,10 @@
           "en": ""
         }
       ]
+    },
+    {
+      "t": "p",
+      "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة فيه بالفصل مش بالصفحة."
     },
     {
       "t": "h",
@@ -168,62 +172,37 @@
     {
       "v": "⁦f(x, y) = 2x²y³⁩",
       "what": "الدالة اللي الكتاب بيشتقها جزئيًا في المثال",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1003",
-      "crop": "/downloads/fd-s1-page-crops/00-10-p1003-e11-1.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 1003,
-      "page_source": "volume"
+      "type": "source_unheld"
     },
     {
       "v": "⁦4xy³⁩",
       "what": "المشتقة الجزئية بالنسبة لـx لنفس الدالة",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1004",
-      "crop": "/downloads/fd-s1-page-crops/00-10-p1004-e11-1.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 1004,
-      "page_source": "volume"
+      "type": "source_unheld"
     },
     {
       "v": "⁦6x²y²⁩",
       "what": "المشتقة الجزئية بالنسبة لـy لنفس الدالة",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives — ص1004",
-      "crop": "/downloads/fd-s1-page-crops/00-10-p1004-e11-2.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 1004,
-      "page_source": "volume"
+      "type": "source_unheld"
     },
     {
       "v": "⁦f_xx = −4cos(2x) − 2e^(5y)⁩",
       "what": "المشتقة التانية بالنسبة لـx في مثال الرتب الأعلى",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1 — ص1018",
-      "crop": "/downloads/fd-s1-page-crops/00-10-p1018-e11-1.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 1018,
-      "page_source": "volume"
+      "type": "source_unheld"
     },
     {
       "v": "⁦f_xy = f_yx = −10x·e^(5y)⁩",
       "what": "المشتقة المختلطة: الاتنين متساويين",
-      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1 — ص1018",
-      "crop": "/downloads/fd-s1-page-crops/00-10-p1018-e11-2.png",
-      "crop_kind": "region",
+      "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.4⁩ البند Example 1",
       "source_id": "SRC/PAUL-CALC",
-      "type": "source",
-      "code": null,
-      "page": 1018,
-      "page_source": "volume"
+      "type": "source_unheld"
     }
   ],
   "script": {

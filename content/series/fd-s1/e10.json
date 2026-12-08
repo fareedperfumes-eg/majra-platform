@@ -13,7 +13,7 @@
   "units": [
     {
       "code": "00-09",
-      "title": "المصفوفات"
+      "title": "المصفوفات والجبر الخطي"
     }
   ],
   "material": [
@@ -168,8 +168,6 @@
       "v": "⁦2 × 3⁩",
       "what": "حجم مصفوفة المثال: صفان وثلاثة أعمدة",
       "src": "Stitz-Zeager — Precalculus (ملف Stitz-Zeager-Precalculus.pdf) — الفصل 8 ⁦§8.2⁩ البند مقدمة القسم — ص567",
-      "crop": "/downloads/fd-s1-page-crops/00-09-p567-e10-1.png",
-      "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
       "type": "source",
       "code": "116",
@@ -181,8 +179,6 @@
       "v": "⁦(1, 3/2, −1/2 | 1/2)⁩",
       "what": "الصف الأول من المصفوفة الموسّعة في المثال",
       "src": "Stitz-Zeager — Precalculus (ملف Stitz-Zeager-Precalculus.pdf) — الفصل 8 ⁦§8.2⁩ البند Example 8.2.1 — ص569",
-      "crop": "/downloads/fd-s1-page-crops/00-09-p569-e10-1.png",
-      "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
       "type": "source",
       "code": "116",
@@ -194,8 +190,6 @@
       "v": "⁦(0, −15, 4 | −3)⁩",
       "what": "نفس الصف بعد استبداله بمضاعف الصف الأول",
       "src": "Stitz-Zeager — Precalculus (ملف Stitz-Zeager-Precalculus.pdf) — الفصل 8 ⁦§8.2⁩ البند Example 8.2.1 — ص569",
-      "crop": "/downloads/fd-s1-page-crops/00-09-p569-e10-2.png",
-      "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
       "type": "source",
       "code": "116",
@@ -207,8 +201,6 @@
       "v": "⁦(0, −15, 4 | 3)⁩",
       "what": "الصف التالت بعد نفس العملية بمعامل تاني",
       "src": "Stitz-Zeager — Precalculus (ملف Stitz-Zeager-Precalculus.pdf) — الفصل 8 ⁦§8.2⁩ البند Example 8.2.1 — ص569",
-      "crop": "/downloads/fd-s1-page-crops/00-09-p569-e10-3.png",
-      "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
       "type": "source",
       "code": "116",
@@ -220,8 +212,6 @@
       "v": "⁦(−10)(2) = −20⁩",
       "what": "عنصر واحد من حاصل ضرب مصفوفتين",
       "src": "Stitz-Zeager — Precalculus (ملف Stitz-Zeager-Precalculus.pdf) — الفصل 8 ⁦§8.3⁩ البند Matrix Multiplication — ص584",
-      "crop": "/downloads/fd-s1-page-crops/00-09-p584-e10-1.png",
-      "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
       "type": "source",
       "code": "116",
@@ -233,8 +223,6 @@
       "v": "⁦3 × 4⁩",
       "what": "حجم المصفوفة التانية في مثال الضرب",
       "src": "Stitz-Zeager — Precalculus (ملف Stitz-Zeager-Precalculus.pdf) — الفصل 8 ⁦§8.3⁩ البند Matrix Multiplication — ص585",
-      "crop": "/downloads/fd-s1-page-crops/00-09-p585-e10-1.png",
-      "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
       "type": "source",
       "code": "116",
@@ -246,8 +234,6 @@
       "v": "⁦2 × 4⁩",
       "what": "حجم حاصل الضرب في نفس المثال",
       "src": "Stitz-Zeager — Precalculus (ملف Stitz-Zeager-Precalculus.pdf) — الفصل 8 ⁦§8.3⁩ البند Matrix Multiplication — ص585",
-      "crop": "/downloads/fd-s1-page-crops/00-09-p585-e10-2.png",
-      "crop_kind": "region",
       "source_id": "SRC/STITZ-ZEAGER-2014",
       "type": "source",
       "code": "116",

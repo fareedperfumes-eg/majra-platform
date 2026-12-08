@@ -284,245 +284,308 @@
       "v": "⁦8.5 × 11.0⁩",
       "what": "مقاس ورق A بالبوصة (عرض × طول)",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
     },
     {
       "v": "⁦17.0 × 22.0⁩",
       "what": "مقاس ورق C بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
     },
     {
       "v": "⁦34.0 × 44.0⁩",
       "what": "مقاس ورق E بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
     },
     {
       "v": "⁦0.38⁩",
       "what": "الهامش الأفقي لورق A بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
     },
     {
       "v": "⁦من 22.5 إلى 90.0⁩",
       "what": "طول ورق الرول G بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Sheet Sizes، شكل 3-14 — ص3-11",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-11-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
     },
     {
       "v": "⁦25.4⁩",
       "what": "ملليمتر في البوصة الواحدة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Title Block، شكل 3-16 — ص3-13",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-13-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-13",
+      "page_pdf": 97,
+      "page_source": "prose"
     },
     {
       "v": "⁦7.62⁩",
       "what": "عرض بلوك العنوان لورق D وE وF بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Title Block، شكل 3-16 — ص3-13",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-13-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-13",
+      "page_pdf": 97,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
       "what": "عدد مقاسات بلوك العنوان",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Title Block — ص3-13",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-13-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-13",
+      "page_pdf": 97,
+      "page_source": "prose"
     },
     {
       "v": "⁦من 4H إلى 6H⁩",
       "what": "قساوة قلم خطوط الإنشاء",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Construction Lines — ص3-21",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-21-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-21",
+      "page_pdf": 105,
+      "page_source": "prose"
     },
     {
       "v": "⁦1/4⁩",
       "what": "أقل امتداد لخط المركز خارج الجسم بالبوصة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Center Lines — ص3-21",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-21-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-21",
+      "page_pdf": 105,
+      "page_source": "prose"
     },
     {
       "v": "⁦45⁩",
       "what": "زاوية خطوط التخطيط على خط أساس القطاع بالدرجات",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Section Lines — ص3-25",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-25-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-25",
+      "page_pdf": 109,
+      "page_source": "prose"
     },
     {
       "v": "⁦من 30 إلى 60⁩",
       "what": "زاوية التخطيط للجزء اللي جنبه جزئين بالدرجات",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Section Lines — ص3-25",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-25-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-25",
+      "page_pdf": 109,
+      "page_source": "prose"
     },
     {
       "v": "⁦3⁩",
       "what": "عدد أنواع القطاع (كامل، جزئي، مزاح)",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Cutting Plane Lines — ص3-25",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p3-25-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "3-25",
+      "page_pdf": 109,
+      "page_source": "prose"
     },
     {
       "v": "⁦6⁩",
       "what": "عدد المساقط الرئيسية في المسقط بالزاوية التالتة",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 5 — Arrangement of Views — ص5-6",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p5-6-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "5-6",
+      "page_pdf": 158,
+      "page_source": "prose"
     },
     {
       "v": "⁦45⁩",
       "what": "زاوية خط المايتر بالدرجات",
       "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 5 — Use of a Miter Line — ص5-6",
-      "crop": "/downloads/fd-s1-page-crops/00-14-p5-6-e17-1.png",
-      "crop_kind": "page",
       "source_id": "SRC/NAVEDTRA-14069",
       "type": "source",
       "code": "195",
-      "code_source": "registry"
+      "code_source": "registry",
+      "page": "5-6",
+      "page_pdf": 158,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦100⁩",
+      "what": "رقم المعيار DoD-STD-100C المذكور في ص3-11",
+      "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Drawing Formats، Sheet Sizes — ص3-11",
+      "source_id": "SRC/NAVEDTRA-14069",
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1006⁩",
+      "what": "رقم الدليل MIL-HDBK-1006/1 المذكور في ص3-11",
+      "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Drawing Formats، Sheet Sizes — ص3-11",
+      "source_id": "SRC/NAVEDTRA-14069",
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦14.1⁩",
+      "what": "رقم المعيار ANSI Y14.1 المذكور في ص3-11",
+      "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Drawing Formats، Sheet Sizes — ص3-11",
+      "source_id": "SRC/NAVEDTRA-14069",
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦0.25⁩",
+      "what": "هامش V للورقة A (بوصة) في جدول Figure 3-14",
+      "src": "NAVEDTRA 14069 — Engineering Aid 3 (1995) — الفصل 3 — Drawing Formats، Sheet Sizes — ص3-11",
+      "source_id": "SRC/NAVEDTRA-14069",
+      "type": "source",
+      "code": "195",
+      "code_source": "registry",
+      "page": "3-11",
+      "page_pdf": 95,
+      "page_source": "prose"
     }
   ],
   "script": {
     "scenes": [
       {
         "n": 1,
-        "dur": 60,
+        "dur": 55,
         "vo": "الرسم الهندسي لغة، وليها معايير.",
         "screen": "DoD-STD-100C / ANSI Y14.1."
       },
       {
         "n": 2,
-        "dur": 60,
+        "dur": 55,
         "vo": "مقاسات الورق: A هو 8.5 × 11.0، وE هو 34.0 × 44.0.",
         "screen": "شكل 3-14."
       },
       {
         "n": 3,
-        "dur": 60,
+        "dur": 55,
         "vo": "والهوامش جزء من المقاس: 0.38 و0.25 لورق A.",
         "screen": "هوامش الشيت."
       },
       {
         "n": 4,
-        "dur": 60,
+        "dur": 55,
         "vo": "بلوك العنوان في الركن الأيمن السفلي.",
         "screen": "شكل 3-16."
       },
       {
         "n": 5,
-        "dur": 60,
+        "dur": 55,
         "vo": "الخط المرئي سميك، والمخفي شرطات، والمركز شرطات طويلة وقصيرة.",
         "screen": "أنواع الخطوط."
       },
       {
         "n": 6,
-        "dur": 60,
+        "dur": 55,
         "vo": "خطوط الإنشاء من 4H إلى 6H، وخط المركز بيمتد ربع بوصة.",
         "screen": "1/4 بوصة."
       },
       {
         "n": 7,
-        "dur": 60,
+        "dur": 55,
         "vo": "المسقط: مستوى وخطوط نظر.",
         "screen": "خطوط النظر."
       },
       {
         "n": 8,
-        "dur": 60,
+        "dur": 55,
         "vo": "الزاوية التالتة: العلوي فوق، والجانبي يمين.",
         "screen": "شكل 5-8."
       },
       {
         "n": 9,
-        "dur": 60,
+        "dur": 56,
         "vo": "ستة مساقط بالترتيب الأمريكي.",
         "screen": "ستة مساقط."
       },
       {
         "n": 10,
-        "dur": 60,
+        "dur": 56,
         "vo": "وخط المايتر 45 درجة بينقل الامتداد.",
         "screen": "شكل 5-10."
       },
       {
         "n": 11,
-        "dur": 60,
+        "dur": 56,
         "vo": "والقطاع بيكشف اللي جوه: تخطيط 45 درجة.",
         "screen": "قطاع A-A."
       },
       {
         "n": 12,
-        "dur": 60,
+        "dur": 56,
         "vo": "كامل وجزئي ومزاح.",
         "screen": "تلات أنواع."
       },
       {
         "n": 13,
-        "dur": 60,
+        "dur": 56,
         "vo": "اللي الحلقة دي ما بتحلوش: الرسم بالحاسب، والإسقاط المساعد، والتفصيلات، والأبعاد.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -546,7 +609,7 @@
         "30 درجة",
         "45 درجة",
         "60 درجة",
-        "90 درجة"
+        "بلا زاوية محددة"
       ],
       "a": 1,
       "why": "DoD-STD-100C، ص3-25."
@@ -565,10 +628,10 @@
     {
       "q": "خط المركز بيمتد خارج الجسم مسافة:",
       "options": [
-        "1/8 بوصة",
-        "1/4 بوصة",
-        "1/2 بوصة",
-        "1 بوصة"
+        "نص بوصة",
+        "ربع بوصة",
+        "بوصة كاملة",
+        "تلت بوصة"
       ],
       "a": 1,
       "why": "ص3-21."
