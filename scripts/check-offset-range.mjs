@@ -48,9 +48,14 @@ const secCodes = new Set();
 const AR_DIGITS = (v) => (v || "").replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/[\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - 0x06F0));
 const ROMANV = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 };
 const romanToInt = (t) => { const s = (t || "").toLowerCase(); if (!/^[ivxlcdm]+$/.test(s)) return null; let n = 0; for (let i = 0; i < s.length; i++) { const v = ROMANV[s[i]], w = ROMANV[s[i + 1]] || 0; n += v < w ? -v : v; } return n; };
-const normPre = (v) => (v || "").replace(/[\u2013\u2014\u2212]/g, "-").replace(/\s+/g, "");
+// «16أ-1» في البطاقة = «16A-1» في الوثيقة: الألف بعد رقم بتتقرا A، وإلا المرجع بيبقى صفر مدى.
+const normPre = (v) => (v || "").replace(/[\u2013\u2014\u2212]/g, "-").replace(/(?<=\d)[\u0623\u0625\u0622]/g, "A").replace(/\s+/g, "");
 const edgeOf = (v) => { const m = /^(.*?)(\d+)$/.exec((v || "").trim()); return m ? { pre: normPre(m[1]), n: +m[2] } : null; };
-for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
+const GOV_LINES = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
+const GOV_H = parseCsvLine(GOV_LINES[0]);
+// العمود بالاسم، مش برقمه — الرقم بيتزح مع كل عمود جديد (كان بيقرا offset_evidence كمفتاح).
+const I_KEY = GOV_H.indexOf("key");
+for (const line of GOV_LINES.slice(1)) {
   if (!line.trim() || line.startsWith("#")) continue;
   const c = parseCsvLine(line);
   const code = (c[0] || "").trim().replace(/^0+(?=\d)/, "");
@@ -97,7 +102,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
       const dash = (v) => (v || "").trim().replace(/[\u2013\u2014]/g, "-");
       const pfE = edgeOf(dash(c[24])), ptE = edgeOf(dash(c[25]));
       const pfPre = pfE && ptE && pfE.pre === ptE.pre && pfE.n <= ptE.n ? pfE.pre : null;
-      rows.get(code).push({ key: (c[27] || "").trim(), pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
+      rows.get(code).push({ key: (I_KEY >= 0 ? c[I_KEY] || "" : "").trim(), pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
     }
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);

@@ -38,7 +38,18 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       if (!f.where.includes(`${v}/${ch}`)) f.where.push(`${v}/${ch}`);
     }
   }
-const bare = [...fams.entries()].filter(([, f]) => f.marked === 0).sort((a, b) => a[0].localeCompare(b[0], "en", { numeric: true }));
+// عائلات متنها بيقول «بيانات منشورة» أو بينقل مثال الكتاب نفسه — مش محتاجة سطر إقرار.
+// البوابة بتقول مين محتاج إقرار، مش بتكتبه. السبب مع كل عائلة.
+const EXCLUDED = {
+  "2.9": "المتن بيقول «بيانات منشورة» والأرقام من ورقة DOI 10.57599/gisoj.2022.2.1.85",
+  "2.13": "الأرقام من Mashaly & Ghoneim 2018 — مكتوب في المتن نفسه",
+  "2.14": "مختلط: MAE منشورة من Hamouda et al. 2023 والجزء المفترض معلَّم «وللتوضيح فقط»",
+  "2.17": "النسب وAUC من Shawky et al. 2023 — مكتوب في المتن",
+  "10.1": "مثال 10-1 من كود 158 ص 10-9 — البطاقة بتنقل مثال الكتاب",
+  "10.2": "مثال 10-2 من كود 158 ص 10-1 — والبطاقة بتقول «يُقرأ كإجراء لا كرقم»",
+  "10.5": "مثال 10-5 من كود 158 ص 10-13 — أرقام المصدر مش مخترعة",
+};
+const bare = [...fams.entries()].filter(([k, f]) => f.marked === 0 && !EXCLUDED[k]).sort((a, b) => a[0].localeCompare(b[0], "en", { numeric: true }));
 const totalCards = [...fams.values()].reduce((a, f) => a + f.cards, 0);
 console.log(`عائلات المثال: ${fams.size} · ${totalCards} بطاقة · منها ${fams.size - bare.length} فيها علامة على المعطيات · ${bare.length} بلا علامة`);
 console.log(`بطاقات الموسوعة (cards.json فقط — بنك الدروس topics نظام تاني مش داخل العد): ${cardsWithMarker} بطاقة فيها علامة في body (بشرط الجملة) — ${PHRASES.map((p) => `${p} ${byPhrase.get(p)}`).join(" · ")}`);
@@ -46,5 +57,6 @@ if (bare.length) {
   console.log("🔴 عائلات محتاجة سطر (بتروح للمكتبة بالاسم):");
   for (const [k, f] of bare) console.log(`  · مثال ${k} — ${f.cards} بطاقة · ${f.where.join(" · ")}`);
 }
+console.log(`مستثناة بمتنها (${Object.keys(EXCLUDED).length}): ${Object.entries(EXCLUDED).map(([k, v]) => k + " — " + v).join(" · ")}`);
 console.log(bare.length ? `RESULT: FAIL (${bare.length} عائلة بلا علامة من ${fams.size})` : `RESULT: OK (${fams.size} عائلة كلها بعلامة)`);
 process.exit(bare.length ? 1 : 0);
