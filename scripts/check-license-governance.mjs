@@ -139,5 +139,39 @@ if (widened.length) {
   for (const d of widened.sort((a, b) => (cards.get(b.code) || 0) - (cards.get(a.code) || 0)))
     line(`    كود ${d.code}: ${d.manifestClass} → ${d.governingClass} · بطاقات ${cards.get(d.code) || 0}`);
 } else line("OK ٥. مفيش توسيع إذن في الحاكم على صفوف المانيفست");
+// ٦. نص الحقوق لازم يكون لغة: «مفيش جملة» إعلان سكوت مقصود، وأي نص تاني لازم يبقى جملة.
+// الدافع: كود ٦٦ كان متعلّم «محمي» من أرقام جداول فيها كلمة Copyright بتاعة كتاب مُستشهد بيه جوه الجدول.
+{
+  const langFile = path.join(root, "docs/license-all-464-2026-12-08.csv");
+  const langRows = fs.existsSync(langFile) ? readCsvObjects(fs.readFileSync(langFile).toString("utf8")).rows : [];
+  const SENT = /^\s*(مفيش|مفيش جملة|لا يوجد)\s*$/;
+  const notLanguage = [];
+  for (const r of langRows) {
+    const ev = String(r.evidence || "").trim();
+    if (!ev || SENT.test(ev)) continue;
+    const words = ev.match(/[\u0600-\u06FFA-Za-z]{2,}/g) || [];
+    const letters = (ev.match(/\p{L}/gu) || []).length;
+    const digits = (ev.match(/\d/g) || []).length;
+    const ratio = letters / Math.max(1, letters + digits);
+    if (words.length < 5 || ratio < 0.5) notLanguage.push(`${r.code}|${words.length}|${ratio.toFixed(2)}`);
+  }
+  const LANG_BASE = path.join(root, "docs/license-evidence-language-baseline.txt");
+  const LHEAD = "# صفوف الحاكم اللي نص حقوقها مش لغة (كود | عدد الكلمات | نسبة الحروف).\n# «مفيش جملة» مش منهم — دي إعلان سكوت مقصود. السقف بالاسم، والزيادة = FAIL.";
+  const langSeeded = fs.existsSync(LANG_BASE);
+  const baseLang = langSeeded
+    ? fs.readFileSync(LANG_BASE, "utf8").split(/\r?\n/).map((s) => s.trim()).filter((s) => s && !s.startsWith("#"))
+    : [];
+  const baseLangCodes = new Set(baseLang.map((s) => s.split("|")[0]));
+  const freshLang = notLanguage.filter((s) => !baseLangCodes.has(s.split("|")[0]));
+  if (!langSeeded) {
+    fs.writeFileSync(LANG_BASE, LHEAD + "\n" + notLanguage.join("\n") + (notLanguage.length ? "\n" : ""));
+    line(`OK ٦. السقف اتأسس: ${notLanguage.length} صف نص حقوقه مش لغة → docs/license-evidence-language-baseline.txt`);
+  } else if (freshLang.length) {
+    fail += 1;
+    line(`FAIL ٦. نص حقوق مش لغة (جديد ${freshLang.length} · السقف ${baseLang.length}): ${freshLang.join(" · ")} — رقم/كود/مصفوفة مش جملة حقوق`);
+  } else {
+    line(`OK ٦. ${notLanguage.length} صف نص حقوقه مش لغة (السقف ${baseLang.length}) — مسجّل بالاسم`);
+  }
+}
 console.log(fail ? `RESULT: FAIL (${fail})` : "RESULT: OK");
 process.exit(fail ? 1 : 0);
