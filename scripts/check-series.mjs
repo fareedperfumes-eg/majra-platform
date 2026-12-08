@@ -12,6 +12,7 @@ import { ROOT, readSeasons, proseStrings, digits } from "./lib-series.mjs";
 
 const fails = [];
 const unverified = [];
+const unheld = [];
 const cropMissing = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
 const warns = [];
@@ -122,6 +123,22 @@ const clean = (t) =>
     .replace(/(?:الوحدة|رقم الوحدة)\s*(?:رقم\s*)?[\d٠-٩]{1,2}\s*-\s*[\d٠-٩]{1,2}/g, " ")
     .replace(/(الوحدة|الفصل|السلسلة|الحلقة|المستوى|الجزء)\s*[\d٠-٩]+/g, " ")
     .replace(/\b\d{2}-\d{2}\b/g, " ");
+/**
+ * معرّفات مش بيانات: كود الحلقة (wd-s1-e12) · أكواد مواصفات (ISO 9906 · DIN 1952 · BS EN 752 · ASTM D3034)
+ * · أكواد مراجع (UFC 3-230-01 · EM 1110-2-2504 · FHWA HDS-6) · أرقام بنود مركّبة (4-3-2) · سنة جوّه إحالة.
+ * الكاتب مايشيلهاش من النص عشان يعدّي فحص، والفحص لازم يفرّق بينها وبين المقدار. بتتشال من عدّ
+ * الأرقام بس — فحص الشرطة (DASH) بيفضل شغال على النص كامل، فأي مدى عددي لسه بيفشل.
+ */
+const IDENT = [
+  /\b[a-z]{2,4}-s\d+-e\d+\b/gi,
+  /\b(?:ISO|DIN|EN|BS|ASTM|ACI|ASCE|AWS|IEC|API|NFPA|AWWA|SASO|EOS|JIS|GOST|AISI|ANSI|CEN)\s*[-/]?\s*\d+[A-Za-z0-9.\-–/]*/gi,
+  /\b(?:EM|UFC|TM|WSP|NAVEDTRA|NEH|FHWA|USBR|USACE|USDA|NRCS|SCS|HEC|TWRI|FAO|HDS|TR|TP|SRC)\s*-?\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-–]*/gi,
+  /(?:سنة|عام|سنه|إصدار|طبعة|نسخة|edition|ed\.|version)\s*(?:ال)?[\d\u0660-\u0669]{4}/gi,
+  /\b[\d\u0660-\u0669]{1,4}(?:\s*[-–—]\s*[\d\u0660-\u0669]{1,4}){1,2}\b/g,
+];
+const stripIdentifiers = (t) => IDENT.reduce((s, re) => s.replace(re, " "), String(t));
+/** سطر إعلان المرجع المطبوع اللي لازم يبان في نص الحلقة مرة واحدة قبل صفوف source_unheld. */
+const UNHELD_DECL = (t) => /كتاب\s+مطبوع/.test(t) && /مش\s+متاح\s+عندنا/.test(t) && /(?:بالفصل|والفصل)[\s\S]{0,24}?مش\s+بالصفحة/.test(t);
 /** رموز معلنة في الحلقة (زي A1 · yb · ACAP85) بتتشال قبل عدّ الأرقام: رموز مش مقادير. */
 const stripSymbols = (t, symbols) => {
   let s = String(t);
@@ -286,6 +303,18 @@ for (const s of seasons) {
         ok(hasSteps, `${tag}: صف derived ${x.v} والمعادلة/التعويض مش في نص الحلقة`);
         continue;
       }
+      if (xType === "source_unheld") {
+        // مرجع مطبوع مش عندنا كنسخة رقمية: إحالة بالباب والفصل، مش بالصفحة. سطل منفصل، مش متحقَّق أبدًا.
+        unheld.push(`${tag}: صف ${x.v}`);
+        ok(!!x.what, `${tag}: صف source_unheld ${x.v} بلا شرح`);
+        const usrc = String(x.src || x.external_source || "");
+        ok(/باب|فصل/.test(usrc), `${tag}: صف source_unheld ${x.v} src مفيهوش «باب» ولا «فصل» (${usrc.slice(0, 60)})`);
+        ok(x.page == null, `${tag}: صف source_unheld ${x.v} فيه رقم صفحة (${x.page}) — النوع ده بالباب والفصل بس`);
+        ok(x.page_source == null, `${tag}: صف source_unheld ${x.v} فيه page_source — النوع ده بالباب والفصل بس`);
+        ok(x.code == null, `${tag}: صف source_unheld ${x.v} فيه كود ${x.code} — النوع ده بالباب والفصل بس`);
+        ok(UNHELD_DECL(epText), `${tag}: صف source_unheld ${x.v} والحلقة مفيهاش سطر إعلان «كتاب مطبوع مش متاح عندنا كنسخة رقمية… بالفصل مش بالصفحة»`);
+        continue;
+      }
       if (xType !== "source") { fails.push(`${tag}: صف ${x.v} نوع غير معروف «${xType}»`); continue; }
       srcRows++;
       if (!x.src && x.external_source) x.src = x.external_source;
@@ -326,7 +355,7 @@ for (const s of seasons) {
       if (!text) continue;
       const t = stripSymbols(clean(text), symbols);
       if (DASH.test(t)) fails.push(`${tag}: شرطة بين رقمين في ${where}: ${text.slice(0, 60)}`);
-      for (const d of digits(t)) if (!known.has(d)) fails.push(`${tag}: رقم ${d} في ${where} بلا صف مصدر — «${text.slice(0, 70)}»`);
+      for (const d of digits(stripIdentifiers(t))) if (!known.has(d)) fails.push(`${tag}: رقم ${d} في ${where} بلا صف مصدر — «${text.slice(0, 70)}»`);
     }
   }
   const missing = units
@@ -346,11 +375,16 @@ if (unverified.length) {
   const eps = new Set(unverified.map((u) => (u.match(/^\s*-?\s*([a-z]+-s\d+-e\d+):/) || [])[1]).filter(Boolean));
   console.log(`\nℹ موضع غير متحقق: ${unverified.length} صف في ${eps.size} حلقة — مستنيين فحص المكتبة (مش تفشيل)`);
 }
+// التحذيرات تطبع دايماً، حتى لما فيه ملاحظات — قاعدة تحت القياس لازم تبان مع الرفض.
+if (warns.length) {
+  console.log(`\n⚠ ${warns.length} تحذير في ${scope} (قواعد تحت القياس: كود المانيفست والكروب)`);
+  if (process.argv.includes("--warns")) for (const w of warns) console.log(" -", w);
+}
+if (unheld.length) console.log(`\nℹ unheld: ${unheld.length} صف — مراجع مطبوعة مش عندنا كنسخة رقمية، إحالة بالباب والفصل (مش متحقَّق)`);
 if (fails.length) {
   console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
   for (const f of fails) console.log(" -", f);
   process.exit(1);
 }
 if (REPO_NOTES.length) { console.log("\nℹ ملاحظات المستودع (مرة واحدة):"); for (const n of REPO_NOTES) console.log(" -", n); }
-if (warns.length) console.log(`\n⚠ ${warns.length} تحذير في ${scope} (قواعد تحت القياس: كود المانيفست والكروب)`);
 console.log(`\n✓ صفر ملاحظة في ${scope}`);
