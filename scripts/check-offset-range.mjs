@@ -21,7 +21,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   const rng = rangeOf(AR(c[2] || ""));
   if (!rows.has(code)) rows.set(code, { numeric: 0, spans: [] });
   const e = rows.get(code);
-  if (/^[+-]\d+$/.test(off)) { e.numeric++; if (rng) e.spans.push([rng[0] - +off, rng[1] - +off]); }
+  if (/^[+-]\d+$/.test(off)) { e.numeric++; if (rng) e.spans.push({ a: rng[0] - +off, b: rng[1] - +off, ch: AR(c[2] || "") }); }
 }
 const stats = { cards: 0, ok: 0, none: [], two: [], noRows: 0, noNumeric: 0, noRange: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
@@ -29,17 +29,22 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
     for (const card of doc.cards || []) {
       const ref = AR(String(card.source_ref || ""));
-      const mc = /كود\s*(\d+)/.exec(ref), mp = /ص\s*(\d+)/.exec(ref);
-      if (!mc || !mp) continue;
+      const mc = /كود\s*(\d+)/.exec(ref);
+      const mrange = /ص\s*(\d+)\s*-\s*(\d+)/.exec(ref), msingle = /ص\s*(\d+)/.exec(ref);
+      if (!mc || !msingle) continue;
       stats.cards++;
-      const code = mc[1].replace(/^0+(?=\d)/, ""), p = +mp[1];
+      const code = mc[1].replace(/^0+(?=\d)/, "");
+      const p = +msingle[1], pEnd = mrange ? +mrange[2] : p;
       const e = rows.get(code);
       if (!e) { stats.noRows++; continue; }
       if (!e.numeric) { stats.noNumeric++; continue; }
       if (!e.spans.length) { stats.noRange++; continue; }
-      const n = e.spans.filter(([a, b]) => p >= a && p <= b).length;
+      // لو البطاقة بتسمّي الباب (II.4 / II.5 / §6.21)، احسب على صفوف الباب ده بس
+      const part = /(II\.\d+)/.exec(ref)?.[1];
+      const cand = part ? e.spans.filter((s) => s.ch.includes(part)) : e.spans;
+      const n = cand.filter((s) => p >= s.a && pEnd <= s.b).length;
       if (n === 1) stats.ok++;
-      else if (n === 0) stats.none.push(`${card.unit_id} كود ${code} ص ${p}`);
+      else if (n === 0) stats.none.push(`${card.unit_id} كود ${code} ص ${p}${pEnd !== p ? "-" + pEnd : ""}${part ? " (" + part + ")" : ""}`);
       else stats.two.push(`${card.unit_id} كود ${code} ص ${p} (${n})`);
     }
 }
