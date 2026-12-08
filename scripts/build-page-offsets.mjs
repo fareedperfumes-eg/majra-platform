@@ -36,6 +36,7 @@ const WARNINGS = { "335": "PDF 74-77 reads +18" };
 // كود ٤١ الجزء ٢: مصدرين مسجّلين مختلفين على بداية الجزء (٢٨٣ في صف الجدول، ٢٨٧ في points_measured)
 // ومحدش فتح الملف. ٦٠٦−٢٨٣+١ = ٣٢٤ و٦٠٦−٢٨٧+١ = ٣٢٠. بيدخل UNVERIFIED بمدى فاضي لحد ما حد يقرا PDF 1 و PDF 324.
 const UNVERIFIED_ROWS = new Map([
+  ["104|front-matter-2", "مدى ١–٢٢٠ بإزاحة −207 بيتداخل مع أبواب I–VIII (١–٢٠٨، +33): ترقيمين على نفس الأرقام، محدش فتح الملف؛ المطلوب قراءة PDF 1/7/30/220 من كود ١٠٤"],
   ["41|الجزء 2", "بداية الجزء ٢ مسجّلة ٢٨٣ (evidence: PDF 1 = ص 283) و٢٨٧ (points_measured: ٢٨٧–٦٠٦) — محدش فتح الملف؛ المطلوب قراءة PDF 1 و PDF 324"],
 ]);
 const unverifiedKey = (r) => `${(r.code || "").trim()}|${(r.key || "").trim()}`;
@@ -48,7 +49,10 @@ const UNRESOLVED_SOURCE = new Set();
 // صفوف بصمتها اتنقلت من ملف تاني: البصمة موجودة بس مش على الملف ده.
 // المفتاح كود|عدد الصفحات، والقرار من صاحب البيانات — مش المولّد.
 // كود ٢٨٤: الملف المقيس (١٠٥٤ صفحة) مش النسخة الموجودة (٧٤٠) — بصمته مش بتثبت القياس.
-const SHA_CONFLICT_ROWS = new Map([["284|1054", "الملف المقيس ١٠٥٤ صفحة مش النسخة الموجودة ٧٤٠ — البصمة مش بتثبت القياس"]]);
+const SHA_CONFLICT_ROWS = new Map([
+  ["284|1054", "SHA_CONFLICT: الملف المقيس ١٠٥٤ صفحة مش النسخة الموجودة ٧٤٠ — البصمة مش بتثبت القياس"],
+  ["57|185", "EDITION_NO_FILE: طبعة ١٨٥ صفحة (+13) بلا ملف على الديسك ولا بصمة — نفس باب ومدى طبعة ١٩١ (+14) بإزاحة تانية"],
+]);
 
 // ------------------------------------------------------------------ CSV
 
@@ -284,8 +288,8 @@ const built = usableRangeRows.map((r) => {
     anchor_from: "",
     anchor_to: "",
     anchor_kind: "",
-    page_from: r.page_from || "",
-    page_to: r.page_to || "",
+    page_from: UNVERIFIED_ROWS.has(unverifiedKey(r)) ? "" : r.page_from || "",
+    page_to: UNVERIFIED_ROWS.has(unverifiedKey(r)) ? "" : r.page_to || "",
     offset_evidence: r.evidence || "",
     key: r.key || "",
     role: "measure",
