@@ -33,6 +33,13 @@ const OUT = outIdx > -1 ? process.argv[outIdx + 1] : path.join(ROOT, "docs", "pa
 // مش مستخرج من نص حر بالتخمين.
 const WARNINGS = { "335": "PDF 74-77 reads +18" };
 
+// كود ٤١ الجزء ٢: مصدرين مسجّلين مختلفين على بداية الجزء (٢٨٣ في صف الجدول، ٢٨٧ في points_measured)
+// ومحدش فتح الملف. ٦٠٦−٢٨٣+١ = ٣٢٤ و٦٠٦−٢٨٧+١ = ٣٢٠. بيدخل UNVERIFIED بمدى فاضي لحد ما حد يقرا PDF 1 و PDF 324.
+const UNVERIFIED_ROWS = new Map([
+  ["41|الجزء 2", "بداية الجزء ٢ مسجّلة ٢٨٣ (evidence: PDF 1 = ص 283) و٢٨٧ (points_measured: ٢٨٧–٦٠٦) — محدش فتح الملف؛ المطلوب قراءة PDF 1 و PDF 324"],
+]);
+const unverifiedKey = (r) => `${(r.code || "").trim()}|${(r.key || "").trim()}`;
+
 // أكواد اتقرر إنها تفضل بره الشجرة لحد ما هوية الوثيقة تتحسم (كود ٤٣: مانيفست الريبو
 // وجدول المديات بيشاوروا على وثيقتين مختلفتين). صفوفهم القديمة بتفضل، وحالة بصمتهم
 // بتقول إن السبب مش قياس ناقص — السبب إن المصدر نفسه غير محسوم.
@@ -233,6 +240,7 @@ for (const r of curRows) {
 
 // المفردات مقفولة في scripts/check-encyclopedia.mjs (KNOWN_STATUS). أي قيمة برّاها FAIL.
 function statusFor(r) {
+  if (UNVERIFIED_ROWS.has(unverifiedKey(r))) return "غير متحقق";
   const off = asciiDigits(r.offset).trim();
   if (off === "PER_CHAPTER") return "ترقيم بأبواب";
   if (off === "AMBIGUOUS" || off === "NOT_MEASURED") return "حالة خاصة";
@@ -255,7 +263,7 @@ const built = usableRangeRows.map((r) => {
     code: r.code.trim(),
     doc: (r.file || "").replace(/\.pdf$/i, ""),
     chapter: r.key || "",
-    offset: off,
+    offset: UNVERIFIED_ROWS.has(unverifiedKey(r)) ? "UNVERIFIED" : off,
     evidence: r.evidence || "",
     status: statusFor(r),
     superseded_by: "",
@@ -270,8 +278,8 @@ const built = usableRangeRows.map((r) => {
     num_pos: "",
     page: "",
     scheme: r.scheme || "",
-    file_page_from: (r.page_from || "").trim(),
-    file_page_to: (r.page_to || "").trim(),
+    file_page_from: UNVERIFIED_ROWS.has(unverifiedKey(r)) ? "" : (r.page_from || "").trim(),
+    file_page_to: UNVERIFIED_ROWS.has(unverifiedKey(r)) ? "" : (r.page_to || "").trim(),
     anchor_source: "file_ranges",
     anchor_from: "",
     anchor_to: "",
@@ -293,7 +301,7 @@ const built = usableRangeRows.map((r) => {
     offset_source: isVote ? "index_vote" : "measured",
     origin: isVote ? "index_vote" : "library_measured",
     sha_status: shaStatus(r),
-    warning: WARNINGS[r.code.trim()] || "",
+    warning: UNVERIFIED_ROWS.get(unverifiedKey(r)) || WARNINGS[r.code.trim()] || "",
     file_state: (r.file_state || "").trim(),
     manifest_sha_match: (r.manifest_sha_match || "").trim(),
   };
