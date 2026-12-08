@@ -1,0 +1,52 @@
+# duplicate_of = الـcanonical_id الوحيد، مش سلسلة. العدّاد يعدّ الـcanonical فقط.
+# المصدر: مسح ٨٥٩٠ بطاقة عند تشابه ٠٫٩، ثم فلترة بـsource_ref: نفس كود N = تكرار حقيقي.
+# بطاقتين لنفس الفجوة في فصلين مش تكرار — التكرار في العدّ مش في الإعلان.
+# مستثنى: قوالب v5 (٨) وv7 (٣)، وبطاقة فجوة v8 (١) — القالب متكرر والمحتوى مختلف، مش تكرار.
+unit_id,duplicate_of,volume,chapter,code,note
+V2.11.035,V2.10.030,v2,ch11,,template
+V2.12.032,V2.10.030,v2,ch12,,template
+V2.7.035,V2.10.030,v2,ch07,,template
+V2.8.036,V2.10.030,v2,ch08,,template
+V2.9.035,V2.10.030,v2,ch09,,template
+V3.13.025,V3.1.036,v3,ch13,174,same_code
+V3.2.017,V3.1.036,v3,ch02,174,same_code
+V3.13.026,V3.1.037,v3,ch13,174,same_code
+V3.2.018,V3.1.037,v3,ch02,174,same_code
+V3.13.027,V3.1.038,v3,ch13,174,same_code
+V3.2.016,V3.1.038,v3,ch02,174,same_code
+V3.13.023,V3.1.032,v3,ch13,254,same_code
+V3.13.028,V3.1.039,v3,ch13,174,same_code
+V3.13.011,V3.1.043,v3,ch13,255,same_code
+V3.13.044,V3.1.061,v3,ch13,254,same_code
+V3.13.047,V3.1.062,v3,ch13,254,same_code
+V3.13.048,V3.1.063,v3,ch13,254,same_code
+V3.13.058,V3.1.074,v3,ch13,254,same_code
+V3.2.015,V3.10.023,v3,ch02,254,same_code
+V3.7.039,V3.5.033,v3,ch07,174,same_code
+V3.5.045,V3.11.016,v3,ch05,70,same_code
+V3.5.018,V3.15.029,v3,ch05,70,same_code
+V3.7.044,V3.6.037,v3,ch07,254,same_code
+V3.6.040,V3.11.031,v3,ch06,254,same_code
+V3.7.016,V3.15.004,v3,ch07,255,same_code
+V3.7.026,V3.15.055,v3,ch07,174,same_code
+V3.7.027,V3.15.056,v3,ch07,174,same_code
+V3.7.040,V3.15.017,v3,ch07,255,same_code
+V3.9.027,V3.15.049,v3,ch09,257,same_code
+V3.9.033,V3.15.039,v3,ch09,158,same_code
+V3.13.031,V3.12.025,v3,ch13,71,same_code
+V6.5.005,V6.2.061,v6,ch05,48,same_code
+V6.20.027,V6.11.059,v6,ch20,49,same_code
+V6.20.016,V6.13.014,v6,ch20,50,same_code
+V6.20.014,V6.13.055,v6,ch20,50,same_code
+V6.21.019,V6.19.042,v6,ch21,51,same_code
+V8.6.013,V8.5.030,v8,ch06,158,same_code
+V8.6.015,V8.5.034,v8,ch06,158,same_code
+V8.6.019,V8.5.037,v8,ch06,39,same_code
+V8.6.025,V8.5.055,v8,ch06,39,same_code
+V8.6.027,V8.5.057,v8,ch06,39,same_code
+V8.6.028,V8.5.058,v8,ch06,39,same_code
+V8.6.048,V8.5.096,v8,ch06,142,same_code
+V8.6.051,V8.5.099,v8,ch06,142,same_code
+V9.2.008,V9.1.019,v9,ch02,104,same_code
+V9.2.028,V9.1.044,v9,ch02,104,same_code
+V9.2.069,V9.1.070,v9,ch02,104,same_code
