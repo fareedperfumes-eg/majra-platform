@@ -707,6 +707,10 @@ function offsetDelta(cell) {
   return { ds, parsed };
 }
 const multiOffset = new Map();
+// كود فيه صف بلا قيمة إزاحة مقروءة = جزء مش مقيس. التفرّد في كود زي ده تفرّد وهمي.
+const incompleteMulti = new Set();
+const autoResolvedIds = [];
+let uniqueButIncomplete = 0;
 for (const [code, rows] of rowsByCode) {
   const chs = new Set(rows.map(r => String(r[2] || "").trim()).filter(Boolean));
   const ds = new Set();
@@ -715,7 +719,7 @@ for (const [code, rows] of rowsByCode) {
   // الحكم على القيم المقروءة وحدها: صف بلا قيمة إزاحة (بايت، «مفيش أرقام صفحات»، «غير مقيس»)
   // مش إزاحة تانية. الكود اللي مفيش له إزاحة مقاسة بيطلع في تحذير «إزاحة غير كاملة» تحته.
   const multi = ds.size > 1;
-  if (multi) multiOffset.set(code, chs);
+  if (multi) { multiOffset.set(code, chs); if (unparsed) incompleteMulti.add(code); }
 }
 // صيغة «كود N · الفصل … · القسم …» مقبولة لأكواد بلا ترقيم مطبوع فقط.
 const chapRe = /كود\s+(\d+)\s*·\s*(?:الفصل|القسم)\s+\S/;
@@ -807,10 +811,12 @@ for (const c of cards) {
     // اسم الباب/القسم يدوّر عليه في الاستشهاد كله، مش قبل أول «·» بس (الصيغة قد تكون في قوس في الآخر).
     const named = qualifiedPage || parenOK || [...multiOffset.get(code)].some(chName => ref.includes(chName)) || sectionRe.test(ref);
     if (!named) {
-      multiBad.push(`${c.unit_id}(كود ${code})`);
       const pg = pageOfRef(ref);
       const cover = pg == null ? 0 : (rowRanges.get(code) || []).filter(([a, b]) => pg >= a && pg <= b).length;
-      if (cover === 1) autoResolvable++; else needHuman++;
+      // التفرّد أمان بس لو كل أجزاء الكود ليها صفوف مقيسة. لو جزء بلا صف، الصفحة بتقع في صف
+      // واحد لأن التاني مش موجود — والتفرّد ده وهمي بيقول «واضح» على استشهاد غامض.
+      if (cover === 1 && !incompleteMulti.has(code)) { autoResolvable++; autoResolvedIds.push(`${c.unit_id}(كود ${code} · ص ${pg})`); }
+      else { multiBad.push(`${c.unit_id}(كود ${code})`); if (cover === 1) uniqueButIncomplete++; else needHuman++; }
     }
   }
 }
@@ -832,6 +838,9 @@ if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ �
     if (bad78.length) bad("4ج-ب", `بطاقات كود 78 بلا باب من الفهرس السبعة: ${bad78.slice(0, 6).map((c) => c.unit_id).join(" · ")}${bad78.length > 6 ? ` … و${bad78.length - 6}` : ""}`);
   }
 }
+// عدّاد الطريق اللي بيعدّي بالتفرّد: لازم يتقال بالرقم، وإلا القبول اللي اتوسّع بيبقى مخفي.
+if (autoResolvedIds.length || uniqueButIncomplete)
+  console.log(`تفرّد الصفحة: ${autoResolvedIds.length} استشهاد عدّى لأن الصفحة بتقع في صف واحد والكود كامل الأجزاء · ${uniqueButIncomplete} تفرّد وهمي (جزء بلا صف مقيس) راح للمحرر`);
 multiBad.length && SOURCED
   ? bad("4ج", `استشهاد بكود متعدد الإزاحات بلا تحديد القسم/الباب: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""} — قابل للحل آليًا: ${autoResolvable} (الصفحة بتقع في صف واحد) · محتاج بشر: ${needHuman}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
