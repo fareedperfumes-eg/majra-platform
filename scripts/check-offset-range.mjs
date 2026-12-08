@@ -21,7 +21,7 @@ function rangeOf(ch) {
 }
 const schemeOf = (ch) => /\d{1,2}A/.test(ch) ? "appendix_page" : (/\d+-\d+/.test(ch) || /II\.\d+/.test(ch)) ? "section_page" : "book_page";
 const offsetRows = { n: 0 };
-const FAMILY = { single_page: "whole", book_page: "whole", section_page: "keyed", chapter_page: "keyed", composite: "keyed", appendix_page: "appendix" };
+const FAMILY = { single_page: "whole", book_page: "whole", section_page: "keyed", chapter_page: "keyed", composite: "keyed", appendix_page: "appendix", multi_file_station_sheets: "keyed" };
 const fam = (x) => FAMILY[x] || x;
 const schemeStat = { fallback: 0, disagree: 0, agree: 0 };
 // اسم الباب فيه دليل ترقيم صريح؟ (رقم صفحة أو نطاق أو رقم فصلي-صفحي)
@@ -91,7 +91,7 @@ for (const line of GOV_LINES.slice(1)) {
     {
       // الصيغة من العمود لو مكتوبة؛ schemeOf بقت fallback بيتعدّ، مش مصنّف صامت.
       const col = (c[17] || "").trim();
-      const SCHEMES = new Set(["single_page", "section_page", "appendix_page", "composite", "chapter_page", "book_page"]);
+      const SCHEMES = new Set(["single_page", "section_page", "appendix_page", "composite", "chapter_page", "book_page", "multi_file_station_sheets"]);
       // الصيغة من العمود صريحة — اللي قاس الصف شاف الوثيقة. schemeOf fallback للصفوف القديمة بس.
       const CANON = { chapter_page: "section_page", composite: "section_page" };
       const schRaw = SCHEMES.has(col) ? col : schemeOf(ch);
@@ -399,18 +399,27 @@ console.log(`مدى مطبوع: جوّه مدى مقيس ${st.byPrinted} · بر
 // الترخيص: رقم بيتقال معاه ملفه. المصدر الوحيد هو license-all-464 (بعد تصحيحات الحقوق الأربعة).
 // الملف الأقدم inventory-license-classes موقوف: superseded — مبني على تصنيف قبل التصحيح، ومتقارنش بيه.
 {
-  let used = null, ok = 0, all = 0;
+  let used = null, ok = 0, all = 0, breakdown = "", byCol = "";
   const cands = fs.readdirSync(path.join(ROOT, "docs")).filter((f) => /^license-all-464.*\.csv$/.test(f));
   const f = cands.length ? path.join(ROOT, "docs", cands[0]) : null;
   if (f) {
     const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
     const h = parseCsvLine(t[0]).map((x) => x.trim());
-    const ic = h.findIndex((x) => /class|license_class|تصنيف/i.test(x));
+    const ic = h.findIndex((x) => /class|license_class|^license$|تصنيف/i.test(x));
+    const ih = h.findIndex((x) => /^host_file$/i.test(x));
     const OKL = new Set(["public domain", "CC-BY", "CC-BY-SA", "CC-BY-NC", "CC-BY-NC-SA", "مملوك (عملنا)", "مسموح بشروط"]);
-    for (const l of t.slice(1)) { const c = parseCsvLine(l); all++; if (OKL.has((c[ic] || "").trim())) ok++; }
+    const cls = new Map();
+    for (const l of t.slice(1)) {
+      const c = parseCsvLine(l); all++;
+      const k = (c[ic] || "").trim(); cls.set(k, (cls.get(k) || 0) + 1);
+      if (ih >= 0) { if ((c[ih] || "").trim() === "ينفع") ok++; }
+      else if (OKL.has(k)) ok++;
+    }
+    breakdown = [...cls.entries()].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, v]) => `${k}=${v}`).join(" · ");
+    byCol = ih >= 0 ? "host_file=ينفع" : "تصنيف الترخيص";
     used = path.basename(f);
   }
-  if (used) console.log(`الترخيص: ${ok} وثيقة من ${all} حقوقها بتسمح بالنشر — ${used} (المصدر الوحيد)`);
+  if (used) { console.log(`الترخيص: ${ok} وثيقة من ${all} (${byCol}) — ${used} (المصدر الوحيد)`); if (breakdown) console.log(`  · تفكيك التصنيف: ${breakdown}`); }
   else console.log(`الترخيص: NOT_MEASURED — license-all-464 لسه مجاش. docs/inventory-license-classes-2026-12-08.csv موقوف: superseded by license-all-464 — built before the four rights corrections (287 · 246 · 254/71/191 · 174).`);
 }
 console.log(`خارج التوزيع: قسم→صفحة من خريطة القياس ${st.bySection || 0} · missing_document (مصدر بلا نص مقروء) ${st.missingDoc || 0}`);
