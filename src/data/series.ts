@@ -4596,7 +4596,7 @@ export const seasons: Season[] = [
             "v": "⁦1.486⁩",
             "what": "ثابت Cu في النظام الإنجليزي في معادلة Manning للأنابيب",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4604,7 +4604,7 @@ export const seasons: Season[] = [
             "v": "⁦1.0⁩",
             "what": "ثابت Cu في النظام الدولي في نفس المعادلة",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4612,7 +4612,7 @@ export const seasons: Season[] = [
             "v": "⁦3.0 in⁩",
             "what": "قطر الأنبوب في المثال 4-1 (يساوي 0.25 ft)",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4620,7 +4620,7 @@ export const seasons: Season[] = [
             "v": "⁦100 ft⁩",
             "what": "طول الأنبوب في المثال 4-1",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4628,7 +4628,7 @@ export const seasons: Season[] = [
             "v": "⁦10 ft⁩",
             "what": "فقد الطاقة اللي بيتشتت في الطول ده في المثال 4-1",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4636,7 +4636,7 @@ export const seasons: Season[] = [
             "v": "⁦0.015⁩",
             "what": "معامل خشونة Manning المستخدم في المثال 4-1",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4644,7 +4644,7 @@ export const seasons: Season[] = [
             "v": "⁦0.24 cfs⁩",
             "what": "التصريف الناتج في المثال 4-1",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4652,7 +4652,7 @@ export const seasons: Season[] = [
             "v": "⁦4.84 ft/sec⁩",
             "what": "السرعة الناتجة لنفس الأنبوب في المثال 4-2",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند I — المثال 4-2 — ص 634-4.4 (PDF 9)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4660,7 +4660,7 @@ export const seasons: Season[] = [
             "v": "⁦0.012⁩",
             "what": "معامل خشونة Manning التصميمي لأنبوب حديد مطيل غير مبطن",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4668,7 +4668,7 @@ export const seasons: Season[] = [
             "v": "⁦من 0.009 إلى 0.011⁩",
             "what": "مدى معامل الخشونة لأنابيب PVC",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4676,7 +4676,7 @@ export const seasons: Season[] = [
             "v": "⁦0.010⁩",
             "what": "أقل معامل خشونة مسجل للخرسانة والسطح الأسمنتي الناعم",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4684,7 +4684,7 @@ export const seasons: Season[] = [
             "v": "⁦24 in⁩",
             "what": "قطر الأنبوب في المثال 4-4",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4692,7 +4692,7 @@ export const seasons: Season[] = [
             "v": "⁦1500 ft⁩",
             "what": "طول الأنبوب في المثال 4-4",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4700,7 +4700,7 @@ export const seasons: Season[] = [
             "v": "⁦10 cfs⁩",
             "what": "التصريف في المثال 4-4",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -4708,7 +4708,7 @@ export const seasons: Season[] = [
             "v": "⁦3.9 ft⁩",
             "what": "فقد الاحتكاك الناتج في المثال 4-4",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
-            "unverified": false,
+            "unverified": true,
             "code": 177,
             "code_source": "manifest_id"
           },
@@ -18649,7 +18649,7 @@ export const seasons: Season[] = [
             "what": "المعامل الرقمي في صيغة السرعة بالوحدات الدولية (eq. 4-23)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18658,7 +18658,7 @@ export const seasons: Season[] = [
             "what": "المعامل الرقمي في صيغة السرعة بالإنجليزية (eq. 4-24)، وهو اللي اتحسب بيه المثال",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18667,7 +18667,7 @@ export const seasons: Season[] = [
             "what": "المعامل الرقمي في صيغة التصرف بالوحدات الدولية (eq. 4-25)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18676,7 +18676,7 @@ export const seasons: Season[] = [
             "what": "المعامل الرقمي في صيغة التصرف بالإنجليزية (eq. 4-26)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18685,7 +18685,7 @@ export const seasons: Season[] = [
             "what": "المعامل الرقمي في صيغة الفقد بالوحدات الدولية (eq. 4-27)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18694,7 +18694,7 @@ export const seasons: Season[] = [
             "what": "المعامل الرقمي في صيغة الفقد بالإنجليزية (eq. 4-28)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18703,7 +18703,7 @@ export const seasons: Season[] = [
             "what": "المعامل الرقمي في صيغة القطر بالوحدات الدولية (eq. 4-29)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18712,7 +18712,7 @@ export const seasons: Season[] = [
             "what": "المعامل الرقمي في صيغة القطر بالإنجليزية (eq. 4-30)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18721,7 +18721,7 @@ export const seasons: Season[] = [
             "what": "أس القطر في صيغة السرعة (eq. 4-23 و4-24)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18730,7 +18730,7 @@ export const seasons: Season[] = [
             "what": "أس الميل الهيدروليكي في صيغة السرعة (eq. 4-23 و4-24)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18739,7 +18739,7 @@ export const seasons: Season[] = [
             "what": "أس التصرف في صيغة الفقد (eq. 4-27 و4-28)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18748,7 +18748,7 @@ export const seasons: Season[] = [
             "what": "أس القطر في صيغة الفقد (eq. 4-27 و4-28)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18757,7 +18757,7 @@ export const seasons: Season[] = [
             "what": "معامل C لأنبوب أملس جدًا بمحاذاة مستقيمة (أعلى قيمة في الجدول)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18766,7 +18766,7 @@ export const seasons: Season[] = [
             "what": "معامل C لحديد زهر غير مطلي جديد، وللانحناء الخفيف، وللحديد المطلي",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18775,7 +18775,7 @@ export const seasons: Season[] = [
             "what": "معامل C لحديد زهر غير مطلي عمره خمس سنين",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18784,7 +18784,7 @@ export const seasons: Season[] = [
             "what": "معامل C لحديد زهر غير مطلي عمره عشر سنين، وللخرسانة الخشنة",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18793,7 +18793,7 @@ export const seasons: Season[] = [
             "what": "معامل C لحديد زهر غير مطلي عمره خمسة عشر سنة",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18802,7 +18802,7 @@ export const seasons: Season[] = [
             "what": "معامل C لحديد زهر غير مطلي عمره عشرين سنة",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18811,7 +18811,7 @@ export const seasons: Season[] = [
             "what": "معامل C لحديد زهر غير مطلي عمره تلاتين سنة",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18820,7 +18820,7 @@ export const seasons: Season[] = [
             "what": "معامل C لمواسير PVC وPE وHDPE (أعلى قيمة للمواد الشائعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18829,7 +18829,7 @@ export const seasons: Season[] = [
             "what": "معامل C للمعدن المضلّع",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18838,7 +18838,7 @@ export const seasons: Season[] = [
             "what": "معامل C للمواسير الصغيرة القطر القديمة الخشنة من الداخل (أقل قيمة في الجدول)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18847,7 +18847,7 @@ export const seasons: Season[] = [
             "what": "السرعة الناتجة في المثال 4-11 بالقدم في الثانية",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18856,7 +18856,7 @@ export const seasons: Season[] = [
             "what": "التصرف الناتج في المثال 4-12 بالقدم المكعب في الثانية",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الأمثلة 4-12 و4-13 و4-14 — ص 634-4.13",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18865,7 +18865,7 @@ export const seasons: Season[] = [
             "what": "الفقد الناتج في المثال 4-13 بالقدم",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الأمثلة 4-12 و4-13 و4-14 — ص 634-4.13",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18874,7 +18874,7 @@ export const seasons: Season[] = [
             "what": "القطر الناتج في المثال 4-14 بالقدم",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الأمثلة 4-12 و4-13 و4-14 — ص 634-4.13",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18883,7 +18883,7 @@ export const seasons: Season[] = [
             "what": "التصرف الناتج في المثال 4-15 بالقدم المكعب في الثانية",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18892,7 +18892,7 @@ export const seasons: Season[] = [
             "what": "السرعة من معادلة هازن-ويليامز في المثال 4-15 بالقدم في الثانية",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18901,7 +18901,7 @@ export const seasons: Season[] = [
             "what": "السرعة من معادلة دارسي-فايسباخ (بمعامل سواني-جين) لنفس الماسورة",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18910,7 +18910,7 @@ export const seasons: Season[] = [
             "what": "السرعة من معادلة مانينج لنفس الماسورة",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18919,7 +18919,7 @@ export const seasons: Season[] = [
             "what": "فرق السرعة بين هازن-ويليامز ومانينج على نفس الماسورة، بالقدم في الثانية",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -18928,7 +18928,7 @@ export const seasons: Season[] = [
             "what": "كم في المية هازن-ويليامز أعلى من مانينج على نفس الماسورة",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           }
@@ -19214,7 +19214,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K لمحبس globe مفتوح تمامًا (أعلى قيمة في الجدول)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19223,7 +19223,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K لمحبس gate نصف مفتوح",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19232,7 +19232,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K لمحبس gate مفتوح تمامًا",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19241,7 +19241,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K لمحبس ball مفتوح تمامًا (أقل قيمة في الجدول)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19250,7 +19250,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K لكوع قصير نصف القطر",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19259,7 +19259,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K لكوع طويل نصف القطر",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19268,7 +19268,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K لكوع خمسة وأربعين درجة",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19277,7 +19277,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K للتفرعة المارّة من الفرع الجانبي",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19286,7 +19286,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K للكوع الراجع المقفول (close-return bend)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19295,7 +19295,7 @@ export const seasons: Season[] = [
             "what": "معامل الفقد K لمحبس alfalfa أو stub",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19304,7 +19304,7 @@ export const seasons: Season[] = [
             "what": "معامل فقد المدخل Ke في المثال المحلول (مدخل جرسي)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19313,7 +19313,7 @@ export const seasons: Season[] = [
             "what": "معامل فقد الكوع الثاني Kb2 في المثال (كوع متوسط نصف القطر)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19322,7 +19322,7 @@ export const seasons: Season[] = [
             "what": "معامل فقد المخرج Kd في المثال (القيمة القياسية للمخرج)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19331,7 +19331,7 @@ export const seasons: Season[] = [
             "what": "طول الخط L في المثال المحلول بالقدم",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19340,7 +19340,7 @@ export const seasons: Season[] = [
             "what": "قطر الخط D في المثال المحلول بالقدم",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19349,7 +19349,7 @@ export const seasons: Season[] = [
             "what": "معامل مانينج n في المثال المحلول",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19358,7 +19358,7 @@ export const seasons: Season[] = [
             "what": "التصرف Q في المثال المحلول بالقدم المكعب في الثانية",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19367,7 +19367,7 @@ export const seasons: Season[] = [
             "what": "مجموع معاملات الفقد ΣK في المثال المحلول",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19376,7 +19376,7 @@ export const seasons: Season[] = [
             "what": "فرق المناسيب H الناتج من الحل بالقدم",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19385,7 +19385,7 @@ export const seasons: Season[] = [
             "what": "كم ضعف بيتضاعف فقد محبس gate لما يبقى نصف مفتوح بدل مفتوح تمامًا",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19394,7 +19394,7 @@ export const seasons: Season[] = [
             "what": "كم ضعف بيفقد محبس globe بالنسبة لمحبس ball، والاتنين مفتوحين تمامًا",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -19403,7 +19403,7 @@ export const seasons: Season[] = [
             "what": "مجموع ΣK لو استبدلنا محبس gate بمحبس globe في نفس المثال",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           }
@@ -20381,7 +20381,7 @@ export const seasons: Season[] = [
             "what": "معامل فقد الانضغاط المفاجئ عند نسبة قطر 0.1 (أعلى قيمة في الجدول)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20390,7 +20390,7 @@ export const seasons: Season[] = [
             "what": "معامل فقد الانضغاط عند تساوي القطرين (آخر قيمة في الجدول)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20399,7 +20399,7 @@ export const seasons: Season[] = [
             "what": "نسبة الفواقد الموضعية من الفقد الكلي اللي فوقها لازم تتحسب في التصميم (في المية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20408,7 +20408,7 @@ export const seasons: Season[] = [
             "what": "التصرف المحسوب بطريقة دارسي-فايسباخ مع حساب الفواقد الموضعية (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20417,7 +20417,7 @@ export const seasons: Season[] = [
             "what": "نفس التصرف عند إهمال الفواقد الموضعية (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20426,7 +20426,7 @@ export const seasons: Season[] = [
             "what": "نسبة الفرق في التصرف بين حساب الفواقد وإهمالها في طريقة دارسي-فايسباخ (في المية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20435,7 +20435,7 @@ export const seasons: Season[] = [
             "what": "فرق المنسوب المتاح بين الخزانين في مثال التوازي (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20444,7 +20444,7 @@ export const seasons: Season[] = [
             "what": "تصرف الفرع الأول في مثال التوازي (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20453,7 +20453,7 @@ export const seasons: Season[] = [
             "what": "تصرف الفرع التاني في مثال التوازي (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20462,7 +20462,7 @@ export const seasons: Season[] = [
             "what": "تصرف الفرع التالت في مثال التوازي (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -20471,7 +20471,7 @@ export const seasons: Season[] = [
             "what": "التصرف الكلي لمجموع الفروع التلاتة (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           }
@@ -20786,7 +20786,7 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لصمام بوابة قطر أربع بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20795,7 +20795,7 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لصمام جلوب قطر أربع بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20804,7 +20804,7 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لصمام بوابة قطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20813,7 +20813,7 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لصمام جلوب قطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20822,7 +20822,7 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لكوع قياسي بزاوية قائمة قطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20831,7 +20831,7 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لمدخل عادي لقطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20840,7 +20840,7 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لتمدد مفاجئ في ماسورة قطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20849,7 +20849,7 @@ export const seasons: Season[] = [
             "what": "المسافة بين الوصلات اللي فوقها الطول المكافئ بيبقى مهمل (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20858,7 +20858,7 @@ export const seasons: Season[] = [
             "what": "التصرف المطلوب في المثال (جالون في الدقيقة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20867,7 +20867,7 @@ export const seasons: Season[] = [
             "what": "الضغط المتاح المسموح بفقد عند نقطة الخدمة في المثال (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20876,7 +20876,7 @@ export const seasons: Season[] = [
             "what": "طول الخط في المثال قبل إضافة الطول المكافئ (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20885,7 +20885,7 @@ export const seasons: Season[] = [
             "what": "الفقد المسموح لكل مية قدم بعد القسمة على طول الخط (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20894,7 +20894,7 @@ export const seasons: Season[] = [
             "what": "السرعة عند اختيار قطر ستة بوصات (قدم/ثانية)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20903,7 +20903,7 @@ export const seasons: Season[] = [
             "what": "الفقد الفعلي لكل مية قدم عند القطر المختار (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20912,7 +20912,7 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ الإجمالي للوصلات في المثال (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20921,7 +20921,7 @@ export const seasons: Season[] = [
             "what": "الطول الكلي اللي اتحسب عليه الفقد بعد إضافة الطول المكافئ (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20930,7 +20930,7 @@ export const seasons: Season[] = [
             "what": "الفقد الفعلي على الطول الكلي (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20939,7 +20939,7 @@ export const seasons: Season[] = [
             "what": "الضغط عند نقطة الخدمة بعد خصم الفقد الفعلي (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": false,
+            "unverified": true,
             "code": "245",
             "code_source": "lib_code"
           }
@@ -21250,7 +21250,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لنقص التصرف من جيوب الهوا في الخطوط المدفوعة (في المية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21259,7 +21259,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لنقص التصرف من جيوب الهوا في الخطوط المدفوعة (في المية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21268,7 +21268,7 @@ export const seasons: Season[] = [
             "what": "نقص التصرف في الجريان بالجاذبية منخفض الهيد (في المية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21277,7 +21277,7 @@ export const seasons: Season[] = [
             "what": "أقل مسافة بين صمامات الهوا على الخطوط الطويلة (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21286,7 +21286,7 @@ export const seasons: Season[] = [
             "what": "أكبر مسافة بين صمامات الهوا على الخطوط الطويلة (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21295,7 +21295,7 @@ export const seasons: Season[] = [
             "what": "أقل مسافة لصمام الهوا بعد المضخة بوحدات القطر (11 ضعف القطر)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21304,7 +21304,7 @@ export const seasons: Season[] = [
             "what": "القطر اللي تحته مش محتاج صمام تفريغ للحماية من الانهيار (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21313,7 +21313,7 @@ export const seasons: Season[] = [
             "what": "القطر اللي فوقه صمام التفريغ مهم للحديد الكبير (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21322,7 +21322,7 @@ export const seasons: Season[] = [
             "what": "قطر الماسورة في مثال تحجيم صمام الهوا (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21331,7 +21331,7 @@ export const seasons: Season[] = [
             "what": "التصرف المطلوب تفريغه عند تفريغ الخط (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21340,7 +21340,7 @@ export const seasons: Season[] = [
             "what": "ضغط انهيار ماسورة PVC المحسوب في المثال (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21349,7 +21349,7 @@ export const seasons: Season[] = [
             "what": "الضغط المعتمد للتصميم: الأقل بين ضغط الانهيار المحسوب و5 رطل (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21358,7 +21358,7 @@ export const seasons: Season[] = [
             "what": "قطر فتحة صمام التفريغ اللازمة للتصرف 37.34 قدم³/ث (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21367,7 +21367,7 @@ export const seasons: Season[] = [
             "what": "تصرف الهوا اللي لازم يتطرد وقت الملء (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21376,7 +21376,7 @@ export const seasons: Season[] = [
             "what": "قطر فتحة التحرير اللازمة وقت الملء (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21385,7 +21385,7 @@ export const seasons: Season[] = [
             "what": "تصرف الهوا وقت الملء لو المضخة مش متحكم فيها (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21394,7 +21394,7 @@ export const seasons: Season[] = [
             "what": "قطر الفتحة البديل في حالة الملء السريع (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21403,7 +21403,7 @@ export const seasons: Season[] = [
             "what": "قطر الماسورة في مثال غرفة التهوية (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21412,7 +21412,7 @@ export const seasons: Season[] = [
             "what": "التصرف في مثال غرفة التهوية (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21421,7 +21421,7 @@ export const seasons: Season[] = [
             "what": "السرعة المحسوبة في ماسورة مثال غرفة التهوية (قدم/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21430,7 +21430,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع غرفة التهوية في المثال (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21439,7 +21439,7 @@ export const seasons: Season[] = [
             "what": "أقل مسافة من المأخذ لغرفة التهوية في المثال (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           }
@@ -21750,7 +21750,7 @@ export const seasons: Season[] = [
             "what": "سرعة موجة الضغط في المية بالمتر في التانية (رتبة المقدار)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21759,7 +21759,7 @@ export const seasons: Season[] = [
             "what": "سرعة موجة الضغط في المية بالقدم في التانية (رتبة المقدار)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21768,7 +21768,7 @@ export const seasons: Season[] = [
             "what": "الوزن النوعي للمية (رطل/قدم مكعب)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21777,7 +21777,7 @@ export const seasons: Season[] = [
             "what": "عجلة الجاذبية (قدم/ثانية مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21786,7 +21786,7 @@ export const seasons: Season[] = [
             "what": "معامل مرونة المية عند 60 درجة فهرنهايت (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21795,7 +21795,7 @@ export const seasons: Season[] = [
             "what": "معامل مرونة الصلب (مليون رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21804,7 +21804,7 @@ export const seasons: Season[] = [
             "what": "معامل مرونة PVC (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21813,7 +21813,7 @@ export const seasons: Season[] = [
             "what": "درجة الحرارة اللي عندها قيمة مرونة المية (فهرنهايت)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21822,7 +21822,7 @@ export const seasons: Season[] = [
             "what": "تخانة حائط ماسورة الصلب في المثال (بوصة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21831,7 +21831,7 @@ export const seasons: Season[] = [
             "what": "نفس التخانة بالقدم (0.25 بوصة ÷ 12)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21840,7 +21840,7 @@ export const seasons: Season[] = [
             "what": "قطر الماسورة في المثال (قدم) وسرعة النهاية Vf (قدم/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21849,7 +21849,7 @@ export const seasons: Season[] = [
             "what": "السرعة الابتدائية V في المثال (قدم/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21858,7 +21858,7 @@ export const seasons: Season[] = [
             "what": "زيادة الضغط المحسوبة في المثال (رطل/قدم مربع)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21867,7 +21867,7 @@ export const seasons: Season[] = [
             "what": "معامل التحويل من رطل/قدم مربع إلى رطل/بوصة مربعة (بوصة مربعة/قدم مربع)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21876,7 +21876,7 @@ export const seasons: Season[] = [
             "what": "زيادة الضغط بعد التحويل (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21885,7 +21885,7 @@ export const seasons: Season[] = [
             "what": "الضغط الجوي القياسي للمقارنة (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21894,7 +21894,7 @@ export const seasons: Season[] = [
             "what": "فرق السرعة في المثال (قدم/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -21903,7 +21903,7 @@ export const seasons: Season[] = [
             "what": "سرعة الموجة المستنتجة من الرقم المنشور (قدم/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           }
@@ -22210,7 +22210,7 @@ export const seasons: Season[] = [
             "what": "عجلة الجاذبية في المعادلتين بالوحدات الإنجليزية (قدم/ثانية مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E (Surge/Air Chambers) ومعادلتا 4-53 و4-54 — ص 634-4.49",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22219,7 +22219,7 @@ export const seasons: Season[] = [
             "what": "عجلة الجاذبية بالوحدات المترية (متر/ثانية مربعة)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E (Surge/Air Chambers) ومعادلتا 4-53 و4-54 — ص 634-4.49",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22228,7 +22228,7 @@ export const seasons: Season[] = [
             "what": "قطر الماسورة في مثال غرفة الاندفاع (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22237,7 +22237,7 @@ export const seasons: Season[] = [
             "what": "طول الخط من الخزان لصمام عدم الرجوع (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22246,7 +22246,7 @@ export const seasons: Season[] = [
             "what": "التصرف الثابت في المثال (قدم مكعب/ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22255,7 +22255,7 @@ export const seasons: Season[] = [
             "what": "مساحة مقطع الغرفة ومساحة مقطع الماسورة في المثال (قدم مربع)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22264,7 +22264,7 @@ export const seasons: Season[] = [
             "what": "المستوى الساكن للمية في الغرفة (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22273,7 +22273,7 @@ export const seasons: Season[] = [
             "what": "الارتفاع الأقصى المحسوب لمنسوب الغرفة (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22282,7 +22282,7 @@ export const seasons: Season[] = [
             "what": "الزمن لأول قمة (ثانية)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22291,7 +22291,7 @@ export const seasons: Season[] = [
             "what": "قيمة باي المستخدمة في حساب الزمن",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           },
@@ -22300,7 +22300,7 @@ export const seasons: Season[] = [
             "what": "المستوى الأقصى للمية في الغرفة (قدم)",
             "type": "source",
             "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
-            "unverified": false,
+            "unverified": true,
             "code": "177",
             "code_source": "lib_code"
           }
@@ -23066,7 +23066,7 @@ export const seasons: Season[] = [
             "what": "معامل طول شبكة النقل والتوزيع في معادلة الفقد الذي لا يمكن تجنبه",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23075,7 +23075,7 @@ export const seasons: Season[] = [
             "what": "معامل عدد وصلات الخدمة في نفس المعادلة",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23084,7 +23084,7 @@ export const seasons: Season[] = [
             "what": "معامل طول خطوط الخدمة بالميل في نفس المعادلة",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23093,7 +23093,7 @@ export const seasons: Season[] = [
             "what": "حد كثافة الوصلات اللي بيحدد وحدة المؤشر (وصلة/ميل)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23102,7 +23102,7 @@ export const seasons: Season[] = [
             "what": "حد عدد الوصلات اللي تحته لازم تحقق ميداني",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Infrastructure Leak Index ومعادلة 2-3 وحدود التحقق الميداني — ص 2-11",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23111,7 +23111,7 @@ export const seasons: Season[] = [
             "what": "حد الضغط اللي تحته لازم تحقق ميداني (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Infrastructure Leak Index ومعادلة 2-3 وحدود التحقق الميداني — ص 2-11",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23120,7 +23120,7 @@ export const seasons: Season[] = [
             "what": "أقصى مسافة انتقال صوت تسرب في حديد بقطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23129,7 +23129,7 @@ export const seasons: Season[] = [
             "what": "أقصى مسافة انتقال الصوت في PVC بقطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23138,7 +23138,7 @@ export const seasons: Season[] = [
             "what": "أقل مسافة انتقال الصوت في PVC بقطر أربعة وعشرين بوصة، وفي البلاستيك المرن على خطوط الخدمة (قدم)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23147,7 +23147,7 @@ export const seasons: Season[] = [
             "what": "أقصى مسافة انتقال الصوت في PVC بقطر أربعة وعشرين بوصة (قدم)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23156,7 +23156,7 @@ export const seasons: Season[] = [
             "what": "الضغط اللي اتقاست عنده مسافات خطوط الخدمة (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23165,7 +23165,7 @@ export const seasons: Season[] = [
             "what": "أقصى مسافة انتقال الصوت في نحاس خطوط الخدمة (قدم)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23174,7 +23174,7 @@ export const seasons: Season[] = [
             "what": "طول شبكة النقل والتوزيع في المثال التوضيحي (ميل)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23183,7 +23183,7 @@ export const seasons: Season[] = [
             "what": "عدد وصلات الخدمة في المثال التوضيحي",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23192,7 +23192,7 @@ export const seasons: Season[] = [
             "what": "متوسط طول خط الخدمة للوصلة في المثال (ميل)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23201,7 +23201,7 @@ export const seasons: Season[] = [
             "what": "متوسط ضغط المنطقة في المثال (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23210,7 +23210,7 @@ export const seasons: Season[] = [
             "what": "الفقد الحقيقي الحالي المقاس في المثال (جالون/سنة)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23219,7 +23219,7 @@ export const seasons: Season[] = [
             "what": "طول خطوط الخدمة المحسوب في المثال (ميل)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23228,7 +23228,7 @@ export const seasons: Season[] = [
             "what": "ناتج الحد الأول (5.41 × 10) في المثال",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23237,7 +23237,7 @@ export const seasons: Season[] = [
             "what": "ناتج الحد التاني (0.15 × 2000) والحد التالت (7.5 × 40) في المثال",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23246,7 +23246,7 @@ export const seasons: Season[] = [
             "what": "مجموع الحدود التلاتة قبل الضرب في الضغط",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23255,7 +23255,7 @@ export const seasons: Season[] = [
             "what": "الفقد الحقيقي الذي لا يمكن تجنبه في المثال (جالون/سنة)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23264,7 +23264,7 @@ export const seasons: Season[] = [
             "what": "مؤشر تسرب الشبكة في المثال",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23273,7 +23273,7 @@ export const seasons: Season[] = [
             "what": "قطر الماسورة الحديدية في صف الجدول اللي اتحسبت عليه مسافة الصوت (بوصة)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           },
@@ -23282,7 +23282,7 @@ export const seasons: Season[] = [
             "what": "قطر ماسورة PVC في صف الجدول اللي اتحسبت عليه مسافة الصوت (بوصة)",
             "type": "source",
             "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
-            "unverified": false,
+            "unverified": true,
             "code": "130",
             "code_source": "lib_code"
           }
@@ -151545,7 +151545,7 @@ export const seasons: Season[] = [
             "what": "عدد باقات تحديد الشبكة البديلة في نموذج المياه الجوفية",
             "type": "source",
             "src": "MODFLOW 6 User Guide (USGS) — الفصل 1 «Introduction» — ص1–7 (ترقيم فصلي)",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -151554,7 +151554,7 @@ export const seasons: Season[] = [
             "what": "عدد الخلايا المجاورة اللي بتتوصل بيها الخلية الداخلية في الشبكة النظامية",
             "type": "source",
             "src": "MODFLOW 6 User Guide (USGS) — الفصل 1 «Introduction» — ص1–7 (ترقيم فصلي)",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -151563,7 +151563,7 @@ export const seasons: Season[] = [
             "what": "عدد قيم التوصيلية الهيدروليكية في مصفوفة قانون دارسي",
             "type": "source",
             "src": "MODFLOW 6 User Guide (USGS) — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2–1 (ترقيم فصلي)",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -151572,7 +151572,7 @@ export const seasons: Season[] = [
             "what": "عدد الصياغتين اللي الدليل بيشرحهم للمعادلة",
             "type": "source",
             "src": "MODFLOW 6 User Guide (USGS) — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2–1 (ترقيم فصلي)",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           }
@@ -153054,7 +153054,7 @@ export const seasons: Season[] = [
             "what": "رقم المعيار اللي بيوصف صيغة القيم المفصولة بفواصل",
             "type": "source",
             "src": "توثيق Python 3.15.2 الرسمي «csv — CSV File Reading and Writing» — الفصل «وحدة csv» مقدمة الوحدة — ص1 من الطبعة · طبعة PDF داخلية من التوثيق الرسمي على الويب (مش إصدار PDF رسمي من المشروع)",
-            "unverified": false,
+            "unverified": true,
             "code": "221",
             "code_source": "registry",
             "page_pdf": 1
@@ -153064,7 +153064,7 @@ export const seasons: Season[] = [
             "what": "أقل عدد ورق عمل في أي مصنف جديد",
             "type": "source",
             "src": "توثيق openpyxl 3.1.3 «Tutorial» — الفصل «إنشاء مصنف» إنشاء مصنف — ص12 من الطبعة · طبعة PDF داخلية من التوثيق الرسمي على الويب (مش إصدار PDF رسمي من المشروع)",
-            "unverified": false,
+            "unverified": true,
             "code": "221",
             "code_source": "registry",
             "page_pdf": 12
@@ -153074,7 +153074,7 @@ export const seasons: Season[] = [
             "what": "رقم الورقة النشطة الافتراضي في المصنف الجديد",
             "type": "source",
             "src": "توثيق openpyxl 3.1.3 «Tutorial» — الفصل «إنشاء مصنف» إنشاء مصنف — ص12 من الطبعة · طبعة PDF داخلية من التوثيق الرسمي على الويب (مش إصدار PDF رسمي من المشروع)",
-            "unverified": false,
+            "unverified": true,
             "code": "221",
             "code_source": "registry",
             "page_pdf": 12
@@ -153084,7 +153084,7 @@ export const seasons: Season[] = [
             "what": "عدد صفحات قسم وحدة csv في الطبعة (من فوتر الصفحة الأولى 1/11)",
             "type": "source",
             "src": "توثيق Python 3.15.2 الرسمي «csv — CSV File Reading and Writing» — الفصل «وحدة csv» فوتر الطبعة — ص1 من الطبعة · طبعة PDF داخلية من التوثيق الرسمي على الويب (مش إصدار PDF رسمي من المشروع)",
-            "unverified": false,
+            "unverified": true,
             "code": "221",
             "code_source": "registry",
             "page_pdf": 1
@@ -153335,7 +153335,7 @@ export const seasons: Season[] = [
             "what": "عدد طرق التكامل المعروضة في حزمة التكامل (محسوب: عدّ الدوال من التكامل العادي لحد تكامل متعدد الأبعاد)",
             "type": "source",
             "src": "توثيق SciPy v1.18.0 الرسمي — الفصل «Integration and ODEs» §قايمة الدوال — ص1 من الطبعة · طبعة PDF داخلية من التوثيق الرسمي على الويب (مش إصدار PDF رسمي من مشروع SciPy، ومفيش إصدار PDF رسمي منه أصلًا)",
-            "unverified": false,
+            "unverified": true,
             "code": "222",
             "code_source": "registry",
             "page_pdf": 1
@@ -153345,7 +153345,7 @@ export const seasons: Season[] = [
             "what": "عدد أنواع الاستيفاء في متغير واحد المعروضة في الجدول",
             "type": "source",
             "src": "توثيق SciPy v1.18.0 الرسمي — الفصل «Interpolation» §الاستيفاء في متغير واحد — ص5 من الطبعة · طبعة PDF داخلية من التوثيق الرسمي على الويب (مش إصدار PDF رسمي من مشروع SciPy، ومفيش إصدار PDF رسمي منه أصلًا)",
-            "unverified": false,
+            "unverified": true,
             "code": "222",
             "code_source": "registry",
             "page_pdf": 5
@@ -153355,7 +153355,7 @@ export const seasons: Season[] = [
             "what": "عدد صفحات قسم التكامل في الطبعة (من فوتر الصفحة الأولى 1/4)",
             "type": "source",
             "src": "توثيق SciPy v1.18.0 الرسمي — الفصل «Integration and ODEs» فوتر الطبعة — ص1 من الطبعة · طبعة PDF داخلية من التوثيق الرسمي على الويب (مش إصدار PDF رسمي من مشروع SciPy، ومفيش إصدار PDF رسمي منه أصلًا)",
-            "unverified": false,
+            "unverified": true,
             "code": "222",
             "code_source": "registry",
             "page_pdf": 1
@@ -153365,7 +153365,7 @@ export const seasons: Season[] = [
             "what": "عدد صفحات قسم الاستيفاء في الطبعة (من فوتر الصفحة الأولى 1/7)",
             "type": "source",
             "src": "توثيق SciPy v1.18.0 الرسمي — الفصل «Interpolation» فوتر الطبعة — ص5 من الطبعة · طبعة PDF داخلية من التوثيق الرسمي على الويب (مش إصدار PDF رسمي من مشروع SciPy، ومفيش إصدار PDF رسمي منه أصلًا)",
-            "unverified": false,
+            "unverified": true,
             "code": "222",
             "code_source": "registry",
             "page_pdf": 5
@@ -154046,7 +154046,7 @@ export const seasons: Season[] = [
             "what": "عدد اتجاهات التوصيلية الهيدروليكية في مصفوفة قانون دارسي",
             "type": "source",
             "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — §Mathematical Model — ص2–1",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           }
@@ -155345,7 +155345,7 @@ export const seasons: Season[] = [
             "what": "عدد حزم إدخال الشبكة البديلة في MODFLOW: التقسيم والتقسيم بالرؤوس والتقسيم غير المهيكل",
             "type": "source",
             "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 1 «Introduction» — §Information for Existing MODFLOW Users — ص1–7",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -155354,7 +155354,7 @@ export const seasons: Season[] = [
             "what": "عدد الخلايا المجاورة في نفس الطبقة اللي بتتصل بيها الخلية الداخلية في الشبكة المنتظمة",
             "type": "source",
             "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 1 «Introduction» — §Information for Existing MODFLOW Users — ص1–7",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -155676,7 +155676,7 @@ export const seasons: Season[] = [
             "what": "عدد صفوف الشبكة في المثال المرسوم (الصفوف)",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -155685,7 +155685,7 @@ export const seasons: Season[] = [
             "what": "عدد أعمدة الشبكة في المثال المرسوم",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -155694,7 +155694,7 @@ export const seasons: Season[] = [
             "what": "عدد طبقات الشبكة في المثال المرسوم",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -155703,7 +155703,7 @@ export const seasons: Season[] = [
             "what": "عدد نقاط المعادلة الواحدة في شبكة منتظمة: العقدة وجيرانها الستة (seven-point)",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -155712,7 +155712,7 @@ export const seasons: Season[] = [
             "what": "عدد خلايا الشبكة في المثال: 5 صفوف × 9 أعمدة × 5 طبقات (محسوب)",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -155721,7 +155721,7 @@ export const seasons: Season[] = [
             "what": "أقصى عدد خلايا بتوصل بيها الخلية الواحدة في الشبكة المنتظمة",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-6",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           },
@@ -155730,7 +155730,7 @@ export const seasons: Season[] = [
             "what": "أقصى زاوية داخلية مسموحة في مضلع الخلية، بالدرجات",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-2",
-            "unverified": false,
+            "unverified": true,
             "code": "52",
             "code_source": "registry"
           }

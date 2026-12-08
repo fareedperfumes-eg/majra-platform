@@ -4972,7 +4972,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.0⁩",
@@ -4980,7 +4980,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦3.0 in⁩",
@@ -4988,7 +4988,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦100 ft⁩",
@@ -4996,7 +4996,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦10 ft⁩",
@@ -5004,7 +5004,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.015⁩",
@@ -5012,7 +5012,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.24 cfs⁩",
@@ -5020,7 +5020,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4.84 ft/sec⁩",
@@ -5028,7 +5028,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند I — المثال 4-2 — ص 634-4.4 (PDF 9)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.012⁩",
@@ -5036,7 +5036,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦من 0.009 إلى 0.011⁩",
@@ -5044,7 +5044,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.010⁩",
@@ -5052,7 +5052,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦24 in⁩",
@@ -5060,7 +5060,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1500 ft⁩",
@@ -5068,7 +5068,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦10 cfs⁩",
@@ -5076,7 +5076,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦3.9 ft⁩",
@@ -5084,7 +5084,7 @@ window.SERIES = {
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
        "code": 177,
        "code_source": "manifest_id",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦75 mm⁩",
@@ -20556,7 +20556,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.550⁩",
@@ -20565,7 +20565,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.278⁩",
@@ -20574,7 +20574,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.432⁩",
@@ -20583,7 +20583,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦10.704⁩",
@@ -20592,7 +20592,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4.732⁩",
@@ -20601,7 +20601,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.627⁩",
@@ -20610,7 +20610,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.376⁩",
@@ -20619,7 +20619,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.63⁩",
@@ -20628,7 +20628,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.54⁩",
@@ -20637,7 +20637,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.85⁩",
@@ -20646,7 +20646,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4.87⁩",
@@ -20655,7 +20655,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الصيغ الأربعة ومعاملاتها (eq. 4-23 حتى eq. 4-30) — ص 634-4.11",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦140⁩",
@@ -20664,7 +20664,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦130⁩",
@@ -20673,7 +20673,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦120⁩",
@@ -20682,7 +20682,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦110⁩",
@@ -20691,7 +20691,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦100⁩",
@@ -20700,7 +20700,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦90⁩",
@@ -20709,7 +20709,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦80⁩",
@@ -20718,7 +20718,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦150⁩",
@@ -20727,7 +20727,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦60⁩",
@@ -20736,7 +20736,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦40⁩",
@@ -20745,7 +20745,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4.58⁩",
@@ -20754,7 +20754,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الجدول Figure 4-8 (Values of the Hazen-Williams coefficient) والمثال 4-11 — ص 634-4.12",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦13.27⁩",
@@ -20763,7 +20763,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الأمثلة 4-12 و4-13 و4-14 — ص 634-4.13",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.08⁩",
@@ -20772,7 +20772,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الأمثلة 4-12 و4-13 و4-14 — ص 634-4.13",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.42⁩",
@@ -20781,7 +20781,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، الأمثلة 4-12 و4-13 و4-14 — ص 634-4.13",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.385⁩",
@@ -20790,7 +20790,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦7.05⁩",
@@ -20799,7 +20799,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦6.54⁩",
@@ -20808,7 +20808,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦6.46⁩",
@@ -20817,7 +20817,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.59⁩",
@@ -20826,7 +20826,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦9.1⁩",
@@ -20835,7 +20835,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم 634.0404، المثال 4-15 ومقارنة الطرق الثلاث — ص 634-4.14",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -21165,7 +21165,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2.06⁩",
@@ -21174,7 +21174,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.19⁩",
@@ -21183,7 +21183,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.06⁩",
@@ -21192,7 +21192,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.90⁩",
@@ -21201,7 +21201,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.60⁩",
@@ -21210,7 +21210,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.42⁩",
@@ -21219,7 +21219,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.80⁩",
@@ -21228,7 +21228,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2.20⁩",
@@ -21237,7 +21237,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2.80⁩",
@@ -21246,7 +21246,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.04⁩",
@@ -21255,7 +21255,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.75⁩",
@@ -21264,7 +21264,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.00⁩",
@@ -21273,7 +21273,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦550⁩",
@@ -21282,7 +21282,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2⁩",
@@ -21291,7 +21291,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.012⁩",
@@ -21300,7 +21300,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦35⁩",
@@ -21309,7 +21309,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2.88⁩",
@@ -21318,7 +21318,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦16.77⁩",
@@ -21327,7 +21327,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦10.8⁩",
@@ -21336,7 +21336,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦166.7⁩",
@@ -21345,7 +21345,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦12.69⁩",
@@ -21354,7 +21354,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -22474,7 +22474,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.00⁩",
@@ -22483,7 +22483,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند C (Local head losses) — Figure 4-25 — ص 634-4.26",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦5⁩",
@@ -22492,7 +22492,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦12.58⁩",
@@ -22501,7 +22501,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦14.79⁩",
@@ -22510,7 +22510,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦17.56⁩",
@@ -22519,7 +22519,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند D(6)–(7) — Figure 4-26 — ص 634-4.29",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦30⁩",
@@ -22528,7 +22528,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦14.95⁩",
@@ -22537,7 +22537,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦20.78⁩",
@@ -22546,7 +22546,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦20.71⁩",
@@ -22555,7 +22555,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦56.44⁩",
@@ -22564,7 +22564,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0407، بند E — المثال 4-25 (Pipes in parallel) — ص 634-4.30",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -22940,7 +22940,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦125⁩",
@@ -22949,7 +22949,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4.0⁩",
@@ -22958,7 +22958,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦165⁩",
@@ -22967,7 +22967,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦20.0⁩",
@@ -22976,7 +22976,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦9.00⁩",
@@ -22985,7 +22985,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦16.00⁩",
@@ -22994,7 +22994,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1000⁩",
@@ -23003,7 +23003,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦230⁩",
@@ -23012,7 +23012,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦8.14⁩",
@@ -23021,7 +23021,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1300⁩",
@@ -23030,7 +23030,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.63⁩",
@@ -23039,7 +23039,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2.6⁩",
@@ -23048,7 +23048,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.29⁩",
@@ -23057,7 +23057,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦230.5⁩",
@@ -23066,7 +23066,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1530.5⁩",
@@ -23075,7 +23075,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4.44⁩",
@@ -23084,7 +23084,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦23.7⁩",
@@ -23093,7 +23093,7 @@ window.SERIES = {
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -23464,7 +23464,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦15⁩",
@@ -23473,7 +23473,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦50⁩",
@@ -23482,7 +23482,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B (Air Vacuum and Release Valves) — ص 634-4.38",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1250⁩",
@@ -23491,7 +23491,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2500⁩",
@@ -23500,7 +23500,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6) (Guidelines for placement of air valves) — ص 634-4.39",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦11⁩",
@@ -23509,7 +23509,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦3⁩",
@@ -23518,7 +23518,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦24⁩",
@@ -23527,7 +23527,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(6)(ii)–(iii) وFigure 4-36 — ص 634-4.40",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦18⁩",
@@ -23536,7 +23536,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦37.34⁩",
@@ -23545,7 +23545,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦7⁩",
@@ -23554,7 +23554,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦5⁩",
@@ -23563,7 +23563,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦3.80⁩",
@@ -23572,7 +23572,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (Air valve sizing) — ص 634-4.43",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.76⁩",
@@ -23581,7 +23581,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.04⁩",
@@ -23590,7 +23590,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦5.89⁩",
@@ -23599,7 +23599,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1.91⁩",
@@ -23608,7 +23608,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند B(7)(i) — المثال 4-31 (حالة الملء) — ص 634-4.44",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦12⁩",
@@ -23617,7 +23617,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2.5⁩",
@@ -23626,7 +23626,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦3.18⁩",
@@ -23635,7 +23635,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦6⁩",
@@ -23644,7 +23644,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦5.6⁩",
@@ -23653,7 +23653,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند C (Air Vents) — المثال 4-32 — ص 634-4.45",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -24024,7 +24024,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4700⁩",
@@ -24033,7 +24033,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦62.4⁩",
@@ -24042,7 +24042,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦32.2⁩",
@@ -24051,7 +24051,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦311000⁩",
@@ -24060,7 +24060,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦30⁩",
@@ -24069,7 +24069,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦400000⁩",
@@ -24078,7 +24078,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦60⁩",
@@ -24087,7 +24087,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.25⁩",
@@ -24096,7 +24096,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.02⁩",
@@ -24105,7 +24105,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.5⁩",
@@ -24114,7 +24114,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2.5⁩",
@@ -24123,7 +24123,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦16,604⁩",
@@ -24132,7 +24132,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦144⁩",
@@ -24141,7 +24141,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦115⁩",
@@ -24150,7 +24150,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦14.7⁩",
@@ -24159,7 +24159,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2⁩",
@@ -24168,7 +24168,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4284⁩",
@@ -24177,7 +24177,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -24543,7 +24543,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E (Surge/Air Chambers) ومعادلتا 4-53 و4-54 — ص 634-4.49",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦9.81⁩",
@@ -24552,7 +24552,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E (Surge/Air Chambers) ومعادلتا 4-53 و4-54 — ص 634-4.49",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1⁩",
@@ -24561,7 +24561,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦300⁩",
@@ -24570,7 +24570,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4⁩",
@@ -24579,7 +24579,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.785⁩",
@@ -24588,7 +24588,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦500⁩",
@@ -24597,7 +24597,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦24.43⁩",
@@ -24606,7 +24606,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4.79⁩",
@@ -24615,7 +24615,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦3.1416⁩",
@@ -24624,7 +24624,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦524.43⁩",
@@ -24633,7 +24633,7 @@ window.SERIES = {
        "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0409، بند E(4)–(5) — المثال 4-35 (Surge chamber calculation) — ص 634-4.50",
        "code": "177",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -25516,7 +25516,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.15⁩",
@@ -25525,7 +25525,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦7.5⁩",
@@ -25534,7 +25534,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦32⁩",
@@ -25543,7 +25543,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦5000⁩",
@@ -25552,7 +25552,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Infrastructure Leak Index ومعادلة 2-3 وحدود التحقق الميداني — ص 2-11",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦35⁩",
@@ -25561,7 +25561,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Infrastructure Leak Index ومعادلة 2-3 وحدود التحقق الميداني — ص 2-11",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1200⁩",
@@ -25570,7 +25570,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦600⁩",
@@ -25579,7 +25579,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦100⁩",
@@ -25588,7 +25588,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦150⁩",
@@ -25597,7 +25597,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦50⁩",
@@ -25606,7 +25606,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1000⁩",
@@ -25615,7 +25615,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦10⁩",
@@ -25624,7 +25624,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2000⁩",
@@ -25633,7 +25633,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0.02⁩",
@@ -25642,7 +25642,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦60⁩",
@@ -25651,7 +25651,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦80000⁩",
@@ -25660,7 +25660,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦40⁩",
@@ -25669,7 +25669,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦54.1⁩",
@@ -25678,7 +25678,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦300⁩",
@@ -25687,7 +25687,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦654.1⁩",
@@ -25696,7 +25696,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦39246⁩",
@@ -25705,7 +25705,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2.04⁩",
@@ -25714,7 +25714,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 2، بند Water Audit والمؤشرات — معادلة 2-1 و2-2 (UARL) — ص 2-10",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦6⁩",
@@ -25723,7 +25723,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦24⁩",
@@ -25732,7 +25732,7 @@ window.SERIES = {
        "src": "المجلد: EPA 816-R-10-019 «Control and Mitigation of Drinking Water Losses in Distribution Systems» (US EPA, Office of Water, November 2010) — كود المكتبة 130 — الفصل 4، بند Hydrophones والجدول 4-5 (Leak Noise Travel) — ص 4-13",
        "code": "130",
        "code_source": "lib_code",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -168243,7 +168243,7 @@ window.SERIES = {
        "src": "MODFLOW 6 User Guide (USGS) — الفصل 1 «Introduction» — ص1–7 (ترقيم فصلي)",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4⁩",
@@ -168252,7 +168252,7 @@ window.SERIES = {
        "src": "MODFLOW 6 User Guide (USGS) — الفصل 1 «Introduction» — ص1–7 (ترقيم فصلي)",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦3⁩",
@@ -168261,7 +168261,7 @@ window.SERIES = {
        "src": "MODFLOW 6 User Guide (USGS) — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2–1 (ترقيم فصلي)",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦2⁩",
@@ -168270,7 +168270,7 @@ window.SERIES = {
        "src": "MODFLOW 6 User Guide (USGS) — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2–1 (ترقيم فصلي)",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -169921,7 +169921,7 @@ window.SERIES = {
        "code": "221",
        "code_source": "registry",
        "page_pdf": 1,
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦1⁩",
@@ -169931,7 +169931,7 @@ window.SERIES = {
        "code": "221",
        "code_source": "registry",
        "page_pdf": 12,
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦0⁩",
@@ -169941,7 +169941,7 @@ window.SERIES = {
        "code": "221",
        "code_source": "registry",
        "page_pdf": 12,
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦11⁩",
@@ -169951,7 +169951,7 @@ window.SERIES = {
        "code": "221",
        "code_source": "registry",
        "page_pdf": 1,
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -170251,7 +170251,7 @@ window.SERIES = {
        "code": "222",
        "code_source": "registry",
        "page_pdf": 1,
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦8⁩",
@@ -170261,7 +170261,7 @@ window.SERIES = {
        "code": "222",
        "code_source": "registry",
        "page_pdf": 5,
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4⁩",
@@ -170271,7 +170271,7 @@ window.SERIES = {
        "code": "222",
        "code_source": "registry",
        "page_pdf": 1,
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦7⁩",
@@ -170281,7 +170281,7 @@ window.SERIES = {
        "code": "222",
        "code_source": "registry",
        "page_pdf": 5,
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -171058,7 +171058,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — §Mathematical Model — ص2–1",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
@@ -172557,7 +172557,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 1 «Introduction» — §Information for Existing MODFLOW Users — ص1–7",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦4⁩",
@@ -172566,7 +172566,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 1 «Introduction» — §Information for Existing MODFLOW Users — ص1–7",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦9⁩",
@@ -172959,7 +172959,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦9⁩",
@@ -172968,7 +172968,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦5⁩",
@@ -172977,7 +172977,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦7⁩",
@@ -172986,7 +172986,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦225⁩",
@@ -172995,7 +172995,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦6⁩",
@@ -173004,7 +173004,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-6",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       },
       {
        "v": "⁦180⁩",
@@ -173013,7 +173013,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-2",
        "code": "52",
        "code_source": "registry",
-       "unverified": false
+       "unverified": true
       }
      ],
      "rules": [
