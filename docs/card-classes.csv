@@ -1,6 +1,3 @@
-# class = وظيفة البطاقة في العدّ، لا شكلها. type في المخطط (concept/rule/number/example/mistake/check) شكل العرض،
-# فالبطاقة الواحدة ممكن تكون type: concept وclass: requirement معًا — الاتنين مش تناقض.
-# الفئات: claim · judgment · gap · research_status · requirement · volume_log · internal_ref
 unit_id,class
 V2.7.035,requirement
 V2.8.036,requirement
