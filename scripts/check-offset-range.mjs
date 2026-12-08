@@ -246,7 +246,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           else { const m = /^(\d+)/.exec(T); if (m) e = { pre: "", n: +m[1] }; }
         }
         if (!e) {
-          st.skipPrinted++;
+          st.skipPrinted++; (st.skipPrintedByCode = st.skipPrintedByCode || {})[code] = (st.skipPrintedByCode[code] || 0) + 1;
           const shp = (tok ? tok[1] : "?").replace(/[\u0660-\u0669]/g, "N").replace(/\d+/g, "N").replace(/[A-Za-z]+/g, "X").replace(/[\u0621-\u064A]+/g, "A");
           st.printedShapes[shp] = (st.printedShapes[shp] || 0) + 1;
           if (st.printedEx.length < 3) st.printedEx.push(`${card.unit_id} كود ${code} «${String(ref).slice(0, 50)}»`);
@@ -285,7 +285,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           // التفرقة اللي بتفرق: الصفحة جوّه الوثيقة بس بره المدى المقيس (نقص قياس)
           // ولا بره الوثيقة نفسها (رقم غلط). حدّ الوثيقة = عدد صفحات الملف − الإزاحة.
           const maxPrinted = Math.max(...prRows.map((r) => (Number.isFinite(r.b) && Number.isFinite(r.off) ? r.b : NaN)).filter((x) => Number.isFinite(x)), NaN);
-          if (Number.isFinite(maxPrinted) && e.n > maxPrinted) st.outsideDoc.push(label);
+          if (Number.isFinite(maxPrinted) && e.n > maxPrinted) { st.outsideDoc.push(label); (st.outsideDocByCode = st.outsideDocByCode || {})[code] = (st.outsideDocByCode[code] || 0) + 1; }
           else { (PARTIAL_DOCS.has(code) ? (st.partial || (st.partial = [])) : st.none).push(label); if (!PARTIAL_DOCS.has(code)) st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
         } else {
           st.two.push(`${label} (${hitR.length} صفوف: ${hitR.map((r) => r.ch).join(" || ")})`);
@@ -458,6 +458,7 @@ if (unreadableOff.length) {
   console.log(`   الحل: حوّل الخلية لرقم بإشارة (‎+6‎ بدل «PDF = ص + 6») والنص الأصلي في note — docs/silent-skip-audit.md حالة ١٤.`);
 }
 console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric} · إزاحة بلا مدى ${st.skipRangeUnknown} · ملف مش موجود ${st.skipNotAcquired}`);
+if (st.skipPrintedByCode && st.skipPrintedByCode["39"]) console.log(`كود 39: مسار المطبوع (pfPre) رفض ${st.skipPrintedByCode["39"]} بطاقة · بره الوثيقة ${(st.outsideDocByCode || {})["39"] || 0}`);
 console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange} · صيغة الصف غير موثّقة ${st.schemeUnverified}`);
   { const ent = Object.entries(st.noRangeBy).sort((a, b) => b[1] - a[1]); if (ent.length) { console.log("تفكيك «صيغة البطاقة مالهاش صف مطابق» (بطاقة ← صيغة الصف):"); for (const [k, v] of ent) console.log(`  · ${k}: ${v}`); } }
 // وجود الملف: الصف اللي ملفه مش موجود مش صف ضعيف — صف مستحيل. التلات أعداد لازم يظهروا في كل بناء.
@@ -832,7 +833,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   {
     const gv = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
     const gh = parseCsvLine(gv[0]);
-    const gi = { code: gh.indexOf("code"), ch: gh.indexOf("chapter"), key: gh.indexOf("key") };
+    const gi = { code: gh.indexOf("code"), ch: gh.indexOf("chapter"), key: gh.indexOf("key"), pf: gh.indexOf("page_from"), pt: gh.indexOf("page_to") };
     const seen = new Map();
     for (const l of gv.slice(1)) {
       const c = parseCsvLine(l);
@@ -845,12 +846,22 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
       const k = m[1];
       if (!code) continue;
       const kk = code + "|" + k;
+      const nm = (x) => { const m = String(x || "").match(/(\d+)/g); return m ? +m[m.length - 1] : null; };
+      const pfv = nm(c[gi.pf]), ptv = nm(c[gi.pt]);
       if (!seen.has(kk)) seen.set(kk, []);
-      seen.get(kk).push(ch || "(فاضي)");
+      seen.get(kk).push({ ch: ch || "(فاضي)", pf: pfv, pt: ptv });
     }
     // تعارضات مسجّلة من المكتبة نفسها (صفّين لنفس المفتاح بإزاحتين) — بتتسجّل مش بتتحل هنا
     const KNOWN_KEY_CONFLICTS = new Map([["315|C", "المكتبة نفسها فيها صفّين لمفتاح C بإزاحتين +131 و+130 (file-ranges-2026-12-08-42081ed3)"]]);
-    const dups = [...seen.entries()].filter(([kk, v]) => v.length > 1 && !KNOWN_KEY_CONFLICTS.has(kk));
+    // مفتاح مقسوم على أكتر من صف مسموح لو الحدود مش متداخلة (تقسيم بحدود الوثيقة).
+    // التكرار الحقيقي = صفّين لنفس المفتاح ومداهما بيتقاطع.
+    const overlap = (a, b) => a.pf !== null && a.pt !== null && b.pf !== null && b.pt !== null && a.pf <= b.pt && b.pf <= a.pt;
+    const dups = [...seen.entries()].filter(([kk, v]) => {
+      if (v.length < 2 || KNOWN_KEY_CONFLICTS.has(kk)) return false;
+      for (let i = 0; i < v.length; i++) for (let j = i + 1; j < v.length; j++) if (overlap(v[i], v[j])) return true;
+      return false;
+    });
+    for (const [kk, v] of seen.entries()) if (v.length > 1 && !dups.some(([k2]) => k2 === kk)) console.log(`  · مفتاح مقسوم: كود ${kk.split("|")[0]} مفتاح ${kk.split("|")[1]} على ${v.length} صفوف بحدود غير متداخلة`);
     for (const [kk, why] of KNOWN_KEY_CONFLICTS) if (seen.has(kk)) console.log(`  · تعارض مفتاح مسجّل: كود ${kk.split("|")[0]} مفتاح ${kk.split("|")[1]} — ${why}`);
     if (dups.length) {
       fails += 1;
