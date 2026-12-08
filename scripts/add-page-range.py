@@ -8,7 +8,10 @@
 
 إضافة أعمدة في الآخر فقط. بلا --apply: يطبع الخطة.
 """
-import csv, collections, sys
+import csv, collections, re, sys
+
+FNAME = re.compile(r'pdf(\d+)-(\d+)', re.I)
+NOT_ACQUIRED = {'307', '308'}
 
 PATH = 'docs/page-offsets.csv'
 LIB = '/downloads/library-code-title-map.csv'
@@ -22,8 +25,21 @@ def main(apply=False):
     rows = [next(csv.reader([l])) for l in lines[1:] if l.strip()]
     ix = {n: i for i, n in enumerate(header)}
     if any(c in header for c in NEW):
-        print('FAIL: الأعمدة موجودة أصلاً — مش هعيد الكتابة')
-        return 1
+        # الأعمدة موجودة: نشيلها من الترويسة ومن كل سطر، ونحسبها من جديد (idempotent).
+        keep = [i for i, h in enumerate(header) if h not in NEW]
+        header = [header[i] for i in keep]
+        import io as _io
+        rebuilt = []
+        for l in lines[1:]:
+            if not l.strip():
+                continue
+            cells = next(csv.reader([l]))
+            buf = _io.StringIO()
+            csv.writer(buf, lineterminator='').writerow([cells[i] for i in keep])
+            rebuilt.append(buf.getvalue())
+        lines = [','.join(header)] + rebuilt
+        rows = [next(csv.reader([l])) for l in lines[1:]]
+        ix = {n: i for i, n in enumerate(header)}
 
     pages = {}
     for r in csv.DictReader(open(LIB, encoding='utf-8-sig')):
@@ -46,7 +62,14 @@ def main(apply=False):
     for r in rows:
         code = r[ix['code']].strip()
         fl = files.get(code, set())
-        if not fl:
+        m = FNAME.search(next(iter(fl), '') or '')
+        if code in NOT_ACQUIRED:
+            tails.append(('', '', 'not_acquired'))
+            stat['not_acquired'] += 1
+        elif m and int(m.group(2)) > int(m.group(1)):
+            tails.append((m.group(1), m.group(2), 'filename_range'))
+            stat['filename_range'] += 1
+        elif not fl:
             tails.append(('', '', ''))
             stat['no_file'] += 1
         elif len(fl) > 1 or percode[code] > 1:
@@ -60,7 +83,7 @@ def main(apply=False):
             stat['no_pages'] += 1
 
     print('rows:', len(rows))
-    for k in ('library_pages', 'multi_file_unknown', 'no_file', 'no_pages'):
+    for k in ('filename_range', 'library_pages', 'multi_file_unknown', 'not_acquired', 'no_file', 'no_pages'):
         print(f'  {k}: {stat[k]}')
     print(f'  columns: {len(header)} -> {len(header) + len(NEW)} (+{",".join(NEW)})')
 

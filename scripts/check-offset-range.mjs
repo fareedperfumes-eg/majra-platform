@@ -50,7 +50,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   else if (!rng) offsetParse.no_range++;
   // الصف بيتسجل حتى لو المدى مش معروف — عشان نفرّق بين «بلا إزاحة» و«إزاحة بلا مدى».
   if ((okind === "ok" || okind === "bare_zero") && !excerpt)
-    rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")) });
+    rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim() });
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
   if (fm && /^\d+$/.test(ch)) {
@@ -59,7 +59,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { explain: [], noRangeEx: [], skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
+const st = { explain: [], noRangeEx: [], skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -93,6 +93,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ص ${page}${pEnd !== page ? "-" + pEnd : ""} [${scheme}] → ${outcome}: ${why}`);
       };
       if (!rsAll.length) { st.skipNoNumeric++; note("غير قابل للفحص", "بلا إزاحة رقمية"); continue; }
+      if (rsAll.every((r) => r.rs === "not_acquired")) { st.skipNotAcquired++; note("غير قابل للفحص", "الملف مش موجود (not_acquired)"); continue; }
       if (!rs.length) { st.skipRangeUnknown++; note("غير قابل للفحص", "إزاحة بلا مدى — المدى مش معروف"); continue; }
       if (!rs.some((r) => r.scheme === scheme)) {
         st.skipNoRange++;
@@ -124,7 +125,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
 console.log("السؤال: كل صفحة مطبوعة قابلة للوصول من صف إزاحة واحد بالظبط بعد معرفة صيغة ترقيمها؟");
 console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · صفر مدى: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
-console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric} · إزاحة بلا مدى ${st.skipRangeUnknown}`);
+console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric} · إزاحة بلا مدى ${st.skipRangeUnknown} · ملف مش موجود ${st.skipNotAcquired}`);
 console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange}`);
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
