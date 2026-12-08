@@ -534,9 +534,14 @@ for (const c of cards) {
   const refText = srcRef ? text.split(srcRef).join(" ") : text;
   // الرابط فيه شرطات وأرقام (https://…/2073-4441/16/2/356) — يتشال قبل الفحص.
   // وسلسلة حسابية فيها / أو × أو ÷ أو + أو * مش مدى: 25400/85 - 254 · (118 - 96) / 96.
-  const noUrl = refText.replace(/https?:\/\/\S+/g, " ");
+  // الروابط والـDOI وأرقام ISSN/ISBN مش مدى: 2072-4292 · 10.3390/w16120356
+  const noUrl = refText
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/10\.\d{4,}\/\S+/g, " ")
+    .replace(/\b\d{4}-\d{3}[\dXx]\b/g, " ");
   const chainFree = noUrl.replace(/\d+(?:\.\d+)?(?:\s*[\/×÷*+\-−]\s*\d+(?:\.\d+)?)+/g, (m) => (/[\/×÷*+=]/.test(m) ? " " : m));
-  const stripped = chainFree
+  // « - » بمسافة على الجنبين = طرح (m = 0.916 - 0.91)، مش مدى.
+  const stripped = chainFree.replace(/\d\s+-\s+\d/g, " ")
     .replace(/(جدول|جداول|شكل|الأشكال|الشكل|معادلة|المعادلة|ملحق|الملحق|مثال|رقم|رقمه|الرقم|قسم|بند|باب|فصل|الفصل|لوحة|صفحة|ص)(?:[^\d\u0660-\u0669\n]{0,14})[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b(EM|TM|ER|EP|FHWA|USBR|HEC|TR|CPD|DS|FEMA|NFPA|ACI|ASCE|ISO|EN|BS|DIN|OSHA)\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b[A-Z]{1,3}\d?-\d+[A-Za-z]?\b/g, " ");
