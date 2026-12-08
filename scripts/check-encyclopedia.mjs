@@ -1,0 +1,195 @@
+#!/usr/bin/env node
+// بوابة فحص فصل موسوعة — أحد عشر بنداً مأخوذة من كتالوج الأخطاء (المجلد التاسع).
+// الاستخدام: node scripts/check-encyclopedia.mjs v8/ch04
+// كل بند يطبع نتيجته، والملف يخرج بغير صفر عند أول فشل، وينتهي بـ RESULT: OK.
+import fs from "node:fs";
+import path from "node:path";
+
+const target = process.argv[2] || "v8/ch04";
+const [vol, ch] = target.split("/");
+const root = process.cwd();
+const fail = [];
+const notes = [];
+function ok(n, msg) { console.log(`OK   ${n}. ${msg}`); }
+function bad(n, msg) { console.log(`FAIL ${n}. ${msg}`); fail.push(n); }
+
+// ---------- قراءة الملفات ----------
+function parseCsv(file) {
+  const raw = fs.readFileSync(file, "utf8").replace(/^\uFEFF/, "");
+  const rows = [];
+  let row = [], cell = "", q = false;
+  for (let i = 0; i < raw.length; i++) {
+    const c = raw[i];
+    if (q) {
+      if (c === '"' && raw[i + 1] === '"') { cell += '"'; i++; }
+      else if (c === '"') q = false;
+      else cell += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+    else if (c !== "\r") cell += c;
+  }
+  if (cell.length || row.length) { row.push(cell); rows.push(row); }
+  return rows.filter(r => r.some(x => String(x).trim() !== ""));
+}
+
+const cardsPath = path.join(root, "content/encyclopedia", vol, ch, "cards.json");
+const manifestPath = path.join(root, "content/encyclopedia", vol, "manifest.json");
+const srcManifest = parseCsv(path.join(root, "docs/source-manifest.csv"));
+const offsets = parseCsv(path.join(root, "docs/page-offsets.csv"));
+
+const cardsDoc = JSON.parse(fs.readFileSync(cardsPath, "utf8"));
+const volManifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+const cards = cardsDoc.cards || [];
+
+// أكواد من إنتاج المنصة — مسودة لا مصدر (بند ٢)
+const INTERNAL_CODES = new Set(["82", "83", "84"]);
+
+// مصطلحات متشابهة تُخلط (بند ٣) — من الكتالوج
+const CONFUSED = [
+  [/مقاومة\s+(ظاهرية|نوعية)/, "مقاومة مكان مقاومية"],
+  [/تصرف(?!\s*عن)/, "تصرف مكان تصريف"],
+  [/حزان/, "حزان مكان خزان"],
+  [/منصوب/, "منصوب مكان منسوب"],
+  [/مسامى/, "مسامى مكان مسامية"],
+];
+// أرقام بالكلمات (بند ٨)
+const NUMBER_WORDS = [
+  [/(مئة|مائة|ألف|عشرة|عشر|مليون|مليار)\s+(مرة|مرات|أضعاف|أمثال)/, "رقم بالكلمات بدل الخانات"],
+  [/(واحد|واحدة)\s+(قدم|متر|كيلومتر|هكتار|بوصة|مليمتر)/, "وحدة مكتوبة بكلمة «واحد»"],
+];
+
+// ---------- ١. الكود من المانيفست ----------
+const manifestCodes = new Set(srcManifest.slice(1).map(r => String(r[0]).trim()));
+const licenseOf = new Map(srcManifest.slice(1).map(r => [String(r[0]).trim(), String(r[3] || "").trim()]));
+const usedCodes = new Set();
+const codeRe = /كود\s+(\d+)/g;
+for (const c of cards) {
+  for (const m of (c.source_ref || "").matchAll(codeRe)) usedCodes.add(m[1]);
+  for (const m of ((c.title || "") + " " + (c.body || "")).matchAll(codeRe)) usedCodes.add(m[1]);
+}
+const missingCodes = [...usedCodes].filter(x => !manifestCodes.has(x));
+missingCodes.length
+  ? bad(1, `أكواد ليست في docs/source-manifest.csv: ${missingCodes.join(" · ")}`)
+  : ok(1, `كل الأكواد (${usedCodes.size}) موجودة في المانيفست: ${[...usedCodes].sort().join(" · ")}`);
+
+// ---------- ٢. لا مصدر من إنتاج المنصة ----------
+const internal = [...usedCodes].filter(x => INTERNAL_CODES.has(x));
+internal.length
+  ? bad(2, `أكواد من إنتاج المنصة (مسودة لا مصدر): ${internal.join(" · ")}`)
+  : ok(2, "لا استشهاد بأي ملف من إنتاج المنصة");
+
+// ---------- ٣. مصطلحات متشابهة ----------
+const termHits = [];
+for (const c of cards) {
+  const text = `${c.title} ${c.body} ${c.source_ref}`;
+  for (const [re, why] of CONFUSED) if (re.test(text)) termHits.push(`${c.unit_id}: ${why}`);
+}
+termHits.length ? bad(3, termHits.join(" | ")) : ok(3, "لا خلط بين المصطلحات المتشابهة");
+
+// ---------- ٤. الصفحة المطبوعة وإزاحتها ----------
+const offsetVerified = new Set();
+for (const row of offsets) {
+  const code = String(row[0] || "").trim();
+  if (row.some(cell => String(cell).trim() === "متحقق")) offsetVerified.add(code);
+}
+const srcShape = /^كود\s+(\d+)\s+·\s+ص\s+[^\s].+$/;
+const shapeBad = cards.filter(c => !srcShape.test(c.source_ref || "")).map(c => c.unit_id);
+const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x));
+shapeBad.length
+  ? bad(4, `استشهاد بلا صيغة «كود N · ص صفحة مطبوعة»: ${shapeBad.join(" · ")}`)
+  : noOffset.length
+    ? bad(4, `أكواد بلا إزاحة متحققة في docs/page-offsets.csv: ${noOffset.join(" · ")}`)
+    : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) إزاحة متحققة`);
+
+// ---------- ٥. الترخيص والمنشأ ----------
+const badLicense = [...usedCodes].filter(x => !licenseOf.get(x));
+badLicense.length
+  ? bad(5, `أكواد بلا ترخيص في المانيفست: ${badLicense.join(" · ")}`)
+  : ok(5, "لكل كود مستخدم ترخيص مسجّل في المانيفست");
+
+// ---------- ٦. هوية الملف: الاسم والحجم والبصمة ----------
+// الملفات في المكتبة لا في الشجرة، فالبند يفحص هوية كل ملف: الاسم فيه الكود،
+// والحجم بالبايت والبصمة sha256 مكتوبان في صف الإزاحة المتحقق.
+const idBad = [];
+for (const code of [...usedCodes].sort()) {
+  const rows = offsets.filter(r => String(r[0] || "").trim() === code && r.some(c => String(c).trim() === "متحقق"));
+  if (!rows.length) { idBad.push(code + ": بلا صف متحقق"); continue; }
+  const r = rows[rows.length - 1];
+  const file = String(r[11] || "").trim();
+  const bytes = String(r[12] || "").trim();
+  const sha = String(r[13] || "").trim();
+  if (!file) idBad.push(code + ": بلا اسم ملف");
+  else if (!file.includes(code)) idBad.push(code + ": اسم الملف لا يحمل الكود");
+  if (!/^[0-9]+$/.test(bytes)) idBad.push(code + ": حجم بالبايت غير مسجل");
+  if (!/^[0-9a-fA-F]{16,64}$/.test(sha)) idBad.push(code + ": بصمة sha256 غير مسجلة");
+}
+idBad.length
+  ? bad(6, "هوية ملف ناقصة: " + idBad.join(" · "))
+  : ok(6, "هوية كل ملف مسجلة: الاسم يحمل الكود، والحجم بالبايت، وبصمة sha256");
+
+// ---------- ٧. كود في الجسم بلا استشهاد بصفحة ----------
+const bodyCodeBad = [];
+for (const c of cards) {
+  const text = `${c.title} ${c.body}`;
+  for (const m of text.matchAll(/كود\s+(\d+)/g)) {
+    const after = text.slice(m.index + m[0].length, m.index + m[0].length + 6);
+    if (!/^\s*·?\s*ص/.test(after)) bodyCodeBad.push(`${c.unit_id}: كود ${m[1]} بلا صفحة`);
+  }
+}
+bodyCodeBad.length ? bad(7, bodyCodeBad.join(" | ")) : ok(7, "لا ذكر لكود في العنوان أو الجسم بلا صفحة");
+
+// ---------- ٨. أرقام بالخانات لا بالكلمات ----------
+const numBad = [];
+for (const c of cards) {
+  const text = `${c.title} ${c.body}`;
+  for (const [re, why] of NUMBER_WORDS) if (re.test(text)) numBad.push(`${c.unit_id}: ${why}`);
+  if (/\d\s*-\s*\d/.test(text)) numBad.push(`${c.unit_id}: شرطة بين رقمين (اكتب «من … إلى …»)`);
+}
+numBad.length ? bad(8, numBad.join(" | ")) : ok(8, "لا أرقام بالكلمات ولا شرطة بين رقمين في العنوان أو الجسم");
+
+// ---------- ٩. نص الشكل يُقرأ نصاً ----------
+const figBad = [];
+for (const c of cards) {
+  if (!c.figure) continue;
+  const f = path.join(root, "content/encyclopedia", vol, "figures", c.figure);
+  if (!fs.existsSync(f)) figBad.push(`${c.unit_id}: ${c.figure} غير موجود`);
+}
+figBad.length ? bad(9, figBad.join(" | ")) : ok(9, "كل شكل مُشار إليه موجود في مجلد الأشكال (أو لا أشكال)");
+
+// ---------- ١٠. عدد الفصل من الخريطة لا من الطلب ----------
+const mapCh = (volManifest.chapters || []).find(x => x.path === `${ch}/` || x.order === cardsDoc.order);
+const sumCount = (volManifest.chapters || []).reduce((a, b) => a + (b.count || 0), 0);
+if (!mapCh) bad(10, `الفصل ${target} غير موجود في خريطة ${volManifest.volume}`);
+else if (mapCh.count !== cards.length || cardsDoc.count !== cards.length)
+  bad(10, `العدد لا يطابق: الخريطة ${mapCh.count} · الترويسة ${cardsDoc.count} · البطاقات ${cards.length}`);
+else if (sumCount !== volManifest.card_count)
+  bad(10, `مجموع الفصول ${sumCount} لا يطابق card_count ${volManifest.card_count}`);
+else ok(10, `عدد البطاقات ${cards.length} مطابق للخريطة والترويسة والمجموع الكلي ${sumCount}`);
+
+// ---------- ١١. كل مصدر خارجي ----------
+const nonExternal = [...usedCodes].filter(x => INTERNAL_CODES.has(x) || /داخلي|internal|مسودة/i.test(licenseOf.get(x) || ""));
+nonExternal.length
+  ? bad(11, `أكواد غير خارجية: ${nonExternal.join(" · ")}`)
+  : ok(11, "كل مصدر مستخدم خارجي النشر");
+
+// ---------- بنود مساندة للشكل ----------
+const TYPES = new Set(volManifest.types || []);
+const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c.type}`);
+const seqBad = cards.filter((c, i) => c.unit_id !== `V8.4.${String(i + 1).padStart(3, "0")}`).map(c => c.unit_id);
+const shortBody = cards.filter(c => (c.body || "").length < 60).map(c => c.unit_id);
+const titles = cards.map(c => c.title);
+const dupTitles = [...new Set(titles.filter((t, i) => titles.indexOf(t) !== i))];
+const objectives = cards.filter(c => /أهداف التعلم/.test(c.title)).map(c => c.unit_id);
+const unavailable = cards.filter(c => /مصدر غير متاح/.test(c.body)).map(c => c.unit_id);
+
+if (typeBad.length) bad("A", `أنواع خارج المجموعة: ${typeBad.join(" · ")}`); else ok("A", "كل الأنواع من مجموعة الأنواع المعلنة");
+if (seqBad.length) bad("B", `ترقيم غير متصل: ${seqBad.join(" · ")}`); else ok("B", "ترقيم الوحدات متصل من V8.4.001");
+if (shortBody.length) bad("C", `أجسام أقصر من 60 حرفاً: ${shortBody.join(" · ")}`); else ok("C", "لا بطاقة بجسم أقصر من 60 حرفاً");
+if (dupTitles.length) bad("D", `عناوين مكررة: ${dupTitles.join(" · ")}`); else ok("D", "لا عناوين مكررة");
+if (objectives.length) bad("E", `عناوين أهداف تعلم: ${objectives.join(" · ")}`); else ok("E", "لا بطاقة عنوانها «أهداف التعلم»");
+if (unavailable.length) bad("F", `عبارة «مصدر غير متاح»: ${unavailable.join(" · ")}`); else ok("F", "لا استخدام لعبارة «مصدر غير متاح»");
+
+console.log("");
+if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")}`); process.exit(1); }
+console.log("RESULT: OK");
