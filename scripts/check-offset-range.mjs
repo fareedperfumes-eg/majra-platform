@@ -158,6 +158,18 @@ const KNOWN_CORRECTIONS = (() => {
   const h = parseCsvLine(t[0]).map((x) => x.trim());
   return t.slice(1).map((l) => { const c = parseCsvLine(l); const o = {}; h.forEach((k, i) => (o[k] = (c[i] || "").trim())); return o; }).filter((o) => o.code);
 })();
+// صفحات الفهرس (فهرس المحتويات/الأشكال/الجداول): البطاقة اللي بتستشهد بيها بتطابق بالرقم
+// وبتفتكر إنها لقيت المحتوى. المطابقة الآلية لازم تستثنيها الأول. الملف بيتملي من المكتبة.
+const INDEX_PAGES = (() => {
+  const f = path.join(ROOT, "docs/index-pages.csv");
+  if (!fs.existsSync(f)) return new Set();
+  const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+  const h = parseCsvLine(t[0]).map((x) => x.trim());
+  const ic = h.indexOf("code"), ip = h.indexOf("printed_page");
+  const set = new Set();
+  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) set.add(`${code}|${pg}`); }
+  return set;
+})();
 const TEXT_FOUND_LATER = new Map(KNOWN_CORRECTIONS.filter((c) => c.field === "text_layer").map((c) => [c.code, `${c.old_value}→${c.new_value} · ${c.why}`]));
 const NO_TEXT = (() => {
   const set = new Set();
@@ -255,6 +267,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         const hitR = prRows.filter((r) => r.pfPre === e.pre && e.n >= r.pfN && e.n <= r.ptN);
         const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
         if (hitR.length === 1) {
+          if (INDEX_PAGES.has(`${code}|${String(e.n)}`)) { st.citedIndex = (st.citedIndex || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
           if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++; st.byPrinted++; st.matchedCertain++;
           st.byRangeSrc["printed"] = (st.byRangeSrc["printed"] || 0) + 1;
           if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ${tok[1]} → داخل مدى مطبوع: صف ${hitR[0].ch || "?"} إزاحة ${hitR[0].off}`);
@@ -795,6 +808,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["متحقق بالبارامتر بلا صفحة (parameter_verified_no_page)", st.paramVerified || 0],
     ["قسم اتكتب كصفحة (section_as_page)", st.sectionAsPage.length],
     ["رقم باب اتكتب كصفحة (chapter_number_as_page)", st.chapterAsPage.length],
+    ["صفحة فهرس اتستشهد بيها (cited_index_page)", st.citedIndex || 0],
     // التفاصيل: مين البطاقات اللي الرقم فيها رقم باب
     ["بره الوثيقة", st.outsideDoc.length],
     ["مطابقة لأكتر من صف", st.two.length],
