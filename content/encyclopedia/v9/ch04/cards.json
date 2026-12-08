@@ -560,6 +560,7 @@
    "title": "تباعد الثقوب",
    "body": "في الظروف المتجانسة يجوز توزيع الثقوب على شبكة منتظمة، وفي الظروف غير المتجانسة تُوزَّع تبعاً للتباين المحلي. وتقليل التباعد يزيد التفصيل ويزيد الكلفة.",
    "source_ref": "كود 104 · ص 95",
+   "support": "partial",
    "quote": "Where conditions are uniform, it may be satisfactory to install observation holes on a grid with holes spaced at uniform intervals. Where conditions are not uniform, wells should be located to conform to the local variations in conditions. … for a detailed study, the spacing must be reduced to provide the necessary detail.",
    "quote2": "for a detailed study, the spacing must be reduced to provide the necessary detail"
   },
