@@ -32,6 +32,8 @@ fs.mkdirSync(OUT_DATA, { recursive: true });
 
 const volumes = [];
 const admin = {};
+/** نص كل بطاقة (عنوان + جسم) لكل فصل — لحساب إشارات الموضوعات من غير قراءة الملفات تاني. */
+const chapterTexts = new Map();
 let totalCards = 0;
 let totalChapters = 0;
 
@@ -85,6 +87,7 @@ for (const dir of vols) {
     fs.mkdirSync(outDir, { recursive: true });
     fs.writeFileSync(path.join(outDir, `${key}.json`), JSON.stringify(payload));
     chapters.push({ key, order: ch.order, titleAr: payload.titleAr, titleEn: payload.titleEn, count: pub.length });
+    chapterTexts.set(`${man.volume}/${key}`, cards.map((c) => `${c.title ?? ""} ${c.body ?? ""}`));
     admin[`${man.volume}/${key}`] = adm;
     totalCards += pub.length;
     totalChapters++;
@@ -100,6 +103,108 @@ for (const dir of vols) {
     fs.mkdirSync(figOut, { recursive: true });
     for (const f of fs.readdirSync(figSrc)) {
       if (f.toLowerCase().endsWith(".svg")) fs.copyFileSync(path.join(figSrc, f), path.join(figOut, f));
+    }
+  }
+}
+
+// ── تجميع الفهرس والتنقّل تحت موضوعات ───────────────────────────────────────
+// content/encyclopedia/topics.json هو المصدر. المجلدات تفضل مصدر البطاقات:
+// مفيش بطاقة بتتحرك، والمجلدات وروابط /encyclopedia/v<N>/<chapter>/ ما تتغيّرش.
+// الحارس: كل فصل لازم يكون تحت موضوع واحد بالضبط — فصل ساقط أو مكرر = فشل البناء.
+const topics = [];
+const topicOf = {};
+const topicSpecPath = path.join(SRC, "topics.json");
+if (!fs.existsSync(topicSpecPath)) {
+  fail("content/encyclopedia/topics.json مش موجود — التجميع تحت موضوعات جزء من الموسوعة");
+} else {
+  const spec = JSON.parse(fs.readFileSync(topicSpecPath, "utf8"));
+  const list = spec.topics ?? [];
+  if (!list.length) fail("topics.json: مفيش موضوعات");
+  const byV = new Map(volumes.map((v) => [v.v, v]));
+  const seenSlug = new Set();
+  for (const t of list) {
+    const where = `topics.json/${t.slug ?? "?"}`;
+    if (!t.slug || !/^[a-z0-9-]+$/.test(t.slug)) fail(`${where}: slug لازم حروف لاتينية صغيرة وأرقام وشرطات`);
+    if (seenSlug.has(t.slug)) fail(`${where}: slug مكرر`);
+    seenSlug.add(t.slug);
+    if (!t.titleAr) fail(`${where}: ناقص titleAr`);
+    const groups = [];
+    const own = new Set();
+    let chapterTotal = 0;
+    let cardTotal = 0;
+    for (const g of t.chapters ?? []) {
+      const vol = byV.get(g.v);
+      if (!vol) {
+        fail(`${where}: المجلد ${g.v} مش موجود`);
+        continue;
+      }
+      const rows = [];
+      let groupCards = 0;
+      for (const key of g.keys ?? []) {
+        const meta = vol.chapters.find((c) => c.key === key);
+        if (!meta) {
+          fail(`${where}: v${g.v}/${key} مش موجود في المجلد`);
+          continue;
+        }
+        const id = `${g.v}/${key}`;
+        if (topicOf[id]) fail(`${where}: ${id} متكرر — مُسنَد أصلاً لموضوع ${topicOf[id]}`);
+        if (own.has(id)) fail(`${where}: ${id} مكرر جوه نفس الموضوع`);
+        own.add(id);
+        topicOf[id] = t.slug;
+        rows.push({ v: g.v, key, order: meta.order, titleAr: meta.titleAr, count: meta.count });
+        groupCards += meta.count;
+        chapterTotal++;
+      }
+      if (rows.length) groups.push({ v: g.v, titleAr: vol.titleAr, chapters: rows, count: groupCards });
+      cardTotal += groupCards;
+    }
+    if (t.status === "gap" && chapterTotal > 0)
+      fail(`${where}: موضوع status=gap مالوش فصول — أي فصل بيتكلم عن الموضوع بيتحسب في فصوله`);
+
+    // إشارات: فصول من برّه الموضوع فيها ذكر صريح لمصطلحاته. عدّ بالبطاقة مش بالتكرار،
+    // والفصول دي بتفضل مُسنَدة لموضوعها الأصلي — القائمة هنا للوصول بس.
+    const hits = [];
+    let hitCards = 0;
+    const patterns = (t.mentionPatterns ?? []).map((p) => {
+      try {
+        return new RegExp(p, "i");
+      } catch {
+        fail(`${where}: نمط بحث غير صالح «${p}»`);
+        return null;
+      }
+    }).filter(Boolean);
+    if (patterns.length) {
+      for (const vol of volumes) {
+        for (const c of vol.chapters) {
+          const id = `${vol.v}/${c.key}`;
+          if (own.has(id)) continue;
+          const texts = chapterTexts.get(id) ?? [];
+          const n = texts.filter((x) => patterns.some((r) => r.test(x))).length;
+          if (n) hits.push({ v: vol.v, key: c.key, titleAr: c.titleAr, count: c.count, hits: n });
+        }
+      }
+      hits.sort((a, b) => b.hits - a.hits || a.v - b.v || a.key.localeCompare(b.key));
+      hitCards = hits.reduce((a, h) => a + h.hits, 0);
+    }
+
+    topics.push({
+      slug: t.slug,
+      kicker: t.kicker ?? "",
+      titleAr: t.titleAr,
+      titleEn: t.titleEn ?? "",
+      status: t.status ?? "core",
+      summary: t.summary ?? "",
+      note: t.note ?? "",
+      volumes: groups,
+      chapters: chapterTotal,
+      cards: cardTotal,
+      mentions: { cards: hitCards, chapters: hits.length, list: hits },
+    });
+  }
+  for (const vol of volumes) {
+    for (const c of vol.chapters) {
+      const id = `${vol.v}/${c.key}`;
+      if (!topicOf[id]) fail(`topics.json: الفصل ${id} مش تحت أي موضوع — كل فصل لازم يظهر في التجميع`);
     }
   }
 }
@@ -132,6 +237,50 @@ export function chapterMeta(v: number, key: string): EncChapterMeta | undefined 
 fs.writeFileSync(path.join(ROOT, "src/data/encyclopedia.ts"), ts);
 fs.writeFileSync(path.join(ROOT, "src/data/encyclopedia-admin.json"), JSON.stringify(admin, null, 1) + "\n");
 
+// تجميع الموضوعات: ملف عرض بس، مبني من topics.json مع الأعداد الحقيقية من المجلدات.
+const topicsTs = `/** مخرَج من scripts/build-encyclopedia.mjs — لا يُحرَّر باليد.
+ *  تجميع الفهرس والتنقّل تحت موضوعات، مصدره content/encyclopedia/topics.json.
+ *  المجلدات هي مصدر البطاقات: ده فهرس عرض، ومفيش بطاقة بتتحرك بين ملفات. */
+export type EncTopicStatus = "core" | "gap" | "appendix";
+export type EncTopicChapter = { v: number; key: string; order: number; titleAr: string; count: number };
+export type EncTopicVolume = { v: number; titleAr: string; chapters: EncTopicChapter[]; count: number };
+export type EncTopicMention = { v: number; key: string; titleAr: string; count: number; hits: number };
+export type EncTopic = {
+  slug: string;
+  kicker: string;
+  titleAr: string;
+  titleEn: string;
+  status: EncTopicStatus;
+  summary: string;
+  note: string;
+  volumes: EncTopicVolume[];
+  chapters: number;
+  cards: number;
+  mentions: { cards: number; chapters: number; list: EncTopicMention[] };
+};
+
+export const encyclopediaTopics: EncTopic[] = ${JSON.stringify(topics)};
+
+export const topicStats = ${JSON.stringify({
+  topics: topics.length,
+  chapters: topics.reduce((a, t) => a + t.chapters, 0),
+  cards: topics.reduce((a, t) => a + t.cards, 0),
+})};
+
+const TOPIC_OF: Record<string, string> = ${JSON.stringify(topicOf)};
+
+export function topicBySlug(slug: string): EncTopic | undefined {
+  return encyclopediaTopics.find((t) => t.slug === slug);
+}
+
+/** موضوع الفصل الواحد. كل فصل مُسنَد لموضوع واحد بالضبط (يتحقق منه البناء). */
+export function topicOfChapter(v: number, key: string): EncTopic | undefined {
+  const slug = TOPIC_OF[v + "/" + key];
+  return slug ? topicBySlug(slug) : undefined;
+}
+`;
+fs.writeFileSync(path.join(ROOT, "src/data/encyclopedia-topics.ts"), topicsTs);
+
 // فهرس بحث فوق الموسوعة كلها: بيتحمّل في صفحة البحث بس، ومفيهوش source_ref.
 const searchIndex = [];
 for (const dir of vols) {
@@ -155,3 +304,4 @@ for (const dir of vols) {
 fs.writeFileSync(path.join(OUT_DATA, "search-index.json"), JSON.stringify(searchIndex));
 console.log(`بحث: ${searchIndex.length} بطاقة في الفهرس`);
 console.log(`encyclopedia: ${volumes.length} مجلد · ${totalChapters} فصل · ${totalCards} بطاقة · ملفات ${fs.readdirSync(OUT_DATA).length} مجلد في public/data/encyclopedia`);
+console.log(`موضوعات: ${topics.length} · ${topics.reduce((a, t) => a + t.chapters, 0)} فصل مُجمَّع · ${topics.reduce((a, t) => a + t.cards, 0)} بطاقة`);

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import fs from "node:fs";
 import path from "node:path";
 import { volumes, volumeByNumber, type EncCard } from "@/data/encyclopedia";
+import { topicOfChapter } from "@/data/encyclopedia-topics";
 import { ar } from "@/lib/ar";
 import { iso } from "@/lib/bidi";
 
@@ -46,6 +47,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
   const ch = readChapter(vNum, chapter);
   if (!v || !ch) notFound();
   const idx = v.chapters.findIndex((c) => c.key === chapter);
+  const topic = topicOfChapter(vNum, chapter);
   const prev = idx > 0 ? v.chapters[idx - 1] : null;
   const next = idx >= 0 && idx < v.chapters.length - 1 ? v.chapters[idx + 1] : null;
 
@@ -87,7 +89,16 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
     <article className="space-y-6">
       <header>
         <p className="eyebrow">
-          <Link href="/encyclopedia/" className="hover:text-accent">الموسوعة</Link> ·{" "}
+          <Link href="/encyclopedia/" className="hover:text-accent">الموسوعة</Link>
+          {topic ? (
+            <>
+              {" · "}
+              <Link href={`/encyclopedia/topics/${topic.slug}/`} className="hover:text-accent">
+                {topic.titleAr}
+              </Link>
+            </>
+          ) : null}
+          {" · "}
           <Link href={`/encyclopedia/v${v.v}/`} className="hover:text-accent">المجلد {ar(v.v)}</Link>
         </p>
         <h1 className="section-title mt-1">{ch.titleAr}</h1>

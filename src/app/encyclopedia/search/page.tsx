@@ -6,7 +6,7 @@ import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "بحث الموسوعة",
-  description: "بحث في كل بطاقات موسوعة السيول، يوصل للبطاقة برابطها العميق.",
+  description: "بحث في كل بطاقات الموسوعة الهندسية، يوصل للبطاقة برابطها العميق.",
 };
 
 export default function EncyclopediaSearchPage() {

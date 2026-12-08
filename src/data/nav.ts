@@ -21,6 +21,7 @@ export const sections: NavItem[] = [
   { id: "courses", label: "الكورسات", href: "/courses/", phase: 2 },
   { id: "lectures", label: "المحاضرات", href: "/lectures/", phase: 1 },
   { primary: true, id: "lab", label: "المختبر التفاعلي", href: "/calculators/", phase: 1 },
+  { id: "encyclopedia", label: "الموسوعة", href: "/encyclopedia/", phase: 1 },
   { id: "questions", label: "بنك الأسئلة", href: "/bank/", phase: 1 },
   { id: "exams", label: "الامتحانات", href: "/exam/", phase: 1 },
   { primary: true, id: "topics", label: "الموضوعات", href: "/topics/", phase: 1 },
