@@ -265,7 +265,12 @@ shapeBad.length && SOURCED
     : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) صف إزاحة`);
 SOURCED && softOffset.length && warn(4, `إزاحة غير كاملة (جزئي/غير متحقق) — معلنة لا مخفية: ${softOffset.join(" · ")}`);
 // كود واحد لكل استشهاد: أكثر من كود في بطاقة واحدة غلط في البطاقة، مش في الفاحص.
-const multiCode = cards.filter((c) => [...String(c.source_ref || "").matchAll(/كود\s*[\d٠-٩]+/g)].length > 1).map((c) => c.unit_id);
+// بطاقة «تعارض» تعلن نفسها type=تعارض، ويُسمح لها باستشهادين: source_ref و source_ref_alt — ويُتحقق من كل واحد على حدة.
+const codesIn = (s) => [...String(s || "").matchAll(/كود\s*[\d\u0660-\u0669]+/g)].length;
+const multiCode = cards.filter((c) => {
+  if (String(c.type || "").trim() === "تعارض") return codesIn(c.source_ref) > 1 || codesIn(c.source_ref_alt) > 1;
+  return codesIn(c.source_ref) > 1;
+}).map((c) => c.unit_id);
 multiCode.length && SOURCED && bad(4, `استشهاد بأكثر من كود في بطاقة واحدة: ${multiCode.slice(0, 10).join(" · ")}`);
 
 // ---------- ٤ب. إسناد بصفحة الملف «ص PDF-n» مسموح لمصادر بلا ترقيم مطبوع فقط ----------
