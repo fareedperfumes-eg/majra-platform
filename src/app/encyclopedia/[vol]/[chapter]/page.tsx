@@ -9,6 +9,10 @@ import { ar } from "@/lib/ar";
 import { iso } from "@/lib/bidi";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+// سطر «المصدر:» تحت البطاقة — مطلوب في المجلد ٩ بس دلوقتي (ch01–ch04).
+// لتوسيعه لمجلد تاني: ضيف رقمه هنا.
+const SOURCE_LINE_VOLS = new Set([9]);
 const TYPE_AR: Record<string, string> = {
   concept: "مفهوم",
   rule: "قاعدة",
@@ -19,6 +23,26 @@ const TYPE_AR: Record<string, string> = {
 };
 
 type Chapter = { v: number; key: string; titleAr: string; titleEn: string; count: number; cards: EncCard[] };
+
+// نص المصدر (source_ref) مش في الـpayload العام للموسوعة. بنقراه وقت البناء من ملف الأدمن
+// ونربطه بالبطاقة بالـid — من غير ما نغيّر الـpayload ولا نعيد صياغة النص.
+let srcRefs: Map<string, string> | null = null;
+function sourceRef(v: number, key: string, id: string): string | undefined {
+  if (!SOURCE_LINE_VOLS.has(v)) return undefined;
+  if (!srcRefs) {
+    srcRefs = new Map();
+    try {
+      const raw = fs.readFileSync(path.join(process.cwd(), "src/data/encyclopedia-admin.json"), "utf8");
+      const all = JSON.parse(raw) as Record<string, Array<{ id: string; source_ref?: string }>>;
+      for (const [chapterKey, cards] of Object.entries(all)) {
+        for (const c of cards) if (c.source_ref) srcRefs.set(`${chapterKey}|${c.id}`, c.source_ref);
+      }
+    } catch {
+      // لو الملف مش موجود، الصفحة تشتغل زي ما هي من غير سطر المصدر.
+    }
+  }
+  return srcRefs.get(`${v}/${key}|${id}`);
+}
 
 function readChapter(v: number, key: string): Chapter | null {
   try {
@@ -130,6 +154,12 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
                 className="mt-3 w-full rounded-lg border border-line bg-surface"
                 loading="lazy"
               />
+            ) : null}
+            {sourceRef(v.v, chapter, c.id) ? (
+              <p dir="auto" className="mt-3 text-[13px] leading-6 text-muted">
+                {"المصدر: "}
+                {sourceRef(v.v, chapter, c.id)}
+              </p>
             ) : null}
           </article>
         ))}
