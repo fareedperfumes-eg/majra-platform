@@ -91,7 +91,23 @@ if (!argTarget || argTarget === "--all") {
       seenBody.get(k).push(card.unit_id);
     }
   }
+  const statusOf = (c) => {
+    const r = String(c.source_ref || "").trim();
+    if (r.startsWith("إحالة داخلية") || r.startsWith("المجلد")) return "إحالة داخلية";
+    if (r.includes("needs: acquisition")) return "اقتناء";
+    if (r.includes("needs: attribution")) return "إسناد";
+    if (r.startsWith("كود")) return "مسند";
+    return r.split("·")[0].trim();
+  };
   const dupBodies = [...seenBody.values()].filter(a => a.length > 1);
+  const byId = new Map();
+  for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
+    const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
+    for (const card of doc.cards || []) byId.set(card.unit_id, card);
+  }
+  // التوأم اللي فضل على حالته القديمة بعد ما واحد في المجموعة اتصلح = الغلط لسه شغال.
+  const splitTwins = dupBodies.filter(g => new Set(g.map(u => statusOf(byId.get(u) || {}))).size > 1);
+  console.log(`تقرير توائم-بإسناد-مختلف: ${splitTwins.length} مجموعة من ${dupBodies.length}${splitTwins.length ? " — " + splitTwins.slice(0, 6).map(g => g.map(u => `${u}(${statusOf(byId.get(u) || {})})`).join(" = ")).join(" · ") : ""}`);
   console.log(`تقرير نصوص-مكررة: ${dupBodies.length} مجموعة${dupBodies.length ? " — " + dupBodies.slice(0, 8).map(a => a.join(" = ")).join(" · ") + (dupBodies.length > 8 ? ` … و${dupBodies.length - 8}` : "") : ""}`);
   console.log(`أكواد وهمية: ${phantom.size}${phantom.size ? " — " + [...phantom.entries()].map(([k, n]) => `${k}(${n})`).join(" · ") : ""}`);
   // أي بصمة sha256 مسجّلة مرتين في المانيفست = نفس الملف بكودين = FAIL (كود مش جديد، ده كود موجود باسم تاني).
@@ -360,6 +376,10 @@ const selfRef = cards.filter(c => {
   return !!name && (name === title || title.includes(name) || name.includes(title));
 });
 if (selfRef.length) console.log(`تقرير إحالة-بعنوان-مطابق: ${selfRef.length} بطاقة — ${selfRef.slice(0, 12).map(c => c.unit_id).join(" · ")}${selfRef.length > 12 ? ` … و${selfRef.length - 12}` : ""}`);
+// تقرير (مش فشل): جسم بينتهي بحرف قطع — جملة اتقطعت في النص، والطول مش بيمسكها.
+const TRUNC = /[:،؛\-–—]\s*$|\s(?:و|أو)\s*$/;
+const truncated = cards.filter(c => TRUNC.test(String(c.body || "").trim())).map(c => c.unit_id);
+if (truncated.length) console.log(`تقرير أجسام-مقطوعة: ${truncated.length} بطاقة — ${truncated.slice(0, 12).join(" · ")}${truncated.length > 12 ? ` … و${truncated.length - 12}` : ""}`);
 const taggedBad = [];
 // هوية الوثيقة (إصدار · طبعة · سنة) مش قياس: رقم بيوصف الوثيقة نفسها يجوز في الفجوة،
 // ورقم بيوصف العالم لازم مصدر. التمييز على شكل الرقم ومكانه، مش على وجوده.
@@ -384,7 +404,8 @@ for (const c of cards) {
   if (!hasNumber(stripIdentity(body))) continue;
   numTotal4 += 1;
   const ref = String(c.source_ref || "").trim();
-  const covered = (/(ص|ورقة|PDF|فصل|باب|قسم)/.test(ref) && /\d/.test(ref))
+  // \d في JS لاتيني بس؛ سطور الإسناد فيها أرقام هندية (ص ١٦أ-١)، فالفحص على الفئتين.
+  const covered = (/(ص|ورقة|PDF|فصل|باب|قسم)/.test(ref) && /[\d\u0660-\u0669]/.test(ref))
     || ref.startsWith("إحالة داخلية") || ref.startsWith("المجلد") || ref.startsWith("قياس داخلي")
     || /المصدر المطلوب\s*:/.test(body);
   if (covered) numCovered4 += 1; else numBad4.push(c.unit_id);
