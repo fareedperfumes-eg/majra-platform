@@ -241,10 +241,24 @@ for (const c of shapeCards) {
   if (!noPrintCodes.has(normCode(m[1]))) sheetBad.push(`${c.unit_id}(كود ${m[1]}: له ترقيم مطبوع)`);
 }
 if (sheetBad.length && SOURCED) bad("4د", "استشهاد «ورقة» لكود له ترقيم مطبوع: " + sheetBad.slice(0, 8).join(" · "));
+// «بلا ترقيم» = ممنوع أي صفحة. «بلا ترقيم متصل» = الصفحة مسموحة بشكل فصل-صفحة (3-17 · II-9 · B-1)، والممنوع رقم متصل مجرّد.
+const strictNoPrint = new Set(), disconnected = new Set();
+for (const row of offsets) {
+  const pos = String(row[15] || "").trim();
+  if (pos === "بلا ترقيم") strictNoPrint.add(normCode(row[0]));
+  else if (pos === "بلا ترقيم متصل") disconnected.add(normCode(row[0]));
+}
 const printOnNoPrint = shapeCards.filter(c => {
   const ref = String(c.source_ref || "").trim();
   const m = /كود\s+(\d+)/.exec(ref);
-  return m && noPrintCodes.has(normCode(m[1])) && /·\s*ص\s/.test(ref) && !/·\s*ص\s*PDF/i.test(ref);
+  if (!m) return false;
+  const code = normCode(m[1]);
+  const pm = /·\s*ص\s*([^·\s]+)/.exec(ref);
+  if (!pm || /^PDF/i.test(pm[1])) return false;
+  const tok = pm[1];
+  if (strictNoPrint.has(code)) return true;
+  if (disconnected.has(code)) return !/[\-–—]/.test(tok);
+  return false;
 }).map(c => c.unit_id);
 // قرار المالك: «بلا ترقيم مطبوع» + «ص N» = FAIL — الرقم غير قابل للتحقق على سكان. الإسناد بالفصل والقسم.
 if (printOnNoPrint.length && SOURCED) bad("4د", `استشهاد «ص …» لكود بلا ترقيم مطبوع (${printOnNoPrint.length} بطاقة: ${printOnNoPrint.slice(0, 6).join(" · ")}) — الإسناد بالفصل والقسم`);
