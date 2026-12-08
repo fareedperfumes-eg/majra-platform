@@ -27,6 +27,12 @@ export default function SeriesPage() {
         <p className="mt-2 text-[11px] leading-7 text-muted">
           التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪.
         </p>
+        {coverage.referredUnits?.length ? (
+          <p className="mt-1 text-[10px] leading-6 text-muted">
+            وحدات متغطّاة بالإحالة، مش بحلقة في السلسلة نفسها:{" "}
+            {coverage.referredUnits.map((u) => `${ar(u.code)} «${u.title}» ← ${u.series} ${u.eps.map((n) => ar(n)).join(" · ")}`).join(" · ")}.
+          </p>
+        ) : null}
         <p className="mt-1 text-[10px] leading-6 text-muted">
           {ar(coverage.total)} وحدة هي خطة المنهج كاملة، والمنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلاسل.
         </p>

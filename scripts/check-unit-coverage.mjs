@@ -1,0 +1,96 @@
+#!/usr/bin/env node
+/**
+ * scripts/check-unit-coverage.mjs — بوابة تطابق أعلام part مع فهرس الوحدات.
+ *
+ * الفهرس docs/الوحدات-الناقصة.csv هو الحقيقة: حالة كل وحدة من ٤٧٠.
+ * القاعدة:
+ *   ١) وحدة حالتها جزئي أو بلا مصدر أو مصدر بره المكتبة لازم تكون part: true في حلقة، أو متغطّاة بالإحالة.
+ *   ٢) وحدة حالتها كاملة (كامل · مدى متحقَّق · كامل بالقسم) ممنوع تكون part: true.
+ *   ٣) كود في حلقة ومش في الفهرس = انحراف، ويفشل كمان.
+ * أي اختلاف = فشل، والبناء يقف. الرقم اللي بيتحسب من علم بإيد مايقدش يبعد عن الفهرس بصمت.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const IDX = path.join(ROOT, "docs/الوحدات-الناقصة.csv");
+const INCOMPLETE = new Set(["جزئي", "بلا مصدر", "مصدر بره المكتبة"]);
+
+if (!fs.existsSync(IDX)) {
+  console.error("✗ فهرس الوحدات مش موجود: docs/الوحدات-الناقصة.csv");
+  process.exit(1);
+}
+
+// ── الفهرس
+const rows = new Map();
+{
+  const lines = fs.readFileSync(IDX, "utf8").replace(/^\uFEFF/, "").split("\n");
+  const head = lines.shift().split(",");
+  const ci = head.indexOf("كود الوحدة");
+  const si = head.indexOf("الحالة في الفهرس");
+  if (ci < 0 || si < 0) {
+    console.error("✗ أعمدة الفهرس اتغيرت: لازم «كود الوحدة» و«الحالة في الفهرس»");
+    process.exit(1);
+  }
+  for (const line of lines) {
+    if (!line.trim()) continue;
+    const cells = line.split(",");
+    rows.set(cells[ci], cells[si]);
+  }
+}
+
+// ── أعلام part من الحلقات
+const partIn = new Map(); // code → [episodes]
+const fullIn = new Map();
+const seriesDir = path.join(ROOT, "content/series");
+for (const s of fs.readdirSync(seriesDir)) {
+  const dir = path.join(seriesDir, s);
+  if (!fs.statSync(dir).isDirectory()) continue;
+  for (const f of fs.readdirSync(dir)) {
+    if (!/^e\d+\.json$/.test(f)) continue;
+    const ep = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+    for (const u of ep.units ?? []) {
+      if (typeof u !== "object" || !u.code) continue;
+      const tag = `${s}/${f.replace(/\.json$/, "")}`;
+      const map = u.part === true ? partIn : fullIn;
+      if (!map.has(u.code)) map.set(u.code, []);
+      map.get(u.code).push(tag);
+    }
+  }
+}
+
+// ── الإحالات
+const referred = new Set();
+for (const s of fs.readdirSync(seriesDir)) {
+  const meta = path.join(seriesDir, s, "series.json");
+  if (!fs.existsSync(meta)) continue;
+  for (const r of JSON.parse(fs.readFileSync(meta, "utf8")).referrals ?? []) {
+    if (r?.code) referred.add(r.code);
+  }
+}
+
+// ── المقارنة
+const fails = [];
+for (const [code, status] of rows) {
+  const flagged = partIn.has(code);
+  const coveredByEpisode = fullIn.has(code);
+  if (INCOMPLETE.has(status)) {
+    if (!flagged && !referred.has(code)) {
+      fails.push(`«${code}» الفهرس بيقول «${status}» ومش معلّمة part: true في أي حلقة${coveredByEpisode ? ` (الحلقة ${coveredByEpisode.join(" · ")} بتعدّها كاملة)` : ""}`);
+    }
+  } else if (flagged) {
+    fails.push(`«${code}» معلّمة part: true في ${partIn.get(code).join(" · ")} والفهرس بيقول «${status}»`);
+  }
+}
+for (const code of new Set([...partIn.keys(), ...fullIn.keys()])) {
+  if (!rows.has(code)) fails.push(`«${code}» موجودة في حلقة ومش في الفهرس`);
+}
+
+const incomplete = [...rows.values()].filter((s) => INCOMPLETE.has(s)).length;
+if (fails.length) {
+  console.error(`✗ ${fails.length} اختلاف بين أعلام part والفهرس (${incomplete} وحدة ناقصة في الفهرس):`);
+  for (const f of fails) console.error(` - ${f}`);
+  process.exit(1);
+}
+console.log(`OK: أعلام part مطابقة للفهرس · ${incomplete} وحدة ناقصة في الفهرس وكلها معلّمة أو بالإحالة · ${rows.size} وحدة`);

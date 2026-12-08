@@ -7995,7 +7995,8 @@ window.SERIES = {
      "units": [
       {
        "code": "20-14",
-       "title": "المواصفات الفنية"
+       "title": "المواصفات الفنية",
+       "part": true
       }
      ],
      "material": [
@@ -8646,7 +8647,8 @@ window.SERIES = {
      "units": [
       {
        "code": "20-15",
-       "title": "Method Statements"
+       "title": "Method Statements",
+       "part": true
       }
      ],
      "material": [
@@ -13791,13 +13793,11 @@ window.SERIES = {
       },
       {
        "code": "01-15",
-       "title": "أعداد Reynolds وFroude وWeber وEuler",
-       "part": true
+       "title": "أعداد Reynolds وFroude وWeber وEuler"
       },
       {
        "code": "01-16",
-       "title": "أنظمة الجريان والطبقات الحدية",
-       "part": true
+       "title": "أنظمة الجريان والطبقات الحدية"
       }
      ],
      "material": [
@@ -22746,7 +22746,7 @@ window.SERIES = {
       {
        "code": "02-08",
        "title": "الأنابيب المكافئة",
-       "part": false
+       "part": true
       }
      ],
      "material": [
@@ -43879,7 +43879,8 @@ window.SERIES = {
      "units": [
       {
        "code": "07-19",
-       "title": "التشغيل ومراقبة الأداء"
+       "title": "التشغيل ومراقبة الأداء",
+       "part": true
       }
      ],
      "material": [
@@ -45821,7 +45822,8 @@ window.SERIES = {
      "units": [
       {
        "code": "07-22",
-       "title": "التنفيذ والتشغيل والصيانة وتشخيص الأعطال"
+       "title": "التنفيذ والتشغيل والصيانة وتشخيص الأعطال",
+       "part": true
       }
      ],
      "material": [
@@ -65025,7 +65027,8 @@ window.SERIES = {
      "units": [
       {
        "code": "13-21",
-       "title": "تصميم محطة رفع تعليمية متكاملة"
+       "title": "تصميم محطة رفع تعليمية متكاملة",
+       "part": true
       }
      ],
      "material": [
@@ -74775,7 +74778,7 @@ window.SERIES = {
       {
        "code": "11-15",
        "title": "تحديث أنظمة الري",
-       "part": false
+       "part": true
       }
      ],
      "material": [
@@ -77900,7 +77903,8 @@ window.SERIES = {
      "units": [
       {
        "code": "17-05",
-       "title": "تصميم الشبكات المتفرعة والحلقية"
+       "title": "تصميم الشبكات المتفرعة والحلقية",
+       "part": true
       }
      ],
      "material": [
@@ -78314,7 +78318,8 @@ window.SERIES = {
      "units": [
       {
        "code": "17-05",
-       "title": "تصميم الشبكات المتفرعة والحلقية"
+       "title": "تصميم الشبكات المتفرعة والحلقية",
+       "part": true
       }
      ],
      "material": [
@@ -94501,7 +94506,8 @@ window.SERIES = {
      "units": [
       {
        "code": "10-21",
-       "title": "التطوير والتأهيل"
+       "title": "التطوير والتأهيل",
+       "part": true
       }
      ],
      "material": [
@@ -95307,7 +95313,8 @@ window.SERIES = {
      "units": [
       {
        "code": "10-22",
-       "title": "الرسومات والتصميم المتكامل والتنفيذ"
+       "title": "الرسومات والتصميم المتكامل والتنفيذ",
+       "part": true
       }
      ],
      "material": [
@@ -96612,7 +96619,8 @@ window.SERIES = {
      "units": [
       {
        "code": "10-03",
-       "title": "اختيار المسار والمحاور"
+       "title": "اختيار المسار والمحاور",
+       "part": true
       }
      ],
      "material": [
@@ -106503,7 +106511,8 @@ window.SERIES = {
      "units": [
       {
        "code": "14-16",
-       "title": "Superpassages"
+       "title": "Superpassages",
+       "part": true
       }
      ],
      "material": [
@@ -130183,7 +130192,8 @@ window.SERIES = {
      "units": [
       {
        "code": "09-16",
-       "title": "المياه الجوفية والضغط الرفعي Uplift"
+       "title": "المياه الجوفية والضغط الرفعي Uplift",
+       "part": true
       }
      ],
      "material": [
@@ -163815,7 +163825,8 @@ window.SERIES = {
      "units": [
       {
        "code": "21-01",
-       "title": "التفكير الحسابي والرقمي"
+       "title": "التفكير الحسابي والرقمي",
+       "part": true
       }
      ],
      "material": [
@@ -165416,7 +165427,8 @@ window.SERIES = {
      "units": [
       {
        "code": "21-05",
-       "title": "GIS وQGIS وArcGIS"
+       "title": "GIS وQGIS وArcGIS",
+       "part": true
       }
      ],
      "material": [
@@ -167538,7 +167550,8 @@ window.SERIES = {
      "units": [
       {
        "code": "21-11",
-       "title": "HY-8 وأدوات العبارات المناسبة"
+       "title": "HY-8 وأدوات العبارات المناسبة",
+       "part": true
       }
      ],
      "material": [
@@ -171196,7 +171209,8 @@ window.SERIES = {
      "units": [
       {
        "code": "21-19",
-       "title": "إعداد التقارير الآلية"
+       "title": "إعداد التقارير الآلية",
+       "part": true
       }
      ],
      "material": [
@@ -171546,7 +171560,8 @@ window.SERIES = {
      "units": [
       {
        "code": "21-20",
-       "title": "تنسيق CAD وGIS والنماذج الهندسية"
+       "title": "تنسيق CAD وGIS والنماذج الهندسية",
+       "part": true
       }
      ],
      "material": [
@@ -171942,7 +171957,8 @@ window.SERIES = {
      "units": [
       {
        "code": "21-21",
-       "title": "التحقق المستقل من نتائج البرامج"
+       "title": "التحقق المستقل من نتائج البرامج",
+       "part": true
       }
      ],
      "material": [
@@ -180205,7 +180221,7 @@ window.SERIES = {
       {
        "code": "22-18",
        "title": "تصميم التجارب والتحقق",
-       "part": false
+       "part": true
       }
      ],
      "material": [
@@ -180916,7 +180932,7 @@ window.SERIES = {
       {
        "code": "22-20",
        "title": "إعادة إنتاج النتائج العلمية",
-       "part": false
+       "part": true
       }
      ],
      "material": [

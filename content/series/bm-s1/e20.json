@@ -14,7 +14,8 @@
   "units": [
     {
       "code": "21-20",
-      "title": "تنسيق CAD وGIS والنماذج الهندسية"
+      "title": "تنسيق CAD وGIS والنماذج الهندسية",
+      "part": true
     }
   ],
   "material": [

@@ -7498,7 +7498,7 @@ export const seasons: Season[] = [
           {
             "code": "20-14",
             "title": "المواصفات الفنية",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -8096,7 +8096,7 @@ export const seasons: Season[] = [
           {
             "code": "20-15",
             "title": "Method Statements",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -12703,12 +12703,12 @@ export const seasons: Season[] = [
           {
             "code": "01-15",
             "title": "أعداد Reynolds وFroude وWeber وEuler",
-            "part": true
+            "part": false
           },
           {
             "code": "01-16",
             "title": "أنظمة الجريان والطبقات الحدية",
-            "part": true
+            "part": false
           }
         ],
         "transcript": [
@@ -20663,7 +20663,7 @@ export const seasons: Season[] = [
           {
             "code": "02-08",
             "title": "الأنابيب المكافئة",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -39694,7 +39694,7 @@ export const seasons: Season[] = [
           {
             "code": "07-19",
             "title": "التشغيل ومراقبة الأداء",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -41421,7 +41421,7 @@ export const seasons: Season[] = [
           {
             "code": "07-22",
             "title": "التنفيذ والتشغيل والصيانة وتشخيص الأعطال",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -58687,7 +58687,7 @@ export const seasons: Season[] = [
           {
             "code": "13-21",
             "title": "تصميم محطة رفع تعليمية متكاملة",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -67710,7 +67710,7 @@ export const seasons: Season[] = [
           {
             "code": "11-15",
             "title": "تحديث أنظمة الري",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -70646,7 +70646,7 @@ export const seasons: Season[] = [
           {
             "code": "17-05",
             "title": "تصميم الشبكات المتفرعة والحلقية",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -71029,7 +71029,7 @@ export const seasons: Season[] = [
           {
             "code": "17-05",
             "title": "تصميم الشبكات المتفرعة والحلقية",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -85665,7 +85665,7 @@ export const seasons: Season[] = [
           {
             "code": "10-21",
             "title": "التطوير والتأهيل",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -86375,7 +86375,7 @@ export const seasons: Season[] = [
           {
             "code": "10-22",
             "title": "الرسومات والتصميم المتكامل والتنفيذ",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -87499,7 +87499,7 @@ export const seasons: Season[] = [
           {
             "code": "10-03",
             "title": "اختيار المسار والمحاور",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -96530,7 +96530,7 @@ export const seasons: Season[] = [
           {
             "code": "14-16",
             "title": "Superpassages",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -117992,7 +117992,7 @@ export const seasons: Season[] = [
           {
             "code": "09-16",
             "title": "المياه الجوفية والضغط الرفعي Uplift",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -147758,7 +147758,7 @@ export const seasons: Season[] = [
           {
             "code": "21-01",
             "title": "التفكير الحسابي والرقمي",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -149144,7 +149144,7 @@ export const seasons: Season[] = [
           {
             "code": "21-05",
             "title": "GIS وQGIS وArcGIS",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -150970,7 +150970,7 @@ export const seasons: Season[] = [
           {
             "code": "21-11",
             "title": "HY-8 وأدوات العبارات المناسبة",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -154213,7 +154213,7 @@ export const seasons: Season[] = [
           {
             "code": "21-19",
             "title": "إعداد التقارير الآلية",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -154526,7 +154526,7 @@ export const seasons: Season[] = [
           {
             "code": "21-20",
             "title": "تنسيق CAD وGIS والنماذج الهندسية",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -154860,7 +154860,7 @@ export const seasons: Season[] = [
           {
             "code": "21-21",
             "title": "التحقق المستقل من نتائج البرامج",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -162070,7 +162070,7 @@ export const seasons: Season[] = [
           {
             "code": "22-18",
             "title": "تصميم التجارب والتحقق",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [
@@ -162670,7 +162670,7 @@ export const seasons: Season[] = [
           {
             "code": "22-20",
             "title": "إعادة إنتاج النتائج العلمية",
-            "part": false
+            "part": true
           }
         ],
         "transcript": [

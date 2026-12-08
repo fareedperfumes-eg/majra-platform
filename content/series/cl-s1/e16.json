@@ -13,7 +13,8 @@
  "units": [
   {
    "code": "09-16",
-   "title": "المياه الجوفية والضغط الرفعي Uplift"
+   "title": "المياه الجوفية والضغط الرفعي Uplift",
+   "part": true
   }
  ],
  "material": [

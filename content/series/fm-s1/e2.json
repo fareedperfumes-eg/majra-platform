@@ -17,13 +17,11 @@
     },
     {
       "code": "01-15",
-      "title": "أعداد Reynolds وFroude وWeber وEuler",
-      "part": true
+      "title": "أعداد Reynolds وFroude وWeber وEuler"
     },
     {
       "code": "01-16",
-      "title": "أنظمة الجريان والطبقات الحدية",
-      "part": true
+      "title": "أنظمة الجريان والطبقات الحدية"
     }
   ],
   "material": [

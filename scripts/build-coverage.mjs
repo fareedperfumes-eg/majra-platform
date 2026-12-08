@@ -38,6 +38,7 @@ for (const code of covered) partial.delete(code);
 // ── وحدات متغطّاة بالإحالة: series.json بيفرّض referrals (كود وحدة + سلسلة + حلقات)
 //    الوحدة بتتحسب مغطّاة لأنها مشروحة بالكامل في سلسلة تانية، والحلقة مش بتتكرر.
 let referred = 0;
+const referredCodes = [];
 for (const s of fs.readdirSync(seriesDir)) {
   const dir = path.join(seriesDir, s);
   if (!fs.statSync(dir).isDirectory()) continue;
@@ -46,7 +47,10 @@ for (const s of fs.readdirSync(seriesDir)) {
   const meta = JSON.parse(fs.readFileSync(metaPath, "utf8"));
   for (const r of meta.referrals ?? []) {
     if (!r?.code) continue;
-    if (!covered.has(r.code)) referred++;
+    if (!covered.has(r.code)) {
+      referred++;
+      referredCodes.push({ code: r.code, series: r.series ?? s, eps: r.eps ?? [] });
+    }
     covered.add(r.code);
   }
 }
@@ -58,6 +62,30 @@ const cur = JSON.parse(src.slice(at + 2, src.lastIndexOf("}") + 1));
 let total = 0;
 for (const s of cur.series) total += (s.units ?? []).length;
 
+
+// ── الوحدات المتغطّاة بالإحالة: بنسمّيها بالكود والعنوان والحلقة اللي بتغطيها،
+//    عشان الوحدة اللي مش في units بتاعة أي حلقة تفضل ظاهرة بالاسم مش خارج العدّ.
+const referredUnits = [];
+{
+  const idxPath = path.join(ROOT, "docs/الوحدات-الناقصة.csv");
+  const titles = new Map();
+  if (fs.existsSync(idxPath)) {
+    const lines = fs.readFileSync(idxPath, "utf8").replace(/^\uFEFF/, "").split("\n");
+    const head = lines.shift().split(",");
+    const ci = head.indexOf("كود الوحدة");
+    const ti = head.indexOf("العنوان");
+    for (const line of lines) {
+      if (!line.trim()) continue;
+      const cells = line.split(",");
+      if (ci < 0 || ti < 0) continue;
+      titles.set(cells[ci], cells[ti]);
+    }
+  }
+  for (const r of referredCodes) {
+    referredUnits.push({ code: r.code, title: titles.get(r.code) ?? "", series: r.series, eps: r.eps });
+  }
+}
+
 const percent = total ? Math.round((covered.size / total) * 100) : 0;
 const out = {
   covered: covered.size,
@@ -66,8 +94,9 @@ const out = {
   percent,
   episodes,
   referred,
+  referredUnits,
   series: new Set(fs.readdirSync(seriesDir).filter((d) => fs.statSync(path.join(seriesDir, d)).isDirectory())).size,
   generated: "scripts/build-coverage.mjs",
 };
 fs.writeFileSync(path.join(ROOT, "src/data/coverage.json"), JSON.stringify(out, null, 1) + "\n");
-console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · ${partial.size} وحدة جزئي · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة`);
+console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · ${partial.size} وحدة جزئي · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
