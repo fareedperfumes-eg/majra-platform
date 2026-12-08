@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 18,
-  "card_count": 1239,
+  "card_count": 1176,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -166,7 +166,7 @@
       "file": "ch17/cards.json",
       "title_ar": "حالة العلم والفجوات البحثية",
       "title_en": "State of the Art and Research Gaps",
-      "count": 77
+      "count": 14
     }
   ],
   "figure_count": 21
