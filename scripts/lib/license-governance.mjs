@@ -6,9 +6,9 @@ import crypto from "node:crypto";
 import { readCsvObjects } from "./csv.mjs";
 
 // الملف الحاكم: نسخة مثبّتة جوه الريبو، وبصمتها هنا (المكان الوحيد اللي البناء بيقرا منه).
-export const GOV_FILE = "docs/inventory-license-classes-2026-12-08.csv";
-export const GOV_SHA256 = "d65e8795cb87f8fd32b2ca7608673633c0593d1bb15b5097cc0ead6ff92bdffb";
-export const GOV_ROWS = 357;
+export const GOV_FILE = "docs/license-governor-464.csv";
+export const GOV_SHA256 = "e2b1b681d46e45fc7a05944375da071a60ee9fac5a2b0e77e3631f1106f62434";
+export const GOV_ROWS = 464;
 
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
 export const PUBLISH_SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "مملوك (عملنا)"]);
