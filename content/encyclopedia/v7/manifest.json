@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 862,
+  "card_count": 858,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -46,7 +46,7 @@
       "file": "ch02/cards.json",
       "title_ar": "تصنيف الخطر ومصفوفة العمق×السرعة",
       "title_en": "Hazard Classification and the Depth-Velocity Matrix",
-      "count": 75
+      "count": 71
     },
     {
       "order": 3,
