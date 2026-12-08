@@ -230,6 +230,7 @@
 | 259B | 259 EPA/600/R-97/128a — الملحق ج (Appendix C) | الملحق ج بترقيم مستقل C-x | PDF = رقم C + 68 | PDF 69 = C-1 · PDF 70 = C-2 · PDF 77 = C-9 — قراءة الفوتر بالعين | متحقق | writer |
 | 43 | CEM Part II ch2 — Meteorology and Wave Climate (مصدر بيانات) | الأرصاد ومناخ الأمواج | PDF = المطبوع + 4 | PDF 5 = II-2-1 · PDF 6 = II-2-2 · PDF 12 = II-2-8 (الترقيم من ترويسة الصفحة II-2-x) | متحقق | writer |
 | 172 | 172 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
+| 174 | WMO-168 Vol II §5.7.5.2 — Rainfall intensity or depth–duration–frequency (مستخرج ٣ صفحات) | II.5 — التكرار والشدة والمدة | PDF = المطبوع + 152 | PDF 172 = II.5-20 · PDF 173 = II.5-21 · PDF 174 = II.5-22 (الترقيم من ترويسة الصفحة) | متحقق | writer |
 | 258 | NEH Part 630 ch4 — Storm Rainfall Depth and Distribution (2019) (مصدر بيانات) | عمق العاصفة وتوزيعها | PDF = المطبوع + 4 | PDF 6 = 630-4.2 · PDF 7 = 630-4.3 · PDF 11 = 630-4.7 · PDF 14 = 630-4.10 · PDF 17 = 630-4.13 · PDF 19 = 630-4.15 · PDF 27 = 630-4.23 | متحقق | writer |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٦ | PDF = المطبوع + 63 | PDF 64 = ٦-١ | متحقق | library |
@@ -276,4 +277,4 @@
 | code | doc | chapter | offset | evidence | status | source |
 | 274 | 274 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 
-**الإجمالي: 271 صف** — متحقق: 193 · غير متحقق: 73 · بلا ترقيم مطبوع: 3 · جزئي: 1 · status: 1
+**الإجمالي: 272 صف** — متحقق: 194 · غير متحقق: 73 · بلا ترقيم مطبوع: 3 · جزئي: 1 · status: 1
