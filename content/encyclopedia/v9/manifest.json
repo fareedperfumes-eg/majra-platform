@@ -21,8 +21,8 @@
   "mistake",
   "check"
  ],
- "chapter_count": 6,
- "card_count": 648,
+ "chapter_count": 7,
+ "card_count": 756,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -71,6 +71,14 @@
    "file": "ch06/cards.json",
    "title_ar": "تصميم الآبار",
    "title_en": "Well Engineering",
+   "count": 108
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "النمذجة الجوفية",
+   "title_en": "Groundwater Modeling",
    "count": 108
   }
  ]

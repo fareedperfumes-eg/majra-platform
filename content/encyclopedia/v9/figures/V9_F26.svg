@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">من المشكلة إلى التنبؤ · خطوات النمذجة</text>
+<rect x="230" y="110" width="360" height="72" rx="8" fill="#eef3f7" stroke="#1f5f8b" stroke-width="1.6"/>
+<text x="410" y="140" font-size="19" fill="#1f5f8b" text-anchor="middle">تحديد المشكلة</text>
+<text x="410" y="166" font-size="17" fill="#4a5a68" text-anchor="middle">هدف الدراسة يحدد المساحة والحجم</text>
+<line x1="410" y1="182" x2="410" y2="202" stroke="#8a7f68" stroke-width="2"/>
+<polygon points="410,208 404,198 416,198" fill="#8a7f68"/>
+<rect x="230" y="202" width="360" height="72" rx="8" fill="#eef3f7" stroke="#1f5f8b" stroke-width="1.6"/>
+<text x="410" y="232" font-size="19" fill="#1f5f8b" text-anchor="middle">النموذج التصوري</text>
+<text x="410" y="258" font-size="17" fill="#4a5a68" text-anchor="middle">الحدود والمعالم الفيزيائية</text>
+<line x1="410" y1="274" x2="410" y2="294" stroke="#8a7f68" stroke-width="2"/>
+<polygon points="410,300 404,290 416,290" fill="#8a7f68"/>
+<rect x="230" y="294" width="360" height="72" rx="8" fill="#eef3f7" stroke="#1f5f8b" stroke-width="1.6"/>
+<text x="410" y="324" font-size="19" fill="#1f5f8b" text-anchor="middle">النموذج الرياضي</text>
+<text x="410" y="350" font-size="17" fill="#4a5a68" text-anchor="middle">تمثيل الحدود وحساب الحل</text>
+<line x1="410" y1="366" x2="410" y2="386" stroke="#8a7f68" stroke-width="2"/>
+<polygon points="410,392 404,382 416,382" fill="#8a7f68"/>
+<rect x="230" y="386" width="360" height="72" rx="8" fill="#eef3f7" stroke="#1f5f8b" stroke-width="1.6"/>
+<text x="410" y="416" font-size="19" fill="#1f5f8b" text-anchor="middle">المعايرة</text>
+<text x="410" y="442" font-size="17" fill="#4a5a68" text-anchor="middle">تعديل المعاملات حتى تُقبل المطابقة</text>
+<line x1="410" y1="458" x2="410" y2="478" stroke="#8a7f68" stroke-width="2"/>
+<polygon points="410,484 404,474 416,474" fill="#8a7f68"/>
+<rect x="230" y="478" width="360" height="72" rx="8" fill="#eef3f7" stroke="#1f5f8b" stroke-width="1.6"/>
+<text x="410" y="508" font-size="19" fill="#1f5f8b" text-anchor="middle">التقييم والتنبؤ</text>
+<text x="410" y="534" font-size="17" fill="#4a5a68" text-anchor="middle">البواقي وفاصل التنبؤ</text>
+<text x="410" y="566" font-size="17" fill="#5d5340" text-anchor="middle">كل خطوة تعتمد على سابقتها · والتفاصيل في البطاقات</text>
+</svg>
