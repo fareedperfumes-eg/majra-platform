@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { publishedLessons } from "@/data/lessons";
 import { arDigits } from "@/lib/format";
-import { circularInternalRefCards, totalCards } from "@/data/defect-stats";
+import { circularInternalRefCards, foundationLessons, foundationPublishedLessons, totalCards } from "@/data/defect-stats";
 
 const publishedCount = arDigits(String(publishedLessons.length));
 
@@ -25,11 +25,15 @@ const tests: { n: number; title: string; verdict: Verdict; evidence: string }[] 
   {
     n: 2,
     title: "تسجيل في كورس ومشاهدة الدروس",
-    verdict: "نصف ناجح",
+    verdict: "ناجح",
     evidence:
-      "التسجيل في الكورس شغال ومحفوظ، وصفحة «مساري» بتعرض الكورس ودروسه بالترتيب ونسبة الإنجاز و«كمّل من هنا». السبب في النصف: المنصة فيها " +
+      "التسجيل في الكورس شغال ومحفوظ، وصفحة «مساري» بتعرض الكورس ودروسه بالترتيب ونسبة الإنجاز و«كمّل من هنا». وكورس التأسيس فيه " +
+      arDigits(String(foundationPublishedLessons)) +
+      " دروس منشورة من " +
+      arDigits(String(foundationLessons)) +
+      " (التحليل البعدي · الكثافة والوزن النوعي)، فاللي بيسجل بيلاقي درس منشور يتفرّج عليه جواه. والمنصة كلها فيها " +
       publishedCount +
-      " دروس منشورة على مستوى المنهج كله، ومفيش واحدة منها جوه كورس التأسيس لأن دروسه مسودات. فالمتعلّم بيسجل في كورس ومفيش درس منشور يتفرّج عليه جواه.",
+      " درس منشور.",
   },
   {
     n: 3,
