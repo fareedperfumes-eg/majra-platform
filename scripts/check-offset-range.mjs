@@ -82,8 +82,10 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   if ((okind === "ok" || okind === "bare_zero") && !excerpt)
     {
       // الصيغة من العمود لو مكتوبة؛ schemeOf بقت fallback بيتعدّ، مش مصنّف صامت.
-      const sch = schemeOf(ch);
       const col = (c[17] || "").trim();
+      const SCHEMES = new Set(["single_page", "section_page", "appendix_page", "composite", "chapter_page", "book_page"]);
+      // الصيغة من العمود صريحة — اللي قاس الصف شاف الوثيقة. schemeOf fallback للصفوف القديمة بس.
+      const sch = SCHEMES.has(col) ? col : schemeOf(ch);
       if (!col || col === "unclear") schemeStat.fallback++;
       else if (col === sch) schemeStat.agree++;
       else schemeStat.disagree++;
@@ -139,7 +141,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       // مسار المدى المطبوع: المرجع بصيغة الوثيقة (فصل-صفحة زي «630-4.25» أو «16A-1» أو «2»).
       // البادئة بتتحدد من صفوف الحاكم نفسها (الأطول أولًا)، عشان «954-956» تفضل مدى صفحات
       // و«630-4.25» تبقى فصل-صفحة — من غير تخمين على شكل المرجع.
-      const partTokEarly = /(II\.\d+)-(\d+)/.exec(refN);
+      const partTokEarly = /(II\.\d+|\d+\.\d+)-(\d+)/.exec(refN);
       const prRows = rsAll.filter((r) => typeof r.pfPre === "string");
       if (prRows.length && !partTokEarly) {
         const pres = [...new Set(prRows.map((r) => r.pfPre))].sort((a, b) => b.length - a.length);
@@ -171,6 +173,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       }
       const appx = /(\d{1,2}A)/.exec(refN)?.[1];
       let scheme, page, pEnd = page, key = null;
+      const compTok = /(\d+\.\d+)-(\d+)/.exec(refN);
       const partTok = /(II\.\d+)-(\d+)/.exec(refN);
       const dot = /ص\s*(\d+)\.(\d+)/.exec(refN);
       const lett = /ص\s*([A-Za-z])-(\d+)/.exec(refN);
@@ -178,6 +181,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(refN), one = /ص\s*(\d+)/.exec(refN);
       const hasSectionRows = rs.some((r) => r.scheme === "section_page") || secCodes.has(code);
       if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(refN); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
+      else if (compTok) { scheme = "section_page"; key = compTok[1]; page = pEnd = +compTok[2]; }
       else if (partTok) { scheme = "section_page"; key = partTok[1]; page = pEnd = +partTok[2]; }
       else if (lett) { scheme = "appendix_page"; key = lett[1].toUpperCase(); page = pEnd = +lett[2]; }
       else if (dot) { scheme = "section_page"; key = dot[1]; page = pEnd = +dot[2]; }
