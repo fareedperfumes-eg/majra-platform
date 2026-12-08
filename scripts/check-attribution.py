@@ -12,6 +12,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAN = os.path.join(ROOT, "docs", "source-manifest.csv")
 TYPES = {"concept", "rule", "number", "example", "mistake", "check"}
 AR = "٠١٢٣٤٥٦٧٨٩"
+# الفصول المُرحَّلة — تُضاف واحدًا واحدًا، ولا تُحذف إلا بتراجع مُعلن.
+STRICT_CHAPTERS = {
+    "v1/ch07", "v1/ch08", "v1/ch09", "v1/ch10", "v1/ch11",
+}
 
 def codes():
     out = set()
@@ -92,10 +96,11 @@ def check_one(arg):
             fail(f"{uid}: مدى بشرطة بدل «من … إلى …»")
 
     print(f"{vol}/{ch}: {len(cards)} بطاقة · {len(titles)} عنوانًا فريدًا")
-    # سياسة الصرامة: v1 وحدها مُرحَّلة إلى المعيار الكامل (إسناد مطبوع · أرقام هندية · جسم ≥ 200).
-    # الفصول غير المُرحَّلة (v3 · v8 · v9 …) تُعرض ملاحظاتها WARN ولا تُفشَّل: فاحص يُفشل فصلًا
-    # سليمًا بمعيار كُتب بعده يجعل صاحبه يزيّف ليعبُره، وذلك أسوأ من غياب الفحص.
-    strict = vol == "v1"
+    # قائمة الفصول المُرحَّلة إلى المعيار الكامل (إسناد مطبوع · أرقام هندية · جسم ≥ 200).
+    # تُضاف كل فصل هنا في الكوميت الذي يسلّمه، فالإعفاء مؤقت وله طريق ترقية واضح:
+    # فصل غير مذكور هنا ملاحظاته WARN ولا يُفشَّل، وفصل مذكور يُفشَّل على أي مخالفة.
+    strict = f"{vol}/{ch}" in STRICT_CHAPTERS
+    print(("المعيار: كامل (فصل مُرحَّل)" if strict else "المعيار: WARN (فصل غير مُرحَّل — يُضاف إلى STRICT_CHAPTERS عند ترحيله)"))
     if bad:
         for b in bad:
             print(("✗ " if strict else "WARN ") + b)
