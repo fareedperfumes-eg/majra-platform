@@ -263,7 +263,10 @@ for (const c of cards) {
     // حكم المالك: رقم الصفحة المؤهَّل يحمل الباب الفرعي جواه (36.2-1 = الجزء 36 الباب 2 ص 1)،
     // فهو استشهاد كامل بذاته. واسم الباب قبل أول · يكفي. مش لازم الاتنين مع بعض.
     const qualifiedPage = /ص\s*\d+(?:\.\d+)?-\d+/.test(ref);
-    const named = qualifiedPage || [...multiOffset.get(code)].some(ch => head.includes(ch)) || sectionRe.test(head);
+    // صيغة القوس: «كود 262 · ص 255 (الباب ١٠)» — الاسم لازم يطابق صفًا موجودًا لنفس الكود.
+    const paren = /[(\u0028]\s*([^)\u0029]{2,40})\s*[)\u0029]/.exec(ref);
+    const parenOK = !!paren && [...multiOffset.get(code)].some(chName => chName.includes(paren[1].trim()) || paren[1].trim().includes(chName));
+    const named = qualifiedPage || parenOK || [...multiOffset.get(code)].some(ch => head.includes(ch)) || sectionRe.test(head);
     if (!named) multiBad.push(`${c.unit_id}(كود ${code})`);
   }
 }
@@ -338,7 +341,13 @@ const numBad = [];
 for (const c of cards) {
   const text = `${c.title} ${c.body}`;
   for (const [re, why] of NUMBER_WORDS) if (re.test(text)) numBad.push(`${c.unit_id}: ${why}`);
-  if (/\d\s*-\s*\d/.test(text)) numBad.push(`${c.unit_id}: شرطة بين رقمين (اكتب «من … إلى …»)`);
+  // أسماء المستندات فيها شرطة جوّه الاسم (جدول 5-1 · EM 1110-2-1417 · F1-01) — تتشال قبل الاختبار،
+  // لأن تحويلها لـ«من … إلى …» بيخرّب الرقم نفسه.
+  const stripped = text
+    .replace(/(جدول|شكل|الشكل|معادلة|المعادلة|جدول رقم|قسم|بند)\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
+    .replace(/\b(EM|TM|ER|EP|FHWA|USBR|HEC|TR|CPD|DS|FEMA|NFPA|ACI|ASCE|ISO|EN|BS|DIN|OSHA)\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
+    .replace(/\b[A-Z]{1,3}\d?-\d+[A-Za-z]?\b/g, " ");
+  if (/\d\s*-\s*\d/.test(stripped)) numBad.push(`${c.unit_id}: شرطة بين رقمين (اكتب «من … إلى …»)`);
 }
 numBad.length ? bad(8, numBad.join(" | ")) : ok(8, "لا أرقام بالكلمات ولا شرطة بين رقمين في العنوان أو الجسم");
 
