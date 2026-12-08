@@ -91,7 +91,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
       else schemeStat.disagree++;
       const pfE = edgeOf((c[24] || "").trim()), ptE = edgeOf((c[25] || "").trim());
       const pfPre = pfE && ptE && pfE.pre === ptE.pre && pfE.n <= ptE.n ? pfE.pre : null;
-      rows.get(code).push({ pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
+      rows.get(code).push({ key: (c[27] || "").trim(), pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
     }
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
@@ -214,7 +214,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         continue;
       }
       let cand = rs.filter((r) => r.scheme === scheme);
-      if (key) cand = cand.filter((r) => r.ch.includes(key));
+      if (key) cand = cand.filter((r) => (r.key ? r.key === key : r.ch.includes(key)));
       if (!cand.length) {
         if (rs.some((r) => !r.col || r.col === "unclear")) {
           st.schemeUnverified++;
