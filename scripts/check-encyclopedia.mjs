@@ -19,8 +19,8 @@ if (!argTarget || argTarget === "--all") {
   let redAll = 0, chAll = 0;
   for (const v of vols) {
     const chs = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))
-      // كل مجلد فصل، مش الأنماط: الملحق (apxA/apxB) ملف عادي، وأي اسم مش على النمط يطلع في التقرير بالاسم.
-      .filter(d => { try { return fsx.statSync(px.join(process.cwd(), "content/encyclopedia", v, d)).isDirectory(); } catch { return false; } })
+      // مجلدات الفصول تشمل الملحق (apx*) — والحاجة الوحيدة المستثناة هي مجلد الأشكال، وبتطلع في التقرير بالاسم.
+      .filter(d => { try { return fsx.statSync(px.join(process.cwd(), "content/encyclopedia", v, d)).isDirectory() && d !== "figures"; } catch { return false; } })
       .sort();
     let red = 0;
     for (const c of chs) {
