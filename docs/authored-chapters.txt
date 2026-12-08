@@ -6,3 +6,4 @@ v8/ch09
 v6/ch19
 v6/ch20
 v6/ch21
+v8/ch10

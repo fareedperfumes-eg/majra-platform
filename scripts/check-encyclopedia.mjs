@@ -33,7 +33,14 @@ if (!argTarget || argTarget === "--all") {
       if (/^RESULT: FAIL/m.test(out)) red += 1;
     }
     chAll += chs.length; redAll += red;
-    table.push({ vol: v, chapters: chs.length, red });
+    let circ = 0;
+    for (const c of chs) {
+      try {
+        const d = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
+        for (const card of d.cards || []) if (String(card.source_ref || "").trim().startsWith("المجلد")) circ += 1;
+      } catch {}
+    }
+    table.push({ vol: v, chapters: chs.length, red, circ });
   }
   // عدّاد الأكواد الوهمية أولًا: رقم واحد، ولو أكبر من صفر الفاحص يفشل.
   const manRaw = fsx.readFileSync(px.join(process.cwd(), "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "");
@@ -46,9 +53,9 @@ if (!argTarget || argTarget === "--all") {
     }
   }
   console.log(`أكواد وهمية: ${phantom.size}${phantom.size ? " — " + [...phantom.entries()].map(([k, n]) => `${k}(${n})`).join(" · ") : ""}`);
-  console.log("المجلد · الفصول · الأحمر");
-  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red}`);
-  console.log(`الإجمالي · ${chAll} · ${redAll}`);
+  console.log("المجلد · الفصول · الأحمر · دائري");
+  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ}`);
+  console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
   console.log(`البند · عدد الفصول: ${bands}`);
   process.exit(redAll || phantom.size ? 1 : 0);
@@ -149,7 +156,7 @@ for (const row of offsets) {
   else if (row.some(cell => String(cell).trim() === "غير متحقق")) offsetUnmeasured.add(code);
   else if (row.some(cell => String(cell).trim() === "بلا ترقيم مطبوع")) offsetUnmeasured.add(code);
 }
-const srcShape = /^كود\s+(\d+)\s+·\s+ص\s+\S.*$/;
+const srcShape = /^كود\s+(\d+)(?:\s+[^·]+)?\s+·\s+ص\s+\S.*$/;
 // تصنيف الوسوم الأربعة (قرار المالك):
 //   كود N · ص X  = مسند   |   فجوة · …  = فجوة معلنة   |   إرشاد · بلا إسناد = إرشادي مؤلَّف   |   انتقال = حدود نطاق
 const authoredPath = path.join(root, "docs/authored-chapters.txt");
