@@ -52,7 +52,9 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
 
       {t.note ? (
         <div className="rounded-xl border border-accent bg-surface p-4">
-          <p className="text-[12px] font-bold text-accent-strong">مكان محجوز، مش موضوع مكتمل</p>
+          {t.chapters === 0 ? (
+            <p className="text-[12px] font-bold text-accent-strong">مكان محجوز، مش موضوع مكتمل</p>
+          ) : null}
           <p className="mt-1 text-[13px] leading-7 text-ink">{t.note}</p>
         </div>
       ) : null}

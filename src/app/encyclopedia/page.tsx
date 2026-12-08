@@ -8,7 +8,7 @@ import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "الموسوعة",
-  description: `ثلاثة موضوعات في ثمانية مجلدات: السيول والفيضان · التحلية · المياه الجوفية (مكان محجوز) — ومعاها ملاحق المرجع المهني والقاموس. ${ar(encyclopediaStats.cards)} بطاقة تُقرأ فصولًا داخل المنصة.`,
+  description: `${ar(encyclopediaTopics.length)} موضوعات في ${ar(encyclopediaStats.volumes)} مجلدات: ${encyclopediaTopics.map((t) => t.titleAr).join(" · ")}. ${ar(encyclopediaStats.cards)} بطاقة تُقرأ فصولًا داخل المنصة.`,
 };
 
 /** عدّاد الموضوع: موضوع عنده فصول بيعدّ بطاقاته، وموضوع ناقص بيقول قد إيه إشارة عنده. */
@@ -59,7 +59,9 @@ export default function EncyclopediaIndex() {
 
           {t.note ? (
             <div className="rounded-xl border border-accent bg-surface p-4">
-              <p className="text-[12px] font-bold text-accent-strong">مكان محجوز، مش موضوع مكتمل</p>
+              {t.chapters === 0 ? (
+            <p className="text-[12px] font-bold text-accent-strong">مكان محجوز، مش موضوع مكتمل</p>
+          ) : null}
               <p className="mt-1 text-[13px] leading-7 text-ink">{t.note}</p>
             </div>
           ) : null}
