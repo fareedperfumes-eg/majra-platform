@@ -44,7 +44,7 @@
 | 72 | 72 USBR Small Canal Structures (1978).pdf |  | PDF 91 = ص68 · PDF 229 = ص206 · PDF 50 = ص27 | PDF 91 = ص68 · PDF 229 = ص206 · PDF 50 = ص27 | متحقق | library |
 | 73 | 73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf |  |  |  | غير متحقق | library |
 | 74 | 74 USBR Design of Small Dams (3rd ed).pdf |  | PDF 452 = ص408 | PDF 452 = ص408 | متحقق | library |
-| 75 | 75 USBR Linings for Irrigation Canals (1976).pdf |  | PDF 24 = ص11 · PDF 80 = ص67 · PDF 136 = ص125 | PDF 24 = ص11 · PDF 80 = ص67 · PDF 136 = ص125 | متحقق | library |
+| 75 | 75 USBR Linings for Irrigation Canals (1976).pdf |  | PDF = المطبوع + 13 (المتن) · +11 (الحد عند PDF 99–100) | قياس المكتبة ٨ ديسمبر: +13 للمتن · +11 عند PDF ٩٩–١٠٠ | متحقق | library |
 | 76 | 76 USBR Joint Spacing for Concrete Structures (2016).pdf |  | PDF 19 = ص14 · PDF 32 = ص27 | PDF 19 = ص14 · PDF 32 = ص27 · PDF 6 = ص1 · PDF 18 = ص13 · PDF 31 = ص26 | متحقق | library |
 | 77 | 77 USBR Concrete Manual (8th ed).pdf |  | PDF 132 = ص96 (+36) · PDF 330 = ص296 (+34) · PDF 528 = ص496 (+32) | PDF 132 = ص96 (+36) · PDF 330 = ص296 (+34) · PDF 528 = ص496 (+32) | متحقق | library |
 | 78 | 78 USBR Drainage Manual (1978).pdf |  | PDF 237 = ص218 · PDF 331 = ص312 | PDF 237 = ص218 · PDF 331 = ص312 | متحقق | library |

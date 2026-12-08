@@ -1,3 +1,4 @@
+# الإزاحة = PDF − المطبوع، يعني المطبوع = PDF − الإزاحة. مثال: صف ٢٥٤ إزاحته +16، فـPDF 40 = ص 24.
 code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 ﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 108,108 FHWA HDS-6 — الجزء 1,1,PDF = المطبوع + 62,§1.2 ص1.4–1.7 (e1) · eye,غير متحقق,,writer,PDF = المطبوع + 62,,,,,
@@ -82,7 +83,7 @@ code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,lib
 72,72 USBR Small Canal Structures (1978).pdf,,PDF 91 = ص68 · PDF 229 = ص206 · PDF 50 = ص27,PDF 91 = ص68 · PDF 229 = ص206 · PDF 50 = ص27,متحقق,,library,,+23,,,,
 73,73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf,,,,غير متحقق,,library,,—,,,,
 74,74 USBR Design of Small Dams (3rd ed).pdf,,PDF 452 = ص408,PDF 452 = ص408,متحقق,,library,,+44,,,,
-75,75 USBR Linings for Irrigation Canals (1976).pdf,,PDF 24 = ص11 · PDF 80 = ص67 · PDF 136 = ص125,PDF 24 = ص11 · PDF 80 = ص67 · PDF 136 = ص125,متحقق,,library,,+13 ثم +11,,,,
+75,75 USBR Linings for Irrigation Canals (1976).pdf,,PDF = المطبوع + 13 (المتن) · +11 (الحد عند PDF 99–100),قياس المكتبة ٨ ديسمبر: +13 للمتن · +11 عند PDF ٩٩–١٠٠,متحقق,,library,,+13 ثم +11,,,,
 76,76 USBR Joint Spacing for Concrete Structures (2016).pdf,,PDF 19 = ص14 · PDF 32 = ص27,PDF 19 = ص14 · PDF 32 = ص27 · PDF 6 = ص1 · PDF 18 = ص13 · PDF 31 = ص26,متحقق,,library,,+5,+5 على ٢٧ صفحة متتالية (قياس المكتبة),,,
 77,77 USBR Concrete Manual (8th ed).pdf,,PDF 132 = ص96 (+36) · PDF 330 = ص296 (+34) · PDF 528 = ص496 (+32),PDF 132 = ص96 (+36) · PDF 330 = ص296 (+34) · PDF 528 = ص496 (+32),متحقق,,library,,+37 في أول الملف ثم يتناقص,,,,
 78,78 USBR Drainage Manual (1978).pdf,,PDF 237 = ص218 · PDF 331 = ص312,PDF 237 = ص218 · PDF 331 = ص312,متحقق,,library,,+19,,,,

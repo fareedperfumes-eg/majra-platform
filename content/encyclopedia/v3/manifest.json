@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 16,
- "card_count": 875,
+ "card_count": 854,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -47,7 +47,7 @@
    "file": "ch02/cards.json",
    "title_ar": "جمع البيانات وتدقيقها",
    "title_en": "Data Collection and Quality Control",
-   "count": 60
+   "count": 46
   },
   {
    "order": 3,
@@ -55,7 +55,7 @@
    "file": "ch03/cards.json",
    "title_ar": "التجانس وفحص السلاسل",
    "title_en": "Homogeneity and Series Testing",
-   "count": 52
+   "count": 45
   },
   {
    "order": 4,

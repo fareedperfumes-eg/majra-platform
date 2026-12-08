@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 18,
- "card_count": 1592,
+ "card_count": 1573,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -118,7 +118,7 @@
    "file": "ch11/cards.json",
    "title_ar": "نظرية وحدة الهيدروغراف",
    "title_en": "Unit Hydrograph Theory",
-   "count": 105
+   "count": 86
   },
   {
    "order": 12,
