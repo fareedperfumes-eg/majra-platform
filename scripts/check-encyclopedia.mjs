@@ -1043,6 +1043,10 @@ if (emptySha6) notes.push(`المانيفست: ${emptySha6} صفًا بلا بص
 const bodyCodeBad = [];
 for (const c of cards) {
   if (isGapAcq(c)) continue;
+  // إثبات الغياب مالوش صفحة بطبيعته: «الوثيقة مش بتشرح X» مستحيل يتقال بصفحة.
+  // والاستثناء مش تسهيل — البطاقة اللي بتذكر الكود أقوى من اللي بتذكر اسم الوثيقة،
+  // لأن الكود بيربط بالمانيفست والبصمة.
+  if (isAbsence(c)) continue;
   const text = `${c.title} ${c.body}`;
   for (const m of text.matchAll(/كود\s+(\d+)/g)) {
     // الصفحة تتحسب موجودة لو هي في نفس الاستشهاد — مش لازم ملزوقة بالكود.

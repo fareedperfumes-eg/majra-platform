@@ -22,9 +22,9 @@
   "v9/ch10"
  ],
  "citation_only": 1,
- "head_sha": "404e7e666994703dd4b1b2388180650d4ba12a96",
+ "head_sha": "a406cd4d4cbd8e102d3c115353baa100ee6bd44f",
  "origin_main_sha": "719660093f13c88961658e60447764a25b70a1e9",
- "checker_sha256": "78b35ba2a43e67a34b4c8382853f9f983ba3996eda1ad8fdc346323ee179ccd4",
+ "checker_sha256": "558b52f90926a04acfc301e67a8ccb6d8c31093b74ce29b3c121ac19d67bd916",
  "baselines": {
   "check-offsets": {
    "fail": 424,
