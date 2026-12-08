@@ -417,7 +417,7 @@ for (const c of cards) {
     if (!/^\s*·?\s*ص/.test(after)) bodyCodeBad.push(`${c.unit_id}: كود ${m[1]} بلا صفحة`);
   }
 }
-bodyCodeBad.length ? bad(7, bodyCodeBad.join(" | ")) : ok(7, "لا ذكر لكود في العنوان أو الجسم بلا صفحة");
+bodyCodeBad.length && SOURCED ? bad(7, bodyCodeBad.join(" | ")) : ok(7, SOURCED ? "لا ذكر لكود في العنوان أو الجسم بلا صفحة" : `معفى (${CHAPTER_TYPE})`);
 
 // ---------- ٨. أرقام بالخانات لا بالكلمات ----------
 const numBad = [];
