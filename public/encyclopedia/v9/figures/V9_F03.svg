@@ -1,26 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" font-family="system-ui, sans-serif">
-  <rect width="820" height="520" fill="#fbfcfd"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" font-family="system-ui, sans-serif">
+  <rect width="820" height="560" fill="#fbfcfd"/>
   <line x1="60" y1="92" x2="760" y2="92" stroke="#8a7f68" stroke-width="2"/>
-  <text x="72" y="84" font-size="14" fill="#8a7f68">سطح الأرض</text>
+  <text x="72" y="84" font-size="17" fill="#8a7f68">سطح الأرض</text>
   <rect x="60" y="92" width="700" height="118" fill="#f0e7d5"/>
-  <text x="748" y="116" font-size="15" fill="#6b5c3e" text-anchor="end">رمل وحصى · خزان حر</text>
+  <text x="748" y="116" font-size="17" fill="#6b5c3e" text-anchor="end">رمل وحصى · خزان حر</text>
   <line x1="60" y1="152" x2="760" y2="152" stroke="#1f5f8b" stroke-width="3"/>
   <polygon points="300,152 288,140 288,164" fill="#1f5f8b"/>
-  <text x="76" y="146" font-size="15" fill="#1f5f8b">منسوب الماء</text>
   <rect x="60" y="210" width="700" height="56" fill="#cdd6dd"/>
-  <text x="748" y="246" font-size="15" fill="#4a5a68" text-anchor="end">طبقة قليلة النفاذية</text>
+  <text x="748" y="246" font-size="17" fill="#4a5a68" text-anchor="end">طبقة قليلة النفاذية</text>
   <rect x="60" y="266" width="700" height="124" fill="#e3eef7"/>
-  <text x="748" y="378" font-size="15" fill="#2c4a63" text-anchor="end">خزان محصور</text>
+  <text x="748" y="378" font-size="17" fill="#2c4a63" text-anchor="end">خزان محصور</text>
   <line x1="215" y1="200" x2="760" y2="200" stroke="#8a5a9a" stroke-width="3" stroke-dasharray="9 5"/>
-  <text x="76" y="194" font-size="14" fill="#8a5a9a">السطح البيزومتري</text>
   <g stroke="#2b3a45" stroke-width="5">
     <line x1="230" y1="92" x2="230" y2="390"/>
   </g>
-  <text x="238" y="70" font-size="15" fill="#2b3a45">بئر في الخزان الحر</text>
+  <text x="238" y="70" font-size="17" fill="#2b3a45">بئر في الخزان الحر</text>
   <g stroke="#2b3a45" stroke-width="5">
     <line x1="560" y1="92" x2="560" y2="390"/>
   </g>
   <line x1="550" y1="200" x2="570" y2="200" stroke="#1f5f8b" stroke-width="6"/>
-  <text x="548" y="70" font-size="15" fill="#2b3a45" text-anchor="end">بئر ارتوازي</text>
-    <text x="410" y="452" font-size="16" fill="#5d5340" text-anchor="middle">الخزان الحر سطحه منسوب الماء · الخزان المحصور رأسه السطح البيزومتري</text>
+  <text x="548" y="70" font-size="17" fill="#2b3a45" text-anchor="end">بئر ارتوازي</text>
+      <line x1="80" y1="470" x2="150" y2="470" stroke="#1f5f8b" stroke-width="3"/>
+  <text x="162" y="477" font-size="17" fill="#1f5f8b">منسوب الماء</text>
+  <line x1="380" y1="470" x2="450" y2="470" stroke="#8a5a9a" stroke-width="3" stroke-dasharray="9 5"/>
+  <text x="462" y="477" font-size="17" fill="#8a5a9a">السطح البيزومتري</text>
+  <text x="410" y="524" font-size="17" fill="#5d5340" text-anchor="middle">الخزان الحر سطحه منسوب الماء · الخزان المحصور رأسه السطح البيزومتري</text>
 </svg>

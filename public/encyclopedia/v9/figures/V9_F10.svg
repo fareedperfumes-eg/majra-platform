@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="480" fill="#fdfbf6"/>
+<text x="410" y="40" font-size="19" fill="#2b3a45" text-anchor="middle">قانون دارسي · أسطوانة الاختبار</text>
+<rect x="120" y="170" width="520" height="160" fill="#e8dfc9" stroke="#6b5c3e" stroke-width="2"/>
+<text x="140" y="210" font-size="17" fill="#4a5a68">مساحة المقطع A</text>
+<text x="380" y="262" font-size="17" fill="#4a5a68" text-anchor="middle">وسط مسامي</text>
+<rect x="273" y="80" width="14" height="250" fill="#ffffff" stroke="#6b5c3e" stroke-width="1.5"/>
+<rect x="613" y="80" width="14" height="250" fill="#ffffff" stroke="#6b5c3e" stroke-width="1.5"/>
+<rect x="273" y="100" width="14" height="230" fill="#bfd8ea"/>
+<rect x="613" y="150" width="14" height="180" fill="#bfd8ea"/>
+<line x1="294" y1="100" x2="672" y2="100" stroke="#1f5f8b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="634" y1="150" x2="672" y2="150" stroke="#1f5f8b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="682" y1="100" x2="682" y2="150" stroke="#1f5f8b" stroke-width="2"/>
+<path d="M682 100 l-6 12 h12 z" fill="#1f5f8b"/>
+<path d="M682 150 l-6 -12 h12 z" fill="#1f5f8b"/>
+<text x="700" y="132" font-size="17" fill="#1f5f8b">Δh</text>
+<line x1="287" y1="392" x2="627" y2="392" stroke="#8a7f68" stroke-width="2"/>
+<path d="M287 392 l12 -6 v12 z" fill="#8a7f68"/>
+<path d="M627 392 l-12 -6 v12 z" fill="#8a7f68"/>
+<text x="457" y="418" font-size="17" fill="#8a7f68" text-anchor="middle">L</text>
+<line x1="660" y1="250" x2="740" y2="250" stroke="#2c4a63" stroke-width="2.5"/>
+<path d="M740 250 l-14 -7 v14 z" fill="#2c4a63"/>
+<text x="700" y="236" font-size="17" fill="#2c4a63" text-anchor="middle">Q</text>
+<text x="410" y="458" font-size="17" fill="#5d5340" text-anchor="middle">v = −K dh/dl · Q = v A</text>
+</svg>

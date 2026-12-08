@@ -21,8 +21,8 @@
   "mistake",
   "check"
  ],
- "chapter_count": 2,
- "card_count": 216,
+ "chapter_count": 3,
+ "card_count": 324,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -39,6 +39,14 @@
    "file": "ch02/cards.json",
    "title_ar": "الجيولوجيا والهيدروجيولوجيا",
    "title_en": "Geology and Hydrogeology",
+   "count": 108
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "السريان الجوفي",
+   "title_en": "Groundwater Flow",
    "count": 108
   }
  ]
