@@ -102,11 +102,22 @@ function pageNumberOf(raw) {
   return Number.isFinite(n) ? n : null;
 }
 /** «ص 2-2» / «Page 2-15» / «16A-1» → { key: "2" | "16A" | null, page: 2 }. مش مفهوم → null. */
-function parsePageLocator(raw) {
+function parsePageLocator(raw, spans) {
   const s = dashNorm(String(raw).replace(/^(?:page|p\.|ص|صفحة)\s*/i, ""));
   if (!s) return null;
-  const keyed = s.match(/^([A-Za-z]?\d+[A-Za-z]?|[IVX]+\.\d+)-(.+)$/);
-  if (keyed && Number.isFinite(Number(keyed[2]))) return { key: keyed[1], page: Number(keyed[2]) };
+  // المفتاح ممكن يكون حرف واحد (D · E) أو فيه شرطة جواه (634-4 في NEH 634 الباب ٤).
+  // فبيتحسم من مفاتيح الكود المسجّلة: أطول مفتاح بادئة هو اللي يتاخد.
+  // من غير كده «634-4.2» تبقى مفتاح 634 وصفحة 4.2 — رقم مش موجود في الوثيقة.
+  if (spans && spans.size) {
+    for (const k of [...spans.keys()].sort((a, b) => b.length - a.length)) {
+      if (k && s.startsWith(`${k}-`)) {
+        const rest = s.slice(k.length + 1);
+        if (/^\d+(\.\d+)?$/.test(rest)) return { key: k, page: Number(rest) };
+      }
+    }
+  }
+  const keyed = s.match(/^([A-Za-z]?\d+[A-Za-z]?|[A-Za-z]|[IVX]+\.\d+)-(.+)$/);
+  if (keyed && /^\d+(\.\d+)?$/.test(keyed[2])) return { key: keyed[1], page: Number(keyed[2]) };
   if (/^\d+(\.\d+)?$/.test(s)) return { key: null, page: Number(s) };
   return null;
 }
@@ -458,9 +469,9 @@ for (const s of seasons) {
       // الصفحة بتتقري زي ما هي مطبوعة. «2-2» لو اتشالت منها غير الأرقام تبقى 22 — رقم مش في الوثيقة.
       const pageField = x.page != null ? String(x.page) : null;
       const printedRaw = x.printed ? String(x.printed) : (pageField || ((src.match(/ص\s*([\d\u0660-\u0669][\d\u0660-\u0669.\-]*)/) || [])[1] || null));
-      const loc = printedRaw ? parsePageLocator(printedRaw) : null;
       // البوابة بتشتغل على كود مهيكل بس: رقم في جملة مش تعريف بكود.
       const spans = sCode ? OFFSETS.keyed.get(sCode) : null;
+      const loc = printedRaw ? parsePageLocator(printedRaw, spans) : null;
       if (printedRaw && !loc) unparsedPage.push(`${tag}: صف ${x.v} صفحة «${printedRaw}» — الشكل مش مفهوم (المتوقع: 24 · 2-2 · 16A-1 · II.5-45)`);
       else if (loc && loc.key == null && sCode && spans && spans.size) {
         const k0 = [...spans.keys()][0];
