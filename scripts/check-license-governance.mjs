@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // بوابة مسار الترخيص: بصمة الحاكم · قاعدة طي الأكواد المكررة · مقارنة المانيفست بالحاكم.
 // بتفشل عند أي اختلاف — ومبتصلحش حاجة.
+import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { readCsvObjects } from "./lib/csv.mjs";
@@ -89,7 +90,7 @@ if (unknownLabels.length) {
   let held = [];
   try {
     const raw = fs.readFileSync(heldFile, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim()).slice(1);
-    held = raw.map((l) => l.split(",")[0].replace(/"/g, "").trim()).filter(Boolean);
+    held = raw.map((l) => (parseCsvLine(l)[0] || "").trim()).filter(Boolean);
   } catch { /* مفيش ملف = مفيش موقوفين */ }
   if (held.length) {
     // الحكم المقفول بقرار مسجّل في الحاكم مش فشل: الصنف والحجة والصفحة مكتوبين.
@@ -97,10 +98,10 @@ if (unknownLabels.length) {
     const gov = new Map();
     try {
       const g = fs.readFileSync(path.join(root, "docs/license-governor-464.csv"), "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
-      const gh = g[0].split(",").map((h) => h.trim());
+      const gh = parseCsvLine(g[0]).map((h) => h.trim());
       const ic = gh.indexOf("code"), icl = gh.indexOf("license_class"), ics = gh.indexOf("class_source"), iu = gh.indexOf("unknown_reason");
       for (const l of g.slice(1)) {
-        const cells = l.split(",");
+        const cells = parseCsvLine(l);
         const c = (cells[ic] || "").trim();
         if (!c) continue;
         gov.set(c, { cls: (cells[icl] || "").trim(), why: (cells[ics] || "").trim(), reason: (cells[iu] || "").trim() });

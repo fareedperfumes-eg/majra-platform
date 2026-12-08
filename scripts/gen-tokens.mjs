@@ -87,6 +87,10 @@ const manifestPath = resolve(root, "public/fonts/manifest.json");
 if (existsSync(manifestPath)) {
   const faces = JSON.parse(readFileSync(manifestPath, "utf8"));
   const base = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
+// البادئة الفاضية مش تفصيلة: مسارات الخطوط بتتكتب من غير /majra-platform/ فبترجع 404
+// على GitHub Pages، والصفحة بتقع على خط احتياطي — وcheck-links مش شايفها لأنها مسارات
+// جوّه CSS مش <a href>. فالتوليد بيقولها بصوت عالي بدل ما يسكت.
+if (!base) console.warn("⚠ NEXT_PUBLIC_BASE_PATH فاضي: مسارات الخطوط هتتكتب من غير البادئة وترجع 404 على GitHub Pages. ابني بـ NEXT_PUBLIC_BASE_PATH=/majra-platform");
   const faceCss = faces
     .map(
       (f) => `@font-face {
