@@ -2,6 +2,10 @@ import type { Lesson } from "@/lib/types";
 import { activatedSludgeTrainLesson } from "@/data/lesson-activated-sludge-train";
 import { pondsSmallInstallationsLesson } from "@/data/lesson-ponds-small";
 import { tricklingFilterTrainLesson } from "@/data/lesson-trickling-filter-train";
+import { barScreensLesson } from "@/data/lesson-bar-screens";
+import { screenDesignComminutorsLesson } from "@/data/lesson-screen-design-comminutors";
+import { gritChambersLesson } from "@/data/lesson-grit-chambers";
+import { flotationFlocculationLesson } from "@/data/lesson-flotation-flocculation";
 import { imhoffPackageLesson } from "@/data/lesson-imhoff-package";
 import { septicTanksLesson } from "@/data/lesson-septic-tanks";
 import { moundSystemsLesson } from "@/data/lesson-mound-systems";
@@ -64,6 +68,10 @@ export const lessons: Lesson[] = [
   pondsSmallInstallationsLesson,
   activatedSludgeTrainLesson,
   tricklingFilterTrainLesson,
+  barScreensLesson,
+  screenDesignComminutorsLesson,
+  gritChambersLesson,
+  flotationFlocculationLesson,
   imhoffPackageLesson,
   septicTanksLesson,
   moundSystemsLesson,
