@@ -16,8 +16,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { buildTokens, applyTokens, unknownTokens } from "./lib/manifest-tokens.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+// قيم محسوبة: البطاقة اللي بتعدّ المكتبة بتتقادم أول ما المكتبة تكبر، والبوابة
+// مش هتمسكها لأنها بتفحص الاستشهادات مش الأرقام عن الريبو. فالحساب هنا وقت البناء،
+// من نفس الملفات اللي البوابة بتقراها — والرقم الغلط يبقى مستحيل مش مكتوب بإيد.
+const TOKENS = buildTokens(ROOT);
 const SRC = path.join(ROOT, "content/encyclopedia");
 const OUT_DATA = path.join(ROOT, "public/data/encyclopedia");
 const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check"]);
@@ -79,14 +85,16 @@ for (const dir of vols) {
       if (!TYPES.has(c.type)) fail(`${where}: نوع غير معروف ${c.type}`);
       if (seen.has(c.unit_id)) fail(`${where}: unit_id مكرر ${c.unit_id}`);
       seen.add(c.unit_id);
-      pub.push({ id: c.unit_id, type: c.type, title: c.title, body: c.body ?? "", figure: c.figure || undefined });
+      const unk = unknownTokens(c.body);
+      if (unk.length) fail(`${where}: توكن مش معروف ${unk.join(" · ")} — الرقم المحسوب بيتكتب {{…}}، والتوكن الغلط ميطلعش حرفيًا على الصفحة`);
+      pub.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined });
       // كود 39 = AASHTO MBE طبعة 2011 (مؤرشفة): HEC-22 الرابعة (فبراير ٢٠٢٤) استبدلتها.
       // العبارة بتتضاف على مستوى سطر المصدر، مرة واحدة هنا، فبتغطي كل المجلدات.
       const srcCode = (/^كود\s+([0-9]+)/.exec(String(c.source_ref).trim()) || [])[1] || "";
       const sourceRef = srcCode === "39" && !String(c.source_ref).includes("طبعة مؤرشفة")
         ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
         : c.source_ref;
-      adm.push({ id: c.unit_id, type: c.type, title: c.title, body: c.body ?? "", figure: c.figure || undefined, source_ref: sourceRef });
+      adm.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef });
     }
     const payload = { v: man.volume, key, titleAr: ch.title_ar ?? data.title_ar ?? "", titleEn: ch.title_en ?? data.title_en ?? "", count: pub.length, cards: pub };
     const outDir = path.join(OUT_DATA, `v${man.volume}`);

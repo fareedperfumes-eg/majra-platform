@@ -422,6 +422,7 @@ const SOURCED = CHAPTER_TYPE === "sourced";
 const cardsPath = path.join(root, "content/encyclopedia", vol, ch, "cards.json");
 const manifestPath = path.join(root, "content/encyclopedia", vol, "manifest.json");
 const srcManifest = parseCsv(path.join(root, "docs/source-manifest.csv"));
+const LIC_COL = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("license");
 const offsets = parseCsv(path.join(root, "docs/page-offsets.csv"));
 
 const cardsDoc = JSON.parse(fs.readFileSync(cardsPath, "utf8"));
@@ -969,6 +970,24 @@ multiBad.length && SOURCED
 if (SOURCED && cards.length) {
   console.log(`ℹ رقم الوثيقة: متحقق ${numVerified} · غير مفحوص ${numUnchecked} · معلّق ${pendingCards.length}`
     + (pendingCards.length ? ` — ${pendingCards.slice(0, 6).join(" · ")}${pendingCards.length > 6 ? ` … و${pendingCards.length - 6}` : ""}` : ""));
+}
+
+// ---------- ١٣. توكن محسوب مجهول · قيمة ترخيص مش في الجدول ----------
+// الرقم المحسوب بيتكتب {{…}} والبناء بيستبدله. التوكن الغلط لو عدّى بيكتب نفسه
+// على الصفحة حرفيًا — والقارئ يشوف {{manifest.codez}} بدل رقم.
+{
+  const { unknownTokens, licenseBuckets } = await import("./lib/manifest-tokens.mjs");
+  const badTok = [];
+  for (const c of cards) for (const u of unknownTokens(c.body)) badTok.push(`${c.unit_id}: {{${u}}}`);
+  // التوكن الغلط غلط في أي فصل: البناء بيستبدل اللي يعرفه ويسيب الباقي حرفيًا على الصفحة.
+  if (badTok.length) bad(13, `توكن مش معروف: ${badTok.slice(0, 8).join(" · ")}`);
+  else ok(13, "كل توكن محسوب معروف");
+  {
+    const buckets = licenseBuckets(root);
+    const badLic = [...new Set(srcManifest.slice(1).map((r) => String(r[LIC_COL] || "").trim().toLowerCase()).filter((v) => !buckets.has(v)))];
+    if (badLic.length) bad(14, `قيمة ترخيص مش في docs/license-buckets.csv: ${badLic.map((v) => `«${v}»`).join(" · ")} — القيمة الجديدة بتدخل «أخرى» بصمت لو مفيش بوابة`);
+    else ok(14, `كل قيم الترخيص في الجدول (${buckets.size} قيمة)`);
+  }
 }
 
 // ---------- ١٢. نوع المحتوى مقابل إذن الترخيص ----------
