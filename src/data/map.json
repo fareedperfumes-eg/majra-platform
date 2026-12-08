@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T21:56:08.979Z",
+ "generated_at": "2026-12-08T21:57:25.307Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 34,
+  "units_with_video": 33,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -339,7 +339,7 @@
     {
      "code": "18-02",
      "title": "الأمواج البحرية",
-     "state": "video",
+     "state": "text",
      "ep": 2
     },
     {
@@ -422,12 +422,6 @@
     }
    ],
    "videoEps": [
-    {
-     "id": "co-s1-e2",
-     "n": 2,
-     "title": "الأمواج البحرية: موجة واحدة بتحكم كل حاجة بعدها",
-     "units": 1
-    },
     {
      "id": "co-s1-e3",
      "n": 3,
