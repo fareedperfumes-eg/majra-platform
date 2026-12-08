@@ -7,7 +7,7 @@
 06,book_page,footer,arabic-indic,0,yes,constant,,12 صفحة بأرقام عربية ٠-٩ في الفوتر، PDF = المطبوع,text_layer,ترقيم بالأرقام العربية (٠١٢٣) — كاشف الأرقام اللاتينية مايشوفهاش
 07,book_page,footer,arabic,0,yes,constant,,PDF 52 = 52 · PDF 103 = 103,text_layer,إزاحة موحدة +0
 09,unknown,none,unknown,,no,per_chapter,2;7;17,probe 6 صفحات: إزاحات متعددة 2;7;17 — محتاج تحديد نقط التحول,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
-10,unknown,none,unknown,,no,per_chapter,25;93,probe 6 صفحات: إزاحات متعددة 25;93 — محتاج تحديد نقط التحول,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+10,unknown,none,unknown,,,per_chapter,1:15|2:25,فوتر عربي هندي بشكل باب-صفحة: PDF 16 = «١-١» · PDF 26 = «١-٢» — الباب ١ +15 والباب ٢ +25,text_layer,الرقم المطبوع (باب · صفحة) مش صفحة متسلسلة. إزاحتان بفرق عشرة في نفس الوثيقة.
 11,book_page,footer,arabic-indic,8,yes,constant,,PDF 46 = ٣٨ · PDF 184 = ١٧٦ (drawn),drawn,أرقام عربية هندية في الفوتر
 12,no_pagination,none,none,,no,unknown,,probe: نص موجود ومفيش أرقام في أول/آخر ٣ سطور,text_layer,نسخة مكررة من 03 — نفس البصمة 13898bf24f (duplicate_of: 03)
 13,book_page,none,unknown,-70,yes,constant,,probe 6 صفحات: إزاحة -70 على 6 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
@@ -35,7 +35,7 @@
 36,book_page,header,arabic,-1280,yes,constant,,PDF 4 = 1284 · PDF 326 = 1606 · PDF 650 = 1930,text_layer,إزاحة موحدة -1280
 37,book_page,footer,arabic-indic,0,yes,constant,,PDF 4 = ٤ · PDF 16 = ١٦ (drawn),drawn,شرائح عرض — الرقم في مربع صغير وسط الفوتر «-N-»
 38,chapter_page,footer,arabic/composite/roman,32,yes,constant,,probe 6 صفحات: إزاحة 32 على 5 صفحات,text_layer,
-39,chapter_page,footer,dotted/roman,,unknown,unknown,,PDF 4 = IV · PDF 239 = 7-29 · PDF 476 = C,text_layer,
+39,chapter_page,footer,dotted/roman,,unknown,per_chapter,3:50,المتن يبدأ PDF 51 وفوتره «3-1» ⟵ الفصل ٣ إزاحته +50,text_layer,فرق خمسين صفحة بين الفصل التالت وباقي الوثيقة: أي حساب بإزاحة واحدة يطلع صفحة غلط بخمسين وساكت.
 40,book_page,footer,arabic,14,yes,constant,,PDF 86 = 72 · PDF 171 = 157,text_layer,إزاحة موحدة +14
 41,book_page,header,arabic,18,yes,constant,,PDF 298 = 280 · PDF 300 = 282 (drawn) · PDF 1-3 أغلفة بلا رقم,drawn,الجزء ١ بيبدأ من صفحة ١ فعلًا (مطبوع 1 = PDF 19) · يمتد لمطبوع 282 · ترويسة «Chemical Evolution of Natural Groundwater / Ch. 7» · 181 بطاقة على صفحات 16-189 كلها جوّه الجزء ده
 42,chapter_page,footer/header,arabic/composite,,no,per_chapter,96;103,probe 6 صفحات: إزاحات 96;103,text_layer,
@@ -64,7 +64,7 @@
 67,book_page,footer/header,arabic,6,yes,constant,,probe 6 صفحات: إزاحة 6 على 4 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
 68,chapter_page,footer/header,arabic/roman,9,yes,constant,,PDF 4 = IV · PDF 27 = 18 · PDF 53 = 44,text_layer,إزاحة موحدة +9
 69,chapter_page,footer/header,arabic/roman,9,yes,constant,,PDF 4 = IV · PDF 28 = 19 · PDF 55 = 46,text_layer,إزاحة موحدة +9
-70,book_page,header_left,arabic,6,yes,constant,,PDF 8 = 2 · PDF 14 = 8 · PDF 20 = 14,drawn,
+70,book_page,header_left,arabic,6,yes,constant,,PDF 7 فوتره «1» ⟵ +6 · PDF 8 = 2 · PDF 14 = 8 · PDF 20 = 14,drawn,
 71,book_page,header_left,arabic,24,yes,constant,,PDF 80 = 56 · PDF 104 = 80,drawn,الرقم في الترويسة فوق، مش في الفوتر
 72,book_page,header,arabic,23,yes,constant,,PDF 229 = 206 · PDF 456 = 433,text_layer,إزاحة موحدة +23
 73,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
@@ -235,7 +235,7 @@
 243,book_page,footer,arabic,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 4 صفحات,text_layer,
 244,book_page,footer,roman,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
 245,chapter_page,footer,composite,,no,per_chapter,roman:+2;1:+12,PDF 3 = i · PDF 12 = x · PDF 20 = 1-8,drawn,مقدمات رومانية بإزاحة مختلفة عن المتن
-246,book_page,footer,arabic,,unknown,unknown,,PDF 307 = 279,text_layer,
+246,book_page,footer,arabic,-28,yes,constant,,PDF 307 = 279 ⟵ المتن −28 · المقدمة بترقيم روماني,text_layer,الإزاحة للمتن؛ المقدمة سلسلة رومانية مستقلة.
 247,no_pagination,none,none,,unknown,unknown,,PDF 1 و2 مفيش فيهم أي رقم صفحة (اترسموا واتقروا),drawn,ورقة تصحيحات؛ الأرقام اللي جوّاها أرقام الكتاب الأم
 248,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 4 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
 249,chapter_page,footer,composite,,unknown,unknown,,PDF 36 = II-20 · PDF 71 = I-1,text_layer,
@@ -247,7 +247,7 @@
 256,chapter_page,footer,composite,8,yes,constant,,PDF 22 = 16-14 · PDF 23 = 16-15 · PDF 3 = 16-i,drawn,
 257,chapter_page,footer,composite,,unknown,unknown,,PDF 14 = 0.5 · PDF 27 = B–1,text_layer,
 258,chapter_page,footer,composite,4,yes,constant,,probe 6 صفحات: إزاحة 4 على 5 صفحات,text_layer,
-259,chapter_page,footer,composite/roman,,unknown,unknown,,PDF 42 = «B - 3» (ملحق B، بمسافات حوالين الشرطة) · لقطة: docs/footers/259-pdf42-printed-B-3.png,text_layer,الترقيم ملحق-رقم: B-1 · B-2 · B-3. الاستشهاد «ص 4» مش موجود في الترقيم ده — إما B-4 أو رقم غلط.
+259,chapter_page,footer,composite/roman,,,shift_inside_document,المتن:7|ملحق B:39,رِندرة الصفحة نفسها: PDF 11 فوتره «4» وPDF 12 فوتره «5» — المتن +7 مؤكد على صفحتين متتاليتين · ملحق B يبدأ من جديد عند B-3 (PDF 42) = +39,text_layer,قياس من الرِندرة مش من الطبقة النصية. المتن (نماذج التسلل التجريبية: كوستياكوف · هورتون · ميزينسيف · SCS) ثم ملاحق A/B/C بترقيم مستقل.
 260,chapter_page,footer,arabic/roman,2,yes,constant,,PDF 4 = ii · PDF 116 = 114 · PDF 231 = 229,text_layer,إزاحة موحدة +2
 261,chapter_page,footer,composite,,,per_chapter,3:32|6:63|8:123,الفصل 3 يبدأ PDF 32 · الفصل 6 يبدأ PDF 63 (6-3 = PDF 66) · الفصل 8 يبدأ PDF 124 (8-1) و8-11 = PDF 134,library,الإزاحة لكل فصل مش ثابتة: +123 مقيسة على الفصل 8 بس. وثيقة N-M إزاحتها لكل فصل — إزاحة واحدة عليها تخمين شكله قياس.
 262,book_page,header,arabic,44/45,no,shift_inside_document,45 حتى PDF 292 ثم 44 من PDF 293 (صفحة غير مرقّمة مزروعة) · الملاحق بترقيمها (10-1 · A-18),PDF 50 = 5 · PDF 100 = 55 · PDF 200 = 155 · PDF 286 = 241 · PDF 301 = 257 · PDF 400 = 356 · PDF 500 = 456 (text_layer),text_layer,الرقم في الترويسة (يمين أو شمال) مش الفوتر · 392 صفحة مقروءة: 111 بإزاحة 45 و272 بإزاحة 44
