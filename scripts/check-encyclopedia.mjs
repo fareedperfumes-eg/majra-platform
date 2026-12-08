@@ -99,7 +99,62 @@ if (!argTarget || argTarget === "--all") {
     if (r.startsWith("كود")) return "مسند";
     return r.split("·")[0].trim();
   };
+  // تقرير ad3ad-muhaddad: عدد محدَّد جنب اسم معدود في المتن — العائلة اللي بتتكشف ميكانيكيًا.
+  // البطاقة بتقول «أربعة أنواع» والوثيقة بتقول ستة. مش أحمر: WARN، والقراءة هي الحكم.
+  const NUMWORDS = new Map([
+    ["اثنين", 2], ["اثنتين", 2], ["اثنان", 2], ["اثنتان", 2],
+    ["ثلاثة", 3], ["ثلاث", 3], ["أربعة", 4], ["أربع", 4],
+    ["خمسة", 5], ["خمس", 5], ["ستة", 6], ["ست", 6],
+    ["سبعة", 7], ["سبع", 7], ["ثمانية", 8], ["ثمان", 8],
+    ["تسعة", 9], ["تسع", 9], ["عشرة", 10], ["عشر", 10],
+  ]);
+  const NOUNS = ["أنواع", "أقسام", "علامات", "نقاط", "خطوات", "مراحل", "شروط", "حالات", "طرق",
+    "أساليب", "معايير", "عائلات", "فئات", "مستويات", "درجات", "أشكال", "عناصر", "مكونات", "مجموعات"];
+  const stripAffix = (t) => t.replace(/^وال/, "").replace(/^بال/, "").replace(/^كال/, "").replace(/^ال/, "")
+    .replace(/(ها|هم|هما|ه|نا|ي)$/, "");
+  const NOUNSET = new Set(NOUNS);
+  const isNumTok = (t) => {
+    const c = t.replace(/[^\u0660-\u0669\d]/g, "");
+    if (!c) return null;
+    const latin = c.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+    if (/^(?:[2-9]|10)$/.test(latin)) return Number(latin);
+    const w = stripAffix(t);
+    return NUMWORDS.has(w) ? NUMWORDS.get(w) : null;
+  };
+  const isNounTok = (t) => NOUNSET.has(stripAffix(t));
+  const tokensOf = (b) => String(b || "").split(/[\s،؛:.()«»"'\-–—/\\]+/).filter(Boolean);
+  const adad = [];
+  for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
+    const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
+    for (const card of doc.cards || []) {
+      const toks = tokensOf(card.body);
+      for (let i = 0; i < toks.length; i++) {
+        const n = isNumTok(toks[i]);
+        if (n === null) continue;
+        for (let j = Math.max(0, i - 3); j <= Math.min(toks.length - 1, i + 3); j++) {
+          if (j === i || !isNounTok(toks[j])) continue;
+          const at = Math.min(i, j);
+          adad.push({ v, id: card.unit_id, n, noun: stripAffix(toks[j]), ctx: toks.slice(Math.max(0, at - 4), at + 6).join(" ") });
+          break;
+        }
+      }
+    }
+  }
+  const adadByVol = new Map();
+  for (const a of adad) adadByVol.set(a.v, (adadByVol.get(a.v) || 0) + 1);
+  console.log(`تقرير ad3ad-muhaddad: ${adad.length} موضع في ${new Set(adad.map(a => a.id)).size} بطاقة — ${[...adadByVol.entries()].map(([v, n]) => `${v}:${n}`).join(" · ")}`);
+  for (const a of adad.slice(0, 15)) console.log(`   ${a.id} · ${a.n} ${a.noun} · ${a.ctx.slice(0, 80)}`);
+  if (adad.length > 15) console.log(`   … و${adad.length - 15} موضع`);
   const dupBodies = [...seenBody.values()].filter(a => a.length > 1);
+  const idStatus = new Map();
+  for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
+    const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
+    for (const card of doc.cards || []) {
+      const r = String(card.source_ref || "").trim();
+      idStatus.set(card.unit_id, r.startsWith("كود") ? "مسند" : r.startsWith("إحالة داخلية") || r.startsWith("المجلد") ? "إحالة داخلية" : "معفى");
+    }
+  }
+  const dupWithSourced = dupBodies.filter(g => g.some(u => idStatus.get(u) === "مسند"));
   const byId = new Map();
   for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
@@ -108,6 +163,7 @@ if (!argTarget || argTarget === "--all") {
   // التوأم اللي فضل على حالته القديمة بعد ما واحد في المجموعة اتصلح = الغلط لسه شغال.
   const splitTwins = dupBodies.filter(g => new Set(g.map(u => statusOf(byId.get(u) || {}))).size > 1);
   console.log(`تقرير توائم-بإسناد-مختلف: ${splitTwins.length} مجموعة من ${dupBodies.length}${splitTwins.length ? " — " + splitTwins.slice(0, 6).map(g => g.map(u => `${u}(${statusOf(byId.get(u) || {})})`).join(" = ")).join(" · ") : ""}`);
+  console.log(`تقرير نصوص-مكررة-فيها-مسند: ${dupWithSourced.length} مجموعة من ${dupBodies.length}${dupWithSourced.length ? " — " + dupWithSourced.slice(0, 6).map(g => g.join(" = ")).join(" · ") : ""}`);
   console.log(`تقرير نصوص-مكررة: ${dupBodies.length} مجموعة${dupBodies.length ? " — " + dupBodies.slice(0, 8).map(a => a.join(" = ")).join(" · ") + (dupBodies.length > 8 ? ` … و${dupBodies.length - 8}` : "") : ""}`);
   console.log(`أكواد وهمية: ${phantom.size}${phantom.size ? " — " + [...phantom.entries()].map(([k, n]) => `${k}(${n})`).join(" · ") : ""}`);
   // أي بصمة sha256 مسجّلة مرتين في المانيفست = نفس الملف بكودين = FAIL (كود مش جديد، ده كود موجود باسم تاني).
