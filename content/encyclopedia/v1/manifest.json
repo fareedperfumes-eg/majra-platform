@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 18,
-  "card_count": 1525,
+  "card_count": 1534,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -126,7 +126,7 @@
       "file": "ch12/cards.json",
       "title_ar": "التوجيه والموازنة المائية",
       "title_en": "Flood Routing and Water Balance",
-      "count": 33
+      "count": 42
     },
     {
       "order": 13,
