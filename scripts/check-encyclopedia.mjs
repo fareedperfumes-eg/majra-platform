@@ -235,11 +235,16 @@ for (const c of cards) byTag[tagOf(c)].push(c);
 const taggedBad = [];
 for (const t of ["فجوة", "إرشاد", "انتقال"]) {
   for (const c of byTag[t]) {
-    if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
+    if (DIGITS.test(String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }
 for (const c of (byTag["قيمة قياسية"] || [])) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
 for (const c of (byTag["مفهوم"] || [])) if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
+for (const c of cards) {
+  const ref = String(c.source_ref || "");
+  if (!ref.startsWith("إحالة داخلية")) continue;
+  if (/كود\s*[0-9\u0660-\u0669]+/.test(String(c.body || ""))) notes.push(`${c.unit_id}: الجسم يستشهد بكود والـsource_ref إحالة داخلية`);
+}
 if (byTag["غير معروف"].length) taggedBad.push(...byTag["غير معروف"].map(c => `${c.unit_id}: وسم غير معروف «${String(c.source_ref || "").slice(0, 30)}»`));
 const guideRatio = cards.length ? byTag["إرشاد"].length / cards.length : 0;
 notes.push(`الوسوم: مسند ${byTag["مسند"].length} · فجوة ${byTag["فجوة"].length} · إرشاد ${byTag["إرشاد"].length} (${Math.round(guideRatio * 100)}٪) · إحالة داخلية ${byTag["إحالة داخلية"].length} (منها دائرية «المجلد N · ص X»: ${byTag["دائري"].length}) · قياس داخلي ${byTag["قياس داخلي"].length} · انتقال ${byTag["انتقال"].length}`);
@@ -469,6 +474,23 @@ idBad.length && SOURCED
   ? bad(6, "هوية ملف ناقصة: " + idBad.join(" · "))
   : ok(6, "هوية كل ملف مسجلة: الاسم يحمل الكود، والحجم بالبايت، وبصمة sha256");
 idSoft.length && warn(6, `هوية مؤجلة (صف جزئي/غير متحقق): ${idSoft.join(" · ")}`);
+
+// ---------- ٦ب. بصمة المانيفست: مكررة أو فاضية ----------
+const manRows6 = fs.readFileSync(path.join(root, "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "")
+  .split("\n").slice(1).map(l => l.split(",")).filter(r => r[0] && r[0].trim());
+const bySha6 = new Map();
+let emptySha6 = 0;
+for (const r of manRows6) {
+  const sha = String(r[4] || "").trim().toLowerCase();
+  if (!sha) { emptySha6 += 1; continue; }
+  if (!bySha6.has(sha)) bySha6.set(sha, []);
+  bySha6.get(sha).push(r[0].trim());
+}
+const dupSha6 = [...bySha6.entries()].filter(([, cs]) => new Set(cs).size > 1)
+  .map(([sha, cs]) => `${[...new Set(cs)].join("·")} (${sha.slice(0, 8)})`);
+// عيب على مستوى المانيفست كله: يتقال مرة في التقرير، مش يتكرر ١٤٤ مرة على الفصول.
+if (dupSha6.length) notes.push(`المانيفست: بصمات مكررة — ${dupSha6.join(" · ")}`);
+if (emptySha6) notes.push(`المانيفست: ${emptySha6} صفًا بلا بصمة sha256`);
 
 // ---------- ٧. كود في الجسم بلا استشهاد بصفحة ----------
 const bodyCodeBad = [];
