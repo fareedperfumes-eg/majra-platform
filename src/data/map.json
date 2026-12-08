@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T23:13:33.814Z",
+ "generated_at": "2026-12-08T23:18:21.900Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 56,
+  "units_with_video": 57,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -954,7 +954,7 @@
     {
      "code": "20-08",
      "title": "تنفيذ المنشآت المائية",
-     "state": "text",
+     "state": "video",
      "ep": 8
     },
     {
@@ -1101,6 +1101,12 @@
      "id": "ex-s1-e7",
      "n": 7,
      "title": "المعالجة والعزل والفواصل: المسافة اللي تقطع بيها، والمدة اللي تحافظ بيها",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e8",
+     "n": 8,
+     "title": "تنفيذ المنشآت المائية: الحفر والردم والتحكم في الرشح",
      "units": 1
     }
    ]
