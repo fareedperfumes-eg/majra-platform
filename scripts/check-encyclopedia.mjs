@@ -202,6 +202,8 @@ const authoredList = fs.existsSync(authoredPath)
   ? new Set(fs.readFileSync(authoredPath, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")))
   : new Set();
 const DIGITS = /[0-9\u0660-\u0669]/;
+// الرمز الرياضي (y2 · S0 · Qi · ECiw) مش قيمة عددية — يتشال قبل السؤال «فيه رقم؟».
+const hasNumber = (t) => DIGITS.test(String(t || "").replace(/[A-Za-z][A-Za-z0-9]*/g, " "));
 // قاعدة المالك: بطاقة تعلن بنفسها إن المكتبة اتفحصت ومفيش مصدر = فجوة معلنة، مش استشهاد.
 // الحكم على حقل source_ref نفسه (الوسم)، مش بحث عن كلمة في نص حر.
 const declaredGap = /فُ?حصت|لا مصدر|غير متوفر/;
@@ -242,11 +244,11 @@ for (const c of cards) (byTag[tagOf(c)] ||= []).push(c);
 const taggedBad = [];
 for (const t of ["فجوة", "إرشاد", "انتقال"]) {
   for (const c of byTag[t]) {
-    if (DIGITS.test(String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
+    if (hasNumber(c.body)) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }
 for (const c of (byTag["قيمة قياسية"] || [])) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
-for (const c of (byTag["مفهوم"] || [])) if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
+for (const c of (byTag["مفهوم"] || [])) if (hasNumber(`${c.title || ""} ${c.body || ""}`)) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
 for (const c of cards) {
   const ref = String(c.source_ref || "");
   if (!ref.startsWith("إحالة داخلية")) continue;
@@ -609,6 +611,7 @@ if (dupTitles.length) bad("D", `عناوين مكررة: ${dupTitles.join(" · "
 if (objectives.length) bad("E", `عناوين أهداف تعلم: ${objectives.join(" · ")}`); else ok("E", "لا بطاقة عنوانها «أهداف التعلم»");
 if (unavailable.length) bad("F", `عبارة «مصدر غير متاح»: ${unavailable.join(" · ")}`); else ok("F", "لا استخدام لعبارة «مصدر غير متاح»");
 
+for (const n of notes) console.log(`📌 ${n}`);
 console.log("");
 if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")}`); process.exit(1); }
 console.log("RESULT: OK");
