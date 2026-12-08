@@ -96,7 +96,7 @@
 255,Awadallah-2017-Egyptian-Code-rainfall-intensity-AMET-9496787.pdf,no-text,11,10,9,95,لا,docs/page-offsets.csv; file_state=مش_في_المكتبة; لا نص
 256,NRCS-NEH-Part630-Ch16-Hydrographs-2008.pdf,measured,50,,16,146,نعم,docs/page-offsets.csv; file_state=مش_في_المكتبة; text/256.txt
 257,NRCS-NEH-Part630-Ch15-Time-of-Concentration-2010.pdf,measured,29,,15,176,نعم,docs/page-offsets.csv; file_state=مش_في_المكتبة; text/257.txt
-258,NRCS-NEH-Part630-Ch04-Storm-Rainfall-Depth-and-Distribution-2019.pdf,edition-mismatch,73,,630,84,نعم,docs/page-offsets.csv; file_state=مش_في_المكتبة; text/258.txt
+258,NRCS-NEH-Part630-Ch04-Storm-Rainfall-Depth-and-Distribution-2019.pdf,measured,73,630-4.1–630-4.69,28,84,نعم,"docs/page-offsets.csv (offset +4 · متحقق) · sha256 f09627ee… مطابق للملف الرسمي directives.nrcs.usda.gov (5,597,257 بايت) · 14 فوتر مقروء بالعين: PDF N+4 = 630–4.N · التصنيف القديم edition-mismatch سببه قراءة «630» كرقم صفحة (630 > 73)، وهي نفس علة قراءة الصفحة المركّبة · اسم الملف على القرص فيه لاحقة -6fb2a6e3 (فرق اسم مش فرق ملف)"
 259,259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998، 84 ص),measured,84,,15,34,نعم,docs/page-offsets.csv; file_state=مش_في_المكتبة; text/259.txt
 260,260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص),measured,233,,139,29,نعم,docs/page-offsets.csv; file_state=مش_في_المكتبة; text/260.txt
 261,FHWA-HEC-14-Hydraulic-Design-of-Energy-Dissipators-2006.pdf,measured,287,,11,54,نعم,docs/page-offsets.csv; file_state=مش_في_المكتبة; text/261.txt

@@ -24,6 +24,8 @@ ROOT = os.getcwd()
 EQ_BODY = re.compile(r"[=\u221a]")
 CODE = re.compile(r"\u0643\u0648\u062f\s*(\d+)")
 PAGE = re.compile(r"^(\d{1,2}|(?:I{1,3}|IV|V)\.\d+|[A-Z])[.\-](\d{1,3})$")
+# صفحة مركّبة: «630-4.25» = مفتاح الوثيقة «630-4» + الصفحة 25 جوّاه.
+COMPOSITE_PAGE = re.compile(r"^(\d+-\d+)\.(\d+)$")
 
 
 def load_cards(target):
@@ -101,12 +103,16 @@ def main():
         code = m.group(1)
         tok = page_token(ref)
         pm = PAGE.match(tok or "")
-        if not pm:
+        cm = None if pm else COMPOSITE_PAGE.match(tok or "")
+        if pm:
+            ch, printed = pm.group(1), int(pm.group(2))
+        elif cm:
+            ch, printed = cm.group(1), int(cm.group(2))
+        else:
             tally["unresolved"] += 1
             reasons["page_shape_not_parsed"] = reasons.get("page_shape_not_parsed", 0) + 1
             rows.append([c.get("unit_id"), code, tok or "", "", "", "unresolved", "page_shape_not_parsed"])
             continue
-        ch, printed = pm.group(1), int(pm.group(2))
         if (code, ch) in verified:
             off, how = verified[(code, ch)], "verified"
         elif (code, ch) in auto:

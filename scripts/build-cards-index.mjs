@@ -27,6 +27,56 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "public/data/cards-index.json");
 const AR = (s) => s.replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/[–—]/g, "-");
 
+/**
+ * صفحات مركّبة: «630-4.25» = مفتاح الوثيقة «630-4» + الصفحة 25 جوّاه.
+ * المفتاح والإزاحة مقروءين من docs/page-offsets.csv (عمود `key` بشرط صف متحقَّق)،
+ * وصفحة الملف = صفحة المفتاح + الإزاحة. القاعدة بتتطبّق بس على مفتاح مقيس:
+ * مفتاح مش في الجدول يفضل unresolved، عشان القاعدة ما تخترعش ترقيم.
+ */
+const COMPOSITE = loadCompositeKeys();
+
+/** قارئ CSV بسيط بيحترم علامات التنصيص، عشان أعمدة النثر فيها فواصل. */
+function csvRow(line) {
+  const out = [];
+  let cur = "";
+  let q = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (q) {
+      if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+      else if (ch === '"') q = false;
+      else cur += ch;
+    } else if (ch === '"') q = true;
+    else if (ch === ",") { out.push(cur); cur = ""; }
+    else cur += ch;
+  }
+  out.push(cur);
+  return out;
+}
+
+function loadCompositeKeys() {
+  const p = path.join(ROOT, "docs/page-offsets.csv");
+  const out = new Map();
+  if (!fs.existsSync(p)) return out;
+  const lines = fs.readFileSync(p, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/);
+  const head = csvRow(lines[0]).map((h) => h.trim());
+  const iCode = head.indexOf("code");
+  const iKey = head.indexOf("key");
+  const iOff = head.indexOf("offset");
+  const iSt = head.indexOf("status");
+  if (iCode < 0 || iKey < 0 || iOff < 0 || iSt < 0) return out;
+  for (const line of lines.slice(1)) {
+    if (!line.trim()) continue;
+    const c = csvRow(line);
+    const key = (c[iKey] || "").trim();
+    if (!key || (c[iSt] || "").trim() !== "متحقق") continue;
+    const m = /^([+-]?\d+)$/.exec((c[iOff] || "").trim());
+    if (!m) continue;
+    out.set(`${(c[iCode] || "").trim().replace(/^0+(?=\d)/, "")}|${key}`, { offset: Number(m[1]) });
+  }
+  return out;
+}
+
 /** أنواع المصدر اللي البطاقة بتعلنها بنفسها ومش وثيقة: مفيش صفحة تتقري. */
 const NON_DOCUMENT = [
   { re: /^إحالة داخلية/, kind: "internal-reference" },
@@ -87,8 +137,11 @@ function firstPage(tok, ref) {
 function classify(ref) {
   const codeM = /كود\s*(\d+)/.exec(ref);
   let code = codeM ? codeM[1] : "";
-  if (/فحص كود/.test(ref)) return { code, printed_page: "", page_scheme: "", parse_status: "malformed", unresolved_reason: /لا قيمة/.test(ref) ? "audit-note-no-page-value" : "audit-note-page-count" };
-  if (/لا قيمة/.test(ref)) return { code, printed_page: "", page_scheme: "", parse_status: "malformed", unresolved_reason: "audit-note-no-page-value" };
+  // ملاحظة فحص بتمسح الوثيقة كلها: دي سجل غياب مش ادعاء بصفحة، فمش «صفحة مشوّهة».
+  if (/فحص كود/.test(ref) || /لا قيمة/.test(ref)) {
+    const n = /\((\d+)\s*ص/.exec(ref);
+    return { code, printed_page: "", page_scheme: "", parse_status: "not_document", unresolved_reason: "", source_kind: "absence", audit_pages: n ? n[1] : "" };
+  }
   let tok = "";
   let m = /(?:^|[\s·])ص\s+([^\s·]+)/.exec(ref);
   if (m) tok = m[1];
@@ -103,9 +156,29 @@ function classify(ref) {
     const bare = /^[^·]+·\s*(\d{2,3})\s+§/.exec(ref);
     if (bare) code = bare[1];
   }
-  if (!code) return { code: "", printed_page: tok, page_scheme: "", parse_status: "unresolved", unresolved_reason: "no-code" };
-  if (!tok) return { code, printed_page: "", page_scheme: "", parse_status: "unresolved", unresolved_reason: /(?:^|[\s·])ص\s*\S/.test(ref) ? "page-token-glued" : "no-page-field" };
+  if (!code) return { code: "", printed_page: tok, page_scheme: "", parse_status: "unresolved", unresolved_reason: /^مرجع خارجي/.test(ref) ? "external-reference" : "no-code" };
+  if (!tok) {
+    // ورقة بيانات مسماة (شيت في ملف بيانات) مش صفحة: المرجع كامل، والموضع اسم مش رقم.
+    const sheet = /ورقة\s+([^\s·]+)/.exec(ref);
+    if (sheet) return { code, printed_page: sheet[1], page_scheme: "sheet", parse_status: "unresolved", unresolved_reason: "sheet-locator-not-page" };
+    return { code, printed_page: "", page_scheme: "", parse_status: "unresolved", unresolved_reason: /(?:^|[\s·])ص\s*\S/.test(ref) ? "page-token-glued" : "no-page-field" };
+  }
   for (const x of MALFORMED) if (x.re.test(tok)) return { code, printed_page: tok, page_scheme: "", parse_status: "malformed", unresolved_reason: x.reason };
+  const compM = /^(\d+-\d+)\.(\d+)$/.exec(tok);
+  if (compM) {
+    const hit = COMPOSITE.get(`${code.replace(/^0+(?=\d)/, "")}|${compM[1]}`);
+    if (hit) {
+      return {
+        code,
+        printed_page: tok,
+        page_scheme: "composite",
+        parse_status: "parsed",
+        unresolved_reason: "",
+        page_key: compM[1],
+        pdf_page: String(Number(compM[2]) + hit.offset),
+      };
+    }
+  }
   for (const x of COMPOUND) if (x.re.test(tok)) return { code, printed_page: tok, page_scheme: "", parse_status: "unresolved", unresolved_reason: x.reason };
   for (const x of RULES) if (x.re.test(tok)) return { code, printed_page: tok, page_scheme: x.scheme, parse_status: "parsed", unresolved_reason: "" };
   return { code, printed_page: tok, page_scheme: "", parse_status: "unresolved", unresolved_reason: `unrecognized-shape:${shapeOf(tok)}` };
@@ -128,6 +201,7 @@ for (const vol of dirs) {
       const rawTok = rawTokM ? rawTokM[1] : "";
       const cls = classify(ref);
       const row = { card_id: c.unit_id, volume: vol, chapter: ch, source_ref: ref, printed_page_raw: rawTok, printed_page_kind: /^[A-Za-z\u0621-\u064A]+\s*-/.test(rawTok) ? "section" : "page", ...cls };
+      for (const k of ["page_key", "pdf_page", "audit_pages"]) if (row[k] === "" || row[k] === undefined) delete row[k];
       cards.push(row);
     }
   }
