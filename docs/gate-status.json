@@ -34,9 +34,9 @@
   "v9/ch10"
  ],
  "citation_only": 1,
- "head_sha": "0a1cf78aa22f39650ea14423fac533422f398576",
+ "head_sha": "1798523691fd0631371bb043b48b2f30ff867c23",
  "origin_main_sha": "719660093f13c88961658e60447764a25b70a1e9",
- "checker_sha256": "8d46821312d3286df08f2fc91a28b18522adbbf0b1c490430e2532cf1d1e12cd",
+ "checker_sha256": "9e4b04f07d9d54be310559149133dbb28a1dc75caa85829a1e4ffd67ecaa4502",
  "baselines": {
   "check-offsets": {
    "fail": 424,

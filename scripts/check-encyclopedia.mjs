@@ -366,6 +366,15 @@ if (!argTarget || argTarget === "--all") {
 }
 const target = argTarget;
 const [vol, ch] = target.split("/");
+// الفاحص اللي بيقع بيسيب آخر أرقامه على الشاشة، واللي بيقراها بيفتكرها الحاضر.
+// فالانهيار بيطبع CRASHED وبيخرج بغير صفر — مش بيسكت.
+for (const ev of ["uncaughtException", "unhandledRejection"]) {
+  process.on(ev, (err) => {
+    const msg = String((err && err.message) || err || "").split("\n")[0];
+    console.log(`RESULT: CRASHED — ${msg} — التشغيل اللي أنتج الأرقام دي انهار، ومفيش أرقام صالحة منّه.`);
+    process.exit(2);
+  });
+}
 const root = process.cwd();
 const fail = [];
 const notes = [];
@@ -872,6 +881,10 @@ badLicense.length
 // ---------- ٦. هوية الملف: الاسم والحجم والبصمة ----------
 // الملفات في المكتبة لا في الشجرة، فالبند يفحص هوية كل ملف: الاسم فيه الكود،
 // والحجم بالبايت والبصمة sha256 مكتوبان في صف الإزاحة المتحقق.
+// العمود بيتقرا بالاسم: عمود بيتقرا بالرقم بيكسر في صمت أول ما عمود يتضاف قبله.
+const offHead = parseCsv(path.join(process.cwd(), "docs/page-offsets.csv"))[0].map(x => String(x).trim());
+const EQ_I = offHead.indexOf("equation_layer");
+if (EQ_I < 0) { console.log("RESULT: CRASHED — عمود equation_layer مش موجود في page-offsets.csv"); process.exit(2); }
 const idBad = [];
 const idUnmeasured = [];
 const missingFiles = [];
@@ -1130,6 +1143,25 @@ const stamp = `(checker ${selfSha} on commit ${selfCommit})`;
     if (extBad.length) bad(13, "مرجع خارجي ناقص أو غلط: " + extBad.join(" · "));
     else ok(13, `نوع الإسناد سليم — مراجع خارجية ${extCount}، والباقي وثائق`);
   }
+// ---------- ١٤. طبقة المعادلة: نص أو صورة أو مختلط ----------
+// HEC-RAS بيطبع معادلاته صور: الرقم مطبوع على الصفحة ومش في طبقة النص.
+// أي بوابة بتدوّر على رقم في النص هتقول «مش موجود» على وثيقة سليمة.
+{
+  const EQ = new Set(["text", "image", "mixed"]);
+  const eqBad = [];
+  let eqFilled = 0;
+  for (const code of [...usedCodes].sort()) {
+    const rows = offsets.filter(r => String(r[0] || "").trim() === code);
+    if (!rows.length) continue;
+    const v = rows.map(r => String(r[EQ_I] || "").trim()).find(x => x) || "";
+    if (!v) continue;
+    eqFilled += 1;
+    if (!EQ.has(v)) eqBad.push(`${code}: «${v}» مش في القاموس (text · image · mixed)`);
+  }
+  if (eqBad.length) bad(14, "طبقة المعادلة غلط: " + eqBad.join(" · "));
+  else ok(14, `طبقة المعادلة مسجّلة لـ${eqFilled} كود، والباقي مش مسجّل (مش «نص» وليس «صورة»)`);
+}
+
 if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")} ${stamp}`); process.exit(1); }
 if (notMeasured.length) { console.log(`RESULT: NOT_MEASURED (${notMeasured.length}) — ${notMeasured.join(", ")} — مفيش رقم غلط، بس فيه حاجة مش مقاسة ${stamp}`); process.exit(0); }
 console.log(`RESULT: OK ${stamp}`);
