@@ -1,0 +1,41 @@
+// qa-render.js <ep> — الفحص الثامن: بيقيس اللي اترسم فعلًا (مش النص المكتوب).
+// بيعترض fillText في كل مشهد ويتأكد: (أ) كل مقطع لاتيني جوه عزل واحد LRI..PDI كامل،
+// (ب) في صفوف المعادلة الترتيب من اليمين: تسمية ثم علامة ثم رقم (x نازل)،
+// (ج) مفيش عزل متداخل أو مفتوح من غير قفل.
+const puppeteer=require('/tmp/vid/node_modules/puppeteer-core');const fs=require('fs');
+(async()=>{const ep=process.argv[2]; const V='/tmp/mp-main/tools/video';
+const tl=JSON.parse(fs.readFileSync(`${V}/timelines/${ep}_timeline.json`,'utf8'));
+const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage']});
+const p=await b.newPage(); await p.setViewport({width:1920,height:1080});
+await p.goto('file://'+`${V}/videos/${ep}.html`,{waitUntil:'networkidle0'});
+await p.evaluate(async(tl)=>{await document.fonts.ready; tl.scenes.forEach((s,i)=>{SCENES[i].dur=s.dur;});},tl);
+let bad=0; const say=(m)=>{bad++;console.log('  ✗ '+m);};
+for(let si=0;si<tl.scenes.length;si++){
+  const calls=await p.evaluate((si,lt)=>{
+    const out=[]; const c=document.querySelector('canvas').getContext('2d');
+    const orig=c.fillText.bind(c);
+    c.fillText=function(t,x,y){out.push({t,x:Math.round(x),y:Math.round(y),w:Math.round(c.measureText(t).width),al:c.textAlign});return orig(t,x,y);};
+    window.renderFrame(si,lt); c.fillText=orig; return out;},si,tl.scenes[si].dur*0.95);
+  for(const k of calls){
+    if(!/[A-Za-z0-9]/.test(k.t)) continue;
+    const plain=k.t.replace(/[\u2066\u2069]/g,'');
+    if(/[\u0600-\u06FF]/.test(plain)){
+      const runs=[...k.t.matchAll(/\u2066([^\u2066\u2069]*)\u2069/g)].map(m=>m[1]);
+      const open=(k.t.match(/\u2066/g)||[]).length, close=(k.t.match(/\u2069/g)||[]).length;
+      if(open!==close) say(`مشهد ${si+1}: عزل مش متوازن في «${plain}»`);
+      const stripped=k.t.replace(/\u2066[^\u2066\u2069]*\u2069/g,'');
+      if(/[A-Za-z0-9\u00B2\u00B3]/.test(stripped)) say(`مشهد ${si+1}: مقطع لاتيني برّه العزل في «${plain}»`);
+      for(const r of runs){ if(/[²³]/.test(r) && !/[A-Za-z]/.test(r.replace(/[²³]/g,''))) say(`مشهد ${si+1}: أس من غير وحدة في «${r}»`); }
+    }
+  }
+  // ترتيب صفوف المعادلة: علامة = لاتينية لوحدها؛ لازم تيجي بين التسمية (يمين) والرقم (شمال)
+  calls.forEach(sg=>{
+    if(!/^[=+\u2212\u00D7\u00F7]$/.test(sg.t.replace(/[\u2066\u2069]/g,''))) return;
+    const row=calls.filter(c=>c!==sg&&c.y===sg.y);
+    const lab=row.find(c=>/[\u0600-\u06FF]/.test(c.t)), nm=row.find(c=>!/[\u0600-\u06FF]/.test(c.t)&&/[0-9]/.test(c.t));
+    if(lab&&nm&&!(lab.x>sg.x&&sg.x>nm.x)) say(`مشهد ${si+1}: ترتيب صف المعادلة غلط (تسمية x=${lab.x} · علامة x=${sg.x} · رقم x=${nm.x}) — لازم تسمية ثم علامة ثم رقم من اليمين`);
+  });
+}
+await b.close();
+console.log(bad?`  ✗ الفحص ٨ — ${bad} مشكلة`:'  ✓ الفحص ٨ (اللي اترسم): العزل كامل وترتيب المعادلات صح');
+process.exit(bad?1:0);})();
