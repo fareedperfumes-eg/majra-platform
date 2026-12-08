@@ -40,13 +40,17 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       if (!e.numeric) { stats.noNumeric++; continue; }
       if (!e.spans.length) { stats.noRange++; continue; }
       // لو البطاقة بتسمّي الباب (II.4 / II.5 / §6.21)، احسب على صفوف الباب ده بس
-      const part = /(II\.\d+)/.exec(ref)?.[1];
-      let cand = part ? e.spans.filter((s) => s.ch.includes(part)) : e.spans;
-      const measured = cand.filter((s) => s.ch.includes("نطاق مقيس"));
+      // الباب/الملحق: II.5 أو 16A. البطاقة اللي بتسمّي ملحق تتحسب على صف الملحق بس،
+      // واللي مش بتسمّي ملحق تتحسب على صفوف المتن بس.
+      const token = /(II\.\d+)/.exec(ref)?.[1] || /(\d{1,2}A)\b/.exec(ref)?.[1];
+      const isAppx = (ch) => /(II\.\d+|\d{1,2}A\b)/.test(ch);
+      let cand = token ? e.spans.filter((s) => s.ch.includes(token))
+                       : e.spans.filter((s) => !isAppx(s.ch));
+      const measured = cand.filter((s) => s.ch.startsWith("مقيس"));
       if (measured.some((s) => p >= s.a && pEnd <= s.b)) cand = measured;
       const n = cand.filter((s) => p >= s.a && pEnd <= s.b).length;
       if (n === 1) stats.ok++;
-      else if (n === 0) stats.none.push(`${card.unit_id} كود ${code} ص ${p}${pEnd !== p ? "-" + pEnd : ""}${part ? " (" + part + ")" : ""}`);
+      else if (n === 0) stats.none.push(`${card.unit_id} كود ${code} ص ${p}${pEnd !== p ? "-" + pEnd : ""}${token ? " (" + token + ")" : ""}`);
       else stats.two.push(`${card.unit_id} كود ${code} ص ${p} (${n})`);
     }
 }
