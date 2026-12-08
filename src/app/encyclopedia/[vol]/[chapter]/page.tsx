@@ -269,11 +269,6 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
                 الصفحة غير متحققة
               </p>
             ) : null}
-            {pageUnverified(v.v, chapter, c.id) ? (
-              <p dir="auto" className="mt-1 text-[11px] leading-5 text-muted">
-                الصفحة غير متحققة
-              </p>
-            ) : null}
           </article>
         ))}
       </section>
