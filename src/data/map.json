@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T19:38:23.143Z",
+ "generated_at": "2026-12-08T20:07:19.836Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 442,
-  "units_with_video": 28,
+  "units_with_video": 33,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -2234,7 +2234,7 @@
     {
      "code": "10-14",
      "title": "العبارات والكباري",
-     "state": "text",
+     "state": "video",
      "ep": 17
     },
     {
@@ -2258,19 +2258,19 @@
     {
      "code": "10-18",
      "title": "الهروب وEscapes",
-     "state": "text",
+     "state": "video",
      "ep": 18
     },
     {
      "code": "10-19",
      "title": "التحكم في الرواسب والنحر",
-     "state": "text",
+     "state": "video",
      "ep": 20
     },
     {
      "code": "10-20",
      "title": "التشغيل والصيانة وإدارة التوزيع",
-     "state": "text",
+     "state": "video",
      "ep": 19
     },
     {
@@ -2369,6 +2369,36 @@
      "id": "ir-s1-e16",
      "n": 16,
      "title": "الرسم قبل الحفر",
+     "units": 1
+    },
+    {
+     "id": "ir-s1-e17",
+     "n": 17,
+     "title": "أربع منشآت لتقاطع واحد",
+     "units": 1
+    },
+    {
+     "id": "ir-s1-e18",
+     "n": 18,
+     "title": "الماء الزائد: فين تعمل مصب وإمتى",
+     "units": 1
+    },
+    {
+     "id": "ir-s1-e19",
+     "n": 19,
+     "title": "مين بيمسك قرار المية",
+     "units": 1
+    },
+    {
+     "id": "ir-s1-e20",
+     "n": 20,
+     "title": "خط القاع: القرار اللي بيمنع النحر",
+     "units": 1
+    },
+    {
+     "id": "ir-s1-e21",
+     "n": 21,
+     "title": "المسار: الترعة بتمشي على أعلى الأرض",
      "units": 1
     }
    ]
