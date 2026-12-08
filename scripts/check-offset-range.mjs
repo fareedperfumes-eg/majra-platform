@@ -159,6 +159,8 @@ const NO_TEXT = (() => {
   } catch {}
   return set;
 })();
+// وثائق مقاسة جزئيًا: الجزء المقيس ليه صفوف، والباقي بلا هوية ملف — مش مقاسة ومش ناقصة.
+const PARTIAL_DOCS = new Set(["104"]);
 const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], otherCopy: 0, otherCopyByCode: {}, sectionAsPage: [], sectionAsPageByCode: {}, chapterAsPage: [], chapterAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
@@ -256,7 +258,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           // ولا بره الوثيقة نفسها (رقم غلط). حدّ الوثيقة = عدد صفحات الملف − الإزاحة.
           const maxPrinted = Math.max(...prRows.map((r) => (Number.isFinite(r.b) && Number.isFinite(r.off) ? r.b : NaN)).filter((x) => Number.isFinite(x)), NaN);
           if (Number.isFinite(maxPrinted) && e.n > maxPrinted) st.outsideDoc.push(label);
-          else { st.none.push(label); st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
+          else { (PARTIAL_DOCS.has(code) ? (st.partial || (st.partial = [])) : st.none).push(label); if (!PARTIAL_DOCS.has(code)) st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
         } else {
           st.two.push(`${label} (${hitR.length} صفوف: ${hitR.map((r) => r.ch).join(" || ")})`);
         }
@@ -363,7 +365,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         const maxEnd = krows.length ? Math.max(...krows.map((r) => r.b)) : null;
         const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
         if (maxEnd !== null && page > maxEnd) { st.sectionAsPage.push(label); st.sectionAsPageByCode[code] = (st.sectionAsPageByCode[code] || 0) + 1; }
-        else { st.none.push(label); st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
+        else { (PARTIAL_DOCS.has(code) ? (st.partial || (st.partial = [])) : st.none).push(label); if (!PARTIAL_DOCS.has(code)) st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
       }
       else st.two.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)} (${n} صفوف: ${cand.filter((r) => page >= r.a && pEnd <= r.b).map((r) => r.ch).join(" || ")})`);
     }
@@ -750,6 +752,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["وثيقة من صفحة واحدة (single_page)", st.singlePage],
     ["صفحة رقمية رومانية (مقدمة)", st.romanPage || 0],
     ["بره المدى المقيس وجوّه الوثيقة", st.none.length],
+    ["وثيقة مقاسة جزئيًا (partial_document_measured)", (st.partial || []).length],
     ["قسم اتكتب كصفحة (section_as_page)", st.sectionAsPage.length],
     ["رقم باب اتكتب كصفحة (chapter_number_as_page)", st.chapterAsPage.length],
     ["بره الوثيقة", st.outsideDoc.length],
