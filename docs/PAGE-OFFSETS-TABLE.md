@@ -218,6 +218,7 @@
 | 256 |  |  | PDF = المطبوع + 8 | PDF 9 = 16–1 · PDF 10 = 16–2 · PDF 11 = 16–3 · PDF 12 = 16–4 | متحقق | library |
 | 257 |  |  | PDF = المطبوع + 6 | PDF 7 = 15–1 · PDF 8 = 15–2 · PDF 9 = 15–3 · PDF 10 = 15–4 | متحقق | library |
 | 257 | 257 NRCS NEH Part 630 Ch15 — Time of Concentration | ملحق ١٥أ | PDF = المطبوع + 24 | ملحق ١٥أ — قراءة الفوتر بالعين | متحقق | library |
+| 257 | 257 NRCS NEH Part 630 Ch15 — Time of Concentration | ملحق ١٥ب | PDF = المطبوع + 26 | ملحق ١٥ب — قراءة الفوتر بالعين | متحقق | library |
 | 258 | 258 NRCS NEH Part 630 Ch04 — Storm Rainfall Depth and Distribution (2019) | الفصل 4 (ترقيم 630-4.x) | PDF = المطبوع + 4 | PDF 29 = 630–4.25 · PDF 30 = 630–4.26 · PDF 31 = 630–4.27 · PDF 32 = 630–4.28 — قراءة الفوتر بالعين | متحقق | writer |
 | 259 | 259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998) | المتن (§3 وما بعده) | PDF = المطبوع + 7 | PDF 11 = ص4 (§3.1 كوستياكوف) · PDF 12 = ص5 (§3.2 هورتون) · PDF 33 = ص26 — قراءة الفوتر بالعين | متحقق | writer |
 | 260 | 260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) | المتن | PDF = المطبوع + 2 | PDF 30 = ص28 · PDF 160 = ص158 — قراءة الفوتر بالعين على طرفين متباعدين | متحقق | writer |
@@ -279,9 +280,25 @@
 | 79 | 79 FHWA HEC-20 | 2 | مفيش أرقام في الرأس/الفوتر — مقيس سابقًا لكل فصل | مفيش أرقام في الرأس/الفوتر — مقيس سابقًا لكل فصل | متحقق | both |
 | 172 | 172 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 | 174 | WMO-168 Vol II §5.7.5.2 — Rainfall intensity or depth–duration–frequency (مستخرج ٣ صفحات) | الباب II.5 — التكرار والشدة والمدة | PDF = المطبوع + 152 | PDF 172 = II.5-20 · PDF 173 = II.5-21 · PDF 174 = II.5-22 (الترقيم من ترويسة الصفحة) | متحقق | writer |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch1 | +5 | PDF = المطبوع + 5 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch2 | +6 | PDF = المطبوع + 6 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch3 | +12 | PDF = المطبوع + 12 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch4 | +14 | PDF = المطبوع + 14 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch5 | +18 | PDF = المطبوع + 18 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch6 | +22 | PDF = المطبوع + 22 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch7 | +28 | PDF = المطبوع + 28 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App A | +30 | PDF = المطبوع + 30 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App B | +36 | PDF = المطبوع + 36 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App C | +50 | PDF = المطبوع + 50 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App D | +53 | PDF = المطبوع + 53 | متحقق | library |
+| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App E | +56 | PDF = المطبوع + 56 | متحقق | library |
 | 233 | 233 EPA Membrane Filtration Guidance Manual (EPA 815-R-06-009) | الباب ٤ | PDF = المطبوع + 150 | ص4-8 = PDF 158 · ص4-9 = PDF 159 · ص4-10 = PDF 160 · ص4-11 = PDF 161 | متحقق | library |
+| 246 | 246 WHO Guidelines for Drinking-water Quality (4th ed, 2022) | الوثيقة كاملة | غير مقيس | الإزاحة غير مقاسة — لا صف قياس بعد | غير متحقق | library |
 | 257 |  | الباب ١٥ — زمن التركيز | PDF = المطبوع + 6 | PDF 7 = 15–1 · PDF 8 = 15–2 · PDF 9 = 15–3 · PDF 10 = 15–4 | متحقق | library |
 | 258 | NEH Part 630 ch4 — Storm Rainfall Depth and Distribution (2019) (مصدر بيانات) | عمق العاصفة وتوزيعها | PDF = المطبوع + 4 | PDF 6 = 630-4.2 · PDF 7 = 630-4.3 · PDF 11 = 630-4.7 · PDF 14 = 630-4.10 · PDF 17 = 630-4.13 · PDF 19 = 630-4.15 · PDF 27 = 630-4.23 | متحقق | writer |
+| 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
+| 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٦ | PDF = المطبوع + 63 | PDF 64 = ٦-١ | متحقق | library |
+| 262 | 262 USBR Design of Small Dams (3rd ed.) | PDF 292 | — (مطوية) | صفحة غير مرقّمة، هي سبب تحوّل +45 → +44 | متحقق | library |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
 | ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
@@ -299,46 +316,6 @@
 | 262 | 262 USBR Design of Small Dams (3rd ed.) | من PDF 293 | PDF = المطبوع + 44 | PDF 294 = 250 · 302 = 258 · 316 = 272 | غير متحقق | library |
 | 262 | 262 USBR Design of Small Dams (3rd ed.) | الباب 6 | PDF = المطبوع + 45 | PDF 285 = 240 · 287 = 242 · 289 = 244 · الحد: حتى PDF 291 | غير متحقق | library |
 | 262 | 262 USBR Design of Small Dams (3rd ed.) | الباب 6 | PDF = المطبوع + 44 | PDF 294 = 250 · 302 = 258 · 316 = 272 · الحد: من PDF 293 | غير متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 3 | PDF = المطبوع + 70 | PDF 71 = 3.1 · 88 = 3.18 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 6 | PDF = المطبوع + 136 | PDF 137 = 6.1 · 160 = 6.24 · 165 = 6.29 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 7 | PDF = المطبوع + 166 | PDF 167 = 7.1 · 205 = 7.39 · 210 = 7.44 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 4 | PDF = المطبوع + 88 | PDF 89 = 4.1 · 100 = 4.12 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 5 | PDF = المطبوع + 130 | PDF 131 = 5.1 · 136 = 5.6 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 8 | PDF = المطبوع + 214 | PDF 215 = 8.1 · 237 = 8.23 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 9 | PDF = المطبوع + 238 | PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 10 | PDF = المطبوع + 258 | PDF 259 = 10.1 · 278 = 10.20 | متحقق | library |
-| 269 | 269 EGU2017-14230 — Characterisation of flooding in Alexandria, October 2015 (ملخص صفحة واحدة) | ملخص صفحة واحدة | PDF = المطبوع (إزاحة ٠) | PDF 1 = الصفحة الوحيدة · الملخص بلا رقم صفحة مطبوع، فالإحالة على الصفحة الوحيدة | متحقق | writer |
-| 270 | 270 MDPI Water 2017, 9(8):612 — Exploring Jeddah Floods by TRMM Analysis | المقال كامل (16 صفحة) | PDF = المطبوع (إزاحة ٠) | PDF 2 = ص 2 · PDF 3 = ص 3 · PDF 14 = ص 14 (ترويسة «N of 16») | متحقق | writer |
-| 271 | NEH-630-Ch17-Flood-Routing-Amend69-Apr2014.pdf | الفصل ١٧ | غير مقاس بعد | لم يُقس بالعين في هذه الجولة | غير متحقق | writer |
-| 277 | 277 FERC ch14 — Dam Safety Performance Monitoring Program | الباب 14 | PDF = المطبوع + 3 | PDF 4 = 14-1 · PDF 5 = 14-2 · PDF 10 = 14-7 · PDF 20 = 14-17 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart C | PDF = المطبوع + 10 | Subpart C · PDF 39 = ص 29 · PDF 41 = ص 31 · PDF 42 = ص 32 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart D | PDF = المطبوع + 10 | Subpart D · PDF 44 = ص 34 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart E | PDF = المطبوع + 10 | Subpart E · PDF 178 = ص 168 · PDF 179 = ص 169 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart K | PDF = المطبوع + 10 | Subpart K · PDF 240 = ص 230 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart L | PDF = المطبوع + 10 | Subpart L · PDF 276 = ص 266 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart M | PDF = المطبوع + 10 | Subpart M · PDF 307 = ص 297 · PDF 312 = ص 302 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart P | PDF = المطبوع + 10 | Subpart P · PDF 355 = ص 345 · PDF 356 = ص 346 · PDF 357 = ص 347 · PDF 358 = ص 348 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart U | PDF = المطبوع + 10 | Subpart U · PDF 454 = ص 444 · PDF 461 = ص 451 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart AA | PDF = المطبوع + 10 | Subpart AA · PDF 672 = ص 662 · PDF 676 = ص 666 · PDF 679 = ص 669 · PDF 682 = ص 672 · PDF 683 = ص 673 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart CC | PDF = المطبوع + 10 | Subpart CC · PDF 702 = ص 692 · PDF 703 = ص 693 · PDF 704 = ص 694 | متحقق | writer-measured |
-| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | هوية الملف | PDF = المطبوع + 10 | sha256 · 11329893 بايت · 1054 صفحة | متحقق | writer-measured |
-| 174R | WMO-168 II.6 مقتطف §6.3.5 التوجيه (PDF 249–257) | التوجيه | PDF = المطبوع + 212 | PDF 249 = II.6-37 · PDF 257 = II.6-45 (٩ صفحات) · الإزاحة مقيسة على الطرفين من ترويسة II.6-x · داخل المقتطف: ص 1 = II.6-37 فص 9 = II.6-45 | متحقق | writer |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch1 | +5 | PDF = المطبوع + 5 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch2 | +6 | PDF = المطبوع + 6 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch3 | +12 | PDF = المطبوع + 12 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch4 | +14 | PDF = المطبوع + 14 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch5 | +18 | PDF = المطبوع + 18 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch6 | +22 | PDF = المطبوع + 22 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | Ch7 | +28 | PDF = المطبوع + 28 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App A | +30 | PDF = المطبوع + 30 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App B | +36 | PDF = المطبوع + 36 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App C | +50 | PDF = المطبوع + 50 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App D | +53 | PDF = المطبوع + 53 | متحقق | library |
-| 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App E | +56 | PDF = المطبوع + 56 | متحقق | library |
-| 257 | 257 NRCS NEH Part 630 Ch15 — Time of Concentration | ملحق ١٥ب | PDF = المطبوع + 26 | ملحق ١٥ب — قراءة الفوتر بالعين | متحقق | library |
-| 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
-| 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٦ | PDF = المطبوع + 63 | PDF 64 = ٦-١ | متحقق | library |
-| 262 | 262 USBR Design of Small Dams (3rd ed.) | PDF 292 | — (مطوية) | صفحة غير مرقّمة، هي سبب تحوّل +45 → +44 | متحقق | library |
 | 263 | 263 USBR Design of Small Canal Structures (1978) | الكتاب كله | PDF = المطبوع + 23 | PDF 24 = 1 · 42 = 19 · 436 = 413 · 454 = 431 | متحقق | library |
 | 263 | USBR-Design-of-Small-Canal-Structures-1978.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
 | 264 | 264 FHWA HDS-5 Hydraulic Design of Highway Culverts (3rd ed. 2012) | Ch 2 Design Considerations | PDF = المطبوع + 62 | PDF 63 = 2.1 · 80 = 2.18 · 81 = 2.19 · 82 = 2.20 | متحقق | library |
@@ -352,6 +329,14 @@
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 8 | PDF = المطبوع + 214 | PDF 215 = 8.1 · 237 = 8.23 | متحقق | library |
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 9 | PDF = المطبوع + 238 | PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19 | متحقق | library |
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 10 | PDF = المطبوع + 258 | PDF 259 = 10.1 · 278 = 10.20 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 3 | PDF = المطبوع + 70 | PDF 71 = 3.1 · 88 = 3.18 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 6 | PDF = المطبوع + 136 | PDF 137 = 6.1 · 160 = 6.24 · 165 = 6.29 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 7 | PDF = المطبوع + 166 | PDF 167 = 7.1 · 205 = 7.39 · 210 = 7.44 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 4 | PDF = المطبوع + 88 | PDF 89 = 4.1 · 100 = 4.12 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 5 | PDF = المطبوع + 130 | PDF 131 = 5.1 · 136 = 5.6 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 8 | PDF = المطبوع + 214 | PDF 215 = 8.1 · 237 = 8.23 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 9 | PDF = المطبوع + 238 | PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 10 | PDF = المطبوع + 258 | PDF 259 = 10.1 · 278 = 10.20 | متحقق | library |
 | 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن | غير مقاس بعد | بلا قياس — هوية الملف مؤجلة | غير متحقق | library |
 | 266 | FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf |  | +10 | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | متحقق | library |
 | 266 | 266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design | الكتاب كله | +10 | — | متحقق | library |
@@ -362,6 +347,10 @@
 | 268 | 268 FEMA 64 — Guidelines for Investigating Chemical Process Incidents | ص 11 (مكررة) | الصفحة 11 مكررة عند PDF 16 | ص11 · eye | متحقق | parent |
 | 268 | 268 FEMA 64 — Guidelines for Investigating Chemical Process Incidents | ص 17–39 | PDF = المطبوع + 5 | ص17–39 · eye | متحقق | parent |
 | 268 | 268 FEMA 64 — Guidelines for Investigating Chemical Process Incidents | ص 40+ | PDF = المطبوع + 6 | ص40+ · eye | متحقق | parent |
+| 269 | 269 EGU2017-14230 — Characterisation of flooding in Alexandria, October 2015 (ملخص صفحة واحدة) | ملخص صفحة واحدة | PDF = المطبوع (إزاحة ٠) | PDF 1 = الصفحة الوحيدة · الملخص بلا رقم صفحة مطبوع، فالإحالة على الصفحة الوحيدة | متحقق | writer |
+| 270 | 270 MDPI Water 2017, 9(8):612 — Exploring Jeddah Floods by TRMM Analysis | المقال كامل (16 صفحة) | PDF = المطبوع (إزاحة ٠) | PDF 2 = ص 2 · PDF 3 = ص 3 · PDF 14 = ص 14 (ترويسة «N of 16») | متحقق | writer |
+| 271 | NEH-630-Ch17-Flood-Routing-Amend69-Apr2014.pdf | الفصل ١٧ | غير مقاس بعد | لم يُقس بالعين في هذه الجولة | غير متحقق | writer |
+| 272 | 272 HEC-HMS Technical Reference Manual CPD-74B (2000) | الوثيقة كاملة | غير مقيس | الإزاحة غير مقاسة — المكتبة تقيسها | غير متحقق | library |
 | 274 | 274 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 | 275 | 275 ER 1110-1-12 — Water Resources Policies and Authorities | الباب 1 | PDF = المطبوع + 4 | الباب 1 · eye | متحقق | parent |
 | 275 | 275 ER 1110-1-12 — Water Resources Policies and Authorities | الباب 2 | PDF = المطبوع + 6 | الباب 2 · eye | متحقق | parent |
@@ -373,6 +362,7 @@
 | 275 | 275 ER 1110-1-12 — Water Resources Policies and Authorities | الباب 8–9 | PDF = المطبوع + 25 | ب8–9 · eye | متحقق | parent |
 | 275 | 275 ER 1110-1-12 — Water Resources Policies and Authorities | الملاحق | PDF = المطبوع + 25 إلى + 50 | الملاحق · eye | جزئي | parent |
 | 276 | 276 FAC 03-03 — Contracts and Procurement | — | بلا ترقيم مطبوع | — | بلا ترقيم مطبوع | parent |
+| 277 | 277 FERC ch14 — Dam Safety Performance Monitoring Program | الباب 14 | PDF = المطبوع + 3 | PDF 4 = 14-1 · PDF 5 = 14-2 · PDF 10 = 14-7 · PDF 20 = 14-17 | متحقق | writer-measured |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 14.1 | PDF = المطبوع + 2 | PDF 3 = 14.1-1 · PDF 4 = 14.1-2 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 14.2 | PDF = المطبوع + 4 | PDF 5 = 14.2-1 · PDF 14 = 14.2-10 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 14.3 | PDF = المطبوع + 14 | PDF 15 = 14.3-1 · PDF 16 = 14.3-2 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
@@ -402,6 +392,18 @@
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 49.4 | PDF = المطبوع + 158 | PDF 159 = 49.4-1 · PDF 164 = 49.4-6 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 49.5 | PDF = المطبوع + 164 | PDF 165 = 49.5-1 · PDF 168 = 49.5-4 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 49.6 | PDF = المطبوع + 168 | PDF 169 = 49.6-1 · PDF 182 = 49.6-14 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart C | PDF = المطبوع + 10 | Subpart C · PDF 39 = ص 29 · PDF 41 = ص 31 · PDF 42 = ص 32 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart D | PDF = المطبوع + 10 | Subpart D · PDF 44 = ص 34 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart E | PDF = المطبوع + 10 | Subpart E · PDF 178 = ص 168 · PDF 179 = ص 169 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart K | PDF = المطبوع + 10 | Subpart K · PDF 240 = ص 230 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart L | PDF = المطبوع + 10 | Subpart L · PDF 276 = ص 266 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart M | PDF = المطبوع + 10 | Subpart M · PDF 307 = ص 297 · PDF 312 = ص 302 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart P | PDF = المطبوع + 10 | Subpart P · PDF 355 = ص 345 · PDF 356 = ص 346 · PDF 357 = ص 347 · PDF 358 = ص 348 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart U | PDF = المطبوع + 10 | Subpart U · PDF 454 = ص 444 · PDF 461 = ص 451 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart AA | PDF = المطبوع + 10 | Subpart AA · PDF 672 = ص 662 · PDF 676 = ص 666 · PDF 679 = ص 669 · PDF 682 = ص 672 · PDF 683 = ص 673 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart CC | PDF = المطبوع + 10 | Subpart CC · PDF 702 = ص 692 · PDF 703 = ص 693 · PDF 704 = ص 694 | متحقق | writer-measured |
+| 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | هوية الملف | PDF = المطبوع + 10 | sha256 · 11329893 بايت · 1054 صفحة | متحقق | writer-measured |
+| 174R | WMO-168 II.6 مقتطف §6.3.5 التوجيه (PDF 249–257) | التوجيه | PDF = المطبوع + 212 | PDF 249 = II.6-37 · PDF 257 = II.6-45 (٩ صفحات) · الإزاحة مقيسة على الطرفين من ترويسة II.6-x · داخل المقتطف: ص 1 = II.6-37 فص 9 = II.6-45 | متحقق | writer |
 | 286 | UNDRR Terminology A/71/644 (2016) | الوثيقة كاملة (٤١ صفحة) | 0 | PDF = المطبوع (إزاحة ٠) | متحقق | library |
 | 287 | Defra/EA FD2321 Flood Risks to People — Phase 2 (2006) | الوثيقة كاملة (١٠٣ صفحة) | +10 | PDF = المطبوع + 10 | متحقق | library |
 | 291 | 291 USACE HEC-FDA User's Manual CPD-72 (v1.4.1) | Ch1 | +28 | ص1–4 = PDF 29–32 | متحقق | library |
@@ -429,4 +431,4 @@
 | 291 | 291 USACE HEC-FDA User's Manual CPD-72 (v1.4.1) | App G | +356 | ص1–34 = PDF 357–390 | متحقق | library |
 | 292 | 292 Defra/EA FD2321/TR2 Guidance (2006) | الوثيقة كاملة | +8 | PDF = المطبوع + 8 | متحقق | library |
 
-**الإجمالي: 424 صف** — متحقق: 307 · غير متحقق: 111 · جزئي: 2 · بلا ترقيم مطبوع: 4
+**الإجمالي: 426 صف** — متحقق: 307 · غير متحقق: 113 · جزئي: 2 · بلا ترقيم مطبوع: 4

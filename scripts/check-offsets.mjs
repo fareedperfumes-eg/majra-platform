@@ -1,15 +1,19 @@
 #!/usr/bin/env node
 // فحص جدول الإزاحات نفسه — قبل أي فحص على البطاقات.
-// أربعة أعطال في ساعة كلهم من نفس الجدول: صف ناقص (277) · دليل في خانة الإزاحة (142)
-// · نفس الإزاحة بصياغتين (255) · إسناد في خانة الرقم (70). الفحص يمنع تكرارهم.
+// أربع حالات مسموحة لخانة الإزاحة، ولكل حالة شرط استشهاد مختلف:
+//   +N / -N / 0   ثابت      ⇒ رقم الصفحة المطبوعة
+//   متغيّر        ⇒ رقم الصفحة + اسم القسم/الباب
+//   بلا ترقيم     ⇒ اسم البند فقط، ورقم الصفحة ممنوع
+//   غير مقيس      ⇒ الكود غير قابل للاستشهاد
+// والهوية بالبصمة والحجم، مش بالاسم: اسم مختلف بنفس البصمة = WARN، مش FAIL.
 import fs from "node:fs";
 import path from "node:path";
 
 const root = process.cwd();
-const CSV = path.join(root, "docs/page-offsets.csv");
 const W = 15;
 
-function parseCsv(text) {
+function parseCsvFile(p) {
+  let text = fs.readFileSync(p, "utf8");
   if (text.charCodeAt(0) === 0xfeff) text = text.slice(1);
   const rows = [];
   let cur = [], f = "", q = false;
@@ -28,39 +32,63 @@ function parseCsv(text) {
   return rows.map((r) => ([...r, ...Array(W).fill("")]).slice(0, W));
 }
 
-const all = parseCsv(fs.readFileSync(CSV, "utf8"));
-const header = all.find((r) => String(r[0] || "").trim() === "code");
-const data = all.filter((r) => {
+const norm = (s) => String(s || "").replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
+const arDigits = (s) => String(s || "").replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d)));
+
+const offAll = parseCsvFile(path.join(root, "docs/page-offsets.csv"));
+const offRows = offAll.filter((r) => {
   const c = String(r[0] || "").trim();
   return c && !c.startsWith("#") && c !== "code";
 });
 
-// الصيغ المقبولة لخانة الإزاحة. «غير مقيس» حالة معلنة مسموحة (صف معلّق أنضف من صف
-// فيه إسناد في خانة الرقم)، وأي نص تاني FAIL.
 const NUM = /^[+\-\u2212]?\s*\d+$/;
 const PDFFORM = /^PDF\s*=\s*المطبوع\s*([+\-\u2212])?\s*\d+$/;
-const DECLARED = /^غير مقيس(ة|ة|)?$/;
+const DECLARED = new Set(["غير مقيس", "غير مقاسة", "متغيّر", "متغير", "بلا ترقيم"]);
 
-function norm(s) {
-  return String(s || "").replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
-}
-function deltaOf(cell) {
+function stateOf(cell) {
   const t = norm(cell);
-  if (DECLARED.test(t)) return { kind: "declared", delta: null };
-  if (NUM.test(t)) return { kind: "num", delta: Number(t.replace(/[\u2212]/g, "-").replace(/\s+/g, "")) };
+  if (DECLARED.has(t)) return { kind: t === "متغير" ? "متغيّر" : t, delta: null };
+  if (NUM.test(t)) return { kind: "ثابت", delta: Number(t.replace(/\u2212/g, "-").replace(/\s+/g, "")) };
   const m = PDFFORM.exec(t);
   if (m) {
     const n = Number(t.replace(/[^\d]/g, ""));
-    return { kind: "pdf", delta: m[1] === "-" || m[1] === "\u2212" ? -n : n };
+    return { kind: "ثابت", delta: m[1] === "-" || m[1] === "\u2212" ? -n : n };
   }
   return { kind: "bad", delta: null };
 }
 
-// ---------- ١. أي كود بيستشهد بيه أي فصل ومالوش صف ----------
-const codes = new Set(data.map((r) => String(r[0] || "").trim()));
-const cited = new Map(); // code -> [chapter]
+// ---------- تجميع ----------
+const byCode = new Map();
+for (const r of offRows) {
+  const c = String(r[0] || "").trim();
+  if (!byCode.has(c)) byCode.set(c, []);
+  byCode.get(c).push(r);
+}
+const manifest = new Map();
+for (const r of parseCsvFile(path.join(root, "docs/source-manifest.csv"))) {
+  const c = String(r[0] || "").trim();
+  if (!c || c === "code" || c === "الكود") continue;
+  manifest.set(c, { file: String(r[1] || "").trim(), pages: String(r[2] || "").trim(), license: String(r[3] || "").trim(), sha: String(r[4] || "").trim() });
+}
+
+const codeState = new Map();
+for (const [code, rows] of byCode) {
+  const states = new Set(rows.map((r) => stateOf(r[3]).kind));
+  const deltas = new Set();
+  for (const r of rows) { const s = stateOf(r[3]); if (s.delta !== null) deltas.add(s.delta); }
+  let kind = "ثابت";
+  if (states.has("بلا ترقيم")) kind = "بلا ترقيم";
+  else if (states.has("غير مقيس")) kind = states.size === 1 ? "غير مقيس" : "متغيّر";
+  else if (states.has("متغيّر") || deltas.size > 1) kind = "متغيّر";
+  else if (states.has("bad")) kind = "bad";
+  codeState.set(code, { kind, deltas, rows });
+}
+
+// ---------- بطاقات ----------
+const cited = new Map();
 const encRoot = path.join(root, "content/encyclopedia");
-for (const vol of fs.existsSync(encRoot) ? fs.readdirSync(encRoot) : []) {
+const refs = [];
+for (const vol of fs.readdirSync(encRoot)) {
   const vdir = path.join(encRoot, vol);
   if (!fs.statSync(vdir).isDirectory()) continue;
   for (const ch of fs.readdirSync(vdir)) {
@@ -69,55 +97,95 @@ for (const vol of fs.existsSync(encRoot) ? fs.readdirSync(encRoot) : []) {
     let d;
     try { d = JSON.parse(fs.readFileSync(p, "utf8")); } catch { continue; }
     for (const c of d.cards || []) {
-      for (const m of String(c.source_ref || "").matchAll(/كود\s*(\d+)/g)) {
-        const k = String(Number(m[1]));
+      const ref = String(c.source_ref || "");
+      const codes = [...ref.matchAll(/كود\s*([\d٠-٩]+)/g)].map((m) => arDigits(m[1]).replace(/^0+(?=\d)/, ""));
+      if (!codes.length) continue;
+      for (const k of codes) {
         if (!cited.has(k)) cited.set(k, new Set());
         cited.get(k).add(`${vol}/${ch}`);
       }
+      refs.push({ vol, ch, id: c.unit_id, ref, codes });
     }
   }
 }
-const missing = [...cited.keys()].filter((k) => !codes.has(k)).sort((a, b) => a - b);
 
-// ---------- ٢. خانة الإزاحة لازم تكون إزاحة ----------
+// ---------- ١. كود مستشهد به ومالوش صف ----------
+const noRow = [...cited.keys()].filter((k) => !byCode.has(k)).sort((a, b) => a - b);
+
+// ---------- ٢. خانة إزاحة فيها نص مش إزاحة ----------
 const badCell = [];
-for (const r of data) {
-  const v = deltaOf(r[3]);
-  if (v.kind === "bad") badCell.push({ code: r[0].trim(), doc: String(r[1] || "").slice(0, 50), cell: norm(r[3]).slice(0, 60), status: norm(r[5]) });
+for (const r of offRows) {
+  const s = stateOf(r[3]);
+  if (s.kind === "bad") badCell.push({ code: String(r[0]).trim(), doc: String(r[1] || "").slice(0, 45), cell: norm(r[3]).slice(0, 55) });
 }
 
-// ---------- ٣. نفس الكود بنفس القيمة بصياغتين ----------
-const byCode = new Map();
-for (const r of data) {
-  const k = r[0].trim();
-  if (!byCode.has(k)) byCode.set(k, []);
-  byCode.get(k).push(r);
-}
+// ---------- ٣. نفس القيمة بصياغتين ----------
 const twoPhrasings = [];
-for (const [code, rs] of byCode) {
-  const seen = new Map(); // delta -> raw set
-  for (const r of rs) {
-    const v = deltaOf(r[3]);
-    if (v.delta === null) continue;
-    if (!seen.has(v.delta)) seen.set(v.delta, new Set());
-    seen.get(v.delta).add(norm(r[3]));
+for (const [code, rows] of byCode) {
+  const seen = new Map();
+  for (const r of rows) {
+    const s = stateOf(r[3]);
+    if (s.delta === null) continue;
+    if (!seen.has(s.delta)) seen.set(s.delta, new Set());
+    seen.get(s.delta).add(norm(r[3]));
   }
-  for (const [delta, raws] of seen) {
-    if (raws.size > 1) twoPhrasings.push({ code, delta, forms: [...raws] });
+  for (const [delta, forms] of seen) if (forms.size > 1) twoPhrasings.push({ code, delta, forms: [...forms] });
+}
+
+// ---------- ٤. كود غير مقيس ومستشهد به ----------
+const unmeasured = [];
+for (const [code, st] of codeState) {
+  if (st.kind !== "غير مقيس") continue;
+  if (!cited.has(code)) continue;
+  unmeasured.push({ code, chapters: [...cited.get(code)] });
+}
+
+// ---------- ٥. «بلا ترقيم»: رقم صفحة ممنوع، واسم البند مطلوب ----------
+const noPrint = [];
+for (const r of refs) {
+  for (const k of r.codes) {
+    const st = codeState.get(k);
+    if (!st || st.kind !== "بلا ترقيم") continue;
+    const pageForm = /·\s*ص\s*[\d٠-٩]/.test(r.ref);
+    if (pageForm) noPrint.push(`${r.id}(كود ${k})`);
   }
+}
+
+// ---------- ٦. الهوية: بصمة/حجم ----------
+const shaMismatch = [];
+const nameMismatch = [];
+for (const [code, st] of codeState) {
+  const m = manifest.get(code);
+  if (!m) continue;
+  const shas = new Set(st.rows.map((r) => String(r[13] || "").trim()).filter(Boolean));
+  if (m.sha && shas.size && !shas.has(m.sha)) shaMismatch.push({ code, manifest: m.sha.slice(0, 12), table: [...shas].map((s) => s.slice(0, 12)).join("/") });
+  const files = new Set(st.rows.map((r) => String(r[11] || "").trim()).filter(Boolean));
+  if (m.file && files.size && !files.has(m.file)) nameMismatch.push({ code, manifest: m.file, table: [...files][0] });
 }
 
 // ---------- التقرير ----------
-const lines = [];
-lines.push(`صفوف الجدول: ${data.length} · أكواد: ${codes.size} · أكواد مستشهد بها: ${cited.size}`);
-lines.push(`١. أكواد مستشهد بها بلا صف إزاحة: ${missing.length}${missing.length ? " — " + missing.slice(0, 12).join(" · ") : ""}`);
-lines.push(`٢. صفوف خانة الإزاحة فيها نص مش إزاحة: ${badCell.length}`);
-for (const b of badCell.slice(0, 40)) lines.push(`   كود ${b.code} · ${b.doc} · «${b.cell}» · ${b.status}`);
-if (badCell.length > 40) lines.push(`   … و${badCell.length - 40}`);
-lines.push(`٣. أكواد بنفس القيمة بصياغتين: ${twoPhrasings.length}`);
-for (const t of twoPhrasings.slice(0, 20)) lines.push(`   كود ${t.code} (${t.delta}): ${t.forms.map((f) => "«" + f + "»").join(" مقابل ")}`);
+const L = [];
+L.push(`صفوف الجدول: ${offRows.length} · أكواد: ${byCode.size} · أكواد مستشهد بها: ${cited.size}`);
+L.push(`١. مستشهد به بلا صف: ${noRow.length}${noRow.length ? " — " + noRow.slice(0, 12).join(" · ") : ""}`);
+L.push(`٢. خانة إزاحة فيها نص مش إزاحة: ${badCell.length}`);
+for (const b of badCell.slice(0, 25)) L.push(`   كود ${b.code} · ${b.doc} · «${b.cell}»`);
+if (badCell.length > 25) L.push(`   … و${badCell.length - 25}`);
+L.push(`٣. نفس القيمة بصياغتين: ${twoPhrasings.length}`);
+for (const t of twoPhrasings.slice(0, 10)) L.push(`   كود ${t.code} (${t.delta}): ${t.forms.map((f) => "«" + f + "»").join(" مقابل ")}`);
+L.push(`٤. كود «غير مقيس» ومستشهد به: ${unmeasured.length}`);
+for (const u of unmeasured.slice(0, 10)) L.push(`   كود ${u.code} — ${u.chapters.slice(0, 4).join(" · ")}${u.chapters.length > 4 ? " …" : ""}`);
+L.push(`٥. «بلا ترقيم» باستشهاد برقم صفحة: ${noPrint.length}${noPrint.length ? " — " + noPrint.slice(0, 10).join(" · ") : ""}`);
+L.push(`٦أ. بصمة مختلفة عن المانيفست: ${shaMismatch.length}`);
+for (const s of shaMismatch.slice(0, 10)) L.push(`   كود ${s.code}: مانيفست ${s.manifest} · جدول ${s.table}`);
+L.push(`٦ب. اسم مختلف بنفس البصمة (WARN + filename-mismatches): ${nameMismatch.length}`);
+for (const s of nameMismatch.slice(0, 10)) L.push(`   كود ${s.code}: مانيفست «${s.manifest}» · جدول «${s.table}»`);
 
-const fail = missing.length + badCell.length + twoPhrasings.length;
-console.log(lines.join("\n"));
-console.log(fail ? `RESULT: FAIL (${fail})` : "RESULT: OK");
+if (nameMismatch.length) {
+  const lines = ["code,manifest_file,table_file", ...nameMismatch.map((s) => `${s.code},"${s.manifest}","${s.table}"`)];
+  fs.writeFileSync(path.join(root, "docs/filename-mismatches.csv"), "\ufeff" + lines.join("\n") + "\n");
+}
+
+const fail = noRow.length + badCell.length + twoPhrasings.length + unmeasured.length + noPrint.length + shaMismatch.length;
+console.log(L.join("\n"));
+console.log(fail ? `RESULT: FAIL (${fail})` : `RESULT: OK${nameMismatch.length ? ` — ${nameMismatch.length} WARN` : ""}`);
 process.exit(fail ? 1 : 0);
