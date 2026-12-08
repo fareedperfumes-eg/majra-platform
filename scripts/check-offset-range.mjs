@@ -33,14 +33,21 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0 };
+const st = { cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
     for (const card of doc.cards || []) {
       const ref = AR(String(card.source_ref || ""));
+      st.seen++;
       const mc = /كود\s*(\d+)/.exec(ref);
-      if (!mc || !/ص\s*\d/.test(ref)) continue;
+      if (!mc || !/ص\s*\d/.test(ref)) {
+        // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
+        if (!mc) st.skipNoCode++;
+        else if (/ص\s*\S/.test(ref)) st.skipLetterPage++;
+        else st.skipCodeNoPage++;
+        continue;
+      }
       st.cards++;
       const code = mc[1].replace(/^0+(?=\d)/, "");
       const rs = rows.get(code) || [];
@@ -75,6 +82,8 @@ console.log("السؤال: كل صفحة مطبوعة قابلة للوصول م
 console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · صفر مدى: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
 console.log(`متخطاة: كود بلا إزاحة رقمية ${st.skipNoNumeric} · صيغة بلا صف مطابق ${st.skipNoRange}`);
+const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
+console.log(`متخطاة قبل الفحص: ${skippedBefore} من ${st.seen} بطاقة (${Math.round((skippedBefore / (st.seen || 1)) * 100)}٪) — بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة مش رقم ${st.skipLetterPage}`);
 if (st.none.length) console.log(`صفر مدى (١٠): ${st.none.slice(0, 10).join(" · ")}`);
 if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): ${st.two.slice(0, 10).join(" · ")}`);
 // كود الإزاحة لازم ASCII: كود بأرقام عربية بيكسر أي join بالكود، والصف بيبقى موجود وبيتعدّ غايب.
