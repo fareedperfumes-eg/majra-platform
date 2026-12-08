@@ -244,7 +244,7 @@ if (!argTarget || argTarget === "--all") {
     }
     out.push(cur); return out;
   };
-  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة"]);
+  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة", "citation_only"]);
   const badStatus = [];
   {
     const offRaw2 = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
@@ -309,9 +309,20 @@ if (!argTarget || argTarget === "--all") {
   // مش حالة مؤقتة. مفيش رقم مكتوب بالإيد.
   const hardRed = newRed.length || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length;
   const greenAll = chAll - redAll - nomesAll;
+  // صفوف الإسناد الخارجي: بتعدّ وتطبع، ومش بتتحول لرقم مخفي في ملف.
+  let citationOnly = 0;
+  try {
+    const cl = fs.readFileSync(path.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").filter((l) => l.trim());
+    const hd = parseCsvLine(cl[0]).map((h) => h.trim());
+    const si = hd.indexOf("status");
+    for (const line of cl.slice(1)) {
+      const cells = parseCsvLine(line);
+      if ((cells[si] ?? "").trim() === "citation_only") citationOnly++;
+    }
+  } catch {}
   console.log("");
   console.log("══════════════════════════════════════════════════════════");
-  console.log(`  OK: ${greenAll} · NOT_MEASURED: ${nomesAll} · FAIL: ${redAll}   (من ${chAll} فصلًا · معروف مسبقًا: ${redChapters.length - newRed.length})`);
+  console.log(`  OK: ${greenAll} · NOT_MEASURED: ${nomesAll} · FAIL: ${redAll} · منهم ${citationOnly} إسناد خارجي   (من ${chAll} فصلًا · معروف مسبقًا: ${redChapters.length - newRed.length})`);
   console.log("══════════════════════════════════════════════════════════");
   if (nomesDetail.length) { console.log("مش مقاس — الفصل · البند:"); for (const d of nomesDetail) console.log("  · " + d); }
   let gateBase = "غير معروف";
@@ -320,6 +331,7 @@ if (!argTarget || argTarget === "--all") {
     chapters: { total: chAll, ok: greenAll, not_measured: nomesAll, fail: redAll, known_fail: redChapters.length - newRed.length },
     not_measured_detail: nomesDetail,
     fail_chapters: redChapters,
+    citation_only: citationOnly,
     head_sha: oCommit,
     origin_main_sha: gateBase,
     checker_sha256: oSha,

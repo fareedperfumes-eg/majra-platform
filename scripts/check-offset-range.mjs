@@ -346,6 +346,35 @@ console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة 
   console.log(`فحص اسم الوثيقة: ${bad.length} صف بدون اسم وثيقة (معروف ${bad.length - fresh.length} · جديد ${fresh.length})${bad.length ? " — " + bad.map((b) => `كود ${b.code}`).join(" · ") : ""}`);
   if (fresh.length) { console.log(`🔴 صفوف بلا اسم وثيقة ومش في known-failures.csv: ${fresh.map((b) => "كود " + b.code).join(" · ")}`); process.exitCode = 1; }
 }
+// فحص الإسناد الخارجي: citation_only مسموحة، بس بشروط صارمة.
+// لينك رسمي + تاريخ تحقق + مفيش أي بيانات موضع (offset/anchor/page) — الإسناد بس، مش نقل متن.
+{
+  const lines = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").filter((l) => l.trim());
+  const head = parseCsvLine(lines[0]).map((h) => h.trim());
+  const ci = Object.fromEntries(head.map((h, i) => [h, i]));
+  const cit = [];
+  const bad = [];
+  for (const line of lines.slice(1)) {
+    const c = parseCsvLine(line);
+    const status = (c[ci.status] ?? "").trim();
+    if (status !== "citation_only") continue;
+    const code = (c[ci.code] ?? "").trim();
+    const doc = (c[ci.doc] ?? "").trim();
+    const source = (c[ci.source] ?? "").trim();
+    const evidence = (c[ci.evidence] ?? "").trim();
+    const positional = ["offset", "anchor_from", "anchor_to", "page", "num_pos"]
+      .map((k) => [(c[ci[k]] ?? "").trim(), k])
+      .filter(([v]) => v && /\d/.test(v));
+    cit.push({ code, doc });
+    if (!/^https?:\/\//.test(source)) bad.push(`كود ${code}: citation_only بلا لينك رسمي`);
+    if (!/\d{4}-\d{2}-\d{2}/.test(evidence)) bad.push(`كود ${code}: citation_only بلا تاريخ تحقق (YYYY-MM-DD)`);
+    if (!doc.replace(/[\d\s*_\-–—.,()]/g, "")) bad.push(`كود ${code}: citation_only واسم الوثيقة رقم كود بس`);
+    if (positional.length) bad.push(`كود ${code}: citation_only بيحمل بيانات موضع (${positional.map(([, k]) => k).join(" · ")}) — الإسناد بس`);
+  }
+  console.log(`إسناد خارجي (citation_only): ${cit.length} صف${bad.length ? ` · 🔴 ${bad.length} مخالف` : ""}`);
+  for (const b of bad) console.log("  ✗ " + b);
+  if (bad.length) process.exitCode = 1;
+}
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
 console.log(`تعرّض التصنيف: بدليل ترقيم ${st.matchedCertain} · مخمّن ${st.matchedGuessed} (منهم على كود بصف واحد ${st.guessedSingleRow} — التخمين مش مؤثر · على كود بأكتر من صف ${st.guessedMultiRow} — التخمين هو اللي اختار الصف)`);
