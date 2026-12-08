@@ -200,7 +200,6 @@
 | 158 | 158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff.pdf |  | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | متحقق | library |
 | 162 | **162** | `162-Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-2020-3f919259.pdf` | PDF 6 = ص1 · PDF 15 = ص10 · PDF 24 = ص19 | PDF 6 = ص1 · PDF 15 = ص10 · PDF 24 = ص19 | متحقق | both |
 | 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf | ٣ أجزاء: PDF ١٦٦–١٧٢ · PDF ١٧٣–١٨٢ · PDF ١٨٣–٢٠٤ | PDF = المطبوع + 152 | PDF 173 = II.5-21 · 182 = II.5-30 · 200 = II.5-48 · 204 = II.5-52 — خمس نقاط | جزئي | library |
-| 177 | 177 NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf | PDF = مطبوع 634-4.N + 5 | 76 صفحة · 11,118,024 بايت · الفوتر مقروء بالعين: PDF 8 = «634-4.3» · PDF 30 = «634-4.25» · PDF 31 = «634-4.26» · PDF 34 = «634-4.29» · PDF 35 = «634-4.30» |  | غير متحقق | writer |
 | 191 | 191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf | 1 | PDF = ص + 6 | PDF 8 = 1-2 · PDF 9 = 1-3 (2 تسمية) | متحقق | library |
 | 191 | 191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf | 2 | PDF = ص + 9 | PDF 10 = 2-1 · PDF 22 = 2-13 (14 تسمية) | متحقق | library |
 | 191 | 191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf | 3 | PDF = ص + 23 | PDF 24 = 3-1 · PDF 31 = 3-6 (8 تسمية) | متحقق | library |
@@ -215,9 +214,6 @@
 | 192 | 192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf | 5 | PDF = ص + 24 | PDF 25 = 5-1 · PDF 29 = 5-5 (5 تسمية) | متحقق | library |
 | 192 | 192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf | 6 | PDF = ص + 29 | PDF 30 = 6-1 · PDF 32 = 6-3 (3 تسمية) | متحقق | library |
 | 192 | 192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf | 7 | PDF = ص + 32 | PDF 33 = 7-1 · PDF 40 = 7-8 (8 تسمية) | متحقق | library |
-| 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | 5 | PDF = المطبوع + 18 | ص5-1 = PDF 19 · ص5-2 = PDF 20 · ص5-3 = PDF 21 · ص5-4 = PDF 22 | متحقق | library |
-| 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
-| 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
 | 251 | UFGS 03 30 00 Cast-In-Place Concrete (2026-11 · NAVFAC) |  | PDF = المطبوع (إزاحة صفر) | فوتر Page N = PDF N — على كل الصفحات | متحقق | library |
 | 252 | UFGS 31 00 00 Earthwork (2023-08 · USACE) |  | PDF = المطبوع (إزاحة صفر) | فوتر Page N = PDF N — على كل الصفحات | متحقق | library |
 | 253 | USGS TWRI Book 2 Chapter D1 — Application of Surface Geophysics to Ground-Water Investigations (Zohdy · Eaton · Mabey · first printing 1974) |  | PDF = المطبوع + 7 | PDF 17 = 10 · PDF 18 = 11 · PDF 55 = 48 | متحقق | library |
@@ -232,7 +228,9 @@
 | 259 | 259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998) | المتن (§3 وما بعده) | PDF = المطبوع + 7 | PDF 11 = ص4 (§3.1 كوستياكوف) · PDF 12 = ص5 (§3.2 هورتون) · PDF 33 = ص26 — قراءة الفوتر بالعين | متحقق | writer |
 | 260 | 260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) | المتن | PDF = المطبوع + 2 | PDF 30 = ص28 · PDF 160 = ص158 — قراءة الفوتر بالعين على طرفين متباعدين | متحقق | writer |
 | 259B | 259 EPA/600/R-97/128a — الملحق ج (Appendix C) | الملحق ج بترقيم مستقل C-x | PDF = رقم C + 68 | PDF 69 = C-1 · PDF 70 = C-2 · PDF 77 = C-9 — قراءة الفوتر بالعين | متحقق | writer |
+| 43 | CEM Part II ch2 — Meteorology and Wave Climate (مصدر بيانات) | الأرصاد ومناخ الأمواج | PDF = المطبوع + 4 | PDF 5 = II-2-1 · PDF 6 = II-2-2 · PDF 12 = II-2-8 (الترقيم من ترويسة الصفحة II-2-x) | متحقق | writer |
 | 172 | 172 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
+| 258 | NEH Part 630 ch4 — Storm Rainfall Depth and Distribution (2019) (مصدر بيانات) | عمق العاصفة وتوزيعها | PDF = المطبوع + 4 | PDF 6 = 630-4.2 · PDF 7 = 630-4.3 · PDF 11 = 630-4.7 · PDF 14 = 630-4.10 · PDF 17 = 630-4.13 · PDF 19 = 630-4.15 · PDF 27 = 630-4.23 | متحقق | writer |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٦ | PDF = المطبوع + 63 | PDF 64 = ٦-١ | متحقق | library |
 | 262 | 262 USBR Design of Small Dams (3rd ed.) | PDF 292 | — (مطوية) | صفحة غير مرقّمة، هي سبب تحوّل +45 → +44 | متحقق | library |
@@ -251,12 +249,15 @@
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 8 | PDF = المطبوع + 214 | PDF 215 = 8.1 · 237 = 8.23 | متحقق | library |
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 9 | PDF = المطبوع + 238 | PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19 | متحقق | library |
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 10 | PDF = المطبوع + 258 | PDF 259 = 10.1 · 278 = 10.20 | متحقق | library |
-| 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن | غير مقاس بعد | بلا قياس — هوية الملف مؤجلة | غير متحقق | library |
 | 266 | 266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design | الكتاب كله | غير مقاس | — | متحقق | library |
-| 266 | FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
 | 267 | USBR-Erosion-and-Sedimentation-Manual-2006.pdf | الباب الثاني | PDF = المطبوع + 21 | PDF 22 = ٢-١ (مثال صريح) | متحقق | library |
 | 267 | USBR-Erosion-and-Sedimentation-Manual-2006.pdf | الباب الثالث | PDF = المطبوع + 116 | PDF 117 = ٣-١ (مثال صريح) | متحقق | library |
 | 267 | USBR-Erosion-and-Sedimentation-Manual-2006.pdf | الباب التاسع | PDF = المطبوع + 512 | PDF 513 = ٩-١ (مثال صريح) | متحقق | library |
+| 174R | WMO-168 II.6 مقتطف §6.3.5 التوجيه (PDF 249–257) | التوجيه | PDF = المطبوع + 212 | PDF 249 = II.6-37 · PDF 257 = II.6-45 (٩ صفحات) · الإزاحة مقيسة على الطرفين من ترويسة II.6-x · داخل المقتطف: ص 1 = II.6-37 فص 9 = II.6-45 | متحقق | writer |
+| 177 | 177 NRCS-NEH-Part634-Ch4-Pipe-Flow-2022.pdf | PDF = مطبوع 634-4.N + 5 | 76 صفحة · 11,118,024 بايت · الفوتر مقروء بالعين: PDF 8 = «634-4.3» · PDF 30 = «634-4.25» · PDF 31 = «634-4.26» · PDF 34 = «634-4.29» · PDF 35 = «634-4.30» |  | غير متحقق | writer |
+| 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | 5 | PDF = المطبوع + 18 | ص5-1 = PDF 19 · ص5-2 = PDF 20 · ص5-3 = PDF 21 · ص5-4 = PDF 22 | متحقق | library |
+| 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
+| 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
 | ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
@@ -270,7 +271,9 @@
 | ٨٦ | **٨٦** | `160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf` | 2,500,880 | 250 · **+20** · الترقيم في **الرأس** مش الفوتر · المقدمة روماني (xi = PDF 13) · **ص140 المطبوعة غايبة: PDF 160 فاضي تمامًا** ⇒ أي إسناد عليها يتكتب «PDF 160 فاضي» مش رقم | غير متحقق | writer |
 | ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
+| 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن | غير مقاس بعد | بلا قياس — هوية الملف مؤجلة | غير متحقق | library |
+| 266 | FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
 | code | doc | chapter | offset | evidence | status | source |
 | 274 | 274 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 
-**الإجمالي: 268 صف** — متحقق: 190 · غير متحقق: 73 · بلا ترقيم مطبوع: 3 · جزئي: 1 · status: 1
+**الإجمالي: 271 صف** — متحقق: 193 · غير متحقق: 73 · بلا ترقيم مطبوع: 3 · جزئي: 1 · status: 1
