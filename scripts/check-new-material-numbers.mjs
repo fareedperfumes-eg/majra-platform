@@ -80,11 +80,12 @@ console.log(`مواد اتغيرت في ${base}..HEAD: ${changedMaterials} في 
 for (const p of problems.slice(0, 20)) console.log(`✗ ${p}`);
 if (problems.length > 20) console.log(`… و${problems.length - 20} غيرهم`);
 if (!changedFiles.length) {
-  console.log("RESULT: OK — مفيش مواد اتغيرت في الكوميت، فالبوابة مش بتقيس حاجة (صفر تغيير مش صفر عيب)");
+  console.log("RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (٠ مادة اتغيرت في الكوميت)");
   process.exit(0);
 }
 if (problems.length) {
   console.log(`RESULT: FAIL — ${problems.length} مادة اخدت رقم بلا source_verified (${changedMaterials} مادة اتغيرت)`);
   process.exit(1);
 }
+if (!changedMaterials) { console.log("RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (٠ مادة اتغيرت · الملفات المتغيرة مفيهاش مواد)"); process.exit(0); }
 console.log(`RESULT: OK — ${changedMaterials} مادة اتغيرت · صفر رقم جديد بلا تحقق`);

@@ -133,7 +133,7 @@ if (problems.length > 15) console.log(`… و${problems.length - 15} غيرهم`
 console.log(`\nبطاقات اتفحصت (اتغيرت): ${scanned} في ${changed.length} ملف اتغير`);
 console.log(`سطر معلوماتي: دَين قديم بلا quote مش محكوم — اتجاه ${allDirection - allWithQuote} · كمية ${allQuant - allQuantQuote} على الشجرة كلها · منهم في الملفات اللي اتفحصت: اتجاه ${oldNoQuote} · كمية ${oldNoQuoteQuant}`);
 if (!changed.length) {
-  console.log("RESULT: OK — مفيش ملفات كاردات اتغيرت، فالبوابة مش بتقيس حاجة (صفر تغيير مش صفر عيب)");
+  console.log("RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (صفر ملف كاردات اتغير)");
   process.exit(0);
 }
 if (problems.length || quantProblems.length) {
@@ -141,4 +141,5 @@ if (problems.length || quantProblems.length) {
   console.log(`RESULT: FAIL — ${problems.length} بطاقة اتجاه + ${quantProblems.length} بطاقة كمية بلا quote (${scanned} بطاقة متغيرة في ${changed.length} ملف)`);
   process.exit(1);
 }
+if (!scanned) { console.log("RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (ملفات اتغيرت بس مفيش بطاقة اتغيرت)"); process.exit(0); }
 console.log(`RESULT: OK — ${scanned} بطاقة متغيرة اتفحصت · صفر اتجاه بلا quote · صفر كلمة كمية بلا quote`);

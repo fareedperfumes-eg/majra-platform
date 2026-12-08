@@ -1079,7 +1079,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     console.log(`  · 305: ${c305 ? `ظاهر بـ${c305.n} بطاقة [${[...c305.sch].join("/")}]` : "مش موجود في التفكيك — بطاقاته إما داخل المدى أو متخطاة لسبب تاني"}`);
   }
 }
-  console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · NOT_MEASURED ${skipped} صف بلا مدى مطبوع (من ${skipped + measured})`
+  console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · مقاس ${measured} من ${skipped + measured} · ${skipped} صف بلا إزاحة مسجّلة (NOT_MEASURED)`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
     + ` · إحالة مسجّلة على صفحة مش في الوثيقة (جديدة): ${st.notInDocNew || 0}`);
   process.exit(fails ? 1 : 0);

@@ -269,6 +269,9 @@ def main(selftest=False):
     if bad:
         print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته (اتقاس {measured}) · الدين {debt}")
         return 1
+    if measured == 0:
+        print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
+        return 0
     print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured}")
     return 0
 

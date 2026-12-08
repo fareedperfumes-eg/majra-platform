@@ -28,7 +28,7 @@ export default function MapPage() {
     { n: t.families, label: "عائلة سلسلة ليها حلقات" },
     { n: t.index_units, label: "وحدة في خطة المنهج" },
     { n: t.cards, label: "بطاقة في الفهرس" },
-    { n: t.live_links, label: "رابط حي" },
+    { n: t.live_links, label: "صفحة حية" },
     { n: t.written_units, label: "مغطّاة بحلقة كاملة" },
     { n: t.units_with_video, label: "حلقة عليها فيديو" },
   ];
@@ -143,7 +143,7 @@ export default function MapPage() {
           </li>
           <li>
             المقامات: «مغطّاة بحلقة كاملة» بيتقاس على على {ar(String(t.index_units))} وحدة في
-            خطة المنهج؛ «بطاقة» على {ar(String(t.cards))} بطاقة في الفهرس؛ «رابط حي» = {ar(String(t.episodes))} صفحة
+            خطة المنهج؛ «بطاقة» على {ar(String(t.cards))} بطاقة في الفهرس؛ «صفحة حية» = {ar(String(t.episodes))} صفحة
             حلقة + {ar(String(t.index_units))} صفحة وحدة + {ar(String(t.chapter_pages))} صفحة فصل.
           </li>
           <li>
