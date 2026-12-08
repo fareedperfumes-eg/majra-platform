@@ -1,0 +1,247 @@
+# مواد رقمها في المانيفست بس وثيقة صف المانيفست مش وثيقة المادة (الحلقة | الرقم | doc في البيانات).
+# الشرط مركّب: الرقم في المانيفست «و» وثيقة الصف هي وثيقة المادة. الناحية الصح مش معروفة، فتتسجّل، مش تتصلّح بالتخمين.
+ex-s1-e18|246|NYSDOT CAM القسم الحادي والتسعين (2024)
+wt-s1-e2|16|البيانات وعدم اليقين
+wt-s1-e2|12|اختيار قطار المعالجة
+wt-s1-e3|203|كيمياء التخثير
+wt-s1-e3|204|الخلط السريع
+wt-s1-e3|205|التلبيد
+wt-s1-e3|212|اختبار الجرة وتحديد الجرعة
+wt-s1-e4|206|الترسيب
+wt-s1-e4|207|المروّقات المتقدمة
+wt-s1-e5|209|الترشيح السريع بالجاذبية
+wt-s1-e5|210|الغسيل وتشغيل المرشحات
+wt-s1-e5|211|الترشيح البطيء والبدائل
+wt-s1-e6|301|أساسيات التطهير
+wt-s1-e6|303|CT والتعطيل وأحواض التماس
+wt-s1-e6|306|المنتجات الثانوية للتطهير
+wt-s1-e7|213|أنظمة جرعات الكيماويات
+wt-s1-e7|214|البروفيل الهيدروليكي للمحطة
+wt-s1-e7|217|أنماط الفشل وتشخيص الأعطال
+wt-s1-e7|311|خطة سلامة المياه والخاتمة
+ds-s1-e1|102|أساسيات علوم المياه
+ds-s1-e1|103|كيمياء مياه البحر
+ds-s1-e1|104|معايير جودة المياه وتحليلها
+ds-s1-e2|107|الأسس العلمية للتناضح العكسي
+ds-s1-e2|205|هندسة الأغشية
+ds-s1-e2|201|نظرة شاملة على التناضح العكسي
+ds-s1-e3|206|تشكيلات أنظمة SWRO
+ds-s1-e3|201|نظرة شاملة على التناضح العكسي
+ds-s1-e3|205|هندسة الأغشية
+ds-s1-e4|207|المضخات عالية الضغط والهيدروليكا
+ds-s1-e4|202|هندسة مآخذ مياه البحر
+ds-s1-e4|208|أجهزة استرجاع الطاقة
+ds-s1-e5|213|الطاقة والاقتصاد
+ds-s1-e5|207|المضخات عالية الضغط والهيدروليكا
+ds-s1-e5|208|أجهزة استرجاع الطاقة
+ds-s1-e6|302|مراقبة أداء التناضح العكسي
+ds-s1-e6|301|تشغيل المحطة
+ds-s1-e7|303|تلوث الأغشية والترسبات
+ds-s1-e7|304|التنظيف الكيميائي في الموقع
+ds-s1-e7|302|مراقبة أداء التناضح العكسي
+ds-s1-e8|203|هندسة المعالجة الأولية
+ds-s1-e8|204|منظومات الجرعات الكيميائية
+ds-s1-e8|303|تلوث الأغشية والترسبات
+ds-s1-e9|209|هندسة المعالجة اللاحقة
+ds-s1-e9|204|منظومات الجرعات الكيميائية
+ds-s1-e9|303|تلوث الأغشية والترسبات
+ds-s1-e10|205|هندسة الأغشية
+ds-s1-e10|206|تشكيلات أنظمة SWRO
+ds-s1-e11|201|نظرة شاملة على التناضح العكسي
+ds-s1-e11|302|مراقبة أداء التناضح العكسي
+ds-s1-e12|307|القياس والتحكم
+ds-s1-e12|308|مخططات PFD وP&ID
+ds-s1-e12|306|استكشاف الأعطال
+ds-s1-e13|309|هندسة الصيانة
+ds-s1-e13|306|استكشاف الأعطال
+ds-s1-e13|302|مراقبة أداء التناضح العكسي
+ds-s1-e14|106|نظرة عامة على تكنولوجيات التحلية
+ds-s1-e14|205|هندسة الأغشية
+ds-s1-e15|201|نظرة شاملة على التناضح العكسي
+gw-s1-e1|101|مدخل إلى هندسة المياه الجوفية
+gw-s1-e1|102|الصخور والمعادن وأصل المسامية
+gw-s1-e1|107|المسامية وأنواعها
+gw-s1-e2|107|المسامية وأنواعها
+gw-s1-e2|108|النفاذية والتوصيل الهيدروليكي
+gw-s1-e2|112|السريان: دارسي والسرعة الفعلية
+gw-s1-e3|111|الهيد والضاغط والسطح البيزومتري
+gw-s1-e3|110|أنواع الخزانات الجوفية
+gw-s1-e3|113|معادلات السريان والظروف الحدية
+gw-s1-e4|112|السريان: دارسي والسرعة الفعلية
+gw-s1-e4|108|النفاذية والتوصيل الهيدروليكي
+gw-s1-e4|113|معادلات السريان والظروف الحدية
+gw-s1-e5|114|التغذية والتفريغ والينابيع
+gw-s1-e5|105|الدورة الهيدرولوجية والميزان المائي
+gw-s1-e5|101|مدخل إلى هندسة المياه الجوفية
+gw-s1-e6|109|الناقلية ومعاملات التخزين
+gw-s1-e6|112|السريان: دارسي والسرعة الفعلية
+gw-s1-e6|111|الهيد والضاغط والسطح البيزومتري
+gw-s1-e7|116|الرياضيات والوحدات والتحليل الإحصائي
+gw-s1-e7|109|الناقلية ومعاملات التخزين
+gw-s1-e7|109|الناقلية ومعاملات التخزين
+gw-s1-e8|109|الناقلية ومعاملات التخزين
+gw-s1-e8|116|الرياضيات والوحدات والتحليل الإحصائي
+gw-s1-e8|113|معادلات السريان والظروف الحدية
+gw-s1-e9|112|السريان: دارسي والسرعة الفعلية
+gw-s1-e9|109|الناقلية ومعاملات التخزين
+gw-s1-e9|111|الهيد والضاغط والسطح البيزومتري
+gw-s1-e10|113|معادلات السريان والظروف الحدية
+gw-s1-e10|116|الرياضيات والوحدات والتحليل الإحصائي
+gw-s1-e10|109|الناقلية ومعاملات التخزين
+gw-s1-e11|104|جيولوجيا مصر الإقليمية والخزانات الجوفية
+gw-s1-e11|211|أخذ العينات وتحليل المياه
+gw-s1-e11|114|التغذية والتفريغ والينابيع
+gw-s1-e12|114|التغذية والتفريغ والينابيع
+gw-s1-e12|105|الدورة الهيدرولوجية والميزان المائي
+gw-s1-e12|101|مدخل إلى هندسة المياه الجوفية
+gw-s1-e13|211|أخذ العينات وتحليل المياه
+gw-s1-e13|215|حالة الفن وفجوات البحث
+gw-s1-e13|105|الدورة الهيدرولوجية والميزان المائي
+hy-s1-e1|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e1|110|المطر والجريان
+hy-s1-e1|115|القياس وعدم اليقين
+hy-s1-e2|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e2|115|القياس وعدم اليقين
+hy-s1-e2|110|المطر والجريان
+hy-s1-e3|110|المطر والجريان
+hy-s1-e3|108|التدفق في الوسط المسامي
+hy-s1-e3|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e4|110|المطر والجريان
+hy-s1-e4|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e4|115|القياس وعدم اليقين
+hy-s1-e5|110|المطر والجريان
+hy-s1-e5|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e5|115|القياس وعدم اليقين
+hy-s1-e6|109|الهيدرولوجيا الإحصائية
+hy-s1-e6|110|المطر والجريان
+hy-s1-e6|115|القياس وعدم اليقين
+hy-s1-e7|110|المطر والجريان
+hy-s1-e7|109|الهيدرولوجيا الإحصائية
+hy-s1-e7|115|القياس وعدم اليقين
+hy-s1-e8|110|المطر والجريان
+hy-s1-e8|107|السريان في القنوات والفتحات
+hy-s1-e8|115|القياس وعدم اليقين
+hy-s1-e9|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e9|110|المطر والجريان
+hy-s1-e9|115|القياس وعدم اليقين
+hy-s1-e10|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e10|116|الاقتصاد والكميات والبرمجيات
+hy-s1-e10|115|القياس وعدم اليقين
+hy-s1-e11|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e11|109|الهيدرولوجيا الإحصائية
+hy-s1-e11|115|القياس وعدم اليقين
+hy-s1-e12|101|الماء في الطبيعة والدورة الهيدرولوجية
+hy-s1-e12|114|كيمياء المياه
+hy-s1-e12|116|الاقتصاد والكميات والبرمجيات
+wd-s1-e12|16|دليل EPANET 2.2
+wd-s1-e12|17|دليل EPANET 2.2
+wd-s1-e13|17|دليل EPANET 2.2
+wd-s1-e13|18|دليل EPANET 2.2
+wd-s1-e14|30|دليل EPANET 2.2
+wd-s1-e15|26|دليل EPANET 2.2
+wd-s1-e16|26|دليل EPANET 2.2
+wd-s1-e16|27|دليل EPANET 2.2
+ir-s1-e1|22|كتاب شبكات الري والصرف
+ir-s1-e1|23|كتاب شبكات الري والصرف
+ir-s1-e2|43|كتاب شبكات الري والصرف
+ir-s1-e2|45|كتاب شبكات الري والصرف
+ir-s1-e3|41|كتاب شبكات الري والصرف
+ir-s1-e3|42|كتاب شبكات الري والصرف
+ir-s1-e4|18|كتاب شبكات الري والصرف
+ir-s1-e4|20|كتاب شبكات الري والصرف
+ir-s1-e5|18|كتاب شبكات الري والصرف
+ir-s1-e6|18|كتاب شبكات الري والصرف
+ir-s1-e7|18|كتاب شبكات الري والصرف
+ir-s1-e8|18|كتاب شبكات الري والصرف
+ir-s1-e9|18|كتاب شبكات الري والصرف
+ir-s1-e10|18|كتاب شبكات الري والصرف
+ir-s1-e11|18|كتاب شبكات الري والصرف
+ir-s1-e12|18|كتاب شبكات الري والصرف
+ir-s1-e13|18|كتاب شبكات الري والصرف
+ir-s1-e14|18|كتاب شبكات الري والصرف
+ir-s1-e15|18|كتاب شبكات الري والصرف
+ir-s1-e16|18|كتاب شبكات الري والصرف
+ir-s1-e17|18|كتاب شبكات الري والصرف
+ir-s1-e18|18|كتاب شبكات الري والصرف
+ir-s1-e19|18|كتاب شبكات الري والصرف
+ir-s1-e20|18|كتاب شبكات الري والصرف
+ir-s1-e21|18|كتاب شبكات الري والصرف
+hs-s1-e1|18|كتاب شبكات الري والصرف
+hs-s1-e2|18|كتاب شبكات الري والصرف
+hs-s1-e3|18|كتاب شبكات الري والصرف
+hs-s1-e4|18|كتاب شبكات الري والصرف
+hs-s1-e6|20|FAO 26
+hs-s1-e6|21|USBR Small Canal Structures
+hs-s1-e7|18|USBR Small Canal Structures
+hs-s1-e8|18|USBR Small Canal Structures
+hs-s1-e9|18|USBR Small Canal Structures
+hs-s1-e10|19|USBR Design of Small Dams
+hs-s1-e11|19|USBR Design of Small Dams
+hs-s1-e12|20|USBR Design of Small Dams
+hs-s1-e13|21|USBR Small Canal Structures 1978
+hs-s1-e14|22|FAO 26 Small Hydraulic Structures
+hs-s1-e15|23|USBR Small Canal Structures 1978
+hs-s1-e18|26|FAO Irrigation and Drainage Paper 26
+hs-s1-e19|27|USBR Small Canal Structures 1978
+hs-s1-e20|28|FAO Irrigation and Drainage Paper 26
+hs-s1-e21|29|USBR Small Canal Structures 1978
+hs-s1-e22|30|NPTEL
+hs-s1-e23|31|NPTEL
+hs-s1-e24|32|USBR Small Canal Structures 1978
+hs-s1-e25|33|USBR Small Canal Structures 1978
+hs-s1-e26|34|USBR Small Canal Structures 1978
+hs-s1-e27|35|USBR Design of Small Dams 1973
+hs-s1-e28|36|USBR Design of Small Dams 1973
+hs-s1-e29|37|USBR Design of Small Dams 1973
+fd-s1-e1|20|Stitz-Zeager Precalculus
+fd-s1-e2|37|Stitz-Zeager Precalculus
+fd-s1-e3|19|MIT 2.00AJ
+fd-s1-e3|11|NASA SE Handbook
+fd-s1-e6|20|Stitz-Zeager Precalculus
+fd-s1-e6|58|Stitz-Zeager Precalculus
+fd-s1-e8|10|Paul's Online Math Notes
+fd-s1-e9|11|Paul's Online Math Notes
+fd-s1-e9|13|Paul's Online Math Notes
+fd-s1-e10|14|Stitz-Zeager Precalculus
+fd-s1-e10|16|Stitz-Zeager Precalculus
+fd-s1-e11|17|Paul's Online Math Notes
+fd-s1-e11|19|Paul's Online Math Notes
+fd-s1-e12|20|OpenStax University Physics Vol 1
+fd-s1-e12|22|OpenStax University Physics Vol 1
+fd-s1-e13|14|OpenStax University Physics Vol 1
+fd-s1-e13|16|OpenStax University Physics Vol 1
+fd-s1-e14|14|OpenStax University Physics Vol 1
+fd-s1-e15|35|USBR Design of Small Dams 1973
+fd-s1-e16|15|OpenStax University Physics Vol 1
+fd-s1-e17|16|NAVEDTRA 14069 Engineering Aid 3
+fd-s1-e18|17|NAVEDTRA 14069 Engineering Aid 3
+fd-s1-e19|18|NAVEDTRA 14337 Engineering Aid 2
+fd-s1-e20|19|World Bank Rural Water Supply Construction Supervision Manual
+fd-s1-e21|20|OpenStax University Physics Vol 1
+fd-s1-e22|21|Beginning Excel
+cl-s1-e15|79|USBR Linings for Irrigation Canals (1976)
+dm-s1-e13|166|USBR Embankment Dam Instrumentation Manual (Jan 1987)
+dm-s1-e15|168|USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Au
+dm-s1-e16|171|USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)
+co-s1-e10|116|USACE EM 1110-2-1100 (CEM)
+co-s1-e11|98|USACE EM 1110-2-1100 (CEM)
+co-s1-e12|79|USACE EM 1110-2-1100 (CEM)
+co-s1-e12|115|USACE EM 1110-2-1100 (CEM)
+co-s1-e14|50|IPCC AR6 WG1 Chapter 9
+co-s1-e14|28|IPCC AR6 WG1 Chapter 9
+co-s1-e14|27|IPCC AR6 WG1 Chapter 9
+co-s1-e15|50|IPCC AR6 WG1 Chapter 9
+co-s1-e15|28|IPCC AR6 WG1 Chapter 9
+co-s1-e15|27|IPCC AR6 WG1 Chapter 9
+rt-s1-e6|48|Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin
+rt-s1-e6|48|NIST IR 8356
+rt-s1-e7|48|NIST SP 1108r4
+rt-s1-e8|48|USACE EM 1110-2-3105
+rt-s1-e9|48|Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation
+rt-s1-e10|48|USGS Open-File Report 2014–1108
+rt-s1-e12|48|Comparative Analysis of Machine Learning Techniques for Water Consumption Predic
+rt-s1-e16|48|ORI Introduction to the Responsible Conduct of Research (Office of Research Inte
+rt-s1-e17|49|What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. De
+rt-s1-e18|50|What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. De
+rt-s1-e19|51|ORI Introduction to the Responsible Conduct of Research (Office of Research Inte
+rt-s1-e20|52|ORI Introduction to the Responsible Conduct of Research (Office of Research Inte

@@ -45,12 +45,14 @@ const unitsOf = (code) => curriculum.series.find((s) => s.n === code)?.units ?? 
 /** المانيفست: أكواد المواد اللي مسموح الإسناد ليها. */
 const MANIFEST_INFO = (() => {
   const f = path.join(ROOT, "docs/source-manifest.csv");
-  if (!fs.existsSync(f)) return { codes: null, dupes: [], nonCitable: new Set(), hasCitable: false };
+  if (!fs.existsSync(f)) return { codes: null, dupes: [], nonCitable: new Set(), hasCitable: false, docs: new Map(), hasFile: false };
   const txt = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/);
   const header = parseCsvLine(txt[0] || "").map((x) => x.trim());
   const ciCitable = header.findIndex((h) => /citable/i.test(h));
+  const iFile = header.findIndex((h) => /^file$/i.test(h));
   const count = new Map();
   const nonCitable = new Set();
+  const docs = new Map();
   for (const line of txt.slice(1)) {
     if (!line.trim()) continue;
     const cols = parseCsvLine(line);
@@ -58,11 +60,27 @@ const MANIFEST_INFO = (() => {
     if (!c) continue;
     count.set(c, (count.get(c) || 0) + 1);
     if (ciCitable > -1 && /^(no|لا|false)$/i.test((cols[ciCitable] || "").trim())) nonCitable.add(c);
+    if (iFile > -1 && !docs.has(c)) docs.set(c, (cols[iFile] || "").trim());
   }
   const dupes = [...count.entries()].filter(([, n]) => n > 1).map(([c]) => c);
-  return { codes: new Set(count.keys()), dupes, nonCitable, hasCitable: ciCitable > -1 };
+  return { codes: new Set(count.keys()), dupes, nonCitable, hasCitable: ciCitable > -1, docs, hasFile: iFile > -1 };
 })();
 const MANIFEST = MANIFEST_INFO.codes;
+/**
+ * شرط «وثيقة الصف هي وثيقة المادة» بيتقارن بالكلمات المشتركة بعد تطبيع عربي.
+ * المقارنة متحفظة بالعمد: بتفشل بس لما يكون فيه صفر كلمة مشتركة (وثيقة تانية خالص)،
+ * ومش بتحاول تقرر تشابه جزئي — القرار ده مش بتاع أداة.
+ */
+const normTokens = (x) => new Set(
+  String(x || "").toLowerCase()
+    .replace(/[\u064B-\u0652\u0670]/g, "")
+    .replace(/[إأآا]/g, "ا").replace(/[ىي]/g, "ي").replace(/ة/g, "ه")
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim().split(" ").filter((t) => t.length > 2),
+);
+const sharesToken = (a, b) => { const A = normTokens(a); const B = normTokens(b); for (const t of A) if (B.has(t)) return true; return false; };
+/** رقم في المانيفست بس وثيقة الصف مش وثيقة المادة — بتتجمّع بالاسم وبتتحكم بالسقف تحت. */
+const docMismatch = [];
+let docUncheckable = 0;
 /** سجل مصادر الكتّاب (نطاق ٩٠٠–٩٩٩). */
 const SRCREG = (() => {
   const f = path.join(ROOT, "docs/سجل-SRC.md");
@@ -364,6 +382,11 @@ for (const s of seasons) {
         if (m.n_verified === false) ok(!!String(m.doc || "").trim(), `${tag}: مادة «${String(m.title).slice(0, 40)}» n_verified:false وبلا doc — الرقم مخفي ومالهاش اسم وثيقة`);
         // وحقل غايب = البوابة مش عارفة الرقم متحقق ولا مخفي، فمش تقدر تحكم.
         else if (m.n_verified !== true) ok(false, `${tag}: مادة «${String(m.title).slice(0, 40)}» برقم ${m.n} بلا n_verified — إما true (رقم متحقق) أو false مع doc`);
+        // الشرط التاني: وثيقة صف المانيفست لازم تكون وثيقة المادة نفسها.
+        // رقم في المانيفست بس لوثيقة تانية = رقم مش بتاع المادة، وأسوأ من مفيش رقم.
+        if (!MANIFEST_INFO.hasFile) docUncheckable++;
+        else if (!String(m.doc || "").trim()) docUncheckable++;
+        else if (!sharesToken(m.doc, MANIFEST_INFO.docs.get(String(m.n)) || "")) docMismatch.push(`${tag}|${m.n}|${String(m.doc).replace(/\s+/g, " ").trim().slice(0, 80).trim()}`);
       }
       else ok(m.source_unheld === true && !!String(m.doc || "").trim(), `${tag}: مادة «${String(m.title).slice(0, 40)}» بلا رقم — لازم source_unheld ومعاها doc`);
     }
@@ -573,6 +596,43 @@ if (shortClosers.length) {
   console.log(`\nℹ تعليقات إغلاق بين ٨ و١٢ كلمة (للمراجعة، مش فشل): ${shortClosers.length}`);
   for (const c of shortClosers) console.log(" -", c);
 }
+// ── شرط «وثيقة الصف هي وثيقة المادة»: سقف بالاسم، مش حيطة.
+// الشرط مركّب («الرقم في المانيفست» و«وثيقة الصف هي وثيقة المادة»)، والناحية الصح في الدين
+// القايم مش معروفة — فتتسجّل بالاسم، والزيادة عليها = FAIL.
+{
+  const MBASE = path.join(ROOT, "docs/material-number-doc-baseline.txt");
+  const MHEAD = "# مواد رقمها في المانيفست بس وثيقة صف المانيفست مش وثيقة المادة (الحلقة | الرقم | doc في البيانات).\n# الشرط مركّب: الرقم في المانيفست «و» وثيقة الصف هي وثيقة المادة. الناحية الصح مش معروفة، فتتسجّل، مش تتصلّح بالتخمين.";
+  const mSeeded = fs.existsSync(MBASE);
+  const mBase = mSeeded ? fs.readFileSync(MBASE, "utf8").split(/\r?\n/).map((x) => x.trim()).filter((x) => x && !x.startsWith("#")) : [];
+  const mBaseSet = new Set(mBase);
+  const mCur = new Set(docMismatch);
+  const mFresh = docMismatch.filter((x) => !mBaseSet.has(x));
+  const mFixed = mBase.filter((x) => !mCur.has(x));
+  // السقف على كل السلاسل: التشغيل بـ--series بيقارن بس ومش بيكتب الملف —
+  // وإلا تشغيل سلسلة واحدة يمسح دين باقي السلاسل ويبان «نزل» وهو ما نزلش.
+  const mWrite = () => { if (argS) return; fs.writeFileSync(MBASE, MHEAD + "\n" + docMismatch.join("\n") + (docMismatch.length ? "\n" : "")); };
+  if (!MANIFEST_INFO.hasFile) {
+    console.log("\nℹ شرط ناقص: المانيفست مفيهوش عمود file — شرط «وثيقة الصف هي وثيقة المادة» مش قابل للتنفيذ، ومش «سليم»");
+  } else if (docUncheckable) {
+    console.log(`\nℹ شرط ناقص: ${docUncheckable} مادة رقمها في المانيفست وبلا doc في البيانات — الشرط التاني («وثيقة الصف هي وثيقة المادة») مش قابل للتنفيذ عليها`);
+  }
+  if (!mSeeded) {
+    mWrite();
+    if (argS) console.log(`ℹ السقف مش متأسس بعد — شغّل من غير --series عشان يتكتب: ${docMismatch.length} مادة في ${scope}`);
+    console.log(`ℹ شرط تاني مسجّل: ${docMismatch.length} مادة رقمها في المانيفست لوثيقة تانية — السقف اتأسس في docs/material-number-doc-baseline.txt · أي زيادة = FAIL`);
+  } else if (mFresh.length) {
+    console.error(`✗ شرط ناقص جديد: ${mFresh.length} مادة رقمها في المانيفست لوثيقة تانية (السقف ${mBase.length}) — ${mFresh.slice(0, 5).join(" · ")}`);
+    fails.push(`شرط «وثيقة الصف هي وثيقة المادة»: ${mFresh.length} مادة جديدة رقمها في المانيفست لوثيقة تانية — ${mFresh.slice(0, 5).join(" · ")}`);
+  } else if (mFixed.length && !argS) {
+    mWrite();
+    console.log(`ℹ شرط تاني نزل: ${mBase.length} → ${docMismatch.length} (اتصلح ${mFixed.length}) · اتكتب في docs/material-number-doc-baseline.txt`);
+  } else if (argS) {
+    console.log(`ℹ شرط تاني في ${scope}: ${docMismatch.length} مادة من أصل ${mBase.length} على مستوى كل السلاسل · صفر جديد`);
+  } else {
+    console.log(`ℹ شرط تاني: ${docMismatch.length} مادة رقمها في المانيفست لوثيقة تانية — مسجّلة بالاسم، صفر جديد`);
+  }
+}
+
 if (fails.length) {
   console.log(`\nℹ محجوب على مصدر مش عندنا: ${blocked.length} صف — مش عيب، بيتقفل لما المصدر ييجي`);
   console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
