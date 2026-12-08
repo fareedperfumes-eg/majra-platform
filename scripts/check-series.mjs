@@ -17,6 +17,7 @@ const unheld = [];
 const noCode = [];
 const restricted = [];
 const cropMissing = [];
+const unparsedPage = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
 const warns = [];
 // حالة تالتة: «مش في المتناول». ملف المكتبة مش في الشجرة هنا — ده مش عيب في المحتوى،
@@ -80,6 +81,36 @@ const RESTRICTED = (() => {
   try { return JSON.parse(fs.readFileSync(path.join(ROOT, "docs/rights-restricted.json"), "utf8")); } catch { return {}; }
 })();
 
+/** الترقيم فصل-صفحة: الرقم مطبوع مركّب (2-2 · 16A-1 · II.5-45 · 634-4.2). مفيش تحويل لرقم. */
+const KEYED_SCHEMES = new Set(["chapter_page", "appendix_page", "part_page"]);
+const toEnDigits = (s) => String(s).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+const dashNorm = (s) => toEnDigits(s).trim().replace(/[\u2013\u2014\u2212]/g, "-").replace(/\s+/g, "");
+/** «16–24» → 24 · «II.5-45» → 45 · «B-3» → 3. مش رقم صفحة → null. */
+function pageNumberOf(raw) {
+  const s = dashNorm(raw);
+  if (!s) return null;
+  const m = s.match(/^(?:[A-Za-z]?\d+[A-Za-z]?|[IVX]+\.\d+)-(.+)$/) || s.match(/^(.+)$/);
+  const tail = m ? m[1] : null;
+  if (tail == null) return null;
+  const n = Number(tail);
+  return Number.isFinite(n) ? n : null;
+}
+/** «ص 2-2» / «Page 2-15» / «16A-1» → { key: "2" | "16A" | null, page: 2 }. مش مفهوم → null. */
+function parsePageLocator(raw) {
+  const s = dashNorm(String(raw).replace(/^(?:page|p\.|ص|صفحة)\s*/i, ""));
+  if (!s) return null;
+  const keyed = s.match(/^([A-Za-z]?\d+[A-Za-z]?|[IVX]+\.\d+)-(.+)$/);
+  if (keyed && Number.isFinite(Number(keyed[2]))) return { key: keyed[1], page: Number(keyed[2]) };
+  if (/^\d+(\.\d+)?$/.test(s)) return { key: null, page: Number(s) };
+  return null;
+}
+/** «الباب 2» / «الملحق A» / «2» / «II.5» → «2» · «A» · «II.5». تسمية بلا مفتاح → "". */
+// المفتاح بيتكتب بأشكال: «الباب 2» · «ف٣» · «ملحق C» · «16A» · «II.5» · «الوثيقة» (بلا باب).
+const KEY_LABEL = /^(?:الباب|الملحق|ملحق|الوثيقة|القسم|الجزء|الفصل|البند|ف|ق|ج|appendix|chapter|part|section)[\s.]*/i;
+const keyToken = (raw) => {
+  const s = dashNorm(String(raw).replace(KEY_LABEL, "")).replace(/^-+|-+$/g, "");
+  return s === String(raw).trim() && /^\D*$/.test(s) ? "" : s; // تسمية بلا رقم/حرف مفتاح
+};
 const argS = (() => { const i = process.argv.indexOf("--series"); return i > -1 ? process.argv[i + 1] : null; })();
 const seasonsAll = readSeasons();
 const OFFSETS = (() => {
@@ -87,20 +118,38 @@ const OFFSETS = (() => {
   const superseded = fs.existsSync(supPath) ? JSON.parse(fs.readFileSync(supPath, "utf8")) : {};
   const unverified = new Set();
   const verified = new Set();
+  const keyed = new Map();
   const csvPath = path.join(ROOT, "docs/page-offsets.csv");
   if (fs.existsSync(csvPath)) {
     const lines = fs.readFileSync(csvPath, "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
     const head = parseCsvLine(lines[0]).map((h) => h.trim());
     const iCode = head.indexOf("code"), iStatus = head.indexOf("status");
+    const iScheme = head.indexOf("scheme"), iKey = head.indexOf("key");
+    const iFrom = head.indexOf("page_from"), iTo = head.indexOf("page_to"), iChap = head.indexOf("chapter");
     for (const line of lines.slice(1)) {
       const cells = parseCsvLine(line);
       const code = (cells[iCode] || "").trim().replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/^0+/, "");
       const status = (cells[iStatus] || "").trim();
       if (code && status === "غير متحقق") unverified.add(code);
       if (code && status === "متحقق") verified.add(code);
+      // مفاتيح الترقيم فصل-صفحة: كود → { مفتاح → مدى }. القراءة بالاسم، والبوابة تفشل لو الاسم مش موجود.
+      const scheme = (cells[iScheme] || "").trim();
+      const key = keyToken(cells[iKey] || "") || keyToken(cells[iChap] || "");
+      if (code && key && KEYED_SCHEMES.has(scheme)) {
+        const from = pageNumberOf(cells[iFrom] || "");
+        const to = pageNumberOf(cells[iTo] || "");
+        if (!keyed.has(code)) keyed.set(code, new Map());
+        const m = keyed.get(code);
+        const prev = m.get(key);
+        if (!prev) m.set(key, { from, to });
+        else {
+          if (from != null && (prev.from == null || from < prev.from)) prev.from = from;
+          if (to != null && (prev.to == null || to > prev.to)) prev.to = to;
+        }
+      }
     }
   }
-  return { superseded, unverified, verified };
+  return { superseded, unverified, verified, keyed };
 })();
 
 const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
@@ -398,9 +447,24 @@ for (const s of seasons) {
       if (code && Number(code) >= 900 && Number(code) <= 999) {
         ok(SRCREG.has(code), `${tag}: صف ${x.v} كود ${code} في نطاق الكاتب ومش مسجّل في سجل-SRC`);
       }
-      const printedRaw = x.printed ? String(x.printed) : ((src.match(/ص\s*([\d\u0660-\u0669][\d\u0660-\u0669.\-]*)/) || [])[1] || null);
-      const pg = printedRaw ? String(printedRaw).replace(/[^\d\u0660-\u0669]/g, "") : null;
-      const match = pg ? crows.find((c) => String(c.page) === pg) : null;
+      // الصفحة بتتقري زي ما هي مطبوعة. «2-2» لو اتشالت منها غير الأرقام تبقى 22 — رقم مش في الوثيقة.
+      const pageField = x.page != null ? String(x.page) : null;
+      const printedRaw = x.printed ? String(x.printed) : (pageField || ((src.match(/ص\s*([\d\u0660-\u0669][\d\u0660-\u0669.\-]*)/) || [])[1] || null));
+      const loc = printedRaw ? parsePageLocator(printedRaw) : null;
+      // البوابة بتشتغل على كود مهيكل بس: رقم في جملة مش تعريف بكود.
+      const spans = sCode ? OFFSETS.keyed.get(sCode) : null;
+      if (printedRaw && !loc) unparsedPage.push(`${tag}: صف ${x.v} صفحة «${printedRaw}» — الشكل مش مفهوم (المتوقع: 24 · 2-2 · 16A-1 · II.5-45)`);
+      else if (loc && loc.key == null && sCode && spans && spans.size) {
+        const k0 = [...spans.keys()][0];
+        unparsedPage.push(`${tag}: صف ${x.v} رقم عريان «${printedRaw}» وكود ${sCode} بترقيم فصل-صفحة — اكتب الباب في المرجع: «${k0}-${loc.page}» (مفاتيح الكود: ${[...spans.keys()].join("/")})`);
+      } else if (loc && loc.key != null && sCode && spans && spans.size) {
+        const span = spans.get(loc.key);
+        if (!span) fails.push(`${tag}: صف ${x.v} صفحة «${printedRaw}» بمفتاح ${loc.key} — كود ${sCode} مفيهوش المفتاح ده (مفاتيحه: ${[...spans.keys()].join("/")}) — يا المفتاح غلط يا الجدول ناقص صف للباب ده`);
+        else if (loc.page != null && span.from != null && span.to != null && (loc.page < span.from || loc.page > span.to))
+          fails.push(`${tag}: صف ${x.v} صفحة «${printedRaw}» بره المدى المقيس ${loc.key}-${span.from}…${loc.key}-${span.to} — يا الصفحة مش مقيسة (المكتبة تقيسها) يا الرقم غلط`);
+      }
+      const pg = printedRaw ? dashNorm(printedRaw) : null;
+      const match = pg ? crows.find((c) => dashNorm(String(c.page)) === pg) : null;
       if (!match) warn(`${tag}: تحذير — صف ${x.v} بلا كروب على صفحته ${pg || "?"}`);
       else if (match.crop && !fs.existsSync(path.isAbsolute(match.crop) ? match.crop : path.join(ROOT, match.crop))) notReachable.push(`${tag}: صف ${x.v}`);
     }
@@ -424,6 +488,11 @@ if (MANIFEST && !MANIFEST_INFO.hasCitable) REPO_NOTES.push("المانيفست �
 
 const scope = argS ? `السلسلة ${argS}` : "كل السلاسل";
 if (cropMissing.length) console.log(`\nℹ كروب اختياري: ${cropMissing.length} حلقة فيها صفوف source ومفيش صفوف كروب — الكروب مش بوابة (مش تفشيل)`);
+if (unparsedPage.length) {
+  console.log(`\nℹ صفحة مش مفهومة: ${unparsedPage.length} صف — الرقم مش اتخمّن ومش اتحوّل، والصف بيقول اللي بيصلحه يعمل إيه`);
+  for (const u of (process.env.UNPARSED_ALL ? unparsedPage : unparsedPage.slice(0, 20))) console.log(` - ${u}`);
+  if (unparsedPage.length > 20) console.log(` - … و${unparsedPage.length - 20} كمان`);
+}
 if (unverified.length) {
   const eps = new Set(unverified.map((u) => (u.match(/^\s*-?\s*([a-z]+-s\d+-e\d+):/) || [])[1]).filter(Boolean));
   console.log(`\nℹ موضع غير متحقق: ${unverified.length} صف في ${eps.size} حلقة — مستنيين فحص المكتبة (مش تفشيل)`);
