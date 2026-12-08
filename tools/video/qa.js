@@ -16,26 +16,45 @@ const out=[]; const fail=m=>out.push({level:'FAIL',m}); const warn=m=>out.push({
 // ---------- helpers ----------
 const toLatin=s=>s.replace(/[\u0660-\u0669]/g,d=>String(d.charCodeAt(0)-0x0660)).replace(/\u066B/g,'.').replace(/\u066A/g,'%');
 // «مية» في العامية = مية الشرب، مش ١٠٠ — بتتحسب بس في التركيب «مية وتمانين»
-const NUMWORDS={'صفر':0,'نص':0.5,'ربع':0.25,'مية':100,'ميتين':200,'تلاتمية':300,'اربعمية':400,'خمسمية':500,'ستمبة':600,'ستمية':600,'سبعمية':700,'تمنمية':800,'تمنمائة':800,'تسعمية':900,'الف':1000,'ألف':1000,'تمنين':80,
+const NUMWORDS={'صفر':0,'نص':0.5,'ربع':0.25,'مية':100,'ميتين':200,'تلاتمية':300,'اربعمية':400,'خمسمية':500,'ستمبة':600,'ستمية':600,'سبعمية':700,'تمنمية':800,'تمنمائة':800,'تسعمية':900,'الف':1000,'ألف':1000,'الفين':2000,'مليونين':2000000,'مليارين':2000000000,'تمنين':80,
  'عشرين':20,'تلاتين':30,'اربعين':40,'خمسين':50,'ستين':60,'سبعين':70,'تمانين':80,'تسعين':90,
  'عشرة':10,'حداشر':11,'اتناشر':12,'اثناشر':12,'تمنتاشر':18,'تمانتاشر':18,'تلاتاشر':13,'اربعتاشر':14,'تلاتاشر':13,'اربعتاشر':14,'خمستاشر':15,'ستاشر':16,'سبعتاشر':17,'تمانتاشر':18,'تسعتاشر':19,
  'اتنين':2,'تلاتة':3,'اربعة':4,'خمسة':5,'ستة':6,'سبعة':7,'تمانية':8,'تسعة':9,'واحد':1};
+const MIDDLE_QA=new Set(['الصيف','الشتا','الشتاء','الشهر','السنة','السنه','الليل','النهار','الطريق','الترعة','الحقل','اليوم','الموسم','النوبة','الرحلة','الفصل','الاسبوع']);
 function wordsToNumbers(text){
+  // الأسعار: عملة + كسر + سنت/قرش · «دولارين واتنين وتلاتين سنت» = 2.32 · «خمسة وعشرين سنت» = 0.25
+  const CURV={'دولارين':2,'دولار':1,'جنيهين':2,'جنيه':1,'يورو':1,'ريال':1};
+  const val0=w=>{let x=String(w); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبفك]/.test(x)) break; x=x.slice(1);} return null;};
+  const sumPh=ph=>{let v=0,hit=false; for(const w of ph.split(/\s+/)){ const x=val0(w); if(x!=null){v+=x;hit=true;} } return hit?v:null;};
+  const pre=[];
+  let T=String(text);
+  T=T.replace(/(دولارين|دولار|جنيهين|جنيه|يورو|ريال)\s+و?([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+(سنت|قرش)/g,(m,cur,mid)=>{
+    const b=CURV[cur]; const v=sumPh(mid); if(b==null||v==null) return m;
+    pre.push(+(b+v/100).toFixed(2)); return ' '; });
+  T=T.replace(/(^|[^\u0621-\u064A])([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+(سنت|قرش)/g,(m,p1,mid)=>{
+    const v=sumPh(mid); if(v==null||v>=100) return m;
+    pre.push(+(v/100).toFixed(2)); return p1+' '; });
+  T=T.replace(/(دولارين|دولار|جنيهين|جنيه|يورو|ريال)\s+و([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)/g,(m,cur,mid)=>{
+    const b=CURV[cur]; const v=sumPh(mid); if(b==null||v==null||v>=100) return m;
+    pre.push(+(b+v/100).toFixed(2)); return ' '; });
   // جمع المركّب ومضاعفاته: «ألف وستمبة وخمسين» = 1650 · «مية وخمسة وتلاتين ألف» = 135000
-  // · «أربعة وعشرين ألف وتمنمائة» = 24800 · «خمسة مليون» = 5000000
-  const W=text.split(/[^\u0621-\u064A]+/).filter(Boolean).map(w=>w.replace(/[أإآ]/g,'ا'));
-  const MUL={'الف':1000,'مليون':1e6,'مليار':1e9};
+  const W=T.split(/[^\u0621-\u064A]+/).filter(Boolean).map(w=>w.replace(/[أإآ]/g,'ا'));
+  const MUL={'الف':1000,'الفين':2000,'مليون':1e6,'مليونين':2e6,'مليار':1e9,'مليارين':2e9};
   const DIG={'صفر':0,'واحد':1,'اتنين':2,'تلاتة':3,'اربعة':4,'خمسة':5,'ستة':6,'سبعة':7,'تمانية':8,'تسعة':9};
-  // السوابق الملتصقة (و · ل · ب · ف · ك) مش جزء من الرقم: «تقفز لاتنين وأربعين» = 42
-  const val=w=>{let x=String(w); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبفك]/.test(x)) break; x=x.slice(1);} return null;};
-  const out=[]; let i=0;
+  // السوابق الملتصقة (و · ل · ب · ف · ك) مش جزء من الرقم
+  const val=val0;
+  const MIDDLE=new Set(['الصيف','الشتا','الشتاء','الشهر','السنة','السنه','الليل','النهار','الطريق','الترعة','الحقل','اليوم','الموسم','النوبة','الرحلة','الفصل','الاسبوع']);
+  const out=[...pre]; let i=0;
   while(i<W.length){
     let total=0,cur=0,j=i,parts=0,scaled=false;
     while(j<W.length){
+      const bare=W[j].replace(/^[ولبفك]+/,'');
+      // «نص الصيف» · «نص الطريق» = وسط، مش 0.5
+      if((bare==='نص'||bare==='ربع') && j+1<W.length && MIDDLE.has(W[j+1].replace(/^و/,''))){ break; }
       const v=val(W[j]);
       if(v==null) break;
       cur+=v; parts++; j++;
-      // كسر عشري منطوق: «واحد فاصلة ستة وخمسين» = 1.56 · «صفر فاصلة تسعة تسعة ستة أربعة» = 0.9964
+      // كسر عشري منطوق: «واحد فاصلة ستة وخمسين» = 1.56
       if(j<W.length && W[j]==='فاصلة'){
         j++; let frac='';
         if(j<W.length && val(W[j])!=null){ let fv=val(W[j]); j++;
@@ -44,12 +63,12 @@ function wordsToNumbers(text){
           while(j<W.length && DIG[W[j].replace(/^و/,'')]!=null){ frac+=DIG[W[j].replace(/^و/,'')]; j++; } }
         if(frac) cur=parseFloat((Math.trunc(cur)+'.'+frac));
       }
-      if(j<W.length && MUL[W[j]]){ total+=cur*MUL[W[j]]; cur=0; j++; parts++; scaled=true; }
+      if(j<W.length && MUL[W[j]]){ total+=(cur||1)*MUL[W[j]]; cur=0; j++; parts++; scaled=true; }
       if(!(j<W.length && /^و/.test(W[j]))) break;
     }
     if(parts===0){ i++; continue; }
     total+=cur;
-    // «مية» لوحدها في العامية = مية الشرب، مش ١٠٠ — بتتحسب بس لو اتجمعت أو اتضاعفت
+    // «مية» لوحدها في العامية = مية الشرب، مش ١٠٠
     if(parts===1 && !scaled && /^[ولبفك]*مية$/.test(W[i])){ i=j; continue; }
     out.push(total); i=j;
   }
@@ -85,7 +104,7 @@ else{
   }
   const EPI_SCREEN=new Set(); blocks.forEach(b=>textsIn(b).forEach(t=>digitsIn(t).forEach(n=>EPI_SCREEN.add(n))));
   const EPI_TEXT=blocks.map(b=>textsIn(b).join(' ')).join(' ').replace(/[أإآ]/g,'ا');
-  const ARW={1:['واحد','واحدة'],2:['اتنين','اثنين'],3:['تلاتة','ثلاثة'],4:['اربعة','أربعة'],5:['خمسة'],6:['ستة'],7:['سبعة'],8:['تمانية','ثمانية'],9:['تسعة'],10:['عشرة']};
+  const ARW={0:['صفر'],1:['واحد','واحدة'],2:['اتنين','اثنين'],3:['تلاتة','ثلاثة'],4:['اربعة','أربعة'],5:['خمسة'],6:['ستة'],7:['سبعة'],8:['تمانية','ثمانية'],9:['تسعة'],10:['عشرة']};
   const shownAsWord=n=>((ARW[n]||[]).map(w=>w.replace(/[أإآ]/g,'ا')).some(w=>EPI_TEXT.includes(w)));
   const METRES=[];
   blocks.forEach((b,i)=>{
@@ -94,7 +113,7 @@ else{
     // عبارات عربية بتتحول لرقم واحد (كسور/مركّبات) — بتتشال من النص قبل عدّ كلمات الأرقام المفردة
     const FRAC=[['واحد فاصلة اتنين',1.2],['نصف ملليمتر',0.5],['نص متر',0.5],
                 ['خمسة عشر في المية',0.15],['ستة من عشرة',0.6],['تمنية في المية',8],
-                ['مية وتمانين',180],['مية وعشرين',120],['جزء من عشرين',0.05],['جزء من عشرة',0.1]];
+                ['جزء من عشرين',0.05],['جزء من عشرة',0.1]];
     let vo2=vo; const mapped=[];
     // النطاقات: «بين واحد واتنين» = ١ و٢، مش مجموعهم ٣
     const nw=w=>{ if(!w) return null; const s0=String(w).replace(/[أإآ]/g,'ا');
@@ -122,7 +141,8 @@ else{
     const spoken=new Set([...digitsIn(vo),...wordsToNumbers(vo2),...mapped]);
     const nearM=n=>metres.some(v=>SCALES.some(k=>Math.abs(n-v*k)<=TOL*Math.max(Math.abs(v*k),1e-9)));
     METRES[i]=metres;
-    if(vo.includes('نص ')||vo.includes('نص')){ if(/(^|\s)نص(\s|$)/.test(vo)) spoken.add(0.5); }
+    // «نص» كسر إلا لو بمعنى «وسط» (نص الصيف · نص الطريق)
+    { const mm=/(^|\s)نص\s+([\u0621-\u064A]+)/.exec(vo); if(mm && !MIDDLE_QA.has(mm[2])) spoken.add(0.5); }
     if(!onScreen.size&&!spoken.size) return;
     // رقم مقرّب على الشاشة لرقم مقسوم في الصوت = نفس الحاجة (فرق ≤١٪)
     const near=(n,arr)=>arr.some(x=>SCALES.some(k=>Math.abs(n-x*k)<=TOL*Math.max(Math.abs(x*k),1e-9)));
