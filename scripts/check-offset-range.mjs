@@ -13,6 +13,7 @@ function rangeOf(ch) {
 }
 const schemeOf = (ch) => /\d{1,2}A/.test(ch) ? "appendix_page" : (/\d+-\d+/.test(ch) || /II\.\d+/.test(ch)) ? "section_page" : "book_page";
 const rows = new Map();
+const secCodes = new Set();
 for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
   if (!line.trim() || line.startsWith("#")) continue;
   const c = line.split(",");
@@ -21,8 +22,16 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   const off = AR((c[3] || "").trim()), ch = AR(c[2] || ""), rng = rangeOf(ch);
   const excerpt = (c[5] || "").startsWith("مقتطف");
   if (!rows.has(code)) rows.set(code, []);
+  if (/^(Ch)?\d+$|^ملحق/.test(ch)) secCodes.add(code);
   if (/^[+-]\d+$/.test(off) && rng && !excerpt)
     rows.get(code).push({ a: rng[0] - +off, b: rng[1] - +off, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس") });
+  // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
+  const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
+  if (fm && /^\d+$/.test(ch)) {
+    const base = +fm[1];
+    rows.get(code).push({ a: 1, b: Infinity, off: base, ch, scheme: "section_page", measured: false });
+    secCodes.add(code);
+  }
 }
 const st = { cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
@@ -38,7 +47,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const appx = /(II\.\d+|\d{1,2}A)/.exec(ref)?.[1];
       let scheme, page, pEnd = page, key = null;
       const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(ref), one = /ص\s*(\d+)/.exec(ref);
-      const hasSectionRows = rs.some((r) => r.scheme === "section_page");
+      const hasSectionRows = rs.some((r) => r.scheme === "section_page") || secCodes.has(code);
       if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(ref); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
       else if (rng && hasSectionRows) { scheme = "section_page"; key = rng[1]; page = pEnd = +rng[2]; }
       else if (rng) { scheme = "book_page"; page = +rng[1]; pEnd = +rng[2]; }
