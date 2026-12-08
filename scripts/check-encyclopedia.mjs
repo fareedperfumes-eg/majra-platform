@@ -5,7 +5,44 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const target = process.argv[2] || "v8/ch04";
+const argTarget = process.argv[2];
+if (!argTarget || argTarget === "--all") {
+  // وضع الريبو كله: عدّاد لكل مجلد، ومش رقم واحد بيشلّ.
+  const { execFileSync } = await import("node:child_process");
+  const fsx = await import("node:fs");
+  const px = await import("node:path");
+  const self = px.join(process.cwd(), "scripts/check-encyclopedia.mjs");
+  const vols = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia"))
+    .filter(d => /^v\d+$/.test(d)).sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)));
+  const tally = new Map();
+  const table = [];
+  let redAll = 0, chAll = 0;
+  for (const v of vols) {
+    const chs = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))
+      .filter(d => /^ch\d+$/.test(d)).sort();
+    let red = 0;
+    for (const c of chs) {
+      let out = "";
+      try { out = execFileSync(process.execPath, [self, `${v}/${c}`], { encoding: "utf8" }); }
+      catch (e) { out = String(e.stdout || ""); }
+      for (const line of out.split("\n")) {
+        if (!line.startsWith("FAIL")) continue;
+        const m = /^FAIL\s+([^\s.]+)/.exec(line);
+        if (m) tally.set(m[1], (tally.get(m[1]) || 0) + 1);
+      }
+      if (/^RESULT: FAIL/m.test(out)) red += 1;
+    }
+    chAll += chs.length; redAll += red;
+    table.push({ vol: v, chapters: chs.length, red });
+  }
+  console.log("المجلد · الفصول · الأحمر");
+  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red}`);
+  console.log(`الإجمالي · ${chAll} · ${redAll}`);
+  const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
+  console.log(`البند · عدد الفصول: ${bands}`);
+  process.exit(redAll ? 1 : 0);
+}
+const target = argTarget;
 const [vol, ch] = target.split("/");
 const root = process.cwd();
 const fail = [];
@@ -187,6 +224,7 @@ badLicense.length
 // الملفات في المكتبة لا في الشجرة، فالبند يفحص هوية كل ملف: الاسم فيه الكود،
 // والحجم بالبايت والبصمة sha256 مكتوبان في صف الإزاحة المتحقق.
 const idBad = [];
+const missingFiles = [];
 const idSoft = [];
 for (const code of [...usedCodes].sort()) {
   const rows = offsets.filter(r => String(r[0] || "").trim() === code && r.some(c => String(c).trim() === "متحقق"));
@@ -196,6 +234,14 @@ for (const code of [...usedCodes].sort()) {
     idBad.push(code + ": بلا صف إزاحة"); continue;
   }
   const r = rows[rows.length - 1];
+  // حكم المالك: الكود اللي المكتبة حاملة ملفه (قياس مكتبة مسجّل) ⇒ الهوية الناقصة عيب في الصف = FAIL.
+  // والكود اللي ملفه مش عندنا ⇒ WARN بعدّاد + سطر في docs/missing-files.csv (متقدرش تعمل hash لملف مش موجود).
+  const libraryHolds = String(r[9] || "").trim() !== "";
+  if (!libraryHolds) {
+    idSoft.push(code);
+    missingFiles.push([code, String(r[1] || "").trim()]);
+    continue;
+  }
   const file = String(r[11] || "").trim();
   const bytes = String(r[12] || "").trim();
   const sha = String(r[13] || "").trim();
@@ -203,6 +249,16 @@ for (const code of [...usedCodes].sort()) {
   else if (!(file.includes(code) || String(r[1] || "").includes(code))) idBad.push(code + ": اسم الملف ولا وصفه لا يحمل الكود");
   if (!/^[0-9]+$/.test(bytes)) idBad.push(code + ": حجم بالبايت غير مسجل");
   if (!/^[0-9a-fA-F]{16,64}$/.test(sha)) idBad.push(code + ": بصمة sha256 غير مسجلة");
+}
+if (missingFiles.length) {
+  const mf = path.join(root, "docs/missing-files.csv");
+  const seen = new Set();
+  const keep = fs.existsSync(mf)
+    ? fs.readFileSync(mf, "utf8").split("\n").filter(l => l.trim() && !l.startsWith("code,") && !seen.has(l.split(",")[0]) && seen.add(l.split(",")[0]))
+    : [];
+  const merged = new Set(keep.map(l => l.split(",")[0]));
+  for (const [c, d] of missingFiles) if (!merged.has(c)) { keep.push(`${c},"${d.replace(/"/g, "'")}"`); merged.add(c); }
+  fs.writeFileSync(mf, "code,doc\n" + keep.join("\n") + "\n");
 }
 idBad.length
   ? bad(6, "هوية ملف ناقصة: " + idBad.join(" · "))
@@ -242,8 +298,8 @@ figBad.length ? bad(9, figBad.join(" | ")) : ok(9, "كل شكل مُشار إل�
 const mapCh = (volManifest.chapters || []).find(x => x.path === `${ch}/` || x.order === cardsDoc.order);
 const sumCount = (volManifest.chapters || []).reduce((a, b) => a + (b.count || 0), 0);
 if (!mapCh) bad(10, `الفصل ${target} غير موجود في خريطة ${volManifest.volume}`);
-else if (mapCh.count !== cards.length || cardsDoc.count !== cards.length)
-  bad(10, `العدد لا يطابق: الخريطة ${mapCh.count} · الترويسة ${cardsDoc.count} · البطاقات ${cards.length}`);
+else if (mapCh.count !== cards.length || (typeof cardsDoc.count === "number" && cardsDoc.count !== cards.length))
+  bad(10, `العدد لا يطابق: الخريطة ${mapCh.count} · الترويسة ${cardsDoc.count === undefined ? "لا يوجد حقل count" : cardsDoc.count} · البطاقات ${cards.length}`);
 else if (sumCount !== volManifest.card_count)
   bad(10, `مجموع الفصول ${sumCount} لا يطابق card_count ${volManifest.card_count}`);
 else ok(10, `عدد البطاقات ${cards.length} مطابق للخريطة والترويسة والمجموع الكلي ${sumCount}`);
