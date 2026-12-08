@@ -14,7 +14,7 @@ export type EpisodeNumber = {
   code_source?: "registry" | "madda" | "lib_code" | "src_dash" | "sid_num";
   page?: number | null;
   page_pdf?: number | null;
-  page_source?: "prose" | "volume" | "writer" | "verified";
+  page_source?: "prose" | "volume" | "writer" | "verified" | "image";
   unverified?: boolean;
   quote?: string;
   quote_lang?: "ar" | "en";
