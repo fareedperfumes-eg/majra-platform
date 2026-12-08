@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 849,
+  "card_count": 844,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -94,7 +94,7 @@
       "file": "ch08/cards.json",
       "title_ar": "الإنذار المبكر: البنية والبيانات والتنبؤ",
       "title_en": "Early Warning: Architecture, Data and Forecasting",
-      "count": 65
+      "count": 60
     },
     {
       "order": 9,
