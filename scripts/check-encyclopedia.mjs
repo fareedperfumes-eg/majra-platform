@@ -6,6 +6,7 @@ import crypto from "node:crypto";
 import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
 import path from "node:path";
+import { governingClass, governingRaw, PUBLISH_SAFE } from "./lib/license-governance.mjs";
 
 const argTarget = process.argv[2];
 if (argTarget && /^v\d+$/.test(argTarget)) {
@@ -795,6 +796,9 @@ multiBad.length && SOURCED
 // ---------- ١٢. نوع المحتوى مقابل إذن الترخيص ----------
 // البطاقة تعلن ما تنقله (نص/جدول/شكل)، والبوابة تقارن بإذن المصدر.
 const licOf = (code) => String(licenseOf.get(normCode(code)) || "").trim();
+// بند ١٢ موسّع: تصنيف الحاكم هو الحكم، ولافتة المانيفست لوحدها مش دليل.
+const govOf = (code) => { const g = governingClass(code); return g ? String(g).trim() : null; };
+const isCitationOnly = (code) => { const g = govOf(code); return g ? g === "محمي (استشهاد فقط)" : licOf(code) === "citation-only"; };
 const kindBad = [], kindCounter = { جدول: 0, شكل: 0, "جدول-citation": 0, "شكل-citation": 0, نص: 0 };
 const QUOTE_CAP = 60;
 for (const c of cards) {
@@ -803,7 +807,7 @@ for (const c of cards) {
   if (kind === "نص") {
     kindCounter["نص"] += 1;
     const m = /كود\s+(\d+)/.exec(String(c.source_ref || ""));
-    if (m && licOf(m[1]) === "citation-only") {
+    if (m && isCitationOnly(m[1])) {
       const quotes = [...String(c.body || "").matchAll(/[«"]([^»"]{1,400})[»"]/g)].map(x => x[1]);
       const over = quotes.find(q => q.trim().split(/\s+/).length > QUOTE_CAP);
       if (over) kindBad.push(`${c.unit_id}: اقتباس ${over.trim().split(/\s+/).length} كلمة من مصدر citation-only (السقف ${QUOTE_CAP})`);
@@ -814,8 +818,11 @@ for (const c of cards) {
   const m = /كود\s+(\d+)/.exec(String(c.source_ref || ""));
   if (!m) continue;
   const lic = licOf(m[1]);
-  if (lic === "citation-only") { kindCounter[`${kind}-citation`] += 1; kindBad.push(`${c.unit_id}: نقل ${kind} من مصدر citation-only (كود ${m[1]})`); }
-  else if (lic === "reproduce-with-attribution") {
+  const gov = govOf(m[1]);
+  if (gov && /^(public-domain|public domain|free-license|free licence)/i.test(lic) && !PUBLISH_SAFE.has(gov))
+    kindBad.push(`${c.unit_id}: المانيفست بيقول «${lic}» والحاكم بيقول «${gov}» (كود ${m[1]}) — ${kind} على لافتة مش مدعومة`);
+  if (isCitationOnly(m[1])) { kindCounter[`${kind}-citation`] += 1; kindBad.push(`${c.unit_id}: نقل ${kind} من مصدر citation-only (كود ${m[1]})`); }
+  else if (lic === "reproduce-with-attribution" || governingRaw(m[1]) === "reproduce-with-attribution") {
     if (!/Crown copyright|بإسناد|Attribution|إسناد كامل/i.test(String(c.body || ""))) kindBad.push(`${c.unit_id}: نقل ${kind} من كود ${m[1]} بلا سطر إسناد كامل`);
   }
 }
