@@ -60,9 +60,17 @@
       ]
     },
     {
+      "t": "h",
+      "ar": "الأساس قبل الحساب"
+    },
+    {
       "t": "p",
       "ar": "أي منشأ هيدروليكي بيتصمم على أساس، والأساس بيتصمم على تربة. ولو الأرض مش معروفة، الحساب كله تخمين.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "مراحل الاستكشاف"
     },
     {
       "t": "p",
@@ -83,6 +91,10 @@
       "t": "p",
       "ar": "ولمنشآت الملحقات زي المفيض والمخرج وخنادق القطع: أقصى مسافة بين الجسات 100 قدم، والجسة لازم تنزل تحت الأساس بمقدار 1.5 مثل عرض قاعدة المنشأ.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "التصنيف الموحد بالحجم"
     },
     {
       "t": "p",
@@ -113,6 +125,10 @@
       "t": "p",
       "ar": "وفي التصنيف الموحد الفرق بين الطمي والطين مش بالحجم، بالسلوك.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "مناطق الاستعارة"
     },
     {
       "t": "p",
@@ -172,119 +188,175 @@
       "v": "0.075",
       "what": "فتحة منخل رقم 200 الفاصل بين الخشن والناعم (مم)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — الحجم — ص87",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 87,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "3",
       "what": "أقصى مقاس للزلط في التصنيف (بوصة)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — الحجم — ص87",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 87,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "0.75",
       "what": "فتحة منخل رقم 4 (بوصة)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — الحجم — ص87",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 87,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "40",
       "what": "منخل الفصل بين الرمل المتوسط والناعم",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — الحجم — ص87",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 87,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "200",
       "what": "منخل الفصل بين الرمل والنواعم",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — الحجم — ص87",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 87,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "0.005",
       "what": "حد الطين في التصنيفات القديمة (مم)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — الحجم — ص87",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 87,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "0.002",
       "what": "الحد التاني للطين في التصنيفات القديمة (مم)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — الحجم — ص87",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 87,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "0.25",
       "what": "ربع بوصة المكافئ لمنخل رقم 4 (بوصة)",
       "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكونات التربة — الحجم — ص87",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p87-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
+      "page": 87,
+      "page_source": "prose",
+      "code_source": "registry"
+    },
+    {
+      "v": "100",
+      "what": "أقصى مسافة بين جسات منشآت الملحقات (قدم)",
+      "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-٢ الأساسات — ص70",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "page": 70,
+      "page_source": "prose",
+      "code_source": "registry"
+    },
+    {
+      "v": "25",
+      "what": "عمق جسات الأسطوانة تحت سطح الأرض (قدم)",
+      "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-٣ تربة الردم — ص71",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "page": 71,
+      "page_source": "prose",
+      "code_source": "registry"
+    },
+    {
+      "v": "4",
+      "what": "منخل رقم 4 اللي بيفصل الزلط عن الرمل (فتحته 3 أرباع البوصة)",
+      "src": "USBR Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكوّنات التربة والتصنيف الموحد — ص87",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 87,
+      "page_source": "prose"
+    },
+    {
+      "v": "10",
+      "what": "منخل رقم 10 اللي بيفصل الرمل الخشن عن المتوسط",
+      "src": "USBR Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-١٤ مكوّنات التربة والتصنيف الموحد — ص87",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
       "page": 87,
       "page_source": "prose"
     },
     {
       "v": "100",
       "what": "أقصى مسافة بين جسات منشآت الملحقات (قدم)",
-      "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-٢ الأساسات — ص70",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p70-full.png",
-      "crop_kind": "page",
+      "src": "USBR Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-٢ الجسات والاستكشاف — ص70",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
+      "code_source": "registry",
       "page": 70,
       "page_source": "prose"
     },
     {
-      "v": "25",
-      "what": "عمق جسات الأسطوانة تحت سطح الأرض (قدم)",
-      "src": "USBR — Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-٣ تربة الردم — ص71",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p71-full.png",
-      "crop_kind": "page",
+      "v": "1.5",
+      "what": "أقل نزول للجسة تحت الأساس بأمثال عرض قاعدة المنشأ",
+      "src": "USBR Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-٢ الجسات والاستكشاف — ص70",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
+      "code_source": "registry",
+      "page": 70,
+      "page_source": "prose"
+    },
+    {
+      "v": "500",
+      "what": "أقل بُعد لمناطق الاستعارة عن رجل السد وشبكة الجسات (قدم)",
+      "src": "USBR Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-٣ تربة الردم ومناطق الاستعارة — ص71",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 71,
+      "page_source": "prose"
+    },
+    {
+      "v": "25",
+      "what": "عمق جسة الأسطوانة تحت سطح الأرض (قدم)",
+      "src": "USBR Design of Small Dams 1973 — الفصل ٥ «Foundations and Construction Materials» — ٥-٣ تربة الردم ومناطق الاستعارة — ص71",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
       "page": 71,
       "page_source": "prose"
     }
@@ -293,73 +365,73 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 50,
+        "dur": 55,
         "vo": "المنشأ بيتصمم على أساس، والأساس على تربة. ولو الأرض مجهولة، الحساب تخمين.",
         "screen": "منشأ على طبقات تربة."
       },
       {
         "n": 2,
-        "dur": 50,
+        "dur": 55,
         "vo": "الاستكشاف تلات مراحل: تقييم، جدوى، تصميم.",
         "screen": "تلات مراحل بالترتيب."
       },
       {
         "n": 3,
-        "dur": 50,
+        "dur": 55,
         "vo": "في الجدوى بنعرف عمق الصخر وطبيعة التربة تحت السد والملحقات.",
         "screen": "مقطع بطبقات وصخر."
       },
       {
         "n": 4,
-        "dur": 50,
+        "dur": 55,
         "vo": "والجسات لازم تنزل أعمق من ارتفاع السد.",
         "screen": "عمق الجسة مقابل ارتفاع السد."
       },
       {
         "n": 5,
-        "dur": 50,
+        "dur": 55,
         "vo": "ولمنشآت الملحقات: مسافة 100 قدم، ونزول 1.5 مثل عرض القاعدة.",
         "screen": "100 قدم و1.5B."
       },
       {
         "n": 6,
-        "dur": 50,
+        "dur": 55,
         "vo": "والتصنيف الموحد بيقسم التربة بالحجم: الفاصل منخل 200 بفتحة 0.075 مليمتر.",
         "screen": "0.075 مم على منخل."
       },
       {
         "n": 7,
-        "dur": 50,
+        "dur": 55,
         "vo": "الزلط من 3 بوصات لـ3 أرباع البوصة، والرمل من رقم 4 لرقم 200.",
         "screen": "حدود الزلط والرمل."
       },
       {
         "n": 8,
-        "dur": 50,
+        "dur": 55,
         "vo": "والرمل تلات أقسام: 4 لـ10 خشن، 10 لـ40 متوسط، 40 لـ200 ناعم.",
         "screen": "تقسيم الرمل."
       },
       {
         "n": 9,
-        "dur": 50,
+        "dur": 55,
         "vo": "والطين في التصنيفات القديمة أصغر من 0.005 أو 0.002 مليمتر.",
         "screen": "0.005 و0.002 مم."
       },
       {
         "n": 10,
-        "dur": 50,
+        "dur": 55,
         "vo": "بس الحجم مش كل حاجة: الفرق الحقيقي بين الطمي والطين في السلوك.",
         "screen": "مقارنة حجم وسلوك."
       },
       {
         "n": 11,
-        "dur": 50,
+        "dur": 55,
         "vo": "وفي مناطق الاستعارة: شبكة 500 قدم، وجسات 25 قدم تحت السطح.",
         "screen": "500 قدم و25 قدم."
       },
       {
         "n": 12,
-        "dur": 50,
+        "dur": 55,
         "vo": "اللي الحلقة دي ما بتحلوش: قدرة التحمل، ومعالجة الأساسات الضعيفة، وتحليل التفاعل الإنشائي.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -375,40 +447,40 @@
         "0.002 مم"
       ],
       "a": 1,
-      "why": "من ٥-١٤ ص87."
+      "why": "من البند ٥-١٤، ص87."
     },
     {
       "q": "أقصى مسافة بين جسات منشآت الملحقات:",
       "options": [
-        "50 قدم",
+        "40",
         "100 قدم",
         "200 قدم",
         "500 قدم"
       ],
       "a": 1,
-      "why": "من ٥-٢ ص70."
+      "why": "من البند ٥-٢، ص70."
     },
     {
       "q": "الجسة لازم تنزل تحت الأساس بكام مثل عرض القاعدة؟",
       "options": [
-        "0.5",
-        "1.0",
+        "0.002",
+        "0.075",
         "1.5",
-        "2.5"
+        "100"
       ],
       "a": 2,
-      "why": "من ٥-٢ ص70."
+      "why": "من البند ٥-٢، ص70."
     },
     {
       "q": "عمق جسات الأسطوانة تحت سطح الأرض:",
       "options": [
         "10 أقدام",
         "25 قدم",
-        "50 قدم",
+        "40",
         "100 قدم"
       ],
       "a": 1,
-      "why": "من ٥-٣ ص71."
+      "why": "من البند ٥-٣، ص71."
     }
   ],
   "comes_from": {

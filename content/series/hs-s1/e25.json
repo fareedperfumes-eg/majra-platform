@@ -64,9 +64,17 @@
       ]
     },
     {
+      "t": "h",
+      "ar": "أربع طرق للفشل"
+    },
+    {
       "t": "p",
       "ar": "المنشآت الصغيرة بتقع بأربع طرق مختلفة، وكل واحدة ليها فحص. التسرب، والرفع، والانزلاق، والانقلاب.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "التسرب وبايبنغ"
     },
     {
       "t": "p",
@@ -77,6 +85,10 @@
       "t": "p",
       "ar": "وعشان كده المنشآت القياسية بتتعمل بسدادات وجدران بطول كافي. والكتاب بيقول إن المنشآت القياسية عندها طول كافي يعطي معامل تسرب 2.5 أو أكتر.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "طريقة لين للزحف الموزون"
     },
     {
       "t": "p",
@@ -102,6 +114,10 @@
       "t": "p",
       "ar": "والسدادة مش مجرد خرسانة: هي حاجز بيتحول عليه الماء، وبيقلل سرعة الماء اللي بيمشي على سطح الماسورة، وكمان بيمنع القوارض من المشي على الماسورة.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "الرفع والانزلاق والانقلاب"
     },
     {
       "t": "p",
@@ -132,52 +148,50 @@
   "rules": [
     {
       "rule": "المنشآت القياسية ليها سدادات وأطوال كافية لمعامل تسرب 2.5 أو أكثر.",
-      "src": "USBR — Small Canal Structures 1978 — ١-١٤ التسرب — ص9"
+      "src": "USBR — Small Canal Structures 1978 — البند ١-١٤ التسرب — ص9"
     },
     {
       "rule": "في المنشآت الصغيرة التماسك بيتجاهل في حساب الانزلاق، والاحتكاك بس هو اللي بيتحسب.",
-      "src": "USBR — Small Canal Structures 1978 — ١-١٢ معامل الانزلاق — ص9"
+      "src": "USBR — Small Canal Structures 1978 — البند ١-١٢ معامل الانزلاق — ص9"
     },
     {
       "rule": "معامل الانزلاق المسموح 0.35 إلا لو فيه ظروف تربة غير عادية.",
-      "src": "USBR — Small Canal Structures 1978 — ١-١٢ معامل الانزلاق — ص9"
+      "src": "USBR — Small Canal Structures 1978 — البند ١-١٢ معامل الانزلاق — ص9"
     },
     {
       "rule": "محصلة القوى لازم تقع داخل الثلث الأوسط من القاعدة، لأمان الانقلاب وتوزيع ضغط متساوٍ.",
-      "src": "USBR — Small Canal Structures 1978 — ١-١٣ الانقلاب — ص9"
+      "src": "USBR — Small Canal Structures 1978 — البند ١-١٣ الانقلاب — ص9"
     },
     {
       "rule": "المسار الرأسي في طريقة لين (ميل أشد من 45 درجة) بيتحسب بطوله الكامل.",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362"
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362"
     },
     {
       "rule": "المسار الأفقي (ميل أقل من 45 درجة) بيتحسب بتلت طوله.",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362"
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362"
     },
     {
       "rule": "أي مسار تسرب بيقطع التربة ويتختصر بيتحسب بمضاعف.",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362"
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362"
     },
     {
       "rule": "نسبة الزحف الموزون = طول الزحف الموزون ÷ فرق مناسيب الماء، والحد الأدنى 2.5 لأ 1.",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362"
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362"
     },
     {
       "rule": "تدرج تسرب خلال التربة 5 لأ 1 أو أشد يستوجب فحص الحاجة لسدادات المواسير.",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362"
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362"
     },
     {
       "rule": "السدادات بتمنع مرور الماء والقوارض على سطح الماسورة وبتقلل سرعة الماء عليه.",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362"
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362"
     }
   ],
   "numbers": [
     {
       "v": "2.5",
       "what": "أقل معامل تسرب للمنشآت القياسية",
-      "src": "USBR — Small Canal Structures 1978 — ١-١٤ التسرب — ص9",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p9-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Small Canal Structures 1978 — البند ١-١٤ التسرب — ص9",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -188,9 +202,7 @@
     {
       "v": "0.35",
       "what": "معامل الانزلاق المسموح",
-      "src": "USBR — Small Canal Structures 1978 — ١-١٢ معامل الانزلاق — ص9",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p9-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Small Canal Structures 1978 — البند ١-١٢ معامل الانزلاق — ص9",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -201,9 +213,7 @@
     {
       "v": "3",
       "what": "المحصلة لازم تقع داخل الثلث الأوسط من القاعدة (1 من 3)",
-      "src": "USBR — Small Canal Structures 1978 — ١-١٣ الانقلاب — ص9",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p9-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Small Canal Structures 1978 — البند ١-١٣ الانقلاب — ص9",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -214,9 +224,7 @@
     {
       "v": "2.5",
       "what": "أقل نسبة زحف موزون بطريقة لين",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p362-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -227,9 +235,7 @@
     {
       "v": "45",
       "what": "الزاوية اللي بتفصل بين المسار الرأسي والأفقي (درجة)",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p362-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -240,9 +246,7 @@
     {
       "v": "3",
       "what": "المسار الأفقي بيتحسب بتلت طوله (1 من 3)",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p362-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -253,10 +257,74 @@
     {
       "v": "2",
       "what": "مضاعف المسار اللي بيقطع التربة ويتختصر",
-      "src": "USBR — Small Canal Structures 1978 — ٨-١٠ السدادات والتسرب — ص362",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p362-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Small Canal Structures 1978 — البند ٨-١٠ السدادات والتسرب — ص362",
       "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 362,
+      "page_source": "prose"
+    },
+    {
+      "v": "2.5",
+      "what": "معامل التسرب اللي بتوفره أطوال السدادات والجدران في المنشآت القياسية",
+      "src": "USBR Small Canal Structures 1978 — الفصل ١ «General Requirements and Design Considerations» — ١-١٤ التسرب — ص9",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 9,
+      "page_source": "prose"
+    },
+    {
+      "v": "2.5",
+      "what": "الحد الأدنى لنسبة الزحف الموزون بطريقة لين (لأ 1)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ١ «General Requirements and Design Considerations» — ٨-١٠ السدادات والتسرب — ص362",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 362,
+      "page_source": "prose"
+    },
+    {
+      "v": "45",
+      "what": "الزاوية اللي بتفصل المسار الرأسي عن الأفقي في طريقة لين (درجة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ١ «General Requirements and Design Considerations» — ٨-١٠ السدادات والتسرب — ص362",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 362,
+      "page_source": "prose"
+    },
+    {
+      "v": "5",
+      "what": "التدرج اللي عنده أو أشد يتفحص المنشأ (لأ 1)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ١ «General Requirements and Design Considerations» — ٨-١٠ السدادات والتسرب — ص362",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 362,
+      "page_source": "prose"
+    },
+    {
+      "v": "0.35",
+      "what": "معامل الانزلاق المسموح للمنشآت الصغيرة",
+      "src": "USBR Small Canal Structures 1978 — الفصل ١ «General Requirements and Design Considerations» — ١-١٢ معامل الانزلاق — ص9",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 9,
+      "page_source": "prose"
+    },
+    {
+      "v": "1",
+      "what": "وحدة القياس في نسب الزحف الموزون والتدرج (لأ 1)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٨ «Pipe and Pipe Appurtenances» — ٨-١٠ السدادات والتسرب — ص362",
+      "source_id": "SRC/USBR-SCS",
       "type": "source",
       "code": "72",
       "code_source": "registry",
@@ -268,61 +336,61 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 50,
+        "dur": 51,
         "vo": "المنشأ الصغير بيقع بأربع طرق: تسرب، رفع، انزلاق، انقلاب.",
         "screen": "أربع أيقونات للفشل."
       },
       {
         "n": 2,
-        "dur": 50,
+        "dur": 51,
         "vo": "التسرب مش مياه ضايعة بس: الماء بيشيل التربة معاه، وده البايبنغ.",
         "screen": "خروج تربة مع الماء."
       },
       {
         "n": 3,
-        "dur": 50,
+        "dur": 51,
         "vo": "والمنشآت القياسية عندها طول كافي لمعامل تسرب 2.5 أو أكتر.",
         "screen": "2.5 على مسار التسرب."
       },
       {
         "n": 4,
-        "dur": 50,
+        "dur": 51,
         "vo": "وطريقة لين بتحسب الزحف الموزون: الرأسي بطوله، والأفقي بتلت طوله.",
         "screen": "مسار رأسي وأفقي على مقطع."
       },
       {
         "n": 5,
-        "dur": 50,
+        "dur": 51,
         "vo": "و45 درجة هي الزاوية اللي بتفصل بين الاتنين.",
         "screen": "45° على المسار."
       },
       {
         "n": 6,
-        "dur": 50,
+        "dur": 51,
         "vo": "وأي مسار بيقطع التربة بيتحسب بمضاعف، لأن ده أخطر مسار.",
         "screen": "مسار مختصر بمضاعف."
       },
       {
         "n": 7,
-        "dur": 50,
+        "dur": 51,
         "vo": "ونسبة الزحف الموزون على الأقل 2.5 لأ 1.",
         "screen": "2.5:1."
       },
       {
         "n": 8,
-        "dur": 50,
+        "dur": 51,
         "vo": "ولو التدرج 5 لأ 1 أو أشد، لازم تفحص السدادات.",
         "screen": "5:1 وتفحيص السدادات."
       },
       {
         "n": 9,
-        "dur": 50,
+        "dur": 51,
         "vo": "والسدادات بتمنع الماء والقوارض على سطح الماسورة.",
         "screen": "سدادة على ماسورة."
       },
       {
         "n": 10,
-        "dur": 50,
+        "dur": 51,
         "vo": "والرفع: ضغط ماء من تحت بيقلل الوزن الفعّال للمنشأ.",
         "screen": "سهم رفع من تحت القاعدة."
       },
@@ -350,24 +418,24 @@
     {
       "q": "معامل الانزلاق المسموح في المنشآت الصغيرة:",
       "options": [
-        "0.25",
         "0.35",
-        "0.50",
-        "0.65"
+        "2.5",
+        "5",
+        "45"
       ],
-      "a": 1,
-      "why": "من ١-١٢ ص9."
+      "a": 0,
+      "why": "من البند ١-١٢، ص9."
     },
     {
       "q": "أقل نسبة زحف موزون بطريقة لين:",
       "options": [
-        "1.5 لأ 1",
-        "2 لأ 1",
-        "2.5 لأ 1",
-        "5 لأ 1"
+        "واحد ونص لأ واحد",
+        "اتنين لأ واحد",
+        "اتنين ونص لأ واحد",
+        "خمسة لأ واحد"
       ],
       "a": 2,
-      "why": "من ٨-١٠ ص362."
+      "why": "من البند ٨-١٠، ص362."
     },
     {
       "q": "المسار الأفقي في طريقة لين بيتحسب بكام من طوله؟",
@@ -378,7 +446,7 @@
         "طوله الكامل"
       ],
       "a": 1,
-      "why": "من ٨-١٠ ص362."
+      "why": "من البند ٨-١٠، ص362."
     },
     {
       "q": "محصلة القوى لازم تقع فين؟",
@@ -389,7 +457,7 @@
         "عند منتصف الارتفاع"
       ],
       "a": 1,
-      "why": "من ١-١٣ ص9."
+      "why": "من البند ١-١٣، ص9."
     }
   ],
   "comes_from": {

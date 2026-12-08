@@ -60,9 +60,17 @@
       ]
     },
     {
+      "t": "h",
+      "ar": "امتى تحتاج منشأ حماية"
+    },
+    {
       "t": "p",
       "ar": "منشآت الحماية موجودة عشان حالة واحدة: مياه زيادة مش المفروض تكون في القناة. الزيادة دي إما مياه أمطار من مداخل الصرف، أو مياه زيادة بسبب تشغيل البوابات، أو تصرف محطة توقفت.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "أربع طرق لمياه الأمطار"
     },
     {
       "t": "p",
@@ -73,6 +81,10 @@
       "t": "p",
       "ar": "والمفيض نفسه مش منشأ واحد: غلوة علوية أو بوابة، ومعاها سقوط أو مزلق، ومعاها قناة تصريف. وبعض الحالات بتجمع الاتنين في منشأ واحد.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "سعة المفيض"
     },
     {
       "t": "p",
@@ -95,6 +107,10 @@
       "en": ""
     },
     {
+      "t": "h",
+      "ar": "حدود التشغيل والاقتحام"
+    },
+    {
       "t": "p",
       "ar": "وفيه حد تاني مش في السعة، في السرعة: منسوب القناة ما ينزلش أكتر من 6 بوصات في الساعة، ولا أكتر من قدم واحدة في 24 ساعة، وإلا الضغط على البنك والتبطين بيبقى خطر.",
       "en": ""
@@ -108,6 +124,10 @@
       "t": "p",
       "ar": "والاقتحام على الفرق الحر محدود: 50% من فرق حر التبطين، أو 25% من فرق حر البنك في قناة غير مبطنة. وفي التشغيل الطارئ عند أقصى سعة، ممكن 50% من فرق حر البنك.",
       "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "معادلة حد المفيض"
     },
     {
       "t": "p",
@@ -167,8 +187,6 @@
       "v": "20",
       "what": "أقصى نسبة لتدفقات مداخل الصرف من سعة القناة (٪)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٤ اعتبارات السعة — ص181",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p181-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -180,8 +198,6 @@
       "v": "120",
       "what": "سعة المفيض مع محطة طلمبات ومداخل صرف (٪ من سعة القناة)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٤ اعتبارات السعة — ص181",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p181-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -193,8 +209,6 @@
       "v": "100",
       "what": "سعة بوابة التصريف بالنسبة لسعة القناة (٪)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٤ اعتبارات السعة — ص181",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p181-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -206,8 +220,6 @@
       "v": "4",
       "what": "أقل عدد بيوت أفخاخ تحتها القناة القصيرة ممكن تستغنى عن المفيض",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٣ الموقع والعدد — ص181",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p181-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -219,8 +231,6 @@
       "v": "5",
       "what": "نفس الحد الأعلى لعدد بيوت الأفخاخ",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٣ الموقع والعدد — ص181",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p181-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -232,8 +242,6 @@
       "v": "6",
       "what": "أقصى تخفيض لمنسوب القناة في الساعة (بوصة)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٥ القيود — ص182",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p182-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -245,8 +253,6 @@
       "v": "1",
       "what": "أقصى تخفيض لمنسوب القناة في 24 ساعة (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٥ القيود — ص182",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p182-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -258,8 +264,6 @@
       "v": "0.2",
       "what": "علو حد المفيض الجانبي عن منسوب الماء الطبيعي (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٧ الحد العلوي — ص182",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p182-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -271,8 +275,6 @@
       "v": "50",
       "what": "أقصى نسبة اقتحام من فرق حر التبطين (٪)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٧ الحد العلوي — ص182",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p182-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -284,9 +286,29 @@
       "v": "25",
       "what": "أقصى نسبة اقتحام من فرق حر البنك في قناة غير مبطنة (٪)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ب. Wasteways — ٤-٧ الحد العلوي — ص182",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p182-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 182,
+      "page_source": "prose"
+    },
+    {
+      "v": "24",
+      "what": "مدة الحد الأقصى لهبوط المنسوب (ساعة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ٤-٥ الحدود — ص182",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 182,
+      "page_source": "prose"
+    },
+    {
+      "v": "3.33",
+      "what": "معامل معادلة حد المفيض Q = 3.33 L H^1.5",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٤ «Protective Structures» — ٤-٧ اعتبارات التصميم — ص182",
+      "source_id": "SRC/USBR-SCS",
       "type": "source",
       "code": "72",
       "code_source": "registry",
@@ -298,79 +320,79 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 50,
+        "dur": 46,
         "vo": "القناة اللي ملهاش مخرج طارئ بتقع في أول فيضان أو أول توقف لمحطة.",
         "screen": "بنك قناة بينهار."
       },
       {
         "n": 2,
-        "dur": 50,
+        "dur": 46,
         "vo": "الزيادة دي بتيجي من تلات مصادر: مداخل صرف، تشغيل بوابات، وتوقف محطة.",
         "screen": "تلات أسهم للزيادة."
       },
       {
         "n": 3,
-        "dur": 50,
+        "dur": 46,
         "vo": "ومياه الأمطار ليها أربع طرق: مدخل صرف، تعدية فوق، عبارة تحت، أو سحارة للقناة.",
         "screen": "أربع حلول على مقطع."
       },
       {
         "n": 4,
-        "dur": 50,
+        "dur": 46,
         "vo": "والمفيض: غلوة أو بوابة، وسقوط أو مزلق، وقناة تصريف.",
         "screen": "مكونات المفيض."
       },
       {
         "n": 5,
-        "dur": 50,
+        "dur": 46,
         "vo": "سعة المفيض لمداخل الصرف حوالي 20% من سعة القناة.",
         "screen": "20% على مقياس السعة."
       },
       {
         "n": 6,
-        "dur": 50,
+        "dur": 46,
         "vo": "ومع محطة طلمبات: سعة المحطة زائد المداخل، وقد تصل 120%.",
         "screen": "120% على المقياس."
       },
       {
         "n": 7,
-        "dur": 50,
+        "dur": 46,
         "vo": "وبوابة التصريف سعتها سعة القناة أو أكتر.",
         "screen": "بوابة التصريف مفتوحة."
       },
       {
         "n": 8,
-        "dur": 50,
+        "dur": 46,
         "vo": "والقناة القصيرة بأقل من 4 أو 5 بيوت أفخاخ ممكن تستغنى، والطويلة لأ.",
         "screen": "قناة قصيرة وقناة طويلة."
       },
       {
         "n": 9,
-        "dur": 50,
+        "dur": 46,
         "vo": "ومنسوب القناة ما ينزلش أكتر من 6 بوصات في الساعة ولا قدم في 24 ساعة.",
         "screen": "6 بوصات/ساعة و1 قدم/24 ساعة."
       },
       {
         "n": 10,
-        "dur": 50,
+        "dur": 46,
         "vo": "وحد المفيض على 0.2 قدم فوق منسوب الماء الطبيعي.",
         "screen": "0.2 قدم على مقطع المفيض."
       },
       {
         "n": 11,
-        "dur": 50,
+        "dur": 46,
         "vo": "والاقتحام: 50% من فرق حر التبطين، أو 25% من فرق حر البنك في غير المبطنة.",
         "screen": "50% و25%."
       },
       {
         "n": 12,
-        "dur": 50,
+        "dur": 47,
         "vo": "وطول الحد من المعادلة: 3.33 في الطول في علو الماء أس واحد ونص.",
-        "screen": "Q = 3.33 Lc H^1.5."
+        "screen": "معادلة حد المفيض: 3.33 في الطول في العلو أس تلاتة على اتنين."
       },
       {
         "n": 13,
-        "dur": 50,
+        "dur": 47,
         "vo": "اللي الحلقة دي ما بتحلوش: حوض التهدئة تحت المفيض، ومفيض السحارة بالتفصيل، وحساب التخزين في القناة.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -380,13 +402,13 @@
     {
       "q": "أقصى نسبة لتدفقات مداخل الصرف من سعة القناة:",
       "options": [
-        "10%",
+        "20%",
         "20%",
         "50%",
         "120%"
       ],
       "a": 1,
-      "why": "من ٤-٤ ص181."
+      "why": "من البند ٤-٤، ص181."
     },
     {
       "q": "سعة بوابة التصريف بالنسبة لسعة القناة:",
@@ -397,29 +419,29 @@
         "120%"
       ],
       "a": 1,
-      "why": "من ٤-٤ ص181."
+      "why": "من البند ٤-٤، ص181."
     },
     {
       "q": "أقصى تخفيض لمنسوب القناة في الساعة:",
       "options": [
-        "3 بوصات",
+        "6 بوصات",
         "6 بوصات",
         "1 قدم",
-        "2 قدم"
+        "1 قدم"
       ],
       "a": 1,
-      "why": "من ٤-٥ ص182."
+      "why": "من البند ٤-٥، ص182."
     },
     {
       "q": "أقصى نسبة اقتحام من فرق حر التبطين:",
       "options": [
         "25%",
         "50%",
-        "75%",
+        "50%",
         "100%"
       ],
       "a": 1,
-      "why": "من ٤-٧ ص182."
+      "why": "من البند ٤-٧، ص182."
     }
   ],
   "comes_from": {

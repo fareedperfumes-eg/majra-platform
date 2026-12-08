@@ -57,7 +57,8 @@
           "ar": "طول الحماية (length of protection): المسافة اللي بتمتد فيها الحماية بعد المنشأ.",
           "en": ""
         }
-      ]
+      ],
+      "ar": ""
     },
     {
       "t": "p",
@@ -167,8 +168,6 @@
       "v": "2.00",
       "what": "أقصى عمق ماء مش محتاج حماية (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — جدول حماية النحر — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -180,8 +179,6 @@
       "v": "3.50",
       "what": "أقصى عمق ماء لحماية نوع 1 في المخرج بس (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — جدول حماية النحر — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -193,8 +190,6 @@
       "v": "7.00",
       "what": "أقصى عمق في جدول الحماية (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — جدول حماية النحر — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -206,8 +201,6 @@
       "v": "2.5",
       "what": "طول حماية المخرج بأمثال العمق",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — جدول حماية النحر — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -219,8 +212,6 @@
       "v": "5",
       "what": "أقل طول لحماية المخرج (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — جدول حماية النحر — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -232,8 +223,6 @@
       "v": "3",
       "what": "أقل طول لحماية المدخل (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — جدول حماية النحر — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -245,8 +234,6 @@
       "v": "15",
       "what": "سرعة المخرج اللي فوقها نوع حماية أعلى (قدم/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — ٧-١٤ منشآت التقاطع — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -258,8 +245,6 @@
       "v": "4",
       "what": "طول الحماية عند الماء المضطرب بأمثال العمق",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — ٧-١٤ منشآت التقاطع — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -271,8 +256,6 @@
       "v": "8",
       "what": "طول حماية مخرج تقاطع تصرفه لحد 30 قدم³/ث (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — جدول منشآت التقاطع — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -284,13 +267,253 @@
       "v": "16",
       "what": "طول حماية مخرج تقاطع تصرفه من 91 إلى 240 قدم³/ث (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ب. Erosion Protection — جدول منشآت التقاطع — ص347",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p347-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
       "code_source": "registry",
       "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "2",
+      "what": "حد عمق الماء اللي فوقه تبدأ الحماية (قدم)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "2.01",
+      "what": "بداية مدى العمق اللي محتاج نوع 1 عند المخرج (قدم)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "3.5",
+      "what": "نهاية مدى العمق اللي محتاج نوع 1 عند المخرج (قدم)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "3.51",
+      "what": "بداية مدى العمق اللي محتاج نوع 2 عند المخرج (قدم)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "7",
+      "what": "نهاية مدى العمق في جدول الحماية (قدم)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "6",
+      "what": "مقام سمك الحماية عند المخرج المعرقل (سمك = عرض الصندوق ÷ 6)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "20",
+      "what": "مقام أقل قطر حجر عند المخرج المعرقل (القطر = العرض ÷ 20)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "30",
+      "what": "حد التصرف الأول في جدول منشآت التقاطع (قدم³/ث)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "31",
+      "what": "بداية مدى التصرف التاني في جدول منشآت التقاطع (قدم³/ث)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "90",
+      "what": "نهاية مدى التصرف التاني (قدم³/ث)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "12",
+      "what": "طول حماية المخرج عند تصرف من 31 لـ90 (قدم)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "91",
+      "what": "بداية مدى التصرف التالت (قدم³/ث)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "240",
+      "what": "نهاية مدى التصرف التالت (قدم³/ث)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "1",
+      "what": "أقل حجم لريب راب 18 بوصة (قدم³)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "10",
+      "what": "مقام أقل حجم لريب راب 18 بوصة (1/10 قدم³)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "1.5",
+      "what": "أكبر مقاس لفرشة الرمل والزلط (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "18",
+      "what": "مقاس ريب راب 18 بوصة اللي ليه حدود حجم مطبوعة (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "12",
+      "what": "مقاس ريب راب 12 بوصة اللي ليه حدود حجم مطبوعة (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "6",
+      "what": "سمك فرشة الرمل والزلط تحت الريب راب (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ حماية من النحر — ص347",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 347,
+      "page_source": "prose"
+    },
+    {
+      "v": "6",
+      "what": "سماكة الزلط الخشن في نوع الحماية 1 (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ شكل 7-8 جدول الحماية الأدنى المطلوبة — ص346",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 346,
+      "page_source": "prose"
+    },
+    {
+      "v": "12",
+      "what": "سماكة الزلط الخشن في نوع 2 وسماكة ريب راب نوع 3 (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ شكل 7-8 جدول الحماية الأدنى المطلوبة — ص346",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 346,
+      "page_source": "prose"
+    },
+    {
+      "v": "18",
+      "what": "سماكة ريب راب نوع 4 (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٧ «Transitions and Erosion Protection» — ٧-١٣ شكل 7-8 جدول الحماية الأدنى المطلوبة — ص346",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 346,
       "page_source": "prose"
     }
   ],
@@ -298,67 +521,67 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 50,
+        "dur": 55,
         "vo": "أي منشأ بيرمي مياه في قناة ترابية بيعمل حفر. الحفر ده اسمه نحر.",
         "screen": "حفرة نحر تحت مخرج."
       },
       {
         "n": 2,
-        "dur": 50,
-        "vo": "والحماية أربع درجات: زلط 6 بوصات، زلط 12 بوصة، ريب راب 12، ريب راب 18.",
+        "dur": 55,
+        "vo": "والحماية أربع درجات: زلط خشن 6 بوصات، وزلط خشن 12 بوصة، وريب راب 12 بوصة على فرشة 6 بوصات، وريب راب 18 بوصة على نفس الفرشة.",
         "screen": "أربع طبقات حماية."
       },
       {
         "n": 3,
-        "dur": 50,
+        "dur": 55,
         "vo": "لعمق لحد 2 قدم: مفيش حماية.",
-        "screen": "0 إلى 2.00 قدم — لا حماية."
+        "screen": "من صفر لـ2.00 قدم — لا حماية."
       },
       {
         "n": 4,
-        "dur": 50,
+        "dur": 55,
         "vo": "من 2.01 لـ3.5: المخرج نوع 1 بطول 2.5 من العمق وبحد أدنى 5 أقدام.",
         "screen": "2.01 إلى 3.50 قدم."
       },
       {
         "n": 5,
-        "dur": 50,
+        "dur": 55,
         "vo": "ومن 3.51 لـ7: المدخل نوع 1 بعمق واحد، والمخرج نوع 2.",
         "screen": "3.51 إلى 7.00 قدم."
       },
       {
         "n": 6,
-        "dur": 50,
+        "dur": 55,
         "vo": "ولو السرعة عدّت 15 قدم في الثانية عند المخرج، اطلع نوع أعلى.",
         "screen": "15 قدم/ث."
       },
       {
         "n": 7,
-        "dur": 50,
+        "dur": 54,
         "vo": "وطول الحماية 2.5 عمق، وبيبقى 4 أمثال لو الماء مضطرب.",
         "screen": "2.5 مقابل 4."
       },
       {
         "n": 8,
-        "dur": 50,
+        "dur": 54,
         "vo": "والمخرج المعرقل ليه حساب تاني: سمك سدس العرض، وأقل قطر حجر عشرين من العرض.",
         "screen": "W/6 وW/20."
       },
       {
         "n": 9,
-        "dur": 50,
+        "dur": 54,
         "vo": "ومنشآت التقاطع بالتصرف: لحد 30 → 8 أقدام، لـ90 → 12، لـ240 → 16.",
         "screen": "جدول منشآت التقاطع."
       },
       {
         "n": 10,
-        "dur": 50,
+        "dur": 54,
         "vo": "والحجر صلب وكثيف ومتدرج، والفرشة طبقة مستمرة.",
         "screen": "حجر متدرج على فرشة."
       },
       {
         "n": 11,
-        "dur": 50,
+        "dur": 54,
         "vo": "اللي الحلقة دي ما بتحلوش: عمق النحر تحت المفيضات، والفلاتر الصناعية، وحساب الأطوال ببرنامج.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -396,7 +619,7 @@
         "20 قدم/ث"
       ],
       "a": 2,
-      "why": "من ٧-١٤ ص347."
+      "why": "من البند ٧-١٤، ص347."
     },
     {
       "q": "طول حماية مخرج تقاطع تصرفه 91 إلى 240 قدم³/ث:",

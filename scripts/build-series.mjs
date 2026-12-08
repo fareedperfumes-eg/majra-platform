@@ -190,12 +190,12 @@ export type TranscriptBlock =
   | { t: "callout"; kind: string; title: string; ar: string };
 
 export type EpisodeNumber = {
-  v: string; what: string; type?: "source" | "given" | "derived"; src?: string; printed?: string; external_source?: string;
+  v: string; what: string; type?: "source" | "given" | "derived" | "source_unheld"; src?: string; printed?: string; external_source?: string;
   code?: string | null;
   code_source?: "registry" | "madda" | "lib_code" | "src_dash" | "sid_num";
   page?: number | null;
   page_pdf?: number | null;
-  page_source?: "prose" | "volume" | "writer" | "verified";
+  page_source?: "prose" | "volume" | "writer" | "verified" | "image";
   unverified?: boolean;
   quote?: string;
   quote_lang?: "ar" | "en";
