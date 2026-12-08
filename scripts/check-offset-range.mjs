@@ -50,7 +50,7 @@ const ROMANV = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 };
 const romanToInt = (t) => { const s = (t || "").toLowerCase(); if (!/^[ivxlcdm]+$/.test(s)) return null; let n = 0; for (let i = 0; i < s.length; i++) { const v = ROMANV[s[i]], w = ROMANV[s[i + 1]] || 0; n += v < w ? -v : v; } return n; };
 // «16أ-1» في البطاقة = «16A-1» في الوثيقة: الألف بعد رقم بتتقرا A، وإلا المرجع بيبقى صفر مدى.
 const normPre = (v) => (v || "").replace(/[\u2013\u2014\u2212]/g, "-").replace(/(?<=\d)[\u0623\u0625\u0622]/g, "A").replace(/\s+/g, "");
-const edgeOf = (v) => { const m = /^(.*?)(\d+)$/.exec((v || "").trim()); return m ? { pre: normPre(m[1]), n: +m[2] } : null; };
+const edgeOf = (v) => { const m = /^(.*?)(\d+)$/.exec((v || "").trim()); return m ? { pre: normPre(m[1]).replace(/\./g, "-"), n: +m[2] } : null; };
 const GOV_LINES = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
 const GOV_H = parseCsvLine(GOV_LINES[0]);
 // العمود بالاسم، مش برقمه — الرقم بيتزح مع كل عمود جديد (كان بيقرا offset_evidence كمفتاح).
@@ -129,7 +129,7 @@ const SINGLE_PAGE = (() => {
   } catch (e) {}
   return set;
 })();
-const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], printedShapes: {}, printedEx: [] };
+const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], noneByCode: {}, printedShapes: {}, printedEx: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -139,11 +139,12 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const mc = /كود\s*(\d+)/.exec(ref);
       // الشرطة الطويلة/القصيرة في source_ref بتتطبع قبل التحليل — «15–11» مش «15».
       // التطبيع قبل التحليل: شرطة طويلة/قصيرة ← "-"، و«ص 3.2» = «ص 3-2» (ترقيمين لنفس الصفحة).
-      const refN = AR_DIGITS(ref).replace(/[\u2013\u2014\u2212]/g, "-").replace(/ص\s*(\d+)\.(\d+)/g, "ص $1-$2");
-      if (!mc || !/ص\s*(?:\d|[A-Za-z]-\d|[ivxlcdm]{1,7}(?![a-z]))/i.test(refN)) {
+      const ARX = { "أ": "A", "إ": "A", "آ": "A", "ب": "B", "ج": "C", "د": "D", "ه": "E", "و": "F", "ز": "G" };
+      const refN = AR_DIGITS(ref).replace(/(\d)([أإآبجدهوز])(?=-)/g, (m, d, l) => d + (ARX[l] || l)).replace(/[\u2013\u2014\u2212]/g, "-").replace(/(?:^|[^\u0621-\u064A])ص\s*(\d+)\.(\d+)/g, "ص $1-$2");
+      if (!mc || !/(?:^|[^\u0621-\u064A])ص\s*(?:\d|[A-Za-z]-\d|[ivxlcdm]{1,7}(?![a-z]))/i.test(refN)) {
         // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
         if (!mc) st.skipNoCode++;
-        else if (/ص\s*\S/.test(refN)) st.skipLetterPage++;
+        else if (/(?:^|[^\u0621-\u064A])ص\s*\S/.test(refN)) st.skipLetterPage++;
         else st.skipCodeNoPage++;
         continue;
       }
@@ -159,10 +160,10 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       if (prRows.length && !partTokEarly) {
         const pres = [...new Set(prRows.map((r) => r.pfPre))].sort((a, b) => b.length - a.length);
         // «ص» لازم تكون كلمة لوحدها — «الفصل» فيها ص، وكانت بتقرا التوكن «ل» (٥٤٩ بطاقة).
-        const tok = /(?:^|[\s·,|(])ص\s*([0-9A-Za-z\u0621-\u064A]+(?:[-.][0-9A-Za-z\u0621-\u064A]+)*)/.exec(ref);
+        const tok = /(?:^|[\s·,|(])ص\s*([0-9A-Za-z\u0621-\u064A]+(?:[-.][0-9A-Za-z\u0621-\u064A]+)*)/.exec(refN);
         let e = null;
         if (tok) {
-          const T = normPre(tok[1]);
+          const T = normPre(tok[1]).replace(/\./g, "-");
           const P = pres.find((p) => p && T.startsWith(p) && /^\d+$/.test(T.slice(p.length)));
           if (P) e = { pre: P, n: +T.slice(P.length) };
           else { const m = /^(\d+)/.exec(T); if (m) e = { pre: "", n: +m[1] }; }
@@ -185,7 +186,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           // ولا بره الوثيقة نفسها (رقم غلط). حدّ الوثيقة = عدد صفحات الملف − الإزاحة.
           const maxPrinted = Math.max(...prRows.map((r) => (Number.isFinite(r.b) && Number.isFinite(r.off) ? r.b : NaN)).filter((x) => Number.isFinite(x)), NaN);
           if (Number.isFinite(maxPrinted) && e.n > maxPrinted) st.outsideDoc.push(label);
-          else st.none.push(label);
+          else { st.none.push(label); st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
         } else {
           st.two.push(`${label} (${hitR.length} صفوف: ${hitR.map((r) => r.ch).join(" || ")})`);
         }
@@ -195,10 +196,10 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       let scheme, page, pEnd = page, key = null;
       const compTok = /(\d+\.\d+)-(\d+)/.exec(refN);
       const partTok = /(II\.\d+)-(\d+)/.exec(refN);
-      const dot = /ص\s*(\d+)\.(\d+)/.exec(refN);
-      const lett = /ص\s*([A-Za-z])-(\d+)/.exec(refN);
-      const rom = /ص\s*([ivxlcdm]{1,7})(?![a-z])/i.exec(refN);
-      const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(refN), one = /ص\s*(\d+)/.exec(refN);
+      const dot = /(?:^|[^\u0621-\u064A])ص\s*(\d+)\.(\d+)/.exec(refN);
+      const lett = /(?:^|[^\u0621-\u064A])ص\s*([A-Za-z])-(\d+)/.exec(refN);
+      const rom = /(?:^|[^\u0621-\u064A])ص\s*([ivxlcdm]{1,7})(?![a-z])/i.exec(refN);
+      const rng = /(?:^|[^\u0621-\u064A])ص\s*(\d+)\s*-\s*(\d+)/.exec(refN), one = /(?:^|[^\u0621-\u064A])ص\s*(\d+)/.exec(refN);
       // الشكل من العمود (scheme أو key) مش من نص اسم الباب — «الباب 6» مش book_page.
       const hasSectionRows = rsAll.some((r) => fam(r.scheme) === "keyed" || (r.key && r.key.trim())) || secCodes.has(code);
       if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(refN); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
@@ -267,7 +268,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         }
         note("داخل مدى واحد", `صف ${h0 ? h0.ch : "?"} إزاحة ${h0 ? h0.off : "?"}${h0 && !chapterHasEvidence(h0.ch) ? " (تصنيف مخمّن من اسم الباب)" : ""}`);
       }
-      else if (n === 0) st.none.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`);
+      else if (n === 0) { st.none.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`); st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
       else st.two.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)} (${n} صفوف: ${cand.filter((r) => page >= r.a && pEnd <= r.b).map((r) => r.ch).join(" || ")})`);
     }
   }
@@ -649,6 +650,12 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     console.log(`أشكال المرجع غير المقروء (${st.skipPrinted}): ${sh.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
     console.log(`  أعلى ٥ أشكال بتغطي ${cov} من ${st.skipPrinted} — أمثلة: ${st.printedEx.join(" · ")}`);
   }
+  {
+    const nb = Object.entries(st.noneByCode).sort((a, b) => b[1] - a[1]);
+    console.log(`بره المدى بالكود (${nb.reduce((a, [, v]) => a + v, 0)} بطاقة في ${nb.length} كود): ${nb.slice(0, 12).map(([k, v]) => `${k}=${v}`).join(" · ")}`);
+  }
+  if (st.none.length) fs.writeFileSync(path.join(ROOT, "docs/outside-range.csv"), "\uFEFF" + "card_ref\n" + st.none.join("\n") + "\n");
+  if (st.noPageList) fs.writeFileSync(path.join(ROOT, "docs/cards-code-no-page.csv"), "\uFEFF" + "card_id,code,source_ref\n" + st.noPageList.join("\n") + "\n");
   console.log(`كل البطاقات ${st.seen} = ${st.cards} مقاسة + ${st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage} متخطاة قبل الفحص (بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة ${st.skipLetterPage})`);
   // مفتاح الفصل ميتكررش في نفس الكود: صفين لنفس الفصل = بطاقة بتطابق الاتنين.
   {
