@@ -53,7 +53,8 @@
           "ar": "الميل الهيدروليكي (hydraulic gradient): خط الطاقة اللي بيحدد إذا كانت الماسورة تحت ضغط ولا بلا ضغط.",
           "en": ""
         }
-      ]
+      ],
+      "ar": ""
     },
     {
       "t": "p",
@@ -102,12 +103,12 @@
     },
     {
       "t": "p",
-      "ar": "ولو الماسورة تحت ضغط، الاختيار بيتحدد من جدول بيدمج الضغط والردم مع بعض. الأنابيب بتستخدم لضغوط لحد 450 قدم مع ردم ما يزيدش عن 15 قدم، وجدول الاختيار بيغطي أقطار من 8 لـ48 بوصة.",
+      "ar": "ولو الماسورة تحت ضغط، الاختيار بيتحدد من جدول بيدمج الضغط والردم مع بعض: الأنابيب بتستخدم لضغوط لحد 450 قدم مع ردم ما يزيدش عن 15 قدم، وجدول الاختيار بيغطي أقطار من 8 لـ48 بوصة.",
       "en": ""
     },
     {
       "t": "p",
-      "ar": "وفي التفاصيل: ميل جوانب الحفر 1 لأ 1، وأطوال الانتقالات عند الدخول والخروج محددة في الرسم، والحد الأدنى للطول 5 أقدام.",
+      "ar": "وفي التفاصيل: ميل جوانب الحفر بيتحدد من نوع التربة، وأطوال الانتقالات عند الدخول والخروج محددة في الرسم المطبوع، والحد الأدنى لطول الانتقال مكتوب على الشكل.",
       "en": ""
     },
     {
@@ -163,8 +164,6 @@
       "v": "100",
       "what": "أقصى تصرف لمنشآت التوصيل في الفصل (قدم³/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٢ — ٢-١ الغرض — ص19",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p19-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -176,8 +175,6 @@
       "v": "3.5",
       "what": "أقصى سرعة في الماسورة بانتقال ترابي (قدم/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٢ — جدول اختيار القطر — ص20",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p20-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -189,8 +186,6 @@
       "v": "5.0",
       "what": "أقصى سرعة في الماسورة بانتقال خرساني (قدم/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٢ — جدول اختيار القطر — ص20",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p20-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -202,8 +197,6 @@
       "v": "12",
       "what": "أصغر قطر في جدول اختيار القطر (بوصة)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٢ — جدول اختيار القطر — ص20",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p20-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -215,8 +208,6 @@
       "v": "2.7",
       "what": "أقصى تصرف لماسورة 12 بوصة بانتقال ترابي (قدم³/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٢ — جدول اختيار القطر — ص20",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p20-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -228,8 +219,6 @@
       "v": "3.9",
       "what": "أقصى تصرف لماسورة 12 بوصة بانتقال خرساني (قدم³/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٢ — جدول اختيار القطر — ص20",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p20-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -241,8 +230,6 @@
       "v": "4.3",
       "what": "أقصى تصرف لماسورة 15 بوصة بانتقال ترابي (قدم³/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٢ — جدول اختيار القطر — ص20",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p20-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -254,8 +241,6 @@
       "v": "8.8",
       "what": "أقصى تصرف لماسورة 18 بوصة بانتقال خرساني (قدم³/ث)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٢ — جدول اختيار القطر — ص20",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p20-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -267,8 +252,6 @@
       "v": "450",
       "what": "أقصى ضغط تصميمي للأنابيب في جدول الاختيار (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٨ — المواسير — ص361",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p361-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
       "type": "source",
       "code": "72",
@@ -280,9 +263,95 @@
       "v": "15",
       "what": "أقصى ردم مع الضغط التصميمي (قدم)",
       "src": "USBR — Small Canal Structures 1978 — الفصل ٨ — المواسير — ص361",
-      "crop": "/downloads/page-crops/hs-s1/USBR-p361-full.png",
-      "crop_kind": "page",
       "source_id": "SRC/USBR-DSCS-1978",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 361,
+      "page_source": "prose"
+    },
+    {
+      "v": "5",
+      "what": "أقصى سرعة مسموحة بانتقالات خرسانية (قدم/ث)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» — ٢-٥ اعتبارات التصميم — ص22",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 22,
+      "page_source": "prose"
+    },
+    {
+      "v": "6.1",
+      "what": "تصرف ماسورة 15 بوصة عند 5 قدم/ث (قدم³/ث)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» — ٢-٥ شكل 2-2 جدول اختيار القطر — ص20",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 20,
+      "page_source": "prose"
+    },
+    {
+      "v": "18",
+      "what": "قطر ماسورة في جدول اختيار القطر (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» — ٢-٥ شكل 2-2 جدول اختيار القطر — ص20",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 20,
+      "page_source": "prose"
+    },
+    {
+      "v": "6.2",
+      "what": "تصرف ماسورة 18 بوصة عند 3.5 قدم/ث (قدم³/ث)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» — ٢-٥ شكل 2-2 جدول اختيار القطر — ص20",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 20,
+      "page_source": "prose"
+    },
+    {
+      "v": "5",
+      "what": "الحد الأدنى لطول الانتقال في الشكل (قدم)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» — ٢-٥ شكل 2-2 القطاع الطولي — ص20",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 20,
+      "page_source": "prose"
+    },
+    {
+      "v": "3",
+      "what": "أقل غطاء ترابي عند تقاطع طرق أو سكة حديد (قدم)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» — ٢-٥ اعتبارات التصميم — ص22",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 22,
+      "page_source": "prose"
+    },
+    {
+      "v": "8",
+      "what": "أصغر قطر في جدول اختيار ماسورة الضغط (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٨ «Pipe and Pipe Appurtenances» — ٨-٨ المواسير — ص361",
+      "source_id": "SRC/USBR-SCS",
+      "type": "source",
+      "code": "72",
+      "code_source": "registry",
+      "page": 361,
+      "page_source": "prose"
+    },
+    {
+      "v": "48",
+      "what": "أكبر قطر في جدول اختيار ماسورة الضغط (بوصة)",
+      "src": "USBR Small Canal Structures 1978 — الفصل ٨ «Pipe and Pipe Appurtenances» — ٨-٨ المواسير — ص361",
+      "source_id": "SRC/USBR-SCS",
       "type": "source",
       "code": "72",
       "code_source": "registry",
@@ -294,79 +363,79 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 50,
+        "dur": 46,
         "vo": "لما الطريق يقطع القناة: كوبري فوق، ولا ماسورة تحت.",
         "screen": "مقطع طريق وقناة تحته."
       },
       {
         "n": 2,
-        "dur": 50,
+        "dur": 46,
         "vo": "في التصرفات الصغيرة الماسورة أرخص، والفصل لحد 100 قدم مكعب في الثانية.",
         "screen": "100 قدم³/ث كحد أعلى."
       },
       {
         "n": 3,
-        "dur": 50,
+        "dur": 46,
         "vo": "والماسورة دي بتشتغل بلا ضغط: الميل الهيدروليكي عند أعلى الماسورة أو تحته.",
         "screen": "خط الطاقة مع أعلى الماسورة."
       },
       {
         "n": 4,
-        "dur": 50,
+        "dur": 46,
         "vo": "ولو الميل فيه انحناء رأسي، المنشأ بيبقى سحارة مقلوبة أو سقوط مش تقاطع.",
         "screen": "ميل رأسي ومقارنة."
       },
       {
         "n": 5,
-        "dur": 50,
+        "dur": 46,
         "vo": "اختيار القطر من السرعة: 3.5 قدم في الثانية للانتقال الترابي.",
         "screen": "3.5 قدم/ث على جدول."
       },
       {
         "n": 6,
-        "dur": 50,
+        "dur": 46,
         "vo": "و5 قدم في الثانية لو الانتقال خرساني.",
         "screen": "5.0 قدم/ث."
       },
       {
         "n": 7,
-        "dur": 50,
+        "dur": 46,
         "vo": "ماسورة 12 بوصة: لحد 2.7 ترابي و3.9 خرساني.",
         "screen": "صف 12 بوصة في الجدول."
       },
       {
         "n": 8,
-        "dur": 50,
+        "dur": 46,
         "vo": "و15 بوصة: من 2.7 لـ4.3 ومن 3.9 لـ6.1.",
         "screen": "صف 15 بوصة."
       },
       {
         "n": 9,
-        "dur": 50,
+        "dur": 46,
         "vo": "و18 بوصة: من 4.3 لـ6.2 ومن 6.1 لـ8.8.",
         "screen": "صف 18 بوصة."
       },
       {
         "n": 10,
-        "dur": 50,
+        "dur": 46,
         "vo": "الخرسانة بتسمح بسرعة أعلى، فالقطر بيصغر، بس بتدفع خرسانة.",
         "screen": "مقارنة القطرين."
       },
       {
         "n": 11,
-        "dur": 50,
-        "vo": "والغطاء فوق الماسورة بيتغير بنوع الطريق، وميل الحفر 1 لأ 1.",
+        "dur": 46,
+        "vo": "والغطاء فوق الماسورة بيتغير بنوع الطريق، وميل الحفر حسب نوع التربة.",
         "screen": "غطاء الماسورة وميل الحفر."
       },
       {
         "n": 12,
-        "dur": 50,
-        "vo": "ولو الماسورة تحت ضغط: لحد 450 قدم مع ردم 15 قدم، وأقطار من 8 لـ48 بوصة.",
+        "dur": 47,
+        "vo": "ولو الماسورة تحت ضغط، الاختيار من جدول بيدمج الضغط والردم مع بعض: لحد 450 قدم مع ردم ما يزيدش عن 15 قدم، وأقطار من 8 لـ48 بوصة.",
         "screen": "450 قدم و15 قدم."
       },
       {
         "n": 13,
-        "dur": 50,
+        "dur": 47,
         "vo": "اللي الحلقة دي ما بتحلوش: أحمال عجلات العربات، وتصميم الكوبري البديل، وتصريف مياه الأمطار عند التقاطع.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -376,10 +445,10 @@
     {
       "q": "أقصى تصرف لمنشآت التوصيل في الفصل:",
       "options": [
-        "50 قدم³/ث",
+        "2.7 قدم³/ث",
         "100 قدم³/ث",
-        "200 قدم³/ث",
-        "300 قدم³/ث"
+        "3.9 قدم³/ث",
+        "6.2 قدم³/ث"
       ],
       "a": 1,
       "why": "من الفصل ٢ ص19."
@@ -387,10 +456,10 @@
     {
       "q": "أقصى سرعة في الماسورة بانتقال ترابي:",
       "options": [
-        "2.5 قدم/ث",
         "3.5 قدم/ث",
-        "5.0 قدم/ث",
-        "10 قدم/ث"
+        "5 قدم/ث",
+        "2.7 قدم/ث",
+        "6.1 قدم/ث"
       ],
       "a": 1,
       "why": "من جدول اختيار القطر ص20."
@@ -407,15 +476,15 @@
       "why": "من جدول اختيار القطر ص20."
     },
     {
-      "q": "أقصى ضغط تصميمي للأنابيب مع ردم لحد 15 قدم:",
+      "q": "أقل غطاء ترابي فوق الماسورة عند تقاطع طريق أو سكة حديد:",
       "options": [
-        "150 قدم",
-        "300 قدم",
-        "450 قدم",
-        "600 قدم"
+        "قدم واحدة",
+        "قدمين",
+        "3 أقدام",
+        "5 أقدام"
       ],
       "a": 2,
-      "why": "من الفصل ٨ ص361."
+      "why": "من البند ٢-٥، ص22."
     }
   ],
   "comes_from": {
