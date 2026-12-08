@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 20,
- "card_count": 1384,
+ "card_count": 1288,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -70,7 +70,7 @@
    "file": "ch05/cards.json",
    "title_ar": "أطول مسار جريان وزمن التركيز",
    "title_en": "Longest Flow Path and Time of Concentration",
-   "count": 77
+   "count": 42
   },
   {
    "order": 6,
@@ -78,7 +78,7 @@
    "file": "ch06/cards.json",
    "title_ar": "المورفومترية: أرقام تصف الحوض",
    "title_en": "Morphometry: Numbers That Describe a Catchment",
-   "count": 86
+   "count": 25
   },
   {
    "order": 7,

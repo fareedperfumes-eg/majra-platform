@@ -1,6 +1,7 @@
 # الإزاحة = PDF − المطبوع، يعني المطبوع = PDF − الإزاحة. مثال: صف ٢٥٤ إزاحته +16، فـPDF 40 = ص 24.
 # **حدود الإزاحة بتتبع الصفحات المطوية، مش الأبواب.** الصفحة المطوية أو غير المرقّمة بتكسر الإزاحة في نص الفصل، فاكتب الحد بأرقام PDF (مثال: «حتى PDF 98» / «من PDF 101») مش باسم الباب. اتطبق على ٧٥ و٢٦٢ و٢٦٥.
 code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
+﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 108,108 FHWA HDS-6 — الجزء 1,1,PDF = المطبوع + 62,§1.2 ص1.4–1.7 (e1) · eye,غير متحقق,,writer,PDF = المطبوع + 62,,,,,
 108,108 FHWA HDS-6 — الجزء 1,2,PDF = المطبوع + 84,§2.4.4 ص2.24 = PDF 108 · §2.14 ص2.68 = PDF 152 · eye,متحقق,,writer,PDF = المطبوع + 84,,,,,
 108,108 FHWA HDS-6 — الجزء 1,5,PDF = المطبوع + 296,§5.4.5–5.4.6 ص5.23 (e4) · eye,غير متحقق,,writer,PDF = المطبوع + 296,,,,,
@@ -263,10 +264,7 @@ code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,lib
 265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 9,PDF = المطبوع + 238,PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19,متحقق,,library,,,eye,,,
 265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 10,PDF = المطبوع + 258,PDF 259 = 10.1 · 278 = 10.20,متحقق,,library,,,eye,,,
 266,266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design,الكتاب كله,غير مقاس,—,متحقق,,library,,,—,,,
-257A,,,,,,,,,,,,,
-10B,,,,,,,,,,,,,
-10C,,,,,,,,,,,,,
-256B,,,,,,,,,,,,,
-256A,,,,,,,,,,,,,
-48T,48 HEC-HMS 4.12 User's Manual — مستخرج Subbasin Elements (PDF 355–374),مستخرج ص ٣٥٥–٣٧٤,المطبوع = PDF + 354,PDF 1 = ص 355 · PDF 20 = ص 374 — مثال صريح: PDF 5 = ص 359 (5 + 354) — فوتر مقروء بالعين على طرفي المستخرج,متحقق,,writer,PDF 1 = 355 · PDF 20 = 374,,إزاحة كبيرة لأن المستخرج يبدأ متأخرًا في الدليل؛ تُستخدم على هذا المستخرج فقط ولا تتعمم على بقية كود ٤٨,c48-transform-method-pdf355-374-6a811c04.pdf,217662,b887955b0843906eb49a6f0e7bdfa51fbe2cfef485edf15f06353b867f7cde6c
+267,USBR-Erosion-and-Sedimentation-Manual-2006.pdf,الباب الثاني,PDF = المطبوع + 21,PDF 22 = ٢-١ (مثال صريح),متحقق,,library,,,,22560128,dc25bbc50606e5992caec385954bce968da78f6552fb2ab4d100c9ccc64cbd6f,
+267,USBR-Erosion-and-Sedimentation-Manual-2006.pdf,الباب الثالث,PDF = المطبوع + 116,PDF 117 = ٣-١ (مثال صريح),متحقق,,library,,,,22560128,dc25bbc50606e5992caec385954bce968da78f6552fb2ab4d100c9ccc64cbd6f,
+267,USBR-Erosion-and-Sedimentation-Manual-2006.pdf,الباب التاسع,PDF = المطبوع + 512,PDF 513 = ٩-١ (مثال صريح),متحقق,,library,,,,22560128,dc25bbc50606e5992caec385954bce968da78f6552fb2ab4d100c9ccc64cbd6f,
 174R,WMO-168 II.6 مقتطف §6.3.5 التوجيه (PDF 249–257),التوجيه,PDF = المطبوع + 212,PDF 249 = II.6-37 · PDF 257 = II.6-45 (٩ صفحات) · الإزاحة مقيسة على الطرفين من ترويسة II.6-x · داخل المقتطف: ص 1 = II.6-37 فص 9 = II.6-45,متحقق,,writer,writer,library,الإزاحة +212 مطابقة لقياس المكتبة على الملف الكامل؛ لا تُعمَّم على أبواب أخرى,wmo-routing-ii6-38-44-pdf249-257-9d59d770.pdf,194048,26e5f71c32dcb56fd3aa8679bfd2fbe82b6bbf87cef16c1d654756dbeffc1019
