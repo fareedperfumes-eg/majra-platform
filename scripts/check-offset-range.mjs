@@ -4,6 +4,8 @@
 import fs from "node:fs";
 import path from "node:path";
 const ROOT = process.cwd();
+// --explain <كود>... يطبع كل بطاقة على الأكواد دي: نتيجتها وسببها بالنص.
+const EXPLAIN = process.argv.slice(2).filter((a) => /^\d+$/.test(a));
 const AR = (s) => s.replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660));
 function rangeOf(ch) {
   let m = /PDF\s*(\d+)\s*[–—-]\s*(\d+)/.exec(ch); if (m) return [+m[1], +m[2]];
@@ -50,7 +52,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
+const st = { explain: [], noRangeEx: [], cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -79,8 +81,17 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       else { scheme = "unclear"; }
       st.byScheme[scheme] = (st.byScheme[scheme] || 0) + 1;
       if (scheme === "unclear") { st.unclear.push(card.unit_id); continue; }
-      if (!rs.length) { st.skipNoNumeric++; continue; }
-      if (!rs.some((r) => r.scheme === scheme)) { st.skipNoRange++; continue; }
+      const note = (outcome, why) => {
+        if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ص ${page}${pEnd !== page ? "-" + pEnd : ""} [${scheme}] → ${outcome}: ${why}`);
+      };
+      if (!rs.length) { st.skipNoNumeric++; note("متخطاة", "كود بلا إزاحة رقمية"); continue; }
+      if (!rs.some((r) => r.scheme === scheme)) {
+        st.skipNoRange++;
+        const have = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف";
+        note("متخطاة", `صيغة بلا صف مطابق — البطاقة ${scheme} والجدول ${have}`);
+        if (st.noRangeEx.length < 10) st.noRangeEx.push(`كود ${code} · بطاقة ${scheme} · جدول ${have} · ${ref.slice(0, 40)}`);
+        continue;
+      }
       let cand = rs.filter((r) => r.scheme === scheme);
       if (key) cand = cand.filter((r) => r.ch.includes(key));
       if (!cand.length) { st.skipNoRange++; continue; }
@@ -90,7 +101,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       // تداخل معلن في الوثيقة نفسها (رقم مطبوع مكرر) — مقبول بسبب مكتوب في الصف
       const dupOk = hits.length > 1 && hits.every((r) => r.dup);
       const n = dupOk ? 1 : hits.length;
-      if (n === 1) st.ok++;
+      if (n === 1) { st.ok++; note("داخل مدى واحد", `صف ${hits[0] ? hits[0].ch : "?"} إزاحة ${hits[0] ? hits[0].off : "?"}`); }
       else if (n === 0) st.none.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`);
       else st.two.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)} (${n} صفوف: ${cand.filter((r) => page >= r.a && pEnd <= r.b).map((r) => r.ch).join(" || ")})`);
     }
@@ -104,6 +115,14 @@ const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + o
 console.log(`offset_parse: ok ${offsetParse.ok} · bare_zero ${offsetParse.bare_zero} · formula ${offsetParse.formula} · refusal ${offsetParse.refusal} · empty ${offsetParse.empty} · piecewise ${offsetParse.piecewise} · other ${offsetParse.other} — المجموع ${opTotal}`);
 console.log(`متخطاة قبل الفحص: ${skippedBefore} من ${st.seen} بطاقة (${Math.round((skippedBefore / (st.seen || 1)) * 100)}٪) — بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة مش رقم ${st.skipLetterPage}`);
 if (opTotal !== offsetRows.n) console.log(`🔴 المقام مش مطابق: المصنّف ${opTotal} والصفوف المقروءة ${offsetRows.n}`);
+if (EXPLAIN.length) {
+  console.log(`--explain ${EXPLAIN.join(",")}: ${st.explain.length} بطاقة`);
+  for (const line of st.explain) console.log("   " + line);
+}
+if (st.noRangeEx.length) {
+  console.log("صيغة بلا صف مطابق (١٠ أمثلة):");
+  for (const line of st.noRangeEx) console.log("   " + line);
+}
 if (st.none.length) console.log(`صفر مدى (١٠): ${st.none.slice(0, 10).join(" · ")}`);
 if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): ${st.two.slice(0, 10).join(" · ")}`);
 // كود الإزاحة لازم ASCII: كود بأرقام عربية بيكسر أي join بالكود، والصف بيبقى موجود وبيتعدّ غايب.
