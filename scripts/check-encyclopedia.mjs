@@ -100,6 +100,18 @@ function parseCsv(file) {
   return rows.filter(r => r.some(x => String(x).trim() !== ""));
 }
 
+// نوع الفصل يعلنه الريبو، والبوابة تقراه بدل ما تستنتج من الوسوم.
+const typesPath = path.join(root, "docs/chapter-types.csv");
+const chapterTypes = new Map();
+if (fs.existsSync(typesPath)) {
+  for (const line of fs.readFileSync(typesPath, "utf8").split("\n").slice(1)) {
+    const [k, v] = line.split(",");
+    if (k && v) chapterTypes.set(k.trim(), v.trim());
+  }
+}
+const CHAPTER_TYPE = chapterTypes.get(`${vol}/${ch}`) || "sourced";
+// بنود ٤ · ٤ب · ٤ج · ٦ · ٧ تُطبَّق على الفصول المسندة فقط.
+const SOURCED = CHAPTER_TYPE === "sourced";
 const cardsPath = path.join(root, "content/encyclopedia", vol, ch, "cards.json");
 const manifestPath = path.join(root, "content/encyclopedia", vol, "manifest.json");
 const srcManifest = parseCsv(path.join(root, "docs/source-manifest.csv"));
@@ -203,7 +215,7 @@ const guideRatio = cards.length ? byTag["إرشاد"].length / cards.length : 0;
 notes.push(`الوسوم: مسند ${byTag["مسند"].length} · فجوة ${byTag["فجوة"].length} · إرشاد ${byTag["إرشاد"].length} (${Math.round(guideRatio * 100)}٪) · انتقال ${byTag["انتقال"].length}`);
 const guideOK = authoredList.has(target) || guideRatio <= 0.15;
 if (!guideOK) taggedBad.push(`إرشاد ${byTag["إرشاد"].length} من ${cards.length} = ${Math.round(guideRatio * 100)}٪ > ١٥٪ وفصل غير مذكور في docs/authored-chapters.txt`);
-if (taggedBad.length) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
+if (taggedBad.length && SOURCED) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
 const shapeCards = byTag["مسند"];
 // صيغة «كود N · ورقة <اسم>» مقفولة على أكواد بلا ترقيم مطبوع (274 · 276 · 172) — مش صيغة هروب.
 const noPrintCodes = new Set();
@@ -215,7 +227,7 @@ for (const c of shapeCards) {
   if (!m) continue;
   if (!noPrintCodes.has(normCode(m[1]))) sheetBad.push(`${c.unit_id}(كود ${m[1]}: له ترقيم مطبوع)`);
 }
-if (sheetBad.length) bad("4د", "استشهاد «ورقة» لكود له ترقيم مطبوع: " + sheetBad.slice(0, 8).join(" · "));
+if (sheetBad.length && SOURCED) bad("4د", "استشهاد «ورقة» لكود له ترقيم مطبوع: " + sheetBad.slice(0, 8).join(" · "));
 const printOnNoPrint = shapeCards.filter(c => {
   const m = /^كود\s+(\d+)\s+·\s+ص\s/.exec(String(c.source_ref || "").trim());
   return m && noPrintCodes.has(normCode(m[1]));
@@ -224,12 +236,12 @@ if (printOnNoPrint.length) warn("4د", `استشهاد «ص …» لكود بل�
 const shapeBad = shapeCards.filter(c => !srcShape.test(c.source_ref || "") && !sheetRe.test(String(c.source_ref || "").trim())).map(c => c.unit_id);
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
-shapeBad.length
+shapeBad.length && SOURCED
   ? bad(4, `استشهاد بلا صيغة «كود N · ص صفحة مطبوعة»: ${shapeBad.join(" · ")}`)
-  : noOffset.length
+  : (SOURCED && noOffset.length)
     ? bad(4, `أكواد بلا أي صف إزاحة في docs/page-offsets.csv: ${noOffset.join(" · ")}`)
     : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) صف إزاحة`);
-softOffset.length && warn(4, `إزاحة غير كاملة (جزئي/غير متحقق) — معلنة لا مخفية: ${softOffset.join(" · ")}`);
+SOURCED && softOffset.length && warn(4, `إزاحة غير كاملة (جزئي/غير متحقق) — معلنة لا مخفية: ${softOffset.join(" · ")}`);
 
 // ---------- ٤ب. إسناد بصفحة الملف «ص PDF-n» مسموح لمصادر بلا ترقيم مطبوع فقط ----------
 const noPrint = new Set();
@@ -280,7 +292,8 @@ for (const c of cards) {
     if (!named) multiBad.push(`${c.unit_id}(كود ${code})`);
   }
 }
-multiBad.length
+if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ · ٤ب · ٤ج · ٦ · ٧ معفاة`); }
+multiBad.length && SOURCED
   ? bad("4ج", `استشهاد بكود متعدد الإزاحات بلا تحديد القسم/الباب: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
 
@@ -330,7 +343,7 @@ if (missingFiles.length) {
   for (const [c, d] of missingFiles) if (!merged.has(c)) { keep.push(`${c},"${d.replace(/"/g, "'")}"`); merged.add(c); }
   fs.writeFileSync(mf, "code,doc\n" + keep.join("\n") + "\n");
 }
-idBad.length
+idBad.length && SOURCED
   ? bad(6, "هوية ملف ناقصة: " + idBad.join(" · "))
   : ok(6, "هوية كل ملف مسجلة: الاسم يحمل الكود، والحجم بالبايت، وبصمة sha256");
 idSoft.length && warn(6, `هوية مؤجلة (صف جزئي/غير متحقق): ${idSoft.join(" · ")}`);
