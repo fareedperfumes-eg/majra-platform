@@ -75,6 +75,29 @@ function asciiPage(ref: string): string {
 }
 
 let srcRefs: Map<string, string> | null = null;
+// قاعدة page-edition (scripts/lib/page-edition.mjs): رقم صفحة على وثيقة مش مقيسة أو على طبعة
+// تانية = «الصفحة غير متحققة» بتتعرض للطالب. الحالة بتتقري من docs/doc-status.csv وقت البناء،
+// فلو وثيقة بقت measured العلامة بتتشال لوحدها.
+let docStatus: Map<string, string> | null = null;
+const PE_PAGE = /(?:^|[\s·(])ص(?:فحة|فحات)?\s*[٠-٩\d]+/;
+const PE_SECTION = /(?:القسم|قسم|البند|بند|§|section)\s*[٠-٩\d]/i;
+const PE_PART_PAGE = /[IVX]{1,4}\s*\.\s*\d+\s*-\s*\d+/;
+function needsUnverified(ref: string, status: string): boolean {
+  const s = status.trim().toLowerCase().replace(/_/g, "-");
+  if (!PE_PAGE.test(ref)) return false;
+  if (s === "no-text") return true;
+  if (s === "extract") return !PE_PART_PAGE.test(ref);
+  if (s === "edition-mismatch") return !PE_SECTION.test(ref);
+  return false;
+}
+function pageUnverified(v: number, key: string, id: string): boolean {
+  const ref = srcRefs?.get(`${v}/${key}|${id}`);
+  if (!ref || !docStatus) return false;
+  const m = /^كود\s+([0-9]+)/.exec(ref.trim());
+  if (!m) return false;
+  const st = docStatus.get(m[1].replace(/^0+(?=\d)/, ""));
+  return st ? needsUnverified(ref, st) : false;
+}
 let srcUnverified: Set<string> | null = null;
 // علامة مخفية في الداتا مش علامة: البطاقة اللي صفحتها غير متحققة بتقولها للطالب تحت الإحالة.
 function pageUnverified(v: number, key: string, id: string): boolean {
@@ -93,6 +116,22 @@ function sourceRef(v: number, key: string, id: string): string | undefined {
           if (c.source_ref) srcRefs.set(`${chapterKey}|${c.id}`, c.source_ref);
           if (c.page_reference_unverified === true) srcUnverified.add(`${chapterKey}|${c.id}`);
         }
+      }
+      docStatus = new Map();
+      try {
+        const csv = fs.readFileSync(path.join(process.cwd(), "docs/doc-status.csv"), "utf8").replace(/^\uFEFF/, "");
+        const lines = csv.split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
+        const head = lines[0].split(",").map((h) => h.trim().replace(/"/g, ""));
+        const ic = head.indexOf("code"), is = head.indexOf("doc_status");
+        if (ic >= 0 && is >= 0) {
+          for (const l of lines.slice(1)) {
+            const cells = l.split(",");
+            const code = String(cells[ic] || "").trim().replace(/"/g, "").replace(/^0+(?=\d)/, "");
+            if (code) docStatus.set(code, String(cells[is] || "").trim().replace(/"/g, ""));
+          }
+        }
+      } catch {
+        docStatus = null; // مفيش ملف: مفيش علامة، والباقي زي ما هو
       }
     } catch {
       // لو الملف مش موجود، الصفحة تشتغل زي ما هي من غير سطر المصدر.
@@ -230,6 +269,11 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
               >
                 {"المصدر: "}
                 {sourceRef(v.v, chapter, c.id)}
+              </p>
+            ) : null}
+            {pageUnverified(v.v, chapter, c.id) ? (
+              <p dir="auto" className="mt-1 text-[11px] leading-5 text-muted">
+                الصفحة غير متحققة
               </p>
             ) : null}
             {pageUnverified(v.v, chapter, c.id) ? (

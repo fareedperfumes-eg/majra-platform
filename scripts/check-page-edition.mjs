@@ -26,6 +26,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { readCsvObjects } from "./lib/csv.mjs";
 import { notMeasured } from "./lib/gate.mjs";
+import { classifyRef } from "./lib/page-edition.mjs";
 
 const GATE = "check-page-edition";
 const ROOT = process.cwd();
@@ -133,19 +134,19 @@ for (const file of cardFiles) {
     if (!isMm && !isNt) continue;
     stat.scanned++;
     const id = `${path.relative(ROOT, file)} · ${c.unit_id || "?"} · كود ${code}`;
-    const flagged = c.page_reference_unverified === true || /page_reference_unverified/.test(JSON.stringify(c));
-    const hasPage = PAGE_RE.test(ref);
-    const hasSection = SECTION_RE.test(ref);
-    if (!hasPage) { stat.noPage++; continue; }
-    if (isMm) {
-      if (hasSection) { stat.mmPageSection++; if (samples.mmPageSection.length < 5) samples.mmPageSection.push(`${id} — ${ref}`); }
-      else if (flagged) { stat.mmPageFlagged++; if (samples.mmPageFlagged.length < 5) samples.mmPageFlagged.push(`${id} — ${ref}`); }
+    const cls = classifyRef(ref, row.status);
+    if (!cls.hasPage) { stat.noPage++; continue; }
+    // العلامة بتتعرض للطالب من نفس القاعدة اللي في scripts/lib/page-edition.mjs (الصفحة بتقراها).
+    const shown = cls.needsFlag;
+    if (row.status === "edition-mismatch") {
+      if (cls.hasSection) { stat.mmPageSection++; if (samples.mmPageSection.length < 5) samples.mmPageSection.push(`${id} — ${ref}`); }
+      else if (shown) { stat.mmPageFlagged++; if (samples.mmPageFlagged.length < 5) samples.mmPageFlagged.push(`${id} — ${ref}`); }
       else { stat.mmPageBare++; failMm.push(`${id}: ${ref} (حالته ${row.status} · ${row.pages})`); }
     } else {
-      if (row.status === "extract" && PART_PAGE_RE.test(ref)) {
+      if (cls.partPage && cls.status === "extract") {
         stat.partPage++;
         if (samples.partPage.length < 5) samples.partPage.push(`${id} — ${ref}`);
-      } else if (flagged) { stat.ntPageFlagged++; if (samples.ntPageFlagged.length < 5) samples.ntPageFlagged.push(`${id} — ${ref}`); }
+      } else if (shown) { stat.ntPageFlagged++; if (samples.ntPageFlagged.length < 5) samples.ntPageFlagged.push(`${id} — ${ref}`); }
       else { stat.ntPageBare++; failNt.push(`${id}: ${ref} (حالته ${row.status} · ${row.pages})`); }
     }
   }
@@ -166,6 +167,9 @@ for (const s of samples.partPage) console.log(`   ↪ extract باب-صفحة: $
 for (const b of failMm.slice(0, 8)) console.log(`   ✗ ${b}`);
 for (const b of failNt.slice(0, 8)) console.log(`   ✗ ${b}`);
 
-const fails = stat.mmPageBare + stat.ntPageBare + failNt.filter((f) => f.kind === "json").length;
+const pageFile = path.join(ROOT, "src/app/encyclopedia/[vol]/[chapter]/page.tsx");
+const pageUsesLib = fs.existsSync(pageFile) && /page-edition/.test(fs.readFileSync(pageFile, "utf8"));
+if (!pageUsesLib) console.log(`   ✗ الصفحة مش بتستورد scripts/lib/page-edition.mjs — العلامة مش بتتعرض للطالب`);
+const fails = (pageUsesLib ? 0 : 1) + stat.mmPageBare + stat.ntPageBare + failNt.filter((f) => f.kind === "json").length;
 console.log(`RESULT: ${fails ? "FAIL" : "OK"} · ${stat.scanned} بطاقة في ${watched.length} وثيقة محظورة · FAIL ${fails} (mm ${stat.mmPageBare} · no-text/extract ${stat.ntPageBare}) · مسموح ${stat.mmPageSection + stat.mmPageFlagged + stat.ntPageFlagged + stat.partPage} (mm قسم ${stat.mmPageSection} · معلّم ${stat.mmPageFlagged + stat.ntPageFlagged} · باب-صفحة ${stat.partPage})`);
 process.exitCode = fails ? 1 : 0;
