@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T23:56:34.533Z",
+ "generated_at": "2026-12-08T23:59:01.467Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 65,
+  "units_with_video": 66,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -1008,7 +1008,7 @@
     {
      "code": "20-11",
      "title": "تنفيذ محطات الرفع",
-     "state": "text",
+     "state": "video",
      "ep": 11
     },
     {
@@ -1155,6 +1155,12 @@
      "id": "ex-s1-e10",
      "n": 10,
      "title": "تنفيذ الترع وأعمال التبطين: من الوتد لحد الخرسانة",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e11",
+     "n": 11,
+     "title": "تنفيذ محطات الرفع: الحدود اللي بتحكم الحوض والبوابات والطلمبة",
      "units": 1
     }
    ]
