@@ -34,7 +34,9 @@ export default function SeriesPage() {
           </p>
         ) : null}
         <p className="mt-1 text-[10px] leading-6 text-muted">
-          {ar(coverage.total)} وحدة هي خطة المنهج كاملة، والمنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلاسل.
+          الخطة {ar(coverage.total)} وحدة · متغطّي {ar(coverage.covered)} وحدة بحلقة كاملة ·{" "}
+          {ar(coverage.partialSourceNotHeld)} وحدة مستنية مصدرها · {ar(coverage.referred)} وحدة بالإحالة ·{" "}
+          المنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلسلة.
         </p>
         <p className="mt-2 text-[11px] leading-7 text-warn">
           نطاق الصفحة: دي الحلقات المكتوبة فعلًا. والباقي لسه ما اتكتبش، وكل سلسلة بتظهر هنا أول ما حلقتها الأولى تتنشر.
