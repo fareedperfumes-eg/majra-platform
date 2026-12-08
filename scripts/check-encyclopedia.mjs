@@ -128,6 +128,37 @@ pdfPageBad.length
   ? bad("4ب", "إسناد بصفحة ملف لمصدر عنده ترقيم مطبوع: " + pdfPageBad.slice(0, 8).join(" · "))
   : ok("4ب", `إسناد «ص PDF-n» محصور في مصادر بلا ترقيم مطبوع (${[...noPrint].join(" · ") || "لا يوجد"})`);
 
+// ---------- ٤ج. كود متعدد الإزاحات لازم يذكر القسم/الباب ----------
+// كود له أكثر من صف إزاحة (متن + ملحق + أبواب بترقيم مختلف) لا يجوز الاستشهاد به
+// بصفحة مجردة: الصفحة نفسها تعني موضعين مختلفين. لازم يذكر القسم أو الباب.
+const rowsByCode = new Map();
+for (const row of offsets) {
+  const code = String(row[0] || "").trim();
+  if (!code || code.startsWith("#")) continue;
+  if (!rowsByCode.has(code)) rowsByCode.set(code, []);
+  rowsByCode.get(code).push(row);
+}
+const multiOffset = new Map();
+for (const [code, rows] of rowsByCode) {
+  const chs = new Set(rows.map(r => String(r[2] || "").trim()).filter(Boolean));
+  if (chs.size > 1) multiOffset.set(code, chs);
+}
+const sectionRe = /(باب|قسم|ملحق|§)\s*[\d\u0660-\u0669A-Za-z]/;
+const multiBad = [];
+for (const c of cards) {
+  const ref = String(c.source_ref || "");
+  for (const m of ref.matchAll(/كود\s+(\d+)/g)) {
+    const code = m[1];
+    if (!multiOffset.has(code)) continue;
+    const head = ref.split("·")[0];
+    const named = [...multiOffset.get(code)].some(ch => head.includes(ch)) || sectionRe.test(head);
+    if (!named) multiBad.push(`${c.unit_id}(كود ${code})`);
+  }
+}
+multiBad.length
+  ? bad("4ج", `استشهاد بكود متعدد الإزاحات بلا تحديد القسم/الباب: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""}`)
+  : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
+
 // ---------- ٥. الترخيص والمنشأ ----------
 const badLicense = [...usedCodes].filter(x => !licenseOf.get(x));
 badLicense.length

@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 12,
- "card_count": 842,
+ "card_count": 525,
  "figures_dir": "figures/",
  "chapter_numbering": {
   "mode": "position-derived",
@@ -130,7 +130,7 @@
    "file": "apxA/cards.json",
    "title_ar": "كتيّب المعادلات",
    "title_en": "Formula Handbook",
-   "count": 221,
+   "count": 36,
    "appendix": true,
    "note": "ملحق بلا رقم فصل في المصدر"
   },
@@ -140,7 +140,7 @@
    "file": "apxB/cards.json",
    "title_ar": "أطلس الأشكال",
    "title_en": "Atlas of Figures",
-   "count": 150,
+   "count": 18,
    "appendix": true,
    "note": "ملحق بلا رقم فصل في المصدر"
   }
