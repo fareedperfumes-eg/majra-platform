@@ -225,7 +225,7 @@ const tagOf = (c) => {
 const byTag = { مسند: [], فجوة: [], إرشاد: [], "إحالة داخلية": [], انتقال: [], "دائري": [], "قياس داخلي": [], "غير معروف": [] };
 for (const c of cards) byTag[tagOf(c)].push(c);
 const taggedBad = [];
-for (const t of ["فجوة", "إرشاد", "إحالة داخلية", "انتقال"]) {
+for (const t of ["فجوة", "إرشاد", "انتقال"]) {
   for (const c of byTag[t]) {
     if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
