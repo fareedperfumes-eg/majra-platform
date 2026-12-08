@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 18,
- "card_count": 1287,
+ "card_count": 1288,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -94,7 +94,7 @@
    "file": "ch08/cards.json",
    "title_ar": "مبددات الطاقة وأحواض التهدئة",
    "title_en": "Energy Dissipators and Stilling Basins",
-   "count": 105
+   "count": 106
   },
   {
    "order": 9,
