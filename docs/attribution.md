@@ -31,3 +31,22 @@
 | — | WMO-No. 1072 «Manual on Flood Forecasting and Warning», WMO 2011 (ISBN 978-92-63-11072-5) — مرفوض | © WMO — all rights reserved؛ wmo.int/copyright تمنع create derivative works | مرفوض: all-rights-reserved + منع الاشتقاق + المنصة تُباع وبنعيد الصياغة. البديل المقبول: NWS «Flood Related Hazards» (public domain، ٨ أنواع؛ الناقص: المطري/الحضري · المصبي · المركّب) |
 | 273 | US EPA (2023) — Water Recycling for Climate Resilience through Enhanced Aquifer Recharge and Aquifer Storage and Recovery | Public domain (US Government work) | استشهاد فقط |
 | 274 | NOAA/NCEI · WMO Climate Normals 1991–2020 · Egypt — 11 محطة (بيانات، مش وثيقة: 11 ملف CSV · الفترة 1991-2020) | public domain (US Government work — NOAA/NCEI) | استشهاد فقط: أرقام شهرية وسنوية من أوراق المحطات، بلا نقل جدول أو شكل |
+| 278 | FAR — Federal Acquisition Regulation, Parts 14 · 15 · 33 · 36 · 43 · 49 (مستخرج) — US Government | Public domain (US Government work) | استشهاد فقط: إطار فيدرالي أمريكي، لا يُعمَّم على الأنظمة المصرية أو الخليجية |
+| — | FIDIC (كتب العقود الحمراء/الصفراء) | محفوظ الحقوق — مرفوض | لا اقتباس ولا جدول ولا رقم؛ إسناد فقط لو اقتضى السياق ذكر الاسم |
+| — | USACE ER 1180-1-6 | غير متاح — 403 من مصدرين | لم يُنزَّل؛ لا إسناد حتى يتوفر |
+| — | USBR Acquisition Regulation | غير متاح — connection reset | لم يُنزَّل؛ لا إسناد حتى يتوفر |
+| 49 | HEC-RAS 6.6 Hydraulic Reference Manual — USACE | Public domain (US Government work) | صفحة العنوان 6.6 (September 2024)؛ صفحة التوثيق الداخلية PDF 14 بتاعة 6.0 Beta — بقية قديمة داخل الملف، مش إصدار الملف. |
+| 95 | FAO 26/2 Small Hydraulic Structures Vol 2 | All rights reserved (FAO) | استشهاد فقط: أرقام ومعايير مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل أو نص حرفي — حقوق محفوظة. الاستخدام على منصة تُباع: استشهاد فقط. النقل أو الاقتباس الحرفي يحتاج ترخيصًا من FAO. |
+| 73 | FAO 26/1 Small Hydraulic Structures Vol 1 — ROME 1975 | لا بيان ترخيص في الوثيقة ⇒ all-rights-reserved | استشهاد فقط. الملف سكان/OCR بلا طبقة نص. النقل أو الاقتباس الحرفي يحتاج ترخيصًا من FAO. |
+| 280 | US EPA — Green Streets Handbook (2021) | Public domain (US Government work) | استشهاد فقط. **CIRIA C753 (The SuDS Manual) محفوظ الحقوق ومرفوض — لا اقتباس ولا جدول ولا رقم.** البديل المعتمد 280. |
+| 261 | FHWA HEC-14 — Energy Dissipators (2006) | Public domain | استشهاد فقط: أرقام ومعادلات، بلا نقل جدول أو شكل |
+| 264 | FHWA HDS-5 — Highway Culverts | Public domain | استشهاد فقط: أرقام ومعادلات، بلا نقل جدول أو شكل |
+| 111 | FHWA HEC-23 — Countermeasures | Public domain | استشهاد فقط |
+| 267 | USBR Erosion and Sedimentation Manual | Public domain | استشهاد فقط |
+| 93 | USACE EM 1110-2-2200 — Gravity Dam Design (1995) | Public domain | استشهاد فقط |
+| 207 | USACE EM 1110-2-2702 — Spillway Tainter Gates (2000) | Public domain | استشهاد فقط |
+| 38 | HEC-22 Urban Drainage Design — الطبعة الرابعة (2024) | Public domain | استشهاد فقط. غير الطبعة الثالثة — متخلطش استشهادين من طبعتين |
+| 11 | المواصفات الفنية العامة لدرء أخطار السيول — أمانة منطقة حائل | لا بيان ترخيص ⇒ all-rights-reserved | استشهاد فقط: بلا نقل جدول أو شكل أو نص حرفي. الملف سكان بلا طبقة نص |
+| 279 | USBR Design Standards No. 6 — Hydraulic and Mechanical Equipment | Public domain | استشهاد فقط |
+| 281 | USDA Forest Service — Low-Water Crossings | Public domain | استشهاد فقط |
+| 282 | NRCS AH-590 — Ponds | Public domain | استشهاد فقط: البرك والسدود الترابية فقط — مش السدود التحققية |

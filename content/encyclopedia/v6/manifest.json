@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 22,
- "card_count": 1455,
+ "card_count": 1480,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -110,7 +110,7 @@
    "file": "ch10/cards.json",
    "title_ar": "HEC-RAS: الجسور والعبارات والمنشآت",
    "title_en": "HEC-RAS: Bridges, Culverts and Structures",
-   "count": 70
+   "count": 85
   },
   {
    "order": 11,
@@ -118,7 +118,7 @@
    "file": "ch11/cards.json",
    "title_ar": "HEC-RAS ⁦1⁩D: مستقر وغير مستقر",
    "title_en": "HEC-RAS ⁦1⁩D: Steady and Unsteady",
-   "count": 71
+   "count": 78
   },
   {
    "order": 12,
@@ -126,7 +126,7 @@
    "file": "ch12/cards.json",
    "title_ar": "HEC-RAS ⁦2⁩D: الشبكة وخطوط الكسر",
    "title_en": "HEC-RAS ⁦2⁩D: Mesh and Breaklines",
-   "count": 70
+   "count": 76
   },
   {
    "order": 13,
@@ -134,7 +134,7 @@
    "file": "ch13/cards.json",
    "title_ar": "HEC-RAS ⁦2⁩D: التضاريس والأمطار على الشبكة والفواقد",
    "title_en": "HEC-RAS ⁦2⁩D: Terrain, Rain-on-Grid and Infiltration",
-   "count": 68
+   "count": 77
   },
   {
    "order": 14,
@@ -142,7 +142,7 @@
    "file": "ch14/cards.json",
    "title_ar": "HEC-RAS: كسر السدود",
    "title_en": "HEC-RAS: Dam Breach",
-   "count": 66
+   "count": 68
   },
   {
    "order": 15,
@@ -150,7 +150,7 @@
    "file": "ch15/cards.json",
    "title_ar": "RAS Mapper والخرائط",
    "title_en": "RAS Mapper and Mapping",
-   "count": 68
+   "count": 67
   },
   {
    "order": 16,
@@ -158,7 +158,7 @@
    "file": "ch16/cards.json",
    "title_ar": "الاستقرار والموازنة الكتلية والأخطاء",
    "title_en": "Stability, Mass Balance and Errors",
-   "count": 66
+   "count": 65
   },
   {
    "order": 17,
@@ -166,7 +166,7 @@
    "file": "ch17/cards.json",
    "title_ar": "دراسة الحالة B: حوض وادٍ غير مقيس",
    "title_en": "Case Study B: An Ungauged Wadi Basin",
-   "count": 64
+   "count": 63
   },
   {
    "order": 18,
@@ -174,7 +174,7 @@
    "file": "ch18/cards.json",
    "title_ar": "EPA SWMM: نمذجة شبكات التصريف الحضري",
    "title_en": "EPA SWMM: Urban Drainage Networks",
-   "count": 67
+   "count": 66
   },
   {
    "order": 19,
@@ -190,7 +190,7 @@
    "file": "ch20/cards.json",
    "title_ar": "أدوات مساندة: GIS والارتفاع الرقمي والسكربتات",
    "title_en": "Supporting Tools: GIS, DEM, Scripts and Visualisation",
-   "count": 61
+   "count": 50
   },
   {
    "order": 21,
@@ -198,7 +198,7 @@
    "file": "ch21/cards.json",
    "title_ar": "QA/QC ومراجعة دراسات الفيضان",
    "title_en": "QA/QC and Review of Flood Studies",
-   "count": 65
+   "count": 66
   }
  ],
  "figure_count": 21
