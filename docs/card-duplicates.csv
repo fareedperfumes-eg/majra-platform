@@ -1,0 +1,59 @@
+﻿kind,fingerprint,extra_cards,card_ids,chapters
+across_chapters,53ad3732e424,1,V9.2.008 V9.1.019,v9/ch01 v9/ch02
+across_chapters,d78f5259f721,1,V9.2.069 V9.1.070,v9/ch01 v9/ch02
+across_chapters,0d5e3dec809d,6,V1.0.004 V2.0.006 V5.0.004 V4.0.004 V8.0.008 V6.0.006 V7.0.005,v1/ch00 v2/ch00 v4/ch00 v5/ch00 v6/ch00 v7/ch00 v8/ch00
+across_chapters,52c99066e56e,1,V3.9.033 V3.15.039,v3/ch09 v3/ch15
+across_chapters,ad7d2571b402,1,V3.15.004 V3.7.016,v3/ch07 v3/ch15
+across_chapters,5ee8352b8ea3,1,V3.15.029 V3.5.018,v3/ch05 v3/ch15
+across_chapters,1ab8bdc3f36c,1,V3.15.055 V3.7.026,v3/ch07 v3/ch15
+across_chapters,505b67e4c4b3,1,V3.15.056 V3.7.027,v3/ch07 v3/ch15
+across_chapters,77466df3f5ca,1,V3.6.037 V3.7.044,v3/ch06 v3/ch07
+across_chapters,15ba74be59f7,1,V3.5.045 V3.11.016,v3/ch05 v3/ch11
+across_chapters,dc467e025729,2,V3.2.016 V3.13.027 V3.1.038,v3/ch01 v3/ch02 v3/ch13
+across_chapters,4d58cfeac56b,2,V3.2.018 V3.13.026 V3.1.037,v3/ch01 v3/ch02 v3/ch13
+across_chapters,2c2c85c70153,1,V3.13.011 V3.1.043,v3/ch01 v3/ch13
+across_chapters,cce1ff10c309,1,V3.13.025 V3.1.036,v3/ch01 v3/ch13
+across_chapters,0d0c3d60f0e7,1,V3.13.028 V3.1.039,v3/ch01 v3/ch13
+across_chapters,1388e6251e3e,1,V3.13.044 V3.1.061,v3/ch01 v3/ch13
+across_chapters,65d907bd7d08,1,V3.13.047 V3.1.062,v3/ch01 v3/ch13
+across_chapters,3bf1004141c9,1,V3.13.048 V3.1.063,v3/ch01 v3/ch13
+across_chapters,91c5c5cc4756,2,V2.19.059 V5.17.116 V7.14.052,v2/ch19 v5/ch17 v7/ch14
+across_chapters,4617d341fac0,2,V2.19.060 V5.17.117 V7.14.053,v2/ch19 v5/ch17 v7/ch14
+across_chapters,e84edf333634,5,V2.9.035 V2.7.035 V2.8.036 V2.11.035 V2.10.030 V2.12.032,v2/ch07 v2/ch08 v2/ch09 v2/ch10 v2/ch11 v2/ch12
+across_chapters,d8b3511ad576,5,V2.0.007 V5.0.005 V4.0.005 V8.0.010 V6.0.007 V7.0.006,v2/ch00 v4/ch00 v5/ch00 v6/ch00 v7/ch00 v8/ch00
+across_chapters,3727f8b3d465,5,V2.0.013 V5.0.013 V4.0.011 V8.0.017 V6.0.015 V7.0.013,v2/ch00 v4/ch00 v5/ch00 v6/ch00 v7/ch00 v8/ch00
+across_chapters,c12bbd7bb46e,5,V2.0.014 V5.0.014 V4.0.012 V8.0.018 V6.0.016 V7.0.014,v2/ch00 v4/ch00 v5/ch00 v6/ch00 v7/ch00 v8/ch00
+across_chapters,d7d61c1de9a7,2,V2.0.015 V4.0.013 V6.0.017,v2/ch00 v4/ch00 v6/ch00
+across_chapters,83b707716b6e,5,V2.0.018 V5.0.018 V4.0.016 V8.0.022 V6.0.019 V7.0.018,v2/ch00 v4/ch00 v5/ch00 v6/ch00 v7/ch00 v8/ch00
+across_chapters,559df6fac2c0,8,V5.9.071 V5.15.071 V5.7.053 V5.14.091 V5.8.078 V5.17.087 V5.11.056 V5.10.064 V5.12.052,v5/ch07 v5/ch08 v5/ch09 v5/ch10 v5/ch11 v5/ch12 v5/ch14 v5/ch15 v5/ch17
+across_chapters,ee110187f9a7,1,V5.0.009 V6.0.011,v5/ch00 v6/ch00
+across_chapters,1bf774de739e,1,V5.0.010 V6.0.012,v5/ch00 v6/ch00
+across_chapters,8ef7a2a5511a,3,V5.0.012 V4.0.010 V6.0.014 V7.0.012,v4/ch00 v5/ch00 v6/ch00 v7/ch00
+across_chapters,79277750f4ce,1,V8.6.019 V8.5.037,v8/ch05 v8/ch06
+across_chapters,9f58b2ecb86b,1,V8.6.025 V8.5.055,v8/ch05 v8/ch06
+across_chapters,3ed7bca396d1,1,V8.6.028 V8.5.058,v8/ch05 v8/ch06
+across_chapters,d0c3832e3d56,1,V8.6.051 V8.5.099,v8/ch05 v8/ch06
+within_chapter,a4947e38ca17,1,V8.6.069 V8.6.074,v8/ch06
+across_chapters,7818b7ac9287,1,V8.0.014 V7.0.010,v7/ch00 v8/ch00
+across_chapters,032a8c6ae723,1,V6.20.014 V6.13.055,v6/ch13 v6/ch20
+across_chapters,bf30494f4f91,1,V7.10.027 V7.13.028,v7/ch10 v7/ch13
+near_80,1418-1419,1,V1.4.009 V1.4.010,v1/ch04 v1/ch04
+near_80,1682-3422,1,V1.0.005 V2.0.007,v1/ch00 v2/ch00
+near_80,1682-4680,1,V1.0.005 V5.0.005,v1/ch00 v5/ch00
+near_80,1682-5227,1,V1.0.005 V4.0.005,v1/ch00 v4/ch00
+near_80,1682-6135,1,V1.0.005 V8.0.010,v1/ch00 v8/ch00
+near_80,1682-7624,1,V1.0.005 V6.0.007,v1/ch00 v6/ch00
+near_80,1682-8449,1,V1.0.005 V7.0.006,v1/ch00 v7/ch00
+near_80,1772-1854,1,V3.9.027 V3.15.049,v3/ch09 v3/ch15
+near_80,1814-1948,1,V3.15.009 V3.7.018,v3/ch15 v3/ch07
+near_80,1815-1949,1,V3.15.010 V3.7.019,v3/ch15 v3/ch07
+near_80,1917-2252,1,V3.6.040 V3.11.031,v3/ch06 v3/ch11
+near_80,1920-2246,1,V3.6.043 V3.11.025,v3/ch06 v3/ch11
+near_80,2348-2559,1,V3.10.030 V3.1.049,v3/ch10 v3/ch01
+near_80,5355-5711,1,V8.6.015 V8.5.034,v8/ch06 v8/ch05
+near_80,5372-5742,1,V8.6.032 V8.5.065,v8/ch06 v8/ch05
+near_80,5395-5780,1,V8.6.055 V8.5.103,v8/ch06 v8/ch05
+near_80,6456-7570,1,V6.20.019 V6.13.030,v6/ch20 v6/ch13
+near_80,7922-8419,1,V7.7.030 V7.13.025,v7/ch07 v7/ch13
+near_80,7977-8371,1,V7.14.027 V7.10.027,v7/ch14 v7/ch10
+near_80,7977-8422,1,V7.14.027 V7.13.028,v7/ch14 v7/ch13

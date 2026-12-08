@@ -137,7 +137,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const ref = AR(String(card.source_ref || ""));
       st.seen++;
       const mc = /كود\s*(\d+)/.exec(ref);
-      const refN = AR_DIGITS(ref);
+      // الشرطة الطويلة/القصيرة في source_ref بتتطبع قبل التحليل — «15–11» مش «15».
+      // التطبيع قبل التحليل: شرطة طويلة/قصيرة ← "-"، و«ص 3.2» = «ص 3-2» (ترقيمين لنفس الصفحة).
+      const refN = AR_DIGITS(ref).replace(/[\u2013\u2014\u2212]/g, "-").replace(/ص\s*(\d+)\.(\d+)/g, "ص $1-$2");
       if (!mc || !/ص\s*(?:\d|[A-Za-z]-\d|[ivxlcdm]{1,7}(?![a-z]))/i.test(refN)) {
         // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
         if (!mc) st.skipNoCode++;
@@ -190,7 +192,8 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const lett = /ص\s*([A-Za-z])-(\d+)/.exec(refN);
       const rom = /ص\s*([ivxlcdm]{1,7})(?![a-z])/i.exec(refN);
       const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(refN), one = /ص\s*(\d+)/.exec(refN);
-      const hasSectionRows = rs.some((r) => r.scheme === "section_page") || secCodes.has(code);
+      // الشكل من العمود (scheme أو key) مش من نص اسم الباب — «الباب 6» مش book_page.
+      const hasSectionRows = rsAll.some((r) => fam(r.scheme) === "keyed" || (r.key && r.key.trim())) || secCodes.has(code);
       if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(refN); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
       else if (compTok) { scheme = "section_page"; key = compTok[1]; page = pEnd = +compTok[2]; }
       else if (partTok) { scheme = "section_page"; key = partTok[1]; page = pEnd = +partTok[2]; }
