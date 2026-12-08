@@ -125,6 +125,19 @@ if CH158 not in existing158:
 
 rows.extend(new_rows)
 
+
+# هوية الملف لصفوف 158 الجديدة — من صفوف نفس الملف، مش من الهوا
+id158 = next((r for r in rows if r["code"] == "158" and r.get("file", "").strip()), None)
+if id158:
+    for r in rows:
+        if r["code"] == "158" and not r.get("file", "").strip():
+            r["file"] = id158["file"]; r["file_bytes"] = id158["file_bytes"]; r["file_sha256"] = id158["file_sha256"]
+
+# (ب) صفوف مش أبواب: chapter اسم ملف وoffset = حجم الملف بالبايت (78 و86). اتشالوا.
+drop = [r for r in rows if r["code"].strip() in {"78", "86"} and ".pdf" in r["chapter"]]
+rows = [r for r in rows if r not in drop]
+print("صفوف مش أبواب اتشالت: " + ", ".join(f'{r["code"]}:{r["chapter"][:28]}' for r in drop))
+
 with open(PATH, "w", encoding="utf-8-sig", newline="") as f:
     w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
     w.writeheader()
