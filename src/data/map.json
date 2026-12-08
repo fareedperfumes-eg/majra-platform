@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T22:32:00.157Z",
+ "generated_at": "2026-12-08T22:35:57.879Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 38,
+  "units_with_video": 39,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -364,7 +364,7 @@
     {
      "code": "18-04",
      "title": "التيارات الساحلية",
-     "state": "text",
+     "state": "video",
      "ep": 4
     },
     {
@@ -451,6 +451,12 @@
      "id": "co-s1-e3",
      "n": 3,
      "title": "المد والجزر: منسوب الماء مش ثابت، ده مجموع مكوّنات",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e4",
+     "n": 4,
+     "title": "التيارات الساحلية: الموجة لما تتكسر بتعمل تيار",
      "units": 1
     }
    ]
