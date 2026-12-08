@@ -191,7 +191,9 @@ nonExternal.length
 // ---------- بنود مساندة للشكل ----------
 const TYPES = new Set(volManifest.types || []);
 const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c.type}`);
-const seqBad = cards.filter((c, i) => c.unit_id !== `V8.4.${String(i + 1).padStart(3, "0")}`).map(c => c.unit_id);
+const chOrder = mapCh && mapCh.order ? mapCh.order : parseInt(target.split("/ch")[1], 10);
+const PREFIX = `V${volManifest.volume}.${chOrder}`;
+const seqBad = cards.filter((c, i) => c.unit_id !== `${PREFIX}.${String(i + 1).padStart(3, "0")}`).map(c => c.unit_id);
 const shortBody = cards.filter(c => (c.body || "").length < 60).map(c => c.unit_id);
 const titles = cards.map(c => c.title);
 const dupTitles = [...new Set(titles.filter((t, i) => titles.indexOf(t) !== i))];
@@ -199,7 +201,7 @@ const objectives = cards.filter(c => /أهداف التعلم/.test(c.title)).ma
 const unavailable = cards.filter(c => /مصدر غير متاح/.test(c.body)).map(c => c.unit_id);
 
 if (typeBad.length) bad("A", `أنواع خارج المجموعة: ${typeBad.join(" · ")}`); else ok("A", "كل الأنواع من مجموعة الأنواع المعلنة");
-if (seqBad.length) bad("B", `ترقيم غير متصل: ${seqBad.join(" · ")}`); else ok("B", "ترقيم الوحدات متصل من V8.4.001");
+if (seqBad.length) bad("B", `ترقيم غير متصل: ${seqBad.join(" · ")}`); else ok("B", `ترقيم الوحدات متصل من ${PREFIX}.001`);
 if (shortBody.length) bad("C", `أجسام أقصر من 60 حرفاً: ${shortBody.join(" · ")}`); else ok("C", "لا بطاقة بجسم أقصر من 60 حرفاً");
 if (dupTitles.length) bad("D", `عناوين مكررة: ${dupTitles.join(" · ")}`); else ok("D", "لا عناوين مكررة");
 if (objectives.length) bad("E", `عناوين أهداف تعلم: ${objectives.join(" · ")}`); else ok("E", "لا بطاقة عنوانها «أهداف التعلم»");

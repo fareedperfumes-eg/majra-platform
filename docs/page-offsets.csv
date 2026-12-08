@@ -1,4 +1,5 @@
 # الإزاحة = PDF − المطبوع، يعني المطبوع = PDF − الإزاحة. مثال: صف ٢٥٤ إزاحته +16، فـPDF 40 = ص 24.
+# **حدود الإزاحة بتتبع الصفحات المطوية، مش الأبواب.** الصفحة المطوية أو غير المرقّمة بتكسر الإزاحة في نص الفصل، فاكتب الحد بأرقام PDF (مثال: «حتى PDF 98» / «من PDF 101») مش باسم الباب. اتطبق على ٧٥ و٢٦٢ و٢٦٥.
 code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 ﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 108,108 FHWA HDS-6 — الجزء 1,1,PDF = المطبوع + 62,§1.2 ص1.4–1.7 (e1) · eye,غير متحقق,,writer,PDF = المطبوع + 62,,,,,
@@ -214,8 +215,8 @@ code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,lib
 252,UFGS 31 00 00 Earthwork (2023-08 · USACE),,PDF = المطبوع (إزاحة صفر),فوتر Page N = PDF N — على كل الصفحات,متحقق,,library,,,إزاحة صفر معلنة من المكتبة ٨ ديسمبر · ٤٨ ص · sha256 بادئة d4bc82ed7a520ecf… · https://www.wbdg.org/dod/ufgs/ufgs-31-00-00,252-UFGS-31-00-00-Earthwork-2023-08.pdf,,
 253,USGS TWRI Book 2 Chapter D1 — Application of Surface Geophysics to Ground-Water Investigations (Zohdy · Eaton · Mabey · first printing 1974),,PDF = المطبوع + 7,PDF 17 = 10 · PDF 18 = 11 · PDF 55 = 48,متحقق,,library,,مقاس على ٦ صفحات,١٢٣ صفحة · public-domain (عمل حكومي أمريكي) · https://pubs.usgs.gov/twri/twri2-d1/pdf/TWRI_2-D1.pdf · 10344409 بايت · sha256 بادئة 0e1dddce23f00a54… · مطبوع = PDF − ٧,253-USGS-TWRI-2-D1-Application-of-Surface-Geophysics-1974.pdf,10344409,0e1dddce23f00a54
 254,,,PDF = المطبوع + 16,PDF 40 = 24 · PDF 50 = 34 · PDF 120 = 104 · PDF 160 = 144,متحقق,,library,168 صفحة,,,,,
-256,,,PDF = المطبوع + 8,PDF 9 = 16–1 · PDF 10 = 16–2 · PDF 11 = 16–3 · PDF 12 = 16–4,متحقق,,library,50 صفحة,,,,,
-257,,,PDF = المطبوع + 6,PDF 7 = 15–1 · PDF 8 = 15–2 · PDF 9 = 15–3 · PDF 10 = 15–4,متحقق,,library,29 صفحة,,,,,
+256,,,PDF = المطبوع + 8,PDF 9 = 16–1 · PDF 10 = 16–2 · PDF 11 = 16–3 · PDF 12 = 16–4,متحقق,,library,50 صفحة,,,NRCS-NEH-Part630-Ch16-Hydrographs-2008-41d962d7.pdf,743973,315d67fd890d0b9213b925e3bb087fa4e87ccd2d9c90ab42f55be43b3bab7fc8
+257,,,PDF = المطبوع + 6,PDF 7 = 15–1 · PDF 8 = 15–2 · PDF 9 = 15–3 · PDF 10 = 15–4,متحقق,,library,29 صفحة,,,NRCS-NEH-Part630-Ch15-Time-of-Concentration-2010-d948f1b5.pdf,1082220,aba5033b805af863a7da20532ff077b815b25bed8fc5b12599f6fc45cfbc67b3
 39,39 HEC-22 ch3 — Urban Hydrology for Small Watersheds (الفصل 3),الفصل 3 (ترقيم 3-x),PDF = المطبوع − 50 (المستخرج يبدأ عند PDF 51 من الأصل),ص1 = 3-1 · ص5 = 3-5 · ص7 = 3-7 · ص8 = 3-8 — قراءة الفوتر بالعين,متحقق,,writer,ص1 = 3-1 · ص5 = 3-5 · ص7 = 3-7 · ص8 = 3-8,,المستخرج 40 صفحة = 3-1 إلى 3-40؛ ترقيم الفصل داخل المستخرج = رقم الصفحة,src39-hec22-ch3-urban-hydrology-pdf51-90-c3fc2a9d.pdf,1099763,a170d65b32fc9b38e8edb96b723808b553c938b7cde53d1f2520d4c394b8d970
 19,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,1,PDF = ص + 2,PDF 5 = ص3/1 · PDF 20 = ص18/1,متحقق,,library,,+2,الباب ١ — إزاحة ٢,,,
 19,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,2,PDF = ص + 40,PDF 60 = ص20/2 · PDF 75 = ص35/2,متحقق,,library,,+40,الباب ٢ — إزاحة ٤٠,,,
@@ -237,16 +238,29 @@ code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,lib
 10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الثاني · ترقيم 2-x,PDF = المطبوع + 25,PDF 43 = ٢-١٨ · PDF 92 = ٢-٦٧ — قراءة الفوتر بالعين,متحقق,,library,,,حقوق محفوظة — استشهاد فقط,,,
 10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الثالث · ترقيم 3-x,PDF = المطبوع + 93,PDF 94 = ٣-١ · PDF 171 = ٣-٧٨ — قراءة الفوتر بالعين,متحقق,,library,,,حقوق محفوظة — استشهاد فقط,,,
 10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الرابع · ترقيم 4-x,PDF = المطبوع + 171,PDF 172 = ٤-١ · PDF 182 = ٤-١١ — قراءة الفوتر بالعين,متحقق,,library,,,حقوق محفوظة — استشهاد فقط,,,
-262,262 USBR Design of Small Dams — Small Dams,المتن ١,PDF = المطبوع + 45,PDF 286–291,غير متحقق,,library,,,,USBR-Design-of-Small-Dams-3rd-Ed.pdf,62980603,c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7
-262,262 USBR Design of Small Dams — Small Dams,المتن ٢ (بعد صفحة مطوية غير مرقمة عند PDF 292),PDF = المطبوع + 44,PDF 293–316,غير متحقق,,library,,,,USBR-Design-of-Small-Dams-3rd-Ed.pdf,62980603,c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7
-257,257 NRCS NEH Part 630 Ch15 — Time of Concentration,ملحق ١٥أ,PDF = المطبوع + 24,ملحق ١٥أ — قراءة الفوتر بالعين,متحقق,,library,,,,,,
-257,257 NRCS NEH Part 630 Ch15 — Time of Concentration,ملحق ١٥ب,PDF = المطبوع + 26,ملحق ١٥ب — قراءة الفوتر بالعين,متحقق,,library,,,,,,
+262,262 USBR Design of Small Dams (3rd ed.),Ch 6 حتى PDF 291,PDF = المطبوع + 45,PDF 285 = 240 · 287 = 242 · 289 = 244,غير متحقق,,library,,,,USBR-Design-of-Small-Dams-3rd-Ed.pdf,62980603,c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7
+262,262 USBR Design of Small Dams (3rd ed.),من PDF 293,PDF = المطبوع + 44,PDF 294 = 250 · 302 = 258 · 316 = 272,غير متحقق,,library,,,,USBR-Design-of-Small-Dams-3rd-Ed.pdf,62980603,c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7
+257,257 NRCS NEH Part 630 Ch15 — Time of Concentration,ملحق ١٥أ,PDF = المطبوع + 24,ملحق ١٥أ — قراءة الفوتر بالعين,متحقق,,library,,,,NRCS-NEH-Part630-Ch15-Time-of-Concentration-2010-d948f1b5.pdf,1082220,aba5033b805af863a7da20532ff077b815b25bed8fc5b12599f6fc45cfbc67b3
+257,257 NRCS NEH Part 630 Ch15 — Time of Concentration,ملحق ١٥ب,PDF = المطبوع + 26,ملحق ١٥ب — قراءة الفوتر بالعين,متحقق,,library,,,,NRCS-NEH-Part630-Ch15-Time-of-Concentration-2010-d948f1b5.pdf,1082220,aba5033b805af863a7da20532ff077b815b25bed8fc5b12599f6fc45cfbc67b3
 265,265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed),المتن,غير مقاس بعد,بلا قياس — هوية الملف مؤجلة,غير متحقق,,library,,,صف مؤقت بأمر المالك,FHWA-HEC-18-Evaluating-Scour-at-Bridges-5th-Ed-2012.pdf,7025730,223462a63ee80af78ba7dd0b389550d0600000e9a201fcc786c6fe8ca990e040
-261,261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed),الباب ٨,PDF = المطبوع + 123,PDF 124 = ٨-١,متحقق,,library,,,,,,
-261,261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed),الباب ٦,PDF = المطبوع + 63,PDF 64 = ٦-١,متحقق,,library,,,,,,
-265,265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed),المتن ١,PDF = المطبوع + 70,,متحقق,,library,,,,,,
-265,265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed),المتن ٢,PDF = المطبوع + 136,,متحقق,,library,,,,,,
-265,265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed),المتن ٣,PDF = المطبوع + 166,,متحقق,,library,,,,,,
+261,261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed),الباب ٨,PDF = المطبوع + 123,PDF 124 = ٨-١,متحقق,,library,,,,FHWA-HEC-14-Hydraulic-Design-of-Energy-Dissipators-2006-cd66009e.pdf,3742749,eadb67b189c28175b92ee51ccb90086b9eb57312a4b1d1ebf62034bec4bfa7a1
+261,261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed),الباب ٦,PDF = المطبوع + 63,PDF 64 = ٦-١,متحقق,,library,,,,FHWA-HEC-14-Hydraulic-Design-of-Energy-Dissipators-2006-cd66009e.pdf,3742749,eadb67b189c28175b92ee51ccb90086b9eb57312a4b1d1ebf62034bec4bfa7a1
+265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 3,PDF = المطبوع + 70,PDF 71 = 3.1 · 88 = 3.18,متحقق,,library,,,,,,
+265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 6,PDF = المطبوع + 136,PDF 137 = 6.1 · 160 = 6.24 · 165 = 6.29,متحقق,,library,,,,,,
+265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 7,PDF = المطبوع + 166,PDF 167 = 7.1 · 205 = 7.39 · 210 = 7.44,متحقق,,library,,,,,,
 263,USBR-Design-of-Small-Canal-Structures-1978.pdf,,غير مقاس بعد,بلا قياس — هوية الملف مسجلة، الإزاحة لأ,غير متحقق,,library,,,صف مؤقت,,,
 264,FHWA-HDS-5-Hydraulic-Design-of-Highway-Culverts-3rd-Ed-2012.pdf,,غير مقاس بعد,بلا قياس — هوية الملف مسجلة، الإزاحة لأ,غير متحقق,,library,,,صف مؤقت,,,
 266,FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf,,غير مقاس بعد,بلا قياس — هوية الملف مسجلة، الإزاحة لأ,غير متحقق,,library,,,صف مؤقت,,,
+75,75 USBR Linings for Irrigation Canals (1976),Ch IV «Exposed Linings» → PDF 98,PDF = المطبوع + 13,PDF 46 = 33 · 48 = 35 · 60 = 47 · 70 = 57 · 80 = 67 · 81 = 68 · 95 = 82 · 97 = 84 · 98 = 85,متحقق,,library,,,eye,,,
+75,75 USBR Linings for Irrigation Canals (1976),من PDF 101 لآخر الكتاب,PDF = المطبوع + 11,PDF 101 = 90 · 102 = 91 · 103 = 92 · 104 = 93 · 120 = 109 · 160 = 149,متحقق,,library,,,eye,,,
+75,75 USBR Linings for Irrigation Canals (1976),PDF 99–100,— (مطويتان),صفحتان بيحملوا ٤ صفحات مطبوعة ٨٦–٨٩ بلا رقم مقروء؛ هما سبب تحوّل +13 → +11,متحقق,,library,,,eye,,,
+262,262 USBR Design of Small Dams (3rd ed.),PDF 292,— (مطوية),صفحة غير مرقّمة، هي سبب تحوّل +45 → +44,متحقق,,library,,,eye,,,
+263,263 USBR Design of Small Canal Structures (1978),الكتاب كله,PDF = المطبوع + 23,PDF 24 = 1 · 42 = 19 · 436 = 413 · 454 = 431,متحقق,,library,,,eye,,,
+264,264 FHWA HDS-5 Hydraulic Design of Highway Culverts (3rd ed. 2012),Ch 2 Design Considerations,PDF = المطبوع + 62,PDF 63 = 2.1 · 80 = 2.18 · 81 = 2.19 · 82 = 2.20,متحقق,,library,,,eye,,,
+264,264 FHWA HDS-5 Hydraulic Design of Highway Culverts (3rd ed. 2012),Ch 3 Culvert Hydraulic Design,PDF = المطبوع + 82,PDF 83 = 3.1 · 126 = 3.44,متحقق,,library,,,eye,,,
+265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 4,PDF = المطبوع + 88,PDF 89 = 4.1 · 100 = 4.12,متحقق,,library,,,eye,,,
+265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 5,PDF = المطبوع + 130,PDF 131 = 5.1 · 136 = 5.6,متحقق,,library,,,eye,,,
+265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 8,PDF = المطبوع + 214,PDF 215 = 8.1 · 237 = 8.23,متحقق,,library,,,eye,,,
+265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 9,PDF = المطبوع + 238,PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19,متحقق,,library,,,eye,,,
+265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012),Ch 10,PDF = المطبوع + 258,PDF 259 = 10.1 · 278 = 10.20,متحقق,,library,,,eye,,,
+266,266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design,الكتاب كله,غير مقاس,—,متحقق,,library,,,—,,,
