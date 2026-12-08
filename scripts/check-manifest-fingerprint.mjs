@@ -69,12 +69,23 @@ for (const r of OFFSETS || []) {
   if (!offByCode.has(c)) offByCode.set(c, new Set());
   if (r.file_sha256) offByCode.get(c).add(r.file_sha256);
 }
+// الاتجاه اللي بيضر: صف إزاحات بيشاور على ملف المانيفست ما بيعرفهوش — القارئ بيمشي على
+// الإزاحات فبيفتح ملف مش مسجّل. أما صف مانيفست بلا صف إزاحات (جزء لسه ما اتقاسش) فمش تعارض:
+// وثيقة في جزئين ليها صفين، والجزء التاني ممكن ميكونش ليه صف إزاحات بعد.
 const mismatch = [];
+const manByCode = new Map();
 for (const r of MANIFEST) {
   const c = (r.code || "").trim();
-  const shas = offByCode.get(c);
-  if (!shas || !shas.size || !r.sha256) continue;
-  if (!shas.has(r.sha256)) mismatch.push({ code: c, m: r.sha256, o: [...shas], mf: r.file });
+  if (!manByCode.has(c)) manByCode.set(c, []);
+  manByCode.get(c).push(r);
+}
+for (const [code, rows] of manByCode) {
+  const shas = offByCode.get(code);
+  if (!shas || !shas.size) continue;
+  const manShas = new Set(rows.map((r) => r.sha256).filter(Boolean));
+  const orphans = [...shas].filter((s) => !manShas.has(s));
+  if (orphans.length) mismatch.push({ code, m: orphans[0], o: orphans, mf: (rows[0] || {}).file });
+  else if (rows.length === 1 && rows[0].sha256 && !shas.has(rows[0].sha256)) mismatch.push({ code, m: rows[0].sha256, o: [...shas], mf: rows[0].file });
 }
 if (mismatch.length) {
   fail += 1;
