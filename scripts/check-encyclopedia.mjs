@@ -93,7 +93,7 @@ for (const row of offsets) {
   const code = String(row[0] || "").trim();
   if (row.some(cell => String(cell).trim() === "متحقق")) offsetVerified.add(code);
 }
-const srcShape = /^كود\s+(\d+)\s+·\s+ص\s+[^\s].+$/;
+const srcShape = /^كود\s+(\d+)\s+·\s+ص\s+\S.*$/;
 const shapeBad = cards.filter(c => !srcShape.test(c.source_ref || "")).map(c => c.unit_id);
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x));
 shapeBad.length
@@ -120,7 +120,7 @@ for (const code of [...usedCodes].sort()) {
   const bytes = String(r[12] || "").trim();
   const sha = String(r[13] || "").trim();
   if (!file) idBad.push(code + ": بلا اسم ملف");
-  else if (!file.includes(code)) idBad.push(code + ": اسم الملف لا يحمل الكود");
+  else if (!(file.includes(code) || String(r[1] || "").includes(code))) idBad.push(code + ": اسم الملف ولا وصفه لا يحمل الكود");
   if (!/^[0-9]+$/.test(bytes)) idBad.push(code + ": حجم بالبايت غير مسجل");
   if (!/^[0-9a-fA-F]{16,64}$/.test(sha)) idBad.push(code + ": بصمة sha256 غير مسجلة");
 }

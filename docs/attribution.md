@@ -9,3 +9,4 @@
 | 142 | FAO Irrigation Manual, Module 11 — Financial and Economic Appraisal of Irrigation Projects | free-license | استشهاد فقط: أرقام ومعادلات، بلا نقل جدول أو شكل |
 | 158 | USDA NRCS National Engineering Handbook, Part 630, Chapter 10 — Estimation of Direct Runoff | public-domain | استشهاد فقط: أرقام ومعادلات، بلا نقل جدول أو شكل |
 | 174 | WMO-No. 168, Guide to Hydrological Practices, Volume II (2009) | free-license — إسناد إجباري | استشهاد فقط مع ذكر المنظمة العالمية للأرصاد الجوية (WMO) مصدراً، بلا نقل جدول أو شكل |
+| 255 | عوض الله، مجدي، حلمي، راشد (٢٠١٧) — تقييم معادلات شدة المطر في الكود المصري — Advances in Meteorology، مقال 9496787 | free-license — إسناد إجباري (CC BY 4.0) | استشهاد فقط مع الإسناد بالاسم أعلاه ورقم المقال وdoi.org/10.1155/2017/9496787، بلا نقل جدول أو شكل |

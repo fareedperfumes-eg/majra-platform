@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 13,
- "card_count": 1430,
+ "card_count": 1434,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -62,7 +62,7 @@
    "file": "ch04/cards.json",
    "title_ar": "المشروع ١: دراسة جدوى هندسية لوادٍ مصري ١٥٠ كم² — حالة تدريبية",
    "title_en": "Project ⁦1⁩: Feasibility Study of a ⁦150⁩ km² Egyptian Wadi — A Training Case",
-   "count": 115
+   "count": 119
   },
   {
    "order": 5,
