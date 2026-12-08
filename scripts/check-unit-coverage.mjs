@@ -74,7 +74,7 @@ for (const s of fs.readdirSync(seriesDir)) {
 const fails = [];
 for (const [code, status] of rows) {
   const flagged = partIn.has(code);
-  const coveredByEpisode = fullIn.has(code);
+  const coveredByEpisode = fullIn.get(code) ?? null;
   if (INCOMPLETE.has(status)) {
     if (!flagged && !referred.has(code)) {
       fails.push(`«${code}» الفهرس بيقول «${status}» ومش معلّمة part: true في أي حلقة${coveredByEpisode ? ` (الحلقة ${coveredByEpisode.join(" · ")} بتعدّها كاملة)` : ""}`);

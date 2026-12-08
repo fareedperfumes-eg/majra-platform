@@ -29,6 +29,10 @@ if (process.env.SKIP_BUILD === "1") {
 }
 if (!fs.existsSync(path.join(OUT, "index.html"))) throw new Error("البناء لم ينتج out/index.html");
 
+// ── بوابات ما بعد البناء: deploy بينده npx next build على طول، فمابيعديش على postbuild.
+console.log("▸ 1b/3 بوابات ما بعد البناء (postbuild)");
+run("npm run postbuild");
+
 console.log("▸ 2/3 تجهيز مجلد النشر");
 fs.rmSync(DEPLOY, { recursive: true, force: true });
 fs.cpSync(OUT, DEPLOY, { recursive: true });
