@@ -35,6 +35,7 @@ export function computeMap(ROOT) {
   const families = [];
   const unitState = new Map(); // code -> {state, series, ep, title}
   let episodes = 0;
+  let episodesWithVideo = 0;
   for (const s of fs.readdirSync(seriesDir).sort()) {
     const dir = path.join(seriesDir, s);
     if (!fs.statSync(dir).isDirectory()) continue;
@@ -45,6 +46,7 @@ export function computeMap(ROOT) {
       episodes++;
       fam.eps++;
       const ep = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+      if (String(ep.video || "").trim()) episodesWithVideo++;
       for (const u of ep.units ?? []) {
         const code = typeof u === "string" ? u : u.code;
         if (!code) continue;
@@ -107,7 +109,8 @@ export function computeMap(ROOT) {
       families: families.length,
       index_units: index.size,
       written_units: cov.covered.size,
-      units_with_video: count("video"),
+      // الرقم اللي /series/ بتنشره: حلقات عليها فيديو. الوحدات اللي عليها فيديو رقم تاني، وميتعرضش كرقم رئيسي.
+      units_with_video: episodesWithVideo,
       cards: cards.total ?? 0,
       live_links: episodes + index.size + chapterPages,
       episodes,
