@@ -177,631 +177,841 @@
    "v": "⁦8⁩",
    "what": "رقم جدول 8: وصف درجات الخرسانة المختلفة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦5⁩",
    "what": "جدول 8، درجة الخرسانة 5: blinding للـrough stooing",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦7⁩",
    "what": "جدول 8، درجة 7: خرسانة كتلية خشنة للأساسات والقواعد",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦10⁩",
    "what": "جدول 8، درجة 10: خرسانة كتلية للقواعد والحوائط",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦15⁩",
    "what": "جدول 8، درجة 15: خرسانة غير مسلحة للقواعد الكبيرة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦20⁩",
    "what": "جدول 8، درجة 20: خرسانة إنشائية قياسية",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦25⁩",
    "what": "جدول 8، درجة 25: خرسانة عالية المقاومة للوحدات الجاهزة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦30⁩",
    "what": "جدول 8، درجة 30: خرسانة عالية المقاومة للأعضاء المسلحة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦3⁩",
    "what": "زمن تعبئة الخلاطة: 3 دقائق",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦2⁩",
    "what": "زمن الخلط في الخلاطة: 2 دقيقة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦3⁩",
    "what": "زمن تفريغ الخلاطة: 3 دقائق",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦2⁩",
    "what": "زمن إضافي في دورة الخلط: 2 دقيقة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1.5⁩",
    "what": "أقل زمن خلط عادةً: 1.5 دقيقة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦500⁩",
    "what": "سعة الخلاطة الصغيرة: لحد 500 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦3⁩",
    "what": "رقم مثال 3: خلطة 1:2:3 بسعة 500 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1:2:3⁩",
    "what": "نسبة خلطة مثال 3: أسمنت ورمل وحجر 1:2:3",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦19⁩",
    "what": "مقاس الحجر في مثال 3: 19 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦20⁩",
    "what": "درجة الخرسانة في مثال 3: 20",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1.67⁩",
    "what": "نسبة الماء للأسمنت في مثال 3: 1.67",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦6.8⁩",
    "what": "أسمنت مثال 3: 6.8 شيكارة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.58⁩",
    "what": "رمل مثال 3: 0.58 متر مكعب",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦580⁩",
    "what": "رمل مثال 3 باللتر: 580 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.82⁩",
    "what": "حجر مثال 3: 0.82 متر مكعب",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦820⁩",
    "what": "حجر مثال 3 باللتر: 820 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦272⁩",
    "what": "حجم الأسمنت السايب: 6.8 × 40 = 272 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦40⁩",
    "what": "حجم الشيكارة الواحدة: 40 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦163⁩",
    "what": "ماء مثال 3: 163 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1835⁩",
    "what": "إجمالي المواد السايبة في مثال 3: 1835 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦60⁩",
    "what": "الـ60 في المية من سعة الخلاطة اللي بيدّي ناتج فعلي",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1101⁩",
    "what": "الناتج الفعلي للخلطة: 1101 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.45⁩",
    "what": "معامل التصحيح: 500 ÷ 1101 = 0.45",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦3.06⁩",
    "what": "الأسمنت لكل خلطة بعد التصحيح: 3.06 شيكارة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.26⁩",
    "what": "الرمل لكل خلطة بعد التصحيح: 0.26 متر مكعب",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.37⁩",
    "what": "الحجر لكل خلطة بعد التصحيح: 0.37 متر مكعب",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦73⁩",
    "what": "الماء لكل خلطة بعد التصحيح: 73 لتر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦7⁩",
    "what": "الشكاير المستخدمة فعلياً 7 بدل 6.8 والفرق بسيط",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦4⁩",
    "what": "أقل عدد قطع للتفتيش من الشحنة: 4 قطع",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦16⁩",
    "what": "أكبر عدد قطع للتفتيش من الشحنة: 16 قطعة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦100⁩",
    "what": "أقل حجم شحنة عليها التفتيش: 100 قطعة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦10000⁩",
    "what": "أكبر حجم شحنة عليها التفتيش: 10 000 قطعة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1.5⁩",
    "what": "أقصى ارتفاع لتخزين مواسير uPVC: 1.5 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦7⁩",
    "what": "أقصى عدد طبقات مواسير uPVC: حوالي 7 طبقات",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1⁩",
    "what": "أقصى ارتفاع لتكديس مواسير AC: 1 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦100⁩",
    "what": "عرض العوارض تحت مواسير AC: 100 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦75⁩",
    "what": "سُمك العوارض تحت مواسير AC: 75 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦100⁩",
    "what": "أقل قطر لمواسير AC تتدحرج بالحبال: 100 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦400⁩",
    "what": "أكبر قطر لمواسير AC تتدحرج بالحبال: 400 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦450⁩",
    "what": "أقل قطر يحتاج معدات ميكانيكية للتنزيل: 450 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦600⁩",
    "what": "أكبر قطر يحتاج معدات ميكانيكية للتنزيل: 600 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.3⁩",
    "what": "المسافة بين المواسير على جانب الخندق: 0.3 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦200⁩",
    "what": "القطر اللي تحت 200 مم ينزل بالخندق باليد",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦10⁩",
    "what": "المسافة بين أوتاد التخطيط على طول الترعة: 10 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦50⁩",
    "what": "سماكة أرضية التبطين في الترع الصغيرة: 50 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1.00⁩",
    "what": "ارتفاع الـtraveler: 1.00 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦5⁩",
    "what": "رقم مثال 5: حساب ارتفاع الوتد على محطة 370 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦370⁩",
    "what": "محطة القطاع الطولي في مثال 5: 370 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦100.61⁩",
    "what": "منسوب الأرض الطبيعية في مثال 5: 100.61 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦100.53⁩",
    "what": "منسوب قاع الترعة التصميمي: 100.53 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.40⁩",
    "what": "ارتفاع البنك فوق القاع: 0.40 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦100.93⁩",
    "what": "منسوب البنك: 100.93 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.60⁩",
    "what": "قراءة الـtraveler عند البنك: 0.60 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.92⁩",
    "what": "ارتفاع ضلع الوتد فوق الأرض: 0.92 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦60⁩",
    "what": "زاوية ميل جوانب القالب: 60 درجة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦3⁩",
    "what": "سُمك صاج القالب: 3 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦25⁩",
    "what": "عرض فلاتة التسليح: 25 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦5⁩",
    "what": "سُمك فلاتة التسليح: 5 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦10⁩",
    "what": "قطر قضيب المقبض: 10 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦50⁩",
    "what": "القالب أعرض من قاع الترعة بـ50 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦7850⁩",
    "what": "وزن المتر المربع من الصلب: 7850 كجم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦250⁩",
    "what": "أصغر عرض قاع ترعة شائع: 250 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦300⁩",
    "what": "عرض قاع ترعة شائع: 300 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦350⁩",
    "what": "عرض قاع ترعة شائع: 350 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦400⁩",
    "what": "عرض قاع ترعة شائع: 400 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦500⁩",
    "what": "أكبر عرض قاع ترعة شائع: 500 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦171⁩",
    "what": "شكل 19، بعد أفقي في المسقط الأمامي: 171 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦202⁩",
    "what": "شكل 19، بعد أفقي في المسقط الأمامي: 202 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦200⁩",
    "what": "شكل 19، ارتفاع القالب: 200 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦300⁩",
    "what": "شكل 19، بعد رأسي في القطاع: 300 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦3⁩",
    "what": "طول القالب المستخدم في التشكيل: 3 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦50⁩",
    "what": "أبعاد القالب الخارجية أكبر 50 مم من الداخلية",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦100⁩",
    "what": "أقل سُمك لطبقة الدمك حوالين القالب: 100 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦150⁩",
    "what": "أكبر سُمك لطبقة الدمك حوالين القالب: 150 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦6⁩",
    "what": "رقم مثال 6: حساب حجوم الحفر والردم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.23⁩",
    "what": "مثال 6: عرض مثلث الحفر 0.23 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1.73⁩",
    "what": "مثال 6: ظل الزاوية 60 درجة = 1.73",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1.26⁩",
    "what": "مثال 6: عرض القطاع عند السطح 1.26 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.25⁩",
    "what": "مثال 6: مساحة الحفر 0.25 متر مربع",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.32⁩",
    "what": "مثال 6: ارتفاع الردم فوق الأرض 0.32 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.39⁩",
    "what": "مثال 6: عرض قاعدة الردم أ = 0.39 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦2.50⁩",
    "what": "مثال 6: عرض الشريط الكلي 2.50 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1.72⁩",
    "what": "مثال 6: عرض قاعدة الردم ب = 1.72 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦1.08⁩",
    "what": "مثال 6: عرض قمة الردم ج = 1.08 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦0.45⁩",
    "what": "مثال 6: حجم الردم 0.45 متر مكعب للمتر الطولي",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦45⁩",
    "what": "زاوية ميل جسم الردم: 45 درجة",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦2⁩",
    "what": "المسافة بين فواصل التمدد: 2 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦50⁩",
    "what": "أقل سماكة تبطين خرساني في الظروف العادية: 50 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦70⁩",
    "what": "أكبر سماكة تبطين خرساني في الظروف العادية: 70 مم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦5⁩",
    "what": "أقل مسافة لفحص منسوب القاع: 5 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦10⁩",
    "what": "أكبر مسافة لفحص منسوب القاع: 10 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦4⁩",
    "what": "طول شدة الصب: 4 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦2⁩",
    "what": "المسافة بين حواف التسوية: 2 متر",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦3⁩",
    "what": "أقصى مدة رشح للمعالجة: 3 أسابيع",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦2⁩",
    "what": "ملء الترعة بالماء بعد الشك الابتدائي: أسبوعين",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦5⁩",
    "what": "شكل 22، أقل سُمك للوح الشدة الخشبي: 5 سم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص32 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   },
   {
    "v": "⁦7⁩",
    "what": "شكل 22، أكبر سُمك للوح الشدة الخشبي: 7 سم",
    "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص32 — ملف 144 — 1,251,704 بايت",
-   "source_id": "SRC/FAO-MODULE13"
+   "source_id": "SRC/FAO-MODULE13",
+   "code": 144,
+   "code_source": "manifest_id"
   }
  ],
  "rules": [
