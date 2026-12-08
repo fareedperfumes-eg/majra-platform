@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T23:05:54.654Z",
+ "generated_at": "2026-12-08T23:11:24.824Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 54,
+  "units_with_video": 55,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -57,7 +57,7 @@
     {
      "code": "21-04",
      "title": "Civil 3D",
-     "state": "text",
+     "state": "video",
      "ep": 4
     },
     {
@@ -180,6 +180,12 @@
      "id": "bm-s1-e2",
      "n": 2,
      "title": "Excel الأساسي والمتقدم",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e4",
+     "n": 4,
+     "title": "Civil 3D: سطح المنشأ وكميات الحفر والردم",
      "units": 1
     }
    ]
