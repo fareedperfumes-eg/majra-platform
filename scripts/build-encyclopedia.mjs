@@ -80,7 +80,13 @@ for (const dir of vols) {
       if (seen.has(c.unit_id)) fail(`${where}: unit_id مكرر ${c.unit_id}`);
       seen.add(c.unit_id);
       pub.push({ id: c.unit_id, type: c.type, title: c.title, body: c.body ?? "", figure: c.figure || undefined });
-      adm.push({ id: c.unit_id, type: c.type, title: c.title, body: c.body ?? "", figure: c.figure || undefined, source_ref: c.source_ref });
+      // كود 39 = AASHTO MBE طبعة 2011 (مؤرشفة): HEC-22 الرابعة (فبراير ٢٠٢٤) استبدلتها.
+      // العبارة بتتضاف على مستوى سطر المصدر، مرة واحدة هنا، فبتغطي كل المجلدات.
+      const srcCode = (/^كود\s+([0-9]+)/.exec(String(c.source_ref).trim()) || [])[1] || "";
+      const sourceRef = srcCode === "39" && !String(c.source_ref).includes("طبعة مؤرشفة")
+        ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
+        : c.source_ref;
+      adm.push({ id: c.unit_id, type: c.type, title: c.title, body: c.body ?? "", figure: c.figure || undefined, source_ref: sourceRef });
     }
     const payload = { v: man.volume, key, titleAr: ch.title_ar ?? data.title_ar ?? "", titleEn: ch.title_en ?? data.title_en ?? "", count: pub.length, cards: pub };
     const outDir = path.join(OUT_DATA, `v${man.volume}`);
