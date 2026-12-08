@@ -144,8 +144,17 @@ const manifestCodes = new Set(srcManifest.slice(1).map(r => normCode(r[0])));
 const licenseOf = new Map(srcManifest.slice(1).map(r => [normCode(r[0]), String(r[3] || "").trim()]));
 const usedCodes = new Set();
 const codeRe = /كود\s+(\d+)/g;
+const internalMeasure = new Set(
+  fs.existsSync(path.join(root, "docs/internal-measure.txt"))
+    ? fs.readFileSync(path.join(root, "docs/internal-measure.txt"), "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#"))
+    : []
+);
+const isInternalMeasure = (c) => String(c.source_ref || "").trim().startsWith("قياس داخلي")
+  || internalMeasure.has(c.unit_id) || internalMeasure.has(target);
 for (const c of cards) {
+  if (isInternalMeasure(c)) continue; // فصل بيوصف المكتبة مش مطالب يحيل نفسه لصفحة
   for (const m of (c.source_ref || "").matchAll(codeRe)) usedCodes.add(normCode(m[1]));
+  if (isInternalMeasure(c)) continue;
   for (const m of ((c.title || "") + " " + (c.body || "")).matchAll(codeRe)) usedCodes.add(normCode(m[1]));
 }
 const missingCodes = [...usedCodes].filter(x => !manifestCodes.has(x));
