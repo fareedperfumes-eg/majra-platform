@@ -111,7 +111,6 @@
 | 136 | 136-Python-for-Everybody-PY4E.pdf |  | PDF 48 = ص36 · PDF 120 = ص108 · PDF 192 = ص180 | PDF 48 = ص36 · PDF 120 = ص108 · PDF 192 = ص180 | متحقق | library |
 | 137 | 137-OpenStax-College-Physics-archive-copy.pdf |  | PDF 712 = ص700 · PDF 996 = ص984 · PDF 1210 = ص1198 | PDF 712 = ص700 · PDF 996 = ص984 · PDF 1210 = ص1198 | متحقق | library |
 | 138 | 138 Mathematics for Machine Learning (Draft 2024-01-15) | PDF = المطبوع + 6 | PDF 60 = ص54 · PDF 200 = ص194 | `mml-book.pdf` · 17,565,898 · 417 · `/downloads/bim/offsets/mml-60.png` · `mml-200.png` | متحقق | writer |
-| ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
 | 139 | 139-Beginning-Excel-eCampusOntario.pdf |  | PDF 17 = ص13 · PDF 44 = ص40 · PDF 71 = ص67 | PDF 17 = ص13 · PDF 44 = ص40 · PDF 71 = ص67 | متحقق | library |
 | 140 | 140-OpenFOAM-User-Guide-v14.pdf |  |  |  | غير متحقق | library |
 | 141 | 141-Aquaveo-HY-8-Quick-Start.pdf |  | PDF 6 = ص6 · PDF 15 = ص15 · PDF 24 = ص24 | PDF 6 = ص6 · PDF 15 = ص15 · PDF 24 = ص24 | متحقق | library |
@@ -124,7 +123,7 @@
 | 148 | 148-EPA-Nutrient-Control-Design-Manual-2010.pdf |  | الهامش فيه السنة «2010» بس | الهامش فيه السنة «2010» بس | غير متحقق | library |
 | 149 | 149-UFC-3-240-02-Domestic-Wastewater-Treatment-2012.pdf |  | PDF 8 = بلا رقم مطابق · PDF 20 = ص12 · PDF 32 = ص24 | PDF 8 = بلا رقم مطابق · PDF 20 = ص12 · PDF 32 = ص24 | متحقق | library |
 | 150 | 150-Notes-on-Diffy-Qs-Jiri-Lebl-6.11-2026.pdf |  | PDF 93 = ص93 · PDF 233 = ص233 · PDF 372 = ص372 | PDF 93 = ص93 · PDF 233 = ص233 · PDF 372 = ص372 | متحقق | library |
-| 151 | 151 UFC 3-230-01 Water Storage and Distribution (2018 c3) | PDF = مطبوع + 10 | 54 صفحة · 522,198 بايت · الفوتر بالعين: PDF 30 = «20» · PDF 33 = «23» · PDF 36 = «26» |  | غير متحقق | writer |
+| 151 | 151-UFC-3-230-01-Water-Storage-and-Distribution-c3-1b137134.pdf | PDF = مطبوع + 10 | 151-UFC-3-230-01-Water-Storage-and-Distribution-c3-1b137134.pdf · 54 صفحة · 522,198 بايت · الرقم في وسط الفوتر · الفوتر بالعين: PDF 30 = «20» · PDF 33 = «23» · PDF 34 = «24» · PDF 35 = «25» · PDF 36 = «26» |  | متحقق | writer |
 | 153 | 153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf |  | PDF 16 = Page 2-16 · PDF 54 = Page 2-54 | PDF 16 = Page 2-16 · PDF 54 = Page 2-54 · PDF 1 = Page 1-1 · PDF 4 = Page 2-4 · PDF 60 = Page 2-60 | متحقق | library |
 | 154 | 154-USBR-FIST-3-33-ICS-SCADA-Operation-and-Maintenance.pdf |  | PDF 9 = ص3 · PDF 23 = ص17 · PDF 36 = ص30 | PDF 9 = ص3 · PDF 23 = ص17 · PDF 36 = ص30 | متحقق | library |
 | 155 | 155-EPA-QA-QC-Waste-Containment-Facilities-600-R-93-182.pdf |  | PDF 49 = ص29 · PDF 164 = ص144 · PDF 278 = ص258 | PDF 49 = ص29 · PDF 164 = ص144 · PDF 278 = ص258 | متحقق | library |
@@ -214,7 +213,11 @@
 | 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | `169-USBR-DS13-10-Embankment-Construction.pdf` |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
 | 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
+| ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
 | 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
+| 251 | UFGS 03 30 00 Cast-In-Place Concrete (2026-11 · NAVFAC) |  | PDF = المطبوع (إزاحة صفر) |  | متحقق | library |
+| 252 | UFGS 31 00 00 Earthwork (2023-08 · USACE) |  | PDF = المطبوع (إزاحة صفر) |  | متحقق | library |
+| 253 | USGS TWRI Book 2 Chapter D1 — Application of Surface Geophysics to Ground-Water Investigations (Zohdy · Eaton · Mabey · first printing 1974) |  | PDF = المطبوع + 7 |  | متحقق | library |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
 | ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
@@ -229,4 +232,4 @@
 | ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
 
-**الإجمالي: 224 صف** — متحقق: 154 · غير متحقق: 70
+**الإجمالي: 227 صف** — متحقق: 158 · غير متحقق: 69
