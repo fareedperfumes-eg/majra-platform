@@ -10,12 +10,13 @@ import csv, re, sys, collections
 PATH = 'docs/page-offsets.csv'
 AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 REN = {'page_from': 'file_page_from', 'page_to': 'file_page_to'}
-NEW = ['range_from', 'range_to']
+NEW = ['range_from', 'range_to', 'range_kind']
 # صفحة ملف مذكورة صريحًا: «PDF 131» أو «PDF 131–139» أو «PDF 1–4»
 PDFNUM = re.compile(r'PDF\s*(\d+)\s*(?:[–—-]\s*(\d+))?')
 
 
 def ranges_from_evidence(ev):
+    """مدى صفي بس لما الدليل يذكر حدين. حد واحد = نقطة (point)، والعمودين يفضلوا فاضيين."""
     ev = (ev or '').translate(AR)
     pages = []
     for a, b in PDFNUM.findall(ev):
@@ -23,8 +24,10 @@ def ranges_from_evidence(ev):
         if b:
             pages.append(int(b))
     if not pages:
-        return None, None
-    return min(pages), max(pages)
+        return None, None, ''
+    if len(pages) == 1:
+        return None, None, 'point'
+    return min(pages), max(pages), 'range'
 
 
 def main(apply=False):
@@ -45,12 +48,16 @@ def main(apply=False):
     got = 0
     empty_reasons = collections.Counter()
     for r in body:
-        f, t = ranges_from_evidence(r[ix['evidence']])
+        f, t, kind = ranges_from_evidence(r[ix['evidence']])
+        r[ix['range_kind']] = kind
         if f is None:
             r[ix['range_from']] = ''
             r[ix['range_to']] = ''
             ev = (r[ix['evidence']] or '').strip()
-            empty_reasons['دليل فاضي' if not ev else 'دليل بلا صفحة ملف صريحة'] += 1
+            if kind == 'point':
+                empty_reasons['دليل بحد واحد (point)'] += 1
+            else:
+                empty_reasons['دليل فاضي' if not ev else 'دليل بلا صفحة ملف صريحة'] += 1
         else:
             r[ix['range_from']] = str(f)
             r[ix['range_to']] = str(t)
