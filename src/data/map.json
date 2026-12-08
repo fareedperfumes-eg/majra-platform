@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T21:17:59.729Z",
+ "generated_at": "2026-12-08T21:42:53.442Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 33,
+  "units_with_video": 28,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -1617,37 +1617,37 @@
     {
      "code": "06-01",
      "title": "مدخل إلى الهيدروجيولوجيا",
-     "state": "video",
+     "state": "text",
      "ep": 1
     },
     {
      "code": "06-02",
      "title": "تكوينات الصخور والتربة الحاملة للمياه",
-     "state": "video",
+     "state": "text",
      "ep": 1
     },
     {
      "code": "06-03",
      "title": "المسامية والنفاذية",
-     "state": "video",
+     "state": "text",
      "ep": 2
     },
     {
      "code": "06-04",
      "title": "معامل النفاذية الهيدروليكية K",
-     "state": "video",
+     "state": "text",
      "ep": 2
     },
     {
      "code": "06-05",
      "title": "أنواع الخزانات الجوفية",
-     "state": "video",
+     "state": "text",
      "ep": 3
     },
     {
      "code": "06-06",
      "title": "منسوب المياه الجوفية والسطح البيزومتري",
-     "state": "video",
+     "state": "text",
      "ep": 3
     },
     {
@@ -1677,7 +1677,7 @@
     {
      "code": "06-11",
      "title": "الآبار: التصميم والإنشاء والتطوير",
-     "state": "video",
+     "state": "text",
      "ep": 6
     },
     {
@@ -1695,13 +1695,13 @@
     {
      "code": "06-14",
      "title": "اختبار الاسترداد Recovery",
-     "state": "video",
+     "state": "text",
      "ep": 8
     },
     {
      "code": "06-15",
      "title": "تحليل Theis وCooper–Jacob",
-     "state": "video",
+     "state": "text",
      "ep": 8
     },
     {
@@ -1755,24 +1755,6 @@
    ],
    "videoEps": [
     {
-     "id": "gw-s1-e1",
-     "n": 1,
-     "title": "المية اللي تحت رجلك: مخزون مش بحيرة",
-     "units": 2
-    },
-    {
-     "id": "gw-s1-e2",
-     "n": 2,
-     "title": "المسامية والنفاذية: فراغ وممر",
-     "units": 2
-    },
-    {
-     "id": "gw-s1-e3",
-     "n": 3,
-     "title": "الهيد: الرقم اللي بيحدد اتجاه المية",
-     "units": 2
-    },
-    {
      "id": "gw-s1-e4",
      "n": 4,
      "title": "دارسي: المية بتمشي ببطء شديد",
@@ -1785,21 +1767,9 @@
      "units": 2
     },
     {
-     "id": "gw-s1-e6",
-     "n": 6,
-     "title": "تصميم البئر: من الناقلية للتصرف",
-     "units": 1
-    },
-    {
      "id": "gw-s1-e7",
      "n": 7,
      "title": "اختبار الضخ: الرقم اللي بيطلع من الميل",
-     "units": 2
-    },
-    {
-     "id": "gw-s1-e8",
-     "n": 8,
-     "title": "الاسترداد: المية اللي بترجع",
      "units": 2
     },
     {

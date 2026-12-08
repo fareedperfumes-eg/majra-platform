@@ -42635,7 +42635,7 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "gwvv101",
         "poster": "",
-        "video": "assets/media/gw-s1-e1.mp4",
+        "video": "",
         "videos": [
           {
             "id": "p8B3uqF5unc",
@@ -42906,7 +42906,7 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "gwvv107",
         "poster": "",
-        "video": "assets/media/gw-s1-e2.mp4",
+        "video": "",
         "videos": [
           {
             "id": "FCd0w1A2Xb8",
@@ -43171,7 +43171,7 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "gwvv111",
         "poster": "",
-        "video": "assets/media/gw-s1-e3.mp4",
+        "video": "",
         "videos": [
           {
             "id": "8ZLurcj9kwo",
@@ -43959,7 +43959,7 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "gwvv109",
         "poster": "",
-        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/mawrid_gw_ep12_light-95139e83.mp4",
+        "video": "",
         "videos": [],
         "status": "available",
         "comes_from": null,
@@ -44398,7 +44398,7 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "gwvv109",
         "poster": "",
-        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/mawrid_gw_ep10_light-b319448f.mp4",
+        "video": "",
         "videos": [],
         "status": "available",
         "comes_from": null,
