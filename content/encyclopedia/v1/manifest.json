@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 18,
-  "card_count": 1331,
+  "card_count": 1280,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -150,7 +150,7 @@
       "file": "ch15/cards.json",
       "title_ar": "المناخ والتباين وعدم السكون",
       "title_en": "Climate Variability and Non-stationarity",
-      "count": 67
+      "count": 16
     },
     {
       "order": 16,
