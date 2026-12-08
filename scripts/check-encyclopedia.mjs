@@ -151,7 +151,10 @@ for (const c of cards) {
     const code = m[1];
     if (!multiOffset.has(code)) continue;
     const head = ref.split("·")[0];
-    const named = [...multiOffset.get(code)].some(ch => head.includes(ch)) || sectionRe.test(head);
+    // حكم المالك: رقم الصفحة المؤهَّل يحمل الباب الفرعي جواه (36.2-1 = الجزء 36 الباب 2 ص 1)،
+    // فهو استشهاد كامل بذاته. واسم الباب قبل أول · يكفي. مش لازم الاتنين مع بعض.
+    const qualifiedPage = /ص\s*\d+(?:\.\d+)?-\d+/.test(ref);
+    const named = qualifiedPage || [...multiOffset.get(code)].some(ch => head.includes(ch)) || sectionRe.test(head);
     if (!named) multiBad.push(`${c.unit_id}(كود ${code})`);
   }
 }
