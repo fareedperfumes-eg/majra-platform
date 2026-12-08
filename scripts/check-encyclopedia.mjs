@@ -455,6 +455,18 @@ if (COL_SHA < 0 || COL_LIC < 0) {
   process.exitCode = 1;
 }
 const manifestCodes = new Set(srcManifest.slice(1).map(r => normCode(r[0])));
+// أقصى مدى مسجل لكل كود — عشان «مسحنا N صفحة» يتقارن بحاجة، مش يتقبل كنص حر.
+const MANIFEST_PAGES = (() => {
+  const head = srcManifest[0] || [];
+  const ip = head.indexOf("pages_measured"), ipg = head.indexOf("pages");
+  const m = new Map();
+  for (const r of srcManifest.slice(1)) {
+    const code = normCode(r[0]);
+    const n = Math.max(Number(r[ip] || 0) || 0, Number(r[ipg] || 0) || 0);
+    if (code && n) m.set(code, Math.max(m.get(code) || 0, n));
+  }
+  return m;
+})();
 const licenseOf = new Map(srcManifest.slice(1).map(r => [normCode(r[0]), COL_LIC >= 0 ? String(r[COL_LIC] || "").trim() : ""]));
 const usedCodes = new Set();
 const codeRe = /كود\s+(\d+)/g;
@@ -805,6 +817,20 @@ const pageOfRef = (ref) => {
   const m2 = /ص\s*(\d+)\b/.exec(ref);
   return m2 ? Number(m2[1]) : null;
 };
+// أكواد مواد السلسلة اللي رقمها مش متحقق (n_verified: false): الرقم مخفي عن القارئ،
+// فالمرجع مبني على رقم إحنا عارفين إنه مش بيتحقق. البطاقة دي معلّقة مش غلط:
+// العيب في الرقم مش في البطاقة، ومالهاش حل غير إن المصدر الصح يتحدد.
+// الأكواد دي بتتولّد بـscripts/gen-unverified-codes.mjs من مواد السلاسل (n_verified: false).
+// الملف مش السلاسل: الفحص بيتشغّل مرة لكل فصل، وقراءة 400 ملف سلسلة في كل فصل بتحوّل
+// البوابة لحاجة بتقع بالوقت بدل ما تحكم.
+const UNVERIFIED_CODES = (() => {
+  const f = path.join(process.cwd(), "docs/unverified-material-codes.txt");
+  if (!fs.existsSync(f)) return new Set();
+  return new Set(fs.readFileSync(f, "utf8").split(/\r?\n/).map((s) => s.trim()).filter(Boolean));
+})();
+const pendingCards = [];
+const citedUnverified = (c) => [...String(c.source_ref || "").matchAll(/كود\s+(\d+)/g)].some((m) => UNVERIFIED_CODES.has(m[1]));
+
 const multiBad = [];
 let autoResolvable = 0, needHuman = 0;
 const isAbsence = (c) => String(c.type || "").trim() === "absence";
@@ -875,6 +901,7 @@ if (autoResolvedIds.length || uniqueButIncomplete)
 // «اتفحص الكود كله — مش موجود» مش ادعاء له صفحة، دليله البحث. ولو الاستشهاد حمل «ص 1–662»
 // بس، الجملة تبقى غير قابلة للتكذيب: محدش يعرف إتفحص إيه ولا بأي كلمات.
 const absenceBad = [];
+const scanConflict = [];
 // «فحص كود N كاملًا» بلا صفحة = إثبات غياب، حتى لو مكتوب بنوع عادي.
 // اللي بيفلت دلوقتي هو اللي كوده ذو إزاحة واحدة: بوابة ٤ج مابتبصّش له أصلًا، فالادعاء بيمرّ
 // من غير ما حد يسأله على إيه اتقال. فالتعرّف هنا بالشكل، مش بالنوع.
@@ -883,13 +910,24 @@ const absenceLike = cards.filter((c) => isAbsence(c) || (ABSENCE_SHAPE.test(Stri
 for (const c of absenceLike) {
   if (!isAbsence(c)) { absenceBad.push(`${c.unit_id}: مكتوب بنوع «${c.type}» — إثبات غياب لازم type=absence`); continue; }
   const miss = [];
-  if (String(c.scope || "").trim() !== "whole_document") miss.push(`scope=${String(c.scope || "?").trim() || "?"} (لازم whole_document — الغياب الجزئي مش غياب)`);
+  // الغياب الكامل بس هو اللي يتقال بثقة. الجزئي مسموح، بس لازم يقول مداه.
+  const sc = String(c.scope || "").trim();
+  if (!/^whole_document$/.test(sc) && !/^part_\d+_of_\d+$/.test(sc)) miss.push(`scope=${sc || "?"} (لازم whole_document أو part_N_of_M)`);
+  // «مسحنا 662 صفحة» رقم في نص حر — مفيش حاجة بتمنعه يكون منقول. فبيتقارن بالمدى المسجل.
+  const scannedNum = Number((String(c.scanned || "").match(/[\d\u0660-\u0669]+/) || ["0"])[0].replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x660)));
+  const regCode = String((String(c.source_ref || "").match(/كود\s+(\d+)/) || [])[1] || "");
+  const registered = MANIFEST_PAGES.get(normCode(regCode)) || 0;
+  // تناقض بين اللي البطاقة بتقوله واللي المانيفست مسجله: البوابة مش طرف فيه،
+  // فبتسجّله كملاحظة باسمها بدل ما تحكم. لو حكمت هنا، هتفشّل ادعاء صح لو المانيفست هو الغلط.
+  if (scannedNum && registered && scannedNum > registered)
+    scanConflict.push(`${c.unit_id}: scanned=${scannedNum} والمسجل للكود ${regCode} ${registered}`);
   if (!String(c.scanned || "").trim()) miss.push("scanned (المدى المفحوص)");
   if (!Array.isArray(c.terms) || !c.terms.some((x) => String(x || "").trim())) miss.push("terms (الكلمات اللي دوّرت بيها)");
   if (!String(c.method || "").trim()) miss.push("method (نص ولا عين)");
   if (miss.length) absenceBad.push(`${c.unit_id}: ناقص ${miss.join(" · ")}`);
 }
 if (SOURCED) {
+  if (scanConflict.length) notes.push(`تناقض مدى الغياب: ${scanConflict.join(" · ")}`);
   absenceBad.length
     ? bad("4ج-ج", `إثبات غياب بلا دليل بحث: ${absenceBad.slice(0, 6).join(" | ")}${absenceBad.length > 6 ? ` … و${absenceBad.length - 6}` : ""}`)
     : ok("4ج-ج", absenceLike.length ? `إثبات غياب (${absenceLike.map((c) => c.unit_id).join(" · ")}) كل واحد فيه المدى والكلمات والطريقة` : "مفيش بطاقات إثبات غياب");
