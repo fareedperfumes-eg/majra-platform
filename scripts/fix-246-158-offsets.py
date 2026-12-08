@@ -77,14 +77,14 @@ for ch, part, pf, pt in ch246:
         "evidence": EV, "status": "متحقق", "source": "library",
         "library_measured": "+28", "note": "نطاق الباب من فهرس الوثيقة؛ الملف مش عندنا على الديسك",
         "part_kind": part, "num_pos": "فوتر",
-        "scheme": "book_page", "range_source": "doc-246-toc.md",
-        "range_from": str(pf), "range_to": str(pt), "range_kind": "range",
+        "scheme": "book_page", "anchor_source": "doc-246-toc.md",
+        "anchor_from": str(pf), "anchor_to": str(pt), "anchor_kind": "range",
     })
     new_rows.append(r)
     added246 += 1
 
 
-# 158 — المتن: البوابة بتقرا المدى من نص الباب («PDF a–b») أو من file_page_from/to، مش من range_from/to.
+# 158 — المتن: البوابة بتقرا المدى من نص الباب («PDF a–b») أو من file_page_from/to، مش من anchor_from/to.
 CH158_MAIN = "الفصل 10 (ترقيم 10-x)"
 fixed158 = 0
 for r in rows:
@@ -108,8 +108,8 @@ if CH158_SEC not in existing158:
         "status": "متحقق", "source": "both", "library_measured": "+6 (المتن)",
         "note": "نفس إزاحة المتن، مكتوبة بصيغة الترقيم اللي البطاقات بتستعملها (10-n)",
         "part_kind": "متن", "num_pos": "فوتر", "scheme": "section_page",
-        "range_source": "multi_file_unknown", "range_from": "7", "range_to": "26",
-        "range_kind": "range",
+        "anchor_source": "multi_file_unknown", "anchor_from": "7", "anchor_to": "26",
+        "anchor_kind": "range",
     })
     rows.append(r)
 
@@ -126,8 +126,8 @@ if CH158 not in existing158:
         "status": "متحقق", "source": "library", "library_measured": "+28 ملحق 10A",
         "note": "السلسلة التانية: المتن 10-n بإزاحة +6، والملحق 10A-n بإزاحة +28",
         "part_kind": "ملحق", "num_pos": "فوتر", "scheme": "appendix_page",
-        "range_source": "multi_file_unknown", "range_from": "29", "range_to": "78",
-        "range_kind": "range",
+        "anchor_source": "multi_file_unknown", "anchor_from": "29", "anchor_to": "78",
+        "anchor_kind": "range",
     })
     new_rows.append(r)
     added158 += 1
@@ -151,7 +151,7 @@ print("صفوف مش أبواب اتشالت: " + ", ".join(f'{r["code"]}:{r["ch
 # مدى الملف الكامل (1–1054) مش مدى باب. الصفوف اللي مداها الحقيقي مش معروف بتسيب مدى فاضي.
 cleared = 0
 for r in rows:
-    if r["code"].strip() == "284" and not r["range_from"].strip() and r["file_page_from"].strip() == "1" and r["file_page_to"].strip() == "1054":
+    if r["code"].strip() == "284" and not r["anchor_from"].strip() and r["file_page_from"].strip() == "1" and r["file_page_to"].strip() == "1054":
         r["file_page_from"] = ""; r["file_page_to"] = ""
         note = r.get("note", "")
         tag = "مدى الملف الكامل (1–1054) اتشال — ده طول الملف مش مدى باب، والمدى الصفي مش مقيس"
@@ -164,13 +164,31 @@ print("صفوف 284 بلا مدى صفي: " + str(cleared))
 # مدى صف بلا باب مش مدى باب: بيتشال زي حالة 284.
 cleared255 = 0
 for r in rows:
-    if r["code"].strip() == "255" and not r["chapter"].strip() and r["range_from"].strip():
-        r["range_from"] = ""; r["range_to"] = ""; r["range_kind"] = ""
+    if r["code"].strip() == "255" and not r["chapter"].strip() and r["anchor_from"].strip():
+        r["anchor_from"] = ""; r["anchor_to"] = ""; r["anchor_kind"] = ""
         note = r.get("note", "")
         tag = "مدى اتشال — الصف بلا اسم باب، والصف المسمّى «المقال كامل» هو اللي بيحمل المدى (1–9)"
         r["note"] = (note + " · " + tag) if note else tag
         cleared255 += 1
 print("صفوف 255 بلا باب اتشال مداها: " + str(cleared255))
+
+
+# 41 — الجزء ٢ من ٢: مكنش ليه صف خالص. صف ناقص مش مكرر.
+CH41 = "الجزء ٢ — من Table 7.8"
+if not any(r["code"].strip() == "41" and r["chapter"].strip() == CH41 for r in rows):
+    r = {k: "" for k in fields}
+    r.update({
+        "code": "41", "doc": "41 Groundwater - Freeze and Cherry - الجزء ٢ من ٢",
+        "chapter": CH41,
+        "offset": "غير مقيس — الملف مش عندنا على الديسك",
+        "evidence": "٣٢٤ صفحة · ١٢٫٨ ميجا · بيبدأ عند Table 7.8 · مفيش صفحة عنوان ولا صفحة حقوق (حقوقه حقوق الجزء ١)",
+        "status": "غير متحقق", "source": "library",
+        "note": "صف ناقص مش مكرر: الجزء ٢ مكنش ليه صف خالص، والبطاقات اللي بتستشهد بيه كانت بتفشل صامت. الملف في المكتبة ومش في بياننا ولا على الديسك، فالإزاحة مش مقاسة. والـ١٨١ بطاقة بتستشهد بكود 41 ولا واحدة فيهم بتسمّي الجزء.",
+        "file": "41 Groundwater - Freeze and Cherry - الجزء ٢ من ٢.pdf",
+        "part_kind": "جزء ٢", "anchor_source": "not_acquired",
+    })
+    rows.append(r)
+    print("صف 41 الجزء ٢ اتضاف")
 
 with open(PATH, "w", encoding="utf-8-sig", newline="") as f:
     w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")

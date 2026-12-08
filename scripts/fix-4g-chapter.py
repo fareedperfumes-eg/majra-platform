@@ -22,7 +22,7 @@ def load_rows():
     rows = list(csv.DictReader(open('docs/page-offsets.csv', encoding='utf-8-sig')))
     by = collections.defaultdict(list)
     for r in rows:
-        rf, rt = num(r['range_from']), num(r['range_to'])
+        rf, rt = num(r['anchor_from']), num(r['anchor_to'])
         pf, pt = num(r['file_page_from']), num(r['file_page_to'])
         rng = (rf, rt) if rf and rt else ((pf, pt) if pf and pt else None)
         by[r['code']].append((rng, r['chapter'].strip()))

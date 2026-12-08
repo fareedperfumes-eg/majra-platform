@@ -40,10 +40,10 @@ def key_of(ch):
 
 
 def rng_of(r, ix):
-    if 'range_from' not in ix:
+    if 'anchor_from' not in ix:
         return None
-    a = (r[ix['range_from']] or '').strip().translate(AR)
-    b = (r[ix['range_to']] or '').strip().translate(AR)
+    a = (r[ix['anchor_from']] or '').strip().translate(AR)
+    b = (r[ix['anchor_to']] or '').strip().translate(AR)
     if a.isdigit() and b.isdigit():
         return (int(a), int(b))
     return None

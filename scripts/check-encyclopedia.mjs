@@ -675,7 +675,7 @@ pdfPageBad.length
   : ok("4ب", `إسناد «ص PDF-n» محصور في مصادر بلا ترقيم مطبوع (${[...noPrint].join(" · ") || "لا يوجد"})`);
 
 const sectionRe = /(باب|فصل|قسم|ملحق|§|Ch|Chap|Chapter|Part|App|Appendix|Subpart|Sec)\s*\.?\s*[\d\u0660-\u0669A-Za-z(\u0028]/i;
-// مدى كل صف (range_from/range_to لو مقيس، وإلا مدى الملف) — عشان نعرف الصفحة بتقع في كام صف.
+// مدى كل صف (anchor_from/anchor_to لو مقيس، وإلا مدى الملف) — عشان نعرف الصفحة بتقع في كام صف.
 const rowRanges = new Map();
 for (const row of offsets) {
   const code = String(row[0] || "").trim();

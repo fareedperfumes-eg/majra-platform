@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""إعادة تسمية page_from/page_to → file_page_from/file_page_to، وإضافة range_from/range_to على مستوى الصف.
+"""إعادة تسمية page_from/page_to → file_page_from/file_page_to، وإضافة anchor_from/anchor_to على مستوى الصف.
 
 مدى الصف = أصغر وأكبر صفحة ملف مذكورة صريحًا في عمود `evidence` (مثال: «PDF 131 = 3-1 · PDF 139 = 3-9» ⇒ 131–139).
 لو الدليل مش فيه صفحة ملف صريحة، العمودين يفضلوا فاضيين — مش يتعمّروا بمدى الملف.
@@ -10,7 +10,7 @@ import csv, re, sys, collections
 PATH = 'docs/page-offsets.csv'
 AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 REN = {'page_from': 'file_page_from', 'page_to': 'file_page_to'}
-NEW = ['range_from', 'range_to', 'range_kind']
+NEW = ['anchor_from', 'anchor_to', 'anchor_kind']
 # صفحة ملف مذكورة صريحًا: «PDF 131» أو «PDF 131–139» أو «PDF 1–4»
 PDFNUM = re.compile(r'PDF\s*(\d+)\s*(?:[–—-]\s*(\d+))?')
 
@@ -49,18 +49,18 @@ def main(apply=False):
     empty_reasons = collections.Counter()
     for r in body:
         f, t, kind = ranges_from_evidence(r[ix['evidence']])
-        r[ix['range_kind']] = kind
+        r[ix['anchor_kind']] = kind
         if f is None:
-            r[ix['range_from']] = ''
-            r[ix['range_to']] = ''
+            r[ix['anchor_from']] = ''
+            r[ix['anchor_to']] = ''
             ev = (r[ix['evidence']] or '').strip()
             if kind == 'point':
                 empty_reasons['دليل بحد واحد (point)'] += 1
             else:
                 empty_reasons['دليل فاضي' if not ev else 'دليل بلا صفحة ملف صريحة'] += 1
         else:
-            r[ix['range_from']] = str(f)
-            r[ix['range_to']] = str(t)
+            r[ix['anchor_from']] = str(f)
+            r[ix['anchor_to']] = str(t)
             got += 1
     print(f'صفوف بمدى مقيس من الدليل: {got} · بلا مدى: {len(body)-got} ({dict(empty_reasons)})')
 

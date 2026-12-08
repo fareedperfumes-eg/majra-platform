@@ -43,12 +43,12 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   if (!/^\d+$/.test(code)) continue;
   const off = AR((c[3] || "").trim()), ch = AR(c[2] || "");
   // المدى: من chapter لو مكتوب، وإلا من page_from/page_to (مقروء من عدد صفحات الملف).
-  // أولوية المدى: range_from/to (المدى المقيس على مستوى الصف) ← نص الباب («PDF a–b») ← file_page_from/to.
+  // أولوية المدى: anchor_from/to (مراسي مقيسة على مستوى الصف) ← نص الباب («PDF a–b») ← file_page_from/to.
   // كل بطاقة بتسجّل مصدر مداها، والتقرير بيطبع عدد لكل مصدر — الرقم لازم يقول جم منين.
   let rng = null, rngSrc = null;
   {
     const rf = +((c[21] || "").trim()), rt = +((c[22] || "").trim());
-    if (rf > 0 && rt >= rf) { rng = [rf, rt]; rngSrc = "range"; }
+    if (rf > 0 && rt >= rf) { rng = [rf, rt]; rngSrc = "anchor"; }
   }
   if (!rng) { const r2 = rangeOf(ch); if (r2) { rng = r2; rngSrc = "chapter"; } }
   if (!rng) {
@@ -171,9 +171,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
     }
   }
 console.log("السؤال: كل صفحة مطبوعة قابلة للوصول من صف إزاحة واحد بالظبط بعد معرفة صيغة ترقيمها؟");
-console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · صفر مدى: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
+console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · بره المدى المقيس: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
-console.log(`مصدر المدى: ${Object.entries(st.byRangeSrc).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(" · ") || "مفيش"} (range = range_from/to · chapter = نص الباب · file = file_page_from/to)`);
+console.log(`مصدر المدى: ${Object.entries(st.byRangeSrc).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(" · ") || "مفيش"} (anchor = anchor_from/to · chapter = نص الباب · file = file_page_from/to)`);
 if (unreadableOff.length) {
   console.log(`🔴 إزاحة مقيسة مكتوبة نصًّا والفاحص مش بيقراها (${unreadableOff.length}): ${unreadableOff.slice(0, 10).join(" · ")}${unreadableOff.length > 10 ? ` … و${unreadableOff.length - 10}` : ""}`);
   console.log(`   الحل: حوّل الخلية لرقم بإشارة (‎+6‎ بدل «PDF = ص + 6») والنص الأصلي في note — docs/silent-skip-audit.md حالة ١٤.`);
@@ -412,7 +412,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   } catch { /* مفيش خط أساس: أي حالة جديدة بتفشل */ }
   const cap = base.get("outside_range") ?? 0;
   const over = Math.max(0, st.none.length - cap);
-  console.log(`صفر مدى (بره كل المدى المقيس): ${st.none.length} · خط الأساس ${cap} · جديد ${over} — ${path.relative(ROOT, BASE)}`);
+  console.log(`بره المدى المقيس: ${st.none.length} · خط الأساس ${cap} · جديد ${over} — ${path.relative(ROOT, BASE)}`);
   st.outsideNew = over;
 }
 process.exit(st.outsideNew || st.overlapNew || st.unclear.length || unreadableOff.length ? 1 : 0);
