@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 828,
+  "card_count": 820,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -134,7 +134,7 @@
       "file": "ch13/cards.json",
       "title_ar": "اقتصاد الفيضان",
       "title_en": "Flood Economics",
-      "count": 51
+      "count": 47
     },
     {
       "order": 14,
@@ -142,7 +142,7 @@
       "file": "ch14/cards.json",
       "title_ar": "الحوكمة والمؤسسات والتشريعات",
       "title_en": "Governance, Institutions and Regulation",
-      "count": 57
+      "count": 53
     }
   ],
   "figure_count": 12
