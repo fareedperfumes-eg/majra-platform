@@ -272,7 +272,9 @@ for (const row of offsets) {
 const multiOffset = new Map();
 for (const [code, rows] of rowsByCode) {
   const chs = new Set(rows.map(r => String(r[2] || "").trim()).filter(Boolean));
-  if (chs.size > 1) multiOffset.set(code, chs);
+  // «متعدد» = قيم الإزاحة تختلف، مش عدد الصفوف. صفوف بنفس الإزاحة (أجزاء/ملفات) صف واحد منطقيًا.
+  const vals = new Set(rows.map(r => String(r[3] || "").trim()).filter(Boolean));
+  if (vals.size > 1) multiOffset.set(code, chs);
 }
 const sectionRe = /(باب|قسم|ملحق|§)\s*[\d\u0660-\u0669A-Za-z]/;
 const multiBad = [];
