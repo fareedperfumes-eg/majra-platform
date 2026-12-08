@@ -83,6 +83,12 @@ const RESTRICTED = (() => {
 
 /** الترقيم فصل-صفحة: الرقم مطبوع مركّب (2-2 · 16A-1 · II.5-45 · 634-4.2). مفيش تحويل لرقم. */
 const KEYED_SCHEMES = new Set(["chapter_page", "appendix_page", "part_page"]);
+// مفردات صيغة الترقيم في الجدول. قيمة بره القايمة = شكل جديد مش معرّف للقارئ، وبيتعدّ.
+const KNOWN_SCHEMES = new Set([
+  "", "chapter_page", "appendix_page", "part_page", "book_page", "single_page",
+  "first_line_page", "composite", "section_page", "pdf_range_only",
+  "multi_file_station_sheets", "unclear",
+]);
 const toEnDigits = (s) => String(s).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
 const dashNorm = (s) => toEnDigits(s).trim().replace(/[\u2013\u2014\u2212]/g, "-").replace(/\s+/g, "");
 /** «16–24» → 24 · «II.5-45» → 45 · «B-3» → 3. مش رقم صفحة → null. */
@@ -119,6 +125,7 @@ const OFFSETS = (() => {
   const unverified = new Set();
   const verified = new Set();
   const keyed = new Map();
+  const unknownScheme = new Set();
   const csvPath = path.join(ROOT, "docs/page-offsets.csv");
   if (fs.existsSync(csvPath)) {
     const lines = fs.readFileSync(csvPath, "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
@@ -134,6 +141,7 @@ const OFFSETS = (() => {
       if (code && status === "متحقق") verified.add(code);
       // مفاتيح الترقيم فصل-صفحة: كود → { مفتاح → مدى }. القراءة بالاسم، والبوابة تفشل لو الاسم مش موجود.
       const scheme = (cells[iScheme] || "").trim();
+      if (!KNOWN_SCHEMES.has(scheme)) unknownScheme.add(scheme);
       const key = keyToken(cells[iKey] || "") || keyToken(cells[iChap] || "");
       if (code && key && KEYED_SCHEMES.has(scheme)) {
         const from = pageNumberOf(cells[iFrom] || "");
@@ -149,7 +157,7 @@ const OFFSETS = (() => {
       }
     }
   }
-  return { superseded, unverified, verified, keyed };
+  return { superseded, unverified, verified, keyed, unknownScheme };
 })();
 
 const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
@@ -488,6 +496,7 @@ if (MANIFEST && !MANIFEST_INFO.hasCitable) REPO_NOTES.push("المانيفست �
 
 const scope = argS ? `السلسلة ${argS}` : "كل السلاسل";
 if (cropMissing.length) console.log(`\nℹ كروب اختياري: ${cropMissing.length} حلقة فيها صفوف source ومفيش صفوف كروب — الكروب مش بوابة (مش تفشيل)`);
+if (OFFSETS.unknownScheme.size) console.log(`\nℹ صيغة ترقيم مش معرّفة: ${[...OFFSETS.unknownScheme].join(" · ")} — القارئ مش بيعرفها، فبتتقرا كأنها بلا ترقيم`);
 if (unparsedPage.length) {
   console.log(`\nℹ صفحة مش مفهومة: ${unparsedPage.length} صف — الرقم مش اتخمّن ومش اتحوّل، والصف بيقول اللي بيصلحه يعمل إيه`);
   for (const u of (process.env.UNPARSED_ALL ? unparsedPage : unparsedPage.slice(0, 20))) console.log(` - ${u}`);

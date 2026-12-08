@@ -122,20 +122,31 @@ if (fs.existsSync(LIB)) {
 const notThere = MANIFEST.filter((r) => r.file_state && r.file_state !== "موجود");
 line(notThere.length ? `ℹ ٧. file_state مش «موجود»: ${notThere.length} صف — ${notThere.slice(0, 8).map((r) => `${r.code}(${r.file_state})`).join(" · ")}` : "OK ٧. كل صف file_state = موجود");
 
-// ٨. استشهاد بصفحة فوق عدد صفحات الملف المسجّل: الصف مش بيغطي البطاقة.
+// ٨. استشهاد فوق المدى المطبوع المسجّل.
+// المقارنة بعدد صفحات الملف غلط: كود 295 ملفه 156 صفحة وترقيمه على مستوى المجلد (1055–1210)،
+// فبطاقة «ص 1141» صح وهي على PDF 87. المدى المطبوع هو المرجع، ومفيش مدى = مقدرش أقارن.
 import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url));
+const toEn = (s) => String(s).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+const numOf = (s) => {
+  const m = toEn(String(s || "")).match(/(\d+)\s*$/);
+  return m ? Number(m[1]) : null;
+};
 const KEYED = new Set(["chapter_page", "appendix_page", "part_page"]);
 const keyedCodes = new Set((OFFSETS || []).filter((r) => KEYED.has((r.scheme || "").trim())).map((r) => (r.code || "").trim()));
-const pagesOf = new Map();
-for (const r of MANIFEST) {
+const printedSpan = new Map();
+for (const r of OFFSETS || []) {
   const c = (r.code || "").trim();
-  pagesOf.set(c, (pagesOf.get(c) || 0) + (Number(r.pages) || 0));
+  if (!c || keyedCodes.has(c)) continue;
+  const a = numOf(r.page_from), b = numOf(r.page_to);
+  if (a == null && b == null) continue;
+  const cur = printedSpan.get(c) || { lo: Infinity, hi: -Infinity };
+  printedSpan.set(c, { lo: Math.min(cur.lo, a ?? Infinity), hi: Math.max(cur.hi, b ?? -Infinity) });
 }
 const maxCited = new Map();
 function cite(code, pageText) {
   const c = String(code || "").trim();
-  const n = Number(String(pageText).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).trim());
+  const n = Number(toEn(String(pageText)).trim());
   if (!c || !Number.isFinite(n)) return;
   maxCited.set(c, Math.max(maxCited.get(c) || 0, n));
 }
@@ -156,19 +167,20 @@ if (fs.existsSync(encyc)) {
     }
   }
 }
-const beyond = [];
+const beyond = [], noSpan = [];
 for (const [code, max] of maxCited) {
   if (keyedCodes.has(code)) continue;
-  const pages = pagesOf.get(code);
-  if (!pages) continue;
-  if (max > pages) beyond.push({ code, max, pages });
+  const span = printedSpan.get(code);
+  if (!span || !Number.isFinite(span.hi)) { noSpan.push(code); continue; }
+  if (max > span.hi) beyond.push({ code, max, hi: span.hi });
 }
 if (beyond.length) {
   fail += 1;
-  line(`FAIL ٨. ${beyond.length} كود بطاقاته بتستشهد بصفحة فوق عدد صفحات الملف المسجّل — الصف مش بيغطي الاستشهاد`);
-  for (const b of beyond.sort((a, b) => b.max - b.pages - (a.max - a.pages)).slice(0, 15))
-    line(`    كود ${b.code}: أقصى استشهاد ص${b.max} · الملف ${b.pages} صفحة (فرق ${b.max - b.pages})`);
-} else line("OK ٨. مفيش استشهاد بصفحة فوق عدد صفحات الملف المسجّل");
+  line(`FAIL ٨. ${beyond.length} كود بطاقاته بتستشهد بصفحة فوق المدى المطبوع المسجّل`);
+  for (const b of beyond.sort((a, b) => b.max - b.hi - (a.max - a.hi)).slice(0, 15))
+    line(`    كود ${b.code}: أقصى استشهاد ص${b.max} · المدى المسجّل لحد ص${b.hi} (فرق ${b.max - b.hi})`);
+} else line("OK ٨. مفيش استشهاد فوق المدى المطبوع المسجّل");
+line(`ℹ ٨ب. ${noSpan.length} كود له استشهادات ومالوش مدى مطبوع مسجّل — مقدرش أقارن (مش عدّى)${noSpan.length ? ": " + noSpan.slice(0, 10).join(" · ") : ""}`);
 
 // ٩. عمود bytes منسوخ: نفس الحجم بالحرف وعدد صفحات مختلف مستحيل.
 // ولما الحجم بيتكرر، كل مقارنة بالحجم بتعدّي وهي مش بتقيس حاجة.
@@ -185,6 +197,14 @@ if (copied.length) {
   line(`FAIL ٩. ${copied.length} حجم متكرر بعدد صفحات مختلف — عمود bytes منسوخ بالنسخ مش مقيس`);
   for (const [b, v] of copied) line(`    ${b} بايت · ${v.length} صف · ${v.map((r) => `${r.code}(${r.pages}ص)`).join(" · ")}`);
 } else line("OK ٩. مفيش حجم متكرر بعدد صفحات مختلف");
+
+// ١٠. ملف واحد بأكتر من كود: نفس الحجم ونفس الصفحات وبصمة واحدة = تكرار أسماء، مش نسخ.
+const aliasGroups = [...byBytes.entries()].filter(([, v]) => v.length > 1 && new Set(v.map((r) => r.pages)).size === 1 && new Set(v.map((r) => r.sha256)).size === 1);
+if (aliasGroups.length) {
+  const rowsN = aliasGroups.reduce((a, [, v]) => a + v.length, 0);
+  line(`ℹ ١٠. ${aliasGroups.length} ملف بأكتر من كود (${rowsN} صف · بصمة واحدة لكل ملف) — تكرار أسماء، مش عمود منسوخ`);
+  for (const [, v] of aliasGroups.slice(0, 8)) line(`    ${v.map((r) => r.code).join(" · ")} — ${v[0].pages} صفحة`);
+} else line("OK ١٠. مفيش ملف مسجّل بأكتر من كود");
 
 console.log(fail ? `RESULT: FAIL (${fail})` : "RESULT: OK");
 process.exit(fail ? 1 : 0);
