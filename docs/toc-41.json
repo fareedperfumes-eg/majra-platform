@@ -1,0 +1,1202 @@
+{
+ "sections": [
+  {
+   "sec": "1.1",
+   "title": "Groundwater, the Earth, and Man",
+   "page": "2"
+  },
+  {
+   "sec": "1.2",
+   "title": "The Scienti1ic Founda~ions for the Study of Groundwater",
+   "page": "10"
+  },
+  {
+   "sec": "2.1",
+   "title": "Darcy's Law",
+   "page": "16"
+  },
+  {
+   "sec": "2.2",
+   "title": "Hydraulic Head and Fluid Potential",
+   "page": "18"
+  },
+  {
+   "sec": "2.3",
+   "title": "Hydraulic Conductivity and Permeability",
+   "page": "26"
+  },
+  {
+   "sec": "2.4",
+   "title": "Heterogeneity and Anisotropy of Hydraulic Cor.dt.1ctivity",
+   "page": "30"
+  },
+  {
+   "sec": "2.5",
+   "title": "Porosity and Void Ratio",
+   "page": "36"
+  },
+  {
+   "sec": "2.6",
+   "title": "Unsaturated Flow and the Water Table",
+   "page": "38"
+  },
+  {
+   "sec": "2.7",
+   "title": "Aquifers and Aquitards",
+   "page": "47"
+  },
+  {
+   "sec": "2.8",
+   "title": "Steady-State Flow and Transient Flow",
+   "page": "49"
+  },
+  {
+   "sec": "2.9",
+   "title": "Compressibility and Effective Stress",
+   "page": "51"
+  },
+  {
+   "sec": "2.10",
+   "title": "Transmissivity and Storativity",
+   "page": "58"
+  },
+  {
+   "sec": "2.11",
+   "title": "Equations of Groundwater Flow",
+   "page": "63"
+  },
+  {
+   "sec": "2.12",
+   "title": "limitations of the Darcian Approach",
+   "page": "69"
+  },
+  {
+   "sec": "2.13",
+   "title": "Hydrodynamic Dispersion",
+   "page": "75"
+  },
+  {
+   "sec": "3.1",
+   "title": "Groundwater and Its Chemical Constituents",
+   "page": "82"
+  },
+  {
+   "sec": "3.2",
+   "title": "Chemical Equilibrium",
+   "page": "89"
+  },
+  {
+   "sec": "3.3",
+   "title": "Association and Dissociation of Dissolved Species",
+   "page": "96"
+  },
+  {
+   "sec": "3.4",
+   "title": "Effects of Concentration Gradients",
+   "page": "103"
+  },
+  {
+   "sec": "3.5",
+   "title": "Mineral Dissolution and Solubility",
+   "page": "106"
+  },
+  {
+   "sec": "3.6",
+   "title": "Oxidation and Reduction Processes",
+   "page": "114"
+  },
+  {
+   "sec": "3.7",
+   "title": "Ion Exchange and Adsorption",
+   "page": "127"
+  },
+  {
+   "sec": "3.8",
+   "title": "Environmental Isotopes",
+   "page": "134"
+  },
+  {
+   "sec": "3.9",
+   "title": "field Measurement of Index Parameters",
+   "page": "139"
+  },
+  {
+   "sec": "4.1",
+   "title": "lithology, Stratigraphy, and Structure",
+   "page": "145"
+  },
+  {
+   "sec": "4.2",
+   "title": "Fluvial Deposits",
+   "page": "147"
+  },
+  {
+   "sec": "4.3",
+   "title": "Aeolian Deposits",
+   "page": "149"
+  },
+  {
+   "sec": "4.4",
+   "title": "Glacial Deposits",
+   "page": "149"
+  },
+  {
+   "sec": "4.5",
+   "title": "Sedimentary Rocks",
+   "page": "152"
+  },
+  {
+   "sec": "4.6",
+   "title": "Igneous and Metamorphic Rocks",
+   "page": "158"
+  },
+  {
+   "sec": "4.7",
+   "title": "Permafrost",
+   "page": "163"
+  },
+  {
+   "sec": "5.1",
+   "title": "Flow Nets by Graphical Construction",
+   "page": "168"
+  },
+  {
+   "sec": "5.2",
+   "title": "Flow Nets by Analog Simulation",
+   "page": "178"
+  },
+  {
+   "sec": "5.3",
+   "title": "Flow Nets by Numerical Simulation",
+   "page": "181"
+  },
+  {
+   "sec": "5.4",
+   "title": "Saturated-Unsaturated Flow Nets",
+   "page": "185"
+  },
+  {
+   "sec": "5.5",
+   "title": "The Seepage Face and Dupuit Flow",
+   "page": "186"
+  },
+  {
+   "sec": "6.1",
+   "title": "Steady-State Regional Groundwater Flow",
+   "page": "193"
+  },
+  {
+   "sec": "6.2",
+   "title": "Steady-State Hydrologic Budgets",
+   "page": "203"
+  },
+  {
+   "sec": "6.3",
+   "title": "Transient Regional Groundwater Flow",
+   "page": "208"
+  },
+  {
+   "sec": "6.4",
+   "title": "Infiltration and Groundwater Recharge",
+   "page": "211"
+  },
+  {
+   "sec": "6.5",
+   "title": "Hillslope Hydrology and Streamflow Generation",
+   "page": "217"
+  },
+  {
+   "sec": "6.6",
+   "title": "Baseflow Recession and Bank Storage",
+   "page": "225"
+  },
+  {
+   "sec": "6.7",
+   "title": "Groundwater-Lake Interactions",
+   "page": "226"
+  },
+  {
+   "sec": "6.8",
+   "title": "Fluctuations in Groundwater levels",
+   "page": "229"
+  },
+  {
+   "sec": "7.1",
+   "title": "Hydrochemical Sequences and Facies",
+   "page": "238"
+  },
+  {
+   "sec": "7.2",
+   "title": "Graphical Methods and Hydrochemical Facies",
+   "page": "247"
+  },
+  {
+   "sec": "7.3",
+   "title": "Groundwater in Carbonate Terrain",
+   "page": "254"
+  },
+  {
+   "sec": "7.4",
+   "title": "Groundwater in Crystalline Rocks",
+   "page": "268"
+  },
+  {
+   "sec": "7.5",
+   "title": "Groundwater in Complex Sedimentary Systems",
+   "page": "279"
+  },
+  {
+   "sec": "7.6",
+   "title": "Geochemical Interpretation of 14C Dates",
+   "page": "290"
+  },
+  {
+   "sec": "7.7",
+   "title": "Membrane Effects in Deep Sedimentary Basins",
+   "page": "292"
+  },
+  {
+   "sec": "7.8",
+   "title": "Process Rates and Molecular Diffusion",
+   "page": "295"
+  },
+  {
+   "sec": "8.1",
+   "title": "Development of Groundwater Resources",
+   "page": "304"
+  },
+  {
+   "sec": "8.2",
+   "title": "Exploration for Aquifers",
+   "page": "306"
+  },
+  {
+   "sec": "8.3",
+   "title": "The Response of Ideal Aquifers to Pumping",
+   "page": "314"
+  },
+  {
+   "sec": "8.4",
+   "title": "Measurement of Parameters: laboratory Tests",
+   "page": "335"
+  },
+  {
+   "sec": "8.5",
+   "title": "Measurement of Parameters: Piezometer Tests",
+   "page": "339"
+  },
+  {
+   "sec": "8.6",
+   "title": "Measurement of Parameters: Pumping Tests",
+   "page": "343"
+  },
+  {
+   "sec": "8.7",
+   "title": "Estimation of Saturated Hydraulic Conductivity",
+   "page": "350"
+  },
+  {
+   "sec": "8.8",
+   "title": "Prediction of Aquifer Yield by Numerical Simulation",
+   "page": "352"
+  },
+  {
+   "sec": "8.9",
+   "title": "Prediction of Aquifer Yield by Analog Simulation",
+   "page": "359"
+  },
+  {
+   "sec": "8.10",
+   "title": "Basin Yield",
+   "page": "364"
+  },
+  {
+   "sec": "8.11",
+   "title": "Artificial Recharge and Induced Infiltration",
+   "page": "367"
+  },
+  {
+   "sec": "8.12",
+   "title": "land Subsidence",
+   "page": "370"
+  },
+  {
+   "sec": "8.13",
+   "title": "Seawater Intrusion",
+   "page": "375"
+  },
+  {
+   "sec": "9.1",
+   "title": "Water Quality Standards",
+   "page": "385"
+  },
+  {
+   "sec": "9.2",
+   "title": "Transport Processes",
+   "page": "388"
+  },
+  {
+   "sec": "9.3",
+   "title": "Hydrochemical Behavior of Contaminants",
+   "page": "413"
+  },
+  {
+   "sec": "9.4",
+   "title": "Measurement of Parameters",
+   "page": "426"
+  },
+  {
+   "sec": "9.5",
+   "title": "Sources of Contamination",
+   "page": "434"
+  },
+  {
+   "sec": "10.1",
+   "title": "Pore Pressures, Landslides, and Slope Stability",
+   "page": "464"
+  },
+  {
+   "sec": "10.2",
+   "title": "Groundwater and Dams",
+   "page": "475"
+  },
+  {
+   "sec": "10.3",
+   "title": "Groundwater Inflows Into Tunnels",
+   "page": "487"
+  },
+  {
+   "sec": "10.4",
+   "title": "Groundwater Inflows Into Excavations",
+   "page": "491"
+  },
+  {
+   "sec": "11.1",
+   "title": "Groundwater and Structural Geology",
+   "page": "498"
+  },
+  {
+   "sec": "11.2",
+   "title": "Groundwater and Petroleum",
+   "page": "502"
+  },
+  {
+   "sec": "11.3",
+   "title": "Groundwater and Thermal Processes",
+   "page": "507"
+  },
+  {
+   "sec": "11.4",
+   "title": "Groundwater and Geomorphology",
+   "page": "513"
+  },
+  {
+   "sec": "11.5",
+   "title": "Groundwater and Economic Mineralization",
+   "page": "519"
+  }
+ ],
+ "chapters": [
+  {
+   "chapter": "1",
+   "title": "Introduction",
+   "page": "1"
+  },
+  {
+   "chapter": "2",
+   "title": "Physical Properties and Principles",
+   "page": "14"
+  },
+  {
+   "chapter": "4",
+   "title": "GroundwaterGeology",
+   "page": "144"
+  },
+  {
+   "chapter": "7",
+   "title": "Chemical Evolution of Natural Groundwater",
+   "page": "237"
+  },
+  {
+   "chapter": "8",
+   "title": "Groundwater Resource Evaluation",
+   "page": "303"
+  },
+  {
+   "chapter": "9",
+   "title": "Groundwater Contamination",
+   "page": "383"
+  },
+  {
+   "chapter": "10",
+   "title": "Groundwater and Geotechnical Problems",
+   "page": "463"
+  },
+  {
+   "chapter": "11",
+   "title": "Groundwater and Geologic Processes",
+   "page": "491"
+  },
+  {
+   "chapter": "3",
+   "title": "Introduction / Ch.",
+   "page": "1"
+  },
+  {
+   "chapter": "5",
+   "title": "Introduction I Ch.",
+   "page": "1"
+  },
+  {
+   "chapter": "6",
+   "title": "Introduction I Ch.",
+   "page": "1"
+  }
+ ],
+ "subsections": [
+  {
+   "title": "GROUNDWATER AND THE HYDROLOGIC CYCU",
+   "page": "3"
+  },
+  {
+   "title": "GROUNDWATER AS A RESOURCE",
+   "page": "6"
+  },
+  {
+   "title": "GROUNDWATER CONTAMINATION",
+   "page": "8"
+  },
+  {
+   "title": "GROUNDWATER AND GEOLOGIC PROCESSES",
+   "page": "10"
+  },
+  {
+   "title": "HUBBERT'S ANALYSIS OF THE FLUID POTENTIAL",
+   "page": "18"
+  },
+  {
+   "title": "DIMENSIONS AND UNITS",
+   "page": "22"
+  },
+  {
+   "title": "COUPLED FLOW",
+   "page": "25"
+  },
+  {
+   "title": "HOMOGENEITY AND HETEROGENEITY",
+   "page": "30"
+  },
+  {
+   "title": "ISOTROPY AND ANISOTROPY",
+   "page": "32"
+  },
+  {
+   "title": "DARCY'S LAW IN THREE DIMENSIONS",
+   "page": "34"
+  },
+  {
+   "title": "MOISTURE CONTENT",
+   "page": "39"
+  },
+  {
+   "title": "WATER TABLE",
+   "page": "39"
+  },
+  {
+   "title": "NEGATIVE PRESSURE HEADS AND TENSIOMETERS",
+   "page": "39"
+  },
+  {
+   "title": "CHARACTERISTIC CURVES OF THE UNSATURATED HYDRAULIC PARAMETERS",
+   "page": "41"
+  },
+  {
+   "title": "SATURATED, UNSATURATED, AND TENSION-SATURATED ZONES",
+   "page": "44"
+  },
+  {
+   "title": "PERCHED AND INVERTED WATER TABLES",
+   "page": "45"
+  },
+  {
+   "title": "MULTIPHASE FLOW",
+   "page": "45"
+  },
+  {
+   "title": "AQUIFERS, AQUITARDS, AND AQUICLUDES",
+   "page": "47"
+  },
+  {
+   "title": "CONFINED AND UNCONFINED AQUIFERS",
+   "page": "48"
+  },
+  {
+   "title": "POTENT/OMETRIC SURFACE",
+   "page": "49"
+  },
+  {
+   "title": "COMPRESSIBILITY OF WATER",
+   "page": "51"
+  },
+  {
+   "title": "EFFECTIVE STRESS",
+   "page": "52"
+  },
+  {
+   "title": "COMPRESSIBILITY OF A POROUS MEDIUM",
+   "page": "54"
+  },
+  {
+   "title": "AQUIFER COMPRESSIBILITY",
+   "page": "56"
+  },
+  {
+   "title": "EFFECTIVE STRESS IN THE UNSATURATED ZONE",
+   "page": "57"
+  },
+  {
+   "title": "SPECIFIC STORAGE",
+   "page": "58"
+  },
+  {
+   "title": "TRANSMISSIVITY AND STORATIVITY OF A CONFINED AQUIFER",
+   "page": "59"
+  },
+  {
+   "title": "TRANSMISSIVITY AND SPECIFIC YIELD IN UNCONFINED AQUIFERS",
+   "page": "61"
+  },
+  {
+   "title": "STORAGE IN THE UNSATURATED ZONE",
+   "page": "62"
+  },
+  {
+   "title": "STEADY-STATE SATURATED FLOW",
+   "page": "63"
+  },
+  {
+   "title": "TRANSIENT SATURATED FLOW",
+   "page": "64"
+  },
+  {
+   "title": "TRANSIENT UNSATURATED FLOW",
+   "page": "66"
+  },
+  {
+   "title": "BOUNDARY-VALUE PROBLEMS",
+   "page": "67"
+  },
+  {
+   "title": "DARCIAN CONTINUUM AND REPRESENTATIVE ELEMENTARY VOLUME",
+   "page": "69"
+  },
+  {
+   "title": "VELOCITY",
+   "page": "70"
+  },
+  {
+   "title": "UPPER AND LOWER LIMITS OF DARCY'S LAW",
+   "page": "72"
+  },
+  {
+   "title": "FLOW IN FRACTURED ROCKS",
+   "page": "73"
+  },
+  {
+   "title": "WATER AND ELECTROLYTES",
+   "page": "82"
+  },
+  {
+   "title": "ORGANIC CONSTITUENTS",
+   "page": "86"
+  },
+  {
+   "title": "DISSOLVED GASES",
+   "page": "86"
+  },
+  {
+   "title": "CONCENTRATION UNITS",
+   "page": "87"
+  },
+  {
+   "title": "THE LAW OF MASS ACTION",
+   "page": "89"
+  },
+  {
+   "title": "ACTIVITY COEFFICIENTS",
+   "page": "90"
+  },
+  {
+   "title": "EQUILIBRIUM AND FREE ENERGY",
+   "page": "90"
+  },
+  {
+   "title": "DISSOLVED GASES",
+   "page": "95"
+  },
+  {
+   "title": "THE ELECTRONEUTRALITY CONDITION",
+   "page": "96"
+  },
+  {
+   "title": "DISSOCIATION AND ACTIVITY OF WATER",
+   "page": "97"
+  },
+  {
+   "title": "POLYPROTIC ACIDS",
+   "page": "98"
+  },
+  {
+   "title": "ION COMPLEXES",
+   "page": "100"
+  },
+  {
+   "title": "CALCULATION OF DISSOLVED SPECIES",
+   "page": "101"
+  },
+  {
+   "title": "SOLUBILITY AND THE EQUILIBRIUM CONSTANT",
+   "page": "106"
+  },
+  {
+   "title": "EFFECT OF IONIC STRENGTH",
+   "page": "107"
+  },
+  {
+   "title": "THE CARBONATE SYSTEM",
+   "page": "108"
+  },
+  {
+   "title": "THE COMMON-ION EFFECT",
+   "page": "112"
+  },
+  {
+   "title": "DISEQUILIBRIUM AND THE SATURATION INDEX",
+   "page": "112"
+  },
+  {
+   "title": "OXIDATION STATES AND REDOX REACTIONS",
+   "page": "114"
+  },
+  {
+   "title": "CONSUMPTION OF OXYGEN AND ORGANIC MATTER",
+   "page": "117"
+  },
+  {
+   "title": "EQUILIBRIUM REDOX CONDITIONS",
+   "page": "119"
+  },
+  {
+   "title": "MICROBIOLOGICAL FACTORS",
+   "page": "121"
+  },
+  {
+   "title": "MECHANISMS",
+   "page": "127"
+  },
+  {
+   "title": "CATION EXCHANGE CAPACITY",
+   "page": "128"
+  },
+  {
+   "title": "MASS-ACTION EQUATIONS",
+   "page": "129"
+  },
+  {
+   "title": "CARBON-14",
+   "page": "134"
+  },
+  {
+   "title": "TRITIUM",
+   "page": "136"
+  },
+  {
+   "title": "OXYGEN AND DEUTERIUM",
+   "page": "137"
+  },
+  {
+   "title": "SANDSTONE",
+   "page": "152"
+  },
+  {
+   "title": "CARBONATE ROCK",
+   "page": "154"
+  },
+  {
+   "title": "SHALE",
+   "page": "158"
+  },
+  {
+   "title": "HOMOGENEOUS, ISOTROPIC SYSTEMS",
+   "page": "168"
+  },
+  {
+   "title": "HETEROGENEOUS SYSTEMS AND THE TANGENT LAW",
+   "page": "172"
+  },
+  {
+   "title": "ANISOTROPIC SYSTEMS AND THE TRANSFORMED SECTION",
+   "page": "174"
+  },
+  {
+   "title": "CONDUCTIVE-PAPER ANALOGS",
+   "page": "179"
+  },
+  {
+   "title": "RESISTANCE NETWORK ANALOGS",
+   "page": "180"
+  },
+  {
+   "title": "SEEPAGE FACE, EXIT POINT, AND FREE SURFACE",
+   "page": "186"
+  },
+  {
+   "title": "DUPUIT-FORCHHEIMER THEORY OF FREE-SURFACE FLOW",
+   "page": "188"
+  },
+  {
+   "title": "RECHARGE AREAS, DISCHARGE AREAS, AND GROUNDWATER DIVIDES",
+   "page": "193"
+  },
+  {
+   "title": "EFFECT OF TOPOGRAPHY ON REGIONAL FLOW SYSTEMS",
+   "page": "195"
+  },
+  {
+   "title": "EFFECT OF GEOLOGY ON REGIONAL FLOW SYSTEMS",
+   "page": "197"
+  },
+  {
+   "title": "FLOWING ARTESIAN WELLS",
+   "page": "199"
+  },
+  {
+   "title": "FLOW-SYSTEM MAPPING",
+   "page": "200"
+  },
+  {
+   "title": "QUANTITATIVE INTERPRETATION OF REGIONAL FLOW SYSTEMS",
+   "page": "203"
+  },
+  {
+   "title": "OF A HYDROLOGIC BUDGET",
+   "page": "205"
+  },
+  {
+   "title": "THE THEORY OF INFILTRATION",
+   "page": "211"
+  },
+  {
+   "title": "MEASUREMENTS OF FIELD SITES",
+   "page": "215"
+  },
+  {
+   "title": "OVERLAND FLOW",
+   "page": "218"
+  },
+  {
+   "title": "SUBSURFACE STORMFLOW",
+   "page": "219"
+  },
+  {
+   "title": "CHEMICAL AND ISOTOPIC INDICATORS",
+   "page": "221"
+  },
+  {
+   "title": "EVAPOTRANSPIRATION AND PHREATOPHYTIC CONSUMPTION",
+   "page": "231"
+  },
+  {
+   "title": "AIR ENTRAPMENT DURING GROUNDWATER RECHARGE",
+   "page": "231"
+  },
+  {
+   "title": "ATMOSPHERIC PRESSURE EFFECTS",
+   "page": "233"
+  },
+  {
+   "title": "EXTERNAL LOADS",
+   "page": "234"
+  },
+  {
+   "title": "TIME LAG IN PIEZOMETERS",
+   "page": "234"
+  },
+  {
+   "title": "CHEMISTRY OF PRECIPITATION",
+   "page": "238"
+  },
+  {
+   "title": "CARBON DIOXIDE IN THE SOIL ZONE",
+   "page": "240"
+  },
+  {
+   "title": "MAJOR-ION EVOLUTION SEQUENCE",
+   "page": "241"
+  },
+  {
+   "title": "ELECTROCHEMICAL EVOLUTION SEQUENCE",
+   "page": "244"
+  },
+  {
+   "title": "OPEN-SYSTEM DISSOLUTION",
+   "page": "254"
+  },
+  {
+   "title": "CLOSED-SYSTEM CONDITIONS",
+   "page": "256"
+  },
+  {
+   "title": "INCONGRUENT DISSOLUTION",
+   "page": "257"
+  },
+  {
+   "title": "OTHER FACTORS",
+   "page": "259"
+  },
+  {
+   "title": "INTERPRETATION OF CHEMICAL ANALYSES",
+   "page": "261"
+  },
+  {
+   "title": "THEORETICAL CONSIDERATIONS",
+   "page": "269"
+  },
+  {
+   "title": "LABORATORY EXPERIMENTS",
+   "page": "273"
+  },
+  {
+   "title": "INTERPRETATION OF FIELD DATA",
+   "page": "275"
+  },
+  {
+   "title": "ORDER OF ENCOUNTER",
+   "page": "280"
+  },
+  {
+   "title": "WATER COMPOSITION IN GLACIAL DEPOSITS",
+   "page": "284"
+  },
+  {
+   "title": "GROUNDWATER IN STRATIFIED SEDIMENTARY ROCKS",
+   "page": "286"
+  },
+  {
+   "title": "EXPLORATION, EVALUATION, AND EXPLOITATION",
+   "page": "304"
+  },
+  {
+   "title": "WELL YIELD, AQUIFER YIELD, AND BASIN YIELD",
+   "page": "305"
+  },
+  {
+   "title": "SURFACE GEOLOGICAL METHODS",
+   "page": "306"
+  },
+  {
+   "title": "SUBSURFACE GEOLOGICAL METHODS",
+   "page": "307"
+  },
+  {
+   "title": "SURFACE GEOPHYSICAL METHODS",
+   "page": "308"
+  },
+  {
+   "title": "SUBSURFACE GEOPHYSICAL METHODS",
+   "page": "309"
+  },
+  {
+   "title": "DRILLING AND INSTALLATION OF WELLS AND PIEZOMETERS",
+   "page": "312"
+  },
+  {
+   "title": "RADIAL FLOW TO A WELL",
+   "page": "315"
+  },
+  {
+   "title": "THE THEIS SOLUTION",
+   "page": "317"
+  },
+  {
+   "title": "LEAKY AQUIFERS",
+   "page": "320"
+  },
+  {
+   "title": "UNCONFINED AQUIFERS",
+   "page": "324"
+  },
+  {
+   "title": "AND PARTIAL PENETRATION",
+   "page": "327"
+  },
+  {
+   "title": "BOUNDED AQUIFERS",
+   "page": "330"
+  },
+  {
+   "title": "THE RESPONSE OF IDEAL AQUITARDS",
+   "page": "332"
+  },
+  {
+   "title": "THE REAL WORLD",
+   "page": "334"
+  },
+  {
+   "title": "HYDRAULIC CONDUCTIVITY",
+   "page": "335"
+  },
+  {
+   "title": "POROSITY",
+   "page": "337"
+  },
+  {
+   "title": "COMPRESSIBILITY",
+   "page": "337"
+  },
+  {
+   "title": "UNSATURATED CHARACTERISTIC CURVES",
+   "page": "339"
+  },
+  {
+   "title": "LOG-LOG TYPE-CURVE MATCHING",
+   "page": "343"
+  },
+  {
+   "title": "SEMILOG PLOTS",
+   "page": "347"
+  },
+  {
+   "title": "ADVANTAGES AND DISADVANTAGES OF PUMPING TESTS",
+   "page": "349"
+  },
+  {
+   "title": "FINITE-DIFFERENCE METHODS",
+   "page": "352"
+  },
+  {
+   "title": "FINITE-ELEMENT METHODS",
+   "page": "356"
+  },
+  {
+   "title": "MODEL CALIBRATION AND THE INVERSE PROBLEM",
+   "page": "356"
+  },
+  {
+   "title": "ANALOGY BETWEEN ELECTRICAL FLOW AND GROUNDWATER FLOW",
+   "page": "360"
+  },
+  {
+   "title": "RESISTANCE-CAPACITANCE NETWORK",
+   "page": "361"
+  },
+  {
+   "title": "COMPARISON OF ANALOG AND DIGITAL SIMULATION",
+   "page": "363"
+  },
+  {
+   "title": "SAFE YIELD AND OPTIMAL YIELD OF A GROUNDWATER BASIN",
+   "page": "364"
+  },
+  {
+   "title": "TRANSIENT HYDROLOGIC BUDGETS AND BASIN YIELD",
+   "page": "365"
+  },
+  {
+   "title": "MECHANISM OF LAND SUBSIDENCE",
+   "page": "370"
+  },
+  {
+   "title": "FIELD MEASUREMENT OF LAND SUBSIDENCE",
+   "page": "373"
+  },
+  {
+   "title": "NONREACTIVE CONSTITUENTS IN HOMOGENEOUS MEDIA",
+   "page": "389"
+  },
+  {
+   "title": "NONREACTIVE CONSTITUENTS IN HETEROGENEOUS MEDIA",
+   "page": "397"
+  },
+  {
+   "title": "TRANSPORT OF REACTIVE CONSTITUENTS",
+   "page": "402"
+  },
+  {
+   "title": "TRANSPORT IN FRACTURED MEDIA",
+   "page": "408"
+  },
+  {
+   "title": "NITROGEN",
+   "page": "413"
+  },
+  {
+   "title": "TRACE METALS",
+   "page": "416"
+  },
+  {
+   "title": "TRACE NONMETALS",
+   "page": "420"
+  },
+  {
+   "title": "ORGANIC SUBSTANCES",
+   "page": "424"
+  },
+  {
+   "title": "VELOCITY DETERMINATION",
+   "page": "426"
+  },
+  {
+   "title": "DISPERSIVITY",
+   "page": "430"
+  },
+  {
+   "title": "CHEMICAL PARTITIONING",
+   "page": "432"
+  },
+  {
+   "title": "LAND DISPOSAL OF SOLID WASTES",
+   "page": "434"
+  },
+  {
+   "title": "SEWAGE DISPOSAL ON LAND",
+   "page": "439"
+  },
+  {
+   "title": "AGRICULTURAL ACTIVITIES",
+   "page": "442"
+  },
+  {
+   "title": "PETROLEUM LEAKAGE AND SPILLS",
+   "page": "444"
+  },
+  {
+   "title": "DISPOSAL OF RADIOACTIVE WASTE",
+   "page": "447"
+  },
+  {
+   "title": "DEEP-WELL DISPOSAL OF LIQUID WASTES",
+   "page": "454"
+  },
+  {
+   "title": "OTHER SOURCES",
+   "page": "456"
+  },
+  {
+   "title": "MOHR-COULOMB FAILURE THEORY",
+   "page": "465"
+  },
+  {
+   "title": "LIMIT EQUILIBRIUM METHODS OF SLOPE STABILITY ANALYSIS",
+   "page": "467"
+  },
+  {
+   "title": "EFFECT OF GROUNDWATER CONDITIONS ON SLOPE STABILITY IN SOILS",
+   "page": "470"
+  },
+  {
+   "title": "EFFECT OF GROUNDWATER CONDITIONS ON SLOPE STABILITY IN ROCK",
+   "page": "472"
+  },
+  {
+   "title": "TYPES OF DAMS AND DAM FAILURES",
+   "page": "476"
+  },
+  {
+   "title": "SEEPAGE UNDER CONCRETE DAMS",
+   "page": "477"
+  },
+  {
+   "title": "GROUTING AND DRAINAGE OF DAM FOUNDATIONS",
+   "page": "479"
+  },
+  {
+   "title": "STEADY-STATE SEEPAGE THROUGH EARTH DAMS",
+   "page": "481"
+  },
+  {
+   "title": "TRANSIENT SEEPAGE THROUGH EARTH DAMS",
+   "page": "483"
+  },
+  {
+   "title": "HYDROGEOLOGIC IMPACT OF RESERVOIRS",
+   "page": "485"
+  },
+  {
+   "title": "A TUNNEL AS A STEADY-STATE OR TRANSIENT DRAIN",
+   "page": "488"
+  },
+  {
+   "title": "HYDROGEOLOGIC HAZARDS OF TUNNELING",
+   "page": "489"
+  },
+  {
+   "title": "PREDICTIVE ANALYSIS OF GROUNDWATER INFLOWS INTO TUNNELS",
+   "page": "490"
+  },
+  {
+   "title": "DRAINAGE AND DEWATER/NG OF EXCAVATIONS",
+   "page": "492"
+  },
+  {
+   "title": "PREDICTIVE ANALYSIS OF GROUNDWATER INFLOWS INTO EXCAVATIONS",
+   "page": "494"
+  },
+  {
+   "title": "HUBBERT-RUBEY THEORY OF OVERTHRUST FAULTING",
+   "page": "498"
+  },
+  {
+   "title": "EARTHQUAKE PREDICTION AND CONTROL",
+   "page": "500"
+  },
+  {
+   "title": "MIGRATION AND ACCUMULATION OF PETROLEUM",
+   "page": "503"
+  },
+  {
+   "title": "HYDRODYNAMIC ENTRAPMENT OF PETROLEUM",
+   "page": "504"
+  },
+  {
+   "title": "REGIONAL FLOW SYSTEMS AND PETROLEUM ACCUMULATIONS",
+   "page": "506"
+  },
+  {
+   "title": "IMPLICATIONS FOR PETROLEUM EXPLORATION",
+   "page": "507"
+  },
+  {
+   "title": "THERMAL REGIMES IN NATURAL GROUNDWATER FLOW SYSTEMS",
+   "page": "508"
+  },
+  {
+   "title": "GEOTHERMAL SYSTEMS",
+   "page": "510"
+  },
+  {
+   "title": "KARST AND CAVES",
+   "page": "513"
+  },
+  {
+   "title": "NATURAL SLOPE DEVELOPMENT",
+   "page": "515"
+  },
+  {
+   "title": "PLUVIAL PROCESSES",
+   "page": "516"
+  },
+  {
+   "title": "GLACIAL PROCESSES",
+   "page": "517"
+  },
+  {
+   "title": "GENESIS OF ECONOMIC MINERAL DEPOSITS",
+   "page": "519"
+  },
+  {
+   "title": "IMPLICATIONS FOR GEOCHEMICAL EXPLORATION",
+   "page": "521"
+  }
+ ]
+}

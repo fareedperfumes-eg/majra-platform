@@ -1,45 +1,23 @@
 code,doc
-254,
-260,260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص)
-258,258 NRCS NEH Part 630 Ch04 — Storm Rainfall Depth and Distribution (2019)
-10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١)
-259,259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998)
-257,257 NRCS NEH Part 630 Ch15 — Time of Concentration
-256,
-262,262 USBR Design of Small Dams (3rd ed.)
-265,265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012)
-107,107 — الجزء 3 قسم 2
-108,108 FHWA HDS-6 — الجزء 2
-110,**110**
-138,138 Mathematics for Machine Learning (Draft 2024-01-15)
-151,151-UFC-3-230-01-Water-Storage-and-Distribution-c3-1b137134.pdf
-156,**156**
-194,194 FGDC-STD-001-1998
-214,214 NISTIR 7796
-215,215 NISTIR 7749
-216,216 NIST AMS 100-10
-229,USBR DS-13(10) Chapter 10 Embankment Construction (2012)
-251,UFGS 03 30 00 Cast-In-Place Concrete (2026-11 · NAVFAC)
-252,UFGS 31 00 00 Earthwork (2023-08 · USACE)
-261,261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed)
-263,263 USBR Design of Small Canal Structures (1978)
-264,264 FHWA HDS-5 Hydraulic Design of Highway Culverts (3rd ed. 2012)
-266,266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design
-267,USBR-Erosion-and-Sedimentation-Manual-2006.pdf
-268,268 FEMA 64 — Guidelines for Investigating Chemical Process Incidents
-75,75 USBR Linings for Irrigation Canals (1976)
-79,79 HEC-20 — Stream Stability at Highway Structures
-93,**93**
-275,275 ER 1110-1-12 — Water Resources Policies and Authorities
-278,278 FAR — Parts 14·15·33·36·43·49 (مستخرج)
-277,277 FERC ch14 — Dam Safety Performance Monitoring Program
-174,WMO-168 Vol II §5.7.5.2 — Rainfall intensity or depth–duration–frequency (مستخرج ٣ صفحات)
-43,CEM Part II ch2 — Meteorology and Wave Climate (مصدر بيانات)
-39,39 Urban Drainage Design Manual — HEC-22 (الملف الكامل)
-249,"249 FEMA P-64 Federal Guidelines for Dam Safety: EAP (2013)"
-49,"49 HEC-RAS 6.6"
-319,"319 HEC-18 Fifth Edition (FHWA-HIF-12-003, Apr 2012).pdf"
-335,"BREAKING POINT — Wadi Derna Dams Assessment (World Bank 2023)"
+259,"259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998)"
+257,""
+260,"260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص)"
+254,""
+256,""
+265,"265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012)"
+262,"262 USBR Design of Small Dams (3rd ed.)"
+261,"261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed)"
+264,"264 FHWA HDS-5 Hydraulic Design of Highway Culverts (3rd ed. 2012)"
 281,"281 USDA FS Low-Water Crossings · 366 صفحة · 33,619,968 بايت"
+49,"49 HEC-RAS 6.6"
+249,"249 FEMA P-64 Federal Guidelines for Dam Safety: EAP (2013)"
 305,"USACE-ER-1105-2-100-Planning-Guidance-Notebook.pdf"
+268,"268 FEMA 64 — Federal Guidelines for Dam Safety: Emergency Action Planning for Dam Owners · أبريل 2004"
 300,"p758.pdf"
+335,"BREAKING POINT — Wadi Derna Dams Assessment (World Bank 2023)"
+275,"275 ER 1110-1-12 — Water Resources Policies and Authorities"
+277,"277 FERC ch14 — Dam Safety Performance Monitoring Program"
+79,"79 HEC-20 — Stream Stability at Highway Structures"
+258,"NEH Part 630 ch4 — Storm Rainfall Depth and Distribution (2019) (مصدر بيانات)"
+43,"CEM Part II ch2 — Meteorology and Wave Climate (مصدر بيانات)"
+10,"10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١)"

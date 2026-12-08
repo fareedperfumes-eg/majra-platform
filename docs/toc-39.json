@@ -1,0 +1,1086 @@
+{
+ "sections": [
+  {
+   "sec": "2.1",
+   "title": "Design Objectives",
+   "page": "2-1"
+  },
+  {
+   "sec": "2.2",
+   "title": "Design Approach",
+   "page": "2-1"
+  },
+  {
+   "sec": "2.3",
+   "title": "Data Requirements",
+   "page": "2-3"
+  },
+  {
+   "sec": "2.4",
+   "title": "Agency Coordination",
+   "page": "2-4"
+  },
+  {
+   "sec": "2.5",
+   "title": "Regulatory Considerations",
+   "page": "2-5"
+  },
+  {
+   "sec": "2.5.1",
+   "title": "Federal Regulations",
+   "page": "2-5"
+  },
+  {
+   "sec": "2.5.2",
+   "title": "State Regulations",
+   "page": "2-7"
+  },
+  {
+   "sec": "2.5.3",
+   "title": "Local Laws",
+   "page": "2-8"
+  },
+  {
+   "sec": "2.6",
+   "title": "Preliminary Concept Development",
+   "page": "2-9"
+  },
+  {
+   "sec": "2.6.1",
+   "title": "Base Map",
+   "page": "2-9"
+  },
+  {
+   "sec": "2.6.2",
+   "title": "Major vs. Minor Systems",
+   "page": "2-9"
+  },
+  {
+   "sec": "2.6.3",
+   "title": "Concept Plan",
+   "page": "2-9"
+  },
+  {
+   "sec": "2.6.4",
+   "title": "System Components",
+   "page": "2-10"
+  },
+  {
+   "sec": "2.6.4.1",
+   "title": "Stormwater Collection",
+   "page": "2-10"
+  },
+  {
+   "sec": "2.6.4.2",
+   "title": "Stormwater Conveyance",
+   "page": "2-11"
+  },
+  {
+   "sec": "2.6.4.3",
+   "title": "Stormwater Discharge Controls",
+   "page": "2-11"
+  },
+  {
+   "sec": "2.6.4.4",
+   "title": "Flood Water Relief",
+   "page": "2-12"
+  },
+  {
+   "sec": "2.6.5",
+   "title": "Special Considerations",
+   "page": "2-12"
+  },
+  {
+   "sec": "3.1",
+   "title": "Rainfall (Precipitation)",
+   "page": "3-1"
+  },
+  {
+   "sec": "3.1.1",
+   "title": "Constant Rainfall Intensity",
+   "page": "3-1"
+  },
+  {
+   "sec": "3.1.2",
+   "title": "Dynamic Rainfall (Hyetograph)",
+   "page": "3-1"
+  },
+  {
+   "sec": "3.1.3",
+   "title": "Synthetic Rainfall Events",
+   "page": "3-3"
+  },
+  {
+   "sec": "3.2",
+   "title": "Determination of Peak Flow Rates",
+   "page": "3-4"
+  },
+  {
+   "sec": "3.2.1",
+   "title": "Stochastic Methods",
+   "page": "3-4"
+  },
+  {
+   "sec": "3.2.2",
+   "title": "Rational Method",
+   "page": "3-5"
+  },
+  {
+   "sec": "3.2.2.1",
+   "title": "Runoff Coefficient",
+   "page": "3-5"
+  },
+  {
+   "sec": "3.2.2.2",
+   "title": "Rainfall Intensity",
+   "page": "3-8"
+  },
+  {
+   "sec": "3.2.2.3",
+   "title": "Time of Concentration",
+   "page": "3-8"
+  },
+  {
+   "sec": "3.2.3",
+   "title": "USGS Regression Equations",
+   "page": "3-16"
+  },
+  {
+   "sec": "3.2.3.1",
+   "title": "Rural Equations",
+   "page": "3-16"
+  },
+  {
+   "sec": "3.2.3.2",
+   "title": "Urban Equations",
+   "page": "3-16"
+  },
+  {
+   "sec": "3.2.4",
+   "title": "SCS (NRCS) Peak Flow Method",
+   "page": "3-18"
+  },
+  {
+   "sec": "3.3",
+   "title": "Development of Design Hydrographs",
+   "page": "3-25"
+  },
+  {
+   "sec": "3.3.1",
+   "title": "Unit Hydrograph Methods",
+   "page": "3-25"
+  },
+  {
+   "sec": "3.3.1.1",
+   "title": "Snyder Synthetic Unit Hydrograph",
+   "page": "3-25"
+  },
+  {
+   "sec": "3.3.1.2",
+   "title": "SCS (NRCS) Tabular Hydrograph",
+   "page": "3-26"
+  },
+  {
+   "sec": "3.3.1.3",
+   "title": "SCS (NRCS) Synthetic Unit Hydrograph",
+   "page": "3-32"
+  },
+  {
+   "sec": "3.3.2",
+   "title": "USGS Nationwide Urban Hydrograph",
+   "page": "3-35"
+  },
+  {
+   "sec": "4.1",
+   "title": "Design Frequency and Spread",
+   "page": "4-1"
+  },
+  {
+   "sec": "4.1.1",
+   "title": "Selection of Design Frequency and Design Spread",
+   "page": "4-1"
+  },
+  {
+   "sec": "4.1.2",
+   "title": "Selection of Check Storm and Spread",
+   "page": "4-3"
+  },
+  {
+   "sec": "4.2",
+   "title": "Surface Drainage",
+   "page": "4-3"
+  },
+  {
+   "sec": "4.2.1",
+   "title": "Hydroplaning",
+   "page": "4-4"
+  },
+  {
+   "sec": "4.2.2",
+   "title": "Longitudinal Slope",
+   "page": "4-4"
+  },
+  {
+   "sec": "4.2.3",
+   "title": "Cross (Transverse) Slope",
+   "page": "4-5"
+  },
+  {
+   "sec": "4.2.4",
+   "title": "Curb and Gutter",
+   "page": "4-6"
+  },
+  {
+   "sec": "4.2.5",
+   "title": "Roadside and Median Channels",
+   "page": "4-7"
+  },
+  {
+   "sec": "4.2.6",
+   "title": "Bridge Decks",
+   "page": "4-7"
+  },
+  {
+   "sec": "4.2.7",
+   "title": "Median Barriers",
+   "page": "4-8"
+  },
+  {
+   "sec": "4.2.8",
+   "title": "Impact Attenuators",
+   "page": "4-8"
+  },
+  {
+   "sec": "4.3",
+   "title": "Flow in Gutters",
+   "page": "4-8"
+  },
+  {
+   "sec": "4.3.1",
+   "title": "Capacity Relationship",
+   "page": "4-8"
+  },
+  {
+   "sec": "4.3.2",
+   "title": "Conventional Curb and Gutter Sections",
+   "page": "4-10"
+  },
+  {
+   "sec": "4.3.2.1",
+   "title": "Conventional Gutters of Uniform Cross Slope",
+   "page": "4-10"
+  },
+  {
+   "sec": "4.3.2.2",
+   "title": "Composite Gutter Sections",
+   "page": "4-11"
+  },
+  {
+   "sec": "4.3.2.3",
+   "title": "Conventional Gutters with Curved Sections",
+   "page": "4-15"
+  },
+  {
+   "sec": "4.3.3",
+   "title": "Shallow Swale Sections",
+   "page": "4-15"
+  },
+  {
+   "sec": "4.3.3.1",
+   "title": "V-Sections",
+   "page": "4-15"
+  },
+  {
+   "sec": "4.3.3.2",
+   "title": "Circular Sections",
+   "page": "4-24"
+  },
+  {
+   "sec": "4.3.4",
+   "title": "Flow in Sag Vertical Curves",
+   "page": "4-25"
+  },
+  {
+   "sec": "4.3.5",
+   "title": "Relative Flow Capacities",
+   "page": "4-25"
+  },
+  {
+   "sec": "4.3.6",
+   "title": "Gutter Flow Time",
+   "page": "4-26"
+  },
+  {
+   "sec": "4.4",
+   "title": "Drainage Inlet Design",
+   "page": "4-29"
+  },
+  {
+   "sec": "4.4.1",
+   "title": "Inlet Types",
+   "page": "4-29"
+  },
+  {
+   "sec": "4.4.2",
+   "title": "Characteristics and Uses of Inlets",
+   "page": "4-29"
+  },
+  {
+   "sec": "4.4.3",
+   "title": "Inlet Capacity",
+   "page": "4-30"
+  },
+  {
+   "sec": "4.4.3.2",
+   "title": "Factors Affecting Inlet Interception Capacity in Sag Locations",
+   "page": "4-38"
+  },
+  {
+   "sec": "4.4.3.3",
+   "title": "Comparison of Interception Capacity of Inlets on Grade",
+   "page": "4-38"
+  },
+  {
+   "sec": "4.4.4",
+   "title": "Interception Capacity of Inlets on Grade",
+   "page": "4-41"
+  },
+  {
+   "sec": "4.4.4.1",
+   "title": "Grate Inlets",
+   "page": "4-41"
+  },
+  {
+   "sec": "4.4.4.2",
+   "title": "Curb-Opening Inlets",
+   "page": "4-46"
+  },
+  {
+   "sec": "4.4.4.3",
+   "title": "Slotted Inlets",
+   "page": "4-51"
+  },
+  {
+   "sec": "4.4.4.4",
+   "title": "Combination Inlets",
+   "page": "4-52"
+  },
+  {
+   "sec": "4.4.5",
+   "title": "Interception Capacity of Inlets In Sag Locations",
+   "page": "4-56"
+  },
+  {
+   "sec": "4.4.5.1",
+   "title": "Grate Inlets in Sags",
+   "page": "4-56"
+  },
+  {
+   "sec": "4.4.5.2",
+   "title": "Curb-Opening Inlets",
+   "page": "4-59"
+  },
+  {
+   "sec": "4.4.5.3",
+   "title": "Slotted Inlets",
+   "page": "4-63"
+  },
+  {
+   "sec": "4.4.5.4",
+   "title": "Combination Inlets",
+   "page": "4-64"
+  },
+  {
+   "sec": "4.4.6",
+   "title": "Inlet Locations",
+   "page": "4-67"
+  },
+  {
+   "sec": "4.4.6.1",
+   "title": "Geometric Controls",
+   "page": "4-67"
+  },
+  {
+   "sec": "4.4.6.2",
+   "title": "Inlet Spacing on Continuous Grades",
+   "page": "4-67"
+  },
+  {
+   "sec": "4.4.6.3",
+   "title": "Flanking Inlets",
+   "page": "4-79"
+  },
+  {
+   "sec": "4.4.7",
+   "title": "Median, Embankment, and Bridge Inlets",
+   "page": "4-81"
+  },
+  {
+   "sec": "4.4.7.1",
+   "title": "Median and Roadside Ditch Inlets",
+   "page": "4-82"
+  },
+  {
+   "sec": "4.4.7.2",
+   "title": "Embankment Inlets",
+   "page": "4-87"
+  },
+  {
+   "sec": "4.5",
+   "title": "Grate Type Selection Considerations",
+   "page": "4-88"
+  },
+  {
+   "sec": "5.1",
+   "title": "Open Channel Flow Concepts",
+   "page": "5-1"
+  },
+  {
+   "sec": "5.1.1",
+   "title": "Energy",
+   "page": "5-1"
+  },
+  {
+   "sec": "5.1.2",
+   "title": "Specific Energy",
+   "page": "5-2"
+  },
+  {
+   "sec": "5.1.3",
+   "title": "Flow Classification",
+   "page": "5-2"
+  },
+  {
+   "sec": "5.1.4",
+   "title": "Hydraulic Jump",
+   "page": "5-4"
+  },
+  {
+   "sec": "5.1.5",
+   "title": "Manning's Equation",
+   "page": "5-4"
+  },
+  {
+   "sec": "5.1.6",
+   "title": "Flow in Bends",
+   "page": "5-7"
+  },
+  {
+   "sec": "5.1.7",
+   "title": "Shear Stress",
+   "page": "5-7"
+  },
+  {
+   "sec": "5.2",
+   "title": "Design Parameters",
+   "page": "5-11"
+  },
+  {
+   "sec": "5.2.1",
+   "title": "Discharge Frequency",
+   "page": "5-11"
+  },
+  {
+   "sec": "5.2.2",
+   "title": "Channel Geometry",
+   "page": "5-11"
+  },
+  {
+   "sec": "5.2.3",
+   "title": "Channel Slope",
+   "page": "5-11"
+  },
+  {
+   "sec": "5.2.4",
+   "title": "Freeboard",
+   "page": "5-12"
+  },
+  {
+   "sec": "5.3",
+   "title": "Stable Channel Design",
+   "page": "5-13"
+  },
+  {
+   "sec": "5.3.1",
+   "title": "Lining Materials",
+   "page": "5-13"
+  },
+  {
+   "sec": "5.3.2",
+   "title": "Stable Channel Design Procedure",
+   "page": "5-14"
+  },
+  {
+   "sec": "5.4",
+   "title": "Generalized Design Procedure for Roadside and Median Channels",
+   "page": "5-16"
+  },
+  {
+   "sec": "6.1",
+   "title": "Inlet Structures",
+   "page": "6-1"
+  },
+  {
+   "sec": "6.1.1",
+   "title": "Configuration",
+   "page": "6-1"
+  },
+  {
+   "sec": "6.1.2",
+   "title": "Location",
+   "page": "6-1"
+  },
+  {
+   "sec": "6.2",
+   "title": "Access Holes",
+   "page": "6-3"
+  },
+  {
+   "sec": "6.2.1",
+   "title": "Configuration",
+   "page": "6-3"
+  },
+  {
+   "sec": "6.2.2",
+   "title": "Chamber and Access Shaft",
+   "page": "6-3"
+  },
+  {
+   "sec": "6.2.3",
+   "title": "Frame and Cover",
+   "page": "6-5"
+  },
+  {
+   "sec": "6.2.4",
+   "title": "Steps",
+   "page": "6-5"
+  },
+  {
+   "sec": "6.2.5",
+   "title": "Channel and Bench",
+   "page": "6-6"
+  },
+  {
+   "sec": "6.2.6",
+   "title": "Access Hole Depth",
+   "page": "6-6"
+  },
+  {
+   "sec": "6.2.7",
+   "title": "Location and Spacing",
+   "page": "6-6"
+  },
+  {
+   "sec": "6.3",
+   "title": "Junction Chambers",
+   "page": "6-7"
+  },
+  {
+   "sec": "6.4",
+   "title": "Other Appurtenances",
+   "page": "6-7"
+  },
+  {
+   "sec": "6.4.1",
+   "title": "Transitions",
+   "page": "6-7"
+  },
+  {
+   "sec": "6.4.2",
+   "title": "Flow Splitters",
+   "page": "6-9"
+  },
+  {
+   "sec": "6.4.3",
+   "title": "Siphons",
+   "page": "6-10"
+  },
+  {
+   "sec": "6.4.4",
+   "title": "Flap Gates",
+   "page": "6-10"
+  },
+  {
+   "sec": "7.1",
+   "title": "Hydraulics of Storm Drainage Systems",
+   "page": "7-1"
+  },
+  {
+   "sec": "7.1.1",
+   "title": "Flow Type Assumptions",
+   "page": "7-1"
+  },
+  {
+   "sec": "7.1.2",
+   "title": "Open Channel vs. Pressure Flow",
+   "page": "7-1"
+  },
+  {
+   "sec": "7.1.3",
+   "title": "Hydraulic Capacity",
+   "page": "7-2"
+  },
+  {
+   "sec": "7.1.4",
+   "title": "Energy Grade Line/Hydraulic Grade Line",
+   "page": "7-7"
+  },
+  {
+   "sec": "7.1.5",
+   "title": "Storm Drain Outfalls",
+   "page": "7-8"
+  },
+  {
+   "sec": "7.1.6",
+   "title": "Energy Losses",
+   "page": "7-10"
+  },
+  {
+   "sec": "7.1.6.1",
+   "title": "Pipe Friction Losses",
+   "page": "7-10"
+  },
+  {
+   "sec": "7.1.6.2",
+   "title": "Exit Losses",
+   "page": "7-10"
+  },
+  {
+   "sec": "7.1.6.3",
+   "title": "Bend Losses",
+   "page": "7-11"
+  },
+  {
+   "sec": "7.1.6.4",
+   "title": "Transition Losses",
+   "page": "7-11"
+  },
+  {
+   "sec": "7.1.6.5",
+   "title": "Junction Losses",
+   "page": "7-15"
+  },
+  {
+   "sec": "7.1.6.6",
+   "title": "Inlet and Access Hole Losses: Approximate Method",
+   "page": "7-15"
+  },
+  {
+   "sec": "7.1.6.7",
+   "title": "FHWA Inlet and Access Hole Energy Loss",
+   "page": "7-16"
+  },
+  {
+   "sec": "7.2",
+   "title": "Design Guidelines and Considerations",
+   "page": "7-25"
+  },
+  {
+   "sec": "7.2.1",
+   "title": "Design Storm Frequency",
+   "page": "7-26"
+  },
+  {
+   "sec": "7.2.2",
+   "title": "Time of Concentration and Discharge",
+   "page": "7-26"
+  },
+  {
+   "sec": "7.2.3",
+   "title": "Maximum High Water",
+   "page": "7-28"
+  },
+  {
+   "sec": "7.2.4",
+   "title": "Minimum Velocity and Grades",
+   "page": "7-28"
+  },
+  {
+   "sec": "7.2.5",
+   "title": "Cover",
+   "page": "7-28"
+  },
+  {
+   "sec": "7.2.6",
+   "title": "Location",
+   "page": "7-29"
+  },
+  {
+   "sec": "7.2.7",
+   "title": "Run Length",
+   "page": "7-29"
+  },
+  {
+   "sec": "7.2.8",
+   "title": "Alignment",
+   "page": "7-30"
+  },
+  {
+   "sec": "7.3",
+   "title": "Maintenance Considerations",
+   "page": "7-30"
+  },
+  {
+   "sec": "7.4",
+   "title": "Preliminary Design Procedure",
+   "page": "7-30"
+  },
+  {
+   "sec": "7.5",
+   "title": "Energy Grade Line Evaluation Procedure",
+   "page": "7-34"
+  },
+  {
+   "sec": "7.6",
+   "title": "Storm Drain Design Example",
+   "page": "7-44"
+  },
+  {
+   "sec": "8.1",
+   "title": "Design Objectives",
+   "page": "8-2"
+  },
+  {
+   "sec": "8.2",
+   "title": "Issues Related to Storm Water Quantity Control Facilities",
+   "page": "8-2"
+  },
+  {
+   "sec": "8.2.1",
+   "title": "Release Timing",
+   "page": "8-2"
+  },
+  {
+   "sec": "8.2.2",
+   "title": "Safety",
+   "page": "8-3"
+  },
+  {
+   "sec": "8.2.3",
+   "title": "Maintenance",
+   "page": "8-3"
+  },
+  {
+   "sec": "8.3",
+   "title": "Storage Facility Types",
+   "page": "8-4"
+  },
+  {
+   "sec": "8.3.1",
+   "title": "Detention Facilities",
+   "page": "8-4"
+  },
+  {
+   "sec": "8.3.2",
+   "title": "Retention Facilities",
+   "page": "8-5"
+  },
+  {
+   "sec": "8.4",
+   "title": "Preliminary Design Computations",
+   "page": "8-6"
+  },
+  {
+   "sec": "8.4.1",
+   "title": "Estimating Required Storage",
+   "page": "8-6"
+  },
+  {
+   "sec": "8.4.1.1",
+   "title": "Hydrograph Method",
+   "page": "8-7"
+  },
+  {
+   "sec": "8.4.1.2",
+   "title": "Triangular Hydrograph Method",
+   "page": "8-7"
+  },
+  {
+   "sec": "8.4.1.3",
+   "title": "SCS Procedure",
+   "page": "8-7"
+  },
+  {
+   "sec": "8.4.2",
+   "title": "Estimating Peak Flow Reduction",
+   "page": "8-11"
+  },
+  {
+   "sec": "8.4.3",
+   "title": "Stage-Storage Relationship",
+   "page": "8-12"
+  },
+  {
+   "sec": "8.4.4",
+   "title": "Stage-Discharge Relationship (Performance Curve)",
+   "page": "8-20"
+  },
+  {
+   "sec": "8.4.4.1",
+   "title": "Orifices",
+   "page": "8-20"
+  },
+  {
+   "sec": "8.4.4.2",
+   "title": "Weirs",
+   "page": "8-23"
+  },
+  {
+   "sec": "8.4.4.3",
+   "title": "Discharge Pipes",
+   "page": "8-29"
+  },
+  {
+   "sec": "8.4.4.4",
+   "title": "Emergency Spillway",
+   "page": "8-30"
+  },
+  {
+   "sec": "8.4.4.5",
+   "title": "Infiltration",
+   "page": "8-36"
+  },
+  {
+   "sec": "8.4.4.6",
+   "title": "Composite Stage Discharge Curves",
+   "page": "8-37"
+  },
+  {
+   "sec": "8.5",
+   "title": "Generalized Routing Procedure",
+   "page": "8-37"
+  },
+  {
+   "sec": "8.6",
+   "title": "Water Budget",
+   "page": "8-49"
+  },
+  {
+   "sec": "8.7",
+   "title": "Land-Locked Retention",
+   "page": "8-51"
+  },
+  {
+   "sec": "9.1",
+   "title": "Introduction",
+   "page": "9-1"
+  },
+  {
+   "sec": "9.2",
+   "title": "Design Considerations",
+   "page": "9-1"
+  },
+  {
+   "sec": "9.2.1",
+   "title": "Location",
+   "page": "9-2"
+  },
+  {
+   "sec": "9.2.2",
+   "title": "Hydrology",
+   "page": "9-2"
+  },
+  {
+   "sec": "9.2.3",
+   "title": "Collection Systems",
+   "page": "9-3"
+  },
+  {
+   "sec": "9.2.4",
+   "title": "Station Types",
+   "page": "9-3"
+  },
+  {
+   "sec": "9.2.5",
+   "title": "Pump Types",
+   "page": "9-4"
+  },
+  {
+   "sec": "9.2.6",
+   "title": "Submergence",
+   "page": "9-6"
+  },
+  {
+   "sec": "9.2.7",
+   "title": "Water-Level Sensors",
+   "page": "9-7"
+  },
+  {
+   "sec": "9.2.8",
+   "title": "Pump Rate and Storage Volume",
+   "page": "9-7"
+  },
+  {
+   "sec": "9.2.9",
+   "title": "Power",
+   "page": "9-7"
+  },
+  {
+   "sec": "9.2.10",
+   "title": "Discharge System",
+   "page": "9-8"
+  },
+  {
+   "sec": "9.2.11",
+   "title": "Flap Gates and Valving",
+   "page": "9-8"
+  },
+  {
+   "sec": "9.2.12",
+   "title": "Trash Racks and Grit Chambers",
+   "page": "9-8"
+  },
+  {
+   "sec": "9.2.13",
+   "title": "Ventilation",
+   "page": "9-9"
+  },
+  {
+   "sec": "9.2.14",
+   "title": "Roof Hatches and Monorails",
+   "page": "9-9"
+  },
+  {
+   "sec": "9.2.15",
+   "title": "Equipment Certification and Testing",
+   "page": "9-9"
+  },
+  {
+   "sec": "9.2.16",
+   "title": "Monitoring",
+   "page": "9-9"
+  },
+  {
+   "sec": "9.2.17",
+   "title": "Hazardous Spills",
+   "page": "9-10"
+  },
+  {
+   "sec": "9.2.18",
+   "title": "Construction",
+   "page": "9-10"
+  },
+  {
+   "sec": "9.2.19",
+   "title": "Maintenance",
+   "page": "9-10"
+  },
+  {
+   "sec": "9.2.20",
+   "title": "Retrofitting Stations",
+   "page": "9-11"
+  },
+  {
+   "sec": "9.2.21",
+   "title": "Safety",
+   "page": "9-11"
+  },
+  {
+   "sec": "9.3",
+   "title": "Design Criteria",
+   "page": "9-11"
+  },
+  {
+   "sec": "9.3.1",
+   "title": "Station Type and Depth",
+   "page": "9-11"
+  },
+  {
+   "sec": "9.3.2",
+   "title": "Power",
+   "page": "9-12"
+  },
+  {
+   "sec": "9.3.3",
+   "title": "Discharge Head and System Curve",
+   "page": "9-12"
+  },
+  {
+   "sec": "9.3.4",
+   "title": "Main Pumps",
+   "page": "9-14"
+  },
+  {
+   "sec": "9.3.5",
+   "title": "Standby/Spare Pumps",
+   "page": "9-15"
+  },
+  {
+   "sec": "9.3.6",
+   "title": "Sump Pumps",
+   "page": "9-15"
+  },
+  {
+   "sec": "9.3.7",
+   "title": "Storage",
+   "page": "9-15"
+  },
+  {
+   "sec": "9.3.8",
+   "title": "Cycling Sequence and Volumes",
+   "page": "9-16"
+  },
+  {
+   "sec": "9.3.9",
+   "title": "Allowable High Water Elevation",
+   "page": "9-17"
+  },
+  {
+   "sec": "9.3.10",
+   "title": "Clearances",
+   "page": "9-17"
+  },
+  {
+   "sec": "9.3.11",
+   "title": "Intake System",
+   "page": "9-17"
+  }
+ ],
+ "chapters": [
+  {
+   "chapter": "1",
+   "title": "INTRODUCTION",
+   "page": "1-1"
+  },
+  {
+   "chapter": "2",
+   "title": "SYSTEM PLANNING",
+   "page": "2-1"
+  },
+  {
+   "chapter": "3",
+   "title": "URBAN HYDROLOGIC PROCEDURES",
+   "page": "3-1"
+  },
+  {
+   "chapter": "4",
+   "title": "PAVEMENT DRAINAGE",
+   "page": "4-1"
+  },
+  {
+   "chapter": "5",
+   "title": "ROADSIDE AND MEDIAN CHANNELS",
+   "page": "5-1"
+  },
+  {
+   "chapter": "6",
+   "title": "STRUCTURES",
+   "page": "6-1"
+  },
+  {
+   "chapter": "7",
+   "title": "STORM DRAINS",
+   "page": "7-1"
+  },
+  {
+   "chapter": "8",
+   "title": "DETENTION AND RETENTION FACILITIES",
+   "page": "8-1"
+  },
+  {
+   "chapter": "9",
+   "title": "PUMP STATIONS",
+   "page": "9-1"
+  }
+ ]
+}
