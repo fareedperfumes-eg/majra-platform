@@ -78,6 +78,37 @@ if (!argTarget || argTarget === "--all") {
       if (![...manCodes].some(c => c.replace(/^0+(?=\d)/, "") === nc)) phantom.set(nc, (phantom.get(nc) || 0) + 1);
     }
   }
+  // تقرير: رقم صفحة بلا شرطة على كود ترقيمه غير متصل — الرقم ده ترتيب ملف مش ترقيم مطبوع.
+  // القاعدة: رقم الصفحة لازم يكون مطبوعًا على الورقة؛ والحساب (pdf + offset) بيفشل بالظبط في الملفات دي.
+  const noPrintCodes = new Set();
+  {
+    const rows = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
+    for (const line of rows.slice(1)) {
+      if (!line.trim()) continue;
+      const cells = line.split(",");
+      const code = (cells[0] || "").trim().replace(/^0+(?=\d)/, "");
+      if (!code) continue;
+      // الكود اللي ترقيمه غير متصل أو فصل-صفحة: رقمه المطبوع فيه شرطة («ص 3-8»)، والرقم المجرد ترتيب ملف.
+      const np = (cells[14] || "").trim();
+      if (np === "بلا ترقيم متصل" || np === "فصل-صفحة") noPrintCodes.add(code);
+    }
+  }
+  const flatPages = [];
+  for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
+    const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
+    for (const card of doc.cards || []) {
+      const ref = String(card.source_ref || "");
+      const mc = /كود\s*([\d٠-٩]+)/.exec(ref);
+      if (!mc) continue;
+      const code = mc[1].replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/^0+(?=\d)/, "");
+      if (!noPrintCodes.has(code)) continue;
+      const mp = /ص\s*([^\s·]+)/.exec(ref);
+      if (!mp) continue;
+      if (mp[1].includes("-")) continue;
+      flatPages.push({ code, id: card.unit_id, page: mp[1], ref: ref.slice(0, 60) });
+    }
+  }
+  console.log(`تقرير صفحة-بلا-شرطة-على-بلا-ترقيم: ${flatPages.length}${flatPages.length ? " — " + flatPages.slice(0, 10).map(f => `${f.code}/${f.id} ص ${f.page}`).join(" · ") + (flatPages.length > 10 ? ` … و${flatPages.length - 10}` : "") : ""}`);
   // تقرير: نص بطاقة متكرر حرفيًا في بطاقة تانية — تصليح بطاقة مش بيمنع نسختها.
   // المقارنة على النص المطبَّع (حروف بس، بلا تشكيل ولا علامات) عشان النسخة اللي بفارق فاصلة تبان.
   const norm = (t) => String(t || "").replace(/[\u064B-\u0652\u0640]/g, "").replace(/[^\p{L}\p{N}]/gu, "").trim();
