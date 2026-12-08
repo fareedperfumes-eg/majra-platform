@@ -214,7 +214,7 @@
 | 170 | 170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf |  | PDF = المطبوع + 8 | ص20 = PDF 28 · ص22 = PDF 30 · ص23 = PDF 31 · PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | متحقق | library |
 | 172 | 172 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 | 173 | WMO-168-Vol-I-Guide-to-Hydrological-Practices.pdf |  |  |  | غير متحقق | library |
-| 174 | WMO-168 Vol II §5.7.5.2 — Rainfall intensity or depth–duration–frequency (مستخرج ٣ صفحات) | II.5 — التكرار والشدة والمدة | PDF = المطبوع + 152 | PDF 172 = II.5-20 · PDF 173 = II.5-21 · PDF 174 = II.5-22 (الترقيم من ترويسة الصفحة) | متحقق | writer |
+| 174 | WMO-168 Vol II §5.7.5.2 — Rainfall intensity or depth–duration–frequency (مستخرج ٣ صفحات) | الباب II.5 — التكرار والشدة والمدة | PDF = المطبوع + 152 | PDF 172 = II.5-20 · PDF 173 = II.5-21 · PDF 174 = II.5-22 (الترقيم من ترويسة الصفحة) | متحقق | writer |
 | 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf | ٣ أجزاء: PDF ١٦٦–١٧٢ · PDF ١٧٣–١٨٢ · PDF ١٨٣–٢٠٤ | PDF = المطبوع + 152 | PDF 173 = II.5-21 · 182 = II.5-30 · 200 = II.5-48 · 204 = II.5-52 — خمس نقاط | جزئي | library |
 | 175 | NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf |  |  |  | غير متحقق | library |
 | 176 | NRCS-NEH-Part634-Ch3-Hydrokinetics-2022.pdf |  | نفس الحالة | نفس الحالة | متحقق | library |
@@ -262,21 +262,21 @@
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٦ | PDF = المطبوع + 63 | PDF 64 = ٦-١ | متحقق | library |
 | 262 | 262 USBR Design of Small Dams (3rd ed.) | PDF 292 | — (مطوية) | صفحة غير مرقّمة، هي سبب تحوّل +45 → +44 | متحقق | library |
-| 262 | 262 USBR Design of Small Dams (3rd ed.) | Ch 6 حتى PDF 291 | PDF = المطبوع + 45 | PDF 285 = 240 · 287 = 242 · 289 = 244 | غير متحقق | library |
-| 262 | 262 USBR Design of Small Dams (3rd ed.) | من PDF 293 | PDF = المطبوع + 44 | PDF 294 = 250 · 302 = 258 · 316 = 272 | غير متحقق | library |
+| 262 | 262 USBR Design of Small Dams (3rd ed.) | الباب 6 | PDF = المطبوع + 45 | PDF 285 = 240 · 287 = 242 · 289 = 244 · الحد: حتى PDF 291 | غير متحقق | library |
+| 262 | 262 USBR Design of Small Dams (3rd ed.) | الباب 6 | PDF = المطبوع + 44 | PDF 294 = 250 · 302 = 258 · 316 = 272 · الحد: من PDF 293 | غير متحقق | library |
 | 263 | 263 USBR Design of Small Canal Structures (1978) | الكتاب كله | PDF = المطبوع + 23 | PDF 24 = 1 · 42 = 19 · 436 = 413 · 454 = 431 | متحقق | library |
 | 263 | USBR-Design-of-Small-Canal-Structures-1978.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
 | 264 | 264 FHWA HDS-5 Hydraulic Design of Highway Culverts (3rd ed. 2012) | Ch 2 Design Considerations | PDF = المطبوع + 62 | PDF 63 = 2.1 · 80 = 2.18 · 81 = 2.19 · 82 = 2.20 | متحقق | library |
 | 264 | 264 FHWA HDS-5 Hydraulic Design of Highway Culverts (3rd ed. 2012) | Ch 3 Culvert Hydraulic Design | PDF = المطبوع + 82 | PDF 83 = 3.1 · 126 = 3.44 | متحقق | library |
 | 264 | FHWA-HDS-5-Hydraulic-Design-of-Highway-Culverts-3rd-Ed-2012.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 3 | PDF = المطبوع + 70 | PDF 71 = 3.1 · 88 = 3.18 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 6 | PDF = المطبوع + 136 | PDF 137 = 6.1 · 160 = 6.24 · 165 = 6.29 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 7 | PDF = المطبوع + 166 | PDF 167 = 7.1 · 205 = 7.39 · 210 = 7.44 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 4 | PDF = المطبوع + 88 | PDF 89 = 4.1 · 100 = 4.12 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 5 | PDF = المطبوع + 130 | PDF 131 = 5.1 · 136 = 5.6 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 8 | PDF = المطبوع + 214 | PDF 215 = 8.1 · 237 = 8.23 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 9 | PDF = المطبوع + 238 | PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19 | متحقق | library |
-| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 10 | PDF = المطبوع + 258 | PDF 259 = 10.1 · 278 = 10.20 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 3 | PDF = المطبوع + 70 | PDF 71 = 3.1 · 88 = 3.18 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 6 | PDF = المطبوع + 136 | PDF 137 = 6.1 · 160 = 6.24 · 165 = 6.29 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 7 | PDF = المطبوع + 166 | PDF 167 = 7.1 · 205 = 7.39 · 210 = 7.44 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 4 | PDF = المطبوع + 88 | PDF 89 = 4.1 · 100 = 4.12 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 5 | PDF = المطبوع + 130 | PDF 131 = 5.1 · 136 = 5.6 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 8 | PDF = المطبوع + 214 | PDF 215 = 8.1 · 237 = 8.23 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 9 | PDF = المطبوع + 238 | PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19 | متحقق | library |
+| 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | الباب 10 | PDF = المطبوع + 258 | PDF 259 = 10.1 · 278 = 10.20 | متحقق | library |
 | 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن | غير مقاس بعد | بلا قياس — هوية الملف مؤجلة | غير متحقق | library |
 | 266 | 266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design | الكتاب كله | غير مقاس | — | متحقق | library |
 | 266 | FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
