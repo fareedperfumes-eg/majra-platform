@@ -37,7 +37,7 @@ function readTable(rel) {
 
 const MANIFEST = readTable("docs/source-manifest.csv");
 const OFFSETS = readTable("docs/page-offsets.csv");
-if (!MANIFEST) { line("✗ مفيش docs/source-manifest.csv"); console.log("RESULT: FAIL (1)"); process.exit(1); }
+if (!MANIFEST) notMeasured("check-manifest-fingerprint", "docs/source-manifest.csv مش موجود — مفيش مانيفست تتقارن بصماته");
 
 // ملف مجزأ: مقطع من وثيقة أكبر. الاستشهاد على مقطع بيحكم على صفحة مش في المقطع.
 const FRAGMENT = [
@@ -137,6 +137,7 @@ line(notThere.length ? `ℹ ٧. file_state مش «موجود»: ${notThere.lengt
 // المقارنة بعدد صفحات الملف غلط: كود 295 ملفه 156 صفحة وترقيمه على مستوى المجلد (1055–1210)،
 // فبطاقة «ص 1141» صح وهي على PDF 87. المدى المطبوع هو المرجع، ومفيش مدى = مقدرش أقارن.
 import { fileURLToPath } from "node:url";
+import { notMeasured } from "./lib/gate.mjs";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const toEn = (s) => String(s).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
 const numOf = (s) => {

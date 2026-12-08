@@ -10,6 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = process.cwd();
 const SELF = "scripts/check-manifest-measured-sha.mjs";
@@ -22,7 +23,9 @@ const csv = (t) => t.replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim(
   o.push(c); return o;
 });
 
-const man = csv(fs.readFileSync(path.join(ROOT, "docs/library-manifest.csv"), "utf8"));
+const MAN = path.join(ROOT, "docs/library-manifest.csv");
+if (!fs.existsSync(MAN)) notMeasured("check-manifest-measured-sha", "docs/library-manifest.csv مش موجود — مفيش صفوف تتقارن بالبصمات المقيسة");
+const man = csv(fs.readFileSync(MAN, "utf8"));
 const mh = man[0].map((x) => x.trim());
 const mi = { code: mh.indexOf("code"), file: mh.indexOf("file"), sha: mh.indexOf("sha256"), pages: mh.indexOf("pages") };
 
@@ -55,6 +58,7 @@ for (const r of man.slice(1)) {
   if (!set) { unverified += 1; continue; }
   if (set.has(sha)) ok += 1; else mismatch.push({ code, sha: sha.slice(0, 12), measured: [...set].map((x) => x.slice(0, 12)) });
 }
+if (!measured.size) notMeasured("check-manifest-measured-sha", "مفيش ولا ملف بصمات مقيسة في docs/ — كل صفوف المانيفست unverified، و«مطابق صفر» مش نتيجة");
 const total = ok + unverified + mismatch.length + noSha;
 
 const bfile = path.join(ROOT, BASELINE);

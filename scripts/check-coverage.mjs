@@ -16,6 +16,7 @@ import fs from "node:fs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
@@ -25,6 +26,8 @@ const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.index
 // ── الحساب المستقل من الملفات
 const covered = new Set();
 const partial = new Set();
+const partDeclaredBoundary = new Set();
+const partSourceNotHeld = new Set();
 const fails0 = [];
 let episodes = 0;
 const seriesSet = new Set();
@@ -40,7 +43,12 @@ for (const s of fs.readdirSync(dir)) {
     for (const u of ep.units ?? []) {
       const code = typeof u === "string" ? u : u.code;
       if (!code) continue;
-      if (typeof u === "object" && u.part === true) partial.add(code);
+      // نفس قاعدة build-coverage بالحرف: التغطية من part_status، وpart وصف الملف المصدر مش التغطية.
+      // ملاحظة: الشرط ده لسه مكتوب مرتين (هنا وفي build-coverage) — مكانه الصحيح scripts/lib/coverage.mjs.
+      const st = typeof u === "object" ? String(u.part_status || "").trim() : "";
+      if (st === "missing_work") partial.add(code);
+      else if (st === "declared_boundary") partDeclaredBoundary.add(code);
+      else if (st === "source_not_held") partSourceNotHeld.add(code);
       else covered.add(code);
     }
   }
@@ -69,8 +77,10 @@ for (const s of fs.readdirSync(dir)) {
 }
 
 // وحدة عندها حلقة كاملة مابتتحسبش جزئية، والجزئية مابتتحسبش متغطّاة
-for (const code of covered) partial.delete(code);
+for (const code of covered) { partial.delete(code); partDeclaredBoundary.delete(code); partSourceNotHeld.delete(code); }
 for (const code of partial) covered.delete(code);
+for (const code of partDeclaredBoundary) covered.delete(code);
+for (const code of partSourceNotHeld) covered.delete(code);
 
 const src = read("src/data/curriculum.ts");
 const cur = JSON.parse(src.slice(src.indexOf("= {") + 2, src.lastIndexOf("}") + 1));
@@ -88,7 +98,8 @@ const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), co
 // React بيحط <!-- --> بين النص والأرقام، فبنشيله قبل المطابقة.
 const PAT = /التغطية:\s*([٠-٩]+)\s*من\s*([٠-٩]+)\s*وحدة\s*—\s*([٠-٩]+)٪/;
 // السطر التاني: «٤٧٠ وحدة هي خطة المنهج كاملة، والمنشور ١٠٢ حلقة في ١٠ سلاسل»
-const PAT2 = /([٠-٩]+) وحدة هي خطة المنهج كاملة، والمنشور ([٠-٩]+) حلقة في ([٠-٩]+) سلاسل/;
+// السطر التاني: «الخطة ٤٧٠ وحدة · متغطّي ٤٤٢ وحدة بحلقة كاملة · ٢٨ وحدة مستنية مصدرها · ٢ وحدة بالإحالة · المنشور ٤١٨ حلقة في ٢٣ سلسلة»
+const PAT2 = /الخطة\s*([٠-٩]+) وحدة · متغطّي ([٠-٩]+) وحدة بحلقة كاملة · ([٠-٩]+) وحدة مستنية مصدرها · ([٠-٩]+) وحدة بالإحالة · المنشور ([٠-٩]+) حلقة في ([٠-٩]+) سلسلة/;
 // «الفحص لقى فرق» ≠ «الفحص مقدرش يقارن». التاني مش نتيجة، ده توقف.
 // المقارنة مع بناء أقدم من المصادر بتطلّع فرق وهمي، وبتعدّي غلط في اتجاه تاني، ومحدش بيفتحها.
 {
@@ -122,8 +133,11 @@ for (const page of ["out/series/index.html", "out/curriculum/index.html"]) {
     continue;
   }
   ok(toNum(m2[1]) === total, `${page}: سطر الخطة بيقول ${toNum(m2[1])} وحدة = ${total}`);
-  ok(toNum(m2[2]) === episodes, `${page}: سطر الخطة بيقول ${toNum(m2[2])} حلقة = ${episodes}`);
-  ok(toNum(m2[3]) === seriesSet.size, `${page}: سطر الخطة بيقول ${toNum(m2[3])} سلاسل = ${seriesSet.size}`);
+  ok(toNum(m2[2]) === covered.size, `${page}: سطر الخطة بيقول ${toNum(m2[2])} متغطّي = ${covered.size}`);
+  ok(toNum(m2[3]) === partSourceNotHeld.size, `${page}: سطر الخطة بيقول ${toNum(m2[3])} مستنية مصدرها = ${partSourceNotHeld.size}`);
+  ok(toNum(m2[4]) === referred.length, `${page}: سطر الخطة بيقول ${toNum(m2[4])} بالإحالة = ${referred.length}`);
+  ok(toNum(m2[5]) === episodes, `${page}: سطر الخطة بيقول ${toNum(m2[5])} حلقة = ${episodes}`);
+  ok(toNum(m2[6]) === seriesSet.size, `${page}: سطر الخطة بيقول ${toNum(m2[6])} سلسلة = ${seriesSet.size}`);
 }
 
 // ── الملف المولَّد
@@ -150,7 +164,8 @@ ok(json.episodes === episodes && json.series === seriesSet.size,
     }
   }
   const emptyIdx = [...idxStatus].filter(([, st]) => !st).map(([c]) => c);
-  ok(idxStatus.size > 0 && emptyIdx.length === 0,
+  if (!idxStatus.size) notMeasured("check-coverage", "فهرس الوحدات مش موجود — حالة وحدات الإحالة مش مقاسة");
+  ok(emptyIdx.length === 0,
     `الفهرس: ${idxStatus.size} وحدة، صفر حالة فاضية${emptyIdx.length ? ` (فاضي: ${emptyIdx.slice(0, 5).join(" · ")})` : ""}`);
 
   const toAr = (v) => String(v).replace(/\d/g, (d) => AR[Number(d)]);

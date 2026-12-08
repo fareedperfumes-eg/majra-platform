@@ -3,6 +3,7 @@
 // اللي بتعمله: الدين ميتوسعش (أي كود جديد = FAIL)، وبيقل لوحده كل ما حد يصلح واحد.
 import fs from "node:fs";
 import path from "node:path";
+import { notMeasured } from "./lib/gate.mjs";
 const ROOT = process.cwd();
 const csv = (t) => t.replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim()).map((l) => {
   const o = []; let c = "", q = false;
@@ -11,10 +12,14 @@ const csv = (t) => t.replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim(
     else if (ch === '"') q = true; else if (ch === ",") { o.push(c); c = ""; } else c += ch; }
   o.push(c); return o;
 });
-const rows = csv(fs.readFileSync(path.join(ROOT, "docs/page-number-map.csv"), "utf8"));
+const MAP = path.join(ROOT, "docs/page-number-map.csv");
+if (!fs.existsSync(MAP)) notMeasured("check-offset-kind", "docs/page-number-map.csv مش موجود — مفيش صفوف تتقارن");
+const rows = csv(fs.readFileSync(MAP, "utf8"));
+if (!rows.length) notMeasured("check-offset-kind", "docs/page-number-map.csv فاضي — مفيش ترويسة ولا صفوف");
 const head = rows[0].map((x) => x.trim());
 const I = (n) => head.indexOf(n);
 const iCode = I("code"), iKind = I("offset_kind"), iShape = I("shape"), iStyle = I("number_style");
+for (const [n, i] of [["code", iCode], ["offset_kind", iKind]]) if (i < 0) notMeasured("check-offset-kind", `عمود ${n} مش في ترويسة page-number-map.csv — الشكل اتغيّر ومفيش قياس`);
 const bad = new Set();
 for (const r of rows.slice(1)) {
   const code = String(r[iCode] || "").trim();

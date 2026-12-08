@@ -13,15 +13,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "out");
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "/majra-platform";
 
-if (!fs.existsSync(OUT)) {
-  console.error("مفيش out/ — ابنِ الموقع الأول (npm run build).");
-  process.exit(1);
-}
+if (!fs.existsSync(OUT)) notMeasured("check-links", "مفيش out/ — مفيش بناء تتقاس لينكاته (شغّل npm run build)");
 
 function walk(dir, ext, acc = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

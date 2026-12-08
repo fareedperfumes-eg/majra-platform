@@ -14,6 +14,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const WATCH_DIRS = [path.join(ROOT, "public/data/encyclopedia")];
@@ -39,6 +40,7 @@ const snapshot = () => {
 };
 
 const before = snapshot();
+if (!before.size) notMeasured("check-build-fresh", "مفيش ولا ملف مولَّد في المسارات المراقبة — مفيش حاجة تتقارن بتوليد المحتوى");
 execFileSync(process.execPath, [path.join(ROOT, "scripts/build-encyclopedia.mjs")], { cwd: ROOT, stdio: "pipe" });
 const after = snapshot();
 

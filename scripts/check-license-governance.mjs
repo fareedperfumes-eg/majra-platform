@@ -6,11 +6,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { readCsvObjects } from "./lib/csv.mjs";
 import { loadGovernance, compareManifest, OPEN_CLAIM, PUBLISH_SAFE, FAIL_ON_MISSING_GOVERNING_ROW, isKnownClass } from "./lib/license-governance.mjs";
+import { notMeasured } from "./lib/gate.mjs";
 
 const root = process.cwd();
 let fail = 0;
 const line = (s) => console.log(s);
 
+if (!fs.existsSync(path.join(root, "docs/license-governor-464.csv"))) notMeasured("check-license-governance", "docs/license-governor-464.csv مش موجود — مفيش حاكم تتقارن بيه الحقوق");
 const gov = loadGovernance(root);
 line(`الحاكم: ${path.relative(root, gov.path)} · ${gov.rows} صف · ${gov.byCode.size} كود بعد الطي · بصمة ${gov.shaOk ? "OK" : "مش مطابقة"}`);
 if (!gov.shaOk) { fail += 1; line(`FAIL ٠. بصمة الحاكم اتغيرت (${gov.sha}) — سجّل البصمة الجديدة في scripts/lib/license-governance.mjs بعد مراجعة الفرق`); }

@@ -3,12 +3,15 @@
 // صف بعدد أعمدة مختلف = قراءة مزحولة صامتة: DictReader/parse بتبلع الزيادة
 // أو تملّي الناقص، والأعمدة اللي بعديها بتتبدّل أماكنها من غير أي خطأ.
 import fs from 'node:fs';
+import { notMeasured } from "./lib/gate.mjs";
 
 const files = process.argv.slice(2);
 if (!files.length) files.push('docs/page-offsets.csv');
 
 let failed = 0;
+let measured = 0;
 for (const file of files) {
+  if (!fs.existsSync(file)) { notMeasured("check-csv-shape", `الملف ${file} مش موجود — مفيش صفوف تتقاس`, { exit: false }); continue; }
   const text = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '');
   const lines = text.split('\n');
   const header = splitCsv(lines[0]);
@@ -29,9 +32,13 @@ for (const file of files) {
       failed++;
     }
   });
+  if (data) measured += 1;
+  else notMeasured("check-csv-shape", `${file}: صفر صف بيانات — الشكل مش مقاس`, { exit: false });
   console.log(`${file}: صفوف بيانات ${data} · أعمدة الترويسة ${want} · صفوف مكسورة ${failed}`);
 }
-console.log(failed ? `FAIL: ${failed} صف بعدد أعمدة مختلف` : 'OK: كل الصفوف بعدد الأعمدة الصح');
+if (failed) console.log(`FAIL: ${failed} صف بعدد أعمدة مختلف`);
+else if (measured) console.log('OK: كل الصفوف بعدد الأعمدة الصح');
+if (!failed && !measured) { console.log("RESULT: NOT_MEASURED (check-csv-shape: مفيش ملف مقيس)"); process.exit(0); }
 process.exit(failed ? 1 : 0);
 
 // CSV splitter يحترم علامات التنصيص

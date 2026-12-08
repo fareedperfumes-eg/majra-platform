@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
+import { notMeasured } from "./lib/gate.mjs";
 const ROOT = process.cwd();
 // --explain <كود>... يطبع كل بطاقة على الأكواد دي: نتيجتها وسببها بالنص.
 const EXPLAIN = process.argv.slice(2).filter((a) => /^\d+$/.test(a));
@@ -71,6 +72,7 @@ const romanToInt = (t) => { const s = (t || "").toLowerCase(); if (!/^[ivxlcdm]+
 // «16أ-1» في البطاقة = «16A-1» في الوثيقة: الألف بعد رقم بتتقرا A، وإلا المرجع بيبقى صفر مدى.
 const normPre = (v) => (v || "").replace(/[\u2013\u2014\u2212]/g, "-").replace(/(\d+)-(\d+)-\1-(\d+)/g, "$1-$2").replace(/(?<=\d)[\u0623\u0625\u0622]/g, "A").replace(/\s+/g, "");
 const edgeOf = (v) => { const m = /^(.*?)(\d+)$/.exec((v || "").trim()); return m ? { pre: normPre(m[1]).replace(/\./g, "-"), n: +m[2] } : null; };
+if (!fs.existsSync(path.join(ROOT, "docs/page-offsets.csv"))) notMeasured("check-offset-range", "docs/page-offsets.csv مش موجود — مفيش صفوف إزاحة تتقاس");
 const GOV_LINES = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
 const GOV_H = parseCsvLine(GOV_LINES[0]);
 // العمود بالاسم، مش برقمه — الرقم بيتزح مع كل عمود جديد (كان بيقرا offset_evidence كمفتاح).

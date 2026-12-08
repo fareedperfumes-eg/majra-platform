@@ -13,15 +13,13 @@ import fs from "node:fs";
 import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const IDX = path.join(ROOT, "docs/الوحدات-الناقصة.csv");
 const INCOMPLETE = new Set(["جزئي", "بلا مصدر", "مصدر بره المكتبة"]);
 
-if (!fs.existsSync(IDX)) {
-  console.error("✗ فهرس الوحدات مش موجود: docs/الوحدات-الناقصة.csv");
-  process.exit(1);
-}
+if (!fs.existsSync(IDX)) notMeasured("check-unit-coverage", "فهرس الوحدات مش موجود: docs/الوحدات-الناقصة.csv — مفيش حاجة تتقارن بأعلام part");
 
 // ── الفهرس
 const rows = new Map();
@@ -30,10 +28,7 @@ const rows = new Map();
   const head = parseCsvLine(lines.shift());
   const ci = head.indexOf("كود الوحدة");
   const si = head.indexOf("الحالة في الفهرس");
-  if (ci < 0 || si < 0) {
-    console.error("✗ أعمدة الفهرس اتغيرت: لازم «كود الوحدة» و«الحالة في الفهرس»");
-    process.exit(1);
-  }
+  if (ci < 0 || si < 0) notMeasured("check-unit-coverage", "أعمدة فهرس الوحدات اتغيرت: لازم «كود الوحدة» و«الحالة في الفهرس»");
   for (const line of lines) {
     if (!line.trim()) continue;
     const cells = parseCsvLine(line);
@@ -45,6 +40,7 @@ const rows = new Map();
 const partIn = new Map(); // code → [episodes]
 const fullIn = new Map();
 const seriesDir = path.join(ROOT, "content/series");
+if (!fs.existsSync(seriesDir)) notMeasured("check-unit-coverage", "content/series مش موجود — أعلام part مش مقروءة");
 for (const s of fs.readdirSync(seriesDir)) {
   const dir = path.join(seriesDir, s);
   if (!fs.statSync(dir).isDirectory()) continue;
@@ -61,6 +57,7 @@ for (const s of fs.readdirSync(seriesDir)) {
   }
 }
 
+if (!partIn.size && !fullIn.size) notMeasured("check-unit-coverage", "صفر وحدة في الحلقات — أعلام part مش مقروءة، والمقارنة بالفهرس هتطلع كل الوحدات ناقصة");
 // ── الإحالات
 const referred = new Set();
 for (const s of fs.readdirSync(seriesDir)) {

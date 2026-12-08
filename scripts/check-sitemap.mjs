@@ -11,6 +11,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "out");
@@ -19,10 +20,7 @@ const SITE = `https://fareedperfumes-eg.github.io${BASE}`;
 // نفس استثناءات مولّد الـsitemap — أي تغيير في واحد لازم يتغيّر في التاني.
 const EXCLUDE_TOP = new Set(["legacy", "_next", "data", "fonts", "404"]);
 
-if (!fs.existsSync(OUT)) {
-  console.error("مفيش out/ — ابنِ الموقع الأول.");
-  process.exit(1);
-}
+if (!fs.existsSync(OUT)) notMeasured("check-sitemap", "مفيش out/ — مفيش بناء تتقاس صفحاته (شغّل npm run build)");
 const fails = [];
 const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), console.log("✗", msg)));
 

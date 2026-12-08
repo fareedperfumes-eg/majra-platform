@@ -10,6 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = process.cwd();
 const SELF = "scripts/check-rule-obligation-wording.mjs";
@@ -21,6 +22,7 @@ const OBLIGATION = /يجب|لا يجوز|يمنع|مسموح|(?:ال)?حد\s*(?:
 const vols = fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d));
 const offenders = [];
 const byVol = new Map();
+const unreadable = [];
 let rules = 0;
 for (const v of vols.sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)))) {
   const vd = path.join(ROOT, "content/encyclopedia", v);
@@ -28,7 +30,7 @@ for (const v of vols.sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)))) {
     const f = path.join(vd, ch, "cards.json");
     if (!fs.existsSync(f)) continue;
     let doc;
-    try { doc = JSON.parse(fs.readFileSync(f, "utf8")); } catch { console.log(`NOMES ${v}/${ch}. cards.json مش مقروء`); continue; }
+    try { doc = JSON.parse(fs.readFileSync(f, "utf8")); } catch { unreadable.push(`${v}/${ch}`); console.log(`NOMES ${v}/${ch}. cards.json مش مقروء`); continue; }
     for (const c of doc.cards || []) {
       if (String(c.type || "").trim() !== "rule") continue;
       rules += 1;
@@ -38,6 +40,8 @@ for (const v of vols.sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)))) {
     }
   }
 }
+if (unreadable.length) notMeasured("check-rule-obligation-wording", `ملفات بطاقات مش مقروءة — السقف مش هيتقاس على كل المجلدات`, { count: unreadable.length, sample: unreadable });
+if (!rules) notMeasured("check-rule-obligation-wording", "صفر بطاقة rule مقروءة — البوابة ماقاستش حاجة");
 const cur = offenders.sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
 const bfile = path.join(ROOT, BASELINE);
 const base = fs.existsSync(bfile)

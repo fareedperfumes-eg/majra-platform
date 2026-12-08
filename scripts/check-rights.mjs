@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ALLOWED = new Set(["own", "public-domain", "licensed"]);
@@ -46,6 +47,8 @@ const str = (b, key) => {
   return m ? m[1] : null;
 };
 
+for (const f of ["src/data/sources.ts", "src/data/volumes.ts"]) if (!fs.existsSync(path.join(ROOT, f))) notMeasured("check-rights", `${f} مش موجود — الحقوق مش مقاسة`);
+
 // سجل المصادر
 const sources = new Map();
 for (const b of blocks("src/data/sources.ts")) {
@@ -63,8 +66,11 @@ for (const b of blocks("src/data/volumes.ts")) {
   volumes.push({ id, file: str(b, "file"), srcId: str(b, "srcId") });
 }
 
+if (!sources.size) notMeasured("check-rights", "سجل المصادر src/data/sources.ts مش مقروء — كل مجلد هيطلع «srcId مش موجود»");
+if (!volumes.length) notMeasured("check-rights", "src/data/volumes.ts مش مقروء — صفر مجلد يتفحص");
 // الملفات على الديسك
 const dir = path.join(ROOT, "public/files");
+if (!fs.existsSync(dir)) notMeasured("check-rights", "public/files مش موجود — اتجاه «ملف بلا سجل حقوق» مش مقاس", { exit: false });
 const onDisk = fs.existsSync(dir)
   ? fs.readdirSync(dir).filter((f) => fs.statSync(path.join(dir, f)).isFile())
   : [];

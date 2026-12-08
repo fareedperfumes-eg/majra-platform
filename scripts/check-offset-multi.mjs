@@ -5,12 +5,17 @@
 import fs from "node:fs";
 import path from "node:path";
 import { parseCsvLine } from "./lib/csv.mjs";
+import { notMeasured } from "./lib/gate.mjs";
 
 const ROOT = process.cwd();
-const raw = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "");
+const CSV = path.join(ROOT, "docs/page-offsets.csv");
+if (!fs.existsSync(CSV)) notMeasured("check-offset-multi", "docs/page-offsets.csv مش موجود — مفيش صفوف إزاحة تتقارن");
+const raw = fs.readFileSync(CSV, "utf8").replace(/^\uFEFF/, "");
 const lines = raw.split(/\r?\n/).filter((l) => l.trim());
+if (!lines.length) notMeasured("check-offset-multi", "docs/page-offsets.csv فاضي — مفيش ترويسة ولا صفوف");
 const head = parseCsvLine(lines[0]);
 const ix = (n) => head.indexOf(n);
+for (const col of ["code", "offset", "chapter", "part_kind"]) if (ix(col) < 0) notMeasured("check-offset-multi", `عمود ${col} مش في ترويسة page-offsets.csv — الشكل اتغيّر ومفيش قياس`);
 const rows = lines.slice(1).map((l) => {
   const c = parseCsvLine(l);
   return {
@@ -25,6 +30,7 @@ const rows = lines.slice(1).map((l) => {
     scheme: String(c[ix("scheme")] || "").trim(),
   };
 }).filter((r) => r.code);
+if (!rows.length) notMeasured("check-offset-multi", "صفر صف بكود في page-offsets.csv — مفيش حاجة تتقارن");
 
 const byCode = new Map();
 for (const r of rows) {
