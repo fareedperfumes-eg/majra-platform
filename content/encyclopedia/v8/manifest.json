@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 13,
- "card_count": 1163,
+ "card_count": 1056,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -102,7 +102,7 @@
    "file": "ch09/cards.json",
    "title_ar": "المسار المهني",
    "title_en": "Career Roadmap",
-   "count": 98
+   "count": 54
   },
   {
    "order": 10,
@@ -110,7 +110,7 @@
    "file": "ch10/cards.json",
    "title_ar": "أسئلة المقابلات والإجابات النموذجية",
    "title_en": "Interview Questions and Model Answers",
-   "count": 110
+   "count": 47
   },
   {
    "order": 11,
