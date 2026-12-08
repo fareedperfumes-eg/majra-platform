@@ -405,5 +405,5 @@ if (fails.length) {
   for (const f of fails) console.log(" -", f);
   process.exit(1);
 }
-if (REPO_NOTES.length) { console.log("\nℹ ملاحظات المستودع (مرة واحدة):"); for (const n of REPO_NOTES) console.log(" -", n); }
+if (REPO_NOTES.length) console.log(`\nℹ ملاحظات المستودع (مرة واحدة): ${REPO_NOTES.join(" · ")}`);
 console.log(`\n✓ صفر ملاحظة في ${scope}`);
