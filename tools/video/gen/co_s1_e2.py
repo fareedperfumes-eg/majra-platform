@@ -5,7 +5,7 @@ sys.path.insert(0, HERE)
 from _mine import build_ep
 from build import WH, TQ, GOLD, SOFT
 
-ROOT = '/tmp/mp-main'
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 D = json.load(open(os.path.join(ROOT, 'content/series/co-s1/e2.json'), encoding='utf-8'))
 NX = json.load(open(os.path.join(ROOT, 'content/series/co-s1/e3.json'), encoding='utf-8'))
 
