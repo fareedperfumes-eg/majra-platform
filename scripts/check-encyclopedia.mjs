@@ -99,6 +99,7 @@ for (const row of offsets) {
   if (row.some(cell => String(cell).trim() === "متحقق")) offsetVerified.add(code);
   else if (row.some(cell => String(cell).trim() === "جزئي")) offsetPartial.add(code);
   else if (row.some(cell => String(cell).trim() === "غير متحقق")) offsetUnmeasured.add(code);
+  else if (row.some(cell => String(cell).trim() === "بلا ترقيم مطبوع")) offsetUnmeasured.add(code);
 }
 const srcShape = /^كود\s+(\d+)\s+·\s+ص\s+\S.*$/;
 const shapeBad = cards.filter(c => !srcShape.test(c.source_ref || "")).map(c => c.unit_id);
@@ -110,6 +111,22 @@ shapeBad.length
     ? bad(4, `أكواد بلا أي صف إزاحة في docs/page-offsets.csv: ${noOffset.join(" · ")}`)
     : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) صف إزاحة`);
 softOffset.length && warn(4, `إزاحة غير كاملة (جزئي/غير متحقق) — معلنة لا مخفية: ${softOffset.join(" · ")}`);
+
+// ---------- ٤ب. إسناد بصفحة الملف «ص PDF-n» مسموح لمصادر بلا ترقيم مطبوع فقط ----------
+const noPrint = new Set();
+for (const row of offsets) {
+  const code = String(row[0] || "").trim();
+  const note = row.map((c) => String(c)).join(" ");
+  if (note.includes("بلا ترقيم مطبوع")) noPrint.add(code);
+}
+const pdfPageBad = [];
+for (const c of cards) {
+  const m = /^كود\s+(\d+)\s+·\s+ص\s+PDF-/.exec(c.source_ref || "");
+  if (m && !noPrint.has(m[1])) pdfPageBad.push(`${c.unit_id}(كود ${m[1]})`);
+}
+pdfPageBad.length
+  ? bad("4ب", "إسناد بصفحة ملف لمصدر عنده ترقيم مطبوع: " + pdfPageBad.slice(0, 8).join(" · "))
+  : ok("4ب", `إسناد «ص PDF-n» محصور في مصادر بلا ترقيم مطبوع (${[...noPrint].join(" · ") || "لا يوجد"})`);
 
 // ---------- ٥. الترخيص والمنشأ ----------
 const badLicense = [...usedCodes].filter(x => !licenseOf.get(x));

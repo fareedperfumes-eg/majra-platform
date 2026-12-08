@@ -161,6 +161,7 @@
 | 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 1 | PDF = ص + 2 | PDF 5 = ص3/1 · PDF 20 = ص18/1 | متحقق | library |
 | 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 2 | PDF = ص + 40 | PDF 60 = ص20/2 · PDF 75 = ص35/2 | متحقق | library |
 | 20 | 20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf |  | PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191 | PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191 | متحقق | library |
+| 27 | 27 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 | 30 | 30 (مكرر من s04).pdf |  | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | غير متحقق | library |
 | 32 | 32 تحلية المياه (عرض تقديمي) (نسخة PDF).pdf |  |  |  | غير متحقق | library |
 | 38 | 38-HEC-22-Urban-Stormwater-Design-4th-ed.pdf |  | PDF = ص + 32 | PDF 57 = ص25 · PDF 58 = ص26 · PDF 59 = ص27 · PDF 60 = ص28 · PDF 122 = ص90 · PDF 200 = ص168 · PDF 260 = ص228 · PDF 300 = ص268 | متحقق | library |
@@ -231,6 +232,7 @@
 | 259 | 259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998) | المتن (§3 وما بعده) | PDF = المطبوع + 7 | PDF 11 = ص4 (§3.1 كوستياكوف) · PDF 12 = ص5 (§3.2 هورتون) · PDF 33 = ص26 — قراءة الفوتر بالعين | متحقق | writer |
 | 260 | 260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) | المتن | PDF = المطبوع + 2 | PDF 30 = ص28 · PDF 160 = ص158 — قراءة الفوتر بالعين على طرفين متباعدين | متحقق | writer |
 | 259B | 259 EPA/600/R-97/128a — الملحق ج (Appendix C) | الملحق ج بترقيم مستقل C-x | PDF = رقم C + 68 | PDF 69 = C-1 · PDF 70 = C-2 · PDF 77 = C-9 — قراءة الفوتر بالعين | متحقق | writer |
+| 172 | 172 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٦ | PDF = المطبوع + 63 | PDF 64 = ٦-١ | متحقق | library |
 | 262 | 262 USBR Design of Small Dams (3rd ed.) | PDF 292 | — (مطوية) | صفحة غير مرقّمة، هي سبب تحوّل +45 → +44 | متحقق | library |
@@ -269,5 +271,6 @@
 | ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
 | code | doc | chapter | offset | evidence | status | source |
+| 274 | 274 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 
-**الإجمالي: 265 صف** — متحقق: 190 · غير متحقق: 73 · جزئي: 1 · status: 1
+**الإجمالي: 268 صف** — متحقق: 190 · غير متحقق: 73 · بلا ترقيم مطبوع: 3 · جزئي: 1 · status: 1
