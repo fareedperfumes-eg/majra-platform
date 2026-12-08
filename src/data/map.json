@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T23:31:18.202Z",
+ "generated_at": "2026-12-08T23:35:28.886Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 58,
+  "units_with_video": 61,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -186,6 +186,12 @@
      "id": "bm-s1-e4",
      "n": 4,
      "title": "Civil 3D: سطح المنشأ وكميات الحفر والردم",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e5",
+     "n": 5,
+     "title": "GIS وQGIS وArcGIS: الرقم اللي بيبقى مكان",
      "units": 1
     }
    ]
@@ -412,7 +418,7 @@
     {
      "code": "18-11",
      "title": "هيدروليكا الموانئ",
-     "state": "text",
+     "state": "video",
      "ep": 11
     },
     {
@@ -493,6 +499,12 @@
      "id": "co-s1-e10",
      "n": 10,
      "title": "منشآت حماية الشواطئ: الرقم اللي بيقول الشاطئ هيعمل إيه",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e11",
+     "n": 11,
+     "title": "هيدروليكا الموانئ: الموجة اللي بيعملها القارب نفسه",
      "units": 1
     }
    ]
@@ -1113,6 +1125,12 @@
      "id": "ex-s1-e8",
      "n": 8,
      "title": "تنفيذ المنشآت المائية: الحفر والردم والتحكم في الرشح",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e9",
+     "n": 9,
+     "title": "تركيب خطوط الأنابيب: الجريان والغطاء ومقاومة الدفع",
      "units": 1
     }
    ]
