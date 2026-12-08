@@ -134,8 +134,8 @@
 | 156 | 156 USBR Embankment Dam Instrumentation Manual (1987) | الفصل I | PDF = المطبوع + 18 | ص1 = PDF 19 · ص5 = PDF 23 · ص10 = PDF 28 — الملف: `156-instrumentation-screen-56523fe4.pdf` · 16,874,766 بايت · 269 صفحة · eye | متحقق | writer |
 | 156 | **156** | `156-instrumentation-screen-56523fe4.pdf` | **+18** | PDF 120 = ص102 · PDF 240 = ص222 · PDF 134 = ص116 | متحقق | writer |
 | 157 | 157-FHWA-GEC-11-MSE-Walls-and-Reinforced-Soil-Slopes.pdf |  | PDF 66 = ص2 · PDF 166 = بلا رقم مطابق · PDF 265 = بلا رقم مطابق | PDF 66 = ص2 · PDF 166 = بلا رقم مطابق · PDF 265 = بلا رقم مطابق | متحقق | library |
-| 158 | 158 USDA NEH Part 630 — Ch10 Estimation of Direct Runoff | الفصل 10 (ترقيم 10-x) | PDF = المطبوع + 6 | PDF 7 = ص10-1 · PDF 25 = ص10-19 · PDF 26 = ص10-20 — قراءة الفوتر بالعين | غير متحقق | both |
-| 158 | 158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff.pdf |  | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | غير متحقق | library |
+| 158 | 158 USDA NEH Part 630 — Ch10 Estimation of Direct Runoff | الفصل 10 (ترقيم 10-x) | PDF = المطبوع + 6 | PDF 7 = ص10-1 · PDF 25 = ص10-19 · PDF 26 = ص10-20 — قراءة الفوتر بالعين | متحقق | both |
+| 158 | 158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff.pdf |  | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | متحقق | library |
 | 159 | 159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot.pdf |  |  |  | غير متحقق | library |
 | 160 | 160-USBR-Design-of-Small-Canal-Structures-1978.pdf |  | PDF 91 = ص68 · PDF 229 = ص206 | PDF 91 = ص68 · PDF 229 = ص206 | غير متحقق | library |
 | 161 | 161-FEMA-541-Embankment-Dam-Failure-Analysis-2002.pdf |  |  |  | غير متحقق | library |
@@ -229,6 +229,15 @@
 | 260 | 260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) | المتن | PDF = المطبوع + 2 | PDF 30 = ص28 · PDF 160 = ص158 — قراءة الفوتر بالعين على طرفين متباعدين | متحقق | writer |
 | 259B | 259 EPA/600/R-97/128a — الملحق ج (Appendix C) | الملحق ج بترقيم مستقل C-x | PDF = رقم C + 68 | PDF 69 = C-1 · PDF 70 = C-2 · PDF 77 = C-9 — قراءة الفوتر بالعين | متحقق | writer |
 | 257 | 257 NRCS NEH Part 630 Ch15 — Time of Concentration | ملحق ١٥ب | PDF = المطبوع + 26 | ملحق ١٥ب — قراءة الفوتر بالعين | متحقق | library |
+| 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
+| 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٦ | PDF = المطبوع + 63 | PDF 64 = ٦-١ | متحقق | library |
+| 262 | 262 USBR Design of Small Dams — Small Dams | المتن ١ | PDF = المطبوع + 45 | PDF 286–291 | غير متحقق | library |
+| 262 | 262 USBR Design of Small Dams — Small Dams | المتن ٢ (بعد صفحة مطوية غير مرقمة عند PDF 292) | PDF = المطبوع + 44 | PDF 293–316 | غير متحقق | library |
+| 263 | USBR-Design-of-Small-Canal-Structures-1978.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
+| 264 | FHWA-HDS-5-Hydraulic-Design-of-Highway-Culverts-3rd-Ed-2012.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
+| 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن ١ | PDF = المطبوع + 70 |  | متحقق | library |
+| 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن ٢ | PDF = المطبوع + 136 |  | متحقق | library |
+| 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن ٣ | PDF = المطبوع + 166 |  | متحقق | library |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
 | ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
@@ -242,9 +251,8 @@
 | ٨٦ | **٨٦** | `160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf` | 2,500,880 | 250 · **+20** · الترقيم في **الرأس** مش الفوتر · المقدمة روماني (xi = PDF 13) · **ص140 المطبوعة غايبة: PDF 160 فاضي تمامًا** ⇒ أي إسناد عليها يتكتب «PDF 160 فاضي» مش رقم | غير متحقق | writer |
 | ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
-| 262 | 262 USBR Design of Small Dams — Small Dams | المتن ١ | PDF = المطبوع + 45 | PDF 286–291 | غير متحقق | library |
-| 262 | 262 USBR Design of Small Dams — Small Dams | المتن ٢ (بعد صفحة مطوية غير مرقمة عند PDF 292) | PDF = المطبوع + 44 | PDF 293–316 | غير متحقق | library |
 | 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن | غير مقاس بعد | بلا قياس — هوية الملف مؤجلة | غير متحقق | library |
+| 266 | FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
 | code | doc | chapter | offset | evidence | status | source |
 
-**الإجمالي: 242 صف** — متحقق: 167 · غير متحقق: 73 · جزئي: 1 · status: 1
+**الإجمالي: 250 صف** — متحقق: 174 · غير متحقق: 74 · جزئي: 1 · status: 1
