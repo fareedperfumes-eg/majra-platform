@@ -67,7 +67,11 @@ def check_one(arg):
             fail(f"{uid}: صيغة مصدر غير مطابقة — {ref}")
         if "المجلد" in ref and "ص" in ref:
             fail(f"{uid}: إحالة داخلية للمجلد — {ref}")
-        digits = re.sub(r"كود\s+\d+", "", t + " " + c.get("body", ""))
+        # مقطع الاستشهاد الببليوغرافي بين 《…》 يُستثنى من شرط الأرقام الهندية،
+        # لأنه DOI وأرقام صفحات ولازم تفضل لاتينية عشان تنفع.
+        raw = t + " " + c.get("body", "")
+        raw = re.sub(r"《[^》]*》", "", raw)
+        digits = re.sub(r"كود\s+\d+", "", raw)
         digits = re.sub(r"E-\d{2}", "", digits)
         digits = re.sub(r"\d+-\d+", "", digits)
         if re.search(r"[0-9]", digits):
