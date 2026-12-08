@@ -54,7 +54,7 @@ if (!argTarget || argTarget === "--all") {
       else if (!/^RESULT: OK/m.test(out)) { red += 1; tally.set("انهيار-الفاحص", (tally.get("انهيار-الفاحص") || 0) + 1); }
     }
     chAll += chs.length; redAll += red;
-    let circ = 0, inner = 0;
+    let circ = 0, inner = 0, gap = 0;
     for (const c of chs) {
       try {
         const d = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
@@ -62,10 +62,11 @@ if (!argTarget || argTarget === "--all") {
           const rf = String(card.source_ref || "").trim();
           if (rf.startsWith("المجلد")) circ += 1;
           else if (rf.startsWith("إحالة داخلية")) inner += 1;
+          if (isGapAcq(card)) gap += 1;
         }
       } catch {}
     }
-    table.push({ vol: v, chapters: chs.length, red, circ, inner });
+    table.push({ vol: v, chapters: chs.length, red, circ, inner, gap });
   }
   // عدّاد الأكواد الوهمية أولًا: رقم واحد، ولو أكبر من صفر الفاحص يفشل.
   const manRaw = fsx.readFileSync(px.join(process.cwd(), "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "");
@@ -250,7 +251,7 @@ if (!argTarget || argTarget === "--all") {
   const tinyUniq = [...new Set(tiny)];
   console.log(`ملفات أصغر من ١٠ ك.ب: ${tinyUniq.length}${tinyUniq.length ? " — FAIL: " + tinyUniq.slice(0, 12).join(" · ") : ""}`);
   // «دائري» اسم في الكود بس؛ اللي بيتقرأ لازم يفهم إن البطاقة بتشاور على نفسها.
-  console.log("المجلد · الفصول · الأحمر · إحالة داخلية");
+  console.log("المجلد · الفصول · الأحمر · إحالة داخلية · بطاقات فجوة");
   const odd = [];
   for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))) {
     const full = px.join(process.cwd(), "content/encyclopedia", v, c);
@@ -259,8 +260,8 @@ if (!argTarget || argTarget === "--all") {
     for (const f of fsx.readdirSync(full)) if (f.endsWith(".json") && f !== "cards.json") odd.push(`${v}/${c}/${f} (ملف إضافي)`);
   }
   if (odd.length) console.log(`ملفات ومجلدات مش على النمط المتوقع (بتتحسب، بس مذكورة): ${odd.join(" · ")}`);
-  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ + r.inner}`);
-  console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ + r.inner, 0)}`);
+  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ + r.inner} · ${r.gap}`);
+  console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ + r.inner, 0)} · ${table.reduce((a, r) => a + r.gap, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
   console.log(`تقرير 4هـ · بطاقات فيها رقم في المتن: ${numAll} · مغطاة: ${numCovAll} · بلا مصدر ولا سطر مصدر مطلوب: ${numBadAll}`);
   if (bad4ids.length) console.log(`بطاقات 4هـ: ${bad4ids.join(" · ")}`);
@@ -472,6 +473,9 @@ if (truncated.length) console.log(`تقرير أجسام-مقطوعة: ${truncat
 // تقرير: وسم «معطيات تمرين» بلا جملة تعلنها في المتن — الباب الخلفي اللي الوسم لازم يتقفل دونه.
 const givensBad = cards.filter(c => /^معطيات تمرين/.test(String(c.source_ref || "").trim()) && !/معطيات\s+(?:افتراضية|التمرين)/.test(String(c.body || ""))).map(c => c.unit_id);
 if (givensBad.length) console.log(`تقرير معطيات-بلا-إعلان: ${givensBad.length} بطاقة — ${givensBad.slice(0, 12).join(" · ")}`);
+// بطاقة تعلن فجوتها برقم مصدر مطلوب (needs: acquisition): مش «أحمر» — بتتعدّ في عمود «بطاقات فجوة».
+// الحكم على الحقل source_ref نفسه، مش على بحث في النص.
+function isGapAcq(c) { const r = String(c.source_ref || "").trim(); return /^فجوة/.test(r) && /needs:\s*acquisition/.test(r); }
 const taggedBad = [];
 // هوية الوثيقة (إصدار · طبعة · سنة) مش قياس: رقم بيوصف الوثيقة نفسها يجوز في الفجوة،
 // ورقم بيوصف العالم لازم مصدر. التمييز على شكل الرقم ومكانه، مش على وجوده.
@@ -481,6 +485,7 @@ const stripIdentity = (t) => String(t || "")
   .replace(/\b\d+\.\d+\s*(?:Beta|beta|بيتا)\b/g, " ");
 for (const t of ["فجوة", "إرشاد", "انتقال"]) {
   for (const c of byTag[t]) {
+    if (isGapAcq(c)) continue;
     // الفجوة اللي بتعلن مصدرها المطلوب: الرقم جوّاها محتوى الفجوة، مش قيمة تصميم.
     // بدون سطر «المصدر المطلوب:» الرقم يفضل ممنوع — مفيش فجوة بلا اسم.
     const declaresNeed = /المصدر المطلوب\s*:/.test(String(c.body || ""));
@@ -488,6 +493,8 @@ for (const t of ["فجوة", "إرشاد", "انتقال"]) {
     if (hasNumber(stripIdentity(c.body))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }
+const gapAcqCards = cards.filter(isGapAcq).map(c => c.unit_id);
+if (gapAcqCards.length) console.log(`تقرير بطاقات-فجوة: ${gapAcqCards.length} بطاقة — ${gapAcqCards.join(" · ")}`);
 // 4د — تقرير: كل رقم في متن أي بطاقة لازم يكون مغطى بمصدر بصفحة، أو جنبه سطر «المصدر المطلوب:».
 // مفيش وسم بيعفي رقمًا: لا «مش ادعاء» ولا «سؤال مراجعة» ولا «مفهوم» ولا «قياس داخلي».
 let numTotal4 = 0, numCovered4 = 0; const numBad4 = [];
@@ -765,6 +772,7 @@ if (emptySha6) notes.push(`المانيفست: ${emptySha6} صفًا بلا بص
 // ---------- ٧. كود في الجسم بلا استشهاد بصفحة ----------
 const bodyCodeBad = [];
 for (const c of cards) {
+  if (isGapAcq(c)) continue;
   const text = `${c.title} ${c.body}`;
   for (const m of text.matchAll(/كود\s+(\d+)/g)) {
     const after = text.slice(m.index + m[0].length, m.index + m[0].length + 6);

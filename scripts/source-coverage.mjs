@@ -16,6 +16,7 @@ const realCodes = new Set(fs.readFileSync(path.join(root, "docs/source-manifest.
 
 const vols = fs.readdirSync(path.join(root, "content/encyclopedia")).filter(v => /^v\d+$/.test(v)).sort((a, b) => +a.slice(1) - +b.slice(1));
 const rows = [];
+const fchecked = [];
 for (const v of vols) {
   let total = 0, real = 0, circ = 0, gap = 0, internal = 0, other = 0, notClaim = 0, dict = 0;
   const dir = path.join(root, "content/encyclopedia", v);
@@ -27,7 +28,9 @@ for (const v of vols) {
       total++;
       const r = String(c.source_ref || "").trim();
       const m = r.match(/كود\s*(\d+)/);
-      if (/^مش ادعاء/.test(r)) notClaim++;
+      // الكود الأول والنوع بعده: بطاقة «فحص كود N كاملًا» هي أقوى إسناد، مش قياس داخلي بلا مصدر.
+      if (/^فحص كود/.test(r) && m && realCodes.has(m[1])) { real++; fchecked.push(`${c.unit_id} (كود ${m[1]})`); }
+      else if (/^مش ادعاء/.test(r)) notClaim++;
       else if (/^مفهوم/.test(r)) dict++;
       else if (/^قياس داخلي|^فحص كود/.test(r)) internal++;
       else if (m && realCodes.has(m[1])) real++;
@@ -46,5 +49,6 @@ const md = ["# تغطية المصادر الحقيقية", "",
   "|---|---|---|---|---|---|---|---|---|---|---|---|",
   ...rows.map(r => `| ${r.v} | ${r.total} | ${r.claims} | ${r.real} | ${r.pct.toFixed(1)} | **${r.realPct.toFixed(1)}** | ${r.circ} | ${r.gap} | ${r.notClaim} | ${r.dict} | ${r.internal} | ${r.other} |`),
   `| **الإجمالي** | **${sum.total}** | **${sum.claims}** | **${sum.real}** | **${((sum.real / sum.total) * 100).toFixed(1)}** | **${((sum.real / sum.claims) * 100).toFixed(1)}** | **${sum.circ}** | **${sum.gap}** | **${sum.notClaim}** | **${sum.dict}** | **${sum.internal}** | **${sum.other}** |`, ""].join("\n");
-fs.writeFileSync(path.join(root, "docs/source-coverage.md"), md);
+const fSection = fchecked.length ? ["", "## بطاقات «فحص كود …» المعدودة مصدرًا حقيقيًا", "", "الكود بيتقرأ قبل نوع الوسم: البطاقة اللي بتقول «فحصت الكود كله» سندها الكود نفسه.", "", ...fchecked.map(x => `- ${x}`)].join("\n") : "";
+fs.writeFileSync(path.join(root, "docs/source-coverage.md"), md + fSection);
 console.log(md);
