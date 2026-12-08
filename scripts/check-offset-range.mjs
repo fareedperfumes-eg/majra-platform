@@ -764,6 +764,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["وثيقة مقاسة جزئيًا (partial_document_measured)", (st.partial || []).length],
     ["قسم اتكتب كصفحة (section_as_page)", st.sectionAsPage.length],
     ["رقم باب اتكتب كصفحة (chapter_number_as_page)", st.chapterAsPage.length],
+    // التفاصيل: مين البطاقات اللي الرقم فيها رقم باب
     ["بره الوثيقة", st.outsideDoc.length],
     ["مطابقة لأكتر من صف", st.two.length],
     ["صيغة مرجع مش مفهومة", st.unclear.length],
@@ -787,6 +788,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     const nb = Object.entries(st.noneByCode).sort((a, b) => b[1] - a[1]);
     console.log(`section_as_page: ${st.sectionAsPage.length} بطاقة في ${Object.keys(st.sectionAsPageByCode).length} كود — ${Object.entries(st.sectionAsPageByCode).map(([k, v]) => k + "=" + v).join(" · ")}`);
   console.log(`chapter_number_as_page: ${st.chapterAsPage.length} بطاقة — ${Object.entries(st.chapterAsPageByCode).map(([k, v]) => k + "=" + v).join(" · ")}`);
+  console.log(`  · البطاقات: ${st.chapterAsPage.join(" · ")}`);
   console.log(`بره المدى بالكود (${nb.reduce((a, [, v]) => a + v, 0)} بطاقة في ${nb.length} كود): ${nb.slice(0, 12).map(([k, v]) => `${k}=${v}`).join(" · ")}`);
   }
   if (st.none.length) fs.writeFileSync(path.join(ROOT, "docs/outside-range.csv"), "\uFEFF" + "card_ref\n" + st.none.join("\n") + "\n");
