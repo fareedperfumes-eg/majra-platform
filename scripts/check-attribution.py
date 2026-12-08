@@ -72,6 +72,15 @@ bad(6, "ترخيص محفوظ الحقوق بلا قيد «استشهاد فقط
 unknown = [c for c in credited if c not in title]
 bad(7, "سطر إسناد لكود غير موجود في المانيفست: " + " · ".join(unknown)) if unknown else ok(7, "كل سطر إسناد يشير إلى كود في المانيفست")
 
+# ٨. تغطية المانيفست كله — WARN مش FAIL: الأكواد القديمة غير المستخدمة (~٢٩٠) مش خطأ،
+# لكن صف بلا سطر إسناد لازم يبان. الفشل على مستوى البطاقة هو البند ٢.
+warn_all = sorted([c for c in title if c not in credited], key=lambda x: (len(x), x))
+if warn_all:
+    head = " · ".join(warn_all[:15]) + (" …" if len(warn_all) > 15 else "")
+    print(f"WARN 8. صفوف مانيفست بلا سطر إسناد ({len(warn_all)} من {len(title)}): {head}")
+else:
+    ok(8, f"كل صف في المانيفست ({len(title)}) له سطر إسناد")
+
 print("")
 if fails:
     print(f"RESULT: FAIL ({len(fails)}) — {', '.join(str(x) for x in fails)}")

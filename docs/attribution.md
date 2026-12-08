@@ -29,3 +29,5 @@
 | 276 | USBR — Reclamation Manual, FAC 03-03 Design Activities | Public domain (US Government work) | استشهاد فقط |
 | 277 | FERC — Engineering Guidelines for the Evaluation of Hydropower Projects, Chapter 14: Dam Safety Performance Monitoring Program | Public domain (US Government work) | استشهاد فقط |
 | — | WMO-No. 1072 «Manual on Flood Forecasting and Warning», WMO 2011 (ISBN 978-92-63-11072-5) — مرفوض | © WMO — all rights reserved؛ wmo.int/copyright تمنع create derivative works | مرفوض: all-rights-reserved + منع الاشتقاق + المنصة تُباع وبنعيد الصياغة. البديل المقبول: NWS «Flood Related Hazards» (public domain، ٨ أنواع؛ الناقص: المطري/الحضري · المصبي · المركّب) |
+| 273 | US EPA (2023) — Water Recycling for Climate Resilience through Enhanced Aquifer Recharge and Aquifer Storage and Recovery | Public domain (US Government work) | استشهاد فقط |
+| 274 | NOAA/NCEI · WMO Climate Normals 1991–2020 · Egypt — 11 محطة (بيانات، مش وثيقة: 11 ملف CSV · الفترة 1991-2020) | public domain (US Government work — NOAA/NCEI) | استشهاد فقط: أرقام شهرية وسنوية من أوراق المحطات، بلا نقل جدول أو شكل |
