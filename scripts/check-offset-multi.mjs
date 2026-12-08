@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // بوابة الإزاحة المتعددة: كود له أكتر من إزاحة لازم يقول إزاحته لكل باب/جزء.
+// ونمط تالت: إزاحة بتتغير جوّه الباب الواحد (intra_chapter_drift) — مدى متداخل بإزاحتين.
 // اللي بيكسر الصامت: قارئ بياخد `offset` واحد للكود كله، فيدي رقم صح لباب ورقم غلط لباقي الأبواب.
 import fs from "node:fs";
 import path from "node:path";
@@ -62,9 +63,9 @@ for (const [code, rs] of byCode) {
         const useA = a.aFrom != null && a.aTo != null, useB = b.aFrom != null && b.aTo != null;
         const useF = a.fFrom != null && a.fTo != null && b.fFrom != null && b.fTo != null;
         if (useA && useB && a.aFrom <= b.aTo && b.aFrom <= a.aTo)
-          bad.push(`كود ${code}: «${k}» إزاحتين (${a.offset} · ${b.offset}) على مدى متداخل ${a.aFrom}–${a.aTo} / ${b.aFrom}–${b.aTo}`);
+          bad.push(`كود ${code}: intra_chapter_drift · «${k}» إزاحتين (${a.offset} · ${b.offset}) على مدى متداخل ${a.aFrom}–${a.aTo} / ${b.aFrom}–${b.aTo} — الصفحات ${Math.max(a.aFrom, b.aFrom)}–${Math.min(a.aTo, b.aTo)} مش قابلة للحساب بإزاحة واحدة`);
         else if (useF && a.fFrom <= b.fTo && b.fFrom <= a.fTo)
-          bad.push(`كود ${code}: «${k}» إزاحتين (${a.offset} · ${b.offset}) على مدى ملف متداخل ${a.fFrom}–${a.fTo} / ${b.fFrom}–${b.fTo}`);
+          bad.push(`كود ${code}: intra_chapter_drift · «${k}» إزاحتين (${a.offset} · ${b.offset}) على مدى ملف متداخل ${a.fFrom}–${a.fTo} / ${b.fFrom}–${b.fTo} — الصفحات ${Math.max(a.fFrom, b.fFrom)}–${Math.min(a.fTo, b.fTo)} مش قابلة للحساب بإزاحة واحدة`);
       }
   }
 }
