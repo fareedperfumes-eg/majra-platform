@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T23:18:21.900Z",
+ "generated_at": "2026-12-08T23:31:18.202Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 57,
+  "units_with_video": 58,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -406,7 +406,7 @@
     {
      "code": "18-10",
      "title": "منشآت حماية الشواطئ",
-     "state": "text",
+     "state": "video",
      "ep": 10
     },
     {
@@ -487,6 +487,12 @@
      "id": "co-s1-e8",
      "n": 8,
      "title": "حواجز الأمواج: الحاجز مش حيطة، الحاجز قرار وظيفي",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e10",
+     "n": 10,
+     "title": "منشآت حماية الشواطئ: الرقم اللي بيقول الشاطئ هيعمل إيه",
      "units": 1
     }
    ]
