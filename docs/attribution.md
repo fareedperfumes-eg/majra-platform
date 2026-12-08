@@ -10,3 +10,13 @@
 | 158 | USDA NRCS National Engineering Handbook, Part 630, Chapter 10 — Estimation of Direct Runoff | public-domain | استشهاد فقط: أرقام ومعادلات، بلا نقل جدول أو شكل |
 | 174 | WMO-No. 168, Guide to Hydrological Practices, Volume II (2009) | free-license — إسناد إجباري | استشهاد فقط مع ذكر المنظمة العالمية للأرصاد الجوية (WMO) مصدراً، بلا نقل جدول أو شكل |
 | 255 | عوض الله، مجدي، حلمي، راشد (٢٠١٧) — تقييم معادلات شدة المطر في الكود المصري — Advances in Meteorology، مقال 9496787 | CC-BY-4.0 — إسناد إجباري (CC BY 4.0) | استشهاد فقط مع الإسناد بالاسم أعلاه ورقم المقال وdoi.org/10.1155/2017/9496787، بلا نقل جدول أو شكل |
+| 10 | 10 دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض).pdf | all-rights-reserved | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل أو نص حرفي — حقوق محفوظة |
+| 48 | 48 HEC-HMS 4.12 - User's Manual.pdf | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 70 | 70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968).pdf | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 71 | 71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 254 | USGS-Bulletin-17C-TM4B5.pdf | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 256 | NRCS-NEH-Part630-Ch16-Hydrographs-2008.pdf | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 257 | NRCS-NEH-Part630-Ch15-Time-of-Concentration-2010.pdf | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 258 | NRCS-NEH-Part630-Ch04-Storm-Rainfall-Depth-and-Distribution-2019.pdf | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 259 | 259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998، 84 ص) | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 260 | 260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
