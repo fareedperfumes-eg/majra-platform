@@ -139,8 +139,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       // مسار المدى المطبوع: المرجع بصيغة الوثيقة (فصل-صفحة زي «630-4.25» أو «16A-1» أو «2»).
       // البادئة بتتحدد من صفوف الحاكم نفسها (الأطول أولًا)، عشان «954-956» تفضل مدى صفحات
       // و«630-4.25» تبقى فصل-صفحة — من غير تخمين على شكل المرجع.
+      const partTokEarly = /(II\.\d+)-(\d+)/.exec(refN);
       const prRows = rsAll.filter((r) => typeof r.pfPre === "string");
-      if (prRows.length) {
+      if (prRows.length && !partTokEarly) {
         const pres = [...new Set(prRows.map((r) => r.pfPre))].sort((a, b) => b.length - a.length);
         const tok = /ص\s*([0-9A-Za-z\u0621-\u064A]+(?:[-.][0-9A-Za-z\u0621-\u064A]+)*)/.exec(ref);
         let e = null;
@@ -168,14 +169,16 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         }
         continue;
       }
-      const appx = /(II\.\d+|\d{1,2}A)/.exec(refN)?.[1];
+      const appx = /(\d{1,2}A)/.exec(refN)?.[1];
       let scheme, page, pEnd = page, key = null;
+      const partTok = /(II\.\d+)-(\d+)/.exec(refN);
       const dot = /ص\s*(\d+)\.(\d+)/.exec(refN);
       const lett = /ص\s*([A-Za-z])-(\d+)/.exec(refN);
       const rom = /ص\s*([ivxlcdm]{1,7})(?![a-z])/i.exec(refN);
       const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(refN), one = /ص\s*(\d+)/.exec(refN);
       const hasSectionRows = rs.some((r) => r.scheme === "section_page") || secCodes.has(code);
       if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(refN); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
+      else if (partTok) { scheme = "section_page"; key = partTok[1]; page = pEnd = +partTok[2]; }
       else if (lett) { scheme = "appendix_page"; key = lett[1].toUpperCase(); page = pEnd = +lett[2]; }
       else if (dot) { scheme = "section_page"; key = dot[1]; page = pEnd = +dot[2]; }
       else if (rom) { const rv = romanToInt(rom[1]); if (rv) { st.romanPage = (st.romanPage || 0) + 1; continue; } }
