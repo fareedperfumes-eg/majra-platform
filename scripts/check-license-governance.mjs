@@ -33,7 +33,7 @@ if (unknownGov.length) {
 } else line(`OK ١ب. كل أصناف الحاكم في القاموس (${govClasses.length} صنف)`);
 
 // «مسموح بشروط» من غير نص شرطه = صنف بيدّعي إذن مش موجود: FAIL، مش تحذير.
-const govRows = readCsvObjects(fs.readFileSync(path.join(root, "docs/inventory-license-classes-2026-12-08.csv")).toString("utf8")).rows;
+const govRows = readCsvObjects(fs.readFileSync(path.join(root, "docs/license-governor-464.csv")).toString("utf8")).rows;
 const conditional = govRows.filter((r) => String(r.license_class || "").trim() === "مسموح بشروط");
 const noCondition = conditional.filter((r) => !String(r.basis_ref || "").trim().startsWith("الشرط:"));
 line(`الصنف المشروط: ${conditional.length} صف · بلا نص شرط ${noCondition.length}`);

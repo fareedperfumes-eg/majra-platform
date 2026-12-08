@@ -7,8 +7,8 @@ import { readCsvObjects } from "./csv.mjs";
 
 // الملف الحاكم: نسخة مثبّتة جوه الريبو، وبصمتها هنا (المكان الوحيد اللي البناء بيقرا منه).
 export const GOV_FILE = "docs/license-governor-464.csv";
-export const GOV_SHA256 = "e2b1b681d46e45fc7a05944375da071a60ee9fac5a2b0e77e3631f1106f62434";
-export const GOV_ROWS = 464;
+export const GOV_SHA256 = "af00eab2a56bc29c95aafb62894d157b7b21330d5a52d09c30b9bb5f6745b7be";
+export const GOV_ROWS = 469;
 
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
 export const PUBLISH_SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "مملوك (عملنا)"]);

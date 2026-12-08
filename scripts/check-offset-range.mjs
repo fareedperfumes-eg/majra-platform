@@ -226,7 +226,7 @@ const TEXT_FOUND_LATER = new Map(KNOWN_CORRECTIONS.filter((c) => c.field === "te
 const NO_TEXT = (() => {
   const set = new Set();
   try {
-    const t = fs.readFileSync(path.join(ROOT, "docs/inventory-license-classes-2026-12-08.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+    const t = fs.readFileSync(path.join(ROOT, "docs/license-governor-464.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
     const h = parseCsvLine(t[0]).map((x) => x.trim());
     const ic = h.indexOf("code"), it = h.indexOf("text_layer");
     for (const l of t.slice(1)) { const c = parseCsvLine(l); if (["none", "nofile"].includes((c[it] || "").trim())) set.add((c[ic] || "").trim()); }
@@ -583,7 +583,7 @@ console.log(`مدى مطبوع: جوّه مدى مقيس ${st.byPrinted} · بر
     used = path.basename(f);
   }
   if (used) { console.log(`الترخيص: ${ok} وثيقة من ${all} (${byCol}) — ${used} (المصدر الوحيد)`); if (breakdown) console.log(`  · تفكيك التصنيف: ${breakdown}`); }
-  else console.log(`الترخيص: NOT_MEASURED — license-all-464 لسه مجاش. docs/inventory-license-classes-2026-12-08.csv موقوف: superseded by license-all-464 — built before the four rights corrections (287 · 246 · 254/71/191 · 174).`);
+  else console.log(`الترخيص: NOT_MEASURED — license-all-464 لسه مجاش. docs/license-governor-464.csv موقوف: superseded by license-all-464 — built before the four rights corrections (287 · 246 · 254/71/191 · 174).`);
 }
 console.log(`خارج التوزيع: قسم→صفحة من خريطة القياس ${st.bySection || 0} · missing_document (مصدر بلا نص مقروء) ${st.missingDoc || 0}`);
 console.log(`مصدر المدى: ${Object.entries(st.byRangeSrc).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(" · ") || "مفيش"} (anchor = anchor_from/to · chapter = نص الباب · file = file_page_from/to)`);
