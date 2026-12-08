@@ -30,6 +30,37 @@ const UNVERIFIED_CODES = (() => {
 
 const seasons = readSeasons();
 
+// ── تحذيرات سجل الإزاحات (بتطبع، مش بترفض): كود له صفوف بحالتين متعارضتين، أو صف على كتاب مُبوَّب بلا page_pdf
+(() => {
+  const f = path.join(ROOT, 'docs/page-offsets.csv');
+  if (!fs.existsSync(f)) return;
+  const lines = fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').trim().split(/\r?\n/);
+  const head = lines[0].split(',').map((h) => h.trim());
+  const iCode = head.indexOf('code'), iStatus = head.indexOf('status'), iChapter = head.indexOf('chapter');
+  const byCode = new Map();
+  for (const line of lines.slice(1)) {
+    const cells = line.split(',');
+    const raw = (cells[iCode] || '').trim();
+    const code = raw.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/^0+/, '');
+    if (!code) continue;
+    const e = byCode.get(code) ?? { statuses: new Set(), chapters: new Set() };
+    e.statuses.add((cells[iStatus] || '').trim());
+    if ((cells[iChapter] || '').trim()) e.chapters.add((cells[iChapter] || '').trim());
+    byCode.set(code, e);
+  }
+  const conflicted = [...byCode].filter(([, e]) => e.statuses.has('متحقق') && e.statuses.has('غير متحقق')).map(([c]) => c);
+  if (conflicted.length) {
+    console.warn(`⚠ سجل الإزاحات: ${conflicted.length} كود له صفوف بحالتين متعارضتين (متحقق/غير متحقق) — ${conflicted.join(' · ')} — راجع الملف، مش هختار صف بصمت`);
+  }
+  const chaptered = new Set([...byCode].filter(([, e]) => e.chapters.size > 0).map(([c]) => c));
+  let missing = 0;
+  for (const s of seasons) for (const ep of s.episodes ?? []) for (const x of ep.numbers ?? []) {
+    if (x.code != null && chaptered.has(String(Number(x.code))) && x.page_pdf == null) missing++;
+  }
+  if (missing) console.warn(`⚠ ${missing} صف على كتاب مُبوَّب (إزاحة لكل باب) بلا page_pdf — التسمية مش في الخريطة، محتاج مراجعة`);
+})();
+
+
 // ── تنظيف الوصلات: أي comes_from/leads_to بيشاور على حلقة مش موجودة في الشجرة يتشال،
 //    عشان حذف حلقة مايكسرش التنقل ولا بوابة النشر.
 const existingEps = new Set();
@@ -191,8 +222,8 @@ export type TranscriptBlock =
 
 export type EpisodeNumber = {
   v: string; what: string; type?: "source" | "given" | "derived" | "source_unheld"; src?: string; printed?: string; external_source?: string;
-  code?: string | null;
-  code_source?: "registry" | "madda" | "lib_code" | "src_dash" | "sid_num";
+  code?: string | number | null;
+  code_source?: "registry" | "madda" | "lib_code" | "src_dash" | "sid_num" | "manifest_id";
   page?: number | null;
   page_pdf?: number | null;
   page_source?: "prose" | "volume" | "writer" | "verified" | "image";
