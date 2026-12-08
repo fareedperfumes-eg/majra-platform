@@ -322,6 +322,10 @@
 | 268 | 268 FEMA 64 — Guidelines for Investigating Chemical Process Incidents | ص 11 (مكررة) | الصفحة 11 مكررة عند PDF 16 | ص11 · eye | متحقق | parent |
 | 268 | 268 FEMA 64 — Guidelines for Investigating Chemical Process Incidents | ص 17–39 | PDF = المطبوع + 5 | ص17–39 · eye | متحقق | parent |
 | 268 | 268 FEMA 64 — Guidelines for Investigating Chemical Process Incidents | ص 40+ | PDF = المطبوع + 6 | ص40+ · eye | متحقق | parent |
+| 174R | WMO-168 II.6 مقتطف §6.3.5 التوجيه (PDF 249–257) | التوجيه | PDF = المطبوع + 212 | PDF 249 = II.6-37 · PDF 257 = II.6-45 (٩ صفحات) · الإزاحة مقيسة على الطرفين من ترويسة II.6-x · داخل المقتطف: ص 1 = II.6-37 فص 9 = II.6-45 | متحقق | writer |
+| 269 | 269 EGU2017-14230 — Characterisation of flooding in Alexandria, October 2015 (ملخص صفحة واحدة) | ملخص صفحة واحدة | PDF = المطبوع (إزاحة ٠) | PDF 1 = الصفحة الوحيدة · الملخص بلا رقم صفحة مطبوع، فالإحالة على الصفحة الوحيدة | متحقق | writer |
+| 270 | 270 MDPI Water 2017, 9(8):612 — Exploring Jeddah Floods by TRMM Analysis | المقال كامل (16 صفحة) | PDF = المطبوع (إزاحة ٠) | PDF 2 = ص 2 · PDF 3 = ص 3 · PDF 14 = ص 14 (ترويسة «N of 16») | متحقق | writer |
+| 271 | NEH-630-Ch17-Flood-Routing-Amend69-Apr2014.pdf | الفصل ١٧ | غير مقاس بعد | لم يُقس بالعين في هذه الجولة | غير متحقق | writer |
 | 274 | 274 (بلا ترقيم مطبوع) |  | غير مقاس — مفيش ترقيم مطبوع | بلا ترقيم مطبوع: الإسناد بصفحة الملف «ص PDF-n» | بلا ترقيم مطبوع | library |
 | 275 | 275 ER 1110-1-12 — Water Resources Policies and Authorities | الباب 1 | PDF = المطبوع + 4 | الباب 1 · eye | متحقق | parent |
 | 275 | 275 ER 1110-1-12 — Water Resources Policies and Authorities | الباب 2 | PDF = المطبوع + 6 | الباب 2 · eye | متحقق | parent |
@@ -333,6 +337,7 @@
 | 275 | 275 ER 1110-1-12 — Water Resources Policies and Authorities | الباب 8–9 | PDF = المطبوع + 25 | ب8–9 · eye | متحقق | parent |
 | 275 | 275 ER 1110-1-12 — Water Resources Policies and Authorities | الملاحق | PDF = المطبوع + 25 إلى + 50 | الملاحق · eye | جزئي | parent |
 | 276 | 276 FAC 03-03 — Contracts and Procurement | — | بلا ترقيم مطبوع | — | بلا ترقيم مطبوع | parent |
+| 277 | 277 FERC ch14 — Dam Safety Performance Monitoring Program | الباب 14 | PDF = المطبوع + 3 | PDF 4 = 14-1 · PDF 5 = 14-2 · PDF 10 = 14-7 · PDF 20 = 14-17 | متحقق | writer-measured |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 14.1 | PDF = المطبوع + 2 | PDF 3 = 14.1-1 · PDF 4 = 14.1-2 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 14.2 | PDF = المطبوع + 4 | PDF 5 = 14.2-1 · PDF 14 = 14.2-10 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 14.3 | PDF = المطبوع + 14 | PDF 15 = 14.3-1 · PDF 16 = 14.3-2 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
@@ -362,11 +367,6 @@
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 49.4 | PDF = المطبوع + 158 | PDF 159 = 49.4-1 · PDF 164 = 49.4-6 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 49.5 | PDF = المطبوع + 164 | PDF 165 = 49.5-1 · PDF 168 = 49.5-4 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
 | 278 | 278 FAR — Parts 14·15·33·36·43·49 (مستخرج) | الباب 49.6 | PDF = المطبوع + 168 | PDF 169 = 49.6-1 · PDF 182 = 49.6-14 | متحقق | parent · 182 ص · 1296065 بايت · sha d98fbd23 |
-| 174R | WMO-168 II.6 مقتطف §6.3.5 التوجيه (PDF 249–257) | التوجيه | PDF = المطبوع + 212 | PDF 249 = II.6-37 · PDF 257 = II.6-45 (٩ صفحات) · الإزاحة مقيسة على الطرفين من ترويسة II.6-x · داخل المقتطف: ص 1 = II.6-37 فص 9 = II.6-45 | متحقق | writer |
-| 269 | 269 EGU2017-14230 — Characterisation of flooding in Alexandria, October 2015 (ملخص صفحة واحدة) | ملخص صفحة واحدة | PDF = المطبوع (إزاحة ٠) | PDF 1 = الصفحة الوحيدة · الملخص بلا رقم صفحة مطبوع، فالإحالة على الصفحة الوحيدة | متحقق | writer |
-| 270 | 270 MDPI Water 2017, 9(8):612 — Exploring Jeddah Floods by TRMM Analysis | المقال كامل (16 صفحة) | PDF = المطبوع (إزاحة ٠) | PDF 2 = ص 2 · PDF 3 = ص 3 · PDF 14 = ص 14 (ترويسة «N of 16») | متحقق | writer |
-| 271 | NEH-630-Ch17-Flood-Routing-Amend69-Apr2014.pdf | الفصل ١٧ | غير مقاس بعد | لم يُقس بالعين في هذه الجولة | غير متحقق | writer |
-| 277 | 277 FERC ch14 — Dam Safety Performance Monitoring Program | الباب 14 | PDF = المطبوع + 3 | PDF 4 = 14-1 · PDF 5 = 14-2 · PDF 10 = 14-7 · PDF 20 = 14-17 | متحقق | writer-measured |
 | 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart C | PDF = المطبوع + 10 | Subpart C · PDF 39 = ص 29 · PDF 41 = ص 31 · PDF 42 = ص 32 | متحقق | writer-measured |
 | 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart D | PDF = المطبوع + 10 | Subpart D · PDF 44 = ص 34 | متحقق | writer-measured |
 | 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart E | PDF = المطبوع + 10 | Subpart E · PDF 178 = ص 168 · PDF 179 = ص 169 | متحقق | writer-measured |
@@ -378,6 +378,8 @@
 | 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart AA | PDF = المطبوع + 10 | Subpart AA · PDF 672 = ص 662 · PDF 676 = ص 666 · PDF 679 = ص 669 · PDF 682 = ص 672 · PDF 683 = ص 673 | متحقق | writer-measured |
 | 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | Subpart CC | PDF = المطبوع + 10 | Subpart CC · PDF 702 = ص 692 · PDF 703 = ص 693 · PDF 704 = ص 694 | متحقق | writer-measured |
 | 284 | 284 OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) | هوية الملف | PDF = المطبوع + 10 | sha256 · 11329893 بايت · 1054 صفحة | متحقق | writer-measured |
+| 286 | UNDRR Terminology A/71/644 (2016) | الوثيقة كاملة (٤١ صفحة) | صفر | PDF 11 = 11/41 · PDF 14 = 14/41 · PDF 18 = 18/41 · PDF 24 = 24/41 — قراءة الفوتر بالعين | متحقق | library |
+| 287 | Defra/EA FD2321 Flood Risks to People — Phase 2 (2006) | الوثيقة كاملة (١٠٣ صفحة) | PDF = المطبوع + 10 | PDF 16 = ص6 · PDF 18 = ص8 · PDF 20 = ص10 — قراءة الفوتر بالعين | متحقق | library |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
 | ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
@@ -392,4 +394,4 @@
 | ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
 
-**الإجمالي: 387 صف** — متحقق: 269 · غير متحقق: 112 · جزئي: 2 · بلا ترقيم مطبوع: 4
+**الإجمالي: 389 صف** — متحقق: 271 · غير متحقق: 112 · جزئي: 2 · بلا ترقيم مطبوع: 4
