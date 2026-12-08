@@ -235,6 +235,10 @@ const guideRatio = cards.length ? byTag["إرشاد"].length / cards.length : 0;
 notes.push(`الوسوم: مسند ${byTag["مسند"].length} · فجوة ${byTag["فجوة"].length} · إرشاد ${byTag["إرشاد"].length} (${Math.round(guideRatio * 100)}٪) · انتقال ${byTag["انتقال"].length}`);
 const guideOK = authoredList.has(target) || guideRatio <= 0.15;
 if (!guideOK) taggedBad.push(`إرشاد ${byTag["إرشاد"].length} من ${cards.length} = ${Math.round(guideRatio * 100)}٪ > ١٥٪ وفصل غير مذكور في docs/authored-chapters.txt`);
+// الفجوة مش بتتسند: بطاقة وسمها «فجوة» ومرجعها كود بتناقض نفسها.
+for (const c of byTag["فجوة"]) {
+  if (/كود\s*[\d٠-٩]/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: وسم «فجوة» ومرجعها استشهاد بكود`);
+}
 if (taggedBad.length && SOURCED) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
 const shapeCards = byTag["مسند"];
 // صيغة «كود N · ورقة <اسم>» مقفولة على أكواد بلا ترقيم مطبوع (274 · 276 · 172) — مش صيغة هروب.
