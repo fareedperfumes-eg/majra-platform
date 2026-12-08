@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 836,
+  "card_count": 832,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -118,7 +118,7 @@
       "file": "ch11/cards.json",
       "title_ar": "تقسيم مناطق الفيضان وخطط الطوارئ",
       "title_en": "Floodplain Zoning and Emergency Plans",
-      "count": 55
+      "count": 51
     },
     {
       "order": 12,
