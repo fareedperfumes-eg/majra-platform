@@ -42,11 +42,11 @@
 43,chapter_page,footer,composite,,no,per_chapter,II-2:+4,PDF 5 = II-2-1 · PDF 6 = II-2-2 · PDF 12 = II-2-8,drawn,
 44,chapter_page,footer/header,arabic/roman,,unknown,unknown,,PDF 4 = ii · PDF 160 = 144,text_layer,
 45,chapter_page,footer,composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 5 صفحات,text_layer,
-48,book_page,footer,arabic,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+48,book_page,footer,arabic,0,yes,constant,,PDF 332 = «Subbasin Elements – 332» · إزاحة صفر مؤكدة بالعين · لقطة: docs/footers/48-pdf332-printed332.png,text_layer,
 49,book_page,footer,arabic,0,yes,constant,,PDF 359 = 359 (فوتر مع اسم الوثيقة) — drawn,drawn,
 50,book_page,footer,arabic,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
 51,chapter_page,footer,arabic/roman,2,yes,constant,,PDF 93 = 91 · PDF 153 = 151 · PDF 273 = 271 (drawn) · PDF 4 = ii · PDF 212 = 210,drawn,إزاحة موحدة +2
-52,chapter_page,header,composite,,no,per_chapter,1:+13;6:+92,PDF 20 = 1-7 · PDF 98 = 6-6 (drawn),drawn,الترويسة فيها «Chapter 1. Introduction 1-7» · الملحق بترقيم (6-16)
+52,chapter_page,header,composite,,,per_chapter,1:13,رقم الصفحة في الترويسة مش الفوتر: «Chapter 1. Introduction 1-7» عند PDF 20 ⟵ الفصل ١ يبدأ PDF 14 · لقطة: docs/footers/52-pdf20-header-1-7.png,library,ترقيم في الترويسة: أي كاشف بيبص على آخر ٣ سطور بس هيقول «مفيش ترقيم» على وثيقة مرقّمة.
 53,book_page,header,arabic,14,yes,constant,,PDF 22 = 8 · PDF 23 = 9 · PDF 24 = 10,drawn,الرقم في الترويسة: الزوجية شمال والفردية يمين
 54,chapter_page,footer/header,arabic/dotted,,unknown,unknown,,PDF 158 = 8-42 · PDF 315 = 3,text_layer,
 55,chapter_page,footer/header,arabic/roman,5,yes,constant,,probe 6 صفحات: إزاحة 5 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
@@ -247,7 +247,7 @@
 256,chapter_page,footer,composite,8,yes,constant,,PDF 22 = 16-14 · PDF 23 = 16-15 · PDF 3 = 16-i,drawn,
 257,chapter_page,footer,composite,,unknown,unknown,,PDF 14 = 0.5 · PDF 27 = B–1,text_layer,
 258,chapter_page,footer,composite,4,yes,constant,,probe 6 صفحات: إزاحة 4 على 5 صفحات,text_layer,
-259,chapter_page,footer,composite/roman,,unknown,unknown,,PDF 4 = iii · PDF 42 = B-3,text_layer,
+259,chapter_page,footer,composite/roman,,unknown,unknown,,PDF 42 = «B - 3» (ملحق B، بمسافات حوالين الشرطة) · لقطة: docs/footers/259-pdf42-printed-B-3.png,text_layer,الترقيم ملحق-رقم: B-1 · B-2 · B-3. الاستشهاد «ص 4» مش موجود في الترقيم ده — إما B-4 أو رقم غلط.
 260,chapter_page,footer,arabic/roman,2,yes,constant,,PDF 4 = ii · PDF 116 = 114 · PDF 231 = 229,text_layer,إزاحة موحدة +2
 261,chapter_page,footer,composite,,,per_chapter,3:32|6:63|8:123,الفصل 3 يبدأ PDF 32 · الفصل 6 يبدأ PDF 63 (6-3 = PDF 66) · الفصل 8 يبدأ PDF 124 (8-1) و8-11 = PDF 134,library,الإزاحة لكل فصل مش ثابتة: +123 مقيسة على الفصل 8 بس. وثيقة N-M إزاحتها لكل فصل — إزاحة واحدة عليها تخمين شكله قياس.
 262,book_page,header,arabic,44/45,no,shift_inside_document,45 حتى PDF 292 ثم 44 من PDF 293 (صفحة غير مرقّمة مزروعة) · الملاحق بترقيمها (10-1 · A-18),PDF 50 = 5 · PDF 100 = 55 · PDF 200 = 155 · PDF 286 = 241 · PDF 301 = 257 · PDF 400 = 356 · PDF 500 = 456 (text_layer),text_layer,الرقم في الترويسة (يمين أو شمال) مش الفوتر · 392 صفحة مقروءة: 111 بإزاحة 45 و272 بإزاحة 44
@@ -256,7 +256,7 @@
 265,chapter_page,footer,composite/dotted,,no,per_chapter,3:+70,PDF 72 = 3.2 (drawn) · PDF 170 = 7.4 · PDF 338 = E.6,drawn,ترقيم فصل-صفحة بالنقطة (3.2) — البطاقات بتكتبه بالشرطة (3-2)
 266,book_page,footer,arabic,10,yes,constant,,PDF 37 = 27 · PDF 73 = 63,text_layer,إزاحة موحدة +10
 267,chapter_page,footer,composite,,unknown,unknown,,PDF 599 = 9-4,text_layer,
-268,book_page,footer,arabic,4,no,unknown,,PDF 5 = i · PDF 6 = ii · PDF 7 = 3 · PDF 20 = 15,drawn,المطبوع 1 و2 مش موجودين كأرقام في الملف
+268,book_page,footer,arabic,4,no,unknown,,PDF 7 = ص3 (إزاحة 4) · PDF 20 = ص15 (إزاحة 5) — نقطة تحول بينهم. لقطة: docs/footers/268-pdf20-printed15.png,drawn,نقطة تحول مقيسة بالعين: الإزاحة ٤ قبل PDF 7 و٥ من PDF 20. مسجّلة unknown بقرار المالك لحد ما نقطة التحول تتحدد بالضبط.
 269,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
 270,book_page,none,arabic,0,yes,constant,,PDF 1 = ص1 (بلا رقم مطبوع) · ترقيم المقال من 1,drawn,
 271,chapter_page,footer,composite,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 4 صفحات,text_layer,
