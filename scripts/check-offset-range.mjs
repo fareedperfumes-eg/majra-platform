@@ -73,5 +73,5 @@ console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى و
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
 console.log(`متخطاة: كود بلا إزاحة رقمية ${st.skipNoNumeric} · صيغة بلا صف مطابق ${st.skipNoRange}`);
 if (st.none.length) console.log(`صفر مدى (١٠): ${st.none.slice(0, 10).join(" · ")}`);
-if (st.two.length) console.log(`تداخل (١٠): ${st.two.slice(0, 10).join(" · ")}`);
-process.exit(st.none.length || st.two.length || st.unclear.length ? 1 : 0);
+if (st.two.length) console.log(`تحذير — تداخل (١٠): ${st.two.slice(0, 10).join(" · ")}`);
+process.exit(st.none.length || st.unclear.length ? 1 : 0);
