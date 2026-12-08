@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T23:53:58.917Z",
+ "generated_at": "2026-12-08T23:56:34.533Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 64,
+  "units_with_video": 65,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -436,7 +436,7 @@
     {
      "code": "18-14",
      "title": "الفيضانات الساحلية وارتفاع مستوى البحر",
-     "state": "text",
+     "state": "video",
      "ep": 14
     },
     {
@@ -517,6 +517,12 @@
      "id": "co-s1-e13",
      "n": 13,
      "title": "المنشآت الساحلية: وزن الحجر مش رأي، هو معادلة بمعامل مطبوع",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e14",
+     "n": 14,
+     "title": "الفيضانات الساحلية وارتفاع مستوى البحر: الأرض بتنزل والماء بيطلع",
      "units": 1
     }
    ]
