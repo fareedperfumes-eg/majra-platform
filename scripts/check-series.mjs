@@ -86,7 +86,7 @@ const KEYED_SCHEMES = new Set(["chapter_page", "appendix_page", "part_page"]);
 // مفردات صيغة الترقيم في الجدول. قيمة بره القايمة = شكل جديد مش معرّف للقارئ، وبيتعدّ.
 const KNOWN_SCHEMES = new Set([
   "", "chapter_page", "appendix_page", "part_page", "book_page", "single_page",
-  "first_line_page", "composite", "section_page", "pdf_range_only",
+  "first_line_page", "no_pagination", "composite", "section_page", "pdf_range_only",
   "multi_file_station_sheets", "unclear",
 ]);
 const toEnDigits = (s) => String(s).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));

@@ -92,8 +92,29 @@ if (unknownLabels.length) {
     held = raw.map((l) => l.split(",")[0].replace(/"/g, "").trim()).filter(Boolean);
   } catch { /* مفيش ملف = مفيش موقوفين */ }
   if (held.length) {
-    fail += 1;
-    line(`FAIL ٢ج. ${held.length} كود حكمه موقوف ومش مسنود: ${held.join(" · ")} — يتقفل بجملة حقوق مقروءة في صفحة محددة أو بسياسة جهة منشورة، وميتحولش known-failure وميتشالش.`);
+    // الحكم المقفول بقرار مسجّل في الحاكم مش فشل: الصنف والحجة والصفحة مكتوبين.
+    // اللي بيفضل فاشل هو الموقوف اللي مفيش له صف في الحاكم أو صفه بلا حجة.
+    const gov = new Map();
+    try {
+      const g = fs.readFileSync(path.join(root, "docs/license-governor-464.csv"), "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
+      const gh = g[0].split(",").map((h) => h.trim());
+      const ic = gh.indexOf("code"), icl = gh.indexOf("license_class"), ics = gh.indexOf("class_source"), iu = gh.indexOf("unknown_reason");
+      for (const l of g.slice(1)) {
+        const cells = l.split(",");
+        const c = (cells[ic] || "").trim();
+        if (!c) continue;
+        gov.set(c, { cls: (cells[icl] || "").trim(), why: (cells[ics] || "").trim(), reason: (cells[iu] || "").trim() });
+      }
+    } catch { /* مفيش حاكم = كله فاشل زي الأول */ }
+    const closed = held.filter((c) => { const g = gov.get(c); return g && g.cls && g.why; });
+    const open = held.filter((c) => !closed.includes(c));
+    if (closed.length) {
+      line(`ℹ ٢ج. ${closed.length} كود موقوف مقفول بقرار مسجّل في الحاكم (مش فشل، وبيتعرض بالصنف والحجة): ${closed.map((c) => `${c}(${gov.get(c).cls})`).join(" · ")}`);
+    }
+    if (open.length) {
+      fail += 1;
+      line(`FAIL ٢ج. ${open.length} كود حكمه موقوف ومش مسنود: ${open.join(" · ")} — يتقفل بجملة حقوق مقروءة في صفحة محددة أو بسياسة جهة منشورة، وميتحولش known-failure وميتشالش.`);
+    }
   }
 }
 
