@@ -812,7 +812,9 @@ for (const row of offsets) {
     : pf > 0 && pt >= pf ? [pf, pt] : null;
   if (!r) continue;
   if (!rowRanges.has(code)) rowRanges.set(code, []);
-  rowRanges.get(code).push(r);
+  // الباب محفوظ مع المدى: وثيقة زي 52 كل باب فيها بيبدأ من ص1، فالصفحة لوحدها غامضة
+  // و«ص 1–1» معناها الباب ١ صفحة ١ — الغموض بيتحل بالباب مش بالرقم.
+  rowRanges.get(code).push({ a: r[0], b: r[1], ch: String(row[2] || "").trim() });
 }
 // الصفحة من الاستشهاد — آخر «ص» مش أولها، والقوس مبيتحسبش.
 // «كود 268 (ص 1–15) · ص 13»: القوس مدى الوثيقة، والرقم اللي بعده هو الصفحة المطلوبة.
@@ -893,7 +895,15 @@ for (const c of cards) {
     const named = qualifiedPage || parenOK || [...multiOffset.get(code)].some(chName => ref.includes(chName)) || sectionRe.test(ref);
     if (!named) {
       const pg = pageOfRef(ref);
-      const cover = pg == null ? 0 : (rowRanges.get(code) || []).filter(([a, b]) => pg >= a && pg <= b).length;
+      const chm = /ص\s*(\d+)\s*[–\u2013-]\s*(\d+)/.exec(ref);
+      const chNum = chm ? Number(chm[1]) : null;
+      const inCh = (ch) => chNum != null && new RegExp(`(^|[^0-9])${chNum}([^0-9]|$)`).test(ch);
+      const rr = rowRanges.get(code) || [];
+      const byPage = pg == null ? [] : rr.filter((x) => pg >= x.a && pg <= x.b);
+      // الباب يضيّق بس لو ضيّق فعلًا: لو مفيش صف باب مطابق، منرجّعش صفر —
+      // وإلا إسناد سليم على وثيقة مش per_chapter يتقال «بره المدايا» بسبب رقم في الشكل.
+      const byCh = chNum == null ? byPage : byPage.filter((x) => inCh(x.ch));
+      const cover = (byCh.length ? byCh : byPage).length;
       // التفرّد أمان بس لو كل أجزاء الكود ليها صفوف مقيسة. لو جزء بلا صف، الصفحة بتقع في صف
       // واحد لأن التاني مش موجود — والتفرّد ده وهمي بيقول «واضح» على استشهاد غامض.
       // الحكم: الاستشهاد معرَّف لو بيتحول لصفحة واحدة بالظبط. اسم القسم تحسين مش شرط صحة.
@@ -940,6 +950,16 @@ const scanConflict = [];
 // اللي بيفلت دلوقتي هو اللي كوده ذو إزاحة واحدة: بوابة ٤ج مابتبصّش له أصلًا، فالادعاء بيمرّ
 // من غير ما حد يسأله على إيه اتقال. فالتعرّف هنا بالشكل، مش بالنوع.
 const ABSENCE_SHAPE = /فحص\s+كود\s*\d+\s*كاملًا/;
+// عدّاد الدين: إثبات الغياب اللي «مسحه» منقول من استشهاد البطاقة نفسها مش مقيس على
+// الوثيقة. البطاقة اللي بقت دليل نفسها مش دليل — والرقم ده هو حجم الدين الحقيقي.
+{
+  const ab = cards.filter((c) => isAbsence(c));
+  if (ab.length) {
+    const fromCard = ab.filter((c) => String(c.scanned_source || "").trim() === "from_card").length;
+    const measured = ab.filter((c) => String(c.scanned_source || "").trim() === "measured").length;
+    console.log(`ℹ إثبات غياب: ${ab.length} · مقيس ${measured} · منقول من البطاقة ${fromCard} · بلا مصدر ${ab.length - fromCard - measured}`);
+  }
+}
 const absenceLike = cards.filter((c) => isAbsence(c) || (ABSENCE_SHAPE.test(String(c.source_ref || "")) && !/ص\s*[\d\u0660-\u0669]/.test(String(c.source_ref || ""))));
 for (const c of absenceLike) {
   if (!isAbsence(c)) { absenceBad.push(`${c.unit_id}: مكتوب بنوع «${c.type}» — إثبات غياب لازم type=absence`); continue; }
@@ -1184,7 +1204,12 @@ for (const c of cards) {
     .replace(/(جدول|جداول|شكل|الأشكال|الشكل|معادلة|المعادلة|ملحق|الملحق|مثال|رقم|رقمه|الرقم|قسم|بند|باب|فصل|الفصل|لوحة|صفحة|ص)(?:[^\d\u0660-\u0669\n]{0,14})[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b(EM|TM|ER|EP|FHWA|USBR|HEC|TR|CPD|DS|FEMA|NFPA|ACI|ASCE|ISO|EN|BS|DIN|OSHA)\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b[A-Z]{1,3}\d?-\d+[A-Za-z]?\b/g, " ");
-  if (hasNumericRange(stripped)) numBad.push(`${c.unit_id}: شرطة بين رقمين (اكتب «من … إلى …»)`);
+  if (hasNumericRange(stripped)) {
+    // رسالة الفشل بتقول السبب والبديل: «3-1» في المتن نطاق مكتوب بالشرطة، والقاعدة
+    // إن النطاق في المتن يتكتب «من … إلى …». رفض بلا سبب بيخلّي الوكيل يخمّن.
+    const hit = (stripped.match(/\d+\s*[-–]\s*\d+/) || [""])[0];
+    numBad.push(`${c.unit_id}: نطاق في المتن «${hit}» — استخدم (من … إلى …) مش (${hit || "3-1"})`);
+  }
 }
 numBad.length ? bad(8, numBad.join(" | ")) : ok(8, "لا أرقام بالكلمات ولا شرطة بين رقمين في العنوان أو الجسم");
 
