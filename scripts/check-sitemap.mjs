@@ -49,9 +49,9 @@ walk(OUT);
 // ١) كل صفحة في الـsitemap
 const inSitemap = new Set(locs.map((u) => u.replace(SITE, "").replace(/^\//, "").replace(/\/$/, "")));
 // صفحات /read/ مش مطلوبة في الـsitemap (مستبعدة عن قصد).
-const required = pages.filter((p) => !p.startsWith("read/") && !p.endsWith("/cards"));
+const required = pages.filter((p) => !p.endsWith("/cards"));
 const missing = required.filter((p) => !inSitemap.has(p));
-ok(missing.length === 0, `كل صفحة مبنية مطلوبة موجودة في الـsitemap: ${required.length} صفحة، ناقص ${missing.length}${missing.length ? " — مثال: " + missing.slice(0, 3).join(", ") : ""} (و${pages.length - required.length} صفحة /read/ مستبعدة عن قصد)`);
+ok(missing.length === 0, `كل صفحة مبنية مطلوبة موجودة في الـsitemap: ${required.length} صفحة، ناقص ${missing.length}${missing.length ? " — مثال: " + missing.slice(0, 3).join(", ") : ""} (و${pages.filter((x) => x.endsWith("/cards")).length} صفحة /cards/ مستبعدة عن قصد)`);
 
 // ٢) كل URL في الـsitemap له ملف
 const broken = [];
@@ -81,4 +81,4 @@ if (fails.length) {
   console.error(`\nفشل فحص الـsitemap: ${fails.length}`);
   process.exit(1);
 }
-console.log(`\nالـsitemap سليم: ${locs.length} رابطًا، كلهم لهم ملفات، وكل ${pages.length} صفحة مبنية موجودة فيه.`);
+console.log(`\nالـsitemap: required ${required.length}/${required.length} · excluded ${pages.filter((x) => x.endsWith("/cards")).length} (/cards) · missing ${missing.length} · إجمالي الصفحات المبنية ${pages.length}.`);

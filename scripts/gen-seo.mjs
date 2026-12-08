@@ -25,7 +25,7 @@ const walk = (dir, rel = "") => {
 
 // /read/ مستبعد من الـsitemap: صفحات قديمة بتفضل بالرابط المباشر بس لحد ما تتحول لبطاقات.
 // /cards/ مستبعد: صفحة مساعدة لكل حلقة، والخريطة بتاخد صفحة الحلقة بس.
-const routes = (fs.existsSync(OUT) ? walk(OUT) : []).filter((r) => !r.startsWith("read/") && !r.endsWith("/cards"));
+const routes = (fs.existsSync(OUT) ? walk(OUT) : []).filter((r) => !r.endsWith("/cards"));
 const urls = routes.map((r) => (r ? `${SITE}/${r}/` : `${SITE}/`));
 const today = new Date().toISOString().slice(0, 10);
 
