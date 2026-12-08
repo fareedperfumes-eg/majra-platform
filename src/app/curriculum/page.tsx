@@ -4,6 +4,7 @@ import { seasons } from "@/data/series";
 import Link from "next/link";
 import coverage from "@/data/coverage.json";
 import { ar } from "@/lib/ar";
+import { contentStats } from "@/lib/content-stats";
 
 export const metadata: Metadata = {
   title: "المنهج الأكاديمي",
@@ -95,7 +96,8 @@ export default function CurriculumPage() {
             <h2 className="font-display text-xl font-bold text-ink">السلاسل الأربع والعشرون</h2>
             <p className="text-[11px] text-muted">
               كل سلسلة مستقلة مكتملة بذاتها · اضغط على السلسلة لعرض وحداتها</p>
-            <p className="mt-1 text-[11px] font-bold text-majra-orange">٢٣ سلسلة · ٤١٨ حلقة منشورة، كلها مكتوبة بالنص (٣٨٧ متاحة · ٣١ مسودة) · ٣ حلقات ليها فيديو دلوقتي · ٢٣ إطار محجوز لسه مش منشور.
+            <p className="mt-1 text-[11px] font-bold text-majra-orange">
+              {ar(String(contentStats.seasons))} سلسلة ليها حلقات مكتوبة · {ar(String(contentStats.episodesTotal))} حلقة كلها بالنص ({ar(String(contentStats.episodesAvailable))} متاحة · {ar(String(contentStats.episodesDraft))} مسودة) · {ar(String(contentStats.episodesWithVideo))} حلقات ليها فيديو · {ar(String(contentStats.curriculumSeries - contentStats.seasons))} سلسلة في المنهج لسه بلا حلقات.
             </p>
           </div>
         </div>

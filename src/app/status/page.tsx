@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { publishedLessons } from "@/data/lessons";
 import { arDigits } from "@/lib/format";
+import { contentStats } from "@/lib/content-stats";
 import { circularInternalRefCards, foundationLessons, foundationPublishedLessons, totalCards } from "@/data/defect-stats";
 
-const publishedCount = arDigits(String(publishedLessons.length));
+const publishedCount = arDigits(String(contentStats.lessonsPublished));
 
 export const metadata: Metadata = {
   title: "حالة المنصة: ما هو مبني وما يحتاج سيرفر",

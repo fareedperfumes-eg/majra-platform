@@ -1,3 +1,4 @@
+import { contentStats } from "@/lib/content-stats";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { courses, capstone } from "@/data/courses";
@@ -6,7 +7,7 @@ import { ar } from "@/lib/ar";
 export const metadata: Metadata = {
   title: "الكورسات",
   description:
-    "ستة كورسات: التأسيس والجامعي والمهني والبرمجيات والموقع والمكتب الفني والبحث المتقدم والبرامج والأدوات الهندسية — كل كورس بمستوياته ومواضيعه وامتحانه.",
+    `${contentStats.courses} كورسات${contentStats.capstone ? " ومشروع تخرج فوقهم" : ""}: ${contentStats.courseTitles.join(" · ")} — كل كورس بمستوياته ومواضيعه وامتحانه.`,
 };
 
 export default function CoursesPage() {
@@ -39,7 +40,7 @@ export default function CoursesPage() {
     <div className="space-y-8">
       <header>
         <p className="eyebrow">الكورسات</p>
-        <h1 className="section-title mt-1">ستة كورسات، كل واحد بمستوياته ومواضيعه وامتحانه</h1>
+        <h1 className="section-title mt-1">{ar(String(contentStats.courses))} كورسات، كل واحد بمستوياته ومواضيعه وامتحانه</h1>
         <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">
           الكورس هنا مسار تعليمي مركّب من اللي عندنا فعلًا: مسار ← مستوياته ← مواضيعه ← دروسه ←
           امتحانه. مفيش اسم كورس مخترع، ومفيش محتوى موعود مكانه فاضي: كل رقم في الصفحة دي محسوب من
@@ -98,13 +99,13 @@ export default function CoursesPage() {
       <section className="card p-4 text-[11px] leading-7 text-muted">
         <p className="font-bold text-ink">مشروع التخرج</p>
         <p className="mt-1">
-          سلسلة «{capstone.ar}» ({capstone.hours}) واقفة فوق السبعة: بتاخد سلسلة أو أكتر من
+          سلسلة «{capstone.ar}» ({capstone.hours}) واقفة فوق الـ{ar(String(contentStats.courses))}: بتاخد سلسلة أو أكتر من
           التخصصات المرتبطة، و{ar(capstone.units)} وحدة مسجّلة فيها لحد الآن.
         </p>
         <p className="mt-3 font-bold text-ink">حالة المستويات</p>
         <p className="mt-1">
           المستويات السبعة عشر كلها من الهيكل المسجَّل: {ar(spineLevelSum)} منهم موزّعين على الكورسات
-          السبعة. وفوقهم مستويين مضافين جوه الكورسات: «فصول المكتبة المكتوبة» في كورس الجامعي، ومستوى
+          الـ{ar(String(contentStats.courses))}. وفوقهم مستويين مضافين جوه الكورسات: «فصول المكتبة المكتوبة» في كورس الجامعي، ومستوى
           محور البرامج والأدوات في كورسه — فالمجموع اللي فوق {ar(allLevels)} مستوى. الكورسات اللي مستوياتها صفر ({ar(courses.filter((c) => spineLevels(c) === 0).length)}{" "}
           كورسات) ليها سلاسلها ووحداتها في المنهج، بس مواضيعها وامتحاناتها لسه مش مربوطة في الهيكل —
           وده مكتوب على صفحة كل واحد منهم بالرقم.
