@@ -13,5 +13,5 @@
 <text x="590" y="168" font-size="17" fill="#1f5f8b" text-anchor="middle">مرحلة 3</text>
 <path d="M150 400 L 220 360 L 310 358 L 330 300 L 400 296 L 490 240 L 510 210 L 580 206 L 660 200" fill="none" stroke="#b5533c" stroke-width="3"/>
 <text x="690" y="188" font-size="17" fill="#b5533c">الهبوط</text>
-<text x="410" y="492" font-size="17" fill="#5d5340" text-anchor="middle">كل مرحلة تستمر حتى شبه استقرار المنصوب قبل رفع التصريف</text>
+<text x="410" y="492" font-size="17" fill="#5d5340" text-anchor="middle">كل مرحلة تستمر حتى شبه استقرار المنسوب قبل رفع التصريف</text>
 </svg>

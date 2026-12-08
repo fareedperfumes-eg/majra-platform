@@ -8,7 +8,7 @@
 <text x="750" y="122" font-size="17" fill="#8a7f68" text-anchor="end">سطح الأرض</text>
 <text x="750" y="508" font-size="17" fill="#f7f9fb" text-anchor="end">طبقة حاجزة</text>
 <line x1="60" y1="250" x2="760" y2="250" stroke="#1f5f8b" stroke-width="2" stroke-dasharray="8 6"/>
-<text x="70" y="242" font-size="17" fill="#1f5f8b">المنصوب الساكن</text>
+<text x="70" y="242" font-size="17" fill="#1f5f8b">المنسوب الساكن</text>
 <path d="M120 250 Q300 260 350 330 Q400 260 700 250" fill="none" stroke="#1f5f8b" stroke-width="3"/>
 <text x="322" y="440" font-size="17" fill="#1f5f8b" text-anchor="end">سطح الماء أثناء الضخ · مخروط الهبوط</text>
 <line x1="326" y1="428" x2="348" y2="352" stroke="#1f5f8b" stroke-width="1.2"/>
