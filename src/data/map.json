@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T17:38:23.984Z",
+ "generated_at": "2026-12-08T19:38:23.143Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 442,
-  "units_with_video": 23,
+  "units_with_video": 28,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -1665,13 +1665,13 @@
     {
      "code": "06-09",
      "title": "التغذية الجوفية Recharge",
-     "state": "text",
+     "state": "video",
      "ep": 5
     },
     {
      "code": "06-10",
      "title": "الموازنة المائية للخزان",
-     "state": "text",
+     "state": "video",
      "ep": 5
     },
     {
@@ -1719,37 +1719,37 @@
     {
      "code": "06-18",
      "title": "النمذجة الجوفية باستخدام MODFLOW",
-     "state": "text",
+     "state": "video",
      "ep": 10
     },
     {
      "code": "06-19",
      "title": "جودة المياه الجوفية والملوحة",
-     "state": "text",
+     "state": "video",
      "ep": 11
     },
     {
      "code": "06-20",
      "title": "تداخل مياه البحر والتلوث",
-     "state": "text",
+     "state": "video",
      "ep": 11
     },
     {
      "code": "06-21",
      "title": "معالجة وإدارة الخزانات",
-     "state": "text",
+     "state": "video",
      "ep": 12
     },
     {
      "code": "06-22",
      "title": "التغذية الاصطناعية للخزانات",
-     "state": "text",
+     "state": "video",
      "ep": 12
     },
     {
      "code": "06-23",
      "title": "المراقبة والاستدامة والحماية",
-     "state": "text",
+     "state": "video",
      "ep": 13
     }
    ],
@@ -1779,6 +1779,12 @@
      "units": 2
     },
     {
+     "id": "gw-s1-e5",
+     "n": 5,
+     "title": "التغذية والموازنة: من فين بييجي ومن فين بيروح",
+     "units": 2
+    },
+    {
      "id": "gw-s1-e6",
      "n": 6,
      "title": "تصميم البئر: من الناقلية للتصرف",
@@ -1801,6 +1807,30 @@
      "n": 9,
      "title": "التداخل والنزح: آبار بتسحب من بعض",
      "units": 2
+    },
+    {
+     "id": "gw-s1-e10",
+     "n": 10,
+     "title": "النموذج: الخزان بيتحول شبكة خلايا",
+     "units": 1
+    },
+    {
+     "id": "gw-s1-e11",
+     "n": 11,
+     "title": "الملوحة: البحر بيدخل الخزان",
+     "units": 2
+    },
+    {
+     "id": "gw-s1-e12",
+     "n": 12,
+     "title": "إدارة الخزان: نخزّن بدل ما نسحب",
+     "units": 2
+    },
+    {
+     "id": "gw-s1-e13",
+     "n": 13,
+     "title": "المراقبة: الاستدامة بتتقاس مش بتتوصف",
+     "units": 1
     }
    ]
   },
