@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 12,
- "card_count": 525,
+ "card_count": 478,
  "figures_dir": "figures/",
  "chapter_numbering": {
   "mode": "position-derived",
@@ -74,7 +74,7 @@
    "file": "ch03/cards.json",
    "title_ar": "حالات صناعية حقيقية موثقة",
    "title_en": "Documented Industrial Case Studies",
-   "count": 81
+   "count": 34
   },
   {
    "order": 4,
