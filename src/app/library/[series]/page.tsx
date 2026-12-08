@@ -105,7 +105,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
         <div className="border-t border-line px-5 py-4">
           <p className="text-[13px] leading-8 text-ink">{TRACK_NOTE[track]}</p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <span className="btn text-[12px] text-muted">قيد الإعداد</span>
+            <span className="btn text-[12px] text-muted">عارض PDF قيد الإعداد</span>
             {firstReadable.file ? (
               <a href={`${BASE}/files/${firstReadable.file}`} className="btn text-[12px]" download>
                 تنزيل المجلد الأول (PDF)
@@ -137,7 +137,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                   </span>
                 ) : null}
                 {readerId ? (
-                  <span className="chip text-muted">قيد الإعداد</span>
+                  <span className="chip text-muted">عارض PDF قيد الإعداد</span>
                 ) : v.file ? (
                   // المجلد المجمَّع مش قارئ: زرار التنزيل بس.
                   <a href={`${BASE}/files/${v.file}`} className="chip hover:text-accent" download>

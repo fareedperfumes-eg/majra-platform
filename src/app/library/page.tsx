@@ -100,7 +100,7 @@ export default function LibraryPage() {
                         </a>
                         {READERS[v.id] ? (
                           <span className="inline-flex min-h-[44px] items-center rounded-lg border border-line px-3 text-[13px] font-bold text-muted">
-                            قيد الإعداد
+                            عارض PDF قيد الإعداد
                           </span>
                         ) : null}
                         <span className="font-mono text-[10px] text-muted" dir="ltr">
