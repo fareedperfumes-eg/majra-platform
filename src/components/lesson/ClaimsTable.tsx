@@ -10,7 +10,7 @@ export function ClaimsTable({ claims }: { claims: Claim[] }) {
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line bg-surface-2 px-4 py-3">
         <h2 className="font-display text-base font-bold text-ink">سجل الادعاءات</h2>
         <p className="text-[11px] text-muted">
-          كل سطر معلومة في الدرس له ادعاء ومصدر وحالة. مفيش ادعاء من غير SRC.
+          كل ادعاء في الدرس مسجّل بمصدره وحالته، ومفيش ادعاء بلا SRC.
         </p>
       </div>
       <div className="overflow-x-auto">

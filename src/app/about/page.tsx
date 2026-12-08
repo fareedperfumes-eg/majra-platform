@@ -46,8 +46,8 @@ export default function AboutPage() {
           {brand.ar} · {brand.tagAr}
         </h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          منصة هندسة مياه عربية، مبنية على قاعدة واحدة: مفيش رقم من غير حساب، ومفيش ادعاء من غير
-          مصدر. الاسم اللاتيني {brand.en}، والتأسيس {brand.established}.
+          منصة هندسة مياه عربية: مفيش رقم من غير حساب، وكل ادعاء معلّم بحالة إسناده — المجلد التاسع
+          مسند بطاقة-ببطاقة، والباقي في مرحلة الإسناد. الاسم اللاتيني {brand.en}، والتأسيس {brand.established}.
         </p>
       </header>
 
