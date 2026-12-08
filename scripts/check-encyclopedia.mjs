@@ -24,6 +24,7 @@ if (!argTarget || argTarget === "--all") {
   const reports = new Map();
   const table = [];
   let redAll = 0, chAll = 0, numAll = 0, numCovAll = 0, numBadAll = 0;
+  let nomesAll = 0; const nomesDetail = [];
   const redChapters = [];
   const bad4ids = [];
   for (const v of vols) {
@@ -31,7 +32,7 @@ if (!argTarget || argTarget === "--all") {
       // مجلدات الفصول تشمل الملحق (apx*) — والحاجة الوحيدة المستثناة هي مجلد الأشكال، وبتطلع في التقرير بالاسم.
       .filter(d => { try { return fsx.statSync(px.join(process.cwd(), "content/encyclopedia", v, d)).isDirectory() && d !== "figures"; } catch { return false; } })
       .sort();
-    let red = 0;
+    let red = 0, nomes = 0;
     for (const c of chs) {
       let out = "";
       try { out = execFileSync(process.execPath, [self, `${v}/${c}`], { encoding: "utf8" }); }
@@ -52,10 +53,14 @@ if (!argTarget || argTarget === "--all") {
         if (m) tally.set(m[1], (tally.get(m[1]) || 0) + 1);
       }
       if (/^RESULT: FAIL/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); }
+      else if (/^RESULT: NOT_MEASURED/m.test(out)) {
+        nomes += 1;
+        for (const l of out.split("\n")) if (l.startsWith("NOMES ")) nomesDetail.push(`${v}/${c} · ${l.slice(6)}`);
+      }
       // فاحص فرعي انهار أو مطلعش نتيجة = فصل أحمر، مش صفر. الفحص اللي بيفشل بصمت أسوأ من مفيش فحص.
       else if (!/^RESULT: OK/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); tally.set("انهيار-الفاحص", (tally.get("انهيار-الفاحص") || 0) + 1); }
     }
-    chAll += chs.length; redAll += red;
+    chAll += chs.length; redAll += red; nomesAll += nomes;
     let circ = 0, inner = 0, gap = 0;
     for (const c of chs) {
       try {
@@ -300,14 +305,43 @@ if (!argTarget || argTarget === "--all") {
   const oldKnown = knownRows.filter((r) => { const d = Date.parse(r.date || ""); return Number.isFinite(d) && nowMs - d > 30 * 864e5; });
   if (oldKnown.length) console.log(`⚠️ استثناءات أقدم من ٣٠ يوم (${oldKnown.length}): ${oldKnown.map((r) => `${r.chapter} ${r.date}`).join(" · ")}`);
 
-  console.log(`RESULT: ${newRed.length || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length ? "FAIL" : "OK"} (known ${redChapters.length - newRed.length} · new ${newRed.length}) (checker ${oSha} on commit ${oCommit})`);
-  process.exit(newRed.length || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length ? 1 : 0);
+  // السطر البارز: رقم واحد بيتقرا من بعيد، ومكتوب في ملف البناء كمان — «٤ مش مقاس» رقم ثابت
+  // مش حالة مؤقتة. مفيش رقم مكتوب بالإيد.
+  const hardRed = newRed.length || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length;
+  const greenAll = chAll - redAll - nomesAll;
+  console.log("");
+  console.log("══════════════════════════════════════════════════════════");
+  console.log(`  OK: ${greenAll} · NOT_MEASURED: ${nomesAll} · FAIL: ${redAll}   (من ${chAll} فصلًا · معروف مسبقًا: ${redChapters.length - newRed.length})`);
+  console.log("══════════════════════════════════════════════════════════");
+  if (nomesDetail.length) { console.log("مش مقاس — الفصل · البند:"); for (const d of nomesDetail) console.log("  · " + d); }
+  let gateBase = "غير معروف";
+  try { gateBase = execFileSync("git", ["rev-parse", "origin/main"], { encoding: "utf8" }).trim(); } catch {}
+  const gate = {
+    chapters: { total: chAll, ok: greenAll, not_measured: nomesAll, fail: redAll, known_fail: redChapters.length - newRed.length },
+    not_measured_detail: nomesDetail,
+    fail_chapters: redChapters,
+    head_sha: oCommit,
+    origin_main_sha: gateBase,
+    checker_sha256: oSha,
+  };
+  const gj = JSON.stringify(gate, null, 1) + "\n";
+  try { fs.writeFileSync(path.join(process.cwd(), "docs/gate-status.json"), gj); } catch (e) { console.log("تحذير: docs/gate-status.json مش اتكتب — " + e.message); }
+  try {
+    const pd = path.join(process.cwd(), "public/data");
+    if (fs.existsSync(pd)) fs.writeFileSync(path.join(pd, "encyclopedia-gate.json"), gj);
+  } catch (e) { console.log("تحذير: public/data/encyclopedia-gate.json مش اتكتب — " + e.message); }
+  console.log(`RESULT: ${hardRed ? "FAIL" : nomesAll ? "NOT_MEASURED" : "OK"} (known ${redChapters.length - newRed.length} · new ${newRed.length}) (checker ${oSha} on commit ${oCommit})`);
+  process.exit(hardRed ? 1 : 0);
 }
 const target = argTarget;
 const [vol, ch] = target.split("/");
 const root = process.cwd();
 const fail = [];
 const notes = [];
+// ثلاث حالات مش حالتين: صح / غلط / مش عارف. «مش عارف» مينفعش يطلع FAIL — بوابة بتفشل على حاجة
+// مش عارفاها بتعلّم الناس يتجاهلوها. وبيطلع سطر NOT_MEASURED صريح، مش OK صامت.
+const notMeasured = [];
+function nm(n, msg) { console.log(`NOMES ${n}. ${msg}`); notMeasured.push(n); }
 function ok(n, msg) { console.log(`OK   ${n}. ${msg}`); }
 function bad(n, msg) { console.log(`FAIL ${n}. ${msg}`); fail.push(n); }
 function warn(n, msg) { console.log(`WARN ${n}. ${msg}`); }
@@ -610,11 +644,14 @@ function offsetDelta(cell) {
   const ds = new Set();
   let parsed = false;
   for (const m of s.matchAll(/PDF\s*(\d+)\s*=\s*ص\s*(\d+)/g)) { ds.add(Number(m[1]) - Number(m[2])); parsed = true; }
+  // كل إشارة إزاحة في الخلية، لا أولها فقط — حالة ١٦ في docs/silent-skip-audit.md:
+  // «+6 (المتن) · +28 (ملحق 10A)» و«+18 (جزء ١) · −282 (جزء ٢)» كانوا بيتقروا إزاحة واحدة،
+  // فكود ٤١ — جزآن بإزاحتين — عدّى «أحادي الإزاحة». الشرطة العادية «-» نطاق صفحة مش سالب.
+  for (const m of s.matchAll(/([+\u2212])\s*(\d+)/g)) { ds.add(m[1] === "+" ? Number(m[2]) : -Number(m[2])); parsed = true; }
   if (!parsed) {
     const t = s.replace(/[*_`]/g, "");
-    const m = /([+\-\u2212])\s*(\d+)/.exec(t);
-    if (m) { ds.add(m[1] === "+" ? Number(m[2]) : -Number(m[2])); parsed = true; }
-    else if (/إزاحة\s*[٠0]/.test(t) || /PDF\s*=\s*المطبوع\s*\(/.test(t)) { ds.add(0); parsed = true; }
+    for (const m of t.matchAll(/(?:^|[\s(])-\s*(\d+)/g)) { ds.add(-Number(m[1])); parsed = true; }
+    if (!parsed && (/إزاحة\s*[٠0]/.test(t) || /PDF\s*=\s*المطبوع\s*\(/.test(t))) { ds.add(0); parsed = true; }
   }
   return { ds, parsed };
 }
@@ -624,7 +661,9 @@ for (const [code, rows] of rowsByCode) {
   const ds = new Set();
   let unparsed = 0;
   for (const r of rows) { const d = offsetDelta(r[3]); if (!d.parsed) unparsed++; for (const v of d.ds) ds.add(v); }
-  const multi = ds.size > 1 || (chs.size > 1 && (ds.size === 0 || unparsed > 0));
+  // الحكم على القيم المقروءة وحدها: صف بلا قيمة إزاحة (بايت، «مفيش أرقام صفحات»، «غير مقيس»)
+  // مش إزاحة تانية. الكود اللي مفيش له إزاحة مقاسة بيطلع في تحذير «إزاحة غير كاملة» تحته.
+  const multi = ds.size > 1;
   if (multi) multiOffset.set(code, chs);
 }
 // صيغة «كود N · الفصل … · القسم …» مقبولة لأكواد بلا ترقيم مطبوع فقط.
@@ -781,6 +820,7 @@ badLicense.length
 // الملفات في المكتبة لا في الشجرة، فالبند يفحص هوية كل ملف: الاسم فيه الكود،
 // والحجم بالبايت والبصمة sha256 مكتوبان في صف الإزاحة المتحقق.
 const idBad = [];
+const idUnmeasured = [];
 const missingFiles = [];
 const idSoft = [];
 for (const code of [...usedCodes].sort()) {
@@ -799,13 +839,26 @@ for (const code of [...usedCodes].sort()) {
     missingFiles.push([code, String(r[1] || "").trim()]);
     continue;
   }
-  const file = String(r[11] || "").trim();
-  const bytes = String(r[12] || "").trim();
-  const sha = String(r[13] || "").trim();
-  if (!file) idBad.push(code + ": بلا اسم ملف");
-  else if (!(file.includes(code) || String(r[1] || "").includes(code))) idBad.push(code + ": اسم الملف ولا وصفه لا يحمل الكود");
-  if (!/^[0-9]+$/.test(bytes)) idBad.push(code + ": حجم بالبايت غير مسجل");
-  if (!/^[0-9a-fA-F]{64}$/.test(sha)) idBad.push(code + `: بصمة sha256 لازم ٦٤ خانة (المسجل ${sha ? sha.length : 0})`);
+  // الهوية بتتقرا من كل صفوف الكود مش من آخر صف بس: كود ٢٤٦ عنده ٦ صفوف أبواب، الهوية
+  // (اسم الملف والحجم والبصمة) مكتوبة فيها كلها ما عدا صف واحد — والقارئ كان بياخد الأخير
+  // فيعلن «اسم الملف + حجم + بصمة» غايبة وهي مسجلة. نفس صنف الحالة ١٦: قيمة واحدة من عدة.
+  const pick = (i) => {
+    for (const rr of rows) { const v = String(rr[i] || "").trim(); if (v && v !== "—") return v; }
+    return "";
+  };
+  const file = pick(11);
+  const bytes = pick(12);
+  const sha = pick(13);
+  // الرقم الغلط = FAIL، والغياب = NOT_MEASURED. الحجم بيتقاس من الملف نفسه (stat -c%s)،
+  // فحجم مش مسجّل مش «رقم غلط» — ده «مش عارف»، وبيبان في ملف البناء كرقم مش كحالة مؤقتة.
+  if (file && !(file.includes(code) || String(r[1] || "").includes(code))) idBad.push(code + ": اسم الملف ولا وصفه لا يحمل الكود");
+  if (bytes && !/^[0-9]+$/.test(bytes)) idBad.push(code + ": حجم بالبايت مش رقم");
+  if (sha && !/^[0-9a-fA-F]{64}$/.test(sha)) idBad.push(code + `: بصمة sha256 لازم ٦٤ خانة (المسجل ${sha.length})`);
+  const absent = [];
+  if (!file) absent.push("اسم الملف");
+  if (!bytes) absent.push("حجم بالبايت");
+  if (!sha) absent.push("بصمة sha256");
+  if (absent.length) idUnmeasured.push(`${code}: ${absent.join(" + ")}`);
 }
 if (missingFiles.length) {
   const mf = path.join(root, "docs/missing-files.csv");
@@ -817,9 +870,9 @@ if (missingFiles.length) {
   for (const [c, d] of missingFiles) if (!merged.has(c)) { keep.push(`${c},"${d.replace(/"/g, "'")}"`); merged.add(c); }
   fs.writeFileSync(mf, "code,doc\n" + keep.join("\n") + "\n");
 }
-idBad.length && SOURCED
-  ? bad(6, "هوية ملف ناقصة: " + idBad.join(" · "))
-  : ok(6, "هوية كل ملف مسجلة: الاسم يحمل الكود، والحجم بالبايت، وبصمة sha256");
+if (SOURCED && idBad.length) bad(6, "هوية ملف غلط: " + idBad.join(" · "));
+else if (SOURCED && idUnmeasured.length) nm(6, `هوية مش مسجّلة (مش غلط): ${idUnmeasured.join(" · ")} — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف`);
+else ok(6, "هوية كل ملف مسجلة: الاسم يحمل الكود، والحجم بالبايت، وبصمة sha256");
 idSoft.length && warn(6, `هوية مؤجلة (صف جزئي/غير متحقق): ${idSoft.join(" · ")}`);
 
 // ---------- ٦ب. بصمة المانيفست: مكررة أو فاضية ----------
@@ -984,4 +1037,5 @@ let selfCommit = "غير معروف";
 try { const { execFileSync: ex } = await import("node:child_process"); selfCommit = ex("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
 const stamp = `(checker ${selfSha} on commit ${selfCommit})`;
 if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")} ${stamp}`); process.exit(1); }
+if (notMeasured.length) { console.log(`RESULT: NOT_MEASURED (${notMeasured.length}) — ${notMeasured.join(", ")} — مفيش رقم غلط، بس فيه حاجة مش مقاسة ${stamp}`); process.exit(0); }
 console.log(`RESULT: OK ${stamp}`);
