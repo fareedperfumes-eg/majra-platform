@@ -136,9 +136,9 @@
    "type": "mistake",
    "title": "متطلب الغسل المستمر ليس هو الغسل الابتدائي",
    "body": "يفصل المرجع بين الاثنين بوضوح: متطلب الغسل المستمر هو الذي تُصمم عليه المنظومة الدائمة، أما الغسل الابتدائي فأكبر منه ويُجرى مرة في البداية، وليس اقتصاديًا أن تتوسع الشبكة الدائمة لتحمله. والحل الذي يقترحه: مصارف مؤقتة سطحية بين المصارف الدائمة الأعمق، بأقل قطر وأقل تكلفة، لأنها ستتوقف عن العمل بعد انتهاء الغسل الابتدائي. والغلط الشائع تصميم الشبكة الدائمة على الحمل الابتدائي فتصير مكلفة بلا داعٍ.",
-   "source_ref": "كود 78 · ص 36 · الباب II — BASIC DATA",
-   "support": "unsupported",
-   "quote": "some soils have such high concentrations of salts prior to irrigation that an initial leaching is required before agricultural production can begin. To be practical, the drainage facilities provided should not provide more capacity than the land will require for normal salt balance under irrigation after the initial leaching."
+   "source_ref": "كود 78 · ص 29، 36 · الباب II — BASIC DATA",
+   "quote": "some soils have such high concentrations of salts prior to irrigation that an initial leaching is required before agricultural production can begin. To be practical, the drainage facilities provided should not provide more capacity than the land will require for normal salt balance under irrigation after the initial leaching.",
+   "quote2": "The continuing leaching requirement is not the same as the initial leaching requirement. The permanent deep drainage system for irrigated lands cannot be economically designed, from a drain-spacing standpoint, to take care of the initial leaching requirement. Usually, multilevel drains could be used with the shallower drains installed between the permanent deeper drains. The shallow drains are installed using minimum size pipe and at minimum cost because they will no longer function after the initial leaching has been accomplished."
   },
   {
    "unit_id": "V9.10.019",
