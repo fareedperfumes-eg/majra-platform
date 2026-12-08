@@ -42208,8 +42208,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 — الجدول 4.1، ص26",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "writer"
           },
           {
@@ -42218,8 +42220,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 — الجدول 4.1، ص26",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "writer"
           },
           {
@@ -42228,8 +42232,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 — الجدول 4.1، ص26",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "writer"
           },
           {
@@ -42238,8 +42244,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 — الجدول 4.1، ص26",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "writer"
           },
           {
@@ -42248,8 +42256,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 — الجدول 4.1، ص26",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "writer"
           },
           {
@@ -42258,8 +42268,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 — الجدول 4.1، ص26",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "writer"
           }
         ],
@@ -42479,7 +42491,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 470,
             "page_source": "writer"
           },
@@ -42489,7 +42502,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 470,
             "page_source": "writer"
           },
@@ -42499,7 +42513,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 470,
             "page_source": "writer"
           },
@@ -42509,7 +42524,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 470,
             "page_source": "writer"
           },
@@ -42519,7 +42535,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 470,
             "page_source": "writer"
           },
@@ -42529,7 +42546,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 14 «Meteorology Description» §14.4.1 — ص470",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 470,
             "page_source": "writer"
           }
@@ -42748,7 +42766,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -42758,7 +42777,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -42768,7 +42788,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -42778,7 +42799,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -42788,7 +42810,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -42798,7 +42821,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           }
@@ -43009,8 +43033,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — معادلة 4.3، ص27",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "writer"
           },
           {
@@ -43019,8 +43045,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — معادلة 4.3، ص27",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "writer"
           },
           {
@@ -43029,8 +43057,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — معادلة 4.3، ص27",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "writer"
           },
           {
@@ -43039,8 +43069,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — §4.2.2.3، ص27",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "writer"
           },
           {
@@ -43049,8 +43081,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — §4.2.2.3، ص27",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "writer"
           },
           {
@@ -43059,8 +43093,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — §4.2.2.3، ص27",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "writer"
           },
           {
@@ -43069,8 +43105,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — الجدول 4.2، ص28",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 28,
+            "page_pdf": 60,
             "page_source": "writer"
           },
           {
@@ -43079,7 +43117,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 10 «Subbasin Elements» — §10.6.4، ص366",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 366,
             "page_source": "writer"
           },
@@ -43377,7 +43416,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 10 «Subbasin Elements» — §10.6.4، ص365",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 365,
             "page_source": "writer"
           },
@@ -43387,7 +43427,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 10 «Subbasin Elements» — §10.6.4، ص366",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 366,
             "page_source": "writer"
           },
@@ -43397,7 +43438,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 10 «Subbasin Elements» — §10.6.4، ص366",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 366,
             "page_source": "writer"
           },
@@ -43407,7 +43449,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 10 «Subbasin Elements» — §10.6.4، ص366",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 366,
             "page_source": "writer"
           },
@@ -43686,7 +43729,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 394,
             "page_source": "writer"
           },
@@ -43696,7 +43740,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 394,
             "page_source": "writer"
           },
@@ -43706,7 +43751,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 394,
             "page_source": "writer"
           },
@@ -43716,7 +43762,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 394,
             "page_source": "writer"
           },
@@ -43726,7 +43773,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-HMS 4.12 User's Manual — الفصل 11 «Reach Elements» §11.1.6 — ص394",
             "unverified": false,
-            "code": null,
+            "code": 48,
+            "code_source": "manifest_id",
             "page": 394,
             "page_source": "writer"
           },
@@ -44029,8 +44077,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 7 «Inlet Design» — الجدول 7.2، ص90",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 90,
+            "page_pdf": 122,
             "page_source": "writer"
           },
           {
@@ -44039,8 +44089,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 7 «Inlet Design» — الجدول 7.2، ص90",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 90,
+            "page_pdf": 122,
             "page_source": "writer"
           },
           {
@@ -44049,8 +44101,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 7 «Inlet Design» — الجدول 7.2، ص90",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 90,
+            "page_pdf": 122,
             "page_source": "writer"
           },
           {
@@ -44059,8 +44113,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 7 «Inlet Design» — الجدول 7.2، ص90",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 90,
+            "page_pdf": 122,
             "page_source": "writer"
           },
           {
@@ -44069,8 +44125,10 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 7 «Inlet Design» — الجدول 7.2، ص90",
             "unverified": false,
-            "code": null,
+            "code": 38,
+            "code_source": "manifest_id",
             "page": 90,
+            "page_pdf": 122,
             "page_source": "writer"
           },
           {
@@ -44328,7 +44386,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -44338,7 +44397,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -44348,7 +44408,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -44358,7 +44419,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -44368,7 +44430,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -44378,7 +44441,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 80,
             "page_source": "writer"
           },
@@ -44648,7 +44712,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.5 — ص72",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 72,
             "page_source": "writer"
           },
@@ -44658,7 +44723,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.5 — ص72",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 72,
             "page_source": "writer"
           },
@@ -44668,7 +44734,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.5 — ص72",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 72,
             "page_source": "writer"
           },
@@ -44678,7 +44745,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.5 — ص72",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 72,
             "page_source": "writer"
           },
@@ -44688,7 +44756,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.5 — ص72",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 72,
             "page_source": "writer"
           },
@@ -44698,7 +44767,8 @@ export const seasons: Season[] = [
             "type": "source",
             "src": "مجلد USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.5 — ص72",
             "unverified": false,
-            "code": null,
+            "code": 71,
+            "code_source": "manifest_id",
             "page": 72,
             "page_source": "writer"
           }
@@ -46929,10 +46999,11 @@ export const seasons: Season[] = [
             "what": "أكبر مساحة يُوصى بتطبيق الطريقة العقلانية عليها، بالفدان",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -46940,10 +47011,11 @@ export const seasons: Season[] = [
             "what": "نفس حد المساحة، بالهكتار",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -46951,10 +47023,11 @@ export const seasons: Season[] = [
             "what": "معامل الجريان للمساحة غير المحسّنة في مثال الدليل",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -46962,10 +47035,11 @@ export const seasons: Season[] = [
             "what": "معامل الجريان للمساحة المرصوفة في المثال",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -46973,10 +47047,11 @@ export const seasons: Season[] = [
             "what": "المعامل المرجّح للحالة القائمة في مثال الدليل",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -46984,10 +47059,11 @@ export const seasons: Season[] = [
             "what": "المعامل المرجّح للحالة بعد التحسين",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "prose"
           },
           {
@@ -46995,46 +47071,51 @@ export const seasons: Season[] = [
             "what": "أدنى معامل جريان للمناطق السكنية المنفردة في الجدول",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص26، الجدول 4.1",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 58
           },
           {
             "v": "⁦0.50⁩",
             "what": "أقصى معامل جريان للمناطق السكنية المنفردة",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص26، الجدول 4.1",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 58
           },
           {
             "v": "⁦0.05⁩",
             "what": "أدنى معامل جريان لأرض رملية مستوية في الجدول",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص26، الجدول 4.1",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 58
           },
           {
             "v": "⁦0.10⁩",
             "what": "أقصى معامل جريان لنفس الأرض الرملية المستوية",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص26، الجدول 4.1",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 58
           },
           {
             "v": "⁦300⁩",
             "what": "أقصى مسافة بيحصل عليها الجريان الغشائي، بالقدم",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.3 — ص27",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "prose"
           },
           {
@@ -47042,10 +47123,11 @@ export const seasons: Season[] = [
             "what": "المسافة اللي بعدها الجريان الغشائي مش متوقع حسب المرجع اللي نقله الدليل، بالقدم",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.3 — ص27",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "prose"
           },
           {
@@ -47053,55 +47135,61 @@ export const seasons: Season[] = [
             "what": "معامل خشونة الأسفلت الأملس للجريان الغشائي",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص28، الجدول 4.2",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 60
           },
           {
             "v": "⁦0.15⁩",
             "what": "معامل خشونة الحشيش القصير",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص28، الجدول 4.2",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 60
           },
           {
             "v": "⁦0.80⁩",
             "what": "معامل خشونة الأخشاب الكثيفة",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص28، الجدول 4.2",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 60
           },
           {
             "v": "⁦0.70⁩",
             "what": "أدنى معامل جريان لوسط المدينة في الجدول",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص26، الجدول 4.1",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 58
           },
           {
             "v": "⁦0.95⁩",
             "what": "أقصى معامل جريان لوسط المدينة في الجدول",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص26، الجدول 4.1",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 58
           },
           {
             "v": "⁦43.3⁩",
             "what": "مساحة الحوض في مثال الدليل، بالفدان",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47109,10 +47197,11 @@ export const seasons: Season[] = [
             "what": "معامل الجريان لمساحة الحشيش في مثال الدليل",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47120,10 +47209,11 @@ export const seasons: Season[] = [
             "what": "المسافة اللي غالبًا بيكون الجريان الغشائي أقصر منها، بالقدم",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.3 — ص27",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 27,
+            "page_pdf": 59,
             "page_source": "prose"
           },
           {
@@ -47131,10 +47221,11 @@ export const seasons: Season[] = [
             "what": "مساحة الجزء غير المحسّن في الحالة القائمة، بالفدان",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47142,10 +47233,11 @@ export const seasons: Season[] = [
             "what": "مساحة الحشيش في الحالة القائمة، بالفدان",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47153,10 +47245,11 @@ export const seasons: Season[] = [
             "what": "حاصل 22.1 × 0.25",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47164,10 +47257,11 @@ export const seasons: Season[] = [
             "what": "حاصل 21.2 × 0.22",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47175,10 +47269,11 @@ export const seasons: Season[] = [
             "what": "مساحة الجزء المرصوف بعد التحسين، بالفدان",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47186,10 +47281,11 @@ export const seasons: Season[] = [
             "what": "مساحة النجيل بعد التحسين، بالفدان",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47197,10 +47293,11 @@ export const seasons: Season[] = [
             "what": "مساحة الجزء غير المحسّن بعد التحسين، بالفدان",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47208,10 +47305,11 @@ export const seasons: Season[] = [
             "what": "مساحة الحشيش بعد التحسين، بالفدان",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47219,10 +47317,11 @@ export const seasons: Season[] = [
             "what": "معامل الجريان للنجيل في مثال الدليل",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص25",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 25,
+            "page_pdf": 57,
             "page_source": "prose"
           },
           {
@@ -47230,10 +47329,11 @@ export const seasons: Season[] = [
             "what": "حاصل 5.4 × 0.90",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "prose"
           },
           {
@@ -47241,10 +47341,11 @@ export const seasons: Season[] = [
             "what": "حاصل 1.6 × 0.15",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "prose"
           },
           {
@@ -47252,10 +47353,11 @@ export const seasons: Season[] = [
             "what": "حاصل 18.6 × 0.25",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "prose"
           },
           {
@@ -47263,10 +47365,11 @@ export const seasons: Season[] = [
             "what": "حاصل 17.7 × 0.22",
             "type": "source",
             "src": "مجلد HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» §4.2.2.1، مثال 4.1 — ص26",
-            "unverified": true,
+            "unverified": false,
             "code": "38",
             "code_source": "registry",
             "page": 26,
+            "page_pdf": 58,
             "page_source": "prose"
           }
         ],
@@ -47496,81 +47599,90 @@ export const seasons: Season[] = [
             "what": "عدد مواقع الكباري اللي اتجمعت منها حالات الأداء في الفصل",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.1 — ص8.1",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 140
           },
           {
             "v": "⁦10⁩",
             "what": "حد السرعة اللي فوقه النقطة الصلدة مش مناسبة، بالقدم في الثانية",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.2 — ص8.1",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 141
           },
           {
             "v": "⁦3⁩",
             "what": "نفس حد السرعة، بالمتر في الثانية",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.2 — ص8.1",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 141
           },
           {
             "v": "⁦50⁩",
             "what": "مسافة النقطة الصلدة من خط الضفة اللي بيتقاس عندها حد السرعة، بالقدم",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.2 — ص8.1",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 141
           },
           {
             "v": "⁦15⁩",
             "what": "نفس المسافة، بالمتر",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.2 — ص8.1",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 141
           },
           {
             "v": "⁦45⁩",
             "what": "أدنى زاوية لتوجيه صفوف الجاكس مع اتجاه الجريان، بالدرجات",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.3.1 — ص8.2",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 142
           },
           {
             "v": "⁦70⁩",
             "what": "أقصى زاوية لتوجيه صفوف الجاكس، بالدرجات",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.3.1 — ص8.2",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 142
           },
           {
             "v": "⁦200⁩",
             "what": "أقصى مسافة بين صفوف الجاكس، بالقدم",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.3.1 — ص8.2",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 142
           },
           {
             "v": "⁦75⁩",
             "what": "أقصى مسافة بين صفوف الجاكس، بالمتر",
             "type": "source",
             "src": "مجلد FHWA HEC-23 — الفصل 8 «Other Countermeasures» §8.3.1 — ص8.2",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
-            "code_source": "registry"
+            "code_source": "registry",
+            "page_pdf": 142
           },
           {
             "v": "⁦2.6⁩",
@@ -132347,7 +132459,7 @@ export const seasons: Season[] = [
             "what": "المعامل في معادلة إسباش القياسية لحساب مقاس الرباط الصخري",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3، معادلة 5.1",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -132356,7 +132468,7 @@ export const seasons: Season[] = [
             "what": "الكثافة النوعية المعتادة للصخر المستخدم في الرباط",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -132365,7 +132477,7 @@ export const seasons: Season[] = [
             "what": "القيمة الأساسية لمعامل الاضطراب K في معادلة إسباش",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -132374,7 +132486,7 @@ export const seasons: Season[] = [
             "what": "أقصى قيمة موصى بها لمعامل الاضطراب في حالة الدعامات الدائرية",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -132383,7 +132495,7 @@ export const seasons: Season[] = [
             "what": "قيمة معامل الاضطراب الموصى بها في دليل التصميم للدعامات الدائرية",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -132392,7 +132504,7 @@ export const seasons: Season[] = [
             "what": "قيمة معامل الاضطراب الموصى بها في دليل التصميم للدعامات المربعة",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -132401,7 +132513,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لنطاق معامل الاضطراب عند بارولا حسب شكل الدعامة والقاعدة وزاوية الهجوم",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -132410,7 +132522,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لنطاق معامل الاضطراب عند بارولا",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed) — الفصل 5، القسم 5.2.3، ص5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           }
@@ -132993,7 +133105,7 @@ export const seasons: Season[] = [
             "what": "معامل معادلة النحر عند رأس منشأة عرضية (نسبة عمق النحر لعمق الجريان تساوي 4 × فرود^0.33)",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.6",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133002,7 +133114,7 @@ export const seasons: Season[] = [
             "what": "أس رقم فرود في معادلة النحر عند رأس المنشأة العرضية",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.6",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133011,7 +133123,7 @@ export const seasons: Season[] = [
             "what": "نسبة طول المنشأة العرضية لعمق الجريان اللي بتفصل بين المعادلتين",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133020,7 +133132,7 @@ export const seasons: Season[] = [
             "what": "معامل المعادلة البديلة للنحر عند المنشأة العرضية القصيرة",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133029,7 +133141,7 @@ export const seasons: Season[] = [
             "what": "أس نسبة الطول للعمق في المعادلة البديلة",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.3، ص4.7",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133038,7 +133150,7 @@ export const seasons: Season[] = [
             "what": "أقصى إجهاد قص على القاع كنسبة من المتوسط في مقطع متساوي الخشونة",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133047,7 +133159,7 @@ export const seasons: Season[] = [
             "what": "أقصى إجهاد قص على الجانب كنسبة من المتوسط",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133056,7 +133168,7 @@ export const seasons: Season[] = [
             "what": "أقصى إجهاد قص قاسته التجارب كنسبة من المتوسط",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.7",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133065,7 +133177,7 @@ export const seasons: Season[] = [
             "what": "الثابت الأول في معادلة النحر عند جدار رأسي بزاوية اصطدام",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133074,7 +133186,7 @@ export const seasons: Season[] = [
             "what": "الثابت الثاني في نفس المعادلة مضروبًا في ط ومربع فرود",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133083,7 +133195,7 @@ export const seasons: Season[] = [
             "what": "أقصى زاوية انحراف ممكنة بين اتجاه الجريان والجدار، بالدرجات",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133092,7 +133204,7 @@ export const seasons: Season[] = [
             "what": "نسبة عرض الوادي غير المقيّد لعرض القناة اللي بتدي أقصى زاوية",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133101,7 +133213,7 @@ export const seasons: Season[] = [
             "what": "طول موجة النهر كنسبة من عرض القناة في الافتراض المستخدم",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.9",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133110,7 +133222,7 @@ export const seasons: Season[] = [
             "what": "أدنى عامل أمان يُضاف لعمق النحر عند تصميم عمق دفن جدار رأسي، بالمتر",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.4، ص4.10",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133119,7 +133231,7 @@ export const seasons: Season[] = [
             "what": "المعامل الثابت في معادلة ماينارد لنحر المنحنى",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133128,7 +133240,7 @@ export const seasons: Season[] = [
             "what": "المعامل المطروح في معادلة ماينارد على نسبة نصف قطر المنحنى للعرض",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133137,7 +133249,7 @@ export const seasons: Season[] = [
             "what": "المعامل المضاف في معادلة ماينارد على نسبة العرض لعمق المعبر",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
@@ -133146,7 +133258,7 @@ export const seasons: Season[] = [
             "what": "عدد نقاط البيانات في تحليل الانحدار اللي بنيت عليه معادلة نحر المنحنى",
             "type": "source",
             "src": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures — الفصل 4، القسم 4.3.5، ص4.10",
-            "unverified": true,
+            "unverified": false,
             "code": "111",
             "code_source": "registry"
           },
