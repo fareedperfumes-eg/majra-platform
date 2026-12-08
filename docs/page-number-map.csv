@@ -249,7 +249,7 @@
 258,chapter_page,footer,composite,4,yes,constant,,probe 6 صفحات: إزاحة 4 على 5 صفحات,text_layer,
 259,chapter_page,footer,composite/roman,,unknown,unknown,,PDF 4 = iii · PDF 42 = B-3,text_layer,
 260,chapter_page,footer,arabic/roman,2,yes,constant,,PDF 4 = ii · PDF 116 = 114 · PDF 231 = 229,text_layer,إزاحة موحدة +2
-261,chapter_page,footer,composite,123,yes,constant,,PDF 124 = 8-1 · PDF 125 = 8-2 · PDF 134 = 8-11,drawn,
+261,chapter_page,footer,composite,,,per_chapter,3:32|6:63|8:123,الفصل 3 يبدأ PDF 32 · الفصل 6 يبدأ PDF 63 (6-3 = PDF 66) · الفصل 8 يبدأ PDF 124 (8-1) و8-11 = PDF 134,library,الإزاحة لكل فصل مش ثابتة: +123 مقيسة على الفصل 8 بس. وثيقة N-M إزاحتها لكل فصل — إزاحة واحدة عليها تخمين شكله قياس.
 262,book_page,header,arabic,44/45,no,shift_inside_document,45 حتى PDF 292 ثم 44 من PDF 293 (صفحة غير مرقّمة مزروعة) · الملاحق بترقيمها (10-1 · A-18),PDF 50 = 5 · PDF 100 = 55 · PDF 200 = 155 · PDF 286 = 241 · PDF 301 = 257 · PDF 400 = 356 · PDF 500 = 456 (text_layer),text_layer,الرقم في الترويسة (يمين أو شمال) مش الفوتر · 392 صفحة مقروءة: 111 بإزاحة 45 و272 بإزاحة 44
 263,book_page,header,arabic,23,yes,constant,,PDF 229 = 206 · PDF 456 = 433,text_layer,إزاحة موحدة +23
 264,chapter_page,footer,dotted,,no,per_chapter,roman:+4;1:+38;2:+62,PDF 5 = i · PDF 30 = xxvi · PDF 40 = 1.2 · PDF 60 = 1.22 · PDF 73 = 2.11,drawn,
