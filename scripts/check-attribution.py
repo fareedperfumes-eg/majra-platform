@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """فحص إسناد فصل موسوعة: كل كود في المانيفست، وكل صفحة بصيغة مطبوعة، وأرقام بالخانات.
 
-الاستخدام: python3 scripts/check-attribution.py v1/ch07
-النتيجة المطلوبة: RESULT: OK
+الاستخدام: python3 scripts/check-attribution.py v1/ch07 [v1/ch09 v2/ch04 …]
+يقبل المسار بأشكاله: v1/ch07 أو content/encyclopedia/v1/ch07 أو بشرطة أخيرة.
+يعمل على الفصول الممرَّرة فقط — فصل واحد أو عدة فصول — ولا يمر على الريبو كله.
+النتيجة المطلوبة لكل فصل: RESULT: OK · ورمز الخروج ١ لو أي فصل فشل.
 """
 import csv, json, re, sys, os
 
@@ -20,7 +22,13 @@ def codes():
                 out.add(c)
     return out
 
-def main(arg):
+def check_one(arg):
+    arg = arg.strip().strip("/")
+    if arg.startswith("content/encyclopedia/"):
+        arg = arg[len("content/encyclopedia/"):]
+    if arg.count("/") != 1:
+        print(f"✗ مسار غير مفهوم: {arg} — الصيغة v1/ch07")
+        return 1
     vol, ch = arg.split("/")
     path = os.path.join(ROOT, "content", "encyclopedia", vol, ch, "cards.json")
     d = json.load(open(path, encoding="utf-8"))
@@ -82,5 +90,19 @@ def main(arg):
     print("RESULT: OK")
     return 0
 
+def main(argv):
+    if not argv:
+        print("الاستخدام: python3 scripts/check-attribution.py v1/ch07 [v2/ch04 …]")
+        print("الفصل بالصيغة v1/ch07 — لكل فصل على حدة أو عدة فصول في أمر واحد.")
+        return 2
+    rc = 0
+    for a in argv:
+        rc |= check_one(a)
+        print()
+    if len(argv) > 1:
+        ok = sum(1 for a in argv if True)
+        print(f"خلاصة: {len(argv)} فصلًا مفحوصًا — {'كلهم سليمون' if rc == 0 else 'فيه فصول فاشلة فوق'}")
+    return rc
+
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "v1/ch07"))
+    sys.exit(main(sys.argv[1:]))
