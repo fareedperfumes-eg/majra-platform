@@ -147,18 +147,18 @@ export const screeningGritLesson: Lesson = {
     steps: [
       {
         title: "1. حجم الحوض عند 3 دقايق",
-        latex: "V = 2{,}500{,}000 \\times \\frac{3}{1{,}440} = 5{,}208\\ \\mathrm{gal} = 696\\ \\mathrm{ft^3}",
+        latex: "\\begin{aligned} V &= 2{,}500{,}000 \\times \\frac{3}{1{,}440} \\\\ &= 5{,}208\\ \\mathrm{gal} = 696\\ \\mathrm{ft^3} \\end{aligned}",
         note: "زمن البقاء بيتحسب عند أقصى تصرف ساعي تصميمي، مش عند المتوسط. و1,440 دقيقة في اليوم.",
       },
       {
         title: "2. حجم الحوض عند 5 دقايق",
-        latex: "V = 2{,}500{,}000 \\times \\frac{5}{1{,}440} = 8{,}681\\ \\mathrm{gal} = 1{,}160\\ \\mathrm{ft^3}",
+        latex: "\\begin{aligned} V &= 2{,}500{,}000 \\times \\frac{5}{1{,}440} \\\\ &= 8{,}681\\ \\mathrm{gal} = 1{,}160\\ \\mathrm{ft^3} \\end{aligned}",
         note: "الحجم بيتحرك بين الرقمين حسب زمن البقاء المختار؛ الاختيار بيتوقف على حجم الحبيبة المطلوب شيلها.",
       },
       {
         title: "3. معدل الهوا",
-        latex: "Q_{air} = 25 \\times 3 = 75\\ \\mathrm{cfm} \\quad\\text{إلى}\\quad 25 \\times 8 = 200\\ \\mathrm{cfm}",
-        note: "المعدل لكل قدم من طول الحوض، فبيتحسب من الطول مش من الحجم.",
+        latex: "\\begin{aligned} Q_{air} &= 25 \\times 3 = 75\\ \\mathrm{cfm} \\\\ 25 \\times 8 &= 200\\ \\mathrm{cfm} \\end{aligned}",
+        note: "المعدل لكل قدم من طول الحوض، فبيتحسب من الطول مش من الحجم. المدى من 75 إلى 200 قدم مكعبة في الدقيقة.",
       },
       {
         title: "4. سرعة الاقتراب عند المتوسط",

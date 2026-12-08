@@ -171,22 +171,22 @@ export const wastewaterCharacteristicsLesson: Lesson = {
     steps: [
       {
         title: "1. التصرف اليومي المتوسط",
-        latex: "Q = 1{,}200 \\times 100 + 200 \\times 30 = 126{,}000\\ \\mathrm{gal/d} = 0.126\\ \\mathrm{mgd}",
+        latex: "\\begin{aligned} Q &= 1{,}200 \\times 100 + 200 \\times 30 \\\\ &= 126{,}000\\ \\mathrm{gal/d} \\\\ &= 0.126\\ \\mathrm{mgd} \\end{aligned}",
         note: "إضافة الوردية 30 جالون لكل فرد لكل وردية من ملاحظة جدول 4-2.",
       },
       {
         title: "2. الحمل الأساسي للمقيمين",
-        latex: "SS = 1{,}200 \\times 0.20 = 240\\ \\mathrm{lb/d} \\quad BOD = 240 \\quad \\text{زيوت} = 108",
-        note: "0.09 × 1,200 = 108 رطل/يوم للزيوت والشحوم.",
+        latex: "\\begin{aligned} SS &= 1{,}200 \\times 0.20 \\\\ &= 240\\ \\mathrm{lb/d} \\\\ BOD &= 240\\ \\mathrm{lb/d} \\\\ FOG &= 108\\ \\mathrm{lb/d} \\end{aligned}",
+        note: "0.09 × 1,200 = 108 رطل/يوم للزيوت والشحوم (FOG).",
       },
       {
         title: "3. الحمل بعد المفارم",
-        latex: "SS = 240 \\times 2.0 = 480 \\quad BOD = 240 \\times 1.3 = 312 \\quad \\text{زيوت} = 108 \\times 1.4 = 151",
+        latex: "\\begin{aligned} SS &= 240 \\times 2.0 = 480 \\\\ BOD &= 240 \\times 1.3 = 312 \\\\ FOG &= 108 \\times 1.4 = 151 \\end{aligned}",
         note: "الزيادات من البند 4-3a: 100% للمواد الصلبة العالقة، 30% للـBOD، 40% للزيوت والشحوم.",
       },
       {
         title: "4. التركيزات في الداخل",
-        latex: "C = \\frac{W}{0.126 \\times 8.34} \\quad\\Rightarrow\\quad SS = 457\\ \\mathrm{mg/L},\\ BOD = 297,\\ \\text{زيوت} = 144",
+        latex: "\\begin{aligned} C &= \\frac{W}{0.126 \\times 8.34} \\\\ SS &= 457\\ \\mathrm{mg/L} \\\\ BOD &= 297 \\\\ FOG &= 144 \\end{aligned}",
         note: "0.126 مجد × 8.34 = 1.05 مليون رطل مياه في اليوم، والقسمة بتدي التركيز بالملجم/لتر.",
       },
       {
@@ -195,8 +195,8 @@ export const wastewaterCharacteristicsLesson: Lesson = {
       },
       {
         title: "6. التصرفات التصميمية لكل عنصر",
-        latex: "Q_{نقل} = 3 \\times 0.126 = 0.378\\ \\mathrm{mgd} \\quad Q_{ترويق} = 1.75 \\times 0.126 = 0.221\\ \\mathrm{mgd}",
-        note: "والحد الأدنى لغرف الرمال وأجهزة القياس والجرعة = 40% × 0.126 = 0.050 مجد.",
+        latex: "\\begin{aligned} Q_{\\mathrm{transfer}} &= 3 \\times 0.126 \\\\ &= 0.378\\ \\mathrm{mgd} \\\\ Q_{\\mathrm{clarifier}} &= 1.75 \\times 0.126 \\\\ &= 0.221\\ \\mathrm{mgd} \\end{aligned}",
+        note: "Q_transfer تصرف النقل (3 أضعاف متوسط التصرف)، وQ_clarifier تصرف الترويق (1.75 ضعف)، والاتنين مضروبين في 0.126 مجد. والحد الأدنى لغرف الرمال وأجهزة القياس والجرعة = 40% × 0.126 = 0.050 مجد.",
       },
       {
         title: "7. اللي لسه ناقص",

@@ -166,22 +166,22 @@ export const tricklingFiltersLesson: Lesson = {
     steps: [
       {
         title: "1. معدلات إعادة التدوير عند طرفي المدى",
-        latex: "Q_r = 0.5 \\times 1.0 = 0.5\\ \\mathrm{mgd} \\quad\\text{و}\\quad Q_r = 4 \\times 1.0 = 4.0\\ \\mathrm{mgd}",
+        latex: "\\begin{aligned} Q_r &= 0.5 \\times 1.0 = 0.5\\ \\mathrm{mgd} \\\\ Q_r &= 4 \\times 1.0 = 4.0\\ \\mathrm{mgd} \\end{aligned}",
         note: "النسبة في البند 91.55 نسبة لمتوسط تصرف التصميم، مش للتصرف اللحظي.",
       },
       {
         title: "2. إجمالي التصرف المطبق على المرشح",
-        latex: "Q_{total} = 1.0 + 0.5 = 1.5\\ \\mathrm{mgd} \\quad\\text{و}\\quad 1.0 + 4.0 = 5.0\\ \\mathrm{mgd}",
+        latex: "\\begin{aligned} Q_{tot} &= 1.0 + 0.5 \\\\ &= 1.5\\ \\mathrm{mgd} \\\\ 1.0 + 4.0 &= 5.0\\ \\mathrm{mgd} \\end{aligned}",
         note: "المواسير والموزع بيتصمموا على أقصى تصرف ساعي شامل إعادة التدوير (البند 91.23)، فالرقم الكبير هو اللي بيحكم السعة.",
       },
       {
         title: "3. التحميل الهيدروليكي على السطح",
-        latex: "\\frac{1{,}500{,}000}{2{,}500} = 600\\ \\mathrm{gpd/ft^2} \\quad\\text{و}\\quad \\frac{5{,}000{,}000}{2{,}500} = 2{,}000\\ \\mathrm{gpd/ft^2}",
+        latex: "\\begin{aligned} \\frac{1{,}500{,}000}{2{,}500} &= 600\\ \\mathrm{gpd/ft^2} \\\\ \\frac{5{,}000{,}000}{2{,}500} &= 2{,}000\\ \\mathrm{gpd/ft^2} \\end{aligned}",
         note: "الرقمان دول ناتج قسمة على مساحة افتراضية، مش قيم حدية من المعيار. البند 91.7 بيحدد حجم الوسيط من التجربة أو معادلات متحققة، مش من جدول تحميل هيدروليكي.",
       },
       {
         title: "4. شرط الـ50% عند أقصى تصرف لحظي",
-        latex: "Q_{full} \\ge 2 \\times 5.0 = 10\\ \\mathrm{mgd} = 15.5\\ \\mathrm{ft^3/s}",
+        latex: "\\begin{aligned} Q_{full} &\\ge 2 \\times 5.0 = 10\\ \\mathrm{mgd} \\\\ &= 15.5\\ \\mathrm{ft^3/s} \\end{aligned}",
         note: "1 مجد = 1.547 قدم مكعب/ثانية. يعني المقطع لازم يستوعب 10 مجد وهو مليان عشان يعدي 5 مجد وهو نص مليان.",
       },
       {

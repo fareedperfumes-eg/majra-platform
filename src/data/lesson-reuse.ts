@@ -198,8 +198,8 @@ export const reuseLesson: Lesson = {
     steps: [
       {
         title: "1. BOD5 مقابل الحد",
-        latex: "15 > 10 \\Rightarrow \\text{مرفوض} \\quad \\frac{15-10}{15}\\times 100 = 33\\%",
-        note: "الحد 10 ملجم/لتر للمدن غير المقيدة. لازم خفض 33% من BOD الحالي قبل الاستخدام.",
+        latex: "\\begin{aligned} 15 &> 10 \\\\ \\frac{15-10}{15}\\times 100 &= 33\\% \\end{aligned}",
+        note: "النتيجة: مرفوض. الحد 10 ملجم/لتر للمدن غير المقيدة. لازم خفض 33% من BOD الحالي قبل الاستخدام.",
       },
       {
         title: "2. العكارة مقابل الحد",
@@ -212,12 +212,12 @@ export const reuseLesson: Lesson = {
       },
       {
         title: "4. الكلور وزمن التلامس",
-        latex: "0.5 < 1.0\\ \\mathrm{mg/L} \\quad ; \\quad 45 < 90\\ \\mathrm{min}",
+        latex: "\\begin{aligned} 0.5 &< 1.0\\ \\mathrm{mg/L} \\\\ 45 &< 90\\ \\mathrm{min} \\end{aligned}",
         note: "المطلوب 1 ملجم/لتر متبقي بعد 90 دقيقة تلامس نمطي على الأقل (حاشية 11)، ومفيش زمن أقل من 30 دقيقة.",
       },
       {
         title: "5. مسافة الأمان من البئر",
-        latex: "50\\ \\mathrm{ft} = 15\\ \\mathrm{m} \\quad ; \\quad 100\\ \\mathrm{ft} = 30\\ \\mathrm{m}",
+        latex: "\\begin{aligned} 50\\ \\mathrm{ft} &= 15\\ \\mathrm{m} \\\\ 100\\ \\mathrm{ft} &= 30\\ \\mathrm{m} \\end{aligned}",
         note: "الوسط مسامي، فالحد 100 قدم = 30 متر. المسافة الحالية 20 متر: مقبولة لو الوسط عادي، ومرفوضة في الوسط المسامي.",
       },
       {
