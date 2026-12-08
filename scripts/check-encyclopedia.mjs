@@ -189,7 +189,7 @@ for (const row of offsets) {
   else if (row.some(cell => String(cell).trim() === "غير متحقق")) offsetUnmeasured.add(code);
   else if (row.some(cell => String(cell).trim() === "بلا ترقيم مطبوع")) offsetUnmeasured.add(code);
 }
-const srcShape = /^كود\s+(\d+)(?:\s+[^·]+)?\s+·\s+ص\s+\S.*$/;
+const srcShape = /^(?:.*?[(（]\s*)?كود\s+(\d+).*·\s*ص\s+\S.*$/;
 // تصنيف الوسوم الأربعة (قرار المالك):
 //   كود N · ص X  = مسند   |   فجوة · …  = فجوة معلنة   |   إرشاد · بلا إسناد = إرشادي مؤلَّف   |   انتقال = حدود نطاق
 const authoredPath = path.join(root, "docs/authored-chapters.txt");
@@ -200,6 +200,10 @@ const DIGITS = /[0-9\u0660-\u0669]/;
 const tagOf = (c) => {
   const r = String(c.source_ref || "").trim();
   if (r.startsWith("كود")) return "مسند";
+  // صيغة v9: «Freeze & Cherry (كود 41) · ص 4» — الكود في قوس بعد اسم المصدر، وده استشهاد كامل.
+  if (/[(（]\s*كود\s*[\d٠-٩]+/.test(r)) return "مسند";
+  // «فحص كود N كاملًا» = ملاحظة قياس داخلية على وثيقة، مش استشهاد.
+  if (/^فحص\s+كود/.test(r)) return "قياس داخلي";
   if (r.startsWith("فجوة")) return "فجوة";
   if (r.startsWith("إرشاد")) return "إرشاد";
   // وسم قديم (سابق للتصنيف الرباعي): يُقرأ «إرشاد» لحد ما الكتّاب يهاجروا، عشان المحتوى المنشور ما يبقى أحمر.
@@ -251,6 +255,9 @@ shapeBad.length && SOURCED
     ? bad(4, `أكواد بلا أي صف إزاحة في docs/page-offsets.csv: ${noOffset.join(" · ")}`)
     : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) صف إزاحة`);
 SOURCED && softOffset.length && warn(4, `إزاحة غير كاملة (جزئي/غير متحقق) — معلنة لا مخفية: ${softOffset.join(" · ")}`);
+// كود واحد لكل استشهاد: أكثر من كود في بطاقة واحدة غلط في البطاقة، مش في الفاحص.
+const multiCode = cards.filter((c) => [...String(c.source_ref || "").matchAll(/كود\s*[\d٠-٩]+/g)].length > 1).map((c) => c.unit_id);
+multiCode.length && SOURCED && bad(4, `استشهاد بأكثر من كود في بطاقة واحدة: ${multiCode.slice(0, 10).join(" · ")}`);
 
 // ---------- ٤ب. إسناد بصفحة الملف «ص PDF-n» مسموح لمصادر بلا ترقيم مطبوع فقط ----------
 const noPrint = new Set();
