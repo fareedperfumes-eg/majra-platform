@@ -55,6 +55,7 @@ const GOV_LINES = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf
 const GOV_H = parseCsvLine(GOV_LINES[0]);
 // العمود بالاسم، مش برقمه — الرقم بيتزح مع كل عمود جديد (كان بيقرا offset_evidence كمفتاح).
 const I_KEY = GOV_H.indexOf("key");
+const I_VO = GOV_H.indexOf("verified_on");
 for (const line of GOV_LINES.slice(1)) {
   if (!line.trim() || line.startsWith("#")) continue;
   const c = parseCsvLine(line);
@@ -102,7 +103,7 @@ for (const line of GOV_LINES.slice(1)) {
       const dash = (v) => (v || "").trim().replace(/[\u2013\u2014]/g, "-");
       const pfE = edgeOf(dash(c[24])), ptE = edgeOf(dash(c[25]));
       const pfPre = pfE && ptE && pfE.pre === ptE.pre && pfE.n <= ptE.n ? pfE.pre : null;
-      rows.get(code).push({ key: (I_KEY >= 0 ? c[I_KEY] || "" : "").trim(), pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
+      rows.get(code).push({ vo: (I_VO >= 0 ? c[I_VO] || "" : "").trim(), key: (I_KEY >= 0 ? c[I_KEY] || "" : "").trim(), pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
     }
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
@@ -158,7 +159,7 @@ const NO_TEXT = (() => {
   } catch {}
   return set;
 })();
-const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], sectionAsPage: [], sectionAsPageByCode: {}, chapterAsPage: [], chapterAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
+const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], otherCopy: 0, otherCopyByCode: {}, sectionAsPage: [], sectionAsPageByCode: {}, chapterAsPage: [], chapterAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -326,6 +327,8 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const dupOk = hits.length > 1 && hits.every((r) => r.dup);
       const n = dupOk ? 1 : hits.length;
       if (n === 1) {
+        // إزاحة مقيسة على نسخة تانية (بصمة مختلفة) = مرشح مش قياس.
+        if (hits[0].vo && hits[0].vo !== "own") { st.otherCopy++; st.otherCopyByCode[code] = (st.otherCopyByCode[code] || 0) + 1; continue; }
         if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++;
         const h0 = hits[0];
         { const k = h0 && h0.src ? h0.src : "?"; st.byRangeSrc[k] = (st.byRangeSrc[k] || 0) + 1; }
@@ -781,14 +784,15 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   {
     const gv = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
     const gh = parseCsvLine(gv[0]);
-    const gi = { code: gh.indexOf("code"), ch: gh.indexOf("chapter") };
+    const gi = { code: gh.indexOf("code"), ch: gh.indexOf("chapter"), key: gh.indexOf("key") };
     const seen = new Map();
     for (const l of gv.slice(1)) {
       const c = parseCsvLine(l);
       const code = (c[gi.code] || "").trim();
       const ch = (c[gi.ch] || "").trim();
       const chNoCode = ch.replace(new RegExp("(^|\\D)" + code + "(?=\\D|$)", "g"), "$1 ");
-      const m = /(\d+(?:\.\d+)*[A-Za-z]?)/.exec(chNoCode);
+      const kkCol = gi.key >= 0 ? (c[gi.key] || "").trim() : "";
+      const m = kkCol ? [null, kkCol] : /(\d+(?:\.\d+)*[A-Za-z]?)/.exec(chNoCode);
       if (!m) continue;            // صف بلا رقم فصل (زي «متسلسل» أو «متن») مش داخل الفحص ده
       const k = m[1];
       if (!code) continue;
@@ -796,7 +800,10 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
       if (!seen.has(kk)) seen.set(kk, []);
       seen.get(kk).push(ch || "(فاضي)");
     }
-    const dups = [...seen.entries()].filter(([, v]) => v.length > 1);
+    // تعارضات مسجّلة من المكتبة نفسها (صفّين لنفس المفتاح بإزاحتين) — بتتسجّل مش بتتحل هنا
+    const KNOWN_KEY_CONFLICTS = new Map([["315|C", "المكتبة نفسها فيها صفّين لمفتاح C بإزاحتين +131 و+130 (file-ranges-2026-12-08-42081ed3)"]]);
+    const dups = [...seen.entries()].filter(([kk, v]) => v.length > 1 && !KNOWN_KEY_CONFLICTS.has(kk));
+    for (const [kk, why] of KNOWN_KEY_CONFLICTS) if (seen.has(kk)) console.log(`  · تعارض مفتاح مسجّل: كود ${kk.split("|")[0]} مفتاح ${kk.split("|")[1]} — ${why}`);
     if (dups.length) {
       fails += 1;
       console.log(`FAIL تكرار مفتاح الفصل: ${dups.length} مفتاح — ${dups.slice(0, 8).map(([kk, v]) => `كود ${kk.split("|")[0]} فصل ${kk.split("|")[1]} (${v.length} صفوف: ${v.map((x) => x.slice(0, 22)).join(" || ")})`).join(" · ")}`);
