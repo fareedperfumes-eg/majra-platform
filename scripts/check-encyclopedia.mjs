@@ -616,7 +616,11 @@ const shortBody = cards.filter(c => { const b = String(c.body || "").trim(), t =
 const titles = cards.map(c => c.title);
 const dupTitles = [...new Set(titles.filter((t, i) => titles.indexOf(t) !== i))];
 const objectives = cards.filter(c => /أهداف التعلم/.test(c.title)).map(c => c.unit_id);
-const unavailable = cards.filter(c => /مصدر غير متاح/.test(c.body)).map(c => c.unit_id);
+// فصل بيقيس مكتبتنا: «المصدر غير متاح» فيه **إعلان حالة** عن خطوة فحص، مش مصدر مزعوم.
+const unavailable = internalMeasure.has(target)
+  ? []
+  : cards.filter(c => /مصدر غير متاح/.test(c.body)).map(c => c.unit_id);
+if (internalMeasure.has(target)) notes.push("فصل قياس داخلي: بند F معفى — «المصدر غير متاح» هنا حالة فحص معلنة، مش مصدر مزعوم");
 
 if (typeBad.length) bad("A", `أنواع خارج المجموعة: ${typeBad.join(" · ")}`); else ok("A", "كل الأنواع من مجموعة الأنواع المعلنة");
 if (seqBad.length) bad("B", `ترقيم غير متصل: ${seqBad.join(" · ")}`); else ok("B", `ترقيم الوحدات متصل من ${PREFIX}.001`);
