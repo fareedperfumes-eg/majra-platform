@@ -137,7 +137,7 @@
 | 164 | 164-USBR-Design-Standards-3-Canals-and-Related-Structures.pdf |  |  |  | غير متحقق | library |
 | 165 | 165-USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-1985.pdf |  | PDF 22 = بلا رقم مطابق · PDF 56 = بلا رقم مطابق · PDF 89 = ص299 | PDF 22 = بلا رقم مطابق · PDF 56 = بلا رقم مطابق · PDF 89 = ص299 | متحقق | library |
 | 166 | 166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols.pdf |  | PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4 | PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4 | متحقق | library |
-| 170 | 170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf |  | PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | غير متحقق | library |
+| 170 | 170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf |  | PDF = المطبوع + 8 | ص20 = PDF 28 · ص22 = PDF 30 · ص23 = PDF 31 · PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | متحقق | library |
 | 173 | WMO-168-Vol-I-Guide-to-Hydrological-Practices.pdf |  |  |  | غير متحقق | library |
 | 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf |  | مفيش أرقام في الهوامش | مفيش أرقام في الهوامش | غير متحقق | library |
 | 175 | NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf |  |  |  | غير متحقق | library |
@@ -232,4 +232,4 @@
 | 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
 | 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
 
-**الإجمالي: 227 صف** — متحقق: 130 · غير متحقق: 97
+**الإجمالي: 227 صف** — متحقق: 131 · غير متحقق: 96
