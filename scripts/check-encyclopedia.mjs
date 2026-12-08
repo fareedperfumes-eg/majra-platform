@@ -288,7 +288,8 @@ for (const c of cards) {
     // صيغة القوس: «كود 262 · ص 255 (الباب ١٠)» — الاسم لازم يطابق صفًا موجودًا لنفس الكود.
     const paren = /[(\u0028]\s*([^)\u0029]{2,40})\s*[)\u0029]/.exec(ref);
     const parenOK = !!paren && [...multiOffset.get(code)].some(chName => chName.includes(paren[1].trim()) || paren[1].trim().includes(chName));
-    const named = qualifiedPage || parenOK || [...multiOffset.get(code)].some(ch => head.includes(ch)) || sectionRe.test(head);
+    // اسم الباب/القسم يدوّر عليه في الاستشهاد كله، مش قبل أول «·» بس (الصيغة قد تكون في قوس في الآخر).
+    const named = qualifiedPage || parenOK || [...multiOffset.get(code)].some(chName => ref.includes(chName)) || sectionRe.test(ref);
     if (!named) multiBad.push(`${c.unit_id}(كود ${code})`);
   }
 }
