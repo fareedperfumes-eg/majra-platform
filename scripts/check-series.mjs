@@ -110,7 +110,10 @@ function parsePageLocator(raw, spans) {
   // من غير كده «634-4.2» تبقى مفتاح 634 وصفحة 4.2 — رقم مش موجود في الوثيقة.
   if (spans && spans.size) {
     for (const k of [...spans.keys()].sort((a, b) => b.length - a.length)) {
-      if (k && s.startsWith(`${k}-`)) {
+      // الفاصل بين المفتاح والصفحة ممكن يكون شرطة أو نقطة: «634-4-2» و«634-4.2» الاتنين نفس الصفحة.
+      // النقطة مسموحة بس للمفاتيح اللي فيها شرطة، عشان «2.5» تفضل صفحة 2.5 مش مفتاح 2 صفحة 5.
+      const sep = k && s.startsWith(`${k}-`) ? "-" : (k.includes("-") && s.startsWith(`${k}.`) ? "." : null);
+      if (sep) {
         const rest = s.slice(k.length + 1);
         if (/^\d+(\.\d+)?$/.test(rest)) return { key: k, page: Number(rest) };
       }

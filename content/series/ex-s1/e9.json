@@ -15,7 +15,6 @@
    "code": "20-09",
    "title": "تركيب خطوط الأنابيب",
    "part": true,
-   "part_status": "missing_work",
    "part_status": "missing_work"
   }
  ],
@@ -174,7 +173,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.2"
   },
   {
    "v": "⁦1.0⁩",
@@ -182,7 +182,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.2"
   },
   {
    "v": "⁦3.0 in⁩",
@@ -190,7 +191,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.3"
   },
   {
    "v": "⁦100 ft⁩",
@@ -198,7 +200,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.3"
   },
   {
    "v": "⁦10 ft⁩",
@@ -206,7 +209,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.3"
   },
   {
    "v": "⁦0.015⁩",
@@ -214,7 +218,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.3"
   },
   {
    "v": "⁦0.24 cfs⁩",
@@ -222,7 +227,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.3"
   },
   {
    "v": "⁦4.84 ft/sec⁩",
@@ -230,7 +236,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند I — المثال 4-2 — ص 634-4.4 (PDF 9)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.4"
   },
   {
    "v": "⁦0.012⁩",
@@ -238,7 +245,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.5"
   },
   {
    "v": "⁦من 0.009 إلى 0.011⁩",
@@ -246,7 +254,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.5"
   },
   {
    "v": "⁦0.010⁩",
@@ -254,7 +263,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.5"
   },
   {
    "v": "⁦24 in⁩",
@@ -262,7 +272,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.5"
   },
   {
    "v": "⁦1500 ft⁩",
@@ -270,7 +281,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.5"
   },
   {
    "v": "⁦10 cfs⁩",
@@ -278,7 +290,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.5"
   },
   {
    "v": "⁦3.9 ft⁩",
@@ -286,7 +299,8 @@
    "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
    "source_id": "SRC/NRCS-NEH-634-CH4",
    "code": 177,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "printed": "634-4.5"
   },
   {
    "v": "⁦75 mm⁩",

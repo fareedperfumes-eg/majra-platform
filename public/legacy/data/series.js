@@ -4971,6 +4971,7 @@ window.SERIES = {
        "v": "⁦1.486⁩",
        "what": "ثابت Cu في النظام الإنجليزي في معادلة Manning للأنابيب",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
+       "printed": "634-4.2",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -4979,6 +4980,7 @@ window.SERIES = {
        "v": "⁦1.0⁩",
        "what": "ثابت Cu في النظام الدولي في نفس المعادلة",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
+       "printed": "634-4.2",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -4987,6 +4989,7 @@ window.SERIES = {
        "v": "⁦3.0 in⁩",
        "what": "قطر الأنبوب في المثال 4-1 (يساوي 0.25 ft)",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
+       "printed": "634-4.3",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -4995,6 +4998,7 @@ window.SERIES = {
        "v": "⁦100 ft⁩",
        "what": "طول الأنبوب في المثال 4-1",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
+       "printed": "634-4.3",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5003,6 +5007,7 @@ window.SERIES = {
        "v": "⁦10 ft⁩",
        "what": "فقد الطاقة اللي بيتشتت في الطول ده في المثال 4-1",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
+       "printed": "634-4.3",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5011,6 +5016,7 @@ window.SERIES = {
        "v": "⁦0.015⁩",
        "what": "معامل خشونة Manning المستخدم في المثال 4-1",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
+       "printed": "634-4.3",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5019,6 +5025,7 @@ window.SERIES = {
        "v": "⁦0.24 cfs⁩",
        "what": "التصريف الناتج في المثال 4-1",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
+       "printed": "634-4.3",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5027,6 +5034,7 @@ window.SERIES = {
        "v": "⁦4.84 ft/sec⁩",
        "what": "السرعة الناتجة لنفس الأنبوب في المثال 4-2",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند I — المثال 4-2 — ص 634-4.4 (PDF 9)",
+       "printed": "634-4.4",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5035,6 +5043,7 @@ window.SERIES = {
        "v": "⁦0.012⁩",
        "what": "معامل خشونة Manning التصميمي لأنبوب حديد مطيل غير مبطن",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
+       "printed": "634-4.5",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5043,6 +5052,7 @@ window.SERIES = {
        "v": "⁦من 0.009 إلى 0.011⁩",
        "what": "مدى معامل الخشونة لأنابيب PVC",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
+       "printed": "634-4.5",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5051,6 +5061,7 @@ window.SERIES = {
        "v": "⁦0.010⁩",
        "what": "أقل معامل خشونة مسجل للخرسانة والسطح الأسمنتي الناعم",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
+       "printed": "634-4.5",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5059,6 +5070,7 @@ window.SERIES = {
        "v": "⁦24 in⁩",
        "what": "قطر الأنبوب في المثال 4-4",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
+       "printed": "634-4.5",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5067,6 +5079,7 @@ window.SERIES = {
        "v": "⁦1500 ft⁩",
        "what": "طول الأنبوب في المثال 4-4",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
+       "printed": "634-4.5",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5075,6 +5088,7 @@ window.SERIES = {
        "v": "⁦10 cfs⁩",
        "what": "التصريف في المثال 4-4",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
+       "printed": "634-4.5",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -5083,6 +5097,7 @@ window.SERIES = {
        "v": "⁦3.9 ft⁩",
        "what": "فقد الاحتكاك الناتج في المثال 4-4",
        "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
+       "printed": "634-4.5",
        "code": 177,
        "code_source": "manifest_id",
        "unverified": true
@@ -8044,8 +8059,7 @@ window.SERIES = {
       {
        "code": "20-14",
        "title": "المواصفات الفنية",
-       "part": true,
-       "part_status": "missing_work"
+       "part": true
       }
      ],
      "material": [
@@ -8057,6 +8071,16 @@ window.SERIES = {
       {
        "n": 153,
        "title": "USACE «Contractor's Guide to Contract Administration» (2002) — إدارة التقديمات وجدولها (Page 2-15 · 2-18 · 2-27)",
+       "topic": ""
+      },
+      {
+       "n": 151,
+       "title": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — الضغط والغطاء وعرض الخندق (§5-3.2 · §5-7.1 · §5-7.2)",
+       "topic": ""
+      },
+      {
+       "n": 252,
+       "title": "UFGS 31 00 00 «Earthwork» (USACE، أغسطس 2023) — الحفر الإنشائي والدمك تحت الرصف (§3.4.5)",
        "topic": ""
       }
      ],
@@ -8196,8 +8220,38 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "h",
+       "ar": "الرقم في المواصفة القياسية مش في مواصفة المشروع",
+       "en": ""
+      },
+      {
        "t": "p",
-       "ar": "الحلقة دي ماتغطيش: مواصفات أعمال الترع والتبطين والحفر والردم الترابي، لأن المصدر اللي في المكتبة مواصفة شبكات مياه وشرف صحي مش أعمال ترع. ولا تفاوتات التنفيذ لكل بند، ولا معدلات أخذ العينات وتكرار الاختبارات ومعايير القبول التفصيلية، ولا بنود القياس والدفع لكل بند، ولا المواصفات الكهروميكانيكية للمحابس والمضخات بالتفصيل، ولا نماذج سجل التقديم نفسها، ولا إجراءات اعتماد الخلطات بالتفصيل. الحلقة بتقرا نص المواصفة وإدارتها، مش بتكتب مواصفة.",
+       "ar": "المواصفة القياسية بتقول القيم المرجعية. أقصى ضغط تشغيل موصى به 100 psi يعني 689 kPa، وأقل ضغط من غير طلب حريق 25 psi يعني 172 kPa، وأقل ضغط متبقي عند الحنفيات 40 psi يعني 276 kPa لمتوسط الطلب اليومي. وأقل غطاء 2.5 قدم يعني 750 مم، وهو الأشدى من أربع شروط منشورة. وأقل عرض خندق 18 بوصة يعني 450 مم أو قطر الماسورة الخارجي زائد 12 بوصة يعني 300 مم، والأكبر هو الحاكم. القيم دي مرجعية: مواصفة مشروعك هي اللي بتحكم، ولو جابت رقم أشد من كده تلتزم بالأشد.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "والدمك تحت الرصف بيتحسب إزاي",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "مواصفة أعمال الحفر القياسية بتقول: السطح المعرض تحت المبنى أو الرصف بيتسحب من 150 لـ200 مم، وتتعدل رطوبته، ويتدمك 95 في المية من أقصى كثافة جافة معملية. وده بند حفر إنشائي — مش فرشة ماسورة. الفرشة ليها بند تاني، وأكبر حجر مسموح في قاع الخندق متسجل في حلقة الفرشة.",
+       "en": ""
+      },
+      {
+       "t": "h",
+       "ar": "المواصفة المصرية والمواصفة القياسية",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "الطالب اللي بيشتغل في مصر بيقرا مواصفة مشروعه الأول، لأنها هي اللي بتحدد النسب والتفاوتات اللي بيتحاسب عليها. المواصفة القياسية بتقول 95 في المية في الدمك تحت الرصف، والمواصفة المصرية بتحدد نسبتها في بنودها هي — فمينفعش تاخد رقم من مواصفة وتطبقه على مشروع بيحكمه غيرها. القاعدة: مواصفة المشروع أولًا، والمواصفة القياسية مرجع للي مش موجود فيها.",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "الحلقة دي ماتغطيش: مواصفات أعمال الترع والتبطين، ولا كل بنود أعمال الحفر والردم الترابي — المكتبة فيها بند الحفر الإنشائي والدمك تحت الرصف من مواصفة الحفر القياسية، لكنها مش مواصفة ترع. ولا تفاوتات التنفيذ لكل بند، ولا معدلات أخذ العينات وتكرار الاختبارات ومعايير القبول التفصيلية، ولا بنود القياس والدفع لكل بند، ولا المواصفات الكهروميكانيكية للمحابس والمضخات بالتفصيل، ولا نماذج سجل التقديم نفسها، ولا إجراءات اعتماد الخلطات بالتفصيل. الحلقة بتقرا نص المواصفة وإدارتها، مش بتكتب مواصفة.",
        "en": ""
       }
      ],
@@ -8540,6 +8594,136 @@ window.SERIES = {
        "code_source": "manifest_id",
        "page_pdf": 18,
        "unverified": false
+      },
+      {
+       "v": "⁦100⁩",
+       "what": "أقصى ضغط تشغيل موصى به لشبكة التوزيع: 100 psi (689 kPa)",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2 «Distribution System Pressure» — ص 20 (PDF 30)",
+       "printed": "20",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
+       "unverified": false
+      },
+      {
+       "v": "⁦689⁩",
+       "what": "ما يعادل 100 psi بالكيلوباسكال: 689 kPa",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2 «Distribution System Pressure» — ص 20 (PDF 30)",
+       "printed": "20",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
+       "unverified": false
+      },
+      {
+       "v": "⁦172⁩",
+       "what": "ما يعادل 25 psi بالكيلوباسكال: 172 kPa",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2.1 «Without Fire Demand» — ص 20 (PDF 30)",
+       "printed": "20",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
+       "unverified": false
+      },
+      {
+       "v": "⁦276⁩",
+       "what": "ما يعادل 40 psi بالكيلوباسكال: 276 kPa",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2.2 «With Fire Demand» — ص 20 (PDF 30)",
+       "printed": "20",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
+       "unverified": false
+      },
+      {
+       "v": "⁦2.5⁩",
+       "what": "أقل غطاء فوق ماسورة المياه: 2.5 قدم (750 مم)، وهو الأشدى من أربع شروط منشورة",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
+       "printed": "24",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
+       "unverified": false
+      },
+      {
+       "v": "⁦750⁩",
+       "what": "ما يعادل 2.5 قدم: 750 مم",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
+       "printed": "24",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
+       "unverified": false
+      },
+      {
+       "v": "⁦18⁩",
+       "what": "أقل عرض خندق: 18 بوصة (450 مم)",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
+       "printed": "24",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
+       "unverified": false
+      },
+      {
+       "v": "⁦450⁩",
+       "what": "ما يعادل 18 بوصة: 450 مم",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
+       "printed": "24",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
+       "unverified": false
+      },
+      {
+       "v": "⁦12⁩",
+       "what": "اللي بيتضاف على القطر الخارجي للماسورة في عرض الخندق: 12 بوصة (300 مم)، والأكبر بينه وبين 18 بوصة هو الحاكم",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
+       "printed": "24",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
+       "unverified": false
+      },
+      {
+       "v": "⁦300⁩",
+       "what": "ما يعادل 12 بوصة: 300 مم",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
+       "printed": "24",
+       "code": 151,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
+       "unverified": false
+      },
+      {
+       "v": "⁦150⁩",
+       "what": "أول حد لعمق سحب السطح المعرض تحت المبنى أو الرصف قبل الدمك: 150 مم",
+       "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.5 «Structural Excavation» — ص 31 (PDF 31)",
+       "code": 252,
+       "code_source": "manifest_id",
+       "page": 31,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦200⁩",
+       "what": "آخر حد لعمق سحب السطح المعرض تحت المبنى أو الرصف قبل الدمك: 200 مم",
+       "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.5 «Structural Excavation» — ص 31 (PDF 31)",
+       "code": 252,
+       "code_source": "manifest_id",
+       "page": 31,
+       "page_source": "prose",
+       "unverified": false
+      },
+      {
+       "v": "⁦95⁩",
+       "what": "نسبة الدمك المطلوبة للسطح المعرض تحت المبنى أو الرصف: 95 في المية من أقصى كثافة جافة معملية",
+       "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.5 «Structural Excavation» — ص 31 (PDF 31)",
+       "code": 252,
+       "code_source": "manifest_id",
+       "page": 31,
+       "page_source": "prose",
+       "unverified": false
       }
      ],
      "rules": [
@@ -8574,6 +8758,18 @@ window.SERIES = {
       {
        "rule": "التقديمات اللي بتغيّر قرار تصميم تحتاج موافقة حكومية، والحكومة بتراجع 10 في المية من تقديمات الإعلام فقط، وميعاد الحاجة بيتحسب بمراجعة 35 يوم وتوريد 14 يوم وهامش 21 يوم.",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت"
+      },
+      {
+       "rule": "الشبكة بتتصمم على أقصى ضغط تشغيل موصى به 100 psi (689 kPa)، وأقل ضغط 25 psi (172 kPa) من غير طلب حريق، وأقل ضغط متبقي عند الحنفيات 40 psi (276 kPa) لمتوسط الطلب اليومي.",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2 — ص 20 (PDF 30) — ملف 151"
+      },
+      {
+       "rule": "أقل غطاء فوق الماسورة 2.5 قدم (750 مم) وهو الأشدى من أربع شروط، وأقل عرض خندق 18 بوصة (450 مم) أو القطر الخارجي زائد 12 بوصة (300 مم) والأكبر هو الحاكم.",
+       "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 و§5-7.2 — ص 24 (PDF 34) — ملف 151"
+      },
+      {
+       "rule": "السطح المعرض تحت المبنى أو الرصف بيتسحب من 150 لـ200 مم، وتتعدل رطوبته، ويتدمك 95 في المية من أقصى كثافة جافة معملية — وده بند حفر إنشائي مش فرشة ماسورة.",
+       "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.5 — ص 31 (PDF 31) — ملف 252"
       }
      ],
      "script": {
@@ -8635,7 +8831,7 @@ window.SERIES = {
        {
         "n": 10,
         "dur": 60,
-        "vo": "واللي الحلقة دي ما بتحلوش متسجل بالاسم في الملاحظات: مواصفات أعمال الترع والتبطين، والتفاوتات، ومعدلات العينات ومعايير القبول، وبنود القياس والدفع، والمواصفات الكهروميكانيكية بالتفصيل. المصدر اللي في المكتبة مواصفة شبكات مياه، والحلقة بتقول ده بصراحة بدل ما تملأ الفراغ برقم من دماغها.",
+        "vo": "وفي الآخر خد القيم المرجعية بالحرف: أقصى ضغط تشغيل موصى به 100 psi يعني 689 kPa، وأقل غطاء 2.5 قدم يعني 750 مم وهو الأشدى من أربع شروط، وأقل عرض خندق 18 بوصة يعني 450 مم أو القطر زائد 12 بوصة يعني 300 مم، والسطح المعرض تحت الرصف بيتسحب من 150 لـ200 مم ويتدمك 95 في المية. دي مراجع — واللي بيحكم هو مواصفة مشروعك.",
         "screen": "الحلقة بتقرا مواصفة · مش بتكتبها."
        }
       ]
@@ -8684,6 +8880,17 @@ window.SERIES = {
        ],
        "a": 1,
        "why": "امتدادات التصميم والانحرافات والمواد الحرجة بتحتاج موافقة حكومية، والحكومة بتراجع ⁦10⁩ في المية من الباقي كتأكيد."
+      },
+      {
+       "q": "أقل غطاء فوق ماسورة مياه كام؟",
+       "options": [
+        "⁦750⁩ مم (2.5 قدم)",
+        "⁦450⁩ مم (18 بوصة)",
+        "⁦300⁩ مم (12 بوصة)",
+        "⁦150⁩ مم"
+       ],
+       "a": 1,
+       "why": "§5-7.1 بيقول 2.5 قدم يعني 750 مم، وهو الأشدى من أربع شروط منشورة. الـ450 مم دي أقل عرض خندق في §5-7.2."
       }
      ]
     },
