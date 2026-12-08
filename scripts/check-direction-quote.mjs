@@ -31,6 +31,7 @@ try {
 }
 const POSITIVE = words.positive || [];
 const COMPARATIVE = words.comparative || [];
+const QUANTIFIERS = words.quantifiers || [];
 const NEGATIVE = (words.negative || []).slice().sort((a, b) => b.length - a.length);
 if (!POSITIVE.length) {
   console.log(`RESULT: NOT_MEASURED — ${WORDS_PATH} مفيهوش positive`);
@@ -55,36 +56,51 @@ const changed = files.filter((f) => {
   try { git(`diff --quiet ${base} HEAD -- ${f}`); return false; } catch { return true; }
 });
 
-const hasDirection = (t) => { const clean = stripNegatives(t); return POSITIVE.some((w) => clean.includes(w)); };
+// المطابقة بحدود الكلمة مش بـincludes: «كل» جوّه «شكل» و«تكلفة» و«مشكلة»،
+// و«يقل» جوّه «يقلل». المطابقة الحرة بتضخّم العدّ بكلام مش من الموضوع.
+const AR = "\\u0621-\\u064A";
+const rx = (w) => new RegExp(`(?<![${AR}])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![${AR}])`);
+const POS_RX = POSITIVE.map(rx);
+const QUANT_RX = QUANTIFIERS.map(rx);
+const COMP_RX = COMPARATIVE.map(rx);
+const hasDirection = (t) => { const c = stripNegatives(t); return POS_RX.some((r) => r.test(c)); };
+const hasQuantifier = (t) => { const c = stripNegatives(t); return QUANT_RX.some((r) => r.test(c)); };
+const hasComparative = (t) => { const c = stripNegatives(t); return COMP_RX.some((r) => r.test(c)); };
 let scanned = 0;
 const problems = [];
+const quantProblems = [];
 for (const f of changed) {
   let doc;
   try { doc = JSON.parse(git(`show HEAD:${f}`)); } catch { continue; }
   const cards = Array.isArray(doc) ? doc : Array.isArray(doc.cards) ? doc.cards : [];
   for (const c of cards) {
     scanned++;
-    if (!hasDirection(c.body || c.title)) continue;
     if (String(c.quote || "").trim()) continue;
-    problems.push(`${f} · ${c.unit_id || "?"}: ادعاء اتجاه بلا quote — «${String(c.body || "").slice(0, 70)}…»`);
+    const body = c.body || c.title || "";
+    if (hasDirection(body)) problems.push(`${f} · ${c.unit_id || "?"}: ادعاء اتجاه بلا quote — «${String(body).slice(0, 70)}…»`);
+    if (hasQuantifier(body)) quantProblems.push(`${f} · ${c.unit_id || "?"}: كلمة كمية بلا quote — «${String(body).slice(0, 70)}…»`);
   }
 }
 // حجم الدين على الشجرة كلها: كام بطاقة فيها كلمة اتجاه، وكام منهم عندهم quote.
 // الرقمين مع بعض بيقولوا إن الدين مش بيزيد — والبوابة بتحكم على اللي بيتغير بس.
-let allCards = 0, allDirection = 0, allWithQuote = 0, allComparative = 0;
+let allCards = 0, allDirection = 0, allWithQuote = 0, allComparative = 0, allQuant = 0, allQuantQuote = 0;
 for (const f of files) {
   let doc;
   try { doc = JSON.parse(git(`show HEAD:${f}`)); } catch { continue; }
   const cards = Array.isArray(doc) ? doc : Array.isArray(doc.cards) ? doc.cards : [];
   for (const c of cards) {
     allCards++;
+    const q = String(c.quote || "").trim();
+    if (hasQuantifier(c.body || c.title)) { allQuant++; if (q) allQuantQuote++; }
     if (!hasDirection(c.body || c.title)) continue;
     allDirection++;
-    if (COMPARATIVE.some((w) => stripNegatives(c.body || c.title).includes(w))) allComparative++;
+    if (hasComparative(c.body || c.title)) allComparative++;
     if (String(c.quote || "").trim()) allWithQuote++;
   }
 }
-console.log(`الدين على الشجرة: ${allCards} بطاقة · ${allDirection} فيها فعل اتجاه (${allWithQuote} عندهم quote · ${allDirection - allWithQuote} بلا quote)`);
+console.log(`الدين على الشجرة: ${allCards} بطاقة`);
+console.log(`  · فعل اتجاه: ${allDirection} (${allWithQuote} عندهم quote · ${allDirection - allWithQuote} بلا quote)`);
+console.log(`  · كلمة كمية: ${allQuant} (${allQuantQuote} عندهم quote · ${allQuant - allQuantQuote} بلا quote)`);
 console.log(`ومقارنات بس (أعلى/أقل/… بلا فعل اتجاه): ${allComparative} بطاقة — بتتعدّ للعِلم، مش بتحكم · ${WORDS_PATH} v${words.version || "?"}`);
 for (const p of problems.slice(0, 15)) console.log(`✗ ${p}`);
 if (problems.length > 15) console.log(`… و${problems.length - 15} غيرهم`);
@@ -93,8 +109,9 @@ if (!changed.length) {
   console.log("RESULT: OK — مفيش ملفات كاردات اتغيرت، فالبوابة مش بتقيس حاجة (صفر تغيير مش صفر عيب)");
   process.exit(0);
 }
-if (problems.length) {
-  console.log(`RESULT: FAIL — ${problems.length} بطاقة فيها اتجاه بلا quote (${scanned} بطاقة في ${changed.length} ملف)`);
+if (problems.length || quantProblems.length) {
+  for (const p of quantProblems.slice(0, 10)) console.log(`✗ ${p}`);
+  console.log(`RESULT: FAIL — ${problems.length} بطاقة اتجاه + ${quantProblems.length} بطاقة كمية بلا quote (${scanned} بطاقة في ${changed.length} ملف)`);
   process.exit(1);
 }
-console.log(`RESULT: OK — ${scanned} بطاقة اتفحصت · صفر اتجاه بلا quote`);
+console.log(`RESULT: OK — ${scanned} بطاقة اتفحصت · صفر اتجاه بلا quote · صفر كلمة كمية بلا quote`);
