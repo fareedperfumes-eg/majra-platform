@@ -14,6 +14,7 @@
 | 30 | 30 (مكرر من s04).pdf |  | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | غير متحقق | library |
 | 32 | 32 تحلية المياه (عرض تقديمي) (نسخة PDF).pdf |  |  |  | غير متحقق | library |
 | 38 | 38-HEC-22-Urban-Stormwater-Design-4th-ed.pdf |  | PDF = ص + 32 | PDF 57 = ص25 · PDF 58 = ص26 · PDF 59 = ص27 · PDF 60 = ص28 · PDF 122 = ص90 · PDF 200 = ص168 · PDF 260 = ص228 · PDF 300 = ص268 | متحقق | library |
+| 39 | 39 HEC-22 ch3 — Urban Hydrology for Small Watersheds (الفصل 3) | الفصل 3 (ترقيم 3-x) | PDF = المطبوع − 50 (المستخرج يبدأ عند PDF 51 من الأصل) | ص1 = 3-1 · ص5 = 3-5 · ص7 = 3-7 · ص8 = 3-8 — قراءة الفوتر بالعين | متحقق | writer |
 | 40 | 40 EPANET 2.2 User Manual.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | غير متحقق | library |
 | 43 | Part-VI_Ch-08_Monitoring_Maintenance_and_Repair_of_Coastal_Projects.pdf |  | PDF 1 = 1-1 · PDF 4 = 1-4 | PDF 1 = 1-1 · PDF 4 = 1-4 | متحقق | library |
 | 48 | 48 HEC-HMS User's Manual 4.12 | صفر | PDF 160 = ص160 · PDF 534 = ص534 · PDF 908 = ص908 | PDF 160 = ص160 · PDF 534 = ص534 · PDF 908 = ص908 | متحقق | both |
@@ -32,7 +33,7 @@
 | 63 | 63 USGS TWRI 3-B8 - System and Boundary Conceptualization in Ground-Water Flow Simulation (Reilly 2001).pdf |  | PDF 7 = بلا رقم مطابق · PDF 19 = ص11 · PDF 30 = ص22 | PDF 7 = بلا رقم مطابق · PDF 19 = ص11 · PDF 30 = ص22 | متحقق | library |
 | 66 | 66 USGS TWRI 5-A6 - Quality Assurance Practices for Chemical and Biological Analyses of Water (Friedman and Erdmann 1982).pdf |  |  |  | غير متحقق | library |
 | 69 | 69 USGS TWRI 3-A15 - Computation of Water-Surface Profiles in Open Channels (Davidian 1984).pdf |  | PDF 11 = ص2 · PDF 28 = ص19 · PDF 45 = ص36 | PDF 11 = ص2 · PDF 28 = ص19 · PDF 45 = ص36 | متحقق | library |
-| 70 | 70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968).pdf |  | PDF 10 = ص4 · PDF 16 = ص10 | PDF 10 = ص4 · PDF 16 = ص10 | غير متحقق | library |
+| 70 | 70 USGS TWRI 4-A2 — Frequency Curves (Riggs 1968) | الكتاب كامل (١٥ صفحة مطبوعة) | PDF = المطبوع + 6 | PDF 7 = ص1 · PDF 13 = ص7 · PDF 21 = ص15 — قراءة الفوتر بالعين | متحقق | both |
 | 71 | 71 USGS TM 4-A3 Statistical Methods in Water Resources | PDF = المطبوع + 24 | PDF 150 = ص126 · PDF 242 = ص218 · PDF 300 = ص276 · PDF 400 = ص376 | PDF 150 = ص126 · PDF 242 = ص218 · PDF 300 = ص276 · PDF 400 = ص376 | متحقق | both |
 | 72 | 72 USBR Small Canal Structures (1978).pdf |  | PDF 91 = ص68 · PDF 229 = ص206 · PDF 50 = ص27 | PDF 91 = ص68 · PDF 229 = ص206 · PDF 50 = ص27 | متحقق | library |
 | 73 | 73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf |  |  |  | غير متحقق | library |
@@ -111,7 +112,6 @@
 | 136 | 136-Python-for-Everybody-PY4E.pdf |  | PDF 48 = ص36 · PDF 120 = ص108 · PDF 192 = ص180 | PDF 48 = ص36 · PDF 120 = ص108 · PDF 192 = ص180 | متحقق | library |
 | 137 | 137-OpenStax-College-Physics-archive-copy.pdf |  | PDF 712 = ص700 · PDF 996 = ص984 · PDF 1210 = ص1198 | PDF 712 = ص700 · PDF 996 = ص984 · PDF 1210 = ص1198 | متحقق | library |
 | 138 | 138 Mathematics for Machine Learning (Draft 2024-01-15) | PDF = المطبوع + 6 | PDF 60 = ص54 · PDF 200 = ص194 | `mml-book.pdf` · 17,565,898 · 417 · `/downloads/bim/offsets/mml-60.png` · `mml-200.png` | متحقق | writer |
-| ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
 | 139 | 139-Beginning-Excel-eCampusOntario.pdf |  | PDF 17 = ص13 · PDF 44 = ص40 · PDF 71 = ص67 | PDF 17 = ص13 · PDF 44 = ص40 · PDF 71 = ص67 | متحقق | library |
 | 140 | 140-OpenFOAM-User-Guide-v14.pdf |  |  |  | غير متحقق | library |
 | 141 | 141-Aquaveo-HY-8-Quick-Start.pdf |  | PDF 6 = ص6 · PDF 15 = ص15 · PDF 24 = ص24 | PDF 6 = ص6 · PDF 15 = ص15 · PDF 24 = ص24 | متحقق | library |
@@ -131,7 +131,7 @@
 | 156 | 156 USBR Embankment Dam Instrumentation Manual (1987) | الفصل I | PDF = المطبوع + 18 | ص1 = PDF 19 · ص5 = PDF 23 · ص10 = PDF 28 — الملف: `156-instrumentation-screen-56523fe4.pdf` · 16,874,766 بايت · 269 صفحة · eye | متحقق | writer |
 | 156 | **156** | `156-instrumentation-screen-56523fe4.pdf` | **+18** | PDF 120 = ص102 · PDF 240 = ص222 · PDF 134 = ص116 | متحقق | writer |
 | 157 | 157-FHWA-GEC-11-MSE-Walls-and-Reinforced-Soil-Slopes.pdf |  | PDF 66 = ص2 · PDF 166 = بلا رقم مطابق · PDF 265 = بلا رقم مطابق | PDF 66 = ص2 · PDF 166 = بلا رقم مطابق · PDF 265 = بلا رقم مطابق | متحقق | library |
-| 158 | 158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff.pdf |  | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | متحقق | library |
+| 158 | 158 USDA NEH Part 630 — Ch10 Estimation of Direct Runoff | الفصل 10 (ترقيم 10-x) | PDF = المطبوع + 6 | PDF 7 = ص10-1 · PDF 25 = ص10-19 · PDF 26 = ص10-20 — قراءة الفوتر بالعين | متحقق | both |
 | 159 | 159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot.pdf |  |  |  | غير متحقق | library |
 | 160 | 160-USBR-Design-of-Small-Canal-Structures-1978.pdf |  | PDF 91 = ص68 · PDF 229 = ص206 | PDF 91 = ص68 · PDF 229 = ص206 | غير متحقق | library |
 | 161 | 161-FEMA-541-Embankment-Dam-Failure-Analysis-2002.pdf |  |  |  | غير متحقق | library |
@@ -214,6 +214,7 @@
 | 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | `169-USBR-DS13-10-Embankment-Construction.pdf` |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
 | 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
+| ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
 | 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
@@ -229,4 +230,4 @@
 | ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
 
-**الإجمالي: 224 صف** — متحقق: 154 · غير متحقق: 70
+**الإجمالي: 225 صف** — متحقق: 156 · غير متحقق: 69
