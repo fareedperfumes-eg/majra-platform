@@ -517,8 +517,12 @@ for (const c of cards) {
   for (const [re, why] of NUMBER_WORDS) if (re.test(text)) numBad.push(`${c.unit_id}: ${why}`);
   // أسماء المستندات فيها شرطة جوّه الاسم (جدول 5-1 · EM 1110-2-1417 · F1-01) — تتشال قبل الاختبار،
   // لأن تحويلها لـ«من … إلى …» بيخرّب الرقم نفسه.
-  const stripped = text
-    .replace(/(جدول|شكل|الشكل|معادلة|المعادلة|جدول رقم|قسم|بند|صفحة|ص)\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
+  // الرقم المركّب X-Y بعد كلمة اسم (جدول · شكل · ملحق · معادلة · مثال · رقم · ص · صفحة · قسم · باب · فصل) اسمٌ لموضع، مش مدى.
+  // وكذلك أي نص مطابق لـsource_ref: الموضع مش نص حر.
+  const srcRef = String(c.source_ref || "").trim();
+  const refText = srcRef ? text.split(srcRef).join(" ") : text;
+  const stripped = refText
+    .replace(/(جدول|جداول|شكل|الأشكال|الشكل|معادلة|المعادلة|ملحق|الملحق|مثال|رقم|رقمه|الرقم|قسم|بند|باب|فصل|الفصل|لوحة|صفحة|ص)\s*(الأشكال|الأرقام|البيانات)?\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b(EM|TM|ER|EP|FHWA|USBR|HEC|TR|CPD|DS|FEMA|NFPA|ACI|ASCE|ISO|EN|BS|DIN|OSHA)\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b[A-Z]{1,3}\d?-\d+[A-Za-z]?\b/g, " ");
   if (/\d\s*-\s*\d/.test(stripped)) numBad.push(`${c.unit_id}: شرطة بين رقمين (اكتب «من … إلى …»)`);
