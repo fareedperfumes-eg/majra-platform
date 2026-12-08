@@ -274,7 +274,7 @@ const authoredList = fs.existsSync(authoredPath)
 const DIGITS = /[0-9\u0660-\u0669]/;
 // الرمز الرياضي (y2 · S0 · Qi · ECiw) مش قيمة عددية — يتشال قبل السؤال «فيه رقم؟».
 const hasNumber = (t) => DIGITS.test(String(t || "")
-  .replace(/(?:جدول|شكل|الشكل|جدول رقم|Table|Fig|Figure|Section|Sec|§)\s*\d+(?:-\d+)?/g, " ")
+  .replace(/(?:جدول|شكل|الشكل|جدول رقم|مثال|معادلة|بند|حالة|خطوة|مرحلة|Table|Fig|Figure|Example|Eq|Section|Sec|§)\s*[\d\u0660-\u0669]+(?:[-.]\d+)*/g, " ")
   .replace(/\b[A-Za-z][A-Za-z0-9]*(?:-\d+)*\b/g, " "));
 // قاعدة المالك: بطاقة تعلن بنفسها إن المكتبة اتفحصت ومفيش مصدر = فجوة معلنة، مش استشهاد.
 // الحكم على حقل source_ref نفسه (الوسم)، مش بحث عن كلمة في نص حر.
