@@ -5,7 +5,7 @@ import { lessonBySlug, publishedLessons } from "@/data/lessons";
 import { sourceById } from "@/data/sources";
 import { formatDateAr } from "@/lib/format";
 import { ar } from "@/lib/ar";
-import { iso } from "@/lib/bidi";
+import { iso, keepUnits} from "@/lib/bidi";
 import { trackById } from "@/data/tracks";
 import { Math } from "@/components/ui/Math";
 import { SrcChip, StatusBadge } from "@/components/ui/StatusBadge";
@@ -149,8 +149,8 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
                     {symbol.symbol}
                   </td>
                   <td data-label="المعنى" className="px-4 py-2 text-[13px] text-ink">{iso(symbol.meaning)}</td>
-                  <td data-label="الوحدة" className="px-4 py-2 font-mono text-[11px] text-muted" dir="ltr">
-                    {symbol.unit}
+                  <td data-label="الوحدة" className="px-4 py-2 font-mono text-[11px] text-muted" dir="auto">
+                    {keepUnits(symbol.unit)}
                   </td>
                 </tr>
               ))}
@@ -187,8 +187,8 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
           <div key={item.label} className="rounded-md border border-line bg-surface p-3">
             <p className="text-[10px] font-semibold text-muted">{item.label}</p>
             <p className="num mt-1 font-display text-lg font-bold text-ink" dir="ltr">
-              {item.value}
-              <span className="ms-1 font-mono text-[10px] font-normal text-muted">{item.unit}</span>
+              {item.value}{" "}
+              <span dir="auto" className="font-mono text-[10px] font-normal text-muted">{keepUnits(item.unit)}</span>
             </p>
           </div>
         ))}
@@ -220,8 +220,8 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
           <div key={item.label} className="rounded-md border border-accent/40 bg-accent/10 p-3">
             <p className="text-[10px] font-semibold text-muted">{item.label}</p>
             <p className="num mt-1 font-display text-xl font-bold text-accent-strong" dir="ltr">
-              {item.value}
-              <span className="ms-1 font-mono text-[10px] font-normal text-muted">{item.unit}</span>
+              {item.value}{" "}
+              <span dir="auto" className="font-mono text-[10px] font-normal text-muted">{keepUnits(item.unit)}</span>
             </p>
           </div>
         ))}

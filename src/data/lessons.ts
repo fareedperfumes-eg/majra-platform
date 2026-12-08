@@ -1,4 +1,7 @@
 import type { Lesson } from "@/lib/types";
+import { activatedSludgeTrainLesson } from "@/data/lesson-activated-sludge-train";
+import { pondsSmallInstallationsLesson } from "@/data/lesson-ponds-small";
+import { tricklingFilterTrainLesson } from "@/data/lesson-trickling-filter-train";
 import { imhoffPackageLesson } from "@/data/lesson-imhoff-package";
 import { septicTanksLesson } from "@/data/lesson-septic-tanks";
 import { moundSystemsLesson } from "@/data/lesson-mound-systems";
@@ -46,6 +49,9 @@ import { tasteOdorLesson } from "@/data/lesson-taste-odor";
  * empty page.
  */
 export const lessons: Lesson[] = [
+  pondsSmallInstallationsLesson,
+  activatedSludgeTrainLesson,
+  tricklingFilterTrainLesson,
   imhoffPackageLesson,
   septicTanksLesson,
   moundSystemsLesson,

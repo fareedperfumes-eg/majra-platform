@@ -15,8 +15,17 @@ const TOKEN =
    (bdi dir="ltr") وسيب «ص» بره العزل — فتترندر «ص2-15» صح. */
 const PAGE_PREFIX = /(?!)/;
 
+const WJ = "\u2060";
+
+/** الوحدات تفضل كتلة واحدة: مفيش كسر عند الشرطة المائلة */
+export function keepUnits(text: string): string {
+  return text.replace(/(\S)\/(\S)/g, `$1${WJ}/${WJ}$2`);
+}
+
 export function iso(text: string): ReactNode {
-  if (!text || !/\d/.test(text)) return text;
+  if (!text) return text;
+  text = keepUnits(text);
+  if (!/\d/.test(text)) return text;
   const out: ReactNode[] = [];
   let last = 0;
   let i = 0;

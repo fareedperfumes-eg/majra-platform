@@ -229,6 +229,12 @@ main li,
 main dd,
 main td,
 main blockquote {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+/* الروابط الطويلة بس هي اللي تتكسر جوه السطر */
+main a {
   overflow-wrap: break-word;
 }
 
@@ -241,4 +247,12 @@ main blockquote {
   .cards-brand-meta {
     font-size: 14px;
   }
+}
+
+/* الوحدات: خط عربي في أول السلسلة. من غيره الكروم بيلجأ لخط بديل لكل حرف،
+   والتقسيم بيكسر الكلمة العربية عند الألف (جالون ← «جا» + «لون»). */
+p.num span,
+td[data-label="الوحدة"],
+.symbol-unit {
+  font-family: var(--font-arabic), var(--font-mono), monospace;
 }
