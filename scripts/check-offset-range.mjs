@@ -255,6 +255,13 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       }
       st.cards++;
       const code = mc[1].replace(/^0+(?=\d)/, "");
+      // مرجع فيه أكتر من صفحة بره الأقواس = غامض. القارئ بيقف ومش بيختار أول واحدة،
+      // لأن الاختيار بيخفي الغموض وبيطلع رقم معقول — والرقم المعقول الغلط أسوأ من الفراغ.
+      {
+        const outside = refN.replace(/\([^)]*\)/g, " ").replace(/（[^）]*）/g, " ");
+        const toks = new Set([...outside.matchAll(/ص\s*([0-9]+[A-Za-z]?(?:-[0-9]+)?)/g)].map((m) => m[1]));
+        if (toks.size > 1) { st.ambiguousRef = (st.ambiguousRef || 0) + 1; (st.ambiguousByCode = st.ambiguousByCode || {})[card.unit_id] = [...toks].join("/"); continue; }
+      }
       const rsAll = rows.get(code) || [];
       const rs = rsAll.filter((r) => r.a !== null);
       // مسار المدى المطبوع: المرجع بصيغة الوثيقة (فصل-صفحة زي «630-4.25» أو «16A-1» أو «2»).
@@ -377,7 +384,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         continue;
       }
       let cand = rs.filter((r) => fam(r.scheme) === fam(scheme));
-      if (key) cand = cand.filter((r) => (r.key ? r.key === key : r.ch.includes(key)));
+      // المفتاح المركّب (3.2) ابن للمفتاح 3: بطاقة بتستشهد «ص 3-5» لازم تلاقي الصف
+      // اللي مفتاحه 3.2 كمان. المطابقة بالنص الكامل بترمي الصفوف الفرعية.
+      if (key) cand = cand.filter((r) => (r.key ? (r.key === key || r.key.startsWith(key + ".")) : r.ch.includes(key)));
       if (!cand.length) {
         if (rs.some((r) => !r.col || r.col === "unclear")) {
           st.schemeUnverified++;
@@ -837,6 +846,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["رقم باب اتكتب كصفحة (chapter_number_as_page)", st.chapterAsPage.length],
     ["صفحة فهرس اتستشهد بيها (cited_index_page)", st.citedIndex || 0],
     ["صفحة مطبوعة مكررة — مطابقة مش حاسمة (duplicate_printed_page)", st.dupPrinted || 0],
+    ["مرجع غامض — أكتر من صفحة بره القوس (ambiguous_ref)", st.ambiguousRef || 0],
     // التفاصيل: مين البطاقات اللي الرقم فيها رقم باب
     ["بره الوثيقة", st.outsideDoc.length],
     ["مطابقة لأكتر من صف", st.two.length],
