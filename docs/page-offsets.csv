@@ -66,7 +66,6 @@ code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,lib
 11,11 المواصفات الفنية العامة - مشروع إعداد الدراسات والتصاميم لدرء مخاطر السيول بمدينة حائل وقراها.pdf,,,,غير متحقق,,library,,—,,,,
 14,14 عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين العرب).pdf,,,,غير متحقق,,library,,—,,,,
 20,20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf,,PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191,PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191,متحقق,,library,,0,,,,
-27,27 Water Desalination - TM 5-813-8.pdf,,,,غير متحقق,,library,,—,,,,
 30,30 (مكرر من s04).pdf,,PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162,PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162,غير متحقق,,library,,0,,,,
 32,32 تحلية المياه (عرض تقديمي) (نسخة PDF).pdf,,,,غير متحقق,,library,,—,,,,
 40,40 EPANET 2.2 User Manual.pdf,,PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124,PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124,غير متحقق,,library,,+14,,,,
@@ -234,7 +233,7 @@ code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,lib
 39,39 HEC-22 Urban Drainage Design Manual (3rd ed 2009),8,ص8-N = PDF (302+N),PDF 303 = 8-1 · PDF 307 = 8-5 · PDF 309 = 8-7 · PDF 312 = 8-10,متحقق,,writer,PDF = ص8-N + 302,+302,الترقيم فصل-صفحة. تحقق على ٤ صفحات موزعة.,src39-hec22-ch8-detention-pdf303-312-85a889fe.pdf,812079,5235c74597e81dc7
 142,142 FAO Irrigation Manual Module 11 — Financial and Economic Appraisal,,PDF = المطبوع + 8,PDF 22 = ص14 · PDF 24 = ص16 · PDF 27 = ص19 · PDF 29 = ص21,متحقق,,writer,PDF = المطبوع + 8,+8,يؤكد صف المكتبة نفسه على الشريحة المقصوصة. ملحق ٤ (جدول CRF): PDF 84 = ص76.,src142-fao-mod11-econ-printed14-21-pdf22-29-ec21d1e2.pdf,147075,6fb3b85826821973
 255,"255 Awadallah et al. 2017 — Assessment of Rainfall Intensity Equations Enlisted in the Egyptian Code (Advances in Meteorology, Article 9496787)",,PDF = المطبوع + 0,PDF 1 = ص1 · PDF 7 = ص7 · PDF 8 = ص8 · PDF 10 = ص10,متحقق,,writer,0,0,ترقيم في الترويسة (7 يمين · 8 يسار). تحقق على ثلاث صفحات مرقّمة. CC BY 4.0 — الإسناد بالاسم إجباري.,Awadallah-2017-Egyptian-Code-rainfall-intensity-AMET-9496787-b95908e3.pdf,3806730,ca5970508e9ae83154e361103a09eba6438c20cc8b85a431e51ef9452d981195
-174,WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf,,PDF = المطبوع + 152,PDF 200 = II.5-48 · PDF 202 = II.5-50 · PDF 204 = II.5-52 · الترقيم مطبوع في الترويسة II.5-x,جزئي,,library,,—,,,,
+174,WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf,٣ أجزاء: PDF ١٦٦–١٧٢ · PDF ١٧٣–١٨٢ · PDF ١٨٣–٢٠٤,PDF = المطبوع + 152,PDF 173 = II.5-21 · 182 = II.5-30 · 200 = II.5-48 · 204 = II.5-52 — خمس نقاط,جزئي,,library,,—,,,,
 10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الثاني · ترقيم 2-x,PDF = المطبوع + 25,PDF 43 = ٢-١٨ · PDF 92 = ٢-٦٧ — قراءة الفوتر بالعين,متحقق,,library,,,حقوق محفوظة — استشهاد فقط,,,
 10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الثالث · ترقيم 3-x,PDF = المطبوع + 93,PDF 94 = ٣-١ · PDF 171 = ٣-٧٨ — قراءة الفوتر بالعين,متحقق,,library,,,حقوق محفوظة — استشهاد فقط,,,
 10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١),الباب الرابع · ترقيم 4-x,PDF = المطبوع + 171,PDF 172 = ٤-١ · PDF 182 = ٤-١١ — قراءة الفوتر بالعين,متحقق,,library,,,حقوق محفوظة — استشهاد فقط,,,
