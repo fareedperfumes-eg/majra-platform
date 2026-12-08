@@ -125,6 +125,8 @@ if (!argTarget || argTarget === "--all") {
   }
   const statusOf = (c) => {
     const r = String(c.source_ref || "").trim();
+  // الوسم في نص البطاقة يحكم قبل source_ref: «وهذا حكمنا، لا نص الوثيقة» = حكمنا، مش مسند.
+  if (/حكمنا/.test(String(c.body || ""))) return "حكمنا";
     if (r.startsWith("إحالة داخلية") || r.startsWith("المجلد")) return "إحالة داخلية";
     if (r.includes("needs: acquisition")) return "اقتناء";
     if (r.includes("needs: attribution")) return "إسناد";
