@@ -1,173 +1,173 @@
 {
- "volume": 1,
- "title_ar": "الهيدرولوجيا والأرصاد وأساسيات الفيضانات",
- "language": "ar",
- "direction": "rtl",
- "base_path": "/encyclopedia/v1/",
- "schema": [
-  "unit_id",
-  "type",
-  "title",
-  "body",
-  "figure?",
-  "source_ref"
- ],
- "types": [
-  "concept",
-  "rule",
-  "number",
-  "example",
-  "mistake",
-  "check"
- ],
- "chapter_count": 18,
- "card_count": 1573,
- "figures_dir": "figures/",
- "chapters": [
-  {
-   "order": 0,
-   "path": "ch00/",
-   "file": "ch00/cards.json",
-   "title_ar": "المقدمة",
-   "title_en": "Front Matter",
-   "count": 16
-  },
-  {
-   "order": 1,
-   "path": "ch01/",
-   "file": "ch01/cards.json",
-   "title_ar": "مدخل إلى هندسة السيول",
-   "title_en": "Introduction to Flood Engineering",
-   "count": 99
-  },
-  {
-   "order": 2,
-   "path": "ch02/",
-   "file": "ch02/cards.json",
-   "title_ar": "الدورة الهيدرولوجية ومكوناتها",
-   "title_en": "The Hydrologic Cycle and Its Components",
-   "count": 78
-  },
-  {
-   "order": 3,
-   "path": "ch03/",
-   "file": "ch03/cards.json",
-   "title_ar": "تكوّن الأمطار وأنواعها وخصائصها في المناطق الجافة",
-   "title_en": "Rainfall Formation, Types and Arid-Zone Characteristics",
-   "count": 65
-  },
-  {
-   "order": 4,
-   "path": "ch04/",
-   "file": "ch04/cards.json",
-   "title_ar": "قياس الأمطار: الشبكات والأجهزة والبدائل",
-   "title_en": "Rainfall Measurement: Networks, Instruments and Alternatives",
-   "count": 87
-  },
-  {
-   "order": 5,
-   "path": "ch05/",
-   "file": "ch05/cards.json",
-   "title_ar": "مراقبة الجودة ومعالجة البيانات الناقصة",
-   "title_en": "Data Quality Control and Gap Filling",
-   "count": 106
-  },
-  {
-   "order": 6,
-   "path": "ch06/",
-   "file": "ch06/cards.json",
-   "title_ar": "المتوسط المساحي للأمطار ومعامل التخفيض",
-   "title_en": "Areal Rainfall and Areal Reduction Factor",
-   "count": 84
-  },
-  {
-   "order": 7,
-   "path": "ch07/",
-   "file": "ch07/cards.json",
-   "title_ar": "تحليل التكرار ومنحنيات الشدة والمدة والتكرار",
-   "title_en": "Frequency Analysis and Intensity-Duration-Frequency Curves",
-   "count": 154
-  },
-  {
-   "order": 8,
-   "path": "ch08/",
-   "file": "ch08/cards.json",
-   "title_ar": "العواصف التصميمية والتوزيع الزمني",
-   "title_en": "Design Storms and Temporal Patterns",
-   "count": 69
-  },
-  {
-   "order": 9,
-   "path": "ch09/",
-   "file": "ch09/cards.json",
-   "title_ar": "الفواقد والتسلل ونماذجها",
-   "title_en": "Losses and Infiltration Models",
-   "count": 105
-  },
-  {
-   "order": 10,
-   "path": "ch10/",
-   "file": "ch10/cards.json",
-   "title_ar": "توليد الجريان وزمن التركيز والتأخر",
-   "title_en": "Runoff Generation, Time of Concentration and Lag",
-   "count": 97
-  },
-  {
-   "order": 11,
-   "path": "ch11/",
-   "file": "ch11/cards.json",
-   "title_ar": "نظرية وحدة الهيدروغراف",
-   "title_en": "Unit Hydrograph Theory",
-   "count": 86
-  },
-  {
-   "order": 12,
-   "path": "ch12/",
-   "file": "ch12/cards.json",
-   "title_ar": "التوجيه والموازنة المائية",
-   "title_en": "Flood Routing and Water Balance",
-   "count": 81
-  },
-  {
-   "order": 13,
-   "path": "ch13/",
-   "file": "ch13/cards.json",
-   "title_ar": "أنواع الفيضانات وتصنيفها",
-   "title_en": "Flood Types and Classification",
-   "count": 100
-  },
-  {
-   "order": 14,
-   "path": "ch14/",
-   "file": "ch14/cards.json",
-   "title_ar": "فيضانات موثقة في مصر والإقليم ودروسها",
-   "title_en": "Documented Floods in Egypt and the Region",
-   "count": 146
-  },
-  {
-   "order": 15,
-   "path": "ch15/",
-   "file": "ch15/cards.json",
-   "title_ar": "المناخ والتباين وعدم السكون",
-   "title_en": "Climate Variability and Non-stationarity",
-   "count": 67
-  },
-  {
-   "order": 16,
-   "path": "ch16/",
-   "file": "ch16/cards.json",
-   "title_ar": "عدم اليقين في الهيدرولوجيا",
-   "title_en": "Uncertainty in Hydrology",
-   "count": 56
-  },
-  {
-   "order": 17,
-   "path": "ch17/",
-   "file": "ch17/cards.json",
-   "title_ar": "حالة العلم والفجوات البحثية",
-   "title_en": "State of the Art and Research Gaps",
-   "count": 77
-  }
- ],
- "figure_count": 21
+  "volume": 1,
+  "title_ar": "الهيدرولوجيا والأرصاد وأساسيات الفيضانات",
+  "language": "ar",
+  "direction": "rtl",
+  "base_path": "/encyclopedia/v1/",
+  "schema": [
+    "unit_id",
+    "type",
+    "title",
+    "body",
+    "figure?",
+    "source_ref"
+  ],
+  "types": [
+    "concept",
+    "rule",
+    "number",
+    "example",
+    "mistake",
+    "check"
+  ],
+  "chapter_count": 18,
+  "card_count": 1525,
+  "figures_dir": "figures/",
+  "chapters": [
+    {
+      "order": 0,
+      "path": "ch00/",
+      "file": "ch00/cards.json",
+      "title_ar": "المقدمة",
+      "title_en": "Front Matter",
+      "count": 16
+    },
+    {
+      "order": 1,
+      "path": "ch01/",
+      "file": "ch01/cards.json",
+      "title_ar": "مدخل إلى هندسة السيول",
+      "title_en": "Introduction to Flood Engineering",
+      "count": 99
+    },
+    {
+      "order": 2,
+      "path": "ch02/",
+      "file": "ch02/cards.json",
+      "title_ar": "الدورة الهيدرولوجية ومكوناتها",
+      "title_en": "The Hydrologic Cycle and Its Components",
+      "count": 78
+    },
+    {
+      "order": 3,
+      "path": "ch03/",
+      "file": "ch03/cards.json",
+      "title_ar": "تكوّن الأمطار وأنواعها وخصائصها في المناطق الجافة",
+      "title_en": "Rainfall Formation, Types and Arid-Zone Characteristics",
+      "count": 65
+    },
+    {
+      "order": 4,
+      "path": "ch04/",
+      "file": "ch04/cards.json",
+      "title_ar": "قياس الأمطار: الشبكات والأجهزة والبدائل",
+      "title_en": "Rainfall Measurement: Networks, Instruments and Alternatives",
+      "count": 87
+    },
+    {
+      "order": 5,
+      "path": "ch05/",
+      "file": "ch05/cards.json",
+      "title_ar": "مراقبة الجودة ومعالجة البيانات الناقصة",
+      "title_en": "Data Quality Control and Gap Filling",
+      "count": 106
+    },
+    {
+      "order": 6,
+      "path": "ch06/",
+      "file": "ch06/cards.json",
+      "title_ar": "المتوسط المساحي للأمطار ومعامل التخفيض",
+      "title_en": "Areal Rainfall and Areal Reduction Factor",
+      "count": 84
+    },
+    {
+      "order": 7,
+      "path": "ch07/",
+      "file": "ch07/cards.json",
+      "title_ar": "تحليل التكرار ومنحنيات الشدة والمدة والتكرار",
+      "title_en": "Frequency Analysis and Intensity-Duration-Frequency Curves",
+      "count": 154
+    },
+    {
+      "order": 8,
+      "path": "ch08/",
+      "file": "ch08/cards.json",
+      "title_ar": "العواصف التصميمية والتوزيع الزمني",
+      "title_en": "Design Storms and Temporal Patterns",
+      "count": 69
+    },
+    {
+      "order": 9,
+      "path": "ch09/",
+      "file": "ch09/cards.json",
+      "title_ar": "الفواقد والتسلل ونماذجها",
+      "title_en": "Losses and Infiltration Models",
+      "count": 105
+    },
+    {
+      "order": 10,
+      "path": "ch10/",
+      "file": "ch10/cards.json",
+      "title_ar": "توليد الجريان وزمن التركيز والتأخر",
+      "title_en": "Runoff Generation, Time of Concentration and Lag",
+      "count": 97
+    },
+    {
+      "order": 11,
+      "path": "ch11/",
+      "file": "ch11/cards.json",
+      "title_ar": "نظرية وحدة الهيدروغراف",
+      "title_en": "Unit Hydrograph Theory",
+      "count": 86
+    },
+    {
+      "order": 12,
+      "path": "ch12/",
+      "file": "ch12/cards.json",
+      "title_ar": "التوجيه والموازنة المائية",
+      "title_en": "Flood Routing and Water Balance",
+      "count": 33
+    },
+    {
+      "order": 13,
+      "path": "ch13/",
+      "file": "ch13/cards.json",
+      "title_ar": "أنواع الفيضانات وتصنيفها",
+      "title_en": "Flood Types and Classification",
+      "count": 100
+    },
+    {
+      "order": 14,
+      "path": "ch14/",
+      "file": "ch14/cards.json",
+      "title_ar": "فيضانات موثقة في مصر والإقليم ودروسها",
+      "title_en": "Documented Floods in Egypt and the Region",
+      "count": 146
+    },
+    {
+      "order": 15,
+      "path": "ch15/",
+      "file": "ch15/cards.json",
+      "title_ar": "المناخ والتباين وعدم السكون",
+      "title_en": "Climate Variability and Non-stationarity",
+      "count": 67
+    },
+    {
+      "order": 16,
+      "path": "ch16/",
+      "file": "ch16/cards.json",
+      "title_ar": "عدم اليقين في الهيدرولوجيا",
+      "title_en": "Uncertainty in Hydrology",
+      "count": 56
+    },
+    {
+      "order": 17,
+      "path": "ch17/",
+      "file": "ch17/cards.json",
+      "title_ar": "حالة العلم والفجوات البحثية",
+      "title_en": "State of the Art and Research Gaps",
+      "count": 77
+    }
+  ],
+  "figure_count": 21
 }
