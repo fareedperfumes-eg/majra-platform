@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">النترات والنتريت · الصيغة جزء من الرقم</text>
+<rect x="444" y="100" width="320" height="220" fill="#e8f1f8" stroke="#b9c4cf" stroke-width="1.4"/>
+<rect x="56" y="100" width="320" height="220" fill="#eef5ee" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="604" y="148" font-size="18" fill="#1f5f8b" text-anchor="middle">النترات</text>
+<text x="216" y="148" font-size="18" fill="#1f5f8b" text-anchor="middle">النتريت</text>
+<text x="604" y="196" font-size="19" fill="#2b3a45" text-anchor="middle">٥٠ ملغم/لتر</text>
+<text x="216" y="196" font-size="19" fill="#2b3a45" text-anchor="middle">٣ ملغم/لتر</text>
+<text x="604" y="232" font-size="18" fill="#8a6f2e" text-anchor="middle">كـ NO3</text>
+<text x="216" y="232" font-size="18" fill="#8a6f2e" text-anchor="middle">كـ NO2</text>
+<text x="604" y="282" font-size="17" fill="#2b3a45" text-anchor="middle">حد صحي</text>
+<text x="216" y="282" font-size="17" fill="#2b3a45" text-anchor="middle">حد صحي</text>
+<text x="410" y="380" font-size="18" fill="#2b3a45" text-anchor="middle">الرقم نفسه يعني شيئًا آخر</text>
+<text x="410" y="412" font-size="18" fill="#2b3a45" text-anchor="middle">إذا نُسب إلى صيغة أخرى</text>
+<text x="410" y="470" font-size="17" fill="#8a6f2e" text-anchor="middle">تُكتب الصيغة مع الرقم</text>
+<text x="410" y="502" font-size="17" fill="#2b3a45" text-anchor="middle">في البطاقة والجدول والتقرير</text>
+</svg>
