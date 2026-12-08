@@ -53,7 +53,8 @@ function sourceRef(v: number, key: string, id: string): string | undefined {
   }
   const ref = srcRefs.get(`${v}/${key}|${id}`);
   if (!ref) return undefined;
-  if (!SOURCE_LINE_VOLS.has(v) && !EXTERNAL_REF.test(ref)) return undefined;
+  // قرار المالك (٨ ديسمبر ٢٠٢٦): كل بطاقة عندها source_ref بتعرض سطرها.
+  // الشكل الصارم بقى علمًا للمراجعة (data-ref-format="loose") مش بوابة بتخفي السطر.
   return ref;
 }
 
@@ -169,7 +170,11 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
               />
             ) : null}
             {sourceRef(v.v, chapter, c.id) ? (
-              <p dir="auto" className="mt-3 text-[13px] leading-6 text-muted">
+              <p
+                dir="auto"
+                className="mt-3 text-[13px] leading-6 text-muted"
+                data-ref-format={EXTERNAL_REF.test(String(sourceRef(v.v, chapter, c.id))) ? "strict" : "loose"}
+              >
                 {"المصدر: "}
                 {sourceRef(v.v, chapter, c.id)}
               </p>

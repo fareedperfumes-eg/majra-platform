@@ -95,7 +95,7 @@ export default function CurriculumPage() {
             <h2 className="font-display text-xl font-bold text-ink">السلاسل الأربع والعشرون</h2>
             <p className="text-[11px] text-muted">
               كل سلسلة مستقلة مكتملة بذاتها · اضغط على السلسلة لعرض وحداتها</p>
-            <p className="mt-1 text-[11px] font-bold text-majra-orange">٢٤ سلسلة مخططة. المنفَّذ حتى الآن سلسلة واحدة بـ٨ حلقات — الباقي خطط لا حلقات.
+            <p className="mt-1 text-[11px] font-bold text-majra-orange">٢٣ سلسلة · ٤١٨ حلقة منشورة، كلها مكتوبة بالنص (٣٨٧ متاحة · ٣١ مسودة) · ٣ حلقات ليها فيديو دلوقتي · ٢٣ إطار محجوز لسه مش منشور.
             </p>
           </div>
         </div>
