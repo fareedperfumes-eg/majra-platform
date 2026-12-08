@@ -1,0 +1,303 @@
+// يبني docs/page-offsets.csv من مصدرين:
+//   ١) docs/file-ranges-<date>.csv  — المديات المقيسة (تغلب حيث لها تغطية)
+//   ٢) docs/page-offsets.csv        — الصفوف القديمة (تفضل حيث مفيش تغطية)
+//
+// القواعد:
+//   - القرار على مستوى المدى مش الكود: صف قديم بيتشال بس لو صفوف الجدول الجديد بتغطي
+//     كل صفحاته. فيه صفحة واحدة مش مغطاة = الصف يفضل csv-legacy.
+//   - صف الجدول اللي ملفه بلا بصمة ما بيدخلش. والصف اللي بصمته بتخالف
+//     docs/source-manifest.csv ما بيدخلش كمان — مصدرين بيتخانقوا على هوية الوثيقة،
+//     والقرار مش قرار المولّد. الاتنين بيتطبعوا بالاسم، والصف القديم بيفضل مكانه.
+//   - مفيش صف بيتحذف من غير ما يتقال عدده وسببه.
+//
+// الاستخدام:
+//   node scripts/build-page-offsets.mjs --check --rows 5
+//   node scripts/build-page-offsets.mjs --write
+//   node scripts/build-page-offsets.mjs --write --out /tmp/x.csv
+//
+// الأعمدة اللي بيضيفها المولّد: offset_source · origin · warning
+
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = process.cwd();
+const RANGES = path.join(ROOT, "docs", "file-ranges-2026-12-08.csv");
+const CURRENT = path.join(ROOT, "docs", "page-offsets.csv");
+const outIdx = process.argv.indexOf("--out");
+const OUT = outIdx > -1 ? process.argv[outIdx + 1] : CURRENT;
+
+// كود ٣٣٥: نافذة PDF 74–77 قرأت +18 بدل +17. التحذير مكتوب بالحرف من صاحب القرار،
+// مش مستخرج من نص حر بالتخمين.
+const WARNINGS = { "335": "PDF 74-77 reads +18" };
+
+// ------------------------------------------------------------------ CSV
+
+function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let field = "";
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (quoted) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') { field += '"'; i++; } else quoted = false;
+      } else field += ch;
+      continue;
+    }
+    if (ch === '"') { quoted = true; continue; }
+    if (ch === ",") { row.push(field); field = ""; continue; }
+    if (ch === "\n") { row.push(field); rows.push(row); row = []; field = ""; continue; }
+    if (ch === "\r") continue;
+    field += ch;
+  }
+  if (field.length || row.length) { row.push(field); rows.push(row); }
+  return rows.filter((r) => r.some((x) => String(x).trim()));
+}
+
+function toCsv(header, rows) {
+  const esc = (v) => {
+    const s = v == null ? "" : String(v);
+    return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  };
+  const lines = [header.map(esc).join(",")];
+  for (const r of rows) lines.push(header.map((h) => esc(r[h])).join(","));
+  return lines.join("\n") + "\n";
+}
+
+function readTable(p) {
+  const raw = parseCsv(fs.readFileSync(p, "utf8").replace(/^\uFEFF/, ""));
+  const head = raw[0].map((h) => h.trim());
+  return raw.slice(1).map((r) => {
+    const o = {};
+    head.forEach((h, i) => (o[h] = r[i] ?? ""));
+    return o;
+  });
+}
+
+// أي حرف غير ASCII في عمود رقمي بيتطبع: U+2212 (−) بيكسر أي parser بسيط.
+function asciiDigits(v) {
+  if (v == null) return "";
+  return String(v)
+    .replace(/[\u2212\u2013\u2014]/g, "-")
+    .replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+    .replace(/[\u06f0-\u06f9]/g, (d) => String(d.charCodeAt(0) - 0x06f0));
+}
+
+function isNumericOffset(v) {
+  return /^[+-]?\d+$/.test(asciiDigits(v).trim());
+}
+
+// ------------------------------------------------------------------ قراءة
+
+const curRaw = parseCsv(fs.readFileSync(CURRENT, "utf8").replace(/^\uFEFF/, ""));
+const curHeader = curRaw[0].map((h) => h.trim());
+const curRows = curRaw.slice(1).map((r) => {
+  const o = {};
+  curHeader.forEach((h, i) => (o[h] = r[i] ?? ""));
+  return o;
+});
+
+const rngRows = readTable(RANGES);
+
+const repoManifest = new Map();
+{
+  const p = path.join(ROOT, "docs", "source-manifest.csv");
+  if (fs.existsSync(p)) for (const r of readTable(p)) if (r.code) repoManifest.set(r.code.trim(), r);
+}
+
+// ------------------------------------------------------------------ استثناءات
+
+const excludedNoSha = rngRows.filter((r) => (r.file || "").trim() && !(r.file_sha256 || "").trim());
+const excludedConflict = rngRows.filter((r) => String(r.evidence || "").includes("SHA_CONFLICT"));
+// المقارنة بالبصمة بتنفع لكود له صف واحد. الكود متعدد الأجزاء عنده بصمة لكل جزء
+// ومانيفست الريبو بيحمل بصمة واحدة — فالمقارنة هناك مستحيلة، وبتتطبع كحالة مش كخطأ.
+const rangeRowsByCode = new Map();
+for (const r of rngRows) {
+  const c = (r.code || "").trim();
+  if (!rangeRowsByCode.has(c)) rangeRowsByCode.set(c, []);
+  rangeRowsByCode.get(c).push(r);
+}
+// نفس سؤال بوابة البصمة: بصمة مانيفست الريبو موجودة في بصمات صفوف الكود؟
+// لو مفيش صف واحد بيطابقها، الكود كله ما بيدخلش من الجدول — والصفوف القديمة بتفضل مكانها.
+// السبب: القارئ بيمشي على الإزاحات، فصف بيشاور على ملف مش مسجّل بيحكم على صفحة مش موجودة.
+const shaConflictingCodes = new Set();
+for (const [code, rows] of rangeRowsByCode) {
+  const m = repoManifest.get(code);
+  if (!m || !m.sha256) continue;
+  const shas = rows.map((r) => (r.file_sha256 || "").trim()).filter(Boolean);
+  if (!shas.length) continue;
+  if (!shas.includes(m.sha256)) shaConflictingCodes.add(code);
+}
+const excludedShaConflict = rngRows.filter((r) => shaConflictingCodes.has((r.code || "").trim()));
+const multiPartCodes = [...rangeRowsByCode.entries()].filter(([, rows]) => rows.length > 1).map(([c]) => c);
+const excludedKey = (r) => `${r.code}|${r.key}|${r.page_from}`;
+const excludedKeys = new Set([...excludedNoSha, ...excludedShaConflict, ...excludedConflict].map(excludedKey));
+const usableRangeRows = rngRows.filter((r) => !excludedKeys.has(excludedKey(r)));
+
+// ------------------------------------------------------------------ تغطية المدى
+
+const SEC = /^([A-Za-z0-9][A-Za-z.0-9]*)-(\d+)$/;
+function label(v) {
+  const s = asciiDigits(v).trim();
+  if (/^\d+$/.test(s)) return ["num", "", Number(s)];
+  const m = s.match(SEC);
+  return m ? ["sec", m[1], Number(m[2])] : null;
+}
+function pagesOf(r) {
+  const a = label(r.page_from);
+  const b = label(r.page_to);
+  if (!a || !b || a[0] !== b[0] || a[1] !== b[1] || a[2] > b[2]) return null;
+  const out = new Set();
+  for (let i = a[2]; i <= b[2]; i++) out.add(`${a[0]}|${a[1]}|${i}`);
+  return out;
+}
+const newPagesByCode = new Map();
+for (const r of usableRangeRows) {
+  const code = r.code.trim();
+  if (!newPagesByCode.has(code)) newPagesByCode.set(code, new Set());
+  const p = pagesOf(r);
+  if (p) for (const x of p) newPagesByCode.get(code).add(x);
+}
+function coverage(r) {
+  const own = pagesOf(r);
+  if (!own) return null; // مقارنة مستحيلة → الصف يفضل
+  const have = newPagesByCode.get(r.code.trim()) || new Set();
+  let miss = 0;
+  for (const x of own) if (!have.has(x)) miss++;
+  return miss;
+}
+
+// ------------------------------------------------------------------ الدمج
+
+const usableCodes = new Set(usableRangeRows.map((r) => r.code.trim()));
+const replaced = [];
+const legacy = [];
+for (const r of curRows) {
+  if (!usableCodes.has(r.code.trim())) { legacy.push(r); continue; }
+  if (coverage(r) === 0) replaced.push(r);
+  else legacy.push(r);
+}
+
+// المفردات مقفولة في scripts/check-encyclopedia.mjs (KNOWN_STATUS). أي قيمة برّاها FAIL.
+function statusFor(r) {
+  const off = asciiDigits(r.offset).trim();
+  if (off === "PER_CHAPTER") return "ترقيم بأبواب";
+  if (off === "AMBIGUOUS" || off === "NOT_MEASURED") return "حالة خاصة";
+  return "متحقق";
+}
+
+// حالة البصمة: البصمة من ملف على الديسك ≠ بصمة من سجل قياس. الفرق لازم يبان في الصف.
+// 284: الملف المقيس (١٠٥٤ صفحة) مش النسخة الموجودة (٧٤٠) — بصمته مش بتثبت القياس، فما بتدخلش.
+function shaStatus(r) {
+  if (String(r.evidence || "").includes("SHA_CONFLICT")) return "SHA_CONFLICT";
+  if (!(r.file_path || "").trim()) return "sha_from_log";
+  return "verified_on_disk";
+}
+
+const built = usableRangeRows.map((r) => {
+  const off = asciiDigits(r.offset).trim();
+  const isVote = String(r.evidence || "").includes("تصويت");
+  return {
+    code: r.code.trim(),
+    doc: (r.file || "").replace(/\.pdf$/i, ""),
+    chapter: r.key || "",
+    offset: off,
+    evidence: r.evidence || "",
+    status: statusFor(r),
+    superseded_by: "",
+    source: "library",
+    writer_measured: "",
+    library_measured: isNumericOffset(off) ? off : "",
+    note: `مولَّد من جدول المديات ${path.basename(RANGES)} · ${r.scheme || ""} · مفتاح ${r.key || "-"}`,
+    file: r.file || "",
+    file_bytes: "",
+    file_sha256: r.file_sha256 || "",
+    part_kind: "",
+    num_pos: "",
+    page: "",
+    scheme: r.scheme || "",
+    file_page_from: "",
+    file_page_to: "",
+    anchor_source: "file_ranges",
+    anchor_from: "",
+    anchor_to: "",
+    anchor_kind: "",
+    page_from: r.page_from || "",
+    page_to: r.page_to || "",
+    offset_evidence: r.evidence || "",
+    key: r.key || "",
+    role: "measure",
+    boundary_source: "",
+    verified_on: "own",
+    pages_total: r.pages_total || "",
+    points_measured: r.points_measured || "",
+    measured_at: r.measured_at || "",
+    card_page_system: r.card_page_system || "",
+    title_page_read: "",
+    citation_shapes: "",
+    equation_layer: "",
+    offset_source: isVote ? "index_vote" : "measured",
+    origin: isVote ? "index_vote" : "library_measured",
+    sha_status: shaStatus(r),
+    warning: WARNINGS[r.code.trim()] || "",
+  };
+});
+
+const legacyOut = legacy.map((r) => ({
+  ...r,
+  offset_source: "csv-legacy",
+  origin: "csv_legacy",
+  warning: WARNINGS[r.code.trim()] || "",
+}));
+
+const all = [...built, ...legacyOut];
+
+// ------------------------------------------------------------------ التقرير
+
+const outHeader = curHeader.includes("offset_source")
+  ? curHeader
+  : [...curHeader, "offset_source", "origin", "warning", "sha_status"];
+
+const countBy = (rows, k) => rows.reduce((m, r) => ((m[r[k]] = (m[r[k]] || 0) + 1), m), {});
+const bySource = countBy(all, "offset_source");
+const byOrigin = countBy(all, "origin");
+const legacyKeptForRangeCode = legacy.filter((r) => usableCodes.has(r.code.trim()));
+
+console.log(`المولّد: build-page-offsets.mjs`);
+console.log(`جدول المديات: ${rngRows.length} صف · ${new Set(rngRows.map((r) => r.code.trim())).size} كود`);
+console.log(`الـCSV الحالي: ${curRows.length} صف · ${new Set(curRows.map((r) => r.code.trim())).size} كود`);
+console.log(`مستثنى بلا بصمة: ${excludedNoSha.length} صف — ${[...new Set(excludedNoSha.map((r) => r.code.trim()))].join(" · ") || "—"}`);
+console.log(`مستثنى لبصمة بتخالف source-manifest: ${excludedShaConflict.length} صف — ${[...shaConflictingCodes].join(" · ") || "—"}`);
+for (const code of shaConflictingCodes) {
+  const m = repoManifest.get(code);
+  const shas = [...new Set((rangeRowsByCode.get(code) || []).map((r) => (r.file_sha256 || "").trim()).filter(Boolean))];
+  console.log(`   كود ${code}: مانيفست الريبو ${m.sha256.slice(0, 12)} · جدول المديات ${shas.map((x) => x.slice(0, 12)).join(" / ")}`);
+}
+console.log(`مستثنى SHA_CONFLICT: ${excludedConflict.length} صف — ${[...new Set(excludedConflict.map((r) => r.code.trim()))].join(" · ") || "—"}`);
+console.log(`صفوف دخلت من جدول المديات: ${usableRangeRows.length}`);
+console.log(`أكواد متعددة الصفوف (بصمة لكل جزء): ${multiPartCodes.length} — ${multiPartCodes.join(" · ")}`);
+console.log(`صفوف قديمة اتشالت (تغطية كاملة): ${replaced.length}`);
+console.log(`صفوف قديمة فضلت رغم إن كودها في الجدول (تغطية ناقصة): ${legacyKeptForRangeCode.length} صف في ${new Set(legacyKeptForRangeCode.map((r) => r.code.trim())).size} كود`);
+console.log(`صفوف قديمة لأكواد مش في الجدول: ${legacy.length - legacyKeptForRangeCode.length} صف`);
+console.log(`الناتج: ${all.length} صف · ${new Set(all.map((r) => r.code.trim())).size} كود`);
+console.log(`بالمصدر: measured ${bySource.measured || 0} · index_vote ${bySource.index_vote || 0} · csv-legacy ${bySource["csv-legacy"] || 0}`);
+console.log(`بالأصل: ${JSON.stringify(byOrigin)}`);
+console.log(`صفوف إزاحتها غير رقمية (مستثناة من أي جمع): ${all.filter((r) => !isNumericOffset(r.offset)).length}`);
+console.log(`صفوف عليها تحذير: ${all.filter((r) => r.warning).length}`);
+console.log(`sha_status: ${JSON.stringify(countBy(all, "sha_status"))}`);
+console.log(`أعمدة الناتج: ${outHeader.length} (كانت ${curHeader.length})`);
+
+const rowsArgIdx = process.argv.indexOf("--rows");
+const sampleRows = rowsArgIdx > -1 ? Number(process.argv[rowsArgIdx + 1]) || 0 : 5;
+if (sampleRows) {
+  console.log(`\n--- أول ${sampleRows} صفوف من الناتج ---`);
+  for (const r of all.slice(0, sampleRows)) console.log(JSON.stringify(r));
+}
+
+if (process.argv.includes("--write")) {
+  fs.writeFileSync(OUT, toCsv(outHeader, all), "utf8");
+  console.log(`\nاتكتب: ${OUT} · ${all.length} صف`);
+} else {
+  console.log(`\n--check: مفيش كتابة. للكتابة: --write`);
+}
