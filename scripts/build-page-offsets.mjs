@@ -22,13 +22,26 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const RANGES = path.join(ROOT, "docs", "file-ranges-2026-12-08.csv");
-const CURRENT = path.join(ROOT, "docs", "page-offsets.csv");
+// الصفوف القديمة بتتقرا من ملف مجمّد، مش من ناتج آخر تشغيل.
+// قراءة الناتج نفسه بتخلي كل تشغيل يزوّد الصفوف المقيسة كأنها قديمة — الملف بيكبر وما بيستقرش.
+const LEGACY = path.join(ROOT, "docs", "page-offsets.legacy.csv");
+const CURRENT = fs.existsSync(LEGACY) ? LEGACY : path.join(ROOT, "docs", "page-offsets.csv");
 const outIdx = process.argv.indexOf("--out");
-const OUT = outIdx > -1 ? process.argv[outIdx + 1] : CURRENT;
+const OUT = outIdx > -1 ? process.argv[outIdx + 1] : path.join(ROOT, "docs", "page-offsets.csv");
 
 // كود ٣٣٥: نافذة PDF 74–77 قرأت +18 بدل +17. التحذير مكتوب بالحرف من صاحب القرار،
 // مش مستخرج من نص حر بالتخمين.
 const WARNINGS = { "335": "PDF 74-77 reads +18" };
+
+// أكواد اتقرر إنها تفضل بره الشجرة لحد ما هوية الوثيقة تتحسم (كود ٤٣: مانيفست الريبو
+// وجدول المديات بيشاوروا على وثيقتين مختلفتين). صفوفهم القديمة بتفضل، وحالة بصمتهم
+// بتقول إن السبب مش قياس ناقص — السبب إن المصدر نفسه غير محسوم.
+const UNRESOLVED_SOURCE = new Set();
+
+// صفوف بصمتها اتنقلت من ملف تاني: البصمة موجودة بس مش على الملف ده.
+// المفتاح كود|عدد الصفحات، والقرار من صاحب البيانات — مش المولّد.
+// كود ٢٨٤: الملف المقيس (١٠٥٤ صفحة) مش النسخة الموجودة (٧٤٠) — بصمته مش بتثبت القياس.
+const SHA_CONFLICT_ROWS = new Map([["284|1054", "الملف المقيس ١٠٥٤ صفحة مش النسخة الموجودة ٧٤٠ — البصمة مش بتثبت القياس"]]);
 
 // ------------------------------------------------------------------ CSV
 
@@ -100,15 +113,27 @@ const curRows = curRaw.slice(1).map((r) => {
 
 const rngRows = readTable(RANGES);
 
+// الكود الواحد ممكن يكون عنده أكتر من صف في المانيفست (أجزاء). تخزين صف واحد بيسقط
+// بصمة الجزء التاني، والكود كله بيتشال كأنه متعارض. بنخزّن كل بصمات الكود.
 const repoManifest = new Map();
 {
   const p = path.join(ROOT, "docs", "source-manifest.csv");
-  if (fs.existsSync(p)) for (const r of readTable(p)) if (r.code) repoManifest.set(r.code.trim(), r);
+  if (fs.existsSync(p)) {
+    for (const r of readTable(p)) {
+      const c = (r.code || "").trim();
+      if (!c) continue;
+      if (!repoManifest.has(c)) repoManifest.set(c, new Set());
+      const sh = (r.sha256 || "").trim().toLowerCase();
+      if (sh) repoManifest.get(c).add(sh);
+    }
+  }
 }
 
 // ------------------------------------------------------------------ استثناءات
 
-const excludedNoSha = rngRows.filter((r) => (r.file || "").trim() && !(r.file_sha256 || "").trim());
+// صف بلا بصمة (ملف مش على الديسك) بيدخل بـsha_from_log. الغياب مش تناقض:
+// «مفيش بصمة» صف ناقص، و«بصمة غلط» صف كاذب — والاتنين ما يتعاملوش بنفس الاستثناء.
+const excludedNoSha = [];
 const excludedConflict = rngRows.filter((r) => String(r.evidence || "").includes("SHA_CONFLICT"));
 // المقارنة بالبصمة بتنفع لكود له صف واحد. الكود متعدد الأجزاء عنده بصمة لكل جزء
 // ومانيفست الريبو بيحمل بصمة واحدة — فالمقارنة هناك مستحيلة، وبتتطبع كحالة مش كخطأ.
@@ -123,17 +148,24 @@ for (const r of rngRows) {
 // السبب: القارئ بيمشي على الإزاحات، فصف بيشاور على ملف مش مسجّل بيحكم على صفحة مش موجودة.
 const shaConflictingCodes = new Set();
 for (const [code, rows] of rangeRowsByCode) {
-  const m = repoManifest.get(code);
-  if (!m || !m.sha256) continue;
-  const shas = rows.map((r) => (r.file_sha256 || "").trim()).filter(Boolean);
+  const mshas = repoManifest.get(code);
+  if (!mshas || !mshas.size) continue;
+  const shas = rows.map((r) => (r.file_sha256 || "").trim().toLowerCase()).filter(Boolean);
   if (!shas.length) continue;
-  if (!shas.includes(m.sha256)) shaConflictingCodes.add(code);
+  if (![...mshas].some((x) => shas.includes(x))) shaConflictingCodes.add(code);
 }
 const excludedShaConflict = rngRows.filter((r) => shaConflictingCodes.has((r.code || "").trim()));
 const multiPartCodes = [...rangeRowsByCode.entries()].filter(([, rows]) => rows.length > 1).map(([c]) => c);
 const excludedKey = (r) => `${r.code}|${r.key}|${r.page_from}`;
 const excludedKeys = new Set([...excludedNoSha, ...excludedShaConflict, ...excludedConflict].map(excludedKey));
-const usableRangeRows = rngRows.filter((r) => !excludedKeys.has(excludedKey(r)));
+const excludedUnresolved = rngRows.filter((r) => UNRESOLVED_SOURCE.has((r.code || "").trim()));
+for (const r of excludedUnresolved) excludedKeys.add(excludedKey(r));
+const excludedMovedSha = rngRows.filter((r) =>
+  SHA_CONFLICT_ROWS.has(`${(r.code || "").trim()}|${(r.pages_total || "").trim()}`),
+);
+const usableRangeRows = rngRows
+  .filter((r) => !excludedKeys.has(excludedKey(r)))
+  .filter((r) => !SHA_CONFLICT_ROWS.has(`${(r.code || "").trim()}|${(r.pages_total || "").trim()}`));
 
 // ------------------------------------------------------------------ تغطية المدى
 
@@ -173,6 +205,22 @@ function coverage(r) {
 const usableCodes = new Set(usableRangeRows.map((r) => r.code.trim()));
 const replaced = [];
 const legacy = [];
+
+// حجم الملف بالبايت مسجّل في الصفوف القديمة مش في جدول المديات.
+// الصف المقيس بياخده من القديم بدل ما يتكتب فاضي — الغياب بيوقف بوابة الهوية بلا سبب.
+// كود له أكتر من حجم = مفيش نقل، والقيمة تفضل فاضية.
+const bytesByCode = new Map();
+for (const r of curRows) {
+  const c = (r.code || "").trim();
+  const b = (r.file_bytes || "").trim();
+  if (!c || !b) continue;
+  if (!bytesByCode.has(c)) bytesByCode.set(c, new Set());
+  bytesByCode.get(c).add(b);
+}
+const bytesFor = (code) => {
+  const s = bytesByCode.get((code || "").trim());
+  return s && s.size === 1 ? [...s][0] : "";
+};
 for (const r of curRows) {
   if (!usableCodes.has(r.code.trim())) { legacy.push(r); continue; }
   if (coverage(r) === 0) replaced.push(r);
@@ -190,6 +238,7 @@ function statusFor(r) {
 // حالة البصمة: البصمة من ملف على الديسك ≠ بصمة من سجل قياس. الفرق لازم يبان في الصف.
 // 284: الملف المقيس (١٠٥٤ صفحة) مش النسخة الموجودة (٧٤٠) — بصمته مش بتثبت القياس، فما بتدخلش.
 function shaStatus(r) {
+  if (!(r.file_sha256 || "").trim()) return "sha_from_log";
   if (String(r.evidence || "").includes("SHA_CONFLICT")) return "SHA_CONFLICT";
   if (!(r.file_path || "").trim()) return "sha_from_log";
   return "verified_on_disk";
@@ -211,7 +260,7 @@ const built = usableRangeRows.map((r) => {
     library_measured: isNumericOffset(off) ? off : "",
     note: `مولَّد من جدول المديات ${path.basename(RANGES)} · ${r.scheme || ""} · مفتاح ${r.key || "-"}`,
     file: r.file || "",
-    file_bytes: "",
+    file_bytes: bytesFor(r.code),
     file_sha256: r.file_sha256 || "",
     part_kind: "",
     num_pos: "",
@@ -241,6 +290,8 @@ const built = usableRangeRows.map((r) => {
     origin: isVote ? "index_vote" : "library_measured",
     sha_status: shaStatus(r),
     warning: WARNINGS[r.code.trim()] || "",
+    file_state: (r.file_state || "").trim(),
+    manifest_sha_match: (r.manifest_sha_match || "").trim(),
   };
 });
 
@@ -249,15 +300,15 @@ const legacyOut = legacy.map((r) => ({
   offset_source: "csv-legacy",
   origin: "csv_legacy",
   warning: WARNINGS[r.code.trim()] || "",
+  sha_status: UNRESOLVED_SOURCE.has((r.code || "").trim()) ? "UNRESOLVED_SOURCE" : "sha_from_log",
 }));
 
 const all = [...built, ...legacyOut];
 
 // ------------------------------------------------------------------ التقرير
 
-const outHeader = curHeader.includes("offset_source")
-  ? curHeader
-  : [...curHeader, "offset_source", "origin", "warning", "sha_status"];
+const NEW_COLS = ["offset_source", "origin", "warning", "sha_status", "file_state", "manifest_sha_match"];
+const outHeader = [...curHeader, ...NEW_COLS.filter((c) => !curHeader.includes(c))];
 
 const countBy = (rows, k) => rows.reduce((m, r) => ((m[r[k]] = (m[r[k]] || 0) + 1), m), {});
 const bySource = countBy(all, "offset_source");
@@ -275,6 +326,9 @@ for (const code of shaConflictingCodes) {
   console.log(`   كود ${code}: مانيفست الريبو ${m.sha256.slice(0, 12)} · جدول المديات ${shas.map((x) => x.slice(0, 12)).join(" / ")}`);
 }
 console.log(`مستثنى SHA_CONFLICT: ${excludedConflict.length} صف — ${[...new Set(excludedConflict.map((r) => r.code.trim()))].join(" · ") || "—"}`);
+console.log(`مستثنى UNRESOLVED_SOURCE: ${excludedUnresolved.length} صف — ${[...UNRESOLVED_SOURCE].join(" · ")}`);
+console.log(`مستثنى بصمة منقولة: ${excludedMovedSha.length} صف — ${[...SHA_CONFLICT_ROWS.keys()].join(" · ")}`);
+for (const [k, why] of SHA_CONFLICT_ROWS) console.log(`   ${k}: ${why}`);
 console.log(`صفوف دخلت من جدول المديات: ${usableRangeRows.length}`);
 console.log(`أكواد متعددة الصفوف (بصمة لكل جزء): ${multiPartCodes.length} — ${multiPartCodes.join(" · ")}`);
 console.log(`صفوف قديمة اتشالت (تغطية كاملة): ${replaced.length}`);
