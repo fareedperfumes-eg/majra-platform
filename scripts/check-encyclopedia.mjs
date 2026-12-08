@@ -309,6 +309,36 @@ multiBad.length && SOURCED
   ? bad("4ج", `استشهاد بكود متعدد الإزاحات بلا تحديد القسم/الباب: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
 
+// ---------- ١٢. نوع المحتوى مقابل إذن الترخيص ----------
+// البطاقة تعلن ما تنقله (نص/جدول/شكل)، والبوابة تقارن بإذن المصدر.
+const licOf = (code) => String(licenseOf.get(normCode(code)) || "").trim();
+const kindBad = [], kindCounter = { جدول: 0, شكل: 0, "جدول-citation": 0, "شكل-citation": 0, نص: 0 };
+const QUOTE_CAP = 60;
+for (const c of cards) {
+  const kind = String(c.content_kind || "نص").trim();
+  if (!["نص", "جدول", "شكل"].includes(kind)) { kindBad.push(`${c.unit_id}: content_kind غير معروف «${kind}»`); continue; }
+  if (kind === "نص") {
+    kindCounter["نص"] += 1;
+    const m = /كود\s+(\d+)/.exec(String(c.source_ref || ""));
+    if (m && licOf(m[1]) === "citation-only") {
+      const quotes = [...String(c.body || "").matchAll(/[«"]([^»"]{1,400})[»"]/g)].map(x => x[1]);
+      const over = quotes.find(q => q.trim().split(/\s+/).length > QUOTE_CAP);
+      if (over) kindBad.push(`${c.unit_id}: اقتباس ${over.trim().split(/\s+/).length} كلمة من مصدر citation-only (السقف ${QUOTE_CAP})`);
+    }
+    continue;
+  }
+  kindCounter[kind] += 1;
+  const m = /كود\s+(\d+)/.exec(String(c.source_ref || ""));
+  if (!m) continue;
+  const lic = licOf(m[1]);
+  if (lic === "citation-only") { kindCounter[`${kind}-citation`] += 1; kindBad.push(`${c.unit_id}: نقل ${kind} من مصدر citation-only (كود ${m[1]})`); }
+  else if (lic === "reproduce-with-attribution") {
+    if (!/Crown copyright|بإسناد|Attribution|إسناد كامل/i.test(String(c.body || ""))) kindBad.push(`${c.unit_id}: نقل ${kind} من كود ${m[1]} بلا سطر إسناد كامل`);
+  }
+}
+kindBad.length ? bad(12, kindBad.slice(0, 6).join(" · ") + (kindBad.length > 6 ? ` … و${kindBad.length - 6}` : ""))
+  : ok(12, `نوع المحتوى: جدول ${kindCounter["جدول"]} · شكل ${kindCounter["شكل"]} · نص ${kindCounter["نص"]} — ومنها من citation-only: جدول ${kindCounter["جدول-citation"]} · شكل ${kindCounter["شكل-citation"]}`);
+
 // ---------- ٥. الترخيص والمنشأ ----------
 const badLicense = [...usedCodes].filter(x => !licenseOf.get(x));
 badLicense.length
