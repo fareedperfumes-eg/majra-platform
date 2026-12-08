@@ -129,7 +129,16 @@ const SINGLE_PAGE = (() => {
   } catch (e) {}
   return set;
 })();
-const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], noneByCode: {}, printedShapes: {}, printedEx: [] };
+// عدد صفحات كل قسم لو معروف من القياس — بيحوّل «ص 3-5» من «بره المدى» لـ«قسم اتكتب كصفحة».
+const SEC_PAGES = (() => {
+  const m = new Map();
+  try {
+    const t = fs.readFileSync(path.join(ROOT, "docs/section-page-counts.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+    for (const l of t.slice(1)) { const c = parseCsvLine(l); const k = `${(c[0] || "").trim()}|${(c[1] || "").trim()}`; if (k && c[2]) m.set(k, +c[2]); }
+  } catch {}
+  return m;
+})();
+const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], sectionAsPage: [], sectionAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -182,6 +191,16 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           st.byRangeSrc["printed"] = (st.byRangeSrc["printed"] || 0) + 1;
           if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ${tok[1]} → داخل مدى مطبوع: صف ${hitR[0].ch || "?"} إزاحة ${hitR[0].off}`);
         } else if (hitR.length === 0) {
+          // قسم معروف عدد صفحاته والرقم التاني أكبر منه ⇒ قسم اتكتب كصفحة.
+          const TT = tok ? normPre(tok[1]).replace(/\./g, "-") : "";
+          const pp = TT.split("-");
+          const secPre = pp.length === 2 && /^\d+$/.test(pp[0]) && /^\d+$/.test(pp[1]) ? pp[0] : "";
+          const secPage = pp.length === 2 ? +pp[1] : null;
+          const secKey = `${code}|${secPre}`;
+          if (secPre && secPage !== null && SEC_PAGES.has(secKey) && secPage > SEC_PAGES.get(secKey)) {
+            st.sectionAsPage.push(label); st.sectionAsPageByCode[code] = (st.sectionAsPageByCode[code] || 0) + 1;
+            continue;
+          }
           // التفرقة اللي بتفرق: الصفحة جوّه الوثيقة بس بره المدى المقيس (نقص قياس)
           // ولا بره الوثيقة نفسها (رقم غلط). حدّ الوثيقة = عدد صفحات الملف − الإزاحة.
           const maxPrinted = Math.max(...prRows.map((r) => (Number.isFinite(r.b) && Number.isFinite(r.off) ? r.b : NaN)).filter((x) => Number.isFinite(x)), NaN);
@@ -268,7 +287,14 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         }
         note("داخل مدى واحد", `صف ${h0 ? h0.ch : "?"} إزاحة ${h0 ? h0.off : "?"}${h0 && !chapterHasEvidence(h0.ch) ? " (تصنيف مخمّن من اسم الباب)" : ""}`);
       }
-      else if (n === 0) { st.none.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`); st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
+      else if (n === 0) {
+        // «ص 3-5» والقسم ٣ عنده ٣ صفحات: الرقم التاني أكبر من عدد صفحات القسم ⇒ قسم اتكتب كصفحة، عيب بطاقة مش صف ناقص.
+        const krows = key ? rsAll.filter((r) => r.key === key && Number.isFinite(r.b)) : [];
+        const maxEnd = krows.length ? Math.max(...krows.map((r) => r.b)) : null;
+        const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
+        if (maxEnd !== null && page > maxEnd) { st.sectionAsPage.push(label); st.sectionAsPageByCode[code] = (st.sectionAsPageByCode[code] || 0) + 1; }
+        else { st.none.push(label); st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
+      }
       else st.two.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)} (${n} صفوف: ${cand.filter((r) => page >= r.a && pEnd <= r.b).map((r) => r.ch).join(" || ")})`);
     }
   }
@@ -631,6 +657,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["وثيقة من صفحة واحدة (single_page)", st.singlePage],
     ["صفحة رقمية رومانية (مقدمة)", st.romanPage || 0],
     ["بره المدى المقيس وجوّه الوثيقة", st.none.length],
+    ["قسم اتكتب كصفحة (section_as_page)", st.sectionAsPage.length],
     ["بره الوثيقة", st.outsideDoc.length],
     ["مطابقة لأكتر من صف", st.two.length],
     ["صيغة مرجع مش مفهومة", st.unclear.length],
@@ -652,7 +679,8 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   }
   {
     const nb = Object.entries(st.noneByCode).sort((a, b) => b[1] - a[1]);
-    console.log(`بره المدى بالكود (${nb.reduce((a, [, v]) => a + v, 0)} بطاقة في ${nb.length} كود): ${nb.slice(0, 12).map(([k, v]) => `${k}=${v}`).join(" · ")}`);
+    console.log(`section_as_page: ${st.sectionAsPage.length} بطاقة في ${Object.keys(st.sectionAsPageByCode).length} كود — ${Object.entries(st.sectionAsPageByCode).map(([k, v]) => k + "=" + v).join(" · ")}`);
+  console.log(`بره المدى بالكود (${nb.reduce((a, [, v]) => a + v, 0)} بطاقة في ${nb.length} كود): ${nb.slice(0, 12).map(([k, v]) => `${k}=${v}`).join(" · ")}`);
   }
   if (st.none.length) fs.writeFileSync(path.join(ROOT, "docs/outside-range.csv"), "\uFEFF" + "card_ref\n" + st.none.join("\n") + "\n");
   if (st.noPageList) fs.writeFileSync(path.join(ROOT, "docs/cards-code-no-page.csv"), "\uFEFF" + "card_id,code,source_ref\n" + st.noPageList.join("\n") + "\n");
