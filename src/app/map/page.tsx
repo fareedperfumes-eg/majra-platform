@@ -21,13 +21,16 @@ const t = mapData.totals;
 const generatedAt = new Date(mapData.generated_at);
 
 export default function MapPage() {
+  // الترتيب مقصود: «٢٣ عائلة» و«٢٣ حلقة عليها فيديو» رقمين مختلفين متساويين
+  // بالصدفة. لما كانوا في نفس العمود (فوق بعض) كانوا بيقروا كإنهم حاجة واحدة
+  // أو كإنه باج. الاتنين بقوا في أركان متقابلة.
   const stats = [
     { n: t.families, label: "عائلة سلسلة ليها حلقات" },
     { n: t.index_units, label: "وحدة في خطة المنهج" },
-    { n: t.written_units, label: "مغطّاة بحلقة كاملة" },
-    { n: t.units_with_video, label: "حلقة عليها فيديو" },
     { n: t.cards, label: "بطاقة في الفهرس" },
     { n: t.live_links, label: "رابط حي" },
+    { n: t.written_units, label: "مغطّاة بحلقة كاملة" },
+    { n: t.units_with_video, label: "حلقة عليها فيديو" },
   ];
 
   return (
