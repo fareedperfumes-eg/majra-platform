@@ -31,6 +31,9 @@ function rangeOf(ch) {
 }
 const schemeOf = (ch) => /\d{1,2}A/.test(ch) ? "appendix_page" : (/\d+-\d+/.test(ch) || /II\.\d+/.test(ch)) ? "section_page" : "book_page";
 const offsetRows = { n: 0 };
+// وثائق بترقيم مختلط: البطاقة بترقم مرة بالمطبوع ومرة برقم ملف PDF، والمدى بيتداخل
+// فالرقم لوحده مش بيثبت أي نظام. ده تحذير مش عيب — بيتعدّ بالاسم ومش بيتحوّل لخانة عيب.
+const MIXED_PAGINATION = new Set(["51"]);
 const FAMILY = { single_page: "whole", book_page: "whole", section_page: "keyed", chapter_page: "keyed", composite: "keyed", appendix_page: "appendix", multi_file_station_sheets: "keyed" };
 const fam = (x) => FAMILY[x] || x;
 const schemeStat = { fallback: 0, disagree: 0, agree: 0 };
@@ -321,7 +324,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         if (hitR.length === 1) {
           const ik = INDEX_PAGES.get(`${code}|${String(e.n)}`);
           if (ik) { st.citedIndex = (st.citedIndex || 0) + 1; if (ik === "contents" || ik === "contents_start") st.citedIndexContents = (st.citedIndexContents || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
-          if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++; st.byPrinted++; st.matchedCertain++;
+          if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++;
+        if (MIXED_PAGINATION.has(code) && !(st.mixedSeen = st.mixedSeen || new Set()).has(card.unit_id)) { st.mixedSeen.add(card.unit_id); (st.mixed = st.mixed || []).push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 24)}`); } st.byPrinted++; st.matchedCertain++;
+        if (MIXED_PAGINATION.has(code) && !(st.mixedSeen = st.mixedSeen || new Set()).has(card.unit_id)) { st.mixedSeen.add(card.unit_id); (st.mixed = st.mixed || []).push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 24)}`); }
           st.byRangeSrc["printed"] = (st.byRangeSrc["printed"] || 0) + 1;
           if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ${tok[1]} → داخل مدى مطبوع: صف ${hitR[0].ch || "?"} إزاحة ${hitR[0].off}`);
         } else if (hitR.length === 0) {
@@ -917,6 +922,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   }
   if (TEXT_FOUND_LATER.size) console.log(`  · وثائق كانت «بلا نص» واتلقت بعدين: ${[...TEXT_FOUND_LATER.entries()].map(([k, v]) => `${k} — ${v}`).join(" · ")}`);
   console.log(`توزيع ${st.cards} بطاقة بكود وصفحة: ${recon.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
+  if ((st.mixed || []).length) console.log(`mixed_pagination: ${st.mixed.length} بطاقة في كود ${[...MIXED_PAGINATION].join(",")} — الوثيقة بترقيمين (مطبوع و PDF) والمدى متداخل فالرقم لوحده مش بيثبت النظام · تحذير مش عيب · أمثلة: ${st.mixed.slice(0, 4).join(" · ")}`);
   const reconInDenom = reconSum - (st.paramVerified || 0);
   if (reconInDenom !== st.cards) { fails += 1; console.log(`FAIL التوزيع: ${reconInDenom} ≠ ${st.cards} — خانة ناقصة أو مكرّرة`); }
   {
