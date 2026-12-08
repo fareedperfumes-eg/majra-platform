@@ -33,7 +33,7 @@ export type Episode = {
   id: string; n: number; title: string; idea: string; minutes: number; topic: string;
   poster: string; video: string; videos: { id: string; title: string; url: string; channel: string }[]; status: string;
   comes_from: EpisodeLink | null; leads_to: EpisodeLink | null;
-  material: { n?: number; title: string; topic: string; doc?: string; source_unheld?: boolean; n_verified?: boolean }[];
+  material: { n?: number | null; title: string; topic: string; doc?: string; source_unheld?: boolean; n_verified?: boolean; source_verified?: boolean; document_held_no_code?: boolean }[];
   units: EpisodeUnit[];
   transcript: TranscriptBlock[];
   numbers: EpisodeNumber[];
@@ -719,7 +719,8 @@ export const seasons: Season[] = [
             "n": 120,
             "title": "USACE EM 1110-1-1005 (2007) — الفصل 3 مسح التحكم الأساسي: الغرض والنطاق (ص3-1)، والأجهزة والعلامات والمراجع والتكرار (ص3-2)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -6458,13 +6459,15 @@ export const seasons: Season[] = [
             "n": 127,
             "title": "USACE EM 1110-2-3102 — General Principles of Pumping Station Design and Layout — الفصل 6 «Sump Design»",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 128,
             "title": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pumping Stations — الملحق B",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -6804,7 +6807,8 @@ export const seasons: Season[] = [
             "n": 101,
             "title": "USACE EM 1110-2-2104 — Strength Design for Reinforced-Concrete Hydraulic Structures — الفصل 2 «Details of Reinforcement»",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 153,
@@ -8718,7 +8722,8 @@ export const seasons: Season[] = [
             "n": 103,
             "title": "USACE EM 1110-1-1905 (2025) — البند 11–2 «Design requirements» والبند 11–3(ب) «Acceptance criteria» (PDF 262)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -9405,11 +9410,11 @@ export const seasons: Season[] = [
             "n_verified": true
           },
           {
-            "n": 246,
+            "n": null,
             "title": "NYSDOT CAM القسم الحادي والتسعين (2024) — القسم I «General»: تعريف سجلات الـas-built",
             "topic": "",
             "doc": "NYSDOT CAM القسم الحادي والتسعين (2024)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -30292,18 +30297,18 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 16,
+            "n": null,
             "title": "البيانات وعدم اليقين",
             "topic": "dwtv116",
             "doc": "البيانات وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 12,
+            "n": null,
             "title": "اختيار قطار المعالجة",
             "topic": "dwtv112",
             "doc": "اختيار قطار المعالجة",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "title": "الخصائص الكيميائية للمياه",
@@ -30671,32 +30676,32 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 203,
+            "n": null,
             "title": "كيمياء التخثير",
             "topic": "dwtv203",
             "doc": "كيمياء التخثير",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 204,
+            "n": null,
             "title": "الخلط السريع",
             "topic": "dwtv204",
             "doc": "الخلط السريع",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 205,
+            "n": null,
             "title": "التلبيد",
             "topic": "dwtv205",
             "doc": "التلبيد",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 212,
+            "n": null,
             "title": "اختبار الجرة وتحديد الجرعة",
             "topic": "dwtv212",
             "doc": "اختبار الجرة وتحديد الجرعة",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -31112,18 +31117,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 206,
+            "n": null,
             "title": "الترسيب",
             "topic": "dwtv206",
             "doc": "الترسيب",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 207,
+            "n": null,
             "title": "المروّقات المتقدمة",
             "topic": "dwtv207",
             "doc": "المروّقات المتقدمة",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -31449,25 +31454,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 209,
+            "n": null,
             "title": "الترشيح السريع بالجاذبية",
             "topic": "dwtv209",
             "doc": "الترشيح السريع بالجاذبية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 210,
+            "n": null,
             "title": "الغسيل وتشغيل المرشحات",
             "topic": "dwtv210",
             "doc": "الغسيل وتشغيل المرشحات",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 211,
+            "n": null,
             "title": "الترشيح البطيء والبدائل",
             "topic": "dwtv211",
             "doc": "الترشيح البطيء والبدائل",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -31783,25 +31788,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 301,
+            "n": null,
             "title": "أساسيات التطهير",
             "topic": "dwtv301",
             "doc": "أساسيات التطهير",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 303,
+            "n": null,
             "title": "CT والتعطيل وأحواض التماس",
             "topic": "dwtv303",
             "doc": "CT والتعطيل وأحواض التماس",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 306,
+            "n": null,
             "title": "المنتجات الثانوية للتطهير",
             "topic": "dwtv306",
             "doc": "المنتجات الثانوية للتطهير",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -32117,32 +32122,32 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 213,
+            "n": null,
             "title": "أنظمة جرعات الكيماويات",
             "topic": "dwtv213",
             "doc": "أنظمة جرعات الكيماويات",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 214,
+            "n": null,
             "title": "البروفيل الهيدروليكي للمحطة",
             "topic": "dwtv214",
             "doc": "البروفيل الهيدروليكي للمحطة",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 217,
+            "n": null,
             "title": "أنماط الفشل وتشخيص الأعطال",
             "topic": "dwtv217",
             "doc": "أنماط الفشل وتشخيص الأعطال",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 311,
+            "n": null,
             "title": "خطة سلامة المياه والخاتمة",
             "topic": "dwtv311",
             "doc": "خطة سلامة المياه والخاتمة",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -33736,11 +33741,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 180,
+            "n": null,
             "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 13 «Activated Sludge Plants» (ص13-1 إلى ص13-3)",
             "topic": "",
             "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -34130,11 +34135,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 180,
+            "n": null,
             "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 12 «Trickling Filter Plants» (ص12-1 إلى ص12-5)",
             "topic": "",
             "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -34536,11 +34541,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 180,
+            "n": null,
             "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 11 «Sedimentation» (ص11-4 · ص11-6) و Chapter 12 «Trickling Filter Plants» (ص12-8)",
             "topic": "",
             "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -37751,11 +37756,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 180,
+            "n": null,
             "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 15 «Filtration» (ص15-8 · ص15-9) و Chapter 17 «Disinfection» (ص17-1 إلى ص17-4)",
             "topic": "",
             "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -38743,11 +38748,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 102,
+            "n": null,
             "title": "أساسيات علوم المياه",
             "topic": "dsvv102",
             "doc": "أساسيات علوم المياه",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 103,
@@ -38757,11 +38762,11 @@ export const seasons: Season[] = [
             "n_verified": false
           },
           {
-            "n": 104,
+            "n": null,
             "title": "معايير جودة المياه وتحليلها",
             "topic": "dsvv104",
             "doc": "معايير جودة المياه وتحليلها",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -39013,18 +39018,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 107,
+            "n": null,
             "title": "الأسس العلمية للتناضح العكسي",
             "topic": "dsvv107",
             "doc": "الأسس العلمية للتناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 205,
+            "n": null,
             "title": "هندسة الأغشية",
             "topic": "dsvv205",
             "doc": "هندسة الأغشية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 201,
@@ -39315,11 +39320,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 206,
+            "n": null,
             "title": "تشكيلات أنظمة SWRO",
             "topic": "dsvv206",
             "doc": "تشكيلات أنظمة SWRO",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 201,
@@ -39329,11 +39334,11 @@ export const seasons: Season[] = [
             "n_verified": false
           },
           {
-            "n": 205,
+            "n": null,
             "title": "هندسة الأغشية",
             "topic": "dsvv205",
             "doc": "هندسة الأغشية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -39569,11 +39574,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 207,
+            "n": null,
             "title": "المضخات عالية الضغط والهيدروليكا",
             "topic": "dsvv207",
             "doc": "المضخات عالية الضغط والهيدروليكا",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 202,
@@ -39583,11 +39588,11 @@ export const seasons: Season[] = [
             "n_verified": false
           },
           {
-            "n": 208,
+            "n": null,
             "title": "أجهزة استرجاع الطاقة",
             "topic": "dsvv208",
             "doc": "أجهزة استرجاع الطاقة",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -39911,25 +39916,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 213,
+            "n": null,
             "title": "الطاقة والاقتصاد",
             "topic": "dsvv213",
             "doc": "الطاقة والاقتصاد",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 207,
+            "n": null,
             "title": "المضخات عالية الضغط والهيدروليكا",
             "topic": "dsvv207",
             "doc": "المضخات عالية الضغط والهيدروليكا",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 208,
+            "n": null,
             "title": "أجهزة استرجاع الطاقة",
             "topic": "dsvv208",
             "doc": "أجهزة استرجاع الطاقة",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -40159,11 +40164,11 @@ export const seasons: Season[] = [
             "n_verified": false
           },
           {
-            "n": 301,
+            "n": null,
             "title": "تشغيل المحطة",
             "topic": "dsvv301",
             "doc": "تشغيل المحطة",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -40391,18 +40396,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 303,
+            "n": null,
             "title": "تلوث الأغشية والترسبات",
             "topic": "dsvv303",
             "doc": "تلوث الأغشية والترسبات",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 304,
+            "n": null,
             "title": "التنظيف الكيميائي في الموقع",
             "topic": "dsvv304",
             "doc": "التنظيف الكيميائي في الموقع",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 302,
@@ -40658,25 +40663,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 203,
+            "n": null,
             "title": "هندسة المعالجة الأولية",
             "topic": "dsvv203",
             "doc": "هندسة المعالجة الأولية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 204,
+            "n": null,
             "title": "منظومات الجرعات الكيميائية",
             "topic": "dsvv204",
             "doc": "منظومات الجرعات الكيميائية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 303,
+            "n": null,
             "title": "تلوث الأغشية والترسبات",
             "topic": "dsvv303",
             "doc": "تلوث الأغشية والترسبات",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -40901,25 +40906,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 209,
+            "n": null,
             "title": "هندسة المعالجة اللاحقة",
             "topic": "dsvv209",
             "doc": "هندسة المعالجة اللاحقة",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 204,
+            "n": null,
             "title": "منظومات الجرعات الكيميائية",
             "topic": "dsvv204",
             "doc": "منظومات الجرعات الكيميائية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 303,
+            "n": null,
             "title": "تلوث الأغشية والترسبات",
             "topic": "dsvv303",
             "doc": "تلوث الأغشية والترسبات",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -41206,18 +41211,18 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 205,
+            "n": null,
             "title": "هندسة الأغشية",
             "topic": "dsvv205",
             "doc": "هندسة الأغشية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 206,
+            "n": null,
             "title": "تشكيلات أنظمة SWRO",
             "topic": "dsvv206",
             "doc": "تشكيلات أنظمة SWRO",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -41674,25 +41679,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 307,
+            "n": null,
             "title": "القياس والتحكم",
             "topic": "dsvv307",
             "doc": "القياس والتحكم",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 308,
+            "n": null,
             "title": "مخططات PFD وP&ID",
             "topic": "dsvv308",
             "doc": "مخططات PFD وP&ID",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 306,
+            "n": null,
             "title": "استكشاف الأعطال",
             "topic": "dsvv306",
             "doc": "استكشاف الأعطال",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -41912,18 +41917,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 309,
+            "n": null,
             "title": "هندسة الصيانة",
             "topic": "dsvv309",
             "doc": "هندسة الصيانة",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 306,
+            "n": null,
             "title": "استكشاف الأعطال",
             "topic": "dsvv306",
             "doc": "استكشاف الأعطال",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 302,
@@ -42148,18 +42153,18 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 106,
+            "n": null,
             "title": "نظرة عامة على تكنولوجيات التحلية",
             "topic": "dsvv106",
             "doc": "نظرة عامة على تكنولوجيات التحلية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 205,
+            "n": null,
             "title": "هندسة الأغشية",
             "topic": "dsvv205",
             "doc": "هندسة الأغشية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -42675,18 +42680,18 @@ export const seasons: Season[] = [
             "n_verified": false
           },
           {
-            "n": 102,
+            "n": null,
             "title": "الصخور والمعادن وأصل المسامية",
             "topic": "gwvv102",
             "doc": "الصخور والمعادن وأصل المسامية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 107,
+            "n": null,
             "title": "المسامية وأنواعها",
             "topic": "gwvv107",
             "doc": "المسامية وأنواعها",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -42909,25 +42914,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 107,
+            "n": null,
             "title": "المسامية وأنواعها",
             "topic": "gwvv107",
             "doc": "المسامية وأنواعها",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 108,
+            "n": null,
             "title": "النفاذية والتوصيل الهيدروليكي",
             "topic": "gwvv108",
             "doc": "النفاذية والتوصيل الهيدروليكي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 112,
+            "n": null,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
             "doc": "السريان: دارسي والسرعة الفعلية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -43174,25 +43179,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 111,
+            "n": null,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
             "doc": "الهيد والضاغط والسطح البيزومتري",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 110,
+            "n": null,
             "title": "أنواع الخزانات الجوفية",
             "topic": "gwvv110",
             "doc": "أنواع الخزانات الجوفية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 113,
+            "n": null,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
             "doc": "معادلات السريان والظروف الحدية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -43431,25 +43436,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 112,
+            "n": null,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
             "doc": "السريان: دارسي والسرعة الفعلية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 108,
+            "n": null,
             "title": "النفاذية والتوصيل الهيدروليكي",
             "topic": "gwvv108",
             "doc": "النفاذية والتوصيل الهيدروليكي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 113,
+            "n": null,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
             "doc": "معادلات السريان والظروف الحدية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -43697,18 +43702,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 114,
+            "n": null,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
             "doc": "التغذية والتفريغ والينابيع",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 105,
+            "n": null,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
             "doc": "الدورة الهيدرولوجية والميزان المائي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 101,
@@ -43955,25 +43960,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 109,
+            "n": null,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 112,
+            "n": null,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
             "doc": "السريان: دارسي والسرعة الفعلية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 111,
+            "n": null,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
             "doc": "الهيد والضاغط والسطح البيزومتري",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -44184,25 +44189,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 116,
+            "n": null,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
             "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 109,
+            "n": null,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 109,
+            "n": null,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -44394,25 +44399,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 109,
+            "n": null,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 116,
+            "n": null,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
             "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 113,
+            "n": null,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
             "doc": "معادلات السريان والظروف الحدية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -44619,25 +44624,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 112,
+            "n": null,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
             "doc": "السريان: دارسي والسرعة الفعلية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 109,
+            "n": null,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 111,
+            "n": null,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
             "doc": "الهيد والضاغط والسطح البيزومتري",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -44853,25 +44858,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 113,
+            "n": null,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
             "doc": "معادلات السريان والظروف الحدية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 116,
+            "n": null,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
             "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 109,
+            "n": null,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -45098,25 +45103,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 104,
+            "n": null,
             "title": "جيولوجيا مصر الإقليمية والخزانات الجوفية",
             "topic": "gwvv104",
             "doc": "جيولوجيا مصر الإقليمية والخزانات الجوفية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 211,
+            "n": null,
             "title": "أخذ العينات وتحليل المياه",
             "topic": "gwvv211",
             "doc": "أخذ العينات وتحليل المياه",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 114,
+            "n": null,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
             "doc": "التغذية والتفريغ والينابيع",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -45340,18 +45345,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 114,
+            "n": null,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
             "doc": "التغذية والتفريغ والينابيع",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 105,
+            "n": null,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
             "doc": "الدورة الهيدرولوجية والميزان المائي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 101,
@@ -45582,25 +45587,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 211,
+            "n": null,
             "title": "أخذ العينات وتحليل المياه",
             "topic": "gwvv211",
             "doc": "أخذ العينات وتحليل المياه",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 215,
+            "n": null,
             "title": "حالة الفن وفجوات البحث",
             "topic": "gwvv215",
             "doc": "حالة الفن وفجوات البحث",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 105,
+            "n": null,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
             "doc": "الدورة الهيدرولوجية والميزان المائي",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -45825,7 +45830,8 @@ export const seasons: Season[] = [
             "n": 38,
             "title": "HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — الجدول 4.1، ص26",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -46382,7 +46388,8 @@ export const seasons: Season[] = [
             "n": 71,
             "title": "USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص80",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -46658,7 +46665,8 @@ export const seasons: Season[] = [
             "n": 38,
             "title": "HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص27–28",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 48,
@@ -47728,13 +47736,15 @@ export const seasons: Season[] = [
             "n": 38,
             "title": "HEC-22 4th ed — الفصل 7 «Inlet Design» — الجدول 7.2، ص90",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 111,
             "title": "HEC-23 Vol 1 — الفصل 8 «Bridge and Abutment Scour» — ص8.1–8.20",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -47999,7 +48009,8 @@ export const seasons: Season[] = [
             "n": 71,
             "title": "USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -48297,7 +48308,8 @@ export const seasons: Season[] = [
             "n": 71,
             "title": "USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.5 — ص72",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -50300,7 +50312,8 @@ export const seasons: Season[] = [
             "n": 71,
             "title": "USGS TM 4-A3 «Statistical Methods in Water Resources» — الفصل 3 «Describing Uncertainty» — من ص57 إلى ص58",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -50639,7 +50652,8 @@ export const seasons: Season[] = [
             "n": 38,
             "title": "HEC-22 Urban Drainage Design (4th ed., 2024) — الفصل 4 «Urban Hydrologic Procedures» — من ص25 إلى ص28",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -51227,7 +51241,8 @@ export const seasons: Season[] = [
             "n": 111,
             "title": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed., 2009) — الفصل 8 «Other Countermeasures and Case Histories of Performance» — من ص8.1 إلى ص8.20",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 49,
@@ -51607,25 +51622,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -51820,25 +51835,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -52054,25 +52069,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 108,
+            "n": null,
             "title": "التدفق في الوسط المسامي",
             "topic": "wsgv108",
             "doc": "التدفق في الوسط المسامي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -52280,25 +52295,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -52498,25 +52513,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -52740,25 +52755,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 109,
+            "n": null,
             "title": "الهيدرولوجيا الإحصائية",
             "topic": "wsgv109",
             "doc": "الهيدرولوجيا الإحصائية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -52990,25 +53005,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 109,
+            "n": null,
             "title": "الهيدرولوجيا الإحصائية",
             "topic": "wsgv109",
             "doc": "الهيدرولوجيا الإحصائية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -53243,25 +53258,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 107,
+            "n": null,
             "title": "السريان في القنوات والفتحات",
             "topic": "wsgv107",
             "doc": "السريان في القنوات والفتحات",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -53485,25 +53500,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 110,
+            "n": null,
             "title": "المطر والجريان",
             "topic": "wsgv110",
             "doc": "المطر والجريان",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -53772,25 +53787,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 116,
+            "n": null,
             "title": "الاقتصاد والكميات والبرمجيات",
             "topic": "wsgv116",
             "doc": "الاقتصاد والكميات والبرمجيات",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -54041,25 +54056,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 109,
+            "n": null,
             "title": "الهيدرولوجيا الإحصائية",
             "topic": "wsgv109",
             "doc": "الهيدرولوجيا الإحصائية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
+            "n": null,
             "title": "القياس وعدم اليقين",
             "topic": "wsgv115",
             "doc": "القياس وعدم اليقين",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -54286,25 +54301,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 101,
+            "n": null,
             "title": "الماء في الطبيعة والدورة الهيدرولوجية",
             "topic": "wsgv101",
             "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 114,
+            "n": null,
             "title": "كيمياء المياه",
             "topic": "wsgv114",
             "doc": "كيمياء المياه",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 116,
+            "n": null,
             "title": "الاقتصاد والكميات والبرمجيات",
             "topic": "wsgv116",
             "doc": "الاقتصاد والكميات والبرمجيات",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -74558,18 +74573,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 16,
+            "n": null,
             "title": "دليل EPANET 2.2 — الفصل الثالث: المصادر الموزعة ومعادلة تصرف التسرب",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 17,
+            "n": null,
             "title": "دليل EPANET 2.2 — الفصل الثالث: معادلات الفقد في المواسير ومعاملات الخشونة",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -74897,18 +74912,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 17,
+            "n": null,
             "title": "دليل EPANET 2.2 — الفصل الثالث: معادلات الفقد وأسس التصرف ومعاملات الخشونة",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 18,
+            "n": null,
             "title": "دليل EPANET 2.2 — الفصل الثالث: معامل الاحتكاك ونظام التدفق والفقد الموضعي",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -75202,11 +75217,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 30,
+            "n": null,
             "title": "دليل EPANET 2.2 — الفصل الثالث: تفاعلات الكتلة والجدار ومدى معامل التفاعل الجداري",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 31,
@@ -75529,11 +75544,11 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 26,
+            "n": null,
             "title": "دليل EPANET 2.2 — الفصل الثالث: خطوة الزمن والتحكم بالقواعد",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -75783,18 +75798,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 26,
+            "n": null,
             "title": "دليل EPANET 2.2 — الفصل الثالث: أمثلة التحكم بالقواعد",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 27,
+            "n": null,
             "title": "دليل EPANET 2.2 — الفصل الثالث: نموذج المحاكاة الهيدروليكية بعد حالة الشبكة الأولى",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -90019,11 +90034,11 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 20,
+            "n": null,
             "title": "FAO 26 — هدار الفيوم القياسي",
             "topic": "",
             "doc": "FAO 26",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 21,
@@ -102315,18 +102330,18 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 19,
+            "n": null,
             "title": "MIT 2.00AJ — Intro to Engineering Analysis (سلايدات)",
             "topic": "",
             "doc": "MIT 2.00AJ",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 11,
+            "n": null,
             "title": "NASA SE Handbook — ⁦§2.4⁩ و⁦§4.1⁩–⁦§4.4⁩",
             "topic": "",
             "doc": "NASA SE Handbook",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -104280,11 +104295,11 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 10,
+            "n": null,
             "title": "Paul's Online Math Notes — ⁦§5.6⁩ (تعريف التكامل المحدد)",
             "topic": "",
             "doc": "Paul's Online Math Notes",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -104616,18 +104631,18 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 11,
+            "n": null,
             "title": "Paul's Online Math Notes — ⁦§1.1⁩ (التعريفات والرتبة والشروط)",
             "topic": "",
             "doc": "Paul's Online Math Notes",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 13,
+            "n": null,
             "title": "Paul's Online Math Notes — ⁦§1.2⁩ (حقل الاتجاهات)",
             "topic": "",
             "doc": "Paul's Online Math Notes",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -105346,18 +105361,18 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 17,
+            "n": null,
             "title": "Paul's Online Math Notes — ⁦§13.2⁩ و⁦§13.3⁩ (المشتقات الجزئية وتفسيرها)",
             "topic": "",
             "doc": "Paul's Online Math Notes",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 19,
+            "n": null,
             "title": "Paul's Online Math Notes — ⁦§13.4⁩ (الرتب الأعلى وكلايرو)",
             "topic": "",
             "doc": "Paul's Online Math Notes",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -123343,7 +123358,8 @@ export const seasons: Season[] = [
             "n": 93,
             "title": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 (ص4-4: جدول المعايير ومعامل أمان الانزلاق)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -125791,7 +125807,8 @@ export const seasons: Season[] = [
             "n": 93,
             "title": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4، ص4-3 · 4-4",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -134427,7 +134444,8 @@ export const seasons: Season[] = [
             "n": 79,
             "title": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 «Geomorphic Factors and Principles»",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -134849,13 +134867,15 @@ export const seasons: Season[] = [
             "n": 79,
             "title": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 §5.3 «Stream Channel Classification» (ص5.11 إلى ص5.22)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 79,
             "title": "FHWA HEC-20 — الفصل 2 «Geomorphic Factors and Principles» (ص2.1 وما بعدها)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -135499,7 +135519,8 @@ export const seasons: Season[] = [
             "n": 79,
             "title": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 «Geomorphic Factors and Principles»",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -135787,13 +135808,15 @@ export const seasons: Season[] = [
             "n": 107,
             "title": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» (ص44 إلى ص70)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 109,
             "title": "USGS TWRI 3-C2 Field Methods for Measurement of Fluvial Sediment — قياس الحمل النهري في الحقل",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -136280,7 +136303,8 @@ export const seasons: Season[] = [
             "n": 107,
             "title": "USACE EM 1110-2-4000 — الفصل 5 «Sediment Transport Mechanics» §5-2 «Initiation of Motion for Noncohesive Particles» (ص114 إلى ص125)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 108,
@@ -136573,13 +136597,15 @@ export const seasons: Season[] = [
             "n": 107,
             "title": "USACE EM 1110-2-4000 — الفصل 5: §5-4 «Bedload Transport» · §5-5 «Suspended-Sediment Transport» · §5-6 «Suspended-Sediment Discharge» (ص128 إلى ص133)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 109,
             "title": "USGS TWRI 3-C2 — Field Methods for Measurement of Fluvial Sediment (قياس الحمل المعلق وحمل القاع في الحقل)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -136878,7 +136904,8 @@ export const seasons: Season[] = [
             "n": 111,
             "title": "FHWA HEC-23 — Ch.3 §3.6 Selection of Countermeasures for Scour at Bridges",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -137171,13 +137198,15 @@ export const seasons: Season[] = [
             "n": 79,
             "title": "FHWA HEC-20 — Ch.2 §2.4 Aggradation/Degradation and Sediment Continuity · §2.4.3 Factors Initiating Bed Elevation Changes (ص2.23–2.24)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 111,
             "title": "FHWA HEC-23 — Ch.3 §3.3 Meander Migration · §3.4 Countermeasures for Channel Braiding and Anabranching · §3.5 Countermeasures for Degradation and Aggradation (ص3.11–3.12)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 218,
@@ -137630,7 +137659,8 @@ export const seasons: Season[] = [
             "n": 111,
             "title": "FHWA HEC-23 — Ch.5 «Riprap Design, Filters, Failure Modes, and Alternatives»: §5.2 Riprap Design · §5.2.3 Riprap for Bridge Piers · §5.2.7 Termination Details · §5.2.8 Riprap Size, Shape, and Gradation (ص5.2–5.5)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -137955,7 +137985,8 @@ export const seasons: Season[] = [
             "n": 111,
             "title": "FHWA HEC-23 — Ch.3 §3.1–3.14 Considerations for Selecting Countermeasures (اختيار الوسيلة حسب المشكلة)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -138249,7 +138280,8 @@ export const seasons: Season[] = [
             "n": 111,
             "title": "FHWA HEC-23 — Ch.4 «Countermeasure Design Concepts»: §4.3.3 Scour at Transverse Structures (ص4.6–4.7) · §4.3.4 Longitudinal Structures (ص4.7) · §4.3.5 Bendways (ص4.9–4.10)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 108,
@@ -138694,13 +138726,15 @@ export const seasons: Season[] = [
             "n": 79,
             "title": "FHWA HEC-20 — Ch.4 «Analysis Procedures for Stream Instability»: §4.1–4.3 المستويات الثلاثة واحتياجات البيانات (ص4.1–4.4)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 79,
             "title": "FHWA HEC-20 — Ch.6 «Quantitative Techniques»: §6.2 Lateral Channel Stability · Meander Geometry (ص6.6–6.7)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -139147,13 +139181,15 @@ export const seasons: Season[] = [
             "n": 107,
             "title": "USACE EM 1110-2-4000 — Ch.6 «Sediment Yield»: نسبة توصيل الرسوبيات ومعادلة MUSLE (ص176)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 107,
             "title": "USACE EM 1110-2-4000 — Ch.8 «Reservoir Sedimentation»: §8-1 الأهمية العالمية والوطنية وأعمار المشروعات (ص346–347)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -140041,7 +140077,8 @@ export const seasons: Season[] = [
             "n": 103,
             "title": "USACE EM 1110-1-1905 — Geotechnical Design of Shallow Foundations on Soils (2025) — الفصل 4 «Site Exploration» (ص66 إلى 92)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -140541,7 +140578,8 @@ export const seasons: Season[] = [
             "n": 103,
             "title": "USACE EM 1110-1-1905 — الفصل 3 «Soil Properties» — جدول 3-6 الكثافة النسبية وزاوية الاحتكاك (ص34) والبند 3-5c (ص35)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -141022,7 +141060,8 @@ export const seasons: Season[] = [
             "n": 103,
             "title": "USACE EM 1110-1-1905 — Geotechnical Design of Shallow Foundations on Soils (2025) — الفصل 6 «Stress Distribution» (ص123 إلى 145)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -142644,7 +142683,8 @@ export const seasons: Season[] = [
             "n": 103,
             "title": "USACE EM 1110-1-1905 (2025) — الفصل 7 الهبوط: حدود ضغط التأسيس ومكوّنات الهبوط (ص146)، واختبارات التصلد والفرق بين اختبارات الاختراق والتشكل (ص148)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -142979,7 +143019,8 @@ export const seasons: Season[] = [
             "n": 110,
             "title": "USACE EM 1110-2-1902 (2003) — Slope Stability: جدول معاملات الأمان الأدنى وحالات التحليل (ص3-2)، السدود القائمة وطرق التحليل (ص3-3)، والتحقق من نتائج التحليل (ص4-2)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -143356,7 +143397,8 @@ export const seasons: Season[] = [
             "n": 105,
             "title": "USACE EM 1110-2-2504 (1994) — Design of Sheet Pile Walls: اعتبارات عامة (ص2-1)، أنماط الانهيار والبيانات الأولية (ص5-1)، معامل تخفيض المقاومة (ص5-3)، وجدول معاملات الأمان لعمق الدفن (ص5-5)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -144867,7 +144909,8 @@ export const seasons: Season[] = [
             "n": 103,
             "title": "USACE EM 1110-1-1905 (2025) — معايير التصميم والهبوط والميل (ص16)، وقدرة التحمل: المعادلة الأساسية (ص104) والمصححة والطريقتين (ص105)، وتعريفات معاملات التصحيح (ص106)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 102,
@@ -145355,13 +145398,15 @@ export const seasons: Season[] = [
             "n": 105,
             "title": "USACE EM 1110-2-2504 (1994) — الفصل 3 تحليل تفاعل التربة والمنشأ: معاملات المقاومة والتربة الخشنة والناعمة (ص3-2)، وجدول خواص التربة الحبيبية (ص3-3)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 103,
             "title": "USACE EM 1110-1-1905 (2025) — الفصل 6 توزيع الإجهادات: صلابة الأساس والشكل ونوع التوزيع (ص128)، وعمق التأثير وتداخل الأساسات (ص130)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -145852,7 +145897,8 @@ export const seasons: Season[] = [
             "n": 101,
             "title": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 (ص12–13) والبند 3-2 (ص15) والملحق هـ جدول هـ-3 (ص94)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -146278,7 +146324,8 @@ export const seasons: Season[] = [
             "n": 101,
             "title": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 §3-3 (ص21–22)، الفصل 4 §4-1 (ص30)، الفصل 5 §5-2 (ص35)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -146682,7 +146729,8 @@ export const seasons: Season[] = [
             "n": 101,
             "title": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 §3-4 و§3-6 (ص26)، والفصل 2 §2-6 و§2-9 (ص7)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -147112,7 +147160,8 @@ export const seasons: Season[] = [
             "n": 93,
             "title": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل السابع: الفواصل ووصلات الماء (ص7-1)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -147732,7 +147781,8 @@ export const seasons: Season[] = [
             "n": 93,
             "title": "USACE EM 1110-2-2200 (1995) — Gravity Dam Design: النطاق (ص1-1)، حالات التحميل الأساسية (ص4-1)، جدول معايير الثبات والإجهادات (ص4-4)، خواص الخرسانة للتصميم (ص3-1)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 74,
@@ -148356,7 +148406,8 @@ export const seasons: Season[] = [
             "n": 101,
             "title": "USACE EM 1110-2-2104 (2023) — الفصل 2 تفاصيل التسليح: الجودة والتثبيت والخطافات (ص4)، والتباعد والغطاء الخرساني وجدوله (ص5)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -148755,7 +148806,8 @@ export const seasons: Season[] = [
             "n": 103,
             "title": "USACE EM 1110-1-1905 (2025) — الفصل 12 مراقبة أعمال الحفر والاختبار والتوثيق: إدارة الجودة والمسؤوليات (ص261)، الزيارات والمراجعة واختبار سطح التأسيس (ص262)، وبنود المراقبة الخمسة (ص263)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -149114,7 +149166,8 @@ export const seasons: Season[] = [
             "n": 136,
             "title": "PY4E الفصل الأول — العتاد، المترجم والمصرف، أنماط البرامج",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -152197,7 +152250,8 @@ export const seasons: Season[] = [
             "n": 51,
             "title": "EPA SWMM 5.2 User's Manual — الفصل 1 القدرات والتطبيقات — ص15 إلى ص16",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -152485,7 +152539,8 @@ export const seasons: Season[] = [
             "n": 141,
             "title": "Aquaveo HY-8 Quick Start — بيانات المسألة والتطبيق وعرض النتايج",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -152967,7 +153022,8 @@ export const seasons: Season[] = [
             "n": 52,
             "title": "MODFLOW 6 User Guide — الفصل 1 ص1–7 والفصل 2 ص2–1",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -153251,7 +153307,8 @@ export const seasons: Season[] = [
             "n": 40,
             "title": "EPA EPANET 2.2 User Manual — §3.1 «Physical Components» ص15 إلى ص19 · الفصل 9 ص82 · الفصل 13 ص108",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -153698,7 +153755,8 @@ export const seasons: Season[] = [
             "n": 213,
             "title": "VA BIM Standard «VA BIM Manual V 2.0» (Rev. November 1, 2023) — §1.3.3 خطة تنفيذ BIM · §1.4 مسؤوليات مدير النموذج · §2.9 الأصل الجغرافي · §2.10 فحص النماذج · §2.13 المساحات والإحالات. الوثيقة بلا ترقيم مطبوع، فالإحالة بالقسم ورقم صفحة PDF",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -154672,7 +154730,8 @@ export const seasons: Season[] = [
             "n": 221,
             "title": "توثيق Python 3.15.2 (وحدة csv) وتوثيق openpyxl 3.1.3 (Tutorial) — طبعة PDF داخلية، 20 صفحة، 362,611 بايت",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -154962,7 +155021,8 @@ export const seasons: Season[] = [
             "n": 222,
             "title": "توثيق SciPy v1.18.0 — integrate · interpolate · linalg · optimize — طبعة PDF داخلية، 33 صفحة، 732,630 بايت",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -155244,25 +155304,29 @@ export const seasons: Season[] = [
             "n": 71,
             "title": "USGS TM 4-A3 «Statistical Methods in Water Resources» — الفصل 2 تحليل بياني للبيانات — ص31",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 71,
             "title": "USGS TM 4-A3 — الفصل 3 وصف عدم اليقين — ص59",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 51,
             "title": "EPA SWMM 5.2 User's Manual — الفصل 9 عرض النتائج — ص161",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 272,
             "title": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25 (الاحتمال السنوي للزيادة وBulletin 17B)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -155686,7 +155750,8 @@ export const seasons: Season[] = [
             "n": 52,
             "title": "USGS TM 6-A55 MODFLOW 6 — الفصل 2 صياغة معادلة الفروق المحدودة — ص2–1",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -155972,13 +156037,15 @@ export const seasons: Season[] = [
             "n": 53,
             "title": "QGIS Desktop 3.44 User Guide — الفصل 18 تخطيط الخرائط — ص747 إلى ص748",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 51,
             "title": "EPA SWMM 5.2 User's Manual — الفصل 10 الطباعة والنسخ — ص187",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -157127,7 +157194,8 @@ export const seasons: Season[] = [
             "n": 52,
             "title": "USGS TM 6-A55 MODFLOW 6 — الفصل 1 معلومات لمستخدمي MODFLOW الحاليين — ص1–7",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -157471,7 +157539,8 @@ export const seasons: Season[] = [
             "n": 52,
             "title": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» (ص2-1 إلى ص2-20)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -158664,7 +158733,8 @@ export const seasons: Season[] = [
             "n": 107,
             "title": "USACE EM 1110-2-4000 «Sedimentation Investigations of Rivers and Reservoirs» (2025) — الفصل 9 «Sediment Modeling» (ص495 إلى ص571)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -160020,11 +160090,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 48,
+            "n": null,
             "title": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 (ملكية عامة أمريكية) — §3.3.2 و§3.3.3 و§3.4.1",
             "topic": "",
-            "doc": "NIST SP 1108r4",
-            "n_verified": false
+            "doc": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 (ملكية عامة أمريكية) — §3.3.2 و§3.3.3 و§3.4.1",
+            "document_held_no_code": true
           }
         ],
         "units": [
@@ -160766,11 +160836,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 48,
+            "n": null,
             "title": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0) — §3 Results، ص12",
             "topic": "",
-            "doc": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0)",
-            "n_verified": false
+            "doc": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0) — §3 Results، ص12",
+            "document_held_no_code": true
           }
         ],
         "units": [
@@ -163384,11 +163454,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 48,
+            "n": null,
             "title": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص14",
             "topic": "",
-            "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية)",
-            "n_verified": false
+            "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص14",
+            "document_held_no_code": true
           }
         ],
         "units": [
@@ -164331,11 +164401,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 51,
+            "n": null,
             "title": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص135 و141",
             "topic": "",
-            "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية)",
-            "n_verified": false
+            "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص135 و141",
+            "document_held_no_code": true
           }
         ],
         "units": [
@@ -164621,11 +164691,11 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 52,
+            "n": null,
             "title": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص95–96",
             "topic": "",
-            "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية)",
-            "n_verified": false
+            "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص95–96",
+            "document_held_no_code": true
           }
         ],
         "units": [

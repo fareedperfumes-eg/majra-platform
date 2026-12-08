@@ -774,6 +774,7 @@ window.SERIES = {
       {
        "n": 120,
        "title": "USACE EM 1110-1-1005 (2007) — الفصل 3 مسح التحكم الأساسي: الغرض والنطاق (ص3-1)، والأجهزة والعلامات والمراجع والتكرار (ص3-2)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -6886,12 +6887,14 @@ window.SERIES = {
       {
        "n": 127,
        "title": "USACE EM 1110-2-3102 — General Principles of Pumping Station Design and Layout — الفصل 6 «Sump Design»",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 128,
        "title": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pumping Stations — الملحق B",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -7257,6 +7260,7 @@ window.SERIES = {
       {
        "n": 101,
        "title": "USACE EM 1110-2-2104 — Strength Design for Reinforced-Concrete Hydraulic Structures — الفصل 2 «Details of Reinforcement»",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -9330,6 +9334,7 @@ window.SERIES = {
       {
        "n": 103,
        "title": "USACE EM 1110-1-1905 (2025) — البند 11–2 «Design requirements» والبند 11–3(ب) «Acceptance criteria» (PDF 262)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -10108,11 +10113,12 @@ window.SERIES = {
        "n_verified": true
       },
       {
-       "n": 246,
+       "n": null,
        "title": "NYSDOT CAM القسم الحادي والتسعين (2024) — القسم I «General»: تعريف سجلات الـas-built",
        "topic": "",
        "n_verified": false,
-       "doc": "NYSDOT CAM القسم الحادي والتسعين (2024)"
+       "doc": "NYSDOT CAM القسم الحادي والتسعين (2024)",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -33468,18 +33474,20 @@ window.SERIES = {
        "source_unheld": true
       },
       {
-       "n": 16,
+       "n": null,
        "title": "البيانات وعدم اليقين",
        "topic": "dwtv116",
        "n_verified": false,
-       "doc": "البيانات وعدم اليقين"
+       "doc": "البيانات وعدم اليقين",
+       "source_unheld": true
       },
       {
-       "n": 12,
+       "n": null,
        "title": "اختيار قطار المعالجة",
        "topic": "dwtv112",
        "n_verified": false,
-       "doc": "اختيار قطار المعالجة"
+       "doc": "اختيار قطار المعالجة",
+       "source_unheld": true
       },
       {
        "title": "الخصائص الكيميائية للمياه",
@@ -33876,32 +33884,36 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 203,
+       "n": null,
        "title": "كيمياء التخثير",
        "topic": "dwtv203",
        "n_verified": false,
-       "doc": "كيمياء التخثير"
+       "doc": "كيمياء التخثير",
+       "source_unheld": true
       },
       {
-       "n": 204,
+       "n": null,
        "title": "الخلط السريع",
        "topic": "dwtv204",
        "n_verified": false,
-       "doc": "الخلط السريع"
+       "doc": "الخلط السريع",
+       "source_unheld": true
       },
       {
-       "n": 205,
+       "n": null,
        "title": "التلبيد",
        "topic": "dwtv205",
        "n_verified": false,
-       "doc": "التلبيد"
+       "doc": "التلبيد",
+       "source_unheld": true
       },
       {
-       "n": 212,
+       "n": null,
        "title": "اختبار الجرة وتحديد الجرعة",
        "topic": "dwtv212",
        "n_verified": false,
-       "doc": "اختبار الجرة وتحديد الجرعة"
+       "doc": "اختبار الجرة وتحديد الجرعة",
+       "source_unheld": true
       }
      ],
      "topic": "dwtv203",
@@ -34347,18 +34359,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 206,
+       "n": null,
        "title": "الترسيب",
        "topic": "dwtv206",
        "n_verified": false,
-       "doc": "الترسيب"
+       "doc": "الترسيب",
+       "source_unheld": true
       },
       {
-       "n": 207,
+       "n": null,
        "title": "المروّقات المتقدمة",
        "topic": "dwtv207",
        "n_verified": false,
-       "doc": "المروّقات المتقدمة"
+       "doc": "المروّقات المتقدمة",
+       "source_unheld": true
       }
      ],
      "topic": "dwtv206",
@@ -34716,25 +34730,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 209,
+       "n": null,
        "title": "الترشيح السريع بالجاذبية",
        "topic": "dwtv209",
        "n_verified": false,
-       "doc": "الترشيح السريع بالجاذبية"
+       "doc": "الترشيح السريع بالجاذبية",
+       "source_unheld": true
       },
       {
-       "n": 210,
+       "n": null,
        "title": "الغسيل وتشغيل المرشحات",
        "topic": "dwtv210",
        "n_verified": false,
-       "doc": "الغسيل وتشغيل المرشحات"
+       "doc": "الغسيل وتشغيل المرشحات",
+       "source_unheld": true
       },
       {
-       "n": 211,
+       "n": null,
        "title": "الترشيح البطيء والبدائل",
        "topic": "dwtv211",
        "n_verified": false,
-       "doc": "الترشيح البطيء والبدائل"
+       "doc": "الترشيح البطيء والبدائل",
+       "source_unheld": true
       }
      ],
      "topic": "dwtv209",
@@ -35086,25 +35103,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 301,
+       "n": null,
        "title": "أساسيات التطهير",
        "topic": "dwtv301",
        "n_verified": false,
-       "doc": "أساسيات التطهير"
+       "doc": "أساسيات التطهير",
+       "source_unheld": true
       },
       {
-       "n": 303,
+       "n": null,
        "title": "CT والتعطيل وأحواض التماس",
        "topic": "dwtv303",
        "n_verified": false,
-       "doc": "CT والتعطيل وأحواض التماس"
+       "doc": "CT والتعطيل وأحواض التماس",
+       "source_unheld": true
       },
       {
-       "n": 306,
+       "n": null,
        "title": "المنتجات الثانوية للتطهير",
        "topic": "dwtv306",
        "n_verified": false,
-       "doc": "المنتجات الثانوية للتطهير"
+       "doc": "المنتجات الثانوية للتطهير",
+       "source_unheld": true
       }
      ],
      "topic": "dwtv303",
@@ -35451,32 +35471,36 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 213,
+       "n": null,
        "title": "أنظمة جرعات الكيماويات",
        "topic": "dwtv213",
        "n_verified": false,
-       "doc": "أنظمة جرعات الكيماويات"
+       "doc": "أنظمة جرعات الكيماويات",
+       "source_unheld": true
       },
       {
-       "n": 214,
+       "n": null,
        "title": "البروفيل الهيدروليكي للمحطة",
        "topic": "dwtv214",
        "n_verified": false,
-       "doc": "البروفيل الهيدروليكي للمحطة"
+       "doc": "البروفيل الهيدروليكي للمحطة",
+       "source_unheld": true
       },
       {
-       "n": 217,
+       "n": null,
        "title": "أنماط الفشل وتشخيص الأعطال",
        "topic": "dwtv217",
        "n_verified": false,
-       "doc": "أنماط الفشل وتشخيص الأعطال"
+       "doc": "أنماط الفشل وتشخيص الأعطال",
+       "source_unheld": true
       },
       {
-       "n": 311,
+       "n": null,
        "title": "خطة سلامة المياه والخاتمة",
        "topic": "dwtv311",
        "n_verified": false,
-       "doc": "خطة سلامة المياه والخاتمة"
+       "doc": "خطة سلامة المياه والخاتمة",
+       "source_unheld": true
       }
      ],
      "topic": "dwtv214",
@@ -37273,11 +37297,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 180,
+       "n": null,
        "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 13 «Activated Sludge Plants» (ص13-1 إلى ص13-3)",
        "topic": "",
        "n_verified": false,
-       "doc": "TM 5-814-3/AFM 88-11 Vol. III"
+       "doc": "TM 5-814-3/AFM 88-11 Vol. III",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -37719,11 +37744,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 180,
+       "n": null,
        "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 12 «Trickling Filter Plants» (ص12-1 إلى ص12-5)",
        "topic": "",
        "n_verified": false,
-       "doc": "TM 5-814-3/AFM 88-11 Vol. III"
+       "doc": "TM 5-814-3/AFM 88-11 Vol. III",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -38180,11 +38206,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 180,
+       "n": null,
        "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 11 «Sedimentation» (ص11-4 · ص11-6) و Chapter 12 «Trickling Filter Plants» (ص12-8)",
        "topic": "",
        "n_verified": false,
-       "doc": "TM 5-814-3/AFM 88-11 Vol. III"
+       "doc": "TM 5-814-3/AFM 88-11 Vol. III",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -41710,11 +41737,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 180,
+       "n": null,
        "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 15 «Filtration» (ص15-8 · ص15-9) و Chapter 17 «Disinfection» (ص17-1 إلى ص17-4)",
        "topic": "",
        "n_verified": false,
-       "doc": "TM 5-814-3/AFM 88-11 Vol. III"
+       "doc": "TM 5-814-3/AFM 88-11 Vol. III",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -42825,11 +42853,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 102,
+       "n": null,
        "title": "أساسيات علوم المياه",
        "topic": "dsvv102",
        "n_verified": false,
-       "doc": "أساسيات علوم المياه"
+       "doc": "أساسيات علوم المياه",
+       "source_unheld": true
       },
       {
        "n": 103,
@@ -42839,11 +42868,12 @@ window.SERIES = {
        "doc": "كيمياء مياه البحر"
       },
       {
-       "n": 104,
+       "n": null,
        "title": "معايير جودة المياه وتحليلها",
        "topic": "dsvv104",
        "n_verified": false,
-       "doc": "معايير جودة المياه وتحليلها"
+       "doc": "معايير جودة المياه وتحليلها",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv103",
@@ -43126,18 +43156,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 107,
+       "n": null,
        "title": "الأسس العلمية للتناضح العكسي",
        "topic": "dsvv107",
        "n_verified": false,
-       "doc": "الأسس العلمية للتناضح العكسي"
+       "doc": "الأسس العلمية للتناضح العكسي",
+       "source_unheld": true
       },
       {
-       "n": 205,
+       "n": null,
        "title": "هندسة الأغشية",
        "topic": "dsvv205",
        "n_verified": false,
-       "doc": "هندسة الأغشية"
+       "doc": "هندسة الأغشية",
+       "source_unheld": true
       },
       {
        "n": 201,
@@ -43459,11 +43491,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 206,
+       "n": null,
        "title": "تشكيلات أنظمة SWRO",
        "topic": "dsvv206",
        "n_verified": false,
-       "doc": "تشكيلات أنظمة SWRO"
+       "doc": "تشكيلات أنظمة SWRO",
+       "source_unheld": true
       },
       {
        "n": 201,
@@ -43473,11 +43506,12 @@ window.SERIES = {
        "doc": "نظرة شاملة على التناضح العكسي"
       },
       {
-       "n": 205,
+       "n": null,
        "title": "هندسة الأغشية",
        "topic": "dsvv205",
        "n_verified": false,
-       "doc": "هندسة الأغشية"
+       "doc": "هندسة الأغشية",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv206",
@@ -43744,11 +43778,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 207,
+       "n": null,
        "title": "المضخات عالية الضغط والهيدروليكا",
        "topic": "dsvv207",
        "n_verified": false,
-       "doc": "المضخات عالية الضغط والهيدروليكا"
+       "doc": "المضخات عالية الضغط والهيدروليكا",
+       "source_unheld": true
       },
       {
        "n": 202,
@@ -43758,11 +43793,12 @@ window.SERIES = {
        "doc": "هندسة مآخذ مياه البحر"
       },
       {
-       "n": 208,
+       "n": null,
        "title": "أجهزة استرجاع الطاقة",
        "topic": "dsvv208",
        "n_verified": false,
-       "doc": "أجهزة استرجاع الطاقة"
+       "doc": "أجهزة استرجاع الطاقة",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv207",
@@ -44111,25 +44147,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 213,
+       "n": null,
        "title": "الطاقة والاقتصاد",
        "topic": "dsvv213",
        "n_verified": false,
-       "doc": "الطاقة والاقتصاد"
+       "doc": "الطاقة والاقتصاد",
+       "source_unheld": true
       },
       {
-       "n": 207,
+       "n": null,
        "title": "المضخات عالية الضغط والهيدروليكا",
        "topic": "dsvv207",
        "n_verified": false,
-       "doc": "المضخات عالية الضغط والهيدروليكا"
+       "doc": "المضخات عالية الضغط والهيدروليكا",
+       "source_unheld": true
       },
       {
-       "n": 208,
+       "n": null,
        "title": "أجهزة استرجاع الطاقة",
        "topic": "dsvv208",
        "n_verified": false,
-       "doc": "أجهزة استرجاع الطاقة"
+       "doc": "أجهزة استرجاع الطاقة",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv213",
@@ -44389,11 +44428,12 @@ window.SERIES = {
        "doc": "مراقبة أداء التناضح العكسي"
       },
       {
-       "n": 301,
+       "n": null,
        "title": "تشغيل المحطة",
        "topic": "dsvv301",
        "n_verified": false,
-       "doc": "تشغيل المحطة"
+       "doc": "تشغيل المحطة",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv302",
@@ -44660,18 +44700,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 303,
+       "n": null,
        "title": "تلوث الأغشية والترسبات",
        "topic": "dsvv303",
        "n_verified": false,
-       "doc": "تلوث الأغشية والترسبات"
+       "doc": "تلوث الأغشية والترسبات",
+       "source_unheld": true
       },
       {
-       "n": 304,
+       "n": null,
        "title": "التنظيف الكيميائي في الموقع",
        "topic": "dsvv304",
        "n_verified": false,
-       "doc": "التنظيف الكيميائي في الموقع"
+       "doc": "التنظيف الكيميائي في الموقع",
+       "source_unheld": true
       },
       {
        "n": 302,
@@ -44963,25 +45005,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 203,
+       "n": null,
        "title": "هندسة المعالجة الأولية",
        "topic": "dsvv203",
        "n_verified": false,
-       "doc": "هندسة المعالجة الأولية"
+       "doc": "هندسة المعالجة الأولية",
+       "source_unheld": true
       },
       {
-       "n": 204,
+       "n": null,
        "title": "منظومات الجرعات الكيميائية",
        "topic": "dsvv204",
        "n_verified": false,
-       "doc": "منظومات الجرعات الكيميائية"
+       "doc": "منظومات الجرعات الكيميائية",
+       "source_unheld": true
       },
       {
-       "n": 303,
+       "n": null,
        "title": "تلوث الأغشية والترسبات",
        "topic": "dsvv303",
        "n_verified": false,
-       "doc": "تلوث الأغشية والترسبات"
+       "doc": "تلوث الأغشية والترسبات",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv203",
@@ -45240,25 +45285,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 209,
+       "n": null,
        "title": "هندسة المعالجة اللاحقة",
        "topic": "dsvv209",
        "n_verified": false,
-       "doc": "هندسة المعالجة اللاحقة"
+       "doc": "هندسة المعالجة اللاحقة",
+       "source_unheld": true
       },
       {
-       "n": 204,
+       "n": null,
        "title": "منظومات الجرعات الكيميائية",
        "topic": "dsvv204",
        "n_verified": false,
-       "doc": "منظومات الجرعات الكيميائية"
+       "doc": "منظومات الجرعات الكيميائية",
+       "source_unheld": true
       },
       {
-       "n": 303,
+       "n": null,
        "title": "تلوث الأغشية والترسبات",
        "topic": "dsvv303",
        "n_verified": false,
-       "doc": "تلوث الأغشية والترسبات"
+       "doc": "تلوث الأغشية والترسبات",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv209",
@@ -45575,18 +45623,20 @@ window.SERIES = {
        "source_unheld": true
       },
       {
-       "n": 205,
+       "n": null,
        "title": "هندسة الأغشية",
        "topic": "dsvv205",
        "n_verified": false,
-       "doc": "هندسة الأغشية"
+       "doc": "هندسة الأغشية",
+       "source_unheld": true
       },
       {
-       "n": 206,
+       "n": null,
        "title": "تشكيلات أنظمة SWRO",
        "topic": "dsvv206",
        "n_verified": false,
-       "doc": "تشكيلات أنظمة SWRO"
+       "doc": "تشكيلات أنظمة SWRO",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv404",
@@ -46109,25 +46159,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 307,
+       "n": null,
        "title": "القياس والتحكم",
        "topic": "dsvv307",
        "n_verified": false,
-       "doc": "القياس والتحكم"
+       "doc": "القياس والتحكم",
+       "source_unheld": true
       },
       {
-       "n": 308,
+       "n": null,
        "title": "مخططات PFD وP&ID",
        "topic": "dsvv308",
        "n_verified": false,
-       "doc": "مخططات PFD وP&ID"
+       "doc": "مخططات PFD وP&ID",
+       "source_unheld": true
       },
       {
-       "n": 306,
+       "n": null,
        "title": "استكشاف الأعطال",
        "topic": "dsvv306",
        "n_verified": false,
-       "doc": "استكشاف الأعطال"
+       "doc": "استكشاف الأعطال",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv307",
@@ -46382,18 +46435,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 309,
+       "n": null,
        "title": "هندسة الصيانة",
        "topic": "dsvv309",
        "n_verified": false,
-       "doc": "هندسة الصيانة"
+       "doc": "هندسة الصيانة",
+       "source_unheld": true
       },
       {
-       "n": 306,
+       "n": null,
        "title": "استكشاف الأعطال",
        "topic": "dsvv306",
        "n_verified": false,
-       "doc": "استكشاف الأعطال"
+       "doc": "استكشاف الأعطال",
+       "source_unheld": true
       },
       {
        "n": 302,
@@ -46657,18 +46712,20 @@ window.SERIES = {
        "source_unheld": true
       },
       {
-       "n": 106,
+       "n": null,
        "title": "نظرة عامة على تكنولوجيات التحلية",
        "topic": "dsvv106",
        "n_verified": false,
-       "doc": "نظرة عامة على تكنولوجيات التحلية"
+       "doc": "نظرة عامة على تكنولوجيات التحلية",
+       "source_unheld": true
       },
       {
-       "n": 205,
+       "n": null,
        "title": "هندسة الأغشية",
        "topic": "dsvv205",
        "n_verified": false,
-       "doc": "هندسة الأغشية"
+       "doc": "هندسة الأغشية",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv401",
@@ -47223,18 +47280,20 @@ window.SERIES = {
        "doc": "مدخل إلى هندسة المياه الجوفية"
       },
       {
-       "n": 102,
+       "n": null,
        "title": "الصخور والمعادن وأصل المسامية",
        "topic": "gwvv102",
        "n_verified": false,
-       "doc": "الصخور والمعادن وأصل المسامية"
+       "doc": "الصخور والمعادن وأصل المسامية",
+       "source_unheld": true
       },
       {
-       "n": 107,
+       "n": null,
        "title": "المسامية وأنواعها",
        "topic": "gwvv107",
        "n_verified": false,
-       "doc": "المسامية وأنواعها"
+       "doc": "المسامية وأنواعها",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv101",
@@ -47475,25 +47534,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 107,
+       "n": null,
        "title": "المسامية وأنواعها",
        "topic": "gwvv107",
        "n_verified": false,
-       "doc": "المسامية وأنواعها"
+       "doc": "المسامية وأنواعها",
+       "source_unheld": true
       },
       {
-       "n": 108,
+       "n": null,
        "title": "النفاذية والتوصيل الهيدروليكي",
        "topic": "gwvv108",
        "n_verified": false,
-       "doc": "النفاذية والتوصيل الهيدروليكي"
+       "doc": "النفاذية والتوصيل الهيدروليكي",
+       "source_unheld": true
       },
       {
-       "n": 112,
+       "n": null,
        "title": "السريان: دارسي والسرعة الفعلية",
        "topic": "gwvv112",
        "n_verified": false,
-       "doc": "السريان: دارسي والسرعة الفعلية"
+       "doc": "السريان: دارسي والسرعة الفعلية",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv107",
@@ -47760,25 +47822,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 111,
+       "n": null,
        "title": "الهيد والضاغط والسطح البيزومتري",
        "topic": "gwvv111",
        "n_verified": false,
-       "doc": "الهيد والضاغط والسطح البيزومتري"
+       "doc": "الهيد والضاغط والسطح البيزومتري",
+       "source_unheld": true
       },
       {
-       "n": 110,
+       "n": null,
        "title": "أنواع الخزانات الجوفية",
        "topic": "gwvv110",
        "n_verified": false,
-       "doc": "أنواع الخزانات الجوفية"
+       "doc": "أنواع الخزانات الجوفية",
+       "source_unheld": true
       },
       {
-       "n": 113,
+       "n": null,
        "title": "معادلات السريان والظروف الحدية",
        "topic": "gwvv113",
        "n_verified": false,
-       "doc": "معادلات السريان والظروف الحدية"
+       "doc": "معادلات السريان والظروف الحدية",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv111",
@@ -48037,25 +48102,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 112,
+       "n": null,
        "title": "السريان: دارسي والسرعة الفعلية",
        "topic": "gwvv112",
        "n_verified": false,
-       "doc": "السريان: دارسي والسرعة الفعلية"
+       "doc": "السريان: دارسي والسرعة الفعلية",
+       "source_unheld": true
       },
       {
-       "n": 108,
+       "n": null,
        "title": "النفاذية والتوصيل الهيدروليكي",
        "topic": "gwvv108",
        "n_verified": false,
-       "doc": "النفاذية والتوصيل الهيدروليكي"
+       "doc": "النفاذية والتوصيل الهيدروليكي",
+       "source_unheld": true
       },
       {
-       "n": 113,
+       "n": null,
        "title": "معادلات السريان والظروف الحدية",
        "topic": "gwvv113",
        "n_verified": false,
-       "doc": "معادلات السريان والظروف الحدية"
+       "doc": "معادلات السريان والظروف الحدية",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv112",
@@ -48330,18 +48398,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 114,
+       "n": null,
        "title": "التغذية والتفريغ والينابيع",
        "topic": "gwvv114",
        "n_verified": false,
-       "doc": "التغذية والتفريغ والينابيع"
+       "doc": "التغذية والتفريغ والينابيع",
+       "source_unheld": true
       },
       {
-       "n": 105,
+       "n": null,
        "title": "الدورة الهيدرولوجية والميزان المائي",
        "topic": "gwvv105",
        "n_verified": false,
-       "doc": "الدورة الهيدرولوجية والميزان المائي"
+       "doc": "الدورة الهيدرولوجية والميزان المائي",
+       "source_unheld": true
       },
       {
        "n": 101,
@@ -48611,25 +48681,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 109,
+       "n": null,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
        "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين"
+       "doc": "الناقلية ومعاملات التخزين",
+       "source_unheld": true
       },
       {
-       "n": 112,
+       "n": null,
        "title": "السريان: دارسي والسرعة الفعلية",
        "topic": "gwvv112",
        "n_verified": false,
-       "doc": "السريان: دارسي والسرعة الفعلية"
+       "doc": "السريان: دارسي والسرعة الفعلية",
+       "source_unheld": true
       },
       {
-       "n": 111,
+       "n": null,
        "title": "الهيد والضاغط والسطح البيزومتري",
        "topic": "gwvv111",
        "n_verified": false,
-       "doc": "الهيد والضاغط والسطح البيزومتري"
+       "doc": "الهيد والضاغط والسطح البيزومتري",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv109",
@@ -48872,25 +48945,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 116,
+       "n": null,
        "title": "الرياضيات والوحدات والتحليل الإحصائي",
        "topic": "gwvv116",
        "n_verified": false,
-       "doc": "الرياضيات والوحدات والتحليل الإحصائي"
+       "doc": "الرياضيات والوحدات والتحليل الإحصائي",
+       "source_unheld": true
       },
       {
-       "n": 109,
+       "n": null,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
        "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين"
+       "doc": "الناقلية ومعاملات التخزين",
+       "source_unheld": true
       },
       {
-       "n": 109,
+       "n": null,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
        "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين"
+       "doc": "الناقلية ومعاملات التخزين",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv116",
@@ -49107,25 +49183,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 109,
+       "n": null,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
        "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين"
+       "doc": "الناقلية ومعاملات التخزين",
+       "source_unheld": true
       },
       {
-       "n": 116,
+       "n": null,
        "title": "الرياضيات والوحدات والتحليل الإحصائي",
        "topic": "gwvv116",
        "n_verified": false,
-       "doc": "الرياضيات والوحدات والتحليل الإحصائي"
+       "doc": "الرياضيات والوحدات والتحليل الإحصائي",
+       "source_unheld": true
       },
       {
-       "n": 113,
+       "n": null,
        "title": "معادلات السريان والظروف الحدية",
        "topic": "gwvv113",
        "n_verified": false,
-       "doc": "معادلات السريان والظروف الحدية"
+       "doc": "معادلات السريان والظروف الحدية",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv109",
@@ -49354,25 +49433,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 112,
+       "n": null,
        "title": "السريان: دارسي والسرعة الفعلية",
        "topic": "gwvv112",
        "n_verified": false,
-       "doc": "السريان: دارسي والسرعة الفعلية"
+       "doc": "السريان: دارسي والسرعة الفعلية",
+       "source_unheld": true
       },
       {
-       "n": 109,
+       "n": null,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
        "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين"
+       "doc": "الناقلية ومعاملات التخزين",
+       "source_unheld": true
       },
       {
-       "n": 111,
+       "n": null,
        "title": "الهيد والضاغط والسطح البيزومتري",
        "topic": "gwvv111",
        "n_verified": false,
-       "doc": "الهيد والضاغط والسطح البيزومتري"
+       "doc": "الهيد والضاغط والسطح البيزومتري",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv112",
@@ -49611,25 +49693,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 113,
+       "n": null,
        "title": "معادلات السريان والظروف الحدية",
        "topic": "gwvv113",
        "n_verified": false,
-       "doc": "معادلات السريان والظروف الحدية"
+       "doc": "معادلات السريان والظروف الحدية",
+       "source_unheld": true
       },
       {
-       "n": 116,
+       "n": null,
        "title": "الرياضيات والوحدات والتحليل الإحصائي",
        "topic": "gwvv116",
        "n_verified": false,
-       "doc": "الرياضيات والوحدات والتحليل الإحصائي"
+       "doc": "الرياضيات والوحدات والتحليل الإحصائي",
+       "source_unheld": true
       },
       {
-       "n": 109,
+       "n": null,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
        "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين"
+       "doc": "الناقلية ومعاملات التخزين",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv113",
@@ -49888,25 +49973,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 104,
+       "n": null,
        "title": "جيولوجيا مصر الإقليمية والخزانات الجوفية",
        "topic": "gwvv104",
        "n_verified": false,
-       "doc": "جيولوجيا مصر الإقليمية والخزانات الجوفية"
+       "doc": "جيولوجيا مصر الإقليمية والخزانات الجوفية",
+       "source_unheld": true
       },
       {
-       "n": 211,
+       "n": null,
        "title": "أخذ العينات وتحليل المياه",
        "topic": "gwvv211",
        "n_verified": false,
-       "doc": "أخذ العينات وتحليل المياه"
+       "doc": "أخذ العينات وتحليل المياه",
+       "source_unheld": true
       },
       {
-       "n": 114,
+       "n": null,
        "title": "التغذية والتفريغ والينابيع",
        "topic": "gwvv114",
        "n_verified": false,
-       "doc": "التغذية والتفريغ والينابيع"
+       "doc": "التغذية والتفريغ والينابيع",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv104",
@@ -50157,18 +50245,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 114,
+       "n": null,
        "title": "التغذية والتفريغ والينابيع",
        "topic": "gwvv114",
        "n_verified": false,
-       "doc": "التغذية والتفريغ والينابيع"
+       "doc": "التغذية والتفريغ والينابيع",
+       "source_unheld": true
       },
       {
-       "n": 105,
+       "n": null,
        "title": "الدورة الهيدرولوجية والميزان المائي",
        "topic": "gwvv105",
        "n_verified": false,
-       "doc": "الدورة الهيدرولوجية والميزان المائي"
+       "doc": "الدورة الهيدرولوجية والميزان المائي",
+       "source_unheld": true
       },
       {
        "n": 101,
@@ -50422,25 +50512,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 211,
+       "n": null,
        "title": "أخذ العينات وتحليل المياه",
        "topic": "gwvv211",
        "n_verified": false,
-       "doc": "أخذ العينات وتحليل المياه"
+       "doc": "أخذ العينات وتحليل المياه",
+       "source_unheld": true
       },
       {
-       "n": 215,
+       "n": null,
        "title": "حالة الفن وفجوات البحث",
        "topic": "gwvv215",
        "n_verified": false,
-       "doc": "حالة الفن وفجوات البحث"
+       "doc": "حالة الفن وفجوات البحث",
+       "source_unheld": true
       },
       {
-       "n": 105,
+       "n": null,
        "title": "الدورة الهيدرولوجية والميزان المائي",
        "topic": "gwvv105",
        "n_verified": false,
-       "doc": "الدورة الهيدرولوجية والميزان المائي"
+       "doc": "الدورة الهيدرولوجية والميزان المائي",
+       "source_unheld": true
       }
      ],
      "topic": "gwvv211",
@@ -50705,6 +50798,7 @@ window.SERIES = {
       {
        "n": 38,
        "title": "HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — الجدول 4.1، ص26",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -51314,6 +51408,7 @@ window.SERIES = {
       {
        "n": 71,
        "title": "USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» — ص80",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -51624,6 +51719,7 @@ window.SERIES = {
       {
        "n": 38,
        "title": "HEC-22 4th ed — الفصل 4 «Urban Hydrologic Procedures» — ص27–28",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -52806,12 +52902,14 @@ window.SERIES = {
       {
        "n": 38,
        "title": "HEC-22 4th ed — الفصل 7 «Inlet Design» — الجدول 7.2، ص90",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 111,
        "title": "HEC-23 Vol 1 — الفصل 8 «Bridge and Abutment Scour» — ص8.1–8.20",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -53101,6 +53199,7 @@ window.SERIES = {
       {
        "n": 71,
        "title": "USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.4 — ص80",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -53442,6 +53541,7 @@ window.SERIES = {
       {
        "n": 71,
        "title": "USGS TM 4-A3 — الفصل 3 «Describing Uncertainty» §3.5 — ص72",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -55693,6 +55793,7 @@ window.SERIES = {
       {
        "n": 71,
        "title": "USGS TM 4-A3 «Statistical Methods in Water Resources» — الفصل 3 «Describing Uncertainty» — من ص57 إلى ص58",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -56081,6 +56182,7 @@ window.SERIES = {
       {
        "n": 38,
        "title": "HEC-22 Urban Drainage Design (4th ed., 2024) — الفصل 4 «Urban Hydrologic Procedures» — من ص25 إلى ص28",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -56716,6 +56818,7 @@ window.SERIES = {
       {
        "n": 111,
        "title": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed., 2009) — الفصل 8 «Other Countermeasures and Case Histories of Performance» — من ص8.1 إلى ص8.20",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -57155,25 +57258,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       },
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv101",
@@ -57398,25 +57504,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       },
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv101",
@@ -57659,25 +57768,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       },
       {
-       "n": 108,
+       "n": null,
        "title": "التدفق في الوسط المسامي",
        "topic": "wsgv108",
        "n_verified": false,
-       "doc": "التدفق في الوسط المسامي"
+       "doc": "التدفق في الوسط المسامي",
+       "source_unheld": true
       },
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv110",
@@ -57912,25 +58024,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       },
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv110",
@@ -58157,25 +58272,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       },
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv110",
@@ -58426,25 +58544,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 109,
+       "n": null,
        "title": "الهيدرولوجيا الإحصائية",
        "topic": "wsgv109",
        "n_verified": false,
-       "doc": "الهيدرولوجيا الإحصائية"
+       "doc": "الهيدرولوجيا الإحصائية",
+       "source_unheld": true
       },
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv109",
@@ -58699,25 +58820,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       },
       {
-       "n": 109,
+       "n": null,
        "title": "الهيدرولوجيا الإحصائية",
        "topic": "wsgv109",
        "n_verified": false,
-       "doc": "الهيدرولوجيا الإحصائية"
+       "doc": "الهيدرولوجيا الإحصائية",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv110",
@@ -58984,25 +59108,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       },
       {
-       "n": 107,
+       "n": null,
        "title": "السريان في القنوات والفتحات",
        "topic": "wsgv107",
        "n_verified": false,
-       "doc": "السريان في القنوات والفتحات"
+       "doc": "السريان في القنوات والفتحات",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv110",
@@ -59257,25 +59384,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       },
       {
-       "n": 110,
+       "n": null,
        "title": "المطر والجريان",
        "topic": "wsgv110",
        "n_verified": false,
-       "doc": "المطر والجريان"
+       "doc": "المطر والجريان",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv110",
@@ -59562,25 +59692,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       },
       {
-       "n": 116,
+       "n": null,
        "title": "الاقتصاد والكميات والبرمجيات",
        "topic": "wsgv116",
        "n_verified": false,
-       "doc": "الاقتصاد والكميات والبرمجيات"
+       "doc": "الاقتصاد والكميات والبرمجيات",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv116",
@@ -59859,25 +59992,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       },
       {
-       "n": 109,
+       "n": null,
        "title": "الهيدرولوجيا الإحصائية",
        "topic": "wsgv109",
        "n_verified": false,
-       "doc": "الهيدرولوجيا الإحصائية"
+       "doc": "الهيدرولوجيا الإحصائية",
+       "source_unheld": true
       },
       {
-       "n": 115,
+       "n": null,
        "title": "القياس وعدم اليقين",
        "topic": "wsgv115",
        "n_verified": false,
-       "doc": "القياس وعدم اليقين"
+       "doc": "القياس وعدم اليقين",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv101",
@@ -60132,25 +60268,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 101,
+       "n": null,
        "title": "الماء في الطبيعة والدورة الهيدرولوجية",
        "topic": "wsgv101",
        "n_verified": false,
-       "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
+       "doc": "الماء في الطبيعة والدورة الهيدرولوجية",
+       "source_unheld": true
       },
       {
-       "n": 114,
+       "n": null,
        "title": "كيمياء المياه",
        "topic": "wsgv114",
        "n_verified": false,
-       "doc": "كيمياء المياه"
+       "doc": "كيمياء المياه",
+       "source_unheld": true
       },
       {
-       "n": 116,
+       "n": null,
        "title": "الاقتصاد والكميات والبرمجيات",
        "topic": "wsgv116",
        "n_verified": false,
-       "doc": "الاقتصاد والكميات والبرمجيات"
+       "doc": "الاقتصاد والكميات والبرمجيات",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv101",
@@ -82189,18 +82328,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 16,
+       "n": null,
        "title": "دليل EPANET 2.2 — الفصل الثالث: المصادر الموزعة ومعادلة تصرف التسرب",
        "topic": "",
        "n_verified": false,
-       "doc": "دليل EPANET 2.2"
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       },
       {
-       "n": 17,
+       "n": null,
        "title": "دليل EPANET 2.2 — الفصل الثالث: معادلات الفقد في المواسير ومعاملات الخشونة",
        "topic": "",
        "n_verified": false,
-       "doc": "دليل EPANET 2.2"
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -82562,18 +82703,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 17,
+       "n": null,
        "title": "دليل EPANET 2.2 — الفصل الثالث: معادلات الفقد وأسس التصرف ومعاملات الخشونة",
        "topic": "",
        "n_verified": false,
-       "doc": "دليل EPANET 2.2"
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       },
       {
-       "n": 18,
+       "n": null,
        "title": "دليل EPANET 2.2 — الفصل الثالث: معامل الاحتكاك ونظام التدفق والفقد الموضعي",
        "topic": "",
        "n_verified": false,
-       "doc": "دليل EPANET 2.2"
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -82904,11 +83047,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 30,
+       "n": null,
        "title": "دليل EPANET 2.2 — الفصل الثالث: تفاعلات الكتلة والجدار ومدى معامل التفاعل الجداري",
        "topic": "",
        "n_verified": false,
-       "doc": "دليل EPANET 2.2"
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       },
       {
        "n": 31,
@@ -83266,11 +83410,12 @@ window.SERIES = {
        "source_unheld": true
       },
       {
-       "n": 26,
+       "n": null,
        "title": "دليل EPANET 2.2 — الفصل الثالث: خطوة الزمن والتحكم بالقواعد",
        "topic": "",
        "n_verified": false,
-       "doc": "دليل EPANET 2.2"
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -83554,18 +83699,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 26,
+       "n": null,
        "title": "دليل EPANET 2.2 — الفصل الثالث: أمثلة التحكم بالقواعد",
        "topic": "",
        "n_verified": false,
-       "doc": "دليل EPANET 2.2"
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       },
       {
-       "n": 27,
+       "n": null,
        "title": "دليل EPANET 2.2 — الفصل الثالث: نموذج المحاكاة الهيدروليكية بعد حالة الشبكة الأولى",
        "topic": "",
        "n_verified": false,
-       "doc": "دليل EPANET 2.2"
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -99457,11 +99604,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 20,
+       "n": null,
        "title": "FAO 26 — هدار الفيوم القياسي",
        "topic": "",
        "n_verified": false,
-       "doc": "FAO 26"
+       "doc": "FAO 26",
+       "source_unheld": true
       },
       {
        "n": 21,
@@ -112770,18 +112918,20 @@ window.SERIES = {
        "source_unheld": true
       },
       {
-       "n": 19,
+       "n": null,
        "title": "MIT 2.00AJ — Intro to Engineering Analysis (سلايدات)",
        "topic": "",
        "n_verified": false,
-       "doc": "MIT 2.00AJ"
+       "doc": "MIT 2.00AJ",
+       "source_unheld": true
       },
       {
-       "n": 11,
+       "n": null,
        "title": "NASA SE Handbook — ⁦§2.4⁩ و⁦§4.1⁩–⁦§4.4⁩",
        "topic": "",
        "n_verified": false,
-       "doc": "NASA SE Handbook"
+       "doc": "NASA SE Handbook",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -114922,11 +115072,12 @@ window.SERIES = {
        "source_unheld": true
       },
       {
-       "n": 10,
+       "n": null,
        "title": "Paul's Online Math Notes — ⁦§5.6⁩ (تعريف التكامل المحدد)",
        "topic": "",
        "n_verified": false,
-       "doc": "Paul's Online Math Notes"
+       "doc": "Paul's Online Math Notes",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -115289,18 +115440,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 11,
+       "n": null,
        "title": "Paul's Online Math Notes — ⁦§1.1⁩ (التعريفات والرتبة والشروط)",
        "topic": "",
        "n_verified": false,
-       "doc": "Paul's Online Math Notes"
+       "doc": "Paul's Online Math Notes",
+       "source_unheld": true
       },
       {
-       "n": 13,
+       "n": null,
        "title": "Paul's Online Math Notes — ⁦§1.2⁩ (حقل الاتجاهات)",
        "topic": "",
        "n_verified": false,
-       "doc": "Paul's Online Math Notes"
+       "doc": "Paul's Online Math Notes",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -116086,18 +116239,20 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 17,
+       "n": null,
        "title": "Paul's Online Math Notes — ⁦§13.2⁩ و⁦§13.3⁩ (المشتقات الجزئية وتفسيرها)",
        "topic": "",
        "n_verified": false,
-       "doc": "Paul's Online Math Notes"
+       "doc": "Paul's Online Math Notes",
+       "source_unheld": true
       },
       {
-       "n": 19,
+       "n": null,
        "title": "Paul's Online Math Notes — ⁦§13.4⁩ (الرتب الأعلى وكلايرو)",
        "topic": "",
        "n_verified": false,
-       "doc": "Paul's Online Math Notes"
+       "doc": "Paul's Online Math Notes",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -136169,6 +136324,7 @@ window.SERIES = {
       {
        "n": 93,
        "title": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4 (ص4-4: جدول المعايير ومعامل أمان الانزلاق)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -138914,6 +139070,7 @@ window.SERIES = {
       {
        "n": 93,
        "title": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل 4، ص4-3 · 4-4",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -148692,6 +148849,7 @@ window.SERIES = {
       {
        "n": 79,
        "title": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 «Geomorphic Factors and Principles»",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -149165,12 +149323,14 @@ window.SERIES = {
       {
        "n": 79,
        "title": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 §5.3 «Stream Channel Classification» (ص5.11 إلى ص5.22)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 79,
        "title": "FHWA HEC-20 — الفصل 2 «Geomorphic Factors and Principles» (ص2.1 وما بعدها)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -149921,6 +150081,7 @@ window.SERIES = {
       {
        "n": 79,
        "title": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 «Geomorphic Factors and Principles»",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -150255,12 +150416,14 @@ window.SERIES = {
       {
        "n": 107,
        "title": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» (ص44 إلى ص70)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 109,
        "title": "USGS TWRI 3-C2 Field Methods for Measurement of Fluvial Sediment — قياس الحمل النهري في الحقل",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -150800,6 +150963,7 @@ window.SERIES = {
       {
        "n": 107,
        "title": "USACE EM 1110-2-4000 — الفصل 5 «Sediment Transport Mechanics» §5-2 «Initiation of Motion for Noncohesive Particles» (ص114 إلى ص125)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -151141,12 +151305,14 @@ window.SERIES = {
       {
        "n": 107,
        "title": "USACE EM 1110-2-4000 — الفصل 5: §5-4 «Bedload Transport» · §5-5 «Suspended-Sediment Transport» · §5-6 «Suspended-Sediment Discharge» (ص128 إلى ص133)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 109,
        "title": "USGS TWRI 3-C2 — Field Methods for Measurement of Fluvial Sediment (قياس الحمل المعلق وحمل القاع في الحقل)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -151501,6 +151667,7 @@ window.SERIES = {
       {
        "n": 111,
        "title": "FHWA HEC-23 — Ch.3 §3.6 Selection of Countermeasures for Scour at Bridges",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -151849,12 +152016,14 @@ window.SERIES = {
       {
        "n": 79,
        "title": "FHWA HEC-20 — Ch.2 §2.4 Aggradation/Degradation and Sediment Continuity · §2.4.3 Factors Initiating Bed Elevation Changes (ص2.23–2.24)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 111,
        "title": "FHWA HEC-23 — Ch.3 §3.3 Meander Migration · §3.4 Countermeasures for Channel Braiding and Anabranching · §3.5 Countermeasures for Degradation and Aggradation (ص3.11–3.12)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -152381,6 +152550,7 @@ window.SERIES = {
       {
        "n": 111,
        "title": "FHWA HEC-23 — Ch.5 «Riprap Design, Filters, Failure Modes, and Alternatives»: §5.2 Riprap Design · §5.2.3 Riprap for Bridge Piers · §5.2.7 Termination Details · §5.2.8 Riprap Size, Shape, and Gradation (ص5.2–5.5)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -152762,6 +152932,7 @@ window.SERIES = {
       {
        "n": 111,
        "title": "FHWA HEC-23 — Ch.3 §3.1–3.14 Considerations for Selecting Countermeasures (اختيار الوسيلة حسب المشكلة)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -153109,6 +153280,7 @@ window.SERIES = {
       {
        "n": 111,
        "title": "FHWA HEC-23 — Ch.4 «Countermeasure Design Concepts»: §4.3.3 Scour at Transverse Structures (ص4.6–4.7) · §4.3.4 Longitudinal Structures (ص4.7) · §4.3.5 Bendways (ص4.9–4.10)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -153619,12 +153791,14 @@ window.SERIES = {
       {
        "n": 79,
        "title": "FHWA HEC-20 — Ch.4 «Analysis Procedures for Stream Instability»: §4.1–4.3 المستويات الثلاثة واحتياجات البيانات (ص4.1–4.4)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 79,
        "title": "FHWA HEC-20 — Ch.6 «Quantitative Techniques»: §6.2 Lateral Channel Stability · Meander Geometry (ص6.6–6.7)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -154135,12 +154309,14 @@ window.SERIES = {
       {
        "n": 107,
        "title": "USACE EM 1110-2-4000 — Ch.6 «Sediment Yield»: نسبة توصيل الرسوبيات ومعادلة MUSLE (ص176)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 107,
        "title": "USACE EM 1110-2-4000 — Ch.8 «Reservoir Sedimentation»: §8-1 الأهمية العالمية والوطنية وأعمار المشروعات (ص346–347)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -155157,6 +155333,7 @@ window.SERIES = {
       {
        "n": 103,
        "title": "USACE EM 1110-1-1905 — Geotechnical Design of Shallow Foundations on Soils (2025) — الفصل 4 «Site Exploration» (ص66 إلى 92)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -155685,6 +155862,7 @@ window.SERIES = {
       {
        "n": 103,
        "title": "USACE EM 1110-1-1905 — الفصل 3 «Soil Properties» — جدول 3-6 الكثافة النسبية وزاوية الاحتكاك (ص34) والبند 3-5c (ص35)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -156212,6 +156390,7 @@ window.SERIES = {
       {
        "n": 103,
        "title": "USACE EM 1110-1-1905 — Geotechnical Design of Shallow Foundations on Soils (2025) — الفصل 6 «Stress Distribution» (ص123 إلى 145)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -158008,6 +158187,7 @@ window.SERIES = {
       {
        "n": 103,
        "title": "USACE EM 1110-1-1905 (2025) — الفصل 7 الهبوط: حدود ضغط التأسيس ومكوّنات الهبوط (ص146)، واختبارات التصلد والفرق بين اختبارات الاختراق والتشكل (ص148)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -158394,6 +158574,7 @@ window.SERIES = {
       {
        "n": 110,
        "title": "USACE EM 1110-2-1902 (2003) — Slope Stability: جدول معاملات الأمان الأدنى وحالات التحليل (ص3-2)، السدود القائمة وطرق التحليل (ص3-3)، والتحقق من نتائج التحليل (ص4-2)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -158822,6 +159003,7 @@ window.SERIES = {
       {
        "n": 105,
        "title": "USACE EM 1110-2-2504 (1994) — Design of Sheet Pile Walls: اعتبارات عامة (ص2-1)، أنماط الانهيار والبيانات الأولية (ص5-1)، معامل تخفيض المقاومة (ص5-3)، وجدول معاملات الأمان لعمق الدفن (ص5-5)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -160534,6 +160716,7 @@ window.SERIES = {
       {
        "n": 103,
        "title": "USACE EM 1110-1-1905 (2025) — معايير التصميم والهبوط والميل (ص16)، وقدرة التحمل: المعادلة الأساسية (ص104) والمصححة والطريقتين (ص105)، وتعريفات معاملات التصحيح (ص106)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -161076,12 +161259,14 @@ window.SERIES = {
       {
        "n": 105,
        "title": "USACE EM 1110-2-2504 (1994) — الفصل 3 تحليل تفاعل التربة والمنشأ: معاملات المقاومة والتربة الخشنة والناعمة (ص3-2)، وجدول خواص التربة الحبيبية (ص3-3)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 103,
        "title": "USACE EM 1110-1-1905 (2025) — الفصل 6 توزيع الإجهادات: صلابة الأساس والشكل ونوع التوزيع (ص128)، وعمق التأثير وتداخل الأساسات (ص130)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -161627,6 +161812,7 @@ window.SERIES = {
       {
        "n": 101,
        "title": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 (ص12–13) والبند 3-2 (ص15) والملحق هـ جدول هـ-3 (ص94)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -162098,6 +162284,7 @@ window.SERIES = {
       {
        "n": 101,
        "title": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 §3-3 (ص21–22)، الفصل 4 §4-1 (ص30)، الفصل 5 §5-2 (ص35)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -162547,6 +162734,7 @@ window.SERIES = {
       {
        "n": 101,
        "title": "USACE EM 1110-2-2104 Strength Design for Reinforced Concrete Hydraulic Structures (2023) — الفصل 3 §3-4 و§3-6 (ص26)، والفصل 2 §2-6 و§2-9 (ص7)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -163019,6 +163207,7 @@ window.SERIES = {
       {
        "n": 93,
        "title": "USACE EM 1110-2-2200 Gravity Dam Design (1995) — الفصل السابع: الفواصل ووصلات الماء (ص7-1)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -163706,6 +163895,7 @@ window.SERIES = {
       {
        "n": 93,
        "title": "USACE EM 1110-2-2200 (1995) — Gravity Dam Design: النطاق (ص1-1)، حالات التحميل الأساسية (ص4-1)، جدول معايير الثبات والإجهادات (ص4-4)، خواص الخرسانة للتصميم (ص3-1)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -164394,6 +164584,7 @@ window.SERIES = {
       {
        "n": 101,
        "title": "USACE EM 1110-2-2104 (2023) — الفصل 2 تفاصيل التسليح: الجودة والتثبيت والخطافات (ص4)، والتباعد والغطاء الخرساني وجدوله (ص5)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -164844,6 +165035,7 @@ window.SERIES = {
       {
        "n": 103,
        "title": "USACE EM 1110-1-1905 (2025) — الفصل 12 مراقبة أعمال الحفر والاختبار والتوثيق: إدارة الجودة والمسؤوليات (ص261)، الزيارات والمراجعة واختبار سطح التأسيس (ص262)، وبنود المراقبة الخمسة (ص263)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -165269,7 +165461,8 @@ window.SERIES = {
        "n": 136,
        "title": "PY4E الفصل الأول — العتاد، المترجم والمصرف، أنماط البرامج",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -168825,7 +169018,8 @@ window.SERIES = {
        "n": 51,
        "title": "EPA SWMM 5.2 User's Manual — الفصل 1 القدرات والتطبيقات — ص15 إلى ص16",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -169161,7 +169355,8 @@ window.SERIES = {
        "n": 141,
        "title": "Aquaveo HY-8 Quick Start — بيانات المسألة والتطبيق وعرض النتايج",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -169701,7 +169896,8 @@ window.SERIES = {
        "n": 52,
        "title": "MODFLOW 6 User Guide — الفصل 1 ص1–7 والفصل 2 ص2–1",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -170033,7 +170229,8 @@ window.SERIES = {
        "n": 40,
        "title": "EPA EPANET 2.2 User Manual — §3.1 «Physical Components» ص15 إلى ص19 · الفصل 9 ص82 · الفصل 13 ص108",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -170536,7 +170733,8 @@ window.SERIES = {
        "n": 213,
        "title": "VA BIM Standard «VA BIM Manual V 2.0» (Rev. November 1, 2023) — §1.3.3 خطة تنفيذ BIM · §1.4 مسؤوليات مدير النموذج · §2.9 الأصل الجغرافي · §2.10 فحص النماذج · §2.13 المساحات والإحالات. الوثيقة بلا ترقيم مطبوع، فالإحالة بالقسم ورقم صفحة PDF",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -171584,7 +171782,8 @@ window.SERIES = {
        "n": 221,
        "title": "توثيق Python 3.15.2 (وحدة csv) وتوثيق openpyxl 3.1.3 (Tutorial) — طبعة PDF داخلية، 20 صفحة، 362,611 بايت",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -171925,7 +172124,8 @@ window.SERIES = {
        "n": 222,
        "title": "توثيق SciPy v1.18.0 — integrate · interpolate · linalg · optimize — طبعة PDF داخلية، 33 صفحة، 732,630 بايت",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -172254,12 +172454,14 @@ window.SERIES = {
       {
        "n": 71,
        "title": "USGS TM 4-A3 «Statistical Methods in Water Resources» — الفصل 2 تحليل بياني للبيانات — ص31",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
       {
        "n": 71,
        "title": "USGS TM 4-A3 — الفصل 3 وصف عدم اليقين — ص59",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       },
@@ -172267,13 +172469,15 @@ window.SERIES = {
        "n": 51,
        "title": "EPA SWMM 5.2 User's Manual — الفصل 9 عرض النتائج — ص161",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       },
       {
        "n": 272,
        "title": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25 (الاحتمال السنوي للزيادة وBulletin 17B)",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -172758,6 +172962,7 @@ window.SERIES = {
       {
        "n": 52,
        "title": "USGS TM 6-A55 MODFLOW 6 — الفصل 2 صياغة معادلة الفروق المحدودة — ص2–1",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -173093,13 +173298,15 @@ window.SERIES = {
        "n": 53,
        "title": "QGIS Desktop 3.44 User Guide — الفصل 18 تخطيط الخرائط — ص747 إلى ص748",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       },
       {
        "n": 51,
        "title": "EPA SWMM 5.2 User's Manual — الفصل 10 الطباعة والنسخ — ص187",
        "topic": "",
-       "n_verified": true
+       "n_verified": true,
+       "source_verified": true
       }
      ],
      "topic": "",
@@ -174400,6 +174607,7 @@ window.SERIES = {
       {
        "n": 52,
        "title": "USGS TM 6-A55 MODFLOW 6 — الفصل 1 معلومات لمستخدمي MODFLOW الحاليين — ص1–7",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -174805,6 +175013,7 @@ window.SERIES = {
       {
        "n": 52,
        "title": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» (ص2-1 إلى ص2-20)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -176180,6 +176389,7 @@ window.SERIES = {
       {
        "n": 107,
        "title": "USACE EM 1110-2-4000 «Sedimentation Investigations of Rivers and Reservoirs» (2025) — الفصل 9 «Sediment Modeling» (ص495 إلى ص571)",
+       "source_verified": true,
        "topic": "",
        "n_verified": true
       }
@@ -177703,11 +177913,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 48,
+       "n": null,
        "title": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 (ملكية عامة أمريكية) — §3.3.2 و§3.3.3 و§3.4.1",
        "topic": "",
        "n_verified": false,
-       "doc": "NIST SP 1108r4"
+       "doc": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 (ملكية عامة أمريكية) — §3.3.2 و§3.3.3 و§3.4.1",
+       "document_held_no_code": true
       }
      ],
      "topic": "",
@@ -178557,11 +178768,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 48,
+       "n": null,
        "title": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0) — §3 Results، ص12",
        "topic": "",
        "n_verified": false,
-       "doc": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0)"
+       "doc": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0) — §3 Results، ص12",
+       "document_held_no_code": true
       }
      ],
      "topic": "",
@@ -181547,11 +181759,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 48,
+       "n": null,
        "title": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص14",
        "topic": "",
        "n_verified": false,
-       "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية)"
+       "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص14",
+       "document_held_no_code": true
       }
      ],
      "topic": "",
@@ -182662,11 +182875,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 51,
+       "n": null,
        "title": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص135 و141",
        "topic": "",
        "n_verified": false,
-       "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية)"
+       "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص135 و141",
+       "document_held_no_code": true
       }
      ],
      "topic": "",
@@ -183007,11 +183221,12 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 52,
+       "n": null,
        "title": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص95–96",
        "topic": "",
        "n_verified": false,
-       "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية)"
+       "doc": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) (ملكية عامة أمريكية) — ص95–96",
+       "document_held_no_code": true
       }
      ],
      "topic": "",

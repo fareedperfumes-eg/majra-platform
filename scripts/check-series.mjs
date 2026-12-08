@@ -388,7 +388,12 @@ for (const s of seasons) {
         else if (!String(m.doc || "").trim()) docUncheckable++;
         else if (!sharesToken(m.doc, MANIFEST_INFO.docs.get(String(m.n)) || "")) docMismatch.push(`${tag}|${m.n}|${String(m.doc).replace(/\s+/g, " ").trim().slice(0, 80).trim()}`);
       }
-      else ok(m.source_unheld === true && !!String(m.doc || "").trim(), `${tag}: مادة «${String(m.title).slice(0, 40)}» بلا رقم — لازم source_unheld ومعاها doc`);
+      // مادة بلا رقم مش معناها وثيقة مش موجودة. الوثيقة ممكن تكون عندنا ومقروءة،
+      // والرقم بس هو اللي مش معروف — دي document_held_no_code، وليست source_unheld.
+      else ok(
+        (m.source_unheld === true || m.document_held_no_code === true) && !!String(m.doc || "").trim(),
+        `${tag}: مادة «${String(m.title).slice(0, 40)}» بلا رقم — لازم source_unheld أو document_held_no_code ومعاها doc`,
+      );
     }
 
     const terms = (ep.transcript ?? []).find((b) => b.t === "ul")?.items ?? [];
@@ -487,7 +492,8 @@ for (const s of seasons) {
       const hasPageNum = /ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src);
       // إشارتين متسجلتين لنفس الحالة: source_unheld (وثيقة مش عندنا) أو n_verified:false
       // (الرقم مش بيتحقق منه على وثيقة). الاتنين معناهم إن الصفحة مش تحت إيدنا.
-      const onUnheld = (ep.material ?? []).some((m) => String(m.n) === String(locCode) && (m.source_unheld === true || m.n_verified === false));
+      // الوثيقة اللي عندنا ومقروءة (document_held_no_code) مابتتحسبش «مش عندنا»: صفحتها مقروءة فعلًا.
+      const onUnheld = (ep.material ?? []).some((m) => String(m.n) === String(locCode) && m.document_held_no_code !== true && (m.source_unheld === true || m.n_verified === false));
       if (onUnheld && hasPageNum) fails.push(`${tag}: صف ${x.v} فيه رقم صفحة على مصدر مش عندنا (${locCode}) — رقم على وثيقة مش موجودة أسوأ من مفيش رقم`);
       else if (onUnheld) blocked.push(`${tag}: صف ${x.v} محجوب على مصدر مش عندنا (${locCode})`);
       else ok(namedLocator || hasPageNum, `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);

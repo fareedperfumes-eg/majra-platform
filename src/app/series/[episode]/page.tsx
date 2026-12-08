@@ -387,10 +387,12 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <ul className="mt-2 space-y-1 text-[12px] text-muted">
             {ep.material.map((m) => (
               <li key={`${m.n ?? m.doc ?? m.title}`}>
-                {m.n != null && m.n_verified === true ? (
+                {m.n != null && m.source_verified === true ? (
                   <span className="font-mono text-[10px]" dir="ltr">#{m.n}</span>
                 ) : m.doc ? (
                   <span className="text-[10px] text-muted" dir="rtl">{m.doc}</span>
+                ) : m.n != null ? (
+                  <span className="text-[10px] text-muted">رقم الصفحة مش متحقق — مش معروض</span>
                 ) : (
                   <span className="text-[10px] text-muted">وثيقة غير متاحة</span>
                 )}{" "}

@@ -19,11 +19,12 @@
   ],
   "material": [
     {
-      "n": 48,
+      "n": null,
       "title": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0) — §3 Results، ص12",
       "topic": "",
       "n_verified": false,
-      "doc": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0)"
+      "doc": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 (CC BY 4.0) — §3 Results، ص12",
+      "document_held_no_code": true
     }
   ],
   "topic": "",

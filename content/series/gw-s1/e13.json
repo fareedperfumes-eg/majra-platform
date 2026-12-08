@@ -18,25 +18,28 @@
   ],
   "material": [
     {
-      "n": 211,
+      "n": null,
       "title": "أخذ العينات وتحليل المياه",
       "topic": "gwvv211",
       "n_verified": false,
-      "doc": "أخذ العينات وتحليل المياه"
+      "doc": "أخذ العينات وتحليل المياه",
+      "source_unheld": true
     },
     {
-      "n": 215,
+      "n": null,
       "title": "حالة الفن وفجوات البحث",
       "topic": "gwvv215",
       "n_verified": false,
-      "doc": "حالة الفن وفجوات البحث"
+      "doc": "حالة الفن وفجوات البحث",
+      "source_unheld": true
     },
     {
-      "n": 105,
+      "n": null,
       "title": "الدورة الهيدرولوجية والميزان المائي",
       "topic": "gwvv105",
       "n_verified": false,
-      "doc": "الدورة الهيدرولوجية والميزان المائي"
+      "doc": "الدورة الهيدرولوجية والميزان المائي",
+      "source_unheld": true
     }
   ],
   "topic": "gwvv211",
