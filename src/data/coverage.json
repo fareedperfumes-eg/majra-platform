@@ -1,6 +1,6 @@
 {
  "covered": 426,
- "partial": 17,
+ "partial": 16,
  "total": 470,
  "percent": 91,
  "dedicated": 360,
@@ -8,7 +8,7 @@
  "wideCovered": 454,
  "percentWide": 97,
  "partialDeclaredBoundary": 0,
- "partialSourceNotHeld": 27,
+ "partialSourceNotHeld": 28,
  "basis": "الرقم المعتمد = الحكم المكتوب في الحلقات (part: true = جزئية). الحلقة المخصّصة مؤشر وجود، مش تغطية.",
  "episodes": 418,
  "referred": 2,

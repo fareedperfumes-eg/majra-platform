@@ -15,30 +15,41 @@
    "code": "13-21",
    "title": "تصميم محطة رفع تعليمية متكاملة",
    "part": true,
-   "part_status": "missing_work",
-   "part_status": "missing_work"
+   "part_status": "source_not_held"
   }
  ],
  "material": [
   {
    "n": 15,
    "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٢: الرفع الديناميكي الكلي",
-   "topic": ""
+   "topic": "",
+   "n_verified": false,
+   "doc": "الكود المصري — الروافع (مياه الشرب)",
+   "source_unheld": true
   },
   {
    "n": 28,
    "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٩: نقطة التشغيل",
-   "topic": ""
+   "topic": "",
+   "n_verified": false,
+   "doc": "الكود المصري — الروافع (مياه الشرب)",
+   "source_unheld": true
   },
   {
    "n": 53,
    "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١٦: البيارة",
-   "topic": ""
+   "topic": "",
+   "n_verified": false,
+   "doc": "الكود المصري — الروافع (مياه الشرب)",
+   "source_unheld": true
   },
   {
    "n": 99,
    "title": "الكود المصري — الروافع (مياه الشرب) — البند ٣-٢-٤: لوحات التوزيع",
-   "topic": ""
+   "topic": "",
+   "n_verified": false,
+   "doc": "الكود المصري — الروافع (مياه الشرب)",
+   "source_unheld": true
   }
  ],
  "topic": "",
