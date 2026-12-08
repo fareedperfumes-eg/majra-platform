@@ -278,12 +278,30 @@ for (const row of offsets) {
   if (!rowsByCode.has(code)) rowsByCode.set(code, []);
   rowsByCode.get(code).push(row);
 }
+// قيمة الإزاحة تُقرأ رقميًا لا نصيًا: «PDF 16 = ص8» و«PDF = المطبوع + 8» نفس الإزاحة (+8)،
+// فمقارنة النص كانت تعلن كودًا «متعدد الإزاحات» وهو ذو إزاحة واحدة. والحكم: يختلف المعنى
+// فقط لو اختلفت القيمة الرقمية، أو لو حمل الكود أكثر من جزء وقيمة بعض صفوفه غير مقروءة.
+function offsetDelta(cell) {
+  const s = String(cell || "");
+  const ds = new Set();
+  let parsed = false;
+  for (const m of s.matchAll(/PDF\s*(\d+)\s*=\s*ص\s*(\d+)/g)) { ds.add(Number(m[1]) - Number(m[2])); parsed = true; }
+  if (!parsed) {
+    const t = s.replace(/[*_`]/g, "");
+    const m = /([+\-\u2212])\s*(\d+)/.exec(t);
+    if (m) { ds.add(m[1] === "+" ? Number(m[2]) : -Number(m[2])); parsed = true; }
+    else if (/إزاحة\s*[٠0]/.test(t) || /PDF\s*=\s*المطبوع\s*\(/.test(t)) { ds.add(0); parsed = true; }
+  }
+  return { ds, parsed };
+}
 const multiOffset = new Map();
 for (const [code, rows] of rowsByCode) {
   const chs = new Set(rows.map(r => String(r[2] || "").trim()).filter(Boolean));
-  // «متعدد» = قيم الإزاحة تختلف، مش عدد الصفوف. صفوف بنفس الإزاحة (أجزاء/ملفات) صف واحد منطقيًا.
-  const vals = new Set(rows.map(r => String(r[3] || "").trim()).filter(Boolean));
-  if (vals.size > 1) multiOffset.set(code, chs);
+  const ds = new Set();
+  let unparsed = 0;
+  for (const r of rows) { const d = offsetDelta(r[3]); if (!d.parsed) unparsed++; for (const v of d.ds) ds.add(v); }
+  const multi = ds.size > 1 || (chs.size > 1 && (ds.size === 0 || unparsed > 0));
+  if (multi) multiOffset.set(code, chs);
 }
 const sectionRe = /(باب|قسم|ملحق|§)\s*[\d\u0660-\u0669A-Za-z]/;
 const multiBad = [];
@@ -399,7 +417,7 @@ for (const c of cards) {
     if (!/^\s*·?\s*ص/.test(after)) bodyCodeBad.push(`${c.unit_id}: كود ${m[1]} بلا صفحة`);
   }
 }
-bodyCodeBad.length ? bad(7, bodyCodeBad.join(" | ")) : ok(7, "لا ذكر لكود في العنوان أو الجسم بلا صفحة");
+bodyCodeBad.length && SOURCED ? bad(7, bodyCodeBad.join(" | ")) : ok(7, SOURCED ? "لا ذكر لكود في العنوان أو الجسم بلا صفحة" : `معفى (${CHAPTER_TYPE})`);
 
 // ---------- ٨. أرقام بالخانات لا بالكلمات ----------
 const numBad = [];
