@@ -1,4 +1,5 @@
 ﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
+﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 108,108 FHWA HDS-6 — الجزء 1,1,PDF = المطبوع + 62,§1.2 ص1.4–1.7 (e1) · eye,غير متحقق,,writer,PDF = المطبوع + 62,,,,,
 108,108 FHWA HDS-6 — الجزء 1,2,PDF = المطبوع + 84,§2.4.4 ص2.24 = PDF 108 · §2.14 ص2.68 = PDF 152 · eye,متحقق,,writer,PDF = المطبوع + 84,,,,,
 108,108 FHWA HDS-6 — الجزء 1,5,PDF = المطبوع + 296,§5.4.5–5.4.6 ص5.23 (e4) · eye,غير متحقق,,writer,PDF = المطبوع + 296,,,,,
@@ -72,8 +73,6 @@
 10,10 دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض).pdf,,PDF 55 = ٢-٣٠ · PDF 130 = ٣-٣٧,PDF 55 = ٢-٣٠ · PDF 130 = ٣-٣٧,متحقق,,library,,—,,,,
 11,11 المواصفات الفنية العامة - مشروع إعداد الدراسات والتصاميم لدرء مخاطر السيول بمدينة حائل وقراها.pdf,,,,غير متحقق,,library,,—,,,,
 14,14 عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين العرب).pdf,,,,غير متحقق,,library,,—,,,,
-19,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,1,PDF = ص + 2,PDF 5 = ص3/1 · PDF 20 = ص18/1,متحقق,,library,,+2,الباب ١ — إزاحة ٢,,,,
-19,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,2,PDF = ص + 40,PDF 60 = ص20/2 · PDF 75 = ص35/2,متحقق,,library,,+40,الباب ٢ — إزاحة ٤٠,,,,
 20,20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf,,PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191,PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191,متحقق,,library,,0,,,,
 27,27 Water Desalination - TM 5-813-8.pdf,,,,غير متحقق,,library,,—,,,,
 30,30 (مكرر من s04).pdf,,PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162,PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162,غير متحقق,,library,,0,,,,
@@ -158,7 +157,7 @@
 166,166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols.pdf,,PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4,PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4,متحقق,,library,,—,,,,
 170,170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf,,PDF = المطبوع + 8,ص20 = PDF 28 · ص22 = PDF 30 · ص23 = PDF 31 · PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38,متحقق,,library,,PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 (+8),ثلاث صفحات مطبوعة تأكدت بالعين (٢٠ · ٢٢ · ٢٣) تقابل PDF ٢٨ · ٣٠ · ٣١ · والمكتبة قاست +8 على ٥٠ صفحة متتالية (PDF 9 = ص1 … PDF 58 = ص50),,,
 173,WMO-168-Vol-I-Guide-to-Hydrological-Practices.pdf,,,,غير متحقق,,library,,—,,,,
-174,WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf,,مفيش أرقام في الهوامش,مفيش أرقام في الهوامش,غير متحقق,,library,,—,,,,
+174,WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf,,PDF = المطبوع + 152,PDF 200 = II.5-48 · PDF 202 = II.5-50 · PDF 204 = II.5-52,جزئي,,library,,—,,,,
 175,NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf,,,,غير متحقق,,library,,—,,,,
 176,NRCS-NEH-Part634-Ch3-Hydrokinetics-2022.pdf,,نفس الحالة,نفس الحالة,متحقق,,library,,—,,,,
 178,NRCS-NEH-Part634-Ch5-Water-Flow-Measurement-2022.pdf,,الهوامش فيها «210» و«1» بس,الهوامش فيها «210» و«1» بس,متحقق,,library,,—,,,,
@@ -223,7 +222,11 @@
 111,111-FHWA-HEC-23-Volume-1-2009.pdf,8,PDF = ص + 139,PDF 140 = «CHAPTER 8 — OTHER COUNTERMEASURES AND CASE HISTORIES OF PERFORMANCE» · PDF 141 فوتره 8.2,متحقق,,library,,+139,الباب 8 — إزاحة 139 (الملف Volume 1 · FHWA-NHI-09-111 · سبتمبر ٢٠٠٩ · ٢٥٥ ص — الأبواب ١–١٠ جواه، مفيش «جزء ٢» منفصل) — قياس المكتبة ٢٠٢٦-١٢-٠٨,,,
 111,111-FHWA-HEC-23-Volume-1-2009.pdf,9,PDF = ص + 159,PDF 160 = بداية الباب ٩,متحقق,,library,,+159,الباب 9 — إزاحة 159 (الملف Volume 1 · FHWA-NHI-09-111 · سبتمبر ٢٠٠٩ · ٢٥٥ ص — الأبواب ١–١٠ جواه، مفيش «جزء ٢» منفصل) — قياس المكتبة ٢٠٢٦-١٢-٠٨,,,
 111,111-FHWA-HEC-23-Volume-1-2009.pdf,10,PDF = ص + 199,PDF 200 = بداية الباب ١٠,متحقق,,library,,+199,الباب 10 — إزاحة 199 (الملف Volume 1 · FHWA-NHI-09-111 · سبتمبر ٢٠٠٩ · ٢٥٥ ص — الأبواب ١–١٠ جواه، مفيش «جزء ٢» منفصل) — قياس المكتبة ٢٠٢٦-١٢-٠٨,,,
-
-251,UFGS 03 30 00 Cast-In-Place Concrete (2026-11 · NAVFAC),,PDF = المطبوع (إزاحة صفر),,متحقق,,library,,,إزاحة صفر معلنة من المكتبة ٨ ديسمبر · ٩٤ ص · sha256 بادئة 75ff4d252d3ed617… · https://www.wbdg.org/dod/ufgs/ufgs-03-30-00,251-UFGS-03-30-00-Cast-In-Place-Concrete-2026-11.pdf,,
-252,UFGS 31 00 00 Earthwork (2023-08 · USACE),,PDF = المطبوع (إزاحة صفر),,متحقق,,library,,,إزاحة صفر معلنة من المكتبة ٨ ديسمبر · ٤٨ ص · sha256 بادئة d4bc82ed7a520ecf… · https://www.wbdg.org/dod/ufgs/ufgs-31-00-00,252-UFGS-31-00-00-Earthwork-2023-08.pdf,,
-253,USGS TWRI Book 2 Chapter D1 — Application of Surface Geophysics to Ground-Water Investigations (Zohdy · Eaton · Mabey · first printing 1974),,PDF = المطبوع + 7,,متحقق,,library,,مقاس على ٦ صفحات,١٢٣ صفحة · public-domain (عمل حكومي أمريكي) · https://pubs.usgs.gov/twri/twri2-d1/pdf/TWRI_2-D1.pdf · 10344409 بايت · sha256 بادئة 0e1dddce23f00a54… · مطبوع = PDF − ٧,253-USGS-TWRI-2-D1-Application-of-Surface-Geophysics-1974.pdf,10344409,0e1dddce23f00a54
+251,UFGS 03 30 00 Cast-In-Place Concrete (2026-11 · NAVFAC),,PDF = المطبوع (إزاحة صفر),فوتر Page N = PDF N — على كل الصفحات,متحقق,,library,,,إزاحة صفر معلنة من المكتبة ٨ ديسمبر · ٩٤ ص · sha256 بادئة 75ff4d252d3ed617… · https://www.wbdg.org/dod/ufgs/ufgs-03-30-00,251-UFGS-03-30-00-Cast-In-Place-Concrete-2026-11.pdf,,
+252,UFGS 31 00 00 Earthwork (2023-08 · USACE),,PDF = المطبوع (إزاحة صفر),فوتر Page N = PDF N — على كل الصفحات,متحقق,,library,,,إزاحة صفر معلنة من المكتبة ٨ ديسمبر · ٤٨ ص · sha256 بادئة d4bc82ed7a520ecf… · https://www.wbdg.org/dod/ufgs/ufgs-31-00-00,252-UFGS-31-00-00-Earthwork-2023-08.pdf,,
+253,USGS TWRI Book 2 Chapter D1 — Application of Surface Geophysics to Ground-Water Investigations (Zohdy · Eaton · Mabey · first printing 1974),,PDF = المطبوع + 7,PDF 17 = 10 · PDF 18 = 11 · PDF 55 = 48,متحقق,,library,,مقاس على ٦ صفحات,١٢٣ صفحة · public-domain (عمل حكومي أمريكي) · https://pubs.usgs.gov/twri/twri2-d1/pdf/TWRI_2-D1.pdf · 10344409 بايت · sha256 بادئة 0e1dddce23f00a54… · مطبوع = PDF − ٧,253-USGS-TWRI-2-D1-Application-of-Surface-Geophysics-1974.pdf,10344409,0e1dddce23f00a54
+254,,,PDF = المطبوع + 16,PDF 40 = 24 · PDF 50 = 34 · PDF 120 = 104 · PDF 160 = 144,متحقق,,library,168 صفحة,,,,,
+255,,,PDF = المطبوع (إزاحة صفر),PDF 1 = 1 · PDF 2 = 2 · PDF 3 = 3 · PDF 6 = 6,متحقق,,library,11 صفحة,,CC BY 4.0 — ذكر المؤلف إجباري في أي صفحة تستشهد بيه,,,
+256,,,PDF = المطبوع + 8,PDF 9 = 16–1 · PDF 10 = 16–2 · PDF 11 = 16–3 · PDF 12 = 16–4,متحقق,,library,50 صفحة,,,,,
+257,,,PDF = المطبوع + 6,PDF 7 = 15–1 · PDF 8 = 15–2 · PDF 9 = 15–3 · PDF 10 = 15–4,متحقق,,library,29 صفحة,,,,,
+258,,,PDF = المطبوع + 4,PDF 5 = 630–4.1 · PDF 73 = 630–4.69 · مقاسة على ٦٩ صفحة,متحقق,,library,73 صفحة,,ميتاداتا الملف بتقول «Part 640» وده غلط في الملف نفسه — الغلاف 630,,,
