@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 18,
-  "card_count": 898,
+  "card_count": 800,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -70,7 +70,7 @@
       "file": "ch05/cards.json",
       "title_ar": "مراقبة الجودة ومعالجة البيانات الناقصة",
       "title_en": "Data Quality Control and Gap Filling",
-      "count": 106
+      "count": 8
     },
     {
       "order": 6,
