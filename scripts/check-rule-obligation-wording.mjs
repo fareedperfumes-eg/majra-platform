@@ -1,20 +1,22 @@
-// بوابة الوسم: `rule` لازم يكون فيها إلزام.
-// السؤال الحاكم: لو القارئ خالف البطاقة، فيه حاجة «بتتحصّل»؟ لو أيوه → rule. لو لأ → concept.
-// المعادلة لوحدها مش إلزام: «X = …» بتقول إيه الشيء وإزاي بيتحسب، مش إنك لازم تعمل إيه.
-// والفلتر الميكانيكي ده فلتر أول بس: بيصطاد الغلط المؤكد، ومش بيثبت الصح —
-// قاعدة مكتوبة بصيغة وصفية بتعدّي من غير كلمة إلزام، والحكم فيها للسؤال الحاكم.
-// وسقف مش حيطة: الدين القديم متسجّل في docs/rule-imperative-baseline.txt، والبوابة
-// بتفشّل البطاقة الجديدة بس، وبتنزل بالرقم لوحدها كل ما حد يصلّح واحدة.
+// شرط على البطاقة الجديدة، مش كاشف للوسم الغلط القديم.
+// الاسم مقصود: البوابة بتطلب إن متن `rule` يكتب الإلزام بكلمة صريحة.
+// مش بتكشف الوسم الغلط القديم — الفحص على الـ٩ المحكومين في docs/tag-audit-39.md
+// طلّع صفر: ولا واحدة منهم (لا الغلط ولا السليم) فيها كلمة من القايمة، لأن متونهم وصفية.
+// الوسم نفسه حكمه السؤال الحاكم: لو القارئ خالف البطاقة، فيه حاجة «بتتحصّل»؟
+// لو أيوه → rule. لو لأ → concept. والمعادلة لوحدها مش إلزام.
+// وسقف مش حيطة: الدين القديم متسجّل في docs/rule-obligation-wording-baseline.txt،
+// والبوابة بتفشّل البطاقة الجديدة بس، وبتنزل بالرقم لوحدها لما حد يصلّح.
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
 
 const ROOT = process.cwd();
-const SELF = "scripts/check-rule-imperative.mjs";
-const BASELINE = "docs/rule-imperative-baseline.txt";
-// الكلمات اللي بتخلي الجملة إلزام: يجب · لا يجوز · يمنع · مسموح · حد أقصى/أدنى · شرط · «استخدم X لا Y».
-const IMPERATIVE = /يجب|لا يجوز|يمنع|مسموح|حد\s*أقصى|حد\s*أدنى|شرط|استخدم[^.]{0,60}\sلا\s/;
+const SELF = "scripts/check-rule-obligation-wording.mjs";
+const BASELINE = "docs/rule-obligation-wording-baseline.txt";
+// كلمات الإلزام المقبولة: يجب · لا يجوز · يمنع · مسموح · حد أقصى/أدنى (بصيغة التعريف كمان)
+// · شرط · لا يزيد · لا يقل · «استخدم X لا Y». وكل توسيع تاني بيدّي إحساس كاذب بالتغطية.
+const OBLIGATION = /يجب|لا يجوز|يمنع|مسموح|(?:ال)?حد\s*(?:ال)?أقصى|(?:ال)?حد\s*(?:ال)?أدنى|شرط|لا\s*يزيد|لا\s*يقل|استخدم[^.]{0,60}\sلا\s/;
 
 const vols = fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d));
 const offenders = [];
@@ -30,7 +32,7 @@ for (const v of vols.sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)))) {
     for (const c of doc.cards || []) {
       if (String(c.type || "").trim() !== "rule") continue;
       rules += 1;
-      if (IMPERATIVE.test(String(c.body || ""))) continue;
+      if (OBLIGATION.test(String(c.body || ""))) continue;
       offenders.push(c.unit_id);
       byVol.set(v, (byVol.get(v) || 0) + 1);
     }
@@ -44,9 +46,9 @@ const base = fs.existsSync(bfile)
 const baseSet = new Set(base);
 const fresh = cur.filter((u) => !baseSet.has(u));
 const fixed = base.filter((u) => !cur.includes(u));
-const HEAD = `# سقف الدين: بطاقات type=rule بلا كلمة إلزام (يجب · لا يجوز · يمنع · مسموح · حد أقصى/أدنى · شرط · «استخدم X لا Y»).\n# البوابة بتفشّل أي بطاقة جديدة فوق السقف، وبتنزل بالرقم لوحدها لما حد يصلّح. الفلتر أول مرشّح، والحكم للسؤال الحاكم: لو مخالفة القارئ بتحصّل حاجة → rule، وإلا concept.`;
+const HEAD = "# سقف الدين: بطاقات type=rule بلا كلمة إلزام صريحة (يجب · لا يجوز · يمنع · مسموح · حد أقصى/أدنى · شرط · لا يزيد · لا يقل · «استخدم X لا Y»).\n# البوابة بتفشّل أي بطاقة جديدة فوق السقف، وبتنزل بالرقم لوحدها لما حد يصلّح. البوابة شرط على البطاقة الجديدة، مش كاشف للوسم الغلط القديم — حكم الوسم للسؤال الحاكم: لو مخالفة القارئ بتحصّل حاجة → rule، وإلا concept.";
 
-console.log(`▶ بوابة الإلزام في rule · ${rules} بطاقة rule · ${cur.length} بلا كلمة إلزام · السقف المسجل ${base.length}`);
+console.log(`▶ بوابة صياغة الإلزام في rule · ${rules} بطاقة rule · ${cur.length} بلا كلمة إلزام · السقف المسجل ${base.length}`);
 if (byVol.size) console.log(`  التوزيع: ${[...byVol.entries()].map(([v, n]) => `${v} ${n}`).join(" · ")}`);
 
 if (!base.length) {
