@@ -108,14 +108,20 @@ def write_episode(ep, crops=None):
             if not row.get("crop"):
                 continue
             page = row.get("printed_page") or ""
+            page_kind = "numeric_page" if page else ""
             if page == "":
-                m = re.search(r"ص\s*([\d\u0660-\u0669]+)", row.get("src") or "")
+                m = re.search(r"ص\s*([A-Za-z]?-?[\d\u0660-\u0669]+)", row.get("src") or "")
                 if m:
                     page = m.group(1)
+                    page_kind = "letter_page" if re.match(r"[A-Za-z]-", page) else "numeric_page"
             if page == "":
+                # احتياطي مسموع: اسم ملف الكروب مش مصدر صفحة. كل استخدام بيتطبع في اللوج.
                 m = re.search(r"-p(\d+)-", os.path.basename(row["crop"]))
                 if m:
                     page = m.group(1)
+                    page_kind = "fallback_from_crop_name"
+                    globals()["_FALLBACKS"] = globals().get("_FALLBACKS", 0) + 1
+                    print(f"[co_lib] احتياطي اسم ملف الكروب: {row.get('crop')} -> {page}")
             crops.append({
                 "page": str(page),
                 "v": row["v"].strip("\u2066\u2069"),
