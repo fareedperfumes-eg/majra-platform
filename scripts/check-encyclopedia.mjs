@@ -648,7 +648,12 @@ if (taggedBad.length && SOURCED) bad(4, "وسوم: " + taggedBad.slice(0, 8).joi
 const shapeCards = byTag["مسند"];
 // صيغة «كود N · ورقة <اسم>» مقفولة على أكواد بلا ترقيم مطبوع (274 · 276 · 172) — مش صيغة هروب.
 const noPrintCodes = new Set();
-for (const row of offsets) { if (String(row[15] || "").trim().startsWith("بلا ترقيم")) noPrintCodes.add(normCode(row[0])); }
+for (const row of offsets) {
+  if (String(row[15] || "").trim().startsWith("بلا ترقيم")) noPrintCodes.add(normCode(row[0]));
+  // الشكل بيقول «مفيش ترقيم مطبوع» حتى لو عمود num_pos فاضي: مجموعة أوراق محطات (274)
+  // أو وثيقة معرَّفة بلا ترقيم. الاستشهاد بورقة مش استشهاد ناقص في الحالتين.
+  if (/^(multi_file_station_sheets|no_pagination)$/.test(String(row[17] || "").trim())) noPrintCodes.add(normCode(row[0]));
+}
 const sheetRe = /^كود\s+(\d+)\s+·\s+ورقة\s+\S.*$/;
 const sheetBad = [];
 for (const c of shapeCards) {
