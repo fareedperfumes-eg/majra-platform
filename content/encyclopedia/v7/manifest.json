@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 852,
+  "card_count": 853,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -70,7 +70,7 @@
       "file": "ch05/cards.json",
       "title_ar": "التقييم متعدد المعايير في GIS",
       "title_en": "Multi-Criteria Assessment in GIS",
-      "count": 62
+      "count": 63
     },
     {
       "order": 6,
