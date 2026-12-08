@@ -1,0 +1,346 @@
+﻿code,shape,number_location,number_style,offset,offset_constant,offset_kind,chapter_offsets,evidence,measured_by,notes
+01,book_page,footer,arabic,0,yes,constant,,PDF 1 = 1 · PDF 8 = 8 (drawn) · PDF 13 = 33 (قسم تاني بترقيم مختلف),drawn,الأقسام بترقيم متجدد: 8 ثم 33 — محتاج نقط تحول
+02,book_page,footer,arabic,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+03,no_pagination,none,none,,no,unknown,,probe: نص موجود ومفيش أرقام في أول/آخر ٣ سطور,text_layer,غلاف «مشروع الأشغال العامة» بلا ترقيم · 12 نسخة مكررة بنفس البصمة
+04,book_page,footer,arabic,0,yes,constant,,PDF 20 = 20 · PDF 102 = 102 (drawn),drawn,نفس ملف 30 (نسختين)
+05,book_page,footer,arabic,0,yes,constant,,PDF 7 = 7 · PDF 29 = 29 (drawn),drawn,الرقم في مربع أزرق فوتر يمين
+06,book_page,footer,arabic-indic,0,yes,constant,,12 صفحة بأرقام عربية ٠-٩ في الفوتر، PDF = المطبوع,text_layer,ترقيم بالأرقام العربية (٠١٢٣) — كاشف الأرقام اللاتينية مايشوفهاش
+07,book_page,footer,arabic,0,yes,constant,,PDF 52 = 52 · PDF 103 = 103,text_layer,إزاحة موحدة +0
+09,unknown,none,unknown,,no,per_chapter,2;7;17,probe 6 صفحات: إزاحات متعددة 2;7;17 — محتاج تحديد نقط التحول,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+10,unknown,none,unknown,,no,per_chapter,25;93,probe 6 صفحات: إزاحات متعددة 25;93 — محتاج تحديد نقط التحول,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+11,book_page,footer,arabic-indic,8,yes,constant,,PDF 46 = ٣٨ · PDF 184 = ١٧٦ (drawn),drawn,أرقام عربية هندية في الفوتر
+12,no_pagination,none,none,,no,unknown,,probe: نص موجود ومفيش أرقام في أول/آخر ٣ سطور,text_layer,نسخة مكررة من 03 — نفس البصمة 13898bf24f (duplicate_of: 03)
+13,book_page,none,unknown,-70,yes,constant,,probe 6 صفحات: إزاحة -70 على 6 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+14,no_pagination,none,none,,no,per_chapter,-7;-4;1;2;3,probe 6 صفحات: إزاحات -7;-4;1;2;3,text_layer,صور/بوستات — مش مستند بترقيم
+15,no_pagination,none,none,,no,unknown,,PDF 2 و5 = شرائح عرض LinkedIn باسم MUSTAFA HUSSEIN (drawn),not_a_document,شرائح عرض — مفيش ترقيم صفحات
+16,no_pagination,none,none,,no,unknown,,PDF 2 = «المقدمة» · PDF 5 = «مصطلحات البحث والمناهج» — شرائح (drawn),not_a_document,شرائح عرض
+17,no_pagination,none,none,,no,unknown,,probe: نص موجود ومفيش أرقام في أول/آخر ٣ سطور,text_layer,شرائح أو صور
+18,book_page,footer,arabic,0,yes,constant,,PDF 8 = 8,text_layer,دليل واحد بس — محتاج تأكيد
+19,book_page,footer,volume/page,2,yes,constant,,PDF 4 = ١/٢ · PDF 5 = ١/٣ · PDF 14 = ١/١٢ (drawn+text_layer),drawn,الفوتر «المجلد ١ / صفحة N» — الرقم هو المقام، والـ١ هو رقم المجلد · إزاحة +2 ثابتة
+20,chapter_page,footer,arabic/composite,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+21,book_page,footer,arabic,0,yes,constant,,PDF 2 = 2 · PDF 17 = 17,text_layer,
+22,chapter_page,footer,arabic/roman,13,yes,constant,,PDF 4 = ii · PDF 63 = 50 · PDF 124 = 111,text_layer,إزاحة موحدة +13
+23,chapter_page,footer,arabic/composite,0,yes,constant,,PDF 4 = .79 · PDF 63 = 63 · PDF 124 = 124,text_layer,إزاحة موحدة +0
+24,book_page,footer,arabic,2,yes,constant,,PDF 4 = ٢ · PDF 270 = ٢٦٨,text_layer,إزاحة موحدة +2
+26,no_pagination,none,none,,no,per_chapter,2;-4;-5;-2;4;-1;5;-792,probe 6 صفحات: إزاحات 2;-4;-5;-2;4;-1;5;-792,text_layer,جداول/رسوم بلا ترقيم ظاهر
+27,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = blio-1 · PDF 57 = 9-3,text_layer,
+28,unknown,none,none,,unknown,unknown,,PDF 2 = نص بلا رقم · PDF 7 = صفحة فاضية (drawn),drawn,لسه مش محسوم
+29,chapter_page,footer,arabic/composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 4 صفحات,text_layer,
+30,book_page,footer,arabic,0,yes,constant,,29 من 30 صفحة: PDF = المطبوع,text_layer,نفس ملف 04 (نسختين)
+31,book_page,footer,arabic,,no,per_chapter,7;22,probe 6 صفحات: إزاحات 7;22,text_layer,
+32,book_page,footer,arabic-indic,0,yes,constant,,PDF 4 = ٤ (drawn),drawn,شرائح عرض بنفس نمط 37 · دليل واحد — محتاج تأكيد
+33,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+34,book_page,header,arabic,20,yes,constant,,PDF 325 = 305 · PDF 648 = 628,text_layer,إزاحة موحدة +20
+35,book_page,header,arabic,-630,yes,constant,,PDF 4 = 634 · PDF 325 = 955 · PDF 648 = 1278,text_layer,إزاحة موحدة -630
+36,book_page,header,arabic,-1280,yes,constant,,PDF 4 = 1284 · PDF 326 = 1606 · PDF 650 = 1930,text_layer,إزاحة موحدة -1280
+37,book_page,footer,arabic-indic,0,yes,constant,,PDF 4 = ٤ · PDF 16 = ١٦ (drawn),drawn,شرائح عرض — الرقم في مربع صغير وسط الفوتر «-N-»
+38,chapter_page,footer,arabic/composite/roman,32,yes,constant,,probe 6 صفحات: إزاحة 32 على 5 صفحات,text_layer,
+39,chapter_page,footer,dotted/roman,,unknown,unknown,,PDF 4 = IV · PDF 239 = 7-29 · PDF 476 = C,text_layer,
+40,book_page,footer,arabic,14,yes,constant,,PDF 86 = 72 · PDF 171 = 157,text_layer,إزاحة موحدة +14
+41,book_page,header,arabic,18,yes,constant,,PDF 298 = 280 · PDF 300 = 282 (drawn) · PDF 1-3 أغلفة بلا رقم,drawn,الجزء ١ بيبدأ من صفحة ١ فعلًا (مطبوع 1 = PDF 19) · يمتد لمطبوع 282 · ترويسة «Chemical Evolution of Natural Groundwater / Ch. 7» · 181 بطاقة على صفحات 16-189 كلها جوّه الجزء ده
+42,chapter_page,footer/header,arabic/composite,,no,per_chapter,96;103,probe 6 صفحات: إزاحات 96;103,text_layer,
+43,chapter_page,footer,composite,,no,per_chapter,II-2:+4,PDF 5 = II-2-1 · PDF 6 = II-2-2 · PDF 12 = II-2-8,drawn,
+44,chapter_page,footer/header,arabic/roman,,unknown,unknown,,PDF 4 = ii · PDF 160 = 144,text_layer,
+45,chapter_page,footer,composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 5 صفحات,text_layer,
+48,book_page,footer,arabic,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+49,book_page,footer,arabic,0,yes,constant,,PDF 359 = 359 (فوتر مع اسم الوثيقة) — drawn,drawn,
+50,book_page,footer,arabic,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+51,chapter_page,footer,arabic/roman,2,yes,constant,,PDF 93 = 91 · PDF 153 = 151 · PDF 273 = 271 (drawn) · PDF 4 = ii · PDF 212 = 210,drawn,إزاحة موحدة +2
+52,chapter_page,header,composite,,no,per_chapter,1:+13;6:+92,PDF 20 = 1-7 · PDF 98 = 6-6 (drawn),drawn,الترويسة فيها «Chapter 1. Introduction 1-7» · الملحق بترقيم (6-16)
+53,book_page,header,arabic,14,yes,constant,,PDF 22 = 8 · PDF 23 = 9 · PDF 24 = 10,drawn,الرقم في الترويسة: الزوجية شمال والفردية يمين
+54,chapter_page,footer/header,arabic/dotted,,unknown,unknown,,PDF 158 = 8-42 · PDF 315 = 3,text_layer,
+55,chapter_page,footer/header,arabic/roman,5,yes,constant,,probe 6 صفحات: إزاحة 5 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+56,book_page,header,arabic,7,yes,constant,,PDF 17 = 10 · PDF 33 = 26,text_layer,إزاحة موحدة +7
+57,book_page,footer/header,arabic,13,yes,constant,,probe 6 صفحات: إزاحة 13 على 4 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+58,chapter_page,footer/header,arabic/roman,,unknown,unknown,,PDF 4 = IV · PDF 59 = 48 · PDF 116 = c,text_layer,
+59,book_page,footer,roman,,unknown,unknown,,PDF 4 = IV · PDF 126 = c · PDF 250 = c,text_layer,
+60,chapter_page,footer/header,arabic/roman,9,yes,constant,,PDF 4 = V · PDF 53 = 44 · PDF 104 = 95,text_layer,إزاحة موحدة +9
+61,book_page,header,arabic,7,yes,constant,,PDF 11 = 4 · PDF 20 = 13,text_layer,إزاحة موحدة +7
+62,book_page,footer/header,arabic,,no,unknown,,PDF 4 = 0 · PDF 98 = 432 · PDF 194 = 188,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+63,book_page,footer,arabic,8,yes,constant,,PDF 19 = 11 · PDF 36 = 28,text_layer,إزاحة موحدة +8
+64,book_page,footer/header,arabic,4,yes,constant,,probe 6 صفحات: إزاحة 4 على 4 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+65,chapter_page,footer/header,arabic/roman,,unknown,unknown,,PDF 4 = V · PDF 14 = 9,text_layer,
+66,chapter_page,footer/header,arabic/roman,,no,per_chapter,-6;0,probe 6 صفحات: إزاحات -6;0,text_layer,
+67,book_page,footer/header,arabic,6,yes,constant,,probe 6 صفحات: إزاحة 6 على 4 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+68,chapter_page,footer/header,arabic/roman,9,yes,constant,,PDF 4 = IV · PDF 27 = 18 · PDF 53 = 44,text_layer,إزاحة موحدة +9
+69,chapter_page,footer/header,arabic/roman,9,yes,constant,,PDF 4 = IV · PDF 28 = 19 · PDF 55 = 46,text_layer,إزاحة موحدة +9
+70,book_page,header_left,arabic,6,yes,constant,,PDF 8 = 2 · PDF 14 = 8 · PDF 20 = 14,drawn,
+71,book_page,header_left,arabic,24,yes,constant,,PDF 80 = 56 · PDF 104 = 80,drawn,الرقم في الترويسة فوق، مش في الفوتر
+72,book_page,header,arabic,23,yes,constant,,PDF 229 = 206 · PDF 456 = 433,text_layer,إزاحة موحدة +23
+73,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+74,book_page,header,arabic,44/45,no,shift_inside_document,45 حتى PDF 292 ثم 44 من PDF 293 (صفحة غير مرقّمة مزروعة) · الملاحق بترقيمها (10-1 · A-18),PDF 50 = 5 · PDF 100 = 55 · PDF 200 = 155 · PDF 286 = 241 · PDF 301 = 257 · PDF 400 = 356 · PDF 500 = 456 (text_layer),text_layer,الرقم في الترويسة (يمين أو شمال) مش الفوتر · 392 صفحة مقروءة: 111 بإزاحة 45 و272 بإزاحة 44
+75,book_page,header,arabic,,no,unknown,,PDF 80 = 67 · PDF 158 = 147,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+76,chapter_page,footer,arabic/roman,5,yes,constant,,probe 6 صفحات: إزاحة 5 على 4 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+77,book_page,header,arabic,,no,unknown,,PDF 330 = 296 · PDF 659 = 627,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+78,chapter_page,footer/header,arabic/roman,19,yes,constant,,PDF 4 = III · PDF 170 = 151 · PDF 338 = 319,text_layer,إزاحة موحدة +19
+79,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 164 = 5.36 · PDF 326 = E.4,text_layer,
+80,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+81,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 5 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+82,book_page,footer,N/total,0,yes,constant,,PDF 2 = «2 / 206» · PDF 6 = «6 / 206» · PDF 14 = «14 / 206» (text_layer),text_layer,الموسوعة الهندسية للمياه الجوفية — المجلد الأول · الفوتر «N / 206» · الرقم = رقم PDF بالظبط · ترويسة GW-ENC / VOL-1
+83,book_page,footer,N/total,0,yes,constant,,PDF 124 = «124/206» · PDF 101 = «101/169» (drawn),drawn,المقام بيتغير عند حدود المجلد (169 ← 206) والبسط = رقم PDF
+84,book_page,footer,N/total,0,yes,constant,,PDF 53 = «53/89» (drawn),drawn,دليل واحد — محتاج تأكيد
+86,book_page,header,arabic,20,yes,constant,,PDF 125 = 105 · PDF 248 = 228,text_layer,إزاحة موحدة +20
+87,chapter_page,footer/header,arabic/roman,,no,unknown,,PDF 4 = iii · PDF 39 = 32 · PDF 77 = 72,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+88,chapter_page,footer,composite,14,yes,constant,,PDF 36 = «22 – Module 1» (drawn) · PDF 7 = صفحة عنوان بلا رقم,drawn,
+89,chapter_page,footer,arabic/roman,18,yes,constant,,PDF 4 = iv · PDF 84 = 66 · PDF 166 = 148,text_layer,إزاحة موحدة +18
+90,chapter_page,footer,arabic/roman,12,yes,constant,,PDF 4 = iv · PDF 46 = 34 · PDF 90 = 78,text_layer,إزاحة موحدة +12
+91,book_page,footer,arabic,14,yes,constant,,probe 6 صفحات: إزاحة 14 على 5 صفحات,text_layer,
+92,book_page,footer,arabic,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 5 صفحات,text_layer,
+93,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = 7-3 · PDF 44 = 8-1 · PDF 86 = D-8,text_layer,
+94,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+95,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+96,chapter_page,footer,arabic/roman,12,yes,constant,,PDF 4 = iv · PDF 36 = 24 · PDF 71 = 59,text_layer,إزاحة موحدة +12
+97,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+98,book_page,footer/header,arabic,20,yes,constant,,PDF 77 = 57 · PDF 152 = 132,text_layer,إزاحة موحدة +20
+99,chapter_page,footer/header,composite,,unknown,unknown,,PDF 4 = 4–7 · PDF 98 = B–59 · PDF 194 = G–31,text_layer,
+100,book_page,footer,arabic,2,yes,constant,,PDF 40 = 38 · PDF 78 = 76,text_layer,إزاحة موحدة +2
+101,book_page,footer,arabic,6,yes,constant,,PDF 67 = 61 · PDF 133 = 127,text_layer,إزاحة موحدة +6
+102,book_page,footer,arabic,46,yes,constant,,probe 6 صفحات: إزاحة 46 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+103,book_page,footer,arabic,15,yes,constant,,PDF 204 = 189 · PDF 406 = 391,text_layer,إزاحة موحدة +15
+104,book_page,header,arabic,33,yes,constant,,PDF 120 = 87 · PDF 238 = 205,text_layer,إزاحة موحدة +33
+105,chapter_page,footer/header,composite/dotted,,unknown,unknown,,PDF 4 = 2-2504 · PDF 40 = 5-5,text_layer,
+106,book_page,header,arabic,,unknown,unknown,,PDF 4 = 1,text_layer,
+107,composite,footer,arabic/composite,,no,per_part,جزء1:+26;جزء2:+374;جزء3:+774,ج1: PDF 200 = 174 · PDF 400 = 374 | ج2: PDF 2 = 376 · PDF 200 = 574 | ج3: PDF 2 = 776 · PDF 356 = 1130 (text_layer),text_layer,تقسيمة متواصلة 1-374 / 375-774 / 775-1130 · إزاحة لكل جزء مش للكود
+108,chapter_page,footer,dotted,,no,per_chapter,1:+62,PDF 63 = 1.1 (جزء ١) · PDF 330 = 5.34 · جزء ٢: PDF 1 = 5.35 · PDF 318 = C.6,drawn,جزءان؛ الترقيم متصل عبرهم
+109,chapter_page,footer/header,arabic/roman,8,yes,constant,,PDF 4 = IV · PDF 48 = 40 · PDF 95 = 87,text_layer,إزاحة موحدة +8
+110,chapter_page,footer,composite/roman,,unknown,unknown,,PDF 4 = i · PDF 104 = D-7,text_layer,
+111,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = 2.14 · PDF 127 = 6.6 · PDF 253 = D.4,text_layer,
+112,book_page,footer,arabic-indic,0,yes,constant,,PDF 137 = ١٣٧ · PDF 568 = ٥٦٨ (drawn),drawn,الرقم بين شرطتين «-N-»
+113,book_page,footer,arabic-indic,,no,per_part,جزء1: 316 PDF ← مطبوع 429 · جزء2: PDF 1 = 430 · PDF 2 = 431,PDF 316 = ٤٢٩ · PDF 1 (جزء ٢) = ٤٣٠ · PDF 2 = ٤٣١ (drawn),drawn,الجزء ١ مقتطف من أول الكتاب: بينتهي عند المطبوع ٤٢٩ وهو ٣١٦ صفحة ← بيبدأ حوالي ١١٤ · الجزء ٢ تكملة مؤكدة
+114,book_page,footer,arabic-indic,5,yes,constant,,PDF 252 = ٢٤٧ (drawn),drawn,دليل واحد — محتاج تأكيد
+115,chapter_page,footer,composite,,unknown,unknown,,PDF 307 = 11.64,text_layer,
+116,book_page,header,arabic,12,yes,constant,,probe 6 صفحات: إزاحة 12 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+117,book_page,footer,arabic,12,yes,constant,,PDF 45 = 33 · PDF 88 = 76,text_layer,إزاحة موحدة +12
+118,book_page,footer,arabic,-1210,yes,constant,,PDF 4 = 1214 · PDF 27 = 1237 · PDF 53 = 1263,text_layer,إزاحة موحدة -1210
+119,book_page,header,arabic,13,yes,constant,,probe 6 صفحات: إزاحة 13 على 4 صفحات,text_layer,
+120,chapter_page,footer,composite,,no,per_chapter,2:+13,PDF 25 = 2-12 · PDF 29 = 2-16,drawn,
+121,book_page,footer,arabic,16,yes,constant,,PDF 156 = 140 · PDF 311 = 295,text_layer,إزاحة موحدة +16
+122,book_page,footer,arabic,0,yes,constant,,11 من 14: PDF = المطبوع (مثال PDF 170 = 170 · PDF 174 = 174),text_layer,
+123,chapter_page,footer,composite,6,yes,constant,,probe 6 صفحات: إزاحة 6 على 5 صفحات,text_layer,
+124,chapter_page,footer,arabic/composite,6,yes,constant,,probe 6 صفحات: إزاحة 6 على 5 صفحات,text_layer,
+125,chapter_page,header,composite,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 5 صفحات,text_layer,
+126,book_page,footer,arabic,8,yes,constant,,PDF 52 = 44 (drawn) · PDF 10 = مفيش رقم,drawn,الرقم بيظهر مع عنوان القسم («44 KPL Learning Centres»)
+127,chapter_page,footer/header,composite/dotted,,no,per_chapter,-1;6;12;22,probe 6 صفحات: إزاحات -1;6;12;22,text_layer,
+128,chapter_page,footer/header,composite,,unknown,unknown,,PDF 4 = 2-3105 · PDF 85 = 2-3105 · PDF 169 = l-3,text_layer,
+129,chapter_page,footer,arabic/composite,2,yes,constant,,probe 6 صفحات: إزاحة 2 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+130,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+132,chapter_page,footer,composite,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+133,chapter_page,footer,arabic/composite,,no,per_chapter,3;27,probe 6 صفحات: إزاحات 3;27,text_layer,
+135,chapter_page,footer/header,arabic/composite,43,yes,constant,,probe 6 صفحات: إزاحة 43 على 5 صفحات,text_layer,
+136,chapter_page,footer/header,arabic/roman,12,yes,constant,,probe 6 صفحات: إزاحة 12 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+137,chapter_page,footer,arabic/composite,12,yes,constant,,probe 6 صفحات: إزاحة 12 على 5 صفحات,text_layer,
+138,book_page,footer/header,arabic,6,yes,constant,,probe 6 صفحات: إزاحة 6 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+139,chapter_page,footer,dotted,4,yes,constant,,probe 6 صفحات: إزاحة 4 على 4 صفحات,text_layer,
+140,chapter_page,footer,composite,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+141,book_page,footer,arabic,0,yes,constant,,PDF 4 = 4 · PDF 15 = 15 · PDF 28 = 28,text_layer,إزاحة موحدة +0
+142,chapter_page,footer,composite,8,yes,constant,,PDF 19 = Module 11 – 11 · PDF 22 = 14 · PDF 26 = 18 · PDF 28 = 20 · PDF 29 = 21 · PDF 84 = 76,drawn,
+143,book_page,footer,arabic,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 4 صفحات,text_layer,
+144,book_page,footer,arabic,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 5 صفحات,text_layer,
+145,book_page,footer,arabic,6,yes,constant,,probe 6 صفحات: إزاحة 6 على 4 صفحات,text_layer,
+146,chapter_page,footer,arabic/roman,13,yes,constant,,PDF 4 = iv · PDF 62 = 49 · PDF 122 = 109,text_layer,إزاحة موحدة +13
+147,book_page,footer,arabic,0,yes,constant,,PDF 4 = 4 · PDF 13 = 13 · PDF 24 = 24,text_layer,إزاحة موحدة +0
+148,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+149,chapter_page,footer/header,arabic/composite/roman,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 4 صفحات,text_layer,
+150,book_page,header,arabic,0,yes,constant,,PDF 4 = 4 · PDF 233 = 233 · PDF 464 = 464,text_layer,إزاحة موحدة +0
+151,chapter_page,footer/header,arabic/composite,10,yes,constant,,PDF 4 = 30-01 · PDF 27 = 17 · PDF 52 = 42,text_layer,إزاحة موحدة +10
+152,chapter_page,header,arabic/roman,16,yes,constant,,PDF 4 = ii · PDF 631 = 615 · PDF 1260 = 1244,text_layer,إزاحة موحدة +16
+153,composite,header,composite,,no,unknown,,PDF 40 ترويسة «Page 2-40» · PDF 100 = «8» (SOP-02-11),drawn,composite: دليل المقاول + ملحق SOP بترقيم مستقل جوّه نفس الملف
+154,book_page,none,unknown,6,yes,constant,,probe 6 صفحات: إزاحة 6 على 4 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+155,chapter_page,footer,arabic/roman,20,yes,constant,,probe 6 صفحات: إزاحة 20 على 4 صفحات,text_layer,
+156,book_page,footer,arabic,18,yes,constant,,PDF 134 = 116 · PDF 267 = 249,text_layer,إزاحة موحدة +18
+157,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+158,chapter_page,footer,composite,,no,per_chapter,-19;28,probe 6 صفحات: إزاحات -19;28,text_layer,
+159,unknown,none,none,,unknown,unknown,,probe: pdftotext رجّع 0 chars over 192 pages,no_text_layer,FAO IDP 29 Water Quality for Agriculture · محتاج OCR أو رسم كامل — مش no_pagination
+160,book_page,header,arabic,23,yes,constant,,PDF 229 = 206 · PDF 456 = 433,text_layer,إزاحة موحدة +23
+161,chapter_page,footer,composite,,unknown,unknown,,PDF 332 = 45-3238,text_layer,
+162,chapter_page,footer,arabic/roman,5,yes,constant,,PDF 4 = i · PDF 15 = 10 · PDF 29 = 24,text_layer,إزاحة موحدة +5
+163,book_page,header,arabic,10,yes,constant,,PDF 31 = 21 · PDF 61 = 51,text_layer,إزاحة موحدة +10
+164,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+165,chapter_page,footer/header,arabic/composite,,unknown,unknown,,PDF 4 = 2-15 · PDF 56 = 1,text_layer,
+166,chapter_page,footer/header,composite/dotted,,unknown,unknown,,PDF 4 = 11-10 · PDF 107 = 6-25 · PDF 212 = 11-15,text_layer,
+167,book_page,footer,arabic,13,yes,constant,,PDF 89 = 76 · PDF 177 = 164,text_layer,إزاحة موحدة +13
+168,book_page,header,arabic,8,yes,constant,,PDF 58 = 50 · PDF 114 = 106,text_layer,إزاحة موحدة +8
+169,chapter_page,footer/header,arabic/composite,,no,per_chapter,8;6;-359;20;23;26,probe 6 صفحات: إزاحات 8;6;-359;20;23;26,text_layer,
+170,book_page,footer,arabic,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 5 صفحات,text_layer,
+171,chapter_page,footer,composite,19,yes,constant,,probe 6 صفحات: إزاحة 19 على 4 صفحات,text_layer,
+172,chapter_page,footer,composite,,no,per_chapter,2:+?,PDF 26 = «2.23» (drawn),drawn,ترقيم باب-صفحة (2.23) · محتاج باقي الأبواب
+173,chapter_page,header,composite,,no,per_chapter,I.2:+24;I.4:+116,PDF 30 = I.2-6 · PDF 148 = I.4-32 (drawn),drawn,نمط «I.N-M» في الترويسة يمين مع GUIDE TO HYDROLOGICAL PRACTICES
+174,chapter_page,header_left,composite,,no,per_chapter,II.1:+16;II.2:+22;II.3:+36;II.4:+52;II.5:+152;II.6:+212;II.7:+266,II.5 و II.6 اتقاسوا بالعين عندي (PDF 251/254/255) · باقي الخمسة منقولين من وكيل الإسناد — لم أتحقق منهم بعد,reported,الرقم في الترويسة · ٣٥٠ بطاقة على الكود · الفرق بين II.1 و II.7 = ٢٥٠ صفحة
+175,chapter_page,footer,composite,3,yes,constant,,probe 6 صفحات: إزاحة 3 على 5 صفحات,text_layer,
+176,chapter_page,footer,composite,5,yes,constant,,probe 6 صفحات: إزاحة 5 على 5 صفحات,text_layer,
+177,chapter_page,footer,composite,1,yes,constant,,PDF 3 = 634-4.ii · PDF 4 = 634-4.iii · PDF 5 = 634-4.iv · PDF 76 = 634-4.71,drawn,
+178,chapter_page,footer/header,composite,4,yes,constant,,probe 6 صفحات: إزاحة 4 على 5 صفحات,text_layer,
+179,book_page,footer,arabic,0,yes,constant,,PDF 4 = 4 · PDF 19 = 19 · PDF 36 = 36,text_layer,إزاحة موحدة +0
+180,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = 10-10 · PDF 127 = 15-10 · PDF 252 = 10-4,text_layer,
+181,book_page,footer,arabic,36,yes,constant,,probe 6 صفحات: إزاحة 36 على 4 صفحات,text_layer,
+182,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = A-1 · PDF 87 = 60-9 · PDF 173 = A-3,text_layer,
+183,chapter_page,footer,arabic/roman,14,yes,constant,,PDF 4 = ii · PDF 209 = 195 · PDF 416 = 402,text_layer,إزاحة موحدة +14
+184,book_page,footer,arabic,6,yes,constant,,PDF 39 = 33 · PDF 76 = 70,text_layer,إزاحة موحدة +6
+185,chapter_page,footer,composite,,unknown,unknown,,PDF 18 = 8–10,text_layer,
+186,book_page,footer,arabic,5,yes,constant,,PDF 45 = 40 · PDF 89 = 84,text_layer,إزاحة موحدة +5
+187,chapter_page,footer/header,arabic/roman,62,yes,constant,,probe 6 صفحات: إزاحة 62 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+188,book_page,footer/header,arabic,10,yes,constant,,PDF 102 = 92 · PDF 203 = 193,text_layer,إزاحة موحدة +10
+189,chapter_page,footer,composite/dotted,,no,per_chapter,-86;4;36,probe 6 صفحات: إزاحات -86;4;36,text_layer,
+190,chapter_page,footer,composite,,unknown,unknown,,PDF 321 = A-5 · PDF 641 = G-1,text_layer,
+191,chapter_page,footer,composite,,no,per_chapter,1:+6;2:+9;4:+31;5:+81;6:+89,PDF 7 = 1-1 · PDF 13 = 2-4 · PDF 80 = 4-49 · PDF 82 = 5-1 · PDF 90 = 6-1 (drawn+text_layer),drawn,ترقيم فصل-صفحة متواصل: الإزاحة بتزيد بطول كل فصل (متوقع) — مفيش فاصل ولا ملف ملزوق، الفصول 1-6 في نفس الملف
+192,chapter_page,footer,composite,4,yes,constant,,PDF 5 = 2-1,drawn,
+193,chapter_page,footer,composite,,no,per_chapter,2:+8,PDF 9 = «2-1» (drawn),drawn,ترقيم باب-صفحة · محتاج باقي الأبواب
+194,chapter_page,footer,arabic/roman,12,yes,constant,,PDF 4 = iv · PDF 45 = 33 · PDF 88 = 76,text_layer,إزاحة موحدة +12
+195,chapter_page,footer,arabic/dotted,,unknown,unknown,,PDF 386 = 11-32 · PDF 770 = 98,text_layer,
+196,chapter_page,footer,arabic/dotted,,unknown,unknown,,PDF 233 = 11-3 · PDF 464 = 86,text_layer,
+197,book_page,footer,arabic,11,yes,constant,,probe 6 صفحات: إزاحة 11 على 4 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+198,chapter_page,header,composite,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+199,book_page,footer,arabic,12,yes,constant,,PDF 58 = 46 «APPLIED FLUID MECHANICS LAB MANUAL» (drawn),drawn,
+200,book_page,header,arabic,-46,yes,constant,,PDF 4 = 50 · PDF 14 = 60 · PDF 26 = 72,text_layer,إزاحة موحدة -46
+201,book_page,footer,arabic,0,yes,constant,,PDF 4 = 4 · PDF 10 = 10 · PDF 19 = 19,text_layer,إزاحة موحدة +0
+202,chapter_page,footer/header,arabic/composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+203,book_page,footer/header,arabic,,no,unknown,,PDF 225 = 201 · PDF 449 = 87,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+204,book_page,header,arabic,,no,per_chapter,17;18,probe 6 صفحات: إزاحات 17;18,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+205,unknown,none,unknown,,unknown,unknown,,probe: pdftotext رجّع 3006 chars over 305 pages,no_text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+206,book_page,header,arabic,,unknown,unknown,,PDF 80 = 66,text_layer,
+207,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = 4-9 · PDF 56 = 3-43 · PDF 111 = D-2,text_layer,
+208,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+209,book_page,header,arabic,-4,yes,constant,,PDF 81 = 85 · PDF 160 = 164,text_layer,إزاحة موحدة -4
+210,chapter_page,footer/header,arabic/composite,2,yes,constant,,PDF 4 = 1.73 · PDF 69 = 67 · PDF 136 = 134,text_layer,إزاحة موحدة +2
+211,chapter_page,footer/header,arabic/composite,,unknown,unknown,,PDF 4 = 1 · PDF 381 = 1-246,text_layer,
+212,book_page,header,arabic,8,yes,constant,,PDF 12 = 4 (ترويسة يمين، مع ERDC/TL SR-24-3) (drawn) · PDF 58 = A11 (ملحق),drawn,الرقم في الترويسة يمين مش الفوتر
+213,chapter_page,footer/header,arabic/composite,4,yes,constant,,PDF 4 = .30 · PDF 20 = 16 · PDF 38 = 34,text_layer,إزاحة موحدة +4
+214,book_page,footer,arabic,2,yes,constant,,PDF 4 = 2 · PDF 5 = 3 · PDF 8 = 6,text_layer,إزاحة موحدة +2
+215,book_page,footer,arabic,3,yes,constant,,PDF 4 = 1 · PDF 51 = 48 · PDF 101 = 98,text_layer,إزاحة موحدة +3
+216,chapter_page,footer,composite/roman,5,yes,constant,,probe 6 صفحات: إزاحة 5 على 5 صفحات,text_layer,
+217,book_page,footer,roman,,unknown,unknown,,PDF 4 = ii,text_layer,
+218,book_page,footer,arabic,6,yes,constant,,PDF 27 = 21 · PDF 53 = 47,text_layer,إزاحة موحدة +6
+219,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 5 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+220,chapter_page,footer,arabic/roman,8,yes,constant,,PDF 4 = ii · PDF 110 = 102 · PDF 218 = 210,text_layer,إزاحة موحدة +8
+221,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 4 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+222,unknown,none,unknown,,no,per_chapter,-5;0;1;13;20;2;4;6;7;11;12;8;19;14;25;26,probe 6 صفحات: إزاحات متعددة -5;0;1;13;20;2;4;6;7;11;12;8;19;14;25;26 — محتاج تحديد نقط التحول,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+223,chapter_page,footer,composite/dotted,,no,per_chapter,10;22;30;33,probe 6 صفحات: إزاحات 10;22;30;33,text_layer,
+224,book_page,footer,arabic,4,yes,constant,,PDF 227 = 223 · PDF 452 = 448,text_layer,إزاحة موحدة +4
+225,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = 3-8 · PDF 36 = 4-16 · PDF 70 = C-4,text_layer,
+227,book_page,footer,arabic,14,yes,constant,,PDF 86 = 72 · PDF 171 = 157,text_layer,إزاحة موحدة +14
+228,book_page,none,unknown,4,yes,constant,,probe 6 صفحات: إزاحة 4 على 4 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+229,chapter_page,footer,composite,14,yes,constant,,probe 6 صفحات: إزاحة 14 على 4 صفحات,text_layer,
+230,chapter_page,footer,composite,,unknown,unknown,,PDF 321 = A-5 · PDF 641 = G-1,text_layer,
+231,chapter_page,footer,arabic/roman,18,yes,constant,,probe 6 صفحات: إزاحة 18 على 4 صفحات,text_layer,
+232,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+233,chapter_page,footer,composite,,unknown,unknown,,PDF 4 = 2-52,text_layer,
+234,chapter_page,footer/header,arabic/composite,12,yes,constant,,PDF 4 = 40-01 · PDF 57 = 45 · PDF 113 = 101,text_layer,إزاحة موحدة +12
+235,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+236,book_page,footer,arabic,0,yes,constant,,PDF 4 = 4 · PDF 5 = 5 · PDF 7 = 7,text_layer,إزاحة موحدة +0
+238,chapter_page,footer,composite,,unknown,unknown,,PDF 447 = B-1,text_layer,
+239,chapter_page,footer,arabic/roman,16,yes,constant,,PDF 4 = iv · PDF 132 = 116 · PDF 262 = 246,text_layer,إزاحة موحدة +16
+240,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+241,chapter_page,footer,composite/roman,,unknown,unknown,,PDF 290 = l · PDF 578 = 4-12,text_layer,
+242,chapter_page,footer,composite/dotted,,no,per_chapter,-86;4;36,probe 6 صفحات: إزاحات -86;4;36,text_layer,
+243,book_page,footer,arabic,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 4 صفحات,text_layer,
+244,book_page,footer,roman,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+245,chapter_page,footer,composite,,no,per_chapter,roman:+2;1:+12,PDF 3 = i · PDF 12 = x · PDF 20 = 1-8,drawn,مقدمات رومانية بإزاحة مختلفة عن المتن
+246,book_page,footer,arabic,,unknown,unknown,,PDF 307 = 279,text_layer,
+247,no_pagination,none,none,,unknown,unknown,,PDF 1 و2 مفيش فيهم أي رقم صفحة (اترسموا واتقروا),drawn,ورقة تصحيحات؛ الأرقام اللي جوّاها أرقام الكتاب الأم
+248,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 4 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+249,chapter_page,footer,composite,,unknown,unknown,,PDF 36 = II-20 · PDF 71 = I-1,text_layer,
+251,book_page,footer,Page N,0,yes,constant,,PDF 9 = «SECTION 03 30 00 Page 9» · PDF 47 = «Page 47» (drawn),drawn,
+252,section_page,footer,composite,0,yes,constant,,PDF 3 = SECTION 31 00 00 Page 3 · PDF 48 = Page 48,drawn,ترقيم بالأقسام
+253,book_page,footer,arabic,7,yes,constant,,PDF 8 = 1 · PDF 123 = 116,drawn,
+254,chapter_page,footer/header,arabic/composite,16,yes,constant,,probe 6 صفحات: إزاحة 16 على 4 صفحات,text_layer,
+255,book_page,header_right,arabic,0,yes,constant,,PDF 5 = 5,drawn,الصفحة الأولى بلا رقم مطبوع
+256,chapter_page,footer,composite,8,yes,constant,,PDF 22 = 16-14 · PDF 23 = 16-15 · PDF 3 = 16-i,drawn,
+257,chapter_page,footer,composite,,unknown,unknown,,PDF 14 = 0.5 · PDF 27 = B–1,text_layer,
+258,chapter_page,footer,composite,4,yes,constant,,probe 6 صفحات: إزاحة 4 على 5 صفحات,text_layer,
+259,chapter_page,footer,composite/roman,,unknown,unknown,,PDF 4 = iii · PDF 42 = B-3,text_layer,
+260,chapter_page,footer,arabic/roman,2,yes,constant,,PDF 4 = ii · PDF 116 = 114 · PDF 231 = 229,text_layer,إزاحة موحدة +2
+261,chapter_page,footer,composite,123,yes,constant,,PDF 124 = 8-1 · PDF 125 = 8-2 · PDF 134 = 8-11,drawn,
+262,book_page,header,arabic,44/45,no,shift_inside_document,45 حتى PDF 292 ثم 44 من PDF 293 (صفحة غير مرقّمة مزروعة) · الملاحق بترقيمها (10-1 · A-18),PDF 50 = 5 · PDF 100 = 55 · PDF 200 = 155 · PDF 286 = 241 · PDF 301 = 257 · PDF 400 = 356 · PDF 500 = 456 (text_layer),text_layer,الرقم في الترويسة (يمين أو شمال) مش الفوتر · 392 صفحة مقروءة: 111 بإزاحة 45 و272 بإزاحة 44
+263,book_page,header,arabic,23,yes,constant,,PDF 229 = 206 · PDF 456 = 433,text_layer,إزاحة موحدة +23
+264,chapter_page,footer,dotted,,no,per_chapter,roman:+4;1:+38;2:+62,PDF 5 = i · PDF 30 = xxvi · PDF 40 = 1.2 · PDF 60 = 1.22 · PDF 73 = 2.11,drawn,
+265,chapter_page,footer,composite/dotted,,no,per_chapter,3:+70,PDF 72 = 3.2 (drawn) · PDF 170 = 7.4 · PDF 338 = E.6,drawn,ترقيم فصل-صفحة بالنقطة (3.2) — البطاقات بتكتبه بالشرطة (3-2)
+266,book_page,footer,arabic,10,yes,constant,,PDF 37 = 27 · PDF 73 = 63,text_layer,إزاحة موحدة +10
+267,chapter_page,footer,composite,,unknown,unknown,,PDF 599 = 9-4,text_layer,
+268,book_page,footer,arabic,4,no,unknown,,PDF 5 = i · PDF 6 = ii · PDF 7 = 3 · PDF 20 = 15,drawn,المطبوع 1 و2 مش موجودين كأرقام في الملف
+269,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+270,book_page,none,arabic,0,yes,constant,,PDF 1 = ص1 (بلا رقم مطبوع) · ترقيم المقال من 1,drawn,
+271,chapter_page,footer,composite,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 4 صفحات,text_layer,
+272,chapter_page,footer,arabic/roman,10,yes,constant,,PDF 4 = ii · PDF 74 = 64 · PDF 146 = 136,text_layer,إزاحة موحدة +10
+273,book_page,footer,roman ثم arabic,5,no,shift_inside_document,روماني حتى ~PDF 7 ثم عربي +5,PDF 4 = iii · PDF 20 = 15 (drawn),drawn,نقطة التحول: مقدمة روماني ثم متن عربي +5
+274,unknown,none,none,,unknown,unknown,,الملف ZIP فيه CSV — مفيش PDF,data_file,مصدر بيانات مش مستند: مفيش صفحات ولا ترقيم · أي بطاقة بتستشهد عليه برقم صفحة رقمها مستحيل
+275,chapter_page,footer,composite/dotted,,no,per_chapter,-10;9;20;31;41,probe 6 صفحات: إزاحات -10;9;20;31;41,text_layer,
+276,chapter_page,header,composite,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 5 صفحات,text_layer,
+277,chapter_page,footer,composite,,yes,per_chapter,14:+3,PDF 36 = 14-33,drawn,
+278,chapter_page,footer,composite,,unknown,unknown,,PDF 4 = 1-2 · PDF 91 = 1-3 · PDF 180 = 6-12,text_layer,
+279,chapter_page,footer,composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 4 صفحات,text_layer,
+280,chapter_page,footer,composite,,unknown,unknown,,PDF 58 = 4-18 · PDF 114 = 7-2,text_layer,
+281,book_page,header,arabic,,unknown,unknown,,PDF 183 = 4,text_layer,
+282,chapter_page,footer,arabic/composite,11,yes,constant,,probe 6 صفحات: إزاحة 11 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+283,chapter_page,footer,arabic/roman,,no,per_chapter,5;20;47;63,probe 6 صفحات: إزاحات 5;20;47;63,text_layer,
+284,book_page,footer,arabic,10,yes,constant,,PDF 39 = 29 · PDF 240 = 230 · PDF 355 = 345 · PDF 356 = 346,drawn,
+285,chapter_page,footer,arabic/roman,15,yes,constant,,probe 6 صفحات: إزاحة 15 على 4 صفحات,text_layer,
+286,book_page,footer,N/total,0,yes,constant,,PDF 25 = «25/41» · PDF 6 = «6/41» (drawn) · ترويسة A/71/644,drawn,الرقم بصيغة «N/41» في الفوتر يمين
+287,book_page,footer,arabic,10,yes,constant,,PDF 19 = 9 · PDF 20 = 10,drawn,
+288,chapter_page,footer,composite,2,yes,constant,,probe 6 صفحات: إزاحة 2 على 4 صفحات,text_layer,
+289,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+290,book_page,footer,arabic,2,yes,constant,,PDF 4 = 2 · PDF 6 = 4 · PDF 11 = 9,text_layer,إزاحة موحدة +2
+291,appendix_page,footer,composite,,yes,per_chapter,G:+356,PDF 357 = G-1,drawn,
+292,chapter_page,footer,arabic/roman,8,yes,constant,,PDF 4 = iii · PDF 45 = 37 · PDF 89 = 81,text_layer,إزاحة موحدة +8
+294,chapter_page,footer,composite,,unknown,unknown,,PDF 35 = 6-21,text_layer,
+295,book_page,footer,arabic,1054,yes,constant,,PDF 1 = 1055 · PDF 2 = 1056 · PDF 155 = 1209 · PDF 156 = 1210,drawn,
+296,book_page,footer,arabic,,no,unknown,,PDF 4 = 11 · PDF 127 = 1639 · PDF 252 = 1764,text_layer,الإزاحة مش موحدة — يتقاس محليًا · إشارة سالبة -1512: الرقم في الهامش بتاع وثيقة أكبر — مرشح part_of مش إزاحة
+297,book_page,footer,arabic,0,yes,constant,,PDF 4 = 4 · PDF 64 = 64 · PDF 127 = 127,text_layer,إزاحة موحدة +0
+298,book_page,footer,arabic,20,yes,constant,,PDF 135 = 115 · PDF 268 = 248,text_layer,إزاحة موحدة +20
+299,book_page,footer,arabic,,no,unknown,,PDF 35 = 26 · PDF 69 = 63,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+300,chapter_page,footer,composite,,no,per_chapter,7:+106,PDF 107 = 7-1 · PDF 114 = 7-8,drawn,
+301,chapter_page,footer,arabic/roman,,no,per_chapter,0;1;6,probe 6 صفحات: إزاحات 0;1;6,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+302,book_page,footer,arabic,20,yes,constant,,PDF 137 = 117 · PDF 272 = 252,text_layer,إزاحة موحدة +20
+303,chapter_page,footer,composite,,unknown,unknown,,PDF 292 = 7-61 · PDF 583 = H-113,text_layer,
+304,book_page,footer,arabic,2,yes,constant,,PDF 10 = 8 · PDF 11 = 9 (drawn) · PDF 12 = 10 · PDF 29 = 27,drawn,إزاحة موحدة +2 · طبقة النص مش بتقرا الفوتر في ص 6-9 (الرقم صغير أزرق على شريط لوني) — مش no_pagination
+305,chapter_page,footer/header,composite,,unknown,unknown,,PDF 4 = H-1 · PDF 271 = E-146 · PDF 541 = 2-100,text_layer,
+306,book_page,footer,arabic,1,yes,constant,,PDF 4 = 3 · PDF 12 = 11 · PDF 22 = 21,text_layer,إزاحة موحدة +1
+307,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 196 = 9-34 · PDF 390 = D-8,text_layer,
+308,chapter_page,footer,composite/dotted,,no,per_chapter,22;48;74;100,probe 6 صفحات: إزاحات 22;48;74;100,text_layer,
+309,book_page,footer,N/total,0,yes,constant,,PDF 4 = «4/27» · PDF 16 = «16/27» (drawn),drawn,الرقم بصيغة «N/27» في الفوتر يمين
+310,chapter_page,footer,arabic/composite,1,yes,constant,,PDF 3 = 2 (drawn) · PDF 4 = 3 · PDF 14 = 13,drawn,إزاحة موحدة +1
+311,book_page,footer,arabic,,no,per_chapter,16;64,probe 6 صفحات: إزاحات 16;64,text_layer,
+312,book_page,header_left,arabic,2,yes,constant,,PDF 36 = Page 34 · PDF 39 = Page 37,drawn,الرقم أول سطر فوق بالشكل «Page N»
+313,chapter_page,footer/header,arabic/composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 4 صفحات,text_layer,
+314,chapter_page,footer/header,arabic/composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 4 صفحات,text_layer,
+315,appendix_page,footer,composite,,no,per_chapter,F:+157,PDF 161 = F-4 · PDF 162 = F-6 (drawn),drawn,F-5 مش موجودة في الملف — بينط من F-4 لـF-6 · F-6 فيها اقتباس Isbach 0.86 · الترويسة EM 1110-2-1601 · 1 July 91
+317,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = A-1 · PDF 87 = 60-9 · PDF 173 = A-3,text_layer,
+318,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = 5-5 · PDF 81 = 5–41,text_layer,
+319,chapter_page,footer,composite/dotted,,no,per_chapter,3:+70,PDF 72 = 3.2 (drawn) · PDF 170 = 7.4 · PDF 338 = E.6,drawn,نفس ملف 265 بالبصمة 223462a63e — نفس الإزاحة (3:+70) بالظبط
+320,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 5 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+322,chapter_page,footer,arabic/composite,26,yes,constant,,PDF 4 = .260 · PDF 578 = 552 · PDF 1154 = 1128,text_layer,إزاحة موحدة +26
+324,book_page,header,arabic,-98,yes,constant,,PDF 4 = 102 · PDF 11 = 109 · PDF 20 = 118,text_layer,إزاحة موحدة -98
+325,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+326,book_page,header,arabic,-442,yes,constant,,PDF 4 = 446 · PDF 7 = 449 · PDF 13 = 455,text_layer,إزاحة موحدة -442
+327,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 5 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+328,chapter_page,footer,composite,,unknown,unknown,,PDF 4 = 23-2023 · PDF 12 = 23-2023 · PDF 22 = 23-2023,text_layer,إشارة سالبة -822: الرقم في الهامش بتاع وثيقة أكبر — مرشح part_of مش إزاحة
+329,book_page,footer,arabic,,no,per_chapter,0;-2;-1,probe 6 صفحات: إزاحات 0;-2;-1,text_layer,
+330,book_page,footer,arabic,21,yes,constant,,PDF 49 = 28 · PDF 50 = 29 · PDF 243 = 222 · PDF 244 = 223 (drawn),drawn,FHWA-HI-95-038 Geosynthetic Design Guidelines أبريل 1998 · سكان بطبقة OCR جزئية (ص 2 و3 و7 بلا نص)
+331,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 5 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+333,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+335,book_page,header,arabic,17,yes,constant,,PDF 61 = 44 · PDF 121 = 104,text_layer,إزاحة موحدة +17
+336,book_page,footer,arabic,,no,per_chapter,-3;1;-4;-2,probe 6 صفحات: إزاحات -3;1;-4;-2,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+337,unknown,none,unknown,,no,per_chapter,1;-11;9;12;14,probe 6 صفحات: إزاحات متعددة 1;-11;9;12;14 — محتاج تحديد نقط التحول,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+338,chapter_page,footer/header,composite/dotted,,unknown,unknown,,PDF 87 = 4.2 · PDF 173 = 78-179,text_layer,
+339,chapter_page,footer,arabic/composite,,no,per_chapter,0;65,probe 6 صفحات: إزاحات 0;65,text_layer,
+340,book_page,footer,arabic,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 4 صفحات,text_layer,
+342,chapter_page,footer/header,composite/dotted,,unknown,unknown,,PDF 4 = 2-2000 · PDF 62 = 6-3 · PDF 122 = D-6,text_layer,
+344,book_page,footer,arabic,14,yes,constant,,PDF 202 = 188 · PDF 402 = 388,text_layer,إزاحة موحدة +14
+345,book_page,footer,arabic,20,yes,constant,,PDF 135 = 115 · PDF 268 = 248,text_layer,إزاحة موحدة +20
+349,book_page,footer,arabic,1,yes,constant,,PDF 4 = 3 · PDF 45 = 44 · PDF 88 = 87,text_layer,إزاحة موحدة +1
+350,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+351,chapter_page,footer/header,arabic/composite,-319,yes,constant,,PDF 4 = 0.15 · PDF 6 = 325 · PDF 11 = 330,text_layer,إزاحة موحدة -319
+352,book_page,footer,arabic,0,yes,constant,,PDF 4 = 4 · PDF 30 = 30 · PDF 58 = 58,text_layer,إزاحة موحدة +0
+353,book_page,footer/header,arabic,,no,unknown,,PDF 4 = 21 · PDF 10 = 77 · PDF 18 = 85,text_layer,مقتطف Part V (٢٠ صفحة) من USGS TWRI 3-B2 · الكامل = كود 57 · full_version_of: 57
+354,book_page,footer,arabic,,no,per_chapter,0;11,probe 6 صفحات: إزاحات 0;11,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+355,unknown,none,unknown,,no,per_chapter,2;7,probe 6 صفحات: إزاحات متعددة 2;7 — محتاج تحديد نقط التحول,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+356,chapter_page,footer/header,composite,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,
+357,chapter_page,footer,composite/dotted,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 5 صفحات,text_layer,
+358,chapter_page,footer,composite/dotted,,no,per_chapter,30;58;90,probe 6 صفحات: إزاحات 30;58;90,text_layer,
+359,book_page,header,arabic,-154,yes,constant,,PDF 4 = 158 · PDF 5 = 159 · PDF 7 = 161,text_layer,إزاحة موحدة -154
+360,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 5 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+361,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+362,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 5 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+363,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+364,book_page,none,unknown,1,yes,constant,,probe 6 صفحات: إزاحة 1 على 6 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+365,book_page,none,unknown,0,yes,constant,,probe 6 صفحات: إزاحة 0 على 6 صفحات,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
+UNREGISTERED,book_page,footer,arabic,,no,per_chapter,-160;9;8,probe 6 صفحات: إزاحات -160;9;8,text_layer,

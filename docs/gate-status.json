@@ -1,9 +1,9 @@
 {
  "chapters": {
   "total": 144,
-  "ok": 134,
+  "ok": 137,
   "not_measured": 0,
-  "fail": 10,
+  "fail": 7,
   "known_fail": 0
  },
  "not_measured_detail": [],
@@ -12,15 +12,12 @@
   "v1/ch09",
   "v4/apxA",
   "v4/apxB",
-  "v4/ch03",
-  "v4/ch04",
-  "v4/ch05",
   "v8/ch07",
   "v9/ch07",
   "v9/ch08"
  ],
  "citation_only": 1,
- "head_sha": "741729ea449a9f09d1b50d7c60f5d2a759b5023f",
+ "head_sha": "7a2ecb773d4e7059641babee64c51d1a8048c47b",
  "origin_main_sha": "719660093f13c88961658e60447764a25b70a1e9",
  "checker_sha256": "c91d18b995c344276fefbfe96e2533f52e7116ab13ee07c2d43a5acf34ee7bd0",
  "baselines": {

@@ -1,0 +1,175 @@
+﻿code,state,offsets,support,pages,note
+02,constant,0,6,156,6/6 pages
+03,no_pagination,,,13,"text present, no numbers at page edges"
+12,no_pagination,,,13,"text present, no numbers at page edges"
+14,per_chapter,-7;-4;1;2;3,"{-7: 2, -4: 2, 1: 2, 2: 2, 3: 2}",5,multiple deltas
+15,ambiguous,,,8,weak signal {-22: 1}
+16,ambiguous,,,9,"weak signal {0: 1, -58: 1, -3: 1}"
+17,no_pagination,,,51,"text present, no numbers at page edges"
+20,constant,0,6,239,6/6 pages
+26,per_chapter,2;-4;-5;-2;4;-1;5;-792,"{2: 3, -4: 2, -5: 2, -2: 2, 4: 2, -1: 2, 5: 2, -792: 2}",10,multiple deltas
+27,ambiguous,64,,115,"weak signal {64: 2, -811: 1, -6: 1}"
+28,ambiguous,,,2,"weak signal {1: 1, -77: 1, 0: 1}"
+29,constant,10,4,50,4/6 pages
+31,per_chapter,7;22,"{7: 3, 22: 2}",134,multiple deltas
+33,ambiguous,6,,124,"weak signal {6: 3, -239: 1, -216: 1}"
+38,constant,32,5,313,5/6 pages
+39,ambiguous,,,478,"weak signal {90: 1, 92: 1, 94: 1}"
+42,per_chapter,96;103,"{96: 2, 103: 2}",491,multiple deltas
+44,ambiguous,16,,320,"weak signal {16: 3, 51: 1, 52: 1}"
+45,constant,10,5,52,5/6 pages
+48,constant,0,6,1069,6/6 pages
+50,constant,0,6,286,6/6 pages
+54,ambiguous,,,317,"weak signal {-1965: 1, -1951: 1, 57: 1}"
+55,constant,5,5,31,5/6 pages
+57,constant,13,4,185,4/6 pages
+58,ambiguous,12,,118,"weak signal {12: 2, -1978: 1, -1198: 1}"
+59,ambiguous,,,252,"weak signal {-1988: 1, 11: 1, 42: 1}"
+62,ambiguous,9,,196,"weak signal {9: 2, -1990: 1, 36: 1}"
+64,constant,4,4,21,4/6 pages
+65,ambiguous,5,,29,"weak signal {5: 3, -1979: 1, -602: 1}"
+66,per_chapter,-6;0,"{-6: 2, 0: 2}",164,multiple deltas
+67,constant,6,4,71,4/6 pages
+73,ambiguous,,,374,"weak signal {-1969: 1, -195: 1, 0: 1}"
+75,ambiguous,,,160,"weak signal {-1974: 1, -1961: 1, 29: 1}"
+76,constant,5,4,38,4/6 pages
+77,ambiguous,34,,661,"weak signal {34: 2, -36: 1, -6: 1}"
+79,ambiguous,,,328,"weak signal {52: 1, 57: 1, 58: 1}"
+80,ambiguous,,,57,"weak signal {5: 1, 8: 1}"
+87,ambiguous,7,,79,"weak signal {7: 2, 9: 1, 28: 1}"
+91,constant,14,5,82,5/6 pages
+92,constant,10,5,132,5/6 pages
+93,ambiguous,,,88,"weak signal {-23: 1, 1: 1, -1594: 1}"
+94,ambiguous,37,,96,"weak signal {37: 2, 10: 1, 16: 1}"
+95,ambiguous,,,150,"weak signal {-1973: 1, 2: 1, 22: 1}"
+97,ambiguous,,,168,"weak signal {-26: 1, 4: 1, 26: 1}"
+99,ambiguous,,,196,"weak signal {39: 1, 72: 1, 73: 1}"
+102,constant,46,5,563,5/6 pages
+105,ambiguous,,,80,"weak signal {-1992: 1, -1108: 1, -998: 1}"
+106,ambiguous,,,130,"weak signal {-5: 1, 1: 1, 23: 1}"
+110,ambiguous,,,208,"weak signal {-1860: 1, -1068: 1, 11: 1}"
+111,ambiguous,,,255,"weak signal {45: 1, 49: 1, 78: 1}"
+115,ambiguous,,,309,"weak signal {58: 1, 60: 1, 61: 1}"
+116,constant,12,5,1094,5/6 pages
+119,constant,13,4,706,4/6 pages
+123,constant,6,5,63,5/6 pages
+124,constant,6,5,134,5/6 pages
+125,constant,8,5,344,5/6 pages
+127,per_chapter,-1;6;12;22,"{-1: 2, 6: 2, 12: 2, 22: 2}",34,multiple deltas
+128,ambiguous,77,,171,"weak signal {77: 2, -1992: 1, -1108: 1}"
+129,constant,2,5,52,5/6 pages
+130,ambiguous,,,176,"weak signal {-814: 1, -17: 1, -8: 1}"
+132,constant,0,6,426,6/6 pages
+133,per_chapter,3;27,"{3: 2, 27: 2}",39,multiple deltas
+135,constant,43,5,925,5/6 pages
+136,constant,12,5,241,5/6 pages
+137,constant,12,5,1424,5/6 pages
+138,constant,6,5,417,5/6 pages
+139,constant,4,4,89,4/6 pages
+140,constant,0,6,292,6/6 pages
+143,constant,8,4,66,4/6 pages
+144,constant,8,5,46,5/6 pages
+145,constant,6,4,58,4/6 pages
+148,ambiguous,,,369,"weak signal {-598: 1, -443: 1, -98: 1}"
+149,constant,8,4,41,4/6 pages
+153,ambiguous,0,,108,"weak signal {0: 3, -31: 1, -19: 1}"
+155,constant,20,4,328,4/6 pages
+157,ambiguous,,,332,"weak signal {-1943: 1, 40: 1, 41: 1}"
+158,per_chapter,-19;28,"{-19: 4, 28: 4}",79,multiple deltas
+159,no_text_layer,,,192,0 chars over 192 pages
+161,ambiguous,,,334,"weak signal {-2000: 1, -3: 1, -378: 1}"
+164,ambiguous,,,254,"weak signal {-16: 1, -3: 1, 26: 1}"
+165,ambiguous,,,112,"weak signal {1: 1, 16: 1, 19: 1}"
+166,ambiguous,,,214,"weak signal {-18: 1, -15: 1, -6: 1}"
+169,per_chapter,8;6;-359;20;23;26,"{8: 3, 6: 2, -359: 2, 20: 2, 23: 2, 26: 2}",44,multiple deltas
+170,constant,8,5,58,5/6 pages
+171,constant,19,4,310,4/6 pages
+175,constant,3,5,20,5/6 pages
+176,constant,5,5,75,5/6 pages
+178,constant,4,5,26,5/6 pages
+180,ambiguous,143,,254,"weak signal {143: 2, -1986: 1, -812: 1}"
+181,constant,36,4,166,4/6 pages
+182,ambiguous,,,175,"weak signal {-1: 1, 5: 1, 26: 1}"
+185,ambiguous,4,,20,"weak signal {4: 3, -798: 1, -793: 1}"
+187,constant,62,5,666,5/6 pages
+189,per_chapter,-86;4;36,"{-86: 2, 4: 2, 36: 2}",70,multiple deltas
+190,ambiguous,340,,643,"weak signal {340: 2, -1883: 1, 122: 1}"
+195,ambiguous,,,772,"weak signal {149: 1, 151: 1, 152: 1}"
+196,ambiguous,,,466,"weak signal {-502: 1, -99: 1, 88: 1}"
+197,constant,11,4,272,4/6 pages
+198,constant,0,6,73,6/6 pages
+202,constant,10,5,998,5/6 pages
+203,ambiguous,28,,451,"weak signal {28: 2, 20: 1, 24: 1}"
+204,per_chapter,17;18,"{17: 2, 18: 2}",528,multiple deltas
+205,no_text_layer,,,305,3006 chars over 305 pages
+206,ambiguous,14,,160,"weak signal {14: 3, -228: 1, -76: 1}"
+207,ambiguous,13,,113,"weak signal {13: 2, -1998: 1, -1108: 1}"
+211,ambiguous,,,383,"weak signal {-5: 1, 1: 1, 75: 1}"
+216,constant,5,5,92,5/6 pages
+217,ambiguous,12,,676,"weak signal {12: 2, -1765: 1, 8: 1}"
+223,per_chapter,10;22;30;33,"{10: 2, 22: 2, 30: 2, 33: 2}",58,multiple deltas
+225,ambiguous,,,72,"weak signal {-1987: 1, -1108: 1, -28: 1}"
+229,constant,14,4,110,4/6 pages
+230,ambiguous,340,,643,"weak signal {340: 2, -1883: 1, 122: 1}"
+231,constant,18,4,328,4/6 pages
+232,ambiguous,1,,7,"weak signal {1: 2, -1999: 1, -1983: 1}"
+233,ambiguous,,,332,"weak signal {-567: 1, -511: 1, -1939: 1}"
+235,ambiguous,,,9,"weak signal {-1991: 1, 3: 1, -392: 1}"
+238,ambiguous,,,449,"weak signal {-1918: 1, 54: 1, 88: 1}"
+240,ambiguous,3,,10,"weak signal {3: 2, 0: 1, -1994: 1}"
+241,ambiguous,115,,580,"weak signal {115: 2, -1988: 1, -9: 1}"
+242,per_chapter,-86;4;36,"{-86: 2, 4: 2, 36: 2}",70,multiple deltas
+243,constant,10,4,150,4/6 pages
+244,constant,0,6,24,6/6 pages
+246,ambiguous,28,,614,"weak signal {28: 3, 118: 1, 119: 1}"
+247,ambiguous,1,,2,"weak signal {1: 2, -525: 1, -78: 1}"
+249,ambiguous,,,73,"weak signal {-62: 1, 9: 1, 16: 1}"
+254,constant,16,4,168,4/6 pages
+257,ambiguous,6,,29,"weak signal {6: 3, -793: 1, -718: 1}"
+258,constant,4,5,73,5/6 pages
+259,ambiguous,39,,84,"weak signal {39: 2, -1996: 1, -598: 1}"
+267,ambiguous,,,601,"weak signal {-1867: 1, -1859: 1, 116: 1}"
+268,ambiguous,5,,40,"weak signal {5: 3, -1996: 1, 4: 1}"
+269,ambiguous,,,1,weak signal {-18: 1}
+271,constant,8,4,78,4/6 pages
+274,unreadable,,,,"Syntax Warning: May not be a PDF file (continuing anyway)
+Syntax Error: Couldn't"
+275,per_chapter,-10;9;20;31;41,"{-10: 2, 9: 2, 20: 2, 31: 2, 41: 2}",53,multiple deltas
+276,constant,0,5,16,5/6 pages
+278,ambiguous,,,182,"weak signal {-12: 1, 0: 1, 21: 1}"
+279,constant,10,4,27,4/6 pages
+280,ambiguous,,,116,"weak signal {16: 1, 20: 1, 21: 1}"
+281,ambiguous,148,,366,"weak signal {148: 2, 44: 1, 69: 1}"
+282,constant,11,5,96,5/6 pages
+283,per_chapter,5;20;47;63,"{5: 3, 20: 2, 47: 2, 63: 2}",88,multiple deltas
+285,constant,15,4,240,4/6 pages
+288,constant,2,4,168,4/6 pages
+294,ambiguous,,,70,"weak signal {1: 1, 8: 1, 10: 1}"
+296,constant,-1512,5,254,5/6 pages
+299,ambiguous,,,71,"weak signal {-1996: 1, -306: 1, 0: 1}"
+301,per_chapter,0;1;6,"{0: 2, 1: 2, 6: 2}",15,multiple deltas
+303,ambiguous,,,585,"weak signal {-478: 1, 113: 1, 114: 1}"
+305,ambiguous,125,,543,"weak signal {125: 3, -1999: 1, -1103: 1}"
+307,ambiguous,149,,392,"weak signal {149: 2, -1899: 1, -1108: 1}"
+308,per_chapter,22;48;74;100,"{22: 2, 48: 2, 74: 2, 100: 2}",130,multiple deltas
+311,per_chapter,16;64,"{16: 2, 64: 2}",111,multiple deltas
+313,constant,10,4,60,4/6 pages
+314,constant,10,4,80,4/6 pages
+317,ambiguous,,,175,"weak signal {-1: 1, 5: 1, 26: 1}"
+318,ambiguous,,,162,"weak signal {-718: 1, -324: 1, -200: 1}"
+328,constant,-822,6,24,6/6 pages
+329,per_chapter,0;-2;-1,"{0: 5, -2: 4, -1: 2}",10,multiple deltas
+333,ambiguous,0,,3,"weak signal {0: 2, -831: 1, -27: 1}"
+336,per_chapter,-3;1;-4;-2,"{-3: 3, 1: 2, -4: 2, -2: 2}",6,multiple deltas
+338,ambiguous,,,175,"weak signal {-1980: 1, 1: 1, 30: 1}"
+339,per_chapter,0;65,"{0: 3, 65: 2}",118,multiple deltas
+340,constant,0,4,112,4/6 pages
+342,ambiguous,,,124,"weak signal {-1998: 1, -1992: 1, -1108: 1}"
+350,ambiguous,-7,,16,"weak signal {-7: 2, -16: 1, -15: 1}"
+353,constant,-67,4,20,4/6 pages
+354,per_chapter,0;11,"{0: 5, 11: 5}",183,multiple deltas
+356,constant,0,6,42,6/6 pages
+357,constant,8,5,111,5/6 pages
+358,per_chapter,30;58;90,"{30: 2, 58: 2, 90: 2}",154,multiple deltas
+363,ambiguous,,,88,"weak signal {14: 1, -16: 1, 8: 1}"
+UNREGISTERED,per_chapter,-160;9;8,"{-160: 2, 9: 2, 8: 2}",17,multiple deltas
