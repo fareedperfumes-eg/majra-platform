@@ -147,8 +147,9 @@
       "crop": "/downloads/fl-s1-crops/05-15-p27-e16-3.png",
       "crop_kind": "page",
       "page": 27,
-      "code": null,
-      "page_source": "writer"
+      "code": 38,
+      "page_source": "writer",
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦0.8⁩",
@@ -159,8 +160,9 @@
       "crop": "/downloads/fl-s1-crops/05-15-p27-e16-3.png",
       "crop_kind": "page",
       "page": 27,
-      "code": null,
-      "page_source": "writer"
+      "code": 38,
+      "page_source": "writer",
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦24⁩",
@@ -171,8 +173,9 @@
       "crop": "/downloads/fl-s1-crops/05-15-p27-e16-3.png",
       "crop_kind": "page",
       "page": 27,
-      "code": null,
-      "page_source": "writer"
+      "code": 38,
+      "page_source": "writer",
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦100⁩",
@@ -183,8 +186,9 @@
       "crop": "/downloads/fl-s1-crops/05-15-p27-e16-3.png",
       "crop_kind": "page",
       "page": 27,
-      "code": null,
-      "page_source": "writer"
+      "code": 38,
+      "page_source": "writer",
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦300⁩",
@@ -195,8 +199,9 @@
       "crop": "/downloads/fl-s1-crops/05-15-p27-e16-3.png",
       "crop_kind": "page",
       "page": 27,
-      "code": null,
-      "page_source": "writer"
+      "code": 38,
+      "page_source": "writer",
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦72⁩",
@@ -207,8 +212,9 @@
       "crop": "/downloads/fl-s1-crops/05-15-p27-e16-3.png",
       "crop_kind": "page",
       "page": 27,
-      "code": null,
-      "page_source": "writer"
+      "code": 38,
+      "page_source": "writer",
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦0.15⁩",
@@ -219,8 +225,9 @@
       "crop": "/downloads/fl-s1-crops/05-15-p28-e16-4.png",
       "crop_kind": "page",
       "page": 28,
-      "code": null,
-      "page_source": "writer"
+      "code": 38,
+      "page_source": "writer",
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦0.6⁩",
@@ -231,8 +238,9 @@
       "crop": "/downloads/fl-s1-crops/05-08-hms-p-0366.png",
       "crop_kind": "page",
       "page": 366,
-      "code": null,
-      "page_source": "writer"
+      "code": 48,
+      "page_source": "writer",
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦37.5⁩",
