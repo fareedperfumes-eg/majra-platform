@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 18,
- "card_count": 1286,
+ "card_count": 1287,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -102,7 +102,7 @@
    "file": "ch09/cards.json",
    "title_ar": "العبارات: التصميم والانسداد",
    "title_en": "Culverts: Design and Blockage",
-   "count": 97
+   "count": 98
   },
   {
    "order": 10,
