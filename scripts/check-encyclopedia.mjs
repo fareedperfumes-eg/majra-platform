@@ -33,7 +33,7 @@ if (!argTarget || argTarget === "--all") {
       try { out = execFileSync(process.execPath, [self, `${v}/${c}`], { encoding: "utf8" }); }
       catch (e) { out = String(e.stdout || ""); }
       for (const line of out.split("\n")) {
-        const m4 = /^WARN 4هـ\. تقرير: (\d+) بطاقة فيها رقم في المتن · مغطاة (\d+) · بلا مصدر ولا سطر مصدر مطلوب (\d+)/.exec(line);
+        const m4 = /^(?:WARN|FAIL|OK)\s+4هـ\. تقرير: (\d+) بطاقة فيها رقم في المتن · مغطاة (\d+) · بلا مصدر ولا سطر مصدر مطلوب (\d+)/.exec(line);
         if (m4) { numAll += Number(m4[1]); numCovAll += Number(m4[2]); numBadAll += Number(m4[3]); }
         if (!line.startsWith("FAIL")) continue;
         const m = /^FAIL\s+([^\s.]+)/.exec(line);
@@ -44,14 +44,18 @@ if (!argTarget || argTarget === "--all") {
       else if (!/^RESULT: OK/m.test(out)) { red += 1; tally.set("انهيار-الفاحص", (tally.get("انهيار-الفاحص") || 0) + 1); }
     }
     chAll += chs.length; redAll += red;
-    let circ = 0;
+    let circ = 0, inner = 0;
     for (const c of chs) {
       try {
         const d = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
-        for (const card of d.cards || []) if (String(card.source_ref || "").trim().startsWith("المجلد")) circ += 1;
+        for (const card of d.cards || []) {
+          const rf = String(card.source_ref || "").trim();
+          if (rf.startsWith("المجلد")) circ += 1;
+          else if (rf.startsWith("إحالة داخلية")) inner += 1;
+        }
       } catch {}
     }
-    table.push({ vol: v, chapters: chs.length, red, circ });
+    table.push({ vol: v, chapters: chs.length, red, circ, inner });
   }
   // عدّاد الأكواد الوهمية أولًا: رقم واحد، ولو أكبر من صفر الفاحص يفشل.
   const manRaw = fsx.readFileSync(px.join(process.cwd(), "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "");
@@ -92,9 +96,32 @@ if (!argTarget || argTarget === "--all") {
       if (Number(bytes) < 10240) tiny.push(`${code}:${cells[11] || "?"}(${bytes}B)`);
     }
   }
+  // حالات معروفة فقط: أي قيمة برّاها = FAIL صريح بالصف، مش صف بيتخطى بصمت.
+  const csvCells = (line) => {
+    const out = []; let cur = "", q = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (q) { if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (ch === '"') q = false; else cur += ch; }
+      else if (ch === '"') q = true; else if (ch === ",") { out.push(cur); cur = ""; } else cur += ch;
+    }
+    out.push(cur); return out;
+  };
+  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع"]);
+  const badStatus = [];
+  {
+    const offRaw2 = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
+    offRaw2.forEach((line, i) => {
+      if (!line.trim() || line.trim().startsWith("#")) return;
+      const cells = csvCells(line);
+      if (i === 0 || cells[0].trim() === "code") return;
+      const st = (cells[5] || "").trim();
+      if (!KNOWN_STATUS.has(st)) badStatus.push(`سطر ${i + 1} (كود ${cells[0].trim()}): «${st || "فاضية"}»`);
+    });
+  }
+  console.log(`حالات غير معروفة في page-offsets: ${badStatus.length}${badStatus.length ? " — FAIL: " + badStatus.slice(0, 8).join(" · ") : ""}`);
   const tinyUniq = [...new Set(tiny)];
   console.log(`ملفات أصغر من ١٠ ك.ب: ${tinyUniq.length}${tinyUniq.length ? " — FAIL: " + tinyUniq.slice(0, 12).join(" · ") : ""}`);
-  console.log("المجلد · الفصول · الأحمر · دائري");
+  console.log("المجلد · الفصول · الأحمر · دائري · إحالة داخلية");
   const odd = [];
   for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))) {
     const full = px.join(process.cwd(), "content/encyclopedia", v, c);
@@ -103,16 +130,16 @@ if (!argTarget || argTarget === "--all") {
     for (const f of fsx.readdirSync(full)) if (f.endsWith(".json") && f !== "cards.json") odd.push(`${v}/${c}/${f} (ملف إضافي)`);
   }
   if (odd.length) console.log(`ملفات ومجلدات مش على النمط المتوقع (بتتحسب، بس مذكورة): ${odd.join(" · ")}`);
-  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ}`);
-  console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)}`);
+  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ} · ${r.inner}`);
+  console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)} · ${table.reduce((a, r) => a + r.inner, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
   console.log(`تقرير 4هـ · بطاقات فيها رقم في المتن: ${numAll} · مغطاة: ${numCovAll} · بلا مصدر ولا سطر مصدر مطلوب: ${numBadAll}`);
   console.log(`البند · عدد الفصول: ${bands}`);
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
   let oCommit = "غير معروف";
   try { oCommit = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
-  console.log(`RESULT: ${redAll || phantom.size || dupUnlisted.length || tinyUniq.length ? "FAIL" : "OK"} (checker ${oSha} on commit ${oCommit})`);
-  process.exit(redAll || phantom.size || dupUnlisted.length || tinyUniq.length ? 1 : 0);
+  console.log(`RESULT: ${redAll || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length ? "FAIL" : "OK"} (checker ${oSha} on commit ${oCommit})`);
+  process.exit(redAll || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length ? 1 : 0);
 }
 const target = argTarget;
 const [vol, ch] = target.split("/");
@@ -304,12 +331,13 @@ for (const c of cards) {
   if (!hasNumber(stripIdentity(body))) continue;
   numTotal4 += 1;
   const ref = String(c.source_ref || "").trim();
-  const covered = (ref.includes("ص") && /\d/.test(ref))
+  const covered = (/(ص|ورقة|PDF|فصل|باب|قسم)/.test(ref) && /\d/.test(ref))
     || ref.startsWith("إحالة داخلية") || ref.startsWith("المجلد") || ref.startsWith("قياس داخلي")
     || /المصدر المطلوب\s*:/.test(body);
   if (covered) numCovered4 += 1; else numBad4.push(c.unit_id);
 }
-warn("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · بلا مصدر ولا سطر مصدر مطلوب ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
+if (numBad4.length) bad("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · بلا مصدر ولا سطر مصدر مطلوب ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
+else ok("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · بلا مصدر ولا سطر مصدر مطلوب 0`);
 for (const c of (byTag["قيمة قياسية"] || [])) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
 for (const c of (byTag["مفهوم"] || [])) if (hasNumber(`${c.title || ""} ${c.body || ""}`)) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
 for (const c of cards) {
