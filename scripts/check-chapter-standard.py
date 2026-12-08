@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""فحص إسناد فصل موسوعة: كل كود في المانيفست، وكل صفحة بصيغة مطبوعة، وأرقام بالخانات.
+
+الاستخدام: python3 scripts/check-attribution.py v1/ch07 [v1/ch09 v2/ch04 …]
+يقبل المسار بأشكاله: v1/ch07 أو content/encyclopedia/v1/ch07 أو بشرطة أخيرة.
+يعمل على الفصول الممرَّرة فقط — فصل واحد أو عدة فصول — ولا يمر على الريبو كله.
+النتيجة المطلوبة لكل فصل: RESULT: OK · ورمز الخروج ١ لو أي فصل فشل.
+"""
+import csv, json, re, sys, os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MAN = os.path.join(ROOT, "docs", "source-manifest.csv")
+TYPES = {"concept", "rule", "number", "example", "mistake", "check"}
+AR = "٠١٢٣٤٥٦٧٨٩"
+# الفصول المُرحَّلة — تُضاف واحدًا واحدًا، ولا تُحذف إلا بتراجع مُعلن.
+STRICT_CHAPTERS = {
+    "v1/ch07", "v1/ch08", "v1/ch09", "v1/ch10", "v1/ch11", "v1/ch12", "v1/ch13", "v1/ch14", "v1/ch15", "v1/ch16", "v1/ch17", "v1/ch01", "v1/ch02", "v1/ch03", "v1/ch04", "v1/ch05", "v1/ch06",
+}
+
+# مصادر بيانات بلا ترقيم صفحات: الإسناد لها بورقة المحطة/الملف لا بصفحة.
+# الباب مقفول على الأكواد المذكورة هنا فقط، ولا يُعمَّم على أي مصدر عنده صفحات.
+SHEET_REF_CODES = {"274"}
+
+def sheet_ref_ok(ref):
+    m = re.match(r"^كود\s+(\d+)\s+·\s+ورقة\s+[A-Za-z][A-Za-z0-9_().]*(?:\s+·\s+[A-Za-z][A-Za-z0-9_().]*)*$", ref)
+    return bool(m) and m.group(1) in SHEET_REF_CODES
+
+
+def codes():
+    out = set()
+    with open(MAN, encoding="utf-8-sig") as f:
+        for row in csv.DictReader(f):
+            c = (row.get("الكود") or "").strip()
+            if c:
+                out.add(c)
+    return out
+
+def check_one(arg):
+    arg = arg.strip().strip("/")
+    if arg.startswith("content/encyclopedia/"):
+        arg = arg[len("content/encyclopedia/"):]
+    if arg.count("/") != 1:
+        print(f"✗ مسار غير مفهوم: {arg} — الصيغة v1/ch07")
+        return 1
+    vol, ch = arg.split("/")
+    path = os.path.join(ROOT, "content", "encyclopedia", vol, ch, "cards.json")
+    d = json.load(open(path, encoding="utf-8"))
+    cards = d["cards"]
+    man = codes()
+    bad = []
+    def fail(m): bad.append(m)
+
+    if d.get("count") != len(cards):
+        fail(f"count={d.get('count')} ≠ عدد البطاقات {len(cards)}")
+
+    ids, titles = [], set()
+    for i, c in enumerate(cards, 1):
+        uid = c.get("unit_id", "")
+        want = f"V{int(vol[1:])}.{int(ch[2:])}.{i:03d}"
+        if uid != want:
+            fail(f"{uid}: المتوقع {want}")
+        ids.append(uid)
+        if c.get("type") not in TYPES:
+            fail(f"{uid}: نوع غير مسموح {c.get('type')}")
+        t = c.get("title", "")
+        if t in titles:
+            fail(f"{uid}: عنوان مكرر — {t}")
+        titles.add(t)
+        if len(t) > 60:
+            fail(f"{uid}: عنوان {len(t)} حرفًا")
+        if len(c.get("body", "")) < 200:
+            fail(f"{uid}: جسم {len(c.get('body',''))} حرفًا — أقصر من المعيار")
+        blob = t + " " + c.get("body", "") + " " + c.get("source_ref", "")
+        for code in re.findall(r"كود\s+(\d+)", blob):
+            code = "".join(str(AR.index(ch)) if ch in AR else ch for ch in code)
+            if code not in man:
+                fail(f"{uid}: كود {code} غير موجود في المانيفست")
+        ref = c.get("source_ref", "")
+        # صفحة الملحق تُطبع بترقيم مستقل (15A–1 · 15B–1)، فالحرف قبل الشرطة جزء من
+        # رقم الصفحة المطبوع، لا صيغة بديلة. المتن يبقى بلا حرف.
+        # مصدر بلا ترقيم صفحات (ورقة محطة في ملف بيانات) يُسند بورقة المحطة بدل الصفحة.
+        # صيغة الصفحة تسمح بثلاثة امتدادات معلنة فقط، وكلها مقفولة على بادئة مسمّاة:
+        #   ١) مدى «ص ١ إلى ١٥» لبطاقة فجوة تعلن نطاق الفحص،
+        #   ٢) قوس يبدأ بواحدة من: فُحص · فحص · المطبوع · الباب · ملحق · خريطة،
+        #      ليحمل نطاق البحث أو الصيغة المطبوعة أو اسم القسم، ولا يحمل رقمًا بديلًا.
+        PAGE_RE = (r"^كود\s+\d+\s+·\s+ص\s+"
+                   r"(?:[٠-٩0-9]+[أ-يA-Za-z]-|[أ-يA-Za-z]-)?(?:[IVX]+[.\-])?[٠-٩0-9]+(?:[.\-][٠-٩0-9]+)*"
+                   r"(?:\s+إلى\s+[٠-٩0-9]+(?:[.\-][٠-٩0-9]+)*)?"
+                   r"(?:\s+\((?:فُحص|فحص|المطبوع|الباب|ملحق|خريطة)[^)]*\))?$")
+        if not (re.match(PAGE_RE, ref)
+                or sheet_ref_ok(ref)
+                or ref.startswith("فحص ")):
+            fail(f"{uid}: صيغة مصدر غير مطابقة — {ref}")
+        if "المجلد" in ref and "ص" in ref:
+            fail(f"{uid}: إحالة داخلية للمجلد — {ref}")
+        # مقطع الاستشهاد الببليوغرافي بين 《…》 يُستثنى من شرط الأرقام الهندية،
+        # لأنه DOI وأرقام صفحات ولازم تفضل لاتينية عشان تنفع.
+        raw = t + " " + c.get("body", "")
+        raw = re.sub(r"《[^》]*》", "", raw)
+        digits = re.sub(r"كود\s+\d+", "", raw)
+        digits = re.sub(r"E-\d{2}", "", digits)
+        digits = re.sub(r"\d+-\d+", "", digits)
+        # أسماء برامج ومعايير لها هوية لاتينية بأرقام (WinTR-20 · TR-55 · HEC-14 …).
+        # تُستثنى بنصّها هي فقط، ولا يُستثنى أي رقم آخر: الاسم لا يُحرَّف ليرضي شرط الأرقام.
+        digits = re.sub(r"\b(?:WinTR-20|TR-55|TR-20|HEC-RAS|HEC-14|HEC-22|HEC-HMS|FHWA-IF-11-016)\b", "", digits)
+        if re.search(r"[0-9]", digits):
+            fail(f"{uid}: أرقام لاتينية في العنوان أو الجسم")
+        if "بيانات تجريبية" in c.get("body", ""):
+            fail(f"{uid}: معطى تجريبي مخترع")
+        for w in ("مئة مرة", "ألف مرة", "عشرين", "ثلاثين", "خمسين", "مائة"):
+            if re.search(r"\b" + w + r"\b", c.get("body", "")):
+                fail(f"{uid}: رقم بالحروف — {w}")
+        # مدى بشرطة بدل «من … إلى …»
+        if re.search(r"[٠-٩]\s*[–-]\s*[٠-٩]", c.get("body", "")):
+            fail(f"{uid}: مدى بشرطة بدل «من … إلى …»")
+
+    print(f"{vol}/{ch}: {len(cards)} بطاقة · {len(titles)} عنوانًا فريدًا")
+    # قائمة الفصول المُرحَّلة إلى المعيار الكامل (إسناد مطبوع · أرقام هندية · جسم ≥ 200).
+    # تُضاف كل فصل هنا في الكوميت الذي يسلّمه، فالإعفاء مؤقت وله طريق ترقية واضح:
+    # فصل غير مذكور هنا ملاحظاته WARN ولا يُفشَّل، وفصل مذكور يُفشَّل على أي مخالفة.
+    strict = f"{vol}/{ch}" in STRICT_CHAPTERS
+    print(("المعيار: كامل (فصل مُرحَّل)" if strict else "المعيار: WARN (فصل غير مُرحَّل — يُضاف إلى STRICT_CHAPTERS عند ترحيله)"))
+    if bad:
+        for b in bad:
+            print(("✗ " if strict else "WARN ") + b)
+        if strict:
+            print(f"RESULT: FAIL ({len(bad)})")
+            return 1
+        print(f"RESULT: OK (WARN: {len(bad)}) — فصل غير مُرحَّل، المعيار الكامل على v1")
+        return 0
+    print("RESULT: OK")
+    return 0
+
+def main(argv):
+    if not argv:
+        print("الاستخدام: python3 scripts/check-attribution.py v1/ch07 [v2/ch04 …]")
+        print("الفصل بالصيغة v1/ch07 — لكل فصل على حدة أو عدة فصول في أمر واحد.")
+        return 2
+    rc = 0
+    for a in argv:
+        rc |= check_one(a)
+        print()
+    if len(argv) > 1:
+        ok = sum(1 for a in argv if True)
+        print(f"خلاصة: {len(argv)} فصلًا مفحوصًا — {'كلهم سليمون' if rc == 0 else 'فيه فصول فاشلة فوق'}")
+    return rc
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
