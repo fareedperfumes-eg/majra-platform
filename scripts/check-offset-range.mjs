@@ -206,7 +206,16 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       // و«630-4.25» تبقى فصل-صفحة — من غير تخمين على شكل المرجع.
       const partTokEarly = /(II\.\d+|\d+\.\d+)-(\d+)/.exec(refN);
       const prRows = rsAll.filter((r) => typeof r.pfPre === "string");
-      if (prRows.length && !partTokEarly) {
+      // «ص X-Y» مدى أو إحالة فصل-صفحة؟ الفرق بيحدده وجود مفتاح X في الصفوف بصفحة أولى ١،
+      // مش شكل الرقم: «ص 6-1» في وثيقة كل فصل فيها يبدأ من ١ = الفصل ٦ صفحة ١، مش «من ٦ لـ١».
+      const chapPage = (() => {
+        const m = /(?:^|[^\u0621-\u064A])ص\s*(\d+)\s*-\s*(\d+)/.exec(refN);
+        if (!m) return null;
+        const k = m[1], pg = +m[2];
+        const kr = rsAll.filter((r) => String(r.key) === k && r.pfN === 1);
+        return kr.length ? { key: k, page: pg } : null;
+      })();
+      if (prRows.length && !partTokEarly && !chapPage) {
         const pres = [...new Set(prRows.map((r) => r.pfPre))].sort((a, b) => b.length - a.length);
         // «ص» لازم تكون كلمة لوحدها — «الفصل» فيها ص، وكانت بتقرا التوكن «ل» (٥٤٩ بطاقة).
         const tok = /(?:^|[\s·,|(])ص\s*([0-9A-Za-z\u0621-\u064A]+(?:[-.][0-9A-Za-z\u0621-\u064A]+)*)/.exec(refN);
@@ -280,6 +289,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       else if (lett) { scheme = "appendix_page"; key = lett[1].toUpperCase(); page = pEnd = +lett[2]; }
       else if (dot) { scheme = "section_page"; key = dot[1]; page = pEnd = +dot[2]; }
       else if (rom) { const rv = romanToInt(rom[1]); if (rv) { st.romanPage = (st.romanPage || 0) + 1; continue; } }
+      else if (chapPage) { scheme = "section_page"; key = chapPage.key; page = pEnd = chapPage.page; }
       else if (rng && hasSectionRows) { scheme = "section_page"; key = rng[1]; page = pEnd = +rng[2]; }
       else if (rng) { scheme = "book_page"; page = +rng[1]; pEnd = +rng[2]; }
       else if (one) { scheme = "book_page"; page = pEnd = +one[1]; }
