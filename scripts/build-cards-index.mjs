@@ -77,8 +77,12 @@ for (const vol of dirs) {
     const f = path.join(vdir, ch, "cards.json");
     if (!fs.existsSync(f)) continue;
     for (const c of JSON.parse(fs.readFileSync(f, "utf8")).cards || []) {
-      const ref = AR(String(c.source_ref || ""));
-      cards.push({ card_id: c.unit_id, volume: vol, chapter: ch, source_ref: ref, ...classify(ref) });
+      const rawRef = String(c.source_ref || "");
+      const ref = AR(rawRef);
+      const rawTokM = /(?:^|[\s·])ص\s+([^\s·]+)/.exec(rawRef);
+      const rawTok = rawTokM ? rawTokM[1] : "";
+      const cls = classify(ref);
+      cards.push({ card_id: c.unit_id, volume: vol, chapter: ch, source_ref: ref, printed_page_raw: rawTok, printed_page_kind: /^[A-Za-z\u0621-\u064A]+\s*-/.test(rawTok) ? "section" : "page", ...cls });
     }
   }
 }
