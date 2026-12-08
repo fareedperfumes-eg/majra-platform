@@ -245,9 +245,15 @@ const byTag = { مسند: [], فجوة: [], إرشاد: [], "إحالة داخل
 // أي وسم جديد يبقى مفتاحًا جاهزًا: الوسم اللي مالوش خانة بيوقّع الفاحص، والفاحص الواقع بيخلّي الكاتب يشك في شغله مش في الأداة.
 for (const c of cards) (byTag[tagOf(c)] ||= []).push(c);
 const taggedBad = [];
+// هوية الوثيقة (إصدار · طبعة · سنة) مش قياس: رقم بيوصف الوثيقة نفسها يجوز في الفجوة،
+// ورقم بيوصف العالم لازم مصدر. التمييز على شكل الرقم ومكانه، مش على وجوده.
+const stripIdentity = (t) => String(t || "")
+  .replace(/(?:Version|version|الإصدار|إصدار|نسخة|طبعة|v)\s*\d+(?:\.\d+)*/g, " ")
+  .replace(/\b(?:19|20)\d{2}\b/g, " ")
+  .replace(/\b\d+\.\d+\s*(?:Beta|beta|بيتا)\b/g, " ");
 for (const t of ["فجوة", "إرشاد", "انتقال"]) {
   for (const c of byTag[t]) {
-    if (hasNumber(c.body)) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
+    if (hasNumber(stripIdentity(c.body))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }
 for (const c of (byTag["قيمة قياسية"] || [])) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
