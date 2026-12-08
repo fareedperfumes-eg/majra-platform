@@ -30,7 +30,7 @@ if (!fs.existsSync(page)) {
     .replace(/<!-- -->/g, "")
     .replace(/<[^>]+>/g, " ")
     .replace(/\s+/g, " ");
-  const keys = { families: "عائلة", index_units: "وحدة في خطة المنهج", written_units: "مغطّاة بحلقة كاملة", units_with_video: "حلقة عليها فيديو", cards: "بطاقة في الفهرس", live_links: "رابط حي" };
+  const keys = { families: "عائلة", index_units: "وحدة في خطة المنهج", written_units: "مغطّاة بحلقة كاملة", units_with_video: "حلقة عليها فيديو", cards: "بطاقة في الفهرس", live_links: "صفحة حية" };
   for (const [k, label] of Object.entries(keys)) {
     const m = new RegExp(`([٠-٩]+)\\s*${label}`).exec(html);
     if (!m) { fails.push(`out/map: رقم «${label}» مش موجود على الصفحة`); console.log("✗", `رقم «${label}» مش موجود`); continue; }
