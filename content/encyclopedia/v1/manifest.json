@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 18,
-  "card_count": 1031,
+  "card_count": 975,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -54,7 +54,7 @@
       "file": "ch03/cards.json",
       "title_ar": "تكوّن الأمطار وأنواعها وخصائصها في المناطق الجافة",
       "title_en": "Rainfall Formation, Types and Arid-Zone Characteristics",
-      "count": 65
+      "count": 9
     },
     {
       "order": 4,
