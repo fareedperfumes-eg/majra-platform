@@ -96,7 +96,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
+const st = { explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -129,7 +129,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           if (P) e = { pre: P, n: +T.slice(P.length) };
           else { const m = /^(\d+)/.exec(T); if (m) e = { pre: "", n: +m[1] }; }
         }
-        if (!e) { st.skipLetterPage++; continue; }
+        if (!e) { st.skipPrinted++; continue; }
         const hitR = prRows.filter((r) => r.pfPre === e.pre && e.n >= r.pfN && e.n <= r.ptN);
         const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
         if (hitR.length === 1) {
@@ -563,6 +563,23 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
 {
   const fails = st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length;
   const measured = st.rangedRows || 0, skipped = st.noRangeRows || 0;
+  const recon = [
+    ["داخل مدى مقيس", st.ok],
+    ["بره المدى المقيس وجوّه الوثيقة", st.none.length],
+    ["بره الوثيقة", st.outsideDoc.length],
+    ["مطابقة لأكتر من صف", st.two.length],
+    ["صيغة مرجع مش مفهومة", st.unclear.length],
+    ["كود بلا إزاحة رقمية", st.skipNoNumeric],
+    ["صيغة البطاقة مالهاش صف مطابق", st.skipNoRange],
+    ["صف موجود بصيغة غير موثّقة", st.schemeUnverified],
+    ["الملف مش موجود على القرص", st.skipNotAcquired],
+    ["إزاحة بلا مدى معروف", st.skipRangeUnknown],
+    ["مرجع «المدى المطبوع» مش مقروء", st.skipPrinted],
+  ];
+  const reconSum = recon.reduce((a, [, v]) => a + v, 0);
+  console.log(`توزيع ${st.cards} بطاقة بكود وصفحة: ${recon.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
+  if (reconSum !== st.cards) { fails += 1; console.log(`FAIL التوزيع: ${reconSum} ≠ ${st.cards} — خانة ناقصة أو مكرّرة`); }
+  console.log(`كل البطاقات ${st.seen} = ${st.cards} مقاسة + ${st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage} متخطاة قبل الفحص (بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة ${st.skipLetterPage})`);
   console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · NOT_MEASURED ${skipped} صف بلا مدى مطبوع (من ${skipped + measured})`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
     + ` · إحالة مسجّلة على صفحة مش في الوثيقة: ${st.notInDocNew || 0}`);
