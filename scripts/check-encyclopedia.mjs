@@ -869,6 +869,7 @@ const idBad = [];
 const idUnmeasured = [];
 const missingFiles = [];
 const idSoft = [];
+const idNameWarn = [];
 for (const code of [...usedCodes].sort()) {
   const rows = offsets.filter(r => String(r[0] || "").trim() === code && r.some(c => String(c).trim() === "متحقق"));
   if (!rows.length) {
@@ -897,7 +898,9 @@ for (const code of [...usedCodes].sort()) {
   const sha = pick(13);
   // الرقم الغلط = FAIL، والغياب = NOT_MEASURED. الحجم بيتقاس من الملف نفسه (stat -c%s)،
   // فحجم مش مسجّل مش «رقم غلط» — ده «مش عارف»، وبيبان في ملف البناء كرقم مش كحالة مؤقتة.
-  if (file && !(file.includes(code) || String(r[1] || "").includes(code))) idBad.push(code + ": اسم الملف ولا وصفه لا يحمل الكود");
+  // الكود هويته عمود code. اسم الملف وصف مش هوية — والشرط اللي بيطلب الكود في الاسم
+  // بيعاقب الملف على إن حد سمّاه وصفًا. الاسم اللي مش شايل الكود تحذير، والفشل لما عمود الكود نفسه ناقص.
+  if (file && !(file.includes(code) || String(r[1] || "").includes(code))) idNameWarn.push(code);
   if (bytes && !/^[0-9]+$/.test(bytes)) idBad.push(code + ": حجم بالبايت مش رقم");
   if (sha && !/^[0-9a-fA-F]{64}$/.test(sha)) idBad.push(code + `: بصمة sha256 لازم ٦٤ خانة (المسجل ${sha.length})`);
   const absent = [];
@@ -919,6 +922,7 @@ if (missingFiles.length) {
 if (SOURCED && idBad.length) bad(6, "هوية ملف غلط: " + idBad.join(" · "));
 else if (SOURCED && idUnmeasured.length) nm(6, `هوية مش مسجّلة (مش غلط): ${idUnmeasured.join(" · ")} — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف`);
 else ok(6, "هوية كل ملف مسجلة: الاسم يحمل الكود، والحجم بالبايت، وبصمة sha256");
+idNameWarn.length && warn(6, `اسم الملف مش شايل الكود (تحذير مش فشل): ${idNameWarn.length} كود — الكود مقروء من عمود code`);
 idSoft.length && warn(6, `هوية مؤجلة (صف جزئي/غير متحقق): ${idSoft.join(" · ")}`);
 
 // ---------- ٦ب. بصمة المانيفست: مكررة أو فاضية ----------

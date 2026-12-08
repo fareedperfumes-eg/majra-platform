@@ -56,9 +56,11 @@ function classifyOffset(raw) {
 }
 // قاموس scheme المعلن. أي قيمة برّه القاموس = فشل، مش تصنيف صامت.
 // single_page اسم قديم لنفس معنى book_page (المكتبة بتكتب book_page، ومدى الصفحات بيكتب single_page).
-const SCHEME_DICT = new Set(["book_page", "chapter_page", "appendix_page", "composite", "multi_file_station_sheets", "pdf_range_only"]);
+const SCHEME_DICT = new Set(["book_page", "chapter_page", "appendix_page", "section_page", "part_page", "composite", "multi_file_station_sheets", "pdf_range_only"]);
 const SCHEME_ALIAS = { single_page: "book_page" };
 const unknownScheme = [];
+// section_page تعريفه ضيق: <قسم>.<صفحة> بنقطة. أي حاجة تانية اسمها غلط.
+const badSectionShape = [];
 const rows = new Map();
 const secCodes = new Set();
 // الحد المطبوع: بادئة + رقم. الشرطة الطويلة/القصيرة والمسافات بتتطبّع للمقارنة بس؛
@@ -916,7 +918,32 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
 }
 // النتيجة لازم تفرّق المقيس من اللي ماتقاسش: صفوف بلا مدى مطبوع مش «عدّت»، هي NOT_MEASURED.
 {
-  let fails = st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length || unknownScheme.length || st.keyMismatch.length;
+  // بوابة المراسي: المرساة الواحدة «ص Y = PDF X» بتدي إزاحة X−Y.
+  // صف مراسيه بتختلف مع بعضها أو مع الإزاحة المكتوبة = صف بيثبت عكس اللي بيقول. ومحتاجةش تفتح ملف.
+  const anchorBad = [];
+  {
+    const lines = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+    const hdr = parseCsvLine(lines[0]).map((x) => x.trim());
+    const iCode = hdr.indexOf("code"), iOff = hdr.indexOf("offset"), iPts = hdr.indexOf("points_measured"), iEv = hdr.indexOf("evidence");
+    for (const l of lines.slice(1)) {
+      const c = parseCsvLine(l);
+      if (!(c[iCode] || "").trim()) continue;
+      const txt = AR(((iPts >= 0 ? c[iPts] : "") || "") + " " + ((iEv >= 0 ? c[iEv] : "") || ""));
+      const pairs = [...txt.matchAll(/ص\s*(\d+)\s*=\s*PDF\s*(\d+)/g)].map((m) => +m[2] - +m[1]);
+      if (!pairs.length) continue;
+      const uniq = [...new Set(pairs)];
+      // إزاحة متغيرة معلنة: مراسي مختلفة مش تناقض — الصف بيقول إن الإزاحة مش ثابتة.
+      const noteTxt = AR(((hdr.indexOf("note") >= 0 ? c[hdr.indexOf("note")] : "") || "") + " " + ((iEv >= 0 ? c[iEv] : "") || ""));
+      if (/مش ثابتة|غير ثابتة|متغيرة|متغيّر|متغير|غير مقيس/.test(noteTxt)) continue;
+      const declTxt = AR((c[iOff] || "")).replace(/[^\d+-]/g, "");
+      const decl = declTxt === "" || declTxt === "-" ? null : parseInt(declTxt, 10);
+      if (uniq.length > 1) anchorBad.push(`كود ${c[iCode].trim()}: المراسي بتدي ${uniq.join(" و")}`);
+      else if (decl !== null && uniq[0] !== decl) anchorBad.push(`كود ${c[iCode].trim()}: المرساة بتدي ${uniq[0]} والمكتوب ${decl}`);
+    }
+    console.log(`بوابة المراسي: ${anchorBad.length} صف بيثبت عكس اللي بيقول${anchorBad.length ? " — " + anchorBad.slice(0, 8).join(" · ") : ""}`);
+  }
+
+  let fails = st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length || unknownScheme.length || st.keyMismatch.length || anchorBad.length;
   const measured = st.rangedRows || 0, skipped = st.noRangeRows || 0;
   const recon = [
     ["داخل مدى مقيس", st.ok],
