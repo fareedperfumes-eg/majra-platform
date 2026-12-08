@@ -141856,6 +141856,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 6,
+            "page_pdf": 11,
             "page_source": "prose"
           },
           {
@@ -141867,6 +141868,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 21,
+            "page_pdf": 26,
             "page_source": "prose"
           },
           {
@@ -141878,6 +141880,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 21,
+            "page_pdf": 26,
             "page_source": "prose"
           },
           {
@@ -141889,6 +141892,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 21,
+            "page_pdf": 26,
             "page_source": "prose"
           },
           {
@@ -141900,6 +141904,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 21,
+            "page_pdf": 26,
             "page_source": "prose"
           },
           {
@@ -141911,6 +141916,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 21,
+            "page_pdf": 26,
             "page_source": "prose"
           },
           {
@@ -141922,6 +141928,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 22,
+            "page_pdf": 27,
             "page_source": "prose"
           },
           {
@@ -141933,6 +141940,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 22,
+            "page_pdf": 27,
             "page_source": "prose"
           },
           {
@@ -141944,6 +141952,7 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 22,
+            "page_pdf": 27,
             "page_source": "prose"
           },
           {
@@ -141955,73 +141964,96 @@ export const seasons: Season[] = [
             "code": "76",
             "code_source": "registry",
             "page": 22,
+            "page_pdf": 27,
             "page_source": "prose"
           },
           {
             "v": "⁦3500⁩",
             "what": "أدنى مقاومة شد للمطاط الطبيعي في وصلة الماء (رطل/بوصة مربعة)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦3000⁩",
             "what": "أدنى مقاومة شد للمطاط الصناعي في وصلة الماء (رطل/بوصة مربعة)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦500⁩",
             "what": "أدنى استطالة عند القطع للمطاط الطبيعي (في المية)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦450⁩",
             "what": "أدنى استطالة عند القطع للمطاط الصناعي (في المية)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦2000⁩",
             "what": "أدنى مقاومة شد للـPVC في وصلة الماء (رطل/بوصة مربعة)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦300⁩",
             "what": "أدنى استطالة نهائية للـPVC (في المية)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦18⁩",
             "what": "أدنى عمق تحقين لوصلة الماء في الأساس (بوصة)",
             "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
-            "unverified": false
+            "unverified": false,
+            "code": 93,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦24⁩",
             "what": "أقصى عمق تحقين لوصلة الماء في الأساس (بوصة)",
             "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
-            "unverified": false
+            "unverified": false,
+            "code": 93,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦6⁩",
             "what": "أدنى قطر للمصرف المشكّل بين خطي الوصلات (بوصة)",
             "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
-            "unverified": false
+            "unverified": false,
+            "code": 93,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦8⁩",
             "what": "أقصى قطر للمصرف المشكّل بين خطي الوصلات (بوصة)",
             "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
-            "unverified": false
+            "unverified": false,
+            "code": 93,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦600⁩",
             "what": "أدنى صلابة انحناء للـPVC في وصلة الماء (رطل/بوصة مربعة)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           }
         ],
         "rules": [
@@ -142553,61 +142585,81 @@ export const seasons: Season[] = [
             "v": "⁦2.5:1⁩",
             "what": "ميل الوش الأمامي للردمي المتجانس من تربة GC/GM/SC/SM في حالة التخزين بلا سحب سريع",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦4:1⁩",
             "what": "ميل الوش الأمامي للردمي المتجانس المعدّل من تربة CH/MH مع سحب سريع",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦2:1⁩",
             "what": "ميل الوش الأمامي والخلفي للردمي المنطّق بأدنى قلب A لأي غرض",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-6 — ص252",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦6⁩",
             "what": "معدل السحب اللي بيعرّف السحب السريع (بوصة في اليوم) بعد تخزين طويل على منسوب عالي",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦50⁩",
             "what": "أقصى ارتفاع للسد الردمي فوق أدنى نقطة في المجرى يُعتبر عنده ميل 2:1 مستقر (قدم)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-6 — ص252",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦100⁩",
             "what": "سرعة الرياح التصميمية اللي بيتحسب عليها الفريبورد العادي (ميل في الساعة)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — القسم 6.21 — ص257",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦50⁩",
             "what": "سرعة الرياح اللي بيتحسب عليها الفريبورد الأدنى (ميل في الساعة)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — القسم 6.21 — ص257",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦2.5⁩",
             "what": "حد الـfetch اللي فوقه بتزيد سماكة الردم الصخري (ميل)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦30⁩",
             "what": "سماكة الردم الصخري على ميل 3:1 لو الـfetch 2.5 ميل أو أقل (بوصة)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           },
           {
             "v": "⁦36⁩",
             "what": "سماكة الردم الصخري على ميل 3:1 لو الـfetch أكتر من 2.5 ميل (بوصة)",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
-            "unverified": false
+            "unverified": false,
+            "code": 74,
+            "code_source": "manifest_id"
           }
         ],
         "rules": [

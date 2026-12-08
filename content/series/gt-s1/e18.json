@@ -263,7 +263,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 6,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 11
     },
     {
       "v": "⁦30⁩",
@@ -276,7 +277,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 21,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 26
     },
     {
       "v": "⁦40⁩",
@@ -289,7 +291,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 21,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 26
     },
     {
       "v": "⁦15⁩",
@@ -302,7 +305,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 21,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 26
     },
     {
       "v": "⁦1⁩",
@@ -315,7 +319,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 21,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 26
     },
     {
       "v": "⁦3⁩",
@@ -328,7 +333,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 21,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 26
     },
     {
       "v": "⁦24⁩",
@@ -341,7 +347,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 22,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 27
     },
     {
       "v": "⁦36⁩",
@@ -354,7 +361,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 22,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 27
     },
     {
       "v": "⁦20⁩",
@@ -367,7 +375,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 22,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 27
     },
     {
       "v": "⁦40⁩",
@@ -380,7 +389,8 @@
       "code": "76",
       "code_source": "registry",
       "page": 22,
-      "page_source": "prose"
+      "page_source": "prose",
+      "page_pdf": 27
     },
     {
       "v": "⁦3500⁩",
@@ -388,7 +398,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
       "crop": "/downloads/gt-s1-crops/19-18-p801-e18-6.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦3000⁩",
@@ -396,7 +408,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
       "crop": "/downloads/gt-s1-crops/19-18-p801-e18-6.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦500⁩",
@@ -404,7 +418,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
       "crop": "/downloads/gt-s1-crops/19-18-p801-e18-6.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦450⁩",
@@ -412,7 +428,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
       "crop": "/downloads/gt-s1-crops/19-18-p801-e18-6.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦2000⁩",
@@ -420,7 +438,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
       "crop": "/downloads/gt-s1-crops/19-18-p805-e18-7.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦300⁩",
@@ -428,7 +448,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
       "crop": "/downloads/gt-s1-crops/19-18-p805-e18-7.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦18⁩",
@@ -436,7 +458,9 @@
       "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
       "crop": "/downloads/gt-s1-crops/19-18-p7-1-e18-8.png",
       "crop_kind": "page",
-      "source_id": "SRC/93"
+      "source_id": "SRC/93",
+      "code": 93,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦24⁩",
@@ -444,7 +468,9 @@
       "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
       "crop": "/downloads/gt-s1-crops/19-18-p7-1-e18-8.png",
       "crop_kind": "page",
-      "source_id": "SRC/93"
+      "source_id": "SRC/93",
+      "code": 93,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦6⁩",
@@ -452,7 +478,9 @@
       "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
       "crop": "/downloads/gt-s1-crops/19-18-p7-1-e18-8.png",
       "crop_kind": "page",
-      "source_id": "SRC/93"
+      "source_id": "SRC/93",
+      "code": 93,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦8⁩",
@@ -460,7 +488,9 @@
       "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
       "crop": "/downloads/gt-s1-crops/19-18-p7-1-e18-8.png",
       "crop_kind": "page",
-      "source_id": "SRC/93"
+      "source_id": "SRC/93",
+      "code": 93,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦600⁩",
@@ -468,7 +498,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
       "crop": "/downloads/gt-s1-crops/19-18-p805-e18-7.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     }
   ],
   "rules": [
