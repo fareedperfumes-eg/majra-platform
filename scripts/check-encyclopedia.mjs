@@ -286,7 +286,7 @@ if (!argTarget || argTarget === "--all") {
       const cells = parseCsvLine(l);
       const o = {};
       head.forEach((h, i) => { o[h] = (cells[i] ?? "").trim(); });
-      knownRows.push(o);
+      if (/^v\d+\/ch\d+$/.test(o.chapter || "")) knownRows.push(o); // صفوف مستوى الكود مش فصول
     }
   } catch { /* مفيش قايمة: كل أحمر جديد بيفشل، وده الوضع الآمن */ }
   const knownChapters = new Set(knownRows.map((r) => r.chapter));

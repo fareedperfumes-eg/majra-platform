@@ -220,6 +220,35 @@ console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة 
   console.log(`وجود الملف: file فاضي ${empty} · موجود في البيان ${a.found} · مفقود فعلاً ${a.missing} (بيان الريبو) · ${b.missing} (مع بيان المكتبة)${note}`);
   console.log(`   أكواد المفقود (بيان الريبو): ${a.top || "مفيش"}`);
 }
+// فحص نوع: chapter لازم يبقى اسم باب، مش اسم ملف. صف الـchapter بتاعه اسم ملف = صف وثيقة اتحط في مكان باب.
+// اللي في docs/known-failures.csv (item = chapter_is_filename) معروف ومعدود؛ وأي كود جديد بيفشل.
+{
+  const parseLine = (line) => parseCsvLine(line);
+  const known = new Set();
+  try {
+    const lines = fs.readFileSync(path.join(ROOT, "docs/known-failures.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").filter((l) => l.trim() && !l.startsWith("#"));
+    const head = parseLine(lines[0]).map((h) => h.trim());
+    for (const l of lines.slice(1)) {
+      const cells = parseLine(l);
+      const o = {};
+      head.forEach((h, i) => { o[h] = (cells[i] ?? "").trim(); });
+      if (o.item !== "chapter_is_filename") continue;
+      const m = /(\d+)/.exec(o.chapter || "");
+      if (m) known.add(m[1]);
+    }
+  } catch { /* مفيش قايمة: كل صف باسم ملف بيفشل، وده الوضع الآمن */ }
+  const bad = [];
+  for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
+    if (!line.trim() || line.startsWith("#")) continue;
+    const c = parseLine(line);
+    const code = (c[0] || "").trim();
+    if (!/^\d+$/.test(code)) continue;
+    if (/\.pdf/i.test(c[2] || "")) bad.push({ code, chapter: (c[2] || "").trim().slice(0, 40) });
+  }
+  const fresh = bad.filter((b) => !known.has(b.code));
+  console.log(`فحص نوع chapter: ${bad.length} صف باسم ملف (معروف ${bad.length - fresh.length} · جديد ${fresh.length})${bad.length ? " — " + bad.map((b) => `كود ${b.code}: ${b.chapter}`).join(" · ") : ""}`);
+  if (fresh.length) { console.log(`🔴 صفوف chapter باسم ملف مش في known-failures.csv: ${fresh.map((b) => "كود " + b.code).join(" · ")}`); process.exitCode = 1; }
+}
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
 console.log(`تعرّض التصنيف: بدليل ترقيم ${st.matchedCertain} · مخمّن ${st.matchedGuessed} (منهم على كود بصف واحد ${st.guessedSingleRow} — التخمين مش مؤثر · على كود بأكتر من صف ${st.guessedMultiRow} — التخمين هو اللي اختار الصف)`);
