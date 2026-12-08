@@ -16,9 +16,11 @@
  *   node scripts/check-deployed-assets.mjs
  *   DEPLOY_BASE=https://example.com/sub DEPLOY_PAGES=/,/curriculum/ node scripts/check-deployed-assets.mjs
  */
+import { parseCsvLine } from "./lib/csv.mjs";
+
 const BASE = (process.env.DEPLOY_BASE || "https://fareedperfumes-eg.github.io/majra-platform").replace(/\/$/, "");
-const PAGES = (process.env.DEPLOY_PAGES || "/,/series/gw-s1-e4/,/curriculum/,/series/gw-s1-e1/")
-  .split(",")
+// قايمة صفحات مفصولة بفواصل من البيئة — بتتقري بقارئ CSV الموحّد (ممنوع split(","))
+const PAGES = parseCsvLine(process.env.DEPLOY_PAGES || "/,/series/gw-s1-e4/,/curriculum/,/series/gw-s1-e1/")
   .map((s) => s.trim())
   .filter(Boolean);
 const TIMEOUT_MS = Number(process.env.DEPLOY_TIMEOUT_MS || 20000);
