@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { publishedLessons } from "@/data/lessons";
 import { arDigits } from "@/lib/format";
+import { circularInternalRefCards, totalCards } from "@/data/defect-stats";
 
 const publishedCount = arDigits(String(publishedLessons.length));
 
@@ -179,6 +180,12 @@ export default function StatusPage() {
         </p>
         <p className="mt-1 text-[12px] leading-7 text-ink">
           النصف ناجح مش بسبب الكود، بسبب إن المحتوى المنشور لسه مش موجود.
+        </p>
+
+        <p className="mt-1 text-[12px] leading-7 text-ink">
+          جودة الإسناد: <span className="num font-bold text-ink">{arDigits(String(circularInternalRefCards))}</span> إحالة على
+          المجلد نفسه بدل مصدر، من <span className="num font-bold text-ink">{arDigits(String(totalCards))}</span> بطاقة.
+          الإحالة الداخلية بتوجّه القارئ لمكان تاني في الموسوعة، ومش مصدر خارجي — عيب مسمّى، مش إسناد.
         </p>
       </header>
 

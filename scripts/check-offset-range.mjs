@@ -77,4 +77,21 @@ console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
 console.log(`متخطاة: كود بلا إزاحة رقمية ${st.skipNoNumeric} · صيغة بلا صف مطابق ${st.skipNoRange}`);
 if (st.none.length) console.log(`صفر مدى (١٠): ${st.none.slice(0, 10).join(" · ")}`);
 if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): ${st.two.slice(0, 10).join(" · ")}`);
+// كود الإزاحة لازم ASCII: كود بأرقام عربية بيكسر أي join بالكود، والصف بيبقى موجود وبيتعدّ غايب.
+{
+  const fs = await import("node:fs");
+  const raw = fs.readFileSync(new URL("../docs/page-offsets.csv", import.meta.url), "utf8").split("\n");
+  const arabic = [];
+  for (const line of raw) {
+    const code = (line.split(",")[0] || "").replace(/^"|"$/g, "").trim();
+    if (!code || code.startsWith("#") || code === "code") continue;
+    if (/[\u0660-\u0669]/.test(code)) arabic.push(code);
+  }
+  if (arabic.length) {
+    console.log(`🔴 كود بأرقام عربية في page-offsets.csv: ${arabic.length} صف (${arabic.slice(0, 10).join(" · ")}) — لازم ASCII.`);
+    process.exitCode = 1;
+  } else {
+    console.log("كود الإزاحة: ASCII في كل الصفوف.");
+  }
+}
 process.exit(st.none.length || st.two.length || st.unclear.length ? 1 : 0);
