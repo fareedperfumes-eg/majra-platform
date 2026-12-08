@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 18,
- "card_count": 1540,
+ "card_count": 1553,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -86,7 +86,7 @@
    "file": "ch07/cards.json",
    "title_ar": "تحليل التكرار ومنحنيات الشدة والمدة والتكرار",
    "title_en": "Frequency Analysis and Intensity-Duration-Frequency Curves",
-   "count": 100
+   "count": 154
   },
   {
    "order": 8,
@@ -102,7 +102,7 @@
    "file": "ch09/cards.json",
    "title_ar": "الفواقد والتسلل ونماذجها",
    "title_en": "Losses and Infiltration Models",
-   "count": 117
+   "count": 105
   },
   {
    "order": 10,

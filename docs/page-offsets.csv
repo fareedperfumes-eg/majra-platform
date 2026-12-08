@@ -1,4 +1,4 @@
-﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
+code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 ﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 108,108 FHWA HDS-6 — الجزء 1,1,PDF = المطبوع + 62,§1.2 ص1.4–1.7 (e1) · eye,غير متحقق,,writer,PDF = المطبوع + 62,,,,,
 108,108 FHWA HDS-6 — الجزء 1,2,PDF = المطبوع + 84,§2.4.4 ص2.24 = PDF 108 · §2.14 ص2.68 = PDF 152 · eye,متحقق,,writer,PDF = المطبوع + 84,,,,,
@@ -70,7 +70,6 @@
 110,**110**,`110 USACE EM 1110-2-1902 - Slope Stability (208 ص)-e023f46f.pdf`,ف٤,**+28** · PDF 41 = ص4-13,متحقق,,writer,ف٤,,,,,
 110,**110**,نفسه,ملحق D,**+97** · PDF 104 = صD-7,متحقق,,writer,ملحق D,,,,,
 110,**110**,نفسه,ملحق F,**+150** · PDF 166 = صF-16,متحقق,,writer,ملحق F,,,,,
-10,10 دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض).pdf,,PDF 55 = ٢-٣٠ · PDF 130 = ٣-٣٧,PDF 55 = ٢-٣٠ · PDF 130 = ٣-٣٧,متحقق,,library,,—,,,,
 11,11 المواصفات الفنية العامة - مشروع إعداد الدراسات والتصاميم لدرء مخاطر السيول بمدينة حائل وقراها.pdf,,,,غير متحقق,,library,,—,,,,
 14,14 عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين العرب).pdf,,,,غير متحقق,,library,,—,,,,
 20,20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf,,PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191,PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191,متحقق,,library,,0,,,,
@@ -89,7 +88,6 @@
 63,63 USGS TWRI 3-B8 - System and Boundary Conceptualization in Ground-Water Flow Simulation (Reilly 2001).pdf,,PDF 7 = بلا رقم مطابق · PDF 19 = ص11 · PDF 30 = ص22,PDF 7 = بلا رقم مطابق · PDF 19 = ص11 · PDF 30 = ص22,متحقق,,library,,8,,,,
 66,66 USGS TWRI 5-A6 - Quality Assurance Practices for Chemical and Biological Analyses of Water (Friedman and Erdmann 1982).pdf,,,,غير متحقق,,library,,—,,,,
 69,69 USGS TWRI 3-A15 - Computation of Water-Surface Profiles in Open Channels (Davidian 1984).pdf,,PDF 11 = ص2 · PDF 28 = ص19 · PDF 45 = ص36,PDF 11 = ص2 · PDF 28 = ص19 · PDF 45 = ص36,متحقق,,library,,9,,,,
-70,70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968).pdf,,PDF 10 = ص4 · PDF 16 = ص10,PDF 10 = ص4 · PDF 16 = ص10,غير متحقق,,library,,+6,,,,
 72,72 USBR Small Canal Structures (1978).pdf,,PDF 91 = ص68 · PDF 229 = ص206 · PDF 50 = ص27,PDF 91 = ص68 · PDF 229 = ص206 · PDF 50 = ص27,متحقق,,library,,+23,,,,
 73,73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf,,,,غير متحقق,,library,,—,,,,
 74,74 USBR Design of Small Dams (3rd ed).pdf,,PDF 452 = ص408,PDF 452 = ص408,متحقق,,library,,+44,,,,
@@ -147,7 +145,6 @@
 154,154-USBR-FIST-3-33-ICS-SCADA-Operation-and-Maintenance.pdf,,PDF 9 = ص3 · PDF 23 = ص17 · PDF 36 = ص30,PDF 9 = ص3 · PDF 23 = ص17 · PDF 36 = ص30,متحقق,,library,,6,,,,
 155,155-EPA-QA-QC-Waste-Containment-Facilities-600-R-93-182.pdf,,PDF 49 = ص29 · PDF 164 = ص144 · PDF 278 = ص258,PDF 49 = ص29 · PDF 164 = ص144 · PDF 278 = ص258,متحقق,,library,,+20,,,,
 157,157-FHWA-GEC-11-MSE-Walls-and-Reinforced-Soil-Slopes.pdf,,PDF 66 = ص2 · PDF 166 = بلا رقم مطابق · PDF 265 = بلا رقم مطابق,PDF 66 = ص2 · PDF 166 = بلا رقم مطابق · PDF 265 = بلا رقم مطابق,متحقق,,library,,64,,,,
-158,158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff.pdf,,"الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني","الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني",متحقق,,library,,+6 متن · +28 ملحق 10A,,,,
 159,159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot.pdf,,,,غير متحقق,,library,,—,,,,
 160,160-USBR-Design-of-Small-Canal-Structures-1978.pdf,,PDF 91 = ص68 · PDF 229 = ص206,PDF 91 = ص68 · PDF 229 = ص206,غير متحقق,72,library,,+23,,,,
 161,161-FEMA-541-Embankment-Dam-Failure-Analysis-2002.pdf,,,,غير متحقق,,library,,—,,,,
@@ -226,7 +223,16 @@
 252,UFGS 31 00 00 Earthwork (2023-08 · USACE),,PDF = المطبوع (إزاحة صفر),فوتر Page N = PDF N — على كل الصفحات,متحقق,,library,,,إزاحة صفر معلنة من المكتبة ٨ ديسمبر · ٤٨ ص · sha256 بادئة d4bc82ed7a520ecf… · https://www.wbdg.org/dod/ufgs/ufgs-31-00-00,252-UFGS-31-00-00-Earthwork-2023-08.pdf,,
 253,USGS TWRI Book 2 Chapter D1 — Application of Surface Geophysics to Ground-Water Investigations (Zohdy · Eaton · Mabey · first printing 1974),,PDF = المطبوع + 7,PDF 17 = 10 · PDF 18 = 11 · PDF 55 = 48,متحقق,,library,,مقاس على ٦ صفحات,١٢٣ صفحة · public-domain (عمل حكومي أمريكي) · https://pubs.usgs.gov/twri/twri2-d1/pdf/TWRI_2-D1.pdf · 10344409 بايت · sha256 بادئة 0e1dddce23f00a54… · مطبوع = PDF − ٧,253-USGS-TWRI-2-D1-Application-of-Surface-Geophysics-1974.pdf,10344409,0e1dddce23f00a54
 254,,,PDF = المطبوع + 16,PDF 40 = 24 · PDF 50 = 34 · PDF 120 = 104 · PDF 160 = 144,متحقق,,library,168 صفحة,,,,,
-255,,,PDF = المطبوع (إزاحة صفر),PDF 1 = 1 · PDF 2 = 2 · PDF 3 = 3 · PDF 6 = 6,متحقق,,library,11 صفحة,,CC BY 4.0 — ذكر المؤلف إجباري في أي صفحة تستشهد بيه,,,
 256,,,PDF = المطبوع + 8,PDF 9 = 16–1 · PDF 10 = 16–2 · PDF 11 = 16–3 · PDF 12 = 16–4,متحقق,,library,50 صفحة,,,,,
 257,,,PDF = المطبوع + 6,PDF 7 = 15–1 · PDF 8 = 15–2 · PDF 9 = 15–3 · PDF 10 = 15–4,متحقق,,library,29 صفحة,,,,,
-258,,,PDF = المطبوع + 4,PDF 5 = 630–4.1 · PDF 73 = 630–4.69 · مقاسة على ٦٩ صفحة,متحقق,,library,73 صفحة,,ميتاداتا الملف بتقول «Part 640» وده غلط في الملف نفسه — الغلاف 630,,,
+39,39 HEC-22 ch3 — Urban Hydrology for Small Watersheds (الفصل 3),الفصل 3 (ترقيم 3-x),PDF = المطبوع − 50 (المستخرج يبدأ عند PDF 51 من الأصل),ص1 = 3-1 · ص5 = 3-5 · ص7 = 3-7 · ص8 = 3-8 — قراءة الفوتر بالعين,متحقق,,writer,ص1 = 3-1 · ص5 = 3-5 · ص7 = 3-7 · ص8 = 3-8,,المستخرج 40 صفحة = 3-1 إلى 3-40؛ ترقيم الفصل داخل المستخرج = رقم الصفحة,src39-hec22-ch3-urban-hydrology-pdf51-90-c3fc2a9d.pdf,1099763,a170d65b32fc9b38e8edb96b723808b553c938b7cde53d1f2520d4c394b8d970
+10,10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الباب الثاني),الباب الثاني · ترقيم 2-x,PDF = المطبوع − 17 (داخل المستخرج 43–56),ص1 من المستخرج = 2-18 · ص14 = 2-31 — قراءة الفوتر بالعين,متحقق,,writer,ص1 = 2-18 · ص14 = 2-31,,صفحات الجدول الرقمي ٢-٥ بلا رقم مطبوع في الفوتر، فالإحالة على بداية الفقرة ٢.٣.٢.٢؛ والعنوان لا يحمل كلمة خليج ولا IDF فالبحث بالعنوان لا يجده,c10-idf-chapter-pdf43-56-c6d2a75f.pdf,610087,c6d2a75f
+19,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,1,PDF = ص + 2,PDF 5 = ص3/1 · PDF 20 = ص18/1,متحقق,,library,,+2,الباب ١ — إزاحة ٢,,,
+19,19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf,2,PDF = ص + 40,PDF 60 = ص20/2 · PDF 75 = ص35/2,متحقق,,library,,+40,الباب ٢ — إزاحة ٤٠,,,
+70,70 USGS TWRI 4-A2 — Frequency Curves (Riggs 1968),الكتاب كامل (١٥ صفحة مطبوعة),PDF = المطبوع + 6,PDF 7 = ص1 · PDF 13 = ص7 · PDF 21 = ص15 — قراءة الفوتر بالعين,متحقق,,both,PDF 7 = ص1 · PDF 13 = ص7 · PDF 21 = ص15,+6,ثلاث نقاط على صورة الصفحة، لا استنتاج من الفهرس,70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968)-464af6c7.pdf,1714716,1448c520d42192d6ea6d1da7f24cb43f2a22c14181f792231ae35e07a76393ae
+158,158 USDA NEH Part 630 — Ch10 Estimation of Direct Runoff,الفصل 10 (ترقيم 10-x),PDF = المطبوع + 6,PDF 7 = ص10-1 · PDF 25 = ص10-19 · PDF 26 = ص10-20 — قراءة الفوتر بالعين,متحقق,,both,PDF 7 = ص10-1 · PDF 25 = ص10-19 · PDF 26 = ص10-20,+6 (المتن) · +28 (ملحق 10A),الإزاحة تخص ترقيم 10-x؛ الملحق يختلف,158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff-f6a4a553.pdf,312507,e12fd20d3c813dc8f8150ab92a7f31c20bab8623a51818500300ffb6392fda21
+258,258 NRCS NEH Part 630 Ch04 — Storm Rainfall Depth and Distribution (2019),الفصل 4 (ترقيم 630-4.x),PDF = المطبوع + 4,PDF 29 = 630–4.25 · PDF 30 = 630–4.26 · PDF 31 = 630–4.27 · PDF 32 = 630–4.28 — قراءة الفوتر بالعين,متحقق,,writer,PDF 29 = 630–4.25 · PDF 30 = 630–4.26 · PDF 31 = 630–4.27 · PDF 32 = 630–4.28,,الفوتر بشرطة طويلة «630–4.25» فالبحث بشرطة عادية ما يلقطه؛ وأرقام الأشكال تختلف عن رقم الصفحة (630-4.25 فيها شكل 4-28 و4-29),NRCS-NEH-Part630-Ch04-Storm-Rainfall-Depth-and-Distribution-2019-6fb2a6e3.pdf,5597257,f09627ee7ec2da9f9f9dbe7b54549d7ddaa3f4d40fa7d1565794a420083b8569
+255,255 Awadallah et al. 2017 — Assessment of Rainfall Intensity Equations in the Egyptian Code,المقال كامل (١١ صفحة),PDF = المطبوع (إزاحة ٠),ص1 = PDF 1 · ص2 = PDF 2 · ص9 = PDF 9 — قراءة رأس الصفحة بالعين,متحقق,,writer,ص1 = PDF 1 · ص2 = PDF 2 · ص9 = PDF 9,,CC BY 4.0 — الإسناد بالاسم الكامل وDOI إجباري في كل بطاقة تنقل عنه؛ الاستشهاد فقط بلا نص حرفي,Awadallah-2017-Egyptian-Code-rainfall-intensity-AMET-9496787-b95908e3.pdf,3806730,ca5970508e9ae83154e361103a09eba6438c20cc8b85a431e51ef9452d981195
+259,259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998),المتن (§3 وما بعده),PDF = المطبوع + 7,PDF 11 = ص4 (§3.1 كوستياكوف) · PDF 12 = ص5 (§3.2 هورتون) · PDF 33 = ص26 — قراءة الفوتر بالعين,متحقق,,writer,PDF 11 = ص4 · PDF 12 = ص5 · PDF 33 = ص26,,الملاحق بعد ص60 بترقيم مختلف (B-21 · C-12) فالإزاحة لا تتعمم عليها,EPA-600-R-97-128a-Infiltration-Models-Vol1-1998-075d01ca.pdf,404037,
+260,260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص),المتن,PDF = المطبوع + 2,PDF 30 = ص28 · PDF 160 = ص158 — قراءة الفوتر بالعين على طرفين متباعدين,متحقق,,writer,PDF 30 = ص28 · PDF 160 = ص158,,إزاحة مقاسة على صفحتين متباعدتين قبل أي استشهاد,EPA-SWMM-Reference-Manual-Vol1-Hydrology-2016-ec48dc8c.pdf,1883855,
+259B,259 EPA/600/R-97/128a — الملحق ج (Appendix C),الملحق ج بترقيم مستقل C-x,PDF = رقم C + 68,PDF 69 = C-1 · PDF 70 = C-2 · PDF 77 = C-9 — قراءة الفوتر بالعين,متحقق,,writer,PDF 69 = C-1 · PDF 70 = C-2 · PDF 77 = C-9,,الملاحق ترقيمها مستقل عن المتن؛ لا تُستخدم إزاحة المتن (+7) عليها — قاعدة الملاحق,EPA-600-R-97-128a-Infiltration-Models-Vol1-1998-075d01ca.pdf,404037,

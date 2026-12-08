@@ -14,6 +14,11 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 // لتوسيعه لمجلد تاني: ضيف رقمه هنا.
 const SOURCE_LINE_VOLS = new Set([9]);
 
+// سطر «المصدر:» يظهر كذلك لأي بطاقة إسنادها الخارجي صريح («كود N · ص P») حتى لو
+// المجلد مش في القائمة فوق — عشان الفصول اللي اتعاد إسنادها ما تفضلش مخفية،
+// والفصول اللي لسه بإحالة داخلية («المجلد ١ · ص N») تفضل مخفية.
+const EXTERNAL_REF = /^كود\s+\d+\s+·\s+ص\s+/;
+
 // أسماء الأشكال في الباندلات بتيجي أحيانًا من غير امتداد (.svg) زي ch05،
 // والملف نفسه موجود بالامتداد. بنضيفه هنا في العرض بدل ما نلمس المحتوى.
 function figureFile(name: string): string {
@@ -34,7 +39,6 @@ type Chapter = { v: number; key: string; titleAr: string; titleEn: string; count
 // ونربطه بالبطاقة بالـid — من غير ما نغيّر الـpayload ولا نعيد صياغة النص.
 let srcRefs: Map<string, string> | null = null;
 function sourceRef(v: number, key: string, id: string): string | undefined {
-  if (!SOURCE_LINE_VOLS.has(v)) return undefined;
   if (!srcRefs) {
     srcRefs = new Map();
     try {
@@ -47,7 +51,10 @@ function sourceRef(v: number, key: string, id: string): string | undefined {
       // لو الملف مش موجود، الصفحة تشتغل زي ما هي من غير سطر المصدر.
     }
   }
-  return srcRefs.get(`${v}/${key}|${id}`);
+  const ref = srcRefs.get(`${v}/${key}|${id}`);
+  if (!ref) return undefined;
+  if (!SOURCE_LINE_VOLS.has(v) && !EXTERNAL_REF.test(ref)) return undefined;
+  return ref;
 }
 
 function readChapter(v: number, key: string): Chapter | null {
