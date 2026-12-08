@@ -20,3 +20,6 @@
 | 258 | NRCS-NEH-Part630-Ch04-Storm-Rainfall-Depth-and-Distribution-2019.pdf | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
 | 259 | 259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998، 84 ص) | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
 | 260 | 260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 268 | FEMA 64 (2004) — Institutional Arrangements for Mitigation — Federal Emergency Management Agency | Public domain (US Government work) | استشهاد فقط: الوثيقة تنظيمية، لا تحمل عتبات هيدرولوجية رقمية |
+| 269 | Bhattacharya · Zevenbergen · Wahaab · Elbarki · Busker · Salinas Rodriguez (2017) — Characterisation of flooding in Alexandria in October 2015 and suggested mitigating measures — Geophysical Research Abstracts Vol. 19 · EGU2017-14230 (ملخص مؤتمر) | CC-BY-3.0 — إسناد إجباري | استشهاد فقط: أرقام من صفحة الملخص، وتُنسب كملخص مؤتمر لا كدراسة محكّمة |
+| 270 | Tekeli, A. E. (2017) — Exploring Jeddah Floods by Tropical Rainfall Measuring Mission Analysis — Water 9(8):612 · doi.org/10.3390/w9080612 | CC-BY-4.0 — إسناد إجباري | استشهاد فقط: أرقام وعتبات من الصفحات المطبوعة، بلا نقل جدول أو شكل |
