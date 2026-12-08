@@ -1,0 +1,8 @@
+canonical_code,alias_code,sha256,why_duplicate,evidence
+74,262,c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7,identical sha256,library-catalogue-2026-12-08.csv
+72,160,831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e,identical sha256,library-catalogue-2026-12-08.csv
+72,263,831bfda15e1225fd9a554db0188fbdb17c1f76f40ec5346be13a65a2c6bf8d9e,identical sha256,library-catalogue-2026-12-08.csv
+03,12,13898bf24f6b2b240a85d5f8e2028fbeba3826e2f2e9547be5adcf45fdee17bc,identical sha256,library-catalogue-2026-12-08.csv
+04,30,8f0d29d85112b9fa0b9b7dd9e95f4a2b9637447975140178073457d062c585a4,identical sha256,library-catalogue-2026-12-08.csv
+40,227,c3ce1c870298b812230e271049bc5b8f007b33e5ed071383cce27e5395eb44f0,identical sha256,library-catalogue-2026-12-08.csv
+190,230,fc277b92cba59d9de99f58e7eca2e1e851649e06d7b399642ec052814f339f28,identical sha256,library-catalogue-2026-12-08.csv
