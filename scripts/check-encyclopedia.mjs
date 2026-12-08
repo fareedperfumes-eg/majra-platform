@@ -33,14 +33,32 @@ if (!argTarget || argTarget === "--all") {
       if (/^RESULT: FAIL/m.test(out)) red += 1;
     }
     chAll += chs.length; redAll += red;
-    table.push({ vol: v, chapters: chs.length, red });
+    let circ = 0;
+    for (const c of chs) {
+      try {
+        const d = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
+        for (const card of d.cards || []) if (String(card.source_ref || "").trim().startsWith("المجلد")) circ += 1;
+      } catch {}
+    }
+    table.push({ vol: v, chapters: chs.length, red, circ });
   }
-  console.log("المجلد · الفصول · الأحمر");
-  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red}`);
-  console.log(`الإجمالي · ${chAll} · ${redAll}`);
+  // عدّاد الأكواد الوهمية أولًا: رقم واحد، ولو أكبر من صفر الفاحص يفشل.
+  const manRaw = fsx.readFileSync(px.join(process.cwd(), "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "");
+  const manCodes = new Set(manRaw.split("\n").slice(1).map(l => l.split(",")[0].trim()).filter(Boolean));
+  const phantom = new Map();
+  for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
+    const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
+    for (const card of doc.cards || []) for (const m of String(card.source_ref || "").matchAll(/كود\s+(\d+)/g)) {
+      if (!manCodes.has(m[1])) phantom.set(m[1], (phantom.get(m[1]) || 0) + 1);
+    }
+  }
+  console.log(`أكواد وهمية: ${phantom.size}${phantom.size ? " — " + [...phantom.entries()].map(([k, n]) => `${k}(${n})`).join(" · ") : ""}`);
+  console.log("المجلد · الفصول · الأحمر · دائري");
+  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ}`);
+  console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
   console.log(`البند · عدد الفصول: ${bands}`);
-  process.exit(redAll ? 1 : 0);
+  process.exit(redAll || phantom.size ? 1 : 0);
 }
 const target = argTarget;
 const [vol, ch] = target.split("/");
@@ -138,22 +156,41 @@ for (const row of offsets) {
   else if (row.some(cell => String(cell).trim() === "غير متحقق")) offsetUnmeasured.add(code);
   else if (row.some(cell => String(cell).trim() === "بلا ترقيم مطبوع")) offsetUnmeasured.add(code);
 }
-const srcShape = /^كود\s+(\d+)\s+·\s+ص\s+\S.*$/;
-// استثناء الفصول المؤلَّفة: بثلاثة شروط مجتمعة، والقائمة في الريبو لا في الفاحص.
+const srcShape = /^كود\s+(\d+)(?:\s+[^·]+)?\s+·\s+ص\s+\S.*$/;
+// تصنيف الوسوم الأربعة (قرار المالك):
+//   كود N · ص X  = مسند   |   فجوة · …  = فجوة معلنة   |   إرشاد · بلا إسناد = إرشادي مؤلَّف   |   انتقال = حدود نطاق
 const authoredPath = path.join(root, "docs/authored-chapters.txt");
 const authoredList = fs.existsSync(authoredPath)
   ? new Set(fs.readFileSync(authoredPath, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")))
   : new Set();
-const AUTHORED_REF = "مؤلَّف · بلا إسناد";
-const authoredCards = cards.filter(c => String(c.source_ref || "").trim() === AUTHORED_REF);
-const firstDeclares = cards.length > 0
-  && String(cards[0].source_ref || "").trim() === AUTHORED_REF
-  && String(cards[0].body || "").includes("مؤلَّف");
-const authoredZeroDigits = authoredCards.every(c => !/[0-9\u0660-\u0669]/.test(String(c.title || "") + String(c.body || "")));
-const authoredOK = authoredList.has(target) && firstDeclares && authoredZeroDigits && authoredCards.length > 0;
-if (authoredOK) notes.push(`استثناء فصل مؤلَّف (${authoredCards.length} بطاقة · صفر أرقام · معلن في أول بطاقة)`);
-else if (authoredCards.length && authoredList.has(target)) bad(4, `فصل في قائمة المؤلَّفة لكن شرط الاستثناء ناقص: ${!firstDeclares ? "أول بطاقة لا تعلن التأليف" : ""}${!authoredZeroDigits ? " فيه أرقام في بطاقة مؤلَّفة" : ""}`);
-const shapeCards = authoredOK ? cards.filter(c => String(c.source_ref || "").trim() !== AUTHORED_REF) : cards;
+const DIGITS = /[0-9\u0660-\u0669]/;
+const tagOf = (c) => {
+  const r = String(c.source_ref || "").trim();
+  if (r.startsWith("كود")) return "مسند";
+  if (r.startsWith("فجوة")) return "فجوة";
+  if (r.startsWith("إرشاد")) return "إرشاد";
+  // وسم قديم (سابق للتصنيف الرباعي): يُقرأ «إرشاد» لحد ما الكتّاب يهاجروا، عشان المحتوى المنشور ما يبقى أحمر.
+  if (r === "مؤلَّف · بلا إسناد") return "إرشاد";
+  if (r === "انتقال") return "انتقال";
+  // مرجع داخلي دائري («المجلد N · ص X») — مش استشهاد خارجي: عدّاد الدائري، مش وسم غير معروف.
+  if (r.startsWith("المجلد")) return "دائري";
+  return "غير معروف";
+};
+const byTag = { مسند: [], فجوة: [], إرشاد: [], انتقال: [], "دائري": [], "غير معروف": [] };
+for (const c of cards) byTag[tagOf(c)].push(c);
+const taggedBad = [];
+for (const t of ["فجوة", "إرشاد", "انتقال"]) {
+  for (const c of byTag[t]) {
+    if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
+  }
+}
+if (byTag["غير معروف"].length) taggedBad.push(...byTag["غير معروف"].map(c => `${c.unit_id}: وسم غير معروف «${String(c.source_ref || "").slice(0, 30)}»`));
+const guideRatio = cards.length ? byTag["إرشاد"].length / cards.length : 0;
+notes.push(`الوسوم: مسند ${byTag["مسند"].length} · فجوة ${byTag["فجوة"].length} · إرشاد ${byTag["إرشاد"].length} (${Math.round(guideRatio * 100)}٪) · انتقال ${byTag["انتقال"].length}`);
+const guideOK = authoredList.has(target) || guideRatio <= 0.15;
+if (!guideOK) taggedBad.push(`إرشاد ${byTag["إرشاد"].length} من ${cards.length} = ${Math.round(guideRatio * 100)}٪ > ١٥٪ وفصل غير مذكور في docs/authored-chapters.txt`);
+if (taggedBad.length) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
+const shapeCards = byTag["مسند"];
 const shapeBad = shapeCards.filter(c => !srcShape.test(c.source_ref || "")).map(c => c.unit_id);
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
