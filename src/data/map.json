@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T23:45:44.361Z",
+ "generated_at": "2026-12-08T23:49:45.914Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 63,
+  "units_with_video": 64,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -430,7 +430,7 @@
     {
      "code": "18-13",
      "title": "المنشآت الساحلية",
-     "state": "text",
+     "state": "video",
      "ep": 13
     },
     {
@@ -511,6 +511,12 @@
      "id": "co-s1-e12",
      "n": 12,
      "title": "أحواض الموانئ والمداخل: المدخل بيحدد الحوض، والحوض بيحدد العمق",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e13",
+     "n": 13,
+     "title": "المنشآت الساحلية: وزن الحجر مش رأي، هو معادلة بمعامل مطبوع",
      "units": 1
     }
    ]
