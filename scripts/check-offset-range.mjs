@@ -132,14 +132,22 @@ const SINGLE_PAGE = (() => {
   try {
     const raw = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
     const h = parseCsvLine(raw[0]);
-    const ic = h.indexOf("code"), ip = h.indexOf("file_page_to"), isch = h.indexOf("scheme");
+    const ic = h.indexOf("code"), ip = h.indexOf("page_to"), ipf = h.indexOf("file_page_to"), isch = h.indexOf("scheme");
+    const tail = (v) => { const m = /(\d+)\s*$/.exec(String(v || "").trim()); return m ? +m[1] : null; };
+    const maxPT = new Map(); const flag = new Set();
     for (const l of raw.slice(1)) {
       const c = parseCsvLine(l);
       const code = (c[ic] || "").trim();
       if (!code) continue;
-      const last = (c[ip] || "").trim(), sch = (c[isch] || "").trim();
-      if (last === "1" || sch === "single_page") set.add(code);
+      // العلامة على الصف مش على الكود: آخر صفحة في أي صف بتقول إن الوثيقة متعددة،
+      // مهما كان الصف اللي عليه single_page صغير أو بلا مدى.
+      const pt = tail(c[ip]) ?? tail(c[ipf]);
+      if (pt !== null) maxPT.set(code, Math.max(maxPT.get(code) ?? -Infinity, pt));
+      if ((c[isch] || "").trim() === "single_page") flag.add(code);
     }
+    for (const [code, m] of maxPT) if (m <= 1) set.add(code);
+    // صف single_page بلا أي مدى في الكود: مفيش دليل على غير كده، فبيفضل صفحة واحدة.
+    for (const code of flag) if (!maxPT.has(code)) set.add(code);
   } catch (e) {}
   return set;
 })();
@@ -268,7 +276,12 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           if (open) refN = refN.slice(occ[occ.length - 1].index);
         }
       }
-      if (!mc || !/(?:^|[^\u0621-\u064A])ص\s*(?:\d|[A-Za-z]-\d|[ivxlcdm]{1,7}(?![a-z]))/i.test(refN)) {
+      // صفحة بحروف: «PDF-35» = صفحة ٣٥ في ترقيم الملف · «DG1.1» = ملحق DG1 صفحة ١.
+      // التوكن بيتحوّل للصيغة اللي القارئ بيفهمها بدل ما يتخطّى كأنه «مفيش رقم».
+      refN = refN
+        .replace(/(ص\s*)PDF\s*-\s*(\d+)/gi, "$1$2")
+        .replace(/(ص\s*)([A-Za-z]+\d*)\.(\d+)/g, "$1$2-$3");
+      if (!mc || !/(?:^|[^\u0621-\u064A])ص\s*(?:\d|[A-Za-z]-\d|[ivxlcdm]{1,7}(?![a-z])|[A-Za-z]{2,4}-\d+|[A-Za-z]+\d+-\d+|[IVXLC]+\.\d+-\d+)/i.test(refN)) {
         // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
         if (!mc) st.skipNoCode++;
         else if (/(?:^|[^\u0621-\u064A])ص\s*\S/.test(refN)) st.skipLetterPage++;
