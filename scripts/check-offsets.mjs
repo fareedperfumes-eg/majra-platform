@@ -193,7 +193,21 @@ const manNoRow = [...manCodes].filter((c) => !offCodes.has(c)).sort((a, b) => Nu
 L.push(`٧أ. صف إزاحة بلا صف مانيفست: ${rowNoManifest.length}${rowNoManifest.length ? " — " + rowNoManifest.slice(0, 15).join(" · ") : ""}`);
 L.push(`٧ب. صف مانيفست بلا صف إزاحة (WARN — وثيقة مسجلة بلا قياس): ${manNoRow.length}${manNoRow.length ? " — " + manNoRow.slice(0, 15).join(" · ") : ""}`);
 
-const fail = rowNoManifest.length + noRow.length + badCell.length + twoPhrasings.length + unmeasured.length + noPrint.length + shaMismatch.length;
+// نفس البصمة بكودين وعدد صفوف إزاحة مختلف = واحد منهم ناقص. فشل، مش تحذير.
+const bySha = new Map();
+for (const [code, rows] of byCode) {
+  const shas = new Set(rows.map((r) => String(r[13] || "").trim()).filter((x) => /^[0-9a-fA-F]{64}$/.test(x)));
+  for (const sh of shas) { if (!bySha.has(sh)) bySha.set(sh, []); bySha.get(sh).push({ code, n: rows.length }); }
+}
+const shaRowCountMismatch = [];
+for (const [sh, list] of bySha) {
+  if (list.length < 2) continue;
+  const counts = new Set(list.map((x) => x.n));
+  if (counts.size > 1) shaRowCountMismatch.push(`${list.map((x) => x.code + "(" + x.n + ")").join(" · ")}`);
+}
+L.push(`٦ج. نفس البصمة بعدد صفوف إزاحة مختلف: ${shaRowCountMismatch.length}${shaRowCountMismatch.length ? " — " + shaRowCountMismatch.slice(0, 8).join(" | ") : ""}`);
+
+const fail = shaRowCountMismatch.length + rowNoManifest.length + noRow.length + badCell.length + twoPhrasings.length + unmeasured.length + noPrint.length + shaMismatch.length;
 console.log(L.join("\n"));
 console.log(fail ? `RESULT: FAIL (${fail})` : `RESULT: OK${nameMismatch.length ? ` — ${nameMismatch.length} WARN` : ""}`);
 process.exit(fail ? 1 : 0);
