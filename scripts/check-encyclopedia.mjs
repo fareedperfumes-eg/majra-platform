@@ -462,8 +462,10 @@ const MANIFEST_PAGES = (() => {
   const m = new Map();
   for (const r of srcManifest.slice(1)) {
     const code = normCode(r[0]);
-    const n = Math.max(Number(r[ip] || 0) || 0, Number(r[ipg] || 0) || 0);
-    if (code && n) m.set(code, Math.max(m.get(code) || 0, n));
+    // الوثيقة ممكن تكون أجزاء (104 = 3 صفوف). مداها الكلي مجموع صفوفها، مش أكبر صف —
+    // وإلا «مسحنا 662» على وثيقة من تلات أجزاء يبان أكبر من المدى وهو صح.
+    const n = Number(r[ip] || 0) || Number(r[ipg] || 0) || 0;
+    if (code && n) m.set(code, (m.get(code) || 0) + n);
   }
   return m;
 })();
@@ -823,19 +825,45 @@ const pageOfRef = (ref) => {
 // الأكواد دي بتتولّد بـscripts/gen-unverified-codes.mjs من مواد السلاسل (n_verified: false).
 // الملف مش السلاسل: الفحص بيتشغّل مرة لكل فصل، وقراءة 400 ملف سلسلة في كل فصل بتحوّل
 // البوابة لحاجة بتقع بالوقت بدل ما تحكم.
-const UNVERIFIED_CODES = (() => {
-  const f = path.join(process.cwd(), "docs/unverified-material-codes.txt");
-  if (!fs.existsSync(f)) return new Set();
-  return new Set(fs.readFileSync(f, "utf8").split(/\r?\n/).map((s) => s.trim()).filter(Boolean));
+// رقم الوثيقة متحقق ولا لأ — عمود `number_verified` على صف الوثيقة في المانيفست،
+// مش على مادة السلسلة: المادة بتغطي عشرات الأكواد، فوسمها بيعلّق آلاف البطاقات السليمة.
+// ثلاث حالات: true (متحقق) · false (معلّق: الرقم نفسه مش موثوق) · فاضي = null (محدش فحص،
+// وده مش عيب — بس البطاقة بتتحسب في عدّاد «غير مفحوص» لحد ما حد يفحص).
+const NUMBER_VERIFIED = (() => {
+  const head = (srcManifest[0] || []).map((x) => String(x).trim());
+  const i = head.indexOf("number_verified");
+  const m = new Map();
+  if (i < 0) return m;
+  for (const r of srcManifest.slice(1)) {
+    const code = normCode(r[0]);
+    const v = String(r[i] || "").trim().toLowerCase();
+    if (!code) continue;
+    const st = /^(true|1|yes|نعم|متحقق)$/.test(v) ? "true" : /^(false|0|no|لا|غير متحقق)$/.test(v) ? "false" : "null";
+    // أي صف من أجزاء الوثيقة يقول false بيعلّق الوثيقة كلها؛ وإلا أول true بيكفي.
+    const prev = m.get(code);
+    m.set(code, st === "false" || prev === "false" ? "false" : st === "true" || prev === "true" ? "true" : "null");
+  }
+  return m;
 })();
+const docNumState = (c) => {
+  const codes = [...String(c.source_ref || "").matchAll(/كود\s+(\d+)/g)].map((m) => m[1]);
+  if (!codes.length) return "null";
+  const sts = codes.map((cd) => NUMBER_VERIFIED.get(cd) || "null");
+  return sts.includes("false") ? "false" : sts.includes("true") ? "true" : "null";
+};
 const pendingCards = [];
-const citedUnverified = (c) => [...String(c.source_ref || "").matchAll(/كود\s+(\d+)/g)].some((m) => UNVERIFIED_CODES.has(m[1]));
 
 const multiBad = [];
 let autoResolvable = 0, needHuman = 0;
 const isAbsence = (c) => String(c.type || "").trim() === "absence";
+let numVerified = 0, numUnchecked = 0;
 for (const c of cards) {
   if (isAbsence(c)) continue;
+  // البطاقة اللي على وثيقة رقمها غير متحقق معلّقة: العيب في الرقم مش في البطاقة،
+  // ومكانها عدّاد لوحده — لا بتفشل 4ج ولا بتعدّي فيه (تعدّي معناها إحنا فحصناها).
+  const numState = docNumState(c);
+  if (numState === "false") { pendingCards.push(`${c.unit_id}(كود ${[...String(c.source_ref || "").matchAll(/كود\s+(\d+)/g)].map((m) => m[1]).join("·")})`); continue; }
+  if (numState === "true") numVerified += 1; else numUnchecked += 1;
   const ref = String(c.source_ref || "");
   for (const m of ref.matchAll(/كود\s+(\d+)/g)) {
     const code = m[1];
@@ -935,6 +963,13 @@ if (SOURCED) {
 multiBad.length && SOURCED
   ? bad("4ج", `استشهاد بصفحة بتقع في أكتر من مدى أو بره كل المدايا: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""} — محتاج بشر: ${needHuman}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
+
+// عدّادات الرقم — تلاتة منفصلة، مش رقم واحد: «متحقق» و«غير مفحوص» و«معلّق» حالات مختلفة،
+// وجمعهم بيخلّي الفحص يبان أقوى أو أضعف من حقيقته.
+if (SOURCED && cards.length) {
+  console.log(`ℹ رقم الوثيقة: متحقق ${numVerified} · غير مفحوص ${numUnchecked} · معلّق ${pendingCards.length}`
+    + (pendingCards.length ? ` — ${pendingCards.slice(0, 6).join(" · ")}${pendingCards.length > 6 ? ` … و${pendingCards.length - 6}` : ""}` : ""));
+}
 
 // ---------- ١٢. نوع المحتوى مقابل إذن الترخيص ----------
 // البطاقة تعلن ما تنقله (نص/جدول/شكل)، والبوابة تقارن بإذن المصدر.
