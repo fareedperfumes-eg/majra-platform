@@ -28,6 +28,17 @@ for(let si=0;si<tl.scenes.length;si++){
       for(const r of runs){ if(/[²³]/.test(r) && !/[A-Za-z]/.test(r.replace(/[²³]/g,''))) say(`مشهد ${si+1}: أس من غير وحدة في «${r}»`); }
     }
   }
+  // (د) النص كله جوه الإطار: سطر المصدر المقطوع من الشمال مش بيبان في أي فحص تاني.
+  for(const k of calls){
+    const w=k.w, x=k.x;
+    const left = k.al==='right' ? x-w : k.al==='center' ? x-w/2 : x;
+    const right= k.al==='right' ? x   : k.al==='center' ? x+w/2 : x+w;
+    if(left < 0 || right > 1920 || k.y < 0 || k.y > 1080){
+      const plain=k.t.replace(/[\u2066\u2069]/g,'').slice(0,40);
+      const isSrc=/المصدر/.test(plain) || k.y>1000;
+      say(`مشهد ${si+1}: ${isSrc?'سطر المصدر':'نص'} بره الإطار (x=${x} · عرض=${w} · شمال=${Math.round(left)} · يمين=${Math.round(right)}) «${plain}»`);
+    }
+  }
   // ترتيب صفوف المعادلة: علامة = لاتينية لوحدها؛ لازم تيجي بين التسمية (يمين) والرقم (شمال)
   calls.forEach(sg=>{
     if(!/^[=+\u2212\u00D7\u00F7]$/.test(sg.t.replace(/[\u2066\u2069]/g,''))) return;

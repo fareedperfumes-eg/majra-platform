@@ -122,7 +122,14 @@ def draw_module(series, ep):
     if not os.path.exists(path):
         return None
     mod = importlib.import_module(name)
-    return getattr(mod, "META", None), getattr(mod, "SCENES", None)
+    meta = getattr(mod, "META", None)
+    scenes = getattr(mod, "SCENES", None)
+    if not scenes:
+        # السقوط الصامت لمشاهد عامة خلّى حلقة رديئة تعدّي --check وqa.js:
+        # الملف موجود، فالمقصود إنه هو اللي يرسم. لو مفيهوش SCENES يبقى فيه غلط يتقال.
+        raise SystemExit(
+            "موديول الرسم %s.py موجود ومفيهوش SCENES — مش هسقط لمشاهد عامة بصمت" % name)
+    return meta, scenes
 
 
 def meta_of(doc, series, ep):
