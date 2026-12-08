@@ -705,7 +705,12 @@ nonExternal.length
 // ---------- بنود مساندة للشكل ----------
 const TYPES = new Set(volManifest.types || []);
 const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c.type}`);
-const chOrder = mapCh && mapCh.order ? mapCh.order : parseInt(target.split("/ch")[1], 10);
+// الملاحق مسارها apxB مش chNN — فالبادئة V4.B مش V4.NaN (فشل كاذب ×18 كان من هنا).
+const chSlug = String(target).split("/")[1] || "";
+const isApx = /^apx/i.test(chSlug);
+const chOrder = isApx
+  ? chSlug.replace(/^apx/i, "").toUpperCase()
+  : (mapCh && mapCh.order ? mapCh.order : parseInt(chSlug.replace(/^ch/, ""), 10));
 const PREFIX = `V${volManifest.volume}.${chOrder}`;
 const seqBad = cards.filter((c, i) => c.unit_id !== `${PREFIX}.${String(i + 1).padStart(3, "0")}`).map(c => c.unit_id);
 const shortBody = cards.filter(c => { const b = String(c.body || "").trim(), t = String(c.title || "").trim(); return !t || !b || b.length < 25; }).map(c => c.unit_id);
