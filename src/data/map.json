@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T21:45:10.800Z",
+ "generated_at": "2026-12-08T21:47:12.913Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 29,
+  "units_with_video": 32,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -339,7 +339,7 @@
     {
      "code": "18-02",
      "title": "الأمواج البحرية",
-     "state": "text",
+     "state": "video",
      "ep": 2
     },
     {
@@ -421,7 +421,14 @@
      "ep": 15
     }
    ],
-   "videoEps": []
+   "videoEps": [
+    {
+     "id": "co-s1-e2",
+     "n": 2,
+     "title": "الأمواج البحرية: موجة واحدة بتحكم كل حاجة بعدها",
+     "units": 1
+    }
+   ]
   },
   {
    "id": "dm-s1",
@@ -438,7 +445,7 @@
     {
      "code": "15-02",
      "title": "السدود الترابية والركامية",
-     "state": "text",
+     "state": "video",
      "ep": 2
     },
     {
@@ -532,7 +539,14 @@
      "ep": 17
     }
    ],
-   "videoEps": []
+   "videoEps": [
+    {
+     "id": "dm-s1-e2",
+     "n": 2,
+     "title": "السد الترابي والركامي: نوع المقطع، ومعامل الأمان",
+     "units": 1
+    }
+   ]
   },
   {
    "id": "dr-s1",
@@ -801,7 +815,7 @@
     {
      "code": "20-02",
      "title": "قراءة وفهم مستندات المشروع",
-     "state": "text",
+     "state": "video",
      "ep": 2
     },
     {
@@ -943,7 +957,14 @@
      "ep": 25
     }
    ],
-   "videoEps": []
+   "videoEps": [
+    {
+     "id": "ex-s1-e2",
+     "n": 2,
+     "title": "مستندات المشروع: مين بيملك تفسيرها، ومين مايقدرش يغيّرها",
+     "units": 1
+    }
+   ]
   },
   {
    "id": "fd-s1",

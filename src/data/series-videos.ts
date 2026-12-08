@@ -1,6 +1,6 @@
 /* مولَّد تلقائيًا من scripts/build-series-videos.mjs — متعدّلوش بإيد. */
 export const SERIES_VIDEOS: Record<string, string> = {
-  "ir-s1-e1": "/media/series/ir-s1-e1.mp4",
+
 };
 
 export const SERIES_POSTERS: Record<string, string> = {

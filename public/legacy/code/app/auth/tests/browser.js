@@ -107,7 +107,7 @@ function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   var rows2 = await p.$$eval(".dash-row", function (els) { return els.map(function (e) { return e.innerText.replace(/\s+/g, " "); }); });
   var j2 = rows2.join(" | ");
   ok(j2.indexOf("٨٣٪ · ١٠ من ١٢") !== -1, "the paper preview carries the recorded score in Arabic digits", j2);
-  ok(/MRD-2026-CL1-[0-9A-F]{6}/.test(j2), "the paper carries a reference built from the record", j2);
+  ok(/MJR-2026-CL1-[0-9A-F]{6}/.test(j2), "the paper carries a reference built from the record", j2);
   ok(j2.indexOf("٤ ديسمبر ٢٠٢٦") !== -1, "the paper carries the date of the pass, written as a month name", j2);
   ok(j2.indexOf("غير مذكور") === -1, "nothing on the paper reads as missing", j2);
 
@@ -122,7 +122,7 @@ function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
     ok(isPng, "the downloaded file is a real PNG", files[0]);
     ok(w === 1600 && h === 1130, "the PNG is the full paper at 1600x1130", w + "x" + h);
     ok(buf.length > 40000, "the PNG carries the drawn text, not a blank sheet", buf.length + " bytes");
-    ok(/^mawrid-CL1-MRD-2026-CL1-[0-9A-F]{6}\.png$/.test(files[0]), "the file name carries the level and the reference", files[0]);
+    ok(/^majra-CL1-MJR-2026-CL1-[0-9A-F]{6}\.png$/.test(files[0]), "the file name carries the level and the reference", files[0]);
     fs.copyFileSync(path.join(dl, files[0]), "/tmp/cert-downloaded.png");
   }
   var msg = await p.$eval("#certMsg", function (e) { return e.innerText; }).catch(function () { return ""; });
@@ -139,7 +139,7 @@ function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   ok(!/\/Subtype\s*\/Image/.test(latin), "the PDF holds no image object, so the paper is not a picture in a wrapper");
   ok(pdf.length > 4000 && pdf.length < 400000, "and the file is a real page, not an empty one", pdf.length + " bytes");
   var sheet = await p.$eval("#certPrint", function (e) { return e.innerText.replace(/\s+/g, " "); });
-  ok(sheet.indexOf("فريد صالح أحمد") !== -1 && sheet.indexOf("MRD-2026-CL1-") !== -1,
+  ok(sheet.indexOf("فريد صالح أحمد") !== -1 && sheet.indexOf("MJR-2026-CL1-") !== -1,
     "the printable sheet carries the same name and reference as the image", sheet.slice(0, 120));
   ok(sheet.indexOf("٤ ديسمبر ٢٠٢٦") !== -1 && sheet.indexOf("4/12/2026") === -1,
     "the sheet writes the date the same way the image does, as a month name", sheet.slice(-160));

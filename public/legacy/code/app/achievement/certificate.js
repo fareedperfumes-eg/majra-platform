@@ -145,7 +145,7 @@
       chapters: chapters.length,
       lang: lang
     };
-    cert.serial = "MRD-" + passedAt.getFullYear() + "-" + cert.levelId + "-" +
+    cert.serial = "MJR-" + passedAt.getFullYear() + "-" + cert.levelId + "-" +
       fingerprint([cert.name, cert.levelId, String(cert.best), cert.passedAt].join("|"));
     return { ok: true, cert: cert };
   }
@@ -262,7 +262,7 @@
       ctx.fillText(r.label, labelX, y);
       ctx.fillStyle = INK;
       ctx.font = '600 24px "Plex Arabic", "Noto Sans Arabic", Tahoma, sans-serif';
-      var val = /^[0-9]/.test(r.value) || /^MRD-/.test(r.value) ? iso2(r.value) : r.value;
+      var val = /^[0-9]/.test(r.value) || /^MJR-/.test(r.value) ? iso2(r.value) : r.value;
       ctx.fillText(val, valueX, y);
     });
     ctx.textAlign = "center";
@@ -297,7 +297,7 @@
   }
 
   function fileName(cert) {
-    return "mawrid-" + cert.levelId + "-" + cert.serial + ".png";
+    return "majra-" + cert.levelId + "-" + cert.serial + ".png";
   }
 
   return { build: build, lines: lines, draw: draw, fileName: fileName, fingerprint: fingerprint, dayOf: dayOf, NEED: NEED };

@@ -138,7 +138,7 @@ test("the paper writes its numbers in the reader's digits, and keeps the referen
   var serial = ar.filter(function (l) { return l.k === "serial"; })[0];
   assert.equal(year.value, "٤");
   assert.equal(score.value, "٨٣٪ · ١٠ من ١٢");
-  assert.ok(/^MRD-2026-CL1-[0-9A-F]{6}$/.test(serial.value), serial.value);
+  assert.ok(/^MJR-2026-CL1-[0-9A-F]{6}$/.test(serial.value), serial.value);
 });
 
 test("the date is written as a month name, so no reader takes it for another day", function () {
@@ -154,7 +154,7 @@ test("the reference is stable for the same facts and changes with the score", fu
   var c = build({}, level, { passed: true, best: 84, correct: 10, total: 12, at: AT }).cert.serial;
   assert.equal(a, b);
   assert.notEqual(a, c);
-  assert.ok(/^MRD-2026-CL1-[0-9A-F]{6}$/.test(a), a);
+  assert.ok(/^MJR-2026-CL1-[0-9A-F]{6}$/.test(a), a);
 });
 
 test("every line on the paper has a value, so nothing prints blank", function () {
