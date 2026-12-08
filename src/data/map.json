@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T21:47:12.913Z",
+ "generated_at": "2026-12-08T21:54:32.766Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 32,
+  "units_with_video": 35,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -169,7 +169,14 @@
      "ep": 22
     }
    ],
-   "videoEps": []
+   "videoEps": [
+    {
+     "id": "bm-s1-e3",
+     "n": 3,
+     "title": "AutoCAD",
+     "units": 1
+    }
+   ]
   },
   {
    "id": "cl-s1",
@@ -345,7 +352,7 @@
     {
      "code": "18-03",
      "title": "المد والجزر",
-     "state": "text",
+     "state": "video",
      "ep": 3
     },
     {
@@ -426,6 +433,12 @@
      "id": "co-s1-e2",
      "n": 2,
      "title": "الأمواج البحرية: موجة واحدة بتحكم كل حاجة بعدها",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e3",
+     "n": 3,
+     "title": "المد والجزر: منسوب الماء مش ثابت، ده مجموع مكوّنات",
      "units": 1
     }
    ]
@@ -821,7 +834,7 @@
     {
      "code": "20-03",
      "title": "استلام الموقع والتوقيع المساحي",
-     "state": "text",
+     "state": "video",
      "ep": 3
     },
     {
@@ -962,6 +975,12 @@
      "id": "ex-s1-e2",
      "n": 2,
      "title": "مستندات المشروع: مين بيملك تفسيرها، ومين مايقدرش يغيّرها",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e3",
+     "n": 3,
+     "title": "استلام الموقع والتوقيع المساحي: النقطة اللي كل حاجة بتتقاس منها",
      "units": 1
     }
    ]
