@@ -5092,6 +5092,8 @@ window.SERIES = {
        "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.2.1 «Bottom Preparation» — ص 28 (PDF 28)",
        "code": 252,
        "code_source": "manifest_id",
+       "page": 28,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5100,6 +5102,8 @@ window.SERIES = {
        "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.5.7 «Subgrade Filter Fabric» — ص 33 (PDF 33)",
        "code": 252,
        "code_source": "manifest_id",
+       "page": 33,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5108,6 +5112,8 @@ window.SERIES = {
        "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.5.7 «Subgrade Filter Fabric» — ص 33 (PDF 33)",
        "code": 252,
        "code_source": "manifest_id",
+       "page": 33,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5116,6 +5122,8 @@ window.SERIES = {
        "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1.3 «Bedding and Initial Backfill» — ص 35 (PDF 35)",
        "code": 252,
        "code_source": "manifest_id",
+       "page": 35,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5124,6 +5132,8 @@ window.SERIES = {
        "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1.3 «Bedding and Initial Backfill» — ص 35 (PDF 35)",
        "code": 252,
        "code_source": "manifest_id",
+       "page": 35,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5132,6 +5142,8 @@ window.SERIES = {
        "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1 «Trench Backfill» — ص 35 (PDF 35)",
        "code": 252,
        "code_source": "manifest_id",
+       "page": 35,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5212,6 +5224,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 24,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5220,6 +5234,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 24,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5228,6 +5244,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 24,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5236,6 +5254,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 24,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5244,6 +5264,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 24,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5252,6 +5274,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 24,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5260,6 +5284,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.3.1 «Separation for Thrust Blocking» — ص 25 (PDF 35)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 25,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5268,6 +5294,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.4 «Thrust Restraint» — ص 25 (PDF 35)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 25,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5276,6 +5304,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.1 «Normal Condition» — ص 26 (PDF 36)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 26,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5284,6 +5314,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.1 «Normal Condition» — ص 26 (PDF 36)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 26,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5292,6 +5324,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.2 «Unusual Condition» — ص 26 (PDF 36)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 26,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5300,6 +5334,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.5 «Testing» — ص 25 (PDF 35)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 25,
+       "page_source": "prose",
        "unverified": false
       },
       {
@@ -5308,6 +5344,8 @@ window.SERIES = {
        "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.5 «Testing» — ص 25 (PDF 35)",
        "code": 151,
        "code_source": "manifest_id",
+       "page": 25,
+       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -41933,7 +41971,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted / Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -41942,7 +41980,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -41951,7 +41989,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -41960,7 +41998,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -41969,7 +42007,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -41978,7 +42016,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6.0⁩",
@@ -41987,7 +42025,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.0⁩",
@@ -41996,7 +42034,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -42005,7 +42043,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -42014,7 +42052,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -42023,7 +42061,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -42032,7 +42070,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -42041,7 +42079,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted / Non-Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -42050,7 +42088,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦200⁩",
@@ -42059,7 +42097,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦300⁩",
@@ -42068,7 +42106,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90⁩",
@@ -42077,7 +42115,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -42086,7 +42124,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Non-Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦500⁩",
@@ -42095,7 +42133,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦150⁩",
@@ -42104,7 +42142,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -42113,7 +42151,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -42122,7 +42160,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -42131,7 +42169,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -42140,7 +42178,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6.5⁩",
@@ -42149,7 +42187,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.5⁩",
@@ -42158,7 +42196,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -67880,7 +67918,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–3",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -67889,7 +67927,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–3",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.8⁩",
@@ -67898,7 +67936,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1000⁩",
@@ -67907,7 +67945,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -67916,7 +67954,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25.4⁩",
@@ -67925,7 +67963,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -67934,7 +67972,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -67943,7 +67981,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -67952,7 +67990,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -67961,7 +67999,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -67970,7 +68008,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–5",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90⁩",
@@ -67979,7 +68017,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦70⁩",
@@ -67988,7 +68026,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.11⁩",
@@ -67997,7 +68035,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.22⁩",
@@ -68006,7 +68044,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.50⁩",
@@ -68015,7 +68053,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.28⁩",
@@ -68024,7 +68062,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10.0⁩",
@@ -68033,7 +68071,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40.0⁩",
@@ -68042,7 +68080,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.00⁩",
@@ -68051,7 +68089,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.3⁩",
@@ -68060,7 +68098,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦74⁩",
@@ -68069,7 +68107,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.51⁩",
@@ -68078,7 +68116,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.82⁩",
@@ -68087,7 +68125,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦55⁩",
@@ -68096,7 +68134,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦88⁩",
@@ -68105,7 +68143,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.65⁩",
@@ -68114,7 +68152,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.01⁩",
@@ -68123,7 +68161,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15.1⁩",
@@ -68132,7 +68170,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦42.3⁩",
@@ -68141,7 +68179,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦70.0⁩",
@@ -68150,7 +68188,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦35.7⁩",
@@ -68159,7 +68197,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦165⁩",
@@ -68168,7 +68206,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦630⁩",
@@ -68177,7 +68215,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦400⁩",
@@ -68186,7 +68224,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦230⁩",
@@ -68195,7 +68233,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -68204,7 +68242,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦69⁩",
@@ -68213,7 +68251,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.1⁩",
@@ -68222,7 +68260,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.53⁩",
@@ -68231,7 +68269,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.03⁩",
@@ -68240,7 +68278,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.35⁩",
@@ -68249,7 +68287,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45,870⁩",
@@ -68258,7 +68296,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦72.8⁩",
@@ -68267,7 +68305,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦73⁩",
@@ -68276,7 +68314,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.36⁩",
@@ -68285,7 +68323,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.34⁩",
@@ -68294,7 +68332,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25.7⁩",
@@ -68303,7 +68341,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦379.6⁩",
@@ -68312,7 +68350,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦440⁩",
@@ -68321,7 +68359,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦56⁩",
@@ -68330,7 +68368,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦901.3⁩",
@@ -68339,7 +68377,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -68348,7 +68386,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦58⁩",
@@ -68357,7 +68395,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦86⁩",
@@ -68366,7 +68404,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦67.2⁩",
@@ -68375,7 +68413,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦67⁩",
@@ -68384,7 +68422,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.83⁩",
@@ -68393,7 +68431,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–16",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.85⁩",
@@ -68402,7 +68440,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–16",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦80⁩",
@@ -68411,7 +68449,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -68420,7 +68458,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.00⁩",
@@ -68429,7 +68467,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.89⁩",
@@ -68438,7 +68476,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦88⁩",
@@ -68447,7 +68485,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–19",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -141269,7 +141307,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2، جدول I-2-1 — ص 12 (I-2-12)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦182⁩",
@@ -141278,7 +141316,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2، جدول I-2-1 — ص 12 (I-2-12)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -141287,7 +141325,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2، جدول I-2-1 — ص 12 (I-2-12)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦492⁩",
@@ -141296,7 +141334,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2، جدول I-2-1 — ص 12 (I-2-12)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1,650⁩",
@@ -141305,7 +141343,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2 (i) — ص 11 (I-2-11)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -141314,7 +141352,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2 (i) — ص 11 (I-2-11)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦24⁩",
@@ -141323,7 +141361,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-4 — ص 16 (I-2-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦135,000⁩",
@@ -141332,7 +141370,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-4 — ص 16 (I-2-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦42⁩",
@@ -141341,7 +141379,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-4 — ص 16 (I-2-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦24,800⁩",
@@ -141350,7 +141388,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-4 — ص 16 (I-2-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦80⁩",
@@ -141359,7 +141397,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2 (i) — ص 11 (I-2-11)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -141661,7 +141699,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2، معادلة II-1-14 — ص 8 (II-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.12⁩",
@@ -141670,7 +141708,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2، معادلة II-1-16 — ص 8 (II-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.9964⁩",
@@ -141679,7 +141717,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2 (j) — ص 8 (II-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9⁩",
@@ -141688,7 +141726,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2 (m) — ص 8 (II-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -141697,7 +141735,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2 (m) — ص 8 (II-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.04⁩",
@@ -141706,7 +141744,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2 (m) — ص 8 (II-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -141715,7 +141753,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.7⁩",
@@ -141724,7 +141762,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦18.6⁩",
@@ -141733,7 +141771,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1000⁩",
@@ -141742,7 +141780,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -141751,7 +141789,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦156⁩",
@@ -141760,7 +141798,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2، معادلة II-1-14 — ص 8 (II-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -142066,7 +142104,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.421⁩",
@@ -142075,7 +142113,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30.000⁩",
@@ -142084,7 +142122,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.000⁩",
@@ -142093,7 +142131,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15.041⁩",
@@ -142102,7 +142140,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦23.935⁩",
@@ -142111,7 +142149,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦13.943⁩",
@@ -142120,7 +142158,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25.819⁩",
@@ -142129,7 +142167,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.92⁩",
@@ -142138,7 +142176,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، شكل II-5-5 — ص 9 (II-5-9)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.58⁩",
@@ -142147,7 +142185,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، شكل II-5-5 — ص 9 (II-5-9)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦14.5⁩",
@@ -142156,7 +142194,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، شكل II-5-5 — ص 9 (II-5-9)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -142165,7 +142203,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -142469,7 +142507,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (c)، معادلة II-4-5 — ص 4 (II-4-4)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.56⁩",
@@ -142478,7 +142516,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (d)، معادلة II-4-8 — ص 4 (II-4-4)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.42⁩",
@@ -142487,7 +142525,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (4)، معادلة II-4-9 — ص 4 (II-4-4)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.6⁩",
@@ -142496,7 +142534,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (4)، معادلة II-4-10 — ص 4 (II-4-4)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.1⁩",
@@ -142505,7 +142543,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (b) — ص 4 (II-4-4)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.06⁩",
@@ -142514,7 +142552,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (b) — ص 4 (II-4-4)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.20⁩",
@@ -142523,7 +142561,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (1) — ص 5 (II-4-5)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.17⁩",
@@ -142532,7 +142570,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-6 (5)، معادلة II-4-40 — ص 23 (II-4-23)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.005⁩",
@@ -142541,7 +142579,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-6 (4) — ص 23 (II-4-23)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.01⁩",
@@ -142550,7 +142588,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-6 (4) — ص 23 (II-4-23)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -142853,7 +142891,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦23.4⁩",
@@ -142862,7 +142900,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦144⁩",
@@ -142871,7 +142909,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.60⁩",
@@ -142880,7 +142918,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.29⁩",
@@ -142889,7 +142927,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.86⁩",
@@ -142898,7 +142936,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.14⁩",
@@ -142907,7 +142945,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، جدول II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.98⁩",
@@ -142916,7 +142954,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦16.8⁩",
@@ -142925,7 +142963,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦28.2⁩",
@@ -142934,7 +142972,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.39⁩",
@@ -142943,7 +142981,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، جدول II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.18⁩",
@@ -142952,7 +142990,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، جدول II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.8⁩",
@@ -142961,7 +142999,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، جدول II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -142970,7 +143008,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45⁩",
@@ -142979,7 +143017,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -142988,7 +143026,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.707⁩",
@@ -142997,7 +143035,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -143282,7 +143320,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.00⁩",
@@ -143291,7 +143329,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.425⁩",
@@ -143300,7 +143338,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.075⁩",
@@ -143309,7 +143347,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.0625⁩",
@@ -143318,7 +143356,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦356⁩",
@@ -143327,7 +143365,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦306⁩",
@@ -143336,7 +143374,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦275⁩",
@@ -143345,7 +143383,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦191⁩",
@@ -143354,7 +143392,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦115⁩",
@@ -143363,7 +143401,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -143648,7 +143686,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1,100⁩",
@@ -143657,7 +143695,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1,300⁩",
@@ -143666,7 +143704,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1,500⁩",
@@ -143675,7 +143713,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1,800⁩",
@@ -143684,7 +143722,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2,200⁩",
@@ -143693,7 +143731,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -143702,7 +143740,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -143711,7 +143749,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -143720,7 +143758,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -143729,7 +143767,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.8⁩",
@@ -143738,7 +143776,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -144073,7 +144111,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5د — ص 50 (VI-5-50)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.79⁩",
@@ -144082,7 +144120,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5ج، معادلة VI-5-40 — ص 43 (VI-5-43)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.11⁩",
@@ -144091,7 +144129,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5ج، معادلة VI-5-40 — ص 43 (VI-5-43)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.90⁩",
@@ -144100,7 +144138,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5ج، معادلة VI-5-40 — ص 43 (VI-5-43)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦200⁩",
@@ -144109,7 +144147,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-4ج، جدول VI-5-6 — ص 24 (VI-5-24)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -144118,7 +144156,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-4ج، جدول VI-5-6 — ص 24 (VI-5-24)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.1⁩",
@@ -144127,7 +144165,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-4ج، جدول VI-5-6 — ص 24 (VI-5-24)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -144136,7 +144174,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5د — ص 50 (VI-5-50)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦80⁩",
@@ -144145,7 +144183,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5د — ص 50 (VI-5-50)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.0⁩",
@@ -144154,7 +144192,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5ج، معادلة VI-5-40 — ص 43 (VI-5-43)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -144475,7 +144513,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-88 — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -144484,7 +144522,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-88 — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -144493,7 +144531,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-89 — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -144502,7 +144540,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-89 — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -144511,7 +144549,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-90 — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -144520,7 +144558,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -144529,7 +144567,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -144538,7 +144576,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -144547,7 +144585,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -144556,7 +144594,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -144853,7 +144891,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.0⁩",
@@ -144862,7 +144900,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.67⁩",
@@ -144871,7 +144909,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -144880,7 +144918,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.4⁩",
@@ -144889,7 +144927,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -144898,7 +144936,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.17⁩",
@@ -144907,7 +144945,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.33⁩",
@@ -144916,7 +144954,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.125⁩",
@@ -144925,7 +144963,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -145225,7 +145263,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.9⁩",
@@ -145234,7 +145272,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -145243,7 +145281,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.6⁩",
@@ -145252,7 +145290,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.3⁩",
@@ -145261,7 +145299,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦153.6⁩",
@@ -145270,7 +145308,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20.1⁩",
@@ -145279,7 +145317,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.5⁩",
@@ -145288,7 +145326,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦11.9⁩",
@@ -145297,7 +145335,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.8⁩",
@@ -145306,7 +145344,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -145315,7 +145353,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.1⁩",
@@ -145324,7 +145362,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -145333,7 +145371,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30.5⁩",
@@ -145342,7 +145380,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.2⁩",
@@ -145351,7 +145389,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦150⁩",
@@ -145360,7 +145398,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -145686,7 +145724,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7، جدول II-6-3 — ص 48 (II-6-48)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.84⁩",
@@ -145695,7 +145733,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7، جدول II-6-3 — ص 48 (II-6-48)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.61⁩",
@@ -145704,7 +145742,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7، معادلة II-6-32 — ص 48 (II-6-48)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -145713,7 +145751,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7 — ص 48 (II-6-48)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦150⁩",
@@ -145722,7 +145760,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-8، جدول II-6-4 — ص 52 (II-6-52)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -145731,7 +145769,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-8، جدول II-6-4 — ص 52 (II-6-52)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦28.60⁩",
@@ -145740,7 +145778,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — الفصل V-5 §V-5-2، جدول V-5-4 — ص 9 (V-5-9)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.6⁩",
@@ -145749,7 +145787,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — الفصل V-5 §V-5-4ب، جدول V-5-6 — ص 25 (V-5-25)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.9⁩",
@@ -145758,7 +145796,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — الفصل V-5 §V-5-4ز، جدول V-5-8 — ص 34 (V-5-34)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -145767,7 +145805,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — الفصل V-5 §V-5-4و — ص 34 (V-5-34)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100,000⁩",
@@ -145776,7 +145814,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7 — ص 48 (II-6-48)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -146089,7 +146127,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6.0⁩",
@@ -146098,7 +146136,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.5⁩",
@@ -146107,7 +146145,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.5⁩",
@@ -146116,7 +146154,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.3⁩",
@@ -146125,7 +146163,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.0⁩",
@@ -146134,7 +146172,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.5⁩",
@@ -146143,7 +146181,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.5⁩",
@@ -146152,7 +146190,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -146161,7 +146199,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -146170,7 +146208,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -146179,7 +146217,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.0⁩",
@@ -146188,7 +146226,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.0⁩",
@@ -146197,7 +146235,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
        "code": "43",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -147474,7 +147512,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1968⁩",
@@ -147483,7 +147521,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.6 km⁩",
@@ -147492,7 +147530,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50 percent⁩",
@@ -147501,7 +147539,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦84 years⁩",
@@ -147510,7 +147548,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦120 m⁩",
@@ -147519,7 +147557,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25 mm⁩",
@@ -147528,7 +147566,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.6 m per 1,000 years⁩",
@@ -147537,7 +147575,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦76 mm per decade⁩",
@@ -147546,7 +147584,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦47 to 95 mm/km⁩",
@@ -147555,7 +147593,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦760 m/yr⁩",
@@ -147564,7 +147602,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5,000 years⁩",
@@ -147573,7 +147611,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.2 to 9.7 km⁩",
@@ -147582,7 +147620,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12 m/yr⁩",
@@ -147591,7 +147629,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.6 m/yr⁩",
@@ -147600,7 +147638,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦305 m/yr⁩",
@@ -147609,7 +147647,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦69 years⁩",
@@ -147618,7 +147656,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15 m⁩",
@@ -147627,7 +147665,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦366 m⁩",
@@ -147636,7 +147674,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -147955,7 +147993,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦11⁩",
@@ -147964,7 +148002,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -147973,7 +148011,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.0⁩",
@@ -147982,7 +148020,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -147991,7 +148029,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.3⁩",
@@ -148000,7 +148038,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦13⁩",
@@ -148009,7 +148047,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -148018,7 +148056,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، شكل 5.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -148325,7 +148363,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.014⁩",
@@ -148334,7 +148372,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.020⁩",
@@ -148343,7 +148381,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.025 to 0.033⁩",
@@ -148352,7 +148390,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.033 to 0.045⁩",
@@ -148361,7 +148399,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.075 to 0.150⁩",
@@ -148370,7 +148408,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.040 to 0.050⁩",
@@ -148379,7 +148417,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.030 to 0.050⁩",
@@ -148388,7 +148426,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -148672,7 +148710,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.06⁩",
@@ -148681,7 +148719,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.44⁩",
@@ -148690,7 +148728,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -148699,7 +148737,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.0041⁩",
@@ -148708,7 +148746,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.010⁩",
@@ -148717,7 +148755,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.025⁩",
@@ -148726,7 +148764,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -150267,7 +150305,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.0077⁩",
@@ -150276,7 +150314,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.645⁩",
@@ -150285,7 +150323,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.053⁩",
@@ -150294,7 +150332,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.8⁩",
@@ -150303,7 +150341,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -150312,7 +150350,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -151512,7 +151550,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -151521,7 +151559,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45⁩",
@@ -151530,7 +151568,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦70⁩",
@@ -151539,7 +151577,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -151548,7 +151586,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -151557,7 +151595,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -151566,7 +151604,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -152074,7 +152112,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.10، ص6.19",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -152399,7 +152437,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -152408,7 +152446,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -152417,7 +152455,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦14⁩",
@@ -152426,7 +152464,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -152435,7 +152473,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -152444,7 +152482,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10.9⁩",
@@ -152453,7 +152491,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.01⁩",
@@ -152462,7 +152500,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.7⁩",
@@ -152471,7 +152509,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.1⁩",
@@ -152480,7 +152518,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.7⁩",
@@ -152489,7 +152527,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.98⁩",
@@ -152498,7 +152536,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.3⁩",
@@ -152507,7 +152545,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦11.0⁩",
@@ -152516,7 +152554,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.0⁩",
@@ -152525,7 +152563,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.6⁩",
@@ -152534,7 +152572,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.34⁩",
@@ -152543,7 +152581,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1890⁩",
@@ -152552,7 +152590,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.34⁩",
@@ -152561,7 +152599,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.74⁩",
@@ -152570,7 +152608,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦438⁩",
@@ -152579,7 +152617,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.43⁩",
@@ -152588,7 +152626,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -153380,7 +153418,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦138.20⁩",
@@ -153389,7 +153427,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦49.71⁩",
@@ -153398,7 +153436,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦180.46⁩",
@@ -153407,7 +153445,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦220.88⁩",
@@ -153416,7 +153454,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.024⁩",
@@ -153425,7 +153463,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.008⁩",
@@ -153434,7 +153472,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.33⁩",
@@ -153443,7 +153481,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.45⁩",
@@ -153452,7 +153490,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.27⁩",
@@ -153461,7 +153499,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.90⁩",
@@ -153470,7 +153508,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.00045⁩",
@@ -153479,7 +153517,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦750⁩",
@@ -153488,7 +153526,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.221⁩",
@@ -153497,7 +153535,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.083⁩",
@@ -153506,7 +153544,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.22⁩",
@@ -153515,7 +153553,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.1⁩",
@@ -153524,7 +153562,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦923.1⁩",
@@ -153533,7 +153571,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.38⁩",
@@ -153542,7 +153580,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.738⁩",
@@ -153551,7 +153589,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦244⁩",
@@ -153560,7 +153598,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.000206⁩",
@@ -153569,7 +153607,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.270⁩",
@@ -153578,7 +153616,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.315⁩",
@@ -153587,7 +153625,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -168243,7 +168281,7 @@ window.SERIES = {
        "src": "MODFLOW 6 User Guide (USGS) — الفصل 1 «Introduction» — ص1–7 (ترقيم فصلي)",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -168252,7 +168290,7 @@ window.SERIES = {
        "src": "MODFLOW 6 User Guide (USGS) — الفصل 1 «Introduction» — ص1–7 (ترقيم فصلي)",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -168261,7 +168299,7 @@ window.SERIES = {
        "src": "MODFLOW 6 User Guide (USGS) — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2–1 (ترقيم فصلي)",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -168270,7 +168308,7 @@ window.SERIES = {
        "src": "MODFLOW 6 User Guide (USGS) — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2–1 (ترقيم فصلي)",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -171058,7 +171096,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — §Mathematical Model — ص2–1",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -172557,7 +172595,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 1 «Introduction» — §Information for Existing MODFLOW Users — ص1–7",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -172566,7 +172604,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 1 «Introduction» — §Information for Existing MODFLOW Users — ص1–7",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9⁩",
@@ -172959,7 +172997,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9⁩",
@@ -172968,7 +173006,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -172977,7 +173015,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -172986,7 +173024,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦225⁩",
@@ -172995,7 +173033,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -173004,7 +173042,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-6",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦180⁩",
@@ -173013,7 +173051,7 @@ window.SERIES = {
        "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-2",
        "code": "52",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -176241,7 +176279,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦127⁩",
@@ -176252,7 +176290,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -176263,7 +176301,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -176274,7 +176312,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -176285,7 +176323,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -176296,7 +176334,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.31⁩",
@@ -176307,7 +176345,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦34.65⁩",
@@ -176318,7 +176356,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [

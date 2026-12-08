@@ -1,27 +1,21 @@
 {
  "chapters": {
   "total": 144,
-  "ok": 120,
+  "ok": 126,
   "not_measured": 0,
-  "fail": 24,
-  "known_fail": 3
+  "fail": 18,
+  "known_fail": 0
  },
  "not_measured_detail": [],
  "fail_chapters": [
   "v1/ch07",
   "v1/ch09",
   "v1/ch15",
-  "v2/ch05",
-  "v2/ch06",
-  "v2/ch16",
   "v4/apxA",
   "v4/apxB",
   "v4/ch03",
   "v4/ch04",
   "v4/ch05",
-  "v5/ch05",
-  "v7/ch06",
-  "v7/ch12",
   "v8/ch07",
   "v9/ch01",
   "v9/ch02",
@@ -34,9 +28,9 @@
   "v9/ch10"
  ],
  "citation_only": 1,
- "head_sha": "1798523691fd0631371bb043b48b2f30ff867c23",
+ "head_sha": "2ff14faf0539abffa05e623e1e5157e3bc2dd5c0",
  "origin_main_sha": "719660093f13c88961658e60447764a25b70a1e9",
- "checker_sha256": "9e4b04f07d9d54be310559149133dbb28a1dc75caa85829a1e4ffd67ecaa4502",
+ "checker_sha256": "3a64a0973ed77590132067e3f63cfd8dfbb16e6d1474fbe4774a9d1a503d942c",
  "baselines": {
   "check-offsets": {
    "fail": 424,

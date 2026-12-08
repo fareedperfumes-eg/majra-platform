@@ -4718,7 +4718,9 @@ export const seasons: Season[] = [
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.2.1 «Bottom Preparation» — ص 28 (PDF 28)",
             "unverified": false,
             "code": 252,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 28,
+            "page_source": "prose"
           },
           {
             "v": "⁦50 mm⁩",
@@ -4726,7 +4728,9 @@ export const seasons: Season[] = [
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.5.7 «Subgrade Filter Fabric» — ص 33 (PDF 33)",
             "unverified": false,
             "code": 252,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 33,
+            "page_source": "prose"
           },
           {
             "v": "⁦1 m⁩",
@@ -4734,7 +4738,9 @@ export const seasons: Season[] = [
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.5.7 «Subgrade Filter Fabric» — ص 33 (PDF 33)",
             "unverified": false,
             "code": 252,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 33,
+            "page_source": "prose"
           },
           {
             "v": "⁦25 mm⁩",
@@ -4742,7 +4748,9 @@ export const seasons: Season[] = [
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1.3 «Bedding and Initial Backfill» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 35,
+            "page_source": "prose"
           },
           {
             "v": "⁦300 mm⁩",
@@ -4750,7 +4758,9 @@ export const seasons: Season[] = [
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1.3 «Bedding and Initial Backfill» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 35,
+            "page_source": "prose"
           },
           {
             "v": "⁦600 mm⁩",
@@ -4758,7 +4768,9 @@ export const seasons: Season[] = [
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1 «Trench Backfill» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 35,
+            "page_source": "prose"
           },
           {
             "v": "⁦18 inches⁩",
@@ -4838,7 +4850,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 24,
+            "page_source": "prose"
           },
           {
             "v": "⁦750 mm⁩",
@@ -4846,7 +4860,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 24,
+            "page_source": "prose"
           },
           {
             "v": "⁦18 inches⁩",
@@ -4854,7 +4870,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 24,
+            "page_source": "prose"
           },
           {
             "v": "⁦450 mm⁩",
@@ -4862,7 +4880,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 24,
+            "page_source": "prose"
           },
           {
             "v": "⁦12 inches⁩",
@@ -4870,7 +4890,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 24,
+            "page_source": "prose"
           },
           {
             "v": "⁦300 mm⁩",
@@ -4878,7 +4900,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 24,
+            "page_source": "prose"
           },
           {
             "v": "⁦45°⁩",
@@ -4886,7 +4910,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.3.1 «Separation for Thrust Blocking» — ص 25 (PDF 35)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 25,
+            "page_source": "prose"
           },
           {
             "v": "⁦1.5⁩",
@@ -4894,7 +4920,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.4 «Thrust Restraint» — ص 25 (PDF 35)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 25,
+            "page_source": "prose"
           },
           {
             "v": "⁦10 feet⁩",
@@ -4902,7 +4930,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.1 «Normal Condition» — ص 26 (PDF 36)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 26,
+            "page_source": "prose"
           },
           {
             "v": "⁦3.0 m⁩",
@@ -4910,7 +4940,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.1 «Normal Condition» — ص 26 (PDF 36)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 26,
+            "page_source": "prose"
           },
           {
             "v": "⁦150 psi⁩",
@@ -4918,7 +4950,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.2 «Unusual Condition» — ص 26 (PDF 36)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 26,
+            "page_source": "prose"
           },
           {
             "v": "⁦AWWA C600⁩",
@@ -4926,7 +4960,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.5 «Testing» — ص 25 (PDF 35)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 25,
+            "page_source": "prose"
           },
           {
             "v": "⁦NFPA 24⁩",
@@ -4934,7 +4970,9 @@ export const seasons: Season[] = [
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.5 «Testing» — ص 25 (PDF 35)",
             "unverified": false,
             "code": 151,
-            "code_source": "manifest_id"
+            "code_source": "manifest_id",
+            "page": 25,
+            "page_source": "prose"
           }
         ],
         "rules": [
@@ -37877,7 +37915,7 @@ export const seasons: Season[] = [
             "what": "أقصى BOD في مياه الاستخدام الحضري غير المقيّد والمحاصيل الغذائية (ملجم/لتر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted / Food Crops — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37886,7 +37924,7 @@ export const seasons: Season[] = [
             "what": "أقصى BOD في مياه الاستخدام الحضري غير المقيّد والمحاصيل الغذائية (ملجم/لتر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37895,7 +37933,7 @@ export const seasons: Season[] = [
             "what": "أقصى عكارة قبل التطهير (NTU)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37904,7 +37942,7 @@ export const seasons: Season[] = [
             "what": "أقصى عكارة في الزراعي للمحاصيل الغذائية (NTU)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37913,7 +37951,7 @@ export const seasons: Season[] = [
             "what": "حجم العينة المرجعي لعدّ الكوليفورم البرازي (ملليمتر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37922,7 +37960,7 @@ export const seasons: Season[] = [
             "what": "أقل كلور متبقي (ملجم/لتر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37931,7 +37969,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى للأس الهيدروجيني",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37940,7 +37978,7 @@ export const seasons: Season[] = [
             "what": "الحد الأقصى للأس الهيدروجيني",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37949,7 +37987,7 @@ export const seasons: Season[] = [
             "what": "مسافة الأمان لآبار مياه الشرب في الاستخدام غير المقيّد (قدم)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37958,7 +37996,7 @@ export const seasons: Season[] = [
             "what": "مسافة الأمان نفسها بالمتر",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37967,7 +38005,7 @@ export const seasons: Season[] = [
             "what": "مسافة الأمان لآبار مياه الشرب في وسط مسامي (قدم)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37976,7 +38014,7 @@ export const seasons: Season[] = [
             "what": "مسافة الأمان في الوسط المسامي بالمتر",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37985,7 +38023,7 @@ export const seasons: Season[] = [
             "what": "أقصى BOD في الاستخدام المقيّد والمحاصيل غير الغذائية (ملجم/لتر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted / Non-Food Crops — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -37994,7 +38032,7 @@ export const seasons: Season[] = [
             "what": "أقصى مواد صلبة معلقة في الاستخدام المقيّد (ملجم/لتر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38003,7 +38041,7 @@ export const seasons: Season[] = [
             "what": "أقصى كوليفورم برازي في الاستخدام المقيّد (في 100 ملليمتر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38012,7 +38050,7 @@ export const seasons: Season[] = [
             "what": "مسافة الأمان لآبار مياه الشرب في الاستخدام المقيّد (قدم)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38021,7 +38059,7 @@ export const seasons: Season[] = [
             "what": "مسافة الأمان في الاستخدام المقيّد بالمتر",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38030,7 +38068,7 @@ export const seasons: Season[] = [
             "what": "مدة منع رعي الحيوانات الحلّابة بعد وقف الري (يوم)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Non-Food Crops — ص4-9",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38039,7 +38077,7 @@ export const seasons: Season[] = [
             "what": "مسافة الأمان لآبار الشرب من خزان مفتوح غير مبطن (قدم)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38048,7 +38086,7 @@ export const seasons: Season[] = [
             "what": "مسافة الأمان نفسها بالمتر",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38057,7 +38095,7 @@ export const seasons: Season[] = [
             "what": "أقل عمق للمياه الجوفية عند أعلى نقطة تراكم في التغذية بالرشح (قدم)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38066,7 +38104,7 @@ export const seasons: Season[] = [
             "what": "أقل عمق للمياه الجوفية بالمتر",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38075,7 +38113,7 @@ export const seasons: Season[] = [
             "what": "أقل مدة احتجاز تحت الأرض قبل السحب (شهر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38084,7 +38122,7 @@ export const seasons: Season[] = [
             "what": "أقصى كربون عضوي كلي من أصل مياه صرف (ملجم/لتر)",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38093,7 +38131,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى للأس الهيدروجيني في تغذية المياه الجوفية",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           },
@@ -38102,7 +38140,7 @@ export const seasons: Season[] = [
             "what": "الحد الأقصى للأس الهيدروجيني في تغذية المياه الجوفية",
             "type": "source",
             "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
-            "unverified": true,
+            "unverified": false,
             "code": "190",
             "code_source": "registry"
           }
@@ -61213,7 +61251,7 @@ export const seasons: Season[] = [
             "what": "نسبة الاختزال الأولي من أقصى احتجاز ممكن (Ia = 0.2S)",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–3",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61222,7 +61260,7 @@ export const seasons: Season[] = [
             "what": "نسبة النقاط اللي جوه الخطين المتقطعين في شكل العلاقة بين Ia وS",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–3",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61231,7 +61269,7 @@ export const seasons: Season[] = [
             "what": "معامل أقصى احتجاز في مقام معادلة الجريان بعد تعويض الاختزال",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61240,7 +61278,7 @@ export const seasons: Season[] = [
             "what": "بسط معادلة تحويل الاحتجاز لرقم المنحنى",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61249,7 +61287,7 @@ export const seasons: Season[] = [
             "what": "الثابت المضاف للاحتجاز في معادلة رقم المنحنى بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61258,7 +61296,7 @@ export const seasons: Season[] = [
             "what": "عدد الملليمترات في البوصة في معادلة رقم المنحنى المتري",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61267,7 +61305,7 @@ export const seasons: Season[] = [
             "what": "أعلى رقم منحنى على الرسم البياني",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61276,7 +61314,7 @@ export const seasons: Season[] = [
             "what": "أدنى رقم منحنى مرسوم على الرسم البياني",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61285,7 +61323,7 @@ export const seasons: Season[] = [
             "what": "أقصى عمق مطر على محور الرسم بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61294,7 +61332,7 @@ export const seasons: Season[] = [
             "what": "أقصى عمق جريان على محور الرسم بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61303,7 +61341,7 @@ export const seasons: Season[] = [
             "what": "عدد أيام المطر السابق المستخدم في تصنيف حالة الرطوبة السابقة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–5",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61312,7 +61350,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى عالي الاستجابة في جدول رقم المنحنى والاحتجاز",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61321,7 +61359,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى المتوسط في جدول رقم المنحنى والاحتجاز",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61330,7 +61368,7 @@ export const seasons: Season[] = [
             "what": "أقصى احتجاز S لرقم منحنى 90 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61339,7 +61377,7 @@ export const seasons: Season[] = [
             "what": "عمق المطر اللي يبدأ عنده الجريان لرقم منحنى 90 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61348,7 +61386,7 @@ export const seasons: Season[] = [
             "what": "أقصى احتجاز S لرقم منحنى 80 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61357,7 +61395,7 @@ export const seasons: Season[] = [
             "what": "أقصى احتجاز S لرقم منحنى 70 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61366,7 +61404,7 @@ export const seasons: Season[] = [
             "what": "أقصى احتجاز S لرقم منحنى 50 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61375,7 +61413,7 @@ export const seasons: Season[] = [
             "what": "أقصى احتجاز S لرقم منحنى 20 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61384,7 +61422,7 @@ export const seasons: Season[] = [
             "what": "عمق المطر اللي يبدأ عنده الجريان لرقم منحنى 20 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61393,7 +61431,7 @@ export const seasons: Season[] = [
             "what": "عمق المطر في مثال مرعى بحالة جيدة على تربة مجموعة C بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61402,7 +61440,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى للمرعى بحالة جيدة على مجموعة التربة C",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61411,7 +61449,7 @@ export const seasons: Season[] = [
             "what": "أقصى احتجاز S المقابل لرقم منحنى 74 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61420,7 +61458,7 @@ export const seasons: Season[] = [
             "what": "الجريان المباشر الناتج في مثال 10-1 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61429,7 +61467,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى لحالة الرطوبة الجافة ARC I",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61438,7 +61476,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى لحالة الرطوبة الرطبة ARC III",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61447,7 +61485,7 @@ export const seasons: Season[] = [
             "what": "الجريان في حالة ARC I بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61456,7 +61494,7 @@ export const seasons: Season[] = [
             "what": "الجريان في حالة ARC III بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61465,7 +61503,7 @@ export const seasons: Season[] = [
             "what": "الجريان كنسبة من المطر في حالة ARC I في المية",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61474,7 +61512,7 @@ export const seasons: Season[] = [
             "what": "الجريان كنسبة من المطر في الحالة المتوسطة في المية",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61483,7 +61521,7 @@ export const seasons: Season[] = [
             "what": "الجريان كنسبة من المطر في الحالة الرطبة في المية",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61492,7 +61530,7 @@ export const seasons: Season[] = [
             "what": "جريان ARC I كنسبة من جريان الحالة المتوسطة في المية",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61501,7 +61539,7 @@ export const seasons: Season[] = [
             "what": "جريان ARC III كنسبة من جريان الحالة المتوسطة في المية",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61510,7 +61548,7 @@ export const seasons: Season[] = [
             "what": "مساحة الحوض في مثال 10-3 بالفدان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61519,7 +61557,7 @@ export const seasons: Season[] = [
             "what": "مساحة محصول الصفوف في الحوض بالفدان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61528,7 +61566,7 @@ export const seasons: Season[] = [
             "what": "مساحة المرعى في الحوض بالفدان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61537,7 +61575,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى لمحصول الصفوف على مجموعة التربة B",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61546,7 +61584,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى للمرعى على مجموعة التربة B",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61555,7 +61593,7 @@ export const seasons: Season[] = [
             "what": "عمق المطر في مثال 10-3 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61564,7 +61602,7 @@ export const seasons: Season[] = [
             "what": "جريان محصول الصفوف بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61573,7 +61611,7 @@ export const seasons: Season[] = [
             "what": "جريان المرعى بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61582,7 +61620,7 @@ export const seasons: Season[] = [
             "what": "الجريان المتوسط المرجح بالمساحة بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61591,7 +61629,7 @@ export const seasons: Season[] = [
             "what": "حاصل ضرب المساحات في أرقام المنحنى في مثال 10-4",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61600,7 +61638,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى المتوسط المرجح قبل التقريب",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61609,7 +61647,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى المتوسط المرجح بعد التقريب",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61618,7 +61656,7 @@ export const seasons: Season[] = [
             "what": "الجريان المقابل لرقم منحنى 73 بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61627,7 +61665,7 @@ export const seasons: Season[] = [
             "what": "الجريان المقابل لرقم منحنى 72.8 بدون تقريب بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61636,7 +61674,7 @@ export const seasons: Season[] = [
             "what": "مساحة الغابة في مثال 10-5 بالفدان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61645,7 +61683,7 @@ export const seasons: Season[] = [
             "what": "مساحة البستان بالفدان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61654,7 +61692,7 @@ export const seasons: Season[] = [
             "what": "مساحة محصول الصفوف الكنتوري بالفدان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61663,7 +61701,7 @@ export const seasons: Season[] = [
             "what": "مساحة الأرض العارية بالفدان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61672,7 +61710,7 @@ export const seasons: Season[] = [
             "what": "إجمالي مساحة الحوض بالفدان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61681,7 +61719,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى للغابة على مجموعة التربة A",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61690,7 +61728,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى للبستان",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61699,7 +61737,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى للأرض العارية",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61708,7 +61746,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى المتوسط المرجح قبل التقريب",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61717,7 +61755,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى المتوسط المرجح المستخدم",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61726,7 +61764,7 @@ export const seasons: Season[] = [
             "what": "الجريان بطريقة رقم المنحنى المرجح لمطر 10 بوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–16",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61735,7 +61773,7 @@ export const seasons: Season[] = [
             "what": "الجريان بطريقة الجريان المرجح لمطر 10 بوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–16",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61744,7 +61782,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى للحوض في مثال العاصفة الطويلة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61753,7 +61791,7 @@ export const seasons: Season[] = [
             "what": "مدة العاصفة بالساعة في مثال 10-6",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61762,7 +61800,7 @@ export const seasons: Season[] = [
             "what": "المطر المتراكم في آخر العاصفة بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61771,7 +61809,7 @@ export const seasons: Season[] = [
             "what": "الجريان المتراكم في آخر العاصفة بالبوصة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           },
@@ -61780,7 +61818,7 @@ export const seasons: Season[] = [
             "what": "رقم المنحنى المستخدم في تحويل توزيع التكرار في مثال الدقة",
             "type": "source",
             "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–19",
-            "unverified": true,
+            "unverified": false,
             "code": "158",
             "code_source": "sid_num"
           }
@@ -127762,7 +127800,7 @@ export const seasons: Season[] = [
             "what": "نسبة الشاطئ الرملي من خط ساحل كاواي (%)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2، جدول I-2-1 — ص 12 (I-2-12)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127771,7 +127809,7 @@ export const seasons: Season[] = [
             "what": "طول خط ساحل كاواي (km)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2، جدول I-2-1 — ص 12 (I-2-12)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127780,7 +127818,7 @@ export const seasons: Season[] = [
             "what": "نسبة الشاطئ الرملي من خط ساحل جزيرة هاواي (%)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2، جدول I-2-1 — ص 12 (I-2-12)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127789,7 +127827,7 @@ export const seasons: Season[] = [
             "what": "طول خط ساحل جزيرة هاواي (km)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2، جدول I-2-1 — ص 12 (I-2-12)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127798,7 +127836,7 @@ export const seasons: Season[] = [
             "what": "طول شواطئ الجزر الثمانية الرئيسية في هاواي (km)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2 (i) — ص 11 (I-2-11)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127807,7 +127845,7 @@ export const seasons: Season[] = [
             "what": "نسبة الشاطئ الرملي من شواطئ الجزر الرئيسية (%)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2 (i) — ص 11 (I-2-11)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127816,7 +127854,7 @@ export const seasons: Season[] = [
             "what": "نسبة الساحل الأمريكي اللي بيتآكل أكلاً مؤثرًا مع تعرّض التنمية للخطر (%)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-4 — ص 16 (I-2-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127825,7 +127863,7 @@ export const seasons: Season[] = [
             "what": "طول الساحل الأمريكي الكلي (km)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-4 — ص 16 (I-2-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127834,7 +127872,7 @@ export const seasons: Season[] = [
             "what": "نسبة التآكل المؤثر بعد استبعاد ساحل ألاسكا (%)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-4 — ص 16 (I-2-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127843,7 +127881,7 @@ export const seasons: Season[] = [
             "what": "طول ساحل ألاسكا (km)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-4 — ص 16 (I-2-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -127852,7 +127890,7 @@ export const seasons: Season[] = [
             "what": "باقي نسبة الساحل بعد الرملي: مية ناقص عشرين يساوي ثمانين في المية (حسابنا من النسبة المطبوعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity» — الفصل I-2 §I-2-2 (i) — ص 11 (I-2-11)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -128108,7 +128146,7 @@ export const seasons: Season[] = [
             "what": "ثابت g/2π في النظام المتري (m/s²) اللي بيتحول ليه الدور في الماء العميق",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2، معادلة II-1-14 — ص 8 (II-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128117,7 +128155,7 @@ export const seasons: Season[] = [
             "what": "نفس الثابت في وحدات القدم والثانية (ft/s²)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2، معادلة II-1-16 — ص 8 (II-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128126,7 +128164,7 @@ export const seasons: Season[] = [
             "what": "قيمة tanh(2πd/L) عند عمق نسبي نص، ودي اللي بتخلي الماء العميق تقريب مقبول",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2 (j) — ص 8 (II-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128135,7 +128173,7 @@ export const seasons: Season[] = [
             "what": "نسبة الخطأ في سرعة الموجة لو استخدمت تقريب الماء العميق عند عمق نسبي 0.25 (%)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2 (m) — ص 8 (II-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128144,7 +128182,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى للعمق النسبي اللي عنده تقريب الماء العميق لسه مقبول",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2 (m) — ص 8 (II-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128153,7 +128191,7 @@ export const seasons: Season[] = [
             "what": "الحد اللي تحتيه لازم تستخدم معادلات العمق المتوسط من غير تبسيط",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2 (m) — ص 8 (II-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128162,7 +128200,7 @@ export const seasons: Season[] = [
             "what": "الارتفاع المعتبر في المثال المطبوع (m)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128171,7 +128209,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع الموجة اللي بتتجاوزها 10 في المية من الموجات في نفس المثال (m)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128180,7 +128218,7 @@ export const seasons: Season[] = [
             "what": "أقصى ارتفاع موجة متوقع في سجل فيه 1000 موجة (m)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128189,7 +128227,7 @@ export const seasons: Season[] = [
             "what": "عدد الموجات في السجل اللي اتحسب عليه أقصى ارتفاع",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128198,7 +128236,7 @@ export const seasons: Season[] = [
             "what": "مربع الدور 10 ثوانٍ في مثالنا: 10 × 10 = 100 (حسابنا)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-4 (7) (e) — ص 75 (II-1-75)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128207,7 +128245,7 @@ export const seasons: Season[] = [
             "what": "الطول في الماء العميق: 1.56 × 100 = 156 مترًا (حسابنا بالتعويض في معادلة الماء العميق)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics» — الفصل II-1 §II-1-2، معادلة II-1-14 — ص 8 (II-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -128466,7 +128504,7 @@ export const seasons: Season[] = [
             "what": "سرعة المكوّن المدّي M2 (درجة/ساعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128475,7 +128513,7 @@ export const seasons: Season[] = [
             "what": "دور المكوّن M2 (ساعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128484,7 +128522,7 @@ export const seasons: Season[] = [
             "what": "سرعة المكوّن الشمسي S2 (درجة/ساعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128493,7 +128531,7 @@ export const seasons: Season[] = [
             "what": "دور المكوّن S2 (ساعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128502,7 +128540,7 @@ export const seasons: Season[] = [
             "what": "سرعة المكوّن النهاري القمري K1 (درجة/ساعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128511,7 +128549,7 @@ export const seasons: Season[] = [
             "what": "دور المكوّن K1 (ساعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128520,7 +128558,7 @@ export const seasons: Season[] = [
             "what": "سرعة المكوّن النهاري القمري O1 (درجة/ساعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128529,7 +128567,7 @@ export const seasons: Season[] = [
             "what": "دور المكوّن O1 (ساعة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128538,7 +128576,7 @@ export const seasons: Season[] = [
             "what": "متوسط فرق المد في بوسطن في المثال المطبوع (m)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، شكل II-5-5 — ص 9 (II-5-9)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128547,7 +128585,7 @@ export const seasons: Season[] = [
             "what": "نفس الفرق بالقدم (ft)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، شكل II-5-5 — ص 9 (II-5-9)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128556,7 +128594,7 @@ export const seasons: Season[] = [
             "what": "عدد الأيام اللي بيغطيها أول مد ربيعي في دورة الشهر (يوم)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، شكل II-5-5 — ص 9 (II-5-9)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128565,7 +128603,7 @@ export const seasons: Season[] = [
             "what": "تأخر معاد المد في اليوم: 24.84 ناقص 24 يساوي 0.84 ساعة، يعني نحو 50 دقيقة (حسابنا)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.5 «Water Levels and Long Waves» — الفصل II-5 §II-5-2، جدول II-5-3 — ص 16 (II-5-16)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -128822,7 +128860,7 @@ export const seasons: Season[] = [
             "what": "الحد النظري لمؤشر الكسر عند قاع أفقي (نسبة ارتفاع الموجة لعمق الكسر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (c)، معادلة II-4-5 — ص 4 (II-4-4)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128831,7 +128869,7 @@ export const seasons: Season[] = [
             "what": "معامل المعادلة التجريبية لمؤشر ارتفاع الكسر (كومار وجوجان)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (d)، معادلة II-4-8 — ص 4 (II-4-4)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128840,7 +128878,7 @@ export const seasons: Season[] = [
             "what": "معامل ربط ارتفاع الموجة بالجذر التربيعي المتوسط بعمق الماء في منطقة الكسر المشبعة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (4)، معادلة II-4-9 — ص 4 (II-4-4)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128849,7 +128887,7 @@ export const seasons: Season[] = [
             "what": "معامل ربط ارتفاع الموجة العزمي الصفري بعمق الماء في نفس المنطقة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (4)، معادلة II-4-10 — ص 4 (II-4-4)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128858,7 +128896,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لميل الشاطئ اللي عنده تنطبق معادلة مؤشر الكسر",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (b) — ص 4 (II-4-4)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128867,7 +128905,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لنسبة ارتفاع الموجة إلى طولها اللي عنده تنطبق نفس المعادلة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (b) — ص 4 (II-4-4)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128876,7 +128914,7 @@ export const seasons: Season[] = [
             "what": "تقدير محافظ لارتفاع الموجة عند خط الماء الساكن كنسبة من ارتفاع موجة الكسر",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-2 (1) — ص 5 (II-4-5)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128885,7 +128923,7 @@ export const seasons: Season[] = [
             "what": "معامل معادلة سرعة التيار الطولي في منتصف منطقة الكسر",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-6 (5)، معادلة II-4-40 — ص 23 (II-4-23)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128894,7 +128932,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لمعامل الاحتكاك القاعي المعتاد في حساب التيار الطولي",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-6 (4) — ص 23 (II-4-23)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -128903,7 +128941,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لمعامل الاحتكاك القاعي المعتاد",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.4 «Surf Zone Hydrodynamics» — الفصل II-4 §II-4-6 (4) — ص 23 (II-4-23)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -129157,7 +129195,7 @@ export const seasons: Season[] = [
             "what": "ثابت g/2π المستخدم لحساب سرعة الموجة في الماء العميق (m/s²)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129166,7 +129204,7 @@ export const seasons: Season[] = [
             "what": "سرعة الموجة في الماء العميق لدور 15 ثانية (m/s)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129175,7 +129213,7 @@ export const seasons: Season[] = [
             "what": "الطول الموجي على عمق 10 متر (m)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129184,7 +129222,7 @@ export const seasons: Season[] = [
             "what": "سرعة الموجة على عمق 10 متر (m/s)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129193,7 +129231,7 @@ export const seasons: Season[] = [
             "what": "جيب زاوية دخول الموجة على عمق 10 متر بعد الانكسار",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129202,7 +129240,7 @@ export const seasons: Season[] = [
             "what": "معامل الانكسار على عمق 10 متر لزاوية دخول 45 درجة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129211,7 +129249,7 @@ export const seasons: Season[] = [
             "what": "معامل الانحدار (Shoaling) على عمق 10 متر لدور 15 ثانية",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، جدول II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129220,7 +129258,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع الموجة على عمق 10 متر بعد الانكسار والانحدار (m)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129229,7 +129267,7 @@ export const seasons: Season[] = [
             "what": "زاوية دخول الموجة على عمق 10 متر (درجة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129238,7 +129276,7 @@ export const seasons: Season[] = [
             "what": "مقدار تغيّر زاوية الدخول من البحر للعمق 10 متر (درجة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129247,7 +129285,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع الموجة على عمق 4 متر لزاوية دخول صفر (m)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، جدول II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129256,7 +129294,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع الموجة على نفس العمق لزاوية دخول 45 درجة (m)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، جدول II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129265,7 +129303,7 @@ export const seasons: Season[] = [
             "what": "حاصل ضرب معاملي الانكسار والانحدار لو زاوية الدخول 70 درجة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، جدول II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129274,7 +129312,7 @@ export const seasons: Season[] = [
             "what": "دور الموجة في مثال الفصل (ثانية)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129283,7 +129321,7 @@ export const seasons: Season[] = [
             "what": "زاوية دخول الموجة في الماء العميق (درجة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129292,7 +129330,7 @@ export const seasons: Season[] = [
             "what": "عمق الماء في المثال (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129301,7 +129339,7 @@ export const seasons: Season[] = [
             "what": "جيب زاوية 45 درجة، اللي بيبدأ بيه الحساب",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.3 «Estimation of Nearshore Waves» — الفصل II-3 §II-3-4، مثال II-3-1 — ص 14 (II-3-14)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -129541,7 +129579,7 @@ export const seasons: Season[] = [
             "what": "الحد الفاصل بين الحصى الخشن والرمل الخشن في جدول أحجام الرواسب (mm)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129550,7 +129588,7 @@ export const seasons: Season[] = [
             "what": "الحد الفاصل بين الرمل الخشن والرمل المتوسط (mm)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129559,7 +129597,7 @@ export const seasons: Season[] = [
             "what": "الحد الفاصل بين الرمل المتوسط والرمل الناعم (mm)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129568,7 +129606,7 @@ export const seasons: Season[] = [
             "what": "الحد الفاصل بين الرمل الناعم والرواسب الناعمة (mm)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129577,7 +129615,7 @@ export const seasons: Season[] = [
             "what": "الحد الفاصل بين الرمل الناعم والسلت في تصنيف وينتورث (mm)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — الفصل III-1 §III-1-3، جدول III-1-2 — ص 8 (III-1-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129586,7 +129624,7 @@ export const seasons: Season[] = [
             "what": "أعلى معدل نقل طولي سنوي على ساحل نيوجيرسي في الشكل المطبوع (ألف متر مكعب/سنة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129595,7 +129633,7 @@ export const seasons: Season[] = [
             "what": "معدل نقل طولي سنوي عند مدخل أبسيكون، نيوجيرسي (ألف متر مكعب/سنة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129604,7 +129642,7 @@ export const seasons: Season[] = [
             "what": "معدل نقل طولي سنوي عند ماناسكوان، نيوجيرسي (ألف متر مكعب/سنة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129613,7 +129651,7 @@ export const seasons: Season[] = [
             "what": "معدل نقل طولي سنوي عند بارنغات، نيوجيرسي (ألف متر مكعب/سنة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129622,7 +129660,7 @@ export const seasons: Season[] = [
             "what": "معدل نقل طولي سنوي عند خليج تشيسابيك، ماريلاند (ألف متر مكعب/سنة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — الفصل III-2 §III-2-3، شكل III-2-3 — ص 8 (III-2-8)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -129861,7 +129899,7 @@ export const seasons: Season[] = [
             "what": "الكثافة الظاهرية المشبعة للرواسب في حالة التعليق (kg/m³)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129870,7 +129908,7 @@ export const seasons: Season[] = [
             "what": "الكثافة الظاهرية المشبعة للطين السائل (kg/m³)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129879,7 +129917,7 @@ export const seasons: Season[] = [
             "what": "الكثافة الظاهرية المشبعة للطين المترسب حديثًا (kg/m³)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129888,7 +129926,7 @@ export const seasons: Season[] = [
             "what": "الكثافة الظاهرية المشبعة للطين المتماسك شديد اللين (kg/m³)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129897,7 +129935,7 @@ export const seasons: Season[] = [
             "what": "الكثافة الظاهرية المشبعة للطين المتماسك المتوسط (kg/m³)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129906,7 +129944,7 @@ export const seasons: Season[] = [
             "what": "الكثافة الظاهرية المشبعة للطين المتماسك الصلب (kg/m³)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-1، جدول III-5-1 — ص 2 (III-5-2)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129915,7 +129953,7 @@ export const seasons: Season[] = [
             "what": "العمق الأدنى لتحديد سماكة الغطاء الرملي فوق المقطع المتماسك (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129924,7 +129962,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لمدى عمق الإغلاق اللي بيتقاس عنده المقطع (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129933,7 +129971,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لمدى عمق الإغلاق اللي بيتقاس عنده المقطع (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129942,7 +129980,7 @@ export const seasons: Season[] = [
             "what": "قطر أنبوب المسبار الهيدروليكي المستخدم في مسح سماكة الغطاء الرملي (مليمتر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -129951,7 +129989,7 @@ export const seasons: Season[] = [
             "what": "ضغط ضخ الماء في المسبار الهيدروليكي (كجم/سم²)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.5 «Erosion, Transport, and Deposition of Cohesive Sediments» — الفصل III-5 §III-5-3ج — ص 20 (III-5-20)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -130234,7 +130272,7 @@ export const seasons: Season[] = [
             "what": "أقصى معامل نقل موجي للركام الحجري المعبأ في حواجز الأمواج المنفصلة (Ctp)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5د — ص 50 (VI-5-50)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130243,7 +130281,7 @@ export const seasons: Season[] = [
             "what": "الثابت الأول في معادلة معامل الانعكاس للجدار الرأسي (Cr)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5ج، معادلة VI-5-40 — ص 43 (VI-5-43)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130252,7 +130290,7 @@ export const seasons: Season[] = [
             "what": "معامل نسبة منسوب القمة للإرتفاع الموجي في معادلة الانعكاس",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5ج، معادلة VI-5-40 — ص 43 (VI-5-43)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130261,7 +130299,7 @@ export const seasons: Season[] = [
             "what": "قيمة معامل الانعكاس لما تزيد نسبة منسوب القمة للإرتفاع الموجي عن 1.0",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5ج، معادلة VI-5-40 — ص 43 (VI-5-43)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130270,7 +130308,7 @@ export const seasons: Season[] = [
             "what": "تصريف الفيض اللي بيسبب تلف حتى مع رصيف مبلط (لتر/ثانية لكل متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-4ج، جدول VI-5-6 — ص 24 (VI-5-24)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130279,7 +130317,7 @@ export const seasons: Season[] = [
             "what": "تصريف الفيض اللي بيسبب تلف لو الرصيف غير مبلط (لتر/ثانية لكل متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-4ج، جدول VI-5-6 — ص 24 (VI-5-24)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130288,7 +130326,7 @@ export const seasons: Season[] = [
             "what": "تصريف الفيض اللي عنده الركن بجوار حاجز جدار رأسي يبقى غير آمن (لتر/ثانية لكل متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-4ج، جدول VI-5-6 — ص 24 (VI-5-24)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130297,7 +130335,7 @@ export const seasons: Season[] = [
             "what": "نسبة دور الموجة الناتجة عن الفيض لدور الموجة الساقطة (نحو النصف)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5د — ص 50 (VI-5-50)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130306,7 +130344,7 @@ export const seasons: Season[] = [
             "what": "معامل النقل 0.8 كنسبة مئوية: 0.8 × 100 = 80 في المية (حسابنا)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5د — ص 50 (VI-5-50)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130315,7 +130353,7 @@ export const seasons: Season[] = [
             "what": "نسبة ارتفاع القمة لارتفاع الموجة اللي عندها يثبت الانعكاس على 0.90",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-5ج، معادلة VI-5-40 — ص 43 (VI-5-43)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -130588,7 +130626,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لنسبة وزن حجر المرشح لوزن حجر الأساس (W50 مرشح ÷ W50 أساس)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-88 — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130597,7 +130635,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لنفس النسبة في معادلة المرشح",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-88 — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130606,7 +130644,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لنسبة النفاذية بين المرشح والأساس (d15 مرشح ÷ d15 أساس)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-89 — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130615,7 +130653,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لنسبة النفاذية في نفس المعادلة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-89 — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130624,7 +130662,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لنسبة d60 إلى d10 داخل المرشح نفسه للاستقرار الداخلي",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج، معادلة VI-5-90 — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130633,7 +130671,7 @@ export const seasons: Season[] = [
             "what": "أدنى سماكة لطبقة مرشح من حصى خشن أو أكبر (سنتيمتر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130642,7 +130680,7 @@ export const seasons: Season[] = [
             "what": "أدنى سماكة لطبقة مرشح من رمل (سنتيمتر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130651,7 +130689,7 @@ export const seasons: Season[] = [
             "what": "أدنى سماكة لطبقة الأساس تحت الماء (سنتيمتر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130660,7 +130698,7 @@ export const seasons: Season[] = [
             "what": "أدنى سماكة في المياه الأعمق بسبب عدم يقين التنفيذ (سنتيمتر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130669,7 +130707,7 @@ export const seasons: Season[] = [
             "what": "أدنى سماكة لطبقة الأساس فوق قماش جيوتكستايل (سنتيمتر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-6ج — ص 97 (VI-5-97)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -130919,7 +130957,7 @@ export const seasons: Season[] = [
             "what": "نسبة طول الحاجز لبعده عن الشاطئ اللي عندها يتكوّن لسان رملي كامل (Ls/Y > 2.0)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130928,7 +130966,7 @@ export const seasons: Season[] = [
             "what": "النسبة اللي تحت منها مفيش لسان رملي (Ls/Y < 1.0)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130937,7 +130975,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى للنسبة اللي عندها لسان رملي في مياه ضحلة (Gourlay)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130946,7 +130984,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى للنسبة اللي عندها لسان رملي حسب Dally and Pope",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130955,7 +130993,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لمدى النسبة اللي بتدي لسان رملي جزئي (Gourlay)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130964,7 +131002,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لمدى لسان رملي جزئي حسب Dally and Pope",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130973,7 +131011,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لنسبة اللي بتدي استجابة ضعيفة للشاطئ (Inman and Frautschy)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130982,7 +131020,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لنفس مدى الاستجابة الضعيفة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -130991,7 +131029,7 @@ export const seasons: Season[] = [
             "what": "النسبة اللي عندها الحماية بتبقى موحدة على الشاطئ (Dally and Pope)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — الفصل V-3 §V-3-6، جدول V-3-6 — ص 54 (V-3-54)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -131242,7 +131280,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع موجة مولدة بقارب نزهة سرعته 3.1 م/ث على بعد 30 مترًا (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131251,7 +131289,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع موجة مولدة بقارب إطفاء سرعته 7.2 م/ث على بعد 30 مترًا (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131260,7 +131298,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع موجة مولدة بناقلة سرعتها 7.2 م/ث على بعد 150 مترًا (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131269,7 +131307,7 @@ export const seasons: Season[] = [
             "what": "ارتفاع موجة مولدة بناقلة سرعتها 9.3 م/ث على بعد 150 مترًا (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131278,7 +131316,7 @@ export const seasons: Season[] = [
             "what": "أعلى سرعة سفينة في الجدول (متر/ثانية)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131287,7 +131325,7 @@ export const seasons: Season[] = [
             "what": "طول الناقلة في الجدول (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131296,7 +131334,7 @@ export const seasons: Season[] = [
             "what": "عرض الناقلة في الجدول (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131305,7 +131343,7 @@ export const seasons: Season[] = [
             "what": "غاطس الناقلة في الجدول (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131314,7 +131352,7 @@ export const seasons: Season[] = [
             "what": "أدنى عمق ماء للاختبارات اللي بني عليها الجدول (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131323,7 +131361,7 @@ export const seasons: Season[] = [
             "what": "أعلى عمق ماء للاختبارات اللي بني عليها الجدول (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131332,7 +131370,7 @@ export const seasons: Season[] = [
             "what": "طول قارب النزهة في الجدول (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131341,7 +131379,7 @@ export const seasons: Season[] = [
             "what": "سرعة قارب النزهة في الجدول (متر/ثانية)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131350,7 +131388,7 @@ export const seasons: Season[] = [
             "what": "عمود المسافة 30 مترًا خلف السفينة في الجدول",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131359,7 +131397,7 @@ export const seasons: Season[] = [
             "what": "طول قارب الإطفاء في الجدول (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131368,7 +131406,7 @@ export const seasons: Season[] = [
             "what": "سرعة قارب الإطفاء في الجدول (متر/ثانية)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131377,7 +131415,7 @@ export const seasons: Season[] = [
             "what": "عمود المسافة 150 مترًا خلف السفينة في الجدول",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — الفصل II-7 §II-7-6ب، جدول II-7-5 — ص 57 (II-7-57)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -131653,7 +131691,7 @@ export const seasons: Season[] = [
             "what": "أس معادلة العلاقة بين مساحة المقطع والمنشور المدّي على ساحل الأطلنطي",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7، جدول II-6-3 — ص 48 (II-6-48)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131662,7 +131700,7 @@ export const seasons: Season[] = [
             "what": "أس نفس المعادلة على ساحل الخليج",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7، جدول II-6-3 — ص 48 (II-6-48)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131671,7 +131709,7 @@ export const seasons: Season[] = [
             "what": "أس معادلة المداخل الصغيرة حسب Byrne et al.",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7، معادلة II-6-32 — ص 48 (II-6-48)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131680,7 +131718,7 @@ export const seasons: Season[] = [
             "what": "حد المساحة اللي تحتيه بتنطبق معادلة المداخل الصغيرة (متر مربع)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7 — ص 48 (II-6-48)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131689,7 +131727,7 @@ export const seasons: Season[] = [
             "what": "نسبة المنشور المدّي إلى النقل الطولي السنوي اللي عندها التصنيف «جيد»",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-8، جدول II-6-4 — ص 52 (II-6-52)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131698,7 +131736,7 @@ export const seasons: Season[] = [
             "what": "النسبة اللي تحتيها المداخل بتتحول لقنوات فيض غير مستقرة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-8، جدول II-6-4 — ص 52 (II-6-52)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131707,7 +131745,7 @@ export const seasons: Season[] = [
             "what": "غاطس أكبر سفينة في جدول خصائص السفن الكبيرة (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — الفصل V-5 §V-5-2، جدول V-5-4 — ص 9 (V-5-9)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131716,7 +131754,7 @@ export const seasons: Season[] = [
             "what": "نسبة زيادة غاطس السفينة بين ماء البحر والماء العذب (بالمية)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — الفصل V-5 §V-5-4ب، جدول V-5-6 — ص 25 (V-5-25)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131725,7 +131763,7 @@ export const seasons: Season[] = [
             "what": "أدنى خلوص أمان فوق قاع صلب (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — الفصل V-5 §V-5-4ز، جدول V-5-8 — ص 34 (V-5-34)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131734,7 +131772,7 @@ export const seasons: Season[] = [
             "what": "الخلوص الأدنى تحت مآخذ مياه التبريد لحاملات الطائرات (متر)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — الفصل V-5 §V-5-4و — ص 34 (V-5-34)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -131743,7 +131781,7 @@ export const seasons: Season[] = [
             "what": "رمل منقول في يوم واحد في الحالة اللي ذكرها الفصل (ياردة مكعبة)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — الفصل II-6 §II-6-7 — ص 48 (II-6-48)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -132006,7 +132044,7 @@ export const seasons: Season[] = [
             "what": "معامل الاستقرار KD للوحدة Tetrapod بترتيب عشوائي عند موجة كاسرة وميل 1.5",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132015,7 +132053,7 @@ export const seasons: Season[] = [
             "what": "نفس المعامل عند موجة غير كاسرة ونفس الميل",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132024,7 +132062,7 @@ export const seasons: Season[] = [
             "what": "معامل KD للـTetrapod عند موجة كاسرة وميل 2.0",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132033,7 +132071,7 @@ export const seasons: Season[] = [
             "what": "معامل KD للـTetrapod عند موجة كاسرة وميل 3.0",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132042,7 +132080,7 @@ export const seasons: Season[] = [
             "what": "معامل KD للـTribar بترتيب عشوائي عند موجة كاسرة وميل 1.5",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132051,7 +132089,7 @@ export const seasons: Season[] = [
             "what": "نفس المعامل عند موجة غير كاسرة ونفس الميل",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132060,7 +132098,7 @@ export const seasons: Season[] = [
             "what": "معامل KD للـTribar المرصوف بطبقة واحدة عند موجة كاسرة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132069,7 +132107,7 @@ export const seasons: Season[] = [
             "what": "نفس المعامل عند موجة غير كاسرة",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132078,7 +132116,7 @@ export const seasons: Season[] = [
             "what": "حد التلف الأعلى اللي قيم المعاملات دي مبنية عليه (بالمية)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132087,7 +132125,7 @@ export const seasons: Season[] = [
             "what": "النسبة المئوية لارتفاع الموجة المستخدم في المعادلة (H1/10)",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132096,7 +132134,7 @@ export const seasons: Season[] = [
             "what": "ميل الجدار 1.5 في جدول معامل الاستقرار",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132105,7 +132143,7 @@ export const seasons: Season[] = [
             "what": "ميل الجدار 2.0 في جدول معامل الاستقرار",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           },
@@ -132114,7 +132152,7 @@ export const seasons: Season[] = [
             "what": "ميل الجدار 3.0 في جدول معامل الاستقرار",
             "type": "source",
             "src": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — الفصل VI-5 §VI-5-7، جدول VI-5-38 — ص 92 (VI-5-92)",
-            "unverified": true,
+            "unverified": false,
             "code": "43",
             "code_source": "registry"
           }
@@ -133233,7 +133271,7 @@ export const seasons: Season[] = [
             "what": "سنة المسح الأول لمقطع نهر المسيسيبي في مقارنة الشكل",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133242,7 +133280,7 @@ export const seasons: Season[] = [
             "what": "سنة المسح الثاني لنفس المقطع",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133251,7 +133289,7 @@ export const seasons: Season[] = [
             "what": "طول الجزء الأخير من النهر اللي اتقارن بين المسحين",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133260,7 +133298,7 @@ export const seasons: Season[] = [
             "what": "نسبة نقص مساحة سطح النهر في الجزء ده خلال فترة المقارنة",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133269,7 +133307,7 @@ export const seasons: Season[] = [
             "what": "مدة الفترة بين المسحين",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133278,7 +133316,7 @@ export const seasons: Season[] = [
             "what": "انخفاض مستوى البحر في العصر الجليدي الأخير عن منسوبه الحالي",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133287,7 +133325,7 @@ export const seasons: Season[] = [
             "what": "حركة الصدع الجانبية في السنة على صدع سان أندرياس",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133296,7 +133334,7 @@ export const seasons: Season[] = [
             "what": "معدل بناء الجبال السنوي اللي قدّره شام عام 1963",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133305,7 +133343,7 @@ export const seasons: Season[] = [
             "what": "نفس المعدل محوّل لعقد واحد، وهو الرقم اللي بيتقارن بميل النهر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133314,7 +133352,7 @@ export const seasons: Season[] = [
             "what": "ميل خط الطاقة في نهر المسيسيبي الأدنى",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133323,7 +133361,7 @@ export const seasons: Season[] = [
             "what": "أقصى معدل زحف جانبي لنهر كوسي في الهند",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133332,7 +133370,7 @@ export const seasons: Season[] = [
             "what": "عمر حلقة التعرج في نهر يوكايالي قبل ما تتقطع",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133341,7 +133379,7 @@ export const seasons: Season[] = [
             "what": "سعة حلقات التعرج في نفس النهر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133350,7 +133388,7 @@ export const seasons: Season[] = [
             "what": "معدل نمو حلقة التعرج في نفس النهر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133359,7 +133397,7 @@ export const seasons: Season[] = [
             "what": "زحف المنحنى في المسيسيبي الأدنى",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133368,7 +133406,7 @@ export const seasons: Season[] = [
             "what": "زحف المنحنى في أجزاء المسيسيلي الوسطى والعليا وقت الفيضانات الكبيرة",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133377,7 +133415,7 @@ export const seasons: Season[] = [
             "what": "المدة اللي اتعمل فيها نص سهل فيضان نهر ليتل ميسوري",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133386,7 +133424,7 @@ export const seasons: Season[] = [
             "what": "عرض نهر سيمارون في كنساس في آخر القرن التسعتاشر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133395,7 +133433,7 @@ export const seasons: Season[] = [
             "what": "العرض اللي وصل له سيمارون بعد فيضانات الثلاثينيات",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           }
@@ -133660,7 +133698,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لحمل القاع في الأنهار ذات الحمل المعلّق، كنسبة مئوية من الحمل الكلي",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -133669,7 +133707,7 @@ export const seasons: Season[] = [
             "what": "الحد الفاصل بين الحمل المختلط وحمل القاع، كنسبة مئوية من الحمل الكلي",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -133678,7 +133716,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لنسبة العرض إلى العمق في القناة المعلّقة المستقرة",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -133687,7 +133725,7 @@ export const seasons: Season[] = [
             "what": "التعرج المعتاد في القناة المعلّقة المستقرة، وهو الحد الأدنى ليها",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -133696,7 +133734,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لنسبة العرض إلى العمق في قناة حمل القاع",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -133705,7 +133743,7 @@ export const seasons: Season[] = [
             "what": "التعرج المعتاد في قناة حمل القاع، وهو الحد الأعلى ليها",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -133714,7 +133752,7 @@ export const seasons: Season[] = [
             "what": "عدد أنماط القنوات اللي بيجمعها التصنيف: خمسة حمل قاع وخمسة مختلط وتلاتة معلّق",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -133723,7 +133761,7 @@ export const seasons: Season[] = [
             "what": "عدد أنماط قنوات حمل القاع في الشكل 5.7",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، شكل 5.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           }
@@ -133978,7 +134016,7 @@ export const seasons: Season[] = [
             "what": "معامل الخشونة للخرسانة الناعمة جدًا والخشب المسحوب في جدول مانينج",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133987,7 +134025,7 @@ export const seasons: Season[] = [
             "what": "معامل الخشونة للخشب",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -133996,7 +134034,7 @@ export const seasons: Season[] = [
             "what": "معامل الخشونة للترع الترابية المستقيمة غير المبطنة في حالة جيدة",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134005,7 +134043,7 @@ export const seasons: Season[] = [
             "what": "مدى معامل الخشونة لمجرى صغير نظيف مستقيم بالمرحلة الكاملة بلا حفر ولا أمثال",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134014,7 +134052,7 @@ export const seasons: Season[] = [
             "what": "مدى معامل الخشونة لمجرى صغير نظيف متعرج فيه حفر وأمثال",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134023,7 +134061,7 @@ export const seasons: Season[] = [
             "what": "مدى معامل الخشونة لوصلات بطيئة مليانة نبات كثيف وحفر عميقة",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134032,7 +134070,7 @@ export const seasons: Season[] = [
             "what": "مدى معامل الخشونة للمجاري الجبلية ذات القاع الصخري",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134041,7 +134079,7 @@ export const seasons: Season[] = [
             "what": "مدى معامل الخشونة للمجاري الجبلية بقاع من حصى وجلاميد",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           }
@@ -134279,7 +134317,7 @@ export const seasons: Season[] = [
             "what": "ثابت معادلة فصل التعرج عن التشعب في الوحدات الدولية",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134288,7 +134326,7 @@ export const seasons: Season[] = [
             "what": "نفس الثابت في الوحدات الإنجليزية",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134297,7 +134335,7 @@ export const seasons: Season[] = [
             "what": "أس التصرف في معادلة فصل التعرج عن التشعب",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134306,7 +134344,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى للتعرج في الأنهار اللي بتتصنف متعرجة",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134315,7 +134353,7 @@ export const seasons: Season[] = [
             "what": "ثابت عتبة التشعب في الوحدات الدولية",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134324,7 +134362,7 @@ export const seasons: Season[] = [
             "what": "ثابت عتبة التشعب في الوحدات الإنجليزية",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -134333,7 +134371,7 @@ export const seasons: Season[] = [
             "what": "الأس اللي بيتحدد بيه النطاق الانتقالي بين التعرج والتشعب",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           }
@@ -135664,7 +135702,7 @@ export const seasons: Season[] = [
             "what": "قيمة معامل التحويل Ku في معادلة السرعة الحرجة للنحر العام، في النظام الدولي",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -135673,7 +135711,7 @@ export const seasons: Season[] = [
             "what": "قيمة معامل التحويل Ku في نفس المعادلة، في النظام الإنجليزي",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -135682,7 +135720,7 @@ export const seasons: Season[] = [
             "what": "المعامل في معادلة تصحيح السرعة الحرجة لحجم حبيبة معين",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -135691,7 +135729,7 @@ export const seasons: Season[] = [
             "what": "الأس في معادلة تصحيح السرعة الحرجة لحجم حبيبة معين",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -135700,7 +135738,7 @@ export const seasons: Season[] = [
             "what": "حد نسبة العمق لعرض الدعامة اللي تحته بيتطبق معامل تصحيح الدعامات العريضة",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -135709,7 +135747,7 @@ export const seasons: Season[] = [
             "what": "حد نسبة عرض الدعامة لمتوسط قطر مادة القاع اللي فوقه بيتطبق معامل تصحيح الدعامات العريضة",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           }
@@ -136727,7 +136765,7 @@ export const seasons: Season[] = [
             "what": "أدنى نسبة لتباعد الدكات من طول الدكة اللي فوقها",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -136736,7 +136774,7 @@ export const seasons: Season[] = [
             "what": "أقصى نسبة لتباعد الدكات من طول الدكة اللي فوقها",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -136745,7 +136783,7 @@ export const seasons: Season[] = [
             "what": "أدنى زاوية للصفوف الجانبية في حقل الجيتي، بالدرجات في اتجاه المصب",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -136754,7 +136792,7 @@ export const seasons: Season[] = [
             "what": "أقصى زاوية للصفوف الجانبية في حقل الجيتي، بالدرجات",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -136763,7 +136801,7 @@ export const seasons: Season[] = [
             "what": "أدنى تباعد بين الصفوف الجانبية في حقل الجيتي، بالمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -136772,7 +136810,7 @@ export const seasons: Season[] = [
             "what": "أقصى تباعد بين الصفوف الجانبية في حقل الجيتي، بالمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -136781,7 +136819,7 @@ export const seasons: Season[] = [
             "what": "المسافة المنتظمة بين رباطات الجاك الصلب، بالمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           }
@@ -137224,7 +137262,7 @@ export const seasons: Season[] = [
             "what": "نسبة المحور الأكبر للمحور الأصغر في الشكل الموصى به لدليل الجسر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.10، ص6.19",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           }
@@ -137486,7 +137524,7 @@ export const seasons: Season[] = [
             "what": "أدنى تباعد للرافلز كنسبة من عرض القناة",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137495,7 +137533,7 @@ export const seasons: Season[] = [
             "what": "أقصى تباعد للرافلز كنسبة من عرض القناة",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137504,7 +137542,7 @@ export const seasons: Season[] = [
             "what": "أدنى طول موجة تعارج كنسبة من عرض القناة",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137513,7 +137551,7 @@ export const seasons: Season[] = [
             "what": "أقصى طول موجة تعارج كنسبة من عرض القناة",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137522,7 +137560,7 @@ export const seasons: Season[] = [
             "what": "أدنى نصف قطر انحناء كنسبة من عرض القناة",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137531,7 +137569,7 @@ export const seasons: Season[] = [
             "what": "أقصى نصف قطر انحناء كنسبة من عرض القناة",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137540,7 +137578,7 @@ export const seasons: Season[] = [
             "what": "معامل العرض في معادلة الطول الموجي (الوحدات الإنجليزية)",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137549,7 +137587,7 @@ export const seasons: Season[] = [
             "what": "أس العرض في معادلة الطول الموجي",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137558,7 +137596,7 @@ export const seasons: Season[] = [
             "what": "معامل العرض في معادلة سعة التعارج",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137567,7 +137605,7 @@ export const seasons: Season[] = [
             "what": "أس العرض في معادلة سعة التعارج",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137576,7 +137614,7 @@ export const seasons: Season[] = [
             "what": "معامل نصف قطر الانحناء في معادلة الطول الموجي",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137585,7 +137623,7 @@ export const seasons: Season[] = [
             "what": "أس نصف قطر الانحناء في معادلة الطول الموجي",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137594,7 +137632,7 @@ export const seasons: Season[] = [
             "what": "معامل العرض في معادلة نصف قطر انحناء المنحنى",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137603,7 +137641,7 @@ export const seasons: Season[] = [
             "what": "معامل الطول الموجي في النظام المتري",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137612,7 +137650,7 @@ export const seasons: Season[] = [
             "what": "معامل سعة التعارج في النظام المتري",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137621,7 +137659,7 @@ export const seasons: Season[] = [
             "what": "معامل نصف قطر الانحناء في النظام المتري",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137630,7 +137668,7 @@ export const seasons: Season[] = [
             "what": "معامل العلاقة الخطية للطول الموجي بعد إعادة التحليل",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137639,7 +137677,7 @@ export const seasons: Season[] = [
             "what": "المعامل الأول في معادلة الطول الموجي لمجرى قاعه رملي",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137648,7 +137686,7 @@ export const seasons: Season[] = [
             "what": "أس التصريف في معادلة الطول الموجي لمجرى قاعه رملي",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137657,7 +137695,7 @@ export const seasons: Season[] = [
             "what": "أس مؤشر الطمي في معادلة الطول الموجي (سالب)",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137666,7 +137704,7 @@ export const seasons: Season[] = [
             "what": "المعامل في صيغة الطول الموجي لقاع متحرك (حبيبات خشنة)",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           },
@@ -137675,7 +137713,7 @@ export const seasons: Season[] = [
             "what": "أس التصريف في صيغة الطول الموجي لقاع متحرك",
             "type": "source",
             "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
-            "unverified": true,
+            "unverified": false,
             "code": "79",
             "code_source": "registry"
           }
@@ -138348,7 +138386,7 @@ export const seasons: Season[] = [
             "what": "التصريف المقاس في المسألة الأولى، بالمتر المكعب في الثانية",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138357,7 +138395,7 @@ export const seasons: Season[] = [
             "what": "مساحة المقطع في المسألة الأولى، بالمتر المربع",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138366,7 +138404,7 @@ export const seasons: Season[] = [
             "what": "عرض سطح الماء في المسألة الأولى، بالمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138375,7 +138413,7 @@ export const seasons: Season[] = [
             "what": "مجموع السرعة في مساحة العنصر من عناصر القياس",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138384,7 +138422,7 @@ export const seasons: Season[] = [
             "what": "مجموع مربع السرعة في مساحة العنصر من عناصر القياس",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138393,7 +138431,7 @@ export const seasons: Season[] = [
             "what": "القيمة الوسطية لمعامل تصحيح الطاقة المقروءة من الشكل",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138402,7 +138440,7 @@ export const seasons: Season[] = [
             "what": "القيمة الوسطية لمعامل تصحيح الزخم المقروءة من الشكل",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138411,7 +138449,7 @@ export const seasons: Season[] = [
             "what": "القطر اللي بيسبق مروره 50 في المية من حبيبات القاع، بالملليمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138420,7 +138458,7 @@ export const seasons: Season[] = [
             "what": "القطر المقابل لـ65 في المية من حبيبات القاع، بالملليمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138429,7 +138467,7 @@ export const seasons: Season[] = [
             "what": "معامل التدرج لمادة القاع",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138438,7 +138476,7 @@ export const seasons: Season[] = [
             "what": "العمق الأقصى في مقطع القياس، بالمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138447,7 +138485,7 @@ export const seasons: Season[] = [
             "what": "خشونة القاع المستخدمة في المسألة، بالمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138456,7 +138494,7 @@ export const seasons: Season[] = [
             "what": "نسبة العمق للخشونة عند أصغر عمق غير صفري",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138465,7 +138503,7 @@ export const seasons: Season[] = [
             "what": "معامل تصحيح الطاقة المحسوب في المسألة الأولى",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138474,7 +138512,7 @@ export const seasons: Season[] = [
             "what": "معامل تصحيح الزخم المحسوب في المسألة الأولى",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138483,7 +138521,7 @@ export const seasons: Season[] = [
             "what": "القيمة الافتراضية الموصى بها لمعامل الطاقة لو مفيش بيانات",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138492,7 +138530,7 @@ export const seasons: Season[] = [
             "what": "القيمة الافتراضية الموصى بها لمعامل الزخم لو مفيش بيانات",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138501,7 +138539,7 @@ export const seasons: Season[] = [
             "what": "التصريف الكلي في المسألة الثانية، بالمتر المكعب في الثانية",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138510,7 +138548,7 @@ export const seasons: Season[] = [
             "what": "العمق المتوسط في المسألة الثانية، بالمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138519,7 +138557,7 @@ export const seasons: Season[] = [
             "what": "السرعة المتوسطة في المسألة الثانية، بالمتر في الثانية",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138528,7 +138566,7 @@ export const seasons: Season[] = [
             "what": "مسافة القطاع الرأسي من الجانب الأيمن، بالمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138537,7 +138575,7 @@ export const seasons: Season[] = [
             "what": "ميل خط الطاقة المقاس في المسألة الثانية",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138546,7 +138584,7 @@ export const seasons: Season[] = [
             "what": "القطر اللي بيسبق مروره 50 في المية من حبيبات القاع في المسألة الثانية، بالملليمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           },
@@ -138555,7 +138593,7 @@ export const seasons: Season[] = [
             "what": "القطر المقابل لـ65 في المية من حبيبات القاع في المسألة الثانية، بالملليمتر",
             "type": "source",
             "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
-            "unverified": true,
+            "unverified": false,
             "code": "108",
             "code_source": "registry"
           }
@@ -151545,7 +151583,7 @@ export const seasons: Season[] = [
             "what": "عدد باقات تحديد الشبكة البديلة في نموذج المياه الجوفية",
             "type": "source",
             "src": "MODFLOW 6 User Guide (USGS) — الفصل 1 «Introduction» — ص1–7 (ترقيم فصلي)",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -151554,7 +151592,7 @@ export const seasons: Season[] = [
             "what": "عدد الخلايا المجاورة اللي بتتوصل بيها الخلية الداخلية في الشبكة النظامية",
             "type": "source",
             "src": "MODFLOW 6 User Guide (USGS) — الفصل 1 «Introduction» — ص1–7 (ترقيم فصلي)",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -151563,7 +151601,7 @@ export const seasons: Season[] = [
             "what": "عدد قيم التوصيلية الهيدروليكية في مصفوفة قانون دارسي",
             "type": "source",
             "src": "MODFLOW 6 User Guide (USGS) — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2–1 (ترقيم فصلي)",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -151572,7 +151610,7 @@ export const seasons: Season[] = [
             "what": "عدد الصياغتين اللي الدليل بيشرحهم للمعادلة",
             "type": "source",
             "src": "MODFLOW 6 User Guide (USGS) — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2–1 (ترقيم فصلي)",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           }
@@ -154046,7 +154084,7 @@ export const seasons: Season[] = [
             "what": "عدد اتجاهات التوصيلية الهيدروليكية في مصفوفة قانون دارسي",
             "type": "source",
             "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — §Mathematical Model — ص2–1",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           }
@@ -155345,7 +155383,7 @@ export const seasons: Season[] = [
             "what": "عدد حزم إدخال الشبكة البديلة في MODFLOW: التقسيم والتقسيم بالرؤوس والتقسيم غير المهيكل",
             "type": "source",
             "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 1 «Introduction» — §Information for Existing MODFLOW Users — ص1–7",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -155354,7 +155392,7 @@ export const seasons: Season[] = [
             "what": "عدد الخلايا المجاورة في نفس الطبقة اللي بتتصل بيها الخلية الداخلية في الشبكة المنتظمة",
             "type": "source",
             "src": "USGS TM 6-A55 «MODFLOW 6 Groundwater Flow Model» — الفصل 1 «Introduction» — §Information for Existing MODFLOW Users — ص1–7",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -155676,7 +155714,7 @@ export const seasons: Season[] = [
             "what": "عدد صفوف الشبكة في المثال المرسوم (الصفوف)",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -155685,7 +155723,7 @@ export const seasons: Season[] = [
             "what": "عدد أعمدة الشبكة في المثال المرسوم",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -155694,7 +155732,7 @@ export const seasons: Season[] = [
             "what": "عدد طبقات الشبكة في المثال المرسوم",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -155703,7 +155741,7 @@ export const seasons: Season[] = [
             "what": "عدد نقاط المعادلة الواحدة في شبكة منتظمة: العقدة وجيرانها الستة (seven-point)",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -155712,7 +155750,7 @@ export const seasons: Season[] = [
             "what": "عدد خلايا الشبكة في المثال: 5 صفوف × 9 أعمدة × 5 طبقات (محسوب)",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-5، الشكل 2-4",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -155721,7 +155759,7 @@ export const seasons: Season[] = [
             "what": "أقصى عدد خلايا بتوصل بيها الخلية الواحدة في الشبكة المنتظمة",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-6",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           },
@@ -155730,7 +155768,7 @@ export const seasons: Season[] = [
             "what": "أقصى زاوية داخلية مسموحة في مضلع الخلية، بالدرجات",
             "type": "source",
             "src": "USGS TM 6-A55 Documentation for MODFLOW 6 — الفصل 2 «Formulation and Solution of the Control-Volume Finite-Difference Equation» — ص2-2",
-            "unverified": true,
+            "unverified": false,
             "code": "52",
             "code_source": "registry"
           }
@@ -158562,7 +158600,7 @@ export const seasons: Season[] = [
             "what": "أصغر قطر لغشاء حساس الضغط (مللي متر)",
             "type": "source",
             "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 §22.6 — ص275",
-            "unverified": true,
+            "unverified": false,
             "code": "224",
             "code_source": "registry",
             "page": 275,
@@ -158573,7 +158611,7 @@ export const seasons: Season[] = [
             "what": "أكبر قطر لغشاء حساس الضغط (مللي متر)",
             "type": "source",
             "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 §22.6 — ص275",
-            "unverified": true,
+            "unverified": false,
             "code": "224",
             "code_source": "registry",
             "page": 275,
@@ -158584,7 +158622,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لإشارة الجهد الخارجة من الحساس (فولت)",
             "type": "source",
             "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 §22.6 — ص275",
-            "unverified": true,
+            "unverified": false,
             "code": "224",
             "code_source": "registry",
             "page": 275,
@@ -158595,7 +158633,7 @@ export const seasons: Season[] = [
             "what": "الحد الأدنى لإشارة التيار الخارجة من الحساس (مللي أمبير)",
             "type": "source",
             "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 §22.6 — ص275",
-            "unverified": true,
+            "unverified": false,
             "code": "224",
             "code_source": "registry",
             "page": 275,
@@ -158606,7 +158644,7 @@ export const seasons: Season[] = [
             "what": "الحد الأعلى لإشارة التيار الخارجة من الحساس (مللي أمبير)",
             "type": "source",
             "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 §22.6 — ص275",
-            "unverified": true,
+            "unverified": false,
             "code": "224",
             "code_source": "registry",
             "page": 275,
@@ -158617,7 +158655,7 @@ export const seasons: Season[] = [
             "what": "مدى الحساس في المثال (رطل لكل بوصة مربعة)",
             "type": "source",
             "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 §22.6 — ص275",
-            "unverified": true,
+            "unverified": false,
             "code": "224",
             "code_source": "registry",
             "page": 275,
@@ -158628,7 +158666,7 @@ export const seasons: Season[] = [
             "what": "ما يقابله كل رطل لكل بوصة مربعة من عمود المياه (قدم لكل رطل/بوصة مربعة)",
             "type": "source",
             "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 §22.6 — ص275",
-            "unverified": true,
+            "unverified": false,
             "code": "224",
             "code_source": "registry",
             "page": 275,
@@ -158639,7 +158677,7 @@ export const seasons: Season[] = [
             "what": "ما يقابله مدى الحساس كله من عمود المياه (قدم)",
             "type": "source",
             "src": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) — الفصل 22 §22.6 — ص275",
-            "unverified": true,
+            "unverified": false,
             "code": "224",
             "code_source": "registry",
             "page": 275,
