@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 18,
-  "card_count": 975,
+  "card_count": 898,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -62,7 +62,7 @@
       "file": "ch04/cards.json",
       "title_ar": "قياس الأمطار: الشبكات والأجهزة والبدائل",
       "title_en": "Rainfall Measurement: Networks, Instruments and Alternatives",
-      "count": 87
+      "count": 10
     },
     {
       "order": 5,
