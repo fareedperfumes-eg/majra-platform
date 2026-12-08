@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 18,
- "card_count": 1553,
+ "card_count": 1592,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -110,7 +110,7 @@
    "file": "ch10/cards.json",
    "title_ar": "توليد الجريان وزمن التركيز والتأخر",
    "title_en": "Runoff Generation, Time of Concentration and Lag",
-   "count": 87
+   "count": 97
   },
   {
    "order": 11,
