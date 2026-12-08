@@ -294,6 +294,7 @@
 | 223 | 223 USACE EP 1110-2-13 Dam Safety Preparedness (1996) | App E | +56 | PDF = المطبوع + 56 | متحقق | library |
 | 233 | 233 EPA Membrane Filtration Guidance Manual (EPA 815-R-06-009) | الباب ٤ | PDF = المطبوع + 150 | ص4-8 = PDF 158 · ص4-9 = PDF 159 · ص4-10 = PDF 160 · ص4-11 = PDF 161 | متحقق | library |
 | 246 | 246 WHO Guidelines for Drinking-water Quality (4th ed, 2022) | الوثيقة كاملة | غير مقيس | الإزاحة غير مقاسة — لا صف قياس بعد | غير متحقق | library |
+| 247 | 247 WHO GDWQ 4th edition — Corrigenda (24 May 2023) | الوثيقة كاملة | غير مقيس | الوثيقة غير متاحة في المكتبة (تنزيل فاشل) — القياس موقوف | غير متحقق | library |
 | 257 |  | الباب ١٥ — زمن التركيز | PDF = المطبوع + 6 | PDF 7 = 15–1 · PDF 8 = 15–2 · PDF 9 = 15–3 · PDF 10 = 15–4 | متحقق | library |
 | 258 | NEH Part 630 ch4 — Storm Rainfall Depth and Distribution (2019) (مصدر بيانات) | عمق العاصفة وتوزيعها | PDF = المطبوع + 4 | PDF 6 = 630-4.2 · PDF 7 = 630-4.3 · PDF 11 = 630-4.7 · PDF 14 = 630-4.10 · PDF 17 = 630-4.13 · PDF 19 = 630-4.15 · PDF 27 = 630-4.23 | متحقق | writer |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
@@ -431,4 +432,4 @@
 | 291 | 291 USACE HEC-FDA User's Manual CPD-72 (v1.4.1) | App G | +356 | ص1–34 = PDF 357–390 | متحقق | library |
 | 292 | 292 Defra/EA FD2321/TR2 Guidance (2006) | الوثيقة كاملة | +8 | PDF = المطبوع + 8 | متحقق | library |
 
-**الإجمالي: 426 صف** — متحقق: 307 · غير متحقق: 113 · جزئي: 2 · بلا ترقيم مطبوع: 4
+**الإجمالي: 427 صف** — متحقق: 307 · غير متحقق: 114 · جزئي: 2 · بلا ترقيم مطبوع: 4

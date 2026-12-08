@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 13,
- "card_count": 1030,
+ "card_count": 1015,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -38,7 +38,7 @@
    "file": "ch01/cards.json",
    "title_ar": "الحالات المصرية الموثقة",
    "title_en": "Documented Egyptian Cases",
-   "count": 125
+   "count": 120
   },
   {
    "order": 2,
@@ -46,7 +46,7 @@
    "file": "ch02/cards.json",
    "title_ar": "الحالات الإقليمية",
    "title_en": "Regional Cases",
-   "count": 91
+   "count": 86
   },
   {
    "order": 3,
@@ -54,7 +54,7 @@
    "file": "ch03/cards.json",
    "title_ar": "الحالات الدولية ومقارنة فلسفات التصميم",
    "title_en": "International Cases and Design Philosophies",
-   "count": 96
+   "count": 91
   },
   {
    "order": 4,
