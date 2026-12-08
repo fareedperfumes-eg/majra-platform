@@ -14,6 +14,7 @@ const fails = [];
 const unverified = [];
 const unheld = [];
 const noCode = [];
+const restricted = [];
 const cropMissing = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
 const warns = [];
@@ -64,6 +65,10 @@ const CROP = (() => {
   try { return JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/crop_map.json"), "utf8")); } catch { return {}; }
 })();
 const TOPIC = /\b[a-z]{2,}[a-z]*\d{3,}\b/;
+/** أكواد مرخّصة بتقييد (حقوق محفوظة): سطل محسوب، مش تفشيل — القرار بيتكتب في docs/rights-restricted.json. */
+const RESTRICTED = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, "docs/rights-restricted.json"), "utf8")); } catch { return {}; }
+})();
 
 const argS = (() => { const i = process.argv.indexOf("--series"); return i > -1 ? process.argv[i + 1] : null; })();
 const seasonsAll = readSeasons();
@@ -354,6 +359,7 @@ for (const s of seasons) {
       if (sCode && OFFSETS.unverified.has(sCode) && x.page != null) unverified.push(`${tag}: صف ${x.v} كوده ${sCode} حالته «غير متحقق» وفيه رقم صفحة (${x.page})`);
       if (x.page_source === 'verified') fails.push(`${tag}: صف ${x.v} page_source=verified مش مسموح — التحقق من حق المكتبة مش من الكومود`);
       if (x.page != null && !x.page_source) fails.push(`${tag}: صف ${x.v} فيه page بلا page_source`);
+      if (RESTRICTED[sCode || code]) restricted.push(`${tag}: صف ${x.v} كود ${sCode || code}`);
       if (code && Number(code) >= 900 && Number(code) <= 999) {
         ok(SRCREG.has(code), `${tag}: صف ${x.v} كود ${code} في نطاق الكاتب ومش مسجّل في سجل-SRC`);
       }
@@ -393,6 +399,11 @@ if (warns.length) {
   if (process.argv.includes("--warns")) for (const w of warns) console.log(" -", w);
 }
 if (unheld.length) console.log(`\nℹ unheld: ${unheld.length} صف — مراجع مطبوعة مش عندنا كنسخة رقمية، إحالة بالباب والفصل (مش متحقَّق)`);
+if (restricted.length) {
+  const per = {};
+  for (const r of restricted) { const k = (r.match(/كود\s*(\d+)/) || [])[1] || "?"; per[k] = (per[k] || 0) + 1; }
+  console.log(`\nℹ مرخّص تقييدًا: ${restricted.length} صف — كود حقوقه محفوظة (${Object.entries(per).map(([k, v]) => `${k}: ${v}`).join(" · ")}) — سطل، مش تفشيل`);
+}
 if (noCode.length) {
   const per = {};
   for (const n of noCode) { const k = (n.match(/^\s*-?\s*([a-z]+-s\d+)-e\d+:/) || [])[1] || "?"; per[k] = (per[k] || 0) + 1; }
