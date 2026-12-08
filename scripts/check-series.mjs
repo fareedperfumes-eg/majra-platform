@@ -19,6 +19,9 @@ const restricted = [];
 const cropMissing = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
 const warns = [];
+// حالة تالتة: «مش في المتناول». ملف المكتبة مش في الشجرة هنا — ده مش عيب في المحتوى،
+// وده مش تحذير. بس بتتفضل معدودة: التحذير اللي بيتشال بيرجع ساكت لو الملف رجع.
+const notReachable = [];
 const warn = (msg) => { warns.push(msg); };
 
 /* وعد الحلقة الجاية بصيغه: «الحلقة الجاية/القادمة» · «الحلقات اللي بعدها» · «اللي جاية» · «بنكمّل».
@@ -399,7 +402,7 @@ for (const s of seasons) {
       const pg = printedRaw ? String(printedRaw).replace(/[^\d\u0660-\u0669]/g, "") : null;
       const match = pg ? crows.find((c) => String(c.page) === pg) : null;
       if (!match) warn(`${tag}: تحذير — صف ${x.v} بلا كروب على صفحته ${pg || "?"}`);
-      else if (match.crop && !fs.existsSync(path.isAbsolute(match.crop) ? match.crop : path.join(ROOT, match.crop))) warn(`${tag}: تحذير — كروب الصف ${x.v} مش على القرص (${match.crop})`);
+      else if (match.crop && !fs.existsSync(path.isAbsolute(match.crop) ? match.crop : path.join(ROOT, match.crop))) notReachable.push(`${tag}: صف ${x.v}`);
     }
     for (const { where, text } of proseStrings(ep)) {
       if (!text) continue;
@@ -428,7 +431,8 @@ if (unverified.length) {
 // التحذيرات تطبع دايماً، حتى لما فيه ملاحظات — قاعدة تحت القياس لازم تبان مع الرفض.
 if (warns.length) {
   console.log(`\n⚠ ${warns.length} تحذير في ${scope} (قواعد تحت القياس: كود المانيفست والكروب)`);
-  if (process.argv.includes("--warns")) for (const w of warns) console.log(" -", w);
+  if (notReachable.length) console.log(`حالة مش في المتناول: ${notReachable.length} صف — الكروب مش على القرص (ملفات المكتبة مش في الشجرة). مش عيب في المحتوى، ومش تحذير.`);
+if (process.argv.includes("--warns")) for (const w of warns) console.log(" -", w);
 }
 if (unheld.length) console.log(`\nℹ unheld: ${unheld.length} صف — مراجع مطبوعة مش عندنا كنسخة رقمية، إحالة بالباب والفصل (مش متحقَّق)`);
 if (restricted.length) {
