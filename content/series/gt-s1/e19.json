@@ -380,7 +380,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
       "crop": "/downloads/gt-s1-crops/19-19-p250-e19-5.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦4:1⁩",
@@ -388,7 +390,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
       "crop": "/downloads/gt-s1-crops/19-19-p250-e19-5.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦2:1⁩",
@@ -396,7 +400,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-6 — ص252",
       "crop": "/downloads/gt-s1-crops/19-19-p252-e19-6.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦6⁩",
@@ -404,7 +410,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
       "crop": "/downloads/gt-s1-crops/19-19-p250-e19-5.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦50⁩",
@@ -412,7 +420,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-6 — ص252",
       "crop": "/downloads/gt-s1-crops/19-19-p252-e19-6.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦100⁩",
@@ -420,7 +430,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — القسم 6.21 — ص257",
       "crop": "/downloads/gt-s1-crops/19-19-p257-e19-7.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦50⁩",
@@ -428,7 +440,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — القسم 6.21 — ص257",
       "crop": "/downloads/gt-s1-crops/19-19-p257-e19-7.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦2.5⁩",
@@ -436,7 +450,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
       "crop": "/downloads/gt-s1-crops/19-19-p263-e19-8.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦30⁩",
@@ -444,7 +460,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
       "crop": "/downloads/gt-s1-crops/19-19-p263-e19-8.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     },
     {
       "v": "⁦36⁩",
@@ -452,7 +470,9 @@
       "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
       "crop": "/downloads/gt-s1-crops/19-19-p263-e19-8.png",
       "crop_kind": "page",
-      "source_id": "SRC/74"
+      "source_id": "SRC/74",
+      "code": 74,
+      "code_source": "manifest_id"
     }
   ],
   "rules": [
