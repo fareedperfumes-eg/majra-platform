@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T22:48:45.471Z",
+ "generated_at": "2026-12-08T22:53:05.786Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 43,
+  "units_with_video": 44,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -370,7 +370,7 @@
     {
      "code": "18-05",
      "title": "انتقال وتحول الأمواج",
-     "state": "text",
+     "state": "video",
      "ep": 5
     },
     {
@@ -457,6 +457,12 @@
      "id": "co-s1-e4",
      "n": 4,
      "title": "التيارات الساحلية: الموجة لما تتكسر بتعمل تيار",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e5",
+     "n": 5,
+     "title": "انتقال وتحول الأمواج: الرقم اللي في البحر مش اللي عند الشاطئ",
      "units": 1
     }
    ]
