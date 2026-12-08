@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 13,
- "card_count": 1163,
+ "card_count": 1267,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -126,7 +126,7 @@
    "file": "ch12/cards.json",
    "title_ar": "الملاحق والقوالب",
    "title_en": "Appendices and Templates",
-   "count": 39
+   "count": 143
   }
  ],
  "figure_count": 11

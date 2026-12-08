@@ -49,7 +49,8 @@ if (!argTarget || argTarget === "--all") {
   for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
     for (const card of doc.cards || []) for (const m of String(card.source_ref || "").matchAll(/كود\s+(\d+)/g)) {
-      if (!manCodes.has(m[1])) phantom.set(m[1], (phantom.get(m[1]) || 0) + 1);
+      const nc = m[1].replace(/^0+(?=\d)/, "");
+      if (![...manCodes].some(c => c.replace(/^0+(?=\d)/, "") === nc)) phantom.set(nc, (phantom.get(nc) || 0) + 1);
     }
   }
   console.log(`أكواد وهمية: ${phantom.size}${phantom.size ? " — " + [...phantom.entries()].map(([k, n]) => `${k}(${n})`).join(" · ") : ""}`);
@@ -116,13 +117,14 @@ const NUMBER_WORDS = [
 ];
 
 // ---------- ١. الكود من المانيفست ----------
-const manifestCodes = new Set(srcManifest.slice(1).map(r => String(r[0]).trim()));
-const licenseOf = new Map(srcManifest.slice(1).map(r => [String(r[0]).trim(), String(r[3] || "").trim()]));
+const normCode = (x) => String(x).trim().replace(/^0+(?=\d)/, "");
+const manifestCodes = new Set(srcManifest.slice(1).map(r => normCode(r[0])));
+const licenseOf = new Map(srcManifest.slice(1).map(r => [normCode(r[0]), String(r[3] || "").trim()]));
 const usedCodes = new Set();
 const codeRe = /كود\s+(\d+)/g;
 for (const c of cards) {
-  for (const m of (c.source_ref || "").matchAll(codeRe)) usedCodes.add(m[1]);
-  for (const m of ((c.title || "") + " " + (c.body || "")).matchAll(codeRe)) usedCodes.add(m[1]);
+  for (const m of (c.source_ref || "").matchAll(codeRe)) usedCodes.add(normCode(m[1]));
+  for (const m of ((c.title || "") + " " + (c.body || "")).matchAll(codeRe)) usedCodes.add(normCode(m[1]));
 }
 const missingCodes = [...usedCodes].filter(x => !manifestCodes.has(x));
 missingCodes.length
@@ -174,9 +176,11 @@ const tagOf = (c) => {
   if (r === "انتقال") return "انتقال";
   // مرجع داخلي دائري («المجلد N · ص X») — مش استشهاد خارجي: عدّاد الدائري، مش وسم غير معروف.
   if (r.startsWith("المجلد")) return "دائري";
+  // قياس داخلي على صفوف مانيفست المكتبة — لا صفحة ولا عدّاد (تقرير منفصل).
+  if (r.startsWith("قياس داخلي")) return "قياس داخلي";
   return "غير معروف";
 };
-const byTag = { مسند: [], فجوة: [], إرشاد: [], انتقال: [], "دائري": [], "غير معروف": [] };
+const byTag = { مسند: [], فجوة: [], إرشاد: [], انتقال: [], "دائري": [], "قياس داخلي": [], "غير معروف": [] };
 for (const c of cards) byTag[tagOf(c)].push(c);
 const taggedBad = [];
 for (const t of ["فجوة", "إرشاد", "انتقال"]) {
@@ -191,7 +195,23 @@ const guideOK = authoredList.has(target) || guideRatio <= 0.15;
 if (!guideOK) taggedBad.push(`إرشاد ${byTag["إرشاد"].length} من ${cards.length} = ${Math.round(guideRatio * 100)}٪ > ١٥٪ وفصل غير مذكور في docs/authored-chapters.txt`);
 if (taggedBad.length) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
 const shapeCards = byTag["مسند"];
-const shapeBad = shapeCards.filter(c => !srcShape.test(c.source_ref || "")).map(c => c.unit_id);
+// صيغة «كود N · ورقة <اسم>» مقفولة على أكواد بلا ترقيم مطبوع (274 · 276 · 172) — مش صيغة هروب.
+const noPrintCodes = new Set();
+for (const row of offsets) { const note = row.map((c) => String(c)).join(" "); if (note.includes("بلا ترقيم مطبوع")) noPrintCodes.add(normCode(row[0])); }
+const sheetRe = /^كود\s+(\d+)\s+·\s+ورقة\s+\S.*$/;
+const sheetBad = [];
+for (const c of shapeCards) {
+  const m = sheetRe.exec(String(c.source_ref || "").trim());
+  if (!m) continue;
+  if (!noPrintCodes.has(normCode(m[1]))) sheetBad.push(`${c.unit_id}(كود ${m[1]}: له ترقيم مطبوع)`);
+}
+if (sheetBad.length) bad("4د", "استشهاد «ورقة» لكود له ترقيم مطبوع: " + sheetBad.slice(0, 8).join(" · "));
+const printOnNoPrint = shapeCards.filter(c => {
+  const m = /^كود\s+(\d+)\s+·\s+ص\s/.exec(String(c.source_ref || "").trim());
+  return m && noPrintCodes.has(normCode(m[1]));
+}).map(c => c.unit_id);
+if (printOnNoPrint.length) warn("4د", `استشهاد «ص …» لكود بلا ترقيم مطبوع (${printOnNoPrint.slice(0, 6).join(" · ")}) — راجع فهم المصدر`);
+const shapeBad = shapeCards.filter(c => !srcShape.test(c.source_ref || "") && !sheetRe.test(String(c.source_ref || "").trim())).map(c => c.unit_id);
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
 shapeBad.length
