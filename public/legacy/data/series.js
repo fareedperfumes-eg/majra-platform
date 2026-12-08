@@ -573,7 +573,7 @@ window.SERIES = {
        "src": "USACE Contractor's Guide to Contract Administration (Sacramento District، يوليو 2002) — الفصل 2، المراسلات، البند 4 — ص2-7",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -5277,7 +5277,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-19",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -5285,7 +5285,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -5293,7 +5293,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -6050,7 +6050,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفاصيل الإرسال ونوع الإرسال — ص2-24",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -6058,7 +6058,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، نوع الإرسال — ص2-24",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9⁩",
@@ -6066,7 +6066,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، نوع الإرسال — ص2-24",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -6435,7 +6435,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25⁩",
@@ -6443,7 +6443,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -6451,7 +6451,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -6459,7 +6459,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -6467,7 +6467,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦14⁩",
@@ -6475,7 +6475,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع النهائي — ص2-57",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -6483,7 +6483,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع النهائي — ص2-57",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -6868,7 +6868,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفصيل التكلفة وطلب الدفع — ص2-14",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -6876,7 +6876,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفصيل التكلفة وطلب الدفع — ص2-14",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -6884,7 +6884,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -6892,7 +6892,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -6900,7 +6900,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
        "code": "153",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -28621,7 +28621,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 165,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.497⁩",
@@ -116189,7 +116189,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7,000⁩",
@@ -116200,7 +116200,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.00⁩",
@@ -116211,7 +116211,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 61,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1×10⁻⁷⁩",
@@ -116222,7 +116222,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 61,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -116630,7 +116630,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 1,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦16⁩",
@@ -116641,7 +116641,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 1,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1946⁩",
@@ -116652,7 +116652,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 1,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2,993.8⁩",
@@ -116663,7 +116663,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 1,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦419.9⁩",
@@ -116674,7 +116674,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 1,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦59,980,000⁩",
@@ -116685,7 +116685,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦23,690,000⁩",
@@ -116696,7 +116696,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12,152,000⁩",
@@ -116707,7 +116707,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5,839,000⁩",
@@ -116718,7 +116718,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦276,000⁩",
@@ -116729,7 +116729,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦42.0⁩",
@@ -116740,7 +116740,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -116751,7 +116751,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -116762,7 +116762,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -116773,7 +116773,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -116784,7 +116784,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.30⁩",
@@ -116795,7 +116795,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 3,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.11⁩",
@@ -116806,7 +116806,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 3,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.97⁩",
@@ -116817,7 +116817,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 3,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.25⁩",
@@ -116828,7 +116828,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 3,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦67⁩",
@@ -116839,7 +116839,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2,100⁩",
@@ -116850,7 +116850,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦24⁩",
@@ -116861,7 +116861,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦48⁩",
@@ -116872,7 +116872,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -117221,7 +117221,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -117232,7 +117232,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -117243,7 +117243,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -117254,7 +117254,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -117265,7 +117265,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -117634,7 +117634,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 13,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦80⁩",
@@ -118204,7 +118204,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 20,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.162⁩",
@@ -118215,7 +118215,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 20,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.30⁩",
@@ -118226,7 +118226,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 20,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.05⁩",
@@ -118237,7 +118237,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 20,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.07⁩",
@@ -118248,7 +118248,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.43⁩",
@@ -118259,7 +118259,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.20⁩",
@@ -118270,7 +118270,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.03⁩",
@@ -118281,7 +118281,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.86⁩",
@@ -118292,7 +118292,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦64⁩",
@@ -118303,7 +118303,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦36⁩",
@@ -118314,7 +118314,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -118325,7 +118325,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30,000⁩",
@@ -118336,7 +118336,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1,250⁩",
@@ -118347,7 +118347,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2,500⁩",
@@ -118358,7 +118358,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.69⁩",
@@ -118369,7 +118369,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.01⁩",
@@ -118380,7 +118380,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -118391,7 +118391,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.5⁩",
@@ -118402,7 +118402,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6.5⁩",
@@ -118413,7 +118413,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -118424,7 +118424,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -118435,7 +118435,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦16⁩",
@@ -118446,7 +118446,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.25⁩",
@@ -118457,7 +118457,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 15,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -119414,7 +119414,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -119425,7 +119425,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -119436,7 +119436,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -119447,7 +119447,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -119458,7 +119458,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -119469,7 +119469,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -119480,7 +119480,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -119491,7 +119491,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -119502,7 +119502,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -119513,7 +119513,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1953⁩",
@@ -119524,7 +119524,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -119535,7 +119535,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -119546,7 +119546,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦36⁩",
@@ -119557,7 +119557,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦22⁩",
@@ -119568,7 +119568,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1940⁩",
@@ -119579,7 +119579,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦13⁩",
@@ -119590,7 +119590,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -119601,7 +119601,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9⁩",
@@ -119612,7 +119612,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 10,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -119623,7 +119623,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 11,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -120032,7 +120032,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -120043,7 +120043,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -120054,7 +120054,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1910⁩",
@@ -120065,7 +120065,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1916⁩",
@@ -120076,7 +120076,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -120087,7 +120087,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 29,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -120098,7 +120098,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 29,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -120109,7 +120109,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 29,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -120120,7 +120120,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -120131,7 +120131,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -120142,7 +120142,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -120153,7 +120153,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4000⁩",
@@ -120164,7 +120164,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -120175,7 +120175,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -120186,7 +120186,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1000⁩",
@@ -120197,7 +120197,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1915⁩",
@@ -120208,7 +120208,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -120219,7 +120219,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦600⁩",
@@ -120230,7 +120230,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4000⁩",
@@ -120241,7 +120241,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.25⁩",
@@ -120252,7 +120252,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -120263,7 +120263,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -120274,7 +120274,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 53,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -120285,7 +120285,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -120296,7 +120296,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.63⁩",
@@ -120307,7 +120307,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 56,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.14⁩",
@@ -120318,7 +120318,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 56,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.18⁩",
@@ -120329,7 +120329,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.10⁩",
@@ -120340,7 +120340,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -120739,7 +120739,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 65,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1941⁩",
@@ -120750,7 +120750,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 65,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -120761,7 +120761,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 65,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -120772,7 +120772,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 65,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -120783,7 +120783,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 65,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -120794,7 +120794,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 65,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -120805,7 +120805,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 65,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦400⁩",
@@ -120816,7 +120816,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1946⁩",
@@ -120827,7 +120827,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦24⁩",
@@ -120838,7 +120838,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -120849,7 +120849,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.5⁩",
@@ -120860,7 +120860,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -120871,7 +120871,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.32⁩",
@@ -120882,7 +120882,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 67,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦43⁩",
@@ -120893,7 +120893,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 67,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.75⁩",
@@ -120904,7 +120904,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15.75⁩",
@@ -120915,7 +120915,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.75⁩",
@@ -120926,7 +120926,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1400⁩",
@@ -120937,7 +120937,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1947⁩",
@@ -120948,7 +120948,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦17⁩",
@@ -120959,7 +120959,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.05⁩",
@@ -120970,7 +120970,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -121305,7 +121305,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -121316,7 +121316,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -121327,7 +121327,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -121338,7 +121338,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -121349,7 +121349,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.0175⁩",
@@ -121360,7 +121360,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.020⁩",
@@ -121371,7 +121371,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -121382,7 +121382,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -121393,7 +121393,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -121404,7 +121404,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 87,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1961⁩",
@@ -121415,7 +121415,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 87,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1947⁩",
@@ -121426,7 +121426,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -121437,7 +121437,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25⁩",
@@ -121448,7 +121448,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -121459,7 +121459,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -121470,7 +121470,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -121481,7 +121481,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -121492,7 +121492,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -121503,7 +121503,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -121865,7 +121865,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -121876,7 +121876,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -121887,7 +121887,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -121898,7 +121898,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 91,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -121909,7 +121909,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -121920,7 +121920,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1940⁩",
@@ -121931,7 +121931,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2600⁩",
@@ -121942,7 +121942,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -121953,7 +121953,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -121964,7 +121964,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -121975,7 +121975,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1941⁩",
@@ -121986,7 +121986,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -121997,7 +121997,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -122008,7 +122008,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -122019,7 +122019,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -122030,7 +122030,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -122041,7 +122041,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -122052,7 +122052,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1958⁩",
@@ -122063,7 +122063,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦157628⁩",
@@ -122074,7 +122074,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.24⁩",
@@ -122085,7 +122085,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 92,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -122445,7 +122445,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1939⁩",
@@ -122456,7 +122456,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦88000⁩",
@@ -122467,7 +122467,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1947⁩",
@@ -122478,7 +122478,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -122489,7 +122489,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -122500,7 +122500,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 38,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -122511,7 +122511,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 38,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1943⁩",
@@ -122522,7 +122522,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 38,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -122533,7 +122533,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 38,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -122544,7 +122544,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 38,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1939⁩",
@@ -122555,7 +122555,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 39,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -122566,7 +122566,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 39,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -122577,7 +122577,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -122588,7 +122588,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -122599,7 +122599,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦92⁩",
@@ -122610,7 +122610,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦96⁩",
@@ -122621,7 +122621,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -122632,7 +122632,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦200⁩",
@@ -122643,7 +122643,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -122654,7 +122654,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -122665,7 +122665,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦325⁩",
@@ -122676,7 +122676,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2000⁩",
@@ -122687,7 +122687,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 40,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -122698,7 +122698,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -122709,7 +122709,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -123084,7 +123084,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.016⁩",
@@ -123095,7 +123095,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.017⁩",
@@ -123106,7 +123106,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.014⁩",
@@ -123117,7 +123117,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.015⁩",
@@ -123128,7 +123128,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -123139,7 +123139,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -123150,7 +123150,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -123161,7 +123161,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -123172,7 +123172,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5000⁩",
@@ -123183,7 +123183,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.25⁩",
@@ -123194,7 +123194,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦250⁩",
@@ -123205,7 +123205,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.5⁩",
@@ -123216,7 +123216,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦500⁩",
@@ -123227,7 +123227,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -123238,7 +123238,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.5⁩",
@@ -123249,7 +123249,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1500⁩",
@@ -123260,7 +123260,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -123271,7 +123271,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦500⁩",
@@ -123282,7 +123282,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -123293,7 +123293,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2000⁩",
@@ -123304,7 +123304,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.5⁩",
@@ -123315,7 +123315,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -123326,7 +123326,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -123337,7 +123337,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -123348,7 +123348,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -123359,7 +123359,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -123370,7 +123370,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -123381,7 +123381,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 56,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.63⁩",
@@ -123392,7 +123392,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 56,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -123403,7 +123403,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 56,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.32⁩",
@@ -123414,7 +123414,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 56,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.5⁩",
@@ -123425,7 +123425,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 56,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.14⁩",
@@ -123436,7 +123436,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 56,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -123772,7 +123772,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -123783,7 +123783,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -123794,7 +123794,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.25⁩",
@@ -123805,7 +123805,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.375⁩",
@@ -123816,7 +123816,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.625⁩",
@@ -123827,7 +123827,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.75⁩",
@@ -123838,7 +123838,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -123849,7 +123849,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.5⁩",
@@ -123860,7 +123860,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.875⁩",
@@ -123871,7 +123871,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -123882,7 +123882,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -123893,7 +123893,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -123904,7 +123904,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.125⁩",
@@ -123915,7 +123915,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -123926,7 +123926,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -123937,7 +123937,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.5⁩",
@@ -123948,7 +123948,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -123959,7 +123959,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.375⁩",
@@ -123970,7 +123970,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -123981,7 +123981,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -123992,7 +123992,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -124003,7 +124003,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -124317,7 +124317,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2/3⁩",
@@ -124328,7 +124328,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.75⁩",
@@ -124339,7 +124339,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -124350,7 +124350,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦14⁩",
@@ -124361,7 +124361,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1957⁩",
@@ -124372,7 +124372,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1958⁩",
@@ -124383,7 +124383,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1959⁩",
@@ -124394,7 +124394,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -124405,7 +124405,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -124416,7 +124416,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -124720,7 +124720,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦150⁩",
@@ -124730,7 +124730,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦24⁩",
@@ -124740,7 +124740,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -124750,7 +124750,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -124760,7 +124760,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -124770,7 +124770,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦95⁩",
@@ -124780,7 +124780,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -124790,7 +124790,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 31,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -125120,7 +125120,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -125131,7 +125131,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦95⁩",
@@ -125142,7 +125142,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -125153,7 +125153,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 120,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -125164,7 +125164,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 120,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -125175,7 +125175,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 120,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -125186,7 +125186,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 120,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -125197,7 +125197,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 120,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1952⁩",
@@ -125208,7 +125208,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 120,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -125219,7 +125219,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 120,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1949⁩",
@@ -125230,7 +125230,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1950⁩",
@@ -125241,7 +125241,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1000⁩",
@@ -125252,7 +125252,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -125263,7 +125263,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -125274,7 +125274,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -125285,7 +125285,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -125296,7 +125296,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.085⁩",
@@ -125307,7 +125307,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -125318,7 +125318,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -125329,7 +125329,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -125340,7 +125340,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 121,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -125669,7 +125669,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 31,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -125679,7 +125679,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 31,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -125689,7 +125689,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 31,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -125699,7 +125699,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 31,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -125709,7 +125709,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -125719,7 +125719,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.75⁩",
@@ -125729,7 +125729,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -125739,7 +125739,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -125749,7 +125749,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -125759,7 +125759,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -125769,7 +125769,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1/8⁩",
@@ -125779,7 +125779,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -126084,7 +126084,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦53⁩",
@@ -126094,7 +126094,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.5⁩",
@@ -126104,7 +126104,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦500⁩",
@@ -126114,7 +126114,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1500⁩",
@@ -126124,7 +126124,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3500⁩",
@@ -126134,7 +126134,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7500⁩",
@@ -126144,7 +126144,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20000⁩",
@@ -126154,7 +126154,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -126164,7 +126164,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -126174,7 +126174,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦14⁩",
@@ -126184,7 +126184,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -126194,7 +126194,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -126204,7 +126204,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 14,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25⁩",
@@ -126214,7 +126214,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦250⁩",
@@ -126224,7 +126224,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.5⁩",
@@ -126234,7 +126234,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -126244,7 +126244,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 23,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -126539,7 +126539,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -126549,7 +126549,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -126559,7 +126559,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1910⁩",
@@ -126569,7 +126569,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1916⁩",
@@ -126579,7 +126579,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 47,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦14⁩",
@@ -126589,7 +126589,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 58,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1944⁩",
@@ -126599,7 +126599,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -126609,7 +126609,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100000⁩",
@@ -126619,7 +126619,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -126629,7 +126629,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -126924,7 +126924,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4000⁩",
@@ -126934,7 +126934,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -126944,7 +126944,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -126954,7 +126954,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1000⁩",
@@ -126964,7 +126964,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1915⁩",
@@ -126974,7 +126974,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 51,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -126984,7 +126984,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦600⁩",
@@ -126994,7 +126994,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4000⁩",
@@ -127004,7 +127004,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.25⁩",
@@ -127014,7 +127014,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -127024,7 +127024,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -127034,7 +127034,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 52,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -127339,7 +127339,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 81,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -127349,7 +127349,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 81,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -127359,7 +127359,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 82,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -127369,7 +127369,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 82,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -127379,7 +127379,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -127389,7 +127389,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -127688,7 +127688,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 44,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -127698,7 +127698,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 44,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -127708,7 +127708,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -127718,7 +127718,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -127728,7 +127728,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦85⁩",
@@ -127738,7 +127738,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -127748,7 +127748,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -127758,7 +127758,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -127768,7 +127768,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -127778,7 +127778,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -128077,7 +128077,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 58,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -128087,7 +128087,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -128097,7 +128097,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -128107,7 +128107,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100000⁩",
@@ -128117,7 +128117,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦37⁩",
@@ -128127,7 +128127,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 61,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -128137,7 +128137,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 61,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1947⁩",
@@ -128147,7 +128147,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 61,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -128157,7 +128157,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 61,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100000⁩",
@@ -128167,7 +128167,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 61,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -128470,7 +128470,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1077.5⁩",
@@ -128480,7 +128480,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦59980000⁩",
@@ -128490,7 +128490,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2993.8⁩",
@@ -128500,7 +128500,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦144000⁩",
@@ -128510,7 +128510,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -128520,7 +128520,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -128530,7 +128530,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4604⁩",
@@ -128540,7 +128540,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.18⁩",
@@ -128550,7 +128550,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -128560,7 +128560,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 55,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦889⁩",
@@ -128570,7 +128570,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.31⁩",
@@ -128580,7 +128580,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.45⁩",
@@ -128590,7 +128590,7 @@ window.SERIES = {
        "code_source": "madda",
        "page": 66,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -148694,7 +148694,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -148705,7 +148705,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 68,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.5⁩",
@@ -148716,7 +148716,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 69,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -148727,7 +148727,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 69,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -148738,7 +148738,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 69,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦120⁩",
@@ -148749,7 +148749,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 74,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -148760,7 +148760,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 74,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦400⁩",
@@ -148771,7 +148771,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 78,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -148782,7 +148782,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 78,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -148793,7 +148793,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 78,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -148804,7 +148804,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 78,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -148815,7 +148815,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 84,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -148826,7 +148826,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 84,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦24⁩",
@@ -148837,7 +148837,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 84,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -148848,7 +148848,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 84,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -149335,7 +149335,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦80⁩",
@@ -149346,7 +149346,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦28⁩",
@@ -149357,7 +149357,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -149368,7 +149368,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦36⁩",
@@ -149379,7 +149379,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 35,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -149738,7 +149738,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -149749,7 +149749,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -149760,7 +149760,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -149771,7 +149771,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -149782,7 +149782,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -149793,7 +149793,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 126,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -149804,7 +149804,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 126,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.0⁩",
@@ -149815,7 +149815,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 126,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.0⁩",
@@ -149826,7 +149826,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 126,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.3360⁩",
@@ -149837,7 +149837,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 139,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.2165⁩",
@@ -149848,7 +149848,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 139,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.7008⁩",
@@ -149859,7 +149859,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 139,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.4647⁩",
@@ -149870,7 +149870,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 139,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.76⁩",
@@ -149881,7 +149881,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 144,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -149892,7 +149892,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 144,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦62.4⁩",
@@ -149903,7 +149903,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 124,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -151509,7 +151509,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 146,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -151520,7 +151520,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 146,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -151531,7 +151531,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 146,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -154042,7 +154042,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦550⁩",
@@ -154053,7 +154053,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦650⁩",
@@ -154064,7 +154064,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦350⁩",
@@ -154075,7 +154075,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦400⁩",
@@ -154086,7 +154086,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -154097,7 +154097,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 104,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -154108,7 +154108,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 104,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.35⁩",
@@ -154693,7 +154693,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 128,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -154704,7 +154704,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 128,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.1⁩",
@@ -154715,7 +154715,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -154726,7 +154726,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -154737,7 +154737,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -154748,7 +154748,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -154759,7 +154759,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 130,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -156573,7 +156573,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -156584,7 +156584,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -156595,7 +156595,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -156606,7 +156606,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -156617,7 +156617,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -156628,7 +156628,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 21,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦24⁩",
@@ -156639,7 +156639,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 22,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦36⁩",
@@ -156650,7 +156650,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 22,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -156661,7 +156661,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 22,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -156672,7 +156672,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 22,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3500⁩",
@@ -158298,7 +158298,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 263,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -158309,7 +158309,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 263,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
