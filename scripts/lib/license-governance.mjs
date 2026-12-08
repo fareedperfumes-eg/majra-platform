@@ -7,7 +7,7 @@ import { readCsvObjects } from "./csv.mjs";
 
 // الملف الحاكم: نسخة مثبّتة جوه الريبو، وبصمتها هنا (المكان الوحيد اللي البناء بيقرا منه).
 export const GOV_FILE = "docs/inventory-license-classes-2026-12-08.csv";
-export const GOV_SHA256 = "8746dd64df02c37d04c8517c8806f8260f4c88a8bbd78e5530411db740c8e6fe";
+export const GOV_SHA256 = "a02b6a290bf00066cbf48957d8fa52813545d6b76867a769691cd7bcf4ba4d71";
 export const GOV_ROWS = 357;
 
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
@@ -29,7 +29,7 @@ const AR = {
 
 // الأصناف المعروفة. أي صنف برّاها = FAIL في البوابة، مش تعدية ومش طمس.
 export const KNOWN_CLASSES = new Set([
-  "public domain", "مملوك (عملنا)", "مفتوح (مجاني)",
+  "public domain", "مملوك (عملنا)", "مفتوح (مجاني)", "مسموح بشروط", "GNU-FDL",
   "CC-BY", "CC-BY-SA", "CC-BY-ND", "CC-BY-SA-ND", "CC-BY-NC", "CC-BY-NC-SA", "CC-BY-NC-ND",
   "محمي (استشهاد فقط)", "محمي", "غير مؤكد", "غير متحقَّق (مفتوحش)",
 ]);
@@ -42,6 +42,9 @@ export function normalizeClass(v) {
   const raw = String(v ?? "").trim();
   if (!raw) return "";
   if (AR[raw]) return AR[raw];
+  // مسموح بشروط وGNU-FDL أصناف مستقلة: الاسم هو الدعوى، ومفيش طي على عيلة CC.
+  if (raw === "مسموح بشروط") return "مسموح بشروط";
+  if (/^gnu[- ]fdl$/i.test(raw) || /^gfdl$/i.test(raw)) return "GNU-FDL";
   const head = raw.split(/[(（]/)[0].trim().toLowerCase();
   // SA وND أصناف مستقلة: تطبيعهم لـCC-BY مش تطبيع، ده إسقاط التزام.
   if (/^cc[- ]by[- ]nc[- ]sa/.test(head)) return "CC-BY-NC-SA";
@@ -71,7 +74,7 @@ export function sha256(buf) {
 //     دي مش تعارض: بناخد **الأشد** على مستوى الكود، وبنطبع التفصيل.
 //  ٢) نفس الملف بأكثر من صنف = تعارض حقيقي ⇒ البوابة تفشل. مفيش اختيار.
 const RESTRICT = {
-  "public domain": 0, "مملوك (عملنا)": 0,
+  "public domain": 0, "مملوك (عملنا)": 0, "GNU-FDL": 1, "مسموح بشروط": 2,
   "مفتوح (مجاني)": 1, "CC-BY": 1, "CC-BY-SA": 1, "CC-BY-ND": 1, "CC-BY-SA-ND": 1,
   "CC-BY-NC": 2, "CC-BY-NC-SA": 2, "CC-BY-NC-ND": 2,
   "غير مؤكد": 3, "غير متحقَّق (مفتوحش)": 3,

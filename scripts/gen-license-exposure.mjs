@@ -36,18 +36,21 @@ const JUD = {
   "public domain": "يُنشر بحرية", "مفتوح (مجاني)": "يُنشر", "CC-BY": "يُنشر بالإسناد", "مملوك (عملنا)": "يُنشر (عملنا)",
   "CC-BY-SA": "يُنشر بالإسناد · المشاركة بالمثل", "CC-BY-ND": "يُنشر بالإسناد · بلا تعديل", "CC-BY-SA-ND": "يُنشر بالإسناد · المشاركة بالمثل · بلا تعديل",
   "CC-BY-NC": "مسموح للمجاني بالإسناد · ممنوع تجاريًا", "CC-BY-NC-SA": "مسموح للمجاني بالإسناد والمشاركة بالمثل · ممنوع تجاريًا", "CC-BY-NC-ND": "مسموح للمجاني بالإسناد · ممنوع تجاريًا وممنوع التعديل",
+  "GNU-FDL": "يُنشر بالإسناد · المشاركة بالمثل (GNU FDL)",
+  "مسموح بشروط": "مسموح بشرط مكتوب — راجعه قبل النقل",
   "محمي": "**مقفول** — إذن مطلوب", "محمي (استشهاد فقط)": "**مقفول** — اقتباس لا نسخ",
   "غير مؤكد": "**مقفول** — يتحدد قبل النشر", "غير متحقَّق (مفتوحش)": "**مقفول** — هوية غير مثبتة (الملف الرسمي رجع HTML)", "—": "**مقفول** — بلا حكم",
 };
-const ORDER = ["public domain", "مفتوح (مجاني)", "CC-BY", "CC-BY-SA", "CC-BY-ND", "CC-BY-SA-ND", "مملوك (عملنا)", "CC-BY-NC", "CC-BY-NC-SA", "CC-BY-NC-ND", "محمي", "محمي (استشهاد فقط)", "غير مؤكد", "غير متحقَّق (مفتوحش)", "—"];
+const ORDER = ["public domain", "مفتوح (مجاني)", "CC-BY", "CC-BY-SA", "GNU-FDL", "CC-BY-ND", "CC-BY-SA-ND", "مملوك (عملنا)", "مسموح بشروط", "CC-BY-NC", "CC-BY-NC-SA", "CC-BY-NC-ND", "محمي", "محمي (استشهاد فقط)", "غير مؤكد", "غير متحقَّق (مفتوحش)", "—"];
 const agg = new Map();
 for (const [, cls, n] of rows) { const a = agg.get(cls) || [0, 0]; agg.set(cls, [a[0] + 1, a[1] + n]); }
 const total = rows.reduce((a, r) => a + r[2], 0);
 const CLOSED = new Set(["محمي", "محمي (استشهاد فقط)", "غير مؤكد", "غير متحقَّق (مفتوحش)", "—"]);
-const SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "CC-BY-SA", "CC-BY-ND", "CC-BY-SA-ND", "مملوك (عملنا)"]);
+const SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "CC-BY-SA", "CC-BY-ND", "CC-BY-SA-ND", "مملوك (عملنا)", "GNU-FDL"]);
+const COND = new Set(["مسموح بشروط"]);
 const sumOf = (set) => [...agg].filter(([k]) => set.has(k)).reduce((a, [, v]) => a + v[1], 0);
-const closed = sumOf(CLOSED), safe = sumOf(SAFE), nc = sumOf(new Set(["CC-BY-NC", "CC-BY-NC-ND", "CC-BY-NC-SA"]));
-if (closed + safe + nc !== total) { console.error(`مجموع التقسيم ${closed + safe + nc} ≠ ${total}`); process.exit(1); }
+const closed = sumOf(CLOSED), safe = sumOf(SAFE), nc = sumOf(new Set(["CC-BY-NC", "CC-BY-NC-ND", "CC-BY-NC-SA"])), cond = sumOf(COND);
+if (closed + safe + nc + cond !== total) { console.error(`مجموع التقسيم ${closed + safe + nc + cond} ≠ ${total}`); process.exit(1); }
 const unclassified = rows.filter((r) => r[1] === "—").map((r) => r[0]).sort((a, b) => Number(a) - Number(b));
 const C11 = ["39", "79", "171", "233", "259", "260", "261", "264", "265", "266", "303"];
 const c11 = rows.filter((r) => C11.includes(r[0])).reduce((a, r) => a + r[2], 0);
@@ -79,6 +82,7 @@ for (const k of ORDER) {
 }
 md.push("");
 md.push(`**⇒ مقفول للمجاني كما هو: ${ar(closed)} من ${ar(total)} (${pct(closed)}٪) — محمي ${ar(agg.get("محمي")?.[1] ?? 0)} · محمي (استشهاد فقط) ${ar(agg.get("محمي (استشهاد فقط)")?.[1] ?? 0)} · غير مؤكد ${ar(agg.get("غير مؤكد")?.[1] ?? 0)} · بلا حكم ${ar(agg.get("—")?.[1] ?? 0)}.**`);
+md.push(`**⇒ مسموح بشرط مكتوب (يتراجع قبل النقل): ${ar(cond)} إشارة — صنف «مسموح بشروط» · الشرط في \`basis_ref\`.**`);
 md.push(`**⇒ مسموح للمجاني بالإسناد وممنوع تجاريًا: ${ar(nc)} بطاقة (CC-BY-NC · CC-BY-NC-SA · CC-BY-NC-ND).**`);
 md.push(`**⇒ المسار الآمن للمجاني: ${ar(safe)} من ${ar(total)} (${pct(safe)}٪) = public domain + مفتوح + CC-BY + عملنا.**`);
 md.push("");

@@ -3,6 +3,7 @@
 // بتفشل عند أي اختلاف — ومبتصلحش حاجة.
 import fs from "node:fs";
 import path from "node:path";
+import { readCsvObjects } from "./lib/csv.mjs";
 import { loadGovernance, compareManifest, OPEN_CLAIM, PUBLISH_SAFE, FAIL_ON_MISSING_GOVERNING_ROW, isKnownClass } from "./lib/license-governance.mjs";
 
 const root = process.cwd();
@@ -31,6 +32,16 @@ if (unknownGov.length) {
   line(`FAIL ١ب. أصناف في الحاكم مش في القاموس (${unknownGov.length}): ${unknownGov.map((v) => `«${v}»`).join(" · ")} — وسّع القاموس في scripts/lib/license-governance.mjs، متطمسهاش`);
 } else line(`OK ١ب. كل أصناف الحاكم في القاموس (${govClasses.length} صنف)`);
 
+// «مسموح بشروط» من غير نص شرطه = صنف بيدّعي إذن مش موجود: FAIL، مش تحذير.
+const govRows = readCsvObjects(fs.readFileSync(path.join(root, "docs/inventory-license-classes-2026-12-08.csv")).toString("utf8")).rows;
+const conditional = govRows.filter((r) => String(r.license_class || "").trim() === "مسموح بشروط");
+const noCondition = conditional.filter((r) => !String(r.basis_ref || "").trim().startsWith("الشرط:"));
+line(`الصنف المشروط: ${conditional.length} صف · بلا نص شرط ${noCondition.length}`);
+if (noCondition.length) {
+  fail += 1;
+  line(`FAIL ١ج. «مسموح بشروط» بلا «الشرط:» في basis_ref (${noCondition.length}): ${noCondition.map((r) => r.code).join(" · ")} — صنف من غير شرطه بيبقى «مفتوح» بلبس تاني`);
+} else line("OK ١ج. كل صف «مسموح بشروط» معاه نص شرطه");
+
 // بطاقات لكل كود — من نفس الملف اللي بيغذّي الصفحات.
 const adm = JSON.parse(fs.readFileSync(path.join(root, "src/data/encyclopedia-admin.json"), "utf8"));
 const cards = new Map();
@@ -45,7 +56,7 @@ for (const [, list] of Object.entries(adm)) {
 // تحذير مش فشل — بس بيبان قبل ما حد يزامن.
 const OPEN_RANK = {
   "public domain": 5, "مملوك (عملنا)": 5, "مفتوح (مجاني)": 4, "CC-BY": 4, "CC-BY-SA": 4, "CC-BY-ND": 4, "CC-BY-SA-ND": 4,
-  "CC-BY-NC": 3, "CC-BY-NC-SA": 3, "CC-BY-NC-ND": 3, "غير مؤكد": 2, "غير متحقَّق (مفتوحش)": 2, "": 2,
+  "CC-BY-NC": 3, "CC-BY-NC-SA": 3, "CC-BY-NC-ND": 3, "مسموح بشروط": 3, "غير مؤكد": 2, "غير متحقَّق (مفتوحش)": 2, "": 2,
   "محمي (استشهاد فقط)": 1, "محمي": 0,
 };
 const rank = (c) => (c in OPEN_RANK ? OPEN_RANK[c] : 2);
