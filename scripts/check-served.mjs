@@ -44,8 +44,8 @@ for (const page of PAGES) {
     console.log(`هيدرز ${page}: age=${h.age ?? "?"} · x-cache=${h["x-cache"] ?? "?"} · last-modified=${h["last-modified"] ?? "?"}`);
   }
   if (normalize(r.text) === normalize(local)) same++;
-  if (!servedLM && r.headers && r.headers["last-modified"]) servedLM = Date.parse(r.headers["last-modified"]);
   else stale.push(page);
+  if (!servedLM && r.headers && r.headers["last-modified"]) servedLM = Date.parse(r.headers["last-modified"]);
 }
 const graceLeft = Number.isFinite(ageMin) ? Math.max(0, GRACE_MIN - ageMin) : 0;
 const expired = !Number.isFinite(ageMin) || ageMin > GRACE_MIN;
