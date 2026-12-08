@@ -14,14 +14,12 @@
     {
       "code": "07-01",
       "title": "مصادر المياه وخصائص مياه التغذية",
-      "part": true,
-      "part_status": "source_not_held"
+      "part": true
     },
     {
       "code": "07-02",
       "title": "كيمياء المياه وTDS",
-      "part": true,
-      "part_status": "source_not_held"
+      "part": true
     }
   ],
   "material": [

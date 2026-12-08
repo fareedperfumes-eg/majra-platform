@@ -202,7 +202,7 @@ const tsSeason = (s) => ({
     comes_from: asLink(ep.comes_from),
     leads_to: asLink(ep.leads_to),
     material: (ep.material ?? []).map((m) => ({ n: m.n, title: m.title, topic: m.topic ?? "", ...(m.doc ? { doc: m.doc } : {}), ...(m.source_unheld ? { source_unheld: true } : {}), ...(m.n_verified === true ? { n_verified: true } : m.n != null ? { n_verified: false } : {}), ...(m.source_verified === true ? { source_verified: true } : {}), ...(m.document_held_no_code === true ? { document_held_no_code: true } : {}) })),
-    units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
+    units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part, ...(u.part_status ? { part_status: u.part_status } : {}) })),
     transcript: flatBlocks(ep.transcript),
     numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, type: x.type, src: x.src, printed: x.printed, external_source: x.external_source, unverified: !!(x.code && UNVERIFIED_CODES.has(String(Number(x.code)))), code: x.code, code_source: x.code_source, page: x.page, page_pdf: x.page_pdf, page_source: x.page_source, quote: x.quote, quote_lang: x.quote_lang, quote_page: x.quote_page, quote_hash: x.quote_hash, verified_at: x.verified_at, verified_by: x.verified_by })),
     // phrasing/basis: قاعدة بصياغتنا (مش نقل) — لازم يعدّوا للمولّد وإلا الصفحة متعرفهمش
@@ -245,7 +245,7 @@ export type EpisodeNumber = {
 export type EpisodeRule = { rule: string; src: string; phrasing?: "own"; basis?: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
-export type EpisodeUnit = { code: string; title: string; part: boolean };
+export type EpisodeUnit = { code: string; title: string; part: boolean; part_status?: string };
 export type EpisodeLink = { series: string; ep: number; title: string };
 
 export type Episode = {

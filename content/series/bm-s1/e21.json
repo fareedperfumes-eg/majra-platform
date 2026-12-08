@@ -14,7 +14,9 @@
   "units": [
     {
       "code": "21-21",
-      "title": "التحقق المستقل من نتائج البرامج"
+      "title": "التحقق المستقل من نتائج البرامج",
+      "part": true,
+      "part_status": "missing_work"
     }
   ],
   "material": [

@@ -21,7 +21,8 @@
     {
       "code": "21-16",
       "title": "MATLAB والحسابات العددية",
-      "part": true
+      "part": true,
+      "part_status": "declared_boundary"
     }
   ],
   "material": [

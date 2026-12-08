@@ -14,7 +14,8 @@
   {
    "code": "09-16",
    "title": "المياه الجوفية والضغط الرفعي Uplift",
-   "part": true
+   "part": true,
+   "part_status": "missing_work"
   }
  ],
  "material": [

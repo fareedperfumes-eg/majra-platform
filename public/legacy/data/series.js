@@ -4823,7 +4823,8 @@ window.SERIES = {
       {
        "code": "20-09",
        "title": "تركيب خطوط الأنابيب",
-       "part": true
+       "part": true,
+       "part_status": "declared_boundary"
       }
      ],
      "material": [
@@ -8083,7 +8084,8 @@ window.SERIES = {
       {
        "code": "20-14",
        "title": "المواصفات الفنية",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -8938,7 +8940,8 @@ window.SERIES = {
       {
        "code": "20-15",
        "title": "Method Statements",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -23095,7 +23098,8 @@ window.SERIES = {
       {
        "code": "02-08",
        "title": "الأنابيب المكافئة",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -42841,14 +42845,12 @@ window.SERIES = {
       {
        "code": "07-01",
        "title": "مصادر المياه وخصائص مياه التغذية",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       },
       {
        "code": "07-02",
        "title": "كيمياء المياه وTDS",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       }
      ],
      "material": [
@@ -43766,8 +43768,7 @@ window.SERIES = {
       {
        "code": "07-16",
        "title": "مضخات الضغط العالي واستعادة الطاقة",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       },
       {
        "code": "07-17",
@@ -44141,8 +44142,7 @@ window.SERIES = {
       {
        "code": "07-20",
        "title": "الطاقة والتكلفة ودورة الحياة",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       }
      ],
      "material": [
@@ -44993,8 +44993,7 @@ window.SERIES = {
       {
        "code": "07-09",
        "title": "المعالجة الأولية Pretreatment",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       },
       {
        "code": "07-10",
@@ -45273,14 +45272,12 @@ window.SERIES = {
       {
        "code": "07-13",
        "title": "إزالة الكلور والمعالجة بعد التحلية",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       },
       {
        "code": "07-14",
        "title": "إعادة التمعدن والتطهير",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       }
      ],
      "material": [
@@ -45891,8 +45888,7 @@ window.SERIES = {
       {
        "code": "07-21",
        "title": "إدارة الرجيع الملحي والأثر البيئي",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       }
      ],
      "material": [
@@ -46700,8 +46696,7 @@ window.SERIES = {
       {
        "code": "07-06",
        "title": "التحلية الحرارية MSF وMED وVC",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       }
      ],
      "material": [
@@ -46974,8 +46969,7 @@ window.SERIES = {
       {
        "code": "07-23",
        "title": "التصميم التعليمي المتكامل لمحطة تحلية",
-       "part": true,
-       "part_status": "source_not_held"
+       "part": true
       }
      ],
      "material": [
@@ -75731,7 +75725,8 @@ window.SERIES = {
       {
        "code": "11-15",
        "title": "تحديث أنظمة الري",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -78868,7 +78863,8 @@ window.SERIES = {
       {
        "code": "17-05",
        "title": "تصميم الشبكات المتفرعة والحلقية",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -79372,7 +79368,8 @@ window.SERIES = {
       {
        "code": "17-05",
        "title": "تصميم الشبكات المتفرعة والحلقية",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -131595,7 +131592,8 @@ window.SERIES = {
       {
        "code": "09-16",
        "title": "المياه الجوفية والضغط الرفعي Uplift",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -134971,7 +134969,8 @@ window.SERIES = {
       {
        "code": "09-24",
        "title": "الحصر والمواصفات والرسومات ومستندات التنفيذ",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -165455,7 +165454,8 @@ window.SERIES = {
       {
        "code": "21-01",
        "title": "التفكير الحسابي والرقمي",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -166238,7 +166238,9 @@ window.SERIES = {
      "units": [
       {
        "code": "21-03",
-       "title": "AutoCAD"
+       "title": "AutoCAD",
+       "part": true,
+       "part_status": "declared_boundary"
       }
      ],
      "material": [
@@ -167216,7 +167218,8 @@ window.SERIES = {
       {
        "code": "21-05",
        "title": "GIS وQGIS وArcGIS",
-       "part": true
+       "part": true,
+       "part_status": "declared_boundary"
       }
      ],
      "material": [
@@ -169349,7 +169352,8 @@ window.SERIES = {
       {
        "code": "21-11",
        "title": "HY-8 وأدوات العبارات المناسبة",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -170223,7 +170227,9 @@ window.SERIES = {
      "units": [
       {
        "code": "21-13",
-       "title": "WaterCAD وWaterGEMS عند توافر الترخيص"
+       "title": "WaterCAD وWaterGEMS عند توافر الترخيص",
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -170727,7 +170733,9 @@ window.SERIES = {
      "units": [
       {
        "code": "21-14",
-       "title": "Revit وBIM"
+       "title": "Revit وBIM",
+       "part": true,
+       "part_status": "declared_boundary"
       }
      ],
      "material": [
@@ -172118,7 +172126,8 @@ window.SERIES = {
       {
        "code": "21-16",
        "title": "MATLAB والحسابات العددية",
-       "part": true
+       "part": true,
+       "part_status": "declared_boundary"
       }
      ],
      "material": [
@@ -173292,7 +173301,8 @@ window.SERIES = {
       {
        "code": "21-19",
        "title": "إعداد التقارير الآلية",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -173647,7 +173657,8 @@ window.SERIES = {
       {
        "code": "21-20",
        "title": "تنسيق CAD وGIS والنماذج الهندسية",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -174047,7 +174058,9 @@ window.SERIES = {
      "units": [
       {
        "code": "21-21",
-       "title": "التحقق المستقل من نتائج البرامج"
+       "title": "التحقق المستقل من نتائج البرامج",
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -182502,7 +182515,8 @@ window.SERIES = {
       {
        "code": "22-18",
        "title": "تصميم التجارب والتحقق",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -183218,7 +183232,8 @@ window.SERIES = {
       {
        "code": "22-20",
        "title": "إعادة إنتاج النتائج العلمية",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [

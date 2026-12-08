@@ -14,7 +14,8 @@
     {
       "code": "22-18",
       "title": "تصميم التجارب والتحقق",
-      "part": true
+      "part": true,
+      "part_status": "missing_work"
     }
   ],
   "material": [

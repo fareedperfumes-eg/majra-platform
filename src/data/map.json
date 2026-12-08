@@ -7,19 +7,19 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T20:07:19.836Z",
+ "generated_at": "2026-12-08T20:08:15.783Z",
  "totals": {
   "families": 23,
   "index_units": 470,
-  "written_units": 442,
+  "written_units": 432,
   "units_with_video": 33,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
   "chapter_pages": 153,
   "not_indexed": 0,
-  "index_only": 0,
-  "source_not_held": 28,
+  "index_only": 13,
+  "source_not_held": 25,
   "units_in_episodes": 468
  },
  "states": {
@@ -39,7 +39,7 @@
     {
      "code": "21-01",
      "title": "التفكير الحسابي والرقمي",
-     "state": "text",
+     "state": "index_only",
      "ep": 1
     },
     {
@@ -51,7 +51,7 @@
     {
      "code": "21-03",
      "title": "AutoCAD",
-     "state": "text",
+     "state": "index_only",
      "ep": 3
     },
     {
@@ -63,7 +63,7 @@
     {
      "code": "21-05",
      "title": "GIS وQGIS وArcGIS",
-     "state": "text",
+     "state": "index_only",
      "ep": 5
     },
     {
@@ -99,7 +99,7 @@
     {
      "code": "21-11",
      "title": "HY-8 وأدوات العبارات المناسبة",
-     "state": "text",
+     "state": "index_only",
      "ep": 11
     },
     {
@@ -111,13 +111,13 @@
     {
      "code": "21-13",
      "title": "WaterCAD وWaterGEMS عند توافر الترخيص",
-     "state": "text",
+     "state": "source_not_held",
      "ep": 13
     },
     {
      "code": "21-14",
      "title": "Revit وBIM",
-     "state": "text",
+     "state": "index_only",
      "ep": 14
     },
     {
@@ -129,7 +129,7 @@
     {
      "code": "21-16",
      "title": "MATLAB والحسابات العددية",
-     "state": "text",
+     "state": "index_only",
      "ep": 16
     },
     {
@@ -147,19 +147,19 @@
     {
      "code": "21-19",
      "title": "إعداد التقارير الآلية",
-     "state": "text",
+     "state": "index_only",
      "ep": 19
     },
     {
      "code": "21-20",
      "title": "تنسيق CAD وGIS والنماذج الهندسية",
-     "state": "text",
+     "state": "index_only",
      "ep": 20
     },
     {
      "code": "21-21",
      "title": "التحقق المستقل من نتائج البرامج",
-     "state": "text",
+     "state": "index_only",
      "ep": 21
     },
     {
@@ -270,7 +270,7 @@
     {
      "code": "09-16",
      "title": "المياه الجوفية والضغط الرفعي Uplift",
-     "state": "text",
+     "state": "index_only",
      "ep": 16
     },
     {
@@ -318,7 +318,7 @@
     {
      "code": "09-24",
      "title": "الحصر والمواصفات والرسومات ومستندات التنفيذ",
-     "state": "text",
+     "state": "source_not_held",
      "ep": 24
     }
    ],
@@ -648,13 +648,13 @@
     {
      "code": "07-01",
      "title": "مصادر المياه وخصائص مياه التغذية",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 1
     },
     {
      "code": "07-02",
      "title": "كيمياء المياه وTDS",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 1
     },
     {
@@ -678,7 +678,7 @@
     {
      "code": "07-06",
      "title": "التحلية الحرارية MSF وMED وVC",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 14
     },
     {
@@ -696,7 +696,7 @@
     {
      "code": "07-09",
      "title": "المعالجة الأولية Pretreatment",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 8
     },
     {
@@ -720,13 +720,13 @@
     {
      "code": "07-13",
      "title": "إزالة الكلور والمعالجة بعد التحلية",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 9
     },
     {
      "code": "07-14",
      "title": "إعادة التمعدن والتطهير",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 9
     },
     {
@@ -738,7 +738,7 @@
     {
      "code": "07-16",
      "title": "مضخات الضغط العالي واستعادة الطاقة",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 4
     },
     {
@@ -762,13 +762,13 @@
     {
      "code": "07-20",
      "title": "الطاقة والتكلفة ودورة الحياة",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 5
     },
     {
      "code": "07-21",
      "title": "إدارة الرجيع الملحي والأثر البيئي",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 11
     },
     {
@@ -780,7 +780,7 @@
     {
      "code": "07-23",
      "title": "التصميم التعليمي المتكامل لمحطة تحلية",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 15
     }
    ],
@@ -843,7 +843,7 @@
     {
      "code": "20-09",
      "title": "تركيب خطوط الأنابيب",
-     "state": "text",
+     "state": "index_only",
      "ep": 9
     },
     {
@@ -873,13 +873,13 @@
     {
      "code": "20-14",
      "title": "المواصفات الفنية",
-     "state": "text",
+     "state": "source_not_held",
      "ep": 14
     },
     {
      "code": "20-15",
      "title": "Method Statements",
-     "state": "text",
+     "state": "source_not_held",
      "ep": 15
     },
     {
@@ -1179,7 +1179,7 @@
     {
      "code": "11-15",
      "title": "تحديث أنظمة الري",
-     "state": "text",
+     "state": "source_not_held",
      "ep": 15
     },
     {
@@ -2583,7 +2583,7 @@
     {
      "code": "02-08",
      "title": "الأنابيب المكافئة",
-     "state": "text",
+     "state": "source_not_held",
      "ep": 10
     },
     {
@@ -2994,7 +2994,7 @@
     {
      "code": "22-18",
      "title": "تصميم التجارب والتحقق",
-     "state": "text",
+     "state": "index_only",
      "ep": 18
     },
     {
@@ -3006,7 +3006,7 @@
     {
      "code": "22-20",
      "title": "إعادة إنتاج النتائج العلمية",
-     "state": "text",
+     "state": "index_only",
      "ep": 20
     }
    ],
@@ -3045,7 +3045,7 @@
     {
      "code": "17-05",
      "title": "تصميم الشبكات المتفرعة والحلقية",
-     "state": "text",
+     "state": "source_not_held",
      "ep": 3
     },
     {

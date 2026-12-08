@@ -14,7 +14,8 @@
   {
    "code": "20-09",
    "title": "تركيب خطوط الأنابيب",
-   "part": true
+   "part": true,
+   "part_status": "declared_boundary"
   }
  ],
  "material": [

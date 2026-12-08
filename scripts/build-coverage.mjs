@@ -65,7 +65,7 @@ const out = {
   percentWide,
   partialDeclaredBoundary: partDeclaredBoundary.size,
   partialSourceNotHeld: partSourceNotHeld.size,
-  basis: "الرقم المعتمد = الحكم المكتوب في الحلقات (part: true = جزئية). الحلقة المخصّصة مؤشر وجود، مش تغطية.",
+  basis: "الرقم المعتمد = الحكم المكتوب في الحلقات (part_status = جزئية: missing_work · declared_boundary · source_not_held). part وحده وصف الملف المصدر مش عدّاد تغطية. الحلقة المخصّصة مؤشر وجود، مش تغطية.",
   episodes,
   referred,
   referredUnits,

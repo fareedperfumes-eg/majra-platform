@@ -14,7 +14,9 @@
   "units": [
     {
       "code": "21-13",
-      "title": "WaterCAD وWaterGEMS عند توافر الترخيص"
+      "title": "WaterCAD وWaterGEMS عند توافر الترخيص",
+      "part": true,
+      "part_status": "source_not_held"
     }
   ],
   "material": [

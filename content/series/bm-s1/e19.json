@@ -15,7 +15,8 @@
     {
       "code": "21-19",
       "title": "إعداد التقارير الآلية",
-      "part": true
+      "part": true,
+      "part_status": "missing_work"
     }
   ],
   "material": [

@@ -15,7 +15,8 @@
     {
       "code": "21-20",
       "title": "تنسيق CAD وGIS والنماذج الهندسية",
-      "part": true
+      "part": true,
+      "part_status": "missing_work"
     }
   ],
   "material": [

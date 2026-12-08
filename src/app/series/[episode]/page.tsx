@@ -177,7 +177,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                   {iso(u.title)}
                 </Link>
                 <span className="text-[10px] text-muted">في المسار</span>
-                {u.part ? <span className="chip border-warn/40 bg-warn/10 text-warn">جزئي</span> : null}
+                {u.part_status ? <span className="chip border-warn/40 bg-warn/10 text-warn">جزئي</span> : null}
               </li>
             ))}
           </ul>

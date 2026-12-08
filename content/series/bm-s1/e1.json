@@ -21,7 +21,8 @@
     {
       "code": "21-01",
       "title": "التفكير الحسابي والرقمي",
-      "part": true
+      "part": true,
+      "part_status": "missing_work"
     }
   ],
   "material": [

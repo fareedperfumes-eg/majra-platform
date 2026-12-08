@@ -14,7 +14,8 @@
     {
       "code": "11-15",
       "title": "تحديث أنظمة الري",
-      "part": true
+      "part": true,
+      "part_status": "source_not_held"
     }
   ],
   "material": [
