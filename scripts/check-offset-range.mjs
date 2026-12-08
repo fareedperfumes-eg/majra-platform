@@ -41,7 +41,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       if (!e.spans.length) { stats.noRange++; continue; }
       // لو البطاقة بتسمّي الباب (II.4 / II.5 / §6.21)، احسب على صفوف الباب ده بس
       const part = /(II\.\d+)/.exec(ref)?.[1];
-      const cand = part ? e.spans.filter((s) => s.ch.includes(part)) : e.spans;
+      let cand = part ? e.spans.filter((s) => s.ch.includes(part)) : e.spans;
+      const measured = cand.filter((s) => s.ch.includes("نطاق مقيس"));
+      if (measured.some((s) => p >= s.a && pEnd <= s.b)) cand = measured;
       const n = cand.filter((s) => p >= s.a && pEnd <= s.b).length;
       if (n === 1) stats.ok++;
       else if (n === 0) stats.none.push(`${card.unit_id} كود ${code} ص ${p}${pEnd !== p ? "-" + pEnd : ""}${part ? " (" + part + ")" : ""}`);
