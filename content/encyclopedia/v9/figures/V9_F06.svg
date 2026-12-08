@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="system-ui, sans-serif">
+  <rect width="960" height="500" fill="#fbfcfd"/>
+  <g font-size="15" fill="#2c4a63" text-anchor="middle">
+    <text x="140" y="34">نهري</text>
+    <text x="370" y="34">ريحي</text>
+    <text x="600" y="34">جليدي</text>
+    <text x="830" y="34">بحيري</text>
+  </g>
+  <g stroke="#5b6b7a" stroke-width="2">
+    <rect x="40" y="50" width="200" height="300" fill="#f0e7d5"/>
+    <rect x="270" y="50" width="200" height="300" fill="#f5edd9"/>
+    <rect x="500" y="50" width="200" height="300" fill="#efe6d2"/>
+    <rect x="730" y="50" width="200" height="300" fill="#f2ecdf"/>
+  </g>
+  <g>
+    <rect x="40" y="120" width="200" height="26" fill="#e0d2b4"/>
+    <rect x="40" y="170" width="200" height="40" fill="#cdbb95"/>
+    <rect x="40" y="240" width="200" height="30" fill="#e0d2b4"/>
+    <text x="140" y="300" font-size="14" fill="#6b5c3e" text-anchor="middle">طبقات متبادلة</text>
+    <text x="140" y="322" font-size="14" fill="#6b5c3e" text-anchor="middle">تباين اتجاهي قوي</text>
+  </g>
+  <g>
+    <rect x="270" y="130" width="200" height="150" fill="#d8c9a6"/>
+    <text x="370" y="210" font-size="14" fill="#6b5c3e" text-anchor="middle">رمال موحدة الحبيبات</text>
+    <text x="370" y="300" font-size="14" fill="#6b5c3e" text-anchor="middle">شبه متساوية الاتجاه</text>
+  </g>
+  <g>
+    <rect x="500" y="110" width="200" height="55" fill="#cdd6dd"/>
+    <text x="600" y="145" font-size="14" fill="#4a5a68" text-anchor="middle">طين جليدي حاجز</text>
+    <rect x="500" y="165" width="200" height="45" fill="#d8c9a6"/>
+    <text x="600" y="194" font-size="14" fill="#6b5c3e" text-anchor="middle">رمل وحصى الغسيل</text>
+    <rect x="500" y="210" width="200" height="55" fill="#cdd6dd"/>
+    <text x="600" y="245" font-size="14" fill="#4a5a68" text-anchor="middle">طين جليدي حاجز</text>
+    <text x="600" y="300" font-size="14" fill="#6b5c3e" text-anchor="middle">خزان محصور بين طبقتين</text>
+  </g>
+  <g>
+    <rect x="730" y="110" width="200" height="120" fill="#e2e8ec"/>
+    <text x="830" y="175" font-size="14" fill="#4a5a68" text-anchor="middle">طمي وطين بحيري</text>
+    <text x="830" y="300" font-size="14" fill="#6b5c3e" text-anchor="middle">حاجز سميك</text>
+  </g>
+  <text x="480" y="398" font-size="21" fill="#2c4a63" text-anchor="middle">أربعة أنظمة ترسيب: النهري والريحي والجليدي والبحيري</text>
+  <text x="480" y="424" font-size="19" fill="#5d5340" text-anchor="middle">الرواسب الخشنة تكون خزاناً</text>
+  <text x="480" y="452" font-size="19" fill="#5d5340" text-anchor="middle">والطبقات الدقيقة تكون حاجزاً أو شبه منفذ</text>
+</svg>

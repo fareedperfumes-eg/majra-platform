@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" font-family="system-ui, sans-serif">
+  <rect width="820" height="460" fill="#fbfcfd"/>
+  <rect x="70" y="80" width="560" height="280" fill="#f0e7d5" stroke="#5b6b7a" stroke-width="2"/>
+  <g stroke="#cdbb95" stroke-width="7">
+    <line x1="70" y1="110" x2="630" y2="130"/>
+    <line x1="70" y1="150" x2="630" y2="170"/>
+    <line x1="70" y1="190" x2="630" y2="210"/>
+    <line x1="70" y1="230" x2="630" y2="250"/>
+    <line x1="70" y1="270" x2="630" y2="290"/>
+    <line x1="70" y1="310" x2="630" y2="330"/>
+  </g>
+  <defs>
+    <marker id="a1" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#1f5f8b"/></marker>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#b3541e"/></marker>
+  </defs>
+  <line x1="700" y1="120" x2="700" y2="330" stroke="#b3541e" stroke-width="5" marker-end="url(#a2)"/>
+  <text x="716" y="230" font-size="15" fill="#b3541e">رأسي</text>
+  <line x1="120" y1="390" x2="380" y2="390" stroke="#1f5f8b" stroke-width="5" marker-end="url(#a1)"/>
+  <text x="250" y="418" font-size="15" fill="#1f5f8b" text-anchor="middle">أفقي</text>
+  <text x="360" y="200" font-size="16" fill="#2c4a63" text-anchor="middle">طبقات رقيقة متبادلة</text>
+  <text x="360" y="226" font-size="14" fill="#2c4a63" text-anchor="middle">التوصيل الأفقي أعلى من الرأسي</text>
+  <text x="360" y="60" font-size="16" fill="#5d5340" text-anchor="middle">التباين الاتجاهي في الرواسب الطباقية</text>
+</svg>

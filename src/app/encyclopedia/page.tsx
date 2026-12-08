@@ -67,7 +67,7 @@ export default function EncyclopediaIndex() {
           ) : null}
 
           <TopicChapters topic={t} />
-          <TopicMentions topic={t} />
+          {t.chapters === 0 ? <TopicMentions topic={t} /> : null}
 
           <p className="text-[12px]">
             <Link href={`/encyclopedia/topics/${t.slug}/`} className="link-underline font-bold">

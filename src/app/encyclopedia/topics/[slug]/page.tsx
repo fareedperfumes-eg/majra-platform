@@ -63,7 +63,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
         <h2 className="font-display text-lg font-extrabold text-ink">فصول الموضوع</h2>
       ) : null}
       <TopicChapters topic={t} />
-      <TopicMentions topic={t} />
+      {t.chapters === 0 ? <TopicMentions topic={t} /> : null}
 
       <nav aria-label="التنقل بين الموضوعات" className="flex flex-wrap items-center justify-between gap-2 text-[12px]">
         {prev ? (
