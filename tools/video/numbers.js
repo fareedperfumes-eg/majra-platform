@@ -1,0 +1,116 @@
+// numbers.js — مفكك الأرقام المنطوقة في السكربت. مستقل عن qa.js عشان الاختبارات تشتغل عليه.
+// usage: const {voNumbers}=require('./numbers.js')
+
+const toLatin=s=>s.replace(/[\u0660-\u0669]/g,d=>String(d.charCodeAt(0)-0x0660)).replace(/\u066B/g,'.').replace(/\u066A/g,'%');
+// «مية» في العامية = مية الشرب، مش ١٠٠ — بتتحسب بس في التركيب «مية وتمانين»
+const NUMWORDS={'صفر':0,'نص':0.5,'ربع':0.25,'مية':100,'ميتين':200,'تلاتمية':300,'تلتماية':300,'تلاتمائة':300,'اربعمية':400,'خمسمية':500,'ستمبة':600,'ستمية':600,'سبعمية':700,'تمنمية':800,'تمنمائة':800,'تسعمية':900,'الف':1000,'ألف':1000,'الفين':2000,'مليونين':2000000,'مليارين':2000000000,'تمنين':80,
+ 'عشرين':20,'تلاتين':30,'اربعين':40,'خمسين':50,'ستين':60,'سبعين':70,'تمانين':80,'تسعين':90,
+ 'عشرة':10,'حداشر':11,'احداشر':11,'اتناشر':12,'اثناشر':12,'تمنتاشر':18,'تمانتاشر':18,'تلاتاشر':13,'اربعتاشر':14,'خمستاشر':15,'ستاشر':16,'سبعتاشر':17,'تسعتاشر':19,
+ 'اتنين':2,'تلاتة':3,'اربعة':4,'خمسة':5,'ستة':6,'سبعة':7,'تمانية':8,'تسعة':9,'واحد':1};
+const MIDDLE_QA=new Set(['الصيف','الشتا','الشتاء','الشهر','السنة','السنه','الليل','النهار','الطريق','الترعة','الحقل','اليوم','الموسم','النوبة','الرحلة','الفصل','الاسبوع']);
+const TOL=0.02;               // تسامح نسبة: الكلام بيقرّب (182 مقابل «مية وتمنين» = 1.1%)
+const SCALES=[1,100,1e3,1e6,1e9,0.01,0.001]; // تكافؤ المقاس: 96 سنتيمتر على الشاشة = 0.96 متر · 5 مليون سنة = 5
+const digitsIn=t=>toLatin(t).match(/\d[\d.,]*/g)?.map(x=>parseFloat(x.replace(/,/g,'')))||[];
+const norm=n=>Number(n).toString();
+
+function wordsToNumbers(text){
+  // الأسعار: عملة + كسر + سنت/قرش · «دولارين واتنين وتلاتين سنت» = 2.32 · «خمسة وعشرين سنت» = 0.25
+  // «سنت» لازم تكون كلمة كاملة: «سنتيمتر» مش سنتات
+  const CURV={'دولارين':2,'دولار':1,'جنيهين':2,'جنيه':1,'يورو':1,'ريال':1};
+  const val0=w=>{let x=String(w).replace(/[أإآ]/g,'ا'); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبفك]/.test(x)) break; x=x.slice(1);} return null;};
+  const sumPh=ph=>{let v=0,hit=false; for(const w of ph.split(/\s+/)){ const x=val0(w); if(x!=null){v+=x;hit=true;} } return hit?v:null;};
+  const pre=[];
+  let T=String(text);
+  T=T.replace(/(?:ب)?(دولارين|دولار|جنيهين|جنيه|يورو|ريال)\s+و?([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+(سنت|قرش)(?![\u0621-\u064A])/g,(m,cur,mid)=>{
+    const b=CURV[cur]; const v=sumPh(mid); if(b==null||v==null) return m;
+    pre.push(+(b+v/100).toFixed(2)); return ' '; });
+  T=T.replace(/(^|[^\u0621-\u064A])([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+(سنت|قرش)(?![\u0621-\u064A])/g,(m,p1,mid)=>{
+    const v=sumPh(mid); if(v==null||v>=100) return m;
+    pre.push(+(v/100).toFixed(2)); return p1+' '; });
+  T=T.replace(/(?:ب)?(دولارين|دولار|جنيهين|جنيه|يورو|ريال)\s+و([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)/g,(m,cur,mid)=>{
+    const b=CURV[cur]; const v=sumPh(mid); if(b==null||v==null||v>=100) return m;
+    pre.push(+(b+v/100).toFixed(2)); return ' '; });
+  // جمع المركّب ومضاعفاته: «ألف وستمبة وخمسين» = 1650 · «مية وخمسة وتلاتين ألف» = 135000
+  const W=T.split(/[^\u0621-\u064A]+/).filter(Boolean).map(w=>w.replace(/[أإآ]/g,'ا'));
+  const MUL={'الف':1000,'الفين':2000,'مليون':1e6,'مليونين':2e6,'مليار':1e9,'مليارين':2e9};
+  const DIG={'صفر':0,'واحد':1,'اتنين':2,'تلاتة':3,'اربعة':4,'خمسة':5,'ستة':6,'سبعة':7,'تمانية':8,'تسعة':9};
+  const val=val0;
+  const MIDDLE=MIDDLE_QA;
+  const out=[...pre]; let i=0;
+  while(i<W.length){
+    let total=0,cur=0,j=i,parts=0,scaled=false;
+    while(j<W.length){
+      const bare=W[j].replace(/^[ولبفك]+/,'');
+      // «نص الصيف» · «نص الطريق» = وسط، مش 0.5
+      if((bare==='نص'||bare==='ربع') && j+1<W.length && MIDDLE.has(W[j+1].replace(/^و/,''))){ break; }
+      const v=val(W[j]);
+      if(v==null) break;
+      cur+=v; parts++; j++;
+      // كسر عشري منطوق: «واحد فاصلة ستة وخمسين» = 1.56
+      if(j<W.length && W[j]==='فاصلة'){
+        j++; let frac='';
+        if(j<W.length && val(W[j])!=null){ let fv=val(W[j]); j++;
+          while(j<W.length && /^و/.test(W[j]) && val(W[j])!=null){ fv+=val(W[j]); j++; }
+          frac=String(fv);
+          while(j<W.length && DIG[W[j].replace(/^و/,'')]!=null){ frac+=DIG[W[j].replace(/^و/,'')]; j++; } }
+        if(frac) cur=parseFloat((Math.trunc(cur)+'.'+frac));
+      }
+      if(j<W.length && MUL[W[j]]){ total+=(cur||1)*MUL[W[j]]; cur=0; j++; parts++; scaled=true; }
+      if(!(j<W.length && /^و/.test(W[j]))) break;
+    }
+    if(parts===0){ i++; continue; }
+    total+=cur;
+    // «مية» لوحدها في العامية = مية الشرب، مش ١٠٠
+    if(parts===1 && !scaled && /^[ولبفك]*مية$/.test(W[i])){ i=j; continue; }
+    out.push(total); i=j;
+  }
+  return out;
+}
+
+// أرقام مشهد واحد: اللي بيتقال + القيم بالمتر (للمقارنة مع شاشة بالوحدات التانية)
+function voNumbers(vo){
+  const FRAC=[['واحد فاصلة اتنين',1.2],['نصف ملليمتر',0.5],['نص متر',0.5],
+              ['خمسة عشر في المية',0.15],['ستة من عشرة',0.6],['تمنية في المية',8],
+              ['جزء من عشرين',0.05],['جزء من عشرة',0.1]];
+  const nw=w=>{ if(!w) return null; const s0=String(w).replace(/[أإآ]/g,'ا');
+    if(s0 in NUMWORDS) return NUMWORDS[s0];
+    const s1=s0.replace(/^و/,'');
+    return (s1 in NUMWORDS)?NUMWORDS[s1]:null; };
+  const phraseVal=str=>{ let v=0,hit=false;
+    for(const w0 of String(str).split(/\s+/)){ let w=String(w0).replace(/[أإآ]/g,'ا');
+      if(!(w in NUMWORDS)) w=w.replace(/^و/,'');
+      if(w in NUMWORDS){ v+=NUMWORDS[w]; hit=true; } }
+    return hit?v:null; };
+  const metres=[];
+  const pushM=v=>{ if(v!=null&&isFinite(v)) metres.push(+v.toFixed(3)); };
+  const mapped=[];
+  let T=String(vo);
+  // المركّب: «متر وواحد وتلاتين سنتيمتر» = 1.31 · «اتنين متر وتلاتين سنتيمتر» = 2.30
+  T=T.replace(/([\u0621-\u064A]+)\s+متر\s+و([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+سنتيمتر/g,(m,a,b)=>{
+    const x=phraseVal(a),y=phraseVal(b); if(y==null) return m;
+    const v=+((x!=null?x:1)+y/100).toFixed(3); pushM(v); mapped.push(v); return ' ';});
+  T=T.replace(/متر\s+و([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+سنتيمتر/g,(m,b)=>{
+    const y=phraseVal(b); if(y==null) return m;
+    const v=+(1+y/100).toFixed(3); pushM(v); mapped.push(v); return ' ';});
+  // الكسر بيلزق في الوحدة اللي قبله: «متر ونص» = 1.5 · «متر وربع» = 1.25
+  T=T.replace(/متر\s+ونص/g,()=>{pushM(1.5);mapped.push(1.5);return ' ';});
+  T=T.replace(/متر\s+وربع/g,()=>{pushM(1.25);mapped.push(1.25);return ' ';});
+  T=T.replace(/متر\s+كامل/g,()=>{pushM(1);mapped.push(1);return ' ';});
+  let vo2=T;
+  // النطاقات: «بين واحد واتنين» = ١ و٢، مش مجموعهم ٣
+  const rangeRx=/بين\s+([\u0621-\u064A]+)\s+و([\u0621-\u064A]+)/g;
+  let rm; while((rm=rangeRx.exec(T))){
+    const a=nw(rm[1]), b=nw(rm[2]);
+    if(a!=null&&b!=null){ mapped.push(a,b); vo2=vo2.split(rm[0]).join(' '); }
+  }
+  FRAC.forEach(([ph,v])=>{ if(vo2.includes(ph)){ mapped.push(v); vo2=vo2.split(ph).join(' '); } });
+  const spoken=new Set([...digitsIn(vo),...wordsToNumbers(vo2),...mapped]);
+  // «نص» كسر إلا لو بمعنى «وسط» (نص الصيف · نص الطريق)
+  { const mm=/(^|\s)نص\s+([\u0621-\u064A]+)/.exec(vo); if(mm && !MIDDLE_QA.has(mm[2])) spoken.add(0.5); }
+  return {spoken, metres};
+}
+
+// رقم مقرّب على الشاشة لرقم بوحدة تانية = نفس الحاجة (96 سم = 0.96 متر)
+const near=(n,arr)=>arr.some(x=>SCALES.some(k=>Math.abs(n-x*k)<=TOL*Math.max(Math.abs(x*k),1e-9)));
+
+module.exports={toLatin,digitsIn,norm,near,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers};
