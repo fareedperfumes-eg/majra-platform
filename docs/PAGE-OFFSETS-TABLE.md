@@ -8,6 +8,7 @@
 | 49 | 49 HEC-RAS Hydraulic Reference Manual 6.6 | صفر | PDF 72 = ص72 · PDF 241 = ص241 · PDF 409 = ص409 | PDF 72 = ص72 · PDF 241 = ص241 · PDF 409 = ص409 | متحقق | both |
 | 50 | 50 HEC-RAS 2D User's Manual 6.6 | صفر | PDF 42 = ص42 · PDF 143 = ص143 · PDF 243 = ص243 | PDF 42 = ص42 · PDF 143 = ص143 · PDF 243 = ص243 | متحقق | both |
 | 51 | 51 EPA SWMM 5.2 User's Manual | PDF = المطبوع + 2 | PDF 84 = ص82 · PDF 212 = ص210 · PDF 339 = ص337 | PDF 84 = ص82 · PDF 212 = ص210 · PDF 339 = ص337 | متحقق | both |
+| 52 | 52 USGS TM 6-A55 MODFLOW 6 | ترقيم بالفصل | PDF 60 = «3–15» · PDF 150 = «7–27» | `usgs-tm6a55.pdf` · 16,928,930 · 197 · `/downloads/bim/offsets/mf6-60.png` · `mf6-150.png` | غير متحقق | writer |
 | 53 | 53 QGIS Desktop 3.44 User Guide | PDF = المطبوع + 14 | PDF 333 = ص319 · PDF 833 = ص819 · PDF 1333 = ص1319 | PDF 333 = ص319 · PDF 833 = ص819 · PDF 1333 = ص1319 | متحقق | both |
 | 63 | 63 USGS TWRI 3-B8 - System and Boundary Conceptualization in Ground-Water Flow Simulation (Reilly 2001).pdf |  | PDF 7 = بلا رقم مطابق · PDF 19 = ص11 · PDF 30 = ص22 | PDF 7 = بلا رقم مطابق · PDF 19 = ص11 · PDF 30 = ص22 | متحقق | library |
 | 66 | 66 USGS TWRI 5-A6 - Quality Assurance Practices for Chemical and Biological Analyses of Water (Friedman and Erdmann 1982).pdf |  |  |  | غير متحقق | library |
@@ -18,7 +19,7 @@
 | 73 | 73 FAO Irrigation and Drainage Paper 26 - Small Hydraulic Structures (1985).pdf |  |  |  | غير متحقق | library |
 | 74 | 74 USBR Design of Small Dams (3rd ed).pdf |  | PDF 452 = ص408 | PDF 452 = ص408 | متحقق | library |
 | 75 | 75 USBR Linings for Irrigation Canals (1976).pdf |  | PDF 24 = ص11 · PDF 80 = ص67 · PDF 136 = ص125 | PDF 24 = ص11 · PDF 80 = ص67 · PDF 136 = ص125 | متحقق | library |
-| 76 | 76 USBR Joint Spacing for Concrete Structures (2016).pdf |  | PDF 19 = ص14 · PDF 32 = ص27 | PDF 19 = ص14 · PDF 32 = ص27 | متحقق | library |
+| 76 | 76 USBR Joint Spacing for Concrete Structures (2016).pdf |  | PDF 19 = ص14 · PDF 32 = ص27 | PDF 19 = ص14 · PDF 32 = ص27 · PDF 6 = ص1 · PDF 18 = ص13 · PDF 31 = ص26 | متحقق | library |
 | 77 | 77 USBR Concrete Manual (8th ed).pdf |  | PDF 132 = ص96 (+36) · PDF 330 = ص296 (+34) · PDF 528 = ص496 (+32) | PDF 132 = ص96 (+36) · PDF 330 = ص296 (+34) · PDF 528 = ص496 (+32) | متحقق | library |
 | 78 | 78 USBR Drainage Manual (1978).pdf |  | PDF 237 = ص218 · PDF 331 = ص312 | PDF 237 = ص218 · PDF 331 = ص312 | متحقق | library |
 | 79 | 79 FHWA HEC-20 | 2 | مفيش أرقام في الرأس/الفوتر — مقيس سابقًا لكل فصل | مفيش أرقام في الرأس/الفوتر — مقيس سابقًا لكل فصل | متحقق | both |
@@ -62,9 +63,10 @@
 | 111 | 111 FHWA HEC-23 — الجزء 1 | 5 | PDF = المطبوع + 93 | ص5.2 = PDF 95 · ص5.3 = PDF 96 · ص5.5 = PDF 98 · eye | متحقق | writer |
 | ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
 | 10 | 10 دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض).pdf |  | PDF 55 = ٢-٣٠ · PDF 130 = ٣-٣٧ | PDF 55 = ٢-٣٠ · PDF 130 = ٣-٣٧ | متحقق | library |
+| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 1 | PDF = ص + 2 | PDF 5 = ص3/1 · PDF 20 = ص18/1 | متحقق | library |
+| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 2 | PDF = ص + 40 | PDF 60 = ص20/2 · PDF 75 = ص35/2 | متحقق | library |
 | 20 | 20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf |  | PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191 | PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191 | متحقق | library |
 | 43 | Part-VI_Ch-08_Monitoring_Maintenance_and_Repair_of_Coastal_Projects.pdf |  | PDF 1 = 1-1 · PDF 4 = 1-4 | PDF 1 = 1-1 · PDF 4 = 1-4 | متحقق | library |
-| 52 | 52 USGS TM 6-A55 MODFLOW 6 | ترقيم بالفصل | PDF 60 = «3–15» · PDF 150 = «7–27» | `usgs-tm6a55.pdf` · 16,928,930 · 197 · `/downloads/bim/offsets/mf6-60.png` · `mf6-150.png` | غير متحقق | writer |
 | 55 | 55 USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971).pdf |  | PDF 6 = بلا رقم مطابق · PDF 15 = ص10 · PDF 24 = ص19 | PDF 6 = بلا رقم مطابق · PDF 15 = ص10 · PDF 24 = ص19 | متحقق | library |
 | 56 | 56 USGS TWRI 3-B6 - Superposition in Ground-Water Hydraulics (Reilly et al.).pdf |  | PDF 7 = بلا رقم مطابق · PDF 17 = ص10 · PDF 28 = ص21 | PDF 7 = بلا رقم مطابق · PDF 17 = ص10 · PDF 28 = ص21 | متحقق | library |
 | 60 | 60 USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989).pdf |  | PDF 21 = ص12 · PDF 53 = ص44 · PDF 84 = بلا رقم مطابق | PDF 21 = ص12 · PDF 53 = ص44 · PDF 84 = بلا رقم مطابق | متحقق | library |
@@ -114,7 +116,7 @@
 | 141 | 141-Aquaveo-HY-8-Quick-Start.pdf |  | PDF 6 = ص6 · PDF 15 = ص15 · PDF 24 = ص24 | PDF 6 = ص6 · PDF 15 = ص15 · PDF 24 = ص24 | متحقق | library |
 | 142 | 142-FAO-Irrigation-Manual-Module-11-Financial-Economic-Appraisal.pdf |  | PDF 16 = ص8 · PDF 42 = ص34 · PDF 67 = ص59 | PDF 16 = ص8 · PDF 42 = ص34 · PDF 67 = ص59 | متحقق | library |
 | 143 | 143-FAO-Irrigation-Manual-Module-12-Tender-Documents.pdf |  | PDF 13 = ص5 · PDF 33 = ص25 · PDF 52 = ص44 | PDF 13 = ص5 · PDF 33 = ص25 · PDF 52 = ص44 | متحقق | library |
-| 144 | 144-FAO-Irrigation-Manual-Module-13-Construction-of-Irrigation-Schemes.pdf |  | PDF 23 = Module 13 – 15 · PDF 39 = Module 13 – 31 | PDF 23 = Module 13 – 15 · PDF 39 = Module 13 – 31 | متحقق | library |
+| 144 | 144-FAO-Irrigation-Manual-Module-13-Construction-of-Irrigation-Schemes.pdf |  | PDF 23 = Module 13 – 15 · PDF 39 = Module 13 – 31 | PDF 23 = Module 13 – 15 · PDF 39 = Module 13 – 31 · PDF 9 = ص1 · PDF 25 = ص17 · PDF 46 = ص38 | متحقق | library |
 | 145 | 145-FAO-Irrigation-Manual-Module-14-Monitoring-Performance.pdf |  | PDF 11 = ص5 · PDF 29 = ص23 · PDF 46 = ص40 | PDF 11 = ص5 · PDF 29 = ص23 · PDF 46 = ص40 | متحقق | library |
 | 146 | 146-UFC-3-740-05-Handbook-Construction-Cost-Estimating.pdf |  | PDF 24 = ص11 · PDF 62 = ص49 · PDF 99 = ص86 | PDF 24 = ص11 · PDF 62 = ص49 · PDF 99 = ص86 | متحقق | library |
 | 147 | 147-EPA-Preventive-Maintenance-Small-Public-Water-Systems.pdf |  | PDF 5 = ص5 · PDF 13 = ص13 · PDF 20 = ص20 | PDF 5 = ص5 · PDF 13 = ص13 · PDF 20 = ص20 | متحقق | library |
@@ -122,7 +124,7 @@
 | 149 | 149-UFC-3-240-02-Domestic-Wastewater-Treatment-2012.pdf |  | PDF 8 = بلا رقم مطابق · PDF 20 = ص12 · PDF 32 = ص24 | PDF 8 = بلا رقم مطابق · PDF 20 = ص12 · PDF 32 = ص24 | متحقق | library |
 | 150 | 150-Notes-on-Diffy-Qs-Jiri-Lebl-6.11-2026.pdf |  | PDF 93 = ص93 · PDF 233 = ص233 · PDF 372 = ص372 | PDF 93 = ص93 · PDF 233 = ص233 · PDF 372 = ص372 | متحقق | library |
 | 151 | 151 UFC 3-230-01 Water Storage and Distribution (2018 c3) | PDF = مطبوع + 10 | 54 صفحة · 522,198 بايت · الفوتر بالعين: PDF 30 = «20» · PDF 33 = «23» · PDF 36 = «26» |  | غير متحقق | writer |
-| 153 | 153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf |  | PDF 16 = Page 2-16 · PDF 54 = Page 2-54 | PDF 16 = Page 2-16 · PDF 54 = Page 2-54 | متحقق | library |
+| 153 | 153-USACE-Contractors-Guide-to-Contract-Administration-2002.pdf |  | PDF 16 = Page 2-16 · PDF 54 = Page 2-54 | PDF 16 = Page 2-16 · PDF 54 = Page 2-54 · PDF 1 = Page 1-1 · PDF 4 = Page 2-4 · PDF 60 = Page 2-60 | متحقق | library |
 | 154 | 154-USBR-FIST-3-33-ICS-SCADA-Operation-and-Maintenance.pdf |  | PDF 9 = ص3 · PDF 23 = ص17 · PDF 36 = ص30 | PDF 9 = ص3 · PDF 23 = ص17 · PDF 36 = ص30 | متحقق | library |
 | 155 | 155-EPA-QA-QC-Waste-Containment-Facilities-600-R-93-182.pdf |  | PDF 49 = ص29 · PDF 164 = ص144 · PDF 278 = ص258 | PDF 49 = ص29 · PDF 164 = ص144 · PDF 278 = ص258 | متحقق | library |
 | 156 | 156 USBR Embankment Dam Instrumentation Manual (1987) | الفصل I | PDF = المطبوع + 18 | ص1 = PDF 19 · ص5 = PDF 23 · ص10 = PDF 28 — الملف: `156-instrumentation-screen-56523fe4.pdf` · 16,874,766 بايت · 269 صفحة · eye | متحقق | writer |
@@ -155,7 +157,7 @@
 | 188 | 188-Rein-Introduction-to-Fluid-Mechanics-Goettingen-2026-CC-BY-SA.pdf |  | مفيش أرقام في الهوامش | مفيش أرقام في الهوامش | غير متحقق | library |
 | 189 | 189-USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-1985.pdf |  | PDF 24 = 2-20 · PDF 45 = A-2 | PDF 24 = 2-20 · PDF 45 = A-2 | متحقق | library |
 | 190 | 190-EPA-2012-Guidelines-for-Water-Reuse.pdf |  |  |  | غير متحقق | library |
-| 191 | 191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf |  | PDF 23 = 2-14 · PDF 79 = 4-40 | PDF 23 = 2-14 · PDF 79 = 4-40 | متحقق | library |
+| 191 | 191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf |  | PDF 23 = 2-14 · PDF 79 = 4-40 | PDF 23 = 2-14 · PDF 79 = 4-40 | غير متحقق | library |
 | 192 | 192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf |  |  |  | غير متحقق | library |
 | 193 | 193-USACE-TM-5-813-5-Water-Supply-Water-Distribution-1985.pdf |  |  |  | غير متحقق | library |
 | 194 | 194 FGDC-STD-001-1998 | PDF = المطبوع + 12 | PDF 14 = ص2 · PDF 15 = ص3 | `fgdc-csdgm.pdf` · 220,566 · 90 · `/downloads/bm-s1-crops/194-fgdc-p2.png` · `194-fgdc-p3.png` | متحقق | writer |
@@ -232,4 +234,4 @@
 | 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
 | 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
 
-**الإجمالي: 227 صف** — متحقق: 131 · غير متحقق: 96
+**الإجمالي: 229 صف** — متحقق: 132 · غير متحقق: 97
