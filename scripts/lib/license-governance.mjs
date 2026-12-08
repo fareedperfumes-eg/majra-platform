@@ -7,7 +7,7 @@ import { readCsvObjects } from "./csv.mjs";
 
 // الملف الحاكم: نسخة مثبّتة جوه الريبو، وبصمتها هنا (المكان الوحيد اللي البناء بيقرا منه).
 export const GOV_FILE = "docs/license-governor-464.csv";
-export const GOV_SHA256 = "e583e011fe204729e44c8945cdb548ecc0c381bfbd773c5a7bc24faad1a2ece1";
+export const GOV_SHA256 = "fedb9866787cc58b1cf03114249bfa4d895ca0bef7cd19e69ede46532a2157ff";
 export const GOV_ROWS = 469;
 
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
