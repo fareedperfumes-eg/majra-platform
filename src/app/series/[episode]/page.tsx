@@ -236,8 +236,8 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <div className="border-b border-line bg-surface-2 px-4 py-3">
             <h2 className="font-display text-lg font-bold text-ink">قواعد الحلقة ومصادرها</h2>
             <p className="text-[11px] leading-6 text-muted">
-              الحلقة دي مبنية على قواعد وأبعاد وتصنيفات منقولة كما هي من المصدر، وكل صف جنبه صفحته المطبوعة.
-              أرقام الصفحات هي أرقام الصفحات المطبوعة في المرجع.
+              الحلقة دي مبنية على قواعد وأبعاد وتصنيفات منقولة من المصدر، وكل صف جنبه صفحته المطبوعة.
+              أرقام الصفحات هي أرقام الصفحات المطبوعة في المرجع. الصفوف اللي صياغتها مننا ومش نقل حرفي متعلّم عليها «صياغة تعليمية».
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -274,8 +274,9 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                       <td className="px-3 py-2 leading-7 text-ink">
                         {iso(r.rule)}
                         <span className="mt-1 block text-[10.5px] leading-5 text-muted">{iso(r.src)}</span>
+                        {r.phrasing === "own" && r.basis ? <span className="mt-1 block text-[10.5px] leading-5 text-muted">{iso(r.basis)}</span> : null}
                       </td>
-                      <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink">{code ? <>ص <span dir="ltr">{code}</span></> : "—"}</td>
+                      <td className="whitespace-nowrap px-3 py-2 font-mono text-[11px] text-ink">{r.phrasing === "own" ? <span>صياغة تعليمية</span> : code ? <>ص <span dir="ltr">{code}</span></> : "—"}</td>
                     </tr>
                   );
                 })}

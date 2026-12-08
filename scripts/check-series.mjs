@@ -32,6 +32,8 @@ const warn = (msg) => { warns.push(msg); };
    وصف الشاشة مستثنى: «كارت الحلقة الجاية: …» حقيقة عن الفيديو، مش التزام. */
 const PROMISE = /(الحلق[ةه]\s*(الجاية|القادمة)|الحلقات?\s*اللي\s*(بعدها|جاية)|بنكمّل|بنكمل)/;
 const shortClosers = [];
+/** قواعد صياغتها مننا (phrasing: own) — مش نقل، فمالهاش صفحة في مصدر. بتتعدّ وتتطبع بالاسم. */
+const ownPhrasing = [];
 
 const curriculum = (() => {
   const s = fs.readFileSync(path.join(ROOT, "public/legacy/data/curriculum.js"), "utf8");
@@ -437,6 +439,13 @@ for (const s of seasons) {
     ok(numbers.length > 0 || rules.length > 0, `${tag}: جدول الأرقام فاضي (ولا قواعد من المصدر)`);
     for (const r of rules) {
       ok(!!r.rule && !!r.src, `${tag}: صف قاعدة بلا نص أو مصدر`);
+      // «صياغة تعليمية»: القاعدة بصياغتنا، مش منقولة حرفيًا. مالهاش صفحة تُطبع،
+      // والمطلوب بدالها «basis» بيقول الوثيقة اللي الفكرة جاية منها. الصياغة مش فشل.
+      if (r.phrasing === "own") {
+        ownPhrasing.push(`${tag}: ${(r.rule || "").slice(0, 50)}`);
+        ok(!!r.basis, `${tag}: قاعدة بصياغة تعليمية (phrasing: own) بلا «basis» بيقول أساسها`);
+        continue;
+      }
       ok(/(الفصل|الباب|القسم|البند|الجدول|§|Section|Chapter|Table|Fig)/.test(r.src) && /(ص|PDF)\s*[\d\u0660-\u0669]/.test(r.src), `${tag}: قاعدة بلا صفحة في المرجع (${(r.rule || "").slice(0, 40)})`);
     }
     const known = new Set(numbers.flatMap((x) => digits(x.v)));
@@ -601,6 +610,10 @@ if (noCode.length) {
 if (shortClosers.length) {
   console.log(`\nℹ تعليقات إغلاق بين ٨ و١٢ كلمة (للمراجعة، مش فشل): ${shortClosers.length}`);
   for (const c of shortClosers) console.log(" -", c);
+}
+if (ownPhrasing.length) {
+  console.log(`\nℹ صياغة تعليمية: ${ownPhrasing.length} قاعدة بصياغتنا (phrasing: own) — منشورة ومعلَّمة، ومش نقل حرفي فمالهاش صفحة`);
+  for (const c of ownPhrasing) console.log(" -", c);
 }
 // ── شرط «وثيقة الصف هي وثيقة المادة»: سقف بالاسم، مش حيطة.
 // الشرط مركّب («الرقم في المانيفست» و«وثيقة الصف هي وثيقة المادة»)، والناحية الصح في الدين

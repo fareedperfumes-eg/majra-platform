@@ -205,7 +205,13 @@ const tsSeason = (s) => ({
     units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
     transcript: flatBlocks(ep.transcript),
     numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, type: x.type, src: x.src, printed: x.printed, external_source: x.external_source, unverified: !!(x.code && UNVERIFIED_CODES.has(String(Number(x.code)))), code: x.code, code_source: x.code_source, page: x.page, page_pdf: x.page_pdf, page_source: x.page_source, quote: x.quote, quote_lang: x.quote_lang, quote_page: x.quote_page, quote_hash: x.quote_hash, verified_at: x.verified_at, verified_by: x.verified_by })),
-    rules: (ep.rules ?? []).map((x) => ({ rule: x.rule, src: x.src })),
+    // phrasing/basis: قاعدة بصياغتنا (مش نقل) — لازم يعدّوا للمولّد وإلا الصفحة متعرفهمش
+    rules: (ep.rules ?? []).map((x) => ({
+      rule: x.rule,
+      src: x.src,
+      ...(x.phrasing ? { phrasing: x.phrasing } : {}),
+      ...(x.basis ? { basis: x.basis } : {}),
+    })),
     script: { scenes: (ep.script?.scenes ?? []).map((sc) => ({ n: sc.n, dur: sc.dur, vo: sc.vo, screen: sc.screen })) },
     quiz: (ep.quiz ?? []).map((q) => ({ q: q.q, options: q.options ?? [], a: q.a ?? 0, why: q.why ?? "" })),
   })),
@@ -236,7 +242,7 @@ export type EpisodeNumber = {
   verified_at?: string;
   verified_by?: string;
 };
-export type EpisodeRule = { rule: string; src: string };
+export type EpisodeRule = { rule: string; src: string; phrasing?: "own"; basis?: string };
 export type ScriptScene = { n: number; dur: number; vo: string; screen: string };
 export type EpisodeQuiz = { q: string; options: string[]; a: number; why: string };
 export type EpisodeUnit = { code: string; title: string; part: boolean };
