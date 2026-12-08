@@ -14,7 +14,7 @@ const H=fs.existsSync(htmlPath)?fs.readFileSync(htmlPath,'utf8'):null;
 const out=[]; const fail=m=>out.push({level:'FAIL',m}); const warn=m=>out.push({level:'WARN',m}); const ok=m=>out.push({level:'OK',m});
 
 // ---------- helpers ----------
-const {toLatin,digitsIn,norm,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers,near}=require('./numbers.js');
+const {toLatin,digitsIn,norm,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers,near,unitsIn,scalesFor}=require('./numbers.js');
 const {runNumberTests}=require('./qa-numbers.test.js');
 
 // ---------- 1) كل مشهد في الملف له مشهد على الشاشة ----------
@@ -37,6 +37,8 @@ else{
   ];
   function textsIn(block){
     const acc=[];
+    // نص التعليق نفسه جزء من الشاشة (البلوك بيبدأ بعد '{caption:' فمش بيتلقط بالريجيكس)
+    const ci=block.indexOf("',"); if(ci>0) acc.push(block.slice(0,ci));
     TEXTS.forEach(rx=>{ rx.lastIndex=0; let mm; while((mm=rx.exec(block))){ for(let k=1;k<mm.length;k++) if(mm[k]) acc.push(mm[k]); } });
     return acc;
   }
@@ -50,14 +52,15 @@ else{
     const vo=scenes[i]?scenes[i].vo:'';
     const {spoken,metres}=voNumbers(vo);
     METRES[i]=metres;
-    const nearM=n=>metres.some(v=>SCALES.some(k=>Math.abs(n-v*k)<=TOL*Math.max(Math.abs(v*k),1e-9)));
+    const SCN=scalesFor(vo,textsIn(b).join(' '));
+    const nearM=n=>metres.some(v=>SCN.some(k=>Math.abs(n-v*k)<=TOL*Math.max(Math.abs(v*k),1e-9)));
     if(!onScreen.size&&!spoken.size) return;
     // رقم مقرّب على الشاشة لرقم مقسوم في الصوت = نفس الحاجة (فرق ≤١٪)
-    const missing=[...onScreen].filter(n=>!spoken.has(n)&&!near(n,[...spoken])&&!nearM(n));
-    const extra=[...spoken].filter(n=>!onScreen.has(n)&&!near(n,[...onScreen]));
+    const missing=[...onScreen].filter(n=>!spoken.has(n)&&!near(n,[...spoken],SCN)&&!nearM(n));
+    const extra=[...spoken].filter(n=>!onScreen.has(n)&&!near(n,[...onScreen],SCN));
     // قاعدة الأرقام (قرار المالك): رقم على الشاشة مش منطوق = تحذير، رقم منطوق مش على الشاشة = فشل
     if(missing.length) warn(`مشهد ${i+1}: رقم على الشاشة مش منطوق → ${missing.map(norm).join(', ')}`);
-    const extraNotShown=extra.filter(n=>!EPI_SCREEN.has(n)&&!near(n,[...EPI_SCREEN])&&!shownAsWord(n));
+    const extraNotShown=extra.filter(n=>!EPI_SCREEN.has(n)&&!near(n,[...EPI_SCREEN],SCN)&&!shownAsWord(n));
     const extraElsewhere=extra.filter(n=>!extraNotShown.includes(n));
     if(extraElsewhere.length) warn(`مشهد ${i+1}: رقم منطوق مش على شاشة المشهد (معروض في مشهد تاني) → ${extraElsewhere.map(norm).join(', ')}`);
     if(extraNotShown.length) fail(`مشهد ${i+1}: رقم منطوق مش على الشاشة في أي مشهد → ${extraNotShown.map(norm).join(', ')}`);
@@ -86,22 +89,7 @@ else{
   if((metaLast===expected)&&(!badgeLit||badgeLit===expected)) ok(`الشارة = ${expected}`);
 
   // ---------- 3-ج) الوحدات: المكتوب على الشاشة لازم يطابق اللي بيتقال ----------
-  const UNITMAP=[
-    [/mg\s*\/\s*l|مليجرام لكل لتر|مليجرام\/لتر/i,'mg/l'],
-    [/m\s*\u00B3\s*\/\s*day|متر مكعب في اليوم/i,'m3/day'],
-    [/m\s*\u00B3|متر مكعب/i,'m3'],
-    [/m\s*\u00B2|متر مربع/i,'m2'],
-    [/km\s*\u00B2|كيلومتر مربع/i,'km2'],
-    [/mm\s*\/\s*year|ملليمتر في السنة|مم في السنة/i,'mm/year'],
-    [/mm\s*\/\s*day|ملليمتر في اليوم|مم في اليوم/i,'mm/day'],
-    [/\bmm\b|ملليمتر|\bمم\b/i,'mm'],
-    [/\bkm\b|كيلومتر/i,'km'],
-    [/\bcm\b|سنتيمتر/i,'cm'],
-    [/\/\s*year|في السنة/i,'/year'],
-    [/\/\s*day|في اليوم/i,'/day'],
-    [/\bm\b|\bمتر\b/i,'m']
-  ];
-  const unitsIn=t=>{const out=new Set();UNITMAP.forEach(([rx,c])=>{if(rx.test(t))out.add(c);});return out;};
+
   blocks.forEach((b,i)=>{
     const on=new Set(); textsIn(b).forEach(t=>unitsIn(t).forEach(u=>on.add(u)));
     const vo=scenes[i]?scenes[i].vo:'';
