@@ -18,6 +18,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const WATCH_DIRS = [path.join(ROOT, "public/data/encyclopedia")];
 const WATCH_FILES = [
+  path.join(ROOT, "public/data/cards-index.json"),
   path.join(ROOT, "src/data/encyclopedia-admin.json"),
   path.join(ROOT, "src/data/encyclopedia.ts"),
   path.join(ROOT, "src/data/encyclopedia-topics.ts"),
