@@ -164,23 +164,23 @@ const KNOWN_CORRECTIONS = (() => {
 // دي مش غلطة بطاقة ولا غلطة صف، دي حاجة الوثيقة نفسها. بتتعدّ في خانتها.
 const DUP_PRINTED = (() => {
   const f = path.join(ROOT, "docs/duplicate-printed-pages.csv");
-  if (!fs.existsSync(f)) return new Set();
+  if (!fs.existsSync(f)) return new Map();
   const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
   const h = parseCsvLine(t[0]).map((x) => x.trim());
-  const ic = h.indexOf("code"), ip = h.indexOf("printed_page");
-  const set = new Set();
-  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) set.add(`${code}|${pg}`); }
-  return set;
+  const ic = h.indexOf("code"), ip = h.indexOf("printed_page"), ik = h.indexOf("kind");
+  const map = new Map();
+  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) map.set(`${code}|${pg}`, (c[ik] || "").trim()); }
+  return map;
 })();
 const INDEX_PAGES = (() => {
   const f = path.join(ROOT, "docs/index-pages.csv");
-  if (!fs.existsSync(f)) return new Set();
+  if (!fs.existsSync(f)) return new Map();
   const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
   const h = parseCsvLine(t[0]).map((x) => x.trim());
-  const ic = h.indexOf("code"), ip = h.indexOf("printed_page");
-  const set = new Set();
-  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) set.add(`${code}|${pg}`); }
-  return set;
+  const ic = h.indexOf("code"), ip = h.indexOf("printed_page"), ik = h.indexOf("kind");
+  const map = new Map();
+  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) map.set(`${code}|${pg}`, (c[ik] || "").trim()); }
+  return map;
 })();
 const TEXT_FOUND_LATER = new Map(KNOWN_CORRECTIONS.filter((c) => c.field === "text_layer").map((c) => [c.code, `${c.old_value}→${c.new_value} · ${c.why}`]));
 const NO_TEXT = (() => {
@@ -299,7 +299,8 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         const hitR = prRows.filter((r) => r.pfPre === e.pre && e.n >= r.pfN && e.n <= r.ptN);
         const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
         if (hitR.length === 1) {
-          if (INDEX_PAGES.has(`${code}|${String(e.n)}`)) { st.citedIndex = (st.citedIndex || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
+          const ik = INDEX_PAGES.get(`${code}|${String(e.n)}`);
+          if (ik) { st.citedIndex = (st.citedIndex || 0) + 1; if (ik === "contents_start") st.citedIndexContents = (st.citedIndexContents || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
           if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++; st.byPrinted++; st.matchedCertain++;
           st.byRangeSrc["printed"] = (st.byRangeSrc["printed"] || 0) + 1;
           if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ${tok[1]} → داخل مدى مطبوع: صف ${hitR[0].ch || "?"} إزاحة ${hitR[0].off}`);
@@ -358,7 +359,8 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         const rv = romanToInt(rom[1]);
         if (rv) {
           // فوليو روماني: لو هو نفسه صفحة فهرس مسجّلة، دي استشهاد بفهرس مش استشهاد بمتن.
-          if (INDEX_PAGES.has(`${code}|${rom[1].toLowerCase()}`)) { st.citedIndex = (st.citedIndex || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
+          const ikr = INDEX_PAGES.get(`${code}|${rom[1].toLowerCase()}`);
+          if (ikr) { st.citedIndex = (st.citedIndex || 0) + 1; if (ikr === "contents_start") st.citedIndexContents = (st.citedIndexContents || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
           st.romanPage = (st.romanPage || 0) + 1; continue;
         }
       }
@@ -868,6 +870,19 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   const reconSum = recon.reduce((a, [, v]) => a + v, 0);
   const outsideDenom = st.cards - (reconSum - (st.paramVerified || 0));
   console.log(`تسوية الخانات: مجموعها ${reconSum} (منهم ${st.paramVerified || 0} خارج المقام: بلا صفحة) · بطاقات بكود وصفحة ${st.cards} · فرق ${outsideDenom}${outsideDenom === 0 ? " (الخانات بتجمع)" : " (بطاقات بره الخانات — لازم تفسير)"}`);
+  {
+    const rules = [
+      ["cited_index_page", st.citedIndex || 0],
+      ["contents_start", st.citedIndexContents || 0],
+      ["ambiguous_ref", st.ambiguousRef || 0],
+      ["duplicate_printed_page", st.dupPrinted || 0],
+      ["partial_document_measured", (st.partial || []).length],
+      ["parameter_verified_no_page", st.paramVerified || 0],
+      ["known_corrections", KNOWN_CORRECTIONS.length],
+      ["known_key_conflicts", 1],
+    ];
+    console.log(`حالة كل قاعدة (صفر = UNTESTED): ${rules.map(([k, v]) => `${k}=${v}${v === 0 ? " UNTESTED" : ""}`).join(" · ")}`);
+  }
   if (TEXT_FOUND_LATER.size) console.log(`  · وثائق كانت «بلا نص» واتلقت بعدين: ${[...TEXT_FOUND_LATER.entries()].map(([k, v]) => `${k} — ${v}`).join(" · ")}`);
   console.log(`توزيع ${st.cards} بطاقة بكود وصفحة: ${recon.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
   const reconInDenom = reconSum - (st.paramVerified || 0);
