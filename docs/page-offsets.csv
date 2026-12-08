@@ -1,5 +1,5 @@
-# الإزاحة = PDF − المطبوع، يعني المطبوع = PDF − الإزاحة. مثال: صف ٢٥٤ إزاحته +16، فـPDF 40 = ص 24.
-# **حدود الإزاحة بتتبع الصفحات المطوية، مش الأبواب.** الصفحة المطوية أو غير المرقّمة بتكسر الإزاحة في نص الفصل، فاكتب الحد بأرقام PDF (مثال: «حتى PDF 98» / «من PDF 101») مش باسم الباب. اتطبق على ٧٥ و٢٦٢ و٢٦٥.
+# الإزاحة = PDF − المطبوع، يعني المطبوع = PDF − الإزاحة. مثال: صف ٢٥٤ إزاحته +16، فـPDF 40 = ص 24.,,,,,,,,,,,,,
+# **حدود الإزاحة بتتبع الصفحات المطوية، مش الأبواب.** الصفحة المطوية أو غير المرقّمة بتكسر الإزاحة في نص الفصل، فاكتب الحد بأرقام PDF (مثال: «حتى PDF 98» / «من PDF 101») مش باسم الباب. اتطبق على ٧٥ و٢٦٢ و٢٦٥.,,,,,,,,,,,,,
 code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 ﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256
 108,108 FHWA HDS-6 — الجزء 1,1,PDF = المطبوع + 62,§1.2 ص1.4–1.7 (e1) · eye,غير متحقق,,writer,PDF = المطبوع + 62,,,,,
@@ -321,3 +321,4 @@ code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,lib
 79,79 HEC-20 — Stream Stability at Highway Structures,الباب 8,PDF = المطبوع + 228,الباب 8 · library,متحقق,,parent,PDF = المطبوع + 228,,كل باب بترقيمه الخاص — لا تُعمَّم إزاحة واحدة,,,
 79,79 HEC-20 — Stream Stability at Highway Structures,الباب 9,PDF = المطبوع + 244,الباب 9 · library,متحقق,,parent,PDF = المطبوع + 244,,كل باب بترقيمه الخاص — لا تُعمَّم إزاحة واحدة,,,
 79,79 HEC-20 — Stream Stability at Highway Structures,الباب 10,PDF = المطبوع + 260,الباب 10 · library,متحقق,,parent,PDF = المطبوع + 260,,كل باب بترقيمه الخاص — لا تُعمَّم إزاحة واحدة,,,
+277,277 FERC ch14 — Dam Safety Performance Monitoring Program,الباب 14,PDF = المطبوع + 3,PDF 4 = 14-1 · PDF 5 = 14-2 · PDF 10 = 14-7 · PDF 20 = 14-17,متحقق,,writer-measured,,,,FERC-Engineering-Guidelines-Ch14-Dam-Safety-Performance-Monitoring-Program-94ebf678.pdf,2871896,6f4ac573c811b544e18a0ef2b0868fac93f20978324df001d594f864461cd12a
