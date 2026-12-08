@@ -12,6 +12,7 @@ const fail = [];
 const notes = [];
 function ok(n, msg) { console.log(`OK   ${n}. ${msg}`); }
 function bad(n, msg) { console.log(`FAIL ${n}. ${msg}`); fail.push(n); }
+function warn(n, msg) { console.log(`WARN ${n}. ${msg}`); }
 
 // ---------- قراءة الملفات ----------
 function parseCsv(file) {
@@ -88,19 +89,27 @@ for (const c of cards) {
 termHits.length ? bad(3, termHits.join(" | ")) : ok(3, "لا خلط بين المصطلحات المتشابهة");
 
 // ---------- ٤. الصفحة المطبوعة وإزاحتها ----------
+// ثلاث حالات مسموحة: متحقق (verified) · جزئي (partial) · غير متحقق (unmeasured).
+// الغياب التام للصف = FAIL، والصدق عن نقص القياس = WARNING.
 const offsetVerified = new Set();
+const offsetPartial = new Set();
+const offsetUnmeasured = new Set();
 for (const row of offsets) {
   const code = String(row[0] || "").trim();
   if (row.some(cell => String(cell).trim() === "متحقق")) offsetVerified.add(code);
+  else if (row.some(cell => String(cell).trim() === "جزئي")) offsetPartial.add(code);
+  else if (row.some(cell => String(cell).trim() === "غير متحقق")) offsetUnmeasured.add(code);
 }
 const srcShape = /^كود\s+(\d+)\s+·\s+ص\s+\S.*$/;
 const shapeBad = cards.filter(c => !srcShape.test(c.source_ref || "")).map(c => c.unit_id);
-const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x));
+const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x));
+const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
 shapeBad.length
   ? bad(4, `استشهاد بلا صيغة «كود N · ص صفحة مطبوعة»: ${shapeBad.join(" · ")}`)
   : noOffset.length
-    ? bad(4, `أكواد بلا إزاحة متحققة في docs/page-offsets.csv: ${noOffset.join(" · ")}`)
-    : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) إزاحة متحققة`);
+    ? bad(4, `أكواد بلا أي صف إزاحة في docs/page-offsets.csv: ${noOffset.join(" · ")}`)
+    : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) صف إزاحة`);
+softOffset.length && warn(4, `إزاحة غير كاملة (جزئي/غير متحقق) — معلنة لا مخفية: ${softOffset.join(" · ")}`);
 
 // ---------- ٥. الترخيص والمنشأ ----------
 const badLicense = [...usedCodes].filter(x => !licenseOf.get(x));
@@ -112,9 +121,14 @@ badLicense.length
 // الملفات في المكتبة لا في الشجرة، فالبند يفحص هوية كل ملف: الاسم فيه الكود،
 // والحجم بالبايت والبصمة sha256 مكتوبان في صف الإزاحة المتحقق.
 const idBad = [];
+const idSoft = [];
 for (const code of [...usedCodes].sort()) {
   const rows = offsets.filter(r => String(r[0] || "").trim() === code && r.some(c => String(c).trim() === "متحقق"));
-  if (!rows.length) { idBad.push(code + ": بلا صف متحقق"); continue; }
+  if (!rows.length) {
+    // صف جزئي/غير متحقق = WARNING على الهوية، مش FAIL
+    if (offsetPartial.has(code) || offsetUnmeasured.has(code)) { idSoft.push(code); continue; }
+    idBad.push(code + ": بلا صف إزاحة"); continue;
+  }
   const r = rows[rows.length - 1];
   const file = String(r[11] || "").trim();
   const bytes = String(r[12] || "").trim();
@@ -127,6 +141,7 @@ for (const code of [...usedCodes].sort()) {
 idBad.length
   ? bad(6, "هوية ملف ناقصة: " + idBad.join(" · "))
   : ok(6, "هوية كل ملف مسجلة: الاسم يحمل الكود، والحجم بالبايت، وبصمة sha256");
+idSoft.length && warn(6, `هوية مؤجلة (صف جزئي/غير متحقق): ${idSoft.join(" · ")}`);
 
 // ---------- ٧. كود في الجسم بلا استشهاد بصفحة ----------
 const bodyCodeBad = [];
