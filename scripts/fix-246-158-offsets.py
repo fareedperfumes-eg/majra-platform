@@ -19,13 +19,22 @@ def AR(s):
     return re.sub("[٠-٩]", lambda d: str(ord(d.group()) - 0x0660), s or "")
 
 def norm_off(off):
-    """«PDF = ص + 6» ⇒ +6 · «PDF = المطبوع − 3» ⇒ -3 · غير كده ⇒ None"""
+    """إزاحة واحدة مكتوبة نصًّا ⇒ رقم بإشارة. لو الخلية فيها أكتر من إزاحة ⇒ None (مقطعية، مش شغلنا هنا)."""
     v = AR(off).strip()
-    m = re.match(r"^PDF\s*=\s*(?:ص|المطبوع)\s*([+\-−])\s*(\d+)\s*$", v)
-    if not m:
-        return None
-    sign = -1 if m.group(1) in "-−" else 1
-    return sign * int(m.group(2))
+    # «PDF = ص + 6» · «PDF = المطبوع − 50 (تعليق)» · «PDF = المطبوع (إزاحة صفر)»
+    m = re.match(r"^PDF\s*=\s*(?:ص|المطبوع)\s*([+\-−])\s*(\d+)\b", v)
+    if m and not re.search(r"·", v):
+        return (-1 if m.group(1) in "-−" else 1) * int(m.group(2))
+    if re.match(r"^PDF\s*=\s*المطبوع\s*\(?\s*إزاحة\s*(?:صفر|0)\b", v):
+        return 0
+    # «+16 ثابت، بس الغلاف…» · «+10 ثابت» · «+ 18»
+    m = re.match(r"^([+\-−])\s*(\d+)\s*(?:ثابت)?\s*(?:$|[،,])", v)
+    if m:
+        return (-1 if m.group(1) in "-−" else 1) * int(m.group(2))
+    # «صفر (رقم واحد مطبوع فقط على ص15)»
+    if re.match(r"^صفر\b", v):
+        return 0
+    return None
 
 with open(PATH, encoding="utf-8-sig", newline="") as f:
     rd = csv.DictReader(f)
@@ -33,7 +42,7 @@ with open(PATH, encoding="utf-8-sig", newline="") as f:
     rows = list(rd)
 
 converted = 0
-SKIP = {"284"}  # صفوف 284 كلها بنفس الإزاحة ومدى ملف كامل 1–1054 ⇒ التحويل بيفتح تداخل ٦٤ بطاقة. مش شغل هنا.
+SKIP = set()  # مفيش استثناء: كل إزاحة مقيسة مكتوبة نصًّا بتتحول
 for r in rows:
     if r["code"].strip() in SKIP:
         continue
@@ -137,6 +146,31 @@ if id158:
 drop = [r for r in rows if r["code"].strip() in {"78", "86"} and ".pdf" in r["chapter"]]
 rows = [r for r in rows if r not in drop]
 print("صفوف مش أبواب اتشالت: " + ", ".join(f'{r["code"]}:{r["chapter"][:28]}' for r in drop))
+
+
+# مدى الملف الكامل (1–1054) مش مدى باب. الصفوف اللي مداها الحقيقي مش معروف بتسيب مدى فاضي.
+cleared = 0
+for r in rows:
+    if r["code"].strip() == "284" and not r["range_from"].strip() and r["file_page_from"].strip() == "1" and r["file_page_to"].strip() == "1054":
+        r["file_page_from"] = ""; r["file_page_to"] = ""
+        note = r.get("note", "")
+        tag = "مدى الملف الكامل (1–1054) اتشال — ده طول الملف مش مدى باب، والمدى الصفي مش مقيس"
+        r["note"] = (note + " · " + tag) if note else tag
+        cleared += 1
+print("صفوف 284 بلا مدى صفي: " + str(cleared))
+
+
+# 255: صف تاني لنفس المقال بلا اسم باب، ومداه (1–10) أوسع من مدى الصف المسمّى (1–9) ⇒ تداخل ٩٥ بطاقة.
+# مدى صف بلا باب مش مدى باب: بيتشال زي حالة 284.
+cleared255 = 0
+for r in rows:
+    if r["code"].strip() == "255" and not r["chapter"].strip() and r["range_from"].strip():
+        r["range_from"] = ""; r["range_to"] = ""; r["range_kind"] = ""
+        note = r.get("note", "")
+        tag = "مدى اتشال — الصف بلا اسم باب، والصف المسمّى «المقال كامل» هو اللي بيحمل المدى (1–9)"
+        r["note"] = (note + " · " + tag) if note else tag
+        cleared255 += 1
+print("صفوف 255 بلا باب اتشال مداها: " + str(cleared255))
 
 with open(PATH, "w", encoding="utf-8-sig", newline="") as f:
     w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")

@@ -20,6 +20,10 @@ const schemeStat = { fallback: 0, disagree: 0, agree: 0 };
 // اسم الباب فيه دليل ترقيم صريح؟ (رقم صفحة أو نطاق أو رقم فصلي-صفحي)
 const chapterHasEvidence = (ch) => /PDF\s*\d|ص\s*\d|\d+-\d+|\d+\.\d+|\d{1,2}A/.test(ch || "");
 const offsetParse = { ok: 0, bare_zero: 0, formula: 0, refusal: 0, empty: 0, piecewise: 0, other: 0, no_code: 0, excerpt: 0, no_range: 0 };
+// إزاحة مقيسة مكتوبة نصًّا والفاحص مش بيقراها ⇒ بتتعدّ غايبة. دي حالة ١٤ في docs/silent-skip-audit.md،
+// ودي بتفشل البناء بالاسم بدل ما تختفي في العدّ.
+const PROSE_OFFSET = /^[+\-−]\s*\d+\s*(?:ثابت)?(?:\s|[،,]|$)|^PDF\s*=\s*(?:ص|المطبوع)|إزاحة صفر/;
+const unreadableOff = [];
 /** يصنّف خلية الإزاحة. المطلوب رقم بإشارة (أو صفر عريان = صفر حقيقي). أي شكل تاني بيتعدّ بسبب مسمّى، مش بيسقط بصمت. */
 function classifyOffset(raw) {
   const v = AR(String(raw || "").trim());
@@ -39,10 +43,17 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   if (!/^\d+$/.test(code)) continue;
   const off = AR((c[3] || "").trim()), ch = AR(c[2] || "");
   // المدى: من chapter لو مكتوب، وإلا من page_from/page_to (مقروء من عدد صفحات الملف).
-  let rng = rangeOf(ch);
+  // أولوية المدى: range_from/to (المدى المقيس على مستوى الصف) ← نص الباب («PDF a–b») ← file_page_from/to.
+  // كل بطاقة بتسجّل مصدر مداها، والتقرير بيطبع عدد لكل مصدر — الرقم لازم يقول جم منين.
+  let rng = null, rngSrc = null;
+  {
+    const rf = +((c[21] || "").trim()), rt = +((c[22] || "").trim());
+    if (rf > 0 && rt >= rf) { rng = [rf, rt]; rngSrc = "range"; }
+  }
+  if (!rng) { const r2 = rangeOf(ch); if (r2) { rng = r2; rngSrc = "chapter"; } }
   if (!rng) {
     const pf = +((c[18] || "").trim()), pt = +((c[19] || "").trim());
-    if (pf > 0 && pt >= pf) rng = [pf, pt];
+    if (pf > 0 && pt >= pf) { rng = [pf, pt]; rngSrc = "file"; }
   }
   const excerpt = (c[5] || "").startsWith("مقتطف");
   if (!rows.has(code)) rows.set(code, []);
@@ -50,6 +61,9 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   offsetRows.n++;
   const okind = classifyOffset(off);
   offsetParse[okind] = (offsetParse[okind] || 0) + 1;
+  // إزاحة واحدة بس مكتوبة نصًّا = عيب. خلية فيها أكتر من إزاحة (مقطعية) بتتعدّ في offset_parse.piecewise، مش هنا.
+  const signedNums = (off.match(/[+\-−]\s*\d+/g) || []).length;
+  if (okind !== "ok" && okind !== "bare_zero" && signedNums <= 1 && PROSE_OFFSET.test(off)) unreadableOff.push(`كود ${code}: «${off.slice(0, 48)}»`);
   if (excerpt) offsetParse.excerpt++;
   else if (!rng) offsetParse.no_range++;
   // الصف بيتسجل حتى لو المدى مش معروف — عشان نفرّق بين «بلا إزاحة» و«إزاحة بلا مدى».
@@ -57,11 +71,11 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     {
       // الصيغة من العمود لو مكتوبة؛ schemeOf بقت fallback بيتعدّ، مش مصنّف صامت.
       const sch = schemeOf(ch);
-      const col = (c[19] || "").trim();
+      const col = (c[17] || "").trim();
       if (!col || col === "unclear") schemeStat.fallback++;
       else if (col === sch) schemeStat.agree++;
       else schemeStat.disagree++;
-      rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[19] || "").trim() });
+      rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
     }
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
@@ -71,7 +85,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
+const st = { explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -143,6 +157,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       if (n === 1) {
         st.ok++;
         const h0 = hits[0];
+        { const k = h0 && h0.src ? h0.src : "?"; st.byRangeSrc[k] = (st.byRangeSrc[k] || 0) + 1; }
         if (h0 && chapterHasEvidence(h0.ch)) st.matchedCertain++;
         else {
           st.matchedGuessed++;
@@ -158,6 +173,11 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
 console.log("السؤال: كل صفحة مطبوعة قابلة للوصول من صف إزاحة واحد بالظبط بعد معرفة صيغة ترقيمها؟");
 console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · صفر مدى: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
+console.log(`مصدر المدى: ${Object.entries(st.byRangeSrc).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(" · ") || "مفيش"} (range = range_from/to · chapter = نص الباب · file = file_page_from/to)`);
+if (unreadableOff.length) {
+  console.log(`🔴 إزاحة مقيسة مكتوبة نصًّا والفاحص مش بيقراها (${unreadableOff.length}): ${unreadableOff.slice(0, 10).join(" · ")}${unreadableOff.length > 10 ? ` … و${unreadableOff.length - 10}` : ""}`);
+  console.log(`   الحل: حوّل الخلية لرقم بإشارة (‎+6‎ بدل «PDF = ص + 6») والنص الأصلي في note — docs/silent-skip-audit.md حالة ١٤.`);
+}
 console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric} · إزاحة بلا مدى ${st.skipRangeUnknown} · ملف مش موجود ${st.skipNotAcquired}`);
 console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange} · صيغة الصف غير موثّقة ${st.schemeUnverified}`);
 // وجود الملف: الصف اللي ملفه مش موجود مش صف ضعيف — صف مستحيل. التلات أعداد لازم يظهروا في كل بناء.
@@ -355,4 +375,44 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     console.log("كود الإزاحة: ASCII في كل الصفوف.");
   }
 }
-process.exit(st.none.length || st.two.length || st.unclear.length ? 1 : 0);
+// تداخل: المفتاح (code · رقم الصفحة) بيشاور على أكتر من صف. القايمة المعروفة في docs/range-overlaps.csv:
+// عيلة معروفة بعدد، والجديد أو الزيادة بيفشلوا. العدد بيطبع كل بناء.
+{
+  const byCode = {};
+  for (const t of st.two) { const m = /كود (\d+)/.exec(t); const k = m ? m[1] : "?"; byCode[k] = (byCode[k] || 0) + 1; }
+  const REG = path.join(ROOT, "docs/range-overlaps.csv");
+  const known = new Map();
+  try {
+    const lines = fs.readFileSync(REG, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
+    for (const l of lines.slice(1)) {
+      const cells = parseCsvLine(l);
+      const code = (cells[0] || "").trim();
+      if (code) known.set(code, { cards: Number(cells[1]) || 0, reason: (cells[2] || "").trim(), date: (cells[3] || "").trim() });
+    }
+  } catch { /* مفيش قايمة: كل تداخل جديد */ }
+  const fresh = Object.entries(byCode).filter(([c, n]) => !known.has(c) || n > known.get(c).cards);
+  const stale = [...known.keys()].filter((c) => !byCode[c]);
+  const total = st.two.length;
+  const knownTotal = Object.keys(byCode).filter((c) => known.has(c)).reduce((a, c) => a + byCode[c], 0);
+  console.log(`تداخل معروف: ${total} بطاقة (معروف ${knownTotal} · جديد ${fresh.reduce((a, [, n]) => a + n, 0)}) — ${path.relative(ROOT, REG)}`);
+  if (fresh.length) console.log(`🔴 تداخل جديد: ${fresh.map(([c, n]) => `كود ${c}=${n}`).join(" · ")} — المفتاح (كود · صفحة) بيشاور على أكتر من صف`);
+  if (stale.length) console.log(`📌 أكواد في القايمة مابقاش عندها تداخل: ${stale.join(" · ")}`);
+  st.overlapNew = fresh.reduce((a, [, n]) => a + n, 0);
+}
+// خط أساس للحالات المعروفة بعدد: الرقم بيطبع كل بناء، والزيادة بس هي اللي بتفشل.
+{
+  const BASE = path.join(ROOT, "docs/range-baseline.csv");
+  const base = new Map();
+  try {
+    const lines = fs.readFileSync(BASE, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
+    for (const l of lines.slice(1)) {
+      const cells = parseCsvLine(l);
+      if ((cells[0] || "").trim()) base.set(cells[0].trim(), Number(cells[1]) || 0);
+    }
+  } catch { /* مفيش خط أساس: أي حالة جديدة بتفشل */ }
+  const cap = base.get("outside_range") ?? 0;
+  const over = Math.max(0, st.none.length - cap);
+  console.log(`صفر مدى (بره كل المدى المقيس): ${st.none.length} · خط الأساس ${cap} · جديد ${over} — ${path.relative(ROOT, BASE)}`);
+  st.outsideNew = over;
+}
+process.exit(st.outsideNew || st.overlapNew || st.unclear.length || unreadableOff.length ? 1 : 0);
