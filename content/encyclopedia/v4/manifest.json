@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 12,
- "card_count": 1670,
+ "card_count": 842,
  "figures_dir": "figures/",
  "chapter_numbering": {
   "mode": "position-derived",
@@ -82,7 +82,7 @@
    "file": "ch04/cards.json",
    "title_ar": "مشروع تصميم محطة تناضح عكسي تعليمي كامل",
    "title_en": "A Complete Educational SWRO Design Project",
-   "count": 104
+   "count": 37
   },
   {
    "order": 5,
@@ -90,7 +90,7 @@
    "file": "ch05/cards.json",
    "title_ar": "أحدث الابتكارات وتقنيات المستقبل",
    "title_en": "Recent Innovations and Future Technologies",
-   "count": 64
+   "count": 33
   },
   {
    "order": 6,
@@ -98,7 +98,7 @@
    "file": "ch06/cards.json",
    "title_ar": "التطوير المهني للمهندس",
    "title_en": "Professional Development for the Engineer",
-   "count": 65
+   "count": 49
   },
   {
    "order": 7,
@@ -106,7 +106,7 @@
    "file": "ch07/cards.json",
    "title_ar": "التحضير للمقابلات الفنية",
    "title_en": "Technical Interview Preparation",
-   "count": 187
+   "count": 64
   },
   {
    "order": 8,
@@ -114,7 +114,7 @@
    "file": "ch08/cards.json",
    "title_ar": "القاموس الهندسي الشامل عربي-إنجليزي",
    "title_en": "Comprehensive Bilingual Engineering Glossary",
-   "count": 600
+   "count": 9
   },
   {
    "order": 9,
