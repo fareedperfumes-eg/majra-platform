@@ -354,7 +354,14 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       else if (partTok) { scheme = "section_page"; key = partTok[1]; page = pEnd = +partTok[2]; }
       else if (lett) { scheme = "appendix_page"; key = lett[1].toUpperCase(); page = pEnd = +lett[2]; }
       else if (dot) { scheme = "section_page"; key = dot[1]; page = pEnd = +dot[2]; }
-      else if (rom) { const rv = romanToInt(rom[1]); if (rv) { st.romanPage = (st.romanPage || 0) + 1; continue; } }
+      else if (rom) {
+        const rv = romanToInt(rom[1]);
+        if (rv) {
+          // فوليو روماني: لو هو نفسه صفحة فهرس مسجّلة، دي استشهاد بفهرس مش استشهاد بمتن.
+          if (INDEX_PAGES.has(`${code}|${rom[1].toLowerCase()}`)) { st.citedIndex = (st.citedIndex || 0) + 1; (st.citedIndexByCode = st.citedIndexByCode || {})[code] = (st.citedIndexByCode[code] || 0) + 1; continue; }
+          st.romanPage = (st.romanPage || 0) + 1; continue;
+        }
+      }
       else if (chapPage) { scheme = "section_page"; key = chapPage.key; page = pEnd = chapPage.page; }
       else if (rng && hasSectionRows) { scheme = "section_page"; key = rng[1]; page = pEnd = +rng[2]; }
       else if (rng) { scheme = "book_page"; page = +rng[1]; pEnd = +rng[2]; }
