@@ -2,7 +2,7 @@
 // بيعترض fillText في كل مشهد ويتأكد: (أ) كل مقطع لاتيني جوه عزل واحد LRI..PDI كامل،
 // (ب) في صفوف المعادلة الترتيب من اليمين: تسمية ثم علامة ثم رقم (x نازل)،
 // (ج) مفيش عزل متداخل أو مفتوح من غير قفل.
-const puppeteer=require('/tmp/vid/node_modules/puppeteer-core');const fs=require('fs');
+const puppeteer=require('puppeteer-core');const fs=require('fs');
 (async()=>{const ep=process.argv[2]; const V=__dirname;
 const tl=JSON.parse(fs.readFileSync(`${V}/timelines/${ep}_timeline.json`,'utf8'));
 const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage']});
