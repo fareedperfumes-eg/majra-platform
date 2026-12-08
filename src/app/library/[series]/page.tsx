@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { canServeFile, referenceOf } from "@/lib/rights";
 import { notFound } from "next/navigation";
 import { volumes, VOLUME_STATUS_LABEL } from "@/data/volumes";
 import { readers } from "@/data/readers";
@@ -106,7 +107,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
           <p className="text-[13px] leading-8 text-ink">{TRACK_NOTE[track]}</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <span className="btn text-[12px] text-muted">عارض PDF قيد الإعداد</span>
-            {firstReadable.file ? (
+            {firstReadable && canServeFile(firstReadable) ? (
               <a href={`${BASE}/files/${firstReadable.file}`} className="btn text-[12px]" download>
                 تنزيل المجلد الأول (PDF)
               </a>
@@ -128,17 +129,22 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                   <p className="mt-1 text-[11px] text-muted">
                     مجلد {ar(v.n)} من {ar(v.of ?? items.length)} · {v.pages ? `${ar(v.pages)} صفحة` : "عدد الصفحات غير متاح"} ·{" "}
                     {VOLUME_STATUS_LABEL[v.status]}
-
+                    {v.file && !canServeFile(v)
+                      ? ` · مرجع فقط: ${referenceOf(v).author} · ${referenceOf(v).source}`
+                      : ""}
                   </p>
                 </div>
-                {readerId && !indexed.has(v.id) ? (
+                {v.file && !canServeFile(v) ? (
+                  <span className="chip text-muted" title="حقوق الملف مش بتسمح بإعادة النشر — بيتعرض المرجع بس">
+                    مرجع فقط
+                  </span>
+                ) : readerId && !indexed.has(v.id) ? (
                   <span className="chip text-muted" title="فهرس كلمات هذا المجلد لسه ما وصلش — الصفحات تُقرأ لكنها مش قابلة للبحث">
                     قيد الفهرسة
                   </span>
-                ) : null}
-                {readerId ? (
+                ) : readerId ? (
                   <span className="chip text-muted">عارض PDF قيد الإعداد</span>
-                ) : v.file ? (
+                ) : v.file && canServeFile(v) ? (
                   // المجلد المجمَّع مش قارئ: زرار التنزيل بس.
                   <a href={`${BASE}/files/${v.file}`} className="chip hover:text-accent" download>
                     تنزيل (PDF)
@@ -146,6 +152,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                 ) : (
                   <span className="chip text-muted">مش في المكتبة</span>
                 )}
+
               </div>
 
               {chs.length ? (

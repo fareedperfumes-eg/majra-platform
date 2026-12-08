@@ -3,11 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ar } from "@/lib/ar";
 import { readers, readerById } from "@/data/readers";
+import { canServeVolume } from "@/lib/rights";
 
 export function generateStaticParams() {
-  return readers.flatMap((r) =>
-    Array.from({ length: r.pages }, (_, i) => ({ id: r.id, n: String(i + 1) })),
-  );
+  return readers
+    .filter((r) => canServeVolume(r.volumeId))
+    .flatMap((r) => Array.from({ length: r.pages }, (_, i) => ({ id: r.id, n: String(i + 1) })));
 }
 
 export const metadata: Metadata = { title: "قارئ المجلدات" };
@@ -16,7 +17,7 @@ export default async function ReaderPage({ params }: { params: Promise<{ id: str
   const { id, n } = await params;
   const r = readerById(id);
   const page = Number(n);
-  if (!r || !Number.isInteger(page) || page < 1 || page > r.pages) notFound();
+  if (!r || !canServeVolume(r.volumeId) || !Number.isInteger(page) || page < 1 || page > r.pages) notFound();
   const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const chapter = r.chapters.find((c) => page >= c.from && page <= c.to);
 

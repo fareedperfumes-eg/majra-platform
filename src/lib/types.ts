@@ -42,6 +42,18 @@ export const EVIDENCE_LABEL: Record<EvidenceTier, string> = {
   assumption: "قيمة افتراضية",
 };
 
+/** قرار إعادة نشر الملف نفسه على المنصة — مش وصف الحقوق بالنثر.
+    own = عمل المكتبة · public-domain = ملك عام · licensed = مرخّص · forbidden = ممنوع · unknown = مش معروف */
+export type RedistributeStatus = "own" | "public-domain" | "licensed" | "forbidden" | "unknown";
+
+export const REDISTRIBUTE_LABEL: Record<RedistributeStatus, string> = {
+  own: "عمل المكتبة — إعادة النشر مسموحة",
+  "public-domain": "ملك عام — إعادة النشر مسموحة",
+  licensed: "مرخّص — إعادة النشر مسموحة",
+  forbidden: "ممنوع التخزين أو إعادة النشر",
+  unknown: "غير محدد — ممنوع التخزين لحد ما يتحدد",
+};
+
 export interface SourceRecord {
   /** SRC-0001 … the identifier every claim points at. */
   srcId: string;
@@ -54,6 +66,8 @@ export interface SourceRecord {
   location: string;
   access: AccessStatus;
   rights: string;
+  /** قرار إعادة النشر. غيابه = unknown = ممنوع. */
+  redistribute?: RedistributeStatus;
   tier: SourceTier;
   status: ContentStatus;
   note?: string;

@@ -14,6 +14,8 @@ export interface Volume {
   pages: number | null;
   status: VolumeStatus;
   track: string | null;
+  /** سجل الحقوق الوحيد: الملف ما بيتقدّمش غير لو السجل ده بيسمح. */
+  srcId: string | null;
   file: string | null;
   chapters: VolumeChapter[];
 }
@@ -29,6 +31,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "ports",
     file: "MAWRID_Vol1_Ports_Final.pdf",
+    srcId: "SRC-0017",
     chapters: [{ n: 1, ar: "مدخل إلى هندسة الموانئ والمنشآت", page: 9 }, { n: 2, ar: "تصنيف الموانئ والمنشآت المتخصصة", page: 16 }, { n: 3, ar: "مكونات الميناء والمناطق Fالوظيفية", page: 22 }, { n: 4, ar: "البضائع وأنظمة المناولة", page: 27 }, { n: 5, ar: "السفن وسفينة التصميم", page: 32 }, { n: 6, ar: "تخطيط الميناء الرئيسي والطلب", page: 37 }, { n: 7, ar: "المدخل والقناة والمناطق Fالملاحية في", page: 41 }, { n: 8, ar: "الأرصفة والساحات والسعة", page: 45 }, { n: 9, ar: "بدائل التخطيط وتقييمها ودراسات الجدوى", page: 50 }, { n: 10, ar: "البنية التحتية والمرافق", page: 55 }, { n: 11, ar: "الاعتبارات البيئية والتنظيمية", page: 59 }, { n: 12, ar: "دراسة حالة تخطيط ميناء مفاهيمي", page: 63 }],
   },
   {
@@ -41,6 +44,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "ports",
     file: "MAWRID_Vol2_Coastal_Final.pdf",
+    srcId: "SRC-0017",
     chapters: [],
   },
   {
@@ -53,6 +57,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "ports",
     file: "MAWRID_Vol3_Channels_Geotech_Fixed.pdf",
+    srcId: "SRC-0017",
     chapters: [],
   },
   {
@@ -65,6 +70,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "ports",
     file: "MAWRID_Vol4_Breakwaters_Final.pdf",
+    srcId: "SRC-0017",
     chapters: [],
   },
   {
@@ -77,6 +83,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "ports",
     file: "MAWRID_Vol5_Berths_Terminals_Fixed.pdf",
+    srcId: "SRC-0017",
     chapters: [],
   },
   {
@@ -89,6 +96,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "ports",
     file: "MAWRID_Vol6_Dredging_Construction_Final.pdf",
+    srcId: "SRC-0017",
     chapters: [],
   },
   {
@@ -101,6 +109,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "ports",
     file: "MAWRID_Vol7_Ops_Econ_Smart_Fixed.pdf",
+    srcId: "SRC-0017",
     chapters: [],
   },
   {
@@ -113,6 +122,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "ports",
     file: "MAWRID_Vol8_Cases_Toolkit_Fixed.pdf",
+    srcId: "SRC-0017",
     chapters: [{ n: 1, ar: "المشروعات المتكاملة لتطوير الموانئ ودراسات الجدوى", page: 5 }, { n: 2, ar: "تطوير مشروع الهندسة الساحلية والتصميم المفهومي", page: 8 }, { n: 3, ar: "التصميم الأولي والتفصيلي ومراجعة التصميم", page: 10 }, { n: 4, ar: "الحسابات والتقارير والرسومات والمواصفات وجداول الكميات", page: 12 }, { n: 5, ar: "بيانات الطريقة وخطط الفحص وضمان الجودة وسجل المخاطر", page: 15 }, { n: 6, ar: "التنسيق بين التخصصات ومسؤوليات الأطراف", page: 17 }, { n: 7, ar: "إدارة المشروع والتخطيط والجدولة والتحكم في التكلفة", page: 19 }, { n: 8, ar: "إدارة العقود والمطالبات والاجتماعات والمراسلات", page: 21 }, { n: 9, ar: "الأخلاقيات والتواصل وحل المشكلات والمقابلات والمسار الدولي", page: 23 }, { n: 10, ar: "الأدوات الرقمية والنمذجة والتحليل", page: 25 }, { n: 11, ar: "ثلاثة مئة سؤال مقابلة مهنية", page: 28 }, { n: 12, ar: "خمس مئة سؤال مراجعة وامتحان", page: 42 }, { n: 13, ar: "قوالب التقارير الفنية", page: 104 }, { n: 14, ar: "مسرد الاختصارات الدولية", page: 107 }, { n: 15, ar: "المراجع", page: 111 }, { n: 16, ar: "خريطة التعلم المهني", page: 113 }, { n: 17, ar: "فهرس الأشكال والجداول", page: 116 }],
   },
   {
@@ -125,6 +135,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "drinking-water",
     file: "WTE_V1_Water_Quality_Sources_AR.pdf",
+    srcId: "SRC-0018",
     chapters: [],
   },
   {
@@ -137,6 +148,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "drinking-water",
     file: "WTE_V2_Conventional_Treatment_AR.pdf",
+    srcId: "SRC-0018",
     chapters: [],
   },
   {
@@ -149,6 +161,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "drinking-water",
     file: "WTE_V3_Disinfection_Chemistry_AR.pdf",
+    srcId: "SRC-0018",
     chapters: [],
   },
   {
@@ -161,6 +174,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "drinking-water",
     file: "WTE_V4_Membranes_Groundwater_AR.pdf",
+    srcId: "SRC-0018",
     chapters: [],
   },
   {
@@ -173,6 +187,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "drinking-water",
     file: "WTE_V5_Pumping_Storage_Networks_AR.pdf",
+    srcId: "SRC-0018",
     chapters: [],
   },
   {
@@ -185,6 +200,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "drinking-water",
     file: "WTE_Vol6_v1r6_pipealign.pdf",
+    srcId: "SRC-0018",
     chapters: [],
   },
   {
@@ -197,6 +213,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "drinking-water",
     file: "WTE_Vol7_v1r4_pipealign.pdf",
+    srcId: "SRC-0018",
     chapters: [],
   },
   {
@@ -209,6 +226,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "drinking-water",
     file: "WTE_Master_All7Vols_v2r2.pdf",
+    srcId: "SRC-0018",
     chapters: [],
   },
   {
@@ -221,6 +239,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "floods",
     file: "Flood_Encyclopedia_Vol1.pdf",
+    srcId: "SRC-0019",
     chapters: [],
   },
   {
@@ -233,6 +252,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "floods",
     file: "Flood_Encyclopedia_Vol2.pdf",
+    srcId: "SRC-0019",
     chapters: [],
   },
   {
@@ -245,6 +265,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "floods",
     file: "Flood_Encyclopedia_Vol3.pdf",
+    srcId: "SRC-0019",
     chapters: [],
   },
   {
@@ -257,6 +278,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "floods",
     file: "Flood_Encyclopedia_Vol4.pdf",
+    srcId: "SRC-0019",
     chapters: [],
   },
   {
@@ -269,6 +291,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "floods",
     file: "Flood_Encyclopedia_Vol5.pdf",
+    srcId: "SRC-0019",
     chapters: [],
   },
   {
@@ -281,6 +304,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "groundwater",
     file: "GW_Enc_Vol1_Earth_Science_Hydrogeology.pdf",
+    srcId: "SRC-0020",
     chapters: [],
   },
   {
@@ -293,6 +317,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "groundwater",
     file: "GW_Enc_Vol2_Exploration_Geophysics.pdf",
+    srcId: "SRC-0020",
     chapters: [],
   },
   {
@@ -305,6 +330,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "groundwater",
     file: "GW_Enc_Vol3_Drilling_Design.pdf",
+    srcId: "SRC-0020",
     chapters: [],
   },
   {
@@ -317,6 +343,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "groundwater",
     file: "GW_Enc_Vol4_Well_Hydraulics.pdf",
+    srcId: "SRC-0020",
     chapters: [],
   },
   {
@@ -329,6 +356,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "groundwater",
     file: "GW_Enc_Vol5_Hydrochemistry_Quality.pdf",
+    srcId: "SRC-0020",
     chapters: [],
   },
   {
@@ -341,6 +369,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "desalination",
     file: "Desalination_Vol5_Operation_Economics.pdf",
+    srcId: "SRC-0021",
     chapters: [],
   },
   {
@@ -353,6 +382,7 @@ export const volumes: Volume[] = [
     status: "received",
     track: "desalination",
     file: "Desalination_Vol6_Renewable_Energy_Sustainability.pdf",
+    srcId: "SRC-0021",
     chapters: [],
   },
   {
@@ -365,6 +395,7 @@ export const volumes: Volume[] = [
     status: "offsite",
     track: "desalination",
     file: null,
+    srcId: null,
     chapters: [],
   },
   {
@@ -377,6 +408,7 @@ export const volumes: Volume[] = [
     status: "unavailable",
     track: null,
     file: null,
+    srcId: null,
     chapters: [],
   },
 ];

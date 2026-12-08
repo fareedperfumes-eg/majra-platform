@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { sources } from "@/data/sources";
+import { canServeFile, referenceOf } from "@/lib/rights";
 import { volumes, VOLUME_STATUS_LABEL } from "@/data/volumes";
 import { lessons } from "@/data/lessons";
 import { StatusBadge } from "@/components/ui/StatusBadge";
@@ -89,7 +90,7 @@ export default function LibraryPage() {
                       {v.pages ? ` · ${ar(v.pages)} صفحة` : " · عدد الصفحات غير متاح"}
                       {v.chapters.length ? ` · ${ar(v.chapters.length)} فصلًا مفهرسة من فهرسه المطبوع` : ""}
                     </p>
-                    {v.file ? (
+                    {v.file && canServeFile(v) ? (
                       <p className="mt-1 flex flex-wrap items-center gap-2">
                         <a
                           href={`${BASE}/files/${v.file}`}
@@ -106,6 +107,11 @@ export default function LibraryPage() {
                         <span className="font-mono text-[10px] text-muted" dir="ltr">
                           {v.file}
                         </span>
+                      </p>
+                    ) : v.file ? (
+                      <p className="mt-1 text-[11px] leading-6 text-muted">
+                        مرجع فقط — حقوق الملف مش بتسمح بإعادة النشر. المرجع: {referenceOf(v).author} ·{" "}
+                        {referenceOf(v).source}
                       </p>
                     ) : (
                       <p className="mt-1 text-[11px] text-muted">الملف مش على المنصة</p>

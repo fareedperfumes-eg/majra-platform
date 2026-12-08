@@ -3,9 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ar } from "@/lib/ar";
 import { readers, readerById } from "@/data/readers";
+import { canServeVolume } from "@/lib/rights";
 
 export function generateStaticParams() {
-  return readers.map((r) => ({ id: r.id }));
+  return readers.filter((r) => canServeVolume(r.volumeId)).map((r) => ({ id: r.id }));
 }
 
 export const metadata: Metadata = {
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 export default async function ReaderLanding({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const r = readerById(id);
-  if (!r) notFound();
+  if (!r || !canServeVolume(r.volumeId)) notFound();
   const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
   return (
