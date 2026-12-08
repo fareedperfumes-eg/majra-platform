@@ -142,43 +142,43 @@
   "rules": [
     {
       "rule": "جهد الرص القياسي: 12 مرة بأسطوانة مزدوجة 20 طن على طبقات سائبة من 8 إلى 9 بوصة (طبقة مرصوصة 6 بوصة).",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٢ ميكانيكا رص التربة — ص642"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٢ ميكانيكا رص التربة — ص642"
     },
     {
       "rule": "رقابة الجودة بتتحسب إحصائيًا: توزيع التكرار، المتوسط، الانحراف المعياري، ونسبة الاختبارات برّه الحدود.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٩ معايير الرقابة — ص654"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٩ معايير الرقابة — ص654"
     },
     {
       "rule": "التربة المتماسكة، زلط من صفر إلى 25%: حد أدنى مقبول 95% ومرغوب 98% من أقصى كثافة معملية.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657"
     },
     {
       "rule": "زلط من 26 إلى 50%: حد أدنى 92.5% ومرغوب 95%. وأكبر من 50%: حد أدنى 90% ومرغوب 93%.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657"
     },
     {
       "rule": "حدود الرطوبة من 2% تحت المثلى إلى 2% فوقها.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657"
     },
     {
       "rule": "الاختبارات تحت الحد الأدنى معناها إعادة رص لكل المساحة اللي بتمثلها.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٩ معايير الرقابة — ص654"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٩ معايير الرقابة — ص654"
     },
     {
       "rule": "التربة غير المتماسكة بالكثافة النسبية: رمل ناعم 75/90، متوسط 70/85، خشن وزلط 65/80، وتترص مبلولة جدًا.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657"
     },
     {
       "rule": "الأرقام دي من 44 تربة متماسكة و18 غير متماسكة، ومش مضمونة لو تغيّرت المعدات أو قلّ جهد الرص.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٩ معايير الرقابة — ص654"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٩ معايير الرقابة — ص654"
     },
     {
       "rule": "تقرير يومي لكل وردية، وكل اختبار ليه كود بالتاريخ والوردية والرقم والغرض.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٨ السجلات والتقارير — ص654"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٨ السجلات والتقارير — ص654"
     },
     {
       "rule": "الردم المتنوع بيتفحص بصريًا بلا اختبارات، بشرط سمك الطبقة المحدد وعدم تقسيم الطريق على الردم.",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٧ الردم المتنوع — ص654"
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٧ الردم المتنوع — ص654"
     },
     {
       "rule": "الفحص الخاص بعد أي حدث غير عادي: زلزال، رياح شديدة مستمرة، أو انخفاض نادر في منسوب الخزان.",
@@ -193,145 +193,253 @@
     {
       "v": "20",
       "what": "وزن أسطوانة الرص المزدوجة في الجهد القياسي (طن)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٢ ميكانيكا رص التربة — ص642",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p642-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٢ ميكانيكا رص التربة — ص642",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 642,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "12",
       "what": "عدد مرات المرور في الجهد القياسي",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٢ ميكانيكا رص التربة — ص642",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p642-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٢ ميكانيكا رص التربة — ص642",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 642,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "8-9",
       "what": "سمك الطبقة السائبة (بوصة)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٢ ميكانيكا رص التربة — ص642",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p642-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٢ ميكانيكا رص التربة — ص642",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 642,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "6",
       "what": "سمك الطبقة المرصوصة (بوصة)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٢ ميكانيكا رص التربة — ص642",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p642-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٢ ميكانيكا رص التربة — ص642",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 642,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "44",
       "what": "عدد الترب المتماسكة اللي اتبنت عليها حدود الرقابة",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٩ معايير الرقابة — ص654",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p654-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٩ معايير الرقابة — ص654",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 654,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "18",
       "what": "عدد الترب غير المتماسكة اللي اتبنت عليها حدود الرقابة",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — هـ-٩ معايير الرقابة — ص654",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p654-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — البند هـ-٩ معايير الرقابة — ص654",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 654,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "95",
       "what": "الحد الأدنى المقبول للكثافة الجافة، تربة متماسكة زلطها من صفر إلى 25% (%)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p657-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 657,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "98",
       "what": "المتوسط المرغوب للكثافة الجافة لنفس التربة (%)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p657-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 657,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "92.5",
       "what": "الحد الأدنى المقبول للكثافة الجافة، زلط من 26 إلى 50% (%)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p657-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 657,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "90",
       "what": "الحد الأدنى المقبول للكثافة الجافة، زلط أكبر من 50% (%)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p657-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 657,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "من -2 إلى +2",
       "what": "حدود الرطوبة حول الرطوبة المثلى (% من الكتلة الجافة)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p657-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 657,
-      "page_source": "prose"
+      "page_source": "prose",
+      "code_source": "registry"
     },
     {
       "v": "75",
       "what": "الحد الأدنى للكثافة النسبية للرمل الناعم (%)",
-      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — جدول هـ-١ — ص657",
-      "crop": "/downloads/page-crops/hs-s1/DSOD-p657-full.png",
-      "crop_kind": "page",
+      "src": "USBR — Design of Small Dams 1973 — الملحق هـ — الجدول هـ-١ — ص657",
       "source_id": "SRC/USBR-DSOD-1973",
       "type": "source",
-      "code": null,
+      "code": "74",
       "page": 657,
+      "page_source": "prose",
+      "code_source": "registry"
+    },
+    {
+      "v": "4",
+      "what": "منخل رقم ٤ — الحد الفاصل اللي نسبة الزلط بتتحسب عليه (النسبة المارة منه)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "25",
+      "what": "الحد الأعلى لنسبة الزلط في النطاق الأول (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "26",
+      "what": "الحد الأدنى لنسبة الزلط في النطاق الثاني (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "50",
+      "what": "الحد الأعلى لنسبة الزلط في النطاق الثاني (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "100",
+      "what": "الحد الأعلى لنسبة الزلط في الرمل الخشن والزلط (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "70",
+      "what": "الحد الأدنى للكثافة النسبية للرمل المتوسط (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "85",
+      "what": "المتوسط المرغوب للكثافة النسبية للرمل المتوسط (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "65",
+      "what": "الحد الأدنى للكثافة النسبية للرمل الخشن والزلط (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "80",
+      "what": "المتوسط المرغوب للكثافة النسبية للرمل الخشن والزلط (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
+      "page_source": "prose"
+    },
+    {
+      "v": "93",
+      "what": "المتوسط المرغوب للكثافة الجافة لتربة متماسكة زلطها أكبر من 50% (%)",
+      "src": "USBR Design of Small Dams 1973 — الملحق هـ «Control of Compacted Embankments» — الجدول هـ-١ معايير ضبط ردميات السدود — ص657",
+      "source_id": "SRC/USBR-DSOD-1973",
+      "type": "source",
+      "code": "74",
+      "code_source": "registry",
+      "page": 657,
+      "page_pdf": 701,
       "page_source": "prose"
     }
   ],
@@ -339,79 +447,79 @@
     "scenes": [
       {
         "n": 1,
-        "dur": 50,
+        "dur": 56,
         "vo": "التصميم بيخلص بورقة، والتنفيذ بيبدأ بورقة تانية بالأرقام.",
         "screen": "ورقة تصميم وورقة تنفيذ."
       },
       {
         "n": 2,
-        "dur": 50,
+        "dur": 56,
         "vo": "جهد الرص القياسي: 12 مرة بأسطوانة 20 طن على طبقات 8 لـ9 بوصة.",
         "screen": "أسطوانة على طبقة."
       },
       {
         "n": 3,
-        "dur": 50,
+        "dur": 56,
         "vo": "والطبقة المرصوصة 6 بوصة.",
-        "screen": "8-9 سائبة / 6 مرصوصة."
+        "screen": "من 8 إلى 9 سائبة / 6 مرصوصة."
       },
       {
         "n": 4,
-        "dur": 50,
+        "dur": 56,
         "vo": "والرقابة إحصائية: توزيع، متوسط، انحراف معياري.",
         "screen": "منحنى توزيع."
       },
       {
         "n": 5,
-        "dur": 50,
+        "dur": 56,
         "vo": "تربة متماسكة بزلط من صفر لـ25%: حد أدنى 95%، مرغوب 98%.",
         "screen": "95 / 98."
       },
       {
         "n": 6,
-        "dur": 50,
+        "dur": 55,
         "vo": "من 26 لـ50%: 92.5% حد أدنى. أكبر من 50%: 90%.",
         "screen": "92.5 / 90."
       },
       {
         "n": 7,
-        "dur": 50,
+        "dur": 55,
         "vo": "والرطوبة من 2% تحت المثلى لـ2% فوقها.",
         "screen": "±2%."
       },
       {
         "n": 8,
-        "dur": 50,
+        "dur": 55,
         "vo": "والاختبار اللي تحت الحد الأدنى معناه إعادة رص للمساحة كلها.",
         "screen": "إعادة رص."
       },
       {
         "n": 9,
-        "dur": 50,
+        "dur": 55,
         "vo": "غير المتماسكة بالكثافة النسبية: 75 و90 للرمل الناعم.",
         "screen": "75 / 90."
       },
       {
         "n": 10,
-        "dur": 50,
+        "dur": 55,
         "vo": "والأرقام من 44 تربة متماسكة و18 غير متماسكة.",
         "screen": "44 و18."
       },
       {
         "n": 11,
-        "dur": 50,
+        "dur": 55,
         "vo": "وفي الموقع تقرير يومي لكل وردية، وكل اختبار ليه كود.",
         "screen": "نموذج تقرير يومي."
       },
       {
         "n": 12,
-        "dur": 50,
+        "dur": 55,
         "vo": "وبعد التنفيذ: تعليمات تشغيل مكتوبة، وفحص خاص بعد أي حدث غير عادي.",
         "screen": "SOP + فحص بعد الزلزال."
       },
       {
         "n": 13,
-        "dur": 50,
+        "dur": 55,
         "vo": "اللي الحلقة دي ما بتحلوش: مواصفات رص كاملة، وبرنامج اختبارات إحصائي، وخطة طوارئ.",
         "screen": "قايمة اللي ما اتحلش."
       }
@@ -432,23 +540,23 @@
     {
       "q": "سمك الطبقة المرصوصة في الجهد القياسي:",
       "options": [
-        "4 بوصة",
         "6 بوصة",
-        "8 بوصات",
-        "9 بوصات"
+        "8 بوصة",
+        "9 بوصة",
+        "12 بوصة"
       ],
-      "a": 1,
+      "a": 0,
       "why": "من هـ-٢ ص642."
     },
     {
       "q": "حدود الرطوبة المسموحة حول الرطوبة المثلى:",
       "options": [
-        "±1%",
-        "±2%",
-        "±3%",
-        "±5%"
+        "اتنين زيادة أو نقصان",
+        "زيادة بس من غير نقصان",
+        "نقصان بس من غير زيادة",
+        "مفيش أي حد خالص"
       ],
-      "a": 1,
+      "a": 0,
       "why": "من جدول هـ-١ ص657."
     },
     {
