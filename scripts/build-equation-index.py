@@ -15,6 +15,9 @@ import sys
 
 ROOT = os.getcwd()
 PDF_DIR = os.environ.get("PDF_DIR", "")
+# استثناءات مقصودة: كود -> السبب. أي ملف مش موجود ومش هنا = خطأ قاتل.
+EXCLUDED = {}
+
 MARKER = re.compile(r"\(\s*(?:\d+[.\-]\d+[a-z]?|[A-Z]\.\d+|\d{1,3})\s*\)")
 PAGELINE = re.compile(r"^\s*((?:I{1,3}|IV|V)\.\d+|\d{1,2}|[A-Z])[.\-](\d{1,3})\s*$")
 
@@ -41,13 +44,20 @@ def main():
         return 1
     files = manifest_files()
     pages_rows = []
+    missing = []
+    used_codes = []
     offsets = {}
     used = 0
     for code, name in sorted(files.items(), key=lambda kv: (len(kv[0]), kv[0])):
         pdf_path = os.path.join(PDF_DIR, name)
         if not os.path.exists(pdf_path):
+            if code in EXCLUDED:
+                print(f"مستثنى بقصد: {code} - {EXCLUDED[code]}")
+            else:
+                missing.append((code, pdf_path))
             continue
         used += 1
+        used_codes.append(code)
         texts = page_texts(pdf_path)
         votes = {}
         for i, text in enumerate(texts, start=1):
@@ -85,6 +95,16 @@ def main():
         for code in sorted(offsets, key=lambda c: (len(c), c)):
             w.writerows(offsets[code])
 
+    print(f"الوثائق المستخدمة ({used}): " + " · ".join(sorted(used_codes, key=lambda c: (len(c), c))))
+    outside = [c for c in files if c not in used_codes]
+    if outside:
+        print(f"خارج الفهرس ({len(outside)} كود من {len(files)}): " + " · ".join(
+            f"{c}({EXCLUDED.get(c, 'ملف مش موجود')})" for c in sorted(outside, key=lambda c: (len(c), c))[:20]))
+    if missing:
+        print(f"FAIL: {len(missing)} ملف مش موجود ومش مستثنى — الفهرسة ناقصة:")
+        for c, pth in missing[:20]:
+            print(f"  {c}: {pth}")
+        return 1
     print(f"RESULT: OK — {used} وثيقة · {len(pages_rows)} صفحة · {sum(len(v) for v in offsets.values())} إزاحة")
     return 0
 

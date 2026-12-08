@@ -27,11 +27,11 @@ const RULES = [
   { re: /^\d+\.\d+-\d+$/, scheme: "section_page" },
   { re: /^\d+[A-Za-z\u0621-\u064A]-\d+$/, scheme: "appendix_page" },
   { re: /^[A-Za-z][.-]?\d+$/, scheme: "letter_page" },
+  { re: /^(x{0,3})(ix|iv|v?i{0,3})$/i, scheme: "roman_page" },
 ];
 /** مش صفحة أصلاً: نص في خانة الصفحة. */
 const MALFORMED = [
   { re: /^PDF/i, reason: "page-token-not-a-page" },
-  { re: /^(xxiii|xxiv|xxv)$/i, reason: "page-token-not-a-page" },
   { re: /^ل(،|$)/, reason: "page-token-not-a-page" },
   { re: /^[)（(]/, reason: "page-token-not-a-page" },
 ];

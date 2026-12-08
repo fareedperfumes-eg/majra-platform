@@ -3,6 +3,8 @@ import Link from "next/link";
 import { iso } from "@/lib/bidi";
 import { tracks } from "@/data/tracks";
 import { lessons } from "@/data/lessons";
+import { contentStats } from "@/lib/content-stats";
+import { ar } from "@/lib/ar";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 
 export const metadata: Metadata = {
@@ -15,7 +17,11 @@ export default function LessonsPage() {
     <div className="space-y-8">
       <header>
         <p className="eyebrow">المسارات التعليمية</p>
-        <h1 className="section-title mt-1">ستة مسارات، وكل درس بيتبني بنفس القالب</h1>
+        <h1 className="section-title mt-1">{ar(String(contentStats.courses))} مسارات، وكل درس بيتبني بنفس القالب</h1>
+        <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
+          <strong>{ar(String(contentStats.lessonsPublished))} درس منشور</strong> من {ar(String(contentStats.lessonsTotal))}،
+          و{ar(String(contentStats.lessonsDraft))} لسه قيد التأليف — المنشور بيفتح، والباقي مكتوب عليه إنه لسه.
+        </p>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           الفهرس هنا حقيقي: اللي منشور بيفتح، واللي قيد التأليف مكتوب عليه كده ومش بيفتح صفحة فاضية.
           كل درس منشور بيتبني بنفس القالب: خمس تبويبات، وحدود مكتوبة، وسجل ادعاءات كل واحد جنبه رقم صفحته.
