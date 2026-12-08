@@ -13,18 +13,34 @@
  * بطاقة «فيها اتجاه» = body فيه كلمة من كلمات الاتجاه.
  * بطاقة «معاها مصدر» = quote مش فاضي.
  */
+import fs from "node:fs";
 import { execSync } from "node:child_process";
 
 const base = process.env.GATE_BASE_REF || "HEAD~1";
 const DIR = "content/encyclopedia";
 
-// كلمات الاتجاه اللي بتتقلب من غير ما الجملة تبان غلط.
-const DIRECTION_WORDS = [
-  "يزيد", "يقل", "زيادة", "نقصان", "يرتفع", "ينخفض", "ارتفاع", "انخفاض",
-  "أعلى", "أقل", "أكبر", "أصغر", "أطول", "أقصر", "أعمق", "أضحل",
-  "صاعد", "هابط", "تصاعدي", "تنازلي", "يتزايد", "يتناقص", "بالزيادة", "بالنقصان",
-  "طردي", "عكسي", "مباشر", "معاكس",
-];
+// القايمة في docs/direction-words.json — ملف واحد يقراه كل من بيعدّ الاتجاه.
+// لو القايمة في مكانين، رقمين لنفس السؤال بيطلعوا، ومحدش يثق في ولا واحد.
+const WORDS_PATH = "docs/direction-words.json";
+let words;
+try {
+  words = JSON.parse(fs.readFileSync(WORDS_PATH, "utf8"));
+} catch (e) {
+  console.log(`RESULT: NOT_MEASURED — مش قادر أقرا ${WORDS_PATH} (${e.message})`);
+  process.exit(0);
+}
+const POSITIVE = words.positive || [];
+const COMPARATIVE = words.comparative || [];
+const NEGATIVE = (words.negative || []).slice().sort((a, b) => b.length - a.length);
+if (!POSITIVE.length) {
+  console.log(`RESULT: NOT_MEASURED — ${WORDS_PATH} مفيهوش positive`);
+  process.exit(0);
+}
+const stripNegatives = (t) => {
+  let out = String(t || "");
+  for (const n of NEGATIVE) out = out.split(n).join(" ");
+  return out;
+};
 
 const git = (a) => execSync(`git ${a}`, { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
 let ok = true;
@@ -39,7 +55,7 @@ const changed = files.filter((f) => {
   try { git(`diff --quiet ${base} HEAD -- ${f}`); return false; } catch { return true; }
 });
 
-const hasDirection = (t) => DIRECTION_WORDS.some((w) => String(t || "").includes(w));
+const hasDirection = (t) => { const clean = stripNegatives(t); return POSITIVE.some((w) => clean.includes(w)); };
 let scanned = 0;
 const problems = [];
 for (const f of changed) {
@@ -55,7 +71,7 @@ for (const f of changed) {
 }
 // حجم الدين على الشجرة كلها: كام بطاقة فيها كلمة اتجاه، وكام منهم عندهم quote.
 // الرقمين مع بعض بيقولوا إن الدين مش بيزيد — والبوابة بتحكم على اللي بيتغير بس.
-let allCards = 0, allDirection = 0, allWithQuote = 0;
+let allCards = 0, allDirection = 0, allWithQuote = 0, allComparative = 0;
 for (const f of files) {
   let doc;
   try { doc = JSON.parse(git(`show HEAD:${f}`)); } catch { continue; }
@@ -64,10 +80,12 @@ for (const f of files) {
     allCards++;
     if (!hasDirection(c.body || c.title)) continue;
     allDirection++;
+    if (COMPARATIVE.some((w) => stripNegatives(c.body || c.title).includes(w))) allComparative++;
     if (String(c.quote || "").trim()) allWithQuote++;
   }
 }
-console.log(`الدين على الشجرة: ${allCards} بطاقة · ${allDirection} فيها كلمة اتجاه · ${allWithQuote} منهم عندهم quote · ${allDirection - allWithQuote} بلا quote`);
+console.log(`الدين على الشجرة: ${allCards} بطاقة · ${allDirection} فيها فعل اتجاه (${allWithQuote} عندهم quote · ${allDirection - allWithQuote} بلا quote)`);
+console.log(`ومقارنات بس (أعلى/أقل/… بلا فعل اتجاه): ${allComparative} بطاقة — بتتعدّ للعِلم، مش بتحكم · ${WORDS_PATH} v${words.version || "?"}`);
 for (const p of problems.slice(0, 15)) console.log(`✗ ${p}`);
 if (problems.length > 15) console.log(`… و${problems.length - 15} غيرهم`);
 console.log(`\nبطاقات اتفحصت: ${scanned} في ${changed.length} ملف اتغير`);
