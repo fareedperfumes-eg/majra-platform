@@ -89,6 +89,16 @@ const ok = (cond, msg) => (cond ? console.log("✓", msg) : (fails.push(msg), co
 const PAT = /التغطية:\s*([٠-٩]+)\s*من\s*([٠-٩]+)\s*وحدة\s*—\s*([٠-٩]+)٪/;
 // السطر التاني: «٤٧٠ وحدة هي خطة المنهج كاملة، والمنشور ١٠٢ حلقة في ١٠ سلاسل»
 const PAT2 = /([٠-٩]+) وحدة هي خطة المنهج كاملة، والمنشور ([٠-٩]+) حلقة في ([٠-٩]+) سلاسل/;
+// «الفحص لقى فرق» ≠ «الفحص مقدرش يقارن». التاني مش نتيجة، ده توقف.
+// المقارنة مع بناء أقدم من المصادر بتطلّع فرق وهمي، وبتعدّي غلط في اتجاه تاني، ومحدش بيفتحها.
+{
+  const newer = (a, b) => { try { return fs.statSync(a).mtimeMs > fs.statSync(b).mtimeMs; } catch { return false; } };
+  const stale = ["out/series/index.html", "out/curriculum/index.html"].filter((p) => newer("src/data/coverage.json", p));
+  if (stale.length) {
+    console.log(`STOP: ${stale.join(" · ")} أقدم من src/data/coverage.json — المقارنة مع بناء قديم مش نتيجة، دي توقف. شغّل الباني (npm run build) وبعدين أعد الفحص.`);
+    process.exit(2);
+  }
+}
 for (const page of ["out/series/index.html", "out/curriculum/index.html"]) {
   if (!fs.existsSync(path.join(ROOT, page))) {
     const msg = `${page} مش موجود — مفيش بناء، اتخطّت مقارنة الصفحة`;
