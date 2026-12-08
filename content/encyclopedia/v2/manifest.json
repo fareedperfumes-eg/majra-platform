@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 20,
- "card_count": 1172,
+ "card_count": 997,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -38,7 +38,7 @@
    "file": "ch01/cards.json",
    "title_ar": "لماذا GIS في هيدرولوجيا السيول",
    "title_en": "Why GIS in Flood Hydrology",
-   "count": 84
+   "count": 25
   },
   {
    "order": 2,
@@ -46,7 +46,7 @@
    "file": "ch02/cards.json",
    "title_ar": "نماذج الارتفاع الرقمي: المصادر والدقة",
    "title_en": "Digital Elevation Models: Sources and Accuracy",
-   "count": 89
+   "count": 22
   },
   {
    "order": 3,
@@ -62,7 +62,7 @@
    "file": "ch04/cards.json",
    "title_ar": "تحديد الحوض وشبكة التصريف",
    "title_en": "Catchment and Drainage Network Delineation",
-   "count": 79
+   "count": 30
   },
   {
    "order": 5,

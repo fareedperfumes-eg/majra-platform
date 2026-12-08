@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 12,
- "card_count": 1736,
+ "card_count": 1670,
  "figures_dir": "figures/",
  "chapter_numbering": {
   "mode": "position-derived",
@@ -58,7 +58,7 @@
    "file": "ch01/cards.json",
    "title_ar": "التحلية الحرارية: من الحرارة إلى ماء عذب",
    "title_en": "Thermal Desalination in Depth",
-   "count": 74
+   "count": 48
   },
   {
    "order": 2,
@@ -66,7 +66,7 @@
    "file": "ch02/cards.json",
    "title_ar": "إدارة المحلول الملحي والهندسة البيئية",
    "title_en": "Brine Management and Environmental Engineering",
-   "count": 73
+   "count": 33
   },
   {
    "order": 3,
