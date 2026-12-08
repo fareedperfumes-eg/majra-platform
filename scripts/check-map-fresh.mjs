@@ -1,0 +1,41 @@
+#!/usr/bin/env node
+// scripts/check-map-fresh.mjs — بوابة /map/: الأرقام على الصفحة = إعادة حساب من الملفات.
+// بتقارن حاجتين: src/data/map.json مع إعادة الحساب، والأرقام المطبوعة في out/map/index.html مع نفس الحساب.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { computeMap } from "./lib/map.mjs";
+import { notMeasured } from "./lib/gate.mjs";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const AR = "٠١٢٣٤٥٦٧٨٩";
+const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.indexOf(d))).replace(/[^\d]/g, ""));
+const now = computeMap(ROOT);
+const saved = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/map.json"), "utf8"));
+const fails = [];
+const ok = (c, m) => (c ? console.log("✓", m) : (fails.push(m), console.log("✗", m)));
+
+for (const k of Object.keys(now.totals)) ok(saved.totals[k] === now.totals[k], `map.json: ${k} = ${now.totals[k]}`);
+ok(saved.families.length === now.families.length, `map.json: عدد العائلات ${now.families.length}`);
+const savedUnits = saved.families.reduce((a, f) => a + f.units.length, 0);
+ok(savedUnits === now.totals.index_units + now.totals.not_indexed, `map.json: خلايا ${savedUnits} = ${now.totals.index_units} + ${now.totals.not_indexed}`);
+ok(savedUnits > 0, `map.json: الخلايا مقروءة (${savedUnits} > 0) — صفر خلية معناه إن القارئ مبصّش`);
+
+const page = path.join(ROOT, "out/map/index.html");
+if (!fs.existsSync(page)) {
+  notMeasured("check-map-fresh", "out/map/index.html مش موجود — مفيش بناء، مقارنة الصفحة اتخطّت", { count: 0 });
+} else {
+  // النص من غير وسوم: الرقم واللي جنبه في عنصرين مختلفين، فالمطابقة على HTML خام بتفشل دايمًا.
+  const html = fs.readFileSync(page, "utf8")
+    .replace(/<!-- -->/g, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ");
+  const keys = { families: "عائلة", index_units: "وحدة في خطة المنهج", written_units: "مغطّاة بحلقة كاملة", units_with_video: "وحدة عليها فيديو", cards: "بطاقة في الفهرس", live_links: "رابط حي" };
+  for (const [k, label] of Object.entries(keys)) {
+    const m = new RegExp(`([٠-٩]+)\\s*${label}`).exec(html);
+    if (!m) { fails.push(`out/map: رقم «${label}» مش موجود على الصفحة`); console.log("✗", `رقم «${label}» مش موجود`); continue; }
+    ok(toNum(m[1]) === now.totals[k], `out/map: ${label} المطبوع ${toNum(m[1])} = المحسوب ${now.totals[k]}`);
+  }
+}
+if (fails.length) { for (const f of fails) console.error(`✗ ${f}`); console.error(`\nفشل خريطة المنصة: ${fails.length}`); process.exit(1); }
+console.log(`\nRESULT: OK — خريطة المنصة مطابقة لإعادة الحساب (${now.totals.index_units} وحدة · ${now.totals.families} عائلة · ${now.totals.cards} بطاقة)`);

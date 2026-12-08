@@ -20,7 +20,7 @@ import { parseCsvLine } from "./lib/csv.mjs";
 
 const BASE = (process.env.DEPLOY_BASE || "https://fareedperfumes-eg.github.io/majra-platform").replace(/\/$/, "");
 // قايمة صفحات مفصولة بفواصل من البيئة — بتتقري بقارئ CSV الموحّد (ممنوع split(","))
-const PAGES = parseCsvLine(process.env.DEPLOY_PAGES || "/,/series/gw-s1-e4/,/curriculum/,/series/gw-s1-e1/")
+const PAGES = parseCsvLine(process.env.DEPLOY_PAGES || "/,/map/,/series/gw-s1-e4/,/curriculum/,/series/gw-s1-e1/")
   .map((s) => s.trim())
   .filter(Boolean);
 const TIMEOUT_MS = Number(process.env.DEPLOY_TIMEOUT_MS || 20000);
