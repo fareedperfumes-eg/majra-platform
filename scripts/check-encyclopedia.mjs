@@ -398,7 +398,10 @@ for (const c of cards) {
     const head = ref.split("·")[0];
     // حكم المالك: رقم الصفحة المؤهَّل يحمل الباب الفرعي جواه (36.2-1 = الجزء 36 الباب 2 ص 1)،
     // فهو استشهاد كامل بذاته. واسم الباب قبل أول · يكفي. مش لازم الاتنين مع بعض.
-    const qualifiedPage = /ص\s*\d+(?:\.\d+)?-\d+/.test(ref);
+    // الصفحة المؤهَّلة قد تكون عربية أو رومانية: ص 36.2-1 · ص I.2-25.
+    // والصفحة الرومانية المفردة (ص xxviii) صفحة صحيحة كاملة — المقدمات والقواميس ترقيمها روماني.
+    const qualifiedPage = /ص\s*(?:\d+(?:\.\d+)?|[IVXLCDMivxlcdm]+)-\d+/.test(ref)
+      || /ص\s*[IVXLCDMivxlcdm]+\b/.test(ref);
     // صيغة القوس: «كود 262 · ص 255 (الباب ١٠)» — الاسم لازم يطابق صفًا موجودًا لنفس الكود.
     const paren = /[(\u0028]\s*([^)\u0029]{2,40})\s*[)\u0029]/.exec(ref);
     const parenOK = !!paren && [...multiOffset.get(code)].some(chName => chName.includes(paren[1].trim()) || paren[1].trim().includes(chName));
@@ -538,7 +541,12 @@ for (const c of cards) {
   const noUrl = refText
     .replace(/https?:\/\/\S+/g, " ")
     .replace(/10\.\d{4,}\/\S+/g, " ")
-    .replace(/\b\d{4}-\d{3}[\dXx]\b/g, " ");
+    .replace(/\b\d{4}-\d{3}[\dXx]\b/g, " ")
+    // مراجع الصفحات والأقسام والملاحق مش مدى: ص I.2-25 · I.2-25 · §4.2 · Appendix B-3
+    .replace(/\b[IVXLC]+\.\d+-\d+\b/g, " ")
+    .replace(/ص\s*[IVXLC][\d.\-]*/g, " ")
+    .replace(/§\s*\S+/g, " ")
+    .replace(/\b(?:Appendix|App\.)\s*[A-Z]?[\d.\-]*/g, " ");
   const chainFree = noUrl.replace(/\d+(?:\.\d+)?(?:\s*[\/×÷*+\-−]\s*\d+(?:\.\d+)?)+/g, (m) => (/[\/×÷*+=]/.test(m) ? " " : m));
   // « - » بمسافة على الجنبين = طرح (m = 0.916 - 0.91)، مش مدى.
   const stripped = chainFree.replace(/\d\s+-\s+\d/g, " ")
