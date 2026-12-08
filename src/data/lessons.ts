@@ -1,4 +1,5 @@
 import type { Lesson } from "@/lib/types";
+import { imhoffPackageLesson } from "@/data/lesson-imhoff-package";
 import { septicTanksLesson } from "@/data/lesson-septic-tanks";
 import { moundSystemsLesson } from "@/data/lesson-mound-systems";
 import { waterlessFiltrationLesson } from "@/data/lesson-waterless-filtration";
@@ -42,6 +43,7 @@ import { tasteOdorLesson } from "@/data/lesson-taste-odor";
  * empty page.
  */
 export const lessons: Lesson[] = [
+  imhoffPackageLesson,
   septicTanksLesson,
   moundSystemsLesson,
   waterlessFiltrationLesson,
