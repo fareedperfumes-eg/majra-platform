@@ -12,7 +12,7 @@ import csv, re, sys, io
 
 CODE = '93'
 AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
-PAIR = re.compile(r'PDF\s*(\d+)\s*=\s*ص\s*([\d\u0660-\u0669]+)')
+PAIR = re.compile(r'PDF\s*(\d+)\s*=\s*ص\s*(?:[A-Za-z]?[\d\u0660-\u0669]+-)?([\d\u0660-\u0669]+)')
 PATH = 'docs/page-offsets.csv'
 
 
