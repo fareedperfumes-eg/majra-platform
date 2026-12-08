@@ -43,7 +43,8 @@ for (const s of fs.readdirSync(seriesDir)) {
       if (st === "missing_work") partMissingWork.add(code);
       if (st === "declared_boundary") partDeclaredBoundary.add(code);
       else if (st === "source_not_held") partSourceNotHeld.add(code);
-      else if (isPart || st === "missing_work") partial.add(code);
+      // part: true وصف الملف المصدر (جزء من وثيقة أكبر)، مش وصف التغطية. التغطية بتتحدد من part_status.
+      else if (st === "missing_work") partial.add(code);
       else covered.add(code);
     }
   }
@@ -144,7 +145,7 @@ const out = {
   generated: "scripts/build-coverage.mjs",
 };
 fs.writeFileSync(path.join(ROOT, "src/data/coverage.json"), JSON.stringify(out, null, 1) + "\n");
-console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · حلقة مخصّصة: ${out.dedicated}/${out.total} (${percentDedicated}%) · المعيار الأوسع: ${out.wideCovered}/${out.total} (${out.percentWide}%) · ${partial.size} وحدة جزئي — منها ${partMissingWork.size} شغل ناقص مسجل · ${partDeclaredBoundary.size} حدودها معلنة · ${partSourceNotHeld.size} وحدة part_status=source_not_held (مصدرها مش عندنا — مجموعة تانية غير «فهرس الوحدات») · ${[...partial].filter((c) => !partMissingWork.has(c) && !partDeclaredBoundary.has(c) && !partSourceNotHeld.has(c)).length} ملف جزء (part: true) بلا سبب مسجل · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
+console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · حلقة مخصّصة: ${out.dedicated}/${out.total} (${percentDedicated}%) · المعيار الأوسع: ${out.wideCovered}/${out.total} (${out.percentWide}%) · ${partial.size} وحدة جزئي (شغل ناقص: ${partMissingWork.size} · حدودها معلنة: ${partDeclaredBoundary.size}) · ${partSourceNotHeld.size} وحدة مصدرها مش عندنا · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
 if (badPartStatus.length) {
   console.error(`FAIL: part_status بقيمة مش معروفة (${badPartStatus.length}): ${badPartStatus.slice(0, 8).join(" · ")} — القيم المسموحة: missing_work · declared_boundary · source_not_held`);
   process.exit(1);
