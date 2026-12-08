@@ -4,7 +4,7 @@
 <script src="../engine.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
-const META={series:'مَجْرَى · السواحل والموانئ من الدليل · co-s1',ep:'co-s1 · e1',
+const META={series:'مَجْرَى · الهندسة الساحلية · co-s1',ep:'co-s1 · e1',
  title:'خصائص البيئة الساحلية: الساحل هو اللي بيحدد المشكلة',en:'COASTAL ENVIRONMENT CHARACTERISTICS: THE COAST DECIDES WHICH PROBLEM YOU HAVE',
  src:'المصدر: USACE EM 1110-2-1100 (CEM) — Part I, Ch.2 «Coastal Diversity»',src2:'الفصل I-2 · §I-2-2 · جدول I-2-1 · ص 12',
  next:{label:'الحلقة الجاية',title:'الأمواج البحرية: موجة واحدة بتحكم كل حاجة بعدها'}};
@@ -110,6 +110,7 @@ function arw(x1,y1,x2,y2,color,w,head,a){
   ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
   arrow(ctx,x1,y1,x2,y2,color,w||5,head||16);ctx.restore();
 }
+if(typeof cir!=='function'){var cir=function(x,y,r,fill,a){ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();ctx.restore();};}
 const SCENES=[
  {caption:'أول سؤال: الساحل نفسه، مش المنشأة', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);

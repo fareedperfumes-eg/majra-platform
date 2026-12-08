@@ -4,7 +4,7 @@
 <script src="../engine.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
-const META={series:'مَجْرَى · السواحل والموانئ من الدليل · co-s1',ep:'co-s1 · e2',
+const META={series:'مَجْرَى · الهندسة الساحلية · co-s1',ep:'co-s1 · e2',
  title:'الأمواج البحرية: موجة واحدة بتحكم كل حاجة بعدها',en:'SEA WAVES: ONE WAVE DECIDES EVERYTHING DOWNSTREAM',
  src:'المصدر: USACE EM 1110-2-1100 (CEM) — Part II, Ch.1 «Water Wave Mechanics»',src2:'الفصل II-1 · §II-1-2 · II-1-3',
  next:{label:'الحلقة الجاية',title:'المد والجزر: منسوب الماء مش ثابت، ده مجموع مكوّنات'}};
@@ -110,6 +110,7 @@ function arw(x1,y1,x2,y2,color,w,head,a){
   ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
   arrow(ctx,x1,y1,x2,y2,color,w||5,head||16);ctx.restore();
 }
+if(typeof cir!=='function'){var cir=function(x,y,r,fill,a){ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();ctx.restore();};}
 const SCENES=[
  {caption:'قبل أي حساب: موجة إيه؟', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
@@ -148,11 +149,19 @@ lbl('ضحل',240,700,WH,26,a);
  {caption:'في الماء العميق: قانون واحد بسيط', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
-   row(1790,590,'مثال: الدور 10 ثواني',WH,seg(p,0.06,0.28),34);
-   row(1790,680,'الطول 156 متر',TQ,seg(p,0.11,0.34),36);
-   sub(1790,750,'1.56 هو g على 2π في النظام المتري',seg(p,0.17,0.39));
-   eqRow(390,'=','1.56 × T','السرعة',WH,seg(p,0.23,0.45));
-   eqRow(480,'=','1.56 × T²','الطول',WH,seg(p,0.28,0.50));
+   {const a=seg(p,0.06,0.28);
+line2(200,660,860,660,SOFT,3,a);
+line2(200,380,200,700,SOFT,3,a);
+line2(250,640,820,430,TQ,5,a);
+cir(820,430,9,GOLD,a);
+lbl('C = 1.56 T',520,540,GOLD,24,a);
+lbl('T',840,690,WH,20,a);
+   }
+   row(1790,590,'مثال: الدور 10 ثواني',WH,seg(p,0.11,0.34),34);
+   row(1790,680,'الطول 156 متر',TQ,seg(p,0.17,0.39),36);
+   sub(1790,750,'1.56 هو g على 2π في النظام المتري',seg(p,0.23,0.45));
+   eqRow(390,'=','1.56 × T','السرعة',WH,seg(p,0.28,0.50));
+   eqRow(480,'=','1.56 × T²','الطول',WH,seg(p,0.34,0.56));
  }},
  {caption:'نفس القانون بوحدات تانية: 5.12', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
