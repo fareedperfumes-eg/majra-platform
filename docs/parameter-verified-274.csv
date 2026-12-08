@@ -1,0 +1,15 @@
+card_id,code,parameters,cells,kind,source_file
+V1.15.016,274,1,1/annual=211.58,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.017,274,1,1/annual=132.91,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.018,274,1,1/annual=61.43,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.019,274,1,1/annual=24.77 · 1/Mar=6.28,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.020,274,1,1/annual=10.05,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.021,274,1,1/annual=7.90,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.022,274,1,1/annual=8.25,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.023,274,1,1/annual=2.03,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.024,274,1,1/annual=2.82,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.025,274,1,1/annual=0.32,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.026,274,1,1/Jan+Feb+Mar+Apr+May+Jun+Jul=annual = فاضي,structural_claim,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.027,274,1,1/annual=211.58 · 1/annual=2.03 · 1/annual=211.58 / 2.03,cited+derived_ratio,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.028,274,1,1/Mar=6.28 · 1/Jan=4.77 · 1/Nov=4.29,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip
+V1.15.029,274,2,2/annual=31.12 · 2/annual=0.44,cited,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip

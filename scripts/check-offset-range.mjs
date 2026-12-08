@@ -149,6 +149,9 @@ const SEC_PAGES_MAP = (() => {
   return m;
 })();
 // وثيقة موجودة في الكتالوج بس بلا نص مقروء: البطاقة بتستشهد بمصدر مش متحقق، مش صفحة ناقصة.
+// وثائق كانت في قايمة «بلا نص» في الكتالوج الموقوف، واتلقت بعدين: القايمة مش بتتعدّل،
+// بنسجّل الاستثناء هنا بسبب — والعدد بيظهر في كل تشغيل.
+const TEXT_FOUND_LATER = new Map([["274", "NOAA/WMO Climate Normals 1991-2020 — ١١ ورقة محطة في المكتبة، والقيم اتطابقت"]]);
 const NO_TEXT = (() => {
   const set = new Set();
   try {
@@ -157,10 +160,18 @@ const NO_TEXT = (() => {
     const ic = h.indexOf("code"), it = h.indexOf("text_layer");
     for (const l of t.slice(1)) { const c = parseCsvLine(l); if (["none", "nofile"].includes((c[it] || "").trim())) set.add((c[ic] || "").trim()); }
   } catch {}
+  for (const k of TEXT_FOUND_LATER.keys()) set.delete(k);
   return set;
 })();
 // وثائق مقاسة جزئيًا: الجزء المقيس ليه صفوف، والباقي بلا هوية ملف — مش مقاسة ومش ناقصة.
 const PARTIAL_DOCS = new Set(["104"]);
+// بطاقات متحققة بالبارامتر بلا صفحة: الوحدة ورقة محطة، فالتحقق على القيمة مش على موقعها.
+const PARAM_VERIFIED = (() => {
+  const f = path.join(ROOT, "docs/parameter-verified-274.csv");
+  if (!fs.existsSync(f)) return new Set();
+  const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+  return new Set(t.slice(1).map((l) => parseCsvLine(l)[0].trim()).filter(Boolean));
+})();
 const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], otherCopy: 0, otherCopyByCode: {}, sectionAsPage: [], sectionAsPageByCode: {}, chapterAsPage: [], chapterAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
@@ -194,6 +205,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
         if (!mc) st.skipNoCode++;
         else if (/(?:^|[^\u0621-\u064A])ص\s*\S/.test(refN)) st.skipLetterPage++;
+        else if (PARAM_VERIFIED.has(card.unit_id)) st.paramVerified = (st.paramVerified || 0) + 1;
         else { st.skipCodeNoPage++; (st.noPageList = st.noPageList || []).push(`${card.unit_id},${mc[1]},"${String(ref).slice(0, 70).replace(/"/g, "")}"`); }
         continue;
       }
@@ -772,6 +784,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["صفحة رقمية رومانية (مقدمة)", st.romanPage || 0],
     ["بره المدى المقيس وجوّه الوثيقة", st.none.length],
     ["وثيقة مقاسة جزئيًا (partial_document_measured)", (st.partial || []).length],
+    ["متحقق بالبارامتر بلا صفحة (parameter_verified_no_page)", st.paramVerified || 0],
     ["قسم اتكتب كصفحة (section_as_page)", st.sectionAsPage.length],
     ["رقم باب اتكتب كصفحة (chapter_number_as_page)", st.chapterAsPage.length],
     // التفاصيل: مين البطاقات اللي الرقم فيها رقم باب
@@ -786,8 +799,12 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["مرجع «المدى المطبوع» مش مقروء", st.skipPrinted],
   ];
   const reconSum = recon.reduce((a, [, v]) => a + v, 0);
+  const outsideDenom = st.cards - (reconSum - (st.paramVerified || 0));
+  console.log(`تسوية الخانات: مجموعها ${reconSum} (منهم ${st.paramVerified || 0} خارج المقام: بلا صفحة) · بطاقات بكود وصفحة ${st.cards} · فرق ${outsideDenom}${outsideDenom === 0 ? " (الخانات بتجمع)" : " (بطاقات بره الخانات — لازم تفسير)"}`);
+  if (TEXT_FOUND_LATER.size) console.log(`  · وثائق كانت «بلا نص» واتلقت بعدين: ${[...TEXT_FOUND_LATER.entries()].map(([k, v]) => `${k} — ${v}`).join(" · ")}`);
   console.log(`توزيع ${st.cards} بطاقة بكود وصفحة: ${recon.map(([k, v]) => `${k} ${v}`).join(" · ")}`);
-  if (reconSum !== st.cards) { fails += 1; console.log(`FAIL التوزيع: ${reconSum} ≠ ${st.cards} — خانة ناقصة أو مكرّرة`); }
+  const reconInDenom = reconSum - (st.paramVerified || 0);
+  if (reconInDenom !== st.cards) { fails += 1; console.log(`FAIL التوزيع: ${reconInDenom} ≠ ${st.cards} — خانة ناقصة أو مكرّرة`); }
   {
     const sh = Object.entries(st.printedShapes).sort((a, b) => b[1] - a[1]);
     const top = sh.slice(0, 5), cov = top.reduce((a, [, v]) => a + v, 0);
