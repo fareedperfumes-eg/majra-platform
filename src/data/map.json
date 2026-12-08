@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T21:42:53.442Z",
+ "generated_at": "2026-12-08T21:45:10.800Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 28,
+  "units_with_video": 29,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -2150,7 +2150,7 @@
     {
      "code": "10-05",
      "title": "تصميم القطاعات والأبعاد",
-     "state": "text",
+     "state": "video",
      "ep": 2
     },
     {
@@ -2257,6 +2257,12 @@
     }
    ],
    "videoEps": [
+    {
+     "id": "ir-s1-e2",
+     "n": 2,
+     "title": "مقطع الترعة بيتحدد بتلات اختيارات",
+     "units": 1
+    },
     {
      "id": "ir-s1-e3",
      "n": 3,

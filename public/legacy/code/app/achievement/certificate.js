@@ -207,7 +207,7 @@
 
     ctx.fillStyle = BRAND;
     ctx.font = '600 30px "Plex Arabic", "Noto Sans Arabic", Tahoma, sans-serif';
-    ctx.fillText(ar ? "منصة مورد" : "MAWRID", cx, 168);
+    ctx.fillText(ar ? "منصة مجرى" : "MAJRA", cx, 168);
     ctx.fillStyle = INK3;
     ctx.font = '400 20px "Plex Arabic", "Noto Sans Arabic", Tahoma, sans-serif';
     ctx.fillText(ar ? "حيث تصبح المياه هندسة" : "where water becomes engineering", cx, 202);
@@ -225,7 +225,7 @@
 
     ctx.fillStyle = INK2;
     ctx.font = '400 24px "Plex Arabic", "Noto Sans Arabic", Tahoma, sans-serif';
-    ctx.fillText(ar ? "تشهد منصة مورد أن" : "MAWRID records that", cx, 380);
+    ctx.fillText(ar ? "تشهد منصة مجرى أن" : "MAJRA records that", cx, 380);
 
     ctx.fillStyle = BRAND;
     ctx.font = '700 56px "Plex Arabic", "Noto Sans Arabic", Tahoma, sans-serif';
