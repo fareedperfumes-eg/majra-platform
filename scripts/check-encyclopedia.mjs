@@ -273,13 +273,50 @@ const printOnNoPrint = shapeCards.filter(c => {
 }).map(c => c.unit_id);
 // قرار المالك: «بلا ترقيم مطبوع» + «ص N» = FAIL — الرقم غير قابل للتحقق على سكان. الإسناد بالفصل والقسم.
 if (printOnNoPrint.length && SOURCED) bad("4د", `استشهاد «ص …» لكود بلا ترقيم مطبوع (${printOnNoPrint.length} بطاقة: ${printOnNoPrint.slice(0, 6).join(" · ")}) — الإسناد بالفصل والقسم`);
+// ---------- ٤ج. كود متعدد الإزاحات لازم يذكر القسم/الباب ----------
+// كود له أكثر من صف إزاحة (متن + ملحق + أبواب بترقيم مختلف) لا يجوز الاستشهاد به
+// بصفحة مجردة: الصفحة نفسها تعني موضعين مختلفين. لازم يذكر القسم أو الباب.
+const rowsByCode = new Map();
+for (const row of offsets) {
+  const code = String(row[0] || "").trim();
+  if (!code || code.startsWith("#")) continue;
+  if (!rowsByCode.has(code)) rowsByCode.set(code, []);
+  rowsByCode.get(code).push(row);
+}
+// قيمة الإزاحة تُقرأ رقميًا لا نصيًا: «PDF 16 = ص8» و«PDF = المطبوع + 8» نفس الإزاحة (+8)،
+// فمقارنة النص كانت تعلن كودًا «متعدد الإزاحات» وهو ذو إزاحة واحدة. والحكم: يختلف المعنى
+// فقط لو اختلفت القيمة الرقمية، أو لو حمل الكود أكثر من جزء وقيمة بعض صفوفه غير مقروءة.
+function offsetDelta(cell) {
+  const s = String(cell || "");
+  const ds = new Set();
+  let parsed = false;
+  for (const m of s.matchAll(/PDF\s*(\d+)\s*=\s*ص\s*(\d+)/g)) { ds.add(Number(m[1]) - Number(m[2])); parsed = true; }
+  if (!parsed) {
+    const t = s.replace(/[*_`]/g, "");
+    const m = /([+\-\u2212])\s*(\d+)/.exec(t);
+    if (m) { ds.add(m[1] === "+" ? Number(m[2]) : -Number(m[2])); parsed = true; }
+    else if (/إزاحة\s*[٠0]/.test(t) || /PDF\s*=\s*المطبوع\s*\(/.test(t)) { ds.add(0); parsed = true; }
+  }
+  return { ds, parsed };
+}
+const multiOffset = new Map();
+for (const [code, rows] of rowsByCode) {
+  const chs = new Set(rows.map(r => String(r[2] || "").trim()).filter(Boolean));
+  const ds = new Set();
+  let unparsed = 0;
+  for (const r of rows) { const d = offsetDelta(r[3]); if (!d.parsed) unparsed++; for (const v of d.ds) ds.add(v); }
+  const multi = ds.size > 1 || (chs.size > 1 && (ds.size === 0 || unparsed > 0));
+  if (multi) multiOffset.set(code, chs);
+}
 // صيغة «كود N · الفصل … · القسم …» مقبولة لأكواد بلا ترقيم مطبوع فقط.
 const chapRe = /كود\s+(\d+)\s*·\s*(?:الفصل|القسم)\s+\S/;
 const shapeBad = shapeCards.filter(c => {
   const ref = String(c.source_ref || "").trim();
   if (srcShape.test(ref) || sheetRe.test(ref)) return false;
   const m = chapRe.exec(ref);
-  return !(m && noPrintCodes.has(normCode(m[1])));
+  // حكم المالك: «قسم الإحالة == قسم البطاقة ⇒ علامة موقع ⇒ شيل الصفحة».
+  // كود متعدد الإزاحات الصفحة فيه تحتمل موضعين، فاسم القسم هو المُعرِّب — يقبل بلا صفحة.
+  return !(m && (noPrintCodes.has(normCode(m[1])) || multiOffset.has(normCode(m[1]))));
 }).map(c => c.unit_id);
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
@@ -318,42 +355,7 @@ pdfPageBad.length
   ? bad("4ب", "إسناد بصفحة ملف لمصدر عنده ترقيم مطبوع: " + pdfPageBad.slice(0, 8).join(" · "))
   : ok("4ب", `إسناد «ص PDF-n» محصور في مصادر بلا ترقيم مطبوع (${[...noPrint].join(" · ") || "لا يوجد"})`);
 
-// ---------- ٤ج. كود متعدد الإزاحات لازم يذكر القسم/الباب ----------
-// كود له أكثر من صف إزاحة (متن + ملحق + أبواب بترقيم مختلف) لا يجوز الاستشهاد به
-// بصفحة مجردة: الصفحة نفسها تعني موضعين مختلفين. لازم يذكر القسم أو الباب.
-const rowsByCode = new Map();
-for (const row of offsets) {
-  const code = String(row[0] || "").trim();
-  if (!code || code.startsWith("#")) continue;
-  if (!rowsByCode.has(code)) rowsByCode.set(code, []);
-  rowsByCode.get(code).push(row);
-}
-// قيمة الإزاحة تُقرأ رقميًا لا نصيًا: «PDF 16 = ص8» و«PDF = المطبوع + 8» نفس الإزاحة (+8)،
-// فمقارنة النص كانت تعلن كودًا «متعدد الإزاحات» وهو ذو إزاحة واحدة. والحكم: يختلف المعنى
-// فقط لو اختلفت القيمة الرقمية، أو لو حمل الكود أكثر من جزء وقيمة بعض صفوفه غير مقروءة.
-function offsetDelta(cell) {
-  const s = String(cell || "");
-  const ds = new Set();
-  let parsed = false;
-  for (const m of s.matchAll(/PDF\s*(\d+)\s*=\s*ص\s*(\d+)/g)) { ds.add(Number(m[1]) - Number(m[2])); parsed = true; }
-  if (!parsed) {
-    const t = s.replace(/[*_`]/g, "");
-    const m = /([+\-\u2212])\s*(\d+)/.exec(t);
-    if (m) { ds.add(m[1] === "+" ? Number(m[2]) : -Number(m[2])); parsed = true; }
-    else if (/إزاحة\s*[٠0]/.test(t) || /PDF\s*=\s*المطبوع\s*\(/.test(t)) { ds.add(0); parsed = true; }
-  }
-  return { ds, parsed };
-}
-const multiOffset = new Map();
-for (const [code, rows] of rowsByCode) {
-  const chs = new Set(rows.map(r => String(r[2] || "").trim()).filter(Boolean));
-  const ds = new Set();
-  let unparsed = 0;
-  for (const r of rows) { const d = offsetDelta(r[3]); if (!d.parsed) unparsed++; for (const v of d.ds) ds.add(v); }
-  const multi = ds.size > 1 || (chs.size > 1 && (ds.size === 0 || unparsed > 0));
-  if (multi) multiOffset.set(code, chs);
-}
-const sectionRe = /(باب|قسم|ملحق|§)\s*[\d\u0660-\u0669A-Za-z]/;
+const sectionRe = /(باب|فصل|قسم|ملحق|§)\s*[\d\u0660-\u0669A-Za-z(\u0028]/;
 const multiBad = [];
 for (const c of cards) {
   const ref = String(c.source_ref || "");
