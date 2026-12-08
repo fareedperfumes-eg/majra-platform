@@ -11,3 +11,10 @@
 | 902 | USBR «Design of Small Canal Structures» (1978) | `usbr-small-canal-structures.pdf` | 33,432,676 | 459 | PDF = المطبوع + 23 (مقيسة بالعين على ص7 و ص177 و ص377) | مُسجَّل — للمنشآت (03-13، 03-19)؛ **مرفوض لـ 03-09** لأنه مش بيشتق المقطع الأمثل |
 
 **مصادر مكتبة استُخدمت في oc-s1 (للتوضيح، مش من نطاق ٩٠٠):** 49 HEC-RAS Hydraulic Reference Manual 6.6 (إزاحة صفر) · 79 FHWA HEC-20 4th ed 2012 (ترقيم فصلي، الفصل 6 = PDF − 170).
+
+| 903 | MIT OpenCourseWare — 2.00AJ Exploring Sea, Space, & Earth: Fundamentals of Engineering Design (Spring 2009), Session 2 «Basic design analysis» | `MIT2_00AJs09_lec02.pdf` | 396,743 | 19 | لا يوجد ترقيم مطبوع على الشرائح — الترقيم PDF بس | CC BY-NC-SA 4.0 — اقتباس أرقام فقط، ممنوع نسخ أو إعادة توزيع الملف · المراسي: ص3 Units and Dimensions · ص4 Derived Units · ص5 Free Body Diagrams |
+| 904 | USGS TWRI Book 2 Chapter D1 — Zohdy · Eaton · Mabey · «Application of Surface Geophysics to Ground-Water Investigations» | `TWRI_2-D1.pdf` | 10,344,409 | 123 | ترقيم متسلسل مطبوع — الإزاحة تُقاس عند أول استشهاد | public domain · `https://pubs.usgs.gov/twri/twri2-d1/pdf/TWRI_2-D1.pdf` · `sha256 0e1dddce23f00a5447d289f61bd5b4c1258c7dc120261ac15d0c5ef1c3abee20` |
+| 905 | USGS TWRI Book 5 Chapter A1 — Fishman & Friedman · «Methods for determination of inorganic substances in water and fluvial sediments» | `TWRI_05A01.pdf` | 10,770,619 | 560 | ترقيم متسلسل مطبوع — الإزاحة تُقاس عند أول استشهاد | public domain · `https://pubs.usgs.gov/twri/05a01/report.pdf` · `sha256 c525701491ec25e3acbe62e2ec4aca01f86a03fdbc4199569db0c02ccfe4279e` |
+
+**روابط رسمية لأكواد مكتبة (مش من نطاق ٩٠٠):** كود **١٥٩** = FAO Irrigation and Drainage Paper 29 · «Water Quality for Agriculture» · Ayers & Westcot · ١٩٢ ص — المانيفست مسجّله `free-license` بس مفيش عمود رابط فيه؛ الرابط الرسمي: `https://www.fao.org/3/t0234e/t0234e.pdf`. كود **٢٠** «Standard Guide for Water and Waste Water Quality Measurement Methods» ترخيصه `all-rights-reserved` ومفيش له رابط ⇒ **ميتحسبش مصدر متحقَّق وميتستشهدش بيه** (مسجّل في `docs/rights-restricted.json`).
+
