@@ -1,12 +1,12 @@
 // boundaries.js <ep> <wav> [series=gw-s1]
 // الحدود من وقفات الصوت (silencedetect) مش من الحساب، والاختيار بين الوقفات
 // بيوازن معدل الكلام: أقل فرق في كلمات/ثانية بين المشاهد. أي حد لازم يقع جوه وقفة مقاسة.
-const fs=require('fs'),{spawnSync}=require('child_process');
+const fs=require('fs'),path=require('path'),{spawnSync}=require('child_process');
 const [ep,wav,seriesArg]=process.argv.slice(2);
 const series=seriesArg||'gw-s1';
-const V='/tmp/mp-main/tools/video';
+const V=__dirname;
 const MINP=parseFloat(process.env.MINP||'0.25');
-const d=JSON.parse(fs.readFileSync(`/tmp/mp-main/content/series/${series}/${ep}.json`,'utf8'));
+const d=JSON.parse(fs.readFileSync(`${path.resolve(V,'..','..')}/content/series/${series}/${ep}.json`,'utf8'));
 const scenes=d.script.scenes;
 const words=scenes.map(s=>s.vo.split(/\s+/).filter(Boolean).length);
 const K=words.length, TOT=words.reduce((a,b)=>a+b,0);

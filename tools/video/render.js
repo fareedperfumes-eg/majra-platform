@@ -2,7 +2,7 @@
 // usage: node render.js gw-s1-e10 --audio /downloads/xxx.wav [--out /downloads/gw-s1-e10.mp4]
 //        [--chunk 15] [--fps 30] [--no-qa]
 const fs=require('fs'), path=require('path'), {spawnSync}=require('child_process');
-const V='/tmp/mp-main/tools/video';
+const V=__dirname;
 const args=process.argv.slice(2);
 const ep=args[0];
 const opt=(n,d)=>{const i=args.indexOf(n);return i>0?args[i+1]:d;};

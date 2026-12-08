@@ -4,7 +4,7 @@ const fs=require('fs'), path=require('path');
 const args=process.argv.slice(2);
 const ep=args[0];
 const opt=(n,d)=>{const i=args.indexOf(n);return i>0?args[i+1]:d;};
-const ROOT='/tmp/mp-main';
+const ROOT=path.resolve(__dirname,'..','..');
 const series=ep.split('-').slice(0,2).join('-');
 const epFile=path.join(ROOT,'content/series',series,ep.split('-').pop()+'.json');
 const htmlPath=opt('--html',path.join(ROOT,'tools/video/videos',ep+'.html'));
@@ -74,7 +74,9 @@ else{
     /txt\(ctx,\s*'([^']*)'/g,
     /box\(\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[\d.]+\s*,\s*'([^']*)'/g,
     /eqRow\(\s*[\d.]+\s*,\s*'([^']*)'\s*,\s*'([^']*)'\s*,\s*'([^']*)'/g,
-    /caption:'([^']*)'/g
+    /caption:'([^']*)'/g,
+    /lbl\(\s*'([^']*)'/g,
+    /bar\(\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[^,]+,\s*[^,]+,\s*[^,]+,\s*'([^']*)'/g
   ];
   function textsIn(block){
     const acc=[];
@@ -136,10 +138,10 @@ else{
 
   // ---------- 3) علامات = + − لازم تترسم بـeqRow مش نص حر ----------
   const free=[];
-  const nodeRx=/(?:row|sub)\(\s*\d+\s*,\s*\d+\s*,\s*'([^']*)'|txt\(ctx,\s*'([^']*)'/g;
+  const nodeRx=/(?:row|sub)\(\s*\d+\s*,\s*\d+\s*,\s*'([^']*)'|txt\(ctx,\s*'([^']*)'|lbl\(\s*'([^']*)'/g;
   let m;
   while((m=nodeRx.exec(H))){
-    const t=m[1]||m[2]||'';
+    const t=m[1]||m[2]||m[3]||'';
     const L=toLatin(t);
     if(/^[=+\u2212-]\s*\d/.test(L) || /\d\s*[=+\u2212]\s*$/.test(L)) free.push(t);
   }
