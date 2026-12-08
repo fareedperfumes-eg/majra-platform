@@ -42,6 +42,9 @@ import { chlorinationPracticeLesson } from "@/data/lesson-chlorination-practice"
 import { alternateDisinfectantsLesson } from "@/data/lesson-alternate-disinfectants";
 import { fluorideLesson } from "@/data/lesson-fluoride";
 import { tasteOdorLesson } from "@/data/lesson-taste-odor";
+import { upgradingBasicsLesson } from "@/data/lesson-upgrading-basics";
+import { upgradingTablesLesson } from "@/data/lesson-upgrading-tables";
+import { upgradingActivatedPondsLesson } from "@/data/lesson-upgrading-activated-ponds";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -49,6 +52,9 @@ import { tasteOdorLesson } from "@/data/lesson-taste-odor";
  * empty page.
  */
 export const lessons: Lesson[] = [
+  upgradingBasicsLesson,
+  upgradingTablesLesson,
+  upgradingActivatedPondsLesson,
   pondsSmallInstallationsLesson,
   activatedSludgeTrainLesson,
   tricklingFilterTrainLesson,
