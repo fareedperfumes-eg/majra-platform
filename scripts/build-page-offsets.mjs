@@ -347,6 +347,36 @@ for (const l of legacyOut) {
   }
   mergedAway.push(`${l.code.trim()}|${(l.chapter || "").trim()}`);
 }
+// ٢٥٩ ملاحق A/B/C: المدى المقيس (تذييل مقروء، points_measured=٠) بيتكتب في صفوف «ملحق A/B/C» القديمة
+// بنفس إزاحاتها، والمفتاح من القديم. الصف القديم بيفضل csv-legacy.
+const APPENDIX_RANGES = new Map([
+  ["259|ملحق A", ["A-1", "A-6", "+33"]],
+  ["259|ملحق B", ["B-1", "B-29", "+39"]],
+  ["259|ملحق C", ["C-1", "C-16", "+68"]],
+]);
+for (const l of legacyFinal) {
+  const a = APPENDIX_RANGES.get(`${l.code.trim()}|${(l.chapter || "").trim()}`);
+  if (!a || (l.offset || "").trim() !== a[2]) continue;
+  l.page_from = a[0]; l.page_to = a[1]; l.file_page_from = a[0]; l.file_page_to = a[1];
+  l.evidence = "تذييل مقروء، points_measured=٠";
+}
+// ١٠٤: صفوف key فاضي (MISSING) — ما بتتسمّاش، والتحذير بيسجّل ده.
+const MISSING_KEY_WARN = new Map([
+  ["104|208", "key MISSING: مدى ٢٠٨–٢٢٠ (−207) — مفيش بطاقة بتسمّيه، المفتاح مستني اللي عنده الملفات"],
+  ["104|ii", "key MISSING: صف روماني ii–xxxii غير رقمي — مفيش بطاقة بتسمّيه، المفتاح مستني اللي عنده الملفات"],
+]);
+for (const b of built) {
+  const w = MISSING_KEY_WARN.get(`${b.code.trim()}|${(b.page_from || "").trim()}`);
+  if (w && !(b.chapter || "").trim()) b.warning = w;
+}
+// ١٠٤ «بداية الجزء ٣» (csv-legacy): doc فاضي. الاسم حقيقة من صف المكتبة المقيس (نفس الجزء ٣ من ٣)، مش قرار.
+const p3 = built.find((b) => b.code.trim() === "104" && (b.doc || "").includes("الجزء 3 من 3"));
+for (const l of legacyFinal) {
+  if (l.code.trim() === "104" && (l.chapter || "").trim() === "بداية الجزء ٣" && !(l.doc || "").trim() && p3) {
+    l.doc = p3.doc; l.file = p3.file || l.file;
+    l.warning = "ص ٤٤٨–٤٩٢ في الجزء ٣ بلا صف مدى (صفوف الجزء ٣ المقيسة تبدأ من ٤٩٣)";
+  }
+}
 const all = [...built, ...legacyFinal];
 console.log(`صفوف قديمة اندمجت في صف مقيس (نفس الكود والباب والإزاحة): ${mergedAway.length}`);
 
