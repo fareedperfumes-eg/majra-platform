@@ -109,6 +109,19 @@ function voNumbers(vo){
   T=T.replace(/متر\s+ونص/g,()=>{pushM(1.5);mapped.push(1.5);return ' ';});
   T=T.replace(/متر\s+وربع/g,()=>{pushM(1.25);mapped.push(1.25);return ' ';});
   T=T.replace(/متر\s+كامل/g,()=>{pushM(1);mapped.push(1);return ' ';});
+  // القيم بالمتر للوحدات الأصغر: «96 سنتيمتر» = 0.96 · «75 مم» = 0.075
+  // (النص ما بيتشالش — الرقم المنطوق بيفضل زي ما هو، والقيمة بالمتر بتتسجل لوحدها)
+  const valOf=ph=>{ const v=phraseVal(ph); if(v!=null) return v; const d=digitsIn(ph); return d.length?d[0]:null; };
+  for(const mm2 of T.matchAll(/([\u0621-\u064A0-9.]+(?:\s+و[\u0621-\u064A]+)*)\s+سنتيمتر/g)){
+    const x=valOf(mm2[1]); if(x!=null) pushM(x/100);
+  }
+  for(const mm2 of T.matchAll(/([\u0621-\u064A0-9.]+(?:\s+و[\u0621-\u064A]+)*)\s+(?:ملليمتر|مليمتر)(?![\u0621-\u064A])/g)){
+    const x=valOf(mm2[1]); if(x!=null) pushM(x/1000);
+  }
+  // «مم» لوحدها كلمة (مش جوه «ممكن»)
+  for(const mm2 of T.matchAll(/([\u0621-\u064A0-9.]+)\s+مم(?![\s]*[\u0621-\u064A])/g)){
+    const x=valOf(mm2[1]); if(x!=null) pushM(x/1000);
+  }
   let vo2=T;
   // النطاقات: «بين واحد واتنين» = ١ و٢، مش مجموعهم ٣
   const rangeRx=/بين\s+([\u0621-\u064A]+)\s+و([\u0621-\u064A]+)/g;
