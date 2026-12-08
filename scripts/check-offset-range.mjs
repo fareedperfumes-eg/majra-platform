@@ -149,9 +149,16 @@ const SEC_PAGES_MAP = (() => {
   return m;
 })();
 // وثيقة موجودة في الكتالوج بس بلا نص مقروء: البطاقة بتستشهد بمصدر مش متحقق، مش صفحة ناقصة.
-// وثائق كانت في قايمة «بلا نص» في الكتالوج الموقوف، واتلقت بعدين: القايمة مش بتتعدّل،
-// بنسجّل الاستثناء هنا بسبب — والعدد بيظهر في كل تشغيل.
-const TEXT_FOUND_LATER = new Map([["274", "NOAA/WMO Climate Normals 1991-2020 — ١١ ورقة محطة في المكتبة، والقيم اتطابقت"]]);
+// تصحيحات مسجّلة في ملف بيانات، مش في الكود: استثناء في الكود بيتنسى، وملف بيتقرا كل تشغيل
+// وبيبان في الـdiff. كل تصحيح بيحمل مصدره وسببه وبيتطبع في كل بناء.
+const KNOWN_CORRECTIONS = (() => {
+  const f = path.join(ROOT, "docs/known-corrections.csv");
+  if (!fs.existsSync(f)) return [];
+  const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+  const h = parseCsvLine(t[0]).map((x) => x.trim());
+  return t.slice(1).map((l) => { const c = parseCsvLine(l); const o = {}; h.forEach((k, i) => (o[k] = (c[i] || "").trim())); return o; }).filter((o) => o.code);
+})();
+const TEXT_FOUND_LATER = new Map(KNOWN_CORRECTIONS.filter((c) => c.field === "text_layer").map((c) => [c.code, `${c.old_value}→${c.new_value} · ${c.why}`]));
 const NO_TEXT = (() => {
   const set = new Set();
   try {

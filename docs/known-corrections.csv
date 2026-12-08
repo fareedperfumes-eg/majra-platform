@@ -1,0 +1,2 @@
+code,field,old_value,new_value,source,date,why
+274,text_layer,none,present,NOAA-WMO-Climate-Normals-1991-2020-Egypt-11-stations-a9720a20.zip (١١ ورقة محطة) + docs/parameter-verified-274.csv,2026-12-08,"الكتالوج الموقوف inventory-license-classes بيقول 274 بلا نص؛ الوثيقة اتلقت والقيم اتطابقت بالبارامتر — البطاقات الـ١٤ مكانتش في التوزيع خالص"
