@@ -285,6 +285,10 @@ shapeBad.length && SOURCED
     ? bad(4, `أكواد بلا أي صف إزاحة في docs/page-offsets.csv: ${noOffset.join(" · ")}`)
     : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) صف إزاحة`);
 SOURCED && softOffset.length && warn(4, `إزاحة غير كاملة (جزئي/غير متحقق) — معلنة لا مخفية: ${softOffset.join(" · ")}`);
+// «اختيار هندسي» سطر على بطاقة نطاق، مش على تعريف رياضي ولا على نسبة ٠–١.
+const engChoice = cards.filter(c => /اختيار هندسي/.test(String(c.body || "")) &&
+  (String(c.type || "").trim() === "concept" || /(^|[^\d])0?[.,]\d+/.test(String(c.body || ""))));
+if (engChoice.length) warn(4, `سطر «اختيار هندسي» على بطاقة تعريف/نسبة: ${engChoice.slice(0, 8).map(c => c.unit_id).join(" · ")}`);
 // كود واحد لكل استشهاد: أكثر من كود في بطاقة واحدة غلط في البطاقة، مش في الفاحص.
 // بطاقة «تعارض» تعلن نفسها type=تعارض، ويُسمح لها باستشهادين: source_ref و source_ref_alt — ويُتحقق من كل واحد على حدة.
 const codesIn = (s) => [...String(s || "").matchAll(/كود\s*[\d\u0660-\u0669]+/g)].length;
