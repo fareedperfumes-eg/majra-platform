@@ -433,7 +433,7 @@ for (const code of [...usedCodes].sort()) {
   if (!file) idBad.push(code + ": بلا اسم ملف");
   else if (!(file.includes(code) || String(r[1] || "").includes(code))) idBad.push(code + ": اسم الملف ولا وصفه لا يحمل الكود");
   if (!/^[0-9]+$/.test(bytes)) idBad.push(code + ": حجم بالبايت غير مسجل");
-  if (!/^[0-9a-fA-F]{16,64}$/.test(sha)) idBad.push(code + ": بصمة sha256 غير مسجلة");
+  if (!/^[0-9a-fA-F]{64}$/.test(sha)) idBad.push(code + `: بصمة sha256 لازم ٦٤ خانة (المسجل ${sha ? sha.length : 0})`);
 }
 if (missingFiles.length) {
   const mf = path.join(root, "docs/missing-files.csv");
