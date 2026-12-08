@@ -97,7 +97,13 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       }
       let cand = rs.filter((r) => r.scheme === scheme);
       if (key) cand = cand.filter((r) => r.ch.includes(key));
-      if (!cand.length) { st.skipNoRange++; continue; }
+      if (!cand.length) {
+        st.skipNoRange++;
+        const have = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف";
+        note("متخطاة", `صيغة بلا صف مطابق بعد فلتر المفتاح — البطاقة ${scheme} والجدول ${have}`);
+        if (st.noRangeEx.length < 10) st.noRangeEx.push(`كود ${code} · بطاقة ${scheme} · جدول ${have} · ${ref.slice(0, 40)}`);
+        continue;
+      }
       const meas = cand.filter((r) => r.measured);
       if (meas.some((r) => page >= r.a && pEnd <= r.b)) cand = meas;
       const hits = cand.filter((r) => page >= r.a && pEnd <= r.b);
