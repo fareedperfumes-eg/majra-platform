@@ -1,0 +1,23 @@
+{
+ "volume": 9,
+ "title_ar": "المياه الجوفية",
+ "title_en": "Ground Water",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v9/",
+ "schema": ["unit_id", "type", "title", "body", "figure?", "source_ref"],
+ "types": ["concept", "rule", "number", "example", "mistake", "check"],
+ "chapter_count": 1,
+ "card_count": 108,
+ "figures_dir": "figures/",
+ "chapters": [
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "مدخل إلى المياه الجوفية",
+   "title_en": "Introduction to Ground Water",
+   "count": 108
+  }
+ ]
+}

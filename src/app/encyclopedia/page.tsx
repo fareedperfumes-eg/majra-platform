@@ -78,7 +78,7 @@ export default function EncyclopediaIndex() {
       <section className="space-y-3">
         <h2 className="section-title">المجلدات كما هي</h2>
         <p className="max-w-3xl text-sm leading-8 text-muted">
-          نفس المجلدات الثمانية بترتيبها الأصلي — دي مصدر البطاقات، والتجميع فوقها عرض مش إعادة توزيع.
+          نفس المجلدات ({ar(encyclopediaStats.volumes)}) بترتيبها الأصلي — دي مصدر البطاقات، والتجميع فوقها عرض مش إعادة توزيع.
         </p>
         <div className="grid gap-3 sm:grid-cols-2">
           {volumes.map((v) => {

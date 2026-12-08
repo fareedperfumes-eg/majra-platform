@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" font-family="system-ui, sans-serif">
+  <rect width="820" height="520" fill="#fbfcfd"/>
+  <rect x="60" y="60" width="560" height="120" fill="#f3ead8"/>
+  <rect x="60" y="180" width="560" height="70" fill="#dfeaf2"/>
+  <rect x="60" y="250" width="560" height="200" fill="#cfe3f2"/>
+  <rect x="60" y="60" width="560" height="390" fill="none" stroke="#5b6b7a" stroke-width="2"/>
+  <line x1="60" y1="250" x2="620" y2="250" stroke="#1f5f8b" stroke-width="3"/>
+  <polygon points="620,250 600,238 600,262" fill="#1f5f8b"/>
+  <text x="600" y="234" font-size="14" fill="#1f5f8b" text-anchor="end">منسوب الماء</text>
+  <text x="340" y="130" font-size="19" fill="#6b5c3e" text-anchor="middle">نطاق غير مشبع</text>
+  <text x="340" y="160" font-size="15" fill="#7c6d4f" text-anchor="middle">مسام مملوءة جزئياً · ضغط أقل من الجوي · رأس سلبي</text>
+  <text x="340" y="222" font-size="19" fill="#2c4a63" text-anchor="middle">نطاق مشبع بالشد</text>
+  <text x="340" y="243" font-size="15" fill="#2c4a63" text-anchor="middle">الشريط الشعري · مشبع بضغط سلبي</text>
+  <text x="340" y="340" font-size="19" fill="#1f5f8b" text-anchor="middle">نطاق مشبع</text>
+  <text x="340" y="372" font-size="15" fill="#1f5f8b" text-anchor="middle">مسام مملوءة · ضغط موجب · رأس موجب</text>
+  <g stroke="#4a5a68" stroke-width="2">
+    <line x1="690" y1="60" x2="690" y2="450"/>
+    <line x1="676" y1="250" x2="704" y2="250"/>
+    <line x1="676" y1="450" x2="704" y2="450"/>
+  </g>
+  <text x="716" y="150" font-size="14" fill="#4a5a68">سطح الأرض</text>
+  <text x="716" y="300" font-size="14" fill="#4a5a68">المنسوب</text>
+  <text x="410" y="492" font-size="15" fill="#5d5340" text-anchor="middle">العمق يزيد لأسفل</text>
+</svg>
