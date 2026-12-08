@@ -145,7 +145,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
         if (!mc) st.skipNoCode++;
         else if (/(?:^|[^\u0621-\u064A])ص\s*\S/.test(refN)) st.skipLetterPage++;
-        else st.skipCodeNoPage++;
+        else { st.skipCodeNoPage++; (st.noPageList = st.noPageList || []).push(`${card.unit_id},${mc[1]},"${String(ref).slice(0, 70).replace(/"/g, "")}"`); }
         continue;
       }
       st.cards++;
