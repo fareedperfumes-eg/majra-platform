@@ -76,6 +76,7 @@ const OFFSETS = (() => {
   const supPath = path.join(ROOT, "docs/superseded.json");
   const superseded = fs.existsSync(supPath) ? JSON.parse(fs.readFileSync(supPath, "utf8")) : {};
   const unverified = new Set();
+  const verified = new Set();
   const csvPath = path.join(ROOT, "docs/page-offsets.csv");
   if (fs.existsSync(csvPath)) {
     const lines = fs.readFileSync(csvPath, "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
@@ -83,12 +84,13 @@ const OFFSETS = (() => {
     const iCode = head.indexOf("code"), iStatus = head.indexOf("status");
     for (const line of lines.slice(1)) {
       const cells = line.split(",");
-      const code = (cells[iCode] || "").trim().replace(/^0+/, "");
+      const code = (cells[iCode] || "").trim().replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/^0+/, "");
       const status = (cells[iStatus] || "").trim();
       if (code && status === "غير متحقق") unverified.add(code);
+      if (code && status === "متحقق") verified.add(code);
     }
   }
-  return { superseded, unverified };
+  return { superseded, unverified, verified };
 })();
 
 const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
@@ -336,7 +338,15 @@ for (const s of seasons) {
       const src = String(x.src || "");
       ok(/(الفصل|الباب|القسم|البند|الجدول|§|Section|Chapter|Table|Fig)/.test(src) && src.length > 25, `${tag}: مرجع الرقم ${x.v} ناقص (لازم مجلد وفصل ومثال)`);
       // صارم: صفحة مطبوعة + كود في المانيفست + كروب + ممنوع الإسناد لكود موضوع على المنصة
-      ok(/ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src), `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);
+      // مُحدِّد مطبوع مسمّى (B-1 · A-3 · Appendix B-1 · ملحق B-1) بيعدّ موضعًا متحققًا — بشرط الكود مسجّل ومتحقق
+      const locCode = (() => {
+        const own = String(x.code ?? "").match(/\d+/);
+        if (own) return String(Number(own[0]));
+        const m = src.match(/SRC-(\d+)/);
+        return m ? String(Number(m[1])) : null;
+      })();
+      const namedLocator = /(?:ص|Appendix|App\.|ملحق|الملحق)\s*[A-Za-z]\s*[-–]\s*\d+/.test(src) && !!locCode && OFFSETS.verified.has(locCode);
+      ok(namedLocator || /ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src), `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);
       ok(!TOPIC.test(src), `${tag}: صارم — صف ${x.v} بيسند لكود موضوع على المنصة (المنصة مش مصدر لذاتها)`);
       const mSRC = src.match(/SRC-([^\s،,؛;)|]*)/);
       let code = null;
