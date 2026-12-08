@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460" font-family="system-ui, sans-serif">
   <rect width="840" height="460" fill="#fbfcfd"/>
   <rect x="70" y="80" width="700" height="70" fill="#cfe3f2"/>
-  <text x="720" y="120" font-size="14" fill="#1f5f8b" text-anchor="end">خزان علوي</text>
+  <text x="720" y="120" font-size="17" fill="#1f5f8b" text-anchor="end">خزان علوي</text>
   <rect x="70" y="150" width="700" height="60" fill="#cdd6dd"/>
-  <text x="720" y="186" font-size="14" fill="#4a5a68" text-anchor="end">طبقة شبه منفذة</text>
+  <text x="720" y="186" font-size="17" fill="#4a5a68" text-anchor="end">طبقة شبه منفذة</text>
   <rect x="70" y="210" width="700" height="140" fill="#e3eef7"/>
-  <text x="720" y="330" font-size="14" fill="#2c4a63" text-anchor="end">خزان نصف محصور</text>
+  <text x="720" y="330" font-size="17" fill="#2c4a63" text-anchor="end">خزان نصف محصور</text>
   <defs><marker id="a3" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#8a5a9a"/></marker></defs>
   <g stroke="#8a5a9a" stroke-width="3">
     <line x1="200" y1="152" x2="200" y2="208" marker-end="url(#a3)"/>
     <line x1="360" y1="152" x2="360" y2="208" marker-end="url(#a3)"/>
     <line x1="520" y1="152" x2="520" y2="208" marker-end="url(#a3)"/>
   </g>
-  <text x="360" y="140" font-size="14" fill="#8a5a9a" text-anchor="middle">تسرب بطيء لكنه معتبر مع الزمن</text>
+  <text x="360" y="140" font-size="17" fill="#8a5a9a" text-anchor="middle">تسرب بطيء لكنه معتبر مع الزمن</text>
   <text x="420" y="400" font-size="16" fill="#5d5340" text-anchor="middle">الخزان نصف المحصور يتغذى من طبقة مجاورة عبر طبقة شبه منفذة</text>
-  <text x="420" y="430" font-size="14" fill="#7c6d4f" text-anchor="middle">حساب مقدار التسرب من اختصاص الموديول الخامس</text>
+  <text x="420" y="430" font-size="17" fill="#7c6d4f" text-anchor="middle">حساب مقدار التسرب من اختصاص الموديول الخامس</text>
 </svg>

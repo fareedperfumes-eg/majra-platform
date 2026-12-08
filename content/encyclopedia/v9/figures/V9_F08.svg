@@ -12,11 +12,11 @@
     <line x1="430" y1="70" x2="418" y2="390"/>
     <line x1="600" y1="70" x2="612" y2="390"/>
   </g>
-  <ellipse cx="424" cy="250" rx="46" ry="26" fill="#bcd8ea" stroke="#1f5f8b" stroke-width="2"/>
-  <text x="424" y="255" font-size="13" fill="#1f5f8b" text-anchor="middle">ممر إذابة</text>
+  <ellipse cx="424" cy="250" rx="62" ry="30" fill="#bcd8ea" stroke="#1f5f8b" stroke-width="2"/>
+  <text x="424" y="255" font-size="17" fill="#1f5f8b" text-anchor="middle">ممر إذابة</text>
   <line x1="418" y1="40" x2="418" y2="240" stroke="#2b3a45" stroke-width="6"/>
-  <text x="418" y="30" font-size="14" fill="#2b3a45" text-anchor="middle">بئر على تقاطع الشقوق</text>
-  <text x="120" y="106" font-size="14" fill="#6b5c3e">مستويات التطبق</text>
-  <text x="700" y="360" font-size="14" fill="#3b4a56" text-anchor="end">شقوق رأسية</text>
+  <text x="418" y="30" font-size="17" fill="#2b3a45" text-anchor="middle">بئر على تقاطع الشقوق</text>
+  <text x="120" y="106" font-size="17" fill="#6b5c3e">مستويات التطبق</text>
+  <text x="700" y="360" font-size="17" fill="#3b4a56" text-anchor="end">شقوق رأسية</text>
   <text x="420" y="440" font-size="16" fill="#5d5340" text-anchor="middle">النفاذية في الكربونات تأتي من الشقوق ومستويات التطبق لا من المسام</text>
 </svg>
