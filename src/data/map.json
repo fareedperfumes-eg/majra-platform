@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T22:29:47.813Z",
+ "generated_at": "2026-12-08T22:32:00.157Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 36,
+  "units_with_video": 38,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -45,7 +45,7 @@
     {
      "code": "21-02",
      "title": "Excel الأساسي والمتقدم",
-     "state": "text",
+     "state": "video",
      "ep": 2
     },
     {
@@ -169,7 +169,20 @@
      "ep": 22
     }
    ],
-   "videoEps": []
+   "videoEps": [
+    {
+     "id": "bm-s1-e1",
+     "n": 1,
+     "title": "التفكير الحسابي: إزاي تكلّم جهاز بيسأل «إيه اللي بعده»",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e2",
+     "n": 2,
+     "title": "Excel الأساسي والمتقدم",
+     "units": 1
+    }
+   ]
   },
   {
    "id": "cl-s1",
