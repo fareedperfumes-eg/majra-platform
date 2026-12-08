@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="Noto Naskh Arabic, Arial, sans-serif">
 <rect width="820" height="470" fill="#fdfbf6"/>
-<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">المقاومة الكهربائية · الأقطاب الأربعة</text>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">المقاومية الكهربائية · الأقطاب الأربعة</text>
 <line x1="60" y1="200" x2="760" y2="200" stroke="#8a7f68" stroke-width="3"/>
 <text x="740" y="188" font-size="17" fill="#8a7f68" text-anchor="end">سطح الأرض</text>
 <path d="M140 200 C 250 300 550 300 660 200" fill="none" stroke="#1f5f8b" stroke-width="2"/>

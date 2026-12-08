@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 13,
- "card_count": 1448,
+ "card_count": 1433,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -60,9 +60,9 @@
    "order": 4,
    "path": "ch04/",
    "file": "ch04/cards.json",
-   "title_ar": "المشروع ١: دراسة جدوى هندسية لوادٍ مصري ١٥٠ كم²",
-   "title_en": "Project ⁦1⁩: Feasibility Study of a ⁦150⁩ km² Egyptian Wadi",
-   "count": 133
+   "title_ar": "المشروع ١: دراسة جدوى هندسية لوادٍ مصري ١٥٠ كم² — حالة تدريبية",
+   "title_en": "Project ⁦1⁩: Feasibility Study of a ⁦150⁩ km² Egyptian Wadi — A Training Case",
+   "count": 119
   },
   {
    "order": 5,
@@ -70,7 +70,7 @@
    "file": "ch05/cards.json",
    "title_ar": "المشروع ٢: حماية مجتمع وطريق، ١٢٠ كم²",
    "title_en": "Project ⁦2⁩: Protecting a Community and Highway, ⁦120⁩ km²",
-   "count": 145
+   "count": 144
   },
   {
    "order": 6,

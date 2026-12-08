@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 16,
- "card_count": 876,
+ "card_count": 875,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -39,7 +39,7 @@
    "file": "ch01/cards.json",
    "title_ar": "مفهوم فيضان التصميم والقرار القائم على المخاطر",
    "title_en": "Design Flood and Risk-Based Selection",
-   "count": 79
+   "count": 75
   },
   {
    "order": 2,
@@ -95,7 +95,7 @@
    "file": "ch08/cards.json",
    "title_ar": "الاحتمال الأقصى: PMP وPMF",
    "title_en": "Probable Maximum Precipitation and Flood",
-   "count": 50
+   "count": 45
   },
   {
    "order": 9,
@@ -111,7 +111,7 @@
    "file": "ch10/cards.json",
    "title_ar": "الطرق التجريبية والمناطقية",
    "title_en": "Empirical and Regional Methods",
-   "count": 47
+   "count": 51
   },
   {
    "order": 11,
@@ -127,7 +127,7 @@
    "file": "ch12/cards.json",
    "title_ar": "التعديل المناخي وعدم الثبات",
    "title_en": "Climate Adjustment and Non-stationarity",
-   "count": 47
+   "count": 38
   },
   {
    "order": 13,
@@ -135,7 +135,7 @@
    "file": "ch13/cards.json",
    "title_ar": "اختيار حدث التصميم وهامش الأمان",
    "title_en": "Design Event Selection and Freeboard",
-   "count": 70
+   "count": 83
   },
   {
    "order": 14,

@@ -11,7 +11,8 @@ import { ACCESS_LABEL, STATUS_HINT, STATUS_LABEL, TIER_LABEL, type ContentStatus
 
 export const metadata: Metadata = {
   title: "سجل المصادر",
-  description: "سجل SRC: كل مصدر برقمه وطبقته وحالة وصوله وحقوقه، وكل ادعاء مربوط بمصدره.",
+  description:
+    "سجل SRC: كل مصدر برقمه وطبقته وحالة وصوله وحقوقه، والادعاءات المسجّلة مربوطة بمصادرها. الإسناد بطاقة-ببطاقة مكتمل في المجلد التاسع، وباقي المجلدات لسه في مرحلة الإسناد.",
 };
 
 const statuses: ContentStatus[] = ["DRAFT", "NEEDS_VERIFICATION", "VERIFIED", "PUBLISHED"];
@@ -38,9 +39,14 @@ export default function LibraryPage() {
         <p className="eyebrow">المكتبة الهندسية</p>
         <h1 className="section-title mt-1">سجل المصادر — SRC</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          كل مصدر بياخد رقم تصاعدي ثابت، وبيفضل مربوط بيه كل ادعاء بيستند عليه. السجل ده بيقول
-          الحقيقة زي ما هي: المصدر اللي ما اتقرأش بيتكتب «غير متاح»، واللي اتقرأ جزئي بيتكتب
-          «جزئي». مفيش عنوان أو سنة بتتخترع.
+          كل مصدر بياخد رقم تصاعدي ثابت، والادعاءات المسجّلة في الدروس بتفضل مربوطة برقمه. السجل
+          ده بيقول الحقيقة زي ما هي: المصدر اللي ما اتقرأش بيتكتب «غير متاح»، واللي اتقرأ جزئي
+          بيتكتب «جزئي». مفيش عنوان أو سنة بتتخترع.
+        </p>
+        <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
+          حالة الإسناد في الموسوعة: المجلد التاسع (المياه الجوفية) إسناده بطاقة-ببطاقة لمصادر خارجية
+          مرقّمة في السجل ده. المجلدات من الأول للثامن لسه في مرحلة الإسناد، ومراجعها الداخلية
+          مؤشرات إدارية على صفحة في نسخة مطبوعة من إنتاجنا، مش مصادر خارجية منشورة.
         </p>
       </header>
 
@@ -190,7 +196,7 @@ export default function LibraryPage() {
       <section className="card overflow-hidden">
         <div className="border-b border-line bg-surface-2 px-4 py-3">
           <h2 className="font-display text-lg font-bold text-ink">الادعاءات المربوطة</h2>
-          <p className="text-[11px] text-muted">كل ادعاء بيشاور على SRC، ومفيش ادعاء بلا مصدر</p>
+          <p className="text-[11px] text-muted">كل ادعاء مسجّل هنا بيشاور على SRC، ومفيش ادعاء مسجّل بلا مصدر</p>
         </div>
         <ul className="divide-y divide-line/70">
           {claims.map((claim) => (
