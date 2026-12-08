@@ -41,12 +41,16 @@ export function computeMap(ROOT) {
     if (!fs.statSync(dir).isDirectory()) continue;
     const metaPath = path.join(dir, "series.json");
     const meta = fs.existsSync(metaPath) ? JSON.parse(fs.readFileSync(metaPath, "utf8")) : { id: s };
-    const fam = { id: meta.id || s, code: String(meta.code || ""), title: meta.title?.ar || meta.id || s, eps: 0, units: [] };
+    const fam = { id: meta.id || s, code: String(meta.code || ""), title: meta.title?.ar || meta.id || s, eps: 0, units: [], videoEps: [] };
     for (const f of fs.readdirSync(dir).filter((x) => /^e\d+\.json$/.test(x)).sort((a, b) => Number(a.slice(1, -5)) - Number(b.slice(1, -5)))) {
       episodes++;
       fam.eps++;
       const ep = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
-      if (String(ep.video || "").trim()) episodesWithVideo++;
+      if (String(ep.video || "").trim()) {
+        episodesWithVideo++;
+        // الحلقة نفسها بتتعرض كرابط لصفحتها — الرقم اللي فوق لازم يوصل للحاجة اللي بيعدها.
+        fam.videoEps.push({ id: ep.id || `${s}-e${ep.n}`, n: ep.n ?? f.replace(/\D/g, ""), title: typeof ep.title === "string" ? ep.title : (ep.title?.ar || ep.title?.en || ""), units: (ep.units ?? []).map((u) => (typeof u === "string" ? u : u.code)).filter(Boolean).length });
+      }
       for (const u of ep.units ?? []) {
         const code = typeof u === "string" ? u : u.code;
         if (!code) continue;

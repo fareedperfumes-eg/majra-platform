@@ -106,6 +106,21 @@ export default function MapPage() {
                   );
                 })}
               </ul>
+              {f.videoEps && f.videoEps.length ? (
+                <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-muted">
+                  <span>حلقات عليها فيديو:</span>
+                  {f.videoEps.map((e) => (
+                    <Link
+                      key={e.id}
+                      href={`/series/${e.id}/`}
+                      title={e.title || e.id}
+                      className="rounded border border-line/70 px-1.5 py-0.5 tabular-nums hover:opacity-80"
+                    >
+                      {e.title ? e.title : `حلقة ${ar(String(e.n))}`}
+                    </Link>
+                  ))}
+                </p>
+              ) : null}
             </article>
           );
         })}
