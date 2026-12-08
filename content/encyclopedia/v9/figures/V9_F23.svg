@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" width="820" height="540" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="540" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">نسبة الفتح وأثرها على فقد المنسوب</text>
+<line x1="120" y1="90" x2="120" y2="450" stroke="#4a5a68" stroke-width="2"/>
+<line x1="120" y1="450" x2="760" y2="450" stroke="#4a5a68" stroke-width="2"/>
+<text x="110" y="86" font-size="17" fill="#4a5a68" text-anchor="end">فقد المنسوب</text>
+<text x="756" y="476" font-size="17" fill="#4a5a68" text-anchor="end">نسبة الفتح في المصفاة</text>
+<path d="M150 120 C 240 300, 300 372, 380 392 C 480 410, 600 420, 720 424" fill="none" stroke="#1f5f8b" stroke-width="3.5"/>
+<line x1="290" y1="90" x2="290" y2="450" stroke="#8a6f2e" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="300" y="112" font-size="17" fill="#8a6f2e">منطقة الهبوط السريع</text>
+<text x="620" y="392" font-size="17" fill="#8a6f2e" text-anchor="middle">منطقة الهبوط البطيء</text>
+<text x="410" y="516" font-size="17" fill="#5d5340" text-anchor="middle">الرسم يوضح الشكل لا القيم · النسب في البطاقات بصفحتها</text>
+</svg>

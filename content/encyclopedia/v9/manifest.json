@@ -21,8 +21,8 @@
   "mistake",
   "check"
  ],
- "chapter_count": 5,
- "card_count": 540,
+ "chapter_count": 6,
+ "card_count": 648,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -63,6 +63,14 @@
    "file": "ch05/cards.json",
    "title_ar": "اختبارات الضخ",
    "title_en": "Aquifer Testing",
+   "count": 108
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "تصميم الآبار",
+   "title_en": "Well Engineering",
    "count": 108
   }
  ]

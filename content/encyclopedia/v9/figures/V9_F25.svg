@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" width="820" height="540" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="540" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">تطوير البئر · دورات ارتجاع مع قياس الرمل</text>
+<line x1="110" y1="90" x2="110" y2="430" stroke="#4a5a68" stroke-width="2"/>
+<line x1="110" y1="430" x2="760" y2="430" stroke="#4a5a68" stroke-width="2"/>
+<text x="100" y="86" font-size="17" fill="#4a5a68" text-anchor="end">التصريف</text>
+<text x="756" y="456" font-size="17" fill="#4a5a68" text-anchor="end">الزمن</text>
+<path d="M140 410 L 200 360 L 205 430 L 240 330 L 245 430 L 290 290 L 295 430 L 350 240 L 355 430 L 420 200 L 425 430 L 500 180 L 505 430 L 580 170 L 585 430 L 660 165" fill="none" stroke="#1f5f8b" stroke-width="3"/>
+<text x="300" y="150" font-size="17" fill="#b5533c">الرمل المنصرف يقل مع كل دورة</text>
+<path d="M300 160 C 380 190, 470 300, 660 330" fill="none" stroke="#b5533c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="410" y="500" font-size="17" fill="#5d5340" text-anchor="middle">إيقاف الضخ لكل ارتجاع · والمقاس بالمل والملغم/لتر في البطاقات</text>
+</svg>

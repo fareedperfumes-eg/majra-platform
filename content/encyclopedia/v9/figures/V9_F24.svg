@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="560" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">التغليف الحصوي · ترتيب الحصى حول المصفاة</text>
+<rect x="150" y="110" width="520" height="340" fill="#bfd8ea"/>
+<rect x="150" y="110" width="520" height="340" fill="none" stroke="#8a7f68" stroke-width="2"/>
+<text x="660" y="150" font-size="17" fill="#2c4a63" text-anchor="end">الخزان</text>
+<rect x="330" y="110" width="160" height="340" fill="#d9c9a3"/>
+<text x="410" y="486" font-size="17" fill="#8a6f2e" text-anchor="middle">الحصى</text>
+<rect x="366" y="110" width="88" height="340" fill="#ffffff" stroke="#6b5c3e" stroke-width="1.5"/>
+<line x1="370" y1="200" x2="450" y2="200" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="214" x2="450" y2="214" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="228" x2="450" y2="228" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="242" x2="450" y2="242" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="256" x2="450" y2="256" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="270" x2="450" y2="270" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="284" x2="450" y2="284" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="298" x2="450" y2="298" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="312" x2="450" y2="312" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="326" x2="450" y2="326" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="340" x2="450" y2="340" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="354" x2="450" y2="354" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="368" x2="450" y2="368" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="382" x2="450" y2="382" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="396" x2="450" y2="396" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="410" x2="450" y2="410" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="424" x2="450" y2="424" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="370" y1="438" x2="450" y2="438" stroke="#1f5f8b" stroke-width="2"/>
+<text x="410" y="180" font-size="17" fill="#1f5f8b" text-anchor="middle">المصفاة</text>
+<text x="410" y="102" font-size="17" fill="#3f5540" text-anchor="middle">امتداد الحصى فوق أعلى المصفاة</text>
+<text x="410" y="530" font-size="17" fill="#5d5340" text-anchor="middle">الحصى منتظم الحبيبات وأكبر ما يمكن مع تثبيت الخزان</text>
+</svg>
