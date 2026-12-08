@@ -209,6 +209,9 @@ const legacy = [];
 // حجم الملف بالبايت مسجّل في الصفوف القديمة مش في جدول المديات.
 // الصف المقيس بياخده من القديم بدل ما يتكتب فاضي — الغياب بيوقف بوابة الهوية بلا سبب.
 // كود له أكتر من حجم = مفيش نقل، والقيمة تفضل فاضية.
+// صف قديم اتغطى بصف مقيس لنفس الجزء: مش «قياس ناقص»، هو تكرار.
+// (كود ٤١ · الجزء ٢ · NOT_MEASURED — والجزء ده له صف مقيس بإزاحته.)
+const DROP_LEGACY = new Set(["41|الجزء 2"]);
 const bytesByCode = new Map();
 for (const r of curRows) {
   const c = (r.code || "").trim();
@@ -222,6 +225,7 @@ const bytesFor = (code) => {
   return s && s.size === 1 ? [...s][0] : "";
 };
 for (const r of curRows) {
+  if (DROP_LEGACY.has(`${(r.code || "").trim()}|${(r.chapter || "").trim()}`)) continue;
   if (!usableCodes.has(r.code.trim())) { legacy.push(r); continue; }
   if (coverage(r) === 0) replaced.push(r);
   else legacy.push(r);
