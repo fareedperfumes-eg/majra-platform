@@ -772,7 +772,8 @@ if (internalMeasure.has(target)) notes.push("فصل قياس داخلي: بند 
 
 if (typeBad.length) bad("A", `أنواع خارج المجموعة: ${typeBad.join(" · ")}`); else ok("A", "كل الأنواع من مجموعة الأنواع المعلنة");
 if (seqBad.length) bad("B", `ترقيم غير متصل: ${seqBad.join(" · ")}`); else ok("B", `ترقيم الوحدات متصل من ${PREFIX}.001`);
-if (shortBody.length) bad("C", `أجسام أقصر من 60 حرفاً: ${shortBody.join(" · ")}`); else ok("C", "لا بطاقة بجسم أقصر من 60 حرفاً");
+// الرسالة كانت بتقول ٦٠ والكود بيفحص ٢٥ — الرسالة اتظبطت على الكود، والرفع لـ٦٠ قرار محتوى مش إصلاح أداة.
+if (shortBody.length) bad("C", `أجسام أقصر من 25 حرفاً (أو فاضية): ${shortBody.join(" · ")}`); else ok("C", "لا بطاقة بجسم أقصر من 25 حرفاً");
 if (dupTitles.length) bad("D", `عناوين مكررة: ${dupTitles.join(" · ")}`); else ok("D", "لا عناوين مكررة");
 if (objectives.length) bad("E", `عناوين أهداف تعلم: ${objectives.join(" · ")}`); else ok("E", "لا بطاقة عنوانها «أهداف التعلم»");
 if (unavailable.length) bad("F", `عبارة «مصدر غير متاح»: ${unavailable.join(" · ")}`); else ok("F", "لا استخدام لعبارة «مصدر غير متاح»");
