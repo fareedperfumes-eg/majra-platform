@@ -43,6 +43,9 @@ const rows = new Map();
 const secCodes = new Set();
 // الحد المطبوع: بادئة + رقم. الشرطة الطويلة/القصيرة والمسافات بتتطبّع للمقارنة بس؛
 // البيانات بتفضل زي ما الوثيقة كتبتها («630–4.1» بشرطة طويلة، والبطاقة بتكتبها «630-4.25»).
+const AR_DIGITS = (v) => (v || "").replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/[\u06F0-\u06F9]/g, (d) => String(d.charCodeAt(0) - 0x06F0));
+const ROMANV = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 };
+const romanToInt = (t) => { const s = (t || "").toLowerCase(); if (!/^[ivxlcdm]+$/.test(s)) return null; let n = 0; for (let i = 0; i < s.length; i++) { const v = ROMANV[s[i]], w = ROMANV[s[i + 1]] || 0; n += v < w ? -v : v; } return n; };
 const normPre = (v) => (v || "").replace(/[\u2013\u2014\u2212]/g, "-").replace(/\s+/g, "");
 const edgeOf = (v) => { const m = /^(.*?)(\d+)$/.exec((v || "").trim()); return m ? { pre: normPre(m[1]), n: +m[2] } : null; };
 for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
@@ -113,7 +116,7 @@ const SINGLE_PAGE = (() => {
   } catch (e) {}
   return set;
 })();
-const st = { singlePage: 0, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
+const st = { romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -121,10 +124,11 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const ref = AR(String(card.source_ref || ""));
       st.seen++;
       const mc = /كود\s*(\d+)/.exec(ref);
-      if (!mc || !/ص\s*\d/.test(ref)) {
+      const refN = AR_DIGITS(ref);
+      if (!mc || !/ص\s*(?:\d|[A-Za-z]-\d|[ivxlcdm]{1,7}(?![a-z]))/i.test(refN)) {
         // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
         if (!mc) st.skipNoCode++;
-        else if (/ص\s*\S/.test(ref)) st.skipLetterPage++;
+        else if (/ص\s*\S/.test(refN)) st.skipLetterPage++;
         else st.skipCodeNoPage++;
         continue;
       }
@@ -164,11 +168,17 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         }
         continue;
       }
-      const appx = /(II\.\d+|\d{1,2}A)/.exec(ref)?.[1];
+      const appx = /(II\.\d+|\d{1,2}A)/.exec(refN)?.[1];
       let scheme, page, pEnd = page, key = null;
-      const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(ref), one = /ص\s*(\d+)/.exec(ref);
+      const dot = /ص\s*(\d+)\.(\d+)/.exec(refN);
+      const lett = /ص\s*([A-Za-z])-(\d+)/.exec(refN);
+      const rom = /ص\s*([ivxlcdm]{1,7})(?![a-z])/i.exec(refN);
+      const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(refN), one = /ص\s*(\d+)/.exec(refN);
       const hasSectionRows = rs.some((r) => r.scheme === "section_page") || secCodes.has(code);
-      if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(ref); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
+      if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(refN); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
+      else if (lett) { scheme = "appendix_page"; key = lett[1].toUpperCase(); page = pEnd = +lett[2]; }
+      else if (dot) { scheme = "section_page"; key = dot[1]; page = pEnd = +dot[2]; }
+      else if (rom) { const rv = romanToInt(rom[1]); if (rv) { st.romanPage = (st.romanPage || 0) + 1; continue; } }
       else if (rng && hasSectionRows) { scheme = "section_page"; key = rng[1]; page = pEnd = +rng[2]; }
       else if (rng) { scheme = "book_page"; page = +rng[1]; pEnd = +rng[2]; }
       else if (one) { scheme = "book_page"; page = pEnd = +one[1]; }
@@ -189,6 +199,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           continue;
         }
         st.skipNoRange++;
+        { const hb = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف"; const kk = scheme + " ← " + hb; st.noRangeBy[kk] = (st.noRangeBy[kk] || 0) + 1; }
         const have = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف";
         note("متخطاة", `صيغة بلا صف مطابق — البطاقة ${scheme} والجدول ${have}`);
         if (st.noRangeEx.length < 10) st.noRangeEx.push(`كود ${code} · بطاقة ${scheme} · جدول ${have} · ${ref.slice(0, 40)}`);
@@ -203,6 +214,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           continue;
         }
         st.skipNoRange++;
+        { const hb = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف"; const kk = scheme + " ← " + hb; st.noRangeBy[kk] = (st.noRangeBy[kk] || 0) + 1; }
         const have = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف";
         note("متخطاة", `صيغة بلا صف مطابق بعد فلتر المفتاح — البطاقة ${scheme} والجدول ${have}`);
         if (st.noRangeEx.length < 10) st.noRangeEx.push(`كود ${code} · بطاقة ${scheme} · جدول ${have} · ${ref.slice(0, 40)}`);
@@ -258,6 +270,7 @@ if (unreadableOff.length) {
 }
 console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric} · إزاحة بلا مدى ${st.skipRangeUnknown} · ملف مش موجود ${st.skipNotAcquired}`);
 console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange} · صيغة الصف غير موثّقة ${st.schemeUnverified}`);
+  { const ent = Object.entries(st.noRangeBy).sort((a, b) => b[1] - a[1]); if (ent.length) { console.log("تفكيك «صيغة البطاقة مالهاش صف مطابق» (بطاقة ← صيغة الصف):"); for (const [k, v] of ent) console.log(`  · ${k}: ${v}`); } }
 // وجود الملف: الصف اللي ملفه مش موجود مش صف ضعيف — صف مستحيل. التلات أعداد لازم يظهروا في كل بناء.
 // رقمين، لأن كل واحد بيقول حاجة: بيان الريبو (docs/source-manifest.csv) = «الريبو مش شايف الملف»،
 // ومع بيان المكتبة (docs/library-manifest.csv) = «مفيش في أي مكان». الفرق بينهم أسماء مختصرة مش ملفات ناقصة.
@@ -583,6 +596,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   const recon = [
     ["داخل مدى مقيس", st.ok],
     ["وثيقة من صفحة واحدة (single_page)", st.singlePage],
+    ["صفحة رقمية رومانية (مقدمة)", st.romanPage || 0],
     ["بره المدى المقيس وجوّه الوثيقة", st.none.length],
     ["بره الوثيقة", st.outsideDoc.length],
     ["مطابقة لأكتر من صف", st.two.length],
