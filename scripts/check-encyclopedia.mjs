@@ -19,7 +19,9 @@ if (!argTarget || argTarget === "--all") {
   let redAll = 0, chAll = 0;
   for (const v of vols) {
     const chs = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))
-      .filter(d => /^ch\d+$/.test(d)).sort();
+      // كل مجلد فصل، مش الأنماط: الملحق (apxA/apxB) ملف عادي، وأي اسم مش على النمط يطلع في التقرير بالاسم.
+      .filter(d => { try { return fsx.statSync(px.join(process.cwd(), "content/encyclopedia", v, d)).isDirectory(); } catch { return false; } })
+      .sort();
     let red = 0;
     for (const c of chs) {
       let out = "";
@@ -55,6 +57,14 @@ if (!argTarget || argTarget === "--all") {
   }
   console.log(`أكواد وهمية: ${phantom.size}${phantom.size ? " — " + [...phantom.entries()].map(([k, n]) => `${k}(${n})`).join(" · ") : ""}`);
   console.log("المجلد · الفصول · الأحمر · دائري");
+  const odd = [];
+  for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))) {
+    const full = px.join(process.cwd(), "content/encyclopedia", v, c);
+    try { if (!fsx.statSync(full).isDirectory()) continue; } catch { continue; }
+    if (!/^ch\d+$/.test(c)) odd.push(`${v}/${c}`);
+    for (const f of fsx.readdirSync(full)) if (f.endsWith(".json") && f !== "cards.json") odd.push(`${v}/${c}/${f} (ملف إضافي)`);
+  }
+  if (odd.length) console.log(`ملفات ومجلدات مش على النمط المتوقع (بتتحسب، بس مذكورة): ${odd.join(" · ")}`);
   for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ}`);
   console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
