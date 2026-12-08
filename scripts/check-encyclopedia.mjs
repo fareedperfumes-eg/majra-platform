@@ -197,8 +197,12 @@ const authoredList = fs.existsSync(authoredPath)
   ? new Set(fs.readFileSync(authoredPath, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")))
   : new Set();
 const DIGITS = /[0-9\u0660-\u0669]/;
+// قاعدة المالك: بطاقة تعلن بنفسها إن المكتبة اتفحصت ومفيش مصدر = فجوة معلنة، مش استشهاد.
+// الحكم على حقل source_ref نفسه (الوسم)، مش بحث عن كلمة في نص حر.
+const declaredGap = /فُ?حصت|لا مصدر|غير متوفر/;
 const tagOf = (c) => {
   const r = String(c.source_ref || "").trim();
+  if (declaredGap.test(r)) return "فجوة";
   if (r.startsWith("كود")) return "مسند";
   // صيغة v9: «Freeze & Cherry (كود 41) · ص 4» — الكود في قوس بعد اسم المصدر، وده استشهاد كامل.
   if (/[(（]\s*كود\s*[\d٠-٩]+/.test(r)) return "مسند";
