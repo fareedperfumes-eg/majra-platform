@@ -5,7 +5,7 @@
   "description": "MAJRA Academy - Phase 1 platform (static Next.js export)",
   "scripts": {
     "dev": "node scripts/gen-tokens.mjs && next dev",
-    "prebuild": "node scripts/sync-encyclopedia-counts.mjs && tsc --noEmit && node scripts/gen-tokens.mjs && node scripts/build-series-videos.mjs && node scripts/build-lesson-videos.mjs && node scripts/build-series.mjs && python3 scripts/build-tool-topics.py && node scripts/build-courses.mjs && python3 scripts/copy-search-index.py && node scripts/build-coverage.mjs && node scripts/build-cards.mjs && node scripts/build-encyclopedia.mjs && node scripts/build-search.mjs",
+    "prebuild": "node scripts/sync-encyclopedia-counts.mjs && tsc --noEmit && node scripts/gen-tokens.mjs && node scripts/build-series-videos.mjs && node scripts/build-lesson-videos.mjs && node scripts/build-series.mjs && python3 scripts/build-tool-topics.py && node scripts/build-courses.mjs && python3 scripts/copy-search-index.py && node scripts/build-coverage.mjs && node scripts/build-cards.mjs && node scripts/build-encyclopedia.mjs && node scripts/build-search.mjs && node scripts/check-internal-refs.mjs",
     "postbuild": "node scripts/gen-seo.mjs && node scripts/check-links.mjs && node scripts/check-coverage.mjs && node scripts/check-sitemap.mjs",
     "build": "next build",
     "start": "npx --yes serve out -l 4173",
