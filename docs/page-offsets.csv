@@ -1,6 +1,4 @@
 code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256,part_kind,num_pos
-# الإزاحة = PDF − المطبوع، يعني المطبوع = PDF − الإزاحة. مثال: صف ٢٥٤ إزاحته +16، فـPDF 40 = ص 24.,,,,,,,,,,,,,,,
-# **حدود الإزاحة بتتبع الصفحات المطوية، مش الأبواب.** الصفحة المطوية أو غير المرقّمة بتكسر الإزاحة في نص الفصل، فاكتب الحد بأرقام PDF (مثال: «حتى PDF 98» / «من PDF 101») مش باسم الباب. اتطبق على ٧٥ و٢٦٢ و٢٦٥.,,,,,,,,,,,,,,,
 108,108 FHWA HDS-6 — الجزء 1,1,PDF = المطبوع + 62,§1.2 ص1.4–1.7 (e1) · eye,غير متحقق,,writer,PDF = المطبوع + 62,,,108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 2 من 2 (أرشيفي).pdf,18196267,b2aac9b85cbd83a844cf813f7ff1e3fc90a1eb1d2686c1057e0dbbe1ec50f018,,
 108,108 FHWA HDS-6 — الجزء 1,2,PDF = المطبوع + 84,§2.4.4 ص2.24 = PDF 108 · §2.14 ص2.68 = PDF 152 · eye,متحقق,,writer,PDF = المطبوع + 84,,,108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 2 من 2 (أرشيفي).pdf,18196267,b2aac9b85cbd83a844cf813f7ff1e3fc90a1eb1d2686c1057e0dbbe1ec50f018,,
 108,108 FHWA HDS-6 — الجزء 1,5,PDF = المطبوع + 296,§5.4.5–5.4.6 ص5.23 (e4) · eye,غير متحقق,,writer,PDF = المطبوع + 296,,,108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 2 من 2 (أرشيفي).pdf,18196267,b2aac9b85cbd83a844cf813f7ff1e3fc90a1eb1d2686c1057e0dbbe1ec50f018,,
