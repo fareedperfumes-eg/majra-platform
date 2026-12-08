@@ -258,8 +258,8 @@
       "unit_id": "V5.8.036",
       "type": "concept",
       "title": "وسبب رابع لا يُرى إلا بالحساب",
-      "body": "الضغط تحت الأرضية. الماء المتسرب تحت الحوض يرفع الأرضية من أسفلها إن لم يكن هناك تفريغ أو سجادة مانعة، ولهذا تُصمم أرضية الحوض سميكة وموصولة بجدرانه لا مرتكزة عليه فقط. وسبب خامس هو الاهتراء بالحمل: الماء المحمل بالرمل يقطع الخرسانة عند المخرج شيئاً فشيئاً، ويُقاوم بمواد أكثر مقاومة للاهتراء أو بحوض إضافي يهدئ الماء قبل المخرج.",
-      "source_ref": "فجوة · needs: attribution"
+      "body": "الضغط تحت الأرضية. الماء المتسرب تحت الحوض يرفع الأرضية من أسفلها إن لم يكن هناك تفريغ أو سجادة مانعة: «the floor of a stilling basin will be subjected to uplift pressures resisting the tailwater loads» (§9 ص 433)، ولهذا تُصمم أرضية الحوض سميكة وموصولة بجدرانه لا مرتكزة عليه فقط.\n\nوسبب خامس هو الاهتراء بالحمل: «The water action in these areas tends to sweep cobbles, gravel, and sand from the downstream riverbed back into the concrete-lined stilling basin where the action becomes one of a grinding ball mill. Even the best concrete cannot withstand this severe wearing action» (ملحق F ص 662) — وخصّ الملحق مقاطع القفزة الهيدروليكية في أحواض المسيلات بأنها الأشد عرضة، وشاهدُه تآكل دنتات وجدران وحوض Yellowtail Afterbay (شكل F-4 ص 663). ويُقاوم بمواد أكثر مقاومة للاهتراء أو بحوض إضافي يهدئ الماء قبل المخرج.",
+      "source_ref": "كود 74 · ملحق F · ص 662-663"
     },
     {
       "unit_id": "V5.8.037",
