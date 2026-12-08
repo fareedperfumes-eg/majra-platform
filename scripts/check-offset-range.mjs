@@ -378,6 +378,11 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           const maxPrinted = Math.max(...prRows.map((r) => (Number.isFinite(r.b) && Number.isFinite(r.off) ? r.b : NaN)).filter((x) => Number.isFinite(x)), NaN);
           if (Number.isFinite(maxPrinted) && e.n > maxPrinted) { st.outsideDoc.push(label); (st.outsideDocByCode = st.outsideDocByCode || {})[code] = (st.outsideDocByCode[code] || 0) + 1; }
           else { (PARTIAL_DOCS.has(code) ? (st.partial || (st.partial = [])) : st.none).push(label); if (!PARTIAL_DOCS.has(code)) st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
+        } else if (hitR.length > 1 && hitR.every((r) => r.pfN === hitR[0].pfN && r.ptN === hitR[0].ptN)) {
+          // نسخ مختلفة (بصمات) بنفس المدى المطبوع: الحكم على المطبوع واحد — مش تداخل.
+          st.copyVariants = (st.copyVariants || 0) + 1; (st.copyVariantsByCode = st.copyVariantsByCode || {})[code] = (st.copyVariantsByCode[code] || 0) + 1;
+          if (SINGLE_PAGE.has(code)) st.singlePage++; else st.ok++;
+          st.byRangeSrc["printed"] = (st.byRangeSrc["printed"] || 0) + 1;
         } else if (DUP_PRINTED.has(`${code}|${String(e.n)}`)) {
           st.dupPrinted = (st.dupPrinted || 0) + 1; (st.dupPrintedByCode = st.dupPrintedByCode || {})[code] = (st.dupPrintedByCode[code] || 0) + 1;
         } else {
@@ -385,7 +390,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         }
         continue;
       }
-      const appx = /(\d{1,2}A)/.exec(refN)?.[1];
+      // الملحق بيتكتب بالحرف: «B-5» أو «الملحق B» — مش «II.5» بس.
+      const appx = /(\d{1,2}A)/.exec(refN)?.[1]
+        || (/[\s·|](?:الملحق|ملحق|App|Appendix)\.?\s*([A-Za-z\u0621-\u064A])(?=[\s·|]|$)/.exec(refN)?.[1] || "").toUpperCase() || undefined;
       let scheme, page, pEnd = page, key = null;
       const compTok = /(\d+\.\d+)-(\d+)/.exec(refN);
       const partTok = /(II\.\d+)-(\d+)/.exec(refN);
@@ -473,7 +480,10 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const hits = cand.filter((r) => page >= r.a && pEnd <= r.b);
       // تداخل معلن في الوثيقة نفسها (رقم مطبوع مكرر) — مقبول بسبب مكتوب في الصف
       const dupOk = hits.length > 1 && hits.every((r) => r.dup);
-      const n = dupOk ? 1 : hits.length;
+      // نسخ مختلفة (بصمات) بنفس المدى المطبوع: الحكم على المطبوع واحد — مش تداخل.
+      const sameRange = hits.length > 1 && hits.every((r) => r.a === hits[0].a && r.b === hits[0].b);
+      if (sameRange && !dupOk) { st.copyVariants = (st.copyVariants || 0) + 1; (st.copyVariantsByCode = st.copyVariantsByCode || {})[code] = (st.copyVariantsByCode[code] || 0) + 1; }
+      const n = (dupOk || sameRange) ? 1 : hits.length;
       if (n === 1) {
         // إزاحة مقيسة على نسخة تانية (بصمة مختلفة) = مرشح مش قياس.
         if (hits[0].vo && hits[0].vo !== "own") { st.otherCopy++; st.otherCopyByCode[code] = (st.otherCopyByCode[code] || 0) + 1; continue; }
@@ -977,7 +987,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   {
     const gv = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
     const gh = parseCsvLine(gv[0]);
-    const gi = { code: gh.indexOf("code"), ch: gh.indexOf("chapter"), key: gh.indexOf("key"), pf: gh.indexOf("page_from"), pt: gh.indexOf("page_to") };
+    const gi = { sha: gh.indexOf("file_sha256"), code: gh.indexOf("code"), ch: gh.indexOf("chapter"), key: gh.indexOf("key"), pf: gh.indexOf("page_from"), pt: gh.indexOf("page_to") };
     const seen = new Map();
     for (const l of gv.slice(1)) {
       const c = parseCsvLine(l);
@@ -989,7 +999,8 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
       if (!m) continue;            // صف بلا رقم فصل (زي «متسلسل» أو «متن») مش داخل الفحص ده
       const k = m[1];
       if (!code) continue;
-      const kk = code + "|" + k;
+      // المفتاح فريد جوّه (الكود · المفتاح · البصمة): نسختين من نفس الوثيقة بإزاحتين مش تكرار.
+      const kk = code + "|" + k + "|" + (gi.sha >= 0 ? (c[gi.sha] || "").trim() : "");
       const nm = (x) => { const m = String(x || "").match(/(\d+)/g); return m ? +m[m.length - 1] : null; };
       const pfv = nm(c[gi.pf]), ptv = nm(c[gi.pt]);
       if (!seen.has(kk)) seen.set(kk, []);
@@ -1009,7 +1020,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     for (const [kk, why] of KNOWN_KEY_CONFLICTS) if (seen.has(kk)) console.log(`  · تعارض مفتاح مسجّل: كود ${kk.split("|")[0]} مفتاح ${kk.split("|")[1]} — ${why}`);
     if (dups.length) {
       fails += 1;
-      console.log(`FAIL تكرار مفتاح الفصل: ${dups.length} مفتاح — ${dups.slice(0, 8).map(([kk, v]) => `كود ${kk.split("|")[0]} فصل ${kk.split("|")[1]} (${v.length} صفوف: ${v.map((x) => x.slice(0, 22)).join(" || ")})`).join(" · ")}`);
+      console.log(`FAIL تكرار مفتاح الفصل: ${dups.length} مفتاح — ${dups.slice(0, 8).map(([kk, v]) => `كود ${kk.split("|")[0]} فصل ${kk.split("|")[1]} (${v.length} صفوف: ${v.map((x) => String(x.ch || "").slice(0, 22)).join(" || ")})`).join(" · ")}`);
     } else console.log("OK مفتاح الفصل فريد في كل كود");
   }
 // تفكيك «صيغة مالهاش صف مطابق»: مين محتاج مكتبة تقيس، ومين محتاج تصحيح بطاقة، ومين محتاج توسيع قارئ
