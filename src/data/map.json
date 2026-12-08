@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T22:55:14.324Z",
+ "generated_at": "2026-12-08T22:59:04.592Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 50,
+  "units_with_video": 52,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -376,7 +376,7 @@
     {
      "code": "18-06",
      "title": "نقل الرواسب الساحلية",
-     "state": "text",
+     "state": "video",
      "ep": 6
     },
     {
@@ -464,6 +464,12 @@
      "n": 5,
      "title": "انتقال وتحول الأمواج: الرقم اللي في البحر مش اللي عند الشاطئ",
      "units": 1
+    },
+    {
+     "id": "co-s1-e6",
+     "n": 6,
+     "title": "نقل الرواسب الساحلية: الرمل بيمشي في اتجاه، والحساب بيقيسه",
+     "units": 1
     }
    ]
   },
@@ -518,7 +524,7 @@
     {
      "code": "15-08",
      "title": "المفيضات ومخارج التصريف",
-     "state": "text",
+     "state": "video",
      "ep": 8
     },
     {
@@ -617,6 +623,12 @@
      "id": "dm-s1-e7",
      "n": 7,
      "title": "توجيه الفيضان والتصرفات التصميمية: من الفيضان لسعة المفيض",
+     "units": 1
+    },
+    {
+     "id": "dm-s1-e8",
+     "n": 8,
+     "title": "المفيضات ومخارج التصريف: الاختيار والتخطيط",
      "units": 1
     }
    ]
