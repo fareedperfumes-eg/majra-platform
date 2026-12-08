@@ -1,10 +1,10 @@
 {
  "chapters": {
   "total": 144,
-  "ok": 139,
+  "ok": 140,
   "not_measured": 1,
-  "fail": 4,
-  "known_fail": 2
+  "fail": 3,
+  "known_fail": 1
  },
  "not_measured_detail": [
   "v9/ch08 · 6. هوية مش مسجّلة (مش غلط): 246: اسم الملف + حجم بالبايت + بصمة sha256 — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف"
@@ -12,10 +12,9 @@
  "fail_chapters": [
   "v8/ch07",
   "v8/ch09",
-  "v9/ch04",
   "v9/ch10"
  ],
- "head_sha": "13bd15b417e015e135c3fe3ca0a3296e0d527a65",
+ "head_sha": "4a059edab741173cd21bcea04f45e5569711bb29",
  "origin_main_sha": "d814feed403bfa853e44a91840a6e788ecbd9076",
  "checker_sha256": "7718542d264fa191434c49041217a0f59e8172cdc12ded45349928484780ae22"
 }
