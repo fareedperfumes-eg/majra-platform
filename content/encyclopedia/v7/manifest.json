@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 832,
+  "card_count": 828,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -126,7 +126,7 @@
       "file": "ch12/cards.json",
       "title_ar": "تقييم ما بعد الفيضان",
       "title_en": "Post-Flood Assessment",
-      "count": 52
+      "count": 48
     },
     {
       "order": 13,
