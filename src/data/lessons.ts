@@ -45,6 +45,9 @@ import { tasteOdorLesson } from "@/data/lesson-taste-odor";
 import { upgradingBasicsLesson } from "@/data/lesson-upgrading-basics";
 import { upgradingTablesLesson } from "@/data/lesson-upgrading-tables";
 import { upgradingActivatedPondsLesson } from "@/data/lesson-upgrading-activated-ponds";
+import { plantTypesAdvancedLesson } from "@/data/lesson-plant-types-advanced-treatment";
+import { siteLayoutLesson } from "@/data/lesson-site-preparation-plant-layout";
+import { plantHydraulicsLesson } from "@/data/lesson-plant-hydraulics-auxiliary-facilities";
 
 /**
  * The lesson catalogue. `manning` is the fully authored model lesson; the rest are
@@ -52,6 +55,9 @@ import { upgradingActivatedPondsLesson } from "@/data/lesson-upgrading-activated
  * empty page.
  */
 export const lessons: Lesson[] = [
+  plantTypesAdvancedLesson,
+  siteLayoutLesson,
+  plantHydraulicsLesson,
   upgradingBasicsLesson,
   upgradingTablesLesson,
   upgradingActivatedPondsLesson,
