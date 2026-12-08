@@ -13,6 +13,12 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 // سطر «المصدر:» تحت البطاقة — مطلوب في المجلد ٩ بس دلوقتي (ch01–ch04).
 // لتوسيعه لمجلد تاني: ضيف رقمه هنا.
 const SOURCE_LINE_VOLS = new Set([9]);
+
+// أسماء الأشكال في الباندلات بتيجي أحيانًا من غير امتداد (.svg) زي ch05،
+// والملف نفسه موجود بالامتداد. بنضيفه هنا في العرض بدل ما نلمس المحتوى.
+function figureFile(name: string): string {
+  return /\.(svg|png|jpe?g|webp|gif)$/i.test(name) ? name : `${name}.svg`;
+}
 const TYPE_AR: Record<string, string> = {
   concept: "مفهوم",
   rule: "قاعدة",
@@ -149,7 +155,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
             ) : null}
             {c.figure ? (
               <img
-                src={`${BASE}/encyclopedia/v${v.v}/figures/${c.figure}`}
+                src={`${BASE}/encyclopedia/v${v.v}/figures/${figureFile(c.figure)}`}
                 alt={c.title}
                 className="mt-3 w-full rounded-lg border border-line bg-surface"
                 loading="lazy"
