@@ -215,6 +215,10 @@ const tagOf = (c) => {
   if (r.startsWith("إرشاد")) return "إرشاد";
   // وسم قديم (سابق للتصنيف الرباعي): يُقرأ «إرشاد» لحد ما الكتّاب يهاجروا، عشان المحتوى المنشور ما يبقى أحمر.
   if (r === "مؤلَّف · بلا إسناد") return "إرشاد";
+  // وسم للرقم القياسي غير المتحقَّق: مسموح بالرقم، ولازم اسم المرجع المعتاد في نفس السطر.
+  if (r.startsWith("قيمة قياسية")) return "قيمة قياسية";
+  // بطاقة تعريفية بلا رقم وبلا ادعاء عن العالم.
+  if (r.startsWith("مفهوم")) return "مفهوم";
   if (r === "انتقال") return "انتقال";
   // مرجع داخلي دائري («المجلد N · ص X») — مش استشهاد خارجي: عدّاد الدائري، مش وسم غير معروف.
   if (r.startsWith("المجلد")) return "دائري";
@@ -230,6 +234,8 @@ for (const t of ["فجوة", "إرشاد", "انتقال"]) {
     if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }
+for (const c of byTag["قيمة قياسية"]) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
+for (const c of byTag["مفهوم"]) if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
 if (byTag["غير معروف"].length) taggedBad.push(...byTag["غير معروف"].map(c => `${c.unit_id}: وسم غير معروف «${String(c.source_ref || "").slice(0, 30)}»`));
 const guideRatio = cards.length ? byTag["إرشاد"].length / cards.length : 0;
 notes.push(`الوسوم: مسند ${byTag["مسند"].length} · فجوة ${byTag["فجوة"].length} · إرشاد ${byTag["إرشاد"].length} (${Math.round(guideRatio * 100)}٪) · إحالة داخلية ${byTag["إحالة داخلية"].length} (منها دائرية «المجلد N · ص X»: ${byTag["دائري"].length}) · قياس داخلي ${byTag["قياس داخلي"].length} · انتقال ${byTag["انتقال"].length}`);
