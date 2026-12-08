@@ -814,11 +814,16 @@ for (const row of offsets) {
   if (!rowRanges.has(code)) rowRanges.set(code, []);
   rowRanges.get(code).push(r);
 }
+// الصفحة من الاستشهاد — آخر «ص» مش أولها، والقوس مبيتحسبش.
+// «كود 268 (ص 1–15) · ص 13»: القوس مدى الوثيقة، والرقم اللي بعده هو الصفحة المطلوبة.
+// أول تطابق كان بياخد آخر القوس (15) ويقارن بيه، فبطاقة عن ص13 تتقال «بره المدايا».
 const pageOfRef = (ref) => {
-  const m = /ص\s*(?:\d+(?:\.\d+)?|[IVXLCDMivxlcdm]+)\s*-\s*(\d+)/.exec(ref);
+  const bare = String(ref).replace(/[()\u0028\u0029][^()\u0028\u0029]*[()\u0029]/g, " ");
+  const all = [...bare.matchAll(/ص\s*(\d+)\b/g)];
+  if (all.length) return Number(all[all.length - 1][1]);
+  const m = /ص\s*(?:\d+(?:\.\d+)?|[IVXLCDMivxlcdm]+)\s*-\s*(\d+)/.exec(bare);
   if (m) return Number(m[1]);
-  const m2 = /ص\s*(\d+)\b/.exec(ref);
-  return m2 ? Number(m2[1]) : null;
+  return null;
 };
 // أكواد مواد السلسلة اللي رقمها مش متحقق (n_verified: false): الرقم مخفي عن القارئ،
 // فالمرجع مبني على رقم إحنا عارفين إنه مش بيتحقق. البطاقة دي معلّقة مش غلط:
