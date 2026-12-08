@@ -9,7 +9,7 @@ import { contentStats } from "@/lib/content-stats";
 export const metadata: Metadata = {
   title: "المنهج الأكاديمي",
   description:
-    "منهج مَجْرَى كما وصل: ٢٤ سلسلة تعليمية، ٧ مستويات، ١٢ مسارًا، ومصفوفة متطلبات سابقة من ١٩ صفًا.",
+    `منهج مَجْرَى كما وصل: ${contentStats.curriculumSeries} سلسلة تعليمية، ${contentStats.levels} مستويات، ${contentStats.paths} مسارًا، ومصفوفة متطلبات سابقة من ١٩ صفًا.`,
 };
 
 const c = curriculum;
@@ -46,7 +46,9 @@ export default function CurriculumPage() {
           </p>
         ) : null}
         <p className="mt-1 text-[10px] leading-6 text-muted">
-          {ar(coverage.total)} وحدة هي خطة المنهج كاملة، والمنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلاسل.
+          الخطة {ar(coverage.total)} وحدة في {ar(String(c.series.length))} سلسلة · المنشور {ar(coverage.episodes)} حلقة في{" "}
+          {ar(coverage.series)} سلسلة ليها حلقات · متغطّي {ar(coverage.covered)} وحدة بحلقة كاملة ·{" "}
+          {ar(coverage.partialSourceNotHeld)} وحدة مستنية مصدرها · {ar(coverage.referred)} بالإحالة.
         </p>
       </header>
 
