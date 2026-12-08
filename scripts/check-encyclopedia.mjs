@@ -279,26 +279,6 @@ if (!argTarget || argTarget === "--all") {
   if (bad4ids.length) console.log(`بطاقات 4هـ: ${bad4ids.join(" · ")}`);
   console.log(`البند · عدد الفصول: ${bands}`);
   for (const [k, n] of [...reports.entries()].sort()) console.log(`تقرير ${k}: ${n} بطاقة (كل المجلدات)`);
-  // ---------- ٩. نوع الإسناد: وثيقة أو مرجع خارجي ----------
-  // المصدر مش لازم يكون ملف في مكتبتنا عشان يكون مصدر. لازم يكون قابل للتحقق.
-  {
-    const EXT_TYPES = new Set(["تصريح مسئول", "خبر", "بيان جهة", "ورقة محكّمة"]);
-    const extBad = [];
-    let extCount = 0;
-    for (const c of cards) {
-      const kind = String(c.source_kind || "document").trim();
-      if (kind === "external") {
-        extCount += 1;
-        const miss = ["external_url", "external_date", "external_type", "external_issuer"].filter((k) => !String(c[k] || "").trim());
-        if (miss.length) extBad.push(`${c.unit_id}: ناقص ${miss.join(" + ")}`);
-        if (!EXT_TYPES.has(String(c.external_type || "").trim())) extBad.push(`${c.unit_id}: نوع «${c.external_type}» مش في القاموس`);
-        if (/كود\s*\d+|(?:^|[\s·])ص\s*\d/.test(String(c.source_ref || ""))) extBad.push(`${c.unit_id}: مرجع خارجي وفيه كود أو صفحة`);
-      } else if (kind !== "document") extBad.push(`${c.unit_id}: source_kind «${kind}» مش في القاموس`);
-    }
-    if (extBad.length) bad(9, "مرجع خارجي ناقص أو غلط: " + extBad.join(" · "));
-    else ok(9, `نوع الإسناد سليم — مراجع خارجية ${extCount}، والباقي وثائق`);
-  }
-
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
   let oCommit = "غير معروف";
   try { oCommit = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
@@ -353,6 +333,10 @@ if (!argTarget || argTarget === "--all") {
   console.log("");
   console.log("══════════════════════════════════════════════════════════");
   console.log(`  OK: ${greenAll} · NOT_MEASURED: ${nomesAll} · FAIL: ${redAll} · منهم ${citationOnly} إسناد خارجي   (من ${chAll} فصلًا · معروف مسبقًا: ${redChapters.length - newRed.length})`);
+  try { const mf = path.join(root, "docs/catalog-missing-file.csv");
+    const n = fs.readFileSync(mf, "utf8").replace(/^\uFEFF/, "").split("\n").filter(l => l.trim()).length - 1;
+    if (n > 0) console.log(`  حالة missing_file: ${n} صف في كتالوج المكتبة — بيوعد بوثيقة مش موجودة (مفيش ملف، مفيش بصمة). مش «بيانات ناقصة»، ومش وثيقة.`);
+  } catch {}
   console.log("══════════════════════════════════════════════════════════");
   if (nomesDetail.length) { console.log("مش مقاس — الفصل · البند:"); for (const d of nomesDetail) console.log("  · " + d); }
   let gateBase = "غير معروف";
@@ -893,8 +877,18 @@ const idUnmeasured = [];
 const missingFiles = [];
 const idSoft = [];
 const idNameWarn = [];
+// حالة missing_file: صف في المانيفست بيوعد بوثيقة مش موجودة على الديسك. مش «هوية ناقصة»
+// ومش وثيقة: بيتفصل في حالته، والبوابة بتقوله بالاسم بدل ما ترميه في سلة «مش مقيس».
+const mfRows = fs.existsSync(path.join(root, "docs/source-manifest.csv"))
+  ? fs.readFileSync(path.join(root, "docs/source-manifest.csv"), "utf8").split("\n").filter(l => l.trim()).map(parseCsvLine) : [];
+const mfHead = mfRows.length ? mfRows.shift() : [];
+const mfStateI = mfHead.indexOf("file_state"), mfCodeI = mfHead.indexOf("code");
+const missingFileCodes = new Set();
+if (mfStateI >= 0) for (const rr of mfRows) if (String(rr[mfStateI] || "").trim() === "missing_file") missingFileCodes.add(String(rr[mfCodeI] || "").trim());
+const missingFileSeen = [];
 for (const code of [...usedCodes].sort()) {
   const rows = offsets.filter(r => String(r[0] || "").trim() === code && r.some(c => String(c).trim() === "متحقق"));
+  if (missingFileCodes.has(code)) { missingFileSeen.push(code); continue; }
   if (!rows.length) {
     // صف جزئي/غير متحقق = WARNING على الهوية، مش FAIL
     if (offsetPartial.has(code) || offsetUnmeasured.has(code)) { idSoft.push(code); continue; }
@@ -945,6 +939,11 @@ if (missingFiles.length) {
 if (SOURCED && idBad.length) bad(6, "هوية ملف غلط: " + idBad.join(" · "));
 else if (SOURCED && idUnmeasured.length) nm(6, `هوية مش مسجّلة (مش غلط): ${idUnmeasured.join(" · ")} — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف`);
 else ok(6, "هوية كل ملف مسجلة: الاسم يحمل الكود، والحجم بالبايت، وبصمة sha256");
+(() => { const f = path.join(root, "docs/catalog-missing-file.csv");
+  if (!fs.existsSync(f)) return; const rows = fs.readFileSync(f, "utf8").split("\n").filter(l => l.trim()).slice(1);
+  rows.length && console.log(`حالة missing_file: ${rows.length} صف في كتالوج المكتبة — مسار بيوعد بوثيقة مش موجودة (مفيش ملف، مفيش بصمة). مش «بيانات ناقصة» ومش وثيقة.`);
+})();
+missingFileSeen.length && console.log(`حالة missing_file: ${missingFileSeen.length} كود — ${missingFileSeen.join(" · ")} — صف بيوعد بوثيقة مش موجودة، مش وثيقة ومش «هوية ناقصة».`);
 idNameWarn.length && warn(6, `اسم الملف مش شايل الكود (تحذير مش فشل): ${idNameWarn.length} كود — الكود مقروء من عمود code`);
 idSoft.length && warn(6, `هوية مؤجلة (صف جزئي/غير متحقق): ${idSoft.join(" · ")}`);
 
@@ -1112,6 +1111,25 @@ try {
 let selfCommit = "غير معروف";
 try { const { execFileSync: ex } = await import("node:child_process"); selfCommit = ex("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
 const stamp = `(checker ${selfSha} on commit ${selfCommit})`;
+  // ---------- ١٣. نوع الإسناد: وثيقة أو مرجع خارجي ----------
+  // المصدر مش لازم يكون ملف في مكتبتنا عشان يكون مصدر. لازم يكون قابل للتحقق.
+  {
+    const EXT_TYPES = new Set(["تصريح مسئول", "خبر", "بيان جهة", "ورقة محكّمة"]);
+    const extBad = [];
+    let extCount = 0;
+    for (const c of cards) {
+      const kind = String(c.source_kind || "document").trim();
+      if (kind === "external") {
+        extCount += 1;
+        const miss = ["external_url", "external_date", "external_type", "external_issuer"].filter((k) => !String(c[k] || "").trim());
+        if (miss.length) extBad.push(`${c.unit_id}: ناقص ${miss.join(" + ")}`);
+        if (!EXT_TYPES.has(String(c.external_type || "").trim())) extBad.push(`${c.unit_id}: نوع «${c.external_type}» مش في القاموس`);
+        if (/كود\s*\d+|(?:^|[\s·])ص\s*\d/.test(String(c.source_ref || ""))) extBad.push(`${c.unit_id}: مرجع خارجي وفيه كود أو صفحة`);
+      } else if (kind !== "document") extBad.push(`${c.unit_id}: source_kind «${kind}» مش في القاموس`);
+    }
+    if (extBad.length) bad(13, "مرجع خارجي ناقص أو غلط: " + extBad.join(" · "));
+    else ok(13, `نوع الإسناد سليم — مراجع خارجية ${extCount}، والباقي وثائق`);
+  }
 if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")} ${stamp}`); process.exit(1); }
 if (notMeasured.length) { console.log(`RESULT: NOT_MEASURED (${notMeasured.length}) — ${notMeasured.join(", ")} — مفيش رقم غلط، بس فيه حاجة مش مقاسة ${stamp}`); process.exit(0); }
 console.log(`RESULT: OK ${stamp}`);
