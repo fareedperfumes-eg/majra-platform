@@ -7,7 +7,9 @@
  * V9.6.078). الاتجاه بيتقلب والجملة تفضل سليمة لغويًا، فمفيش فاحص بيصطادها
  * غير وجود نص المصدر جنبها.
  *
- * البوابة على اللي بيتغيّر بس (GATE_BASE_REF، افتراضي HEAD~1): دين v9 القديم
+ * البوابة على البطاقة اللي بتتغيّر بس (GATE_BASE_REF، افتراضي HEAD~1): دين v9 القديم
+ * «البطاقة اتغيّرت» = الـJSON object بتاعها اختلف عن نسخة الأساس، مش «الملف اتلمس».
+ * بطاقة قديمة في ملف اتغيّر ما اتغيرتش: متتحكمش، وبتتعدّ في سطر معلوماتي في الآخر (دَين ظاهر، مش فشل).
  * ليه مساره، والجديد ممنوع.
  *
  * بطاقة «فيها اتجاه» = body فيه كلمة من كلمات الاتجاه.
@@ -67,20 +69,42 @@ const COMP_RX = COMPARATIVE.map(rx);
 const hasDirection = (t) => { const c = stripNegatives(t); return POS_RX.some((r) => r.test(c)); };
 const hasQuantifier = (t) => { const c = stripNegatives(t); return QUANT_RX.some((r) => r.test(c)); };
 const hasComparative = (t) => { const c = stripNegatives(t); return COMP_RX.some((r) => r.test(c)); };
+// مفتاح البطاقة بين النسختين: unit_id، وإلا title، وإلا ترتيبها في الملف.
+const keyOf = (c, i) => String(c.unit_id || c.card_id || c.title || `#${i}`);
+const baseCards = (f) => {
+  const m = new Map();
+  try {
+    const d = JSON.parse(git(`show ${base}:${f}`));
+    const a = Array.isArray(d) ? d : Array.isArray(d.cards) ? d.cards : [];
+    a.forEach((c, i) => m.set(keyOf(c, i), JSON.stringify(c)));
+  } catch { /* الملف جديد في الأساس: كل بطاقاته جديدة */ }
+  return m;
+};
 let scanned = 0;
+let oldNoQuote = 0;
+let oldNoQuoteQuant = 0;
 const problems = [];
 const quantProblems = [];
 for (const f of changed) {
   let doc;
   try { doc = JSON.parse(git(`show HEAD:${f}`)); } catch { continue; }
   const cards = Array.isArray(doc) ? doc : Array.isArray(doc.cards) ? doc.cards : [];
-  for (const c of cards) {
-    scanned++;
-    if (String(c.quote || "").trim()) continue;
+  const before = baseCards(f);
+  cards.forEach((c, i) => {
+    const k = keyOf(c, i);
+    const isChanged = !before.has(k) || before.get(k) !== JSON.stringify(c);
     const body = c.body || c.title || "";
+    const hasQuote = String(c.quote || "").trim() !== "";
+    if (!isChanged) {
+      if (!hasQuote && hasDirection(body)) oldNoQuote++;
+      if (!hasQuote && hasQuantifier(body)) oldNoQuoteQuant++;
+      return;
+    }
+    scanned++;
+    if (hasQuote) return;
     if (hasDirection(body)) problems.push(`${f} · ${c.unit_id || "?"}: ادعاء اتجاه بلا quote — «${String(body).slice(0, 70)}…»`);
     if (hasQuantifier(body)) quantProblems.push(`${f} · ${c.unit_id || "?"}: كلمة كمية بلا quote — «${String(body).slice(0, 70)}…»`);
-  }
+  });
 }
 // حجم الدين على الشجرة كلها: كام بطاقة فيها كلمة اتجاه، وكام منهم عندهم quote.
 // الرقمين مع بعض بيقولوا إن الدين مش بيزيد — والبوابة بتحكم على اللي بيتغير بس.
@@ -106,14 +130,15 @@ console.log(`  · كلمة كمية: ${allQuant} (${allQuantQuote} عندهم qu
 console.log(`ومقارنات بس (أعلى/أقل/… بلا فعل اتجاه): ${allComparative} بطاقة — بتتعدّ للعِلم، مش بتحكم · ${WORDS_PATH} v${words.version || "?"}`);
 for (const p of problems.slice(0, 15)) console.log(`✗ ${p}`);
 if (problems.length > 15) console.log(`… و${problems.length - 15} غيرهم`);
-console.log(`\nبطاقات اتفحصت: ${scanned} في ${changed.length} ملف اتغير`);
+console.log(`\nبطاقات اتفحصت (اتغيرت): ${scanned} في ${changed.length} ملف اتغير`);
+console.log(`سطر معلوماتي: دَين قديم بلا quote مش محكوم — اتجاه ${allDirection - allWithQuote} · كمية ${allQuant - allQuantQuote} على الشجرة كلها · منهم في الملفات اللي اتفحصت: اتجاه ${oldNoQuote} · كمية ${oldNoQuoteQuant}`);
 if (!changed.length) {
   console.log("RESULT: OK — مفيش ملفات كاردات اتغيرت، فالبوابة مش بتقيس حاجة (صفر تغيير مش صفر عيب)");
   process.exit(0);
 }
 if (problems.length || quantProblems.length) {
   for (const p of quantProblems.slice(0, 10)) console.log(`✗ ${p}`);
-  console.log(`RESULT: FAIL — ${problems.length} بطاقة اتجاه + ${quantProblems.length} بطاقة كمية بلا quote (${scanned} بطاقة في ${changed.length} ملف)`);
+  console.log(`RESULT: FAIL — ${problems.length} بطاقة اتجاه + ${quantProblems.length} بطاقة كمية بلا quote (${scanned} بطاقة متغيرة في ${changed.length} ملف)`);
   process.exit(1);
 }
-console.log(`RESULT: OK — ${scanned} بطاقة اتفحصت · صفر اتجاه بلا quote · صفر كلمة كمية بلا quote`);
+console.log(`RESULT: OK — ${scanned} بطاقة متغيرة اتفحصت · صفر اتجاه بلا quote · صفر كلمة كمية بلا quote`);
