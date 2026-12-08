@@ -1,714 +1,714 @@
 {
- "chapter": "ch09",
- "title": "المكتبة المرجعية الموحدة",
- "count": 101,
- "cards": [
-  {
-   "unit_id": "V4.9.001",
-   "title": "ما هذه المكتبة وما ليست",
-   "type": "concept",
-   "body": "المكتبة المرجعية ليست قائمة قراءات مقترحة، بل سجل مصادر دخلت فعلًا في بناء الموسوعة، ولكل مصدر فيه كود ثابت وصفحات وترخيص. البيان في هذا الفصل مأخوذ من ملف المانيفست في المستودع لا من وصف عام.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.002",
-   "title": "حجم المكتبة بالأرقام",
-   "type": "number",
-   "body": "المكتبة تحتوي 248 كود مصدر و61073 صفحة إجمالية. الرقمان محسوبان من صفوف المانيفست، وليسا تقديرًا. أي مصدر يُضاف لاحقًا يزيد الرقمين ويظهر في نسخة تالية من هذا الفصل.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.003",
-   "title": "الكود هو مفتاح الإسناد في الموسوعة",
-   "type": "concept",
-   "body": "كل بطاقة في كل فصل تحمل إسنادًا بصيغة كود وصفحة. الكود يشير إلى صف واحد في هذه المكتبة، فالبطاقة تُتبَّع إلى ملفها الأصلي بخطوة واحدة. الكود لا يتغير إذا تغير ترتيب الملفات.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.004",
-   "title": "الترخيص مكتوب لكل مصدر ولا يُستنتج",
-   "type": "rule",
-   "body": "عمود الترخيص في المانيفست صريح لكل مصدر. المصادر الملكية العامة تُقتبس بإسناد، والمصادر ذات حقوق محفوظة تُستشهد فقط بلا إعادة إنتاج، والرخص الحرة تُذكر باسمها. لا يُفترض ترخيص من نوع الجهة.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.005",
-   "title": "المصدر متعدد الأجزاء يبقى كودًا واحدًا",
-   "type": "concept",
-   "body": "10 كودًا في المكتبة مقسوم إلى أكثر من ملف (أجزاء). الصفحات تُجمع للكود الواحد، والإسناد يبقى للكود لا للجزء، حتى لا تتفرع الإحالات بلا داع.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.006",
-   "title": "ما لا تجده في هذه المكتبة",
-   "type": "rule",
-   "body": "المكتبة لا تحتوي وثائق لم تُدخل بعد، ولا تحتوي ما حُجز لحقوقه. غياب مصدر من الجدول يعني أنه غير متاح للعمل الآن، ولا يعني أن الموضوع بلا مرجع في الدنيا. الفجوة تُعلن في الفصل الذي يحتاجها.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.007",
-   "title": "الاستشهاد بالصفحة المطبوعة لا بترتيب الملف",
-   "type": "concept",
-   "body": "الإسناد يستخدم الصفحة المطبوعة في المصدر، ولكل ملف إزاحة معروفة بين ترتيب صفحات الملف والترقيم المطبوع. الإزاحة تُسجَّل مرة وتُقرأ عند كل إسناد، ولا تُخمَّن لكل ملف على حدة.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.008",
-   "title": "كيف تُقرأ بطاقات هذا الفصل",
-   "type": "concept",
-   "body": "بطاقات هذا الفصل بيانات وصفية: كود، وعنوان مختصر، وعدد صفحات، وترخيص، وموضع الاستخدام في المجلدات. لا تُحسب فيها أرقام هندسية، ولا تُنسب إلى مؤلفها رأيًا لم يقله.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.009",
-   "title": "استخدام المكتبة في المجلد 1",
-   "type": "number",
-   "body": "المجلد 1 يستشهد بـ14 كود مصدر في 548 بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
-   "source_ref": "المانيفست · كود 104"
-  },
-  {
-   "unit_id": "V4.9.010",
-   "title": "استخدام المكتبة في المجلد 2",
-   "type": "number",
-   "body": "المجلد 2 يستشهد بـ6 كود مصدر في 182 بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
-   "source_ref": "المانيفست · كود 104"
-  },
-  {
-   "unit_id": "V4.9.011",
-   "title": "استخدام المكتبة في المجلد 3",
-   "type": "number",
-   "body": "المجلد 3 يستشهد بـ11 كود مصدر في 840 بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
-   "source_ref": "المانيفست · كود 104"
-  },
-  {
-   "unit_id": "V4.9.012",
-   "title": "استخدام المكتبة في المجلد 8",
-   "type": "number",
-   "body": "المجلد 8 يستشهد بـ11 كود مصدر في 263 بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
-   "source_ref": "المانيفست · كود 104"
-  },
-  {
-   "unit_id": "V4.9.013",
-   "title": "استخدام المكتبة في المجلد 9",
-   "type": "number",
-   "body": "المجلد 9 يستشهد بـ15 كود مصدر في 800 بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
-   "source_ref": "المانيفست · كود 104"
-  },
-  {
-   "unit_id": "V4.9.014",
-   "title": "أكثر المصادر استشهادًا: كود 104",
-   "type": "number",
-   "body": "USBR Ground Water Manual - الجزء 1 من 3 — 695 صفحة، ترخيص public-domain. مواضع الاستشهاد: مجلد 9: 407 بطاقة، بمجموع 407 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 104"
-  },
-  {
-   "unit_id": "V4.9.015",
-   "title": "أكثر المصادر استشهادًا: كود 174",
-   "type": "number",
-   "body": "WMO-168-Vol-II-Guide-to-Hydrological-Practices — 302 صفحة، ترخيص free-license (WMO — إسناد إجباري). مواضع الاستشهاد: مجلد 1: 27 بطاقة · مجلد 2: 36 بطاقة · مجلد 3: 205 بطاقة · مجلد 8: 43 بطاقة، بمجموع 311 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 174"
-  },
-  {
-   "unit_id": "V4.9.016",
-   "title": "أكثر المصادر استشهادًا: كود 254",
-   "type": "number",
-   "body": "USGS-Bulletin-17C-TM4B5 — 168 صفحة، ترخيص public-domain. مواضع الاستشهاد: مجلد 1: 13 بطاقة · مجلد 3: 292 بطاقة، بمجموع 305 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 254"
-  },
-  {
-   "unit_id": "V4.9.017",
-   "title": "أكثر المصادر استشهادًا: كود 39",
-   "type": "number",
-   "body": "Urban Drainage Design Manual - HEC-22 - Third Edition (200 — 478 صفحة، ترخيص public-domain. مواضع الاستشهاد: مجلد 1: 37 بطاقة · مجلد 2: 19 بطاقة · مجلد 3: 55 بطاقة · مجلد 8: 134 بطاقة، بمجموع 245 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 39"
-  },
-  {
-   "unit_id": "V4.9.018",
-   "title": "أكثر المصادر استشهادًا: كود 257",
-   "type": "number",
-   "body": "NRCS-NEH-Part630-Ch15-Time-of-Concentration-2010 — 29 صفحة، ترخيص public-domain. مواضع الاستشهاد: مجلد 1: 91 بطاقة · مجلد 2: 55 بطاقة · مجلد 3: 7 بطاقة · مجلد 8: 3 بطاقة، بمجموع 156 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 257"
-  },
-  {
-   "unit_id": "V4.9.019",
-   "title": "أكثر المصادر استشهادًا: كود 256",
-   "type": "number",
-   "body": "NRCS-NEH-Part630-Ch16-Hydrographs-2008 — 50 صفحة، ترخيص public-domain. مواضع الاستشهاد: مجلد 1: 86 بطاقة · مجلد 2: 6 بطاقة · مجلد 3: 49 بطاقة · مجلد 8: 3 بطاقة، بمجموع 144 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 256"
-  },
-  {
-   "unit_id": "V4.9.020",
-   "title": "أكثر المصادر استشهادًا: كود 70",
-   "type": "number",
-   "body": "USGS TWRI 4-A2 - Frequency Curves (Riggs 1968) — 21 صفحة، ترخيص public-domain. مواضع الاستشهاد: مجلد 1: 70 بطاقة · مجلد 3: 51 بطاقة، بمجموع 121 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 70"
-  },
-  {
-   "unit_id": "V4.9.021",
-   "title": "أكثر المصادر استشهادًا: كود 255",
-   "type": "number",
-   "body": "Awadallah-2017-Egyptian-Code-rainfall-intensity-AMET-94967 — 11 صفحة، ترخيص CC-BY-4.0. مواضع الاستشهاد: مجلد 1: 6 بطاقة · مجلد 3: 76 بطاقة · مجلد 8: 10 بطاقة، بمجموع 92 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 255"
-  },
-  {
-   "unit_id": "V4.9.022",
-   "title": "أكثر المصادر استشهادًا: كود 158",
-   "type": "number",
-   "body": "USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff — 79 صفحة، ترخيص public-domain. مواضع الاستشهاد: مجلد 1: 7 بطاقة · مجلد 2: 26 بطاقة · مجلد 3: 20 بطاقة · مجلد 8: 27 بطاقة، بمجموع 80 بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
-   "source_ref": "المانيفست · كود 158"
-  },
-  {
-   "unit_id": "V4.9.023",
-   "title": "توزيع التراخيص على المكتبة",
-   "type": "number",
-   "body": "المكتبة بالأرقام: ملكية عامة: 147 مصدرًا · حقوق محفوظة: 51 مصدرًا · رخصة حرة: 45 مصدرًا · أخرى: 5 مصدرًا. التصنيف على نص عمود الترخيص في المانيفست، والعدد يحكم ما يمكن اقتباسه من كل رف.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.024",
-   "title": "مصادر دخلت المكتبة ولم تُستشهد بعد",
-   "type": "number",
-   "body": "213 كودًا في المكتبة لم يدخل في أي بطاقة حتى الآن، أي أن المكتبة أوسع من الموسوعة المنشورة. وجود المصدر لا يعني استخدامه، والفرق بين الرقمين يقيس ما تبقّى من متاح لم يُقرأ.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.025",
-   "title": "مصادر التحلية الجاهزة للمجلد الرابع",
-   "type": "concept",
-   "body": "أربعة مصادر في المكتبة تخدم فصول التحلية والأغشية: كود 27 — Water Desalination - TM 5-813-8 — 115 صفحة — public-domain · كود 171 — USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 — 310 صفحة — public-domain · كود 172 — USBR-Desalting-and-Water-Treatment-Membrane-Manual — 172 صفحة — public-domain · كود 233 — EPA-Membrane-Filtration-Guidance-Manual-EPA815-R-06-009 — 332 صفحة — public-domain (US EPA). وجودها مسجَّل، وقراءتها شرط قبل أي بطاقة في تلك الفصول.",
-   "source_ref": "المانيفست · كود 27"
-  },
-  {
-   "unit_id": "V4.9.026",
-   "title": "صفوف المكتبة 1 من 76",
-   "type": "concept",
-   "body": "كود 1 — التغذية بمياه الأمطار — 55 صفحة — all-rights-reserved. كود 2 — التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة ا — 156 صفحة — all-rights-reserved. كود 3 — المواصفات الفنية لمصدات السيول (الدفاعات) — 13 صفحة — all-rights-reserved. كود 4 — تحلية مياه البحر — 203 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 1"
-  },
-  {
-   "unit_id": "V4.9.027",
-   "title": "صفوف المكتبة 2 من 76",
-   "type": "concept",
-   "body": "كود 5 — معالجة المياه الجوفية (موسوعة الهندسة المدنية ٨) — 48 صفحة — all-rights-reserved. كود 6 — تنقية ومعالجة مياه الشرب السطحية — 136 صفحة — all-rights-reserved. كود 7 — معالجة المياه الجوفية من الحديد والمنجنيز — 105 صفحة — all-rights-reserved. كود 9 — نزح المياه - Dewatering — 36 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 5"
-  },
-  {
-   "unit_id": "V4.9.028",
-   "title": "صفوف المكتبة 3 من 76",
-   "type": "concept",
-   "body": "كود 10 — دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء — 186 صفحة — all-rights-reserved. كود 11 — المواصفات الفنية العامة - مشروع إعداد الدراسات والتصاميم ل — 307 صفحة — all-rights-reserved. كود 12 — (مكرر من s03) — 13 صفحة — all-rights-reserved. كود 13 — شبكات المياه والصرف الصحي - شبكات تصريف السيول (الوحدة الر — 23 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 10"
-  },
-  {
-   "unit_id": "V4.9.029",
-   "title": "صفوف المكتبة 4 من 76",
-   "type": "concept",
-   "body": "كود 14 — عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين الع — 5 صفحة — all-rights-reserved. كود 15 — منسوب المياه الجوفية وتأثيرها على الأساسات — 8 صفحة — all-rights-reserved. كود 16 — السيول وخطرها على المباني وطرق الوقاية منها — 9 صفحة — all-rights-reserved. كود 17 — شبكات توزيع المياه - الصمامات والقطع الخاصة (نسخة PDF) — 51 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 14"
-  },
-  {
-   "unit_id": "V4.9.030",
-   "title": "صفوف المكتبة 5 من 76",
-   "type": "concept",
-   "body": "كود 18 — شرح خطوات تنفيذ محطة معالجة مياه الصرف الصحي — 34 صفحة — all-rights-reserved. كود 19 — شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد  — 82 صفحة — all-rights-reserved. كود 20 — Standard Guide for Water and Waste Water Quality Measureme — 239 صفحة — all-rights-reserved. كود 21 — تصميم محطات معالجة مياه الصرف الصحي — 17 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 18"
-  },
-  {
-   "unit_id": "V4.9.031",
-   "title": "صفوف المكتبة 6 من 76",
-   "type": "concept",
-   "body": "كود 22 — Practical Biogas Plant Development Handbook (Cambodia) — 126 صفحة — all-rights-reserved. كود 23 — Biogas Handbook — 126 صفحة — all-rights-reserved. كود 24 — معالجة مياه المجاري والمياه الصناعية — 272 صفحة — all-rights-reserved. كود 26 — محطة تحلية مياه (فرصة استثمارية-دراسة جدوى - طاقة ٣٥٠٠ لتر — 10 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 22"
-  },
-  {
-   "unit_id": "V4.9.032",
-   "title": "صفوف المكتبة 7 من 76",
-   "type": "concept",
-   "body": "كود 27 — Water Desalination - TM 5-813-8 — 115 صفحة — public-domain. كود 28 — التصميم الأمثل لخطط تحلية المياه العامة بالتزاوح بين التنا — 2 صفحة — all-rights-reserved. كود 29 — BS ISO 45001 -2018 Occupational health and safety manageme — 50 صفحة — all-rights-reserved. كود 30 — (مكرر من s04) — 203 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 27"
-  },
-  {
-   "unit_id": "V4.9.033",
-   "title": "صفوف المكتبة 8 من 76",
-   "type": "concept",
-   "body": "كود 31 — تحلية المياه - تخصص إنتاج كيميائي (حكم ٢٥٨) — 134 صفحة — all-rights-reserved. كود 32 — تحلية المياه (عرض تقديمي) (نسخة PDF) — 46 صفحة — all-rights-reserved. كود 33 — تحلية المياه - تخصص إنتاج كيميائي (حكم ٢٤١) — 124 صفحة — all-rights-reserved. كود 34 — Stantec's Water Treatment - Principles and Design - Update — 650 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 31"
-  },
-  {
-   "unit_id": "V4.9.034",
-   "title": "صفوف المكتبة 9 من 76",
-   "type": "concept",
-   "body": "كود 35 — Stantec's Water Treatment - Updated Third Edition (الجزء ٢ — 650 صفحة — all-rights-reserved. كود 36 — Stantec's Water Treatment - Updated Third Edition (الجزء ٣ — 652 صفحة — all-rights-reserved. كود 37 — تحليل أسعار - نزح المياه الجوفية (سلسلة تحليل ودراسة الأسع — 27 صفحة — all-rights-reserved. كود 38 — Urban Drainage Design - HEC-22 - Fourth Edition (2024) — 313 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 35"
-  },
-  {
-   "unit_id": "V4.9.035",
-   "title": "صفوف المكتبة 10 من 76",
-   "type": "concept",
-   "body": "كود 39 — Urban Drainage Design Manual - HEC-22 - Third Edition (200 — 478 صفحة — public-domain. كود 40 — EPANET 2.2 User Manual — 173 صفحة — public-domain. كود 41 — Groundwater - Freeze and Cherry - الجزء ١ من ٢ — 624 صفحة — all-rights-reserved (2 أجزاء). كود 42 — Methods for Chemical Analysis of Water and Wastes - EPA-60 — 491 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 39"
-  },
-  {
-   "unit_id": "V4.9.036",
-   "title": "صفوف المكتبة 11 من 76",
-   "type": "concept",
-   "body": "كود 43 — Part-I_Ch-01_INTRODUCTION — 2833 صفحة — public-domain (36 أجزاء). كود 44 — EurOtop 2018 - Manual on wave overtopping of sea defences — 320 صفحة — public-domain. كود 45 — IHO S-44 - Standards for Hydrographic Surveys (Ed 6.1.0, 2 — 52 صفحة — public-domain. كود 48 — HEC-HMS 4.12 - User's Manual — 1069 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 43"
-  },
-  {
-   "unit_id": "V4.9.037",
-   "title": "صفوف المكتبة 12 من 76",
-   "type": "concept",
-   "body": "كود 49 — HEC-RAS 6.6 - Hydraulic Reference Manual — 482 صفحة — public-domain. كود 50 — HEC-RAS 6.6 - 2D User's Manual — 286 صفحة — public-domain. كود 51 — SWMM 5.2 - User's Manual (EPA-600-R-22-030) — 424 صفحة — public-domain. كود 52 — MODFLOW 6 - Documentation (USGS TM 6-A55) — 197 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 49"
-  },
-  {
-   "unit_id": "V4.9.038",
-   "title": "صفوف المكتبة 13 من 76",
-   "type": "concept",
-   "body": "كود 53 — QGIS 3.44 - Desktop User Guide — 1667 صفحة — ترخيص غير متحقَّق (QGIS docs — سياسة المشروع معروفة بـCC BY-. كود 54 — USBR Water Measurement Manual (3rd ed, 2001) — 317 صفحة — public-domain. كود 55 — USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data — 31 صفحة — public-domain. كود 56 — USGS TWRI 3-B6 - Superposition in Ground-Water Hydraulics  — 35 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 53"
-  },
-  {
-   "unit_id": "V4.9.039",
-   "title": "صفوف المكتبة 14 من 76",
-   "type": "concept",
-   "body": "كود 57 — USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - — 191 صفحة — public-domain. كود 58 — USGS TWRI 3-B3 - Type Curves for Flow to Wells in Confined — 118 صفحة — public-domain. كود 59 — USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow  — 252 صفحة — public-domain. كود 60 — USGS TWRI 2-F1 - Drilling, Coring and Sampling Techniques  — 106 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 57"
-  },
-  {
-   "unit_id": "V4.9.040",
-   "title": "صفوف المكتبة 15 من 76",
-   "type": "concept",
-   "body": "كود 61 — USGS TWRI 3-B5 - Definition of Boundary and Initial Condit — 22 صفحة — public-domain. كود 62 — USGS TWRI 3-B7 - Analytical Solutions for Solute Transport — 196 صفحة — public-domain. كود 63 — USGS TWRI 3-B8 - System and Boundary Conceptualization in  — 38 صفحة — public-domain. كود 64 — USGS TWRI 4-D1 - Computation of Rate and Volume of Stream  — 21 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 61"
-  },
-  {
-   "unit_id": "V4.9.041",
-   "title": "صفوف المكتبة 16 من 76",
-   "type": "concept",
-   "body": "كود 65 — USGS TWRI 1-D2 - Guidelines for Collection and Field Analy — 29 صفحة — public-domain. كود 66 — USGS TWRI 5-A6 - Quality Assurance Practices for Chemical  — 164 صفحة — public-domain. كود 67 — USGS TWRI 3-A8 - Discharge Measurements at Gaging Stations — 71 صفحة — public-domain. كود 68 — USGS TWRI 3-A14 - Use of Flumes in Measuring Discharge (Ki — 55 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 65"
-  },
-  {
-   "unit_id": "V4.9.042",
-   "title": "صفوف المكتبة 17 من 76",
-   "type": "concept",
-   "body": "كود 69 — USGS TWRI 3-A15 - Computation of Water-Surface Profiles in — 57 صفحة — public-domain. كود 70 — USGS TWRI 4-A2 - Frequency Curves (Riggs 1968) — 21 صفحة — public-domain. كود 71 — USGS TM 4-A3 - Statistical Methods in Water Resources (Hel — 484 صفحة — public-domain. كود 72 — USBR Small Canal Structures (1978) — 458 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 69"
-  },
-  {
-   "unit_id": "V4.9.043",
-   "title": "صفوف المكتبة 18 من 76",
-   "type": "concept",
-   "body": "كود 73 — FAO Irrigation and Drainage Paper 26 - Small Hydraulic Str — 374 صفحة — free-license. كود 74 — USBR Design of Small Dams (3rd ed) — 904 صفحة — public-domain. كود 75 — USBR Linings for Irrigation Canals (1976) — 160 صفحة — public-domain. كود 76 — USBR Joint Spacing for Concrete Structures (2016) — 38 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 73"
-  },
-  {
-   "unit_id": "V4.9.044",
-   "title": "صفوف المكتبة 19 من 76",
-   "type": "concept",
-   "body": "كود 77 — USBR Concrete Manual (8th ed) — 661 صفحة — public-domain. كود 78 — USBR Drainage Manual (1978) — 340 صفحة — public-domain. كود 79 — FHWA HEC-20 Stream Stability at Highway Structures (4th ed — 328 صفحة — public-domain. كود 80 — USBR Engineering Geology (Technical Service Center) — 57 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 77"
-  },
-  {
-   "unit_id": "V4.9.045",
-   "title": "صفوف المكتبة 20 من 76",
-   "type": "concept",
-   "body": "كود 81 — Caltrans Geotechnical Manual - Geosynthetics module (2013) — 12 صفحة — public-domain. كود 82 — الموسوعة الهندسية للمياه الجوفية - المجلد 1 - علوم الأرض و — 206 صفحة — all-rights-reserved. كود 83 — الموسوعة الهندسية للمياه الجوفية - المجلد 2 - الاستكشاف وا — 169 صفحة — all-rights-reserved. كود 84 — الموسوعة الهندسية للمياه الجوفية - المجلد 3 - حفر الآبار و — 89 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 81"
-  },
-  {
-   "unit_id": "V4.9.046",
-   "title": "صفوف المكتبة 21 من 76",
-   "type": "concept",
-   "body": "كود 86 — FAO IDP 62 - تخطيط وتصميم شبكات الصرف الزراعي (250 ص) — 250 صفحة — free-license. كود 87 — FAO Training Manual 9 - صرف الأراضي المروية (79 ص) — 79 صفحة — free-license. كود 88 — FAO Irrigation Manual - المجلد الأول - الوحدات 1-6 (72 ص) — 72 صفحة — free-license.",
-   "source_ref": "المانيفست · كود 86"
-  },
-  {
-   "unit_id": "V4.9.047",
-   "title": "صفوف المكتبة 22 من 76",
-   "type": "concept",
-   "body": "كود 89 — FAO Irrigation Manual - المجلد الثاني - الوحدة 7 (168 ص) — 168 صفحة — free-license. كود 90 — FAO Irrigation Manual - المجلد الثالث - الوحدة 8 (92 ص) — 92 صفحة — free-license. كود 91 — FAO Irrigation Manual - المجلد الخامس (82 ص) — 82 صفحة — free-license.",
-   "source_ref": "المانيفست · كود 89"
-  },
-  {
-   "unit_id": "V4.9.048",
-   "title": "صفوف المكتبة 23 من 76",
-   "type": "concept",
-   "body": "كود 92 — FAO Irrigation Manual - الوحدة 4 - الاحتياجات المائية والج — 132 صفحة — free-license. كود 93 — USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص) — 88 صفحة — public-domain. كود 94 — FAO Irrigation Manual - المجلد الرابع - الوحدتان 9 و10 - ا — 96 صفحة — free-license.",
-   "source_ref": "المانيفست · كود 92"
-  },
-  {
-   "unit_id": "V4.9.049",
-   "title": "صفوف المكتبة 24 من 76",
-   "type": "concept",
-   "body": "كود 95 — FAO 26 Vol 2 - Small Hydraulic Structures - الجزء 1 من 2 ( — 282 صفحة — free-license (2 أجزاء). كود 96 — USGS OFR 2014-1108 - Landsat and Water - Case Studies (73  — 73 صفحة — public-domain. كود 97 — الإشراف-على-تنفيذ-مياه-الشرب-الريفية-WorldBank — 168 صفحة — حقوق محفوظة + تصريح بإعادة النشر لغير الأغراض الربحية بالإسن.",
-   "source_ref": "المانيفست · كود 95"
-  },
-  {
-   "unit_id": "V4.9.050",
-   "title": "صفوف المكتبة 25 من 76",
-   "type": "concept",
-   "body": "كود 98 — لوائح-المشتريات-للمقترضين-WorldBank-الإصدار-السابع-2025 — 154 صفحة — حقوق محفوظة + استخدام وإعادة نشر لغير الأغراض التجارية بالإس. كود 99 — دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004 — 196 صفحة — public-domain. كود 100 — دليل-صناعة الإنشاءات-OSHA 2202 — 80 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 98"
-  },
-  {
-   "unit_id": "V4.9.051",
-   "title": "صفوف المكتبة 26 من 76",
-   "type": "concept",
-   "body": "كود 101 — USACE EM 1110-2-2104 - Strength Design for Reinforced Conc — 135 صفحة — public-domain. كود 102 — FHWA GEC 012 - Design and Construction of Driven Pile Foun — 563 صفحة — public-domain. كود 103 — USACE EM 1110-1-1905 - Geotechnical Design of Shallow Foun — 408 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 101"
-  },
-  {
-   "unit_id": "V4.9.052",
-   "title": "صفوف المكتبة 27 من 76",
-   "type": "concept",
-   "body": "كود 104 — USBR Ground Water Manual - الجزء 1 من 3 — 695 صفحة — public-domain (3 أجزاء). كود 105 — USACE EM 1110-2-2504 - Design of Sheet Pile Walls (80 ص) — 80 صفحة — public-domain. كود 106 — NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3 — 383 صفحة — public-domain (3 أجزاء).",
-   "source_ref": "المانيفست · كود 104"
-  },
-  {
-   "unit_id": "V4.9.053",
-   "title": "صفوف المكتبة 28 من 76",
-   "type": "concept",
-   "body": "كود 107 — USACE EM 1110-2-4000 Sedimentation Investigations of River — 1156 صفحة — public-domain (3 أجزاء). كود 108 — FHWA HDS-6 River Engineering for Highway Encroachments - ا — 648 صفحة — public-domain (2 أجزاء). كود 109 — USGS TWRI 3-C2 - Field Methods for Measurement of Fluvial  — 97 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 107"
-  },
-  {
-   "unit_id": "V4.9.054",
-   "title": "صفوف المكتبة 29 من 76",
-   "type": "concept",
-   "body": "كود 110 — USACE EM 1110-2-1902 - Slope Stability (208 ص) — 208 صفحة — public-domain. كود 111 — FHWA HEC-23 Bridge Scour and Stream Instability Countermea — 255 صفحة — public-domain. كود 112 — ميكانيكا التربة وتصميم الأساسات - د. عبدالرحمن مجاهد أحمد  — 914 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 110"
-  },
-  {
-   "unit_id": "V4.9.055",
-   "title": "صفوف المكتبة 30 من 76",
-   "type": "concept",
-   "body": "كود 113 — تصميم وتنفيذ الأساسات السطحية - د. السيد عبدالفتاح القصبي  — 434 صفحة — all-rights-reserved (2 أجزاء). كود 114 — ميكانيكا التربة - د. السيد عبدالفتاح القصبي (420 ص) — 420 صفحة — all-rights-reserved. كود 115 — تصميم الأساسات والخوازيق - كورس تصميم الأساسات (309 ص) — 309 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 113"
-  },
-  {
-   "unit_id": "V4.9.056",
-   "title": "صفوف المكتبة 31 من 76",
-   "type": "concept",
-   "body": "كود 116 — Precalculus - Stitz and Zeager (1094 ص) — 1094 صفحة — free-license. كود 117 — NIST SP 811 - Guide for the Use of the International Syste — 90 صفحة — public-domain. كود 118 — IPCC AR6 WG1 Ch.9 - ص1211-1265 (55 ص) — 152 صفحة — free-license (3 أجزاء).",
-   "source_ref": "المانيفست · كود 116"
-  },
-  {
-   "unit_id": "V4.9.057",
-   "title": "صفوف المكتبة 32 من 76",
-   "type": "concept",
-   "body": "كود 119 — Calculus - Gilbert Strang MIT (706 ص) — 706 صفحة — free-license. كود 120 — USACE EM 1110-1-1005 - Control and Topographic Surveying ( — 498 صفحة — public-domain. كود 121 — ميكانيكا الموائع — د. محمد تقي (الطبعة الثالثة) — جزء 1 من — 624 صفحة — all-rights-reserved (2 أجزاء).",
-   "source_ref": "المانيفست · كود 119"
-  },
-  {
-   "unit_id": "V4.9.058",
-   "title": "صفوف المكتبة 33 من 76",
-   "type": "concept",
-   "body": "كود 122 — المرجع الكامل في ميكانيكا الموائع — 198 صفحة — all-rights-reserved. كود 123 — Engineering Graphics and Design — Matthew Ford (CC BY-NC-S — 63 صفحة — free-license. كود 124 — Technical Drawings — Atlantic OER (CC BY-NC-SA 4.0، 134 ص) — 134 صفحة — free-license.",
-   "source_ref": "المانيفست · كود 122"
-  },
-  {
-   "unit_id": "V4.9.059",
-   "title": "صفوف المكتبة 34 من 76",
-   "type": "concept",
-   "body": "كود 125 — TPW Technical and Professional Writing — Will Fleming 2023 — 344 صفحة — free-license. كود 126 — University 101 Study Strategize and Succeed — KPU (CC BY-S — 104 صفحة — free-license. كود 127 — USACE EM 1110-2-3102 - General Principles of Pumping Stati — 34 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 125"
-  },
-  {
-   "unit_id": "V4.9.060",
-   "title": "صفوف المكتبة 35 من 76",
-   "type": "concept",
-   "body": "كود 128 — USACE EM 1110-2-3105 - Mechanical and Electrical Design of — 171 صفحة — public-domain. كود 129 — EPA-Asset-Management-Handbook-Small-Water-Systems — 52 صفحة — public-domain. كود 130 — EPA-Control-and-Mitigation-of-Drinking-Water-Losses-816-R- — 176 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 128"
-  },
-  {
-   "unit_id": "V4.9.061",
-   "title": "صفوف المكتبة 36 من 76",
-   "type": "concept",
-   "body": "كود 132 — HEC-RAS-6.4.1-Applications-Guide — 426 صفحة — public-domain. كود 133 — EPA-Guidance-Cybersecurity-DW-WW-Systems-2024 — 39 صفحة — public-domain. كود 135 — USBR-Design-of-Arch-Dams-1977 — 925 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 132"
-  },
-  {
-   "unit_id": "V4.9.062",
-   "title": "صفوف المكتبة 37 من 76",
-   "type": "concept",
-   "body": "كود 136 — Python-for-Everybody-PY4E — 241 صفحة — free-license. كود 137 — OpenStax-College-Physics-archive-copy — 1424 صفحة — free-license. كود 138 — Mathematics-for-Machine-Learning — 417 صفحة — free-license (CC BY-NC-ND — مرجع اقتباس أرقام فقط، ممنوع نسخ.",
-   "source_ref": "المانيفست · كود 136"
-  },
-  {
-   "unit_id": "V4.9.063",
-   "title": "صفوف المكتبة 38 من 76",
-   "type": "concept",
-   "body": "كود 139 — Beginning-Excel-eCampusOntario — 89 صفحة — free-license. كود 140 — OpenFOAM-User-Guide-v14 — 292 صفحة — free-license (CC BY-NC-ND 3.0 — أرقام بصفحة، ممنوع نسخ نص). كود 141 — Aquaveo-HY-8-Quick-Start — 30 صفحة — free-license.",
-   "source_ref": "المانيفست · كود 139"
-  },
-  {
-   "unit_id": "V4.9.064",
-   "title": "صفوف المكتبة 39 من 76",
-   "type": "concept",
-   "body": "كود 142 — FAO-Irrigation-Manual-Module-11-Financial-Economic-Apprais — 84 صفحة — free-license. كود 143 — FAO-Irrigation-Manual-Module-12-Tender-Documents — 66 صفحة — free-license. كود 144 — FAO-Irrigation-Manual-Module-13-Construction-of-Irrigation — 46 صفحة — free-license.",
-   "source_ref": "المانيفست · كود 142"
-  },
-  {
-   "unit_id": "V4.9.065",
-   "title": "صفوف المكتبة 40 من 76",
-   "type": "concept",
-   "body": "كود 145 — FAO-Irrigation-Manual-Module-14-Monitoring-Performance — 58 صفحة — free-license. كود 146 — UFC-3-740-05-Handbook-Construction-Cost-Estimating — 124 صفحة — public-domain. كود 147 — EPA-Preventive-Maintenance-Small-Public-Water-Systems — 26 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 145"
-  },
-  {
-   "unit_id": "V4.9.066",
-   "title": "صفوف المكتبة 41 من 76",
-   "type": "concept",
-   "body": "كود 148 — EPA-Nutrient-Control-Design-Manual-2010 — 369 صفحة — public-domain. كود 149 — UFC-3-240-02-Domestic-Wastewater-Treatment-2012 — 41 صفحة — public-domain. كود 150 — Notes-on-Diffy-Qs-Jiri-Lebl-6.11-2026 — 466 صفحة — CC-BY-SA-4.0.",
-   "source_ref": "المانيفست · كود 148"
-  },
-  {
-   "unit_id": "V4.9.067",
-   "title": "صفوف المكتبة 42 من 76",
-   "type": "concept",
-   "body": "كود 151 — UFC-3-230-01-Water-Storage-and-Distribution-c3 — 54 صفحة — public-domain. كود 152 — GNU-Octave-Manual-11.3.0-GFDL — 1262 صفحة — GFDL-1.3. كود 153 — USACE-Contractors-Guide-to-Contract-Administration-2002 — 108 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 151"
-  },
-  {
-   "unit_id": "V4.9.068",
-   "title": "صفوف المكتبة 43 من 76",
-   "type": "concept",
-   "body": "كود 154 — USBR-FIST-3-33-ICS-SCADA-Operation-and-Maintenance — 46 صفحة — public-domain. كود 155 — EPA-QA-QC-Waste-Containment-Facilities-600-R-93-182 — 328 صفحة — public-domain. كود 156 — USBR-Embankment-Dam-Instrumentation-Manual — 269 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 154"
-  },
-  {
-   "unit_id": "V4.9.069",
-   "title": "صفوف المكتبة 44 من 76",
-   "type": "concept",
-   "body": "كود 157 — FHWA-GEC-11-MSE-Walls-and-Reinforced-Soil-Slopes — 332 صفحة — public-domain. كود 158 — USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff — 79 صفحة — public-domain. كود 159 — FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot — 192 صفحة — all-rights-reserved.",
-   "source_ref": "المانيفست · كود 157"
-  },
-  {
-   "unit_id": "V4.9.070",
-   "title": "صفوف المكتبة 45 من 76",
-   "type": "concept",
-   "body": "كود 160 — USBR-Design-of-Small-Canal-Structures-1978 — 458 صفحة — public-domain. كود 161 — FEMA-541-Embankment-Dam-Failure-Analysis-2002 — 334 صفحة — public-domain. كود 162 — Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-202 — 31 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 160"
-  },
-  {
-   "unit_id": "V4.9.071",
-   "title": "صفوف المكتبة 46 من 76",
-   "type": "concept",
-   "body": "كود 163 — USBR-EM03-Welded-Steel-Penstocks — 63 صفحة — public-domain. كود 164 — USBR-Design-Standards-3-Canals-and-Related-Structures — 254 صفحة — public-domain. كود 165 — USBR-ACAP-Area-Capacity-Computation-Program-User-Manual-19 — 112 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 163"
-  },
-  {
-   "unit_id": "V4.9.072",
-   "title": "صفوف المكتبة 47 من 76",
-   "type": "concept",
-   "body": "كود 166 — NASA-Turbulence-Models-and-Their-Application-to-Complex-Fl — 214 صفحة — public-domain. كود 167 — USBR-Safety-Evaluation-of-Existing-Dams-SEED — 179 صفحة — public-domain. كود 168 — NASA-TM-100010-Lecture-Series-in-Computational-Fluid-Dynam — 116 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 166"
-  },
-  {
-   "unit_id": "V4.9.073",
-   "title": "صفوف المكتبة 48 من 76",
-   "type": "concept",
-   "body": "كود 169 — USBR-EM40-Selecting-Large-Pumping-Units-1978 — 44 صفحة — public-domain. كود 170 — FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-20 — 58 صفحة — free-license. كود 171 — USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 — 310 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 169"
-  },
-  {
-   "unit_id": "V4.9.074",
-   "title": "صفوف المكتبة 49 من 76",
-   "type": "concept",
-   "body": "كود 172 — USBR-Desalting-and-Water-Treatment-Membrane-Manual — 172 صفحة — public-domain. كود 173 — WMO-168-Vol-I-Guide-to-Hydrological-Practices — 296 صفحة — free-license (WMO — إسناد إجباري). كود 174 — WMO-168-Vol-II-Guide-to-Hydrological-Practices — 302 صفحة — free-license (WMO — إسناد إجباري).",
-   "source_ref": "المانيفست · كود 172"
-  },
-  {
-   "unit_id": "V4.9.075",
-   "title": "صفوف المكتبة 50 من 76",
-   "type": "concept",
-   "body": "كود 175 — NRCS-NEH-Part634-Ch1-General-Concepts-2022 — 20 صفحة — public-domain (USDA NRCS). كود 176 — NRCS-NEH-Part634-Ch3-Hydrokinetics-2022 — 75 صفحة — public-domain (USDA NRCS). كود 177 — NRCS-NEH-Part634-Ch4-Pipe-Flow-2022 — 76 صفحة — public-domain (USDA NRCS).",
-   "source_ref": "المانيفست · كود 175"
-  },
-  {
-   "unit_id": "V4.9.076",
-   "title": "صفوف المكتبة 51 من 76",
-   "type": "concept",
-   "body": "كود 178 — NRCS-NEH-Part634-Ch5-Water-Flow-Measurement-2022 — 26 صفحة — public-domain (USDA NRCS). كود 179 — Cap-Net-GWP-Tutorial-Basic-Principles-IWRM — 38 صفحة — free-license (Cap-Net/GWP — إسناد إجباري). كود 180 — USACE-TM-5-814-3-Domestic-Wastewater-Treatment-1988 — 254 صفحة — public-domain (US Army/USAF — public property, not subject t.",
-   "source_ref": "المانيفست · كود 178"
-  },
-  {
-   "unit_id": "V4.9.077",
-   "title": "صفوف المكتبة 52 من 76",
-   "type": "concept",
-   "body": "كود 181 — Ten-States-Recommended-Standards-for-Water-Works-2012 — 166 صفحة — حقوق محفوظة + تصريح بإعادة نشر بالإسناد — صفحة الحقوق: يُسمح. كود 182 — Ten-States-Recommended-Standards-for-Wastewater-Facilities — 175 صفحة — حقوق محفوظة + تصريح بإعادة نشر بالإسناد — صفحة الحقوق: يُسمح. كود 183 — EPA-600-4-82-029-Handbook-Sampling-Sample-Preservation-198 — 418 صفحة — public-domain (US EPA).",
-   "source_ref": "المانيفست · كود 181"
-  },
-  {
-   "unit_id": "V4.9.078",
-   "title": "صفوف المكتبة 53 من 76",
-   "type": "concept",
-   "body": "كود 184 — USBR-Canal-Operator-Manual-78p — 78 صفحة — public-domain (USBR). كود 185 — NRCS-NEH-654-Ch10-Two-Stage-Channel-Design-2007 — 20 صفحة — public-domain (USDA NRCS). كود 186 — USGS-WSP-2220-Basic-Ground-Water-Hydrology-Heath-2004 — 91 صفحة — public-domain (USGS).",
-   "source_ref": "المانيفست · كود 184"
-  },
-  {
-   "unit_id": "V4.9.079",
-   "title": "صفوف المكتبة 54 من 76",
-   "type": "concept",
-   "body": "كود 187 — Bar-Meir-Basics-of-Fluid-Mechanics-GNU-FDL — 666 صفحة — free-license (GNU FDL). كود 188 — Rein-Introduction-to-Fluid-Mechanics-Goettingen-2026-CC-BY — 205 صفحة — CC-BY-SA-4.0. كود 189 — USACE-TM-5-813-3-AFM-88-10-Water-Supply-Water-Treatment-19 — 70 صفحة — public-domain (US Army/USAF).",
-   "source_ref": "المانيفست · كود 187"
-  },
-  {
-   "unit_id": "V4.9.080",
-   "title": "صفوف المكتبة 55 من 76",
-   "type": "concept",
-   "body": "كود 190 — EPA-2012-Guidelines-for-Water-Reuse — 643 صفحة — public-domain (US EPA). كود 191 — USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983 — 158 صفحة — public-domain (US Army/Navy/Air Force). كود 192 — USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983 — 60 صفحة — public-domain (US Army/Air Force).",
-   "source_ref": "المانيفست · كود 190"
-  },
-  {
-   "unit_id": "V4.9.081",
-   "title": "صفوف المكتبة 56 من 76",
-   "type": "concept",
-   "body": "كود 193 — USACE-TM-5-813-5-Water-Supply-Water-Distribution-1985 — 59 صفحة — public-domain (US Army/Air Force). كود 194 — FGDC-STD-001-1998-Content-Standard-for-Digital-Geospatial- — 90 صفحة — public-domain (US Federal — FGDC). كود 195 — NAVEDTRA-14069-Engineering-Aid-3-1995 — 772 صفحة — public-domain (US Navy NRTC — Distribution Statement A: appr.",
-   "source_ref": "المانيفست · كود 193"
-  },
-  {
-   "unit_id": "V4.9.082",
-   "title": "صفوف المكتبة 57 من 76",
-   "type": "concept",
-   "body": "كود 196 — NAVEDTRA-14337-Engineering-Aid-2-Masaha — 466 صفحة — public-domain (US Navy NRTC — Distribution Statement A: appr. كود 197 — Hem-Chemical-Characteristics-of-Natural-Water-WSP2254-1985 — 272 صفحة — public-domain (USGS Water-Supply Paper 2254 — US Government. كود 198 — USGS-TWRI-9-A7-7.1-Fecal-Indicator-Bacteria-2014 — 73 صفحة — public-domain (USGS Techniques and Water-Resources Investiga.",
-   "source_ref": "المانيفست · كود 196"
-  },
-  {
-   "unit_id": "V4.9.083",
-   "title": "صفوف المكتبة 58 من 76",
-   "type": "concept",
-   "body": "كود 199 — Applied-Fluid-Mechanics-Lab-Manual-Ahmari-Kabir-CC-BY — 116 صفحة — CC-BY-4.0. كود 200 — InTechOpen-Incompressible-Non-Newtonian-Fluid-Flows-2012 — 28 صفحة — CC-BY-3.0. كود 201 — InTechOpen-Basics-of-Fluid-Dynamics-Worku-2021 — 21 صفحة — CC-BY (IntechOpen 2021).",
-   "source_ref": "المانيفست · كود 199"
-  },
-  {
-   "unit_id": "V4.9.084",
-   "title": "صفوف المكتبة 59 من 76",
-   "type": "concept",
-   "body": "كود 202 — OpenStax-University-Physics-Volume-1-CC-BY-4.0 — 998 صفحة — CC-BY-4.0. كود 203 — King-Handbook-of-Hydraulics-1918-PD — 451 صفحة — public-domain. كود 204 — Boole-Treatise-on-Differential-Equations-1859-PD — 528 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 202"
-  },
-  {
-   "unit_id": "V4.9.085",
-   "title": "صفوف المكتبة 60 من 76",
-   "type": "concept",
-   "body": "كود 205 — Poynting-Thomson-Properties-of-Matter-1907-PD — 305 صفحة — public-domain. كود 206 — USBR-Engineering-Monograph-41-Air-Water-Flow-PD — 160 صفحة — public-domain (USBR). كود 207 — USACE-EM-1110-2-2702-Spillway-Tainter-Gates-2000-PD — 113 صفحة — public-domain (USACE).",
-   "source_ref": "المانيفست · كود 205"
-  },
-  {
-   "unit_id": "V4.9.086",
-   "title": "صفوف المكتبة 61 من 76",
-   "type": "concept",
-   "body": "كود 208 — MDPI-Water-Digital-Twin-Water-Distribution-Networks-2022-C — 17 صفحة — CC-BY-4.0. كود 209 — NACA-TM-1217-Boundary-Layer-Theory-Part1-Laminar-1949-PD — 162 صفحة — public-domain (NACA). كود 210 — NACA-TM-1218-Boundary-Layer-Theory-Part2-Turbulent-1949-PD — 138 صفحة — public-domain (NACA).",
-   "source_ref": "المانيفست · كود 208"
-  },
-  {
-   "unit_id": "V4.9.087",
-   "title": "صفوف المكتبة 62 من 76",
-   "type": "concept",
-   "body": "كود 211 — NAVFAC-DM-7.01-Soil-Mechanics-FULL-2020 — 383 صفحة — public-domain (NAVFAC). كود 212 — ERDC-ITL-SR-24-3-AEC-CAD-Standard-Release-6.2-2024-PD — 117 صفحة — public-domain (USACE ERDC). كود 213 — VA-BIM-Standard-Manual-v2.2-2023-PD — 40 صفحة — public-domain (US Dept. of Veterans Affairs).",
-   "source_ref": "المانيفست · كود 211"
-  },
-  {
-   "unit_id": "V4.9.088",
-   "title": "صفوف المكتبة 63 من 76",
-   "type": "concept",
-   "body": "كود 214 — NISTIR-7796-Model-Based-Engineering-Standardization-Valida — 10 صفحة — public-domain (NIST). كود 215 — NISTIR-7749-MBE-Technical-Data-Package-Requirements-2011-P — 103 صفحة — public-domain (NIST). كود 216 — NIST-AMS-100-10-PMI-CAD-Models-Verification-2017-PD — 92 صفحة — public-domain (NIST).",
-   "source_ref": "المانيفست · كود 214"
-  },
-  {
-   "unit_id": "V4.9.089",
-   "title": "صفوف المكتبة 64 من 76",
-   "type": "concept",
-   "body": "كود 217 — NAVPERS-10788-B-Principles-of-Naval-Engineering-1970-PD — 676 صفحة — public-domain (US Navy — Bureau of Naval Personnel). كود 218 — USBR-Computing-Degradation-and-Local-Scour-1984-PD — 55 صفحة — public-domain (USBR). كود 219 — Frontiers-Water-2024-IoT-Precision-Irrigation-CC-BY — 11 صفحة — CC-BY-4.0.",
-   "source_ref": "المانيفست · كود 217"
-  },
-  {
-   "unit_id": "V4.9.090",
-   "title": "صفوف المكتبة 65 من 76",
-   "type": "concept",
-   "body": "كود 220 — NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017 — 220 صفحة — وثيقة حكومية، مفيش تصريح ترخيص صريح — تُستخدم كمرجع اقتباس أ. كود 221 — Python-csv-openpyxl-docs — 20 صفحة — free-license (توثيق Python: PSF-2.0 · openpyxl: MIT). كود 222 — SciPy-reference-integrate-interpolate-linalg-optimize — 33 صفحة — free-license (BSD-3-Clause — SciPy).",
-   "source_ref": "المانيفست · كود 220"
-  },
-  {
-   "unit_id": "V4.9.091",
-   "title": "صفوف المكتبة 66 من 76",
-   "type": "concept",
-   "body": "كود 223 — USACE-EP-1110-2-13-Dam-Safety-Preparedness-1996-PD — 58 صفحة — public-domain (USACE — Approved for public release; distribu. كود 224 — USACE-EM-1110-2-3105-Pumping-Stations-2020-PD — 454 صفحة — public-domain (USACE). كود 225 — USACE-EM-1110-2-3104-Structural-Architectural-Pumping-Stat — 72 صفحة — public-domain (USACE).",
-   "source_ref": "المانيفست · كود 223"
-  },
-  {
-   "unit_id": "V4.9.092",
-   "title": "صفوف المكتبة 67 من 76",
-   "type": "concept",
-   "body": "كود 227 — EPA-EPANET-2.2-User-Manual-EPA600-R-20-133 — 173 صفحة — public-domain (US EPA — EPA/600/R-20/133). كود 228 — USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity- — 24 صفحة — public-domain (USDA NRCS). كود 229 — USBR-DS13-10-Embankment-Construction-2012-PD — 110 صفحة — public-domain (USBR).",
-   "source_ref": "المانيفست · كود 227"
-  },
-  {
-   "unit_id": "V4.9.093",
-   "title": "صفوف المكتبة 68 من 76",
-   "type": "concept",
-   "body": "كود 230 — EPA-2012-Guidelines-for-Water-Reuse-EPA600-R-12-618 — 643 صفحة — public-domain (US EPA). كود 231 — EPA-Design-Manual-Fine-Pore-Aeration-Systems-EPA625-1-89-0 — 328 صفحة — public-domain (US EPA). كود 232 — EPA-Wastewater-Technology-Fact-Sheet-Granular-Activated-Ca — 7 صفحة — public-domain (US EPA).",
-   "source_ref": "المانيفست · كود 230"
-  },
-  {
-   "unit_id": "V4.9.094",
-   "title": "صفوف المكتبة 69 من 76",
-   "type": "concept",
-   "body": "كود 233 — EPA-Membrane-Filtration-Guidance-Manual-EPA815-R-06-009 — 332 صفحة — public-domain (US EPA). كود 245 — USACE-TM-3-34.70-FM-3-34.471-Plumbing-Pipe-Fitting-and-Sew — 268 صفحة — public-domain (US Army — approved for public release; distribution unlimited). كود 246 — WHO Guidelines for Drinking-water Quality, 4th edition inc — 615 صفحة — cc-by-nc-sa-3.0-igo (values only — no verbatim text, no redrawn tables/figures).",
-   "source_ref": "المانيفست · كود 233"
-  },
-  {
-   "unit_id": "V4.9.095",
-   "title": "صفوف المكتبة 70 من 76",
-   "type": "concept",
-   "body": "كود 247 — WHO GDWQ 4th edition — Corrigenda (24 May 2023) — WHO-GDWQ — 4 صفحة — cc-by-nc-sa-3.0-igo (values only — no verbatim text, no redrawn tables/figures). كود 251 — UFGS-03-30-00-Cast-In-Place-Concrete-2026-11 — 94 صفحة — عمل حكومي أمريكي بلا إشعار حقوق، منشور على WBDG الرسمي. كود 252 — UFGS-31-00-00-Earthwork-2023-08 — 48 صفحة — عمل حكومي أمريكي بلا إشعار حقوق، منشور على WBDG الرسمي.",
-   "source_ref": "المانيفست · كود 247"
-  },
-  {
-   "unit_id": "V4.9.096",
-   "title": "صفوف المكتبة 71 من 76",
-   "type": "concept",
-   "body": "كود 253 — USGS-TWRI-2-D1-Application-of-Surface-Geophysics-1974 — 123 صفحة — public-domain. كود 254 — USGS-Bulletin-17C-TM4B5 — 168 صفحة — public-domain. كود 255 — Awadallah-2017-Egyptian-Code-rainfall-intensity-AMET-94967 — 11 صفحة — CC-BY-4.0.",
-   "source_ref": "المانيفست · كود 253"
-  },
-  {
-   "unit_id": "V4.9.097",
-   "title": "صفوف المكتبة 72 من 76",
-   "type": "concept",
-   "body": "كود 256 — NRCS-NEH-Part630-Ch16-Hydrographs-2008 — 50 صفحة — public-domain. كود 257 — NRCS-NEH-Part630-Ch15-Time-of-Concentration-2010 — 29 صفحة — public-domain. كود 258 — NRCS-NEH-Part630-Ch04-Storm-Rainfall-Depth-and-Distributio — 73 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 256"
-  },
-  {
-   "unit_id": "V4.9.098",
-   "title": "صفوف المكتبة 73 من 76",
-   "type": "concept",
-   "body": "كود 259 — EPA/600/R-97/128a — Compilation of Simple Mathematical Mod — 84 صفحة — public-domain. كود 260 — EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) — 233 صفحة — public-domain. كود 261 — FHWA-HEC-14-Hydraulic-Design-of-Energy-Dissipators-2006 — 287 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 259"
-  },
-  {
-   "unit_id": "V4.9.099",
-   "title": "صفوف المكتبة 74 من 76",
-   "type": "concept",
-   "body": "كود 262 — USBR-Design-of-Small-Dams-3rd-Ed — 904 صفحة — public-domain. كود 263 — USBR-Design-of-Small-Canal-Structures-1978 — 458 صفحة — public-domain. كود 264 — FHWA-HDS-5-Hydraulic-Design-of-Highway-Culverts-3rd-Ed-201 — 323 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 262"
-  },
-  {
-   "unit_id": "V4.9.100",
-   "title": "صفوف المكتبة 75 من 76",
-   "type": "concept",
-   "body": "كود 265 — FHWA-HEC-18-Evaluating-Scour-at-Bridges-5th-Ed-2012 — 340 صفحة — public-domain. كود 266 — FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridg — 75 صفحة — public-domain. كود 267 — USBR-Erosion-and-Sedimentation-Manual-2006 — 601 صفحة — public-domain.",
-   "source_ref": "المانيفست · كود 265"
-  },
-  {
-   "unit_id": "V4.9.101",
-   "title": "صفوف المكتبة 76 من 76",
-   "type": "concept",
-   "body": "كود 268 — FEMA-64-2004-Institutional-Arrangements-for-Mitigation — 40 صفحة — public-domain. كود 269 — EGU2017-14230-Alexandria-October-2015-flood-abstract — 1 صفحة — CC-BY-3.0. كود 270 — MDPI-Water-2017-9-612-Jeddah-Floods-TRMM — 16 صفحة — CC-BY-4.0.",
-   "source_ref": "المانيفست · كود 268"
-  }
- ]
+  "chapter": "ch09",
+  "title": "المكتبة المرجعية الموحدة",
+  "count": 101,
+  "cards": [
+    {
+      "unit_id": "V4.9.001",
+      "type": "concept",
+      "title": "ما هذه المكتبة وما ليست",
+      "body": "المكتبة المرجعية ليست قائمة قراءات مقترحة، بل سجل مصادر دخلت فعلًا في بناء الموسوعة، ولكل مصدر فيه كود ثابت وصفحات وترخيص. البيان في هذا الفصل مأخوذ من ملف المانيفست في المستودع لا من وصف عام.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.002",
+      "type": "concept",
+      "title": "حجم المكتبة بالأرقام",
+      "body": "المكتبة تحتوي ٢٦٠ كود مصدر و٥٦٨٠٣ صفحة إجمالية. الرقمان محسوبان من صفوف المانيفست، وليسا تقديرًا. أي مصدر يُضاف لاحقًا يزيد الرقمين ويظهر في نسخة تالية من هذا الفصل.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.003",
+      "type": "concept",
+      "title": "الكود هو مفتاح الإسناد في الموسوعة",
+      "body": "كل بطاقة في كل فصل تحمل إسنادًا بصيغة كود وصفحة. الكود يشير إلى صف واحد في هذه المكتبة، فالبطاقة تُتبَّع إلى ملفها الأصلي بخطوة واحدة. الكود لا يتغير إذا تغير ترتيب الملفات.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.004",
+      "type": "concept",
+      "title": "الترخيص مكتوب لكل مصدر ولا يُستنتج",
+      "body": "عمود الترخيص في المانيفست صريح لكل مصدر. المصادر الملكية العامة تُقتبس بإسناد، والمصادر ذات حقوق محفوظة تُستشهد فقط بلا إعادة إنتاج، والرخص الحرة تُذكر باسمها. لا يُفترض ترخيص من نوع الجهة.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.005",
+      "type": "concept",
+      "title": "المصدر متعدد الأجزاء يبقى كودًا واحدًا",
+      "body": "المانيفست فيه صف واحد لكل كود: ٢٦٠ صفًا لـ٢٦٠ كودًا. فلو المصدر جه في أكثر من ملف أو جزء، بتتجمع صفحاته تحت الكود الواحد، والإسناد يبقى للكود لا للجزء، حتى لا تتفرع الإحالات بلا داع.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.006",
+      "type": "concept",
+      "title": "ما لا تجده في هذه المكتبة",
+      "body": "المكتبة لا تحتوي وثائق لم تُدخل بعد، ولا تحتوي ما حُجز لحقوقه. غياب مصدر من الجدول يعني أنه غير متاح للعمل الآن، ولا يعني أن الموضوع بلا مرجع في الدنيا. الفجوة تُعلن في الفصل الذي يحتاجها.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.007",
+      "type": "concept",
+      "title": "الاستشهاد بالصفحة المطبوعة لا بترتيب الملف",
+      "body": "الإسناد يستخدم الصفحة المطبوعة في المصدر، ولكل ملف إزاحة معروفة بين ترتيب صفحات الملف والترقيم المطبوع. الإزاحة تُسجَّل مرة وتُقرأ عند كل إسناد، ولا تُخمَّن لكل ملف على حدة.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.008",
+      "type": "concept",
+      "title": "كيف تُقرأ بطاقات هذا الفصل",
+      "body": "بطاقات هذا الفصل بيانات وصفية: كود، وعنوان مختصر، وعدد صفحات، وترخيص، وموضع الاستخدام في المجلدات. لا تُحسب فيها أرقام هندسية، ولا تُنسب إلى مؤلفها رأيًا لم يقله.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.009",
+      "type": "concept",
+      "title": "استخدام المكتبة في المجلد 1",
+      "body": "المجلد 1 يستشهد بـ١٨ كود مصدر في ٧٣٩ بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها بلا استثناء فصل المكتبة، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
+      "source_ref": "قياس داخلي · عدّ البطاقات"
+    },
+    {
+      "unit_id": "V4.9.010",
+      "type": "concept",
+      "title": "استخدام المكتبة في المجلد 2",
+      "body": "المجلد 2 يستشهد بـ٧ كود مصدر في ٩٩٧ بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها بلا استثناء فصل المكتبة، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
+      "source_ref": "قياس داخلي · عدّ البطاقات"
+    },
+    {
+      "unit_id": "V4.9.011",
+      "type": "concept",
+      "title": "استخدام المكتبة في المجلد 3",
+      "body": "المجلد 3 يستشهد بـ١١ كود مصدر في ٨٤٠ بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها بلا استثناء فصل المكتبة، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
+      "source_ref": "قياس داخلي · عدّ البطاقات"
+    },
+    {
+      "unit_id": "V4.9.012",
+      "type": "concept",
+      "title": "استخدام المكتبة في المجلد 8",
+      "body": "المجلد 8 يستشهد بـ١٧ كود مصدر في ١١٦٣ بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها بلا استثناء فصل المكتبة، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
+      "source_ref": "قياس داخلي · عدّ البطاقات"
+    },
+    {
+      "unit_id": "V4.9.013",
+      "type": "concept",
+      "title": "استخدام المكتبة في المجلد 9",
+      "body": "المجلد 9 يستشهد بـ١٦ كود مصدر في ١٠٨٠ بطاقة. الرقمان محسوبان من ملفات البطاقات نفسها بلا استثناء فصل المكتبة، فأي إعادة بناء فصل تُغيّرهما، وهذا ما يجعل الجدول قابلًا للتحقق.",
+      "source_ref": "قياس داخلي · عدّ البطاقات"
+    },
+    {
+      "unit_id": "V4.9.014",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 48",
+      "body": "HEC HMS 4.12 User's Manual — ١٠٦٩ صفحة، ترخيص ملكية عامة. مواضع الاستشهاد: مجلد 1: ٦٩ بطاقة · مجلد 6: ٤٩٢ بطاقة، بمجموع ٥٦١ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.015",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 104",
+      "body": "USBR Ground Water Manual الجزء 1 من 3 — ٢٤٠ صفحة، ترخيص ملكية عامة. مواضع الاستشهاد: مجلد 9: ٤٧٥ بطاقة، بمجموع ٤٧٥ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.016",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 174",
+      "body": "WMO 168 Vol II Guide to Hydrological Practices — ٣٠٢ صفحة، ترخيص رخصة حرة. مواضع الاستشهاد: مجلد 1: ٤٣ بطاقة · مجلد 2: ٣٨ بطاقة · مجلد 3: ٢٠٥ بطاقة · مجلد 8: ٨٣ بطاقة، بمجموع ٣٦٩ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.017",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 50",
+      "body": "HEC RAS 6.6 2D User's Manual — ٢٨٦ صفحة، ترخيص ملكية عامة. مواضع الاستشهاد: مجلد 6: ٣٣٥ بطاقة، بمجموع ٣٣٥ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.018",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 254",
+      "body": "USGS Bulletin 17C TM4B5 — ١٦٨ صفحة، ترخيص ملكية عامة. مواضع الاستشهاد: مجلد 1: ٤١ بطاقة · مجلد 3: ٢٩٢ بطاقة، بمجموع ٣٣٣ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.019",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 39",
+      "body": "Urban Drainage Design Manual HEC 22 Third Edition (2009) — ٤٧٨ صفحة، ترخيص ملكية عامة. مواضع الاستشهاد: مجلد 1: ٤٣ بطاقة · مجلد 2: ١٩ بطاقة · مجلد 3: ٥٥ بطاقة · مجلد 4: ١٨ بطاقة · مجلد 8: ١٨٦ بطاقة، بمجموع ٣٢١ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.020",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 49",
+      "body": "HEC RAS 6.6 Hydraulic Reference Manual — ٤٨٢ صفحة، ترخيص ملكية عامة. مواضع الاستشهاد: مجلد 6: ٣١٧ بطاقة، بمجموع ٣١٧ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.021",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 41",
+      "body": "Groundwater Freeze and Cherry الجزء ١ من ٢ — ٣٠٠ صفحة، ترخيص حقوق محفوظة. مواضع الاستشهاد: مجلد 9: ٢٠٨ بطاقة، بمجموع ٢٠٨ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.022",
+      "type": "concept",
+      "title": "أكثر المصادر استشهادًا: كود 257",
+      "body": "NRCS NEH Part630 Ch15 Time of Concentration 2010 — ٢٩ صفحة، ترخيص ملكية عامة. مواضع الاستشهاد: مجلد 1: ٩١ بطاقة · مجلد 2: ٦٢ بطاقة · مجلد 3: ٧ بطاقة · مجلد 4: ٢ بطاقة · مجلد 6: ١٧ بطاقة · مجلد 8: ٤ بطاقة، بمجموع ١٨٣ بطاقة. المصدر الذي يُستشهد به في أكثر من مجلد يُراجع مرة واحدة لأن الخطأ فيه يتكرر.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.023",
+      "type": "concept",
+      "title": "توزيع التراخيص على المكتبة",
+      "body": "المكتبة بالأرقام: ملكية عامة: ١٥٩ مصدرًا · حقوق محفوظة: ٥٢ مصدرًا · رخصة حرة: ٤٥ مصدرًا · أخرى: ٤ مصادر. التصنيف على نص عمود الترخيص في المانيفست، والعدد يحكم ما يمكن اقتباسه من كل رف.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.024",
+      "type": "concept",
+      "title": "مصادر دخلت المكتبة ولم تُستشهد بعد",
+      "body": "٢٠٦ كودًا في المكتبة لم يدخل في أي بطاقة حتى الآن، أي أن المكتبة أوسع من الموسوعة المنشورة، والمستشهد به ٥٤ كودًا. وجود المصدر لا يعني استخدامه، والفرق بين الرقمين يقيس ما تبقّى من متاح لم يُقرأ.",
+      "source_ref": "قياس داخلي · عدّ الاستشهادات"
+    },
+    {
+      "unit_id": "V4.9.025",
+      "type": "concept",
+      "title": "مصادر التحلية الجاهزة للمجلد الرابع",
+      "body": "أربعة مصادر في المكتبة تخدم فصول التحلية والأغشية: كود 27 — Water Desalination - TM 5-813-8 — 115 صفحة — public-domain · كود 171 — USBR-Desalting-Handbook-for-Planners-3rd-ed-2003 — 310 صفحة — public-domain · كود 172 — USBR-Desalting-and-Water-Treatment-Membrane-Manual — 172 صفحة — public-domain · كود 233 — EPA-Membrane-Filtration-Guidance-Manual-EPA815-R-06-009 — 332 صفحة — public-domain (US EPA). وجودها مسجَّل، وقراءتها شرط قبل أي بطاقة في تلك الفصول.",
+      "source_ref": "قياس داخلي · المانيفست"
+    },
+    {
+      "unit_id": "V4.9.026",
+      "type": "concept",
+      "title": "صفوف المكتبة ١ من ٧٦",
+      "body": "كود 1 — التغذية بمياه الأمطار — ٥٥ صفحة — حقوق محفوظة. كود 2 — التغذية بمياه الشرب في القرى والمجتمعات المنعزلة (وإزالة العسر) — ١٥٦ صفحة — حقوق محفوظة. كود 3 — المواصفات الفنية لمصدات السيول (الدفاعات) — ١٣ صفحة — حقوق محفوظة. كود 4 — تحلية مياه البحر — ٢٠٣ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 1"
+    },
+    {
+      "unit_id": "V4.9.027",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢ من ٧٦",
+      "body": "كود 5 — معالجة المياه الجوفية (موسوعة الهندسة المدنية ٨) — ٤٨ صفحة — حقوق محفوظة. كود 6 — تنقية ومعالجة مياه الشرب السطحية — ١٣٦ صفحة — حقوق محفوظة. كود 7 — معالجة المياه الجوفية من الحديد والمنجنيز — ١٠٥ صفحة — حقوق محفوظة. كود 9 — نزح المياه Dewatering — ٣٦ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 5"
+    },
+    {
+      "unit_id": "V4.9.028",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣ من ٧٦",
+      "body": "كود 10 — دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض) — ١٨٦ صفحة — حقوق محفوظة. كود 11 — المواصفات الفنية العامة مشروع إعداد الدراسات والتصاميم لدرء مخاطر السيول بمدينة حائل وقراها — ٣٠٧ صفحة — حقوق محفوظة. كود 12 — (مكرر من s03) — ١٣ صفحة — حقوق محفوظة. كود 13 — شبكات المياه والصرف الصحي شبكات تصريف السيول (الوحدة الرابعة) — ٢٣ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 10"
+    },
+    {
+      "unit_id": "V4.9.029",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤ من ٧٦",
+      "body": "كود 14 — عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين العرب) — ٥ صفحة — حقوق محفوظة. كود 15 — منسوب المياه الجوفية وتأثيرها على الأساسات — ٨ صفحة — حقوق محفوظة. كود 16 — السيول وخطرها على المباني وطرق الوقاية منها — ٩ صفحة — حقوق محفوظة. كود 17 — شبكات توزيع المياه الصمامات والقطع الخاصة (نسخة PDF) — ٥١ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 14"
+    },
+    {
+      "unit_id": "V4.9.030",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥ من ٧٦",
+      "body": "كود 18 — شرح خطوات تنفيذ محطة معالجة مياه الصرف الصحي — ٣٤ صفحة — حقوق محفوظة. كود 19 — شبكات مياه الشرب والري والصرف العاصمة الإدارية المجلد الأول المواصفات الفنية — ٨٢ صفحة — حقوق محفوظة. كود 20 — Standard Guide for Water and Waste Water Quality Measurement Methods 2021 Part 2 — ٢٣٩ صفحة — حقوق محفوظة. كود 21 — تصميم محطات معالجة مياه الصرف الصحي — ١٧ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 18"
+    },
+    {
+      "unit_id": "V4.9.031",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦ من ٧٦",
+      "body": "كود 22 — Practical Biogas Plant Development Handbook (Cambodia) — ١٢٦ صفحة — حقوق محفوظة. كود 23 — Biogas Handbook — ١٢٦ صفحة — حقوق محفوظة. كود 24 — معالجة مياه المجاري والمياه الصناعية — ٢٧٢ صفحة — حقوق محفوظة. كود 26 — محطة تحلية مياه (فرصة استثمارية دراسة جدوى طاقة ٣٥٠٠ لتر يوم) — ١٠ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 22"
+    },
+    {
+      "unit_id": "V4.9.032",
+      "type": "concept",
+      "title": "صفوف المكتبة ٧ من ٧٦",
+      "body": "كود 27 — Water Desalination TM 5 813 8 — ١١٥ صفحة — ملكية عامة. كود 28 — التصميم الأمثل لخطط تحلية المياه العامة بالتزاوح بين التناضح العكسي والتبخير الوضعي — ٢ صفحة — حقوق محفوظة. كود 29 — BS ISO 45001 2018 Occupational health and safety management systems Requirements — ٥٠ صفحة — حقوق محفوظة. كود 30 — (مكرر من s04) — ٢٠٣ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 27"
+    },
+    {
+      "unit_id": "V4.9.033",
+      "type": "concept",
+      "title": "صفوف المكتبة ٨ من ٧٦",
+      "body": "كود 31 — تحلية المياه تخصص إنتاج كيميائي (حكم ٢٥٨) — ١٣٤ صفحة — حقوق محفوظة. كود 32 — تحلية المياه (عرض تقديمي) (نسخة PDF) — ٤٦ صفحة — حقوق محفوظة. كود 33 — تحلية المياه تخصص إنتاج كيميائي (حكم ٢٤١) — ١٢٤ صفحة — حقوق محفوظة. كود 34 — Stantec's Water Treatment Principles and Design Updated Third Edition (الجزء ١ من ٣) — ٦٥٠ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 31"
+    },
+    {
+      "unit_id": "V4.9.034",
+      "type": "concept",
+      "title": "صفوف المكتبة ٩ من ٧٦",
+      "body": "كود 35 — Stantec's Water Treatment Updated Third Edition (الجزء ٢ من ٣) — ٦٥٠ صفحة — حقوق محفوظة. كود 36 — Stantec's Water Treatment Updated Third Edition (الجزء ٣ من ٣) — ٦٥٢ صفحة — حقوق محفوظة. كود 37 — تحليل أسعار نزح المياه الجوفية (سلسلة تحليل ودراسة الأسعار) — ٢٧ صفحة — حقوق محفوظة. كود 38 — Urban Drainage Design HEC 22 Fourth Edition (2024) — ٣١٣ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 35"
+    },
+    {
+      "unit_id": "V4.9.035",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٠ من ٧٦",
+      "body": "كود 39 — Urban Drainage Design Manual HEC 22 Third Edition (2009) — ٤٧٨ صفحة — ملكية عامة. كود 40 — EPANET 2.2 User Manual — ١٧٣ صفحة — ملكية عامة. كود 41 — Groundwater Freeze and Cherry الجزء ١ من ٢ — ٣٠٠ صفحة — حقوق محفوظة. كود 42 — Methods for Chemical Analysis of Water and Wastes EPA 600 4 79 020 (1983) — ٤٩١ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 39"
+    },
+    {
+      "unit_id": "V4.9.036",
+      "type": "concept",
+      "title": "صفوف المكتبة ١١ من ٧٦",
+      "body": "كود 43 — Part I Ch 01 INTRODUCTION — ٥ صفحة — ملكية عامة. كود 44 — EurOtop 2018 Manual on wave overtopping of sea defences — ٣٢٠ صفحة — ملكية عامة. كود 45 — IHO S 44 Standards for Hydrographic Surveys (Ed 6.1.0, 2022) — ٥٢ صفحة — ملكية عامة. كود 48 — HEC HMS 4.12 User's Manual — ١٠٦٩ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 43"
+    },
+    {
+      "unit_id": "V4.9.037",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٢ من ٧٦",
+      "body": "كود 49 — HEC RAS 6.6 Hydraulic Reference Manual — ٤٨٢ صفحة — ملكية عامة. كود 50 — HEC RAS 6.6 2D User's Manual — ٢٨٦ صفحة — ملكية عامة. كود 51 — SWMM 5.2 User's Manual (EPA 600 R 22 030) — ٤٢٤ صفحة — ملكية عامة. كود 52 — MODFLOW 6 Documentation (USGS TM 6 A55) — ١٩٧ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 49"
+    },
+    {
+      "unit_id": "V4.9.038",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٣ من ٧٦",
+      "body": "كود 53 — QGIS 3.44 Desktop User Guide — ١٦٦٧ صفحة — غير متحقَّق. كود 54 — USBR Water Measurement Manual (3rd ed, 2001) — ٣١٧ صفحة — ملكية عامة. كود 55 — USGS TWRI 3 B1 Aquifer Test Design, Observation and Data Analysis (Stallman 1971) — ٣١ صفحة — ملكية عامة. كود 56 — USGS TWRI 3 B6 Superposition in Ground Water Hydraulics (Reilly et al.) — ٣٥ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 53"
+    },
+    {
+      "unit_id": "V4.9.039",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٤ من ٧٦",
+      "body": "كود 57 — USGS TWRI 3 B2 Introduction to Ground Water Hydraulics Programed Text (Bennett 1976) — ١٩١ صفحة — ملكية عامة. كود 58 — USGS TWRI 3 B3 Type Curves for Flow to Wells in Confined Aquifers (Reed 1980) — ١١٨ صفحة — ملكية عامة. كود 59 — USGS TWRI 3 B4 Regression Modeling of Ground Water Flow (Cooley and Naff 1990) — ٢٥٢ صفحة — ملكية عامة. كود 60 — USGS TWRI 2 F1 Drilling, Coring and Sampling Techniques to Test Holes and Wells (Shuter and Teasdale 1989) — ١٠٦ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 57"
+    },
+    {
+      "unit_id": "V4.9.040",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٥ من ٧٦",
+      "body": "كود 61 — USGS TWRI 3 B5 Definition of Boundary and Initial Conditions in Ground Water Flow Analysis (Franke et al 1987) — ٢٢ صفحة — ملكية عامة. كود 62 — USGS TWRI 3 B7 Analytical Solutions for Solute Transport in Ground Water Systems (Wexler 1992) — ١٩٦ صفحة — ملكية عامة. كود 63 — USGS TWRI 3 B8 System and Boundary Conceptualization in Ground Water Flow Simulation (Reilly 2001) — ٣٨ صفحة — ملكية عامة. كود 64 — USGS TWRI 4 D1 Computation of Rate and Volume of Stream Depletion by Wells (Jenkins 1968) — ٢١ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 61"
+    },
+    {
+      "unit_id": "V4.9.041",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٦ من ٧٦",
+      "body": "كود 65 — USGS TWRI 1 D2 Guidelines for Collection and Field Analysis of Ground Water Samples (Wood 1976) — ٢٩ صفحة — ملكية عامة. كود 66 — USGS TWRI 5 A6 Quality Assurance Practices for Chemical and Biological Analyses of Water (Friedman and Erdmann 1982) — ١٦٤ صفحة — ملكية عامة. كود 67 — USGS TWRI 3 A8 Discharge Measurements at Gaging Stations (Buchanan and Somers 1969) — ٧١ صفحة — ملكية عامة. كود 68 — USGS TWRI 3 A14 Use of Flumes in Measuring Discharge (Kilpatrick and Schneider 1983) — ٥٥ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 65"
+    },
+    {
+      "unit_id": "V4.9.042",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٧ من ٧٦",
+      "body": "كود 69 — USGS TWRI 3 A15 Computation of Water Surface Profiles in Open Channels (Davidian 1984) — ٥٧ صفحة — ملكية عامة. كود 70 — USGS TWRI 4 A2 Frequency Curves (Riggs 1968) — ٢١ صفحة — ملكية عامة. كود 71 — USGS TM 4 A3 Statistical Methods in Water Resources (Helsel et al 2020) — ٤٨٤ صفحة — ملكية عامة. كود 72 — USBR Small Canal Structures (1978) — ٤٥٨ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 69"
+    },
+    {
+      "unit_id": "V4.9.043",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٨ من ٧٦",
+      "body": "كود 73 — FAO Irrigation and Drainage Paper 26 Small Hydraulic Structures (1985) — ٣٧٤ صفحة — حقوق محفوظة. كود 74 — USBR Design of Small Dams (3rd ed) — ٩٠٤ صفحة — ملكية عامة. كود 75 — USBR Linings for Irrigation Canals (1976) — ١٦٠ صفحة — ملكية عامة. كود 76 — USBR Joint Spacing for Concrete Structures (2016) — ٣٨ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 73"
+    },
+    {
+      "unit_id": "V4.9.044",
+      "type": "concept",
+      "title": "صفوف المكتبة ١٩ من ٧٦",
+      "body": "كود 77 — USBR Concrete Manual (8th ed) — ٦٦١ صفحة — ملكية عامة. كود 78 — USBR Drainage Manual (1978) — ٣٤٠ صفحة — ملكية عامة. كود 79 — FHWA HEC 20 Stream Stability at Highway Structures (4th ed 2012) — ٣٢٨ صفحة — ملكية عامة. كود 80 — USBR Engineering Geology (Technical Service Center) — ٥٧ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 77"
+    },
+    {
+      "unit_id": "V4.9.045",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٠ من ٧٦",
+      "body": "كود 81 — Caltrans Geotechnical Manual Geosynthetics module (2013) — ١٢ صفحة — ملكية عامة. كود 82 — الموسوعة الهندسية للمياه الجوفية المجلد 1 علوم الأرض والهيدروجيولوجيا (206 ص) — ٢٠٦ صفحة — حقوق محفوظة. كود 83 — الموسوعة الهندسية للمياه الجوفية المجلد 2 الاستكشاف والجيوفيزياء والتحقيقات الحقلية (169 ص) — ١٦٩ صفحة — حقوق محفوظة. كود 84 — الموسوعة الهندسية للمياه الجوفية المجلد 3 حفر الآبار وتصميمها والمضخات (89 ص) — ٨٩ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 81"
+    },
+    {
+      "unit_id": "V4.9.046",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢١ من ٧٦",
+      "body": "كود 86 — FAO IDP 62 تخطيط وتصميم شبكات الصرف الزراعي (250 ص) — ٢٥٠ صفحة — رخصة حرة. كود 87 — FAO Training Manual 9 صرف الأراضي المروية (79 ص) — ٧٩ صفحة — رخصة حرة. كود 88 — FAO Irrigation Manual المجلد الأول الوحدات 1 6 (72 ص) — ٧٢ صفحة — رخصة حرة. كود 89 — FAO Irrigation Manual المجلد الثاني الوحدة 7 (168 ص) — ١٦٨ صفحة — رخصة حرة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 86"
+    },
+    {
+      "unit_id": "V4.9.047",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٢ من ٧٦",
+      "body": "كود 90 — FAO Irrigation Manual المجلد الثالث الوحدة 8 (92 ص) — ٩٢ صفحة — رخصة حرة. كود 91 — FAO Irrigation Manual المجلد الخامس (82 ص) — ٨٢ صفحة — رخصة حرة. كود 92 — FAO Irrigation Manual الوحدة 4 الاحتياجات المائية والجداول (132 ص) — ١٣٢ صفحة — رخصة حرة. كود 93 — USACE EM 1110 2 2200 Gravity Dam Design (1995، 88 ص) — ٨٨ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 90"
+    },
+    {
+      "unit_id": "V4.9.048",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٣ من ٧٦",
+      "body": "كود 94 — FAO Irrigation Manual المجلد الرابع الوحدتان 9 و10 الري الموضعي ومعدات الأنظمة المضغوطة (96 ص) — ٩٦ صفحة — رخصة حرة. كود 95 — FAO 26 Vol 2 Small Hydraulic Structures الجزء 1 من 2 (150 ص) — ١٥٠ صفحة — حقوق محفوظة. كود 96 — USGS OFR 2014 1108 Landsat and Water Case Studies (73 ص) — ٧٣ صفحة — ملكية عامة. كود 97 — الإشراف على تنفيذ مياه الشرب الريفية WorldBank — ١٦٨ صفحة — حقوق محفوظة بتصريح.",
+      "source_ref": "قياس داخلي · المانيفست · صف 94"
+    },
+    {
+      "unit_id": "V4.9.049",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٤ من ٧٦",
+      "body": "كود 98 — لوائح المشتريات للمقترضين WorldBank الإصدار السابع 2025 — ١٥٤ صفحة — حقوق محفوظة بتصريح. كود 99 — دليل إدارة وبرنامج التفتيش في الإنشاءات FHWA 2004 — ١٩٦ صفحة — ملكية عامة. كود 100 — دليل صناعة الإنشاءات OSHA 2202 — ٨٠ صفحة — ملكية عامة. كود 101 — USACE EM 1110 2 2104 Strength Design for Reinforced Concrete Hydraulic Structures (2024، 135 ص) — ١٣٥ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 98"
+    },
+    {
+      "unit_id": "V4.9.050",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٥ من ٧٦",
+      "body": "كود 102 — FHWA GEC 012 Design and Construction of Driven Pile Foundations Vol I (2016، 563 ص) — ٥٦٣ صفحة — ملكية عامة. كود 103 — USACE EM 1110 1 1905 Geotechnical Design of Shallow Foundations on Soils (2025، 408 ص) — ٤٠٨ صفحة — ملكية عامة. كود 104 — USBR Ground Water Manual الجزء 1 من 3 — ٢٤٠ صفحة — ملكية عامة. كود 105 — USACE EM 1110 2 2504 Design of Sheet Pile Walls (80 ص) — ٨٠ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 102"
+    },
+    {
+      "unit_id": "V4.9.051",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٦ من ٧٦",
+      "body": "كود 106 — NAVFAC DM 7.01 Soil Mechanics الجزء 1 من 3 — ١٣٠ صفحة — ملكية عامة. كود 107 — USACE EM 1110 2 4000 Sedimentation Investigations of Rivers and Reservoirs الجزء 1 من 3 (2025) — ٤٠٠ صفحة — ملكية عامة. كود 108 — FHWA HDS 6 River Engineering for Highway Encroachments الجزء 1 من 2 (أرشيفي) — ٣٣٠ صفحة — ملكية عامة. كود 109 — USGS TWRI 3 C2 Field Methods for Measurement of Fluvial Sediment (97 ص) — ٩٧ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 106"
+    },
+    {
+      "unit_id": "V4.9.052",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٧ من ٧٦",
+      "body": "كود 110 — USACE EM 1110 2 1902 Slope Stability (208 ص) — ٢٠٨ صفحة — ملكية عامة. كود 111 — FHWA HEC 23 Bridge Scour and Stream Instability Countermeasures الإصدار الثالث، المجلد الأول (255 ص) — ٢٥٥ صفحة — ملكية عامة. كود 112 — ميكانيكا التربة وتصميم الأساسات د. عبدالرحمن مجاهد أحمد (914 ص) — ٩١٤ صفحة — حقوق محفوظة. كود 113 — تصميم وتنفيذ الأساسات السطحية د. السيد عبدالفتاح القصبي الجزء 1 من 2 (316 ص) — ٣١٦ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 110"
+    },
+    {
+      "unit_id": "V4.9.053",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٨ من ٧٦",
+      "body": "كود 114 — ميكانيكا التربة د. السيد عبدالفتاح القصبي (420 ص) — ٤٢٠ صفحة — حقوق محفوظة. كود 115 — تصميم الأساسات والخوازيق كورس تصميم الأساسات (309 ص) — ٣٠٩ صفحة — حقوق محفوظة. كود 116 — Precalculus Stitz and Zeager (1094 ص) — ١٠٩٤ صفحة — رخصة حرة. كود 117 — NIST SP 811 Guide for the Use of the International System of Units SI (90 ص) — ٩٠ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 114"
+    },
+    {
+      "unit_id": "V4.9.054",
+      "type": "concept",
+      "title": "صفوف المكتبة ٢٩ من ٧٦",
+      "body": "كود 118 — IPCC AR6 WG1 Ch.9 ص1211 1265 (55 ص) — ٥٥ صفحة — رخصة حرة. كود 119 — Calculus Gilbert Strang MIT (706 ص) — ٧٠٦ صفحة — رخصة حرة. كود 120 — USACE EM 1110 1 1005 Control and Topographic Surveying (498 ص) — ٤٩٨ صفحة — ملكية عامة. كود 121 — ميكانيكا الموائع — د. محمد تقي (الطبعة الثالثة) — جزء 1 من 2 — ٣١٣ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 118"
+    },
+    {
+      "unit_id": "V4.9.055",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٠ من ٧٦",
+      "body": "كود 122 — المرجع الكامل في ميكانيكا الموائع — ١٩٨ صفحة — حقوق محفوظة. كود 123 — Engineering Graphics and Design — Matthew Ford (CC BY NC SA 4.0، 63 ص) — ٦٣ صفحة — رخصة حرة. كود 124 — Technical Drawings — Atlantic OER (CC BY NC SA 4.0، 134 ص) — ١٣٤ صفحة — رخصة حرة. كود 125 — TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص) — ٣٤٤ صفحة — رخصة حرة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 122"
+    },
+    {
+      "unit_id": "V4.9.056",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣١ من ٧٦",
+      "body": "كود 126 — University 101 Study Strategize and Succeed — KPU (CC BY SA 4.0، 104 ص) — ١٠٤ صفحة — رخصة حرة. كود 127 — USACE EM 1110 2 3102 General Principles of Pumping Station Design and Layout (1999، 34 ص) — ٣٤ صفحة — ملكية عامة. كود 128 — USACE EM 1110 2 3105 Mechanical and Electrical Design of Pumping Stations (1999، 171 ص) — ١٧١ صفحة — ملكية عامة. كود 129 — EPA Asset Management Handbook Small Water Systems — ٥٢ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 126"
+    },
+    {
+      "unit_id": "V4.9.057",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٢ من ٧٦",
+      "body": "كود 130 — EPA Control and Mitigation of Drinking Water Losses 816 R 10 019 — ١٧٦ صفحة — ملكية عامة. كود 132 — HEC RAS 6.4.1 Applications Guide — ٤٢٦ صفحة — ملكية عامة. كود 133 — EPA Guidance Cybersecurity DW WW Systems 2024 — ٣٩ صفحة — ملكية عامة. كود 135 — USBR Design of Arch Dams 1977 — ٩٢٥ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 130"
+    },
+    {
+      "unit_id": "V4.9.058",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٣ من ٧٦",
+      "body": "كود 136 — Python for Everybody PY4E — ٢٤١ صفحة — رخصة حرة. كود 137 — OpenStax College Physics archive copy — ١٤٢٤ صفحة — رخصة حرة. كود 138 — Mathematics for Machine Learning — ٤١٧ صفحة — رخصة حرة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 136"
+    },
+    {
+      "unit_id": "V4.9.059",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٤ من ٧٦",
+      "body": "كود 139 — Beginning Excel eCampusOntario — ٨٩ صفحة — رخصة حرة. كود 140 — OpenFOAM User Guide v14 — ٢٩٢ صفحة — رخصة حرة. كود 141 — Aquaveo HY 8 Quick Start — ٣٠ صفحة — رخصة حرة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 139"
+    },
+    {
+      "unit_id": "V4.9.060",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٥ من ٧٦",
+      "body": "كود 142 — FAO Irrigation Manual Module 11 Financial Economic Appraisal — ٨٤ صفحة — حقوق محفوظة. كود 143 — FAO Irrigation Manual Module 12 Tender Documents — ٦٦ صفحة — رخصة حرة. كود 144 — FAO Irrigation Manual Module 13 Construction of Irrigation Schemes — ٤٦ صفحة — رخصة حرة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 142"
+    },
+    {
+      "unit_id": "V4.9.061",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٦ من ٧٦",
+      "body": "كود 145 — FAO Irrigation Manual Module 14 Monitoring Performance — ٥٨ صفحة — رخصة حرة. كود 146 — UFC 3 740 05 Handbook Construction Cost Estimating — ١٢٤ صفحة — ملكية عامة. كود 147 — EPA Preventive Maintenance Small Public Water Systems — ٢٦ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 145"
+    },
+    {
+      "unit_id": "V4.9.062",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٧ من ٧٦",
+      "body": "كود 148 — EPA Nutrient Control Design Manual 2010 — ٣٦٩ صفحة — ملكية عامة. كود 149 — UFC 3 240 02 Domestic Wastewater Treatment 2012 — ٤١ صفحة — ملكية عامة. كود 150 — Notes on Diffy Qs Jiri Lebl 6.11 2026 — ٤٦٦ صفحة — CC BY SA 4.0.",
+      "source_ref": "قياس داخلي · المانيفست · صف 148"
+    },
+    {
+      "unit_id": "V4.9.063",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٨ من ٧٦",
+      "body": "كود 151 — UFC 3 230 01 Water Storage and Distribution c3 — ٥٤ صفحة — ملكية عامة. كود 152 — GNU Octave Manual 11.3.0 GFDL — ١٢٦٢ صفحة — GFDL 1.3. كود 153 — USACE Contractors Guide to Contract Administration 2002 — ١٠٨ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 151"
+    },
+    {
+      "unit_id": "V4.9.064",
+      "type": "concept",
+      "title": "صفوف المكتبة ٣٩ من ٧٦",
+      "body": "كود 154 — USBR FIST 3 33 ICS SCADA Operation and Maintenance — ٤٦ صفحة — ملكية عامة. كود 155 — EPA QA QC Waste Containment Facilities 600 R 93 182 — ٣٢٨ صفحة — ملكية عامة. كود 156 — USBR Embankment Dam Instrumentation Manual — ٢٦٩ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 154"
+    },
+    {
+      "unit_id": "V4.9.065",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٠ من ٧٦",
+      "body": "كود 157 — FHWA GEC 11 MSE Walls and Reinforced Soil Slopes — ٣٣٢ صفحة — ملكية عامة. كود 158 — USDA NEH Part 630 Ch10 Estimation of Direct Runoff — ٧٩ صفحة — ملكية عامة. كود 159 — FAO IDP 29 Water Quality for Agriculture Ayers Westcot — ١٩٢ صفحة — حقوق محفوظة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 157"
+    },
+    {
+      "unit_id": "V4.9.066",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤١ من ٧٦",
+      "body": "كود 160 — USBR Design of Small Canal Structures 1978 — ٤٥٨ صفحة — ملكية عامة. كود 161 — FEMA 541 Embankment Dam Failure Analysis 2002 — ٣٣٤ صفحة — ملكية عامة. كود 162 — Michigan EGLE Edenville Dam Failure Preliminary Report 2020 — ٣١ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 160"
+    },
+    {
+      "unit_id": "V4.9.067",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٢ من ٧٦",
+      "body": "كود 163 — USBR EM03 Welded Steel Penstocks — ٦٣ صفحة — ملكية عامة. كود 164 — USBR Design Standards 3 Canals and Related Structures — ٢٥٤ صفحة — ملكية عامة. كود 165 — USBR ACAP Area Capacity Computation Program User Manual 1985 — ١١٢ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 163"
+    },
+    {
+      "unit_id": "V4.9.068",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٣ من ٧٦",
+      "body": "كود 166 — NASA Turbulence Models and Their Application to Complex Flows Nichols — ٢١٤ صفحة — ملكية عامة. كود 167 — USBR Safety Evaluation of Existing Dams SEED — ١٧٩ صفحة — ملكية عامة. كود 168 — NASA TM 100010 Lecture Series in Computational Fluid Dynamics — ١١٦ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 166"
+    },
+    {
+      "unit_id": "V4.9.069",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٤ من ٧٦",
+      "body": "كود 169 — USBR EM40 Selecting Large Pumping Units 1978 — ٤٤ صفحة — ملكية عامة. كود 170 — FAO Irrigation Manual Module 5 Irrigation Pumping Plant 2001 — ٥٨ صفحة — رخصة حرة. كود 171 — USBR Desalting Handbook for Planners 3rd ed 2003 — ٣١٠ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 169"
+    },
+    {
+      "unit_id": "V4.9.070",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٥ من ٧٦",
+      "body": "كود 172 — USBR Desalting and Water Treatment Membrane Manual — ١٧٢ صفحة — ملكية عامة. كود 173 — WMO 168 Vol I Guide to Hydrological Practices — ٢٩٦ صفحة — رخصة حرة. كود 174 — WMO 168 Vol II Guide to Hydrological Practices — ٣٠٢ صفحة — رخصة حرة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 172"
+    },
+    {
+      "unit_id": "V4.9.071",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٦ من ٧٦",
+      "body": "كود 175 — NRCS NEH Part634 Ch1 General Concepts 2022 — ٢٠ صفحة — ملكية عامة. كود 176 — NRCS NEH Part634 Ch3 Hydrokinetics 2022 — ٧٥ صفحة — ملكية عامة. كود 177 — NRCS NEH Part634 Ch4 Pipe Flow 2022 — ٧٦ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 175"
+    },
+    {
+      "unit_id": "V4.9.072",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٧ من ٧٦",
+      "body": "كود 178 — NRCS NEH Part634 Ch5 Water Flow Measurement 2022 — ٢٦ صفحة — ملكية عامة. كود 179 — Cap Net GWP Tutorial Basic Principles IWRM — ٣٨ صفحة — رخصة حرة. كود 180 — USACE TM 5 814 3 Domestic Wastewater Treatment 1988 — ٢٥٤ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 178"
+    },
+    {
+      "unit_id": "V4.9.073",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٨ من ٧٦",
+      "body": "كود 181 — Ten States Recommended Standards for Water Works 2012 — ١٦٦ صفحة — حقوق محفوظة بتصريح. كود 182 — Ten States Recommended Standards for Wastewater Facilities 2014 — ١٧٥ صفحة — حقوق محفوظة بتصريح. كود 183 — EPA 600 4 82 029 Handbook Sampling Sample Preservation 1982 — ٤١٨ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 181"
+    },
+    {
+      "unit_id": "V4.9.074",
+      "type": "concept",
+      "title": "صفوف المكتبة ٤٩ من ٧٦",
+      "body": "كود 184 — USBR Canal Operator Manual 78p — ٧٨ صفحة — ملكية عامة. كود 185 — NRCS NEH 654 Ch10 Two Stage Channel Design 2007 — ٢٠ صفحة — ملكية عامة. كود 186 — USGS WSP 2220 Basic Ground Water Hydrology Heath 2004 — ٩١ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 184"
+    },
+    {
+      "unit_id": "V4.9.075",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٠ من ٧٦",
+      "body": "كود 187 — Bar Meir Basics of Fluid Mechanics GNU FDL — ٦٦٦ صفحة — رخصة حرة. كود 188 — Rein Introduction to Fluid Mechanics Goettingen 2026 CC BY SA — ٢٠٥ صفحة — CC BY SA 4.0. كود 189 — USACE TM 5 813 3 AFM 88 10 Water Supply Water Treatment 1985 — ٧٠ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 187"
+    },
+    {
+      "unit_id": "V4.9.076",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥١ من ٧٦",
+      "body": "كود 190 — EPA 2012 Guidelines for Water Reuse — ٦٤٣ صفحة — ملكية عامة. كود 191 — USACE TM 5 818 5 Dewatering and Groundwater Control 1983 — ١٥٨ صفحة — ملكية عامة. كود 192 — USACE TM 5 818 4 Backfill for Subsurface Structures 1983 — ٦٠ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 190"
+    },
+    {
+      "unit_id": "V4.9.077",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٢ من ٧٦",
+      "body": "كود 193 — USACE TM 5 813 5 Water Supply Water Distribution 1985 — ٥٩ صفحة — ملكية عامة. كود 194 — FGDC STD 001 1998 Content Standard for Digital Geospatial Metadata — ٩٠ صفحة — ملكية عامة. كود 195 — NAVEDTRA 14069 Engineering Aid 3 1995 — ٧٧٢ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 193"
+    },
+    {
+      "unit_id": "V4.9.078",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٣ من ٧٦",
+      "body": "كود 196 — NAVEDTRA 14337 Engineering Aid 2 Masaha — ٤٦٦ صفحة — ملكية عامة. كود 197 — Hem Chemical Characteristics of Natural Water WSP2254 1985 — ٢٧٢ صفحة — ملكية عامة. كود 198 — USGS TWRI 9 A7 7.1 Fecal Indicator Bacteria 2014 — ٧٣ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 196"
+    },
+    {
+      "unit_id": "V4.9.079",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٤ من ٧٦",
+      "body": "كود 199 — Applied Fluid Mechanics Lab Manual Ahmari Kabir CC BY — ١١٦ صفحة — CC BY 4.0. كود 200 — InTechOpen Incompressible Non Newtonian Fluid Flows 2012 — ٢٨ صفحة — CC BY 3.0. كود 201 — InTechOpen Basics of Fluid Dynamics Worku 2021 — ٢١ صفحة — CC BY (INTECHOPEN 2021).",
+      "source_ref": "قياس داخلي · المانيفست · صف 199"
+    },
+    {
+      "unit_id": "V4.9.080",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٥ من ٧٦",
+      "body": "كود 202 — OpenStax University Physics Volume 1 CC BY 4.0 — ٩٩٨ صفحة — CC BY 4.0. كود 203 — King Handbook of Hydraulics 1918 PD — ٤٥١ صفحة — ملكية عامة. كود 204 — Boole Treatise on Differential Equations 1859 PD — ٥٢٨ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 202"
+    },
+    {
+      "unit_id": "V4.9.081",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٦ من ٧٦",
+      "body": "كود 205 — Poynting Thomson Properties of Matter 1907 PD — ٣٠٥ صفحة — ملكية عامة. كود 206 — USBR Engineering Monograph 41 Air Water Flow PD — ١٦٠ صفحة — ملكية عامة. كود 207 — USACE EM 1110 2 2702 Spillway Tainter Gates 2000 PD — ١١٣ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 205"
+    },
+    {
+      "unit_id": "V4.9.082",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٧ من ٧٦",
+      "body": "كود 208 — MDPI Water Digital Twin Water Distribution Networks 2022 CC BY — ١٧ صفحة — CC BY 4.0. كود 209 — NACA TM 1217 Boundary Layer Theory Part1 Laminar 1949 PD — ١٦٢ صفحة — ملكية عامة. كود 210 — NACA TM 1218 Boundary Layer Theory Part2 Turbulent 1949 PD — ١٣٨ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 208"
+    },
+    {
+      "unit_id": "V4.9.083",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٨ من ٧٦",
+      "body": "كود 211 — NAVFAC DM 7.01 Soil Mechanics FULL 2020 — ٣٨٣ صفحة — ملكية عامة. كود 212 — ERDC ITL SR 24 3 AEC CAD Standard Release 6.2 2024 PD — ١١٧ صفحة — ملكية عامة. كود 213 — VA BIM Standard Manual v2.2 2023 PD — ٤٠ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 211"
+    },
+    {
+      "unit_id": "V4.9.084",
+      "type": "concept",
+      "title": "صفوف المكتبة ٥٩ من ٧٦",
+      "body": "كود 214 — NISTIR 7796 Model Based Engineering Standardization Validation PD — ١٠ صفحة — ملكية عامة. كود 215 — NISTIR 7749 MBE Technical Data Package Requirements 2011 PD — ١٠٣ صفحة — ملكية عامة. كود 216 — NIST AMS 100 10 PMI CAD Models Verification 2017 PD — ٩٢ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 214"
+    },
+    {
+      "unit_id": "V4.9.085",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٠ من ٧٦",
+      "body": "كود 217 — NAVPERS 10788 B Principles of Naval Engineering 1970 PD — ٦٧٦ صفحة — ملكية عامة. كود 218 — USBR Computing Degradation and Local Scour 1984 PD — ٥٥ صفحة — ملكية عامة. كود 219 — Frontiers Water 2024 IoT Precision Irrigation CC BY — ١١ صفحة — CC BY 4.0.",
+      "source_ref": "قياس داخلي · المانيفست · صف 217"
+    },
+    {
+      "unit_id": "V4.9.086",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦١ من ٧٦",
+      "body": "كود 220 — NYSDOT Primavera P6 CPM Scheduling Guide 2017 — ٢٢٠ صفحة — غير متحقَّق. كود 221 — Python csv openpyxl docs — ٢٠ صفحة — رخصة حرة. كود 222 — SciPy reference integrate interpolate linalg optimize — ٣٣ صفحة — رخصة حرة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 220"
+    },
+    {
+      "unit_id": "V4.9.087",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٢ من ٧٦",
+      "body": "كود 223 — USACE EP 1110 2 13 Dam Safety Preparedness 1996 PD — ٥٨ صفحة — ملكية عامة. كود 224 — USACE EM 1110 2 3105 Pumping Stations 2020 PD — ٤٥٤ صفحة — ملكية عامة. كود 225 — USACE EM 1110 2 3104 Structural Architectural Pumping Stations 1989 PD — ٧٢ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 223"
+    },
+    {
+      "unit_id": "V4.9.088",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٣ من ٧٦",
+      "body": "كود 227 — EPA EPANET 2.2 User Manual EPA600 R 20 133 — ١٧٣ صفحة — ملكية عامة. كود 228 — USDA NRCS NEH 645 Ch5 Construction Surveying and Quantity Computations — ٢٤ صفحة — ملكية عامة. كود 229 — USBR DS13 10 Embankment Construction 2012 PD — ١١٠ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 227"
+    },
+    {
+      "unit_id": "V4.9.089",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٤ من ٧٦",
+      "body": "كود 230 — EPA 2012 Guidelines for Water Reuse EPA600 R 12 618 — ٦٤٣ صفحة — ملكية عامة. كود 231 — EPA Design Manual Fine Pore Aeration Systems EPA625 1 89 023 — ٣٢٨ صفحة — ملكية عامة. كود 232 — EPA Wastewater Technology Fact Sheet Granular Activated Carbon EPA832 F 00 017 — ٧ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 230"
+    },
+    {
+      "unit_id": "V4.9.090",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٥ من ٧٦",
+      "body": "كود 233 — EPA Membrane Filtration Guidance Manual EPA815 R 06 009 — ٣٣٢ صفحة — ملكية عامة. كود 245 — USACE TM 3 34.70 FM 3 34.471 Plumbing Pipe Fitting and Sewerage 2012 — ٢٦٨ صفحة — ملكية عامة. كود 246 — WHO Guidelines for Drinking water Quality, 4th edition incorporating the first and second addenda — WHO GDWQ 4th ed 2022 893276bc — ٦١٥ صفحة — CC BY NC SA 3.0 IGO (VALUES ONLY — NO VERBATIM TEXT, NO REDRAWN TABLES/FIGURES).",
+      "source_ref": "قياس داخلي · المانيفست · صف 233"
+    },
+    {
+      "unit_id": "V4.9.091",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٦ من ٧٦",
+      "body": "كود 247 — WHO GDWQ 4th edition — Corrigenda (24 May 2023) — WHO GDWQ 4th ed corrigenda 2023 80468b0c — ٤ صفحة — CC BY NC SA 3.0 IGO (VALUES ONLY — NO VERBATIM TEXT, NO REDRAWN TABLES/FIGURES). كود 251 — UFGS 03 30 00 Cast In Place Concrete 2026 11 — ٩٤ صفحة — غير متحقَّق. كود 252 — UFGS 31 00 00 Earthwork 2023 08 — ٤٨ صفحة — غير متحقَّق.",
+      "source_ref": "قياس داخلي · المانيفست · صف 247"
+    },
+    {
+      "unit_id": "V4.9.092",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٧ من ٧٦",
+      "body": "كود 253 — USGS TWRI 2 D1 Application of Surface Geophysics 1974 — ١٢٣ صفحة — ملكية عامة. كود 254 — USGS Bulletin 17C TM4B5 — ١٦٨ صفحة — ملكية عامة. كود 255 — Awadallah 2017 Egyptian Code rainfall intensity AMET 9496787 — ١١ صفحة — CC BY 4.0.",
+      "source_ref": "قياس داخلي · المانيفست · صف 253"
+    },
+    {
+      "unit_id": "V4.9.093",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٨ من ٧٦",
+      "body": "كود 256 — NRCS NEH Part630 Ch16 Hydrographs 2008 — ٥٠ صفحة — ملكية عامة. كود 257 — NRCS NEH Part630 Ch15 Time of Concentration 2010 — ٢٩ صفحة — ملكية عامة. كود 258 — NRCS NEH Part630 Ch04 Storm Rainfall Depth and Distribution 2019 — ٧٣ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 256"
+    },
+    {
+      "unit_id": "V4.9.094",
+      "type": "concept",
+      "title": "صفوف المكتبة ٦٩ من ٧٦",
+      "body": "كود 259 — EPA/600/R 97/128a — Compilation of Simple Mathematical Models for Infiltration (1998، 84 ص) — ٨٤ صفحة — ملكية عامة. كود 260 — EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) — ٢٣٣ صفحة — ملكية عامة. كود 261 — FHWA HEC 14 Hydraulic Design of Energy Dissipators 2006 — ٢٨٧ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 259"
+    },
+    {
+      "unit_id": "V4.9.095",
+      "type": "concept",
+      "title": "صفوف المكتبة ٧٠ من ٧٦",
+      "body": "كود 262 — USBR Design of Small Dams 3rd Ed — ٩٠٤ صفحة — ملكية عامة. كود 263 — USBR Design of Small Canal Structures 1978 — ٤٥٨ صفحة — ملكية عامة. كود 264 — FHWA HDS 5 Hydraulic Design of Highway Culverts 3rd Ed 2012 — ٣٢٣ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 262"
+    },
+    {
+      "unit_id": "V4.9.096",
+      "type": "concept",
+      "title": "صفوف المكتبة ٧١ من ٧٦",
+      "body": "كود 265 — FHWA HEC 18 Evaluating Scour at Bridges 5th Ed 2012 — ٣٤٠ صفحة — ملكية عامة. كود 266 — FHWA IF 11 016 Framework for Improving Resilience of Bridge Design 2011 — ٧٥ صفحة — ملكية عامة. كود 267 — USBR Erosion and Sedimentation Manual 2006 — ٦٠١ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 265"
+    },
+    {
+      "unit_id": "V4.9.097",
+      "type": "concept",
+      "title": "صفوف المكتبة ٧٢ من ٧٦",
+      "body": "كود 268 — FEMA 64 2004 Institutional Arrangements for Mitigation — ٤٠ صفحة — ملكية عامة. كود 269 — EGU2017 14230 Alexandria October 2015 flood abstract — ١ صفحة — CC BY 3.0. كود 270 — MDPI Water 2017 9 612 Jeddah Floods TRMM — ١٦ صفحة — CC BY 4.0.",
+      "source_ref": "قياس داخلي · المانيفست · صف 268"
+    },
+    {
+      "unit_id": "V4.9.098",
+      "type": "concept",
+      "title": "صفوف المكتبة ٧٣ من ٧٦",
+      "body": "كود 271 — NEH 630 Ch17 Flood Routing Amend69 Apr2014 — ٧٨ صفحة — ملكية عامة. كود 272 — HEC HMS Technical Reference Manual CPD 74B 2000 — ١٤٨ صفحة — ملكية عامة. كود 273 — EPA 2023 Water Recycling Climate Resilience Enhanced Aquifer Recharge ASR — ٤١ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 271"
+    },
+    {
+      "unit_id": "V4.9.099",
+      "type": "concept",
+      "title": "صفوف المكتبة ٧٤ من ٧٦",
+      "body": "كود 274 — NOAA WMO Climate Normals 1991 2020 Egypt 11 stations.zip — ١١ صفحة — ملكية عامة. كود 275 — USACE ER 1110 1 12 Quality Management — ٥٣ صفحة — ملكية عامة. كود 276 — USBR Reclamation Manual FAC 03 03 Design Activities — ١٦ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 274"
+    },
+    {
+      "unit_id": "V4.9.100",
+      "type": "concept",
+      "title": "صفوف المكتبة ٧٥ من ٧٦",
+      "body": "كود 277 — FERC Engineering Guidelines Ch14 Dam Safety Performance Monitoring Program — ١٨٨ صفحة — ملكية عامة. كود 278 — FAR parts14 15 33 36 43 49 procurement contracts — ١٨٢ صفحة — ملكية عامة. كود 279 — USBR Design Standards No 6 Hydraulic and Mechanical Equipment — ٢٧ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 277"
+    },
+    {
+      "unit_id": "V4.9.101",
+      "type": "concept",
+      "title": "صفوف المكتبة ٧٦ من ٧٦",
+      "body": "كود 280 — EPA Green Streets Handbook 2021 — ١١٦ صفحة — ملكية عامة. كود 281 — USDA FS Low Water Crossings — ٣٦٦ صفحة — ملكية عامة. كود 282 — NRCS Agriculture Handbook 590 Ponds — ٩٦ صفحة — ملكية عامة.",
+      "source_ref": "قياس داخلي · المانيفست · صف 280"
+    }
+  ]
 }
