@@ -82,6 +82,21 @@ if (unknownLabels.length) {
   line(`FAIL ٢ب. لافتات في المانيفست مش في القاموس: ${unknownLabels.slice(0, 10).join(" · ")}${unknownLabels.length > 10 ? ` … و${unknownLabels.length - 10}` : ""} — القاموس في scripts/lib/license-governance.mjs`);
 }
 
+// الموقوفين بالاسم: كود حكمه مش مسنود بيتفضل FAIL لحد ما يتحل — ميتحولش known-failure ولا يتشال.
+// الحالة الموقوفة اللي في تقرير محدش بيقراه بتبقى منفّذة بعد أسبوع.
+{
+  const heldFile = path.join(root, "docs/license-held.csv");
+  let held = [];
+  try {
+    const raw = fs.readFileSync(heldFile, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim()).slice(1);
+    held = raw.map((l) => l.split(",")[0].replace(/"/g, "").trim()).filter(Boolean);
+  } catch { /* مفيش ملف = مفيش موقوفين */ }
+  if (held.length) {
+    fail += 1;
+    line(`FAIL ٢ج. ${held.length} كود حكمه موقوف ومش مسنود: ${held.join(" · ")} — يتقفل بجملة حقوق مقروءة في صفحة محددة أو بسياسة جهة منشورة، وميتحولش known-failure وميتشالش.`);
+  }
+}
+
 if (cmp.missing.length) {
   const mCards = cmp.missing.reduce((a, d) => a + (cards.get(d.code) || 0), 0);
   const msg = `بلا صف ترخيص في الحاكم: ${cmp.missing.length} كود · ${mCards} بطاقة — ${cmp.missing.map((d) => d.code).join(" · ")}`;
