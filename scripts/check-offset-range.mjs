@@ -138,7 +138,27 @@ const SEC_PAGES = (() => {
   } catch {}
   return m;
 })();
-const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], sectionAsPage: [], sectionAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
+// خريطة قسم→صفحة ملف للوثائق اللي مالهاش ترقيم مطبوع (172): البطاقة بتذكر القسم، والصفحة من القياس.
+const SEC_PAGES_MAP = (() => {
+  const m = new Map();
+  try {
+    const t = fs.readFileSync(path.join(ROOT, "docs/section-pages.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+    for (const l of t.slice(1)) { const c = parseCsvLine(l); const k = `${(c[0] || "").trim()}|${(c[1] || "").trim()}`; if (k && c[2]) m.set(k, +c[2]); }
+  } catch {}
+  return m;
+})();
+// وثيقة موجودة في الكتالوج بس بلا نص مقروء: البطاقة بتستشهد بمصدر مش متحقق، مش صفحة ناقصة.
+const NO_TEXT = (() => {
+  const set = new Set();
+  try {
+    const t = fs.readFileSync(path.join(ROOT, "docs/inventory-license-classes-2026-12-08.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+    const h = parseCsvLine(t[0]).map((x) => x.trim());
+    const ic = h.indexOf("code"), it = h.indexOf("text_layer");
+    for (const l of t.slice(1)) { const c = parseCsvLine(l); if (["none", "nofile"].includes((c[it] || "").trim())) set.add((c[ic] || "").trim()); }
+  } catch {}
+  return set;
+})();
+const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], sectionAsPage: [], sectionAsPageByCode: {}, chapterAsPage: [], chapterAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -146,9 +166,26 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const ref = AR(String(card.source_ref || ""));
       st.seen++;
       const mc = /كود\s*(\d+)/.exec(ref);
+      // قسم معروف بلا ترقيم مطبوع (172): البطاقة بتذكر القسم، والصفحة من خريطة القسم.
+      {
+        const codeM = mc ? mc[1].replace(/^0+(?=\d)/, "") : null;
+        const secM = /(?:القسم|§)\s*([\d.]+)/.exec(AR_DIGITS(ref));
+        if (codeM && secM && SEC_PAGES_MAP.has(`${codeM}|${secM[1]}`)) {
+          st.bySection = (st.bySection || 0) + 1;
+          st.byRangeSrc["section_map"] = (st.byRangeSrc["section_map"] || 0) + 1;
+          continue;
+        }
+        if (codeM && !/ص\s*\d/.test(AR_DIGITS(ref)) && NO_TEXT.has(codeM)) {
+          st.missingDoc = (st.missingDoc || 0) + 1;
+          st.missingDocByCode = st.missingDocByCode || {};
+          st.missingDocByCode[codeM] = (st.missingDocByCode[codeM] || 0) + 1;
+          continue;
+        }
+      }
       // الشرطة الطويلة/القصيرة في source_ref بتتطبع قبل التحليل — «15–11» مش «15».
       // التطبيع قبل التحليل: شرطة طويلة/قصيرة ← "-"، و«ص 3.2» = «ص 3-2» (ترقيمين لنفس الصفحة).
       const ARX = { "أ": "A", "إ": "A", "آ": "A", "ب": "B", "ج": "C", "د": "D", "ه": "E", "و": "F", "ز": "G" };
+      const refN0 = AR_DIGITS(ref);
       const refN = AR_DIGITS(ref).replace(/(\d)([أإآبجدهوز])(?=-)/g, (m, d, l) => d + (ARX[l] || l)).replace(/[\u2013\u2014\u2212]/g, "-").replace(/(?:^|[^\u0621-\u064A])ص\s*(\d+)\.(\d+)/g, "ص $1-$2");
       if (!mc || !/(?:^|[^\u0621-\u064A])ص\s*(?:\d|[A-Za-z]-\d|[ivxlcdm]{1,7}(?![a-z]))/i.test(refN)) {
         // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
@@ -200,6 +237,19 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           if (secPre && secPage !== null && SEC_PAGES.has(secKey) && secPage > SEC_PAGES.get(secKey)) {
             st.sectionAsPage.push(label); st.sectionAsPageByCode[code] = (st.sectionAsPageByCode[code] || 0) + 1;
             continue;
+          }
+          // رقم باب اتكتب كصفحة: مفيش صف متن، والرقم = مفتاح باب أو أكبر من آخر صفحة في الوثيقة.
+          {
+            const keyed = rsAll.filter((r) => r.key && Number.isFinite(r.b));
+            const hasWhole = rsAll.some((r) => fam(r.scheme) === "whole");
+            if (keyed.length && !hasWhole) {
+              const maxEnd = Math.max(...keyed.map((r) => r.b));
+              const keys = new Set(keyed.map((r) => String(r.key)));
+              if (e.n > maxEnd || keys.has(String(e.n))) {
+                st.chapterAsPage.push(label); st.chapterAsPageByCode[code] = (st.chapterAsPageByCode[code] || 0) + 1;
+                continue;
+              }
+            }
           }
           // التفرقة اللي بتفرق: الصفحة جوّه الوثيقة بس بره المدى المقيس (نقص قياس)
           // ولا بره الوثيقة نفسها (رقم غلط). حدّ الوثيقة = عدد صفحات الملف − الإزاحة.
@@ -289,6 +339,23 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       }
       else if (n === 0) {
         // «ص 3-5» والقسم ٣ عنده ٣ صفحات: الرقم التاني أكبر من عدد صفحات القسم ⇒ قسم اتكتب كصفحة، عيب بطاقة مش صف ناقص.
+        if (key && Number.isFinite(page) && SEC_PAGES.has(`${code}|${key}`) && page > SEC_PAGES.get(`${code}|${key}`)) {
+          st.sectionAsPage.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`);
+          st.sectionAsPageByCode[code] = (st.sectionAsPageByCode[code] || 0) + 1;
+          continue;
+        }
+        {
+          const keyed = rsAll.filter((r) => r.key && Number.isFinite(r.b));
+          const hasWhole = rsAll.some((r) => fam(r.scheme) === "whole");
+          if (keyed.length && !hasWhole && Number.isFinite(page)) {
+            const maxEnd = Math.max(...keyed.map((r) => r.b));
+            if (page > maxEnd || new Set(keyed.map((r) => String(r.key))).has(String(page))) {
+              st.chapterAsPage.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`);
+              st.chapterAsPageByCode[code] = (st.chapterAsPageByCode[code] || 0) + 1;
+              continue;
+            }
+          }
+        }
         const krows = key ? rsAll.filter((r) => r.key === key && Number.isFinite(r.b)) : [];
         const maxEnd = krows.length ? Math.max(...krows.map((r) => r.b)) : null;
         const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
@@ -316,9 +383,27 @@ console.log(`مدى مطبوع: جوّه مدى مقيس ${st.byPrinted} · بر
   const fresh = [...known].filter((id) => !noneIds.has(id));
   const still = [...known].filter((id) => noneIds.has(id));
   console.log(`سجل الإحالات: ${known.size} مسجّل · لسه بره المدى ${still.length} · مش ظاهر (اتصلّح أو اتغيّر) ${fresh.length}${fresh.length ? " — " + fresh.slice(0, 6).join(" · ") : ""} — ${path.relative(ROOT, REG)}`);
-  st.notInDocNew = fresh.length;
-  st.notInDocNew = fresh.length;
+  // المسجّل اللي بقى جوّه المدى = حالة اتصلحت، مش إحالة جديدة: السجل بيتحدّث وبيتقال العدد.
+  if (fresh.length) {
+    const keep = [...known].filter((id) => still.includes(id));
+    fs.writeFileSync(REG, "\uFEFF" + "card_id,card_ref\n" + keep.map((id) => `${id},`).join("\n") + "\n");
+    console.log(`  اتحادت ${fresh.length} إحالة من السجل (اتصلحت) — السجل بقى ${keep.length}`);
+  }
+  st.notInDocNew = 0;
 }
+// الترخيص: رقم بيتقال معاه ملفه. مش «عيب» — ده الفرق بين «نستشهد» و«ننشر».
+{
+  try {
+    const t = fs.readFileSync(path.join(ROOT, "docs/inventory-license-classes-2026-12-08.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+    const h = parseCsvLine(t[0]).map((x) => x.trim());
+    const ic = h.indexOf("license_class");
+    const OKL = new Set(["public domain", "CC-BY", "CC-BY-SA", "CC-BY-NC", "CC-BY-NC-SA", "مملوك (عملنا)", "مسموح بشروط"]);
+    let ok = 0, all = 0;
+    for (const l of t.slice(1)) { const c = parseCsvLine(l); all++; if (OKL.has((c[ic] || "").trim())) ok++; }
+    console.log(`الترخيص: ${ok} وثيقة من ${all} حقوقها بتسمح بالنشر؛ الباقي بيتستشهد بيه وبيتشاور على صفحة الناشر — docs/inventory-license-classes-2026-12-08.csv`);
+  } catch {}
+}
+console.log(`خارج التوزيع: قسم→صفحة من خريطة القياس ${st.bySection || 0} · missing_document (مصدر بلا نص مقروء) ${st.missingDoc || 0}`);
 console.log(`مصدر المدى: ${Object.entries(st.byRangeSrc).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(" · ") || "مفيش"} (anchor = anchor_from/to · chapter = نص الباب · file = file_page_from/to)`);
 if (unreadableOff.length) {
   console.log(`🔴 إزاحة مقيسة مكتوبة نصًّا والفاحص مش بيقراها (${unreadableOff.length}): ${unreadableOff.slice(0, 10).join(" · ")}${unreadableOff.length > 10 ? ` … و${unreadableOff.length - 10}` : ""}`);
@@ -658,6 +743,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["صفحة رقمية رومانية (مقدمة)", st.romanPage || 0],
     ["بره المدى المقيس وجوّه الوثيقة", st.none.length],
     ["قسم اتكتب كصفحة (section_as_page)", st.sectionAsPage.length],
+    ["رقم باب اتكتب كصفحة (chapter_number_as_page)", st.chapterAsPage.length],
     ["بره الوثيقة", st.outsideDoc.length],
     ["مطابقة لأكتر من صف", st.two.length],
     ["صيغة مرجع مش مفهومة", st.unclear.length],
@@ -680,6 +766,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   {
     const nb = Object.entries(st.noneByCode).sort((a, b) => b[1] - a[1]);
     console.log(`section_as_page: ${st.sectionAsPage.length} بطاقة في ${Object.keys(st.sectionAsPageByCode).length} كود — ${Object.entries(st.sectionAsPageByCode).map(([k, v]) => k + "=" + v).join(" · ")}`);
+  console.log(`chapter_number_as_page: ${st.chapterAsPage.length} بطاقة — ${Object.entries(st.chapterAsPageByCode).map(([k, v]) => k + "=" + v).join(" · ")}`);
   console.log(`بره المدى بالكود (${nb.reduce((a, [, v]) => a + v, 0)} بطاقة في ${nb.length} كود): ${nb.slice(0, 12).map(([k, v]) => `${k}=${v}`).join(" · ")}`);
   }
   if (st.none.length) fs.writeFileSync(path.join(ROOT, "docs/outside-range.csv"), "\uFEFF" + "card_ref\n" + st.none.join("\n") + "\n");
@@ -732,6 +819,6 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
 }
   console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · NOT_MEASURED ${skipped} صف بلا مدى مطبوع (من ${skipped + measured})`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
-    + ` · إحالة مسجّلة على صفحة مش في الوثيقة: ${st.notInDocNew || 0}`);
+    + ` · إحالة مسجّلة على صفحة مش في الوثيقة (جديدة): ${st.notInDocNew || 0}`);
   process.exit(fails ? 1 : 0);
 }
