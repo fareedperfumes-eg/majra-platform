@@ -18,9 +18,10 @@
   ],
   "material": [
     {
-      "n": 900,
       "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (الجدول 1 لأبعاد القنوات، والميول الجانبية والمساحة الحرة) — ص 12 و19 و20 (الإزاحة +11)",
-      "topic": ""
+      "topic": "",
+      "doc": "FAO Training manual no. 7 «CANALS»",
+      "source_unheld": true
     }
   ],
   "topic": "",

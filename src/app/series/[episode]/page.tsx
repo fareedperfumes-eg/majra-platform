@@ -379,8 +379,13 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <h2 className="font-display text-[14px] font-bold text-ink">المادة المقروءة لهذه الحلقة</h2>
           <ul className="mt-2 space-y-1 text-[12px] text-muted">
             {ep.material.map((m) => (
-              <li key={`${m.n}-${m.title}`}>
-                <span className="font-mono text-[10px]" dir="ltr">#{m.n}</span> {iso(m.title)}
+              <li key={`${m.n ?? m.doc ?? m.title}`}>
+                {m.n != null ? (
+                  <span className="font-mono text-[10px]" dir="ltr">#{m.n}</span>
+                ) : (
+                  <span className="text-[10px] text-muted">وثيقة غير متاحة</span>
+                )}{" "}
+                {iso(m.title)}
                 {m.topic ? (
                   <> · <Link href={`/topic/${m.topic}/`} className="link-underline font-mono text-[10px]" dir="ltr">{m.topic}</Link></>
                 ) : null}

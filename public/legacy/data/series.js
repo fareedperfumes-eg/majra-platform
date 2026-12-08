@@ -19897,14 +19897,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 4,
        "title": "معادلة الطاقة والاستمرارية",
-       "topic": "wsgv104"
+       "topic": "wsgv104",
+       "doc": "معادلة الطاقة والاستمرارية",
+       "source_unheld": true
       },
       {
-       "n": 5,
        "title": "التدفق في الأنابيب",
-       "topic": "wsgv105"
+       "topic": "wsgv105",
+       "doc": "التدفق في الأنابيب",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv105",
@@ -20135,9 +20137,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 5,
        "title": "التدفق في الأنابيب",
-       "topic": "wsgv105"
+       "topic": "wsgv105",
+       "doc": "التدفق في الأنابيب",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv105",
@@ -20381,9 +20384,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 5,
        "title": "التدفق في الأنابيب",
-       "topic": "wsgv105"
+       "topic": "wsgv105",
+       "doc": "التدفق في الأنابيب",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv105",
@@ -21804,9 +21808,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 4,
        "title": "معادلة الطاقة والاستمرارية",
-       "topic": "wsgv104"
+       "topic": "wsgv104",
+       "doc": "معادلة الطاقة والاستمرارية",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv104",
@@ -22063,14 +22068,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 4,
        "title": "معادلة الطاقة والاستمرارية",
-       "topic": "wsgv104"
+       "topic": "wsgv104",
+       "doc": "معادلة الطاقة والاستمرارية",
+       "source_unheld": true
       },
       {
-       "n": 5,
        "title": "التدفق في الأنابيب",
-       "topic": "wsgv105"
+       "topic": "wsgv105",
+       "doc": "التدفق في الأنابيب",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv105",
@@ -22330,9 +22337,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 5,
        "title": "التدفق في الأنابيب",
-       "topic": "wsgv105"
+       "topic": "wsgv105",
+       "doc": "التدفق في الأنابيب",
+       "source_unheld": true
       }
      ],
      "topic": "wsgv105",
@@ -26224,9 +26232,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 900,
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 إلى 19 (الإزاحة +11)",
-       "topic": ""
+       "topic": "",
+       "doc": "FAO Training manual no. 7 «CANALS»",
+       "source_unheld": true
       },
       {
        "n": 49,
@@ -26679,9 +26688,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 900,
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (رموز المقطع ومساحته والتمرين 5) — ص 13 و17 (الإزاحة +11)",
-       "topic": ""
+       "topic": "",
+       "doc": "FAO Training manual no. 7 «CANALS»",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -27119,9 +27129,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 900,
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (التصرف والسعة وعوامل السعة والسرعة) — ص 7 و9 و10 و18 و19 و20 (الإزاحة +11)",
-       "topic": ""
+       "topic": "",
+       "doc": "FAO Training manual no. 7 «CANALS»",
+       "source_unheld": true
       },
       {
        "n": 49,
@@ -28337,9 +28348,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 900,
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (الجدول 1 لأبعاد القنوات، والميول الجانبية والمساحة الحرة) — ص 12 و19 و20 (الإزاحة +11)",
-       "topic": ""
+       "topic": "",
+       "doc": "FAO Training manual no. 7 «CANALS»",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -28825,9 +28837,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 900,
        "title": "FAO Training manual no. 7 «CANALS» — الملحق 1 «How to enlarge the capacity of an existing canal» (التمرينان A1.1 وA1.2 وطرق زيادة السعة) — ص 59 إلى 65 (الإزاحة +11)",
-       "topic": ""
+       "topic": "",
+       "doc": "FAO Training manual no. 7 «CANALS»",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -32556,9 +32569,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 900,
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 5 «Maintenance and repair works» ص 29–30، والفصل 6 «Canal lining» (المنافع والتوفير) ص 41 (الإزاحة +11)",
-       "topic": ""
+       "topic": "",
+       "doc": "FAO Training manual no. 7 «CANALS»",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -32989,19 +33003,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 2,
        "title": "دورة المياه والمصادر",
-       "topic": "dwtv102"
+       "topic": "dwtv102",
+       "doc": "دورة المياه والمصادر",
+       "source_unheld": true
       },
       {
-       "n": 3,
        "title": "الخصائص الفيزيائية للمياه",
-       "topic": "dwtv103"
+       "topic": "dwtv103",
+       "doc": "الخصائص الفيزيائية للمياه",
+       "source_unheld": true
       },
       {
-       "n": 4,
        "title": "الخصائص الكيميائية للمياه",
-       "topic": "dwtv104"
+       "topic": "dwtv104",
+       "doc": "الخصائص الكيميائية للمياه",
+       "source_unheld": true
       }
      ],
      "topic": "dwtv103",
@@ -33354,9 +33371,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 9,
        "title": "أخذ العينات والرصد",
-       "topic": "dwtv109"
+       "topic": "dwtv109",
+       "doc": "أخذ العينات والرصد",
+       "source_unheld": true
       },
       {
        "n": 16,
@@ -33369,9 +33387,10 @@ window.SERIES = {
        "topic": "dwtv112"
       },
       {
-       "n": 4,
        "title": "الخصائص الكيميائية للمياه",
-       "topic": "dwtv104"
+       "topic": "dwtv104",
+       "doc": "الخصائص الكيميائية للمياه",
+       "source_unheld": true
       }
      ],
      "topic": "dwtv109",
@@ -40321,19 +40340,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 235,
        "title": "EPA 932-F-99-073 — Sequencing Batch Reactors fact sheet",
-       "topic": ""
+       "topic": "",
+       "doc": "EPA 932-F-99-073",
+       "source_unheld": true
       },
       {
-       "n": 236,
        "title": "EPA 832-F-00-038 — Membrane Bioreactors fact sheet",
-       "topic": ""
+       "topic": "",
+       "doc": "EPA 832-F-00-038",
+       "source_unheld": true
       },
       {
-       "n": 238,
        "title": "EPA 832-R-08-009 — Municipal Nutrient Removal Technologies Reference Document (الفصل 2)",
-       "topic": ""
+       "topic": "",
+       "doc": "EPA 832-R-08-009",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -41057,9 +41079,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 238,
        "title": "EPA 832-R-08-009 — Chapter 2 «Treatment Technologies» (ص2-3 إلى ص2-13)",
-       "topic": ""
+       "topic": "",
+       "doc": "EPA 832-R-08-009",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -45319,9 +45342,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 404,
        "title": "مشروع تصميم SWRO تعليمي كامل",
-       "topic": "dsvv404"
+       "topic": "dsvv404",
+       "doc": "مشروع تصميم SWRO تعليمي كامل",
+       "source_unheld": true
       },
       {
        "n": 205,
@@ -45590,9 +45614,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 402,
        "title": "إدارة المحلول المركّز والهندسة البيئية",
-       "topic": "dsvv402"
+       "topic": "dsvv402",
+       "doc": "إدارة المحلول المركّز والهندسة البيئية",
+       "source_unheld": true
       },
       {
        "n": 201,
@@ -46371,9 +46396,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 401,
        "title": "التحلية الحرارية بالتفصيل",
-       "topic": "dsvv401"
+       "topic": "dsvv401",
+       "doc": "التحلية الحرارية بالتفصيل",
+       "source_unheld": true
       },
       {
        "n": 106,
@@ -46636,9 +46662,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 404,
        "title": "مشروع تصميم SWRO تعليمي كامل",
-       "topic": "dsvv404"
+       "topic": "dsvv404",
+       "doc": "مشروع تصميم SWRO تعليمي كامل",
+       "source_unheld": true
       },
       {
        "n": 201,
@@ -46646,9 +46673,10 @@ window.SERIES = {
        "topic": "dsvv201"
       },
       {
-       "n": 402,
        "title": "إدارة المحلول المركّز والهندسة البيئية",
-       "topic": "dsvv402"
+       "topic": "dsvv402",
+       "doc": "إدارة المحلول المركّز والهندسة البيئية",
+       "source_unheld": true
       }
      ],
      "topic": "dsvv404",
@@ -59995,19 +60023,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 15,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٢: الرفع الديناميكي الكلي T.D.H.",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 14,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-١: اختيار الطلمبات والتصرف",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 13,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ١-١: موقع الرافع والدراسات المطلوبة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -60405,19 +60436,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 18,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٥: السرعة النوعية ونوع المروحة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 14,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٢: الطلمبات الطاردة المركزية",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 19,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٦: نوع معادن أجزاء الطلمبة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -60758,19 +60792,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 21,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٧: منحنى أداء الطلمبة وقوانين التشابه",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 22,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٧: شكل المنحنى ونقطة القفل",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 26,
        "title": "الكود المصري — الروافع (مياه الشرب) — شكل ٢-٥: منحنيات الرفع والكفاءة والقدرة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -61084,19 +61121,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 28,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٩: نقطة التشغيل",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 27,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٨: منحنى النظام",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 26,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٧: منحنى الأداء",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -61462,19 +61502,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 20,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٥: نوع المروحة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 19,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٦: نوع معادن أجزاء الطلمبة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 68,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-٣-٥: طلمبات الحقن",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -61881,19 +61924,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 40,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-١٢: القدرة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 41,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-١٣: الكفاءة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 78,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٣-١-١: المحركات ومعامل الخدمة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -62313,19 +62359,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 16,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٣: NPSH والتكهف",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 17,
        "title": "الكود المصري — الروافع (مياه الشرب) — شكل ٢-١: توضيح NPSH",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 26,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٧: منحنى الأداء وNPSH المطلوب",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -62673,19 +62722,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 15,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٢: معادلات الطرد والسحب",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 14,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-١: التصرف والقطر",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 53,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١٦: البيارة وعمق المياه",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -63170,19 +63222,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 37,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-١٠: التوالي والتوازي",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 26,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٧: منحنى الأداء",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 14,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-١: اختيار الطلمبات",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -63620,19 +63675,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 44,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-١٤: التحكم في الطلمبة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 46,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٧: قوانين التشابه",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 41,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-١٣: الكفاءة والطاقة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -64097,19 +64155,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 53,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١٦: البيارة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 47,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١٥: تحضير الطلمبات",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 12,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢: سعة الخزان الأرضي",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -64560,24 +64621,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 99,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٣-٢-٤: بناء لوحات التوزيع",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 100,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٣-٢-٦: بئر الأرضي",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 78,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٣-١-١: المحركات",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 75,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-٣-٣: نظام الحماية والإنذار",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -64979,24 +65044,28 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 78,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٣-١-١: المحركات وبياناتها",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 47,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١٥: تحضير الطلمبات",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 16,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٣: NPSH والتكهف",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 75,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-٣-٣: نظام الحماية",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -65313,29 +65382,33 @@ window.SERIES = {
        "code": "13-21",
        "title": "تصميم محطة رفع تعليمية متكاملة",
        "part": true,
-       "part_status": "missing_work"
+       "part_status": "source_not_held"
       }
      ],
      "material": [
       {
-       "n": 15,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٢: الرفع الديناميكي الكلي",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 28,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١-٩: نقطة التشغيل",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 53,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٢-١٦: البيارة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 99,
        "title": "الكود المصري — الروافع (مياه الشرب) — البند ٣-٢-٤: لوحات التوزيع",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -75567,9 +75640,10 @@ window.SERIES = {
        "topic": ""
       },
       {
-       "n": 243,
        "title": "USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices», 6th Edition, Dec 2018: مبادئ التحكم برطوبة التربة وأنواع الحساسات والمعايرة والتشغيل (ص97–103) — كود المكتبة 243",
-       "topic": ""
+       "topic": "",
+       "doc": "USBR Technical Review Report «Weather- and Soil Moisture-Based Landscape Irrigation Scheduling Devices», 6th Edition, Dec 2018: مبادئ التحكم برطوبة التربة وأنواع الحساسات والمعايرة والتشغيل (ص97–103)",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -77260,19 +77334,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 6,
        "title": "الكود المصري 102-2010 — جدول ٢-١: استخدامات المياه",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري 102-2010",
+       "source_unheld": true
       },
       {
-       "n": 7,
        "title": "الكود المصري 102-2010 — جدول ٣-١ وجدول ٤-١: متوسط الاستهلاك اليومي",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري 102-2010",
+       "source_unheld": true
       },
       {
-       "n": 9,
        "title": "الكود المصري 102-2010 — البند ٣-٣-١ وجدول ٦-١: الاستهلاك التصميمي ونسبه",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري 102-2010",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -77710,19 +77787,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 15,
        "title": "الكود المصري — الفصل الثاني: معادلة الاستمرارية ومبدأ حفظ الطاقة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 16,
        "title": "الكود المصري — الفصل الثاني: خط الطاقة وخط الضغط الهيدروليكي والفواقد",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 18,
        "title": "الكود المصري — الفصل الثاني: معادلة هازن-ويليامز ومعامل الاحتكاك",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -78194,14 +78274,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 17,
        "title": "الكود المصري — الفصل الثاني: معادلة هازن-ويليامز بصيغها",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 18,
        "title": "الكود المصري — الفصل الثاني: جدول معامل هازن وويليامز للمواسير",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -78696,14 +78778,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 19,
        "title": "الكود المصري — الفصل الثاني: دارسي-ويسباخ وجدول معامل الاحتكاك",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 20,
        "title": "الكود المصري — الفصل الثاني: كولبروك-وايت ورقم رينولدز",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -79130,14 +79214,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 10,
        "title": "الكود المصري — الفصل الأول: جدول تصرفات الحريق وجدول التصرفات التصميمية",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 9,
        "title": "الكود المصري — الفصل الأول: تصرفات الحريق واجبة الاعتبار",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -79619,19 +79705,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 39,
        "title": "الكود المصري — الفصل الرابع: محابس القفل ومسافاتها",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 40,
        "title": "الكود المصري — الفصل الرابع: أنواع المحابس وطريقة التركيب",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 41,
        "title": "الكود المصري — الفصل الرابع: محابس الهواء ومسافاتها",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -80016,19 +80105,22 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 32,
        "title": "الكود المصري — الفصل الثالث: البيانات اللازمة لتخطيط الشبكات",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 33,
        "title": "الكود المصري — الفصل الثالث: مكونات نظام التغذية",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 34,
        "title": "الكود المصري — الفصل الثالث: بدائل التخطيط ومقارنتها",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -80272,14 +80364,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 93,
        "title": "الكود المصري — الفصل السابع: ظروف استخدام الحماية الكاثودية وجدول العناصر العدوانية",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 94,
        "title": "الكود المصري — الفصل السابع: نظرية عمل الحماية الكاثودية وجدول فرق الجهد",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -80537,14 +80631,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 58,
        "title": "الكود المصري — الفصل الرابع: نموذج هـ لغرفة المحبس",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 59,
        "title": "الكود المصري — الفصل الرابع: نموذج و لغرفة المحبس",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -80791,14 +80887,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 66,
        "title": "الكود المصري — الفصل الرابع: الغرض من الخزانات العلوية وأماكنها وحجم التخزين",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 67,
        "title": "الكود المصري — الفصل الرابع: خزانات التغذية وخزانات الموازنة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -81208,14 +81306,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 89,
        "title": "الكود المصري — الفصل السادس: معادلة جوكوفسكي وزمن رحلة الموجة",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       },
       {
-       "n": 90,
        "title": "الكود المصري — الفصل السادس: حالات حدوث المطرقة وطرق الحماية",
-       "topic": ""
+       "topic": "",
+       "doc": "الكود المصري",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -82689,9 +82789,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 25,
        "title": "دليل EPANET 2.2 — الفصل الثالث: التحكم البسيط وأمثلته",
-       "topic": ""
+       "topic": "",
+       "doc": "دليل EPANET 2.2",
+       "source_unheld": true
       },
       {
        "n": 26,
@@ -103882,9 +103983,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 25,
        "title": "USBR Small Canal Structures 1978 — الفصل ٧ الانتقالات وحماية من النحر",
-       "topic": ""
+       "topic": "",
+       "doc": "USBR Small Canal Structures 1978",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -112056,9 +112158,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 25,
        "title": "MIT 2.00AJ — Engineering design (سلايدات)",
-       "topic": ""
+       "topic": "",
+       "doc": "MIT 2.00AJ",
+       "source_unheld": true
       },
       {
        "n": 19,
@@ -112442,9 +112545,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 7,
        "title": "Stitz-Zeager Precalculus — ⁦§2.1⁩ (الميل ومعدل التغير والتحويل)",
-       "topic": ""
+       "topic": "",
+       "doc": "Stitz-Zeager Precalculus",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -112880,14 +112984,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 9,
        "title": "Stitz-Zeager Precalculus — ⁦§10.1⁩ (الزوايا والراديان والحركة الدائرية)",
-       "topic": ""
+       "topic": "",
+       "doc": "Stitz-Zeager Precalculus",
+       "source_unheld": true
       },
       {
-       "n": 4,
        "title": "Stitz-Zeager Precalculus — ⁦§11.2⁩ و⁦§11.3⁩ (قانون الجيوب وقانون جيوب التمام)",
-       "topic": ""
+       "topic": "",
+       "doc": "Stitz-Zeager Precalculus",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -113798,14 +113904,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 7,
        "title": "Paul's Online Math Notes — ⁦§3.1⁩ و⁦§3.2⁩ (التعريف والتفسير)",
-       "topic": ""
+       "topic": "",
+       "doc": "Paul's Online Math Notes",
+       "source_unheld": true
       },
       {
-       "n": 9,
        "title": "Paul's Online Math Notes — ⁦§3.3⁩ و⁦§3.4⁩ (قواعد الاشتقاق والضرب والقسمة)",
-       "topic": ""
+       "topic": "",
+       "doc": "Paul's Online Math Notes",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -114194,9 +114302,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 8,
        "title": "Paul's Online Math Notes — ⁦§5.1⁩ و⁦§5.2⁩ (التكامل غير المحدد وحسابه)",
-       "topic": ""
+       "topic": "",
+       "doc": "Paul's Online Math Notes",
+       "source_unheld": true
       },
       {
        "n": 10,
@@ -121598,14 +121707,16 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 1,
        "title": "TPW: Technical & Professional Writing — الفصل 8 (النحو والأسلوب) والفصل 2.9 والفصل 7.2",
-       "topic": ""
+       "topic": "",
+       "doc": "TPW: Technical & Professional Writing",
+       "source_unheld": true
       },
       {
-       "n": 2,
        "title": "NAVEDTRA 14069 (الرسم) و14337 (المساحة) وUSGS WSP 2254 (المياه) — مصطلحات بأرقام صفحات",
-       "topic": ""
+       "topic": "",
+       "doc": "NAVEDTRA 14069 (الرسم) و14337 (المساحة) وUSGS WSP 2254 (المياه)",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -134018,13 +134129,12 @@ window.SERIES = {
       "ar": "الوحدة الوحيدة في السلسلة اللي بتحول الشرح لمستند: الحصر على مستوى النوع والبند من جدول الكميات المنفذة، وربط كل سعر برقم مواصفة وكميات المواصفات، وتقسيم التكلفة على بنود دفع (البطانة · قص التسوية · التسليح)، وتحويل المقطع النموذجي لكمية تتضرب في الطول. والفراغ مسمى صريح: المصدر ما فيهوش جدول كميات نموذجي ولا نص بنود مواصفات ولا مجموعة رسومات تنفيذ ولا بند قياس ودفع.",
       "en": ""
      },
-     "minutes": 10,
+     "minutes": 11,
      "units": [
       {
        "code": "09-24",
        "title": "الحصر والمواصفات والرسومات ومستندات التنفيذ",
-       "part": true,
-       "part_status": "missing_work"
+       "part": true
       }
      ],
      "material": [
@@ -134153,6 +134263,16 @@ window.SERIES = {
       },
       {
        "t": "h",
+       "ar": "مستندات التنفيذ: المنفذ والإقفال",
+       "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "الحزمة الرابعة اللي كانت ناقصة ليها مصدر في المكتبة: دليل إدارة العقود بيقول إن رسومات المنفذ (as-built) هي السجل الرسمي للمشروع وقت الإنجاز، وبتتسلم على 3 أطقم مراجعات حمراء على مراحل، كل 25 في المية من الإنجاز مع اعتماد المستخلصات، وفي الآخر نسخة ورقية مطبوعة من ملفات الرسم المعتمدة. وقبل الفحص النهائي بـ14 يوم بتتسلم رسومات المنفذ النهائية، وبعد اعتماد التقديم بـ30 يوم بيتسلم دليل التشغيل والصيانة وقائمة قطع الغيار وتقارير الاختبار. والإقفال نفسه بنود محددة: تنظيف نهائي، وفحص نهائي، وتقديمات الإقفال، ومؤتمر ضمان وضمانات مكتوبة، وأدلة تشغيل وصيانة، ورسومات منفذ، وقوائم أصول، ومؤتمر إقفال مع الجهة.",
+       "en": ""
+      },
+      {
+       "t": "h",
        "ar": "الفراغ: اللي المصدر ما بيديهوش",
        "en": ""
       },
@@ -134173,7 +134293,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "أربع حزم بتقفل على بعض، والحصر بيتعمل على مستوى النوع والبند مش على كلمة «بطانة» بشكل عام، والسعر مربوط برقم مواصفة وسماكة، والتكلفة الكلية بتتقسم على بنود دفع بند قص التسوية واحد منها. والفراغ مسمى: المصدر ما فيهوش مستند تنفيذ كامل.",
+       "ar": "أربع حزم بتقفل على بعض، والحصر بيتعمل على مستوى النوع والبند مش على كلمة «بطانة» بشكل عام، والسعر مربوط برقم مواصفة وسماكة، والتكلفة الكلية بتتقسم على بنود دفع بند قص التسوية واحد منها. ومستندات التنفيذ ليها مواعيد: رسومات المنفذ على 3 أطقم مراجعات كل 25 في المية، والنهائية قبل الفحص النهائي بـ14 يوم، ودليل التشغيل بعد اعتماد التقديم بـ30 يوم. واللي لسه بره المصدر: نماذج المستندات نفسها — طريقة العمل، وسجلات الصب، وخطة الفحص والاختبار — المصدر بيقول إيه اللي يتسلم وامتى، مش بيدي النموذج.",
        "en": ""
       }
      ],
@@ -134307,6 +134427,46 @@ window.SERIES = {
        "page": 66,
        "page_source": "prose",
        "unverified": false
+      },
+      {
+       "v": "⁦3⁩",
+       "what": "عدد أطقم المراجعات الحمراء (red-line) لمستند المنفذ: 3 أطقم تُسلَّم على مراحل الإنجاز",
+       "src": "USACE «Contractor's Guide to Contract Administration» (2002) — الفصل 2، Page 2-56 — ص56 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-56",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 56,
+       "unverified": false
+      },
+      {
+       "v": "⁦25⁩",
+       "what": "نسبة الإنجاز اللي عندها يُسلَّم طقم مراجعات المنفذ: كل 25 في المية مع اعتماد المستخلصات",
+       "src": "USACE «Contractor's Guide to Contract Administration» (2002) — الفصل 2، Page 2-56 — ص56 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-56",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 56,
+       "unverified": false
+      },
+      {
+       "v": "⁦14⁩",
+       "what": "المدة اللي قبل الفحص النهائي اللي بتتسلَّم فيها رسومات المنفذ: 14 يوم",
+       "src": "USACE «Contractor's Guide to Contract Administration» (2002) — الفصل 2، Page 2-57 — ص57 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-57",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 57,
+       "unverified": false
+      },
+      {
+       "v": "⁦30⁩",
+       "what": "المدة بعد اعتماد التقديم اللي بيتسلَّم فيها دليل التشغيل والصيانة: 30 يوم",
+       "src": "USACE «Contractor's Guide to Contract Administration» (2002) — الفصل 2، Page 2-57 — ص57 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-57",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 57,
+       "unverified": false
       }
      ],
      "rules": [
@@ -134396,6 +134556,12 @@ window.SERIES = {
         "dur": 60,
         "vo": "والفراغ مسمى: المصدر ما فيهوش جدول كميات نموذجي ولا نص بنود مواصفات ولا مجموعة رسومات تنفيذ ولا بند قياس ودفع، اللي فيه كميات منفذة وأسعار عقود فعلية.",
         "screen": "الفراغ مكتوب على الشاشة."
+       },
+       {
+        "n": 11,
+        "dur": 60,
+        "vo": "ومستندات التنفيذ ليها مواعيد مش كلام: رسومات المنفذ على 3 أطقم مراجعات كل 25 في المية من الإنجاز مع اعتماد المستخلصات، والرسومات النهائية قبل الفحص النهائي بـ14 يوم، ودليل التشغيل والصيانة بعد اعتماد التقديم بـ30 يوم.",
+        "screen": "مستند له ميعاد · مش وعد."
        }
       ]
      },
@@ -134432,6 +134598,17 @@ window.SERIES = {
        ],
        "a": 0,
        "why": "التكلفة الكلية في المصدر مقسومة على بنود: البطانة وقص التسوية، وسيب بند منهم بينقص الإجمالي."
+      },
+      {
+       "q": "رسومات المنفذ النهائية بتتسلم قبل الفحص النهائي بـكام؟",
+       "options": [
+        "⁦3⁩ أيام",
+        "⁦14⁩ يوم",
+        "⁦25⁩ يوم",
+        "⁦30⁩ يوم"
+       ],
+       "a": 1,
+       "why": "الدليل بيقول رسومات المنفذ النهائية قبل الفحص النهائي بـ14 يوم، ودليل التشغيل بعد اعتماد التقديم بـ30 يوم."
       }
      ]
     }
@@ -144353,9 +144530,10 @@ window.SERIES = {
        "topic": ""
       },
       {
-       "n": 378,
        "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
-       "topic": ""
+       "topic": "",
+       "doc": "USACE EM 1110-2-1100 (CEM)",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -144769,9 +144947,10 @@ window.SERIES = {
        "topic": ""
       },
       {
-       "n": 378,
        "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
-       "topic": ""
+       "topic": "",
+       "doc": "USACE EM 1110-2-1100 (CEM)",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -146386,9 +146565,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 378,
        "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
-       "topic": ""
+       "topic": "",
+       "doc": "USACE EM 1110-2-1100 (CEM)",
+       "source_unheld": true
       }
      ],
      "topic": "",
@@ -146807,9 +146987,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 47,
        "title": "IPCC AR6 WG1 Chapter 9 — الجزء 3 من 3 (ص 1316–1361)",
-       "topic": ""
+       "topic": "",
+       "doc": "IPCC AR6 WG1 Chapter 9",
+       "source_unheld": true
       },
       {
        "n": 50,
@@ -147268,9 +147449,10 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": 47,
        "title": "IPCC AR6 WG1 Chapter 9 — الجزء 3 من 3 (ص 1316–1361)",
-       "topic": ""
+       "topic": "",
+       "doc": "IPCC AR6 WG1 Chapter 9",
+       "source_unheld": true
       },
       {
        "n": 50,

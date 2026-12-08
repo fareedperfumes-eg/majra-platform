@@ -32,19 +32,22 @@
   ],
   "material": [
     {
-      "n": 235,
       "title": "EPA 932-F-99-073 — Sequencing Batch Reactors fact sheet",
-      "topic": ""
+      "topic": "",
+      "doc": "EPA 932-F-99-073",
+      "source_unheld": true
     },
     {
-      "n": 236,
       "title": "EPA 832-F-00-038 — Membrane Bioreactors fact sheet",
-      "topic": ""
+      "topic": "",
+      "doc": "EPA 832-F-00-038",
+      "source_unheld": true
     },
     {
-      "n": 238,
       "title": "EPA 832-R-08-009 — Municipal Nutrient Removal Technologies Reference Document (الفصل 2)",
-      "topic": ""
+      "topic": "",
+      "doc": "EPA 832-R-08-009",
+      "source_unheld": true
     }
   ],
   "topic": "",

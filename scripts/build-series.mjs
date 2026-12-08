@@ -201,7 +201,7 @@ const tsSeason = (s) => ({
     status: ep.status,
     comes_from: asLink(ep.comes_from),
     leads_to: asLink(ep.leads_to),
-    material: (ep.material ?? []).map((m) => ({ n: m.n, title: m.title, topic: m.topic ?? "" })),
+    material: (ep.material ?? []).map((m) => ({ n: m.n, title: m.title, topic: m.topic ?? "", ...(m.doc ? { doc: m.doc } : {}), ...(m.source_unheld ? { source_unheld: true } : {}) })),
     units: (ep.units ?? []).map((u) => ({ code: u.code, title: u.title, part: !!u.part })),
     transcript: flatBlocks(ep.transcript),
     numbers: (ep.numbers ?? []).map((x) => ({ v: x.v, what: x.what, type: x.type, src: x.src, printed: x.printed, external_source: x.external_source, unverified: !!(x.code && UNVERIFIED_CODES.has(String(Number(x.code)))), code: x.code, code_source: x.code_source, page: x.page, page_pdf: x.page_pdf, page_source: x.page_source, quote: x.quote, quote_lang: x.quote_lang, quote_page: x.quote_page, quote_hash: x.quote_hash, verified_at: x.verified_at, verified_by: x.verified_by })),
@@ -246,7 +246,7 @@ export type Episode = {
   id: string; n: number; title: string; idea: string; minutes: number; topic: string;
   poster: string; video: string; videos: { id: string; title: string; url: string; channel: string }[]; status: string;
   comes_from: EpisodeLink | null; leads_to: EpisodeLink | null;
-  material: { n: number; title: string; topic: string }[];
+  material: { n?: number; title: string; topic: string; doc?: string; source_unheld?: boolean }[];
   units: EpisodeUnit[];
   transcript: TranscriptBlock[];
   numbers: EpisodeNumber[];

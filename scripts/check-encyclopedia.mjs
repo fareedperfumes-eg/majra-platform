@@ -5,6 +5,7 @@
 import crypto from "node:crypto";
 import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
+import { hasNumericRange } from "./lib/dash-rule.mjs";
 import path from "node:path";
 import { governingClass, governingRaw, PUBLISH_SAFE } from "./lib/license-governance.mjs";
 
@@ -1077,7 +1078,7 @@ for (const c of cards) {
     .replace(/(جدول|جداول|شكل|الأشكال|الشكل|معادلة|المعادلة|ملحق|الملحق|مثال|رقم|رقمه|الرقم|قسم|بند|باب|فصل|الفصل|لوحة|صفحة|ص)(?:[^\d\u0660-\u0669\n]{0,14})[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b(EM|TM|ER|EP|FHWA|USBR|HEC|TR|CPD|DS|FEMA|NFPA|ACI|ASCE|ISO|EN|BS|DIN|OSHA)\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b[A-Z]{1,3}\d?-\d+[A-Za-z]?\b/g, " ");
-  if (/\d\s*-\s*\d/.test(stripped)) numBad.push(`${c.unit_id}: شرطة بين رقمين (اكتب «من … إلى …»)`);
+  if (hasNumericRange(stripped)) numBad.push(`${c.unit_id}: شرطة بين رقمين (اكتب «من … إلى …»)`);
 }
 numBad.length ? bad(8, numBad.join(" | ")) : ok(8, "لا أرقام بالكلمات ولا شرطة بين رقمين في العنوان أو الجسم");
 

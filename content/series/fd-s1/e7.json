@@ -18,14 +18,16 @@
   ],
   "material": [
     {
-      "n": 7,
       "title": "Paul's Online Math Notes — ⁦§3.1⁩ و⁦§3.2⁩ (التعريف والتفسير)",
-      "topic": ""
+      "topic": "",
+      "doc": "Paul's Online Math Notes",
+      "source_unheld": true
     },
     {
-      "n": 9,
       "title": "Paul's Online Math Notes — ⁦§3.3⁩ و⁦§3.4⁩ (قواعد الاشتقاق والضرب والقسمة)",
-      "topic": ""
+      "topic": "",
+      "doc": "Paul's Online Math Notes",
+      "source_unheld": true
     }
   ],
   "topic": "",

@@ -18,9 +18,10 @@
   ],
   "material": [
     {
-      "n": 8,
       "title": "Paul's Online Math Notes — ⁦§5.1⁩ و⁦§5.2⁩ (التكامل غير المحدد وحسابه)",
-      "topic": ""
+      "topic": "",
+      "doc": "Paul's Online Math Notes",
+      "source_unheld": true
     },
     {
       "n": 10,

@@ -22,14 +22,16 @@
   ],
   "material": [
     {
-      "n": 4,
       "title": "معادلة الطاقة والاستمرارية",
-      "topic": "wsgv104"
+      "topic": "wsgv104",
+      "doc": "معادلة الطاقة والاستمرارية",
+      "source_unheld": true
     },
     {
-      "n": 5,
       "title": "التدفق في الأنابيب",
-      "topic": "wsgv105"
+      "topic": "wsgv105",
+      "doc": "التدفق في الأنابيب",
+      "source_unheld": true
     }
   ],
   "topic": "wsgv105",

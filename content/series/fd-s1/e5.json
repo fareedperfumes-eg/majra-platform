@@ -18,14 +18,16 @@
   ],
   "material": [
     {
-      "n": 9,
       "title": "Stitz-Zeager Precalculus — ⁦§10.1⁩ (الزوايا والراديان والحركة الدائرية)",
-      "topic": ""
+      "topic": "",
+      "doc": "Stitz-Zeager Precalculus",
+      "source_unheld": true
     },
     {
-      "n": 4,
       "title": "Stitz-Zeager Precalculus — ⁦§11.2⁩ و⁦§11.3⁩ (قانون الجيوب وقانون جيوب التمام)",
-      "topic": ""
+      "topic": "",
+      "doc": "Stitz-Zeager Precalculus",
+      "source_unheld": true
     }
   ],
   "topic": "",

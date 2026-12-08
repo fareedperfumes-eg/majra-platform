@@ -18,9 +18,10 @@
   ],
   "material": [
     {
-      "n": 25,
       "title": "دليل EPANET 2.2 — الفصل الثالث: التحكم البسيط وأمثلته",
-      "topic": ""
+      "topic": "",
+      "doc": "دليل EPANET 2.2",
+      "source_unheld": true
     },
     {
       "n": 26,

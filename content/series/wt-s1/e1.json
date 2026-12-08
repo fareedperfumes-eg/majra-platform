@@ -22,19 +22,22 @@
   ],
   "material": [
     {
-      "n": 2,
       "title": "دورة المياه والمصادر",
-      "topic": "dwtv102"
+      "topic": "dwtv102",
+      "doc": "دورة المياه والمصادر",
+      "source_unheld": true
     },
     {
-      "n": 3,
       "title": "الخصائص الفيزيائية للمياه",
-      "topic": "dwtv103"
+      "topic": "dwtv103",
+      "doc": "الخصائص الفيزيائية للمياه",
+      "source_unheld": true
     },
     {
-      "n": 4,
       "title": "الخصائص الكيميائية للمياه",
-      "topic": "dwtv104"
+      "topic": "dwtv104",
+      "doc": "الخصائص الكيميائية للمياه",
+      "source_unheld": true
     }
   ],
   "topic": "dwtv103",

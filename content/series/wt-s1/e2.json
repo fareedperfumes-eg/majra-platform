@@ -22,9 +22,10 @@
   ],
   "material": [
     {
-      "n": 9,
       "title": "أخذ العينات والرصد",
-      "topic": "dwtv109"
+      "topic": "dwtv109",
+      "doc": "أخذ العينات والرصد",
+      "source_unheld": true
     },
     {
       "n": 16,
@@ -37,9 +38,10 @@
       "topic": "dwtv112"
     },
     {
-      "n": 4,
       "title": "الخصائص الكيميائية للمياه",
-      "topic": "dwtv104"
+      "topic": "dwtv104",
+      "doc": "الخصائص الكيميائية للمياه",
+      "source_unheld": true
     }
   ],
   "topic": "dwtv109",

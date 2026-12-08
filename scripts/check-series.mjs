@@ -347,7 +347,14 @@ for (const s of seasons) {
       }
     }
     ok((ep.material ?? []).length > 0, `${tag}: مفيش مادة من الفهرس`);
-    for (const m of ep.material ?? []) ok(m.n > 0 && !!m.title, `${tag}: مادة بلا رقم أو عنوان`);
+    // كل مادة لازم تشاور على وثيقة حقيقية: رقم موجود في المانيفست، أو — لو الوثيقة مش عندنا —
+    // إعلان صريح (source_unheld) مع اسم الوثيقة. الرقم اللي مش في المانيفست أسوأ من مفيش رقم:
+    // بيدي الطالب مصدر مش بتاع المادة.
+    for (const m of ep.material ?? []) {
+      ok(!!String(m.title || "").trim(), `${tag}: مادة بلا عنوان`);
+      if (m.n != null) ok(!MANIFEST || MANIFEST.has(String(m.n)), `${tag}: مادة «${String(m.title).slice(0, 40)}» برقم ${m.n} مش في المانيفست — رقم بلا وثيقة`);
+      else ok(m.source_unheld === true && !!String(m.doc || "").trim(), `${tag}: مادة «${String(m.title).slice(0, 40)}» بلا رقم — لازم source_unheld ومعاها doc`);
+    }
 
     const terms = (ep.transcript ?? []).find((b) => b.t === "ul")?.items ?? [];
     ok(terms.length >= 4, `${tag}: مصطلحات أقل من 4`);

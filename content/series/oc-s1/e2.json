@@ -18,9 +18,10 @@
   ],
   "material": [
     {
-      "n": 900,
       "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (رموز المقطع ومساحته والتمرين 5) — ص 13 و17 (الإزاحة +11)",
-      "topic": ""
+      "topic": "",
+      "doc": "FAO Training manual no. 7 «CANALS»",
+      "source_unheld": true
     }
   ],
   "topic": "",

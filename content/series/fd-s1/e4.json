@@ -18,9 +18,10 @@
   ],
   "material": [
     {
-      "n": 7,
       "title": "Stitz-Zeager Precalculus — ⁦§2.1⁩ (الميل ومعدل التغير والتحويل)",
-      "topic": ""
+      "topic": "",
+      "doc": "Stitz-Zeager Precalculus",
+      "source_unheld": true
     }
   ],
   "topic": "",

@@ -18,9 +18,10 @@
   ],
   "material": [
     {
-      "n": 900,
       "title": "FAO Training manual no. 7 «CANALS» — الملحق 1 «How to enlarge the capacity of an existing canal» (التمرينان A1.1 وA1.2 وطرق زيادة السعة) — ص 59 إلى 65 (الإزاحة +11)",
-      "topic": ""
+      "topic": "",
+      "doc": "FAO Training manual no. 7 «CANALS»",
+      "source_unheld": true
     }
   ],
   "topic": "",
