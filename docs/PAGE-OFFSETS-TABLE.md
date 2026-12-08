@@ -84,6 +84,12 @@
 | 119 | 119 Calculus - Gilbert Strang MIT (706 ص).pdf |  | PDF 141 = ص128 · PDF 353 = ص340 · PDF 564 = ص551 | PDF 141 = ص128 · PDF 353 = ص340 · PDF 564 = ص551 | متحقق | library |
 | 120 | 120 USACE EM 1110-1-1005 - Control and Topographic Surveying (498 ص).pdf |  | PDF 99 = 3-42 · PDF 249 = 9-7 · PDF 398 = بلا | PDF 99 = 3-42 · PDF 249 = 9-7 · PDF 398 = بلا | متحقق | library |
 | 122 | 122 المرجع الكامل في ميكانيكا الموائع.pdf |  | PDF 39 = ص39 · PDF 99 = ص99 · PDF 158 = ص158 | PDF 39 = ص39 · PDF 99 = ص99 · PDF 158 = ص158 | متحقق | library |
+| 123 | 123 Engineering Graphics and Design — Matthew Ford (CC BY-NC-SA 4.0، 63 ص).pdf |  | PDF 12 = ص6 · PDF 31 = ص25 · PDF 50 = ص44 | PDF 12 = ص6 · PDF 31 = ص25 · PDF 50 = ص44 | متحقق | library |
+| 124 | 124 Technical Drawings — Atlantic OER (CC BY-NC-SA 4.0، 134 ص).pdf |  | PDF 26 = ص20 · PDF 67 = ص61 · PDF 107 = ص101 | PDF 26 = ص20 · PDF 67 = ص61 · PDF 107 = ص101 | متحقق | library |
+| 125 | 125 TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص).pdf |  | PDF 51 = ص43 · PDF 172 = ص164 · PDF 292 = ص284 | PDF 51 = ص43 · PDF 172 = ص164 · PDF 292 = ص284 | متحقق | library |
+| 126 | 126 University 101 Study Strategize and Succeed — KPU (CC BY-SA 4.0، 104 ص).pdf |  | PDF 20 = ص12 · PDF 52 = ص44 · PDF 83 = ص75 | PDF 20 = ص12 · PDF 52 = ص44 · PDF 83 = ص75 | متحقق | library |
+| 127 | 127 USACE EM 1110-2-3102 - General Principles of Pumping Station Design and Layout (1999، 34 ص).pdf |  | PDF 8 = 3-2 | PDF 8 = 3-2 | غير متحقق | library |
+| 129 | 129-EPA-Asset-Management-Handbook-Small-Water-Systems.pdf |  | PDF 10 = ص8 · PDF 26 = ص24 · PDF 41 = ص39 | PDF 10 = ص8 · PDF 26 = ص24 · PDF 41 = ص39 | متحقق | library |
 | 130 | 130 EPA 816-R-10-019 Water Losses (2010) | الفصل 2: PDF = 2-N + 20 · الفصل 4: PDF = 4-N + 52 | 176 صفحة · 2,922,105 بايت · الفوتر بالعين: PDF 30 = «2-10» · PDF 31 = «2-11» · PDF 65 = «4-13» · الترقيم بالفصل والصفحة |  | غير متحقق | writer |
 | 138 | 138 Mathematics for Machine Learning (Draft 2024-01-15) | PDF = المطبوع + 6 | PDF 60 = ص54 · PDF 200 = ص194 | `mml-book.pdf` · 17,565,898 · 417 · `/downloads/bim/offsets/mml-60.png` · `mml-200.png` | متحقق | writer |
 | 151 | 151-UFC-3-230-01-Water-Storage-and-Distribution-c3-1b137134.pdf | PDF = مطبوع + 10 | 151-UFC-3-230-01-Water-Storage-and-Distribution-c3-1b137134.pdf · 54 صفحة · 522,198 بايت · الرقم في وسط الفوتر · الفوتر بالعين: PDF 30 = «20» · PDF 33 = «23» · PDF 34 = «24» · PDF 35 = «25» · PDF 36 = «26» |  | متحقق | writer |
@@ -100,11 +106,17 @@
 | 218 | 218 USBR Computing Degradation and Local Scour (1984) | الكتيب كامل (55 صفحة) | PDF 11 = ص5 · PDF 27 = ص21 · PDF 44 = ص38 | PDF 11 = ص5 · PDF 27 = ص21 · PDF 44 = ص38 | متحقق | both |
 | ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
 | 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الباب الثاني) | الباب الثاني · ترقيم 2-x | PDF = المطبوع − 17 (داخل المستخرج 43–56) | ص1 من المستخرج = 2-18 · ص14 = 2-31 — قراءة الفوتر بالعين | متحقق | writer |
+| 10 | 10 دليل تصميم شبكات تصريف السيول (الأدلة الهندسية لمعايير درء أخطار السيول بمدينة الرياض).pdf |  | PDF 55 = ٢-٣٠ · PDF 130 = ٣-٣٧ | PDF 55 = ٢-٣٠ · PDF 130 = ٣-٣٧ | متحقق | library |
 | 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 1 | PDF = ص + 2 | PDF 5 = ص3/1 · PDF 20 = ص18/1 | متحقق | library |
 | 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 2 | PDF = ص + 40 | PDF 60 = ص20/2 · PDF 75 = ص35/2 | متحقق | library |
 | 38 | 38-HEC-22-Urban-Stormwater-Design-4th-ed.pdf |  | PDF = ص + 32 | PDF 57 = ص25 · PDF 58 = ص26 · PDF 59 = ص27 · PDF 60 = ص28 · PDF 122 = ص90 · PDF 200 = ص168 · PDF 260 = ص228 · PDF 300 = ص268 | متحقق | library |
 | 39 | 39 HEC-22 ch3 — Urban Hydrology for Small Watersheds (الفصل 3) | الفصل 3 (ترقيم 3-x) | PDF = المطبوع − 50 (المستخرج يبدأ عند PDF 51 من الأصل) | ص1 = 3-1 · ص5 = 3-5 · ص7 = 3-7 · ص8 = 3-8 — قراءة الفوتر بالعين | متحقق | writer |
+| 39 | 39 HEC-22 Urban Drainage Design Manual (3rd ed 2009) | 3 | ص3-N = PDF (50+N) | PDF 51 = 3-1 · PDF 53 = 3-3 · PDF 55 = 3-5 · PDF 58 = 3-8 · PDF 68 = 3-18 · PDF 72 = 3-22 | متحقق | writer |
+| 39 | 39 HEC-22 Urban Drainage Design Manual (3rd ed 2009) | 5 | ص5-N = PDF (180+N) | PDF 181 = 5-1 · PDF 185 = 5-5 · PDF 188 = 5-8 · PDF 190 = 5-10 · PDF 192 = 5-12 | متحقق | writer |
+| 39 | 39 HEC-22 Urban Drainage Design Manual (3rd ed 2009) | 8 | ص8-N = PDF (302+N) | PDF 303 = 8-1 · PDF 307 = 8-5 · PDF 309 = 8-7 · PDF 312 = 8-10 | متحقق | writer |
 | 70 | 70 USGS TWRI 4-A2 — Frequency Curves (Riggs 1968) | الكتاب كامل (١٥ صفحة مطبوعة) | PDF = المطبوع + 6 | PDF 7 = ص1 · PDF 13 = ص7 · PDF 21 = ص15 — قراءة الفوتر بالعين | متحقق | both |
+| 70 | 70 USGS TWRI 4-A2 — Frequency Curves (Riggs 1968) |  | PDF = المطبوع + 6 | PDF 7 = ص1 · PDF 8 = ص2 · PDF 10 = ص4 · PDF 16 = ص10 | متحقق | writer |
+| 70 | 70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968).pdf |  | PDF 10 = ص4 · PDF 16 = ص10 | PDF 10 = ص4 · PDF 16 = ص10 | غير متحقق | library |
 | 111 | 111-FHWA-HEC-23-Volume-1-2009.pdf | 1 | PDF = ص + 39 | PDF 40 = بداية الباب ١ | متحقق | library |
 | 111 | 111-FHWA-HEC-23-Volume-1-2009.pdf | 2 | PDF = ص + 45 | PDF 46 = ص2.1 | متحقق | library |
 | 111 | 111-FHWA-HEC-23-Volume-1-2009.pdf | 3 | PDF = ص + 63 | PDF 64 = ص3.1 | متحقق | library |
@@ -115,12 +127,6 @@
 | 111 | 111-FHWA-HEC-23-Volume-1-2009.pdf | 8 | PDF = ص + 139 | PDF 140 = «CHAPTER 8 — OTHER COUNTERMEASURES AND CASE HISTORIES OF PERFORMANCE» · PDF 141 فوتره 8.2 | متحقق | library |
 | 111 | 111-FHWA-HEC-23-Volume-1-2009.pdf | 9 | PDF = ص + 159 | PDF 160 = بداية الباب ٩ | متحقق | library |
 | 111 | 111-FHWA-HEC-23-Volume-1-2009.pdf | 10 | PDF = ص + 199 | PDF 200 = بداية الباب ١٠ | متحقق | library |
-| 123 | 123 Engineering Graphics and Design — Matthew Ford (CC BY-NC-SA 4.0، 63 ص).pdf |  | PDF 12 = ص6 · PDF 31 = ص25 · PDF 50 = ص44 | PDF 12 = ص6 · PDF 31 = ص25 · PDF 50 = ص44 | متحقق | library |
-| 124 | 124 Technical Drawings — Atlantic OER (CC BY-NC-SA 4.0، 134 ص).pdf |  | PDF 26 = ص20 · PDF 67 = ص61 · PDF 107 = ص101 | PDF 26 = ص20 · PDF 67 = ص61 · PDF 107 = ص101 | متحقق | library |
-| 125 | 125 TPW Technical and Professional Writing — Will Fleming 2023 (CC BY 4.0، 344 ص).pdf |  | PDF 51 = ص43 · PDF 172 = ص164 · PDF 292 = ص284 | PDF 51 = ص43 · PDF 172 = ص164 · PDF 292 = ص284 | متحقق | library |
-| 126 | 126 University 101 Study Strategize and Succeed — KPU (CC BY-SA 4.0، 104 ص).pdf |  | PDF 20 = ص12 · PDF 52 = ص44 · PDF 83 = ص75 | PDF 20 = ص12 · PDF 52 = ص44 · PDF 83 = ص75 | متحقق | library |
-| 127 | 127 USACE EM 1110-2-3102 - General Principles of Pumping Station Design and Layout (1999، 34 ص).pdf |  | PDF 8 = 3-2 | PDF 8 = 3-2 | غير متحقق | library |
-| 129 | 129-EPA-Asset-Management-Handbook-Small-Water-Systems.pdf |  | PDF 10 = ص8 · PDF 26 = ص24 · PDF 41 = ص39 | PDF 10 = ص8 · PDF 26 = ص24 · PDF 41 = ص39 | متحقق | library |
 | 133 | 133-EPA-Guidance-Cybersecurity-DW-WW-Systems-2024.pdf |  |  |  | غير متحقق | library |
 | 135 | 135-USBR-Design-of-Arch-Dams-1977.pdf |  | PDF 786 = ص743 | PDF 786 = ص743 | متحقق | library |
 | 136 | 136-Python-for-Everybody-PY4E.pdf |  | PDF 48 = ص36 · PDF 120 = ص108 · PDF 192 = ص180 | PDF 48 = ص36 · PDF 120 = ص108 · PDF 192 = ص180 | متحقق | library |
@@ -129,6 +135,7 @@
 | 140 | 140-OpenFOAM-User-Guide-v14.pdf |  |  |  | غير متحقق | library |
 | 141 | 141-Aquaveo-HY-8-Quick-Start.pdf |  | PDF 6 = ص6 · PDF 15 = ص15 · PDF 24 = ص24 | PDF 6 = ص6 · PDF 15 = ص15 · PDF 24 = ص24 | متحقق | library |
 | 142 | 142-FAO-Irrigation-Manual-Module-11-Financial-Economic-Appraisal.pdf |  | PDF 16 = ص8 · PDF 42 = ص34 · PDF 67 = ص59 | PDF 16 = ص8 · PDF 42 = ص34 · PDF 67 = ص59 | متحقق | library |
+| 142 | 142 FAO Irrigation Manual Module 11 — Financial and Economic Appraisal |  | PDF = المطبوع + 8 | PDF 22 = ص14 · PDF 24 = ص16 · PDF 27 = ص19 · PDF 29 = ص21 | متحقق | writer |
 | 143 | 143-FAO-Irrigation-Manual-Module-12-Tender-Documents.pdf |  | PDF 13 = ص5 · PDF 33 = ص25 · PDF 52 = ص44 | PDF 13 = ص5 · PDF 33 = ص25 · PDF 52 = ص44 | متحقق | library |
 | 144 | 144-FAO-Irrigation-Manual-Module-13-Construction-of-Irrigation-Schemes.pdf |  | PDF 23 = Module 13 – 15 · PDF 39 = Module 13 – 31 | PDF 23 = Module 13 – 15 · PDF 39 = Module 13 – 31 · PDF 9 = ص1 · PDF 25 = ص17 · PDF 46 = ص38 | متحقق | library |
 | 145 | 145-FAO-Irrigation-Manual-Module-14-Monitoring-Performance.pdf |  | PDF 11 = ص5 · PDF 29 = ص23 · PDF 46 = ص40 | PDF 11 = ص5 · PDF 29 = ص23 · PDF 46 = ص40 | متحقق | library |
@@ -142,6 +149,8 @@
 | 155 | 155-EPA-QA-QC-Waste-Containment-Facilities-600-R-93-182.pdf |  | PDF 49 = ص29 · PDF 164 = ص144 · PDF 278 = ص258 | PDF 49 = ص29 · PDF 164 = ص144 · PDF 278 = ص258 | متحقق | library |
 | 157 | 157-FHWA-GEC-11-MSE-Walls-and-Reinforced-Soil-Slopes.pdf |  | PDF 66 = ص2 · PDF 166 = بلا رقم مطابق · PDF 265 = بلا رقم مطابق | PDF 66 = ص2 · PDF 166 = بلا رقم مطابق · PDF 265 = بلا رقم مطابق | متحقق | library |
 | 158 | 158 USDA NEH Part 630 — Ch10 Estimation of Direct Runoff | الفصل 10 (ترقيم 10-x) | PDF = المطبوع + 6 | PDF 7 = ص10-1 · PDF 25 = ص10-19 · PDF 26 = ص10-20 — قراءة الفوتر بالعين | متحقق | both |
+| 158 | 158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff.pdf |  | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | متحقق | library |
+| 158 | 158 USDA NEH Part 630 Ch10 — Estimation of Direct Runoff | 10 | PDF = المطبوع + 6 | PDF 7 = 10-1 · PDF 10 = 10-4 · PDF 16 = 10-10 · PDF 26 = 10-20 | متحقق | writer |
 | 159 | 159-FAO-IDP-29-Water-Quality-for-Agriculture-Ayers-Westcot.pdf |  |  |  | غير متحقق | library |
 | 160 | 160-USBR-Design-of-Small-Canal-Structures-1978.pdf |  | PDF 91 = ص68 · PDF 229 = ص206 | PDF 91 = ص68 · PDF 229 = ص206 | غير متحقق | library |
 | 161 | 161-FEMA-541-Embankment-Dam-Failure-Analysis-2002.pdf |  |  |  | غير متحقق | library |
@@ -151,6 +160,8 @@
 | 166 | 166-NASA-Turbulence-Models-and-Their-Application-to-Complex-Flows-Nichols.pdf |  | PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4 | PDF 32 = 3-4 · PDF 107 = 6-25 · PDF 181 = 10-4 | متحقق | library |
 | 170 | 170-FAO-Irrigation-Manual-Module-5-Irrigation-Pumping-Plant-2001.pdf |  | PDF = المطبوع + 8 | ص20 = PDF 28 · ص22 = PDF 30 · ص23 = PDF 31 · PDF 11 = ص3 · PDF 29 = ص21 · PDF 46 = ص38 | متحقق | library |
 | 173 | WMO-168-Vol-I-Guide-to-Hydrological-Practices.pdf |  |  |  | غير متحقق | library |
+| 174 | 174 WMO-168 Vol II — Guide to Hydrological Practices (2009) | 5 | PDF = رقم الترويسة II.5-N + 152 | PDF 166 = II.5-14 · PDF 168 = II.5-16 · PDF 183 = II.5-31 · PDF 202 = II.5-50 · PDF 204 = II.5-52 | متحقق | writer |
+| 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf |  | مفيش أرقام في الهوامش | مفيش أرقام في الهوامش | غير متحقق | library |
 | 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf |  | PDF = المطبوع + 152 | PDF 200 = II.5-48 · PDF 202 = II.5-50 · PDF 204 = II.5-52 | جزئي | library |
 | 175 | NRCS-NEH-Part634-Ch1-General-Concepts-2022.pdf |  |  |  | غير متحقق | library |
 | 176 | NRCS-NEH-Part634-Ch3-Hydrokinetics-2022.pdf |  | نفس الحالة | نفس الحالة | متحقق | library |
@@ -213,20 +224,21 @@
 | 228 | 228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf |  | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | متحقق | library |
 | 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | الفصل 10 (ترقيم فصل-صفحة) |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | `169-USBR-DS13-10-Embankment-Construction.pdf` |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
-| 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
-| 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
 | 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
 | 251 | UFGS 03 30 00 Cast-In-Place Concrete (2026-11 · NAVFAC) |  | PDF = المطبوع (إزاحة صفر) | فوتر Page N = PDF N — على كل الصفحات | متحقق | library |
 | 252 | UFGS 31 00 00 Earthwork (2023-08 · USACE) |  | PDF = المطبوع (إزاحة صفر) | فوتر Page N = PDF N — على كل الصفحات | متحقق | library |
 | 253 | USGS TWRI Book 2 Chapter D1 — Application of Surface Geophysics to Ground-Water Investigations (Zohdy · Eaton · Mabey · first printing 1974) |  | PDF = المطبوع + 7 | PDF 17 = 10 · PDF 18 = 11 · PDF 55 = 48 | متحقق | library |
 | 254 |  |  | PDF = المطبوع + 16 | PDF 40 = 24 · PDF 50 = 34 · PDF 120 = 104 · PDF 160 = 144 | متحقق | library |
 | 255 | 255 Awadallah et al. 2017 — Assessment of Rainfall Intensity Equations in the Egyptian Code | المقال كامل (١١ صفحة) | PDF = المطبوع (إزاحة ٠) | ص1 = PDF 1 · ص2 = PDF 2 · ص9 = PDF 9 — قراءة رأس الصفحة بالعين | متحقق | writer |
+| 255 | 255 Awadallah et al. 2017 — Assessment of Rainfall Intensity Equations Enlisted in the Egyptian Code (Advances in Meteorology, Article 9496787) |  | PDF = المطبوع + 0 | PDF 1 = ص1 · PDF 7 = ص7 · PDF 8 = ص8 · PDF 10 = ص10 | متحقق | writer |
 | 256 |  |  | PDF = المطبوع + 8 | PDF 9 = 16–1 · PDF 10 = 16–2 · PDF 11 = 16–3 · PDF 12 = 16–4 | متحقق | library |
 | 257 |  |  | PDF = المطبوع + 6 | PDF 7 = 15–1 · PDF 8 = 15–2 · PDF 9 = 15–3 · PDF 10 = 15–4 | متحقق | library |
 | 258 | 258 NRCS NEH Part 630 Ch04 — Storm Rainfall Depth and Distribution (2019) | الفصل 4 (ترقيم 630-4.x) | PDF = المطبوع + 4 | PDF 29 = 630–4.25 · PDF 30 = 630–4.26 · PDF 31 = 630–4.27 · PDF 32 = 630–4.28 — قراءة الفوتر بالعين | متحقق | writer |
 | 259 | 259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998) | المتن (§3 وما بعده) | PDF = المطبوع + 7 | PDF 11 = ص4 (§3.1 كوستياكوف) · PDF 12 = ص5 (§3.2 هورتون) · PDF 33 = ص26 — قراءة الفوتر بالعين | متحقق | writer |
 | 260 | 260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) | المتن | PDF = المطبوع + 2 | PDF 30 = ص28 · PDF 160 = ص158 — قراءة الفوتر بالعين على طرفين متباعدين | متحقق | writer |
 | 259B | 259 EPA/600/R-97/128a — الملحق ج (Appendix C) | الملحق ج بترقيم مستقل C-x | PDF = رقم C + 68 | PDF 69 = C-1 · PDF 70 = C-2 · PDF 77 = C-9 — قراءة الفوتر بالعين | متحقق | writer |
+| 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
+| 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
 | ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
@@ -242,4 +254,4 @@
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
 | code | doc | chapter | offset | evidence | status | source |
 
-**الإجمالي: 237 صف** — غير متحقق: 67 · متحقق: 168 · جزئي: 1 · status: 1
+**الإجمالي: 249 صف** — غير متحقق: 69 · متحقق: 178 · جزئي: 1 · status: 1
