@@ -279,6 +279,26 @@ if (!argTarget || argTarget === "--all") {
   if (bad4ids.length) console.log(`بطاقات 4هـ: ${bad4ids.join(" · ")}`);
   console.log(`البند · عدد الفصول: ${bands}`);
   for (const [k, n] of [...reports.entries()].sort()) console.log(`تقرير ${k}: ${n} بطاقة (كل المجلدات)`);
+  // ---------- ٩. نوع الإسناد: وثيقة أو مرجع خارجي ----------
+  // المصدر مش لازم يكون ملف في مكتبتنا عشان يكون مصدر. لازم يكون قابل للتحقق.
+  {
+    const EXT_TYPES = new Set(["تصريح مسئول", "خبر", "بيان جهة", "ورقة محكّمة"]);
+    const extBad = [];
+    let extCount = 0;
+    for (const c of cards) {
+      const kind = String(c.source_kind || "document").trim();
+      if (kind === "external") {
+        extCount += 1;
+        const miss = ["external_url", "external_date", "external_type", "external_issuer"].filter((k) => !String(c[k] || "").trim());
+        if (miss.length) extBad.push(`${c.unit_id}: ناقص ${miss.join(" + ")}`);
+        if (!EXT_TYPES.has(String(c.external_type || "").trim())) extBad.push(`${c.unit_id}: نوع «${c.external_type}» مش في القاموس`);
+        if (/كود\s*\d+|(?:^|[\s·])ص\s*\d/.test(String(c.source_ref || ""))) extBad.push(`${c.unit_id}: مرجع خارجي وفيه كود أو صفحة`);
+      } else if (kind !== "document") extBad.push(`${c.unit_id}: source_kind «${kind}» مش في القاموس`);
+    }
+    if (extBad.length) bad(9, "مرجع خارجي ناقص أو غلط: " + extBad.join(" · "));
+    else ok(9, `نوع الإسناد سليم — مراجع خارجية ${extCount}، والباقي وثائق`);
+  }
+
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
   let oCommit = "غير معروف";
   try { oCommit = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
@@ -952,7 +972,7 @@ for (const c of cards) {
     // «ص» لازم تكون كلمة لوحدها (جوّه «الفصل» فيه ص).
     const rest = text.slice(m.index + m[0].length);
     const seg = rest.split(/كود\s+\d+/)[0].slice(0, 140);
-    if (!/(?:^|[\s·|])ص\s*[0-9IVXLC\u0621-\u064A]/i.test(seg)) bodyCodeBad.push(`${c.unit_id}: كود ${m[1]} بلا صفحة`);
+    if (!/(?:^|[\s·|])ص\s*[0-9A-Za-z\u0621-\u064A]/i.test(seg)) bodyCodeBad.push(`${c.unit_id}: كود ${m[1]} بلا صفحة`);
   }
 }
 bodyCodeBad.length && SOURCED ? bad(7, bodyCodeBad.join(" | ")) : ok(7, SOURCED ? "لا ذكر لكود في العنوان أو الجسم بلا صفحة" : `معفى (${CHAPTER_TYPE})`);
