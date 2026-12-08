@@ -21,6 +21,8 @@ function rangeOf(ch) {
 }
 const schemeOf = (ch) => /\d{1,2}A/.test(ch) ? "appendix_page" : (/\d+-\d+/.test(ch) || /II\.\d+/.test(ch)) ? "section_page" : "book_page";
 const offsetRows = { n: 0 };
+const FAMILY = { single_page: "whole", book_page: "whole", section_page: "keyed", chapter_page: "keyed", composite: "keyed", appendix_page: "appendix" };
+const fam = (x) => FAMILY[x] || x;
 const schemeStat = { fallback: 0, disagree: 0, agree: 0 };
 // اسم الباب فيه دليل ترقيم صريح؟ (رقم صفحة أو نطاق أو رقم فصلي-صفحي)
 const chapterHasEvidence = (ch) => /PDF\s*\d|ص\s*\d|\d+-\d+|\d+\.\d+|\d{1,2}A/.test(ch || "");
@@ -85,11 +87,15 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
       const col = (c[17] || "").trim();
       const SCHEMES = new Set(["single_page", "section_page", "appendix_page", "composite", "chapter_page", "book_page"]);
       // الصيغة من العمود صريحة — اللي قاس الصف شاف الوثيقة. schemeOf fallback للصفوف القديمة بس.
-      const sch = SCHEMES.has(col) ? col : schemeOf(ch);
+      const CANON = { chapter_page: "section_page", composite: "section_page" };
+      const schRaw = SCHEMES.has(col) ? col : schemeOf(ch);
+      // chapter_page و composite أشكال باب/جزء-صفحة: بتتطابق مع بطاقات section_page
+      const sch = CANON[schRaw] || schRaw;
       if (!col || col === "unclear") schemeStat.fallback++;
       else if (col === sch) schemeStat.agree++;
       else schemeStat.disagree++;
-      const pfE = edgeOf((c[24] || "").trim()), ptE = edgeOf((c[25] || "").trim());
+      const dash = (v) => (v || "").trim().replace(/[\u2013\u2014]/g, "-");
+      const pfE = edgeOf(dash(c[24])), ptE = edgeOf(dash(c[25]));
       const pfPre = pfE && ptE && pfE.pre === ptE.pre && pfE.n <= ptE.n ? pfE.pre : null;
       rows.get(code).push({ key: (c[27] || "").trim(), pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
     }
@@ -198,7 +204,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       if (!rsAll.length) { st.skipNoNumeric++; note("غير قابل للفحص", "بلا إزاحة رقمية"); continue; }
       if (rsAll.every((r) => r.rs === "not_acquired")) { st.skipNotAcquired++; note("غير قابل للفحص", "الملف مش موجود (not_acquired)"); continue; }
       if (!rs.length) { st.skipRangeUnknown++; note("غير قابل للفحص", "إزاحة بلا مدى — المدى مش معروف"); continue; }
-      if (!rs.some((r) => r.scheme === scheme)) {
+      if (!rs.some((r) => fam(r.scheme) === fam(scheme))) {
         // الصف موجود بس صيغته غير موثّقة (العمود unclear) — مش صف ناقص.
         if (rs.some((r) => !r.col || r.col === "unclear")) {
           st.schemeUnverified++;
@@ -213,7 +219,7 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         if (st.noRangeEx.length < 10) st.noRangeEx.push(`كود ${code} · بطاقة ${scheme} · جدول ${have} · ${ref.slice(0, 40)}`);
         continue;
       }
-      let cand = rs.filter((r) => r.scheme === scheme);
+      let cand = rs.filter((r) => fam(r.scheme) === fam(scheme));
       if (key) cand = cand.filter((r) => (r.key ? r.key === key : r.ch.includes(key)));
       if (!cand.length) {
         if (rs.some((r) => !r.col || r.col === "unclear")) {
