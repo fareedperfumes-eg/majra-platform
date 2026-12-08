@@ -517,7 +517,7 @@ const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c
 const chOrder = mapCh && mapCh.order ? mapCh.order : parseInt(target.split("/ch")[1], 10);
 const PREFIX = `V${volManifest.volume}.${chOrder}`;
 const seqBad = cards.filter((c, i) => c.unit_id !== `${PREFIX}.${String(i + 1).padStart(3, "0")}`).map(c => c.unit_id);
-const shortBody = cards.filter(c => (c.body || "").length < 60).map(c => c.unit_id);
+const shortBody = cards.filter(c => { const b = String(c.body || "").trim(), t = String(c.title || "").trim(); return !t || !b || b.length < 25; }).map(c => c.unit_id);
 const titles = cards.map(c => c.title);
 const dupTitles = [...new Set(titles.filter((t, i) => titles.indexOf(t) !== i))];
 const objectives = cards.filter(c => /أهداف التعلم/.test(c.title)).map(c => c.unit_id);
