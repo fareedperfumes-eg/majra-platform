@@ -77,6 +77,9 @@ def check_one(arg):
         digits = re.sub(r"كود\s+\d+", "", raw)
         digits = re.sub(r"E-\d{2}", "", digits)
         digits = re.sub(r"\d+-\d+", "", digits)
+        # أسماء برامج ومعايير لها هوية لاتينية بأرقام (WinTR-20 · TR-55 · HEC-14 …).
+        # تُستثنى بنصّها هي فقط، ولا يُستثنى أي رقم آخر: الاسم لا يُحرَّف ليرضي شرط الأرقام.
+        digits = re.sub(r"\b(?:WinTR-20|TR-55|TR-20|HEC-RAS|HEC-14|HEC-22|HEC-HMS|FHWA-IF-11-016)\b", "", digits)
         if re.search(r"[0-9]", digits):
             fail(f"{uid}: أرقام لاتينية في العنوان أو الجسم")
         if "بيانات تجريبية" in c.get("body", ""):
