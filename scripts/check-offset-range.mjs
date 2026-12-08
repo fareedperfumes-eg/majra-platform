@@ -12,6 +12,18 @@ function rangeOf(ch) {
   return null;
 }
 const schemeOf = (ch) => /\d{1,2}A/.test(ch) ? "appendix_page" : (/\d+-\d+/.test(ch) || /II\.\d+/.test(ch)) ? "section_page" : "book_page";
+const offsetRows = { n: 0 };
+const offsetParse = { ok: 0, bare_zero: 0, formula: 0, refusal: 0, empty: 0, piecewise: 0, other: 0, no_code: 0, excerpt: 0, no_range: 0 };
+/** يصنّف خلية الإزاحة. المطلوب رقم بإشارة (أو صفر عريان = صفر حقيقي). أي شكل تاني بيتعدّ بسبب مسمّى، مش بيسقط بصمت. */
+function classifyOffset(raw) {
+  const v = AR(String(raw || "").trim());
+  if (v === "") return "empty";
+  if (/^[+-]?\d+$/.test(v)) return /^[+-]?0+$/.test(v) ? "bare_zero" : "ok";
+  if (/غير مقيس|غير متاح|غير محدد|رفض|مرفوض/.test(v)) return "refusal";
+  if (/^PDF\s*=/.test(v) || /^[+-]?\d+\s*[+\-−]\s*\d+/.test(v) || /[+\-−]\s*\d+\s*$/.test(v)) return "formula";
+  if (/متغير|متغيّر|مقطعي|piecewise|؛|;/.test(v) || (v.match(/\d+/g) || []).length > 1) return "piecewise";
+  return "other";
+}
 const rows = new Map();
 const secCodes = new Set();
 for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
@@ -23,7 +35,12 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   const excerpt = (c[5] || "").startsWith("مقتطف");
   if (!rows.has(code)) rows.set(code, []);
   if (/^(Ch)?\d+$|^ملحق/.test(ch)) secCodes.add(code);
-  if (/^[+-]\d+$/.test(off) && rng && !excerpt)
+  offsetRows.n++;
+  const okind = classifyOffset(off);
+  offsetParse[okind] = (offsetParse[okind] || 0) + 1;
+  if (excerpt) offsetParse.excerpt++;
+  else if (!rng) offsetParse.no_range++;
+  if ((okind === "ok" || okind === "bare_zero") && rng && !excerpt)
     rows.get(code).push({ a: rng[0] - +off, b: rng[1] - +off, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")) });
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
@@ -83,7 +100,10 @@ console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى و
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
 console.log(`متخطاة: كود بلا إزاحة رقمية ${st.skipNoNumeric} · صيغة بلا صف مطابق ${st.skipNoRange}`);
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
+const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
+console.log(`offset_parse: ok ${offsetParse.ok} · bare_zero ${offsetParse.bare_zero} · formula ${offsetParse.formula} · refusal ${offsetParse.refusal} · empty ${offsetParse.empty} · piecewise ${offsetParse.piecewise} · other ${offsetParse.other} — المجموع ${opTotal}`);
 console.log(`متخطاة قبل الفحص: ${skippedBefore} من ${st.seen} بطاقة (${Math.round((skippedBefore / (st.seen || 1)) * 100)}٪) — بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة مش رقم ${st.skipLetterPage}`);
+if (opTotal !== offsetRows.n) console.log(`🔴 المقام مش مطابق: المصنّف ${opTotal} والصفوف المقروءة ${offsetRows.n}`);
 if (st.none.length) console.log(`صفر مدى (١٠): ${st.none.slice(0, 10).join(" · ")}`);
 if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): ${st.two.slice(0, 10).join(" · ")}`);
 // كود الإزاحة لازم ASCII: كود بأرقام عربية بيكسر أي join بالكود، والصف بيبقى موجود وبيتعدّ غايب.
