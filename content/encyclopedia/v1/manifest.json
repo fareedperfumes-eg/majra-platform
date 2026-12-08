@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 18,
-  "card_count": 1455,
+  "card_count": 1331,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -142,7 +142,7 @@
       "file": "ch14/cards.json",
       "title_ar": "فيضانات موثقة في مصر والإقليم ودروسها",
       "title_en": "Documented Floods in Egypt and the Region",
-      "count": 146
+      "count": 22
     },
     {
       "order": 15,
