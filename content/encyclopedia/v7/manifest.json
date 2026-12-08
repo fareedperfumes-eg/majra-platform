@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 830,
+  "card_count": 838,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -70,7 +70,7 @@
       "file": "ch05/cards.json",
       "title_ar": "التقييم متعدد المعايير في GIS",
       "title_en": "Multi-Criteria Assessment in GIS",
-      "count": 63
+      "count": 64
     },
     {
       "order": 6,
@@ -78,7 +78,7 @@
       "file": "ch06/cards.json",
       "title_ar": "المناخ: النماذج والتنزيل والتصحيح",
       "title_en": "Climate: Models, Downscaling and Bias Correction",
-      "count": 54
+      "count": 55
     },
     {
       "order": 7,
@@ -86,7 +86,7 @@
       "file": "ch07/cards.json",
       "title_ar": "التقييم غير الساكن والتصميم المتوائم",
       "title_en": "Non-Stationary EVA and Climate-Resilient Design",
-      "count": 57
+      "count": 58
     },
     {
       "order": 8,
@@ -110,7 +110,7 @@
       "file": "ch10/cards.json",
       "title_ar": "الإدارة المتكاملة للفيضان والتدابير",
       "title_en": "Integrated Flood Management and Measures",
-      "count": 49
+      "count": 50
     },
     {
       "order": 11,
@@ -118,7 +118,7 @@
       "file": "ch11/cards.json",
       "title_ar": "تقسيم مناطق الفيضان وخطط الطوارئ",
       "title_en": "Floodplain Zoning and Emergency Plans",
-      "count": 52
+      "count": 53
     },
     {
       "order": 12,
@@ -126,7 +126,7 @@
       "file": "ch12/cards.json",
       "title_ar": "تقييم ما بعد الفيضان",
       "title_en": "Post-Flood Assessment",
-      "count": 49
+      "count": 50
     },
     {
       "order": 13,
@@ -134,7 +134,7 @@
       "file": "ch13/cards.json",
       "title_ar": "اقتصاد الفيضان",
       "title_en": "Flood Economics",
-      "count": 48
+      "count": 49
     },
     {
       "order": 14,
@@ -142,7 +142,7 @@
       "file": "ch14/cards.json",
       "title_ar": "الحوكمة والمؤسسات والتشريعات",
       "title_en": "Governance, Institutions and Regulation",
-      "count": 54
+      "count": 55
     }
   ],
   "figure_count": 12
