@@ -111,7 +111,7 @@ if (!argTarget || argTarget === "--all") {
     }
     out.push(cur); return out;
   };
-  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع"]);
+  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة"]);
   const badStatus = [];
   {
     const offRaw2 = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
@@ -281,6 +281,12 @@ const hasNumber = (t) => DIGITS.test(String(t || "")
 const declaredGap = /فُ?حصت|لا مصدر|غير متوفر/;
 const tagOf = (c) => {
   const r = String(c.source_ref || "").trim();
+  // الوسوم الصريحة أولًا: «مفهوم · شرح تعليمي بلا مصدر خارجي» بيطابق declaredGap («لا مصدر»)
+  // وكان بيتحسب فجوة، فتضخم عدّ الفجوات. الحكم: الوسم الصريح يحكم على نفسه قبل أي نمط نصي.
+  if (r.startsWith("مفهوم")) return "مفهوم";
+  if (r.startsWith("مخالف")) return "مخالف";
+  if (r.startsWith("مش ادعاء")) return "مش ادعاء";
+  if (r.startsWith("قيمة قياسية")) return "قيمة قياسية";
   if (declaredGap.test(r)) return "فجوة";
   if (r.startsWith("كود")) return "مسند";
   // صيغة v9: «Freeze & Cherry (كود 41) · ص 4» — الكود في قوس بعد اسم المصدر، وده استشهاد كامل.
