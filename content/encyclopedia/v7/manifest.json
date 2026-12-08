@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 860,
+  "card_count": 856,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -62,7 +62,7 @@
       "file": "ch04/cards.json",
       "title_ar": "تعرض البنية التحتية الحيوية",
       "title_en": "Critical Infrastructure Exposure",
-      "count": 63
+      "count": 59
     },
     {
       "order": 5,
