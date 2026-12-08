@@ -6,6 +6,10 @@ import fs from "node:fs";
 import path from "node:path";
 
 const argTarget = process.argv[2];
+if (argTarget && /^v\d+$/.test(argTarget)) {
+  console.error(`«${argTarget}» مجلد مش فصل. مرّر فصلًا: ${argTarget}/ch01 — أو شغّل من غير وسيط لفحص كل المجلدات.`);
+  process.exit(2);
+}
 if (!argTarget || argTarget === "--all") {
   // وضع الريبو كله: عدّاد لكل مجلد، ومش رقم واحد بيشلّ.
   const { execFileSync } = await import("node:child_process");
@@ -372,7 +376,7 @@ pdfPageBad.length
   ? bad("4ب", "إسناد بصفحة ملف لمصدر عنده ترقيم مطبوع: " + pdfPageBad.slice(0, 8).join(" · "))
   : ok("4ب", `إسناد «ص PDF-n» محصور في مصادر بلا ترقيم مطبوع (${[...noPrint].join(" · ") || "لا يوجد"})`);
 
-const sectionRe = /(باب|فصل|قسم|ملحق|§)\s*[\d\u0660-\u0669A-Za-z(\u0028]/;
+const sectionRe = /(باب|فصل|قسم|ملحق|§|Ch|Chap|Chapter|Part|App|Appendix|Subpart|Sec)\s*\.?\s*[\d\u0660-\u0669A-Za-z(\u0028]/i;
 const multiBad = [];
 for (const c of cards) {
   const ref = String(c.source_ref || "");
