@@ -44,6 +44,7 @@ const stripNegatives = (t) => {
 };
 
 const git = (a) => execSync(`git ${a}`, { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+const commit = () => { try { return git("rev-parse --short HEAD").trim(); } catch { return "?"; } };
 let ok = true;
 try { git(`rev-parse --verify ${base}`); } catch { ok = false; }
 if (!ok) {
@@ -98,6 +99,7 @@ for (const f of files) {
     if (String(c.quote || "").trim()) allWithQuote++;
   }
 }
+console.log(`كوميت القياس: ${commit()}`);
 console.log(`الدين على الشجرة: ${allCards} بطاقة`);
 console.log(`  · فعل اتجاه: ${allDirection} (${allWithQuote} عندهم quote · ${allDirection - allWithQuote} بلا quote)`);
 console.log(`  · كلمة كمية: ${allQuant} (${allQuantQuote} عندهم quote · ${allQuant - allQuantQuote} بلا quote)`);
