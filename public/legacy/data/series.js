@@ -91531,7 +91531,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ir-s1-e1-83bdcc8e.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,

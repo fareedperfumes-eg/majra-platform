@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T21:57:25.307Z",
+ "generated_at": "2026-12-08T21:59:57.483Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 33,
+  "units_with_video": 34,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -2153,7 +2153,7 @@
     {
      "code": "10-01",
      "title": "منظومة الري وشبكة الترع",
-     "state": "text",
+     "state": "video",
      "ep": 1
     },
     {
@@ -2284,6 +2284,12 @@
     }
    ],
    "videoEps": [
+    {
+     "id": "ir-s1-e1",
+     "n": 1,
+     "title": "الترعة مش اسم واحد",
+     "units": 1
+    },
     {
      "id": "ir-s1-e2",
      "n": 2,
