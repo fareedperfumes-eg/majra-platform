@@ -116,7 +116,7 @@ const SINGLE_PAGE = (() => {
   } catch (e) {}
   return set;
 })();
-const st = { romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
+const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -199,7 +199,8 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           continue;
         }
         st.skipNoRange++;
-        { const hb = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف"; const kk = scheme + " ← " + hb; st.noRangeBy[kk] = (st.noRangeBy[kk] || 0) + 1; }
+        { const hb = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف"; const kk = scheme + " ← " + hb; st.noRangeBy[kk] = (st.noRangeBy[kk] || 0) + 1;
+          st.noRangeDetail.push({ code, scheme, have: hb, measured: rs.some((r) => r.measured) }); }
         const have = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف";
         note("متخطاة", `صيغة بلا صف مطابق — البطاقة ${scheme} والجدول ${have}`);
         if (st.noRangeEx.length < 10) st.noRangeEx.push(`كود ${code} · بطاقة ${scheme} · جدول ${have} · ${ref.slice(0, 40)}`);
@@ -637,6 +638,26 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
       console.log(`FAIL تكرار مفتاح الفصل: ${dups.length} مفتاح — ${dups.slice(0, 8).map(([kk, v]) => `كود ${kk.split("|")[0]} فصل ${kk.split("|")[1]} (${v.length} صفوف: ${v.map((x) => x.slice(0, 22)).join(" || ")})`).join(" · ")}`);
     } else console.log("OK مفتاح الفصل فريد في كل كود");
   }
+// تفكيك «صيغة مالهاش صف مطابق»: مين محتاج مكتبة تقيس، ومين محتاج تصحيح بطاقة، ومين محتاج توسيع قارئ
+{
+  const d = st.noRangeDetail || [];
+  if (d.length) {
+    const byCode = new Map();
+    for (const x of d) {
+      if (!byCode.has(x.code)) byCode.set(x.code, { n: 0, measured: x.measured, sch: new Set() });
+      const e = byCode.get(x.code); e.n++; e.sch.add(x.scheme);
+    }
+    const notM = [...byCode.entries()].filter(([, e]) => !e.measured);
+    const yesM = [...byCode.entries()].filter(([, e]) => e.measured);
+    console.log(`تفكيك ${d.length} «صيغة مالهاش صف مطابق» — ${byCode.size} كود:`);
+    console.log(`  · كود مش مقيس خالص (محتاج مكتبة): ${notM.reduce((a, [, e]) => a + e.n, 0)} بطاقة في ${notM.length} كود`);
+    console.log(`  · كود مقيس والصيغة مش مطابقة (محتاج توسيع قارئ/توحيد صيغة): ${yesM.reduce((a, [, e]) => a + e.n, 0)} بطاقة في ${yesM.length} كود`);
+    const top = [...byCode.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, 14);
+    console.log(`  · أكبر الأكواد: ${top.map(([c, e]) => `${c}${e.measured ? "" : "(غير مقيس)"}=${e.n}[${[...e.sch].join("/")}]`).join(" · ")}`);
+    const c305 = byCode.get("305");
+    console.log(`  · 305: ${c305 ? `ظاهر بـ${c305.n} بطاقة [${[...c305.sch].join("/")}]` : "مش موجود في التفكيك — بطاقاته إما داخل المدى أو متخطاة لسبب تاني"}`);
+  }
+}
   console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · NOT_MEASURED ${skipped} صف بلا مدى مطبوع (من ${skipped + measured})`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
     + ` · إحالة مسجّلة على صفحة مش في الوثيقة: ${st.notInDocNew || 0}`);
