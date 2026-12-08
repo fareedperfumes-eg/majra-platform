@@ -33,6 +33,8 @@ if (!argTarget || argTarget === "--all") {
         if (m) tally.set(m[1], (tally.get(m[1]) || 0) + 1);
       }
       if (/^RESULT: FAIL/m.test(out)) red += 1;
+      // فاحص فرعي انهار أو مطلعش نتيجة = فصل أحمر، مش صفر. الفحص اللي بيفشل بصمت أسوأ من مفيش فحص.
+      else if (!/^RESULT: OK/m.test(out)) { red += 1; tally.set("انهيار-الفاحص", (tally.get("انهيار-الفاحص") || 0) + 1); }
     }
     chAll += chs.length; redAll += red;
     let circ = 0;
@@ -219,6 +221,8 @@ const tagOf = (c) => {
   if (r.startsWith("قيمة قياسية")) return "قيمة قياسية";
   // بطاقة تعريفية بلا رقم وبلا ادعاء عن العالم.
   if (r.startsWith("مفهوم")) return "مفهوم";
+  // بطاقة تعلن أن رقمها يخالف صفحتها المسندة — مسموح بالرقم، ومش بتعد في نسبة الإسناد.
+  if (r.startsWith("مخالف")) return "مخالف";
   if (r === "انتقال") return "انتقال";
   // مرجع داخلي دائري («المجلد N · ص X») — مش استشهاد خارجي: عدّاد الدائري، مش وسم غير معروف.
   if (r.startsWith("المجلد")) return "دائري";
@@ -234,8 +238,8 @@ for (const t of ["فجوة", "إرشاد", "انتقال"]) {
     if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }
-for (const c of byTag["قيمة قياسية"]) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
-for (const c of byTag["مفهوم"]) if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
+for (const c of (byTag["قيمة قياسية"] || [])) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
+for (const c of (byTag["مفهوم"] || [])) if (DIGITS.test(String(c.title || "") + String(c.body || ""))) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
 if (byTag["غير معروف"].length) taggedBad.push(...byTag["غير معروف"].map(c => `${c.unit_id}: وسم غير معروف «${String(c.source_ref || "").slice(0, 30)}»`));
 const guideRatio = cards.length ? byTag["إرشاد"].length / cards.length : 0;
 notes.push(`الوسوم: مسند ${byTag["مسند"].length} · فجوة ${byTag["فجوة"].length} · إرشاد ${byTag["إرشاد"].length} (${Math.round(guideRatio * 100)}٪) · إحالة داخلية ${byTag["إحالة داخلية"].length} (منها دائرية «المجلد N · ص X»: ${byTag["دائري"].length}) · قياس داخلي ${byTag["قياس داخلي"].length} · انتقال ${byTag["انتقال"].length}`);
