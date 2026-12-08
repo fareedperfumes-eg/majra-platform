@@ -54,6 +54,11 @@ function classifyOffset(raw) {
   if (/متغير|متغيّر|مقطعي|piecewise|؛|;/.test(v) || (v.match(/\d+/g) || []).length > 1) return "piecewise";
   return "other";
 }
+// قاموس scheme المعلن. أي قيمة برّه القاموس = فشل، مش تصنيف صامت.
+// single_page اسم قديم لنفس معنى book_page (المكتبة بتكتب book_page، ومدى الصفحات بيكتب single_page).
+const SCHEME_DICT = new Set(["book_page", "chapter_page", "section_page", "appendix_page", "composite", "multi_file_station_sheets", "pdf_range_only"]);
+const SCHEME_ALIAS = { single_page: "book_page" };
+const unknownScheme = [];
 const rows = new Map();
 const secCodes = new Set();
 // الحد المطبوع: بادئة + رقم. الشرطة الطويلة/القصيرة والمسافات بتتطبّع للمقارنة بس؛
@@ -62,7 +67,7 @@ const AR_DIGITS = (v) => (v || "").replace(/[\u0660-\u0669]/g, (d) => String(d.c
 const ROMANV = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 };
 const romanToInt = (t) => { const s = (t || "").toLowerCase(); if (!/^[ivxlcdm]+$/.test(s)) return null; let n = 0; for (let i = 0; i < s.length; i++) { const v = ROMANV[s[i]], w = ROMANV[s[i + 1]] || 0; n += v < w ? -v : v; } return n; };
 // «16أ-1» في البطاقة = «16A-1» في الوثيقة: الألف بعد رقم بتتقرا A، وإلا المرجع بيبقى صفر مدى.
-const normPre = (v) => (v || "").replace(/[\u2013\u2014\u2212]/g, "-").replace(/(?<=\d)[\u0623\u0625\u0622]/g, "A").replace(/\s+/g, "");
+const normPre = (v) => (v || "").replace(/[\u2013\u2014\u2212]/g, "-").replace(/(\d+)-(\d+)-\1-(\d+)/g, "$1-$2").replace(/(?<=\d)[\u0623\u0625\u0622]/g, "A").replace(/\s+/g, "");
 const edgeOf = (v) => { const m = /^(.*?)(\d+)$/.exec((v || "").trim()); return m ? { pre: normPre(m[1]).replace(/\./g, "-"), n: +m[2] } : null; };
 const GOV_LINES = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
 const GOV_H = parseCsvLine(GOV_LINES[0]);
@@ -104,14 +109,16 @@ for (const line of GOV_LINES.slice(1)) {
     {
       // الصيغة من العمود لو مكتوبة؛ schemeOf بقت fallback بيتعدّ، مش مصنّف صامت.
       const col = (c[17] || "").trim();
-      const SCHEMES = new Set(["single_page", "section_page", "appendix_page", "composite", "chapter_page", "book_page", "multi_file_station_sheets"]);
+      const colAlias = SCHEME_ALIAS[col] || col;
+      // «unclear» و«الفاضي» معناهم «مفيش صيغة معلنة»، وده مش قيمة برّه القاموس — بيتعدّ في schemeStat.fallback.
+      if (col && col !== "unclear" && !SCHEME_DICT.has(colAlias)) unknownScheme.push(`كود ${code}: «${col}»`);
       // الصيغة من العمود صريحة — اللي قاس الصف شاف الوثيقة. schemeOf fallback للصفوف القديمة بس.
       const CANON = { chapter_page: "section_page", composite: "section_page" };
-      const schRaw = SCHEMES.has(col) ? col : schemeOf(ch);
+      const schRaw = SCHEME_DICT.has(colAlias) ? colAlias : schemeOf(ch);
       // chapter_page و composite أشكال باب/جزء-صفحة: بتتطابق مع بطاقات section_page
       const sch = CANON[schRaw] || schRaw;
       if (!col || col === "unclear") schemeStat.fallback++;
-      else if (col === sch) schemeStat.agree++;
+      else if (colAlias === sch) schemeStat.agree++;
       else schemeStat.disagree++;
       const dash = (v) => (v || "").trim().replace(/[\u2013\u2014]/g, "-");
       const pfE = edgeOf(dash(c[24])), ptE = edgeOf(dash(c[25]));
@@ -234,7 +241,7 @@ const PARAM_VERIFIED = (() => {
   const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
   return new Set(t.slice(1).map((l) => parseCsvLine(l)[0].trim()).filter(Boolean));
 })();
-const st = { noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], otherCopy: 0, otherCopyByCode: {}, sectionAsPage: [], sectionAsPageByCode: {}, chapterAsPage: [], chapterAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
+const st = { keyMismatch: [], noRangeDetail: [], romanPage: 0, singlePage: 0, noRangeBy: {}, explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipPrinted: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [], otherCopy: 0, otherCopyByCode: {}, sectionAsPage: [], sectionAsPageByCode: {}, chapterAsPage: [], chapterAsPageByCode: {}, noneByCode: {}, printedShapes: {}, printedEx: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -441,6 +448,14 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         return r.key === key || r.key.startsWith(key + ".") || normK(r.key) === normK(key);
       });
       if (!cand.length) {
+        // عيب مطابقة مش عيب قياس: البطاقة بتقول مفتاح والملف فيه مفاتيح تانية.
+        // لازم يفشل بصوت عالي بدل ما يتحسب «صيغة بلا صف مطابق» ويسكت.
+        if (key && rs.some((r) => r.key)) {
+          const have = [...new Set(rs.map((r) => String(r.key)))].slice(0, 6).join("، ");
+          st.keyMismatch.push(`كود ${code} · مفتاح البطاقة «${key}» · مفاتيح الملف: ${have}`);
+          note("غير قابل للفحص", `مفتاح البطاقة «${key}» مش مطابق لأي مفتاح في صفوف الكود ${code}`);
+          continue;
+        }
         if (rs.some((r) => !r.col || r.col === "unclear")) {
           st.schemeUnverified++;
           note("غير قابل للفحص", `صيغة الصف غير موثّقة — البطاقة ${scheme} والصف مش موثّق`);
@@ -889,7 +904,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
 }
 // النتيجة لازم تفرّق المقيس من اللي ماتقاسش: صفوف بلا مدى مطبوع مش «عدّت»، هي NOT_MEASURED.
 {
-  let fails = st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length;
+  let fails = st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length || unknownScheme.length || st.keyMismatch.length;
   const measured = st.rangedRows || 0, skipped = st.noRangeRows || 0;
   const recon = [
     ["داخل مدى مقيس", st.ok],
@@ -1023,3 +1038,6 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   process.exit(fails ? 1 : 0);
 }
 console.log(`■ انتهى الفحص · ${new Date().toISOString()} · RESULT ${process.exitCode ? "FAIL" : "OK"}`);
+  // الفشل لازم يقول سببه: العدّاد اللي بيفشل بصمت أسوأ من اللي بيقول OK.
+  if (unreadableOff.length) console.log(`🔴 إزاحة مش مقروءة (${unreadableOff.length} صف): ${unreadableOff.slice(0, 6).join(" · ")}`);
+  if (st.keyMismatch.length) console.log(`🔴 مفتاح مش مطابق (${st.keyMismatch.length} بطاقة): ${st.keyMismatch.slice(0, 4).join(" | ")}`);
