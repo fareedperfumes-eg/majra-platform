@@ -37,7 +37,7 @@ const arDigits = (s) => String(s || "").replace(/[٠-٩]/g, (d) => String("٠١�
 
 const offAll = parseCsvFile(path.join(root, "docs/page-offsets.csv"));
 const offRows = offAll.filter((r) => {
-  const c = String(r[0] || "").trim();
+  const c = arDigits(String(r[0] || "").trim());
   return c && !c.startsWith("#") && c !== "code";
 });
 
@@ -60,13 +60,13 @@ function stateOf(cell) {
 // ---------- تجميع ----------
 const byCode = new Map();
 for (const r of offRows) {
-  const c = String(r[0] || "").trim();
+  const c = arDigits(String(r[0] || "").trim());
   if (!byCode.has(c)) byCode.set(c, []);
   byCode.get(c).push(r);
 }
 const manifest = new Map();
 for (const r of parseCsvFile(path.join(root, "docs/source-manifest.csv"))) {
-  const c = String(r[0] || "").trim();
+  const c = arDigits(String(r[0] || "").trim());
   if (!c || c === "code" || c === "الكود") continue;
   manifest.set(c, { file: String(r[1] || "").trim(), pages: String(r[2] || "").trim(), license: String(r[3] || "").trim(), sha: String(r[4] || "").trim() });
 }
@@ -185,7 +185,15 @@ if (nameMismatch.length) {
   fs.writeFileSync(path.join(root, "docs/filename-mismatches.csv"), "\ufeff" + lines.join("\n") + "\n");
 }
 
-const fail = noRow.length + badCell.length + twoPhrasings.length + unmeasured.length + noPrint.length + shaMismatch.length;
+// ---------- الفحص بين الملفين: كل كود في الإزاحات له صف مانيفست، والعكس ----------
+const offCodes = new Set(byCode.keys());
+const manCodes = new Set(manifest.keys());
+const rowNoManifest = [...offCodes].filter((c) => !manCodes.has(c)).sort((a, b) => Number(a) - Number(b));
+const manNoRow = [...manCodes].filter((c) => !offCodes.has(c)).sort((a, b) => Number(a) - Number(b));
+L.push(`٧أ. صف إزاحة بلا صف مانيفست: ${rowNoManifest.length}${rowNoManifest.length ? " — " + rowNoManifest.slice(0, 15).join(" · ") : ""}`);
+L.push(`٧ب. صف مانيفست بلا صف إزاحة (WARN — وثيقة مسجلة بلا قياس): ${manNoRow.length}${manNoRow.length ? " — " + manNoRow.slice(0, 15).join(" · ") : ""}`);
+
+const fail = rowNoManifest.length + noRow.length + badCell.length + twoPhrasings.length + unmeasured.length + noPrint.length + shaMismatch.length;
 console.log(L.join("\n"));
 console.log(fail ? `RESULT: FAIL (${fail})` : `RESULT: OK${nameMismatch.length ? ` — ${nameMismatch.length} WARN` : ""}`);
 process.exit(fail ? 1 : 0);
