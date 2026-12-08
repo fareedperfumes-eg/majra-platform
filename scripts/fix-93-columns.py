@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
-"""يصلّح صفوف الكود 93 (٣ صفوف) اللي `chapter` فيهم اسم ملف كروب و`offset` فيهم اسم باب.
+"""يصلّح صفوف الكود 93 سطر بسطر — كل سطر تاني بيتكتب زي ما هو بالبايت.
 
-التبديل الساذج بيحط اسم الملف في `offset` — وده غلط. الصح:
+السبب: الملف فيه ٩ صفوف بعدد أعمدة مختلف (٣ بـ١٥ و٦ بـ١٨)، فأي إعادة توليد CSV
+بتسطّحها. هنا السطر المستهدف بس هو اللي بيتعاد بناؤه، والباقي بيتنقل حرفيًا.
+
   chapter  <- اسم الباب (ف٣ / ف٨ / ملحق C)
-  offset   <- الإزاحة المشتقة من `evidence` (PDF − المطبوع)
-  note     <- اسم ملف الكروب محفوظ كما هو
+  offset   <- الإزاحة المشتقة من evidence (آخر رقم في صيغة ص-…)
+  note     <- اسم ملف الكروب محفوظ
 
-بلا --apply: يطبع الـdiff فقط. بـ--apply: يكتب. أي صف تاني = فشل.
+بلا --apply: يطبع الـdiff فقط.
 """
-import csv, re, sys, io
+import csv, io, re, sys
 
-CODE = '93'
-AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
-PAIR = re.compile(r'PDF\s*(\d+)\s*=\s*ص\s*(?:[A-Za-z]?[\d\u0660-\u0669]+-)?([\d\u0660-\u0669]+)')
 PATH = 'docs/page-offsets.csv'
+CODE = '93'
+TARGET_OFFSETS = {'ف٣', 'ف٨', 'ملحق C'}
+AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+PAIR = re.compile(r'PDF\s*(\d+)\s*=\s*ص\s*(?:[A-Za-z][\d\u0660-\u0669]*-|[\d\u0660-\u0669]+-)?([\d\u0660-\u0669]+)')
 
 
 def derive(evidence):
@@ -26,43 +29,43 @@ def derive(evidence):
 
 def main(apply=False):
     with open(PATH, encoding='utf-8-sig', newline='') as f:
-        rd = csv.DictReader(f)
-        fields = rd.fieldnames
-        rows = list(rd)
+        lines = f.read().split('\n')
+    header = next(csv.reader([lines[0]]))
+    ix = {name: i for i, name in enumerate(header)}
 
-    targets = [i for i, r in enumerate(rows)
-               if (r.get('code') or '').strip() == CODE and (r.get('offset') or '').strip() in ('ف٣', 'ف٨', 'ملحق C')]
-    if len(targets) != 3:
-        print('FAIL: expected 3 target rows, found %d' % len(targets))
+    out, changes = [], []
+    for ln, line in enumerate(lines):
+        if not line.strip():
+            out.append(line)
+            continue
+        row = next(csv.reader([line]))
+        if (row[ix['code']].strip() == CODE and row[ix['offset']].strip() in TARGET_OFFSETS):
+            val = derive(row[ix['evidence']])
+            old_chapter, old_offset = row[ix['chapter']], row[ix['offset']]
+            row[ix['chapter']] = old_offset
+            row[ix['offset']] = ('+%d' % val) if val is not None else ''
+            note = row[ix['note']]
+            row[ix['note']] = (note + ' | ' if note else '') + 'ملف الكروب: ' + old_chapter
+            buf = io.StringIO()
+            csv.writer(buf, lineterminator='').writerow(row)
+            out.append(buf.getvalue())
+            changes.append((ln + 1, old_chapter, old_offset, row[ix['chapter']], row[ix['offset']]))
+        else:
+            out.append(line)
+
+    if len(changes) != 3:
+        print('FAIL: expected 3 target rows, found %d' % len(changes))
         return 1
-
-    changes = []
-    for i in targets:
-        r = rows[i]
-        old_chapter, old_offset = r['chapter'], r['offset']
-        val = derive(r.get('evidence'))
-        r['chapter'] = old_offset
-        r['offset'] = ('+%d' % val) if val is not None else ''
-        if val is None:
-            r['note'] = ((r.get('note') or '') + ' | ' if r.get('note') else '') + 'غير مقيس — ' + old_offset
-        r['note'] = ((r.get('note') or '') + ' | ' if r.get('note') else '') + 'ملف الكروب: ' + old_chapter
-        changes.append((old_chapter, old_offset, r['chapter'], r['offset'], r.get('evidence', '')[:40]))
-
-    print('rows changed: %d (targets %s)' % (len(changes), [i + 1 for i in targets]))
+    print('lines changed: 3 ->', [c[0] for c in changes])
     for c in changes:
-        print('  chapter: %-46s -> %s' % (c[0][:46], c[2]))
-        print('  offset : %-46s -> %s   (evidence %s)' % (c[1][:46], c[3] or '<empty>', c[4]))
+        print('  chapter: %-44s -> %s' % (c[1][:44], c[3]))
+        print('  offset : %-44s -> %s' % (c[2][:44], c[4] or '<empty>'))
 
     if not apply:
-        print('\n--dry-run: الملف ما اتغيّرش. استخدم --apply للكتابة.')
+        print('\n--dry-run: الملف ما اتغيّرش.')
         return 0
-
-    buf = io.StringIO()
-    w = csv.DictWriter(buf, fieldnames=fields, lineterminator='\n')
-    w.writeheader()
-    w.writerows(rows)
     with open(PATH, 'w', encoding='utf-8', newline='') as f:
-        f.write(buf.getvalue())
+        f.write('\n'.join(out))
     print('written:', PATH)
     return 0
 

@@ -14,7 +14,7 @@ import csv, re, sys, collections
 
 AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 FORMULA = re.compile(r'^PDF\s*=\s*المطبوع\s*([+−-])\s*(\d+)$')
-PAIR = re.compile(r'PDF\s*(\d+)\s*=\s*ص\s*(?:[A-Za-z]?[\d\u0660-\u0669]+-)?([\d\u0660-\u0669]+)')
+PAIR = re.compile(r'PDF\s*(\d+)\s*=\s*ص\s*(?:[A-Za-z][\d\u0660-\u0669]*-|[\d\u0660-\u0669]+-)?([\d\u0660-\u0669]+)')
 ANCHOR = re.compile(r'PDF\s*(\d+)\s*=\s*«[^»]+»')
 SEG = re.compile(r'^[\d\u0660-\u0669]+\s*:\s*[\d\u0660-\u0669]+(\s*[,،]\s*[\d\u0660-\u0669]+\s*:\s*[\d\u0660-\u0669]+)+$')
 RANGE = re.compile(r'^[\d\u0660-\u0669]+\s*:\s*[\d\u0660-\u0669]+$')
