@@ -566,7 +566,8 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   const hdr = parseCsvLine(lines[0]).map((c) => c.replace(/^"|"$/g, "").trim());
   const pick = (n, fb) => { const k = hdr.indexOf(n); return k >= 0 ? k : fb; };
   const IC = pick("code", 0), IS = pick("scheme", 17), IH = pick("chapter", 2), IO = pick("offset", 3),
-        IF = pick("file", 11), IP = pick("part_kind", 15), IA = pick("page_from", -1), IB = pick("page_to", -1);
+        IF = pick("file", 11), IP = pick("part_kind", 15), IA = pick("page_from", -1), IB = pick("page_to", -1),
+        IROLE = pick("role", -1);
   if (IA < 0 || IB < 0) {
     console.log("🔴 الحاكم مافيهوش عمودي page_from/page_to — فحص تداخل المدى مش مقيس.");
     st.dupClash = 1;
@@ -578,12 +579,14 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
       return m ? { pre: m[1].replace(/\s+/g, ""), n: +m[2] } : null;
     };
     const groups = new Map();
-    let ranged = 0, noRange = 0, badPrefix = 0;
+    let ranged = 0, noRange = 0, badPrefix = 0, docRows = 0;
     for (const l of lines.slice(1)) {
       if (l.startsWith("#")) continue;
       const c = parseCsvLine(l);
       const code = (c[IC] || "").trim();
       if (!code) continue;
+      // صف فصل بلا مدى توثيق مش صف قياس — مش بيتحسب في NOT_MEASURED.
+      if (IROLE >= 0 && (c[IROLE] || "").trim() === "documentation") { docRows++; continue; }
       const a = (c[IA] || "").trim(), b = (c[IB] || "").trim();
       const pa = parseEdge(a), pb = parseEdge(b);
       if (!pa || !pb) { noRange++; continue; }
@@ -604,7 +607,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
       }
     }
     st.rangedRows = ranged; st.noRangeRows = noRange; st.badPrefixRows = badPrefix;
-    console.log(`مدى مطبوع في الحاكم: ${ranged} صف · بلا مدى مطبوع (متخطّى في الفحص): ${noRange} صف · حد بادئته مش مطابقة لآخره: ${badPrefix}`);
+    console.log(`مدى مطبوع في الحاكم: ${ranged} صف · بلا مدى مطبوع (متخطّى في الفحص): ${noRange} صف · صفوف توثيق مستثناة: ${docRows} · حد بادئته مش مطابقة لآخره: ${badPrefix}`);
     if (same.length) console.log(`⚠️ نفس الإزاحة على مدى متداخل: ${same.length} زوج (مش خطأ) — ${same.slice(0, 3).join(" · ")}`);
     if (clash.length) console.log(`🔴 مدى متداخل بإزاحتين مختلفتين: ${clash.length} — ${clash.slice(0, 5).join(" · ")}`);
     else console.log("المدى المطبوع: مفيش مدى متداخل بإزاحتين مختلفتين.");
