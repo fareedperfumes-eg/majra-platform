@@ -19,6 +19,8 @@ const restricted = [];
 const cropMissing = [];
 const unparsedPage = [];
 const ok = (cond, msg) => { if (!cond) fails.push(msg); };
+// صفوف محجوبة على مصادر مش عندنا: مش عيب ومابتفشلش، بس بتتعدّ عشان الرقم ما يختفيش.
+const blocked = [];
 const warns = [];
 // حالة تالتة: «مش في المتناول». ملف المكتبة مش في الشجرة هنا — ده مش عيب في المحتوى،
 // وده مش تحذير. بس بتتفضل معدودة: التحذير اللي بيتشال بيرجع ساكت لو الملف رجع.
@@ -445,7 +447,15 @@ for (const s of seasons) {
         return m ? String(Number(m[1])) : null;
       })();
       const namedLocator = /(?:ص|Appendix|App\.|ملحق|الملحق)\s*[A-Za-z]\s*[-–]\s*\d+/.test(src) && !!locCode && OFFSETS.verified.has(locCode);
-      ok(namedLocator || /ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src), `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);
+      // تلات حالات، مش حالة واحدة:
+      // وثيقة عندنا وبلا صفحة → عيب حقيقي (يفشل).
+      // وثيقة مش عندنا وبلا صفحة → محجوب، مش عيب (عدّاد لوحده، مابيمنعش السلسلة).
+      // وثيقة مش عندنا وفيه صفحة → أخطر من الأول: رقم على وثيقة مش موجودة.
+      const hasPageNum = /ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src);
+      const onUnheld = (ep.material ?? []).some((m) => m.source_unheld === true && String(m.n) === String(locCode));
+      if (onUnheld && hasPageNum) fails.push(`${tag}: صف ${x.v} فيه رقم صفحة على مصدر مش عندنا (${locCode}) — رقم على وثيقة مش موجودة أسوأ من مفيش رقم`);
+      else if (onUnheld) blocked.push(`${tag}: صف ${x.v} محجوب على مصدر مش عندنا (${locCode})`);
+      else ok(namedLocator || hasPageNum, `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);
       ok(!TOPIC.test(src), `${tag}: صارم — صف ${x.v} بيسند لكود موضوع على المنصة (المنصة مش مصدر لذاتها)`);
       const mSRC = src.match(/SRC-([^\s،,؛;)|]*)/);
       let code = null;
@@ -551,6 +561,7 @@ if (shortClosers.length) {
   for (const c of shortClosers) console.log(" -", c);
 }
 if (fails.length) {
+  console.log(`\nℹ محجوب على مصدر مش عندنا: ${blocked.length} صف — مش عيب، بيتقفل لما المصدر ييجي`);
   console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
   for (const f of fails) console.log(" -", f);
   process.exit(1);
