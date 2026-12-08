@@ -31,8 +31,12 @@ def read_csv(path):
 
 
 man = read_csv(os.path.join(root, "docs/source-manifest.csv"))
-lic = {r[0].strip(): r[3].strip() for r in man[1:] if r and r[0].strip()}
-title = {r[0].strip(): r[1].strip() for r in man[1:] if r and r[0].strip()}
+# بالاسم مش بالرقم: المانيفست زاد فيه title وlicense_evidence.
+_hdr = [c.strip() for c in man[0]]
+_at = lambda n: _hdr.index(n)
+_i_code, _i_title, _i_lic = _at("code"), _at("title"), _at("license")
+lic = {r[_i_code].strip(): r[_i_lic].strip() for r in man[1:] if r and r[_i_code].strip()}
+title = {r[_i_code].strip(): r[_i_title].strip() for r in man[1:] if r and r[_i_code].strip()}
 
 cards = json.load(open(os.path.join(root, "content/encyclopedia", vol, ch, "cards.json"), encoding="utf-8"))
 codes = sorted({m.group(1) for c in cards["cards"] for m in re.finditer(r"كود\s+(\d+)", c["source_ref"])})

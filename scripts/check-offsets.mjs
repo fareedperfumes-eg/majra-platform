@@ -65,10 +65,17 @@ for (const r of offRows) {
   byCode.get(c).push(r);
 }
 const manifest = new Map();
-for (const r of parseCsvFile(path.join(root, "docs/source-manifest.csv"))) {
-  const c = arDigits(String(r[0] || "").trim());
-  if (!c || c === "code" || c === "الكود") continue;
-  manifest.set(c, { file: String(r[1] || "").trim(), pages: String(r[2] || "").trim(), license: String(r[3] || "").trim(), sha: String(r[4] || "").trim() });
+{
+  // بالاسم مش بالرقم — المانيفست زاد فيه title وlicense_evidence فكل الأعمدة اللي بعده اتزحزحت.
+  const mrows = parseCsvFile(path.join(root, "docs/source-manifest.csv"));
+  const hdr = (mrows[0] || []).map((x) => String(x).trim());
+  const at = (n) => { const i = hdr.indexOf(n); if (i < 0) { console.log(`🔴 المانيفست مافيهوش عمود «${n}» — الأعمدة: ${hdr.join(",")}`); process.exitCode = 1; } return i; };
+  const I_CODE = at("code"), I_FILE = at("file"), I_PAGES = at("pages"), I_LIC = at("license"), I_SHA = at("sha256");
+  for (const r of mrows.slice(1)) {
+    const c = arDigits(String(r[I_CODE] || "").trim());
+    if (!c) continue;
+    manifest.set(c, { file: String(r[I_FILE] || "").trim(), pages: String(r[I_PAGES] || "").trim(), license: String(r[I_LIC] || "").trim(), sha: String(r[I_SHA] || "").trim() });
+  }
 }
 
 const codeState = new Map();

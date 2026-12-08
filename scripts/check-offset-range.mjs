@@ -56,7 +56,7 @@ function classifyOffset(raw) {
 }
 // قاموس scheme المعلن. أي قيمة برّه القاموس = فشل، مش تصنيف صامت.
 // single_page اسم قديم لنفس معنى book_page (المكتبة بتكتب book_page، ومدى الصفحات بيكتب single_page).
-const SCHEME_DICT = new Set(["book_page", "chapter_page", "section_page", "appendix_page", "composite", "multi_file_station_sheets", "pdf_range_only"]);
+const SCHEME_DICT = new Set(["book_page", "chapter_page", "appendix_page", "composite", "multi_file_station_sheets", "pdf_range_only"]);
 const SCHEME_ALIAS = { single_page: "book_page" };
 const unknownScheme = [];
 const rows = new Map();
@@ -401,7 +401,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const rom = /(?:^|[^\u0621-\u064A])ص\s*([ivxlcdm]{1,7})(?![a-z])/i.exec(refN);
       const rng = /(?:^|[^\u0621-\u064A])ص\s*(\d+)\s*-\s*(\d+)/.exec(refN), one = /(?:^|[^\u0621-\u064A])ص\s*(\d+)/.exec(refN);
       // الشكل من العمود (scheme أو key) مش من نص اسم الباب — «الباب 6» مش book_page.
-      const hasSectionRows = rsAll.some((r) => fam(r.scheme) === "keyed" || (r.key && r.key.trim())) || secCodes.has(code);
+      // نظام الترقيم بيتقرر من الصفوف نفسها (مفتاح أو بادئة مطبوعة زي «6-» أو «A-»)،
+// مش من اسم الـscheme — الاسم بيتغير، والنظام في البيانات.
+const hasSectionRows = rsAll.some((r) => fam(r.scheme) === "keyed" || (r.key && r.key.trim()) || (r.pfPre || "") !== "") || secCodes.has(code);
       if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(refN); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
       else if (compTok) { scheme = "section_page"; key = compTok[1]; page = pEnd = +compTok[2]; }
       else if (partTok) { scheme = "section_page"; key = partTok[1]; page = pEnd = +partTok[2]; }

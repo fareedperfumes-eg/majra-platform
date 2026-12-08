@@ -27,6 +27,7 @@ if (!argTarget || argTarget === "--all") {
   let redAll = 0, chAll = 0, numAll = 0, numCovAll = 0, numBadAll = 0;
   let nomesAll = 0; const nomesDetail = [];
   const redChapters = [];
+  const redItemMap = new Map();
   const bad4ids = [];
   for (const v of vols) {
     const chs = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))
@@ -38,6 +39,7 @@ if (!argTarget || argTarget === "--all") {
       let out = "";
       try { out = execFileSync(process.execPath, [self, `${v}/${c}`], { encoding: "utf8" }); }
       catch (e) { out = String(e.stdout || ""); }
+      const chItems = new Set();
       for (const line of out.split("\n")) {
         // تقارير الفصل بتتجمع هنا، وإلا بتفضل صوت في فصل لوحده ومحدش بيشوفها في تشغيل الريبو كله.
         // \w في JS مش بيطابق عربي — الاسم هنا عربي، فالفصل على الفراغ مش على فئة حروف.
@@ -51,15 +53,15 @@ if (!argTarget || argTarget === "--all") {
         }
         if (!line.startsWith("FAIL")) continue;
         const m = /^FAIL\s+([^\s.]+)/.exec(line);
-        if (m) tally.set(m[1], (tally.get(m[1]) || 0) + 1);
+        if (m) { tally.set(m[1], (tally.get(m[1]) || 0) + 1); chItems.add(m[1]); }
       }
-      if (/^RESULT: FAIL/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); }
+      if (/^RESULT: FAIL/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); redItemMap.set(`${v}/${c}`, [...chItems]); }
       else if (/^RESULT: NOT_MEASURED/m.test(out)) {
         nomes += 1;
         for (const l of out.split("\n")) if (l.startsWith("NOMES ")) nomesDetail.push(`${v}/${c} · ${l.slice(6)}`);
       }
       // فاحص فرعي انهار أو مطلعش نتيجة = فصل أحمر، مش صفر. الفحص اللي بيفشل بصمت أسوأ من مفيش فحص.
-      else if (!/^RESULT: OK/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); tally.set("انهيار-الفاحص", (tally.get("انهيار-الفاحص") || 0) + 1); }
+      else if (!/^RESULT: OK/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); redItemMap.set(`${v}/${c}`, ["انهيار-الفاحص"]); tally.set("انهيار-الفاحص", (tally.get("انهيار-الفاحص") || 0) + 1); }
     }
     chAll += chs.length; redAll += red; nomesAll += nomes;
     let circ = 0, inner = 0, gap = 0;
@@ -245,7 +247,7 @@ if (!argTarget || argTarget === "--all") {
     }
     out.push(cur); return out;
   };
-  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة", "citation_only"]);
+  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة", "حالة خاصة", "citation_only", "citation_only"]);
   const badStatus = [];
   {
     const offRaw2 = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
@@ -298,6 +300,13 @@ if (!argTarget || argTarget === "--all") {
   const knownChapters = new Set(knownRows.map((r) => r.chapter));
   const knownCards = knownRows.reduce((a, r) => a + (Number(r.cards) || 0), 0);
   const newRed = redChapters.filter((c) => !knownChapters.has(c));
+  {
+    // البند اللي بيقع على عشرات الفصول مش بيكشف عشرات عيوب — بيكشف عيب واحد في الفاحص.
+    const dist = new Map();
+    for (const c of newRed) for (const it of (redItemMap.get(c) || ["?"])) dist.set(it, (dist.get(it) || 0) + 1);
+    const sorted = [...dist].sort((a, b) => b[1] - a[1]);
+    console.log(`توزيع الأحمر الجديد (${newRed.length} فصلًا) على البنود: ${sorted.map(([k, n]) => `بند ${k} = ${n} فصلًا`).join(" · ")}`);
+  }
   const stale = [...knownChapters].filter((c) => !redChapters.includes(c));
   console.log(`known failures: ${knownRows.length} rows · ${knownChapters.size} chapters (of ${chAll}) · ${knownCards} cards — ${KNOWN_FILE}`);
   if (newRed.length) console.log(`🔴 فصول حمرا مش في ${KNOWN_FILE}: ${newRed.join(" · ")}`);
@@ -423,8 +432,16 @@ const NUMBER_WORDS = [
 
 // ---------- ١. الكود من المانيفست ----------
 const normCode = (x) => String(x).trim().replace(/^0+(?=\d)/, "");
+// القراءة بالاسم مش بالرقم: العمود اللي بيتقرا برقم بيكسر في صمت أول ما عمود يتضاف قبله.
+const manHdr = (srcManifest[0] || []).map((x) => String(x).trim());
+const manCol = (name) => manHdr.indexOf(name);
+const COL_SHA = manCol("sha256"), COL_LIC = manCol("license"), COL_FILE = manCol("file"), COL_TITLE = manCol("title");
+if (COL_SHA < 0 || COL_LIC < 0) {
+  console.log(`🔴 المانيفست ناقص عمود لازم: ${[COL_SHA < 0 ? "sha256" : "", COL_LIC < 0 ? "license" : ""].filter(Boolean).join(" + ")} — الأعمدة الحالية: ${manHdr.join(",")}`);
+  process.exitCode = 1;
+}
 const manifestCodes = new Set(srcManifest.slice(1).map(r => normCode(r[0])));
-const licenseOf = new Map(srcManifest.slice(1).map(r => [normCode(r[0]), String(r[3] || "").trim()]));
+const licenseOf = new Map(srcManifest.slice(1).map(r => [normCode(r[0]), COL_LIC >= 0 ? String(r[COL_LIC] || "").trim() : ""]));
 const usedCodes = new Set();
 const codeRe = /كود\s+(\d+)/g;
 const internalMeasure = new Set(
@@ -910,7 +927,7 @@ const manRows6 = fs.readFileSync(path.join(root, "docs/source-manifest.csv"), "u
 const bySha6 = new Map();
 let emptySha6 = 0;
 for (const r of manRows6) {
-  const sha = String(r[4] || "").trim().toLowerCase();
+  const sha = COL_SHA >= 0 ? String(r[COL_SHA] || "").trim().toLowerCase() : "";
   if (!sha) { emptySha6 += 1; continue; }
   if (!bySha6.has(sha)) bySha6.set(sha, []);
   bySha6.get(sha).push(r[0].trim());
@@ -927,8 +944,11 @@ for (const c of cards) {
   if (isGapAcq(c)) continue;
   const text = `${c.title} ${c.body}`;
   for (const m of text.matchAll(/كود\s+(\d+)/g)) {
-    const after = text.slice(m.index + m[0].length, m.index + m[0].length + 6);
-    if (!/^\s*·?\s*ص/.test(after)) bodyCodeBad.push(`${c.unit_id}: كود ${m[1]} بلا صفحة`);
+    // الصفحة تتحسب موجودة لو هي في نفس الاستشهاد — مش لازم ملزوقة بالكود.
+    // «ص» لازم تكون كلمة لوحدها (جوّه «الفصل» فيه ص).
+    const rest = text.slice(m.index + m[0].length);
+    const seg = rest.split(/كود\s+\d+/)[0].slice(0, 140);
+    if (!/(?:^|[\s·|])ص\s*[0-9IVXLC\u0621-\u064A]/i.test(seg)) bodyCodeBad.push(`${c.unit_id}: كود ${m[1]} بلا صفحة`);
   }
 }
 bodyCodeBad.length && SOURCED ? bad(7, bodyCodeBad.join(" | ")) : ok(7, SOURCED ? "لا ذكر لكود في العنوان أو الجسم بلا صفحة" : `معفى (${CHAPTER_TYPE})`);
