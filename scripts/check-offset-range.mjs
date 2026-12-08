@@ -70,7 +70,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { explain: [], noRangeEx: [], matchedCertain: 0, matchedGuessed: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
+const st = { explain: [], noRangeEx: [], matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -132,7 +132,11 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
         st.ok++;
         const h0 = hits[0];
         if (h0 && chapterHasEvidence(h0.ch)) st.matchedCertain++;
-        else st.matchedGuessed++;
+        else {
+          st.matchedGuessed++;
+          if (rs.length === 1) st.guessedSingleRow++;
+          else st.guessedMultiRow++;
+        }
         note("داخل مدى واحد", `صف ${h0 ? h0.ch : "?"} إزاحة ${h0 ? h0.off : "?"}${h0 && !chapterHasEvidence(h0.ch) ? " (تصنيف مخمّن من اسم الباب)" : ""}`);
       }
       else if (n === 0) st.none.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`);
@@ -146,7 +150,7 @@ console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric}
 console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange}`);
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
-console.log(`تعرّض التصنيف: مطابقة على اسم باب فيه دليل ترقيم ${st.matchedCertain} · على اسم باب بلا دليل (مخمّن) ${st.matchedGuessed}`);
+console.log(`تعرّض التصنيف: بدليل ترقيم ${st.matchedCertain} · مخمّن ${st.matchedGuessed} (منهم على كود بصف واحد ${st.guessedSingleRow} — التخمين مش مؤثر · على كود بأكتر من صف ${st.guessedMultiRow} — التخمين هو اللي اختار الصف)`);
 console.log(`scheme: العمود يطابق اسم الباب في ${schemeStat.agree} صف · يختلف في ${schemeStat.disagree} · واسم الباب هو اللي بيصنّف (العمود للتوثيق)`);
 console.log(`offset_parse: ok ${offsetParse.ok} · bare_zero ${offsetParse.bare_zero} · formula ${offsetParse.formula} · refusal ${offsetParse.refusal} · empty ${offsetParse.empty} · piecewise ${offsetParse.piecewise} · other ${offsetParse.other} — المجموع ${opTotal}`);
 console.log(`متخطاة قبل الفحص: ${skippedBefore} من ${st.seen} بطاقة (${Math.round((skippedBefore / (st.seen || 1)) * 100)}٪) — بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة مش رقم ${st.skipLetterPage}`);
