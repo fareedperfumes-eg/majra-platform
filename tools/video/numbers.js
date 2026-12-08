@@ -45,12 +45,24 @@ function wordsToNumbers(text){
       if((bare==='نص'||bare==='ربع') && j+1<W.length && MIDDLE.has(W[j+1].replace(/^و/,''))){ break; }
       const v=val(W[j]);
       if(v==null) break;
-      cur+=v; parts++; j++;
+      if(parts>0){
+        // «و» بتجمع في رقم واحد بس لو المقادير نازلة (مية وتمانين = 180)
+        // أو مركّب (خمسة وعشرين = 25). غير كده دي قايمة أرقام: خمسين وأربعين = [50,40]
+        const tier=x=>x>=1000?4:x>=100?3:x>=10?2:1;
+        const tv=tier(v), tp=(cur===0&&total>0)?tier(total):tier(cur);
+        if(v<1){ cur+=v; }                                  // كسر بيلزق: اتنين وربع = 2.25
+        else if(tp===1 && tv===2 && cur<=9){ cur=v+cur; }   // مركّب: خمسة وعشرين = 25
+        else if(tv<tp){ cur+=v; }                           // نازل: مية وتمانين = 180
+        else break;                                         // قايمة: خمسين وأربعين
+        parts++; j++;
+      } else { cur+=v; parts++; j++; }
       // كسر عشري منطوق: «واحد فاصلة ستة وخمسين» = 1.56
       if(j<W.length && W[j]==='فاصلة'){
         j++; let frac='';
         if(j<W.length && val(W[j])!=null){ let fv=val(W[j]); j++;
           while(j<W.length && /^و/.test(W[j]) && val(W[j])!=null){ fv+=val(W[j]); j++; }
+          // «ستة عشر» = 16 في الكسر العشري كمان
+          if(j<W.length && W[j]==='عشر' && fv>=3 && fv<=9){ fv+=10; j++; }
           frac=String(fv);
           while(j<W.length && DIG[W[j].replace(/^و/,'')]!=null){ frac+=DIG[W[j].replace(/^و/,'')]; j++; } }
         if(frac) cur=parseFloat((Math.trunc(cur)+'.'+frac));
@@ -93,6 +105,7 @@ function voNumbers(vo){
     const y=phraseVal(b); if(y==null) return m;
     const v=+(1+y/100).toFixed(3); pushM(v); mapped.push(v); return ' ';});
   // الكسر بيلزق في الوحدة اللي قبله: «متر ونص» = 1.5 · «متر وربع» = 1.25
+  T=T.replace(/ربع\s+واحد/g,()=>{mapped.push(0.25);return ' ';});
   T=T.replace(/متر\s+ونص/g,()=>{pushM(1.5);mapped.push(1.5);return ' ';});
   T=T.replace(/متر\s+وربع/g,()=>{pushM(1.25);mapped.push(1.25);return ' ';});
   T=T.replace(/متر\s+كامل/g,()=>{pushM(1);mapped.push(1);return ' ';});
@@ -110,7 +123,42 @@ function voNumbers(vo){
   return {spoken, metres};
 }
 
-// رقم مقرّب على الشاشة لرقم بوحدة تانية = نفس الحاجة (96 سم = 0.96 متر)
-const near=(n,arr)=>arr.some(x=>SCALES.some(k=>Math.abs(n-x*k)<=TOL*Math.max(Math.abs(x*k),1e-9)));
+const UNITMAP=[
+  [/mg\s*\/\s*l|مليجرام لكل لتر|مليجرام\/لتر/i,'mg/l'],
+  [/m\s*\u00B3\s*\/\s*day|متر مكعب في اليوم/i,'m3/day'],
+  [/m\s*\u00B3|متر مكعب/i,'m3'],
+  [/m\s*\u00B2|متر مربع/i,'m2'],
+  [/km\s*\u00B2|كيلومتر مربع/i,'km2'],
+  [/mm\s*\/\s*year|ملليمتر في السنة|مم في السنة/i,'mm/year'],
+  [/mm\s*\/\s*day|ملليمتر في اليوم|مم في اليوم/i,'mm/day'],
+  [/\bmm\b|ملليمتر|\bمم\b/i,'mm'],
+  [/\bkm\b|كيلومتر/i,'km'],
+  [/\bcm\b|سنتيمتر/i,'cm'],
+  [/\/\s*year|في السنة/i,'/year'],
+  [/\/\s*day|في اليوم/i,'/day'],
+  [/\bm\b|\bمتر\b/i,'m']
+];
+const unitsIn=t=>{const out=new Set();UNITMAP.forEach(([rx,c])=>{if(rx.test(t))out.add(c);});return out;};
+// المقاييس المسموحة: 100 و1000 بس لما وحدة الصوت ووحدة الشاشة مختلفين فعلًا
+// \b مش بيفصل بين حروف عربية، فبنشيل الوحدات الأطول الأول
+function unitKinds(t){
+  const s0=String(t);
+  const cm=/سنتيمتر|\bcm\b/i.test(s0);
+  const mm=/ملليمتر|مليمتر|\bmm\b|(^|\s)مم(\s|$)/i.test(s0);
+  const rest=s0.replace(/سنتيمتر|ملليمتر|مليمتر/g,' ');
+  const m=/متر|\bm\b/i.test(rest);
+  return {cm:cm,mm:mm,m:m};
+}
+function scalesFor(voText,scrText){
+  const A=unitKinds(voText), B=unitKinds(scrText);
+  const out=[1,1e6,1e9];
+  if((A.cm&&B.m)||(A.m&&B.cm)) out.push(100,0.01);
+  if((A.mm&&B.m)||(A.m&&B.mm)) out.push(1000,0.001);
+  if((A.cm&&B.mm)||(A.mm&&B.cm)) out.push(10,0.1);
+  return out;
+}
 
-module.exports={toLatin,digitsIn,norm,near,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers};
+// رقم مقرّب على الشاشة لرقم بوحدة تانية = نفس الحاجة (96 سم = 0.96 متر)
+const near=(n,arr,scales)=>arr.some(x=>(scales||[1,1e6,1e9]).some(k=>Math.abs(n-x*k)<=TOL*Math.max(Math.abs(x*k),1e-9)));
+
+module.exports={toLatin,digitsIn,norm,near,unitsIn,scalesFor,UNITMAP,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers};
