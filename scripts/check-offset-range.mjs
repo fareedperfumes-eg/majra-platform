@@ -7,7 +7,16 @@ import path from "node:path";
 const ROOT = process.cwd();
 // --explain <كود>... يطبع كل بطاقة على الأكواد دي: نتيجتها وسببها بالنص.
 const EXPLAIN = process.argv.slice(2).filter((a) => /^\d+$/.test(a));
-console.log(`▶ بدء الفحص · ${new Date().toISOString()} · docs/page-offsets.csv`);
+// العدّ الكلي بيتطبع في أول سطر: البطاقة اللي مش داخلة من الأصل مش هتظهر في أي خانة بعده.
+const CARDS_TOTAL = (() => {
+  let n = 0;
+  for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
+    for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
+      try { n += (JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8")).cards || []).length; } catch (e) { console.log(`⚠ ملف بطاقات مش مقروء: ${v}/${ch} — ${e.message}`); }
+    }
+  return n;
+})();
+console.log(`▶ بدء الفحص · ${new Date().toISOString()} · docs/page-offsets.csv · بطاقات المجلد: ${CARDS_TOTAL}`);
 const AR = (s) => s.replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660));
 function rangeOf(ch) {
   // خلية الباب ممكن تحمل أكتر من مدى («٣ أجزاء: PDF ١٦٦–١٧٢ · PDF ١٧٣–١٨٢ · PDF ١٨٣–٢٠٤»)
@@ -476,6 +485,9 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
   }
 console.log("السؤال: كل صفحة مطبوعة قابلة للوصول من صف إزاحة واحد بالظبط بعد معرفة صيغة ترقيمها؟");
 console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · بره المدى المقيس: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
+
+// إعادة بناء العدّ من غير تجميل: كل بطاقة في المجلد بتتعدّ، وكل واحدة بتسقط بتتسمّى بسببها.
+console.log(`البطاقات في المجلد: ${st.seen} · بكود: ${st.seen - st.skipNoCode} · بلا كود: ${st.skipNoCode} · بكود وصفحة: ${st.cards} · بكود بلا رقم صفحة: ${st.skipCodeNoPage} · صفحة فيها حروف: ${st.skipLetterPage} · قسم من خريطة القياس: ${st.bySection || 0} · مصدر بلا نص (missing_document): ${st.missingDoc || 0}`);
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
 console.log(`مدى مطبوع: جوّه مدى مقيس ${st.byPrinted} · بره مدى مقيس وجوّه الوثيقة ${st.none.length} · بره الوثيقة ${st.outsideDoc.length}`);
 {
@@ -922,7 +934,11 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   }
   if (st.none.length) fs.writeFileSync(path.join(ROOT, "docs/outside-range.csv"), "\uFEFF" + "card_ref\n" + st.none.join("\n") + "\n");
   if (st.noPageList) fs.writeFileSync(path.join(ROOT, "docs/cards-code-no-page.csv"), "\uFEFF" + "card_id,code,source_ref\n" + st.noPageList.join("\n") + "\n");
-  console.log(`كل البطاقات ${st.seen} = ${st.cards} مقاسة + ${st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage} متخطاة قبل الفحص (بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة ${st.skipLetterPage})`);
+  const resid = st.seen - (st.cards + skippedBefore + (st.bySection || 0) + (st.missingDoc || 0));
+  // الباقي بيتسمّى: البطاقة اللي بتقع من العدّ لازم تظهر بسببها، مش في خانة «غير مصنّف».
+  const residLabel = resid === (st.paramVerified || 0) ? `متحقق بالبارامتر بلا صفحة ${st.paramVerified}` : `غير مصنّف ${resid}`;
+  const sumKnown = st.cards + skippedBefore + (st.bySection || 0) + (st.missingDoc || 0);
+  console.log(`كل البطاقات ${st.seen} = ${st.cards} مقاسة + ${skippedBefore} متخطاة قبل الفحص (بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة ${st.skipLetterPage}) + قسم من خريطة القياس ${st.bySection || 0} + missing_document ${st.missingDoc || 0} + ${residLabel}`);
   // مفتاح الفصل ميتكررش في نفس الكود: صفين لنفس الفصل = بطاقة بتطابق الاتنين.
   {
     const gv = fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
