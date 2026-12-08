@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T22:59:04.592Z",
+ "generated_at": "2026-12-08T23:05:54.654Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 52,
+  "units_with_video": 54,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -382,7 +382,7 @@
     {
      "code": "18-07",
      "title": "التآكل والترسيب",
-     "state": "text",
+     "state": "video",
      "ep": 7
     },
     {
@@ -469,6 +469,12 @@
      "id": "co-s1-e6",
      "n": 6,
      "title": "نقل الرواسب الساحلية: الرمل بيمشي في اتجاه، والحساب بيقيسه",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e7",
+     "n": 7,
+     "title": "الرواسب المتماسكة: الساحل اللي بيتآكل من جوه، مش من فوق",
      "units": 1
     }
    ]
@@ -930,7 +936,7 @@
     {
      "code": "20-07",
      "title": "المعالجة والعزل والفواصل",
-     "state": "text",
+     "state": "video",
      "ep": 7
     },
     {
@@ -1077,6 +1083,12 @@
      "id": "ex-s1-e6",
      "n": 6,
      "title": "الشدات والحدادة والخرسانة: تلات مسؤوليات في وثيقة واحدة",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e7",
+     "n": 7,
+     "title": "المعالجة والعزل والفواصل: المسافة اللي تقطع بيها، والمدة اللي تحافظ بيها",
      "units": 1
     }
    ]
