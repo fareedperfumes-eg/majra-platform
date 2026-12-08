@@ -22,6 +22,7 @@ if (!argTarget || argTarget === "--all") {
   const tally = new Map();
   const table = [];
   let redAll = 0, chAll = 0, numAll = 0, numCovAll = 0, numBadAll = 0;
+  const bad4ids = [];
   for (const v of vols) {
     const chs = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))
       // مجلدات الفصول تشمل الملحق (apx*) — والحاجة الوحيدة المستثناة هي مجلد الأشكال، وبتطلع في التقرير بالاسم.
@@ -34,7 +35,11 @@ if (!argTarget || argTarget === "--all") {
       catch (e) { out = String(e.stdout || ""); }
       for (const line of out.split("\n")) {
         const m4 = /^(?:WARN|FAIL|OK)\s+4هـ\. تقرير: (\d+) بطاقة فيها رقم في المتن · مغطاة (\d+) · بلا مصدر ولا سطر مصدر مطلوب (\d+)/.exec(line);
-        if (m4) { numAll += Number(m4[1]); numCovAll += Number(m4[2]); numBadAll += Number(m4[3]); }
+        if (m4) {
+          numAll += Number(m4[1]); numCovAll += Number(m4[2]); numBadAll += Number(m4[3]);
+          const tail = line.split(" — ")[1];
+          if (tail) for (const u of tail.split(" · ")) bad4ids.push(`${v}/${c}:${u.trim()}`);
+        }
         if (!line.startsWith("FAIL")) continue;
         const m = /^FAIL\s+([^\s.]+)/.exec(line);
         if (m) tally.set(m[1], (tally.get(m[1]) || 0) + 1);
@@ -134,6 +139,7 @@ if (!argTarget || argTarget === "--all") {
   console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)} · ${table.reduce((a, r) => a + r.inner, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
   console.log(`تقرير 4هـ · بطاقات فيها رقم في المتن: ${numAll} · مغطاة: ${numCovAll} · بلا مصدر ولا سطر مصدر مطلوب: ${numBadAll}`);
+  if (bad4ids.length) console.log(`بطاقات 4هـ: ${bad4ids.join(" · ")}`);
   console.log(`البند · عدد الفصول: ${bands}`);
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
   let oCommit = "غير معروف";
