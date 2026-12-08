@@ -5,8 +5,10 @@
 | الكود | الوثيقة | الفصل | الإزاحة | الدليل | الحالة | المصدر |
 |---|---|---|---|---|---|---|
 | 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الثاني · ترقيم 2-x | PDF = المطبوع + 25 | PDF 43 = ٢-١٨ · PDF 92 = ٢-٦٧ — قراءة الفوتر بالعين | متحقق | library |
-| 30 | 30 (مكرر من s04).pdf |  | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | غير متحقق | library |
-| 32 | 32 تحلية المياه (عرض تقديمي) (نسخة PDF).pdf |  |  |  | غير متحقق | library |
+| 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الثالث · ترقيم 3-x | PDF = المطبوع + 93 | PDF 94 = ٣-١ · PDF 171 = ٣-٧٨ — قراءة الفوتر بالعين | متحقق | library |
+| 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الرابع · ترقيم 4-x | PDF = المطبوع + 171 | PDF 172 = ٤-١ · PDF 182 = ٤-١١ — قراءة الفوتر بالعين | متحقق | library |
+| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 1 | PDF = ص + 2 | PDF 5 = ص3/1 · PDF 20 = ص18/1 | متحقق | library |
+| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 2 | PDF = ص + 40 | PDF 60 = ص20/2 · PDF 75 = ص35/2 | متحقق | library |
 | 40 | 40 EPANET 2.2 User Manual.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | غير متحقق | library |
 | 43 | Part-VI_Ch-08_Monitoring_Maintenance_and_Repair_of_Coastal_Projects.pdf |  | PDF 1 = 1-1 · PDF 4 = 1-4 | PDF 1 = 1-1 · PDF 4 = 1-4 | متحقق | library |
 | 48 | 48 HEC-HMS User's Manual 4.12 | صفر | PDF 160 = ص160 · PDF 534 = ص534 · PDF 908 = ص908 | PDF 160 = ص160 · PDF 534 = ص534 · PDF 908 = ص908 | متحقق | both |
@@ -143,16 +145,26 @@
 | 214 | 214 NISTIR 7796 | PDF = المطبوع + 2 | PDF 3 = ص1 · PDF 4 = ص2 | `nistir7796.pdf` · 489,960 · 10 · `/downloads/bm-s1-crops/214-n7796-p1.png` · `214-n7796-p2.png` | متحقق | writer |
 | 215 | 215 NISTIR 7749 | PDF = المطبوع + 3 | PDF 7 = ص4 · PDF 8 = ص5 | `nistir7749.pdf` · 3,266,660 · 103 · `/downloads/bm-s1-crops/215-n7749-p4.png` · `215-n7749-p5.png` | متحقق | writer |
 | 216 | 216 NIST AMS 100-10 | PDF = المطبوع + 5 | PDF 14 = ص9 · PDF 40 = ص35 | `nist-ams100-10.pdf` · 6,909,236 · 92 · `/downloads/bm-s1-crops/216-ams-p9.png` · `216-ams-p35.png` | متحقق | writer |
+| 217 | 217-NAVPERS-10788-B-Principles-of-Naval-Engineering-1970-PD.pdf |  |  |  | غير متحقق | library |
 | 218 | 218 USBR Computing Degradation and Local Scour (1984) | الكتيب كامل (55 صفحة) | PDF 11 = ص5 · PDF 27 = ص21 · PDF 44 = ص38 | PDF 11 = ص5 · PDF 27 = ص21 · PDF 44 = ص38 | متحقق | both |
+| 219 | 219-Frontiers-Water-2024-IoT-Precision-Irrigation-CC-BY.pdf |  | PDF 2 = ص2 · PDF 5 = ص5 · PDF 8 = ص8 | PDF 2 = ص2 · PDF 5 = ص5 · PDF 8 = ص8 | متحقق | library |
+| 220 | 220-NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017.pdf |  | PDF 44 = ص36 · PDF 110 = ص102 · PDF 176 = ص168 | PDF 44 = ص36 · PDF 110 = ص102 · PDF 176 = ص168 | متحقق | library |
+| 221 | 221 توثيق Python 3.15.2 (csv) + openpyxl 3.1.3 | صفر | ص1 من الطبعة، فوترها `1/11` | `221-Python-csv-openpyxl-docs-e0845cb3.pdf` · 362,611 · 20 · `/downloads/bm-s1-crops/221-py-p1.png` | غير متحقق | writer |
+| 222 | 222 توثيق SciPy v1.18.0 | صفر | ص1 من الطبعة، فوترها `1/4` | `222-SciPy-reference-integrate-interpolate-linalg-optimize-984518ca.pdf` · 732,630 · 33 · `/downloads/bm-s1-crops/222-sp-p1.png` | غير متحقق | writer |
+| 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | **ترقيم فصلي — إزاحة لكل فصل** (مفيش إزاحة واحدة للوثيقة) |  | الكود ٢٢٣ = USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — ترقيم فصل-صفحة · ٥٨ ص · public-domain · الفصل ٥ = PDF 19–22 بإزاحة +18 (تحقق المكتبة ٨ ديسمبر) · مفيش أي ربط بالتحلية | متحقق | writer |
+| 224 | 224-USACE-EM-1110-2-3105-Pumping-Stations-2020-PD.pdf |  |  |  | غير متحقق | library |
+| 225 | 225-USACE-EM-1110-2-3104-Structural-Architectural-Pumping-Stations-1989-PD.pdf |  | PDF 21 = 4-1 · PDF 50 = Plate No.9 | PDF 21 = 4-1 · PDF 50 = Plate No.9 | غير متحقق | library |
+| 227 | 227-EPA-EPANET-2.2-User-Manual-EPA600-R-20-133.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | متحقق | library |
+| 228 | 228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf |  | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | متحقق | library |
+| 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | الفصل 10 (ترقيم فصل-صفحة) |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
+| 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
 | ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
-| 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الثالث · ترقيم 3-x | PDF = المطبوع + 93 | PDF 94 = ٣-١ · PDF 171 = ٣-٧٨ — قراءة الفوتر بالعين | متحقق | library |
-| 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الرابع · ترقيم 4-x | PDF = المطبوع + 171 | PDF 172 = ٤-١ · PDF 182 = ٤-١١ — قراءة الفوتر بالعين | متحقق | library |
 | 11 | 11 المواصفات الفنية العامة - مشروع إعداد الدراسات والتصاميم لدرء مخاطر السيول بمدينة حائل وقراها.pdf |  |  |  | غير متحقق | library |
 | 14 | 14 عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين العرب).pdf |  |  |  | غير متحقق | library |
-| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 1 | PDF = ص + 2 | PDF 5 = ص3/1 · PDF 20 = ص18/1 | متحقق | library |
-| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 2 | PDF = ص + 40 | PDF 60 = ص20/2 · PDF 75 = ص35/2 | متحقق | library |
 | 20 | 20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf |  | PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191 | PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191 | متحقق | library |
 | 27 | 27 Water Desalination - TM 5-813-8.pdf |  |  |  | غير متحقق | library |
+| 30 | 30 (مكرر من s04).pdf |  | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | غير متحقق | library |
+| 32 | 32 تحلية المياه (عرض تقديمي) (نسخة PDF).pdf |  |  |  | غير متحقق | library |
 | 38 | 38-HEC-22-Urban-Stormwater-Design-4th-ed.pdf |  | PDF = ص + 32 | PDF 57 = ص25 · PDF 58 = ص26 · PDF 59 = ص27 · PDF 60 = ص28 · PDF 122 = ص90 · PDF 200 = ص168 · PDF 260 = ص228 · PDF 300 = ص268 | متحقق | library |
 | 39 | 39 HEC-22 ch3 — Urban Hydrology for Small Watersheds (الفصل 3) | الفصل 3 (ترقيم 3-x) | PDF = المطبوع − 50 (المستخرج يبدأ عند PDF 51 من الأصل) | ص1 = 3-1 · ص5 = 3-5 · ص7 = 3-7 · ص8 = 3-8 — قراءة الفوتر بالعين | متحقق | writer |
 | 39 | 39 HEC-22 Urban Drainage Design Manual (3rd ed 2009) | 3 | ص3-N = PDF (50+N) | PDF 51 = 3-1 · PDF 53 = 3-3 · PDF 55 = 3-5 · PDF 58 = 3-8 · PDF 68 = 3-18 · PDF 72 = 3-22 | متحقق | writer |
@@ -163,6 +175,7 @@
 | 70 | 70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968).pdf |  | PDF 10 = ص4 · PDF 16 = ص10 | PDF 10 = ص4 · PDF 16 = ص10 | غير متحقق | library |
 | 75 | 75 USBR Linings for Irrigation Canals (1976) | Ch IV «Exposed Linings» → PDF 98 | PDF = المطبوع + 13 | PDF 46 = 33 · 48 = 35 · 60 = 47 · 70 = 57 · 80 = 67 · 81 = 68 · 95 = 82 · 97 = 84 · 98 = 85 | متحقق | library |
 | 75 | 75 USBR Linings for Irrigation Canals (1976) | من PDF 101 لآخر الكتاب | PDF = المطبوع + 11 | PDF 101 = 90 · 102 = 91 · 103 = 92 · 104 = 93 · 120 = 109 · 160 = 149 | متحقق | library |
+| 75 | 75 USBR Linings for Irrigation Canals (1976) | PDF 99–100 | — (مطويتان) | صفحتان بيحملوا ٤ صفحات مطبوعة ٨٦–٨٩ بلا رقم مقروء؛ هما سبب تحوّل +13 → +11 | متحقق | library |
 | 93 | **93** | `93 USACE EM 1110-2-2200 - Gravity Dam Design (1995، 88 ص)-4de993d7.pdf` | ف٣ | **+11** · PDF 17 = ص3-6 | متحقق | writer |
 | 93 | **93** | نفسه | ف٨ | **+43** · PDF 44 = ص8-1 | متحقق | writer |
 | 93 | **93** | نفسه | ملحق C | **+69** · PDF 70 = صC-1 | متحقق | writer |
@@ -202,33 +215,8 @@
 | 192 | 192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf | 5 | PDF = ص + 24 | PDF 25 = 5-1 · PDF 29 = 5-5 (5 تسمية) | متحقق | library |
 | 192 | 192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf | 6 | PDF = ص + 29 | PDF 30 = 6-1 · PDF 32 = 6-3 (3 تسمية) | متحقق | library |
 | 192 | 192-USACE-TM-5-818-4-Backfill-for-Subsurface-Structures-1983.pdf | 7 | PDF = ص + 32 | PDF 33 = 7-1 · PDF 40 = 7-8 (8 تسمية) | متحقق | library |
-| 221 | 221 توثيق Python 3.15.2 (csv) + openpyxl 3.1.3 | صفر | ص1 من الطبعة، فوترها `1/11` | `221-Python-csv-openpyxl-docs-e0845cb3.pdf` · 362,611 · 20 · `/downloads/bm-s1-crops/221-py-p1.png` | غير متحقق | writer |
-| 222 | 222 توثيق SciPy v1.18.0 | صفر | ص1 من الطبعة، فوترها `1/4` | `222-SciPy-reference-integrate-interpolate-linalg-optimize-984518ca.pdf` · 732,630 · 33 · `/downloads/bm-s1-crops/222-sp-p1.png` | غير متحقق | writer |
-| 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | **ترقيم فصلي — إزاحة لكل فصل** (مفيش إزاحة واحدة للوثيقة) |  | الكود ٢٢٣ = USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — ترقيم فصل-صفحة · ٥٨ ص · public-domain · الفصل ٥ = PDF 19–22 بإزاحة +18 (تحقق المكتبة ٨ ديسمبر) · مفيش أي ربط بالتحلية | متحقق | writer |
 | 223 | USACE EP 1110-2-13 Dam Safety Preparedness (1996) | 5 | PDF = المطبوع + 18 | ص5-1 = PDF 19 · ص5-2 = PDF 20 · ص5-3 = PDF 21 · ص5-4 = PDF 22 | متحقق | library |
-| 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | الفصل 10 (ترقيم فصل-صفحة) |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 245 | 245 TM 3-34.70 Plumbing, Pipe Fitting, and Sewerage (2012) | الملحق D: PDF = D + 224 · الملحق E: PDF = E + 234 | 268 صفحة · 16,362,037 بايت · الفوتر مقروء بالعين: PDF 228 = «D-4» · PDF 229 = «D-5» · PDF 237 = «E-3» · PDF 238 = «E-4» · PDF 239 = «E-5» · الترقيم بالفصل والملحق، مش متصل |  | غير متحقق | writer |
-| 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
-| ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
-| ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
-| ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
-| ٢٣٢ | **٢٣٢ · ٢٣٣ · ٢٤٠** | EPA fact sheets | مفيش أرقام صفحات مطبوعة ⇒ الاستشهاد بعناوين الأقسام |  | غير متحقق | writer |
-| ١٥٨ | **١٥٨** | USDA NEH 630 Ch.10 | ترقيمين: `10–n` (+6) و`10A–n` (+28) |  | غير متحقق | writer |
-| ٧٩ | **٧٩** | FHWA HEC-20 (2012) | كل فصل إزاحته لوحده: ف١ +44 · ف٢ +52 · ف٣ +80 · ف٤ +104 · ف٥ +128 · ف٦ +170 | متحقق (ف٢ وف٤ وف٥ وف٦ بأزواج مقاسة · ف١ وف٣ بلا دليل) | غير متحقق | writer |
-| ٢٤٣ | **٢٤٣** | USBR Smart Controllers 6th ed (2018) | +10 ثابت |  | غير متحقق | writer |
-| ٢٤٤ | **٢٤٤** | EPA ISM02.3 Equations (2015) | صفر (رقم واحد مطبوع فقط على ص15) |  | غير متحقق | writer |
-| ٢٤٦ | **٢٤٦** | NYSDOT CAM Sect 91 | مفيش أرقام صفحات ⇒ الاستشهاد بعناوين البنود |  | غير متحقق | writer |
-| ٢٢٤ | **٢٢٤** | USACE EM 1110-2-3105 (2020) | +4 ثابت |  | غير متحقق | writer |
-| ٨٦ | **٨٦** | `160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf` | 2,500,880 | 250 · **+20** · الترقيم في **الرأس** مش الفوتر · المقدمة روماني (xi = PDF 13) · **ص140 المطبوعة غايبة: PDF 160 فاضي تمامًا** ⇒ أي إسناد عليها يتكتب «PDF 160 فاضي» مش رقم | غير متحقق | writer |
-| ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
-| ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
-| 217 | 217-NAVPERS-10788-B-Principles-of-Naval-Engineering-1970-PD.pdf |  |  |  | غير متحقق | library |
-| 219 | 219-Frontiers-Water-2024-IoT-Precision-Irrigation-CC-BY.pdf |  | PDF 2 = ص2 · PDF 5 = ص5 · PDF 8 = ص8 | PDF 2 = ص2 · PDF 5 = ص5 · PDF 8 = ص8 | متحقق | library |
-| 220 | 220-NYSDOT-Primavera-P6-CPM-Scheduling-Guide-2017.pdf |  | PDF 44 = ص36 · PDF 110 = ص102 · PDF 176 = ص168 | PDF 44 = ص36 · PDF 110 = ص102 · PDF 176 = ص168 | متحقق | library |
-| 224 | 224-USACE-EM-1110-2-3105-Pumping-Stations-2020-PD.pdf |  |  |  | غير متحقق | library |
-| 225 | 225-USACE-EM-1110-2-3104-Structural-Architectural-Pumping-Stations-1989-PD.pdf |  | PDF 21 = 4-1 · PDF 50 = Plate No.9 | PDF 21 = 4-1 · PDF 50 = Plate No.9 | غير متحقق | library |
-| 227 | 227-EPA-EPANET-2.2-User-Manual-EPA600-R-20-133.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | متحقق | library |
-| 228 | 228-USDA-NRCS-NEH-645-Ch5-Construction-Surveying-and-Quantity-Computations.pdf |  | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | PDF 4 = بلا · PDF 12 = 5–8 · PDF 19 = 5–15 | متحقق | library |
 | 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
 | 251 | UFGS 03 30 00 Cast-In-Place Concrete (2026-11 · NAVFAC) |  | PDF = المطبوع (إزاحة صفر) | فوتر Page N = PDF N — على كل الصفحات | متحقق | library |
 | 252 | UFGS 31 00 00 Earthwork (2023-08 · USACE) |  | PDF = المطبوع (إزاحة صفر) | فوتر Page N = PDF N — على كل الصفحات | متحقق | library |
@@ -244,7 +232,6 @@
 | 259 | 259 EPA/600/R-97/128a — Compilation of Simple Mathematical Models for Infiltration (1998) | المتن (§3 وما بعده) | PDF = المطبوع + 7 | PDF 11 = ص4 (§3.1 كوستياكوف) · PDF 12 = ص5 (§3.2 هورتون) · PDF 33 = ص26 — قراءة الفوتر بالعين | متحقق | writer |
 | 260 | 260 EPA SWMM Reference Manual Vol I — Hydrology (2016، 233 ص) | المتن | PDF = المطبوع + 2 | PDF 30 = ص28 · PDF 160 = ص158 — قراءة الفوتر بالعين على طرفين متباعدين | متحقق | writer |
 | 259B | 259 EPA/600/R-97/128a — الملحق ج (Appendix C) | الملحق ج بترقيم مستقل C-x | PDF = رقم C + 68 | PDF 69 = C-1 · PDF 70 = C-2 · PDF 77 = C-9 — قراءة الفوتر بالعين | متحقق | writer |
-| 75 | 75 USBR Linings for Irrigation Canals (1976) | PDF 99–100 | — (مطويتان) | صفحتان بيحملوا ٤ صفحات مطبوعة ٨٦–٨٩ بلا رقم مقروء؛ هما سبب تحوّل +13 → +11 | متحقق | library |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٨ | PDF = المطبوع + 123 | PDF 124 = ٨-١ | متحقق | library |
 | 261 | 261 FHWA HEC-14 — Hydraulic Design of Energy Dissipators (3rd ed) | الباب ٦ | PDF = المطبوع + 63 | PDF 64 = ٦-١ | متحقق | library |
 | 262 | 262 USBR Design of Small Dams (3rd ed.) | PDF 292 | — (مطوية) | صفحة غير مرقّمة، هي سبب تحوّل +45 → +44 | متحقق | library |
@@ -266,6 +253,22 @@
 | 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن | غير مقاس بعد | بلا قياس — هوية الملف مؤجلة | غير متحقق | library |
 | 266 | 266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design | الكتاب كله | غير مقاس | — | متحقق | library |
 | 266 | FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
+| 267 | USBR-Erosion-and-Sedimentation-Manual-2006.pdf | الباب الثاني | PDF = المطبوع + 21 | PDF 22 = ٢-١ (مثال صريح) | متحقق | library |
+| 267 | USBR-Erosion-and-Sedimentation-Manual-2006.pdf | الباب الثالث | PDF = المطبوع + 116 | PDF 117 = ٣-١ (مثال صريح) | متحقق | library |
+| 267 | USBR-Erosion-and-Sedimentation-Manual-2006.pdf | الباب التاسع | PDF = المطبوع + 512 | PDF 513 = ٩-١ (مثال صريح) | متحقق | library |
+| ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
+| ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
+| ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
+| ٢٣٢ | **٢٣٢ · ٢٣٣ · ٢٤٠** | EPA fact sheets | مفيش أرقام صفحات مطبوعة ⇒ الاستشهاد بعناوين الأقسام |  | غير متحقق | writer |
+| ١٥٨ | **١٥٨** | USDA NEH 630 Ch.10 | ترقيمين: `10–n` (+6) و`10A–n` (+28) |  | غير متحقق | writer |
+| ٧٩ | **٧٩** | FHWA HEC-20 (2012) | كل فصل إزاحته لوحده: ف١ +44 · ف٢ +52 · ف٣ +80 · ف٤ +104 · ف٥ +128 · ف٦ +170 | متحقق (ف٢ وف٤ وف٥ وف٦ بأزواج مقاسة · ف١ وف٣ بلا دليل) | غير متحقق | writer |
+| ٢٤٣ | **٢٤٣** | USBR Smart Controllers 6th ed (2018) | +10 ثابت |  | غير متحقق | writer |
+| ٢٤٤ | **٢٤٤** | EPA ISM02.3 Equations (2015) | صفر (رقم واحد مطبوع فقط على ص15) |  | غير متحقق | writer |
+| ٢٤٦ | **٢٤٦** | NYSDOT CAM Sect 91 | مفيش أرقام صفحات ⇒ الاستشهاد بعناوين البنود |  | غير متحقق | writer |
+| ٢٢٤ | **٢٢٤** | USACE EM 1110-2-3105 (2020) | +4 ثابت |  | غير متحقق | writer |
+| ٨٦ | **٨٦** | `160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf` | 2,500,880 | 250 · **+20** · الترقيم في **الرأس** مش الفوتر · المقدمة روماني (xi = PDF 13) · **ص140 المطبوعة غايبة: PDF 160 فاضي تمامًا** ⇒ أي إسناد عليها يتكتب «PDF 160 فاضي» مش رقم | غير متحقق | writer |
+| ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
+| ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
 | code | doc | chapter | offset | evidence | status | source |
 
-**الإجمالي: 263 صف** — متحقق: 187 · غير متحقق: 74 · جزئي: 1 · status: 1
+**الإجمالي: 266 صف** — متحقق: 190 · غير متحقق: 74 · جزئي: 1 · status: 1
