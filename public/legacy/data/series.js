@@ -4812,7 +4812,8 @@ window.SERIES = {
       {
        "code": "20-09",
        "title": "تركيب خطوط الأنابيب",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -8043,7 +8044,8 @@ window.SERIES = {
       {
        "code": "20-14",
        "title": "المواصفات الفنية",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -43954,7 +43956,8 @@ window.SERIES = {
       {
        "code": "07-19",
        "title": "التشغيل ومراقبة الأداء",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -45897,7 +45900,8 @@ window.SERIES = {
       {
        "code": "07-22",
        "title": "التنفيذ والتشغيل والصيانة وتشخيص الأعطال",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -65102,7 +65106,8 @@ window.SERIES = {
       {
        "code": "13-21",
        "title": "تصميم محطة رفع تعليمية متكاملة",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -77978,7 +77983,8 @@ window.SERIES = {
       {
        "code": "17-05",
        "title": "تصميم الشبكات المتفرعة والحلقية",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -78393,7 +78399,8 @@ window.SERIES = {
       {
        "code": "17-05",
        "title": "تصميم الشبكات المتفرعة والحلقية",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [
@@ -94581,7 +94588,8 @@ window.SERIES = {
       {
        "code": "10-21",
        "title": "التطوير والتأهيل",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -95388,7 +95396,8 @@ window.SERIES = {
       {
        "code": "10-22",
        "title": "الرسومات والتصميم المتكامل والتنفيذ",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -96694,7 +96703,8 @@ window.SERIES = {
       {
        "code": "10-03",
        "title": "اختيار المسار والمحاور",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -106586,7 +106596,8 @@ window.SERIES = {
       {
        "code": "14-16",
        "title": "Superpassages",
-       "part": true
+       "part": true,
+       "part_status": "source_not_held"
       }
      ],
      "material": [
@@ -133635,7 +133646,8 @@ window.SERIES = {
       {
        "code": "09-24",
        "title": "الحصر والمواصفات والرسومات ومستندات التنفيذ",
-       "part": true
+       "part": true,
+       "part_status": "missing_work"
       }
      ],
      "material": [

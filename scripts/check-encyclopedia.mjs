@@ -801,7 +801,9 @@ const pageOfRef = (ref) => {
 };
 const multiBad = [];
 let autoResolvable = 0, needHuman = 0;
+const isAbsence = (c) => String(c.type || "").trim() === "absence";
 for (const c of cards) {
+  if (isAbsence(c)) continue;
   const ref = String(c.source_ref || "");
   for (const m of ref.matchAll(/كود\s+(\d+)/g)) {
     const code = m[1];
@@ -833,7 +835,12 @@ for (const c of cards) {
       if (cover === 1) {
         autoResolvable++; autoResolvedIds.push(`${c.unit_id}(كود ${code} · ص ${pg})`);
         if (incompleteMulti.has(code)) uniqueButIncomplete++;
-      } else { multiBad.push(`${c.unit_id}(كود ${code} · ص ${pg == null ? "?" : pg})`); needHuman++; }
+      } else {
+        // استشهاد بلا صفحة: لو ده إثبات غياب فمكانه نوع `absence` بحقوله، مش مرساة غريبة.
+        const hint = pg == null ? " ⟵ بلا صفحة: لو ده إثبات غياب اكتبه type=absence مع scope/scanned/terms/method، وإلا اكتب الصفحة" : "";
+        multiBad.push(`${c.unit_id}(كود ${code} · ص ${pg == null ? "?" : pg})${hint}`);
+        needHuman++;
+      }
     }
   }
 }
@@ -858,6 +865,29 @@ if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ �
 // عدّاد الطريق اللي بيعدّي بالتفرّد: لازم يتقال بالرقم، وإلا القبول اللي اتوسّع بيبقى مخفي.
 if (autoResolvedIds.length || uniqueButIncomplete)
   console.log(`تفرّد الصفحة: ${autoResolvedIds.length} استشهاد عدّى لأن الصفحة المطبوعة بتقع في صف واحد · منهم ${uniqueButIncomplete} في كود فيه جزء بلا صف مقيس (التفرّد محسوب على المقيس وحده)`);
+// ---------- ٤ج-ج. إثبات الغياب: المدى المفحوص والكلمات والطريقة ----------
+// «اتفحص الكود كله — مش موجود» مش ادعاء له صفحة، دليله البحث. ولو الاستشهاد حمل «ص 1–662»
+// بس، الجملة تبقى غير قابلة للتكذيب: محدش يعرف إتفحص إيه ولا بأي كلمات.
+const absenceBad = [];
+// «فحص كود N كاملًا» بلا صفحة = إثبات غياب، حتى لو مكتوب بنوع عادي.
+// اللي بيفلت دلوقتي هو اللي كوده ذو إزاحة واحدة: بوابة ٤ج مابتبصّش له أصلًا، فالادعاء بيمرّ
+// من غير ما حد يسأله على إيه اتقال. فالتعرّف هنا بالشكل، مش بالنوع.
+const ABSENCE_SHAPE = /فحص\s+كود\s*\d+\s*كاملًا/;
+const absenceLike = cards.filter((c) => isAbsence(c) || (ABSENCE_SHAPE.test(String(c.source_ref || "")) && !/ص\s*[\d\u0660-\u0669]/.test(String(c.source_ref || ""))));
+for (const c of absenceLike) {
+  if (!isAbsence(c)) { absenceBad.push(`${c.unit_id}: مكتوب بنوع «${c.type}» — إثبات غياب لازم type=absence`); continue; }
+  const miss = [];
+  if (String(c.scope || "").trim() !== "whole_document") miss.push(`scope=${String(c.scope || "?").trim() || "?"} (لازم whole_document — الغياب الجزئي مش غياب)`);
+  if (!String(c.scanned || "").trim()) miss.push("scanned (المدى المفحوص)");
+  if (!Array.isArray(c.terms) || !c.terms.some((x) => String(x || "").trim())) miss.push("terms (الكلمات اللي دوّرت بيها)");
+  if (!String(c.method || "").trim()) miss.push("method (نص ولا عين)");
+  if (miss.length) absenceBad.push(`${c.unit_id}: ناقص ${miss.join(" · ")}`);
+}
+if (SOURCED) {
+  absenceBad.length
+    ? bad("4ج-ج", `إثبات غياب بلا دليل بحث: ${absenceBad.slice(0, 6).join(" | ")}${absenceBad.length > 6 ? ` … و${absenceBad.length - 6}` : ""}`)
+    : ok("4ج-ج", absenceLike.length ? `إثبات غياب (${absenceLike.map((c) => c.unit_id).join(" · ")}) كل واحد فيه المدى والكلمات والطريقة` : "مفيش بطاقات إثبات غياب");
+}
 multiBad.length && SOURCED
   ? bad("4ج", `استشهاد بصفحة بتقع في أكتر من مدى أو بره كل المدايا: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""} — محتاج بشر: ${needHuman}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
@@ -1109,7 +1139,8 @@ nonExternal.length
   : ok(11, "كل مصدر مستخدم خارجي النشر");
 
 // ---------- بنود مساندة للشكل ----------
-const TYPES = new Set(volManifest.types || []);
+// نوع خامس: «إثبات غياب» — دليله البحث نفسه مش صفحة، وله حقوله الإلزامية تحت.
+const TYPES = new Set([...(volManifest.types || []), "absence"]);
 const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c.type}`);
 // الملاحق مسارها apxB مش chNN — فالبادئة V4.B مش V4.NaN (فشل كاذب ×18 كان من هنا).
 const chSlug = String(target).split("/")[1] || "";
