@@ -19,6 +19,7 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
   const ref = useRef<HTMLVideoElement>(null);
   const [resumed, setResumed] = useState(false);
   const [ratio, setRatio] = useState(16 / 9);
+  const [failed, setFailed] = useState(false);
   const lastSave = useRef(0);
   const storeKey = src ? `majra:video:${src}` : "";
 
@@ -71,7 +72,7 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
   return (
     <figure className={`card overflow-hidden ${className}`}>
       <div className="relative w-full bg-majra-navy" style={{ aspectRatio: ratio }}>
-        {src ? (
+        {src && !failed ? (
           <>
             <video
               ref={ref}
@@ -80,6 +81,7 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
               controls
               playsInline
               preload="metadata"
+              onError={() => setFailed(true)}
               className="h-full w-full bg-black object-contain"
             >
               {captions ? (
@@ -95,13 +97,15 @@ export function VideoFrame({ src, poster, captions, label, note, className = "" 
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-3 px-4 text-center">
             <p className="max-w-[26ch] text-[12px] font-bold leading-6 text-majra-aqua">
-              الحلقة دي مكتوبة بالنص. الفيديو مش منشور عليها.
+              {failed
+                ? "الفيديو مش متاح دلوقتي — الملف مش راجع من مصدره."
+                : "الحلقة دي مكتوبة بالنص. الفيديو مش منشور عليها."}
             </p>
           </div>
         )}
       </div>
       <figcaption className="border-t border-line px-3 py-2 text-[11px] leading-6 text-muted">
-        {src ? note ?? label : "إطار محجوز للفيديو"}
+        {failed ? "الفيديو مش متاح" : src ? note ?? label : "إطار محجوز للفيديو"}
       </figcaption>
     </figure>
   );

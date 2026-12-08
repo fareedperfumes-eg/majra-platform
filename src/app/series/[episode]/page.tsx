@@ -52,7 +52,14 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
   const toId = ep.leads_to ? `${ep.leads_to.series}-e${ep.leads_to.ep}` : (nextEp ? nextEp.id : null);
   const ownVideo = seriesVideo(ep.id);
   const ownPoster = seriesPoster(ep.id);
-  const videoSrc = ownVideo ? `${BASE}${ownVideo}` : ep.video ? `${BASE}/legacy/${ep.video}` : "";
+  // ep.video بياخد شكلين: مسار محلي قديم (بيتخدم من /legacy) أو URL كامل على release.
+  // الاتنين لازم يشتغلوا — gw-s1 e1..e3 مسارهم محلي، والباقي من releases/download.
+  const isAbsUrl = (u: string) => /^https?:\/\//.test(u);
+  const videoSrc = ownVideo
+    ? `${BASE}${ownVideo}`
+    : ep.video
+      ? isAbsUrl(ep.video) ? ep.video : `${BASE}/legacy/${ep.video}`
+      : "";
   const posterSrc = ownPoster ? `${BASE}${ownPoster}` : ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
   const scenes = ep.script?.scenes ?? [];
   const scriptSeconds = scenes.reduce((a, s) => a + s.dur, 0);
