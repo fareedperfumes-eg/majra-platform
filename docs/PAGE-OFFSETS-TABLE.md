@@ -5,11 +5,6 @@
 | الكود | الوثيقة | الفصل | الإزاحة | الدليل | الحالة | المصدر |
 |---|---|---|---|---|---|---|
 | 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الثاني · ترقيم 2-x | PDF = المطبوع + 25 | PDF 43 = ٢-١٨ · PDF 92 = ٢-٦٧ — قراءة الفوتر بالعين | متحقق | library |
-| 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الثالث · ترقيم 3-x | PDF = المطبوع + 93 | PDF 94 = ٣-١ · PDF 171 = ٣-٧٨ — قراءة الفوتر بالعين | متحقق | library |
-| 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الرابع · ترقيم 4-x | PDF = المطبوع + 171 | PDF 172 = ٤-١ · PDF 182 = ٤-١١ — قراءة الفوتر بالعين | متحقق | library |
-| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 1 | PDF = ص + 2 | PDF 5 = ص3/1 · PDF 20 = ص18/1 | متحقق | library |
-| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 2 | PDF = ص + 40 | PDF 60 = ص20/2 · PDF 75 = ص35/2 | متحقق | library |
-| 40 | 40 EPANET 2.2 User Manual.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | غير متحقق | library |
 | 43 | Part-VI_Ch-08_Monitoring_Maintenance_and_Repair_of_Coastal_Projects.pdf |  | PDF 1 = 1-1 · PDF 4 = 1-4 | PDF 1 = 1-1 · PDF 4 = 1-4 | متحقق | library |
 | 48 | 48 HEC-HMS User's Manual 4.12 | صفر | PDF 160 = ص160 · PDF 534 = ص534 · PDF 908 = ص908 | PDF 160 = ص160 · PDF 534 = ص534 · PDF 908 = ص908 | متحقق | both |
 | 49 | 49 HEC-RAS Hydraulic Reference Manual 6.6 | صفر | PDF 72 = ص72 · PDF 241 = ص241 · PDF 409 = ص409 | PDF 72 = ص72 · PDF 241 = ص241 · PDF 409 = ص409 | متحقق | both |
@@ -159,10 +154,13 @@
 | 229 | USBR DS-13(10) Chapter 10 Embankment Construction (2012) | الفصل 10 (ترقيم فصل-صفحة) |  | الكود في المانيفست لوثيقة تانية — 169-USBR-EM40-Selecting-Large-Pumping-Units-1978.pdf — الهوية: الملف بالحجم والبصمة أعلاه | متحقق | writer |
 | 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
 | ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
+| 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الثالث · ترقيم 3-x | PDF = المطبوع + 93 | PDF 94 = ٣-١ · PDF 171 = ٣-٧٨ — قراءة الفوتر بالعين | متحقق | library |
+| 10 | 10 دليل تصميم شبكات تصريف السيول — مدينة الرياض (الجزء ١) | الباب الرابع · ترقيم 4-x | PDF = المطبوع + 171 | PDF 172 = ٤-١ · PDF 182 = ٤-١١ — قراءة الفوتر بالعين | متحقق | library |
 | 11 | 11 المواصفات الفنية العامة - مشروع إعداد الدراسات والتصاميم لدرء مخاطر السيول بمدينة حائل وقراها.pdf |  |  |  | غير متحقق | library |
 | 14 | 14 عند تنفيذ مواسير السيول واجهتني مشكلة (منتدى المهندسين العرب).pdf |  |  |  | غير متحقق | library |
+| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 1 | PDF = ص + 2 | PDF 5 = ص3/1 · PDF 20 = ص18/1 | متحقق | library |
+| 19 | 19 شبكات مياه الشرب والري والصرف - العاصمة الإدارية - المجلد الأول - المواصفات الفنية.pdf | 2 | PDF = ص + 40 | PDF 60 = ص20/2 · PDF 75 = ص35/2 | متحقق | library |
 | 20 | 20 Standard Guide for Water and Waste Water Quality Measurement Methods - 2021 Part 2.pdf |  | PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191 | PDF 47 = ص47 · PDF 119 = ص119 · PDF 191 = ص191 | متحقق | library |
-| 27 | 27 Water Desalination - TM 5-813-8.pdf |  |  |  | غير متحقق | library |
 | 30 | 30 (مكرر من s04).pdf |  | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | PDF 40 = ص40 · PDF 101 = ص101 · PDF 162 = ص162 | غير متحقق | library |
 | 32 | 32 تحلية المياه (عرض تقديمي) (نسخة PDF).pdf |  |  |  | غير متحقق | library |
 | 38 | 38-HEC-22-Urban-Stormwater-Design-4th-ed.pdf |  | PDF = ص + 32 | PDF 57 = ص25 · PDF 58 = ص26 · PDF 59 = ص27 · PDF 60 = ص28 · PDF 122 = ص90 · PDF 200 = ص168 · PDF 260 = ص228 · PDF 300 = ص268 | متحقق | library |
@@ -170,6 +168,7 @@
 | 39 | 39 HEC-22 Urban Drainage Design Manual (3rd ed 2009) | 3 | ص3-N = PDF (50+N) | PDF 51 = 3-1 · PDF 53 = 3-3 · PDF 55 = 3-5 · PDF 58 = 3-8 · PDF 68 = 3-18 · PDF 72 = 3-22 | متحقق | writer |
 | 39 | 39 HEC-22 Urban Drainage Design Manual (3rd ed 2009) | 5 | ص5-N = PDF (180+N) | PDF 181 = 5-1 · PDF 185 = 5-5 · PDF 188 = 5-8 · PDF 190 = 5-10 · PDF 192 = 5-12 | متحقق | writer |
 | 39 | 39 HEC-22 Urban Drainage Design Manual (3rd ed 2009) | 8 | ص8-N = PDF (302+N) | PDF 303 = 8-1 · PDF 307 = 8-5 · PDF 309 = 8-7 · PDF 312 = 8-10 | متحقق | writer |
+| 40 | 40 EPANET 2.2 User Manual.pdf |  | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | PDF 34 = ص20 · PDF 86 = ص72 · PDF 138 = ص124 | غير متحقق | library |
 | 52 | 52 USGS TM 6-A55 MODFLOW 6 | ترقيم بالفصل | PDF 60 = «3–15» · PDF 150 = «7–27» | `usgs-tm6a55.pdf` · 16,928,930 · 197 · `/downloads/bim/offsets/mf6-60.png` · `mf6-150.png` | غير متحقق | writer |
 | 70 | 70 USGS TWRI 4-A2 — Frequency Curves (Riggs 1968) | الكتاب كامل (١٥ صفحة مطبوعة) | PDF = المطبوع + 6 | PDF 7 = ص1 · PDF 13 = ص7 · PDF 21 = ص15 — قراءة الفوتر بالعين | متحقق | both |
 | 70 | 70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968).pdf |  | PDF 10 = ص4 · PDF 16 = ص10 | PDF 10 = ص4 · PDF 16 = ص10 | غير متحقق | library |
@@ -199,7 +198,7 @@
 | 158 | 158 USDA NEH Part 630 — Ch10 Estimation of Direct Runoff | الفصل 10 (ترقيم 10-x) | PDF = المطبوع + 6 | PDF 7 = ص10-1 · PDF 25 = ص10-19 · PDF 26 = ص10-20 — قراءة الفوتر بالعين | متحقق | both |
 | 158 | 158-USDA-NEH-Part-630-Ch10-Estimation-of-Direct-Runoff.pdf |  | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | الفوتر «(210-VI-NEH, July 2004)» — الرقم في موضع تاني | متحقق | library |
 | 162 | **162** | `162-Michigan-EGLE-Edenville-Dam-Failure-Preliminary-Report-2020-3f919259.pdf` | PDF 6 = ص1 · PDF 15 = ص10 · PDF 24 = ص19 | PDF 6 = ص1 · PDF 15 = ص10 · PDF 24 = ص19 | متحقق | both |
-| 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf |  | PDF = المطبوع + 152 | PDF 200 = II.5-48 · PDF 202 = II.5-50 · PDF 204 = II.5-52 · الترقيم مطبوع في الترويسة II.5-x | جزئي | library |
+| 174 | WMO-168-Vol-II-Guide-to-Hydrological-Practices.pdf | ٣ أجزاء: PDF ١٦٦–١٧٢ · PDF ١٧٣–١٨٢ · PDF ١٨٣–٢٠٤ | PDF = المطبوع + 152 | PDF 173 = II.5-21 · 182 = II.5-30 · 200 = II.5-48 · 204 = II.5-52 — خمس نقاط | جزئي | library |
 | 191 | 191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf | 1 | PDF = ص + 6 | PDF 8 = 1-2 · PDF 9 = 1-3 (2 تسمية) | متحقق | library |
 | 191 | 191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf | 2 | PDF = ص + 9 | PDF 10 = 2-1 · PDF 22 = 2-13 (14 تسمية) | متحقق | library |
 | 191 | 191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf | 3 | PDF = ص + 23 | PDF 24 = 3-1 · PDF 31 = 3-6 (8 تسمية) | متحقق | library |
@@ -272,4 +271,4 @@
 | 266 | FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
 | code | doc | chapter | offset | evidence | status | source |
 
-**الإجمالي: 267 صف** — متحقق: 191 · غير متحقق: 74 · جزئي: 1 · status: 1
+**الإجمالي: 266 صف** — متحقق: 191 · غير متحقق: 73 · جزئي: 1 · status: 1

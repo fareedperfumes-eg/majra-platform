@@ -17,6 +17,15 @@ STRICT_CHAPTERS = {
     "v1/ch07", "v1/ch08", "v1/ch09", "v1/ch10", "v1/ch11", "v1/ch12", "v1/ch13", "v1/ch14", "v1/ch15", "v1/ch16", "v1/ch17",
 }
 
+# مصادر بيانات بلا ترقيم صفحات: الإسناد لها بورقة المحطة/الملف لا بصفحة.
+# الباب مقفول على الأكواد المذكورة هنا فقط، ولا يُعمَّم على أي مصدر عنده صفحات.
+SHEET_REF_CODES = {"274"}
+
+def sheet_ref_ok(ref):
+    m = re.match(r"^كود\s+(\d+)\s+·\s+ورقة\s+[A-Za-z][A-Za-z0-9_().]*(?:\s+·\s+[A-Za-z][A-Za-z0-9_().]*)*$", ref)
+    return bool(m) and m.group(1) in SHEET_REF_CODES
+
+
 def codes():
     out = set()
     with open(MAN, encoding="utf-8-sig") as f:
@@ -71,7 +80,7 @@ def check_one(arg):
         # رقم الصفحة المطبوع، لا صيغة بديلة. المتن يبقى بلا حرف.
         # مصدر بلا ترقيم صفحات (ورقة محطة في ملف بيانات) يُسند بورقة المحطة بدل الصفحة.
         if not (re.match(r"^كود\s+\d+\s+·\s+ص\s+(?:[٠-٩0-9]+[أ-يA-Za-z]-|[أ-يA-Za-z]-)?(?:[IVX]+\.)?[٠-٩0-9]+(?:[.\-][٠-٩0-9]+)*$", ref)
-                or re.match(r"^كود\s+\d+\s+·\s+ورقة\s+[A-Za-z][A-Za-z0-9_().]*(?:\s+·\s+[A-Za-z][A-Za-z0-9_().]*)*$", ref)
+                or sheet_ref_ok(ref)
                 or ref.startswith("فحص ")):
             fail(f"{uid}: صيغة مصدر غير مطابقة — {ref}")
         if "المجلد" in ref and "ص" in ref:
