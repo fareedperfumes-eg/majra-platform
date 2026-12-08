@@ -360,6 +360,10 @@ for (const s of seasons) {
         // رقم في المانيفست بس عنوانه مالوش أي كلمة مشتركة مع الوثيقة = رقم مش متحقق.
         // مسموح يفضل في البيانات (معلومة)، ممنوع يتطبع على الصفحة كرقم وثيقة.
         if (m.n_verified !== true) unverifiedNumbers++;
+        // الرقم المخفي لازم معاه اسم وثيقته، وإلا القارئ شايف مادة بلا مصدر خالص.
+        if (m.n_verified === false) ok(!!String(m.doc || "").trim(), `${tag}: مادة «${String(m.title).slice(0, 40)}» n_verified:false وبلا doc — الرقم مخفي ومالهاش اسم وثيقة`);
+        // وحقل غايب = البوابة مش عارفة الرقم متحقق ولا مخفي، فمش تقدر تحكم.
+        else if (m.n_verified !== true) ok(false, `${tag}: مادة «${String(m.title).slice(0, 40)}» برقم ${m.n} بلا n_verified — إما true (رقم متحقق) أو false مع doc`);
       }
       else ok(m.source_unheld === true && !!String(m.doc || "").trim(), `${tag}: مادة «${String(m.title).slice(0, 40)}» بلا رقم — لازم source_unheld ومعاها doc`);
     }
