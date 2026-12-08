@@ -573,6 +573,7 @@ window.SERIES = {
        "src": "USACE Contractor's Guide to Contract Administration (Sacramento District، يوليو 2002) — الفصل 2، المراسلات، البند 4 — ص2-7",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 7,
        "unverified": false
       }
      ],
@@ -1356,665 +1357,855 @@ window.SERIES = {
        "v": "⁦4⁩",
        "what": "مساحة فتحات فلتر الأقمشة: أقل من 4 في المية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 10,
        "unverified": false
       },
       {
        "v": "⁦No.100⁩",
        "what": "أقصى مقاس فتحة في فلتر الأقمشة: منخل No.100",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 10,
        "unverified": false
       },
       {
        "v": "⁦0.0059⁩",
        "what": "مقاس فتحة منخل No.100 بالبوصة: 0.0059",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 10,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "مسافة تشغيل معدات الدمك من الحائط: 5 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 10,
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "ردم حبيبي غير مدموك فوق قاعدة الحائط: 4 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 10,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "أسطوانة ناعمة في شكل 2-5: 10 طن",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦1.9⁩",
        "what": "العمق الحرج لأسطوانة 10 طن: 1.9 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦420⁩",
        "what": "الضغط الجانبي الحرج لأسطوانة 10 طن: 420 psf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦3.2⁩",
        "what": "أسطوانة اهتزازية في شكل 2-5: 3.2 طن",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦1.7⁩",
        "what": "العمق الحرج للأسطوانة الاهتزازية 3.2 طن: 1.7 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦400⁩",
        "what": "الضغط الجانبي الحرج للأسطوانة 3.2 طن: 400 psf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦1.4⁩",
        "what": "أسطوانة اهتزازية صغيرة في شكل 2-5: 1.4 طن",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦1.2⁩",
        "what": "العمق الحرج للأسطوانة 1.4 طن: 1.2 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦260⁩",
        "what": "الضغط الجانبي الحرج للأسطوانة 1.4 طن: 260 psf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦400⁩",
        "what": "بلاطة دمك في شكل 2-5: 400 كجم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "العمق الحرج لبلاطة 400 كجم: 1.5 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦340⁩",
        "what": "الضغط الجانبي الحرج لبلاطة 400 كجم: 340 psf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦120⁩",
        "what": "بلاطة دمك صغيرة في شكل 2-5: 120 كجم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦1.0⁩",
        "what": "العمق الحرج لبلاطة 120 كجم: 1.0 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦240⁩",
        "what": "الضغط الجانبي الحرج لبلاطة 120 كجم: 240 psf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦2.1⁩",
        "what": "أسطوانة مزدوجة في شكل 2-5: 2.1 طن",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦2100⁩",
        "what": "الوزن الساكن للأسطوانة المزدوجة: 2100 رطل لكل أسطوانة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦7380⁩",
        "what": "القوة الديناميكية للأسطوانة المزدوجة: 7380 رطل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "أقرب مسافة للأسطوانة المزدوجة: 1.5 متر",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "غطاء فوق مواسير المرافق الصغيرة: 2 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-8 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 12,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "الحد الأدنى لغطاء المواسير: 6 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-8 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 12,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "تربة متأثرة بالصقيع: 3 في المية أو أكثر أدق من 0.02 مم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-8 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 12,
        "unverified": false
       },
       {
        "v": "⁦0.02⁩",
        "what": "حد الحبيبة الدقيقة في تربة متأثرة بالصقيع: 0.02 مم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-8 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 12,
        "unverified": false
       },
       {
        "v": "⁦55⁩",
        "what": "بروكتور القياسي المستخدم كأساس: CE 55",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 16,
        "unverified": false
       },
       {
        "v": "⁦125⁩",
        "what": "جدول 3-1، أقصى كثافة جافة لتربة GW: 125 pcf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦135⁩",
        "what": "جدول 3-1، أقصى كثافة جافة لتربة GW: 135 pcf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦95⁩",
        "what": "جدول 3-1، أقصى كثافة جافة لتربة CL: 95 pcf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦120⁩",
        "what": "جدول 3-1، أقصى كثافة جافة لتربة CL: 120 pcf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦80⁩",
        "what": "جدول 3-1، أقصى كثافة جافة لتربة CH: 80 pcf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦105⁩",
        "what": "جدول 3-1، أقصى كثافة جافة لتربة CH: 105 pcf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦75⁩",
        "what": "جدول 3-1، أقصى كثافة جافة لتربة OH: 75 pcf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "جدول 3-1، أقصى كثافة جافة لتربة OH: 100 pcf",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "جدول 3-1، مقاومة الانضغاط مقاسة عند 20 psi",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "جدول 3-1، مقاومة الانضغاط مقاسة عند 50 psi",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "اختبار الجار-سليك: 6 درجات وصفية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦24⁩",
        "what": "نقع الشرائح في اختبار الجار-سليك: 24 ساعة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦1⁩",
        "what": "قيم L_j للشرائح اللي لازم تتغطى: من 1",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "قيم L_j للشرائح اللي لازم تتغطى: لحد 3",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦1⁩",
        "what": "أقصى مقاس لتربة حبيبية نظيفة متدرجة: 1 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦95⁩",
        "what": "نسبة المار من منخل No.4: 95 في المية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "منخل No.4 في مواصفة التدرج",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "نسبة المار من منخل No.200: 5 في المية أو أقل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦200⁩",
        "what": "منخل No.200 في مواصفة التدرج",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "رماد متطاير كردم خفيف خلف حائط: 25 قدم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦12⁩",
        "what": "تعديل المحتوى المائي على طبقات: 12 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦18⁩",
        "what": "تعديل المحتوى المائي على طبقات: 18 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-7 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "بلاطة دمك اهتزازية بوزن ساكن: 100 رطل على الأقل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-1 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 25,
        "unverified": false
       },
       {
        "v": "⁦15,000⁩",
        "what": "هراسات مطاطية من فئة حمل: 15,000 رطل وأكثر",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-1 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 25,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "طبقة مفككة بتطلع بعد الدمك: 6 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-1 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 25,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "طبقة مفككة في تربة متماسكة: 10 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦8⁩",
        "what": "طبقة مفككة في تربة حبيبية: 8 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦12⁩",
        "what": "طبقة مفككة حبيبية بمعدات اهتزازية تقيلة: 12 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "طبقة مفككة حبيبية بمعدات اهتزازية تقيلة: 15 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "أماكن محصورة، حبيبية نظيفة: طبقة 4 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "أماكن محصورة، متماسكة بمكابس: الطبقة لا تزيد عن 4 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦90⁩",
        "what": "درجة الدمك في المناطق المفتوحة: 90 في المية من CE 55",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦95⁩",
        "what": "درجة الدمك تحت المنشآت، حبيبية: 95 في المية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "درجة الدمك تحت المنشآت، حبيبية: 100 في المية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦95⁩",
        "what": "درجة الدمك تحت المنشآت، متماسكة: 95 في المية على الأقل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 26,
        "unverified": false
       },
       {
        "v": "⁦90⁩",
        "what": "جدول 5-1، تربة حرة الصرف: 90 في المية CE 55",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦95⁩",
        "what": "جدول 5-1، تربة حرة الصرف: 95 في المية CE 55",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦75⁩",
        "what": "جدول 5-1، كثافة نسبية في مقطع حر الصرف: 75 في المية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦85⁩",
        "what": "جدول 5-1، كثافة نسبية في مقطع حر الصرف: 85 في المية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "جدول 5-1، تغطيات الهراس المطاطي: من 2",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "جدول 5-1، تغطيات الهراس المطاطي: لحد 5",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦12⁩",
        "what": "جدول 5-1، سماكة الطبقة مع الهراس المطاطي: 12 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦8⁩",
        "what": "جدول 5-1، سماكة الطبقة مع الزاحف: 8 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "جدول 5-1، سماكة الطبقة مع المكبس اليدوي: 6 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "جدول 5-1، تمريرات الحافر الغنمي تحت المنشآت: من 4",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦8⁩",
        "what": "جدول 5-1، تمريرات الحافر الغنمي: لحد 8",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "جدول 5-1، سماكة الطبقة مع الهراس المطاطي عند 85 لـ 90: 10 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "جدول 5-1، تغطيات الزاحف: 3",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦18,000⁩",
        "what": "حاشية جدول 5-1، حمل عجلة الهراس المطاطي: 18,000 رطل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦25,000⁩",
        "what": "حاشية جدول 5-1، حمل عجلة الهراس المطاطي: 25,000 رطل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦80⁩",
        "what": "حاشية جدول 5-1، ضغط إطار الهراس المطاطي: 80 psi",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "حاشية جدول 5-1، ضغط إطار الهراس المطاطي: 100 psi",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦20,000⁩",
        "what": "حاشية جدول 5-1، وزن الزاحف: 20,000 رطل على الأقل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦6.5⁩",
        "what": "حاشية جدول 5-1، ضغط قدم الزاحف: 6.5 psi على الأقل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦250⁩",
        "what": "حاشية جدول 5-1، ضغط قدم الحافر الغنمي: 250 psi",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦500⁩",
        "what": "حاشية جدول 5-1، ضغط قدم الحافر الغنمي: 500 psi",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦7⁩",
        "what": "حاشية جدول 5-1، طول قدم الحافر الغنمي: 7 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "حاشية جدول 5-1، طول قدم الحافر الغنمي: 10 بوصة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦16⁩",
        "what": "حاشية جدول 5-1، مساحة وجه القدم: 16 بوصة مربعة",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "عمق إزالة الصخر تحت قاع المنشأة: 6 بوصة على الأقل",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "المحتوى المائي في طريقة السلويس: 15 في المية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦18⁩",
        "what": "المحتوى المائي في طريقة السلويس: 18 في المية",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦40⁩",
        "what": "ضغط فوهة الخرسانة في طريقة السلويس: 40 psi",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "الارتداد والفوهة رأسية: 25 في المية بالحجم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "الارتداد والفوهة أفقية: 50 في المية بالحجم",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦12⁩",
        "what": "عمق الخدش والدمك في تجهيز الأساس: 12 بوصة عادةً",
        "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 6، ص6-2 — ملف 192 — 636,076 بايت",
-       "code": null,
+       "code": 192,
+       "code_source": "manifest_id",
+       "page_pdf": 31,
        "unverified": false
       }
      ],
@@ -2350,406 +2541,521 @@ window.SERIES = {
        "v": "⁦1.5⁩",
        "what": "قطر ماسورة الرفع في الـwellpoint (1½ في الأصل): 1.5 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "قطر ماسورة الرفع الكبيرة في الـwellpoint: 2 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "أقل مسافة بين الـwellpoints على الخط: 3 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "أقصى مسافة بين الـwellpoints على الخط: 10 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "أقل قطر لشبكة الـwellpoint: 2 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "أقصى قطر لشبكة الـwellpoint: 4 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "أقصى طول لشبكة الـwellpoint: 5 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "أقصى قطر لماسورة الرفع في حالات خاصة: 6 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "أقصى طول لماسورة الرفع في حالات خاصة: 25 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "المرحلة الواحدة من الـwellpoints بتنزل المية: 15 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦30⁩",
        "what": "عمق الحفر اللي بعده يتحول للنزح العميق: 30 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦40⁩",
        "what": "عمق الحفر اللي بعده يتحول للنزح العميق: 40 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 11,
        "unverified": false
       },
       {
        "v": "⁦0.05⁩",
        "what": "أقصى مقاس حبيبة للسلت اللي يقبل النزح بالفاكيوم: 0.05 مم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 13,
        "unverified": false
       },
       {
        "v": "⁦0.1⁩",
        "what": "أقل نفاذية للتربة اللي يقبلها الفاكيوم: 0.1×10⁻⁴ سم/ث",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 13,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "أعلى نفاذية للتربة اللي يقبلها الفاكيوم: 10×10⁻⁴ سم/ث",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 13,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "أقصى خفض للمية بالـjet-eductor من قمة الحفر: 100 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 13,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "الرفع اللي فوقه تأثير الفاكيوم بيضعف: 15 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 13,
        "unverified": false
       },
       {
        "v": "⁦300⁩",
        "what": "أقصى عمق حفر بالآبار العميقة: 300 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "أقل قطر لشبكة البئر العميق: 6 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦24⁩",
        "what": "أقصى قطر لشبكة البئر العميق: 24 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦300⁩",
        "what": "أقصى طول لشبكة البئر العميق: 300 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "قطر ماسورة الشريحة الرملية (1½ في الأصل): 1.5 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "قطر ماسورة الشريحة الرملية البديل: 2 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "الفاكيوم في الهيدر عند شكل 2-5: 25 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "الفاكيوم عند الـwellpoint في شكل 2-5: حوالي 10 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "أقل ضغط في خط الضغط لنظام الإيدكتور: 100 psi",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦150⁩",
        "what": "أعلى ضغط في خط الضغط لنظام الإيدكتور: 150 psi",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "أقل ضغط في خط الرجوع: 10 psi",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "أعلى ضغط في خط الرجوع: 15 psi",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "أقصى فاكيوم في نظام الإيدكتور: 25 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦1.25⁩",
        "what": "قطر ماسورة الرفع في الإيدكتور (1¼ في الأصل): 1.25 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "قطر الإيدكتور والـwellpoint (1½ في الأصل): 1.5 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "عدد خطوط الحقن اللي بيمنع الرشح: 3 خطوط أو أكثر",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 16,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "خفض منسوب المية اللي فوقه يتحول لإيدكتور أو آبار: 20 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-10 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦30⁩",
        "what": "خفض منسوب المية اللي فوقه يتحول لإيدكتور أو آبار: 30 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-10 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦1⁩",
        "what": "رقم جدول 2-1: ملخص طرق التحكم في المية الجوفية",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-11 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 20,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "جدول 2-1، حد المرحلة الواحدة للـwellpoints: 15 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-11 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 20,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "جدول 2-1، حد الـjet-eductor: 100 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-11 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 20,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "خفض المية عند خط الـwellpoints: من 15 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "خفض المية عند خط الـwellpoints: لحد 20 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "أقل تصرف لنظام نزح: 5 جالون في الدقيقة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦50,000⁩",
        "what": "أعلى تصرف لنظام نزح: 50,000 جالون في الدقيقة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "أقل قطر لمضخة الآبار العميقة: 3 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦14⁩",
        "what": "أقصى قطر لمضخة الآبار العميقة: 14 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦5000⁩",
        "what": "أقصى تصرف لمضخة البئر العميق: 5000 جالون في الدقيقة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦500⁩",
        "what": "أقصى رأس لمضخة البئر العميق: 500 قدم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "أقل قطر لمضخة الـwellpoint: 6 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦12⁩",
        "what": "أقصى قطر لمضخة الـwellpoint: 12 بوصة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "أقل تصرف لمضخة الإيدكتور: 3 جالون في الدقيقة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "أقصى تصرف لمضخة الإيدكتور: 20 جالون في الدقيقة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦0.005⁩",
        "what": "شكل 2-12، أول مقاس على المحور: 0.005 مم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-13 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 22,
        "unverified": false
       },
       {
        "v": "⁦0.05⁩",
        "what": "شكل 2-12، مقاس الحبيبة بين السلت والرمل الناعم: 0.05 مم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-13 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 22,
        "unverified": false
       },
       {
        "v": "⁦0.1⁩",
        "what": "شكل 2-12، مقاس الحبيبة عند حد النزح بالجاذبية: 0.1 مم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-13 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 22,
        "unverified": false
       },
       {
        "v": "⁦0.5⁩",
        "what": "شكل 2-12، مقاس الحبيبة في الرمل المتوسط: 0.5 مم",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-13 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 22,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "شبكة السريان، اختراق جزئي: 2 في المية",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 4، ص4-29 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 60,
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "شبكة السريان، اختراق جزئي: 50 في المية",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 4، ص4-29 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 60,
        "unverified": false
       },
       {
        "v": "⁦80⁩",
        "what": "نسبة الاختراق اللي فوقها نتائج الشبكة دقيقة: 80 في المية",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 4، ص4-29 — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
+       "page_pdf": 60,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "أقصى نسبة رمل مسموحة في المية المسحوبة: 5 أجزاء في المليون",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
        "page_pdf": 155,
        "unverified": false
       },
@@ -2757,7 +3063,8 @@ window.SERIES = {
        "v": "⁦15⁩",
        "what": "أقل مدة تشغيل أسبوعية للمضخة غير التشغيلية: 15 دقيقة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
        "page_pdf": 155,
        "unverified": false
       },
@@ -2765,7 +3072,8 @@ window.SERIES = {
        "v": "⁦75⁩",
        "what": "حد تجديد المضخة: 75 في المية من السعة أو الرأس المقنن",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
        "page_pdf": 155,
        "unverified": false
       },
@@ -2773,7 +3081,8 @@ window.SERIES = {
        "v": "⁦24⁩",
        "what": "مدة تسليم التقارير للـC.O.R.: 24 ساعة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
        "page_pdf": 155,
        "unverified": false
       },
@@ -2781,7 +3090,8 @@ window.SERIES = {
        "v": "⁦1200⁩",
        "what": "أقصى تصرف مسموح لكل بئر: 1200 جالون في الدقيقة",
        "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
-       "code": null,
+       "code": 191,
+       "code_source": "manifest_id",
        "page_pdf": 155,
        "unverified": false
       }
@@ -3115,343 +3425,432 @@ window.SERIES = {
        "v": "⁦30⁩",
        "what": "فاصل الصب الأفقي في الجدران عند ACI: 30 قدم كحد أقصى أو ارتفاع دور",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص8",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 13,
        "unverified": false
       },
       {
        "v": "⁦40⁩",
        "what": "فاصل الصب الرأسي في الجدران عند ACI: 40 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص8",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 13,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "أدنى سماكة طبقة صب في الخرسانة الكتلية عند Reclamation: 5 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص9",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦7.5⁩",
        "what": "أقصى سماكة طبقة صب في الخرسانة الكتلية: 7.5 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص9",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "المسافة الرأسية بين فواصل الصب في السدود القوسية الرقيقة: 10 قدم أو أكثر",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص9",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 14,
        "unverified": false
       },
       {
        "v": "⁦24⁩",
        "what": "حد أدنى لمسافة فاصل الانكماش في البلاطات: 24 مرة السمك",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 16,
        "unverified": false
       },
       {
        "v": "⁦36⁩",
        "what": "حد أقصى لمسافة فاصل الانكماش في البلاطات: 36 مرة السمك",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 16,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "أدنى مسافة لفاصل انكماش في مفيض خرساني: 15 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 16,
        "unverified": false
       },
       {
        "v": "⁦40⁩",
        "what": "أقصى مسافة لفاصل انكماش في مفيض خرساني: 40 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 16,
        "unverified": false
       },
       {
        "v": "⁦1.25⁩",
        "what": "نسبة أضلاع البلاطة المستطيلة المقبولة: 1.25",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 16,
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "نسبة أضلاع البلاطة المستطيلة المقبولة: 1.5",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 16,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "أقصى مسافة لفاصل الانكماش في البلاطات عند PCA: 15 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص12",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 17,
        "unverified": false
       },
       {
        "v": "⁦125⁩",
        "what": "سمك بلاطة في جدول مسافات الانكماش: 125 مم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦3.0⁩",
        "what": "مسافة فاصل الانكماش لبلاطة سمكها 125 مم: 3.0 متر",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦250⁩",
        "what": "سمك بلاطة في جدول مسافات الانكماش: 250 مم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦7.5⁩",
        "what": "مسافة فاصل الانكماش لبلاطة سمكها 250 مم: 7.5 متر",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦4.5⁩",
        "what": "الحد اللي فوقه نقل الحمل بين البلاطتين بيقل: 4.5 متر",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "فرق الحرارة اللي بيحتاج تقصير المسافة: 6 درجات مئوية",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "هبوط الخرسانة اللي بيسمح بزيادة المسافة: 100 مم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "زيادة المسافة المسموحة عند هبوط أقل من 100 مم: 20 في المية",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "أقصى مسافة لفاصل الانكماش في التبطين المسلح عند Reclamation: 25 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "سمك تبطين قناة عند ACI: 2 بوصة",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦4.5⁩",
        "what": "سمك تبطين قناة عند ACI: 4.5 بوصة",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦12⁩",
        "what": "أدنى مسافة لتبطين سمكه 4.5 بوصة: 12 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "أقصى مسافة لتبطين سمكه 4.5 بوصة: 15 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦7.5⁩",
        "what": "أدنى مسافة لتبطين سمكه 2 بوصة: 7.5 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "أقصى مسافة لتبطين سمكه 2 بوصة: 10 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 19,
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "مسافة فواصل الانكماش المعتادة في الخرسانة الكتلية: 50 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 20,
        "unverified": false
       },
       {
        "v": "⁦30⁩",
        "what": "أدنى مسافة فعلية لفواصل الانكماش في سدود Reclamation: 30 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 20,
        "unverified": false
       },
       {
        "v": "⁦80⁩",
        "what": "أقصى مسافة فعلية لفواصل الانكماش في سدود Reclamation: 80 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 20,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "نسبة الطول للعرض المفضلة في كتلة السد: 2",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 20,
        "unverified": false
       },
       {
        "v": "⁦1⁩",
        "what": "نسبة الطول للعرض المفضلة في كتلة السد: 1",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 20,
        "unverified": false
       },
       {
        "v": "⁦1⁩",
        "what": "حد أدنى لعمق أخدود فاصل التحكم عند PCA: 1 بوصة",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تحضير فاصل الانكماش، ص16",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 21,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "أدنى مسافة لفاصل التحكم في المفيض عند Reclamation: 15 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التحكم، ص17",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 22,
        "unverified": false
       },
       {
        "v": "⁦40⁩",
        "what": "أقصى مسافة لفاصل التحكم في المفيض عند Reclamation: 40 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التحكم، ص17",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 22,
        "unverified": false
       },
       {
        "v": "⁦200⁩",
        "what": "أدنى مسافة لفاصل التمدد في الجدران الطويلة عند ACI: 200 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 23,
        "unverified": false
       },
       {
        "v": "⁦300⁩",
        "what": "أقصى مسافة لفاصل التمدد في الجدران الطويلة عند ACI: 300 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 23,
        "unverified": false
       },
       {
        "v": "⁦150⁩",
        "what": "مسافة فاصل التمدد في المباني عند Reclamation: 150 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 23,
        "unverified": false
       },
       {
        "v": "⁦250⁩",
        "what": "أقصى مسافة لفاصل التمدد في تبطين القنوات: 250 قدم",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 23,
        "unverified": false
       },
       {
        "v": "⁦1⁩",
        "what": "فراغ فاصل التمدد الموصى به عند Reclamation: 1 بوصة",
        "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
-       "code": null,
+       "code": 76,
+       "code_source": "manifest_id",
+       "page_pdf": 23,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "فتحة التقاطع في شريط قاطع المياه المركب أولاً: 3 بوصة",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس مانعات المياه، ص331",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦80⁩",
        "what": "أدنى حرارة تسليم للحشو السريع: 80 درجة فهرنهايت",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس حشو الفواصل، ص332",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "أقصى حرارة تسليم للحشو السريع: 100 درجة فهرنهايت",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس حشو الفواصل، ص332",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "تفاوت نسبة الخلط المسموح: 10 في المية",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس حشو الفواصل، ص332",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "تكرار فحص نسب الخلط: كل 2 ساعة",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس حشو الفواصل، ص332",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦14⁩",
        "what": "مدة المعالجة الرطبة المطلوبة في مواصفات المكتب: 14 يوم",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس المعالجة، ص376",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "مدة بقاء الشدة اللي تكفي الأسطح المحبوسة: 4 أيام",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس المعالجة، ص376",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦28⁩",
        "what": "مدة بقاء الغشاء المحكم اللي يعادل المعالجة الرطبة: 28 يوم",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس المعالجة، ص376",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦40⁩",
        "what": "أقصى انخفاض في حرارة السطح بسبب المركب الأبيض: 40 درجة فهرنهايت",
        "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس مركبات المعالجة، ص377",
-       "code": null,
+       "code": 77,
+       "code_source": "manifest_id",
        "unverified": false
       }
      ],
@@ -3781,630 +4180,945 @@ window.SERIES = {
        "v": "⁦8⁩",
        "what": "رقم جدول 8: وصف درجات الخرسانة المختلفة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "جدول 8، درجة الخرسانة 5: blinding للـrough stooing",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦7⁩",
        "what": "جدول 8، درجة 7: خرسانة كتلية خشنة للأساسات والقواعد",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "جدول 8، درجة 10: خرسانة كتلية للقواعد والحوائط",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "جدول 8، درجة 15: خرسانة غير مسلحة للقواعد الكبيرة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "جدول 8، درجة 20: خرسانة إنشائية قياسية",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "جدول 8، درجة 25: خرسانة عالية المقاومة للوحدات الجاهزة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦30⁩",
        "what": "جدول 8، درجة 30: خرسانة عالية المقاومة للأعضاء المسلحة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "زمن تعبئة الخلاطة: 3 دقائق",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "زمن الخلط في الخلاطة: 2 دقيقة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "زمن تفريغ الخلاطة: 3 دقائق",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "زمن إضافي في دورة الخلط: 2 دقيقة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "أقل زمن خلط عادةً: 1.5 دقيقة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦500⁩",
        "what": "سعة الخلاطة الصغيرة: لحد 500 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "رقم مثال 3: خلطة 1:2:3 بسعة 500 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦1:2:3⁩",
        "what": "نسبة خلطة مثال 3: أسمنت ورمل وحجر 1:2:3",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦19⁩",
        "what": "مقاس الحجر في مثال 3: 19 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "درجة الخرسانة في مثال 3: 20",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦1.67⁩",
        "what": "نسبة الماء للأسمنت في مثال 3: 1.67",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦6.8⁩",
        "what": "أسمنت مثال 3: 6.8 شيكارة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦0.58⁩",
        "what": "رمل مثال 3: 0.58 متر مكعب",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦580⁩",
        "what": "رمل مثال 3 باللتر: 580 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦0.82⁩",
        "what": "حجر مثال 3: 0.82 متر مكعب",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦820⁩",
        "what": "حجر مثال 3 باللتر: 820 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦272⁩",
        "what": "حجم الأسمنت السايب: 6.8 × 40 = 272 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦40⁩",
        "what": "حجم الشيكارة الواحدة: 40 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦163⁩",
        "what": "ماء مثال 3: 163 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦1835⁩",
        "what": "إجمالي المواد السايبة في مثال 3: 1835 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦60⁩",
        "what": "الـ60 في المية من سعة الخلاطة اللي بيدّي ناتج فعلي",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦1101⁩",
        "what": "الناتج الفعلي للخلطة: 1101 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦0.45⁩",
        "what": "معامل التصحيح: 500 ÷ 1101 = 0.45",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦3.06⁩",
        "what": "الأسمنت لكل خلطة بعد التصحيح: 3.06 شيكارة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦0.26⁩",
        "what": "الرمل لكل خلطة بعد التصحيح: 0.26 متر مكعب",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦0.37⁩",
        "what": "الحجر لكل خلطة بعد التصحيح: 0.37 متر مكعب",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦73⁩",
        "what": "الماء لكل خلطة بعد التصحيح: 73 لتر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦7⁩",
        "what": "الشكاير المستخدمة فعلياً 7 بدل 6.8 والفرق بسيط",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 30,
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "أقل عدد قطع للتفتيش من الشحنة: 4 قطع",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 33,
        "unverified": false
       },
       {
        "v": "⁦16⁩",
        "what": "أكبر عدد قطع للتفتيش من الشحنة: 16 قطعة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 33,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "أقل حجم شحنة عليها التفتيش: 100 قطعة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 33,
        "unverified": false
       },
       {
        "v": "⁦10000⁩",
        "what": "أكبر حجم شحنة عليها التفتيش: 10 000 قطعة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 33,
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "أقصى ارتفاع لتخزين مواسير uPVC: 1.5 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 33,
        "unverified": false
       },
       {
        "v": "⁦7⁩",
        "what": "أقصى عدد طبقات مواسير uPVC: حوالي 7 طبقات",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 33,
        "unverified": false
       },
       {
        "v": "⁦1⁩",
        "what": "أقصى ارتفاع لتكديس مواسير AC: 1 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "عرض العوارض تحت مواسير AC: 100 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦75⁩",
        "what": "سُمك العوارض تحت مواسير AC: 75 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "أقل قطر لمواسير AC تتدحرج بالحبال: 100 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦400⁩",
        "what": "أكبر قطر لمواسير AC تتدحرج بالحبال: 400 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦450⁩",
        "what": "أقل قطر يحتاج معدات ميكانيكية للتنزيل: 450 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦600⁩",
        "what": "أكبر قطر يحتاج معدات ميكانيكية للتنزيل: 600 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦0.3⁩",
        "what": "المسافة بين المواسير على جانب الخندق: 0.3 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦200⁩",
        "what": "القطر اللي تحت 200 مم ينزل بالخندق باليد",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "المسافة بين أوتاد التخطيط على طول الترعة: 10 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "سماكة أرضية التبطين في الترع الصغيرة: 50 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦1.00⁩",
        "what": "ارتفاع الـtraveler: 1.00 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "رقم مثال 5: حساب ارتفاع الوتد على محطة 370 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦370⁩",
        "what": "محطة القطاع الطولي في مثال 5: 370 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦100.61⁩",
        "what": "منسوب الأرض الطبيعية في مثال 5: 100.61 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦100.53⁩",
        "what": "منسوب قاع الترعة التصميمي: 100.53 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦0.40⁩",
        "what": "ارتفاع البنك فوق القاع: 0.40 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦100.93⁩",
        "what": "منسوب البنك: 100.93 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦0.60⁩",
        "what": "قراءة الـtraveler عند البنك: 0.60 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦0.92⁩",
        "what": "ارتفاع ضلع الوتد فوق الأرض: 0.92 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦60⁩",
        "what": "زاوية ميل جوانب القالب: 60 درجة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "سُمك صاج القالب: 3 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "عرض فلاتة التسليح: 25 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "سُمك فلاتة التسليح: 5 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "قطر قضيب المقبض: 10 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "القالب أعرض من قاع الترعة بـ50 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦7850⁩",
        "what": "وزن المتر المربع من الصلب: 7850 كجم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦250⁩",
        "what": "أصغر عرض قاع ترعة شائع: 250 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦300⁩",
        "what": "عرض قاع ترعة شائع: 300 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦350⁩",
        "what": "عرض قاع ترعة شائع: 350 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦400⁩",
        "what": "عرض قاع ترعة شائع: 400 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦500⁩",
        "what": "أكبر عرض قاع ترعة شائع: 500 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 36,
        "unverified": false
       },
       {
        "v": "⁦171⁩",
        "what": "شكل 19، بعد أفقي في المسقط الأمامي: 171 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 37,
        "unverified": false
       },
       {
        "v": "⁦202⁩",
        "what": "شكل 19، بعد أفقي في المسقط الأمامي: 202 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 37,
        "unverified": false
       },
       {
        "v": "⁦200⁩",
        "what": "شكل 19، ارتفاع القالب: 200 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 37,
        "unverified": false
       },
       {
        "v": "⁦300⁩",
        "what": "شكل 19، بعد رأسي في القطاع: 300 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 37,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "طول القالب المستخدم في التشكيل: 3 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "أبعاد القالب الخارجية أكبر 50 مم من الداخلية",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "أقل سُمك لطبقة الدمك حوالين القالب: 100 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦150⁩",
        "what": "أكبر سُمك لطبقة الدمك حوالين القالب: 150 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "رقم مثال 6: حساب حجوم الحفر والردم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦0.23⁩",
        "what": "مثال 6: عرض مثلث الحفر 0.23 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦1.73⁩",
        "what": "مثال 6: ظل الزاوية 60 درجة = 1.73",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦1.26⁩",
        "what": "مثال 6: عرض القطاع عند السطح 1.26 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦0.25⁩",
        "what": "مثال 6: مساحة الحفر 0.25 متر مربع",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦0.32⁩",
        "what": "مثال 6: ارتفاع الردم فوق الأرض 0.32 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦0.39⁩",
        "what": "مثال 6: عرض قاعدة الردم أ = 0.39 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦2.50⁩",
        "what": "مثال 6: عرض الشريط الكلي 2.50 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦1.72⁩",
        "what": "مثال 6: عرض قاعدة الردم ب = 1.72 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦1.08⁩",
        "what": "مثال 6: عرض قمة الردم ج = 1.08 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦0.45⁩",
        "what": "مثال 6: حجم الردم 0.45 متر مكعب للمتر الطولي",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦45⁩",
        "what": "زاوية ميل جسم الردم: 45 درجة",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 38,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "المسافة بين فواصل التمدد: 2 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "أقل سماكة تبطين خرساني في الظروف العادية: 50 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦70⁩",
        "what": "أكبر سماكة تبطين خرساني في الظروف العادية: 70 مم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "أقل مسافة لفحص منسوب القاع: 5 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "أكبر مسافة لفحص منسوب القاع: 10 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "طول شدة الصب: 4 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "المسافة بين حواف التسوية: 2 متر",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "أقصى مدة رشح للمعالجة: 3 أسابيع",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "ملء الترعة بالماء بعد الشك الابتدائي: أسبوعين",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 39,
        "unverified": false
       },
       {
        "v": "⁦5⁩",
        "what": "شكل 22، أقل سُمك للوح الشدة الخشبي: 5 سم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص32 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 40,
        "unverified": false
       },
       {
        "v": "⁦7⁩",
        "what": "شكل 22، أكبر سُمك للوح الشدة الخشبي: 7 سم",
        "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص32 — ملف 144 — 1,251,704 بايت",
+       "code": 144,
+       "code_source": "manifest_id",
+       "page_pdf": 40,
        "unverified": false
       }
      ],
@@ -4729,222 +5443,333 @@ window.SERIES = {
        "v": "⁦9001⁩",
        "what": "شهادة الجودة ISO 9001 المطلوبة من مصنع المواسير",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦164⁩",
        "what": "القرار الوزاري رقم 164 لسنة 2015 الحاكم للصناعة",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦2015⁩",
        "what": "سنة القرار الوزاري 164: 2015",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "أقل ضغط تشغيل تتحمله المواسير: 10 كجم/سم²",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "ضغط اختبار المواسير بالموقع: 15 كجم/سم²",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦1.00⁩",
        "what": "أقل مسافة بين خطين في نفس الخندق للزهر المرن: 1.00 متر",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦1.50⁩",
        "what": "أقل مسافة بين خطين في نفس الخندق لأنواع أخرى: 1.50 متر",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 4,
        "unverified": false
       },
       {
        "v": "⁦28600⁩",
        "what": "مواصفة DIN 28600 لمواسير الزهر المرن المطيل",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/3 — ص5 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 5,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "أقل ضغط تشغيل للمواسير: 10 كجم/سم² (تكرار البند في نفس الصفحة)",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/3 — ص5 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 5,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "مكعب العينة لاختبار الصخر: 15×15×15 سم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "مكعب العينة البديل: 10×10×10 سم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦70⁩",
        "what": "أقل إجهاد كسر للعينة الجافة: 70 كجم/سم²",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦40⁩",
        "what": "أقل إجهاد كسر للعينة المشبعة: 40 كجم/سم²",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦1.00⁩",
        "what": "أقل حجم يعتبر صخراً للدفع: 1.00 متر مكعب",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 28,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "أقصى مسافة بين ركائز استناد المواسير: 2 متر",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-9، ص1/30 — ص32 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 32,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "أقل سُمك للتغليف الخرساني حول الماسورة: 20 سم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-9، ص1/30 — ص32 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 32,
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "سُمك سد مدخل ومخرج الفاروق بالطوب: 1.5 طوبة",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-9، ص1/30 — ص32 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 32,
        "unverified": false
       },
       {
        "v": "⁦15⁩",
        "what": "سُمك أول طبقة فرشة فوق الماسورة: 15 سم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-7، ص1/32 — ص34 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦25⁩",
        "what": "سُمك الطبقات التالية لحد سطح الطريق: 25 سم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-7، ص1/32 — ص34 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦90⁩",
        "what": "أقل كثافة جافة مطلوبة للردم: 90 في المية",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-7، ص1/32 — ص34 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 34,
        "unverified": false
       },
       {
        "v": "⁦0.80⁩",
        "what": "زلط في خلطة الدعامات: 0.80 متر مكعب",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦0.40⁩",
        "what": "رمل في خلطة الدعامات: 0.40 متر مكعب",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦400⁩",
        "what": "أسمنت في خلطة الدعامات المسلحة: 400 كجم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦28⁩",
        "what": "سن المقاومة: 28 يوم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦350⁩",
        "what": "أقل مقاومة كسر للدعامات المسلحة: 350 كجم/سم²",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "أقل مدة ترك الشدة: 3 أسابيع من الصب",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦350⁩",
        "what": "أسمنت الخرسانة العادية لغرف المحابس: 350 كجم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦250⁩",
        "what": "أقل مقاومة كسر للخرسانة العادية: 250 كجم/سم²",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦2⁩",
        "what": "سُمك مونة الأسمنت للبياض: 2 سم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦20⁩",
        "what": "حمل غطاء الغرفة من الـGRC: 20 طن",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦7.25⁩",
        "what": "أقل وزن لسلم الحديد الزهر: 7.25 كجم",
        "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
+       "code": 19,
+       "code_source": "manifest_id",
+       "page_pdf": 35,
        "unverified": false
       },
       {
        "v": "⁦10⁩",
        "what": "نسبة مراجعة الحكومة لتقديمات «للإعلام فقط»: 10 في المية",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15 — ص15 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "مراحل التفتيش الثلاثة اللي التقديم لازم يسبقها",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15 — ص15 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 15,
        "unverified": false
       },
       {
        "v": "⁦35⁩",
        "what": "مدة مراجعة الحكومة للتقديم: 35 يوم",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦14⁩",
        "what": "مدة توريد المواد: 14 يوم",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦21⁩",
        "what": "هامش توصيل المواد: 21 يوم",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 27,
        "unverified": false
       },
       {
        "v": "⁦4288⁩",
        "what": "نموذج ENG Form 4288 لسجل التقديمات",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-18 — ص18 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "code": 153,
+       "code_source": "manifest_id",
+       "page_pdf": 18,
        "unverified": false
       }
      ],
@@ -5277,6 +6102,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-19",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 19,
        "unverified": false
       },
       {
@@ -5285,6 +6111,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 15,
        "unverified": false
       },
       {
@@ -5293,6 +6120,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 15,
        "unverified": false
       }
      ],
@@ -6050,6 +6878,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفاصيل الإرسال ونوع الإرسال — ص2-24",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 24,
        "unverified": false
       },
       {
@@ -6058,6 +6887,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، نوع الإرسال — ص2-24",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 24,
        "unverified": false
       },
       {
@@ -6066,6 +6896,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، نوع الإرسال — ص2-24",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 24,
        "unverified": false
       }
      ],
@@ -6435,6 +7266,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 56,
        "unverified": false
       },
       {
@@ -6443,6 +7275,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 56,
        "unverified": false
       },
       {
@@ -6451,6 +7284,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 56,
        "unverified": false
       },
       {
@@ -6459,6 +7293,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 56,
        "unverified": false
       },
       {
@@ -6467,6 +7302,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 56,
        "unverified": false
       },
       {
@@ -6475,6 +7311,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع النهائي — ص2-57",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 57,
        "unverified": false
       },
       {
@@ -6483,6 +7320,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع النهائي — ص2-57",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 57,
        "unverified": false
       }
      ],
@@ -6868,6 +7706,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفصيل التكلفة وطلب الدفع — ص2-14",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 14,
        "unverified": false
       },
       {
@@ -6876,6 +7715,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفصيل التكلفة وطلب الدفع — ص2-14",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 14,
        "unverified": false
       },
       {
@@ -6884,6 +7724,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 55,
        "unverified": false
       },
       {
@@ -6892,6 +7733,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 55,
        "unverified": false
       },
       {
@@ -6900,6 +7742,7 @@ window.SERIES = {
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
        "code": "153",
        "code_source": "src_dash",
+       "page_pdf": 55,
        "unverified": false
       }
      ],
@@ -156572,6 +157415,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 6,
+       "page_pdf": 11,
        "page_source": "prose",
        "unverified": false
       },
@@ -156583,6 +157427,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 21,
+       "page_pdf": 26,
        "page_source": "prose",
        "unverified": false
       },
@@ -156594,6 +157439,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 21,
+       "page_pdf": 26,
        "page_source": "prose",
        "unverified": false
       },
@@ -156605,6 +157451,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 21,
+       "page_pdf": 26,
        "page_source": "prose",
        "unverified": false
       },
@@ -156616,6 +157463,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 21,
+       "page_pdf": 26,
        "page_source": "prose",
        "unverified": false
       },
@@ -156627,6 +157475,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 21,
+       "page_pdf": 26,
        "page_source": "prose",
        "unverified": false
       },
@@ -156638,6 +157487,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 22,
+       "page_pdf": 27,
        "page_source": "prose",
        "unverified": false
       },
@@ -156649,6 +157499,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 22,
+       "page_pdf": 27,
        "page_source": "prose",
        "unverified": false
       },
@@ -156660,6 +157511,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 22,
+       "page_pdf": 27,
        "page_source": "prose",
        "unverified": false
       },
@@ -156671,6 +157523,7 @@ window.SERIES = {
        "code": "76",
        "code_source": "registry",
        "page": 22,
+       "page_pdf": 27,
        "page_source": "prose",
        "unverified": false
       },
@@ -156678,66 +157531,88 @@ window.SERIES = {
        "v": "⁦3500⁩",
        "what": "أدنى مقاومة شد للمطاط الطبيعي في وصلة الماء (رطل/بوصة مربعة)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦3000⁩",
        "what": "أدنى مقاومة شد للمطاط الصناعي في وصلة الماء (رطل/بوصة مربعة)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦500⁩",
        "what": "أدنى استطالة عند القطع للمطاط الطبيعي (في المية)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦450⁩",
        "what": "أدنى استطالة عند القطع للمطاط الصناعي (في المية)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦2000⁩",
        "what": "أدنى مقاومة شد للـPVC في وصلة الماء (رطل/بوصة مربعة)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦300⁩",
        "what": "أدنى استطالة نهائية للـPVC (في المية)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦18⁩",
        "what": "أدنى عمق تحقين لوصلة الماء في الأساس (بوصة)",
        "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
+       "code": 93,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦24⁩",
        "what": "أقصى عمق تحقين لوصلة الماء في الأساس (بوصة)",
        "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
+       "code": 93,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "أدنى قطر للمصرف المشكّل بين خطي الوصلات (بوصة)",
        "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
+       "code": 93,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦8⁩",
        "what": "أقصى قطر للمصرف المشكّل بين خطي الوصلات (بوصة)",
        "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
+       "code": 93,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦600⁩",
        "what": "أدنى صلابة انحناء للـPVC في وصلة الماء (رطل/بوصة مربعة)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       }
      ],
@@ -157334,60 +158209,80 @@ window.SERIES = {
        "v": "⁦2.5:1⁩",
        "what": "ميل الوش الأمامي للردمي المتجانس من تربة GC/GM/SC/SM في حالة التخزين بلا سحب سريع",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦4:1⁩",
        "what": "ميل الوش الأمامي للردمي المتجانس المعدّل من تربة CH/MH مع سحب سريع",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦2:1⁩",
        "what": "ميل الوش الأمامي والخلفي للردمي المنطّق بأدنى قلب A لأي غرض",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-6 — ص252",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦6⁩",
        "what": "معدل السحب اللي بيعرّف السحب السريع (بوصة في اليوم) بعد تخزين طويل على منسوب عالي",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "أقصى ارتفاع للسد الردمي فوق أدنى نقطة في المجرى يُعتبر عنده ميل 2:1 مستقر (قدم)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-6 — ص252",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦100⁩",
        "what": "سرعة الرياح التصميمية اللي بيتحسب عليها الفريبورد العادي (ميل في الساعة)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — القسم 6.21 — ص257",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "سرعة الرياح اللي بيتحسب عليها الفريبورد الأدنى (ميل في الساعة)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — القسم 6.21 — ص257",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦2.5⁩",
        "what": "حد الـfetch اللي فوقه بتزيد سماكة الردم الصخري (ميل)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦30⁩",
        "what": "سماكة الردم الصخري على ميل 3:1 لو الـfetch 2.5 ميل أو أقل (بوصة)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       },
       {
        "v": "⁦36⁩",
        "what": "سماكة الردم الصخري على ميل 3:1 لو الـfetch أكتر من 2.5 ميل (بوصة)",
        "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
+       "code": 74,
+       "code_source": "manifest_id",
        "unverified": false
       }
      ],

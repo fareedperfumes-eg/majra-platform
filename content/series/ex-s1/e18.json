@@ -187,7 +187,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 56
   },
   {
    "v": "⁦25⁩",
@@ -197,7 +198,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 56
   },
   {
    "v": "⁦50⁩",
@@ -207,7 +209,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 56
   },
   {
    "v": "⁦75⁩",
@@ -217,7 +220,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 56
   },
   {
    "v": "⁦100⁩",
@@ -227,7 +231,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 56
   },
   {
    "v": "⁦14⁩",
@@ -237,7 +242,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 57
   },
   {
    "v": "⁦30⁩",
@@ -247,7 +253,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 57
   }
  ],
  "rules": [

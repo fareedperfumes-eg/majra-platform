@@ -182,7 +182,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 19
   },
   {
    "v": "⁦3⁩",
@@ -192,7 +193,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 15
   },
   {
    "v": "⁦10⁩",
@@ -202,7 +204,8 @@
    "crop_kind": "page",
    "source_id": "SRC/153",
    "code": "153",
-   "code_source": "src_dash"
+   "code_source": "src_dash",
+   "page_pdf": 15
   }
  ],
  "rules": [
