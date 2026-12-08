@@ -187,7 +187,7 @@ for (const row of offsets) {
   if (row.some(cell => String(cell).trim() === "متحقق")) offsetVerified.add(code);
   else if (row.some(cell => String(cell).trim() === "جزئي")) offsetPartial.add(code);
   else if (row.some(cell => String(cell).trim() === "غير متحقق")) offsetUnmeasured.add(code);
-  else if (row.some(cell => String(cell).trim() === "بلا ترقيم مطبوع")) offsetUnmeasured.add(code);
+  else if (String(row[15] || "").trim().startsWith("بلا ترقيم")) offsetUnmeasured.add(code);
 }
 const srcShape = /^(?:.*?[(（]\s*)?كود\s+(\d+).*·\s*ص\s+\S.*$/;
 // تصنيف الوسوم الأربعة (قرار المالك):
@@ -232,7 +232,7 @@ if (taggedBad.length && SOURCED) bad(4, "وسوم: " + taggedBad.slice(0, 8).joi
 const shapeCards = byTag["مسند"];
 // صيغة «كود N · ورقة <اسم>» مقفولة على أكواد بلا ترقيم مطبوع (274 · 276 · 172) — مش صيغة هروب.
 const noPrintCodes = new Set();
-for (const row of offsets) { const note = row.map((c) => String(c)).join(" "); if (note.includes("بلا ترقيم مطبوع")) noPrintCodes.add(normCode(row[0])); }
+for (const row of offsets) { if (String(row[15] || "").trim().startsWith("بلا ترقيم")) noPrintCodes.add(normCode(row[0])); }
 const sheetRe = /^كود\s+(\d+)\s+·\s+ورقة\s+\S.*$/;
 const sheetBad = [];
 for (const c of shapeCards) {
@@ -278,7 +278,7 @@ const noPrint = new Set();
 for (const row of offsets) {
   const code = String(row[0] || "").trim();
   const note = row.map((c) => String(c)).join(" ");
-  if (note.includes("بلا ترقيم مطبوع")) noPrint.add(code);
+  if (String(row[15] || "").trim().startsWith("بلا ترقيم")) noPrint.add(code);
 }
 const pdfPageBad = [];
 for (const c of cards) {
