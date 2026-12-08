@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 15,
-  "card_count": 849,
+  "card_count": 850,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -78,7 +78,7 @@
       "file": "ch06/cards.json",
       "title_ar": "المناخ: النماذج والتنزيل والتصحيح",
       "title_en": "Climate: Models, Downscaling and Bias Correction",
-      "count": 53
+      "count": 54
     },
     {
       "order": 7,
