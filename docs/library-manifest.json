@@ -1,0 +1,4546 @@
+{
+ "generated": "2026-12-08",
+ "rev": 2,
+ "totals": {
+  "files": 86,
+  "codes": 78,
+  "text_bytes": 69445823,
+  "ok": 75,
+  "partial": 10,
+  "scanned_needs_ocr": 1,
+  "matches_library_record_yes": 66,
+  "codes_needed": 96,
+  "codes_served": 36,
+  "cards_waiting": 828,
+  "cards_covered": 702
+ },
+ "offset_maps": {
+  "39": "page-map-39-hec22.csv (479 صف · ترقيم فصل-صفحة · 10 فصول + A/B/C)",
+  "70": "+6 (PDF 7 = ص1 · PDF 21 = ص15 · مقيس بالرندر)",
+  "74": "+45 حتى PDF 291 · +44 من PDF 294 · 292–293 غامضة"
+ },
+ "files": [
+  {
+   "code": "27",
+   "pdf_source": "27-tm5-813-8-desalination.pdf",
+   "text_file": "text/27.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "b9479d185ce0e9743da3f902bc41e01643c996960222b3a9994e4515f6ac65bc",
+   "text_sha256": "4e16e0ffaf1be3e0084a57a428d8f8538dd441b3d7e953e0d619e9a216653279",
+   "bytes_text": 221534,
+   "pages": 116,
+   "pages_with_text": 105,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "6-1",
+      "6-8"
+     ],
+     "offset": "+26"
+    },
+    {
+     "range": [
+      "7-1",
+      "7-13"
+     ],
+     "offset": "+34"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tm5_813_8.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "39",
+   "pdf_source": "39-hec-22.pdf",
+   "text_file": "text/39.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "9f7517dee40d7184690996afb7b48ab65cbfed4d7848b9e7dc7e5409bf8a8dce",
+   "text_sha256": "2a37895e6af83b8ca558609f76078c1ba2954d6f2ba69d047ecd901c1cd106af",
+   "bytes_text": 993445,
+   "pages": 479,
+   "pages_with_text": 399,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1-1",
+      "1-2"
+     ],
+     "offset": "+36"
+    },
+    {
+     "range": [
+      "2-1",
+      "2-12"
+     ],
+     "offset": "+38"
+    },
+    {
+     "range": [
+      "3-1",
+      "3-4"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "3-5",
+      "3-7"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "3-8",
+      "3-15"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "3-16",
+      "3-24"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "3-25",
+      "3-25"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "3-26",
+      "3-31"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "3-32",
+      "3-40"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "4-1",
+      "4-90"
+     ],
+     "offset": "+90"
+    },
+    {
+     "range": [
+      "5-1",
+      "5-18"
+     ],
+     "offset": "+180"
+    },
+    {
+     "range": [
+      "6-1",
+      "6-12"
+     ],
+     "offset": "+198"
+    },
+    {
+     "range": [
+      "7-1",
+      "7-92"
+     ],
+     "offset": "+210"
+    },
+    {
+     "range": [
+      "8-1",
+      "8-6"
+     ],
+     "offset": "+302"
+    },
+    {
+     "range": [
+      "8-7",
+      "8-28"
+     ],
+     "offset": "+302"
+    },
+    {
+     "range": [
+      "8-29",
+      "8-36"
+     ],
+     "offset": "+302"
+    },
+    {
+     "range": [
+      "8-37",
+      "8-52"
+     ],
+     "offset": "+302"
+    },
+    {
+     "range": [
+      "9-1",
+      "9-20"
+     ],
+     "offset": "+354"
+    },
+    {
+     "range": [
+      "10-1",
+      "10-16"
+     ],
+     "offset": "+374"
+    },
+    {
+     "range": [
+      "A-1",
+      "A-50"
+     ],
+     "offset": "+390"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-18"
+     ],
+     "offset": "+440"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-8"
+     ],
+     "offset": "+458"
+    },
+    {
+     "range": [
+      "37",
+      "390"
+     ],
+     "offset": "PER_CHAPTER"
+    }
+   ],
+   "offset_kind": "chapter_page",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/10009/10009.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "43",
+   "pdf_source": "043_كتاب ميكانيكا الموائع للدكتور محمد تقي الكامل الطبعة الثالثه pdf - جزء 1 من 2.pdf",
+   "text_file": "text/43.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "297be431bab9f2b3c450687a73963fb6976a6a7f25763ae166381f052023b5c2",
+   "text_sha256": "2211cd269fa4036cc58f2e1f9adec955bbf36eef1e6aabd2760bff8c57f8f8ee",
+   "bytes_text": 891268,
+   "pages": 314,
+   "pages_with_text": 312,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "public domain",
+   "rights_holder": null,
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "48",
+   "pdf_source": "48-hec-hms-4.12.pdf",
+   "text_file": "text/48.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "92c31cc1aaf9bcb136a57e0990ebde87a79a23e4d1abc9822dbd4170e5963572",
+   "text_sha256": "59b425b422284c128e4264da6e1e237db28490f0cb44af2237f9bea735f202b3",
+   "bytes_text": 2242925,
+   "pages": 1070,
+   "pages_with_text": 1068,
+   "offset": "0",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.hec.usace.army.mil/software/hec-hms/documentation/HEC-HMS_User%27s_Manual-v4.12-20231106.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "49",
+   "pdf_source": "49 HEC-RAS 6.6 - Hydraulic Reference Manual.pdf",
+   "text_file": "text/49.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "9360ef093696d1c05eccb05f5d68897a68433ca14fd7c296cbec3e95850de9df",
+   "text_sha256": "00dac19f0082b3303e6b702713bddb109f9d34ce89ecebb64017f73af1f8426f",
+   "bytes_text": 1022501,
+   "pages": 483,
+   "pages_with_text": 471,
+   "offset": "+0",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "50",
+   "pdf_source": "50-hec-ras-6.6-2d.pdf",
+   "text_file": "text/50.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "84ac836eaf207b14e2bf531bb77f49b5976735dbfed5aa1f520447a2661cc399",
+   "text_sha256": "ff53a88d8d8b4b1d3d4f5164cd7aa3e0613487576e94cfd1b948b4b7207075e3",
+   "bytes_text": 582420,
+   "pages": 287,
+   "pages_with_text": 285,
+   "offset": "0",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.hec.usace.army.mil/software/hec-ras/documentation/HEC-RAS_2D_Users_Manual_v6.6.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "51",
+   "pdf_source": "51 SWMM 5.2 - User's Manual (EPA-600-R-22-030).pdf",
+   "text_file": "text/51.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "536363b91fd5a982ee7f48f4e2502ebf40bda818f2a995578c0e644b97a90246",
+   "text_sha256": "ebbce34c310d53b2a049a356deac95364acc43c4cbb8cc38cce8fb93998c79ff",
+   "bytes_text": 649468,
+   "pages": 425,
+   "pages_with_text": 420,
+   "offset": "+2",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "52",
+   "pdf_source": "52 MODFLOW 6 - Documentation (USGS TM 6-A55).pdf",
+   "text_file": "text/52.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "7559c3e6fd150c88af22ff12fcabfbd53811d62164e00348103e0a1016a190bf",
+   "text_sha256": "946441704e6198d9a1f7d20b29926f4b077d132163dd604fdacbab33258a0799",
+   "bytes_text": 688165,
+   "pages": 198,
+   "pages_with_text": 196,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1–1",
+      "1–12"
+     ],
+     "offset": "+13"
+    },
+    {
+     "range": [
+      "2–1",
+      "2–20"
+     ],
+     "offset": "+25"
+    },
+    {
+     "range": [
+      "3–1",
+      "3–15"
+     ],
+     "offset": "+45"
+    },
+    {
+     "range": [
+      "4–1",
+      "4–27"
+     ],
+     "offset": "+60"
+    },
+    {
+     "range": [
+      "5–1",
+      "5–5"
+     ],
+     "offset": "+87"
+    },
+    {
+     "range": [
+      "6–1",
+      "6–31"
+     ],
+     "offset": "+92"
+    },
+    {
+     "range": [
+      "7–1",
+      "7–48"
+     ],
+     "offset": "+123"
+    },
+    {
+     "range": [
+      "8–1",
+      "8–3"
+     ],
+     "offset": "+171"
+    },
+    {
+     "range": [
+      "A–1",
+      "A–8"
+     ],
+     "offset": "+181"
+    },
+    {
+     "range": [
+      "B–1",
+      "B–6"
+     ],
+     "offset": "+189"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "53",
+   "pdf_source": "53-qgis-userguide.pdf",
+   "text_file": "text/53.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "522c0c0c13ba7a5c129986480ef5b77a773ca42c3e5c7f7cbb3e2c59c258f494",
+   "text_sha256": "5d0ca81a706b92ccd0e589b99fbe42924ae99e8bf63857474137ae22d7be7a75",
+   "bytes_text": 4162114,
+   "pages": 1668,
+   "pages_with_text": 1656,
+   "offset": "+14",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://docs.qgis.org/3.44/pdf/en/QGIS-3.44-DesktopUserGuide-en.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "QGIS Project (CC BY-SA)",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "55",
+   "pdf_source": "55 USGS TWRI 3-B1 - Aquifer-Test Design, Observation and Data Analysis (Stallman 1971).pdf",
+   "text_file": "text/55.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "6b164cc401d0170346d7f20843e2b1772f9502d237863eb58335bfaa4b535bc3",
+   "text_sha256": "5058c56cd74e73768d92a5ade0f66724951232c149e6e6391f5175f23dd9efbb",
+   "bytes_text": 110414,
+   "pages": 32,
+   "pages_with_text": 30,
+   "offset": "+5",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "57",
+   "pdf_source": "57 USGS TWRI 3-B2 - Introduction to Ground-Water Hydraulics - Programed Text (Bennett 1976).pdf",
+   "text_file": "text/57.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "80c88c8d676ecdea129eb15db06dbdb815e2d61ede815a422d3f13732187a2a4",
+   "text_sha256": "42fbedce017f7ae331821962badd6fd957c02fb1991bf19b2fb59f788892eb25",
+   "bytes_text": 683267,
+   "pages": 192,
+   "pages_with_text": 191,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "35",
+      "37"
+     ],
+     "offset": "+14"
+    },
+    {
+     "range": [
+      "35",
+      "37"
+     ],
+     "offset": "+13"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "59",
+   "pdf_source": "59 USGS TWRI 3-B4 - Regression Modeling of Ground-Water Flow (Cooley and Naff 1990).pdf",
+   "text_file": "text/59.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "966c79d3ffb7cfa5945486e51a590a57730e43d6f4ea18a80623cbaa171f39eb",
+   "text_sha256": "0480977097b0335a5ee12cbb727d6a0eb95ae06c5c055234e3249387bd181787",
+   "bytes_text": 851428,
+   "pages": 253,
+   "pages_with_text": 237,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1",
+      "20"
+     ],
+     "offset": "+9"
+    },
+    {
+     "range": [
+      "20",
+      "43"
+     ],
+     "offset": "+11"
+    },
+    {
+     "range": [
+      "44",
+      "72"
+     ],
+     "offset": "+12"
+    },
+    {
+     "range": [
+      "72",
+      "86"
+     ],
+     "offset": "+14"
+    },
+    {
+     "range": [
+      "86",
+      "162"
+     ],
+     "offset": "+16"
+    },
+    {
+     "range": [
+      "162",
+      "201"
+     ],
+     "offset": "+18"
+    },
+    {
+     "range": [
+      "200",
+      "232"
+     ],
+     "offset": "+20"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "61",
+   "pdf_source": "61 USGS TWRI 3-B5 - Definition of Boundary and Initial Conditions in Ground-Water Flow Analysis (Franke et al 1987).pdf",
+   "text_file": "text/61.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "44ea0e4785c0d289f65c3b4c7f78906441db8679ade85be347bbbd22932ecb92",
+   "text_sha256": "201f683b78cb09e490410dd9a8cfbea9334f9d8279ced0775da02ef8752a1984",
+   "bytes_text": 100363,
+   "pages": 23,
+   "pages_with_text": 22,
+   "offset": "+7",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "63",
+   "pdf_source": "63 USGS TWRI 3-B8 - System and Boundary Conceptualization in Ground-Water Flow Simulation (Reilly 2001).pdf",
+   "text_file": "text/63.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "7f50b153702b7624d7d4085188e5794b76598c6c1514eb2d80d537eadb65b11b",
+   "text_sha256": "01572f631248bc9f6175c00da98672d36eaa94ee51126c2b57344e07db3f5539",
+   "bytes_text": 209258,
+   "pages": 39,
+   "pages_with_text": 37,
+   "offset": "+8",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "65",
+   "pdf_source": "65 USGS TWRI 1-D2 - Guidelines for Collection and Field Analysis of Ground-Water Samples (Wood 1976).pdf",
+   "text_file": "text/65.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "b017ae4229d937a44f43f75aee4d70bd741162604c8247d4c4b28c84e9b0a24b",
+   "text_sha256": "3b6b62f66dab124f2e45f4fea23b3f689c97a5593fcd2f9abc7961507de3cd2d",
+   "bytes_text": 135390,
+   "pages": 30,
+   "pages_with_text": 29,
+   "offset": "+5",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "66",
+   "pdf_source": "66 USGS TWRI 5-A6 - Quality Assurance Practices for Chemical and Biological Analyses of Water (Friedman and Erdmann 1982).pdf",
+   "text_file": "text/66.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "1d084d2e1290c67cfcf09841c00d512026ecdd95d13117360f8a8e2d22ef8d1c",
+   "text_sha256": "64884bf853a977f2d1e66e5e959af33ddd5430d725411827649048da43e742cb",
+   "bytes_text": 724009,
+   "pages": 165,
+   "pages_with_text": 161,
+   "offset": "+3",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "محمي",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "70",
+   "pdf_source": "70 USGS TWRI 4-A2 - Frequency Curves (Riggs 1968).pdf",
+   "text_file": "text/70.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "1448c520d42192d6ea6d1da7f24cb43f2a22c14181f792231ae35e07a76393ae",
+   "text_sha256": "ed1c149bf53451fbee129a774c7e6f61cc11bc3bdbd3aa93f3e2397763b99fd9",
+   "bytes_text": 96640,
+   "pages": 22,
+   "pages_with_text": 21,
+   "offset": "+6",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "71",
+   "pdf_source": "71 USGS TM 4-A3 - Statistical Methods in Water Resources (Helsel et al 2020).pdf",
+   "text_file": "text/71.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "adf99da3ba821cc858056663ba5c3f5c0954013a308d314338af5f99893f907f",
+   "text_sha256": "29ed980cbfd557569f005aff530cd4b00f7e9e7276af8f75a397a9fc7e79e0f3",
+   "bytes_text": 2187273,
+   "pages": 485,
+   "pages_with_text": 476,
+   "offset": "+24",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "73",
+   "pdf_source": "73 FAO 26 Small Hydraulic Structures - الجزء 1 من 3.pdf",
+   "text_file": "text/73-part1.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "bf0fdf862b4092418c6f1906513587cee701d5c9ebd511b7f166d837e90edb11",
+   "text_sha256": "3f24516367bacfb48478b24c5a06360e9dd38f05cf27e6ee79529cd3ff4dc0fc",
+   "bytes_text": 234537,
+   "pages": 126,
+   "pages_with_text": 118,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "73",
+   "pdf_source": "73 FAO 26 Small Hydraulic Structures - الجزء 2 من 3.pdf",
+   "text_file": "text/73-part2.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "5e8b23f03e83d983eb15bf2fa15e412ab3427ab61d63fa88d066365b60d2869c",
+   "text_sha256": "f77dc4f5a2561d3ec8f4e2e115d635645428d3fee3e9a5ed5566d369ee45ea0b",
+   "bytes_text": 212233,
+   "pages": 126,
+   "pages_with_text": 116,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "73",
+   "pdf_source": "73 FAO 26 Small Hydraulic Structures - الجزء 3 من 3.pdf",
+   "text_file": "text/73-part3.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "fdbbc12cb479f4eafcb6f89cc0f5b3624ac0bb29254736a9c5cce338ccb72e1c",
+   "text_sha256": "5065b6e3b6ea645d92896496f93258d0a9a65ab893bb56ea971403a782f1d0fd",
+   "bytes_text": 227748,
+   "pages": 125,
+   "pages_with_text": 105,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "74",
+   "pdf_source": "74-usbr-small-dams.pdf",
+   "text_file": "text/74.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "c538b1c9c904b7756d6df2a3e5a24bd786388f7ad5a9f7ad42973d89c7951fe7",
+   "text_sha256": "4edce07be4e3ddabad5b3541ab09ee6a0353b9e587a5510f783a149ecaf6d2b0",
+   "bytes_text": 4422448,
+   "pages": 905,
+   "pages_with_text": 891,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1",
+      "291"
+     ],
+     "offset": "+45"
+    },
+    {
+     "range": [
+      "294",
+      "860"
+     ],
+     "offset": "+44"
+    },
+    {
+     "range": [
+      "292",
+      "293"
+     ],
+     "offset": "AMBIGUOUS"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/SmallDams.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "78",
+   "pdf_source": "78 USBR Drainage Manual (1978).pdf",
+   "text_file": "text/78.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "d2176db5e2f48a10227256598207785b4f04c75b82bf0f529287c4cccc9b5070",
+   "text_sha256": "3594473daafa8294ce14a01406899c619d785808b42257f7f2fff40c92449799",
+   "bytes_text": 795050,
+   "pages": 341,
+   "pages_with_text": 316,
+   "offset": "+19",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "79",
+   "pdf_source": "79 FHWA HEC-20 Stream Stability at Highway Structures (4th ed 2012).pdf",
+   "text_file": "text/79.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "6f7007e549ba8faaaf6da54408e06725574de0d7d30a4a8518a60f9e1f02fcc9",
+   "text_sha256": "7e6642b5b02d26ae910ec71ef876848c052c39546316f94cdcadb590e6d80cb0",
+   "bytes_text": 832832,
+   "pages": 329,
+   "pages_with_text": 302,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1.1",
+      "1.8"
+     ],
+     "offset": "+44"
+    },
+    {
+     "range": [
+      "2.1",
+      "2.28"
+     ],
+     "offset": "+52"
+    },
+    {
+     "range": [
+      "3.1",
+      "3.24"
+     ],
+     "offset": "+80"
+    },
+    {
+     "range": [
+      "4.1",
+      "4.24"
+     ],
+     "offset": "+104"
+    },
+    {
+     "range": [
+      "5.1",
+      "5.42"
+     ],
+     "offset": "+128"
+    },
+    {
+     "range": [
+      "6.1",
+      "6.46"
+     ],
+     "offset": "+170"
+    },
+    {
+     "range": [
+      "7.1",
+      "7.12"
+     ],
+     "offset": "+216"
+    },
+    {
+     "range": [
+      "8.1",
+      "8.16"
+     ],
+     "offset": "+228"
+    },
+    {
+     "range": [
+      "9.1",
+      "9.16"
+     ],
+     "offset": "+244"
+    },
+    {
+     "range": [
+      "10.1",
+      "10.16"
+     ],
+     "offset": "+260"
+    },
+    {
+     "range": [
+      "A.1",
+      "A.10"
+     ],
+     "offset": "+276"
+    },
+    {
+     "range": [
+      "B.1",
+      "B.14"
+     ],
+     "offset": "+286"
+    },
+    {
+     "range": [
+      "C.1",
+      "C.18"
+     ],
+     "offset": "+300"
+    },
+    {
+     "range": [
+      "D.1",
+      "D.4"
+     ],
+     "offset": "+318"
+    },
+    {
+     "range": [
+      "E.1",
+      "E.6"
+     ],
+     "offset": "+322"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "95",
+   "pdf_source": "95 FAO 26 Vol 2 - Small Hydraulic Structures - الجزء 1 من 2 (282 ص).pdf",
+   "text_file": "text/95-part1.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "7c64ff71b9614bad60e7308d1c68ad306f2737ce403de670faecfae70299f3a6",
+   "text_sha256": "d0972026af9befef91f6adc3d133169dcac60390f665756f52fb91f25369691d",
+   "bytes_text": 278046,
+   "pages": 151,
+   "pages_with_text": 144,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "محمي",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "95",
+   "pdf_source": "95 FAO 26 Vol 2 - Small Hydraulic Structures - الجزء 2 من 2 (282 ص).pdf",
+   "text_file": "text/95-part2.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "0f7a819cc8ef4b7e91c8b63fcaa55e9faf3d465603d987c23669199598bd1232",
+   "text_sha256": "93211468ae0ae4bb77985daaf5450a95079035f297a24f93842eee1afd0dda9f",
+   "bytes_text": 259516,
+   "pages": 133,
+   "pages_with_text": 131,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "محمي",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "99",
+   "pdf_source": "99-دليل-إدارة-وبرنامج-التفتيش-في-الإنشاءات-FHWA-2004.pdf",
+   "text_file": "text/99.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "0e84a84f62ad08ddfa971f00cd07829d41aaed5fbb2a04752c455e989585e21f",
+   "text_sha256": "04e4e04d3830451467e070c663b61bc0cb094d2a4bcb95b2f41a989d11f72de7",
+   "bytes_text": 560108,
+   "pages": 197,
+   "pages_with_text": 188,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "104",
+   "pdf_source": "104 USBR Ground Water Manual - الجزء 1 من 3.pdf",
+   "text_file": "text/104-part1.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "5131d17c8251eddc2e44a9c765d89ceec62623852fcc810b5344aeb7a529fc43",
+   "text_sha256": "4e4e54c9f5f60cd32db09f7bcec01353585a442d371f095bef83cbe21a34de95",
+   "bytes_text": 822394,
+   "pages": 241,
+   "pages_with_text": 227,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1",
+      "28"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "29",
+      "72"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "73",
+      "110"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "111",
+      "126"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "127",
+      "154"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "155",
+      "178"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "179",
+      "196"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "197",
+      "207"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "221",
+      "316"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "317",
+      "418"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "419",
+      "447"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "493",
+      "536"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "537",
+      "550"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "551",
+      "584"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "585",
+      "612"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "613",
+      "662"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "1",
+      "220"
+     ],
+     "offset": "-207"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "104",
+   "pdf_source": "104 USBR Ground Water Manual - الجزء 2 من 3.pdf",
+   "text_file": "text/104-part2.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "9486801c2e5bb5a5f602e852d201c0b6e290258ce57d5c7b2533d9bd2be2acf2",
+   "text_sha256": "442b611edcf99f27e658cf9434370afdf335b9956287db3c1143f3e5d6bc4c16",
+   "bytes_text": 758021,
+   "pages": 241,
+   "pages_with_text": 220,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1",
+      "28"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "29",
+      "72"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "73",
+      "110"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "111",
+      "126"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "127",
+      "154"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "155",
+      "178"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "179",
+      "196"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "197",
+      "207"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "221",
+      "316"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "317",
+      "418"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "419",
+      "447"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "493",
+      "536"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "537",
+      "550"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "551",
+      "584"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "585",
+      "612"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "613",
+      "662"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "1",
+      "220"
+     ],
+     "offset": "-207"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "104",
+   "pdf_source": "104 USBR Ground Water Manual - الجزء 3 من 3.pdf",
+   "text_file": "text/104-part3.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "257158b57021a90a00fbebaa66d10b91762722fa4aa97f282f0d2763a5d56fcc",
+   "text_sha256": "bfbc8bbad8ddc55fcee469380de6caecbfab7d3ff2709878adb14b33c0127589",
+   "bytes_text": 618960,
+   "pages": 216,
+   "pages_with_text": 204,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1",
+      "28"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "29",
+      "72"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "73",
+      "110"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "111",
+      "126"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "127",
+      "154"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "155",
+      "178"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "179",
+      "196"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "197",
+      "207"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "221",
+      "316"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "317",
+      "418"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "419",
+      "447"
+     ],
+     "offset": "-207"
+    },
+    {
+     "range": [
+      "493",
+      "536"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "537",
+      "550"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "551",
+      "584"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "585",
+      "612"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "613",
+      "662"
+     ],
+     "offset": "-447"
+    },
+    {
+     "range": [
+      "1",
+      "220"
+     ],
+     "offset": "-207"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "106",
+   "pdf_source": "106 NAVFAC DM 7.01 Soil Mechanics - الجزء 1 من 3.pdf",
+   "text_file": "text/106.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "5ce8fd5a465bff9febd37a9280df50c89c90cf3ea969ec27f8f1b1fbdd826cea",
+   "text_sha256": "91b642bf4601eabd563e35dfdc0429e258c1bd4a311bafd72c61b72b9af36b3c",
+   "bytes_text": 409541,
+   "pages": 131,
+   "pages_with_text": 129,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "107",
+   "pdf_source": "107 USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs - الجزء 1 من 3 (2025).pdf",
+   "text_file": "text/107.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "a20247bd1864134085d785bf5f3126e3ccd282ecae2482c1f0e50a444f8faeaf",
+   "text_sha256": "df8c119674eba9ae00dd758b813d3da9bc23aefa41d29d084996aca573af088e",
+   "bytes_text": 1016752,
+   "pages": 401,
+   "pages_with_text": 400,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "public domain",
+   "rights_holder": null,
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "110",
+   "pdf_source": "110 USACE EM 1110-2-1902 - Slope Stability (208 ص).pdf",
+   "text_file": "text/110.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "cbc5dbb4ccb408db8c0754caba356cce7e57f2a885a7ac91056c1808ae6e425c",
+   "text_sha256": "2f4691aa489cf0bd461be29e81635c2cca665c9735fa0be15bc4a07cc29968ef",
+   "bytes_text": 445547,
+   "pages": 209,
+   "pages_with_text": 208,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "A-1",
+      "A-7"
+     ],
+     "offset": "+44"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-5"
+     ],
+     "offset": "+51"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-41"
+     ],
+     "offset": "+56"
+    },
+    {
+     "range": [
+      "D-1",
+      "D-27"
+     ],
+     "offset": "+97"
+    },
+    {
+     "range": [
+      "E-1",
+      "E-26"
+     ],
+     "offset": "+124"
+    },
+    {
+     "range": [
+      "F-1",
+      "F-32"
+     ],
+     "offset": "+150"
+    },
+    {
+     "range": [
+      "G-1",
+      "G-23"
+     ],
+     "offset": "+182"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "113",
+   "pdf_source": "113 تصميم وتنفيذ الأساسات السطحية - د. السيد عبدالفتاح القصبي - الجزء 2 من 2 (118 ص).pdf",
+   "text_file": "text/113.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "c06738176fe49e0194f58054d9158af7605abfc64b8eddf776a7ead753e28b62",
+   "text_sha256": "e9742d96e576b5cb5b1829e8bf61c461fb1b66f596bd8ba27e89ef785309040f",
+   "bytes_text": 118,
+   "pages": 118,
+   "pages_with_text": 0,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "no",
+   "status": "scanned_needs_ocr"
+  },
+  {
+   "code": "118",
+   "pdf_source": "118 IPCC AR6 WG1 Chapter 9 - الجزء 3 من 3 (152 ص).pdf",
+   "text_file": "text/118.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "22d9629b96ff6a1202770f487c01f210e5df2404f177dbcee2950e72041b83fd",
+   "text_sha256": "c8af3acb8644f7a8b4b5e37f34092e33493924044fde15fd0846512bb87fc000",
+   "bytes_text": 415781,
+   "pages": 48,
+   "pages_with_text": 46,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "120",
+   "pdf_source": "120 USACE EM 1110-1-1005 - Control and Topographic Surveying (498 ص).pdf",
+   "text_file": "text/120.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "366a2a5c3014cd45de6ba75e76600fe45e5925f97b201597c9b7439fec64ea9a",
+   "text_sha256": "7af86501ef48a7a309d994a499b145e6cccae0bd3f14fd064459cbc2f6dbd40c",
+   "bytes_text": 1420581,
+   "pages": 499,
+   "pages_with_text": 494,
+   "offset": "+0",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": null,
+   "licence": "غير مؤكد",
+   "rights_holder": null,
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "no",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "129",
+   "pdf_source": "129-epa-asset-mgmt.pdf",
+   "text_file": "text/129.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "73e3b20f3e23cf698749498aada60c1336955b1dbfa72881efe5abd33cf35912",
+   "text_sha256": "e87783e57a193c7c304c292420e6d5a1348c421a2ff2118dbd77f5b0f86ba43c",
+   "bytes_text": 123048,
+   "pages": 53,
+   "pages_with_text": 51,
+   "offset": "+2",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.epa.gov/system/files/documents/2022-06/FINAL%20AM%20Handbook%20for%20Small%20Water%20Systems%20STEP%20Guide_508.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "142",
+   "pdf_source": "142-fao-irrigation-m11.pdf",
+   "text_file": "text/142.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "af38d47d917089fc641e94033a67bb8bf8b7ff8d652b4bdb579e2ff411dde24e",
+   "text_sha256": "220c7b9ac8f0bf73ee6ac7bf5e8c0d8605d021c80ebaa4ba2038b68c85c0fef8",
+   "bytes_text": 391337,
+   "pages": 85,
+   "pages_with_text": 79,
+   "offset": "+8",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://openknowledge.fao.org/server/api/core/bitstreams/a8c5d789-6b92-4229-941e-4ee341ffee68/content",
+   "licence": "not-public-domain",
+   "rights_holder": "FAO",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "158",
+   "pdf_source": "158-neh630-ch10.pdf",
+   "text_file": "text/158.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "e12fd20d3c813dc8f8150ab92a7f31c20bab8623a51818500300ffb6392fda21",
+   "text_sha256": "342e17f7a45dc34aef925ea4aafde7442a5322b57e7986e5dd9480d26786d775",
+   "bytes_text": 497395,
+   "pages": 80,
+   "pages_with_text": 79,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://directives.nrcs.usda.gov/sites/default/files2/1720460920/Chapter%2010%20-%20Estimation%20of%20Direct%20Runoff%20from%20Storm%20Rainfall.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "171",
+   "pdf_source": "171-usbr-desalting-handbook.pdf",
+   "text_file": "text/171.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "a3c2a15e875336b43d8134b7060f29d10292bfe361edd2644f5f3153e31a70e7",
+   "text_sha256": "1b5c844aaab1c74883b988d98bf0a9c7a68d0aa190ac4bfc999d2190b800c679",
+   "bytes_text": 814208,
+   "pages": 311,
+   "pages_with_text": 298,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1",
+      "233"
+     ],
+     "offset": "+19"
+    },
+    {
+     "range": [
+      "A-1",
+      "A-6"
+     ],
+     "offset": "+253"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-4"
+     ],
+     "offset": "+259"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-1"
+     ],
+     "offset": "+263"
+    },
+    {
+     "range": [
+      "D-1",
+      "D-32"
+     ],
+     "offset": "+264"
+    },
+    {
+     "range": [
+      "E-1",
+      "E-13"
+     ],
+     "offset": "+296"
+    },
+    {
+     "range": [
+      "F-1",
+      "F-1"
+     ],
+     "offset": "+309"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.usbr.gov/research/dwpr/reportpdfs/report072.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "172",
+   "pdf_source": "172-usbr-membrane-manual.pdf",
+   "text_file": "text/172.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "ebca6e00905d7743ea8ec4473462574f3292612086f94437179a2a49e0d83bdd",
+   "text_sha256": "3a80217a2d287ec13e671a6dbee443f17bf61580f515e0c910b6f75fe7e31b8b",
+   "bytes_text": 618727,
+   "pages": 207,
+   "pages_with_text": 191,
+   "offset": "+0",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://www.usbr.gov/research/dwpr/reportpdfs/report029.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "174",
+   "pdf_source": "174-wmo-168-vol2.pdf",
+   "text_file": "text/174.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "38e9194517699daf6814eda810cc5256595f66e75b0640352a84f840bacc0618",
+   "text_sha256": "6bcf0ccf90bfc62592f552588c42d50e6ed963dab13de7a83205e7aad44bcf2f",
+   "bytes_text": 1717284,
+   "pages": 303,
+   "pages_with_text": 292,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "II.4-1",
+      "II.4-100"
+     ],
+     "offset": "+52"
+    },
+    {
+     "range": [
+      "II.5-1",
+      "II.5-59"
+     ],
+     "offset": "+152"
+    },
+    {
+     "range": [
+      "II.6-1",
+      "II.6-53"
+     ],
+     "offset": "+212"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://old.wmo.int/extranet/pages/prog/hwrp/publications/guide/english/168_Vol_II_en.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "World Meteorological Organization (WMO)",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "186",
+   "pdf_source": "186-usgs-wsp2220-91pp.pdf",
+   "text_file": "text/186-part1.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "a625f5637325040a804fb11e33aa126c3230c3652cca1b0179148e35fe5782b7",
+   "text_sha256": "0cad564b86aec4734a42f4a96f5106700d98ab7b0803857696cc6b670001b123",
+   "bytes_text": 433417,
+   "pages": 92,
+   "pages_with_text": 90,
+   "offset": "+5",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://pubs.usgs.gov/wsp/2220/report.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "186",
+   "pdf_source": "186-usgs-wsp2220.pdf",
+   "text_file": "text/186-part2.txt",
+   "role": "part",
+   "canonical": "no",
+   "pdf_sha256": "0a6540e5e6eb39a30284e44a2b7d578322b66fa0d8c99a1e2ec5e3720df58ad5",
+   "text_sha256": "30d3150e028b4b0a44c9872b62515da189002fe1feb4a837fb05c2c7075fd6a8",
+   "bytes_text": 455926,
+   "pages": 96,
+   "pages_with_text": 89,
+   "offset": "+5",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://pubs.usgs.gov/wsp/2220/report.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "191",
+   "pdf_source": "191-USACE-TM-5-818-5-Dewatering-and-Groundwater-Control-1983.pdf",
+   "text_file": "text/191.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "c714adbf051589a63ed253a965f91a6ff171b77b73d31e7df029239de380250d",
+   "text_sha256": "6485cfef0ef1cf333d7a8af08d184be37fbc940d016f155f6bf34c8e92c0cfb8",
+   "bytes_text": 608230,
+   "pages": 159,
+   "pages_with_text": 141,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1-1",
+      "1-3"
+     ],
+     "offset": "+6"
+    },
+    {
+     "range": [
+      "2-1",
+      "2-14"
+     ],
+     "offset": "+9"
+    },
+    {
+     "range": [
+      "3-1",
+      "3-6"
+     ],
+     "offset": "+23"
+    },
+    {
+     "range": [
+      "4-1",
+      "4-45"
+     ],
+     "offset": "+31"
+    },
+    {
+     "range": [
+      "5-1",
+      "5-8"
+     ],
+     "offset": "+81"
+    },
+    {
+     "range": [
+      "6-1",
+      "6-3"
+     ],
+     "offset": "+89"
+    },
+    {
+     "range": [
+      "7-1",
+      "7-3"
+     ],
+     "offset": "+92"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tm5_818_5.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "194",
+   "pdf_source": "194-fgdc-metadata.pdf",
+   "text_file": "text/194.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "b608ec5721afd8764c72774f52ca97953c3a05e6e2ef6c6fe40a285737efebe3",
+   "text_sha256": "f334d244a622b9b3350008286ac31792c9b9cdd5f26cd85fb221feac0187fff8",
+   "bytes_text": 242451,
+   "pages": 91,
+   "pages_with_text": 90,
+   "offset": "+12",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.fgdc.gov/standards/projects/metadata/base-metadata/v2_0698.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "223",
+   "pdf_source": "223-ep1110-2-13.pdf",
+   "text_file": "text/223.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "3fa30172b034b9b2ce0b3e7bec0dab79b67295f39f4770acd0509df95c83cc18",
+   "text_sha256": "a4e44feb8c2dd09e06c17ba4856b58f507f04a39998354babcaeb1df70cd7ec2",
+   "bytes_text": 235131,
+   "pages": 59,
+   "pages_with_text": 58,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "A-1",
+      "A-6"
+     ],
+     "offset": "+30"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-14"
+     ],
+     "offset": "+36"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-3"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "D-1",
+      "D-3"
+     ],
+     "offset": "+53"
+    },
+    {
+     "range": [
+      "E-1",
+      "E-2"
+     ],
+     "offset": "+56"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://planning.erdc.dren.mil/toolbox/library/EPs/EP1110-2-13_28Jun1996.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "233",
+   "pdf_source": "233-epa-membrane-filtration.pdf",
+   "text_file": "text/233.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "45872c75488960e62f1ff4367353f547bb1228d5644e1825aacf2faa1841ec75",
+   "text_sha256": "a71446131ccb36229b8f50c0ecedf6a786f807ab35a497c30feb3f4c61c188ae",
+   "bytes_text": 952392,
+   "pages": 333,
+   "pages_with_text": 332,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1-1",
+      "1-14"
+     ],
+     "offset": "+32"
+    },
+    {
+     "range": [
+      "2-1",
+      "2-55"
+     ],
+     "offset": "+46"
+    },
+    {
+     "range": [
+      "3-1",
+      "3-49"
+     ],
+     "offset": "+101"
+    },
+    {
+     "range": [
+      "4-1",
+      "4-50"
+     ],
+     "offset": "+150"
+    },
+    {
+     "range": [
+      "5-1",
+      "5-17"
+     ],
+     "offset": "+200"
+    },
+    {
+     "range": [
+      "6-1",
+      "6-16"
+     ],
+     "offset": "+217"
+    },
+    {
+     "range": [
+      "7-1",
+      "7-28"
+     ],
+     "offset": "+233"
+    },
+    {
+     "range": [
+      "8-1",
+      "8-7"
+     ],
+     "offset": "+261"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://nepis.epa.gov/Exe/ZyPDF.cgi/901V0500.PDF?Dockey=901V0500.PDF",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "246",
+   "pdf_source": "246-who-gdwq-4th.pdf",
+   "text_file": "text/246.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "a0ac96fa5eac13e4a14f9fd77ea86440eda9349e04fb58e5a86bee9c06db93d0",
+   "text_sha256": "8ea7083f87ef8ecb117228e27a2746338f233601b9560a1f9cbffbb92865c779",
+   "bytes_text": 1971390,
+   "pages": 615,
+   "pages_with_text": 604,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://iris.who.int/server/api/core/bitstreams/69c17edd-ee26-425b-9d34-33799377e886/content",
+   "licence": "not-public-domain",
+   "rights_holder": "World Health Organization (WHO)",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "249",
+   "pdf_source": "249-fema-p64.pdf",
+   "text_file": "text/249.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "531b4e91cb56e2aeb6f6dd1ca209bbba03597dcd80eecc431a4da93fb300b0ab",
+   "text_sha256": "a4539e712610dcd453ed1b4554f4de1d228460bbac61bcd4609e4c4c7a128033",
+   "bytes_text": 152249,
+   "pages": 74,
+   "pages_with_text": 65,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.deq.nc.gov/energy-mineral-and-land-resources/land-quality/dam-safety/fema-federal-guidelines-eap-p-64-2013/download",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "254",
+   "pdf_source": "254-bulletin-17c.pdf",
+   "text_file": "text/254.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "2ada3990b661ea04e72c1fa8e11524b1828ecc48201cb918728d1a72703359dd",
+   "text_sha256": "a70f932bb3a2c8426975475ecb8c657fffbcfceb2d1d4cb23ffd1a8a5e80edad",
+   "bytes_text": 658536,
+   "pages": 169,
+   "pages_with_text": 164,
+   "offset": "+16",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://pubs.usgs.gov/tm/04/b05/tm4b5.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "256",
+   "pdf_source": "256-neh630-ch16.pdf",
+   "text_file": "text/256.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "315d67fd890d0b9213b925e3bb087fa4e87ccd2d9c90ab42f55be43b3bab7fc8",
+   "text_sha256": "8ab46c1af3f49a531222a414235703f6feaac259a3b1c7b253dd54d604013164",
+   "bytes_text": 147115,
+   "pages": 51,
+   "pages_with_text": 46,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "16–1",
+      "16–23"
+     ],
+     "offset": "+8"
+    },
+    {
+     "range": [
+      "16A–1",
+      "16A–3"
+     ],
+     "offset": "+32"
+    },
+    {
+     "range": [
+      "16B–1",
+      "16B–13"
+     ],
+     "offset": "+36"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://directives.nrcs.usda.gov/sites/default/files2/1720461096/Chapter%2016%20-%20Hydrographs.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "257",
+   "pdf_source": "257-neh630-ch15.pdf",
+   "text_file": "text/257.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "aba5033b805af863a7da20532ff077b815b25bed8fc5b12599f6fc45cfbc67b3",
+   "text_sha256": "7a0adcce7a386ce722c32e91c190c72052890459b3ee94a955f0801733d1aeed",
+   "bytes_text": 118185,
+   "pages": 30,
+   "pages_with_text": 29,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "15–1",
+      "15–18"
+     ],
+     "offset": "+6"
+    },
+    {
+     "range": [
+      "15A–1",
+      "15A–2"
+     ],
+     "offset": "+24"
+    },
+    {
+     "range": [
+      "15B–1",
+      "15B–3"
+     ],
+     "offset": "+26"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://directives.nrcs.usda.gov/sites/default/files2/1720461053/Chapter%2015%20-%20Time%20of%20Concentration.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "258",
+   "pdf_source": "258-neh630-ch04.pdf",
+   "text_file": "text/258.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "f09627ee7ec2da9f9f9dbe7b54549d7ddaa3f4d40fa7d1565794a420083b8569",
+   "text_sha256": "42452b9c140a7395c187f3a55da8ae999317a90813610b129961912a01252885",
+   "bytes_text": 213115,
+   "pages": 74,
+   "pages_with_text": 73,
+   "offset": "+4",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://directives.nrcs.usda.gov/sites/default/files2/1720460743/Chapter%204%20-%20Storm%20Rainfall%20Depth%20and%20Distribution.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "259",
+   "pdf_source": "259-epa-infiltration-vol1.pdf",
+   "text_file": "text/259.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "3322ec517174d0bd33b7f1e642c5c1ee369772d542349665c0e50a92776c8e41",
+   "text_sha256": "7325663f9d412c15a97e78d30bbf5e0cf64d1e39684da7e59729e93711e2f5a3",
+   "bytes_text": 297152,
+   "pages": 85,
+   "pages_with_text": 82,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://nepis.epa.gov/Exe/ZyPDF.cgi/30003L26.PDF?Dockey=30003L26.PDF",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "260",
+   "pdf_source": "260-epa-swmm-rm-vol1.pdf",
+   "text_file": "text/260.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "b0436987bfe34bb445db43e8af318fc5861ff2923c361582e4a604c38063eccf",
+   "text_sha256": "792e874e4292fa5226a1994b9544d45673725059e43ac1723d6c16e1c5aa1d4b",
+   "bytes_text": 486587,
+   "pages": 234,
+   "pages_with_text": 232,
+   "offset": "+2",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://nepis.epa.gov/Exe/ZyPDF.cgi/P100NYRA.PDF?Dockey=P100NYRA.PDF",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "261",
+   "pdf_source": "261-fhwa-hec14.pdf",
+   "text_file": "text/261.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "eadb67b189c28175b92ee51ccb90086b9eb57312a4b1d1ebf62034bec4bfa7a1",
+   "text_sha256": "51a24ddaac86695eeab488ca7ed3a52886eba0be016e5e08a03454b387d6718a",
+   "bytes_text": 613926,
+   "pages": 288,
+   "pages_with_text": 275,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1",
+      "14"
+     ],
+     "offset": "+13"
+    },
+    {
+     "range": [
+      "1",
+      "4"
+     ],
+     "offset": "+27"
+    },
+    {
+     "range": [
+      "1",
+      "10"
+     ],
+     "offset": "+31"
+    },
+    {
+     "range": [
+      "1",
+      "12"
+     ],
+     "offset": "+41"
+    },
+    {
+     "range": [
+      "1",
+      "10"
+     ],
+     "offset": "+53"
+    },
+    {
+     "range": [
+      "1",
+      "14"
+     ],
+     "offset": "+63"
+    },
+    {
+     "range": [
+      "1",
+      "46"
+     ],
+     "offset": "+77"
+    },
+    {
+     "range": [
+      "1",
+      "34"
+     ],
+     "offset": "+123"
+    },
+    {
+     "range": [
+      "1",
+      "44"
+     ],
+     "offset": "+157"
+    },
+    {
+     "range": [
+      "1",
+      "20"
+     ],
+     "offset": "+201"
+    },
+    {
+     "range": [
+      "1",
+      "24"
+     ],
+     "offset": "+221"
+    },
+    {
+     "range": [
+      "1",
+      "4"
+     ],
+     "offset": "+245"
+    },
+    {
+     "range": [
+      "A-1",
+      "A-10"
+     ],
+     "offset": "+249"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-18"
+     ],
+     "offset": "+259"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-2"
+     ],
+     "offset": "+277"
+    },
+    {
+     "range": [
+      "D-1",
+      "D-8"
+     ],
+     "offset": "+279"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/06086/hec14.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "264",
+   "pdf_source": "264-fhwa-hds5.pdf",
+   "text_file": "text/264.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "0444c21f401925bc1e7e5d57c11053b7311f903df9bb3c7d451f90a0d1770058",
+   "text_sha256": "7971d330c364b48d89a2a7611ddddebab32eb3db7f2320d0858b2cb21114b748",
+   "bytes_text": 536889,
+   "pages": 324,
+   "pages_with_text": 228,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1.1",
+      "1.24"
+     ],
+     "offset": "+38"
+    },
+    {
+     "range": [
+      "2.1",
+      "2.20"
+     ],
+     "offset": "+62"
+    },
+    {
+     "range": [
+      "3.1",
+      "3.44"
+     ],
+     "offset": "+82"
+    },
+    {
+     "range": [
+      "4.1",
+      "4.10"
+     ],
+     "offset": "+126"
+    },
+    {
+     "range": [
+      "5.1",
+      "5.26"
+     ],
+     "offset": "+136"
+    },
+    {
+     "range": [
+      "6.1",
+      "6.20"
+     ],
+     "offset": "+162"
+    },
+    {
+     "range": [
+      "DG1.1",
+      "DG1.14"
+     ],
+     "offset": "+271"
+    },
+    {
+     "range": [
+      "DG2.1",
+      "DG2.8"
+     ],
+     "offset": "+285"
+    },
+    {
+     "range": [
+      "DG3.1",
+      "DG3.20"
+     ],
+     "offset": "+293"
+    },
+    {
+     "range": [
+      "DG4.1",
+      "DG4.11"
+     ],
+     "offset": "+312"
+    },
+    {
+     "range": [
+      "7.2",
+      "7.7"
+     ],
+     "offset": "+181"
+    },
+    {
+     "range": [
+      "A.1",
+      "A.7"
+     ],
+     "offset": "+189"
+    },
+    {
+     "range": [
+      "B.1",
+      "B.6"
+     ],
+     "offset": "+202"
+    },
+    {
+     "range": [
+      "C.1",
+      "C.7"
+     ],
+     "offset": "+210"
+    },
+    {
+     "range": [
+      "i",
+      "xxxiv"
+     ],
+     "offset": "+4"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/12026/hif12026.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "265",
+   "pdf_source": "265-fhwa-hec18.pdf",
+   "text_file": "text/265.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "223462a63ee80af78ba7dd0b389550d0600000e9a201fcc786c6fe8ca990e040",
+   "text_sha256": "904c3c3a354eeb52bd73b5121df427af7be33b3c6d0fc95fd681785d1049ccff",
+   "bytes_text": 855140,
+   "pages": 341,
+   "pages_with_text": 313,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif12003.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "268",
+   "pdf_source": "268-fema64-eap.pdf",
+   "text_file": "text/268-part1.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "9d1289309b0647f115641620a8320e4e066597a4605ab35c8511fcc919c592ab",
+   "text_sha256": "410563df65bc7adc30e2074ed783c1e996537a759ab641394a6e6be1ff2ef2e6",
+   "bytes_text": 90217,
+   "pages": 41,
+   "pages_with_text": 39,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "3",
+      "11"
+     ],
+     "offset": "+4"
+    },
+    {
+     "range": [
+      "11",
+      "33"
+     ],
+     "offset": "+5"
+    },
+    {
+     "range": [
+      "33",
+      "34"
+     ],
+     "offset": "+6"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.ferc.gov/sites/default/files/2020-04/fema-64.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "268",
+   "pdf_source": "268-fema64-govinfo.pdf",
+   "text_file": "text/268-part2.txt",
+   "role": "part",
+   "canonical": "no",
+   "pdf_sha256": "b8429d6f93843b03ee65b1230ebb03484ee294ad83f92f57b58c01074adb50fc",
+   "text_sha256": "410563df65bc7adc30e2074ed783c1e996537a759ab641394a6e6be1ff2ef2e6",
+   "bytes_text": 90217,
+   "pages": 41,
+   "pages_with_text": 39,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "3",
+      "11"
+     ],
+     "offset": "+4"
+    },
+    {
+     "range": [
+      "11",
+      "33"
+     ],
+     "offset": "+5"
+    },
+    {
+     "range": [
+      "33",
+      "34"
+     ],
+     "offset": "+6"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://www.ferc.gov/sites/default/files/2020-04/fema-64.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "272",
+   "pdf_source": "272-hec-hms-techref.pdf",
+   "text_file": "text/272.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "bbaff30080b74d8ec27ef52209838f84bd11ac039bbe52f9ecb553e61d63c773",
+   "text_sha256": "1e6f1c1831bd1ec66498d795d5261e412c67c309c858ddb78a6ef3c5f73e4d26",
+   "bytes_text": 536012,
+   "pages": 149,
+   "pages_with_text": 147,
+   "offset": "+10",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.hec.usace.army.mil/software/hec-hms/documentation/HEC-HMS_Technical%20Reference%20Manual_%28CPD-74B%29.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "275",
+   "pdf_source": "275-er1110-1-12-quality.pdf",
+   "text_file": "text/275.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "dd8c7bcb76fb9c9b5d3e6661f78df4413e76624e481f0af7a46587ae9e2cd813",
+   "text_sha256": "87230fa762e153ba24fc45639e0d0a9cec68d09edf847df26485f75994029d49",
+   "bytes_text": 128359,
+   "pages": 54,
+   "pages_with_text": 53,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1",
+      "2"
+     ],
+     "offset": "+4"
+    },
+    {
+     "range": [
+      "1",
+      "3"
+     ],
+     "offset": "+6"
+    },
+    {
+     "range": [
+      "1",
+      "3"
+     ],
+     "offset": "+9"
+    },
+    {
+     "range": [
+      "1",
+      "5"
+     ],
+     "offset": "+12"
+    },
+    {
+     "range": [
+      "1",
+      "3"
+     ],
+     "offset": "+17"
+    },
+    {
+     "range": [
+      "1",
+      "2"
+     ],
+     "offset": "+20"
+    },
+    {
+     "range": [
+      "1",
+      "3"
+     ],
+     "offset": "+22"
+    },
+    {
+     "range": [
+      "1",
+      "3"
+     ],
+     "offset": "+25"
+    },
+    {
+     "range": [
+      "1",
+      "4"
+     ],
+     "offset": "+28"
+    },
+    {
+     "range": [
+      "A-1",
+      "A-1"
+     ],
+     "offset": "+32"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-2"
+     ],
+     "offset": "+33"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-3"
+     ],
+     "offset": "+35"
+    },
+    {
+     "range": [
+      "D-1",
+      "D-4"
+     ],
+     "offset": "+38"
+    },
+    {
+     "range": [
+      "E-1",
+      "E-3"
+     ],
+     "offset": "+42"
+    },
+    {
+     "range": [
+      "F-1",
+      "F-2"
+     ],
+     "offset": "+45"
+    },
+    {
+     "range": [
+      "G-1",
+      "G-1"
+     ],
+     "offset": "+47"
+    },
+    {
+     "range": [
+      "H-1",
+      "H-2"
+     ],
+     "offset": "+48"
+    },
+    {
+     "range": [
+      "I-1",
+      "I-3"
+     ],
+     "offset": "+50"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://planning.erdc.dren.mil/toolbox/library/ers/er1110-1-12.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "276",
+   "pdf_source": "276-usbr-fac03-03.pdf",
+   "text_file": "text/276.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "5f21170c91c339b19d5995487ae8bb2e975e6dda9cafe91450ed7ed22c117e23",
+   "text_sha256": "bdcdc24729074beff334b3c419c2a8fdbb24c004812e860e46385c1c13b04598",
+   "bytes_text": 54677,
+   "pages": 17,
+   "pages_with_text": 16,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.usbr.gov/recman/fac/fac03-03.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "277",
+   "pdf_source": "277-ferc-chap14.pdf",
+   "text_file": "text/277.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "6f4ac573c811b544e18a0ef2b0868fac93f20978324df001d594f864461cd12a",
+   "text_sha256": "4b7787a7942c8104be2d97fb0d8c97c22793962f4ebac2290d0cb4b377e3f72b",
+   "bytes_text": 420943,
+   "pages": 189,
+   "pages_with_text": 187,
+   "offset": "+3",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.ferc.gov/sites/default/files/2020-04/chap14.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "278",
+   "pdf_source": "278-far.pdf",
+   "text_file": "text/278.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "f22a17e30ff99682edcba9f6827e349cac0ecbe8908888c08616a81397e85bca",
+   "text_sha256": "5b0377fb1b8b32f2f427e122f6199ab1260b75d75dc487ea537ece05eda2f8d3",
+   "bytes_text": 7233831,
+   "pages": 2027,
+   "pages_with_text": 1722,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "14.2-1",
+      "14.2-10"
+     ],
+     "offset": "+4"
+    },
+    {
+     "range": [
+      "14.3-1",
+      "14.3-2"
+     ],
+     "offset": "+14"
+    },
+    {
+     "range": [
+      "14.4-1",
+      "14.4-10"
+     ],
+     "offset": "+16"
+    },
+    {
+     "range": [
+      "14.5-1",
+      "14.5-4"
+     ],
+     "offset": "+26"
+    },
+    {
+     "range": [
+      "15.1-1",
+      "15.1-4"
+     ],
+     "offset": "+32"
+    },
+    {
+     "range": [
+      "15.2-1",
+      "15.2-8"
+     ],
+     "offset": "+36"
+    },
+    {
+     "range": [
+      "15.3-1",
+      "15.3-6"
+     ],
+     "offset": "+44"
+    },
+    {
+     "range": [
+      "15.4-1",
+      "15.4-28"
+     ],
+     "offset": "+50"
+    },
+    {
+     "range": [
+      "15.5-1",
+      "15.5-4"
+     ],
+     "offset": "+78"
+    },
+    {
+     "range": [
+      "15.6-1",
+      "15.6-4"
+     ],
+     "offset": "+82"
+    },
+    {
+     "range": [
+      "33.1-1",
+      "33.1-6"
+     ],
+     "offset": "+88"
+    },
+    {
+     "range": [
+      "33.2-1",
+      "33.2-6"
+     ],
+     "offset": "+94"
+    },
+    {
+     "range": [
+      "36.1-1",
+      "36.1-2"
+     ],
+     "offset": "+102"
+    },
+    {
+     "range": [
+      "36.2-1",
+      "36.2-6"
+     ],
+     "offset": "+104"
+    },
+    {
+     "range": [
+      "36.3-1",
+      "36.3-2"
+     ],
+     "offset": "+110"
+    },
+    {
+     "range": [
+      "36.4-1",
+      "36.4-2"
+     ],
+     "offset": "+112"
+    },
+    {
+     "range": [
+      "36.5-1",
+      "36.5-4"
+     ],
+     "offset": "+114"
+    },
+    {
+     "range": [
+      "36.6-1",
+      "36.6-6"
+     ],
+     "offset": "+118"
+    },
+    {
+     "range": [
+      "36.7-1",
+      "36.7-2"
+     ],
+     "offset": "+124"
+    },
+    {
+     "range": [
+      "43.1-1",
+      "43.1-2"
+     ],
+     "offset": "+128"
+    },
+    {
+     "range": [
+      "43.2-1",
+      "43.2-4"
+     ],
+     "offset": "+130"
+    },
+    {
+     "range": [
+      "43.3-1",
+      "43.3-2"
+     ],
+     "offset": "+134"
+    },
+    {
+     "range": [
+      "49.1-1",
+      "49.1-12"
+     ],
+     "offset": "+138"
+    },
+    {
+     "range": [
+      "49.2-1",
+      "49.2-4"
+     ],
+     "offset": "+150"
+    },
+    {
+     "range": [
+      "49.3-1",
+      "49.3-4"
+     ],
+     "offset": "+154"
+    },
+    {
+     "range": [
+      "49.4-1",
+      "49.4-6"
+     ],
+     "offset": "+158"
+    },
+    {
+     "range": [
+      "49.5-1",
+      "49.5-4"
+     ],
+     "offset": "+164"
+    },
+    {
+     "range": [
+      "49.6-1",
+      "49.6-14"
+     ],
+     "offset": "+168"
+    },
+    {
+     "range": [
+      "14.1-1",
+      "14.1-2"
+     ],
+     "offset": "+2"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://www.acquisition.gov/sites/default/files/current/far/pdf/FAR.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "281",
+   "pdf_source": "281-usda-lowwater.pdf",
+   "text_file": "text/281.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "ba5b23f48cd419e6b0bcb7e5e5710a00aa283ce38c5fe33f5d2b431918cd71f5",
+   "text_sha256": "5cbaca9e2994609e0c3dd5fa12f3f47ebd9743c21ff1a86fe93243056f2025fb",
+   "bytes_text": 907991,
+   "pages": 367,
+   "pages_with_text": 324,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1—1",
+      "1—9"
+     ],
+     "offset": "+12"
+    },
+    {
+     "range": [
+      "2—1",
+      "2—6"
+     ],
+     "offset": "+22"
+    },
+    {
+     "range": [
+      "3—1",
+      "3—15"
+     ],
+     "offset": "+28"
+    },
+    {
+     "range": [
+      "4—1",
+      "4—64"
+     ],
+     "offset": "+44"
+    },
+    {
+     "range": [
+      "5—1",
+      "5—20"
+     ],
+     "offset": "+108"
+    },
+    {
+     "range": [
+      "6—1",
+      "6—1"
+     ],
+     "offset": "+128"
+    },
+    {
+     "range": [
+      "7—1",
+      "7—8"
+     ],
+     "offset": "+130"
+    },
+    {
+     "range": [
+      "8—1",
+      "8—7"
+     ],
+     "offset": "+138"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.fs.usda.gov/t-d/pubs/pdf/LowWaterCrossings/LoWholeDoc.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "284",
+   "pdf_source": "284-osha-1926.pdf",
+   "text_file": "text/284.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "db442f1d72a3d41b795f27715248155ae4def8be001204e227200a0ba1d50a60",
+   "text_sha256": "3a7e92e5923b59643eb2790cd0f41461ae5e2c228f37c5742312b65c92da5b1b",
+   "bytes_text": 7413165,
+   "pages": 741,
+   "pages_with_text": 740,
+   "offset": "+10",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-part1926.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "287",
+   "pdf_source": "287-defra-flood-risks-tr1.pdf",
+   "text_file": "text/287.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "dc02e9c05cbe29bfb24d734763d8f7be88659e2b659db81e7dcf9ac81c226477",
+   "text_sha256": "e42877d0c45c6e9a74a7751d8afb863544323bb32896b5ea0601d49d5a6855d6",
+   "bytes_text": 233508,
+   "pages": 104,
+   "pages_with_text": 98,
+   "offset": "+10",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://assets.publishing.service.gov.uk/media/602bbc768fa8f50383c41f80/Flood_risks_to_people_-_Phase_2_The_flood_risks_to_people_methodology_technical_report.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "Defra / Environment Agency (UK)",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "288",
+   "pdf_source": "288-dclg-mca-manual.pdf",
+   "text_file": "text/288.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "0d5e8e6580f1590d3720714ce56b4953de667d55deec91b2877071befb25f761",
+   "text_sha256": "2c6a366e6c94a1bc35fd4004c4496be1e48d525abdad91a2d7ed1b6bb77bbc7e",
+   "bytes_text": 510665,
+   "pages": 169,
+   "pages_with_text": 167,
+   "offset": "+2",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://assets.publishing.service.gov.uk/media/5a790545e5274a2acd18b975/1132618.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "UK Department for Communities and Local Government",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "290",
+   "pdf_source": "290-unisdr-ews-checklist.pdf",
+   "text_file": "text/290.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "a0462b8ee4a291ca982511847464b9835bcb7ae4980537544140c8ab6ab4afb2",
+   "text_sha256": "c9832bc3c88138897faedeb999beeac2e142c424adfd944b52beff14dd255279",
+   "bytes_text": 46648,
+   "pages": 14,
+   "pages_with_text": 13,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.unisdr.org/2006/ppew/info-resources/ewc3/checklist/English.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "UNISDR / UNDRR",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "291",
+   "pdf_source": "291-hec-fda.pdf",
+   "text_file": "text/291.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "92466f81ac417003734eea11876aee47120a29d8893523d81086984d1dbecab0",
+   "text_sha256": "16a8487cfb36a385089244651c69e35d244345f570c3315e184df3bad51e2309",
+   "bytes_text": 1066529,
+   "pages": 393,
+   "pages_with_text": 381,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1-1",
+      "1-4"
+     ],
+     "offset": "+28"
+    },
+    {
+     "range": [
+      "2-1",
+      "2-12"
+     ],
+     "offset": "+32"
+    },
+    {
+     "range": [
+      "3-1",
+      "3-18"
+     ],
+     "offset": "+44"
+    },
+    {
+     "range": [
+      "4-1",
+      "4-16"
+     ],
+     "offset": "+62"
+    },
+    {
+     "range": [
+      "5-1",
+      "5-24"
+     ],
+     "offset": "+78"
+    },
+    {
+     "range": [
+      "6-1",
+      "6-12"
+     ],
+     "offset": "+102"
+    },
+    {
+     "range": [
+      "7-1",
+      "7-12"
+     ],
+     "offset": "+114"
+    },
+    {
+     "range": [
+      "8-1",
+      "8-12"
+     ],
+     "offset": "+126"
+    },
+    {
+     "range": [
+      "9-1",
+      "9-18"
+     ],
+     "offset": "+138"
+    },
+    {
+     "range": [
+      "10-1",
+      "10-8"
+     ],
+     "offset": "+156"
+    },
+    {
+     "range": [
+      "11-1",
+      "11-22"
+     ],
+     "offset": "+164"
+    },
+    {
+     "range": [
+      "12-1",
+      "12-20"
+     ],
+     "offset": "+186"
+    },
+    {
+     "range": [
+      "13-1",
+      "13-6"
+     ],
+     "offset": "+206"
+    },
+    {
+     "range": [
+      "14-1",
+      "14-22"
+     ],
+     "offset": "+212"
+    },
+    {
+     "range": [
+      "15-1",
+      "15-12"
+     ],
+     "offset": "+234"
+    },
+    {
+     "range": [
+      "16-1",
+      "16-6"
+     ],
+     "offset": "+246"
+    },
+    {
+     "range": [
+      "A-1",
+      "A-4"
+     ],
+     "offset": "+252"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-16"
+     ],
+     "offset": "+256"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-8"
+     ],
+     "offset": "+272"
+    },
+    {
+     "range": [
+      "D-1",
+      "D-30"
+     ],
+     "offset": "+280"
+    },
+    {
+     "range": [
+      "E-1",
+      "E-30"
+     ],
+     "offset": "+310"
+    },
+    {
+     "range": [
+      "F-1",
+      "F-16"
+     ],
+     "offset": "+340"
+    },
+    {
+     "range": [
+      "G-1",
+      "G-34"
+     ],
+     "offset": "+356"
+    },
+    {
+     "range": [
+      "H-1",
+      "H-2"
+     ],
+     "offset": "+390"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.hec.usace.army.mil/software/hec-fda/documentation/CPD-72_V1.4.1.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "294",
+   "pdf_source": "294-usbr-ds13-6-freeboard.pdf",
+   "text_file": "text/294.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "6888a3715fa4976e8d3872dc584fe90c9562a008f96aa1b5e7a8d656cd492522",
+   "text_sha256": "15fbb3e7b13de355db41d1725b562cbc7618f3c957eed92f1c0e512a5c745a01",
+   "bytes_text": 128155,
+   "pages": 71,
+   "pages_with_text": 58,
+   "offset": "+14",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.usbr.gov/tsc/techreferences/designstandards-datacollectionguides/finalds-pdfs/DS13-6wMIR.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "297",
+   "pdf_source": "297-ecb-2026-1.pdf",
+   "text_file": "text/297.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "c1b17abdbd1e60032ccee5522a8fcdbd56948c9278e7efbeae58899c1df0f479",
+   "text_sha256": "390ceb86b1bbf01f5af0c9f94fc9d72ff4172e29defb48222d599ad8ed5e08c8",
+   "bytes_text": 389375,
+   "pages": 130,
+   "pages_with_text": 129,
+   "offset": "0",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://legacy.wbdg.org/FFC/ARMYCOE/COEECB/ecb_2026_1.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "298",
+   "pdf_source": "298-fema306.pdf",
+   "text_file": "text/298.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "10adaa741e9cb20c72af29b5b90f7027dde8ec0a4c35964b3813493adf0bc929",
+   "text_sha256": "de6c274391e6f160d1110abc7c4f62ef347e9320989a55db1afc627b4d7cd35d",
+   "bytes_text": 1008048,
+   "pages": 271,
+   "pages_with_text": 267,
+   "offset": "+20",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.govinfo.gov/content/pkg/GOVPUB-FEM1-PURL-LPS117718/pdf/GOVPUB-FEM1-PURL-LPS117718.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "303",
+   "pdf_source": "303-fema480.pdf",
+   "text_file": "text/303.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "544c563fb7f7c0bd92fd71bccb7155d355a898c1adb39da9e118cbc59e2aef7b",
+   "text_sha256": "59270421cb7c46526b52a150c4fee0919df3584abbb23376d0319fb62313843f",
+   "bytes_text": 1366387,
+   "pages": 584,
+   "pages_with_text": 580,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://oklahoma.gov/content/dam/ok/en/owrb/documents/floodplain-management/fema-480-floodplain-management-requirements.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "304",
+   "pdf_source": "304-apfm-ifm-concept.pdf",
+   "text_file": "text/304.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "cdec502ca07db797c326f3f4ae6e639578d8fc6ce5bbf83f1772d660712f9088",
+   "text_sha256": "f498d209fc0f5dd9dce23dc17f4c96f62baa497ce63238bc366f8b4917d12558",
+   "bytes_text": 99512,
+   "pages": 33,
+   "pages_with_text": 30,
+   "offset": "+2",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.floodmanagement.info/publications/concept_paper_e.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "Associated Programme on Flood Management (WMO & GWP)",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "305",
+   "pdf_source": "305-er1105-2-100.pdf",
+   "text_file": "text/305.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "09b0e2aff3553599f4e7538f18f908157e26cfa06f09ebcde452aea63f695964",
+   "text_sha256": "83a4449d3978897bf5f6464c3607158b70a5f4896a728501ac8815c9f51ddc71",
+   "bytes_text": 1418952,
+   "pages": 525,
+   "pages_with_text": 522,
+   "offset": "+78",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": true,
+   "matches_library_record": "no",
+   "official_url": "https://planning.erdc.dren.mil/toolbox/library/Ers/ER_1105_2_100_Updated_April2025.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "306",
+   "pdf_source": "306-oecd-water-governance.pdf",
+   "text_file": "text/306.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "3d23a1a433cd14aeab0ce08f7d09ce65e7c1474c009b9af40470504598eeb838",
+   "text_sha256": "0539362e2e6c3d213e5fd7eb5019c05085a177d9e3cffe26633ce52d4d174114",
+   "bytes_text": 90698,
+   "pages": 25,
+   "pages_with_text": 24,
+   "offset": "+1",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/water-governance/oecd-principles-on-water-governance-en.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "OECD",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "307",
+   "pdf_source": "307 USACE EM 1110-2-1901 - Seepage Analysis and Control for Dams.pdf",
+   "text_file": "text/307.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "a254367ecef217e57ed1936b44e7e221326a2a684610ba9a0bace428304279e0",
+   "text_sha256": "6f751f3ab60b657f834284fcc0c4e0d161f5eeab72c36f58fd07ed00b750f01e",
+   "bytes_text": 917206,
+   "pages": 393,
+   "pages_with_text": 392,
+   "offset": "+269",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": true,
+   "matches_library_record": "yes",
+   "official_url": "https://publibrary.sec.usace.army.mil/api/download?filename=EM-1110-2-1901.pdf&id=81a679fd-8a74-4063-c5ac-6fb45492353c&preview=true",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "308",
+   "pdf_source": "308-em-1110-2-2300.pdf",
+   "text_file": "text/308-part1.txt",
+   "role": "part",
+   "canonical": "yes",
+   "pdf_sha256": "568c71feb64bc5e01cbef2884f412c4a43da86259566281e4e0e98dbfbf8a5dd",
+   "text_sha256": "ad148d62f17baf7a978812faf5c0444045cbbe1275d8ef4aec313ef61523d75a",
+   "bytes_text": 415703,
+   "pages": 131,
+   "pages_with_text": 118,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1-1",
+      "1-1"
+     ],
+     "offset": "+8"
+    },
+    {
+     "range": [
+      "2-1",
+      "2-8"
+     ],
+     "offset": "+10"
+    },
+    {
+     "range": [
+      "3-1",
+      "3-5"
+     ],
+     "offset": "+18"
+    },
+    {
+     "range": [
+      "4-1",
+      "4-9"
+     ],
+     "offset": "+24"
+    },
+    {
+     "range": [
+      "5-1",
+      "5-3"
+     ],
+     "offset": "+34"
+    },
+    {
+     "range": [
+      "6-1",
+      "6-7"
+     ],
+     "offset": "+38"
+    },
+    {
+     "range": [
+      "7-1",
+      "7-14"
+     ],
+     "offset": "+46"
+    },
+    {
+     "range": [
+      "8-1",
+      "8-2"
+     ],
+     "offset": "+60"
+    },
+    {
+     "range": [
+      "9-1",
+      "9-7"
+     ],
+     "offset": "+62"
+    },
+    {
+     "range": [
+      "10-1",
+      "10-5"
+     ],
+     "offset": "+70"
+    },
+    {
+     "range": [
+      "A-1",
+      "A-11"
+     ],
+     "offset": "+76"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-8"
+     ],
+     "offset": "+88"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-5"
+     ],
+     "offset": "+96"
+    },
+    {
+     "range": [
+      "D-1",
+      "D-7"
+     ],
+     "offset": "+102"
+    },
+    {
+     "range": [
+      "E-1",
+      "E-12"
+     ],
+     "offset": "+110"
+    },
+    {
+     "range": [
+      "F-1",
+      "F-8"
+     ],
+     "offset": "+122"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://www.resolutionmineeis.us/sites/default/files/references/usace-2004.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "308",
+   "pdf_source": "308-em1110-2-2300.pdf",
+   "text_file": "text/308-part2.txt",
+   "role": "part",
+   "canonical": "no",
+   "pdf_sha256": "fd4ed8e9c2f70f41470c6a591ab8b4e3c2f862575500738aad282da7d549456a",
+   "text_sha256": "7fb513883a50516c61bcb2dddcd5ff6490678832d09868b3478c5947b67243dc",
+   "bytes_text": 315593,
+   "pages": 79,
+   "pages_with_text": 70,
+   "offset": null,
+   "offset_map": [
+    {
+     "range": [
+      "1-1",
+      "1-1"
+     ],
+     "offset": "+8"
+    },
+    {
+     "range": [
+      "2-1",
+      "2-8"
+     ],
+     "offset": "+10"
+    },
+    {
+     "range": [
+      "3-1",
+      "3-5"
+     ],
+     "offset": "+18"
+    },
+    {
+     "range": [
+      "4-1",
+      "4-9"
+     ],
+     "offset": "+24"
+    },
+    {
+     "range": [
+      "5-1",
+      "5-3"
+     ],
+     "offset": "+34"
+    },
+    {
+     "range": [
+      "6-1",
+      "6-7"
+     ],
+     "offset": "+38"
+    },
+    {
+     "range": [
+      "7-1",
+      "7-14"
+     ],
+     "offset": "+46"
+    },
+    {
+     "range": [
+      "8-1",
+      "8-2"
+     ],
+     "offset": "+60"
+    },
+    {
+     "range": [
+      "9-1",
+      "9-7"
+     ],
+     "offset": "+62"
+    },
+    {
+     "range": [
+      "10-1",
+      "10-5"
+     ],
+     "offset": "+70"
+    },
+    {
+     "range": [
+      "A-1",
+      "A-11"
+     ],
+     "offset": "+76"
+    },
+    {
+     "range": [
+      "B-1",
+      "B-8"
+     ],
+     "offset": "+88"
+    },
+    {
+     "range": [
+      "C-1",
+      "C-5"
+     ],
+     "offset": "+96"
+    },
+    {
+     "range": [
+      "D-1",
+      "D-7"
+     ],
+     "offset": "+102"
+    },
+    {
+     "range": [
+      "E-1",
+      "E-12"
+     ],
+     "offset": "+110"
+    },
+    {
+     "range": [
+      "F-1",
+      "F-8"
+     ],
+     "offset": "+122"
+    }
+   ],
+   "offset_kind": "per_range",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://www.resolutionmineeis.us/sites/default/files/references/usace-2004.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "309",
+   "pdf_source": "309-wilby-downscaling-guidelines.pdf",
+   "text_file": "text/309.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "1f607d2e3a282da3eae22ba3de5f04c9554cfd942cde84c14467b4c8eecbb484",
+   "text_sha256": "af38b2778cb64069e07087b131c895ad548c6b27e8d03f03da4461017c011eec",
+   "bytes_text": 128266,
+   "pages": 28,
+   "pages_with_text": 27,
+   "offset": "+0",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://unfccc.int/resource/cd_roms/na1/v_and_a/Resoursce_materials/Climate/StatisticalDownscalingGuidance.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "Wilby, Charles, Zorita, Timbal, Whetton, Mearns (UCAR/STARDEX)",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "313",
+   "pdf_source": "313-usgs-tm3a24.pdf",
+   "text_file": "text/313.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "2c1c9eade8d7f75734b94e734a85f69bdf577c61421dd2e826f22ccd9b0bb973",
+   "text_sha256": "9cd4fae6f52509902539d24c712a3884732296277b6cd0cae32f6f9537c19b91",
+   "bytes_text": 193642,
+   "pages": 61,
+   "pages_with_text": 59,
+   "offset": "+10",
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://pubs.usgs.gov/tm/03/a24/tm3a24.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  },
+  {
+   "code": "315",
+   "pdf_source": "315-em1110-2-1601.pdf",
+   "text_file": "text/315.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "2e119e11fd7196294e43775de64039bf9ecad6a6b96a38b8514334372946a891",
+   "text_sha256": "78ad25869460b759335774020e8d73130884db6c98f23cde127095eb75edbe04",
+   "bytes_text": 460865,
+   "pages": 184,
+   "pages_with_text": 105,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "no",
+   "official_url": "https://www.fs.usda.gov/biology/nsaec/fishxing/fplibrary/ACOE_1994_Design_FC_Chnls.pdf",
+   "licence": "public-domain",
+   "rights_holder": "U.S. federal government",
+   "publishable_in_public_repo": true,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "partial",
+   "status": "partial"
+  },
+  {
+   "code": "335",
+   "pdf_source": "335-wb-wadi-derna.pdf",
+   "text_file": "text/335.txt",
+   "role": "alt_copy",
+   "canonical": "yes",
+   "pdf_sha256": "a83096b078f43b7da6171b2788553d7999f82d99acfbca20c7d5f6691bfceeb7",
+   "text_sha256": "292cad780973ce1093430ca99e26162cb9f7b1a23b419c79ff033762e3ecd29a",
+   "bytes_text": 358734,
+   "pages": 124,
+   "pages_with_text": 115,
+   "offset": null,
+   "offset_map": null,
+   "offset_kind": "single",
+   "needs_review_offset": false,
+   "matches_library_record": "yes",
+   "official_url": "https://documents1.worldbank.org/curated/en/099061826125542191/pdf/P177919-735b3ef6-9d3c-4fab-ad6a-38b3fc8b4c99.pdf",
+   "licence": "not-public-domain",
+   "rights_holder": "World Bank",
+   "publishable_in_public_repo": false,
+   "fetchable_from_official_url": "yes",
+   "text_layer": "yes",
+   "status": "ok"
+  }
+ ],
+ "missing_codes": [
+  {
+   "code": "274",
+   "cards_waiting": 15,
+   "has_official_url": true
+  },
+  {
+   "code": "310",
+   "cards_waiting": 12,
+   "has_official_url": false
+  },
+  {
+   "code": "269",
+   "cards_waiting": 10,
+   "has_official_url": true
+  },
+  {
+   "code": "270",
+   "cards_waiting": 10,
+   "has_official_url": true
+  },
+  {
+   "code": "262",
+   "cards_waiting": 8,
+   "has_official_url": true
+  },
+  {
+   "code": "267",
+   "cards_waiting": 7,
+   "has_official_url": true
+  },
+  {
+   "code": "312",
+   "cards_waiting": 7,
+   "has_official_url": false
+  },
+  {
+   "code": "247",
+   "cards_waiting": 3,
+   "has_official_url": true
+  },
+  {
+   "code": "253",
+   "cards_waiting": 3,
+   "has_official_url": true
+  },
+  {
+   "code": "1",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "5",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "14",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "18",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "22",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "31",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "35",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "69",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "77",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "81",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "86",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "90",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "94",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "98",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "102",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "114",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "122",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "126",
+   "cards_waiting": 1,
+   "has_official_url": false
+  },
+  {
+   "code": "130",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "136",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "139",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "145",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "148",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "151",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "154",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "157",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "160",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "163",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "166",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "169",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "175",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "178",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "181",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "184",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "187",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "190",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "193",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "196",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "199",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "202",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "205",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "208",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "211",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "214",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "217",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "220",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "227",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "230",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "271",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "280",
+   "cards_waiting": 1,
+   "has_official_url": true
+  },
+  {
+   "code": "292",
+   "cards_waiting": 1,
+   "has_official_url": true
+  }
+ ]
+}
