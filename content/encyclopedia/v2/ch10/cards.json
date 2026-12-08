@@ -292,8 +292,8 @@
    "unit_id": "V2.10.041",
    "type": "concept",
    "title": "• قُرئت المقدمة وقسم البيانات وقسم الطرق — ١: الورقة",
-   "body": "Liang, J., Liu, D., Feng, L., Huang, K. (2025). Rapid Probabilistic Inundation Mapping Using Local Thresholds and Sentinel-1 SAR Data on Google Earth Engine. Remote Sensing , 17(10), 1747.",
-   "source_ref": "المجلد ٢ · ص 72 · حالات فشل"
+   "body": "Liang, J., Liu, D., Feng, L., Huang, K. (2025). Rapid Probabilistic Inundation Mapping Using Local Thresholds and Sentinel-1 SAR Data on Google Earth Engine. Remote Sensing , 17(10), 1747.\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: ورقة غير مسمّاة — لرفع الإسناد من المتن إلى السطر.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة ورقة غير مسمّاة"
   },
   {
    "unit_id": "V2.10.042",
@@ -306,8 +306,8 @@
    "unit_id": "V2.10.043",
    "type": "concept",
    "title": "• قُرئت المقدمة وقسم البيانات وقسم الطرق — ٣: الأداء",
-   "body": "مقاييس الأداء المنشورة (اختبار على خمس قارات): درجة برير بين 0.05 و0.07، وخسارة لوغاريتمية بين 0.1 و0.2، وخطأ معايرة متوقع بين 0.03 و0.04.\nhttps://www.mdpi.com/2072-4292/17/10/1747",
-   "source_ref": "المجلد ٢ · ص 72 · حالات فشل"
+   "body": "مقاييس الأداء المنشورة (اختبار على خمس قارات): درجة برير بين 0.05 و0.07، وخسارة لوغاريتمية بين 0.1 و0.2، وخطأ معايرة متوقع بين 0.03 و0.04.\nhttps://www.mdpi.com/2072-4292/17/10/1747\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: https://www.mdpi.com/2072-4292/17/10/1747 — لرفع الإسناد من المتن إلى السطر.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة https://www.mdpi.com/2072-4292/17/10/1747"
   },
   {
    "unit_id": "V2.10.044",

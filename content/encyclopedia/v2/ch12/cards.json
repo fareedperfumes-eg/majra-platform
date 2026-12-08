@@ -306,15 +306,15 @@
    "unit_id": "V2.12.043",
    "type": "concept",
    "title": "• قُرئ ملخصه وقسم الحاجة إليه — ١: الورقة",
-   "body": "Eilander, D., Boisgontier, H., Bouaziz, L., Buitink, J., Couasnon, A., Dalmijn, B., Hegnauer, M., de Jong, T., Loos, S., Marth, I., van Verseveld, W. (2023). HydroMT: Automated and reproducible model building and analysis. Journal of Open Source Software , 8(83), 4897.",
-   "source_ref": "المجلد ٢ · ص 84 · حالات فشل"
+   "body": "Eilander, D., Boisgontier, H., Bouaziz, L., Buitink, J., Couasnon, A., Dalmijn, B., Hegnauer, M., de Jong, T., Loos, S., Marth, I., van Verseveld, W. (2023). HydroMT: Automated and reproducible model building and analysis. Journal of Open Source Software , 8(83), 4897.\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: ورقة غير مسمّاة — لرفع الإسناد من المتن إلى السطر.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة ورقة غير مسمّاة"
   },
   {
    "unit_id": "V2.12.044",
    "type": "concept",
    "title": "• قُرئ ملخصه وقسم الحاجة إليه — ٢: ما تقدّمه",
-   "body": "— حزمة بايثون مفتوحة تُنشئ نماذج هيدرولوجية وهيدروديناميكية من ملف إعداد واحد يصف سلسلة خطوات، فتصير عملية البناء قابلة للإعادة، وتسمح ببناء نسخة أولى من بيانات عالمية ثم تحسينها ببيانات محلية. وتعمل مع عدة برامج نمذجة عبر إضافات.\nhttps://joss.theoj.org/papers/10.21105/joss.04897.pdf",
-   "source_ref": "المجلد ٢ · ص 84 · حالات فشل"
+   "body": "— حزمة بايثون مفتوحة تُنشئ نماذج هيدرولوجية وهيدروديناميكية من ملف إعداد واحد يصف سلسلة خطوات، فتصير عملية البناء قابلة للإعادة، وتسمح ببناء نسخة أولى من بيانات عالمية ثم تحسينها ببيانات محلية. وتعمل مع عدة برامج نمذجة عبر إضافات.\nhttps://joss.theoj.org/papers/10.21105/joss.04897.pdf\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: https://joss.theoj.org/papers/10.21105/joss.04897.pdf — لرفع الإسناد من المتن إلى السطر.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة https://joss.theoj.org/papers/10.21105/joss.04897.pdf"
   },
   {
    "unit_id": "V2.12.045",

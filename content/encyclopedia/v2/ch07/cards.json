@@ -327,15 +327,15 @@
    "unit_id": "V2.7.046",
    "type": "concept",
    "title": "• قُرئت مقدمته وقسم البيانات وطرق المعالجة — ١: الورقة",
-   "body": "El-Bagoury, H., Gad, A. (2024). Integrated Hydrological Modeling for Watershed Analysis, Flood Prediction, and Mitigation Using Meteorological and Morphometric Data, SCS-CN, HEC-HMS/RAS, and QGIS. Water , 16(2), 356.",
-   "source_ref": "المجلد ٢ · ص 54 · حالات فشل شائعة"
+   "body": "El-Bagoury, H., Gad, A. (2024). Integrated Hydrological Modeling for Watershed Analysis, Flood Prediction, and Mitigation Using Meteorological and Morphometric Data, SCS-CN, HEC-HMS/RAS, and QGIS. Water , 16(2), 356.\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: ورقة غير مسمّاة — لرفع الإسناد من المتن إلى السطر.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة ورقة غير مسمّاة"
   },
   {
    "unit_id": "V2.7.047",
    "type": "concept",
    "title": "• قُرئت مقدمته وقسم البيانات وطرق المعالجة — ٢: ما استُخدم",
-   "body": "— دراسة على حوضين في جنوب شرق القاهرة (الرشاش والنواية) بمساحة نحو 985.5 كيلومتراً مربعاً، بنموذج ارتفاع SRTM بخلية 30 متراً، ورقم منحنى SCS، وتوزيع LP-III لأمطار 32 سنة، ثم HEC-HMS وHEC-RAS لإنتاج الحجم والذروة والعمق والسرعة، مع توصية بخمسة سدود بارتفاع 10 أمتار للتخزين.\nhttps://www.mdpi.com/2073-4441/16/2/356",
-   "source_ref": "المجلد ٢ · ص 54 · حالات فشل شائعة"
+   "body": "— دراسة على حوضين في جنوب شرق القاهرة (الرشاش والنواية) بمساحة نحو 985.5 كيلومتراً مربعاً، بنموذج ارتفاع SRTM بخلية 30 متراً، ورقم منحنى SCS، وتوزيع LP-III لأمطار 32 سنة، ثم HEC-HMS وHEC-RAS لإنتاج الحجم والذروة والعمق والسرعة، مع توصية بخمسة سدود بارتفاع 10 أمتار للتخزين.\nhttps://www.mdpi.com/2073-4441/16/2/356\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: https://www.mdpi.com/2073-4441/16/2/356 — لرفع الإسناد من المتن إلى السطر.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة https://www.mdpi.com/2073-4441/16/2/356"
   },
   {
    "unit_id": "V2.7.048",

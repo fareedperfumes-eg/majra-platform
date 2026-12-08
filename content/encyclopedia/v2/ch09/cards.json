@@ -327,15 +327,15 @@
    "unit_id": "V2.9.046",
    "type": "concept",
    "title": "• قُرئت المقدمة وقسم الطرق وقسم النتائج والجدول — ١: الورقة",
-   "body": "Šamanović, S., Markovinović, D., Cetl, V., Đurin, B. (2022). Comparison of Depression Removal Methods Implemented in Open-Source Software. GIS Odyssey Journal , 2(1), 85–97. — قارنت خمس طرق لمعالجة المنخفضات منفذة في SAGA وGRASS (Planchon وDarboux، وConrad، وWang وLiu بنسختين، وJenson وDomingue) على نموذج بخلية 5 أمتار لمساحة 614,400 خلية في جبال بابوك بكرواتيا.",
-   "source_ref": "المجلد ٢ · ص 67 · حالات فشل"
+   "body": "Šamanović, S., Markovinović, D., Cetl, V., Đurin, B. (2022). Comparison of Depression Removal Methods Implemented in Open-Source Software. GIS Odyssey Journal , 2(1), 85–97. — قارنت خمس طرق لمعالجة المنخفضات منفذة في SAGA وGRASS (Planchon وDarboux، وConrad، وWang وLiu بنسختين، وJenson وDomingue) على نموذج بخلية 5 أمتار لمساحة 614,400 خلية في جبال بابوك بكرواتيا.\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: ورقة غير مسمّاة — لرفع الإسناد من المتن إلى السطر.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة ورقة غير مسمّاة"
   },
   {
    "unit_id": "V2.9.047",
    "type": "concept",
    "title": "• قُرئت المقدمة وقسم الطرق وقسم النتائج والجدول — ٢: الخلاصة",
-   "body": "وخلصت إلى أن ثلاث طرق لا تغيّر مدى الارتفاعات، وأن طريقتين تخفضان المنسوب، وأن الحفر والحشو يختلفان في موضع التغيير لا في مقداره فقط.\nhttps://doi.org/10.57599/gisoj.2022.2.1.85",
-   "source_ref": "المجلد ٢ · ص 67 · حالات فشل"
+   "body": "وخلصت إلى أن ثلاث طرق لا تغيّر مدى الارتفاعات، وأن طريقتين تخفضان المنسوب، وأن الحفر والحشو يختلفان في موضع التغيير لا في مقداره فقط.\nhttps://doi.org/10.57599/gisoj.2022.2.1.85\n\nفُحصت المكتبة: الورقة مسمّاة في المتن وليست في مكتبة الوثائق.\nالمصدر المطلوب: https://doi.org/10.57599/gisoj.2022.2.1.85 — لرفع الإسناد من المتن إلى السطر.",
+   "source_ref": "فجوة · needs: acquisition · نوع مصدر: ورقة https://doi.org/10.57599/gisoj.2022.2.1.85"
   },
   {
    "unit_id": "V2.9.048",

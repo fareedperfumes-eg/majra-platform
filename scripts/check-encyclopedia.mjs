@@ -20,6 +20,7 @@ if (!argTarget || argTarget === "--all") {
   const vols = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia"))
     .filter(d => /^v\d+$/.test(d)).sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)));
   const tally = new Map();
+  const reports = new Map();
   const table = [];
   let redAll = 0, chAll = 0, numAll = 0, numCovAll = 0, numBadAll = 0;
   const bad4ids = [];
@@ -34,6 +35,10 @@ if (!argTarget || argTarget === "--all") {
       try { out = execFileSync(process.execPath, [self, `${v}/${c}`], { encoding: "utf8" }); }
       catch (e) { out = String(e.stdout || ""); }
       for (const line of out.split("\n")) {
+        // تقارير الفصل بتتجمع هنا، وإلا بتفضل صوت في فصل لوحده ومحدش بيشوفها في تشغيل الريبو كله.
+        // \w في JS مش بيطابق عربي — الاسم هنا عربي، فالفصل على الفراغ مش على فئة حروف.
+        const mr = /^تقرير (\S+): (\d+)/.exec(line);
+        if (mr) reports.set(mr[1], (reports.get(mr[1]) || 0) + Number(mr[2]));
         const m4 = /^(?:WARN|FAIL|OK)\s+4هـ\. تقرير: (\d+) بطاقة فيها رقم في المتن · مغطاة (\d+) · بلا مصدر ولا سطر مصدر مطلوب (\d+)/.exec(line);
         if (m4) {
           numAll += Number(m4[1]); numCovAll += Number(m4[2]); numBadAll += Number(m4[3]);
@@ -73,6 +78,21 @@ if (!argTarget || argTarget === "--all") {
       if (![...manCodes].some(c => c.replace(/^0+(?=\d)/, "") === nc)) phantom.set(nc, (phantom.get(nc) || 0) + 1);
     }
   }
+  // تقرير: نص بطاقة متكرر حرفيًا في بطاقة تانية — تصليح بطاقة مش بيمنع نسختها.
+  // المقارنة على النص المطبَّع (حروف بس، بلا تشكيل ولا علامات) عشان النسخة اللي بفارق فاصلة تبان.
+  const norm = (t) => String(t || "").replace(/[\u064B-\u0652\u0640]/g, "").replace(/[^\p{L}\p{N}]/gu, "").trim();
+  const seenBody = new Map();
+  for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v)).filter(d => /^ch\d+$/.test(d))) {
+    const doc = JSON.parse(fsx.readFileSync(px.join(process.cwd(), "content/encyclopedia", v, c, "cards.json"), "utf8"));
+    for (const card of doc.cards || []) {
+      const k = norm(card.body);
+      if (k.length < 80) continue;
+      if (!seenBody.has(k)) seenBody.set(k, []);
+      seenBody.get(k).push(card.unit_id);
+    }
+  }
+  const dupBodies = [...seenBody.values()].filter(a => a.length > 1);
+  console.log(`تقرير نصوص-مكررة: ${dupBodies.length} مجموعة${dupBodies.length ? " — " + dupBodies.slice(0, 8).map(a => a.join(" = ")).join(" · ") + (dupBodies.length > 8 ? ` … و${dupBodies.length - 8}` : "") : ""}`);
   console.log(`أكواد وهمية: ${phantom.size}${phantom.size ? " — " + [...phantom.entries()].map(([k, n]) => `${k}(${n})`).join(" · ") : ""}`);
   // أي بصمة sha256 مسجّلة مرتين في المانيفست = نفس الملف بكودين = FAIL (كود مش جديد، ده كود موجود باسم تاني).
   const shaSeen = new Map();
@@ -126,7 +146,8 @@ if (!argTarget || argTarget === "--all") {
   console.log(`حالات غير معروفة في page-offsets: ${badStatus.length}${badStatus.length ? " — FAIL: " + badStatus.slice(0, 8).join(" · ") : ""}`);
   const tinyUniq = [...new Set(tiny)];
   console.log(`ملفات أصغر من ١٠ ك.ب: ${tinyUniq.length}${tinyUniq.length ? " — FAIL: " + tinyUniq.slice(0, 12).join(" · ") : ""}`);
-  console.log("المجلد · الفصول · الأحمر · دائري · إحالة داخلية");
+  // «دائري» اسم في الكود بس؛ اللي بيتقرأ لازم يفهم إن البطاقة بتشاور على نفسها.
+  console.log("المجلد · الفصول · الأحمر · إحالة داخلية");
   const odd = [];
   for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))) {
     const full = px.join(process.cwd(), "content/encyclopedia", v, c);
@@ -135,12 +156,13 @@ if (!argTarget || argTarget === "--all") {
     for (const f of fsx.readdirSync(full)) if (f.endsWith(".json") && f !== "cards.json") odd.push(`${v}/${c}/${f} (ملف إضافي)`);
   }
   if (odd.length) console.log(`ملفات ومجلدات مش على النمط المتوقع (بتتحسب، بس مذكورة): ${odd.join(" · ")}`);
-  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ} · ${r.inner}`);
-  console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)} · ${table.reduce((a, r) => a + r.inner, 0)}`);
+  for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ + r.inner}`);
+  console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ + r.inner, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
   console.log(`تقرير 4هـ · بطاقات فيها رقم في المتن: ${numAll} · مغطاة: ${numCovAll} · بلا مصدر ولا سطر مصدر مطلوب: ${numBadAll}`);
   if (bad4ids.length) console.log(`بطاقات 4هـ: ${bad4ids.join(" · ")}`);
   console.log(`البند · عدد الفصول: ${bands}`);
+  for (const [k, n] of [...reports.entries()].sort()) console.log(`تقرير ${k}: ${n} بطاقة (كل المجلدات)`);
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
   let oCommit = "غير معروف";
   try { oCommit = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
@@ -324,6 +346,20 @@ for (const c of cards) (byTag[tagOf(c)] ||= []).push(c);
 const WORLD_CLAIM = /أكثر من|أقل من|أفضل|يتحمل|يقاوم|يسمح بـ|الأنسب|الأقوى|أطول|أقصر|أرخص|أغلى|أسرع|أبطأ|لا يحتاج|يغني عن/;
 const exemptWorld = (byTag["مش ادعاء"] || []).filter(c => WORLD_CLAIM.test(String(c.body || "")));
 if (exemptWorld.length) console.log(`تقرير world-claims-in-exempt: ${exemptWorld.length} بطاقة وسمها «مش ادعاء» ومتنها حكم على العالم${exemptWorld.length ? " — " + exemptWorld.slice(0, 12).map(c => c.unit_id).join(" · ") + (exemptWorld.length > 12 ? ` … و${exemptWorld.length - 12}` : "") : ""}`);
+// تقرير (مش فشل): بطاقة سندها «كود N» بلا صفحة — بتقول «مصدر» ومش بتقول «فين».
+// الحكم على حقلين: وجود الكود، وغياب «ص». مفيش كلمة بتعفي، ومفيش بحث نص حر.
+const codeOnly = cards.filter(c => /كود\s*[0-9٠-٩]/.test(String(c.source_ref || "")) && !/ص/.test(String(c.source_ref || "")));
+if (codeOnly.length) console.log(`تقرير مسندة-بلا-صفحة: ${codeOnly.length} بطاقة سندها كود بلا صفحة${codeOnly.length ? " — " + codeOnly.slice(0, 12).map(c => c.unit_id).join(" · ") + (codeOnly.length > 12 ? ` … و${codeOnly.length - 12}` : "") : ""}`);
+// تقرير (مش فشل): إحالة داخلية اسم قسمها = عنوان البطاقة — البطاقة بتشاور على نفسها.
+const selfRef = cards.filter(c => {
+  const rf = String(c.source_ref || "").trim();
+  if (!(rf.startsWith("المجلد") || rf.startsWith("إحالة داخلية"))) return false;
+  const seg = rf.split("·").map(x => x.trim()).filter(Boolean);
+  const name = seg.length > 2 ? seg[seg.length - 1] : "";
+  const title = String(c.title || "").trim();
+  return !!name && (name === title || title.includes(name) || name.includes(title));
+});
+if (selfRef.length) console.log(`تقرير إحالة-بعنوان-مطابق: ${selfRef.length} بطاقة — ${selfRef.slice(0, 12).map(c => c.unit_id).join(" · ")}${selfRef.length > 12 ? ` … و${selfRef.length - 12}` : ""}`);
 const taggedBad = [];
 // هوية الوثيقة (إصدار · طبعة · سنة) مش قياس: رقم بيوصف الوثيقة نفسها يجوز في الفجوة،
 // ورقم بيوصف العالم لازم مصدر. التمييز على شكل الرقم ومكانه، مش على وجوده.
