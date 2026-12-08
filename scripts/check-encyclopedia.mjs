@@ -522,7 +522,7 @@ for (const c of cards) {
   const srcRef = String(c.source_ref || "").trim();
   const refText = srcRef ? text.split(srcRef).join(" ") : text;
   const stripped = refText
-    .replace(/(جدول|جداول|شكل|الأشكال|الشكل|معادلة|المعادلة|ملحق|الملحق|مثال|رقم|رقمه|الرقم|قسم|بند|باب|فصل|الفصل|لوحة|صفحة|ص)\s*(الأشكال|الأرقام|البيانات)?\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
+    .replace(/(جدول|جداول|شكل|الأشكال|الشكل|معادلة|المعادلة|ملحق|الملحق|مثال|رقم|رقمه|الرقم|قسم|بند|باب|فصل|الفصل|لوحة|صفحة|ص)(?:[^\d\u0660-\u0669\n]{0,14})[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b(EM|TM|ER|EP|FHWA|USBR|HEC|TR|CPD|DS|FEMA|NFPA|ACI|ASCE|ISO|EN|BS|DIN|OSHA)\s*[\d\u0660-\u0669][\d\u0660-\u0669.\-]*/g, " ")
     .replace(/\b[A-Z]{1,3}\d?-\d+[A-Za-z]?\b/g, " ");
   if (/\d\s*-\s*\d/.test(stripped)) numBad.push(`${c.unit_id}: شرطة بين رقمين (اكتب «من … إلى …»)`);
@@ -537,6 +537,24 @@ for (const c of cards) {
   if (!fs.existsSync(f)) figBad.push(`${c.unit_id}: ${c.figure} غير موجود`);
 }
 figBad.length ? bad(9, figBad.join(" | ")) : ok(9, "كل شكل مُشار إليه موجود في مجلد الأشكال (أو لا أشكال)");
+
+// ---------- ١١. صيغ مقطوعة ----------
+// القاعدة: أي بطاقة فيها = أو × أو ÷ لازم تكون صيغة كاملة: قوسين متوازنين، ما ينتهيش بس بعامل، و= لازم يتبعه ناتج رقمي.
+// مش فحص تناقض داخلي — ده اتجرب وأتقال (17.058 كان صح و0.8^1.5 هى اللى غايبة).
+const formulaBad = [];
+for (const c of cards) {
+  const text = `${c.title} ${c.body}`;
+  if (!/[=×÷]/.test(text)) continue;
+  const open = (text.match(/[（(]/g) || []).length, close = (text.match(/[）)]/g) || []).length;
+  if (open !== close) formulaBad.push(`${c.unit_id}: قوسين غير متوازنين (${open} فتح · ${close} غلق)`);
+  for (const raw of text.split(/[\n؛;]|\.\s/)) {
+    const t = raw.trim();
+    if (!/[0-9\u0660-\u0669]/.test(t)) continue;
+    if (/[×÷+−\-=]\s*$/.test(t)) formulaBad.push(`${c.unit_id}: سطر ينتهي بعامل — الصيغة مكمّلة في مكان تاني`);
+    if (/=/.test(t) && !/=[^=]*[0-9\u0660-\u0669]/.test(t)) formulaBad.push(`${c.unit_id}: «=» بلا ناتج رقمي`);
+  }
+}
+if (formulaBad.length) notes.push(`صيغ مقطوعة (تقرير، مش حكم): ${formulaBad.join(" | ")}`);
 
 // ---------- ١٠. عدد الفصل من الخريطة لا من الطلب ----------
 const mapCh = (volManifest.chapters || []).find(x => x.path === `${ch}/` || x.order === cardsDoc.order);
