@@ -195,7 +195,8 @@
    "type": "rule",
    "title": "المتوسط مضلل",
    "body": "السرعة في أعلى 10% من المصفاة تقارب 70 ضعف سرعتها في أدنى 10% في خزان مثالي.",
-   "source_ref": "كود 104 · ص 171"
+   "source_ref": "كود 104 · ص 171",
+   "quote": "Soliman (1965) and Li (1954) analyzed flow to a well, and they showed that the entrance velocity in the upper 10 percent of a screen was about 70 times that of the lower 10 percent in an ideal aquifer."
   },
   {
    "unit_id": "V9.6.028",
@@ -209,7 +210,8 @@
    "type": "mistake",
    "title": "حساب السرعة على المساحة الاسمية",
    "body": "النتيجة تكون متفائلة، والسرعة الحقيقية أعلى من الحد المسموح دون أن يظهر ذلك في الحساب.",
-   "source_ref": "كود 104 · ص 171"
+   "source_ref": "كود 104 · ص 171",
+   "quote": "However, the average entrance velocity concept may be misleading. … as much as 78 percent of the open area may be lost, although 50 percent is a more generally accepted and practical estimate."
   },
   {
    "unit_id": "V9.6.030",
@@ -238,7 +240,8 @@
    "title": "أثر نسبة الفتح على الفقد",
    "body": "فقد المنسوب يهبط بسرعة حتى نحو 15% فتح، ثم بسرعة أقل حتى 25%، ثم ببطء بين 25 و60%.",
    "figure": "V9_F23.svg",
-   "source_ref": "كود 104 · ص 172"
+   "source_ref": "كود 104 · ص 172",
+   "quote": "In a screen of a given length and diameter, the head loss decreases rapidly with an increase in percentage of open area up to about 15 percent, less rapidly up to about 25 percent, and relatively slowly between about 25 and 60 percent."
   },
   {
    "unit_id": "V9.6.034",
@@ -266,7 +269,8 @@
    "type": "rule",
    "title": "شكل الفتحة",
    "body": "الفتحات الصغيرة الأكثر عدداً أقل فقداً، والفتحة على شكل V أنظف وأكفأ من المتوازية، والحافة الحادة تقلل التآكل.",
-   "source_ref": "كود 104 · ص 173"
+   "source_ref": "كود 104 · ص 173",
+   "quote": "with screens of the same diameter and equal percentage of open area, the one with the smaller and more numerous slots can be assumed to have lower velocity of flow through the slot and the smaller head loss. … The thinner the edge, the more efficient the slot; thus, the V-shaped slot found in most wire-wound screens and on some perforated pipe has a small hydraulic advantage in addition to its self-cleaning properties. Furthermore, a sharp, clean, smooth slot edge not only contributes to better hydraulic efficiency, but also may reduce the rate of corrosion and encrustation."
   },
   {
    "unit_id": "V9.6.038",
@@ -280,28 +284,32 @@
    "type": "rule",
    "title": "متى يصبح الحصى ضرورياً",
    "body": "إن لزمت فتحة أصغر من 0.75 مم (0.030 بوصة) لتثبيت المادة، فالتغليف الحصوي مستحسن في الآبار الكبيرة.",
-   "source_ref": "كود 104 · ص 173"
+   "source_ref": "كود 104 · ص 173",
+   "quote": "A gravel pack is advisable in large-capacity wells if a slot size smaller than 0.75 millimeter (0.030 inch) would be required to stabilize the base material."
   },
   {
    "unit_id": "V9.6.040",
    "type": "rule",
    "title": "اختيار الفتحة من معامل الانتظام",
    "body": "معامل انتظام 5 أو أقل: احتجاز 40 إلى 50% من الخزان؛ وأكثر من 5: احتجاز 30 إلى 50%؛ والعينة المشكوك فيها 40 إلى 45%.",
-   "source_ref": "كود 104 · ص 449"
+   "source_ref": "كود 104 · ص 449",
+   "quote": "If the uniformity coefficient of a sample for a naturally developed well is 5 or less, a slot size should be selected which will retain from 40 to 50 percent of the aquifer. If representation of the sample is questionable, or if corrosion may be a problem, a slot size which will retain 40 to 45 percent of the aquifer should be used. … If the uniformity coefficient of a sample is greater than 5, a slot size which will retain from 30 to 50 percent of the aquifer should be selected."
   },
   {
    "unit_id": "V9.6.041",
    "type": "concept",
    "title": "وظائف التغليف الحصوي",
    "body": "تثبيت الخزان ومنع ضخ الرمل، والسماح بأكبر فتحة مصفاة، وتكوين نطاق عالي النفاذية يزيد نصف القطر الفعّال.",
-   "source_ref": "كود 104 · ص 473"
+   "source_ref": "كود 104 · ص 472، 473",
+   "quote": "The principal functions of a gravel pack are to: Stabilize the aquifer and minimize sand pumping. Permit use of the largest possible screen slot with resultant maximum open area. Provide an annular zone of high permeability, thus increasing the effective radius of the well and the yield"
   },
   {
    "unit_id": "V9.6.042",
    "type": "rule",
    "title": "لا تُضف حصى بلا سبب",
    "body": "التغليف يزيد كلفة البئر وصعوبة إنشائه، فلا يُستخدم إلا إذا جعلت ظروف الخزان استخدامه مفيداً.",
-   "source_ref": "كود 104 · ص 473"
+   "source_ref": "كود 104 · ص 473",
+   "quote": "A gravel pack normally should not be used unless aquifer conditions make pack use unusually advantageous. Use of a pack usually increases the cost and difficulty of constructing a well."
   },
   {
    "unit_id": "V9.6.043",
@@ -315,7 +323,8 @@
    "type": "concept",
    "title": "الأساس النظري · التغليف الحصوي",
    "body": "نفاذية الحصى قد تكون أكبر من نفاذية الخزان بـ10 إلى 1000 مرة، فيزيد القطر الفعّال للبئر.",
-   "source_ref": "كود 104 · ص 173"
+   "source_ref": "كود 104 · ص 173",
+   "quote": "The theory of gravel packs holds that surrounding the screen with a more permeable material than the aquifer increases the effective diameter of the well. Because the theoretical permeabilities of packs may be from 10 to 1,000 times"
   },
   {
    "unit_id": "V9.6.045",
@@ -329,28 +338,32 @@
    "type": "rule",
    "title": "مواصفة الحبيبات",
    "body": "حبيبات الحصى منتظمة، وأكبر ما يمكن بما لا يخل بتثبيت الخزان وسهولة التركيب.",
-   "source_ref": "كود 104 · ص 175"
+   "source_ref": "كود 104 · ص 175",
+   "quote": "Where gravel packing is required, the grain size of the pack should be uniform and as large as possible commensurate with stabilization of the aquifer and ease of installation."
   },
   {
    "unit_id": "V9.6.047",
    "type": "rule",
    "title": "علاقة المصفاة بالحصى",
    "body": "المصفاة تُختار لتمرير ما لا يزيد على 5% من مادة الحصى.",
-   "source_ref": "كود 104 · ص 473"
+   "source_ref": "كود 104 · ص 473",
+   "quote": "Screens should then be selected to pass not more than 5 percent of the pack material."
   },
   {
    "unit_id": "V9.6.048",
    "type": "check",
    "title": "هل الحصى ضروري؟",
    "body": "إن كانت المادة متماسكة والفتحة المطلوبة أكبر من 0.75 مم (0.030 بوصة)، فقد يكون الحصى تكلفة بلا مقابل.",
-   "source_ref": "كود 104 · ص 173، 473"
+   "source_ref": "كود 104 · ص 173، 473",
+   "quote": "A gravel pack is advisable in large-capacity wells if a slot size smaller than 0.75 millimeter (0.030 inch) would be required to stabilize the base material. Use of a pack usually increases the cost and difficulty of constructing a well."
   },
   {
    "unit_id": "V9.6.049",
    "type": "number",
    "title": "أكبر حبيبة",
    "body": "أكبر حبيبة 9 مم (3/8 بوصة) إن صُبّ الحصى عبر أنبوب صب اسمي 100 مم (4 بوصات).",
-   "source_ref": "كود 104 · ص 473"
+   "source_ref": "كود 104 · ص 473",
+   "quote": "Maximum grain size of a pack should be 9 millimeters (3/8 inch) if placed through a nominal 100-millimeter (4-inch) tremie pipe."
   },
   {
    "unit_id": "V9.6.050",
@@ -365,14 +378,16 @@
    "title": "ارتفاع الحصى فوق المصفاة",
    "body": "يُمدّ الحصى 3 م (10 أقدام) على الأقل فوق أعلى مصفاة، مع وسيلة تعويض دائمة من السطح.",
    "figure": "V9_F24.svg",
-   "source_ref": "كود 104 · ص 472"
+   "source_ref": "كود 104 · ص 472",
+   "quote": "Prudent design calls for both adequate and protected storage for the gravel pack by continuing the pack for at least 3 meters (10 feet) above the top of the screen. Also, a means of permanent replenishment of the pack from the surface should be provided."
   },
   {
    "unit_id": "V9.6.052",
    "type": "number",
    "title": "ما تفعله بعض التصاميم",
-   "body": "بعض التصاميم تمدّ الحصى 6 م (20 قدماً) فوق أعلى مصفاة.",
-   "source_ref": "كود 104 · ص 472"
+   "body": "معظم التصاميم تمدّ الحصى 6 م (20 قدماً) على الأقل فوق أعلى مصفاة.",
+   "source_ref": "كود 104 · ص 472",
+   "quote": "Most designs provide for the gravel pack to be extended at least 6 meters (20 feet) above the top of the uppermost screen."
   },
   {
    "unit_id": "V9.6.053",
@@ -393,14 +408,16 @@
    "type": "number",
    "title": "قطر أنبوب الصب",
    "body": "القطر الداخلي ≥12 ضعف قطر أكبر حبيبة إن صُبّ بالجاذبية، و10 أضعاف إن ضُخّ.",
-   "source_ref": "كود 104 · ص 473"
+   "source_ref": "كود 104 · ص 473",
+   "quote": "The inside diameter of the tremie pipes should be at least 12 times the diameter of the coarsest pack material if placed by gravity and 10 times if pumped."
   },
   {
    "unit_id": "V9.6.056",
    "type": "rule",
    "title": "التحكم في السقوط الحر",
    "body": "يُرفع أنبوب الصب بحيث لا يزيد السقوط الحر للحصى على 1.5 م (5 أقدام)، ويستمر الصب بمعدل منتظم.",
-   "source_ref": "كود 104 · ص 474"
+   "source_ref": "كود 104 · ص 474",
+   "quote": "As the pack is being placed, the tremie pipes are raised in such a manner that the free fall of pack material below the bottom of the pipe does not exceed 1.5 meters (5 feet). The placement of gravel should be continued at a uniform rate until completed."
   },
   {
    "unit_id": "V9.6.057",
@@ -421,7 +438,8 @@
    "type": "rule",
    "title": "مبدأ العمل",
    "body": "الماء يتأرجح عبر المصفاة والحصى والخزان بسرعات أعلى من سرعات الضخ التصميمي، فتستقر المادة عند حد أعلى.",
-   "source_ref": "كود 104 · ص 507"
+   "source_ref": "كود 104 · ص 507",
+   "quote": "Water is made to surge back and forth through the screen, pack, and aquifer and to flow into the well at higher velocities than during pumping at design rates. Material which is brought to stability under high development velocities and surging will remain stable under velocities present during normal pumping operations."
   },
   {
    "unit_id": "V9.6.060",
@@ -450,7 +468,8 @@
    "type": "number",
    "title": "قياس الرمل",
    "body": "أصغر تدريجة في مخروط Imhoff تساوي 0.1 مل (0.006 بوصة³)، وعُشر التدريجة يقارب 10 ملغم/لتر حجماً.",
-   "source_ref": "كود 104 · ص 509"
+   "source_ref": "كود 104 · ص 509",
+   "quote": "The smallest division on a cone is 0.1 milliliter (0.006 in³). About one-tenth of the smallest division on the scale is approximately 10 mg/L by volume or 20 mg/L by weight."
   },
   {
    "unit_id": "V9.6.064",
@@ -553,9 +572,10 @@
   {
    "unit_id": "V9.6.078",
    "type": "concept",
-   "title": "مصدر الفواقد",
-   "body": "الاضطراب في السريان قرب البئر يضيف فقداً لا يعوّضه قطر أكبر وحده.",
-   "source_ref": "كود 104 · ص 171"
+   "title": "سرعة الدخول وفواقد البئر",
+   "body": "قاعدة مقبولة في تصميم الآبار: متوسط سرعة الدخول Q/A يجب ألا يزيد على 0.03 متر (0.1 قدم) في الثانية. عند هذه السرعة المنخفضة يكون السريان صفحياً بالكامل، فالاضطراب لا يُسهم في فواقد البئر. وإذا تعذّر تحقيقها، تُعدَّل معايير أخرى للحفاظ عليها، وتُحصَّل بزيادة قطر المصفاة أو طولها، أي بزيادة المساحة المفتوحة الكلية.",
+   "source_ref": "كود 104 · ص 171، 172",
+   "quote": "The hydraulic theory behind this criteria holds that at such low velocities, flow is entirely laminar; thus, turbulence will not contribute to well loss. ... This velocity may be obtained by increasing the diameter or length of the screen or perforated casing used and, hence, the total open area for any pattern of perforations."
   },
   {
    "unit_id": "V9.6.079",
@@ -604,14 +624,16 @@
    "type": "mistake",
    "title": "سعة تزيد مع التصريف",
    "body": "في بئر جديد تعني تطويراً غير كافٍ، لا أن البئر أفضل عند تصريف أعلى.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate."
   },
   {
    "unit_id": "V9.6.086",
    "type": "rule",
    "title": "مدة اختبار التصريف الثابت",
    "body": "للآبار الكبيرة: 72 ساعة على الأقل بتصريف منتظم، ما لم تكن ظروف الخزان بسيطة ومعروفة.",
-   "source_ref": "كود 104 · ص 300"
+   "source_ref": "كود 104 · ص 300",
+   "quote": "Normally, unless aquifer conditions are simple and uniform or are well known, such a test should be continued at a uniform rate for a minimum of 72 hours."
   },
   {
    "unit_id": "V9.6.087",
@@ -681,7 +703,9 @@
    "type": "concept",
    "title": "التطوير الجيد يشتري عمراً",
    "body": "البئر المطوَّر جيداً أقل عرضة للتآكل والترسيب لاحقاً، فالتطوير ليس خطوة تجميلية.",
-   "source_ref": "كود 104 · ص 505"
+   "source_ref": "كود 104 · ص 505",
+   "quote": "Incidental benefits are stabilization of the structure, minimization of sand pumping, and reduction in the potential for future corrosion and encrustation conditions.",
+   "quote2": "The primary purpose of well development or stimulation is to obtain maximum production efficiency from the well."
   }
  ]
 }

@@ -161,7 +161,8 @@
    "type": "mistake",
    "title": "منسوبان في منحنى واحد",
    "body": "ما يُشاع: منسوب الماء في بئر حر ومنسوب بيزومتر في خزان محصور شيء واحد.\nالصحيح: الأول سطح حر عند الضغط الجوي، والثاني سطح بيزومتري عند ضغط أعلى؛ خلطهما في منحنى واحد يعطي بيانات مضللة.",
-   "source_ref": "كود 104 · ص 58"
+   "source_ref": "كود 104 · ص 58",
+   "quote": "such as a combined water-table and piezometric level may be reflected. This condition could yield erroneous and misleading data."
   },
   {
    "unit_id": "V9.3.023",

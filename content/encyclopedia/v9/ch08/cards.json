@@ -415,7 +415,8 @@
    "type": "concept",
    "title": "من أين تأتي قيمة توصيل ماء الصرف",
    "body": "قيمة توصيل ماء الصرف في المعادلة تُحدَّد من تحمّل الأملاح للمحصول الأقل تحمّلًا في المنطقة. أي أن الرقم ليس ثابتًا للمنطقة، بل يتبع المحصول المزروع.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA"
+   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+   "quote": "The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area."
   },
   {
    "unit_id": "V9.8.057",

@@ -257,7 +257,8 @@
    "type": "number",
    "title": "كيف تقيس التصريف",
    "body": "التصريفات الصغيرة حتى 50 gal/min تُقاس بحجم معروف وزمن، وما يزيد على 1000 gal/min يُقاس بالهدارات أو بطرق قياس المجاري.",
-   "source_ref": "كود 55 · ص 16"
+   "source_ref": "كود 55 · ص 16",
+   "quote": "Small discharge rates, say not more than 50 gpm (gallons per minute), can be measured conveniently by noting the time needed to fill a container of known volume. Discharge rates in excess of 1,000 gpm, if carried from the pump in an open channel, are sometimes measured by stream-gaging methods or by weirs temporarily installed in the channel."
   },
   {
    "unit_id": "V9.5.037",
@@ -398,7 +399,8 @@
    "type": "mistake",
    "title": "تقريب على بيانات مبكرة",
    "body": "تطبيق التقريب على قياسات تكون u فيها أكبر من 0.01 يعطي خطاً غير مستقيم، والتوصيلية من ميله غير صحيحة.",
-   "source_ref": "كود 104 · ص 249"
+   "source_ref": "كود 104 · ص 249",
+   "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r2S/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected and equation 9-9 may then be approximated by"
   },
   {
    "unit_id": "V9.5.057",
@@ -454,7 +456,8 @@
    "type": "concept",
    "title": "أين يظهر المخروط",
    "body": "فقد المنسوب قرب البئر هو أكبر فقد في المنظومة، وهو ما يجعل شكل المخروط أهم من أي تفصيل آخر.",
-   "source_ref": "كود 57 · القسم III · ص 35"
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this 'cone of depression' are normally the largest head losses associated with the operation of a well."
   },
   {
    "unit_id": "V9.5.065",
@@ -489,7 +492,8 @@
    "type": "mistake",
    "title": "Theis على خزان متسرب",
    "body": "تطبيق منحنى Theis دون تمييز قد يخطئ التوصيلية بمرتبة كاملة، ويكون الخطأ في معامل الخزن أكبر إذا كانت الطبقات منفذة.",
-   "source_ref": "كود 55 · ص 19"
+   "source_ref": "كود 55 · ص 19",
+   "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable."
   },
   {
    "unit_id": "V9.5.070",
@@ -595,7 +599,8 @@
    "type": "mistake",
    "title": "سعة نوعية تزيد مع التصريف",
    "body": "إن ظهر ذلك في بئر جديد فالاستنتاج أن تطوير البئر غير كافٍ، لا أن البئر أفضل عند تصريف أعلى.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate."
   },
   {
    "unit_id": "V9.5.085",

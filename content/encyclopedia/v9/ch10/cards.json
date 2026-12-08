@@ -48,7 +48,8 @@
    "type": "concept",
    "title": "٥ أنواع بالوظيفة: من مصرف الإغاثة إلى المصب",
    "body": "يصنّف المرجع المصارف ب٥ وظائف: مصرف إغاثة يخفض المنسوب تحت مساحة واسعة شبه مستوية، ومصرف اعتراض يقطع ماءً قادمًا من أعلى المنحدر، ومصرف تجميع يستقبل من الاثنين، ومصرف فرعي ناقل يوصل إلى ما بعده، ومصب يخرج الماء خارج المنطقة. وهذا الترتيب ليس تفصيلة تنظيمية، بل هو ما يحدد من يصمم ماذا ومن مسؤول عن منسوب من.",
-   "source_ref": "كود 78 · ص 9 · الباب I — INTRODUCTION"
+   "source_ref": "كود 78 · ص 9 · الباب I — INTRODUCTION",
+   "quote": "The five types of drains are designated: relief, interceptor, collector, suboutlet, and outlet, see figure 1-3."
   },
   {
    "unit_id": "V9.10.007",
@@ -91,7 +92,8 @@
    "type": "rule",
    "title": "توصيل ماء الصرف يُؤخذ من أضعف محصول في المنطقة",
    "body": "يحدد المرجع أن قيمة توصيل ماء الصرف تُؤخذ من تحمل المحصول الأقل تحملًا للملوحة بين المحاصيل المزمع زراعتها، ويستخدم المرجع معيار نقص محصول ٢٥٪ لأهم محصول. والسبب هندسي: المحصول الحساس هو الذي يحدد سقف الملوحة الذي يجب أن تحافظ عليه المنظومة، فالحساب على المحصول القوي يترك الحساس يخسر.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA"
+   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+   "quote": "The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area. … Except for some specialty crops, a 25-percent yield reduction for the least salt-tolerant principal crop can be used."
   },
   {
    "unit_id": "V9.10.013",
@@ -126,14 +128,16 @@
    "type": "concept",
    "title": "حساسية المحصول للملوحة تختلف من محصول إلى محصول",
    "body": "يعرض المرجع منحنى تحمل الملوحة لمحاصيل الحقل والخضروات والأعلاف، ويوضح أن لكل محصول عتبة يبدأ عندها نقص المحصول، وأن الأثر يزيد بعد العتبة. وعمليًا، اختيار المحصول ليس قرارًا زراعيًا فقط: هو الذي يحدد سقف ملوحة محلول التربة الذي يُحسب عليه متطلب الغسل، وبالتالي حجم ماء الصرف المطلوب.",
-   "source_ref": "كود 78 · ص 31 · الباب II — BASIC DATA"
+   "source_ref": "كود 78 · ص 31 · الباب II — BASIC DATA",
+   "quote": "Figure 2-5.—Salt tolerance for field, vegetable, and forage crops. … Indicates no yield reduction … Indicates 10 percent yield reduction … Indicates 25 percent yield reduction … Indicates 50 percent yield reduction"
   },
   {
    "unit_id": "V9.10.018",
    "type": "mistake",
    "title": "متطلب الغسل المستمر ليس هو الغسل الابتدائي",
    "body": "يفصل المرجع بين الاثنين بوضوح: متطلب الغسل المستمر هو الذي تُصمم عليه المنظومة الدائمة، أما الغسل الابتدائي فأكبر منه ويُجرى مرة في البداية، وليس اقتصاديًا أن تتوسع الشبكة الدائمة لتحمله. والحل الذي يقترحه: مصارف مؤقتة سطحية بين المصارف الدائمة الأعمق، بأقل قطر وأقل تكلفة، لأنها ستتوقف عن العمل بعد انتهاء الغسل الابتدائي. والغلط الشائع تصميم الشبكة الدائمة على الحمل الابتدائي فتصير مكلفة بلا داعٍ.",
-   "source_ref": "كود 78 · ص 29 · الباب II — BASIC DATA"
+   "source_ref": "كود 78 · ص 36 · الباب II — BASIC DATA",
+   "quote": "some soils have such high concentrations of salts prior to irrigation that an initial leaching is required before agricultural production can begin. To be practical, the drainage facilities provided should not provide more capacity than the land will require for normal salt balance under irrigation after the initial leaching."
   },
   {
    "unit_id": "V9.10.019",
@@ -226,7 +230,8 @@
    "type": "rule",
    "title": "سرعة دخول الماء إلى المعرض ٣ سنتيمترات في الثانية أو أقل",
    "body": "ينص المرجع على أن تصميم أي معرض ارتشاح يجب أن يضمن سرعة دخول متوسطة لا تزيد على ٣ سنتيمترات في الثانية، وأن السرعة الأقل، في حدود الاقتصاد والمكان، أفضل. والسبب أن السرعة العالية تجرّ معها الرواسب الناعمة فتسد الحصى والشبكة، وتنزل الإنتاجية سنة بعد سنة.",
-   "source_ref": "كود 104 · ص 540"
+   "source_ref": "كود 104 · ص 540",
+   "quote": "The design of any infiltration gallery should provide for an average entrance velocity of 0.03 meter per second (0.1 foot per second) or less. The smaller the entrance velocity, within economical and physical limits, the better (Zangar, 1948)."
   },
   {
    "unit_id": "V9.10.032",
@@ -507,14 +512,17 @@
    "type": "rule",
    "title": "عمق الاستكشاف وسلامة العينات في حفر النزح",
    "body": "المرجع يحدد عمق ثقوب الاستكشاف في نطاق الحفر والمنطقة المجاورة بأن يكون ١–٢ × عمق الحفر المقترح، وأن تُسجَّل الثقوب بعناية وتُؤخذ العينات على مسافات ١٫٥ م أو عند كل تغيّر في التكوين أيهما أقل، وأن تُجرى تحاليل ميكانيكية على عينات الطمي والمواد الأخشن. وعند وجود أكثر من طبقة حاملة تُقاس المناسيب الساكنة في كل طبقة بمناسيب منفصلة، وتُنفَّذ تجارب ضخ لتحديد النفاذية والمخزون وظروف الحدود.",
-   "source_ref": "كود 104 · ص 570 · الجزء ٣"
+   "source_ref": "كود 104 · ص 570 · الجزء ٣",
+   "quote": "In and adjacent to the area of excavation, exploration holes should be drilled to a depth 1 to 2 times the proposed depth of the excavation. The holes should be carefully logged and, ideally, samples should be taken at 1.5-meter (5-foot) intervals or at each change in formation, whichever is less. Mechanical analyses should be made on samples consisting of silt or coarser materials."
   },
   {
    "unit_id": "V9.10.072",
    "type": "mistake",
    "title": "مضاعفة التوصيلية تنصّف الهبوط المحسوب",
    "body": "المرجع ينص على أن الهبوط المحسوب يتناسب عكسيًا مع التوصيلية، وأن مضاعفة قيمة التوصيلية أو أنصافها وهو احتمال واقعي جدًا في الرواسب النهرية تقريبًا تنصّف الهبوط المحسوب أو تضاعفه. وفي خزان الماء الحر تنقص التوصيلية مع انخفاض المنسوب لأن سمك الخزان ينقص، فيستحسن الحساب على مدى من القيم لا على قيمة واحدة. كذلك ينبّه إلى أن خطأ بمرتبة كاملة في معامل المخزون قد يغيّر الهبوط المحسوب بنحو ٥٠٪. الغلط أن تُقدَّم نتيجة واحدة كأنها رقم تصميم نهائي.",
-   "source_ref": "كود 104 · ص 573 · الجزء ٣"
+   "source_ref": "كود 104 · ص 573، 575",
+   "quote": "Because the calculated value for drawdown is inversely proportional to T, it is important to remember that the value of T in the well array can be significantly different from the value used in the calculation … Also, in water-table aquifers, T decreases as the water-table declines because of the decreased aquifer thickness. … A doubling or halving of the T value, which is a very real possibility in alluvial aquifers, would approximately halve or double the calculated drawdown.",
+   "quote2": "Errors in coefficient of storage also affect the computation. An order of magnitude difference in S, which is quite possible in artesian aquifers and also possible in water-table aquifers where a pronounced change in lithology exists, could affect the drawdown computation by as much as 50 percent."
   },
   {
    "unit_id": "V9.10.073",
@@ -704,7 +712,8 @@
    "type": "rule",
    "title": "التقرير الجوفي من صفحة إلى مجلد",
    "body": "المرجع ينص على أن التقرير الجوفي قد يبدأ من أقل من صفحة تحتوي بيان المسألة والاستنتاج أو التوصية أو كليهما، وقد يصل إلى عمل ضخم من صفحات كثيرة فيه نص وخرائط ومخططات ورسوم وجداول. وأهمية المهمة وتعقيدها والوقت والمال المنفق عليها هي التي تحدد طول التقرير ومحتواه عادة، وعلى كاتبه أن يحكم في نوع المعلومات اللازمة ومقدار التفصيل المطلوب.",
-   "source_ref": "كود 104 · ص 65"
+   "source_ref": "كود 104 · ص 65",
+   "quote": "A ground-water report may range from less than a page long, containing a statement of the problem and a conclusion or recommendation, or both, to a voluminous work of many pages containing text, numerous maps, charts, graphs, and tables. The importance and complexity of the task, and the time and funds expended, generally determine the length and content of the report."
   },
   {
    "unit_id": "V9.10.100",

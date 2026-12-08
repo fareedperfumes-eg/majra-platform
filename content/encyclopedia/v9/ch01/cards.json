@@ -132,7 +132,8 @@
    "type": "concept",
    "title": "أين يوجد الماء الجوفي",
    "body": "الماء يوجد في رواسب مفككة وصخور رسوبية متماسكة، وبدرجة أقل في الصخور النارية والمتحولة المكسّرة.",
-   "source_ref": "كود 104 · الفصل I · ص 6"
+   "source_ref": "كود 104 · الفصل I · ص 6",
+   "quote": "Ground water occurs in almost all types of unconsolidated and consolidated sedimentary material and, to a lesser extent, in fractured igneous and metamorphic rocks."
   },
   {
    "unit_id": "V9.1.019",
@@ -492,6 +493,7 @@
    "title": "نوعا الخزانات",
    "body": "خزان حر سطحه منسوب الماء، وخزان محصور يقع بين طبقتين أقل نفاذية.",
    "source_ref": "كود 104 · الفصل I · ص 8",
+   "quote": "An unconfined aquifer (figure 1-2) does not have an overlying confining layer. The water table, or upper surface of the saturated ground-water body, is in direct contact with the atmosphere through the open pores of the material above and is in balance with atmospheric pressure at all times.",
    "figure": "V9_F03.svg"
   },
   {

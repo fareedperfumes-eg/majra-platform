@@ -267,14 +267,17 @@
    "type": "rule",
    "title": "الطين يقلب الصورة",
    "body": "وجود معادن الطين يقلل المقاومية بشدة بسبب التوصيل الكهربائي العالي على سطوح حبيبات الطين. فطبقة طينية قد تُقرأ كطبقة مالحة، والعكس.",
-   "source_ref": "كود 104 · ص 115"
+   "source_ref": "كود 104 · ص 115",
+   "quote": "The presence of clay minerals greatly reduces the resistivity of a material because of high electrical conductivity along the surfaces of clay particles. … Hence, to determine which factor is affecting the resistivity in a particular area, other geological or geophysical information is required."
   },
   {
    "unit_id": "V9.4.038",
    "type": "rule",
    "title": "الحرارة عامل إضافي",
    "body": "ارتفاع الحرارة يقلل المقاومية لأنه يقلل لزوجة ماء المسام فتزيد حركة الأيونات. لذلك لا تُقارن قراءات من أعماق مختلفة الحرارة بلا حساب.",
-   "source_ref": "كود 104 · ص 115"
+   "source_ref": "كود 104 · ص 115",
+   "quote": "Increasing temperature decreases the resistivity by lowering the viscosity of the pore fluid and thereby increasing the mobility of the ions.",
+   "quote2": "Changes in resistivity within a survey area may be caused by any combination of the above factors. Hence, to determine which factor is affecting the resistivity in a particular area, other geological or geophysical information is required."
   },
   {
    "unit_id": "V9.4.039",
@@ -372,7 +375,8 @@
    "type": "rule",
    "title": "السرعة تتبع التماسك والتشبع",
    "body": "السرعة تعتمد على الكثافة ومعاملات المرونة. الأقل في المواد المفككة، وتزيد مع التماسك أو التصلب، وتزيد في الموجة الطولية مع زيادة التشبع.",
-   "source_ref": "كود 104 · ص 113–114"
+   "source_ref": "كود 104 · ص 113–114",
+   "quote": "Seismic velocity depends on the material density and elastic (bulk and shear) moduli. In general, seismic velocity is lowest for unconsolidated materials and increases with the degree of consolidation or cementation. For one type of seismic wave, the compressional or p wave, seismic velocity also increases with increasing degree of saturation."
   },
   {
    "unit_id": "V9.4.053",
@@ -421,7 +425,8 @@
    "type": "rule",
    "title": "Slingram وأجهزة التوصيلية",
    "body": "طريقة Slingram تستخدم ملفين: مرسل يبث الحقل الأولي، ومستقبل يقيس المركبة الرأسية أو الأفقية للحقل الكلي، بتباعد واتجاه ثابتين. وأجهزة التوصيلية الأرضية المشتقة منها أكثر حساسية برتبة مقدار لكن أقل عمقاً.",
-   "source_ref": "كود 104 · ص 117–118"
+   "source_ref": "كود 104 · ص 117–118",
+   "quote": "The conventional slingram technique, also known as the horizontal loop electromagnetic (HLEM) method, consists of prospecting with two electrical coils. … The vertical or horizontal component (depending on loop orientation) of the total magnetic field … is measured by the second coil (the receiver coil) and recorded. The two coils are normally carried above the ground surface at a fixed separation and orientation … These newer instruments are an order of magnitude more sensitive than conventional slingram systems but have a shallower exploration depth."
   },
   {
    "unit_id": "V9.4.060",
@@ -554,14 +559,17 @@
    "type": "rule",
    "title": "تباعد الثقوب",
    "body": "في الظروف المتجانسة يجوز توزيع الثقوب على شبكة منتظمة، وفي الظروف غير المتجانسة تُوزَّع تبعاً للتباين المحلي. وتقليل التباعد يزيد التفصيل ويزيد الكلفة.",
-   "source_ref": "كود 104 · ص 95"
+   "source_ref": "كود 104 · ص 95",
+   "quote": "Where conditions are uniform, it may be satisfactory to install observation holes on a grid with holes spaced at uniform intervals. Where conditions are not uniform, wells should be located to conform to the local variations in conditions. … for a detailed study, the spacing must be reduced to provide the necessary detail.",
+   "quote2": "for a detailed study, the spacing must be reduced to provide the necessary detail"
   },
   {
    "unit_id": "V9.4.079",
    "type": "number",
    "title": "عمق الثقب المطلوب",
    "body": "لدراسات الجرد والتنمية، الثقوب تُحفر حتى ٣ م على الأقل تحت أدنى منسوب مسجل، أو حتى أعلى خزان محصور. وإذا لزم سمك الخزان يُحفر ثقب أو أكثر عبره.",
-   "source_ref": "كود 104 · ص 95"
+   "source_ref": "كود 104 · ص 95",
+   "quote": "For ground-water inventory or development studies, the holes should be deep enough to penetrate at least 3 meters (10 feet) below the lowest water table of record or to the top of an artesian aquifer. If information on thickness of an aquifer is required, one or more holes should be drilled through the aquifer."
   },
   {
    "unit_id": "V9.4.080",
@@ -575,7 +583,8 @@
    "type": "rule",
    "title": "مبدأ التصميم",
    "body": "بئر المراقبة يُبنى إن أمكن بأبسط وأضيق قطر يسمح بتطوير البئر، ويستوعب معدات أخذ العينات، ويقلل الحاجة إلى تطهير كميات كبيرة من ماء قد يكون ملوثاً.",
-   "source_ref": "كود 104 · ص 93"
+   "source_ref": "كود 104 · ص 93",
+   "quote": "A monitoring well should be constructed, if available, using the simplest, narrowest diameter pipe which will permit development, accommodate the sampling equipment; and minimize the need to purge large volumes of possibly contaminated water."
   },
   {
    "unit_id": "V9.4.082",
@@ -604,6 +613,7 @@
    "title": "البيزومتر ٣ أجزاء",
    "body": "أنبوب صاعد محكم بأصغر قطر يسمح بالقراءة، ورأس مصفى أو أنبوب مسامي مع نطاق رمل مرشح في المواد الناعمة، وسيل من أسمنت أو بنتونيت يعزل النطاق. ويمكن تركيب أكثر من بيزومتر في ثقب واحد لتوفير الكلفة.",
    "source_ref": "كود 104 · ص 96",
+   "quote": "Each piezometer should consist of three essential components: A watertight standpipe of the smallest possible diameter consistent with the method of reading, attached to the tip and extending to the surface. A tip consisting of a well screen, porous tube, or other similar feature, and in fine-grained materials, a surrounding zone of filter sand. A seal consisting of cement grout, bentonite slurry, or other similar slowly permeable material placed between the standpipe and the hole to isolate the zone. Where several piezometers are required at a given location, it may be possible, as a cost-saving feature, to install them in a single hole",
    "figure": "V9_F17.svg"
   },
   {

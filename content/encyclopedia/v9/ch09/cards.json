@@ -40,7 +40,8 @@
    "type": "rule",
    "title": "الميزانية هي التي تحدد الاتجاه",
    "body": "إذا كان تخزين المياه الجوفية في منطقة ما أقل في نهاية المدة المختارة منه في بدايتها، فالتصريف تجاوز التغذية. والعكس صحيح: التغذية قد تتجاوز التصريف.",
-   "source_ref": "كود 104 · ص 5"
+   "source_ref": "كود 104 · ص 5",
+   "quote": "If ground-water storage in an area is less at the end of the selected period of time than at the beginning, discharge is indicated as having exceeded recharge. Conversely, recharge may exceed discharge."
   },
   {
    "unit_id": "V9.9.006",
@@ -202,7 +203,8 @@
    "type": "concept",
    "title": "السدود الترابية في أحواض التغذية",
    "body": "حيث يمكن إنشاء سدود ترابية من مواد قاع النهر، تُبنى بتكلفة أقل نسبيًّا، ويُنظَّم التدفق التشغيلي عبر أنبوب تجاوز بمحبس أسفل أحد طرفي السد.",
-   "source_ref": "كود 104 · ص 181"
+   "source_ref": "كود 104 · ص 181",
+   "quote": "Where earth dikes can be constructed from river bottom material, they can be constructed relatively inexpensively. Normal operating flows can be regulated with a gated bypass pipe installed beneath one end of the dike."
   },
   {
    "unit_id": "V9.9.029",
@@ -245,7 +247,9 @@
    "type": "concept",
    "title": "الانسداد أخطر ما يواجه الحوض",
    "body": "الانسداد يقلل التوصيلية الهيدروليكية للحوض. ويُشخَّص بتتبع تقدم الماء في الحوض على شبكة مُعلَّمة تُرسم عليها الخريطة الزمنية لتقدم الماء.",
-   "source_ref": "كود 104 · ص 183"
+   "source_ref": "كود 104 · ص 182–184",
+   "quote": "Changing infiltration rates caused by clogging can be determined using a flagged grid in the recharge basin to visually map water advance with time.",
+   "quote2": "Seepage rate across a clogging layer can be decreased by compaction of the clogging layer caused by an increase in head."
   },
   {
    "unit_id": "V9.9.035",
@@ -308,7 +312,8 @@
    "type": "number",
    "title": "معيار سرعة الدخول: أقل من ٠٫٠٣ م/ث",
    "body": "المرجع يذكر أن خفض سرعة الدخول إلى أقل من ٠٫٠٣ م/ث، مع باقي المعايير، أفضل لحفظ كفاءة البئر وعمره. والرقم معيار تصميم من فصل الآبار، لا من فصل التغذية.",
-   "source_ref": "كود 104 · ص 172"
+   "source_ref": "كود 104 · ص 172",
+   "quote": "Where conditions and economics permit, the lowering of the entrance velocity to less than 0.03 meter (0.1 foot) per second, consistent with other criteria, would be advantageous."
   },
   {
    "unit_id": "V9.9.044",
@@ -322,7 +327,9 @@
    "type": "check",
    "title": "سؤال: هل جودة الماء تسمح بالحقن في بئر؟",
    "body": "المرجع ينص على أن التغذية ببئر حقن قد تحتاج معالجة أكبر بكثير من التغذية في حوض، بسبب أثر الانسداد على الآبار. الماء الصالح لحوض ليس بالضرورة صالحًا لبئر.",
-   "source_ref": "كود 104 · ص 189"
+   "source_ref": "كود 104 · ص 189",
+   "quote": "Recharge using injection wells may require considerably more treatment than that required for recharge in basins because of the detrimental effects of clogging on wells.",
+   "quote2": "Although fines settling in a recharge basin can generally be scraped off during rehabilitation work, fines clogging a recharge well generally result in permanent damage and even destruction (Hauser, 1988)."
   },
   {
    "unit_id": "V9.9.046",
@@ -569,7 +576,9 @@
    "type": "concept",
    "title": "اختبار في حفرة واحدة ليس اختبار ضخ",
    "body": "المرجع يفرق بين اختبارات النفاذية في الحفر والآبار الفردية وبين اختبارات الضخ الكبيرة: الأولى أقل تكلفة وأسرع وأقل احتياجًا للعمالة، لكنها لا تعطي قيم التوصيلية والسعة الخزنية وشروط الحدود التي يعطيها اختبار الضخ.",
-   "source_ref": "كود 104 · ص 317 · الجزء ٢"
+   "source_ref": "كود 104 · ص 317 · الجزء ٢",
+   "quote": "Such tests are usually large-scale activities that are time consuming, costly, and require significant manpower. … Tests have been devised that are relatively simple and less costly than aquifer pumping tests.",
+   "quote2": "The tests described herein show semiquantitative values of permeability."
   },
   {
    "unit_id": "V9.9.081",
@@ -646,7 +655,8 @@
    "type": "concept",
    "title": "الميزانية تحكم السحب",
    "body": "قرار السحب يُقرأ من الميزانية: إن كان التخزين أقل في نهاية المدة منه في بدايتها فالتصريف تجاوز التغذية. القرار إذًا نتيجة قراءة لا رأي.",
-   "source_ref": "كود 104 · ص 5"
+   "source_ref": "كود 104 · ص 5",
+   "quote": "If ground-water storage in an area is less at the end of the selected period of time than at the beginning, discharge is indicated as having exceeded recharge. Conversely, recharge may exceed discharge."
   },
   {
    "unit_id": "V9.9.092",

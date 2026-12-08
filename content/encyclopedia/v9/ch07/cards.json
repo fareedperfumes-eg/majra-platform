@@ -175,7 +175,8 @@
       "type": "concept",
       "title": "حدّ التدفق المعتمد على المنسوب",
       "body": "التدفق عبر طبقة شبه كاتمة يتناسب خطيًا مع فرق المنسوب بين الجسم المائي والخزان (قانون دارسي): يزيد كلما انخفض منسوب الخزان، وينقص كلما ارتفع.",
-      "source_ref": "كود 61 · ص 5"
+      "source_ref": "كود 61 · ص 5",
+   "quote": "Thus, flux is a linear function of head in the aquifer—as head falls, flux across the semiconfining bed increases, and as head rises, flux decreases."
     },
     {
       "unit_id": "V9.7.025",
@@ -322,7 +323,8 @@
       "type": "concept",
       "title": "حلّان مختلفان لنفس المعادلة",
       "body": "الحل المباشر يسأل عن المنسوب، والحل العكسي يسأل عن المعاملات. الأول هو مسألة الفيزياء الرياضية الكلاسيكية، والثاني هو مسألة تقدير معاملات.",
-      "source_ref": "كود 59 · القسم ١ · ص 2"
+      "source_ref": "كود 59 · القسم ١ · ص 2",
+   "quote": "The classical problem of mathematical physics (and, by assumption, of ground-water hydrology) is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t)."
     },
     {
       "unit_id": "V9.7.046",
@@ -343,7 +345,8 @@
       "type": "concept",
       "title": "الحل العكسي للمعاملات",
       "body": "الحل العكسي يحل المعادلات لأحد المعاملات: التوصيلية، أو التغذية، أو معامل الخزن، أو غيرها. المعاملات التي لا تدخل في المشتقات يمكن حلّها جبريًا، أما التوصيلية فتدخل في المشتقات وتحتاج حل معادلة تفاضلية.",
-      "source_ref": "كود 59 · القسم ١ · ص 2"
+      "source_ref": "كود 59 · القسم ١ · ص 2",
+   "quote": "Because R, S, W, Qf, α, and β are not involved in derivatives, theoretically they may be solved for algebraically. Unless Tξξ is constant, it is involved in derivatives and, thus, must be obtained by solving a differential equation."
     },
     {
       "unit_id": "V9.7.049",
@@ -357,7 +360,8 @@
       "type": "mistake",
       "title": "المنسوب غير معروف بدقة، والخطأ ينتقل",
       "body": "قياسات المنسوب ليست موجودة في كل نقطة، وحيث توجد فهي ليست دقيقة. ولأن المنسوب يظهر مشتقًا في معاملات الحل العكسي، ينتقل خطؤه إلى المعاملات المستخرجة.",
-      "source_ref": "كود 59 · القسم ١ · ص 3"
+      "source_ref": "كود 59 · القسم ١ · ص 3",
+   "quote": "Because the head distribution is not known exactly, coefficients a, b, c, d, and F in equation 1.2-1 are in error. Furthermore, head appears as a derivative in all of these quantities. Hence, any error in h is propagated into the inverse solution…"
     },
     {
       "unit_id": "V9.7.051",
@@ -378,7 +382,8 @@
       "type": "check",
       "title": "سؤال: أي حل تحتاجه؟",
       "body": "إن كان سؤالك كم يهبط المنسوب تحت ضخ معروف، فأنت في الحل المباشر. وإن كان سؤالك ما توصيلية الطبقة، فأنت في الحل العكسي، ولك شروطه الإضافية.",
-      "source_ref": "كود 59 · القسم ١ · ص 2"
+      "source_ref": "كود 59 · القسم ١ · ص 2",
+   "quote": "The classical problem of mathematical physics … is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t). … An inverse solution involves solving equations 1.1-1 through 1.1-4 for one or more of the variables Tξξ, R, S, W, Qf, α, or β, over the region"
     },
     {
       "unit_id": "V9.7.054",
@@ -723,14 +728,16 @@
       "type": "rule",
       "title": "عدة نقاط معًا تعني فاصلًا أوسع",
       "body": "عند حساب فاصل لعدة نقاط في الوقت نفسه، يزيد احتمال أن يقع خطأ كبير في إحداها، فيُستخدم فاصل مشترك أوسع. وفي الغالب يُحسب فاصل التنبؤ لنقطة واحدة.",
-      "source_ref": "كود 59 · القسم ٥ · ص 176"
+      "source_ref": "كود 59 · القسم ٥ · ص 176",
+   "quote": "…values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also. Usually the prediction interval is computed using k=1."
     },
     {
       "unit_id": "V9.7.103",
       "type": "number",
       "title": "مستوى الثقة وحدوده",
       "body": "الفاصل يُحسب عند مستوى ثقة 1 − α، وكل القطع الناقصة التي تقابل مستويات احتمال أصغر من 1 − α تقع داخل القطع الخارجي.",
-      "source_ref": "كود 59 · القسم ٥ · ص 174"
+      "source_ref": "كود 59 · القسم ٥ · ص 174",
+   "quote": "All ellipsoids corresponding to probability levels smaller than 1−α lie within the outermost ellipsoid, which is defined by strict equality in equation 5.6-13."
     },
     {
       "unit_id": "V9.7.104",
