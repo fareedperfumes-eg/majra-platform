@@ -30,7 +30,8 @@ function parseCsv(text) {
   return rows.filter((r) => r.some((x) => x.trim()));
 }
 
-const rows = parseCsv(fs.readFileSync(CSV, "utf8"));
+// سطور التعريف اللي بتبدأ بـ# مش صفوف بيانات (اصطلاح عمود «الإزاحة»)
+const rows = parseCsv(fs.readFileSync(CSV, "utf8").split("\n").filter((l) => !l.trimStart().startsWith("#")).join("\n"));
 const head = rows.shift().map((h) => h.trim());
 const recs = rows.map((r) => Object.fromEntries(head.map((h, i) => [h, (r[i] ?? "").trim()])));
 

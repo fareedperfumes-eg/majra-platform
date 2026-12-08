@@ -6896,7 +6896,7 @@ window.SERIES = {
        "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
        "code": 127,
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5 fps⁩",
@@ -6904,7 +6904,7 @@ window.SERIES = {
        "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
        "code": 127,
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15 min⁩",
@@ -6912,7 +6912,7 @@ window.SERIES = {
        "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
        "code": 127,
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -6920,7 +6920,7 @@ window.SERIES = {
        "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
        "code": 127,
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦110 N⁩",
@@ -6928,7 +6928,7 @@ window.SERIES = {
        "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
        "code": 127,
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25 lb⁩",
@@ -6936,7 +6936,7 @@ window.SERIES = {
        "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
        "code": 127,
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.37 m/sec⁩",
@@ -7468,7 +7468,7 @@ window.SERIES = {
        "src": "FHWA «Construction Program Management and Inspection Guide» (2004) — Appendix B «Quality Assurance Resources» — SAMPLE، البند 10 و11 — ص B-13 (PDF 52)",
        "code": 99,
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -12999,7 +12999,7 @@ window.SERIES = {
        "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-5",
        "code": "99",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -13007,7 +13007,7 @@ window.SERIES = {
        "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-3",
        "code": "99",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -13015,7 +13015,7 @@ window.SERIES = {
        "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-5",
        "code": "99",
        "code_source": "src_dash",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -14045,7 +14045,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 26,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20 °C⁩",
@@ -14089,7 +14089,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 26,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4/5⁩",
@@ -15884,7 +15884,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 38,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦37°⁩",
@@ -15895,7 +15895,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦53°⁩",
@@ -15906,7 +15906,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30°⁩",
@@ -15917,7 +15917,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 45,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -19076,7 +19076,7 @@ window.SERIES = {
        "src": "USBR Engineering Monograph No. 41 — الفصل «Open Channel Flow» — ص 26 (PDF 40)",
        "code": "206",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.085 N/m⁩",
@@ -19084,7 +19084,7 @@ window.SERIES = {
        "src": "USBR Engineering Monograph No. 41 — الفصل «Open Channel Flow» — ص 26 (PDF 40)",
        "code": "206",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.25 m³/sec⁩",
@@ -19092,7 +19092,7 @@ window.SERIES = {
        "src": "Bar-Meir «Basics of Fluid Mechanics» — الفصل 9 «Dimensional Analysis» — ص 316 (PDF 378)",
        "code": "187",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2 Bar⁩",
@@ -19100,7 +19100,7 @@ window.SERIES = {
        "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
        "code": "187",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2500 kW⁩",
@@ -19108,7 +19108,7 @@ window.SERIES = {
        "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
        "code": "187",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -19116,7 +19116,7 @@ window.SERIES = {
        "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
        "code": "187",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦16 m³/sec⁩",
@@ -19124,7 +19124,7 @@ window.SERIES = {
        "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
        "code": "187",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦32 Bar⁩",
@@ -19407,7 +19407,7 @@ window.SERIES = {
        "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
        "code": "188",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -19415,7 +19415,7 @@ window.SERIES = {
        "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
        "code": "188",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -19423,7 +19423,7 @@ window.SERIES = {
        "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
        "code": "188",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -19431,7 +19431,7 @@ window.SERIES = {
        "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
        "code": "188",
        "code_source": "manifest_id",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.05 m/sec⁩",
@@ -32831,7 +32831,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.118⁩",
@@ -32842,7 +32842,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "250,000 نسمة",
@@ -34841,7 +34841,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 135,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.5 mg/L",
@@ -39547,7 +39547,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦35⁩",
@@ -39556,7 +39556,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -39565,7 +39565,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -39574,7 +39574,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -39583,7 +39583,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -39592,7 +39592,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -39601,7 +39601,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -39610,7 +39610,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦400⁩",
@@ -39619,7 +39619,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦600⁩",
@@ -39628,7 +39628,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص4 (ورقة 4 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.5⁩",
@@ -39637,7 +39637,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «DESIGN CRITERIA» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -39646,7 +39646,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «PERFORMANCE» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25⁩",
@@ -39655,7 +39655,7 @@ window.SERIES = {
        "src": "[232] EPA 832-F-00-017 «Wastewater Technology Fact Sheet — Granular Activated Carbon Adsorption and Regeneration» (September 2000) — الفصل «PERFORMANCE» — ص5 (ورقة 5 من الملف؛ الورقة مش بترقيم مطبوع)",
        "code": "232",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.1⁩",
@@ -41933,7 +41933,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted / Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -41942,7 +41942,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -41951,7 +41951,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -41960,7 +41960,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -41969,7 +41969,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -41978,7 +41978,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6.0⁩",
@@ -41987,7 +41987,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.0⁩",
@@ -41996,7 +41996,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -42005,7 +42005,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -42014,7 +42014,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -42023,7 +42023,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -42032,7 +42032,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Unrestricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -42041,7 +42041,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted / Non-Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -42050,7 +42050,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦200⁩",
@@ -42059,7 +42059,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦300⁩",
@@ -42068,7 +42068,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90⁩",
@@ -42077,7 +42077,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Urban Reuse — Restricted — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -42086,7 +42086,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Non-Food Crops — ص4-9",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦500⁩",
@@ -42095,7 +42095,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦150⁩",
@@ -42104,7 +42104,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Impoundments — Unrestricted — ص4-10",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -42113,7 +42113,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -42122,7 +42122,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -42131,7 +42131,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -42140,7 +42140,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6.5⁩",
@@ -42149,7 +42149,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.5⁩",
@@ -42158,7 +42158,7 @@ window.SERIES = {
        "src": "[190] EPA «2012 Guidelines for Water Reuse» (EPA/600/R-12/618) — الفصل «Chapter 4 State Regulatory Programs for Water Reuse» — جدول المعايير المقترحة (Table 4-4 Suggested guidelines for water reuse) — Groundwater Recharge by Spreading — ص4-11",
        "code": "190",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -65626,7 +65626,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص79",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦95⁩",
@@ -65635,7 +65635,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص79",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25⁩",
@@ -65644,7 +65644,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص80",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -65653,7 +65653,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص80",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -65662,7 +65662,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص80",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -65671,7 +65671,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص80",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -65680,7 +65680,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص81",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -65689,7 +65689,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص82",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -65698,7 +65698,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص82",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -65707,7 +65707,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص84",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -65716,7 +65716,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص84",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -65725,7 +65725,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص85",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -65734,7 +65734,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص85",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -65743,7 +65743,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص85",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -65752,7 +65752,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص85",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -65761,7 +65761,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص85",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -65770,7 +65770,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص85",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.15⁩",
@@ -65779,7 +65779,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص86",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.20⁩",
@@ -65788,7 +65788,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص86",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -65797,7 +65797,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص86",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -65806,7 +65806,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص86",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -65815,7 +65815,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص86",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -65824,7 +65824,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص86",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.7⁩",
@@ -65833,7 +65833,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص87",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -65842,7 +65842,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص87",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.40⁩",
@@ -65851,7 +65851,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص87",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.0⁩",
@@ -65860,7 +65860,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص87",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.7⁩",
@@ -65869,7 +65869,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص87",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.65⁩",
@@ -65878,7 +65878,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص87",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.0⁩",
@@ -65887,7 +65887,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص88",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.2⁩",
@@ -65896,7 +65896,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص88",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.04⁩",
@@ -65905,7 +65905,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص89",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.55⁩",
@@ -65914,7 +65914,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص89",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90⁩",
@@ -65923,7 +65923,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص89",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦180⁩",
@@ -65932,7 +65932,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص89",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦125⁩",
@@ -65941,7 +65941,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص89",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -66271,7 +66271,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -66280,7 +66280,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -66289,7 +66289,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9⁩",
@@ -66298,7 +66298,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -66307,7 +66307,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -66316,7 +66316,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦80⁩",
@@ -66325,7 +66325,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90⁩",
@@ -66334,7 +66334,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦516.2⁩",
@@ -66343,7 +66343,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦117.1⁩",
@@ -66352,7 +66352,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦171⁩",
@@ -66361,7 +66361,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -66370,7 +66370,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -66379,7 +66379,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -66388,7 +66388,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦200⁩",
@@ -66397,7 +66397,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.73⁩",
@@ -66406,7 +66406,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.08⁩",
@@ -66415,7 +66415,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦160⁩",
@@ -66424,7 +66424,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.75⁩",
@@ -66433,7 +66433,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -66442,7 +66442,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦145.0⁩",
@@ -66451,7 +66451,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦135⁩",
@@ -66460,7 +66460,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦94.5⁩",
@@ -66469,7 +66469,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.958⁩",
@@ -66478,7 +66478,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90.5⁩",
@@ -66487,7 +66487,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦80⁩",
@@ -66496,7 +66496,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.7⁩",
@@ -66505,7 +66505,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -66514,7 +66514,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90⁩",
@@ -66523,7 +66523,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -66532,7 +66532,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -66541,7 +66541,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.2⁩",
@@ -66550,7 +66550,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.7⁩",
@@ -66559,7 +66559,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.5⁩",
@@ -66568,7 +66568,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.15⁩",
@@ -66577,7 +66577,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦155.0⁩",
@@ -66586,7 +66586,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25.0⁩",
@@ -66595,7 +66595,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦397.8⁩",
@@ -66604,7 +66604,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45⁩",
@@ -66613,7 +66613,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -66622,7 +66622,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90⁩",
@@ -66631,7 +66631,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦884.0⁩",
@@ -66640,7 +66640,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦530.4⁩",
@@ -66649,7 +66649,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -66658,7 +66658,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -66667,7 +66667,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -66676,7 +66676,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -66685,7 +66685,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦726.5⁩",
@@ -66694,7 +66694,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦164.8⁩",
@@ -66703,7 +66703,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦561.7⁩",
@@ -66712,7 +66712,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -66721,7 +66721,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦848.3⁩",
@@ -66730,7 +66730,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1310⁩",
@@ -66739,7 +66739,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦113100⁩",
@@ -66748,7 +66748,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.15⁩",
@@ -66757,7 +66757,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦33.3⁩",
@@ -66766,7 +66766,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6.72⁩",
@@ -66775,7 +66775,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦804⁩",
@@ -66784,7 +66784,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص78",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦44⁩",
@@ -66793,7 +66793,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص78",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -67123,7 +67123,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 1، ص1",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -67132,7 +67132,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 1، ص1",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.12⁩",
@@ -67141,7 +67141,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص9",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦70⁩",
@@ -67150,7 +67150,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص9",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.23⁩",
@@ -67159,7 +67159,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص9",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -67168,7 +67168,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص9",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.408⁩",
@@ -67177,7 +67177,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص9",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦900⁩",
@@ -67186,7 +67186,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص9",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦273⁩",
@@ -67195,7 +67195,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص9",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.34⁩",
@@ -67204,7 +67204,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص9",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦120.7⁩",
@@ -67213,7 +67213,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25⁩",
@@ -67222,7 +67222,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦22⁩",
@@ -67231,7 +67231,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.8⁩",
@@ -67240,7 +67240,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -67249,7 +67249,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -67258,7 +67258,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.5⁩",
@@ -67267,7 +67267,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -67276,7 +67276,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -67285,7 +67285,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص6",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -67294,7 +67294,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1000⁩",
@@ -67303,7 +67303,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -67312,7 +67312,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -67321,7 +67321,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -67330,7 +67330,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -67339,7 +67339,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦70⁩",
@@ -67348,7 +67348,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.85⁩",
@@ -67357,7 +67357,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.80⁩",
@@ -67366,7 +67366,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -67375,7 +67375,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -67384,7 +67384,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -67393,7 +67393,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص7",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦148⁩",
@@ -67402,7 +67402,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦236⁩",
@@ -67411,7 +67411,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦77⁩",
@@ -67420,7 +67420,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦54⁩",
@@ -67429,7 +67429,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦162.8⁩",
@@ -67438,7 +67438,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦259.6⁩",
@@ -67447,7 +67447,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦138.4⁩",
@@ -67456,7 +67456,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.5⁩",
@@ -67465,7 +67465,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦207.7⁩",
@@ -67474,7 +67474,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6.7⁩",
@@ -67483,7 +67483,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 2، ص8",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.0⁩",
@@ -67492,7 +67492,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 4، ص37",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.2⁩",
@@ -67501,7 +67501,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 4، ص37",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.8⁩",
@@ -67510,7 +67510,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 4، ص37",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.6⁩",
@@ -67519,7 +67519,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 4، ص37",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25⁩",
@@ -67528,7 +67528,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 4، ص38",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -67537,7 +67537,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 4، ص38",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -67546,7 +67546,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 — الفصل 4، ص38",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -67877,7 +67877,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–3",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -67886,7 +67886,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–3",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.8⁩",
@@ -67895,7 +67895,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1000⁩",
@@ -67904,7 +67904,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -67913,7 +67913,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25.4⁩",
@@ -67922,7 +67922,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -67931,7 +67931,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -67940,7 +67940,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -67949,7 +67949,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -67958,7 +67958,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–4",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -67967,7 +67967,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–5",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦90⁩",
@@ -67976,7 +67976,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦70⁩",
@@ -67985,7 +67985,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.11⁩",
@@ -67994,7 +67994,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.22⁩",
@@ -68003,7 +68003,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.50⁩",
@@ -68012,7 +68012,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.28⁩",
@@ -68021,7 +68021,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10.0⁩",
@@ -68030,7 +68030,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40.0⁩",
@@ -68039,7 +68039,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.00⁩",
@@ -68048,7 +68048,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–6",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.3⁩",
@@ -68057,7 +68057,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦74⁩",
@@ -68066,7 +68066,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.51⁩",
@@ -68075,7 +68075,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.82⁩",
@@ -68084,7 +68084,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–9",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦55⁩",
@@ -68093,7 +68093,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦88⁩",
@@ -68102,7 +68102,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.65⁩",
@@ -68111,7 +68111,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.01⁩",
@@ -68120,7 +68120,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15.1⁩",
@@ -68129,7 +68129,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦42.3⁩",
@@ -68138,7 +68138,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦70.0⁩",
@@ -68147,7 +68147,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦35.7⁩",
@@ -68156,7 +68156,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦165⁩",
@@ -68165,7 +68165,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–10",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦630⁩",
@@ -68174,7 +68174,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦400⁩",
@@ -68183,7 +68183,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦230⁩",
@@ -68192,7 +68192,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -68201,7 +68201,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦69⁩",
@@ -68210,7 +68210,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.1⁩",
@@ -68219,7 +68219,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.53⁩",
@@ -68228,7 +68228,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.03⁩",
@@ -68237,7 +68237,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.35⁩",
@@ -68246,7 +68246,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–11",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45,870⁩",
@@ -68255,7 +68255,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦72.8⁩",
@@ -68264,7 +68264,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦73⁩",
@@ -68273,7 +68273,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.36⁩",
@@ -68282,7 +68282,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.34⁩",
@@ -68291,7 +68291,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–12",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25.7⁩",
@@ -68300,7 +68300,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦379.6⁩",
@@ -68309,7 +68309,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦440⁩",
@@ -68318,7 +68318,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦56⁩",
@@ -68327,7 +68327,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦901.3⁩",
@@ -68336,7 +68336,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -68345,7 +68345,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦58⁩",
@@ -68354,7 +68354,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦86⁩",
@@ -68363,7 +68363,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦67.2⁩",
@@ -68372,7 +68372,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦67⁩",
@@ -68381,7 +68381,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–13",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.83⁩",
@@ -68390,7 +68390,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–16",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.85⁩",
@@ -68399,7 +68399,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–16",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦80⁩",
@@ -68408,7 +68408,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -68417,7 +68417,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5.00⁩",
@@ -68426,7 +68426,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.89⁩",
@@ -68435,7 +68435,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–18",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦88⁩",
@@ -68444,7 +68444,7 @@ window.SERIES = {
        "src": "USDA NRCS NEH 630 — Part 630 Hydrology — الفصل 10، ص10–19",
        "code": "158",
        "code_source": "sid_num",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -68746,7 +68746,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص97، جدول 59",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "50",
@@ -68757,7 +68757,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 97,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.23",
@@ -68766,7 +68766,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.04",
@@ -68775,7 +68775,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.7",
@@ -68784,7 +68784,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص96، جدول 58",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "100",
@@ -68795,7 +68795,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 98,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.8",
@@ -68806,7 +68806,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "45",
@@ -68817,7 +68817,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3.86",
@@ -68826,7 +68826,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "140",
@@ -68835,7 +68835,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.45",
@@ -68844,7 +68844,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "31.5",
@@ -68853,7 +68853,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8.16",
@@ -68862,7 +68862,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8",
@@ -68871,7 +68871,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص102، مثال 13",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "20",
@@ -68880,7 +68880,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -68889,7 +68889,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "15",
@@ -68898,7 +68898,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -68907,7 +68907,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3",
@@ -68916,7 +68916,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص110، مثال 16",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "7",
@@ -68925,7 +68925,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "42",
@@ -68934,7 +68934,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "80",
@@ -68943,7 +68943,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 9 «Irrigation Scheduling» — ص111، جدول 72",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -70429,7 +70429,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.8",
@@ -70440,7 +70440,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "140",
@@ -70451,7 +70451,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.7",
@@ -70462,7 +70462,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "49",
@@ -70473,7 +70473,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8820",
@@ -70484,7 +70484,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10",
@@ -70495,7 +70495,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8.4",
@@ -70506,7 +70506,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8",
@@ -70517,7 +70517,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "46.4",
@@ -70528,7 +70528,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.47",
@@ -70539,7 +70539,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "80",
@@ -70550,7 +70550,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "75",
@@ -70561,7 +70561,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "70",
@@ -70572,7 +70572,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "65",
@@ -70583,7 +70583,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "61.87",
@@ -70594,7 +70594,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "7",
@@ -70605,7 +70605,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -70616,7 +70616,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "11",
@@ -70627,7 +70627,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "72.3",
@@ -70638,7 +70638,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -70649,7 +70649,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "6",
@@ -70660,7 +70660,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1",
@@ -70671,7 +70671,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "25",
@@ -70682,7 +70682,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "40",
@@ -70693,7 +70693,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4.0",
@@ -70704,7 +70704,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "300",
@@ -70715,7 +70715,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "12",
@@ -70726,7 +70726,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.0",
@@ -70737,7 +70737,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "350",
@@ -70748,7 +70748,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "15",
@@ -70759,7 +70759,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.16",
@@ -70770,7 +70770,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.37",
@@ -70781,7 +70781,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.25",
@@ -70792,7 +70792,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.68",
@@ -70803,7 +70803,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -71100,7 +71100,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.85",
@@ -71111,7 +71111,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "6.04",
@@ -71122,7 +71122,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.87",
@@ -71133,7 +71133,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.91",
@@ -71144,7 +71144,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.95",
@@ -71155,7 +71155,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.00",
@@ -71166,7 +71166,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.90",
@@ -71177,7 +71177,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.86",
@@ -71188,7 +71188,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "7.02",
@@ -71199,7 +71199,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 4,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8",
@@ -71210,7 +71210,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.7",
@@ -71221,7 +71221,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "27",
@@ -71232,7 +71232,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "12.5",
@@ -71243,7 +71243,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -71254,7 +71254,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.13",
@@ -71265,7 +71265,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.91",
@@ -71276,7 +71276,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "7.93",
@@ -71287,7 +71287,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 5,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "30",
@@ -71298,7 +71298,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "33",
@@ -71309,7 +71309,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "67",
@@ -71320,7 +71320,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "50",
@@ -71331,7 +71331,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "60",
@@ -71342,7 +71342,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "40",
@@ -71353,7 +71353,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "100",
@@ -71364,7 +71364,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.5",
@@ -71375,7 +71375,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -71386,7 +71386,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "6",
@@ -71397,7 +71397,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "15",
@@ -71408,7 +71408,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 6,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4",
@@ -71419,7 +71419,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4.5",
@@ -71430,7 +71430,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -71441,7 +71441,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.4",
@@ -71452,7 +71452,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.2",
@@ -71463,7 +71463,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "38",
@@ -71474,7 +71474,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "80",
@@ -71485,7 +71485,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -71791,7 +71791,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "280",
@@ -71802,7 +71802,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 2,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "15",
@@ -71813,7 +71813,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -71824,7 +71824,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 31,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4",
@@ -71835,7 +71835,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 31,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8.5",
@@ -71846,7 +71846,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 31,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1400",
@@ -71857,7 +71857,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 29,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1",
@@ -71868,7 +71868,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 29,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "30",
@@ -71879,7 +71879,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 30,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -71890,7 +71890,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10",
@@ -71901,7 +71901,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "25",
@@ -71912,7 +71912,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.2",
@@ -71923,7 +71923,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 32,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "16",
@@ -71934,7 +71934,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "120",
@@ -71945,7 +71945,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.2",
@@ -71956,7 +71956,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -72261,7 +72261,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3.0",
@@ -72272,7 +72272,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "450",
@@ -72283,7 +72283,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2000",
@@ -72294,7 +72294,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.2",
@@ -72305,7 +72305,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.2",
@@ -72316,7 +72316,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.3",
@@ -72327,7 +72327,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.9",
@@ -72338,7 +72338,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.5",
@@ -72349,7 +72349,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "6",
@@ -72360,7 +72360,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "12",
@@ -72371,7 +72371,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "9",
@@ -72382,7 +72382,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4",
@@ -72393,7 +72393,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10",
@@ -72404,7 +72404,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -72415,7 +72415,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "30",
@@ -72426,7 +72426,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.5",
@@ -72437,7 +72437,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8.5",
@@ -72448,7 +72448,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "6.5",
@@ -72459,7 +72459,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8.4",
@@ -72470,7 +72470,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "25",
@@ -72481,7 +72481,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -72492,7 +72492,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 9,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0",
@@ -72503,7 +72503,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3",
@@ -72514,7 +72514,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -73432,7 +73432,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "25",
@@ -73443,7 +73443,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "400",
@@ -73454,7 +73454,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2500",
@@ -73465,7 +73465,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "40",
@@ -73476,7 +73476,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "250",
@@ -73487,7 +73487,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "110",
@@ -73498,7 +73498,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2.2",
@@ -73509,7 +73509,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2.6",
@@ -73520,7 +73520,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.1",
@@ -73531,7 +73531,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.8",
@@ -73542,7 +73542,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2.0",
@@ -73553,7 +73553,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2.5",
@@ -73564,7 +73564,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4",
@@ -73575,7 +73575,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 7,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "6",
@@ -73586,7 +73586,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1500",
@@ -73597,7 +73597,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 13,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "45",
@@ -73608,7 +73608,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 13,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "35",
@@ -73619,7 +73619,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 13,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "100",
@@ -73630,7 +73630,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 13,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "165",
@@ -73641,7 +73641,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 13,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "80",
@@ -73652,7 +73652,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 13,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -73663,7 +73663,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10",
@@ -73674,7 +73674,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "25",
@@ -73685,7 +73685,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.2",
@@ -73696,7 +73696,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "15",
@@ -73707,7 +73707,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -73718,7 +73718,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.98",
@@ -73729,7 +73729,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3.18",
@@ -73740,7 +73740,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.4",
@@ -73751,7 +73751,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4.1",
@@ -73762,7 +73762,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "9.4",
@@ -73773,7 +73773,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "12.2",
@@ -73784,7 +73784,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.18",
@@ -73795,7 +73795,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.78",
@@ -73806,7 +73806,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "75",
@@ -73817,7 +73817,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.8",
@@ -73828,7 +73828,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 24,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "24",
@@ -73839,7 +73839,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 26,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "12",
@@ -73850,7 +73850,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 26,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "915",
@@ -73861,7 +73861,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 26,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1830",
@@ -73872,7 +73872,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 26,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "460",
@@ -73883,7 +73883,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 26,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "100",
@@ -73894,7 +73894,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "16",
@@ -73905,7 +73905,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 34,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "9",
@@ -73916,7 +73916,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "20",
@@ -73927,7 +73927,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 8,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "20",
@@ -73936,7 +73936,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems» — الفصل 3، ص13",
        "code": "94",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -74463,7 +74463,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "200",
@@ -74474,7 +74474,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.5",
@@ -74485,7 +74485,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "110",
@@ -74496,7 +74496,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "30",
@@ -74507,7 +74507,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "72.7",
@@ -74518,7 +74518,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "100",
@@ -74529,7 +74529,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "300",
@@ -74540,7 +74540,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 59,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10.5",
@@ -74551,7 +74551,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 60,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "120",
@@ -74562,7 +74562,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 60,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.6",
@@ -74573,7 +74573,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 60,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "33",
@@ -74584,7 +74584,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 60,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "15",
@@ -74595,7 +74595,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.6",
@@ -74606,7 +74606,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -74617,7 +74617,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 54,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -75513,7 +75513,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 98,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.8",
@@ -75524,7 +75524,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "20",
@@ -75535,7 +75535,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "60",
@@ -75546,7 +75546,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10",
@@ -75557,7 +75557,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "30",
@@ -75568,7 +75568,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "70",
@@ -75579,7 +75579,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "80",
@@ -75590,7 +75590,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "15",
@@ -75601,7 +75601,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "25",
@@ -75612,7 +75612,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "30",
@@ -75623,7 +75623,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "45",
@@ -75634,7 +75634,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "24",
@@ -75645,7 +75645,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "120",
@@ -75656,7 +75656,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "45",
@@ -75667,7 +75667,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -75678,7 +75678,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "45",
@@ -75689,7 +75689,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 100,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -75700,7 +75700,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10",
@@ -75711,7 +75711,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 101,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0",
@@ -75720,7 +75720,7 @@ window.SERIES = {
        "src": "FAO Irrigation Manual — Module 4 «Crop water requirements and irrigation scheduling» — الفصل 9، ص98",
        "code": "92",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -75731,7 +75731,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "7",
@@ -75742,7 +75742,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "25",
@@ -75753,7 +75753,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "20",
@@ -75764,7 +75764,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 99,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "36",
@@ -75775,7 +75775,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 102,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "18",
@@ -75786,7 +75786,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 102,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "24",
@@ -75797,7 +75797,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 103,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "110",
@@ -75808,7 +75808,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 103,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "120",
@@ -75819,7 +75819,7 @@ window.SERIES = {
        "code_source": "sid_num",
        "page": 103,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -81329,7 +81329,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — قسم المصادر الموزعة (Emitters): أس الضغط في معادلة التصرف 0.5 للرشاشات والفوهات — ص 16",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.5",
@@ -81686,7 +81686,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — الجدول 3.1: أسس التصرف في معادلات الفقد — أس هازن-ويليامز 1.852 — ص 18",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -81695,7 +81695,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — الجدول 3.1: أسس التصرف في معادلات الفقد — أس دارسي-ويسباخ ومانينج 2 — ص 18",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -81728,7 +81728,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — الجدول 3.2: مدى معاملات الخشونة للمواسير الجديدة — أعلى معامل للحديد الزهر 140 من مدى 130 إلى 140 — ص 18",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "130",
@@ -81737,7 +81737,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — الجدول 3.2: مدى معاملات الخشونة للمواسير الجديدة — أقل معامل للحديد الزهر 130 من مدى 130 إلى 140 — ص 18",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "15",
@@ -81754,7 +81754,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند معامل الاحتكاك ونظام التدفق: التدفق الصفحي أقل من 2000 — ص 18 (ومكرر في فصل خوارزميات التحليل ص 111)",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4000",
@@ -81763,7 +81763,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند معامل الاحتكاك ونظام التدفق: التدفق المضطرب أكبر من 4000 — ص 18 (ومكرر في فصل خوارزميات التحليل ص 111)",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "script": {
@@ -82018,7 +82018,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند عمر المياه وتتبع المصدر: عمر المياه بينمو من الدرجة صفر بثابت معدل يساوي 1 — ص 31",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -82027,7 +82027,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند تفاعلات جدار الماسورة: معاملات التفاعل الجداري من الدرجة الأولى بتتراوح من صفر لحد 5 قدم في اليوم — ص 31",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1500",
@@ -82116,7 +82116,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — جدول 3.7: الحالات الخاصة للنماذج الحركية — نموذج التحلل من الدرجة الأولى: تركيز محدد صفر ورتبة 1 ومعامل سالب — ص 30",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "script": {
@@ -82353,7 +82353,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — جدول 3.6: أمثلة التحكم البسيط — إغلاق الرابط لما منسوب الخزان يزيد عن 20 قدم — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "30",
@@ -82362,7 +82362,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — جدول 3.6: أمثلة التحكم البسيط — فتح الرابط لما الضغط عند العقدة يهبط تحت 30 رطل — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.5",
@@ -82371,7 +82371,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — جدول 3.6: أمثلة التحكم البسيط — ضبط السرعة النسبية للطلمبة على 1.5 — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "16",
@@ -82380,7 +82380,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — جدول 3.6: أمثلة التحكم البسيط — الضبط عند الساعة 16 من بداية المحاكاة — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10",
@@ -82389,7 +82389,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — جدول 3.6: أمثلة التحكم البسيط — إغلاق الرابط عند الساعة 10 صباحًا — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8",
@@ -82398,7 +82398,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — جدول 3.6: أمثلة التحكم البسيط — فتح الرابط عند الساعة 8 مساءً — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1",
@@ -82407,7 +82407,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند النموذج الهيدروليكي للمحاكاة الممتدة: خطوة الزمن الهيدروليكية قيمتها النموذجية ساعة واحدة — ص 27",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "script": {
@@ -82642,7 +82642,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند التحكم القائم على القواعد، المثال الأول: إغلاق الطلمبة لما منسوب الخزان يزيد عن 19.1 — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "17.1",
@@ -82651,7 +82651,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند التحكم القائم على القواعد، المثال الأول: فتح الطلمبة لما منسوب الخزان يهبط تحت 17.1 — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -82668,7 +82668,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند التحكم القائم على القواعد، المثال التاني: منسوب الخزان تحت 12 بين 8 صباحًا و6 مساءً — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "14",
@@ -82677,7 +82677,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند التحكم القائم على القواعد، المثال التاني: منسوب الخزان تحت 14 بعد 6 مساءً وقبل 8 صباحًا — ص 27",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "8",
@@ -82686,7 +82686,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند التحكم القائم على القواعد، المثال التاني: حد الساعة 8 صباحًا — ص 26",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "6",
@@ -82695,7 +82695,7 @@ window.SERIES = {
        "src": "دليل EPANET 2.2 الصادر عن وكالة حماية البيئة الأمريكية (كود 40 في المانيفست، EPA/600/R-20/133) — الفصل الثالث «نموذج الشبكة» — بند التحكم القائم على القواعد، المثال التاني: حد الساعة 6 مساءً — ص 27",
        "code": "40",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "script": {
@@ -98519,7 +98519,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.54",
@@ -98528,7 +98528,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.956",
@@ -98537,7 +98537,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.72",
@@ -98546,7 +98546,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.014",
@@ -98555,7 +98555,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.14",
@@ -98564,7 +98564,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4.1 الهدار الحر — ص ٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.00",
@@ -98573,7 +98573,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.01",
@@ -98582,7 +98582,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "10",
@@ -98591,7 +98591,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل — ص ٣٢٠ و٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.65",
@@ -98600,7 +98600,7 @@ window.SERIES = {
        "src": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures (1985) — الفصل الخامس «منشآت قياس المياه» — القسم 5.11 «مأخذ حقلي، جمهورية مصر العربية: الهدار القياسي بالفيوم» — البند 5.11.4 حدود التشغيل والتصميم — ص ٣٢٠ و٣٢٤ مطبوعة",
        "code": "73",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -102606,7 +102606,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 268,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "9.3",
@@ -102617,7 +102617,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 268,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -102628,7 +102628,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 268,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -102639,7 +102639,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 268,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "18",
@@ -102650,7 +102650,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 268,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "90",
@@ -102661,7 +102661,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 268,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "98",
@@ -102672,7 +102672,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 268,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "66",
@@ -102683,7 +102683,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 268,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3.5",
@@ -102694,7 +102694,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 269,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5.5",
@@ -102705,7 +102705,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 269,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8⁩",
@@ -102716,7 +102716,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 269,
        "page_source": "image",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.5⁩",
@@ -102727,7 +102727,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 269,
        "page_source": "image",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -102738,7 +102738,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 269,
        "page_source": "image",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦97.5⁩",
@@ -102749,7 +102749,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 269,
        "page_source": "image",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -104121,7 +104121,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "25",
@@ -104132,7 +104132,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 33,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "600",
@@ -104143,7 +104143,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "من 3 إلى 4.5",
@@ -104154,7 +104154,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.60",
@@ -104165,7 +104165,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.63",
@@ -104176,7 +104176,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.0403",
@@ -104187,7 +104187,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "من 0.375 إلى 0.48",
@@ -104198,7 +104198,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2.5",
@@ -104209,7 +104209,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 43,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.5000",
@@ -104220,7 +104220,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 44,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "60",
@@ -104231,7 +104231,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "45",
@@ -104242,7 +104242,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.56",
@@ -104253,7 +104253,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.57",
@@ -104264,7 +104264,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.4",
@@ -104275,7 +104275,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "1.61",
@@ -104286,7 +104286,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.67",
@@ -104297,7 +104297,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 43,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.60",
@@ -104308,7 +104308,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 43,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3",
@@ -104319,7 +104319,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 37,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "0.50",
@@ -104330,7 +104330,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "4.2",
@@ -104341,7 +104341,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3.7",
@@ -104352,7 +104352,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 49,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -105274,7 +105274,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 57,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3",
@@ -105285,7 +105285,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 57,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -105296,7 +105296,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 57,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "من 1.5 إلى 2.0",
@@ -105307,7 +105307,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 57,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3",
@@ -105318,7 +105318,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 57,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2.5",
@@ -105329,7 +105329,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 58,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2.5",
@@ -105340,7 +105340,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 58,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "2",
@@ -105351,7 +105351,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 58,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "5",
@@ -105362,7 +105362,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 58,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "3",
@@ -105373,7 +105373,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 58,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -118345,7 +118345,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦17.0 × 22.0⁩",
@@ -118357,7 +118357,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦34.0 × 44.0⁩",
@@ -118369,7 +118369,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.38⁩",
@@ -118381,7 +118381,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦من 22.5 إلى 90.0⁩",
@@ -118393,7 +118393,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25.4⁩",
@@ -118405,7 +118405,7 @@ window.SERIES = {
        "page": "3-13",
        "page_pdf": 97,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.62⁩",
@@ -118417,7 +118417,7 @@ window.SERIES = {
        "page": "3-13",
        "page_pdf": 97,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -118429,7 +118429,7 @@ window.SERIES = {
        "page": "3-13",
        "page_pdf": 97,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦من 4H إلى 6H⁩",
@@ -118441,7 +118441,7 @@ window.SERIES = {
        "page": "3-21",
        "page_pdf": 105,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1/4⁩",
@@ -118453,7 +118453,7 @@ window.SERIES = {
        "page": "3-21",
        "page_pdf": 105,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45⁩",
@@ -118465,7 +118465,7 @@ window.SERIES = {
        "page": "3-25",
        "page_pdf": 109,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦من 30 إلى 60⁩",
@@ -118477,7 +118477,7 @@ window.SERIES = {
        "page": "3-25",
        "page_pdf": 109,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -118489,7 +118489,7 @@ window.SERIES = {
        "page": "3-25",
        "page_pdf": 109,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -118501,7 +118501,7 @@ window.SERIES = {
        "page": "5-6",
        "page_pdf": 158,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45⁩",
@@ -118513,7 +118513,7 @@ window.SERIES = {
        "page": "5-6",
        "page_pdf": 158,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -118525,7 +118525,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1006⁩",
@@ -118537,7 +118537,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦14.1⁩",
@@ -118549,7 +118549,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.25⁩",
@@ -118561,7 +118561,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -118995,7 +118995,7 @@ window.SERIES = {
        "page": "10-5",
        "page_pdf": 325,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9⁩",
@@ -119007,7 +119007,7 @@ window.SERIES = {
        "page": "10-5",
        "page_pdf": 325,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦17 × 22⁩",
@@ -119019,7 +119019,7 @@ window.SERIES = {
        "page": "10-5",
        "page_pdf": 325,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦22 × 34⁩",
@@ -119031,7 +119031,7 @@ window.SERIES = {
        "page": "10-5",
        "page_pdf": 325,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦28 × 40⁩",
@@ -119043,7 +119043,7 @@ window.SERIES = {
        "page": "10-5",
        "page_pdf": 325,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25° 15′⁩",
@@ -119055,7 +119055,7 @@ window.SERIES = {
        "page": "10-7",
        "page_pdf": 327,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3/4 بوصة = 1 قدم⁩",
@@ -119067,7 +119067,7 @@ window.SERIES = {
        "page": "10-27",
        "page_pdf": 347,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -119479,7 +119479,7 @@ window.SERIES = {
        "page": "7-4",
        "page_pdf": 118,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦79° 01′⁩",
@@ -119491,7 +119491,7 @@ window.SERIES = {
        "page": "7-4",
        "page_pdf": 118,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦من 0 إلى 45⁩",
@@ -119503,7 +119503,7 @@ window.SERIES = {
        "page": "7-4",
        "page_pdf": 118,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦100⁩",
@@ -119515,7 +119515,7 @@ window.SERIES = {
        "page": "7-4",
        "page_pdf": 118,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦179° 57′⁩",
@@ -119527,7 +119527,7 @@ window.SERIES = {
        "page": "7-5",
        "page_pdf": 119,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦03′⁩",
@@ -119539,7 +119539,7 @@ window.SERIES = {
        "page": "7-5",
        "page_pdf": 119,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦01′⁩",
@@ -119551,7 +119551,7 @@ window.SERIES = {
        "page": "7-5",
        "page_pdf": 119,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦591.64⁩",
@@ -119563,7 +119563,7 @@ window.SERIES = {
        "page": "7-14",
        "page_pdf": 128,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦742.34⁩",
@@ -119575,7 +119575,7 @@ window.SERIES = {
        "page": "7-14",
        "page_pdf": 128,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦998.30⁩",
@@ -119587,7 +119587,7 @@ window.SERIES = {
        "page": "7-14",
        "page_pdf": 128,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦153.53⁩",
@@ -119599,7 +119599,7 @@ window.SERIES = {
        "page": "7-14",
        "page_pdf": 128,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦844.77⁩",
@@ -119611,7 +119611,7 @@ window.SERIES = {
        "page": "7-14",
        "page_pdf": 128,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦556.30⁩",
@@ -119623,7 +119623,7 @@ window.SERIES = {
        "page": "7-14",
        "page_pdf": 128,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -121398,7 +121398,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -121410,7 +121410,7 @@ window.SERIES = {
        "page": "3-11",
        "page_pdf": 95,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.89⁩",
@@ -146494,7 +146494,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.44⁩",
@@ -146505,7 +146505,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.56⁩",
@@ -146516,7 +146516,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.68⁩",
@@ -146527,7 +146527,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.77⁩",
@@ -146538,7 +146538,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.23⁩",
@@ -146549,7 +146549,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.1⁩",
@@ -146560,7 +146560,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦165⁩",
@@ -146571,7 +146571,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1309,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2050⁩",
@@ -146582,7 +146582,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2100⁩",
@@ -146593,7 +146593,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.9⁩",
@@ -146604,7 +146604,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.6⁩",
@@ -146615,7 +146615,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.5⁩",
@@ -146626,7 +146626,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.0⁩",
@@ -146637,7 +146637,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.5⁩",
@@ -146648,7 +146648,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1302,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -146975,7 +146975,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦22⁩",
@@ -146986,7 +146986,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -146997,7 +146997,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦163⁩",
@@ -147008,7 +147008,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦325⁩",
@@ -147019,7 +147019,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦532⁩",
@@ -147030,7 +147030,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦634⁩",
@@ -147041,7 +147041,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦65⁩",
@@ -147052,7 +147052,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1316,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦800,000⁩",
@@ -147063,7 +147063,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1316,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -147074,7 +147074,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2050⁩",
@@ -147085,7 +147085,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2100⁩",
@@ -147096,7 +147096,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.6⁩",
@@ -147107,7 +147107,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.5⁩",
@@ -147118,7 +147118,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.5⁩",
@@ -147129,7 +147129,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1312,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -147464,7 +147464,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1968⁩",
@@ -147473,7 +147473,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.6 km⁩",
@@ -147482,7 +147482,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50 percent⁩",
@@ -147491,7 +147491,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦84 years⁩",
@@ -147500,7 +147500,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4، شكل 1.2",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦120 m⁩",
@@ -147509,7 +147509,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.4",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦25 mm⁩",
@@ -147518,7 +147518,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7.6 m per 1,000 years⁩",
@@ -147527,7 +147527,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦76 mm per decade⁩",
@@ -147536,7 +147536,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦47 to 95 mm/km⁩",
@@ -147545,7 +147545,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦760 m/yr⁩",
@@ -147554,7 +147554,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.5",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5,000 years⁩",
@@ -147563,7 +147563,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.2 to 9.7 km⁩",
@@ -147572,7 +147572,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12 m/yr⁩",
@@ -147581,7 +147581,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.6 m/yr⁩",
@@ -147590,7 +147590,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦305 m/yr⁩",
@@ -147599,7 +147599,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦69 years⁩",
@@ -147608,7 +147608,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15 m⁩",
@@ -147617,7 +147617,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦366 m⁩",
@@ -147626,7 +147626,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 1 «Introduction»، القسم 1.2 «Dynamics of natural rivers»، ص1.6",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -147945,7 +147945,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦11⁩",
@@ -147954,7 +147954,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -147963,7 +147963,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.0⁩",
@@ -147972,7 +147972,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -147981,7 +147981,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.3⁩",
@@ -147990,7 +147990,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، جدول 5.2",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦13⁩",
@@ -147999,7 +147999,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -148008,7 +148008,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 5 «Reconnaissance, Classification, Assessment»، القسم 5.3.2، ص5.14، شكل 5.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -148315,7 +148315,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.014⁩",
@@ -148324,7 +148324,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.020⁩",
@@ -148333,7 +148333,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.025 to 0.033⁩",
@@ -148342,7 +148342,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.033 to 0.045⁩",
@@ -148351,7 +148351,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.075 to 0.150⁩",
@@ -148360,7 +148360,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.040 to 0.050⁩",
@@ -148369,7 +148369,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.030 to 0.050⁩",
@@ -148378,7 +148378,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2 «Open Channel Flow»، القسم 2.4.3، ص2.22، جدول 2.1",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -148662,7 +148662,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.06⁩",
@@ -148671,7 +148671,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.44⁩",
@@ -148680,7 +148680,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23، معادلة 5.3",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.5⁩",
@@ -148689,7 +148689,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.0041⁩",
@@ -148698,7 +148698,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.010⁩",
@@ -148707,7 +148707,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.025⁩",
@@ -148716,7 +148716,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response»، القسم 5.4.5، ص5.23",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -150257,7 +150257,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.0077⁩",
@@ -150266,7 +150266,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.6.1، ص7.12",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.645⁩",
@@ -150275,7 +150275,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.053⁩",
@@ -150284,7 +150284,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19، معادلة 7.11",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.8⁩",
@@ -150293,7 +150293,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -150302,7 +150302,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 7، القسم 7.7.4، ص7.19",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -151502,7 +151502,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -151511,7 +151511,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.6، ص6.14",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45⁩",
@@ -151520,7 +151520,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦70⁩",
@@ -151529,7 +151529,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -151538,7 +151538,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦75⁩",
@@ -151547,7 +151547,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -151556,7 +151556,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.7، ص6.16",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -152064,7 +152064,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 6، القسم 6.4.10، ص6.19",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -152389,7 +152389,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -152398,7 +152398,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -152407,7 +152407,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦14⁩",
@@ -152416,7 +152416,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -152425,7 +152425,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -152434,7 +152434,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.6",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10.9⁩",
@@ -152443,7 +152443,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.01⁩",
@@ -152452,7 +152452,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.7⁩",
@@ -152461,7 +152461,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.1⁩",
@@ -152470,7 +152470,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.7⁩",
@@ -152479,7 +152479,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.98⁩",
@@ -152488,7 +152488,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.3⁩",
@@ -152497,7 +152497,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦11.0⁩",
@@ -152506,7 +152506,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.0⁩",
@@ -152515,7 +152515,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.6⁩",
@@ -152524,7 +152524,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12.34⁩",
@@ -152533,7 +152533,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1890⁩",
@@ -152542,7 +152542,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.34⁩",
@@ -152551,7 +152551,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.74⁩",
@@ -152560,7 +152560,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦438⁩",
@@ -152569,7 +152569,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.43⁩",
@@ -152578,7 +152578,7 @@ window.SERIES = {
        "src": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 6، القسم 6.2، ص6.7",
        "code": "79",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -153370,7 +153370,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦138.20⁩",
@@ -153379,7 +153379,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦49.71⁩",
@@ -153388,7 +153388,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦180.46⁩",
@@ -153397,7 +153397,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦220.88⁩",
@@ -153406,7 +153406,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.68",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.024⁩",
@@ -153415,7 +153415,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.008⁩",
@@ -153424,7 +153424,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.33⁩",
@@ -153433,7 +153433,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.45⁩",
@@ -153442,7 +153442,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.27⁩",
@@ -153451,7 +153451,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.90⁩",
@@ -153460,7 +153460,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.00045⁩",
@@ -153469,7 +153469,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦750⁩",
@@ -153478,7 +153478,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.70",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.221⁩",
@@ -153487,7 +153487,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.083⁩",
@@ -153496,7 +153496,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.22⁩",
@@ -153505,7 +153505,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.1⁩",
@@ -153514,7 +153514,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦923.1⁩",
@@ -153523,7 +153523,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.38⁩",
@@ -153532,7 +153532,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.738⁩",
@@ -153541,7 +153541,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦244⁩",
@@ -153550,7 +153550,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.000206⁩",
@@ -153559,7 +153559,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.270⁩",
@@ -153568,7 +153568,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.315⁩",
@@ -153577,7 +153577,7 @@ window.SERIES = {
        "src": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 2، القسم 2.14، ص2.71",
        "code": "108",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -154441,7 +154441,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -154450,7 +154450,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -154459,7 +154459,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -154468,7 +154468,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -154477,7 +154477,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -154486,7 +154486,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -154495,7 +154495,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -154504,7 +154504,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -154513,7 +154513,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -154522,7 +154522,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص12 (7.1-12) (صفحة 31 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦220⁩",
@@ -154531,7 +154531,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — شكل 2 Utilization of Atterberg Plasticity Limits — ص18 (7.1-18) (صفحة 37 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦140⁩",
@@ -154540,7 +154540,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — شكل 2 Utilization of Atterberg Plasticity Limits — ص18 (7.1-18) (صفحة 37 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -154549,7 +154549,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -154558,7 +154558,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -154567,7 +154567,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -155487,7 +155487,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2/3⁩",
@@ -155496,7 +155496,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -155505,7 +155505,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2b Seepage pressure and boiling — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -155514,7 +155514,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 1 Rules for flow net construction — ص261 (7.1-261)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.4⁩",
@@ -155523,7 +155523,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.50⁩",
@@ -155532,7 +155532,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.20⁩",
@@ -155541,7 +155541,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -155550,7 +155550,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -155559,7 +155559,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2×10⁻⁶⁩",
@@ -155568,7 +155568,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -155577,7 +155577,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -155586,7 +155586,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.05⁩",
@@ -155595,7 +155595,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -155925,7 +155925,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -155934,7 +155934,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -155943,7 +155943,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.02⁩",
@@ -155952,7 +155952,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.4⁩",
@@ -155961,7 +155961,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1/2⁩",
@@ -155970,7 +155970,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2/3⁩",
@@ -155979,7 +155979,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -155988,7 +155988,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 1 Rules for flow net construction — ص261 (7.1-261)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -157582,7 +157582,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 5 ثبات النظام، البند 5-2(b) بيانات أولية — ص5-1",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -157591,7 +157591,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 5، البند 5-2(b) بيانات أولية — ص5-1",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.00⁩",
@@ -157600,7 +157600,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 5، الجدول 5-1 أقل معاملات أمان لتحديد عمق الدفن — ص5-5",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.50⁩",
@@ -157609,7 +157609,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 5، الجدول 5-1 — ص5-5",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.75⁩",
@@ -157618,7 +157618,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 5، الجدول 5-1 — ص5-5",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.25⁩",
@@ -157627,7 +157627,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 5، الجدول 5-1 — ص5-5",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.10⁩",
@@ -157636,7 +157636,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 5، الجدول 5-1 — ص5-5",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -157645,7 +157645,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 5، البند 5-2(d) معاملات الأمان للثبات — ص5-5",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -159871,7 +159871,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 3 تحليل تفاعل التربة والمنشأ، البند b المواد الخشنة — ص3-2",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦45⁩",
@@ -159880,7 +159880,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 3 تحليل تفاعل التربة والمنشأ، البند b المواد الخشنة — ص3-2",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -159889,7 +159889,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 3، الجدول 3-1 خواص التربة الحبيبية (عن Teng 1962) — ص3-3",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -159898,7 +159898,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 3، الجدول 3-1 خواص التربة الحبيبية — ص3-3",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦28⁩",
@@ -159907,7 +159907,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 3، الجدول 3-1 خواص التربة الحبيبية — ص3-3",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦51⁩",
@@ -159916,7 +159916,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 3، الجدول 3-1 خواص التربة الحبيبية — ص3-3",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦41⁩",
@@ -159925,7 +159925,7 @@ window.SERIES = {
        "src": "USACE EM 1110-2-2504 (31 Mar 1994) — Design of Sheet Pile Walls — الفصل 3، الجدول 3-1 خواص التربة الحبيبية — ص3-3",
        "code": "105",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -166998,7 +166998,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -167009,7 +167009,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.5⁩",
@@ -167020,7 +167020,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 16,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -167031,7 +167031,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 27,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -167042,7 +167042,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 27,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -167053,7 +167053,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 86,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -168574,7 +168574,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 108,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -168585,7 +168585,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 108,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -168596,7 +168596,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 82,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -168607,7 +168607,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 82,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -168618,7 +168618,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 82,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -176225,7 +176225,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦127⁩",
@@ -176236,7 +176236,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -176247,7 +176247,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -176258,7 +176258,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20⁩",
@@ -176269,7 +176269,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -176280,7 +176280,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.31⁩",
@@ -176291,7 +176291,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦34.65⁩",
@@ -176302,7 +176302,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 275,
        "page_source": "prose",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -178777,7 +178777,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.20⁩",
@@ -178788,7 +178788,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.61⁩",
@@ -178799,7 +178799,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1.29⁩",
@@ -178810,7 +178810,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2300⁩",
@@ -178821,7 +178821,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -178832,7 +178832,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -178843,7 +178843,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3.5⁩",
@@ -178854,7 +178854,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -178865,7 +178865,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦400⁩",
@@ -178876,7 +178876,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -178887,7 +178887,7 @@ window.SERIES = {
        "code_source": "registry",
        "page": 1261,
        "page_source": "volume",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
