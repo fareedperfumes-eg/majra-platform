@@ -59,10 +59,11 @@ def check_one(arg):
             fail(f"{uid}: جسم {len(c.get('body',''))} حرفًا — أقصر من المعيار")
         blob = t + " " + c.get("body", "") + " " + c.get("source_ref", "")
         for code in re.findall(r"كود\s+(\d+)", blob):
+            code = "".join(str(AR.index(ch)) if ch in AR else ch for ch in code)
             if code not in man:
                 fail(f"{uid}: كود {code} غير موجود في المانيفست")
         ref = c.get("source_ref", "")
-        if not (re.match(r"^كود\s+\d+\s+·\s+ص\s+[٠-٩0-9]+(-[٠-٩0-9]+)?$", ref)
+        if not (re.match(r"^كود\s+\d+\s+·\s+ص\s+[٠-٩0-9]+(?:[.\-][٠-٩0-9]+)*$", ref)
                 or ref.startswith("فحص ")):
             fail(f"{uid}: صيغة مصدر غير مطابقة — {ref}")
         if "المجلد" in ref and "ص" in ref:

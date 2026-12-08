@@ -216,6 +216,8 @@
 | 249 | FEMA P-64 Emergency Action Planning for Dams (2013) | **I · II · III · H** (إزاحة لكل ملحق) |  | I +9 · II +16 · III +40 · H +66 · A +44 (PDF 45) · I +70 (PDF 71) — قياس المكتبة المستقل طابق قياسي | متحقق | writer |
 | ٧٨ | **٧٨** | `USBR-Drainage-Manual.pdf` | 18,171,460 | 340 · **+19** · PDF 20 = ص1 (الرقم في الفوتر وسط) · PDF 114 = ص95 · PDF 219 = ص200 (الاتنين في الرأس) | متحقق | writer |
 | 250 | USACE EM 1110-2-4000 Sedimentation — النسخة المجمّعة (1156 ص) |  | PDF = المطبوع + 26 | PDF 231 = ص205 · PDF 578 = ص552 · PDF 924 = ص898 | متحقق | writer |
+| 255 | 255 Awadallah et al. 2017 — Assessment of Rainfall Intensity Equations in the Egyptian Code | المقال كامل (١١ صفحة) | PDF = المطبوع (إزاحة ٠) | ص1 = PDF 1 · ص2 = PDF 2 · ص9 = PDF 9 — قراءة رأس الصفحة بالعين | متحقق | writer |
+| 258 | 258 NRCS NEH Part 630 Ch04 — Storm Rainfall Depth and Distribution (2019) | الفصل 4 (ترقيم 630-4.x) | PDF = المطبوع + 4 | PDF 29 = 630–4.25 · PDF 30 = 630–4.26 · PDF 31 = 630–4.27 · PDF 32 = 630–4.28 — قراءة الفوتر بالعين | متحقق | writer |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
 | ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
@@ -230,4 +232,4 @@
 | ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
 
-**الإجمالي: 225 صف** — متحقق: 156 · غير متحقق: 69
+**الإجمالي: 227 صف** — متحقق: 158 · غير متحقق: 69
