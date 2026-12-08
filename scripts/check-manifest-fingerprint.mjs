@@ -217,5 +217,23 @@ if (aliasGroups.length) {
   for (const [, v] of aliasGroups.slice(0, 8)) line(`    ${v.map((r) => r.code).join(" · ")} — ${v[0].pages} صفحة`);
 } else line("OK ١٠. مفيش ملف مسجّل بأكتر من كود");
 
+// ١١. نفس البصمة بعدد صفحات مختلف: ملف واحد مسجّل بمدين — الترقيم غلط في واحد منهم.
+// بند ٩ بيمسك عمود bytes المنسوخ، وده بيمسك الحالة المعاكسة: بصمة واحدة على صفحتين.
+{
+  const bySha = new Map();
+  for (const r of MANIFEST) {
+    const s = String(r.sha256 || "").trim().toLowerCase();
+    if (!s) continue;
+    if (!bySha.has(s)) bySha.set(s, []);
+    bySha.get(s).push(r);
+  }
+  const bad = [...bySha.entries()].filter(([, v]) => v.length > 1 && new Set(v.map((r) => String(r.pages || "").trim())).size > 1);
+  if (bad.length) {
+    fail += 1;
+    line(`FAIL ١١. ${bad.length} بصمة بعدد صفحات مختلف — نفس الملف بمدين، واحد منهم غلط`);
+    for (const [s, v] of bad.slice(0, 8)) line(`    ${s.slice(0, 12)}… · ${v.map((r) => `${r.code}(${r.pages}ص)`).join(" · ")}`);
+  } else line("OK ١١. مفيش بصمة واحدة بعدد صفحات مختلف");
+}
+
 console.log(fail ? `RESULT: FAIL (${fail})` : "RESULT: OK");
 process.exit(fail ? 1 : 0);
