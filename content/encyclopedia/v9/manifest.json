@@ -21,8 +21,8 @@
   "mistake",
   "check"
  ],
- "chapter_count": 3,
- "card_count": 324,
+ "chapter_count": 4,
+ "card_count": 432,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -47,6 +47,14 @@
    "file": "ch03/cards.json",
    "title_ar": "السريان الجوفي",
    "title_en": "Groundwater Flow",
+   "count": 108
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "استكشاف الخزانات",
+   "title_en": "Aquifer Investigation",
    "count": 108
   }
  ]
