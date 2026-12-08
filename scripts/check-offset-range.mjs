@@ -391,17 +391,22 @@ console.log(`مدى مطبوع: جوّه مدى مقيس ${st.byPrinted} · بر
   }
   st.notInDocNew = 0;
 }
-// الترخيص: رقم بيتقال معاه ملفه. مش «عيب» — ده الفرق بين «نستشهد» و«ننشر».
+// الترخيص: رقم بيتقال معاه ملفه. المصدر الوحيد هو license-all-464 (بعد تصحيحات الحقوق الأربعة).
+// الملف الأقدم inventory-license-classes موقوف: superseded — مبني على تصنيف قبل التصحيح، ومتقارنش بيه.
 {
-  try {
-    const t = fs.readFileSync(path.join(ROOT, "docs/inventory-license-classes-2026-12-08.csv"), "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+  let used = null, ok = 0, all = 0;
+  const cands = fs.readdirSync(path.join(ROOT, "docs")).filter((f) => /^license-all-464.*\.csv$/.test(f));
+  const f = cands.length ? path.join(ROOT, "docs", cands[0]) : null;
+  if (f) {
+    const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
     const h = parseCsvLine(t[0]).map((x) => x.trim());
-    const ic = h.indexOf("license_class");
+    const ic = h.findIndex((x) => /class|license_class|تصنيف/i.test(x));
     const OKL = new Set(["public domain", "CC-BY", "CC-BY-SA", "CC-BY-NC", "CC-BY-NC-SA", "مملوك (عملنا)", "مسموح بشروط"]);
-    let ok = 0, all = 0;
     for (const l of t.slice(1)) { const c = parseCsvLine(l); all++; if (OKL.has((c[ic] || "").trim())) ok++; }
-    console.log(`الترخيص: ${ok} وثيقة من ${all} حقوقها بتسمح بالنشر؛ الباقي بيتستشهد بيه وبيتشاور على صفحة الناشر — docs/inventory-license-classes-2026-12-08.csv`);
-  } catch {}
+    used = path.basename(f);
+  }
+  if (used) console.log(`الترخيص: ${ok} وثيقة من ${all} حقوقها بتسمح بالنشر — ${used} (المصدر الوحيد)`);
+  else console.log(`الترخيص: NOT_MEASURED — license-all-464 لسه مجاش. docs/inventory-license-classes-2026-12-08.csv موقوف: superseded by license-all-464 — built before the four rights corrections (287 · 246 · 254/71/191 · 174).`);
 }
 console.log(`خارج التوزيع: قسم→صفحة من خريطة القياس ${st.bySection || 0} · missing_document (مصدر بلا نص مقروء) ${st.missingDoc || 0}`);
 console.log(`مصدر المدى: ${Object.entries(st.byRangeSrc).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(" · ") || "مفيش"} (anchor = anchor_from/to · chapter = نص الباب · file = file_page_from/to)`);
