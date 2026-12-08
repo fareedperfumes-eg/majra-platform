@@ -26,7 +26,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TOKENS = buildTokens(ROOT);
 const SRC = path.join(ROOT, "content/encyclopedia");
 const OUT_DATA = path.join(ROOT, "public/data/encyclopedia");
-const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check"]);
+const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check", "absence"]);
 let bad = 0;
 const fail = (m) => {
   console.error(`✗ ${m}`);

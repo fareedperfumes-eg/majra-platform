@@ -6,7 +6,7 @@ import { ar } from "@/lib/ar";
 
 type Row = { v: number; c: string; id: string; y: string; t: string; d?: string; b: string };
 
-const TYPE_WEIGHT: Record<string, number> = { concept: 60, rule: 40, number: 20, example: 10, mistake: 5, check: 0 };
+const TYPE_WEIGHT: Record<string, number> = { concept: 60, rule: 40, number: 20, example: 10, mistake: 5, check: 0, absence: 5 };
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const TYPE_AR: Record<string, string> = {
@@ -16,6 +16,7 @@ const TYPE_AR: Record<string, string> = {
   example: "مثال",
   mistake: "خطأ",
   check: "فحص",
+  absence: "إثبات غياب",
 };
 
 function norm(s: string): string {
