@@ -249,6 +249,47 @@ console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة 
   console.log(`فحص نوع chapter: ${bad.length} صف باسم ملف (معروف ${bad.length - fresh.length} · جديد ${fresh.length})${bad.length ? " — " + bad.map((b) => `كود ${b.code}: ${b.chapter}`).join(" · ") : ""}`);
   if (fresh.length) { console.log(`🔴 صفوف chapter باسم ملف مش في known-failures.csv: ${fresh.map((b) => "كود " + b.code).join(" · ")}`); process.exitCode = 1; }
 }
+// فحص قاطع: رقم الإزاحة = حجم الملف بالبايت لنفس الكود ⇒ ده حجم ملف في عمود الإزاحة، مش إزاحة.
+// مستحيل يكون صح بالصدفة إلا لو الملف صفحة واحدة بطول ١.
+{
+  const parseLine = (line) => parseCsvLine(line);
+  const known = new Set();
+  try {
+    const lines = fs.readFileSync(path.join(ROOT, "docs/known-failures.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").filter((l) => l.trim() && !l.startsWith("#"));
+    const head = parseLine(lines[0]).map((h) => h.trim());
+    for (const l of lines.slice(1)) {
+      const cells = parseLine(l);
+      const o = {};
+      head.forEach((h, i) => { o[h] = (cells[i] ?? "").trim(); });
+      if (o.item !== "offset_is_file_bytes") continue;
+      const m = /(\d+)/.exec(o.chapter || "");
+      if (m) known.add(m[1]);
+    }
+  } catch { /* مفيش قايمة: كل مطابقة بتفشل */ }
+  const bytesByCode = new Map();
+  const list = [];
+  for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
+    if (!line.trim() || line.startsWith("#")) continue;
+    const c = parseLine(line);
+    const code = (c[0] || "").trim();
+    if (!/^\d+$/.test(code)) continue;
+    list.push({ code, offset: (c[3] || "").trim(), bytes: (c[12] || "").trim(), status: (c[5] || "").trim() });
+    if (/^\d+$/.test((c[12] || "").trim())) {
+      if (!bytesByCode.has(code)) bytesByCode.set(code, new Set());
+      bytesByCode.get(code).add((c[12] || "").trim());
+    }
+  }
+  const bad = [];
+  for (const r of list) {
+    const v = r.offset.replace(/,/g, "").replace(/\s/g, "");
+    if (!/^[+-]?\d+$/.test(v)) continue;
+    const n = String(Math.abs(Number(v)));
+    if (n !== "0" && (bytesByCode.get(r.code) || new Set()).has(n)) bad.push(r);
+  }
+  const fresh = bad.filter((r) => !known.has(r.code));
+  console.log(`فحص الإزاحة = حجم الملف: ${bad.length} صف (معروف ${bad.length - fresh.length} · جديد ${fresh.length})${bad.length ? " — " + bad.map((r) => `كود ${r.code} (${r.status})`).join(" · ") : ""}`);
+  if (fresh.length) { console.log(`🔴 صفوف إزاحتها = حجم الملف ومش في known-failures.csv: ${fresh.map((r) => "كود " + r.code).join(" · ")}`); process.exitCode = 1; }
+}
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
 console.log(`تعرّض التصنيف: بدليل ترقيم ${st.matchedCertain} · مخمّن ${st.matchedGuessed} (منهم على كود بصف واحد ${st.guessedSingleRow} — التخمين مش مؤثر · على كود بأكتر من صف ${st.guessedMultiRow} — التخمين هو اللي اختار الصف)`);
