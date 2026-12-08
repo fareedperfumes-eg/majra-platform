@@ -54,3 +54,8 @@
 | 284 | OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) — Occupational Safety and Health Administration | Public domain (US Government work) | استشهاد فقط: تنفيذ أمريكي، لا يُحوَّل إلى معيار مصري |
 | 286 | UNDRR Terminology (A/71/644) | citation-only — «تُقتبس بحرية مع الإسناد» ليست ترخيصًا حرًا | اقتباس قصير منسوب مسموح · نقل صفحة أو جدول كامل ممنوع |
 | 287 | Defra/EA FD2321 Flood Risks to People (March 2006) | reproduce-with-attribution (Crown copyright) | النقل مسموح بشرط الدقة والإسناد الكامل وعدم الاستخدام في سياق مضلّل — جدول الخطر 3.2 يجوز نقله بإسناده |
+| 288 | MCDA: a manual (DCLG/HMT 2009) | citation-only — رخصة Crown محصورة في البحث والدراسة الخاصة والتداول الداخلي، **لا تغطي استخدامًا تجاريًا** | **أضيق من ٢٨٧:** نقل جدول أو شكل منها ممنوع نهائيًا؛ الاستشهاد فقط. ٢٨٧ (TR1) يسمح بالنقل بالإسناد |
+| 289 | MDPI Mathematics 2022 — Consistency Indices in AHP | CC-BY | نقل وتعديل مسموح بالإسناد الكامل (اسم المؤلف) — جدول أو شكل منقول يلزمه اسم المؤلف على الصفحة |
+| 290 | UNISDR — Developing EWS: A Checklist (2006) | citation-only | استشهاد فقط: لا نقل جدول أو شكل |
+| 291 | USACE HEC-FDA User's Manual CPD-72 (v1.4.1) | public-domain | عمل حكومي أمريكي: النقل مسموح |
+| 292 | Defra/EA FD2321/TR2 Guidance (2006) | reproduce-with-attribution (Crown copyright) | النقل بالإسناد مسموح — **بعكس ٢٨٨ الممنوع** |
