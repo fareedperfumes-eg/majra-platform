@@ -160,6 +160,18 @@ const KNOWN_CORRECTIONS = (() => {
 })();
 // صفحات الفهرس (فهرس المحتويات/الأشكال/الجداول): البطاقة اللي بتستشهد بيها بتطابق بالرقم
 // وبتفتكر إنها لقيت المحتوى. المطابقة الآلية لازم تستثنيها الأول. الملف بيتملي من المكتبة.
+// صفحة مطبوعة مكررة: الرقم موجود مرتين بإزاحتين، فالبطاقة اللي بتستشهد بيه مش حاسمة —
+// دي مش غلطة بطاقة ولا غلطة صف، دي حاجة الوثيقة نفسها. بتتعدّ في خانتها.
+const DUP_PRINTED = (() => {
+  const f = path.join(ROOT, "docs/duplicate-printed-pages.csv");
+  if (!fs.existsSync(f)) return new Set();
+  const t = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+  const h = parseCsvLine(t[0]).map((x) => x.trim());
+  const ic = h.indexOf("code"), ip = h.indexOf("printed_page");
+  const set = new Set();
+  for (const l of t.slice(1)) { const c = parseCsvLine(l); const code = (c[ic] || "").trim(), pg = (c[ip] || "").trim(); if (code && pg) set.add(`${code}|${pg}`); }
+  return set;
+})();
 const INDEX_PAGES = (() => {
   const f = path.join(ROOT, "docs/index-pages.csv");
   if (!fs.existsSync(f)) return new Set();
@@ -219,7 +231,20 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       // التطبيع قبل التحليل: شرطة طويلة/قصيرة ← "-"، و«ص 3.2» = «ص 3-2» (ترقيمين لنفس الصفحة).
       const ARX = { "أ": "A", "إ": "A", "آ": "A", "ب": "B", "ج": "C", "د": "D", "ه": "E", "و": "F", "ز": "G" };
       const refN0 = AR_DIGITS(ref);
-      const refN = AR_DIGITS(ref).replace(/(\d)([أإآبجدهوز])(?=-)/g, (m, d, l) => d + (ARX[l] || l)).replace(/[\u2013\u2014\u2212]/g, "-").replace(/(?:^|[^\u0621-\u064A])ص\s*(\d+)\.(\d+)/g, "ص $1-$2");
+      let refN = AR_DIGITS(ref).replace(/(\d)([أإآبجدهوز])(?=-)/g, (m, d, l) => d + (ARX[l] || l)).replace(/[\u2013\u2014\u2212]/g, "-").replace(/(?:^|[^\u0621-\u064A])ص\s*(\d+)\.(\d+)/g, "ص $1-$2");
+      // المرجع ممكن يشيل أكتر من «ص»: «كود 268 (ص 1–15) · ص 13» — اللي في القوس علامة فصل،
+      // والصفحة الحقيقية هي آخر «ص». أول مطابقة مش المطابقة الصح.
+      {
+        // «كود 268 (ص 1–15) · ص 13»: اللي جوه القوس علامة فصل مش الصفحة، والصفحة الحقيقية
+        // هي اللي بره القوس. القاعدة بتتطبق بس لما أول «ص» يكون جوّه قوس — عشان
+        // «ص 455-456 · … ص 458» تفضل على مداها الأول مش على آخر رقم.
+        const occ = [...refN.matchAll(/ص\s*[\dA-Za-z]/g)];
+        if (occ.length > 1) {
+          const before = refN.slice(0, occ[0].index);
+          const open = (before.match(/\(/g) || []).length > (before.match(/\)/g) || []).length;
+          if (open) refN = refN.slice(occ[occ.length - 1].index);
+        }
+      }
       if (!mc || !/(?:^|[^\u0621-\u064A])ص\s*(?:\d|[A-Za-z]-\d|[ivxlcdm]{1,7}(?![a-z]))/i.test(refN)) {
         // تلات أسباب مختلفة للتخطي — كل واحد بيتعدّ لوحده، مش بيتجمعوا في سكوت.
         if (!mc) st.skipNoCode++;
@@ -300,6 +325,8 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
           const maxPrinted = Math.max(...prRows.map((r) => (Number.isFinite(r.b) && Number.isFinite(r.off) ? r.b : NaN)).filter((x) => Number.isFinite(x)), NaN);
           if (Number.isFinite(maxPrinted) && e.n > maxPrinted) { st.outsideDoc.push(label); (st.outsideDocByCode = st.outsideDocByCode || {})[code] = (st.outsideDocByCode[code] || 0) + 1; }
           else { (PARTIAL_DOCS.has(code) ? (st.partial || (st.partial = [])) : st.none).push(label); if (!PARTIAL_DOCS.has(code)) st.noneByCode[code] = (st.noneByCode[code] || 0) + 1; }
+        } else if (DUP_PRINTED.has(`${code}|${String(e.n)}`)) {
+          st.dupPrinted = (st.dupPrinted || 0) + 1; (st.dupPrintedByCode = st.dupPrintedByCode || {})[code] = (st.dupPrintedByCode[code] || 0) + 1;
         } else {
           st.two.push(`${label} (${hitR.length} صفوف: ${hitR.map((r) => r.ch).join(" || ")})`);
         }
@@ -809,6 +836,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["قسم اتكتب كصفحة (section_as_page)", st.sectionAsPage.length],
     ["رقم باب اتكتب كصفحة (chapter_number_as_page)", st.chapterAsPage.length],
     ["صفحة فهرس اتستشهد بيها (cited_index_page)", st.citedIndex || 0],
+    ["صفحة مطبوعة مكررة — مطابقة مش حاسمة (duplicate_printed_page)", st.dupPrinted || 0],
     // التفاصيل: مين البطاقات اللي الرقم فيها رقم باب
     ["بره الوثيقة", st.outsideDoc.length],
     ["مطابقة لأكتر من صف", st.two.length],
