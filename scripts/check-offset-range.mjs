@@ -19,8 +19,9 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   const code = (c[0] || "").trim().replace(/^0+(?=\d)/, "");
   if (!/^\d+$/.test(code)) continue;
   const off = AR((c[3] || "").trim()), ch = AR(c[2] || ""), rng = rangeOf(ch);
+  const excerpt = (c[5] || "").startsWith("مقتطف");
   if (!rows.has(code)) rows.set(code, []);
-  if (/^[+-]\d+$/.test(off) && rng)
+  if (/^[+-]\d+$/.test(off) && rng && !excerpt)
     rows.get(code).push({ a: rng[0] - +off, b: rng[1] - +off, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس") });
 }
 const st = { cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0 };
