@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 18,
- "card_count": 1548,
+ "card_count": 1549,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -86,7 +86,7 @@
    "file": "ch07/cards.json",
    "title_ar": "تحليل التكرار ومنحنيات الشدة والمدة والتكرار",
    "title_en": "Frequency Analysis and Intensity-Duration-Frequency Curves",
-   "count": 108
+   "count": 109
   },
   {
    "order": 8,
