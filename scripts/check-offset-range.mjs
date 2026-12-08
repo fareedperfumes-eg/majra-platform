@@ -161,46 +161,64 @@ console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
 console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric} · إزاحة بلا مدى ${st.skipRangeUnknown} · ملف مش موجود ${st.skipNotAcquired}`);
 console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange} · صيغة الصف غير موثّقة ${st.schemeUnverified}`);
 // وجود الملف: الصف اللي ملفه مش موجود مش صف ضعيف — صف مستحيل. التلات أعداد لازم يظهروا في كل بناء.
-// المطابقة: اسم مطابق، أو اسم جوه اسم، أو نفس كود الملف + كلمة مشتركة — لأن البيان بيختصر الأسماء.
+// رقمين، لأن كل واحد بيقول حاجة: بيان الريبو (docs/source-manifest.csv) = «الريبو مش شايف الملف»،
+// ومع بيان المكتبة (docs/library-manifest.csv) = «مفيش في أي مكان». الفرق بينهم أسماء مختصرة مش ملفات ناقصة.
 {
-  const parseLine = (line) => { const out = []; let cur = "", q = false; for (let i = 0; i < line.length; i++) { const ch = line[i]; if (q) { if (ch === '"') { if (line[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += ch; } else if (ch === '"') q = true; else if (ch === ",") { out.push(cur); cur = ""; } else cur += ch; } out.push(cur); return out; };
+  const parseLine = (line) => parseCsvLine(line);
   const norm = (f) => String(f || "").trim().replace(/^.*[\\/]/, "").replace(/-[0-9a-f]{8,}\.pdf$/i, ".pdf").toLowerCase().replace(/[^a-z0-9\u0621-\u064A]/g, "");
-  const names = new Set();
-  try {
-    for (const line of fs.readFileSync(path.join(ROOT, "docs/source-manifest.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
-      if (!line.trim()) continue;
-      const f = (parseLine(line)[1] || "").trim();
-      if (f) names.add(norm(f));
-    }
-  } catch { /* البيان مش مقروء: بنقولها بدل ما نسكت */ }
-  const arr = [...names];
-  const match = (n) => {
+  const loadNames = (file) => {
+    const set = new Set();
+    try {
+      for (const line of fs.readFileSync(path.join(ROOT, file), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
+        if (!line.trim()) continue;
+        const f = (parseLine(line)[1] || "").trim();
+        if (f) set.add(norm(f));
+      }
+    } catch { /* البيان مش مقروء: بنقولها بدل ما نسكت */ }
+    return set;
+  };
+  const matchIn = (n, names) => {
     if (!n) return null;
     if (names.has(n)) return "exact";
-    for (const k of arr) if (k.length >= 12 && (n.includes(k) || k.includes(n))) return "substring";
+    for (const k of names) if (k.length >= 12 && (n.includes(k) || k.includes(n))) return "substring";
     const m = /^0*(\d{1,3})/.exec(n);
     if (m) {
       const toks = (n.match(/[a-z]{6,}/g) || []).slice(0, 3);
-      for (const k of arr) {
+      for (const k of names) {
         const mk = /^0*(\d{1,3})/.exec(k);
         if (mk && mk[1] === m[1] && k.length >= 12 && toks.some((t) => k.includes(t))) return "code+tokens";
       }
     }
     return null;
   };
-  const fs2 = { empty: 0, found: 0, missing: 0, noManifest: names.size === 0 };
-  const missingCodes = {};
+  const repo = loadNames("docs/source-manifest.csv");
+  const lib = loadNames("docs/library-manifest.csv");
+  const all = new Set([...repo, ...lib]);
+  const rows = [];
   for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
     if (!line.trim() || line.startsWith("#")) continue;
     const c = parseLine(line);
     if (!/^\d+$/.test((c[0] || "").trim())) continue;
-    const f = (c[11] || "").trim();
-    if (!f) { fs2.empty++; continue; }
-    if (match(norm(f))) fs2.found++;
-    else { fs2.missing++; const code = (c[0] || "").trim(); missingCodes[code] = (missingCodes[code] || 0) + 1; }
+    rows.push({ code: (c[0] || "").trim(), file: (c[11] || "").trim() });
   }
-  const top = Object.entries(missingCodes).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, v]) => `${k}=${v}`).join(" · ");
-  console.log(`وجود الملف: file فاضي ${fs2.empty} · موجود في البيان ${fs2.found} · مفقود فعلاً ${fs2.missing}${fs2.noManifest ? " (البيان مش مقروء — الرقم مش مقيس)" : ""}${top ? " · أكواد المفقود: " + top : ""}`);
+  const empty = rows.filter((r) => !r.file).length;
+  const withFile = rows.length - empty;
+  const tally = (names) => {
+    const miss = [];
+    for (const r of rows) {
+      if (!r.file) continue;
+      if (!matchIn(norm(r.file), names)) miss.push(r.code);
+    }
+    const byCode = {};
+    for (const code of miss) byCode[code] = (byCode[code] || 0) + 1;
+    const top = Object.entries(byCode).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, v]) => `${k}=${v}`).join(" · ");
+    return { found: withFile - miss.length, missing: miss.length, top };
+  };
+  const a = tally(repo);
+  const b = tally(all);
+  const note = repo.size === 0 ? " (بيان الريبو مش مقروء — الرقم مش مقيس)" : lib.size === 0 ? " (docs/library-manifest.csv مش موجود — الرقم التاني مش مقيس)" : "";
+  console.log(`وجود الملف: file فاضي ${empty} · موجود في البيان ${a.found} · مفقود فعلاً ${a.missing} (بيان الريبو) · ${b.missing} (مع بيان المكتبة)${note}`);
+  console.log(`   أكواد المفقود (بيان الريبو): ${a.top || "مفيش"}`);
 }
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
