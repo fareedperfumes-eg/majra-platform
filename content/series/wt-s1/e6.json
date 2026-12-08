@@ -24,17 +24,23 @@
     {
       "n": 301,
       "title": "أساسيات التطهير",
-      "topic": "dwtv301"
+      "topic": "dwtv301",
+      "n_verified": false,
+      "doc": "أساسيات التطهير"
     },
     {
       "n": 303,
       "title": "CT والتعطيل وأحواض التماس",
-      "topic": "dwtv303"
+      "topic": "dwtv303",
+      "n_verified": false,
+      "doc": "CT والتعطيل وأحواض التماس"
     },
     {
       "n": 306,
       "title": "المنتجات الثانوية للتطهير",
-      "topic": "dwtv306"
+      "topic": "dwtv306",
+      "n_verified": false,
+      "doc": "المنتجات الثانوية للتطهير"
     }
   ],
   "topic": "dwtv303",

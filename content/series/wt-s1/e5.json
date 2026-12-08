@@ -20,17 +20,23 @@
     {
       "n": 209,
       "title": "الترشيح السريع بالجاذبية",
-      "topic": "dwtv209"
+      "topic": "dwtv209",
+      "n_verified": false,
+      "doc": "الترشيح السريع بالجاذبية"
     },
     {
       "n": 210,
       "title": "الغسيل وتشغيل المرشحات",
-      "topic": "dwtv210"
+      "topic": "dwtv210",
+      "n_verified": false,
+      "doc": "الغسيل وتشغيل المرشحات"
     },
     {
       "n": 211,
       "title": "الترشيح البطيء والبدائل",
-      "topic": "dwtv211"
+      "topic": "dwtv211",
+      "n_verified": false,
+      "doc": "الترشيح البطيء والبدائل"
     }
   ],
   "topic": "dwtv209",

@@ -15,7 +15,6 @@
    "code": "14-16",
    "title": "Superpassages",
    "part": true,
-   "part_status": "source_not_held",
    "part_status": "source_not_held"
   }
  ],
@@ -23,7 +22,9 @@
   {
    "n": 31,
    "title": "NPTEL — Irrigation Engineering Principles — Module 3 Lecture 8 — 3.8.4 منشآت تعدية القناة تحت مجرى طبيعي",
-   "topic": ""
+   "topic": "",
+   "n_verified": false,
+   "doc": "NPTEL"
   }
  ],
  "topic": "",

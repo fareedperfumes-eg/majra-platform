@@ -20,12 +20,14 @@
     {
       "n": 108,
       "title": "FHWA HDS-6 River Engineering for Highway Encroachments — الفصل 5 «River Morphology and River Response» §5.4.5 و§5.4.6 (ص5.21 إلى ص5.27)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 79,
       "title": "FHWA HEC-20 Stream Stability at Highway Structures — الفصل 2 «Geomorphic Factors and Principles»",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

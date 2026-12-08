@@ -24,17 +24,23 @@
     {
       "n": 110,
       "title": "المطر والجريان",
-      "topic": "wsgv110"
+      "topic": "wsgv110",
+      "n_verified": false,
+      "doc": "المطر والجريان"
     },
     {
       "n": 107,
       "title": "السريان في القنوات والفتحات",
-      "topic": "wsgv107"
+      "topic": "wsgv107",
+      "n_verified": false,
+      "doc": "السريان في القنوات والفتحات"
     },
     {
       "n": 115,
       "title": "القياس وعدم اليقين",
-      "topic": "wsgv115"
+      "topic": "wsgv115",
+      "n_verified": false,
+      "doc": "القياس وعدم اليقين"
     }
   ],
   "topic": "wsgv110",

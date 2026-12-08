@@ -24,17 +24,23 @@
     {
       "n": 109,
       "title": "الهيدرولوجيا الإحصائية",
-      "topic": "wsgv109"
+      "topic": "wsgv109",
+      "n_verified": false,
+      "doc": "الهيدرولوجيا الإحصائية"
     },
     {
       "n": 110,
       "title": "المطر والجريان",
-      "topic": "wsgv110"
+      "topic": "wsgv110",
+      "n_verified": false,
+      "doc": "المطر والجريان"
     },
     {
       "n": 115,
       "title": "القياس وعدم اليقين",
-      "topic": "wsgv115"
+      "topic": "wsgv115",
+      "n_verified": false,
+      "doc": "القياس وعدم اليقين"
     }
   ],
   "topic": "wsgv109",

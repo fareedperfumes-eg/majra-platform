@@ -33,12 +33,14 @@
     {
       "n": 232,
       "title": "EPA 832-F-00-017 — GAC Adsorption and Regeneration fact sheet",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 233,
       "title": "EPA 815-R-06-009 — Membrane Filtration Guidance Manual (الفصل 2 والفصل 7)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

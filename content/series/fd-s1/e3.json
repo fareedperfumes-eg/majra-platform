@@ -26,12 +26,16 @@
     {
       "n": 19,
       "title": "MIT 2.00AJ — Intro to Engineering Analysis (سلايدات)",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "MIT 2.00AJ"
     },
     {
       "n": 11,
       "title": "NASA SE Handbook — ⁦§2.4⁩ و⁦§4.1⁩–⁦§4.4⁩",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "NASA SE Handbook"
     }
   ],
   "topic": "",

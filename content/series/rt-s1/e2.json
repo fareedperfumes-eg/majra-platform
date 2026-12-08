@@ -21,12 +21,14 @@
     {
       "n": 168,
       "title": "NASA TM 100010 «Lectures Series in Computational Fluid Dynamics» (Thompson 1987) — §3 «Stability Analysis» و§4 «Artificial Viscosity and Conservation Laws» (ص27 إلى ص68)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 140,
       "title": "OpenFOAM v14 User Guide — دليل التطبيق المساند (لا تُنسخ نصوصه ولا أشكاله)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

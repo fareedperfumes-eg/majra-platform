@@ -20,12 +20,14 @@
     {
       "n": 106,
       "title": "NAVFAC DM 7.01 Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System (ص9 (7.1-9) إلى 7.1-13) وشكل 2 خريطة اللدونة (ص18 (7.1-18))",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 103,
       "title": "USACE EM 1110-1-1905 — الفصل 3 «Soil Properties» — جدول 3-6 الكثافة النسبية وزاوية الاحتكاك (ص34) والبند 3-5c (ص35)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

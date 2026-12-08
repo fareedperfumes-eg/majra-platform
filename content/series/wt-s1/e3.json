@@ -20,22 +20,30 @@
     {
       "n": 203,
       "title": "كيمياء التخثير",
-      "topic": "dwtv203"
+      "topic": "dwtv203",
+      "n_verified": false,
+      "doc": "كيمياء التخثير"
     },
     {
       "n": 204,
       "title": "الخلط السريع",
-      "topic": "dwtv204"
+      "topic": "dwtv204",
+      "n_verified": false,
+      "doc": "الخلط السريع"
     },
     {
       "n": 205,
       "title": "التلبيد",
-      "topic": "dwtv205"
+      "topic": "dwtv205",
+      "n_verified": false,
+      "doc": "التلبيد"
     },
     {
       "n": 212,
       "title": "اختبار الجرة وتحديد الجرعة",
-      "topic": "dwtv212"
+      "topic": "dwtv212",
+      "n_verified": false,
+      "doc": "اختبار الجرة وتحديد الجرعة"
     }
   ],
   "topic": "dwtv203",

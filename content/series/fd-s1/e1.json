@@ -20,7 +20,9 @@
     {
       "n": 20,
       "title": "Stitz-Zeager Precalculus — الفصل الأول",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "Stitz-Zeager Precalculus"
     }
   ],
   "topic": "",

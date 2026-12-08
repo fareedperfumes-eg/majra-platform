@@ -21,22 +21,26 @@
     {
       "n": 71,
       "title": "USGS TM 4-A3 «Statistical Methods in Water Resources» — الفصل 2 تحليل بياني للبيانات — ص31",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 71,
       "title": "USGS TM 4-A3 — الفصل 3 وصف عدم اليقين — ص59",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 51,
       "title": "EPA SWMM 5.2 User's Manual — الفصل 9 عرض النتائج — ص161",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 272,
       "title": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25 (الاحتمال السنوي للزيادة وBulletin 17B)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

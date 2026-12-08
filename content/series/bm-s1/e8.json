@@ -21,17 +21,20 @@
     {
       "n": 50,
       "title": "HEC-RAS 6.6 2D User's Manual — الفصل 3 نموذج التضاريس — ص15",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 50,
       "title": "HEC-RAS 6.6 2D User's Manual — الفصل 8 ثابت مقابل متغير — ص270 إلى ص271",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 50,
       "title": "HEC-RAS 6.6 2D User's Manual — الفصل 9 تحسين الجهاز — ص274",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

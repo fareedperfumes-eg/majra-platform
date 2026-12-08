@@ -26,17 +26,23 @@
     {
       "n": 50,
       "title": "IPCC AR6 WG1 Chapter 9 — الجزء 2 من 3 (ص 1266–1315)",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "IPCC AR6 WG1 Chapter 9"
     },
     {
       "n": 28,
       "title": "IPCC AR6 WG1 Chapter 9 — الجزء 1أ (ص 1211–1238)",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "IPCC AR6 WG1 Chapter 9"
     },
     {
       "n": 27,
       "title": "IPCC AR6 WG1 Chapter 9 — الجزء 1ب (ص 1239–1265)",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "IPCC AR6 WG1 Chapter 9"
     }
   ],
   "topic": "",

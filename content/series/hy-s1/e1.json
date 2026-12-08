@@ -20,17 +20,23 @@
     {
       "n": 101,
       "title": "الماء في الطبيعة والدورة الهيدرولوجية",
-      "topic": "wsgv101"
+      "topic": "wsgv101",
+      "n_verified": false,
+      "doc": "الماء في الطبيعة والدورة الهيدرولوجية"
     },
     {
       "n": 110,
       "title": "المطر والجريان",
-      "topic": "wsgv110"
+      "topic": "wsgv110",
+      "n_verified": false,
+      "doc": "المطر والجريان"
     },
     {
       "n": 115,
       "title": "القياس وعدم اليقين",
-      "topic": "wsgv115"
+      "topic": "wsgv115",
+      "n_verified": false,
+      "doc": "القياس وعدم اليقين"
     }
   ],
   "topic": "wsgv101",

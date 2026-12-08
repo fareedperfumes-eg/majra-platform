@@ -20,12 +20,14 @@
     {
       "n": 111,
       "title": "FHWA HEC-23 — Ch.4 «Countermeasure Design Concepts»: §4.3.3 Scour at Transverse Structures (ص4.6–4.7) · §4.3.4 Longitudinal Structures (ص4.7) · §4.3.5 Bendways (ص4.9–4.10)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 108,
       "title": "FHWA HDS-6 — Ch.6: §6.4.2 Bendway Weirs · §6.4.3 Hardpoints · §6.4.4 Retards (ص6.12) · §6.4.10 Guide Banks · §6.4.11 Drop Structures (ص6.19)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

@@ -15,7 +15,6 @@
    "code": "10-03",
    "title": "اختيار المسار والمحاور",
    "part": true,
-   "part_status": "source_not_held",
    "part_status": "source_not_held"
   }
  ],
@@ -23,7 +22,9 @@
   {
    "n": 18,
    "title": "كتاب شبكات الري والصرف — الباب الأول: مسارات الترع والمخطط المائي",
-   "topic": ""
+   "topic": "",
+   "n_verified": false,
+   "doc": "كتاب شبكات الري والصرف"
   }
  ],
  "topic": "",

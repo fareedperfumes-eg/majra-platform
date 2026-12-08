@@ -15,25 +15,30 @@
    "code": "07-22",
    "title": "التنفيذ والتشغيل والصيانة وتشخيص الأعطال",
    "part": true,
-   "part_status": "missing_work",
-   "part_status": "missing_work"
+   "part_status": "source_not_held"
   }
  ],
  "material": [
   {
    "n": 309,
    "title": "هندسة الصيانة",
-   "topic": "dsvv309"
+   "topic": "dsvv309",
+   "n_verified": false,
+   "doc": "هندسة الصيانة"
   },
   {
    "n": 306,
    "title": "استكشاف الأعطال",
-   "topic": "dsvv306"
+   "topic": "dsvv306",
+   "n_verified": false,
+   "doc": "استكشاف الأعطال"
   },
   {
    "n": 302,
    "title": "مراقبة أداء التناضح العكسي",
-   "topic": "dsvv302"
+   "topic": "dsvv302",
+   "n_verified": false,
+   "doc": "مراقبة أداء التناضح العكسي"
   }
  ],
  "topic": "dsvv309",

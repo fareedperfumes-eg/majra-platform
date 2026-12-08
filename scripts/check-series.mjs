@@ -179,6 +179,7 @@ const OFFSETS = (() => {
 const seasons = argS ? seasonsAll.filter((s) => s.id === argS || s.code === argS) : seasonsAll;
 if (argS && !seasons.length) { console.log(`✗ مفيش سلسلة بالمعرّف ${argS}`); process.exit(2); }
 const ids = new Set();
+let unverifiedNumbers = 0;
 // عيب نشر: مسار خط بلا بادئة النشر = الخطوط واقعة على الموقع المنشور. فاشل، مش سطل — الملف مولّد والتصحيح سطر.
 (() => {
   const f = path.join(ROOT, "src/styles/fonts.css");
@@ -354,7 +355,12 @@ for (const s of seasons) {
     // بيدي الطالب مصدر مش بتاع المادة.
     for (const m of ep.material ?? []) {
       ok(!!String(m.title || "").trim(), `${tag}: مادة بلا عنوان`);
-      if (m.n != null) ok(!MANIFEST || MANIFEST.has(String(m.n)), `${tag}: مادة «${String(m.title).slice(0, 40)}» برقم ${m.n} مش في المانيفست — رقم بلا وثيقة`);
+      if (m.n != null) {
+        ok(!MANIFEST || MANIFEST.has(String(m.n)), `${tag}: مادة «${String(m.title).slice(0, 40)}» برقم ${m.n} مش في المانيفست — رقم بلا وثيقة`);
+        // رقم في المانيفست بس عنوانه مالوش أي كلمة مشتركة مع الوثيقة = رقم مش متحقق.
+        // مسموح يفضل في البيانات (معلومة)، ممنوع يتطبع على الصفحة كرقم وثيقة.
+        if (m.n_verified !== true) unverifiedNumbers++;
+      }
       else ok(m.source_unheld === true && !!String(m.doc || "").trim(), `${tag}: مادة «${String(m.title).slice(0, 40)}» بلا رقم — لازم source_unheld ومعاها doc`);
     }
 
@@ -452,7 +458,9 @@ for (const s of seasons) {
       // وثيقة مش عندنا وبلا صفحة → محجوب، مش عيب (عدّاد لوحده، مابيمنعش السلسلة).
       // وثيقة مش عندنا وفيه صفحة → أخطر من الأول: رقم على وثيقة مش موجودة.
       const hasPageNum = /ص\s*[\d\u0660-\u0669]|PDF\s*[\d\u0660-\u0669]/.test(src);
-      const onUnheld = (ep.material ?? []).some((m) => m.source_unheld === true && String(m.n) === String(locCode));
+      // إشارتين متسجلتين لنفس الحالة: source_unheld (وثيقة مش عندنا) أو n_verified:false
+      // (الرقم مش بيتحقق منه على وثيقة). الاتنين معناهم إن الصفحة مش تحت إيدنا.
+      const onUnheld = (ep.material ?? []).some((m) => String(m.n) === String(locCode) && (m.source_unheld === true || m.n_verified === false));
       if (onUnheld && hasPageNum) fails.push(`${tag}: صف ${x.v} فيه رقم صفحة على مصدر مش عندنا (${locCode}) — رقم على وثيقة مش موجودة أسوأ من مفيش رقم`);
       else if (onUnheld) blocked.push(`${tag}: صف ${x.v} محجوب على مصدر مش عندنا (${locCode})`);
       else ok(namedLocator || hasPageNum, `${tag}: صارم — صف ${x.v} بلا رقم صفحة`);
@@ -522,6 +530,7 @@ for (const s of seasons) {
 }
 
 const REPO_NOTES = [];
+if (unverifiedNumbers) REPO_NOTES.push(`مواد برقم غير متحقق: ${unverifiedNumbers} — الصفحة بتطبع اسم الوثيقة بدل الرقم (n_verified: false)`);
 if (MANIFEST_INFO.dupes.length) REPO_NOTES.push(`المانيفست: ${MANIFEST_INFO.dupes.length} كود مكرر (${MANIFEST_INFO.dupes.join(", ")}) — تقرير المانيفست، مش ملاحظة على سلسلة`);
 if (MANIFEST && !MANIFEST_INFO.hasCitable) REPO_NOTES.push("المانيفست مفيهوش عمود citable — فحص citable=no متعطّل");
 

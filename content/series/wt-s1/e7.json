@@ -24,22 +24,30 @@
     {
       "n": 213,
       "title": "أنظمة جرعات الكيماويات",
-      "topic": "dwtv213"
+      "topic": "dwtv213",
+      "n_verified": false,
+      "doc": "أنظمة جرعات الكيماويات"
     },
     {
       "n": 214,
       "title": "البروفيل الهيدروليكي للمحطة",
-      "topic": "dwtv214"
+      "topic": "dwtv214",
+      "n_verified": false,
+      "doc": "البروفيل الهيدروليكي للمحطة"
     },
     {
       "n": 217,
       "title": "أنماط الفشل وتشخيص الأعطال",
-      "topic": "dwtv217"
+      "topic": "dwtv217",
+      "n_verified": false,
+      "doc": "أنماط الفشل وتشخيص الأعطال"
     },
     {
       "n": 311,
       "title": "خطة سلامة المياه والخاتمة",
-      "topic": "dwtv311"
+      "topic": "dwtv311",
+      "n_verified": false,
+      "doc": "خطة سلامة المياه والخاتمة"
     }
   ],
   "topic": "dwtv214",

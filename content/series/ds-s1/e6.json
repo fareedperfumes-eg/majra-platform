@@ -15,20 +15,23 @@
    "code": "07-19",
    "title": "التشغيل ومراقبة الأداء",
    "part": true,
-   "part_status": "missing_work",
-   "part_status": "missing_work"
+   "part_status": "source_not_held"
   }
  ],
  "material": [
   {
    "n": 302,
    "title": "مراقبة أداء التناضح العكسي",
-   "topic": "dsvv302"
+   "topic": "dsvv302",
+   "n_verified": false,
+   "doc": "مراقبة أداء التناضح العكسي"
   },
   {
    "n": 301,
    "title": "تشغيل المحطة",
-   "topic": "dsvv301"
+   "topic": "dsvv301",
+   "n_verified": false,
+   "doc": "تشغيل المحطة"
   }
  ],
  "topic": "dsvv302",

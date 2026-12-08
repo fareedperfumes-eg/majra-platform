@@ -24,12 +24,14 @@
     {
       "n": 86,
       "title": "FAO Irrigation and Drainage Paper 62 — Annex 10 «Calculations regarding elements of the main drainage system» (رقم فرود والحد بين الهادي والسريع) — ص 151 (الإزاحة +20)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 49,
       "title": "HEC-RAS Hydraulic Reference Manual 6.6 — معادلة الطاقة والعمق الحرج وتهوية الهوا — ص 24 و33 و35 و39 (إزاحة صفر)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

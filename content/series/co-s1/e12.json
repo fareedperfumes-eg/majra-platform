@@ -20,12 +20,16 @@
     {
       "n": 79,
       "title": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — ص II-6-1 إلى II-6-79",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "USACE EM 1110-2-1100 (CEM)"
     },
     {
       "n": 115,
       "title": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — ص V-5-1 إلى V-5-115",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "USACE EM 1110-2-1100 (CEM)"
     }
   ],
   "topic": "",

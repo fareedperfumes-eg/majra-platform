@@ -20,12 +20,14 @@
     {
       "n": 43,
       "title": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.1 «Coastal Sediment Properties» — ص III-1-1 إلى III-1-45",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 43,
       "title": "USACE EM 1110-2-1100 (CEM) — Part III, Ch.2 «Longshore Sediment Transport» — ص III-2-1 إلى III-2-119",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

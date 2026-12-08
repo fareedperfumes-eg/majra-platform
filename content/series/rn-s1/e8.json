@@ -20,12 +20,14 @@
     {
       "n": 108,
       "title": "FHWA HDS-6 — الفصل 7 «Scour at Bridges»: §7.2 Total Scour · §7.3 Clear-Water and Live-Bed Scour · §7.6 Contraction Scour · §7.7 Local Scour at Piers (ص7.4 إلى ص7.19)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 111,
       "title": "FHWA HEC-23 — Ch.3 §3.6 Selection of Countermeasures for Scour at Bridges",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

@@ -21,12 +21,14 @@
     {
       "n": 89,
       "title": "FAO Irrigation Manual — Module 7 «Surface irrigation systems»: الفصل 10 — تشغيل وصيانة أنظمة الري السطحي، وجدول السيفونات وجدول برنامج الحشائش (ص143–148)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 91,
       "title": "FAO Irrigation Manual — Module 10 «Irrigation equipment for pressurized systems»: الفصل 6 — رأس التحكم والفلترة والحقن الكيميائي (ص54–60)",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

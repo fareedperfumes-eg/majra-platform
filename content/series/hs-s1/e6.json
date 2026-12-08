@@ -20,12 +20,16 @@
     {
       "n": 20,
       "title": "FAO 26 — هدار الفيوم القياسي",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "FAO 26"
     },
     {
       "n": 21,
       "title": "USBR Small Canal Structures — أنواع الهدارات ومعاملاتها",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "USBR Small Canal Structures"
     }
   ],
   "topic": "",

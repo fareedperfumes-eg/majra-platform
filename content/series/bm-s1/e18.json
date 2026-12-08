@@ -21,17 +21,20 @@
     {
       "n": 50,
       "title": "HEC-RAS 6.6 2D User's Manual — الفصل 8 ثابت مقابل متغير والبعد الواحد مقابل البعدين — ص270",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 49,
       "title": "HEC-RAS 6.6 Hydraulic Reference Manual — الفصل 4 الأساس النظري للحسابات الهيدروديناميكية — ص61",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 52,
       "title": "USGS TM 6-A55 MODFLOW 6 — الفصل 2 صياغة معادلة الفروق المحدودة — ص2–1",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",

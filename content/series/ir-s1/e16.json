@@ -15,7 +15,6 @@
    "code": "10-22",
    "title": "الرسومات والتصميم المتكامل والتنفيذ",
    "part": true,
-   "part_status": "source_not_held",
    "part_status": "source_not_held"
   }
  ],
@@ -23,7 +22,9 @@
   {
    "n": 18,
    "title": "كتاب شبكات الري والصرف — الباب الأول: الخريطة الكنتورية وتكوين الجسور",
-   "topic": ""
+   "topic": "",
+   "n_verified": false,
+   "doc": "كتاب شبكات الري والصرف"
   }
  ],
  "topic": "",

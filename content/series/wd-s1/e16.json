@@ -20,12 +20,16 @@
     {
       "n": 26,
       "title": "دليل EPANET 2.2 — الفصل الثالث: أمثلة التحكم بالقواعد",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "دليل EPANET 2.2"
     },
     {
       "n": 27,
       "title": "دليل EPANET 2.2 — الفصل الثالث: نموذج المحاكاة الهيدروليكية بعد حالة الشبكة الأولى",
-      "topic": ""
+      "topic": "",
+      "n_verified": false,
+      "doc": "دليل EPANET 2.2"
     }
   ],
   "topic": "",

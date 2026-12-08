@@ -15,7 +15,6 @@
    "code": "10-21",
    "title": "التطوير والتأهيل",
    "part": true,
-   "part_status": "source_not_held",
    "part_status": "source_not_held"
   }
  ],
@@ -23,7 +22,9 @@
   {
    "n": 18,
    "title": "كتاب شبكات الري والصرف — الباب الثالث: تطوير الري في مصر",
-   "topic": ""
+   "topic": "",
+   "n_verified": false,
+   "doc": "كتاب شبكات الري والصرف"
   }
  ],
  "topic": "",

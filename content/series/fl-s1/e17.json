@@ -20,12 +20,14 @@
     {
       "n": 111,
       "title": "FHWA HEC-23 Bridge Scour and Stream Instability Countermeasures (3rd ed., 2009) — الفصل 8 «Other Countermeasures and Case Histories of Performance» — من ص8.1 إلى ص8.20",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     },
     {
       "n": 49,
       "title": "HEC-RAS 6.6 Hydraulic Reference Manual — الفصل 16 «Performing a Dam Break Study» — ص355 و356",
-      "topic": ""
+      "topic": "",
+      "n_verified": true
     }
   ],
   "topic": "",
