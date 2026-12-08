@@ -770,12 +770,25 @@ pdfPageBad.length
 
 const sectionRe = /(باب|فصل|قسم|ملحق|§|Ch|Chap|Chapter|Part|App|Appendix|Subpart|Sec)\s*\.?\s*[\d\u0660-\u0669A-Za-z(\u0028]/i;
 // مدى كل صف (anchor_from/anchor_to لو مقيس، وإلا مدى الملف) — عشان نعرف الصفحة بتقع في كام صف.
+// مدى كل صف بالصفحة المطبوعة (`page_from`/`page_to`)، والملف كاحتياطي لو مفيش مدى مطبوع.
+// المقارنة بالصفحة المطبوعة مش بصفحة الملف: كود 104 ملفه 240 صفحة وترقيمه المطبوع لـ662،
+// فمقارنة المطبوعة بالملف كانت بتطلع صفر تغطية وتقول «محتاج بشر» على استشهاد واضح.
+const OFF_HEAD = (offsets[0] || []).map((x) => String(x).trim());
+const I_PFROM = OFF_HEAD.indexOf("page_from"), I_PTO = OFF_HEAD.indexOf("page_to");
+const tailNum = (s) => {
+  const m = String(s || "").replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).match(/(\d+(?:\.\d+)?)\s*$/);
+  return m ? Number(m[1]) : null;
+};
 const rowRanges = new Map();
 for (const row of offsets) {
   const code = String(row[0] || "").trim();
+  if (!code || code.startsWith("#")) continue;
+  const pa = I_PFROM >= 0 ? tailNum(row[I_PFROM]) : null, pb = I_PTO >= 0 ? tailNum(row[I_PTO]) : null;
   const rf = Number(String(row[21] || "").trim()), rt = Number(String(row[22] || "").trim());
   const pf = Number(String(row[18] || "").trim()), pt = Number(String(row[19] || "").trim());
-  const r = rf > 0 && rt >= rf ? [rf, rt] : pf > 0 && pt >= pf ? [pf, pt] : null;
+  const r = pa != null && pb != null && pb >= pa ? [pa, pb]
+    : rf > 0 && rt >= rf ? [rf, rt]
+    : pf > 0 && pt >= pf ? [pf, pt] : null;
   if (!r) continue;
   if (!rowRanges.has(code)) rowRanges.set(code, []);
   rowRanges.get(code).push(r);
@@ -815,8 +828,12 @@ for (const c of cards) {
       const cover = pg == null ? 0 : (rowRanges.get(code) || []).filter(([a, b]) => pg >= a && pg <= b).length;
       // التفرّد أمان بس لو كل أجزاء الكود ليها صفوف مقيسة. لو جزء بلا صف، الصفحة بتقع في صف
       // واحد لأن التاني مش موجود — والتفرّد ده وهمي بيقول «واضح» على استشهاد غامض.
-      if (cover === 1 && !incompleteMulti.has(code)) { autoResolvable++; autoResolvedIds.push(`${c.unit_id}(كود ${code} · ص ${pg})`); }
-      else { multiBad.push(`${c.unit_id}(كود ${code})`); if (cover === 1) uniqueButIncomplete++; else needHuman++; }
+      // الحكم: الاستشهاد معرَّف لو بيتحول لصفحة واحدة بالظبط. اسم القسم تحسين مش شرط صحة.
+      // ولو جزء من الكود بلا صف مقيس، التفرّد مقبول بس بيتعدّ ويظهر — مش بيدخل ساكت.
+      if (cover === 1) {
+        autoResolvable++; autoResolvedIds.push(`${c.unit_id}(كود ${code} · ص ${pg})`);
+        if (incompleteMulti.has(code)) uniqueButIncomplete++;
+      } else { multiBad.push(`${c.unit_id}(كود ${code} · ص ${pg == null ? "?" : pg})`); needHuman++; }
     }
   }
 }
@@ -840,9 +857,9 @@ if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ �
 }
 // عدّاد الطريق اللي بيعدّي بالتفرّد: لازم يتقال بالرقم، وإلا القبول اللي اتوسّع بيبقى مخفي.
 if (autoResolvedIds.length || uniqueButIncomplete)
-  console.log(`تفرّد الصفحة: ${autoResolvedIds.length} استشهاد عدّى لأن الصفحة بتقع في صف واحد والكود كامل الأجزاء · ${uniqueButIncomplete} تفرّد وهمي (جزء بلا صف مقيس) راح للمحرر`);
+  console.log(`تفرّد الصفحة: ${autoResolvedIds.length} استشهاد عدّى لأن الصفحة المطبوعة بتقع في صف واحد · منهم ${uniqueButIncomplete} في كود فيه جزء بلا صف مقيس (التفرّد محسوب على المقيس وحده)`);
 multiBad.length && SOURCED
-  ? bad("4ج", `استشهاد بكود متعدد الإزاحات بلا تحديد القسم/الباب: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""} — قابل للحل آليًا: ${autoResolvable} (الصفحة بتقع في صف واحد) · محتاج بشر: ${needHuman}`)
+  ? bad("4ج", `استشهاد بصفحة بتقع في أكتر من مدى أو بره كل المدايا: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""} — محتاج بشر: ${needHuman}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
 
 // ---------- ١٢. نوع المحتوى مقابل إذن الترخيص ----------
