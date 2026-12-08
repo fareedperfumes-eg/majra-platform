@@ -1,0 +1,190 @@
+#!/usr/bin/env node
+// بوابة بصمة المانيفست: المطابقة بالبصمة مش بالاسم.
+//
+// الاسم بيتكرر: «Part-II_Ch-02» و«Part-I_Ch-01» بيبانوا نفس الوثيقة، و«Ch04» بيبان «Ch16».
+// القارئ بيمشي على الجدول بأمانة، فلو الصف بيشاور على ملف تاني بيحكم على صفحة مش موجودة.
+// البصمة هي اللي بتقول إن الصف والملف نفس الحاجة.
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const line = (s) => console.log(s);
+let fail = 0;
+
+function parseCsv(text) {
+  const rows = [];
+  let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; }
+      else cell += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+    else if (c !== "\r") cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows.filter((r) => r.some((x) => x.trim()));
+}
+function readTable(rel) {
+  const p = path.join(ROOT, rel);
+  if (!fs.existsSync(p)) return null;
+  const rows = parseCsv(fs.readFileSync(p, "utf8").replace(/^\uFEFF/, ""));
+  const head = rows[0].map((h) => h.trim());
+  return rows.slice(1).map((r) => Object.fromEntries(head.map((h, i) => [h, (r[i] || "").trim()])));
+}
+
+const MANIFEST = readTable("docs/source-manifest.csv");
+const OFFSETS = readTable("docs/page-offsets.csv");
+if (!MANIFEST) { line("✗ مفيش docs/source-manifest.csv"); console.log("RESULT: FAIL (1)"); process.exit(1); }
+
+// ملف مجزأ: مقطع من وثيقة أكبر. الاستشهاد على مقطع بيحكم على صفحة مش في المقطع.
+const FRAGMENT = [
+  /part[-_ ]?[ivx]+[-_ ]?ch[-_]?\d+/i,          // Part-II_Ch-02
+  /\bch[-_]?\d{1,2}\b(?=[-_ ]*(?:extract|excerpt|part))/i,
+  /\bpdf\d+[-_]\d+\b/i,                          // pdf1-30
+  /\bpart\s*\d+\s*(?:of|من)\s*\d+/i,             // part 1 of 2
+  /(?:الجزء|جزء)\s*[\d\u0660-\u0669]+\s*من\s*[\d\u0660-\u0669]+/, // الجزء ١ من ٣
+  /(?:^|[-_ ])toc(?:[-_ .]|$)/i,                 // toc
+  /\b(?:excerpt|extract)\b/i,
+  /\bpages?[-_ ]?\d+[-_]\d+\b/i,
+];
+const isFragment = (name) => !!name && FRAGMENT.some((re) => re.test(name));
+
+// ١. بصمة لكل صف: صف بلا بصمة مش صف قابل للتحقق.
+const noSha = MANIFEST.filter((r) => !r.sha256);
+line(noSha.length ? `FAIL ١. ${noSha.length} صف مانيفست بلا sha256 — ${noSha.slice(0, 6).map((r) => r.code).join(" · ")}` : "OK ١. كل صف مانيفست له sha256");
+if (noSha.length) fail += 1;
+
+const offNoSha = OFFSETS ? OFFSETS.filter((r) => r.file && !r.file_sha256) : [];
+line(offNoSha.length ? `FAIL ٢. ${offNoSha.length} صف إزاحات بملف بلا file_sha256 — ${[...new Set(offNoSha.map((r) => r.code))].slice(0, 6).join(" · ")}` : "OK ٢. كل صف إزاحات بملف له بصمة");
+if (offNoSha.length) fail += 1;
+
+// ٣. نفس الكود: بصمة المانيفست لازم تكون واحدة من بصمات صفوفه في جدول الإزاحات.
+const offByCode = new Map();
+for (const r of OFFSETS || []) {
+  const c = (r.code || "").trim();
+  if (!c) continue;
+  if (!offByCode.has(c)) offByCode.set(c, new Set());
+  if (r.file_sha256) offByCode.get(c).add(r.file_sha256);
+}
+const mismatch = [];
+for (const r of MANIFEST) {
+  const c = (r.code || "").trim();
+  const shas = offByCode.get(c);
+  if (!shas || !shas.size || !r.sha256) continue;
+  if (!shas.has(r.sha256)) mismatch.push({ code: c, m: r.sha256, o: [...shas], mf: r.file });
+}
+if (mismatch.length) {
+  fail += 1;
+  line(`FAIL ٣. ${mismatch.length} كود بصمة مانيفسته مش في صفوفه بالإزاحات — المطابقة بالاسم بتخفي ده`);
+  for (const d of mismatch.slice(0, 15)) line(`    كود ${d.code}: مانيفست ${d.m.slice(0, 12)} · إزاحات ${d.o.map((s) => s.slice(0, 12)).join("/")} · «${d.mf}»`);
+} else line("OK ٣. بصمة كل صف مانيفست موجودة في صفوفه بجدول الإزاحات");
+
+// ٤. ملف مجزأ: صف بيشاور على مقطع من وثيقة أكبر.
+const frags = [];
+for (const r of MANIFEST) if (isFragment(r.file)) frags.push(`مانيفست كود ${r.code}: «${r.file}»`);
+for (const r of OFFSETS || []) if (isFragment(r.file)) frags.push(`إزاحات كود ${r.code}: «${r.file}»`);
+// التجزئة المسجّلة بصفوف منفصلة مش عيب في نفسها: العيب إن الجزء يتسجل كإنه الوثيقة.
+// البند ٨ هو اللي بيمنع ده (استشهاد فوق المدى المسجّل).
+if (frags.length) {
+  line(`ℹ ٤. ${frags.length} صف باسم مجزأ — مسموح لو كل جزء مسجّل بمداه وغطّى استشهاداته (البند ٨) · ${frags.length} صف`);
+  for (const f of frags.slice(0, 6)) line(`    ${f}`);
+} else line("OK ٤. مفيش صف باسم مجزأ");
+
+// ٥. اسم واحد ببصمتين في نفس الجدول: ملف واحد مالوش بصمتين.
+function sameNameDiffSha(rows, label) {
+  const by = new Map();
+  for (const r of rows) {
+    if (!r.file || !r.file_sha256) continue;
+    if (!by.has(r.file)) by.set(r.file, new Set());
+    by.get(r.file).add(r.file_sha256);
+  }
+  return [...by.entries()].filter(([, s]) => s.size > 1).map(([n, s]) => `${label}: «${n}» ب${s.size} بصمة (${[...s].map((x) => x.slice(0, 8)).join("/")})`);
+}
+const dupSha = [...sameNameDiffSha(MANIFEST, "مانيفست"), ...sameNameDiffSha(OFFSETS || [], "إزاحات")];
+if (dupSha.length) { fail += 1; line(`FAIL ٥. ${dupSha.length} اسم ببصمتين — البصمة بتقول الملف اتغير والاسم ما اتغيرش`); for (const d of dupSha.slice(0, 10)) line(`    ${d}`); }
+else line("OK ٥. مفيش اسم واحد ببصمتين");
+
+// ٦. وجود الملف في المكتبة: بيتقارن بلستة بصمات المكتبة. مفيش لستة = مش قادر يقارن، مش عدّى.
+const LIB = path.join(ROOT, "docs/library-fingerprints.csv");
+if (fs.existsSync(LIB)) {
+  const lib = new Set(readTable("docs/library-fingerprints.csv").map((r) => (r.sha256 || "").trim()).filter(Boolean));
+  const missing = MANIFEST.filter((r) => r.sha256 && !lib.has(r.sha256));
+  if (missing.length) { fail += 1; line(`FAIL ٦. file_not_in_library: ${missing.length} صف بصمته مش في المكتبة — ${missing.slice(0, 8).map((r) => r.code).join(" · ")}`); }
+  else line(`OK ٦. كل بصمة مانيفست موجودة في المكتبة (${lib.size} بصمة)`);
+} else {
+  line("ℹ ٦. مفيش docs/library-fingerprints.csv — الوجود في المكتبة مش متقارن (ده مش عدّى، ده مقدرش يقارن)");
+}
+
+// ٧. عمود file_state: الصفوف اللي مش «موجود» بتتعدّ باسمها.
+const notThere = MANIFEST.filter((r) => r.file_state && r.file_state !== "موجود");
+line(notThere.length ? `ℹ ٧. file_state مش «موجود»: ${notThere.length} صف — ${notThere.slice(0, 8).map((r) => `${r.code}(${r.file_state})`).join(" · ")}` : "OK ٧. كل صف file_state = موجود");
+
+// ٨. استشهاد بصفحة فوق عدد صفحات الملف المسجّل: الصف مش بيغطي البطاقة.
+import { fileURLToPath } from "node:url";
+const here = path.dirname(fileURLToPath(import.meta.url));
+const KEYED = new Set(["chapter_page", "appendix_page", "part_page"]);
+const keyedCodes = new Set((OFFSETS || []).filter((r) => KEYED.has((r.scheme || "").trim())).map((r) => (r.code || "").trim()));
+const pagesOf = new Map();
+for (const r of MANIFEST) {
+  const c = (r.code || "").trim();
+  pagesOf.set(c, (pagesOf.get(c) || 0) + (Number(r.pages) || 0));
+}
+const maxCited = new Map();
+function cite(code, pageText) {
+  const c = String(code || "").trim();
+  const n = Number(String(pageText).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).trim());
+  if (!c || !Number.isFinite(n)) return;
+  maxCited.set(c, Math.max(maxCited.get(c) || 0, n));
+}
+const encyc = path.join(here, "..", "content", "encyclopedia");
+if (fs.existsSync(encyc)) {
+  for (const vol of fs.readdirSync(encyc)) {
+    const vdir = path.join(encyc, vol);
+    if (!fs.statSync(vdir).isDirectory()) continue;
+    for (const ch of fs.readdirSync(vdir)) {
+      const f = path.join(vdir, ch, "cards.json");
+      if (!fs.existsSync(f)) continue;
+      let d;
+      try { d = JSON.parse(fs.readFileSync(f, "utf8")); } catch { continue; }
+      for (const card of d.cards || []) {
+        const m = String(card.source_ref || "").match(/كود\s*(\d+)\s*·\s*ص(?:فحة)?\s*([0-9\u0660-\u0669]+)\s*(?:$|[),])/);
+        if (m) cite(m[1], m[2]);
+      }
+    }
+  }
+}
+const beyond = [];
+for (const [code, max] of maxCited) {
+  if (keyedCodes.has(code)) continue;
+  const pages = pagesOf.get(code);
+  if (!pages) continue;
+  if (max > pages) beyond.push({ code, max, pages });
+}
+if (beyond.length) {
+  fail += 1;
+  line(`FAIL ٨. ${beyond.length} كود بطاقاته بتستشهد بصفحة فوق عدد صفحات الملف المسجّل — الصف مش بيغطي الاستشهاد`);
+  for (const b of beyond.sort((a, b) => b.max - b.pages - (a.max - a.pages)).slice(0, 15))
+    line(`    كود ${b.code}: أقصى استشهاد ص${b.max} · الملف ${b.pages} صفحة (فرق ${b.max - b.pages})`);
+} else line("OK ٨. مفيش استشهاد بصفحة فوق عدد صفحات الملف المسجّل");
+
+// ٩. عمود bytes منسوخ: نفس الحجم بالحرف وعدد صفحات مختلف مستحيل.
+// ولما الحجم بيتكرر، كل مقارنة بالحجم بتعدّي وهي مش بتقيس حاجة.
+const byBytes = new Map();
+for (const r of MANIFEST) {
+  const b = (r.bytes || "").trim();
+  if (!b) continue;
+  if (!byBytes.has(b)) byBytes.set(b, []);
+  byBytes.get(b).push(r);
+}
+const copied = [...byBytes.entries()].filter(([, v]) => new Set(v.map((r) => r.pages)).size > 1);
+if (copied.length) {
+  fail += 1;
+  line(`FAIL ٩. ${copied.length} حجم متكرر بعدد صفحات مختلف — عمود bytes منسوخ بالنسخ مش مقيس`);
+  for (const [b, v] of copied) line(`    ${b} بايت · ${v.length} صف · ${v.map((r) => `${r.code}(${r.pages}ص)`).join(" · ")}`);
+} else line("OK ٩. مفيش حجم متكرر بعدد صفحات مختلف");
+
+console.log(fail ? `RESULT: FAIL (${fail})` : "RESULT: OK");
+process.exit(fail ? 1 : 0);
