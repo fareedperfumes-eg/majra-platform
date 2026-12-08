@@ -53,6 +53,21 @@ for (const f of changed) {
     problems.push(`${f} · ${c.unit_id || "?"}: ادعاء اتجاه بلا quote — «${String(c.body || "").slice(0, 70)}…»`);
   }
 }
+// حجم الدين على الشجرة كلها: كام بطاقة فيها كلمة اتجاه، وكام منهم عندهم quote.
+// الرقمين مع بعض بيقولوا إن الدين مش بيزيد — والبوابة بتحكم على اللي بيتغير بس.
+let allCards = 0, allDirection = 0, allWithQuote = 0;
+for (const f of files) {
+  let doc;
+  try { doc = JSON.parse(git(`show HEAD:${f}`)); } catch { continue; }
+  const cards = Array.isArray(doc) ? doc : Array.isArray(doc.cards) ? doc.cards : [];
+  for (const c of cards) {
+    allCards++;
+    if (!hasDirection(c.body || c.title)) continue;
+    allDirection++;
+    if (String(c.quote || "").trim()) allWithQuote++;
+  }
+}
+console.log(`الدين على الشجرة: ${allCards} بطاقة · ${allDirection} فيها كلمة اتجاه · ${allWithQuote} منهم عندهم quote · ${allDirection - allWithQuote} بلا quote`);
 for (const p of problems.slice(0, 15)) console.log(`✗ ${p}`);
 if (problems.length > 15) console.log(`… و${problems.length - 15} غيرهم`);
 console.log(`\nبطاقات اتفحصت: ${scanned} في ${changed.length} ملف اتغير`);
