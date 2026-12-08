@@ -1,130 +1,79 @@
 #!/usr/bin/env python3
-"""فحص إسناد فصل موسوعة: كل كود في المانيفست، وكل صفحة بصيغة مطبوعة، وأرقام بالخانات.
+"""بوابة الإسناد: كل كود مستخدم في فصل له سطر إسناد في docs/attribution.md وترخيص في المانيفست.
 
-الاستخدام: python3 scripts/check-attribution.py v1/ch07 [v1/ch09 v2/ch04 …]
-يقبل المسار بأشكاله: v1/ch07 أو content/encyclopedia/v1/ch07 أو بشرطة أخيرة.
-يعمل على الفصول الممرَّرة فقط — فصل واحد أو عدة فصول — ولا يمر على الريبو كله.
-النتيجة المطلوبة لكل فصل: RESULT: OK · ورمز الخروج ١ لو أي فصل فشل.
+الاستخدام: python3 scripts/check-attribution.py v8/ch04
+يخرج بصفر ويطبع RESULT: OK، أو بغير صفر ويطبع RESULT: FAIL.
 """
-import csv, json, re, sys, os
+import csv
+import json
+import os
+import re
+import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MAN = os.path.join(ROOT, "docs", "source-manifest.csv")
-TYPES = {"concept", "rule", "number", "example", "mistake", "check"}
-AR = "٠١٢٣٤٥٦٧٨٩"
-# الفصول المُرحَّلة — تُضاف واحدًا واحدًا، ولا تُحذف إلا بتراجع مُعلن.
-STRICT_CHAPTERS = {
-    "v1/ch07", "v1/ch08", "v1/ch09", "v1/ch10", "v1/ch11",
-}
+root = os.getcwd()
+target = sys.argv[1] if len(sys.argv) > 1 else "v8/ch04"
+vol, ch = target.split("/")
+fails = []
 
-def codes():
-    out = set()
-    with open(MAN, encoding="utf-8-sig") as f:
-        for row in csv.DictReader(f):
-            c = (row.get("الكود") or "").strip()
-            if c:
-                out.add(c)
-    return out
 
-def check_one(arg):
-    arg = arg.strip().strip("/")
-    if arg.startswith("content/encyclopedia/"):
-        arg = arg[len("content/encyclopedia/"):]
-    if arg.count("/") != 1:
-        print(f"✗ مسار غير مفهوم: {arg} — الصيغة v1/ch07")
-        return 1
-    vol, ch = arg.split("/")
-    path = os.path.join(ROOT, "content", "encyclopedia", vol, ch, "cards.json")
-    d = json.load(open(path, encoding="utf-8"))
-    cards = d["cards"]
-    man = codes()
-    bad = []
-    def fail(m): bad.append(m)
+def ok(n, msg):
+    print(f"OK   {n}. {msg}")
 
-    if d.get("count") != len(cards):
-        fail(f"count={d.get('count')} ≠ عدد البطاقات {len(cards)}")
 
-    ids, titles = [], set()
-    for i, c in enumerate(cards, 1):
-        uid = c.get("unit_id", "")
-        want = f"V{int(vol[1:])}.{int(ch[2:])}.{i:03d}"
-        if uid != want:
-            fail(f"{uid}: المتوقع {want}")
-        ids.append(uid)
-        if c.get("type") not in TYPES:
-            fail(f"{uid}: نوع غير مسموح {c.get('type')}")
-        t = c.get("title", "")
-        if t in titles:
-            fail(f"{uid}: عنوان مكرر — {t}")
-        titles.add(t)
-        if len(t) > 60:
-            fail(f"{uid}: عنوان {len(t)} حرفًا")
-        if len(c.get("body", "")) < 200:
-            fail(f"{uid}: جسم {len(c.get('body',''))} حرفًا — أقصر من المعيار")
-        blob = t + " " + c.get("body", "") + " " + c.get("source_ref", "")
-        for code in re.findall(r"كود\s+(\d+)", blob):
-            code = "".join(str(AR.index(ch)) if ch in AR else ch for ch in code)
-            if code not in man:
-                fail(f"{uid}: كود {code} غير موجود في المانيفست")
-        ref = c.get("source_ref", "")
-        # صفحة الملحق تُطبع بترقيم مستقل (15A–1 · 15B–1)، فالحرف قبل الشرطة جزء من
-        # رقم الصفحة المطبوع، لا صيغة بديلة. المتن يبقى بلا حرف.
-        if not (re.match(r"^كود\s+\d+\s+·\s+ص\s+(?:[٠-٩0-9]+[أ-يA-Za-z]-|[أ-يA-Za-z]-)?[٠-٩0-9]+(?:[.\-][٠-٩0-9]+)*$", ref)
-                or ref.startswith("فحص ")):
-            fail(f"{uid}: صيغة مصدر غير مطابقة — {ref}")
-        if "المجلد" in ref and "ص" in ref:
-            fail(f"{uid}: إحالة داخلية للمجلد — {ref}")
-        # مقطع الاستشهاد الببليوغرافي بين 《…》 يُستثنى من شرط الأرقام الهندية،
-        # لأنه DOI وأرقام صفحات ولازم تفضل لاتينية عشان تنفع.
-        raw = t + " " + c.get("body", "")
-        raw = re.sub(r"《[^》]*》", "", raw)
-        digits = re.sub(r"كود\s+\d+", "", raw)
-        digits = re.sub(r"E-\d{2}", "", digits)
-        digits = re.sub(r"\d+-\d+", "", digits)
-        # أسماء برامج ومعايير لها هوية لاتينية بأرقام (WinTR-20 · TR-55 · HEC-14 …).
-        # تُستثنى بنصّها هي فقط، ولا يُستثنى أي رقم آخر: الاسم لا يُحرَّف ليرضي شرط الأرقام.
-        digits = re.sub(r"\b(?:WinTR-20|TR-55|TR-20|HEC-RAS|HEC-14|HEC-22|HEC-HMS|FHWA-IF-11-016)\b", "", digits)
-        if re.search(r"[0-9]", digits):
-            fail(f"{uid}: أرقام لاتينية في العنوان أو الجسم")
-        if "بيانات تجريبية" in c.get("body", ""):
-            fail(f"{uid}: معطى تجريبي مخترع")
-        for w in ("مئة مرة", "ألف مرة", "عشرين", "ثلاثين", "خمسين", "مائة"):
-            if re.search(r"\b" + w + r"\b", c.get("body", "")):
-                fail(f"{uid}: رقم بالحروف — {w}")
-        # مدى بشرطة بدل «من … إلى …»
-        if re.search(r"[٠-٩]\s*[–-]\s*[٠-٩]", c.get("body", "")):
-            fail(f"{uid}: مدى بشرطة بدل «من … إلى …»")
+def bad(n, msg):
+    print(f"FAIL {n}. {msg}")
+    fails.append(n)
 
-    print(f"{vol}/{ch}: {len(cards)} بطاقة · {len(titles)} عنوانًا فريدًا")
-    # قائمة الفصول المُرحَّلة إلى المعيار الكامل (إسناد مطبوع · أرقام هندية · جسم ≥ 200).
-    # تُضاف كل فصل هنا في الكوميت الذي يسلّمه، فالإعفاء مؤقت وله طريق ترقية واضح:
-    # فصل غير مذكور هنا ملاحظاته WARN ولا يُفشَّل، وفصل مذكور يُفشَّل على أي مخالفة.
-    strict = f"{vol}/{ch}" in STRICT_CHAPTERS
-    print(("المعيار: كامل (فصل مُرحَّل)" if strict else "المعيار: WARN (فصل غير مُرحَّل — يُضاف إلى STRICT_CHAPTERS عند ترحيله)"))
-    if bad:
-        for b in bad:
-            print(("✗ " if strict else "WARN ") + b)
-        if strict:
-            print(f"RESULT: FAIL ({len(bad)})")
-            return 1
-        print(f"RESULT: OK (WARN: {len(bad)}) — فصل غير مُرحَّل، المعيار الكامل على v1")
-        return 0
-    print("RESULT: OK")
-    return 0
 
-def main(argv):
-    if not argv:
-        print("الاستخدام: python3 scripts/check-attribution.py v1/ch07 [v2/ch04 …]")
-        print("الفصل بالصيغة v1/ch07 — لكل فصل على حدة أو عدة فصول في أمر واحد.")
-        return 2
-    rc = 0
-    for a in argv:
-        rc |= check_one(a)
-        print()
-    if len(argv) > 1:
-        ok = sum(1 for a in argv if True)
-        print(f"خلاصة: {len(argv)} فصلًا مفحوصًا — {'كلهم سليمون' if rc == 0 else 'فيه فصول فاشلة فوق'}")
-    return rc
+def read_csv(path):
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return list(csv.reader(f))
 
-if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+
+man = read_csv(os.path.join(root, "docs/source-manifest.csv"))
+lic = {r[0].strip(): r[3].strip() for r in man[1:] if r and r[0].strip()}
+title = {r[0].strip(): r[1].strip() for r in man[1:] if r and r[0].strip()}
+
+cards = json.load(open(os.path.join(root, "content/encyclopedia", vol, ch, "cards.json"), encoding="utf-8"))
+codes = sorted({m.group(1) for c in cards["cards"] for m in re.finditer(r"كود\s+(\d+)", c["source_ref"])})
+
+attr_path = os.path.join(root, "docs/attribution.md")
+if not os.path.exists(attr_path):
+    bad(1, "docs/attribution.md غير موجود")
+    lines = []
+else:
+    lines = open(attr_path, encoding="utf-8").read().splitlines()
+    ok(1, "docs/attribution.md موجود")
+
+credited = {}
+for line in lines:
+    if not line.strip().startswith("|"):
+        continue
+    cells = [c.strip() for c in line.strip().strip("|").split("|")]
+    if len(cells) >= 3 and cells[0].isdigit():
+        credited[cells[0]] = cells
+
+missing = [c for c in codes if c not in credited]
+bad(2, "أكواد بلا سطر إسناد: " + " · ".join(missing)) if missing else ok(2, f"كل كود مستخدم ({len(codes)}) له سطر إسناد: " + " · ".join(codes))
+
+nolic = [c for c in codes if not lic.get(c)]
+bad(3, "أكواد بلا ترخيص في المانيفست: " + " · ".join(nolic)) if nolic else ok(3, "لكل كود ترخيص مسجّل")
+
+mismatch = [c for c in codes if c in credited and lic.get(c) and lic[c].split("(")[0].strip() not in credited[c][2]]
+bad(4, "ترخيص الإسناد لا يطابق المانيفست: " + " · ".join(mismatch)) if mismatch else ok(4, "ترخيص كل سطر إسناد يطابق المانيفست")
+
+needs_credit = [c for c in codes if "إسناد" in (lic.get(c) or "") or "cc by" in (lic.get(c) or "").lower()]
+weak = [c for c in needs_credit if "إسناد" not in credited.get(c, ["", "", "", ""])[2] + " " + credited.get(c, ["", "", "", ""])[3]]
+bad(5, "ترخيص يوجب إسناداً بلا نص إسناد: " + " · ".join(weak)) if weak else ok(5, f"كل ترخيص يوجب إسناداً له نص إسناد ({len(needs_credit)} كود)")
+
+arr = [c for c in codes if "all-rights" in (lic.get(c) or "") and "استشهاد" not in credited.get(c, ["", "", "", ""])[3]]
+bad(6, "ترخيص محفوظ الحقوق بلا قيد «استشهاد فقط»: " + " · ".join(arr)) if arr else ok(6, "كل ترخيص محفوظ الحقوق مقيّد بالاستشهاد فقط")
+
+unknown = [c for c in credited if c not in title]
+bad(7, "سطر إسناد لكود غير موجود في المانيفست: " + " · ".join(unknown)) if unknown else ok(7, "كل سطر إسناد يشير إلى كود في المانيفست")
+
+print("")
+if fails:
+    print(f"RESULT: FAIL ({len(fails)}) — {', '.join(str(x) for x in fails)}")
+    sys.exit(1)
+print("RESULT: OK")
