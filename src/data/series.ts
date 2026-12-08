@@ -39047,14 +39047,12 @@ export const seasons: Season[] = [
           {
             "code": "07-03",
             "title": "أساسيات انتقال الكتلة والأغشية",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           },
           {
             "code": "07-04",
             "title": "التناضح والضغط الأسموزي",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           }
         ],
         "transcript": [
@@ -39351,14 +39349,12 @@ export const seasons: Season[] = [
           {
             "code": "07-07",
             "title": "تصميم منظومات RO",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           },
           {
             "code": "07-08",
             "title": "الرفض والاسترجاع Recovery & Rejection",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           }
         ],
         "transcript": [
@@ -39612,8 +39608,7 @@ export const seasons: Season[] = [
           {
             "code": "07-17",
             "title": "الهيدروليكا والأنابيب والصمامات",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           }
         ],
         "transcript": [
@@ -40431,14 +40426,12 @@ export const seasons: Season[] = [
           {
             "code": "07-11",
             "title": "Scaling وFouling وBiofouling",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           },
           {
             "code": "07-12",
             "title": "مضادات الترسيب والغسيل الكيميائي",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           }
         ],
         "transcript": [
@@ -40705,8 +40698,7 @@ export const seasons: Season[] = [
           {
             "code": "07-10",
             "title": "الترشيح والتحكم في العكارة",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           }
         ],
         "transcript": [
@@ -41242,8 +41234,7 @@ export const seasons: Season[] = [
           {
             "code": "07-15",
             "title": "تصميم الأغشية والأوعية وترتيب المراحل",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           }
         ],
         "transcript": [
@@ -41718,8 +41709,7 @@ export const seasons: Season[] = [
           {
             "code": "07-18",
             "title": "أجهزة القياس والتحكم وSCADA",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           }
         ],
         "transcript": [
@@ -42187,8 +42177,7 @@ export const seasons: Season[] = [
           {
             "code": "07-05",
             "title": "تقنيات MF وUF وNF وRO",
-            "part": true,
-            "part_status": "source_not_held"
+            "part": true
           },
           {
             "code": "07-06",

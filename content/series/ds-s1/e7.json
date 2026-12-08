@@ -14,14 +14,12 @@
     {
       "code": "07-11",
       "title": "Scaling وFouling وBiofouling",
-      "part": true,
-      "part_status": "source_not_held"
+      "part": true
     },
     {
       "code": "07-12",
       "title": "مضادات الترسيب والغسيل الكيميائي",
-      "part": true,
-      "part_status": "source_not_held"
+      "part": true
     }
   ],
   "material": [

@@ -7,11 +7,11 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T20:08:15.783Z",
+ "generated_at": "2026-12-08T21:17:59.729Z",
  "totals": {
   "families": 23,
   "index_units": 470,
-  "written_units": 432,
+  "written_units": 443,
   "units_with_video": 33,
   "cards": 8591,
   "live_links": 1041,
@@ -19,7 +19,7 @@
   "chapter_pages": 153,
   "not_indexed": 0,
   "index_only": 13,
-  "source_not_held": 25,
+  "source_not_held": 14,
   "units_in_episodes": 468
  },
  "states": {
@@ -660,19 +660,19 @@
     {
      "code": "07-03",
      "title": "أساسيات انتقال الكتلة والأغشية",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 2
     },
     {
      "code": "07-04",
      "title": "التناضح والضغط الأسموزي",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 2
     },
     {
      "code": "07-05",
      "title": "تقنيات MF وUF وNF وRO",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 14
     },
     {
@@ -684,13 +684,13 @@
     {
      "code": "07-07",
      "title": "تصميم منظومات RO",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 3
     },
     {
      "code": "07-08",
      "title": "الرفض والاسترجاع Recovery & Rejection",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 3
     },
     {
@@ -702,19 +702,19 @@
     {
      "code": "07-10",
      "title": "الترشيح والتحكم في العكارة",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 8
     },
     {
      "code": "07-11",
      "title": "Scaling وFouling وBiofouling",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 7
     },
     {
      "code": "07-12",
      "title": "مضادات الترسيب والغسيل الكيميائي",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 7
     },
     {
@@ -732,7 +732,7 @@
     {
      "code": "07-15",
      "title": "تصميم الأغشية والأوعية وترتيب المراحل",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 10
     },
     {
@@ -744,13 +744,13 @@
     {
      "code": "07-17",
      "title": "الهيدروليكا والأنابيب والصمامات",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 4
     },
     {
      "code": "07-18",
      "title": "أجهزة القياس والتحكم وSCADA",
-     "state": "source_not_held",
+     "state": "text",
      "ep": 12
     },
     {

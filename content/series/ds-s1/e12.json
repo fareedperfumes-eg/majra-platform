@@ -14,8 +14,7 @@
     {
       "code": "07-18",
       "title": "أجهزة القياس والتحكم وSCADA",
-      "part": true,
-      "part_status": "source_not_held"
+      "part": true
     }
   ],
   "material": [
