@@ -63,6 +63,35 @@ if (!argTarget || argTarget === "--all") {
     }
   }
   console.log(`أكواد وهمية: ${phantom.size}${phantom.size ? " — " + [...phantom.entries()].map(([k, n]) => `${k}(${n})`).join(" · ") : ""}`);
+  // أي بصمة sha256 مسجّلة مرتين في المانيفست = نفس الملف بكودين = FAIL (كود مش جديد، ده كود موجود باسم تاني).
+  const shaSeen = new Map();
+  for (const line of manRaw.split("\n").slice(1)) {
+    const m = /[0-9a-f]{64}/.exec(line);
+    if (!m) continue;
+    const code = line.split(",")[0].trim().replace(/^0+(?=\d)/, "");
+    if (!shaSeen.has(m[0])) shaSeen.set(m[0], []);
+    shaSeen.get(m[0]).push(code);
+  }
+  const dupSha = [...shaSeen.entries()].filter(([, cs]) => new Set(cs).size > 1);
+  // التكرار المسجّل في docs/duplicate-sources.md مسموح؛ أي تكرار جديد = FAIL.
+  let dupDoc = "";
+  try { dupDoc = fsx.readFileSync(px.join(process.cwd(), "docs/duplicate-sources.md"), "utf8"); } catch {}
+  const dupUnlisted = dupSha.filter(([sh]) => !dupDoc.includes(sh.slice(0, 12)));
+  console.log(`بصمات مكررة: ${dupSha.length} (موثّق ${dupSha.length - dupUnlisted.length} · غير موثّق ${dupUnlisted.length})${dupUnlisted.length ? " — FAIL: " + dupUnlisted.map(([sh, cs]) => `${[...new Set(cs)].join(" = ")} (${sh.slice(0, 12)}…)"`).join(" · ") : ""}`);
+  // ملف أصغر من ١٠ كيلوبايت = صفحة خطأ سيرفر محفوظة بامتداد PDF، مش دليل هندسي.
+  const tiny = [];
+  {
+    const offRaw = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
+    for (const line of offRaw.slice(1)) {
+      const cells = line.split(",");
+      const code = (cells[0] || "").trim();
+      const bytes = (cells[12] || "").trim();
+      if (!code || !/^\d+$/.test(bytes)) continue;
+      if (Number(bytes) < 10240) tiny.push(`${code}:${cells[11] || "?"}(${bytes}B)`);
+    }
+  }
+  const tinyUniq = [...new Set(tiny)];
+  console.log(`ملفات أصغر من ١٠ ك.ب: ${tinyUniq.length}${tinyUniq.length ? " — FAIL: " + tinyUniq.slice(0, 12).join(" · ") : ""}`);
   console.log("المجلد · الفصول · الأحمر · دائري");
   const odd = [];
   for (const v of vols) for (const c of fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))) {
@@ -76,7 +105,11 @@ if (!argTarget || argTarget === "--all") {
   console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
   console.log(`البند · عدد الفصول: ${bands}`);
-  process.exit(redAll || phantom.size ? 1 : 0);
+  const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
+  let oCommit = "غير معروف";
+  try { oCommit = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
+  console.log(`RESULT: ${redAll || phantom.size || dupUnlisted.length || tinyUniq.length ? "FAIL" : "OK"} (checker ${oSha} on commit ${oCommit})`);
+  process.exit(redAll || phantom.size || dupUnlisted.length || tinyUniq.length ? 1 : 0);
 }
 const target = argTarget;
 const [vol, ch] = target.split("/");
@@ -642,8 +675,10 @@ console.log("");
 // بصمة الأداة مع الحكم: «عدّى» بلا هوية أداة جملة مش قابلة للتحقق.
 let selfSha = "غير معروف";
 try {
-  selfSha = crypto.createHash("sha256").update(fs.readFileSync(process.argv[1])).digest("hex").slice(0, 16);
+  selfSha = crypto.createHash("sha256").update(fs.readFileSync(process.argv[1])).digest("hex");
 } catch {}
-const stamp = `(الفاحص ${selfSha})`;
+let selfCommit = "غير معروف";
+try { const { execFileSync: ex } = await import("node:child_process"); selfCommit = ex("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
+const stamp = `(checker ${selfSha} on commit ${selfCommit})`;
 if (fail.length) { console.log(`RESULT: FAIL (${fail.length}) — ${fail.join(", ")} ${stamp}`); process.exit(1); }
 console.log(`RESULT: OK ${stamp}`);
