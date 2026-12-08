@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// السؤال: كل صفحة مطبوعة في البطاقات تقع في مدى صف إزاحة واحد بالظبط؟
-// printed_span = pdf_span − offset. صفر صفوف = صفحة غير قابلة للوصول، أكتر من صف = تداخل.
+// السؤال: كل صفحة مطبوعة في البطاقة قابلة للوصول من صف إزاحة واحد بالظبط،
+// بعد ما نعرف صيغة ترقيمها: book_page / section_page / appendix_page / unclear.
 import fs from "node:fs";
 import path from "node:path";
 const ROOT = process.cwd();
@@ -11,52 +11,57 @@ function rangeOf(ch) {
   m = /من\s*PDF\s*(\d+)/.exec(ch); if (m) return [+m[1], Infinity];
   return null;
 }
+const schemeOf = (ch) => /\d{1,2}A/.test(ch) ? "appendix_page" : (/\d+-\d+/.test(ch) || /II\.\d+/.test(ch)) ? "section_page" : "book_page";
 const rows = new Map();
 for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
   if (!line.trim() || line.startsWith("#")) continue;
   const c = line.split(",");
   const code = (c[0] || "").trim().replace(/^0+(?=\d)/, "");
   if (!/^\d+$/.test(code)) continue;
-  const off = AR((c[3] || "").trim());
-  const rng = rangeOf(AR(c[2] || ""));
-  if (!rows.has(code)) rows.set(code, { numeric: 0, spans: [] });
-  const e = rows.get(code);
-  if (/^[+-]\d+$/.test(off)) { e.numeric++; if (rng) e.spans.push({ a: rng[0] - +off, b: rng[1] - +off, ch: AR(c[2] || "") }); }
+  const off = AR((c[3] || "").trim()), ch = AR(c[2] || ""), rng = rangeOf(ch);
+  if (!rows.has(code)) rows.set(code, []);
+  if (/^[+-]\d+$/.test(off) && rng)
+    rows.get(code).push({ a: rng[0] - +off, b: rng[1] - +off, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس") });
 }
-const stats = { cards: 0, ok: 0, none: [], two: [], noRows: 0, noNumeric: 0, noRange: 0 };
+const st = { cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
     for (const card of doc.cards || []) {
       const ref = AR(String(card.source_ref || ""));
       const mc = /كود\s*(\d+)/.exec(ref);
-      const mrange = /ص\s*(\d+)\s*-\s*(\d+)/.exec(ref), msingle = /ص\s*(\d+)/.exec(ref);
-      if (!mc || !msingle) continue;
-      stats.cards++;
+      if (!mc || !/ص\s*\d/.test(ref)) continue;
+      st.cards++;
       const code = mc[1].replace(/^0+(?=\d)/, "");
-      const p = +msingle[1], pEnd = mrange ? +mrange[2] : p;
-      const e = rows.get(code);
-      if (!e) { stats.noRows++; continue; }
-      if (!e.numeric) { stats.noNumeric++; continue; }
-      if (!e.spans.length) { stats.noRange++; continue; }
-      // لو البطاقة بتسمّي الباب (II.4 / II.5 / §6.21)، احسب على صفوف الباب ده بس
-      // الباب/الملحق: II.5 أو 16A. البطاقة اللي بتسمّي ملحق تتحسب على صف الملحق بس،
-      // واللي مش بتسمّي ملحق تتحسب على صفوف المتن بس.
-      const token = /(II\.\d+)/.exec(ref)?.[1] || /(\d{1,2}A)\b/.exec(ref)?.[1];
-      const isAppx = (ch) => /(II\.\d+|\d{1,2}A\b)/.test(ch);
-      let cand = token ? e.spans.filter((s) => s.ch.includes(token))
-                       : e.spans.filter((s) => !isAppx(s.ch));
-      const measured = cand.filter((s) => s.ch.startsWith("مقيس"));
-      if (measured.some((s) => p >= s.a && pEnd <= s.b)) cand = measured;
-      const n = cand.filter((s) => p >= s.a && pEnd <= s.b).length;
-      if (n === 1) stats.ok++;
-      else if (n === 0) stats.none.push(`${card.unit_id} كود ${code} ص ${p}${pEnd !== p ? "-" + pEnd : ""}${token ? " (" + token + ")" : ""}`);
-      else stats.two.push(`${card.unit_id} كود ${code} ص ${p} (${n})`);
+      const rs = rows.get(code) || [];
+      const appx = /(II\.\d+|\d{1,2}A)/.exec(ref)?.[1];
+      let scheme, page, pEnd = page, key = null;
+      const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(ref), one = /ص\s*(\d+)/.exec(ref);
+      const hasSectionRows = rs.some((r) => r.scheme === "section_page");
+      if (appx) { scheme = "appendix_page"; const m = new RegExp(appx.replace(".", "\\.") + "-(\\d+)").exec(ref); page = pEnd = m ? +m[1] : +one[1]; key = appx; }
+      else if (rng && hasSectionRows) { scheme = "section_page"; key = rng[1]; page = pEnd = +rng[2]; }
+      else if (rng) { scheme = "book_page"; page = +rng[1]; pEnd = +rng[2]; }
+      else if (one) { scheme = "book_page"; page = pEnd = +one[1]; }
+      else { scheme = "unclear"; }
+      st.byScheme[scheme] = (st.byScheme[scheme] || 0) + 1;
+      if (scheme === "unclear") { st.unclear.push(card.unit_id); continue; }
+      if (!rs.length) { st.skipNoNumeric++; continue; }
+      if (!rs.some((r) => r.scheme === scheme)) { st.skipNoRange++; continue; }
+      let cand = rs.filter((r) => r.scheme === scheme);
+      if (key) cand = cand.filter((r) => r.ch.includes(key));
+      if (!cand.length) { st.skipNoRange++; continue; }
+      const meas = cand.filter((r) => r.measured);
+      if (meas.some((r) => page >= r.a && pEnd <= r.b)) cand = meas;
+      const n = cand.filter((r) => page >= r.a && pEnd <= r.b).length;
+      if (n === 1) st.ok++;
+      else if (n === 0) st.none.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`);
+      else st.two.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)} (${n})`);
     }
-}
-console.log("السؤال: كل صفحة مطبوعة في البطاقات تقع في مدى صف إزاحة واحد بالظبط؟");
-console.log(`بطاقات بكود وصفحة: ${stats.cards} · داخل مدى واحد: ${stats.ok} · صفر مدى: ${stats.none.length} · أكتر من مدى: ${stats.two.length}`);
-console.log(`كود بلا أي صف: ${stats.noRows} · كود بصفوف بلا إزاحة رقمية: ${stats.noNumeric} · كود بإزاحة بلا مدى مكتوب: ${stats.noRange}`);
-if (stats.none.length) console.log(`صفر مدى (أول ١٠): ${stats.none.slice(0, 10).join(" · ")}`);
-if (stats.two.length) console.log(`تداخل (أول ١٠): ${stats.two.slice(0, 10).join(" · ")}`);
-process.exit(stats.none.length || stats.two.length ? 1 : 0);
+  }
+console.log("السؤال: كل صفحة مطبوعة قابلة للوصول من صف إزاحة واحد بالظبط بعد معرفة صيغة ترقيمها؟");
+console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · صفر مدى: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
+console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
+console.log(`متخطاة: كود بلا إزاحة رقمية ${st.skipNoNumeric} · صيغة بلا صف مطابق ${st.skipNoRange}`);
+if (st.none.length) console.log(`صفر مدى (١٠): ${st.none.slice(0, 10).join(" · ")}`);
+if (st.two.length) console.log(`تداخل (١٠): ${st.two.slice(0, 10).join(" · ")}`);
+process.exit(st.none.length || st.two.length || st.unclear.length ? 1 : 0);
