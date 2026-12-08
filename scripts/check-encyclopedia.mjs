@@ -24,6 +24,7 @@ if (!argTarget || argTarget === "--all") {
   const reports = new Map();
   const table = [];
   let redAll = 0, chAll = 0, numAll = 0, numCovAll = 0, numBadAll = 0;
+  const redChapters = [];
   const bad4ids = [];
   for (const v of vols) {
     const chs = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))
@@ -50,9 +51,9 @@ if (!argTarget || argTarget === "--all") {
         const m = /^FAIL\s+([^\s.]+)/.exec(line);
         if (m) tally.set(m[1], (tally.get(m[1]) || 0) + 1);
       }
-      if (/^RESULT: FAIL/m.test(out)) red += 1;
+      if (/^RESULT: FAIL/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); }
       // فاحص فرعي انهار أو مطلعش نتيجة = فصل أحمر، مش صفر. الفحص اللي بيفشل بصمت أسوأ من مفيش فحص.
-      else if (!/^RESULT: OK/m.test(out)) { red += 1; tally.set("انهيار-الفاحص", (tally.get("انهيار-الفاحص") || 0) + 1); }
+      else if (!/^RESULT: OK/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); tally.set("انهيار-الفاحص", (tally.get("انهيار-الفاحص") || 0) + 1); }
     }
     chAll += chs.length; redAll += red;
     let circ = 0, inner = 0, gap = 0;
@@ -273,8 +274,34 @@ if (!argTarget || argTarget === "--all") {
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
   let oCommit = "غير معروف";
   try { oCommit = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch {}
-  console.log(`RESULT: ${redAll || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length ? "FAIL" : "OK"} (checker ${oSha} on commit ${oCommit})`);
-  process.exit(redAll || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length ? 1 : 0);
+  // قايمة الأعطال المعروفة: ملف في الريبو (مش مصفوفة في الكود)، وبتتطبع كل بناء، وبتتحذّر لو قدمت.
+  // البوابة بتفشل على الأحمر الجديد بس — والاستثناء القديم بيفضل ظاهر ومعدود.
+  const KNOWN_FILE = "docs/known-failures.csv";
+  let knownRows = [];
+  try {
+    const txt = fsx.readFileSync(px.join(process.cwd(), KNOWN_FILE), "utf8").replace(/^\uFEFF/, "");
+    const lines = txt.split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
+    const head = parseCsvLine(lines[0]).map((h) => h.trim());
+    for (const l of lines.slice(1)) {
+      const cells = parseCsvLine(l);
+      const o = {};
+      head.forEach((h, i) => { o[h] = (cells[i] ?? "").trim(); });
+      knownRows.push(o);
+    }
+  } catch { /* مفيش قايمة: كل أحمر جديد بيفشل، وده الوضع الآمن */ }
+  const knownChapters = new Set(knownRows.map((r) => r.chapter));
+  const knownCards = knownRows.reduce((a, r) => a + (Number(r.cards) || 0), 0);
+  const newRed = redChapters.filter((c) => !knownChapters.has(c));
+  const stale = [...knownChapters].filter((c) => !redChapters.includes(c));
+  console.log(`known failures: ${knownRows.length} rows · ${knownChapters.size} chapters (of ${chAll}) · ${knownCards} cards — ${KNOWN_FILE}`);
+  if (newRed.length) console.log(`🔴 فصول حمرا مش في ${KNOWN_FILE}: ${newRed.join(" · ")}`);
+  if (stale.length) console.log(`📌 استثناءات لم تبقَ حمرا (تتشال من ${KNOWN_FILE}): ${stale.join(" · ")}`);
+  const nowMs = Date.now();
+  const oldKnown = knownRows.filter((r) => { const d = Date.parse(r.date || ""); return Number.isFinite(d) && nowMs - d > 30 * 864e5; });
+  if (oldKnown.length) console.log(`⚠️ استثناءات أقدم من ٣٠ يوم (${oldKnown.length}): ${oldKnown.map((r) => `${r.chapter} ${r.date}`).join(" · ")}`);
+
+  console.log(`RESULT: ${newRed.length || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length ? "FAIL" : "OK"} (known ${redChapters.length - newRed.length} · new ${newRed.length}) (checker ${oSha} on commit ${oCommit})`);
+  process.exit(newRed.length || phantom.size || dupUnlisted.length || tinyUniq.length || badStatus.length ? 1 : 0);
 }
 const target = argTarget;
 const [vol, ch] = target.split("/");
@@ -564,7 +591,7 @@ const printOnNoPrint = shapeCards.filter(c => {
   return false;
 }).map(c => c.unit_id);
 // قرار المالك: «بلا ترقيم مطبوع» + «ص N» = FAIL — الرقم غير قابل للتحقق على سكان. الإسناد بالفصل والقسم.
-if (printOnNoPrint.length && SOURCED) bad("4د", `استشهاد «ص …» لكود بلا ترقيم مطبوع (${printOnNoPrint.length} بطاقة: ${printOnNoPrint.slice(0, 6).join(" · ")}) — الإسناد بالفصل والقسم`);
+if (printOnNoPrint.length && SOURCED) bad("4د", `استشهاد «ص …» لكود بلا ترقيم مطبوع (${printOnNoPrint.length} بطاقة: ${printOnNoPrint.slice(0, 6).join(" · ")}) — الإسناد بالفصل والقسم · كلها محتاجة بشر (مفيش صفحة مطبوعة تتطابق)`);
 // ---------- ٤ج. كود متعدد الإزاحات لازم يذكر القسم/الباب ----------
 // كود له أكثر من صف إزاحة (متن + ملحق + أبواب بترقيم مختلف) لا يجوز الاستشهاد به
 // بصفحة مجردة: الصفحة نفسها تعني موضعين مختلفين. لازم يذكر القسم أو الباب.
@@ -648,7 +675,25 @@ pdfPageBad.length
   : ok("4ب", `إسناد «ص PDF-n» محصور في مصادر بلا ترقيم مطبوع (${[...noPrint].join(" · ") || "لا يوجد"})`);
 
 const sectionRe = /(باب|فصل|قسم|ملحق|§|Ch|Chap|Chapter|Part|App|Appendix|Subpart|Sec)\s*\.?\s*[\d\u0660-\u0669A-Za-z(\u0028]/i;
+// مدى كل صف (range_from/range_to لو مقيس، وإلا مدى الملف) — عشان نعرف الصفحة بتقع في كام صف.
+const rowRanges = new Map();
+for (const row of offsets) {
+  const code = String(row[0] || "").trim();
+  const rf = Number(String(row[21] || "").trim()), rt = Number(String(row[22] || "").trim());
+  const pf = Number(String(row[18] || "").trim()), pt = Number(String(row[19] || "").trim());
+  const r = rf > 0 && rt >= rf ? [rf, rt] : pf > 0 && pt >= pf ? [pf, pt] : null;
+  if (!r) continue;
+  if (!rowRanges.has(code)) rowRanges.set(code, []);
+  rowRanges.get(code).push(r);
+}
+const pageOfRef = (ref) => {
+  const m = /ص\s*(?:\d+(?:\.\d+)?|[IVXLCDMivxlcdm]+)\s*-\s*(\d+)/.exec(ref);
+  if (m) return Number(m[1]);
+  const m2 = /ص\s*(\d+)\b/.exec(ref);
+  return m2 ? Number(m2[1]) : null;
+};
 const multiBad = [];
+let autoResolvable = 0, needHuman = 0;
 for (const c of cards) {
   const ref = String(c.source_ref || "");
   for (const m of ref.matchAll(/كود\s+(\d+)/g)) {
@@ -666,12 +711,17 @@ for (const c of cards) {
     const parenOK = !!paren && [...multiOffset.get(code)].some(chName => chName.includes(paren[1].trim()) || paren[1].trim().includes(chName));
     // اسم الباب/القسم يدوّر عليه في الاستشهاد كله، مش قبل أول «·» بس (الصيغة قد تكون في قوس في الآخر).
     const named = qualifiedPage || parenOK || [...multiOffset.get(code)].some(chName => ref.includes(chName)) || sectionRe.test(ref);
-    if (!named) multiBad.push(`${c.unit_id}(كود ${code})`);
+    if (!named) {
+      multiBad.push(`${c.unit_id}(كود ${code})`);
+      const pg = pageOfRef(ref);
+      const cover = pg == null ? 0 : (rowRanges.get(code) || []).filter(([a, b]) => pg >= a && pg <= b).length;
+      if (cover === 1) autoResolvable++; else needHuman++;
+    }
   }
 }
 if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ · ٤ب · ٤ج · ٦ · ٧ معفاة`); }
 multiBad.length && SOURCED
-  ? bad("4ج", `استشهاد بكود متعدد الإزاحات بلا تحديد القسم/الباب: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""}`)
+  ? bad("4ج", `استشهاد بكود متعدد الإزاحات بلا تحديد القسم/الباب: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""} — قابل للحل آليًا: ${autoResolvable} (الصفحة بتقع في صف واحد) · محتاج بشر: ${needHuman}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
 
 // ---------- ١٢. نوع المحتوى مقابل إذن الترخيص ----------
