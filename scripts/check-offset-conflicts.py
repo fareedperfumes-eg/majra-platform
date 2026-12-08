@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""فحص التناقض بين صفوف نفس (code, chapter): إزاحتين مختلفتين = فشل.
+"""فحص التناقض بين صفوف نفس (code, chapter): إزاحتين مختلفتين على مدى متقاطع = فشل.
 
-كل صف بيتفحص لوحده، فصفين متناقضين بيعدّوا الاتنين. الفحص ده بيقارن الصفوف ببعضها.
+كل صف في البوابة بيتفحص لوحده، فصفين متناقضين بيعدّوا الاتنين.
+الصفوف بتتقارن ببعضها هنا، وبنفرّق:
+  contradiction    = إزاحتين مختلفتين، والمدى مش بيفصلهم
+  duplicate_exact  = نفس الإزاحة ونفس الدليل حرفيًا (سطر مكرر)
+المدى اللي بيفصل: الاتنين مقيسين من الدليل، وغير متقاطعين ⇒ مش تناقض (وثيقة بتتقسّم بمدى).
 """
 import csv, re, sys, collections
 
@@ -26,13 +30,29 @@ def offset_of(v):
 
 
 def key_of(ch):
-    """مفتاح الفصل: أول رقم أو حرف ملحق في اسم الباب، بعد شيل الشرح بين قوسين."""
+    """مفتاح الفصل: أول رقم (بنقطاته) + حرف عربي/لاتيني ملتصق، بعد شيل الشرح بين قوسين."""
     c = re.sub(r'\([^)]*\)', ' ', ch or '').strip().translate(AR)
-    m = re.search(r'\d+(?:\.\d+)*', c)
+    m = re.search(r'\d+(?:\.\d+)*(?:\s*[A-Za-z\u0621-\u064A])?', c)
     if m:
-        return m.group(0)
-    m = re.search(r'ملحق\s*([A-Z])|\b([A-Z])\b', c)
-    return (m.group(1) or m.group(2)) if m else c
+        return re.sub(r'\s+', '', m.group(0))
+    m = re.search(r'\b([A-Z])\b', c)
+    return m.group(1) if m else c
+
+
+def rng_of(r, ix):
+    if 'range_from' not in ix:
+        return None
+    a = (r[ix['range_from']] or '').strip().translate(AR)
+    b = (r[ix['range_to']] or '').strip().translate(AR)
+    if a.isdigit() and b.isdigit():
+        return (int(a), int(b))
+    return None
+
+
+def separated(r1, r2):
+    if r1 is None or r2 is None:
+        return False
+    return r1[1] < r2[0] or r2[1] < r1[0]
 
 
 def main():
@@ -44,21 +64,39 @@ def main():
         if not line.strip():
             continue
         r = next(csv.reader([line]))
-        ch = (r[ix['chapter']] or '').strip().translate(AR)
+        ch = (r[ix['chapter']] or '').strip()
         code = (r[ix['code']] or '').strip()
         off = offset_of(r[ix['offset']])
         if not ch or off is None:
             continue
-        groups[(code, key_of(ch))].append((ln, off, (r[ix['evidence']] or '')[:44], ch))
+        groups[(code, key_of(ch))].append((ln, off, (r[ix['evidence']] or '').strip(), ch, rng_of(r, ix)))
 
-    bad = [(k, v) for k, v in groups.items() if len({o for _, o, _, _ in v}) > 1]
+    contra, dup = [], []
+    for key, rows in groups.items():
+        for i in range(len(rows)):
+            for j in range(i + 1, len(rows)):
+                a, b = rows[i], rows[j]
+                if a[1] == b[1]:
+                    if a[2] == b[2] and a[2]:
+                        dup.append((key, a, b))
+                    continue
+                if separated(a[4], b[4]):
+                    continue
+                contra.append((key, a, b))
+
     print(f'صفوف بإزاحة محسوبة: {sum(len(v) for v in groups.values())} · مجموعات (code, chapter): {len(groups)}')
-    print(f'🔴 تناقض: {len(bad)} مجموعة')
-    for (code, ch), rows in sorted(bad, key=lambda x: -len(x[1])):
-        print(f'  كود {code} · مفتاح الفصل «{ch}» — {len(rows)} صف بقيم مختلفة:')
-        for ln, off, ev, raw in rows:
-            print(f'     L{ln}: {off:+d}   فصل «{raw[:22]}»   ({ev})')
-    return 1 if bad else 0
+    print(f'🔴 contradiction: {len(contra)} · 🟡 duplicate_exact: {len(dup)}')
+    seen = set()
+    for kind, items in (('contradiction', contra), ('duplicate_exact', dup)):
+        for (code, ch), a, b in items:
+            if (kind, a[0]) in seen:
+                continue
+            seen.add((kind, a[0]))
+            rt = lambda r: f'{r[4][0]}–{r[4][1]}' if r[4] else 'بلا مدى صفي'
+            print(f'  [{kind}] كود {code} · فصل «{ch}»')
+            print(f'     L{a[0]}: {a[1]:+d} · مدى {rt(a)} · {a[2][:52]}')
+            print(f'     L{b[0]}: {b[1]:+d} · مدى {rt(b)} · {b[2][:52]}')
+    return 1 if contra else 0
 
 
 if __name__ == '__main__':
