@@ -12,7 +12,7 @@ export async function fetchPage(page, timeoutMs = 20000) {
   const t = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
     const r = await fetch(`${BASE}${page}?cb=${Date.now()}`, { signal: ctrl.signal, redirect: "follow" });
-    return { status: r.status, text: await r.text() };
+    return { status: r.status, text: await r.text(), headers: Object.fromEntries(r.headers) };
   } catch (e) {
     return { status: 0, text: "", error: String(e && e.message ? e.message : e) };
   } finally {

@@ -12,6 +12,14 @@ let deployISO = "";
 try { deployISO = execSync("git -C .deploy log -1 --format=%cI", { encoding: "utf8" }).trim(); } catch {}
 const ageMin = deployISO ? (Date.now() - Date.parse(deployISO)) / 60000 : NaN;
 
+// المقارنة بالبايت غلط: Next.js بيحط build id في كل صفحة، فكل build بيغيّر
+// الـHTML حتى لو المحتوى نفسه. المطابقة على محتوى الصفحة بعد تطبيع build id
+// وأسماء ملفات البناء — وإلا البوابة تفضل STALE للأبد ومحدش يثق فيها.
+function normalize(html) {
+  return html
+    .replace(/\/_next\/static\/[A-Za-z0-9_~-]{6,}\//g, "/_next/static/BUILD/")
+    .replace(/"buildId":"[^"]*"/g, '"buildId":"BUILD"');
+}
 let same = 0;
 const stale = [];
 const bad = [];
@@ -21,7 +29,11 @@ for (const page of PAGES) {
   const local = fs.readFileSync(a, "utf8");
   const r = await fetchPage(page);
   if (r.status !== 200) { bad.push(`${page}: HTTP ${r.status} ${r.error || ""}`.trim()); continue; }
-  if (r.text === local) same++;
+  const h = r.headers || {};
+  if (page === PAGES[0]) {
+    console.log(`هيدرز ${page}: age=${h.age ?? "?"} · x-cache=${h["x-cache"] ?? "?"} · last-modified=${h["last-modified"] ?? "?"}`);
+  }
+  if (normalize(r.text) === normalize(local)) same++;
   else stale.push(page);
 }
 const graceLeft = Number.isFinite(ageMin) ? Math.max(0, GRACE_MIN - ageMin) : 0;
