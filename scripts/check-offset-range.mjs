@@ -33,7 +33,13 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   const c = line.split(",");
   const code = (c[0] || "").trim().replace(/^0+(?=\d)/, "");
   if (!/^\d+$/.test(code)) continue;
-  const off = AR((c[3] || "").trim()), ch = AR(c[2] || ""), rng = rangeOf(ch);
+  const off = AR((c[3] || "").trim()), ch = AR(c[2] || "");
+  // المدى: من chapter لو مكتوب، وإلا من page_from/page_to (مقروء من عدد صفحات الملف).
+  let rng = rangeOf(ch);
+  if (!rng) {
+    const pf = +((c[18] || "").trim()), pt = +((c[19] || "").trim());
+    if (pf > 0 && pt >= pf) rng = [pf, pt];
+  }
   const excerpt = (c[5] || "").startsWith("مقتطف");
   if (!rows.has(code)) rows.set(code, []);
   if (/^(Ch)?\d+$|^ملحق/.test(ch)) secCodes.add(code);
