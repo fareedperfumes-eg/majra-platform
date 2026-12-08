@@ -250,6 +250,9 @@
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 8 | PDF = المطبوع + 214 | PDF 215 = 8.1 · 237 = 8.23 | متحقق | library |
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 9 | PDF = المطبوع + 238 | PDF 239 = 9.1 · 250 = 9.12 · 257 = 9.19 | متحقق | library |
 | 265 | 265 FHWA HEC-18 Evaluating Scour at Bridges (5th ed. 2012) | Ch 10 | PDF = المطبوع + 258 | PDF 259 = 10.1 · 278 = 10.20 | متحقق | library |
+| 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن | غير مقاس بعد | بلا قياس — هوية الملف مؤجلة | غير متحقق | library |
+| 266 | 266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design | الكتاب كله | غير مقاس | — | متحقق | library |
+| 48T | 48 HEC-HMS 4.12 User's Manual — مستخرج Subbasin Elements (PDF 355–374) | مستخرج ص ٣٥٥–٣٧٤ | المطبوع = PDF + 354 | PDF 1 = ص 355 · PDF 20 = ص 374 — مثال صريح: PDF 5 = ص 359 (5 + 354) — فوتر مقروء بالعين على طرفي المستخرج | متحقق | writer |
 | ٢٣٩ | **٢٣٩** | EPA 625/1-86/021 | +16 ثابت، بس الغلاف والمقدمات بره العد |  | غير متحقق | writer |
 | ٢٤١ | **٢٤١** | EPA 1991 Filtration/Disinfection Guidance | ترقيم فصول (`3-3`، `0.4-12`) |  | غير متحقق | writer |
 | ٢٤٢ | **٢٤٢/١٨٩** | TM 5-813-3 | ترقيم فصلي-صفحي |  | غير متحقق | writer |
@@ -263,8 +266,6 @@
 | ٨٦ | **٨٦** | `160 FAO IDP 62 Land Drainage Systems-e9c28504.pdf` | 2,500,880 | 250 · **+20** · الترقيم في **الرأس** مش الفوتر · المقدمة روماني (xi = PDF 13) · **ص140 المطبوعة غايبة: PDF 160 فاضي تمامًا** ⇒ أي إسناد عليها يتكتب «PDF 160 فاضي» مش رقم | غير متحقق | writer |
 | ١ | ١ | كود ٧٨ USBR Drainage Manual | + 18 | **+ 19** · PDF 80 = ص61 · PDF 86 = ص67 — نفس الأدلة المكتوبة جنبه | غير متحقق | writer |
 | ٢ | ٢ | كود ٧٩ FHWA HEC-20 الفصل 4 | + 101 | **+ 104** · PDF 105 = ص4.1 · ص4.2 = PDF 106 · ص4.4 = PDF 108، ومتأكد على `FHWA-HEC-20.pdf` (PDF 105 = «CHAPTER 4 — 4.1 INTRODUCTION») | غير متحقق | writer |
-| 265 | 265 FHWA HEC-18 — Evaluating Scour at Bridges (5th ed) | المتن | غير مقاس بعد | بلا قياس — هوية الملف مؤجلة | غير متحقق | library |
-| 266 | 266 FHWA-IF-11-016 Framework for Improving Resilience of Bridge Design | الكتاب كله | غير مقاس | — | متحقق | library |
 | 266 | FHWA-IF-11-016-Framework-for-Improving-Resilience-of-Bridge-Design-2011.pdf |  | غير مقاس بعد | بلا قياس — هوية الملف مسجلة، الإزاحة لأ | غير متحقق | library |
 | 257A |  |  |  |  | غير متحقق | writer |
 | 10B |  |  |  |  | غير متحقق | writer |
@@ -272,4 +273,4 @@
 | 256B |  |  |  |  | غير متحقق | writer |
 | 256A |  |  |  |  | غير متحقق | writer |
 
-**الإجمالي: 267 صف** — متحقق: 187 · غير متحقق: 79 · جزئي: 1
+**الإجمالي: 268 صف** — متحقق: 188 · غير متحقق: 79 · جزئي: 1
