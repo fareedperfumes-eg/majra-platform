@@ -17,74 +17,24 @@ import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { notMeasured } from "./lib/gate.mjs";
+import { computeCoverage } from "./lib/coverage.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const AR = "٠١٢٣٤٥٦٧٨٩";
 const toNum = (s) => Number(String(s).replace(/[٠-٩]/g, (d) => String(AR.indexOf(d))).replace(/[^\d]/g, ""));
 
-// ── الحساب المستقل من الملفات
-const covered = new Set();
-const partial = new Set();
-const partDeclaredBoundary = new Set();
-const partSourceNotHeld = new Set();
-const fails0 = [];
-let episodes = 0;
-const seriesSet = new Set();
-const dir = path.join(ROOT, "content/series");
-for (const s of fs.readdirSync(dir)) {
-  const d = path.join(dir, s);
-  if (!fs.statSync(d).isDirectory()) continue;
-  for (const f of fs.readdirSync(d)) {
-    if (!/^e\d+\.json$/.test(f)) continue;
-    episodes++;
-    seriesSet.add(s);
-    const ep = JSON.parse(fs.readFileSync(path.join(d, f), "utf8"));
-    for (const u of ep.units ?? []) {
-      const code = typeof u === "string" ? u : u.code;
-      if (!code) continue;
-      // نفس قاعدة build-coverage بالحرف: التغطية من part_status، وpart وصف الملف المصدر مش التغطية.
-      // ملاحظة: الشرط ده لسه مكتوب مرتين (هنا وفي build-coverage) — مكانه الصحيح scripts/lib/coverage.mjs.
-      const st = typeof u === "object" ? String(u.part_status || "").trim() : "";
-      if (st === "missing_work") partial.add(code);
-      else if (st === "declared_boundary") partDeclaredBoundary.add(code);
-      else if (st === "source_not_held") partSourceNotHeld.add(code);
-      else covered.add(code);
-    }
-  }
-}
-// وحدات متغطّاة بالإحالة: series.json بيفرّض referrals بكود الوحدة + السلسلة + أرقام الحلقات.
-// الوحدة بتتحسب مغطّاة لأنها مشروحة بالكامل في سلسلة تانية، من غير حلقة مكررة هنا.
-const referred = [];
-for (const s of fs.readdirSync(dir)) {
-  const d = path.join(dir, s);
-  if (!fs.statSync(d).isDirectory()) continue;
-  const metaPath = path.join(d, "series.json");
-  if (!fs.existsSync(metaPath)) continue;
-  const meta = JSON.parse(fs.readFileSync(metaPath, "utf8"));
-  for (const r of meta.referrals ?? []) {
-    if (!r?.code) continue;
-    const target = path.join(dir, String(r.series ?? ""));
-    for (const n of r.eps ?? []) {
-      const f = path.join(target, `e${n}.json`);
-      if (!fs.existsSync(f)) {
-        fails0.push(`${meta.id}: إحالة ${r.code} بتشاور على حلقة مش موجودة (${r.series} e${n})`);
-      }
-    }
-    if (!covered.has(r.code)) referred.push(`${meta.id}:${r.code}`);
-    covered.add(r.code);
-  }
-}
+// ── الحساب من القاعدة المشتركة: scripts/lib/coverage.mjs. نفس اللي المولّد بيقراه.
+const {
+  covered, partMissingWork, partDeclaredBoundary, partSourceNotHeld, badPartStatus,
+  episodes, seriesSet, referredCodes, missingReferralTargets, total,
+} = computeCoverage(ROOT);
+const referred = referredCodes.map((r) => `${r.series}:${r.code}`);
+const fails0 = [...missingReferralTargets];
 
 // وحدة عندها حلقة كاملة مابتتحسبش جزئية، والجزئية مابتتحسبش متغطّاة
-for (const code of covered) { partial.delete(code); partDeclaredBoundary.delete(code); partSourceNotHeld.delete(code); }
-for (const code of partial) covered.delete(code);
-for (const code of partDeclaredBoundary) covered.delete(code);
-for (const code of partSourceNotHeld) covered.delete(code);
 
-const src = read("src/data/curriculum.ts");
-const cur = JSON.parse(src.slice(src.indexOf("= {") + 2, src.lastIndexOf("}") + 1));
-const total = cur.series.reduce((a, s) => a + (s.units ?? []).length, 0);
+
 const percent = total ? Math.round((covered.size / total) * 100) : 0;
 
 const fails = [];
@@ -191,6 +141,8 @@ ok(json.episodes === episodes && json.series === seriesSet.size,
 }
 
 if (fails.length) {
+  // الفاحص اللي بيقع لازم يقول كل سبب بجملته — رقم الفشل لوحده مش تشخيص.
+  for (const f of fails) console.error(`✗ ${f}`);
   console.error(`\nفشل فحص التغطية: ${fails.length}`);
   process.exit(1);
 }
