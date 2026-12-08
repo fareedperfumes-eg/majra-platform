@@ -21,8 +21,8 @@
   "mistake",
   "check"
  ],
- "chapter_count": 4,
- "card_count": 432,
+ "chapter_count": 5,
+ "card_count": 540,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -55,6 +55,14 @@
    "file": "ch04/cards.json",
    "title_ar": "استكشاف الخزانات",
    "title_en": "Aquifer Investigation",
+   "count": 108
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "اختبارات الضخ",
+   "title_en": "Aquifer Testing",
    "count": 108
   }
  ]
