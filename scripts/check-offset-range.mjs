@@ -290,6 +290,37 @@ console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة 
   console.log(`فحص الإزاحة = حجم الملف: ${bad.length} صف (معروف ${bad.length - fresh.length} · جديد ${fresh.length})${bad.length ? " — " + bad.map((r) => `كود ${r.code} (${r.status})`).join(" · ") : ""}`);
   if (fresh.length) { console.log(`🔴 صفوف إزاحتها = حجم الملف ومش في known-failures.csv: ${fresh.map((r) => "كود " + r.code).join(" · ")}`); process.exitCode = 1; }
 }
+// فحص: كل صف لازم يعرّف وثيقته. كود بوثيقتين لازم صفّين باسم وثيقة، مش صف اسمه رقم الكود.
+// المفتاح الحقيقي (code · document) — والـdoc اللي فيه رقم الكود بس معناه «الوثيقة مش معروفة».
+{
+  const parseLine = (line) => parseCsvLine(line);
+  const known = new Set();
+  try {
+    const lines = fs.readFileSync(path.join(ROOT, "docs/known-failures.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").filter((l) => l.trim() && !l.startsWith("#"));
+    const head = parseLine(lines[0]).map((h) => h.trim());
+    for (const l of lines.slice(1)) {
+      const cells = parseLine(l);
+      const o = {};
+      head.forEach((h, i) => { o[h] = (cells[i] ?? "").trim(); });
+      if (o.item !== "document_unnamed") continue;
+      const m = /(\d+)/.exec(o.chapter || "");
+      if (m) known.add(m[1]);
+    }
+  } catch { /* مفيش قايمة: كل صف بلا اسم وثيقة بيفشل */ }
+  const bad = [];
+  for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
+    if (!line.trim() || line.startsWith("#")) continue;
+    const c = parseLine(line);
+    const code = (c[0] || "").trim();
+    if (!/^\d+$/.test(code)) continue;
+    const doc = (c[1] || "").trim();
+    const letters = doc.replace(/[\d\s*_\-–—.,()]/g, "");
+    if (!letters) bad.push({ code, doc: doc.slice(0, 20) });
+  }
+  const fresh = bad.filter((b) => !known.has(b.code));
+  console.log(`فحص اسم الوثيقة: ${bad.length} صف بدون اسم وثيقة (معروف ${bad.length - fresh.length} · جديد ${fresh.length})${bad.length ? " — " + bad.map((b) => `كود ${b.code}`).join(" · ") : ""}`);
+  if (fresh.length) { console.log(`🔴 صفوف بلا اسم وثيقة ومش في known-failures.csv: ${fresh.map((b) => "كود " + b.code).join(" · ")}`); process.exitCode = 1; }
+}
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
 console.log(`تعرّض التصنيف: بدليل ترقيم ${st.matchedCertain} · مخمّن ${st.matchedGuessed} (منهم على كود بصف واحد ${st.guessedSingleRow} — التخمين مش مؤثر · على كود بأكتر من صف ${st.guessedMultiRow} — التخمين هو اللي اختار الصف)`);
