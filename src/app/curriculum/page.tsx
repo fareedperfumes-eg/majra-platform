@@ -36,7 +36,12 @@ export default function CurriculumPage() {
         <h1 className="section-title mt-1">المنهج كما وصل، بلا إضافة</h1>
         <p className="mt-3 max-w-3xl text-sm leading-8 text-muted">{c.layersNote}</p>
         <p className="mt-2 text-[11px] leading-7 text-muted">
-          التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪.
+          التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪. الرقم
+          ده هو الحكم المكتوب في الحلقات نفسها: الوحدة المعلّمة «جزئي» مش محسوبة مغطّاة.
+        </p>
+        <p className="mt-1 text-[10px] leading-6 text-muted">
+          ولو حسبناها بالحلقة المخصّصة (حلقة بتشاور على وحدة واحدة): {ar(coverage.wideCovered)} من{" "}
+          {ar(coverage.total)} — {ar(coverage.percentWide)}٪.
         </p>
         {coverage.referredUnits?.length ? (
           <p className="mt-1 text-[10px] leading-6 text-muted">

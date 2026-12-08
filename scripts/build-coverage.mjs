@@ -90,12 +90,36 @@ const referredUnits = [];
   }
 }
 
+// ── مؤشر تاني: الوحدة اللي ليها «حلقة مخصّصة» — حلقة بتشاور على وحدة واحدة بس.
+//    ده مؤشر وجود، مش حكم تغطية: الوحدة المعلّمة part:true بتتحسب هنا كمان.
+//    الرقم المعتمد هو covered/total (الحكم المكتوب في الحلقات نفسها).
+const dedicated = new Set();
+for (const s of fs.readdirSync(seriesDir)) {
+  const dir = path.join(seriesDir, s);
+  if (!fs.statSync(dir).isDirectory()) continue;
+  for (const f of fs.readdirSync(dir)) {
+    if (!/^e\d+\.json$/.test(f)) continue;
+    const ep = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+    const list = (ep.units ?? []).map((u) => (typeof u === "string" ? u : u.code)).filter(Boolean);
+    if (list.length === 1) dedicated.add(list[0]);
+  }
+}
+const percentDedicated = total ? Math.round((dedicated.size / total) * 100) : 0;
+// معيار أوسع: الوحدة بتتحسب مغطّاة لو حلقة بتشاور عليها (covered) أو ليها حلقة مخصّصة.
+const wideSet = new Set([...covered, ...dedicated]);
+const percentWide = total ? Math.round((wideSet.size / total) * 100) : 0;
+
 const percent = total ? Math.round((covered.size / total) * 100) : 0;
 const out = {
   covered: covered.size,
   partial: partial.size,
   total,
   percent,
+  dedicated: dedicated.size,
+  percentDedicated,
+  wideCovered: wideSet.size,
+  percentWide,
+  basis: "الرقم المعتمد = الحكم المكتوب في الحلقات (part: true = جزئية). الحلقة المخصّصة مؤشر وجود، مش تغطية.",
   episodes,
   referred,
   referredUnits,
@@ -103,4 +127,4 @@ const out = {
   generated: "scripts/build-coverage.mjs",
 };
 fs.writeFileSync(path.join(ROOT, "src/data/coverage.json"), JSON.stringify(out, null, 1) + "\n");
-console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · ${partial.size} وحدة جزئي · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
+console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · حلقة مخصّصة: ${out.dedicated}/${out.total} (${percentDedicated}%) · المعيار الأوسع: ${out.wideCovered}/${out.total} (${out.percentWide}%) · ${partial.size} وحدة جزئي · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
