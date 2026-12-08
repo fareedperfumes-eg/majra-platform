@@ -150,6 +150,7 @@ if (warnings.length) {
   console.log(`\n⚠ ${warnings.length} تحذير: مفيش بناء للموقع (out/)، فمقارنة الصفحتين اتخطّت. البيانات والملف المولَّد سليمين.`);
   console.log(`  عشان تعمل المقارنة الكاملة: NEXT_PUBLIC_BASE_PATH=/majra-platform npm run build ثم نفس الأمر بـ--strict-pages.`);
   console.log(`\nالتغطية ${covered.size} من ${total} وحدة (${percent}٪) — مطابقة في الملف المولَّد.`);
+  console.log("RESULT: NOT_MEASURED — مفيش out/ فمقارنة الصفحتين اتخطّت (الملفات المولَّدة بس اللي اتقاست)");
   process.exit(0);
 }
 console.log(`\nالتغطية ${covered.size} من ${total} وحدة (${percent}٪) — مطابقة في الصفحتين وفي الملف.`);
