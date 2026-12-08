@@ -286,6 +286,10 @@ const stripIdentity = (t) => String(t || "")
   .replace(/\b\d+\.\d+\s*(?:Beta|beta|بيتا)\b/g, " ");
 for (const t of ["فجوة", "إرشاد", "انتقال"]) {
   for (const c of byTag[t]) {
+    // الفجوة اللي بتعلن مصدرها المطلوب: الرقم جوّاها محتوى الفجوة، مش قيمة تصميم.
+    // بدون سطر «المصدر المطلوب:» الرقم يفضل ممنوع — مفيش فجوة بلا اسم.
+    const declaresNeed = /المصدر المطلوب\s*:/.test(String(c.body || ""));
+    if (t === "فجوة" && declaresNeed) continue;
     if (hasNumber(stripIdentity(c.body))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }

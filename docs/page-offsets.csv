@@ -1,4 +1,4 @@
-﻿code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256,part_kind,num_pos
+code,doc,chapter,offset,evidence,status,superseded_by,source,writer_measured,library_measured,note,file,file_bytes,file_sha256,part_kind,num_pos
 # الإزاحة = PDF − المطبوع، يعني المطبوع = PDF − الإزاحة. مثال: صف ٢٥٤ إزاحته +16، فـPDF 40 = ص 24.,,,,,,,,,,,,,,,
 # **حدود الإزاحة بتتبع الصفحات المطوية، مش الأبواب.** الصفحة المطوية أو غير المرقّمة بتكسر الإزاحة في نص الفصل، فاكتب الحد بأرقام PDF (مثال: «حتى PDF 98» / «من PDF 101») مش باسم الباب. اتطبق على ٧٥ و٢٦٢ و٢٦٥.,,,,,,,,,,,,,,,
 108,108 FHWA HDS-6 — الجزء 1,1,PDF = المطبوع + 62,§1.2 ص1.4–1.7 (e1) · eye,غير متحقق,,writer,PDF = المطبوع + 62,,,108 FHWA HDS-6 River Engineering for Highway Encroachments - الجزء 2 من 2 (أرشيفي).pdf,18196267,b2aac9b85cbd83a844cf813f7ff1e3fc90a1eb1d2686c1057e0dbbe1ec50f018,,
@@ -559,3 +559,4 @@
 49,49 HEC-RAS 6.6,Ch 16 — PERFORMING A DAM BREAK STUDY WITH HEC-RAS (PDF 345–406),+0,الترقيم يبدأ من المقدمة: المطبوع = صفحة الملف,متحقق,,library,+0,,غير متاح — المكتبة لا تحمل ملفًا بالبصمة؛ الإزاحات من خريطة فصول الوثيقة,HEC-RAS 6.6,,,فصل,مطبوعة
 49,49 HEC-RAS 6.6,Ch 17 — REFERENCES (PDF 407–417),+0,الترقيم يبدأ من المقدمة: المطبوع = صفحة الملف,متحقق,,library,+0,,غير متاح — المكتبة لا تحمل ملفًا بالبصمة؛ الإزاحات من خريطة فصول الوثيقة,HEC-RAS 6.6,,,فصل,مطبوعة
 49,49 HEC-RAS 6.6,Ch 18 — APPENDIX (PDF 418–482),+0,الترقيم يبدأ من المقدمة: المطبوع = صفحة الملف,متحقق,,library,+0,,غير متاح — المكتبة لا تحمل ملفًا بالبصمة؛ الإزاحات من خريطة فصول الوثيقة,HEC-RAS 6.6,,,فصل,مطبوعة
+281,281 USDA FS Low-Water Crossings · 366 صفحة,,,القسم 4-48 فيه 2 ft = 0.61 م (من المكتبة) — رقم القسم مش رقم صفحة، والإزاحة مش مقيسة,غير متحقق,,library,,,محتاج صفحة مطبوعة مقيسة عشان الإزاحة تتحسب,281-USDA-FS-Low-Water-Crossings-WholeDoc.pdf,33619968,ba5b23f48cd419e6b0bcb7e5e5710a00aa283ce38c5fe33f5d2b431918cd71f5,,
