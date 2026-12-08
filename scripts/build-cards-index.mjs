@@ -35,6 +35,9 @@ const AR = (s) => s.replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660))
  */
 const COMPOSITE = loadCompositeKeys();
 
+/** حالة الملف لكل كود من نفس الجدول: on_disk / not_on_disk / no_file / "" (مش مقيس). */
+const FILE_EVIDENCE = loadFileEvidence();
+
 /** قارئ CSV بسيط بيحترم علامات التنصيص، عشان أعمدة النثر فيها فواصل. */
 function csvRow(line) {
   const out = [];
@@ -77,9 +80,47 @@ function loadCompositeKeys() {
   return out;
 }
 
+/**
+ * حالة الملف لكل كود، من عمودين مش عمود واحد.
+ * `file_state` لوحده مش دليل: فيه صفوف بتقول `not_on_disk` وفي نفس الصف
+ * `sha_status = verified_on_disk` وأثر قياس على الملف الفعلي (كود 41).
+ * فالحكم: «مش عندنا» بس لما الصف يقول غايب ومفيش أي أثر إيجابي على وجوده.
+ */
+function loadFileEvidence() {
+  const p = path.join(ROOT, "docs/page-offsets.csv");
+  const out = new Map();
+  if (!fs.existsSync(p)) return out;
+  const lines = fs.readFileSync(p, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/);
+  const head = csvRow(lines[0]).map((h) => h.trim());
+  const iCode = head.indexOf("code");
+  const iState = head.indexOf("file_state");
+  const iSha = head.indexOf("sha_status");
+  const iMeas = head.indexOf("library_measured");
+  if (iCode < 0 || iState < 0) return out;
+  for (const line of lines.slice(1)) {
+    if (!line.trim()) continue;
+    const c = csvRow(line);
+    const code = (c[iCode] || "").trim().replace(/^0+(?=\d)/, "");
+    if (!code) continue;
+    const st = (c[iState] || "").trim();
+    const sha = iSha >= 0 ? (c[iSha] || "").trim() : "";
+    const meas = iMeas >= 0 ? (c[iMeas] || "").trim() : "";
+    const cur = out.get(code) || { absent: false, present: false, unrecorded: false };
+    if (st === "on_disk") cur.present = true;
+    else if (st === "not_on_disk" || st === "no_file") cur.absent = true;
+    else cur.unrecorded = true;
+    if (sha === "verified_on_disk") cur.present = true;
+    if (meas) cur.measured = true;
+    out.set(code, cur);
+  }
+  return out;
+}
+
 /** أنواع المصدر اللي البطاقة بتعلنها بنفسها ومش وثيقة: مفيش صفحة تتقري. */
 const NON_DOCUMENT = [
-  { re: /^إحالة داخلية/, kind: "internal-reference" },
+  // «إحالة داخلية · V1.2.003» = معرّف البطاقة نفسها، مش إحالة على بطاقة تانية ومش سند.
+  // الاسم القديم كان بيوحي بحاجة مش موجودة، فبقى واضح: عنصر نائب بيشاور على نفسه.
+  { re: /^إحالة داخلية/, kind: "self-reference-placeholder" },
   { re: /^مش ادعاء/, kind: "not-a-claim" },
   { re: /^فجوة/, kind: "gap" },
   { re: /^مؤلَّف/, kind: "authored" },
@@ -201,7 +242,22 @@ for (const vol of dirs) {
       const rawTok = rawTokM ? rawTokM[1] : "";
       const cls = classify(ref);
       const row = { card_id: c.unit_id, volume: vol, chapter: ch, source_ref: ref, printed_page_raw: rawTok, printed_page_kind: /^[A-Za-z\u0621-\u064A]+\s*-/.test(rawTok) ? "section" : "page", ...cls };
+      // بطاقة مصدرها معرّفها هي: المعرّف ده مش سند، فميتعرضش في خانة المصدر.
+      if (cls.source_kind === "self-reference-placeholder") {
+        row.source_ref_raw = ref;
+        row.source_ref = "بلا مصدر";
+        row.printed_page_raw = "";
+        row.printed_page_kind = "";
+      }
       for (const k of ["page_key", "pdf_page", "audit_pages"]) if (row[k] === "" || row[k] === undefined) delete row[k];
+      // الوثيقة اللي رقم صفحتها معروف والملف نفسه مش على الديسك: الصفحة مش قابلة للتحقق.
+      if (row.parse_status === "parsed" && row.code) {
+        const ev = FILE_EVIDENCE.get(row.code.replace(/^0+(?=\d)/, ""));
+        // source_not_held: الصف يقول الملف غايب ومفيش أثر إيجابي على وجوده.
+        // unverified_file_state: الجدول ساكت، أو بيناقض نفسه — محتاج فحص مكتبة واحد.
+        if (ev && ev.absent && !ev.present) row.source_not_held = true;
+        else if (ev && !ev.present) row.unverified_file_state = true;
+      }
       cards.push(row);
     }
   }
@@ -225,6 +281,8 @@ const doc = {
   by_scheme: byScheme,
   by_source_kind: bySourceKind,
   by_reason: byReason,
+  source_not_held: cards.filter((c) => c.source_not_held).length,
+  unverified_file_state: cards.filter((c) => c.unverified_file_state).length,
   cards,
 };
 const body = JSON.stringify(doc, null, 1) + "\n";
@@ -245,5 +303,7 @@ console.log(`فهرس البطاقات: ${doc.total} بطاقة · parsed ${doc.
 console.log(`بالصيغة: ${JSON.stringify(byScheme)}`);
 console.log(`بنوع المصدر: ${JSON.stringify(bySourceKind)}`);
 console.log(`بالسبب: ${JSON.stringify(byReason)}`);
+console.log(`الوثيقة مش عندنا (الصف يقول غايب ومفيش أثر على وجوده): ${doc.source_not_held}`);
+console.log(`حالة الملف مش متحققة (الجدول ساكت أو بيناقض نفسه): ${doc.unverified_file_state}`);
 const bad = cards.filter((c) => c.parse_status === "malformed");
 if (bad.length) console.log(`malformed (${bad.length}): ${bad.map((c) => `${c.card_id}=${c.printed_page}`).join(" · ")}`);

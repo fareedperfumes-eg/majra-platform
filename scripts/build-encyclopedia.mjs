@@ -91,9 +91,14 @@ for (const dir of vols) {
       // كود 39 = AASHTO MBE طبعة 2011 (مؤرشفة): HEC-22 الرابعة (فبراير ٢٠٢٤) استبدلتها.
       // العبارة بتتضاف على مستوى سطر المصدر، مرة واحدة هنا، فبتغطي كل المجلدات.
       const srcCode = (/^كود\s+([0-9]+)/.exec(String(c.source_ref).trim()) || [])[1] || "";
-      const sourceRef = srcCode === "39" && !String(c.source_ref).includes("طبعة مؤرشفة")
-        ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
-        : c.source_ref;
+      // قرار المالك (٨ ديسمبر ٢٠٢٦): «إحالة داخلية · V1.1.001» = معرّف البطاقة نفسها،
+      // مش سند. بتتعرض «بلا مصدر» صريحة بدل ما تبان مرجعًا للطالب.
+      const isSelfRef = /^إحالة داخلية/.test(String(c.source_ref).trim());
+      const sourceRef = isSelfRef
+        ? "بلا مصدر"
+        : srcCode === "39" && !String(c.source_ref).includes("طبعة مؤرشفة")
+          ? `${c.source_ref} · طبعة مؤرشفة — استُبدلت بـHEC-22 الرابعة (فبراير ٢٠٢٤)`
+          : c.source_ref;
       adm.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef });
     }
     const payload = { v: man.volume, key, titleAr: ch.title_ar ?? data.title_ar ?? "", titleEn: ch.title_en ?? data.title_en ?? "", count: pub.length, cards: pub };
