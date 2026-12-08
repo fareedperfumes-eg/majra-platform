@@ -14,9 +14,10 @@
     "typecheck": "tsc --noEmit",
     "deploy": "node scripts/deploy.mjs",
     "check:links": "node scripts/check-links.mjs",
-    "predeploy": "node scripts/check-links.mjs",
+    "predeploy": "node scripts/check-build-fresh.mjs && node scripts/check-links.mjs",
     "check:numbers": "node scripts/check-numbers.mjs",
-    "check:percent": "node scripts/check-percent-isolation.mjs"
+    "check:percent": "node scripts/check-percent-isolation.mjs",
+    "check:build-fresh": "node scripts/check-build-fresh.mjs"
   },
   "dependencies": {
     "katex": "^0.16.11",
