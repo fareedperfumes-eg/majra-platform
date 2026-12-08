@@ -51,5 +51,6 @@
 | 281 | USDA Forest Service — Low-Water Crossings | Public domain | استشهاد فقط |
 | 282 | NRCS AH-590 — Ponds | Public domain | استشهاد فقط: البرك والسدود الترابية فقط — مش السدود التحققية |
 | 78 | USBR Drainage Manual (1978) | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
+| 284 | OSHA 29 CFR 1926 — Construction Standards (Revised as of July 1, 2025) — Occupational Safety and Health Administration | Public domain (US Government work) | استشهاد فقط: تنفيذ أمريكي، لا يُحوَّل إلى معيار مصري |
 | 286 | UNDRR Terminology (A/71/644) | citation-only — «تُقتبس بحرية مع الإسناد» ليست ترخيصًا حرًا | اقتباس قصير منسوب مسموح · نقل صفحة أو جدول كامل ممنوع |
 | 287 | Defra/EA FD2321 Flood Risks to People (March 2006) | reproduce-with-attribution (Crown copyright) | النقل مسموح بشرط الدقة والإسناد الكامل وعدم الاستخدام في سياق مضلّل — جدول الخطر 3.2 يجوز نقله بإسناده |

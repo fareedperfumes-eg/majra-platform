@@ -21,7 +21,7 @@
   "check"
  ],
  "chapter_count": 13,
- "card_count": 1056,
+ "card_count": 1030,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -118,7 +118,7 @@
    "file": "ch11/cards.json",
    "title_ar": "السلامة والصحة المهنية في الميدان",
    "title_en": "Field HSE",
-   "count": 101
+   "count": 75
   },
   {
    "order": 12,
