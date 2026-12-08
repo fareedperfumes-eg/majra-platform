@@ -364,8 +364,9 @@
    "type": "rule",
    "title": "التوصيلية من ميل الزمن",
    "body": "في مخطط الهبوط مقابل الزمن: T = 2.303Q/(4πΔs)، حيث Δs الفرق في الهبوط على دورة لوغاريتمية كاملة.",
-   "source_ref": "كود 104 · ص 251"
-  },
+   "source_ref": "كود 104 · ص 250، 251",
+
+   "quote": "the straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis … AS is the difference in draw down over one log cycle."  },
   {
    "unit_id": "V9.5.052",
    "type": "rule",
