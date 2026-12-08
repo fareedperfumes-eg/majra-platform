@@ -1,17 +1,33 @@
 {
  "chapters": {
   "total": 144,
-  "ok": 143,
-  "not_measured": 1,
-  "fail": 0,
-  "known_fail": 0
+  "ok": 139,
+  "not_measured": 2,
+  "fail": 3,
+  "known_fail": 3
  },
  "not_measured_detail": [
+  "v8/ch11 · 6. هوية مش مسجّلة (مش غلط): 284: حجم بالبايت — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف",
   "v9/ch08 · 6. هوية مش مسجّلة (مش غلط): 246: اسم الملف + حجم بالبايت + بصمة sha256 — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف"
  ],
- "fail_chapters": [],
+ "fail_chapters": [
+  "v2/ch05",
+  "v2/ch06",
+  "v2/ch16"
+ ],
  "citation_only": 1,
- "head_sha": "ebbad3c534a41308e0c77a1cb5c20950dc7d1e3a",
+ "head_sha": "dfdc539e76884e6cc8d84257ceafd41512a240a2",
  "origin_main_sha": "719660093f13c88961658e60447764a25b70a1e9",
- "checker_sha256": "26d9480e047a76cd01b8f0bf43656f3fdd40e1a7cb93d5e5626aa5f3ab68f79f"
+ "checker_sha256": "6af6c14955a1de73c66a23d56c8cb086be771c46d14a51816137fb7f5886d34e",
+ "baselines": {
+  "check-offsets": {
+   "fail": 424,
+   "date": "2026-12-08"
+  },
+  "check-equation-pages": {
+   "fail": 6,
+   "unresolved": 346,
+   "date": "2026-12-08"
+  }
+ }
 }

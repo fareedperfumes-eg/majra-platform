@@ -337,6 +337,11 @@ if (!argTarget || argTarget === "--all") {
     origin_main_sha: gateBase,
     checker_sha256: oSha,
   };
+  // خطوط الأساس بتتكتب بأمر صريح ومش بتتمسح بإعادة توليد الملف.
+  try {
+    const prev = JSON.parse(fs.readFileSync(path.join(process.cwd(), "docs/gate-status.json"), "utf8"));
+    if (prev.baselines) gate.baselines = prev.baselines;
+  } catch { /* مفيش ملف سابق */ }
   const gj = JSON.stringify(gate, null, 1) + "\n";
   try { fs.writeFileSync(path.join(process.cwd(), "docs/gate-status.json"), gj); } catch (e) { console.log("تحذير: docs/gate-status.json مش اتكتب — " + e.message); }
   try {
@@ -756,8 +761,13 @@ for (const c of cards) {
     // فهو استشهاد كامل بذاته. واسم الباب قبل أول · يكفي. مش لازم الاتنين مع بعض.
     // الصفحة المؤهَّلة قد تكون عربية أو رومانية: ص 36.2-1 · ص I.2-25.
     // والصفحة الرومانية المفردة (ص xxviii) صفحة صحيحة كاملة — المقدمات والقواميس ترقيمها روماني.
-    const qualifiedPage = /ص\s*(?:\d+(?:\.\d+)?|[IVXLCDMivxlcdm]+)-\d+/.test(ref)
-      || /ص\s*[IVXLCDMivxlcdm]+\b/.test(ref);
+    // «16أ-1» صفحة مؤهَّلة زي «16-1» بالظبط: رقم الباب + حرف الملحق + رقم الصفحة.
+    // من غير الحرف ده، كل بطاقات 256/257 (ملاحق 16A/16B) بتقع في 4ج وهي محدّدة ملحقها بنفسها.
+    // أرقام الاستشهاد بتتكتب هندية كتير («ص ١٦أ-١») — لازم تتطبّع قبل الفحص، وإلا الصفحة
+    // المؤهَّلة بتتقري على إنها مش مؤهَّلة و٤ج بيفشل على بطاقات سليمة.
+    const refN = ref.replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+    const qualifiedPage = /ص\s*(?:\d+(?:\.\d+)?|\d+[A-Za-z\u0621-\u064A]|[IVXLCDMivxlcdm]+)-\d+/.test(refN)
+      || /ص\s*[IVXLCDMivxlcdm]+\b/.test(refN);
     // صيغة القوس: «كود 262 · ص 255 (الباب ١٠)» — الاسم لازم يطابق صفًا موجودًا لنفس الكود.
     const paren = /[(\u0028]\s*([^)\u0029]{2,40})\s*[)\u0029]/.exec(ref);
     const parenOK = !!paren && [...multiOffset.get(code)].some(chName => chName.includes(paren[1].trim()) || paren[1].trim().includes(chName));

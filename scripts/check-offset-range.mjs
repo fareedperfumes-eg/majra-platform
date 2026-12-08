@@ -41,6 +41,10 @@ function classifyOffset(raw) {
 }
 const rows = new Map();
 const secCodes = new Set();
+// الحد المطبوع: بادئة + رقم. الشرطة الطويلة/القصيرة والمسافات بتتطبّع للمقارنة بس؛
+// البيانات بتفضل زي ما الوثيقة كتبتها («630–4.1» بشرطة طويلة، والبطاقة بتكتبها «630-4.25»).
+const normPre = (v) => (v || "").replace(/[\u2013\u2014\u2212]/g, "-").replace(/\s+/g, "");
+const edgeOf = (v) => { const m = /^(.*?)(\d+)$/.exec((v || "").trim()); return m ? { pre: normPre(m[1]), n: +m[2] } : null; };
 for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n").slice(1)) {
   if (!line.trim() || line.startsWith("#")) continue;
   const c = parseCsvLine(line);
@@ -80,7 +84,9 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
       if (!col || col === "unclear") schemeStat.fallback++;
       else if (col === sch) schemeStat.agree++;
       else schemeStat.disagree++;
-      rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
+      const pfE = edgeOf((c[24] || "").trim()), ptE = edgeOf((c[25] || "").trim());
+      const pfPre = pfE && ptE && pfE.pre === ptE.pre && pfE.n <= ptE.n ? pfE.pre : null;
+      rows.get(code).push({ pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
     }
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
@@ -90,7 +96,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
+const st = { explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, byRangeSrc: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0, notInDoc: [], byPrinted: 0, outsideDoc: [] };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -109,6 +115,38 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       const code = mc[1].replace(/^0+(?=\d)/, "");
       const rsAll = rows.get(code) || [];
       const rs = rsAll.filter((r) => r.a !== null);
+      // مسار المدى المطبوع: المرجع بصيغة الوثيقة (فصل-صفحة زي «630-4.25» أو «16A-1» أو «2»).
+      // البادئة بتتحدد من صفوف الحاكم نفسها (الأطول أولًا)، عشان «954-956» تفضل مدى صفحات
+      // و«630-4.25» تبقى فصل-صفحة — من غير تخمين على شكل المرجع.
+      const prRows = rsAll.filter((r) => typeof r.pfPre === "string");
+      if (prRows.length) {
+        const pres = [...new Set(prRows.map((r) => r.pfPre))].sort((a, b) => b.length - a.length);
+        const tok = /ص\s*([0-9A-Za-z\u0621-\u064A]+(?:[-.][0-9A-Za-z\u0621-\u064A]+)*)/.exec(ref);
+        let e = null;
+        if (tok) {
+          const T = normPre(tok[1]);
+          const P = pres.find((p) => p && T.startsWith(p) && /^\d+$/.test(T.slice(p.length)));
+          if (P) e = { pre: P, n: +T.slice(P.length) };
+          else { const m = /^(\d+)/.exec(T); if (m) e = { pre: "", n: +m[1] }; }
+        }
+        if (!e) { st.skipLetterPage++; continue; }
+        const hitR = prRows.filter((r) => r.pfPre === e.pre && e.n >= r.pfN && e.n <= r.ptN);
+        const label = `${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`;
+        if (hitR.length === 1) {
+          st.ok++; st.byPrinted++; st.matchedCertain++;
+          st.byRangeSrc["printed"] = (st.byRangeSrc["printed"] || 0) + 1;
+          if (EXPLAIN.includes(code)) st.explain.push(`${card.unit_id} كود ${code} ${tok[1]} → داخل مدى مطبوع: صف ${hitR[0].ch || "?"} إزاحة ${hitR[0].off}`);
+        } else if (hitR.length === 0) {
+          // التفرقة اللي بتفرق: الصفحة جوّه الوثيقة بس بره المدى المقيس (نقص قياس)
+          // ولا بره الوثيقة نفسها (رقم غلط). حدّ الوثيقة = عدد صفحات الملف − الإزاحة.
+          const maxPrinted = Math.max(...prRows.map((r) => (Number.isFinite(r.b) && Number.isFinite(r.off) ? r.b : NaN)).filter((x) => Number.isFinite(x)), NaN);
+          if (Number.isFinite(maxPrinted) && e.n > maxPrinted) st.outsideDoc.push(label);
+          else st.none.push(label);
+        } else {
+          st.two.push(`${label} (${hitR.length} صفوف: ${hitR.map((r) => r.ch).join(" || ")})`);
+        }
+        continue;
+      }
       const appx = /(II\.\d+|\d{1,2}A)/.exec(ref)?.[1];
       let scheme, page, pEnd = page, key = null;
       const rng = /ص\s*(\d+)\s*-\s*(\d+)/.exec(ref), one = /ص\s*(\d+)/.exec(ref);
@@ -178,6 +216,24 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
 console.log("السؤال: كل صفحة مطبوعة قابلة للوصول من صف إزاحة واحد بالظبط بعد معرفة صيغة ترقيمها؟");
 console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · بره المدى المقيس: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
+console.log(`مدى مطبوع: جوّه مدى مقيس ${st.byPrinted} · بره مدى مقيس وجوّه الوثيقة ${st.none.length} · بره الوثيقة ${st.outsideDoc.length}`);
+{
+  const REG = path.join(ROOT, "docs/citations-outside-document.csv");
+  const known = new Set();
+  try {
+    for (const l of fs.readFileSync(REG, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).slice(1)) {
+      if (!l.trim()) continue;
+      const c = parseCsvLine(l);
+      if ((c[1] || "").trim()) known.add((c[1] || "").trim());
+    }
+  } catch { /* مفيش سجل: كل حالة جديدة */ }
+  const noneIds = new Set(st.none.map((t) => t.split(" ")[0]));
+  const fresh = [...known].filter((id) => !noneIds.has(id));
+  const still = [...known].filter((id) => noneIds.has(id));
+  console.log(`سجل الإحالات: ${known.size} مسجّل · لسه بره المدى ${still.length} · مش ظاهر (اتصلّح أو اتغيّر) ${fresh.length}${fresh.length ? " — " + fresh.slice(0, 6).join(" · ") : ""} — ${path.relative(ROOT, REG)}`);
+  st.notInDocNew = fresh.length;
+  st.notInDocNew = fresh.length;
+}
 console.log(`مصدر المدى: ${Object.entries(st.byRangeSrc).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(" · ") || "مفيش"} (anchor = anchor_from/to · chapter = نص الباب · file = file_page_from/to)`);
 if (unreadableOff.length) {
   console.log(`🔴 إزاحة مقيسة مكتوبة نصًّا والفاحص مش بيقراها (${unreadableOff.length}): ${unreadableOff.slice(0, 10).join(" · ")}${unreadableOff.length > 10 ? ` … و${unreadableOff.length - 10}` : ""}`);
@@ -495,6 +551,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
         }
       }
     }
+    st.rangedRows = ranged; st.noRangeRows = noRange; st.badPrefixRows = badPrefix;
     console.log(`مدى مطبوع في الحاكم: ${ranged} صف · بلا مدى مطبوع (متخطّى في الفحص): ${noRange} صف · حد بادئته مش مطابقة لآخره: ${badPrefix}`);
     if (same.length) console.log(`⚠️ نفس الإزاحة على مدى متداخل: ${same.length} زوج (مش خطأ) — ${same.slice(0, 3).join(" · ")}`);
     if (clash.length) console.log(`🔴 مدى متداخل بإزاحتين مختلفتين: ${clash.length} — ${clash.slice(0, 5).join(" · ")}`);
@@ -502,4 +559,12 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     st.dupClash = clash.length;
   }
 }
-process.exit(st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length ? 1 : 0);
+// النتيجة لازم تفرّق المقيس من اللي ماتقاسش: صفوف بلا مدى مطبوع مش «عدّت»، هي NOT_MEASURED.
+{
+  const fails = st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length;
+  const measured = st.rangedRows || 0, skipped = st.noRangeRows || 0;
+  console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · NOT_MEASURED ${skipped} صف بلا مدى مطبوع (من ${skipped + measured})`
+    + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
+    + ` · إحالة مسجّلة على صفحة مش في الوثيقة: ${st.notInDocNew || 0}`);
+  process.exit(fails ? 1 : 0);
+}

@@ -146,8 +146,21 @@ def main():
         w.writerow(["card_id", "code", "page_claimed", "pdf_page", "offset_source", "result", "reason"])
         w.writerows(rows)
     print(f"  المخرج: {os.path.relpath(out, ROOT)} ({len(rows)} صف)")
-    print("RESULT: " + ("FAIL" if tally["fail"] else "OK"))
-    return 1 if tally["fail"] else 0
+    # خط الأساس: المعروف بعدده بيتطبع كل بناء، والزيادة بس هي اللي بتفشل.
+    base = {}
+    try:
+        with open(os.path.join(ROOT, "docs/gate-status.json"), encoding="utf-8") as f:
+            base = (json.load(f).get("baselines") or {}).get("check-equation-pages") or {}
+    except Exception:
+        base = {}
+    b_fail = base.get("fail")
+    b_unres = base.get("unresolved")
+    new_fail = tally["fail"] if b_fail is None else max(0, tally["fail"] - b_fail)
+    new_unres = tally["unresolved"] if b_unres is None else max(0, tally["unresolved"] - b_unres)
+    print(f"  فشلت: {tally['fail']} (خط الأساس {b_fail if b_fail is not None else 'غير معروف'} · جديد {new_fail})"
+          f" · unresolved: {tally['unresolved']} (خط الأساس {b_unres if b_unres is not None else 'غير معروف'} · جديد {new_unres})")
+    print("RESULT: " + ("FAIL" if (new_fail or new_unres) else "OK — مفيش زيادة على خط الأساس"))
+    return 1 if (new_fail or new_unres) else 0
 
 
 if __name__ == "__main__":

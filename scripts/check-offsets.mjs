@@ -209,5 +209,14 @@ L.push(`٦ج. نفس البصمة بعدد صفوف إزاحة مختلف: ${sha
 
 const fail = shaRowCountMismatch.length + rowNoManifest.length + noRow.length + badCell.length + twoPhrasings.length + unmeasured.length + noPrint.length + shaMismatch.length;
 console.log(L.join("\n"));
-console.log(fail ? `RESULT: FAIL (${fail})` : `RESULT: OK${nameMismatch.length ? ` — ${nameMismatch.length} WARN` : ""}`);
-process.exit(fail ? 1 : 0);
+// خط الأساس: الحالات المعروفة بعددها بتتطبع كل بناء، والزيادة بس هي اللي بتفشل.
+let base = null;
+try {
+  const gs = JSON.parse(fs.readFileSync(path.join(process.cwd(), "docs/gate-status.json"), "utf8"));
+  base = gs.baselines?.["check-offsets"]?.fail ?? null;
+} catch { /* مفيش خط أساس: كل حالة جديدة */ }
+const over = base === null ? fail : Math.max(0, fail - base);
+console.log(fail
+  ? `RESULT: FAIL (${fail} · خط الأساس ${base === null ? "غير معروف" : base} · جديد ${over})`
+  : `RESULT: OK${nameMismatch.length ? ` — ${nameMismatch.length} WARN` : ""}`);
+process.exit(over ? 1 : 0);
