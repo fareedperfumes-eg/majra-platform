@@ -449,4 +449,49 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   console.log(`بره المدى المقيس: ${st.none.length} · خط الأساس ${cap} · جديد ${over} — ${path.relative(ROOT, BASE)}`);
   st.outsideNew = over;
 }
-process.exit(st.outsideNew || st.overlapNew || st.unclear.length || unreadableOff.length ? 1 : 0);
+// صفين بنفس (doc · scheme · section · file · part_kind): مدى صفحتين مطبوعتين بيتداخلوا بإزاحتين مختلفتين = FAIL.
+// نفس الإزاحة على نفس المدى = WARN بالعدد. المفتاح بيشيل page_from/page_to عشان التكرار يبقى مستحيل بالبناء،
+// والمقارنة بالمدى المطبوع (page_from/page_to) مش باسم القسم — أي مميّز اسمي بيكسر عند أول قسم بيعبر الحد.
+{
+  const OFF = path.join(ROOT, "docs/page-offsets.csv");
+  const lines = fs.readFileSync(OFF, "utf8").replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim());
+  const hdr = parseCsvLine(lines[0]).map((c) => c.replace(/^"|"$/g, "").trim());
+  const pick = (n, fb) => { const k = hdr.indexOf(n); return k >= 0 ? k : fb; };
+  const IC = pick("code", 0), IS = pick("scheme", 17), IH = pick("chapter", 2), IO = pick("offset", 3),
+        IF = pick("file", 11), IP = pick("part_kind", 15), IA = pick("page_from", -1), IB = pick("page_to", -1);
+  if (IA < 0 || IB < 0) {
+    console.log("🔴 الحاكم مافيهوش عمودي page_from/page_to — فحص تداخل المدى مش مقيس.");
+    st.dupClash = 1;
+  } else {
+    const groups = new Map();
+    let ranged = 0, noRange = 0;
+    for (const l of lines.slice(1)) {
+      if (l.startsWith("#")) continue;
+      const c = parseCsvLine(l);
+      const code = (c[IC] || "").trim();
+      if (!code) continue;
+      const a = (c[IA] || "").trim(), b = (c[IB] || "").trim();
+      if (!/^\d+$/.test(a) || !/^\d+$/.test(b)) { noRange++; continue; }
+      ranged++;
+      const key = [code, (c[IS] || "").trim(), (c[IH] || "").trim(), (c[IF] || "").trim(), (c[IP] || "").trim()].join(" · ");
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push({ a: +a, b: +b, off: (c[IO] || "").trim() });
+    }
+    const clash = [], same = [];
+    for (const [key, rs] of groups) {
+      for (let i = 0; i < rs.length; i++) for (let j = i + 1; j < rs.length; j++) {
+        const x = rs[i], y = rs[j];
+        if (Math.max(x.a, y.a) <= Math.min(x.b, y.b)) {
+          if (x.off !== y.off) clash.push(`${key} = ${x.off} [${x.a}–${x.b}] / ${y.off} [${y.a}–${y.b}]`);
+          else same.push(key);
+        }
+      }
+    }
+    console.log(`مدى مطبوع في الحاكم: ${ranged} صف · بلا مدى مطبوع (متخطّى في الفحص): ${noRange} صف`);
+    if (same.length) console.log(`⚠️ نفس الإزاحة على مدى متداخل: ${same.length} زوج (مش خطأ) — ${same.slice(0, 3).join(" · ")}`);
+    if (clash.length) console.log(`🔴 مدى متداخل بإزاحتين مختلفتين: ${clash.length} — ${clash.slice(0, 5).join(" · ")}`);
+    else console.log("المدى المطبوع: مفيش مدى متداخل بإزاحتين مختلفتين.");
+    st.dupClash = clash.length;
+  }
+}
+process.exit(st.outsideNew || st.overlapNew || st.dupClash || st.unclear.length || unreadableOff.length ? 1 : 0);
