@@ -175,3 +175,20 @@ if (warnings.length) {
   process.exit(0);
 }
 console.log(`\nالتغطية ${covered.size} من ${total} وحدة (${percent}٪) — مطابقة في الصفحتين وفي الملف.`);
+
+// --explain: طباعة تشخيصية للقراءة بس — مش بتغيّر الحكم ولا الـexit code.
+if (process.argv.includes("--explain")) {
+  const fsx = await import("node:fs");
+  const unitDirs = fsx.existsSync(path.join(ROOT, "out", "unit"))
+    ? fsx.readdirSync(path.join(ROOT, "out", "unit")).filter((d) => /^\d{2}-\d{2}$/.test(d))
+    : [];
+  const cv = new Set(covered), pt = new Set(partial);
+  const inUnits = unitDirs.filter((d) => cv.has(d));
+  const partialInUnits = unitDirs.filter((d) => pt.has(d));
+  const coveredNotUnits = [...cv].filter((c) => !unitDirs.includes(c));
+  console.log(`EXPLAIN: covered=${cv.size} partial=${pt.size} unitDirs=${unitDirs.length}`);
+  console.log(`EXPLAIN: covered∩units=${inUnits.length} partial∩units=${partialInUnits.length} covered−units=${coveredNotUnits.length} (${coveredNotUnits.slice(0, 12).join(",")})`);
+  console.log(`EXPLAIN-PARTIAL: ${[...pt].sort().join(",")}`);
+  const neither = unitDirs.filter((d) => !cv.has(d) && !pt.has(d));
+  console.log(`EXPLAIN: units in neither set=${neither.length} (${neither.slice(0, 12).join(",")})`);
+}
