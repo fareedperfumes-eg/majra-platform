@@ -39,10 +39,6 @@ export default function CurriculumPage() {
           التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪. الرقم
           ده هو الحكم المكتوب في الحلقات نفسها: الوحدة المعلّمة «جزئي» مش محسوبة مغطّاة.
         </p>
-        <p className="mt-1 text-[10px] leading-6 text-muted">
-          ولو حسبناها بالحلقة المخصّصة (حلقة بتشاور على وحدة واحدة): {ar(coverage.wideCovered)} من{" "}
-          {ar(coverage.total)} — {ar(coverage.percentWide)}٪.
-        </p>
         {coverage.referredUnits?.length ? (
           <p className="mt-1 text-[10px] leading-6 text-muted">
             وحدات متغطّاة بالإحالة، مش بحلقة في السلسلة نفسها:{" "}

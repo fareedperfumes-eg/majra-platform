@@ -122,5 +122,5 @@ if (fixed.length) {
   console.log(`OK · السقف نزل: ${base.length} → ${fails.length} (اتصلح ${fixed.length})`);
 } else {
   console.log(`تغطية الوحدات: ${fails.length} دين معروف · 0 جديد`);
-  console.log(`OK: أعلام part مطابقة للفهرس إلا الدين المسجّل · ${incomplete} وحدة ناقصة في الفهرس · ${rows.size} وحدة`);
+  console.log(`OK: أعلام part مطابقة للفهرس إلا الدين المسجّل · فهرس الوحدات: ${incomplete} وحدة حالتها «جزئي/بلا مصدر/مصدر بره المكتبة» · ${rows.size} وحدة`);
 }
