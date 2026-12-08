@@ -57,7 +57,9 @@ function classifyOffset(raw) {
 }
 // قاموس scheme المعلن. أي قيمة برّه القاموس = فشل، مش تصنيف صامت.
 // single_page اسم قديم لنفس معنى book_page (المكتبة بتكتب book_page، ومدى الصفحات بيكتب single_page).
-const SCHEME_DICT = new Set(["book_page", "chapter_page", "appendix_page", "section_page", "part_page", "composite", "multi_file_station_sheets", "pdf_range_only"]);
+// numeric_page وroman_numeral اتضافوا 2026-12-08 بقرار فريد: المكتبة بتسمّي الترقيم الرقمي والروماني
+// باسمهم، والترجمة لـsingle_page/unclear بتضيّع الاسم. القاموس بيتوسّع، مفيش قيمة بتتشال.
+const SCHEME_DICT = new Set(["book_page", "chapter_page", "appendix_page", "section_page", "part_page", "composite", "multi_file_station_sheets", "pdf_range_only", "numeric_page", "roman_numeral"]);
 const SCHEME_ALIAS = { single_page: "book_page" };
 const unknownScheme = [];
 // section_page تعريفه ضيق: <قسم>.<صفحة> بنقطة. أي حاجة تانية اسمها غلط.

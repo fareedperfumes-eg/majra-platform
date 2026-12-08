@@ -374,6 +374,8 @@ const p3 = built.find((b) => b.code.trim() === "104" && (b.doc || "").includes("
 for (const l of legacyFinal) {
   if (l.code.trim() === "104" && (l.chapter || "").trim() === "بداية الجزء ٣" && !(l.doc || "").trim() && p3) {
     l.doc = p3.doc; l.file = p3.file || l.file;
+    // البصمة من صف المكتبة المقيس لنفس الملف (الجزء ٣) — مش تخمين
+    if (!(l.file_sha256 || "").trim() && (p3.file_sha256 || "").trim()) l.file_sha256 = p3.file_sha256;
     l.warning = "ص ٤٤٨–٤٩٢ في الجزء ٣ بلا صف مدى (صفوف الجزء ٣ المقيسة تبدأ من ٤٩٣)";
   }
 }
