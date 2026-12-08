@@ -247,7 +247,7 @@ function statusFor(r) {
   if (UNVERIFIED_ROWS.has(unverifiedKey(r))) return "غير متحقق";
   const off = asciiDigits(r.offset).trim();
   if (off === "PER_CHAPTER") return "ترقيم بأبواب";
-  if (off === "AMBIGUOUS" || off === "NOT_MEASURED") return "حالة خاصة";
+  if (off === "AMBIGUOUS" || off === "NOT_MEASURED" || !/^[+-]?\d+$/.test(off)) return "حالة خاصة";
   return "متحقق";
 }
 
@@ -319,7 +319,36 @@ const legacyOut = legacy.map((r) => ({
   sha_status: UNRESOLVED_SOURCE.has((r.code || "").trim()) ? "UNRESOLVED_SOURCE" : "sha_from_log",
 }));
 
-const all = [...built, ...legacyOut];
+// قرار المالك: صف قديم ومقيس بنفس الكود والباب ونفس الإزاحة = صف واحد.
+// المقيس هو الباقي (بـevidence بتاعه)، والمدى اتحاد المدايا الرقمية. لو الإزاحة مختلفة: مفيش لمس.
+const isInt = (v) => /^\d+$/.test(asciiDigits(v).trim());
+const unionOf = (a, b, pick) => {
+  const xs = [a, b].filter((r) => isInt(r[pick]));
+  return xs.length === 2 ? String(Math.min(...xs.map((r) => Number(asciiDigits(r[pick]))))) : null;
+};
+const unionMax = (a, b, pick) => {
+  const xs = [a, b].filter((r) => isInt(r[pick]));
+  return xs.length === 2 ? String(Math.max(...xs.map((r) => Number(asciiDigits(r[pick]))))) : null;
+};
+// كود ٣٣٥: صفين بنفس الإزاحة ومدى متداخل وباب بأسمين (whole · متن) — اندماج بالكود بقرار المالك.
+const MERGE_ANY_CHAPTER = new Set(["335"]);
+const mergedAway = [];
+const legacyFinal = [];
+for (const l of legacyOut) {
+  const m = built.find(
+    (b) => b.code.trim() === l.code.trim() && (MERGE_ANY_CHAPTER.has(l.code.trim()) || ((b.chapter || "").trim() === (l.chapter || "").trim() && (l.chapter || "").trim())) &&
+      (b.offset || "").trim() === (l.offset || "").trim(),
+  );
+  if (!m) { legacyFinal.push(l); continue; }
+  for (const [f, t] of [["file_page_from", "file_page_to"], ["page_from", "page_to"]]) {
+    const lo = unionOf(m, l, f), hi = unionMax(m, l, t);
+    // اتحاد المدى الرقمي بس لو الطرفين أرقام صحيحة في الصفين
+    if (lo !== null && hi !== null && isInt(m[t]) && isInt(l[t])) { m[f] = lo; m[t] = hi; }
+  }
+  mergedAway.push(`${l.code.trim()}|${(l.chapter || "").trim()}`);
+}
+const all = [...built, ...legacyFinal];
+console.log(`صفوف قديمة اندمجت في صف مقيس (نفس الكود والباب والإزاحة): ${mergedAway.length}`);
 
 // ------------------------------------------------------------------ التقرير
 
