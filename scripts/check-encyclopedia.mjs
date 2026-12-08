@@ -21,7 +21,7 @@ if (!argTarget || argTarget === "--all") {
     .filter(d => /^v\d+$/.test(d)).sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)));
   const tally = new Map();
   const table = [];
-  let redAll = 0, chAll = 0;
+  let redAll = 0, chAll = 0, numAll = 0, numCovAll = 0, numBadAll = 0;
   for (const v of vols) {
     const chs = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))
       // مجلدات الفصول تشمل الملحق (apx*) — والحاجة الوحيدة المستثناة هي مجلد الأشكال، وبتطلع في التقرير بالاسم.
@@ -33,6 +33,8 @@ if (!argTarget || argTarget === "--all") {
       try { out = execFileSync(process.execPath, [self, `${v}/${c}`], { encoding: "utf8" }); }
       catch (e) { out = String(e.stdout || ""); }
       for (const line of out.split("\n")) {
+        const m4 = /^WARN 4هـ\. تقرير: (\d+) بطاقة فيها رقم في المتن · مغطاة (\d+) · بلا مصدر ولا سطر مصدر مطلوب (\d+)/.exec(line);
+        if (m4) { numAll += Number(m4[1]); numCovAll += Number(m4[2]); numBadAll += Number(m4[3]); }
         if (!line.startsWith("FAIL")) continue;
         const m = /^FAIL\s+([^\s.]+)/.exec(line);
         if (m) tally.set(m[1], (tally.get(m[1]) || 0) + 1);
@@ -104,6 +106,7 @@ if (!argTarget || argTarget === "--all") {
   for (const r of table) console.log(`${r.vol} · ${r.chapters} · ${r.red} · ${r.circ}`);
   console.log(`الإجمالي · ${chAll} · ${redAll} · ${table.reduce((a, r) => a + r.circ, 0)}`);
   const bands = [...tally.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} → ${n}`).join(" · ");
+  console.log(`تقرير 4هـ · بطاقات فيها رقم في المتن: ${numAll} · مغطاة: ${numCovAll} · بلا مصدر ولا سطر مصدر مطلوب: ${numBadAll}`);
   console.log(`البند · عدد الفصول: ${bands}`);
   const oSha = crypto.createHash("sha256").update(fsx.readFileSync(self)).digest("hex");
   let oCommit = "غير معروف";
@@ -293,6 +296,20 @@ for (const t of ["فجوة", "إرشاد", "انتقال"]) {
     if (hasNumber(stripIdentity(c.body))) taggedBad.push(`${c.unit_id}: وسم «${t}» وفيه رقم`);
   }
 }
+// 4د — تقرير: كل رقم في متن أي بطاقة لازم يكون مغطى بمصدر بصفحة، أو جنبه سطر «المصدر المطلوب:».
+// مفيش وسم بيعفي رقمًا: لا «مش ادعاء» ولا «سؤال مراجعة» ولا «مفهوم» ولا «قياس داخلي».
+let numTotal4 = 0, numCovered4 = 0; const numBad4 = [];
+for (const c of cards) {
+  const body = String(c.body || "");
+  if (!hasNumber(stripIdentity(body))) continue;
+  numTotal4 += 1;
+  const ref = String(c.source_ref || "").trim();
+  const covered = (ref.includes("ص") && /\d/.test(ref))
+    || ref.startsWith("إحالة داخلية") || ref.startsWith("المجلد") || ref.startsWith("قياس داخلي")
+    || /المصدر المطلوب\s*:/.test(body);
+  if (covered) numCovered4 += 1; else numBad4.push(c.unit_id);
+}
+warn("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · بلا مصدر ولا سطر مصدر مطلوب ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
 for (const c of (byTag["قيمة قياسية"] || [])) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
 for (const c of (byTag["مفهوم"] || [])) if (hasNumber(`${c.title || ""} ${c.body || ""}`)) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
 for (const c of cards) {
