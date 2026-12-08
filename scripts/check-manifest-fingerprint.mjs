@@ -57,8 +57,15 @@ const noSha = MANIFEST.filter((r) => !r.sha256);
 line(noSha.length ? `FAIL ١. ${noSha.length} صف مانيفست بلا sha256 — ${noSha.slice(0, 6).map((r) => r.code).join(" · ")}` : "OK ١. كل صف مانيفست له sha256");
 if (noSha.length) fail += 1;
 
-const offNoSha = OFFSETS ? OFFSETS.filter((r) => r.file && !r.file_sha256) : [];
-line(offNoSha.length ? `FAIL ٢. ${offNoSha.length} صف إزاحات بملف بلا file_sha256 — ${[...new Set(offNoSha.map((r) => r.code))].slice(0, 6).join(" · ")}` : "OK ٢. كل صف إزاحات بملف له بصمة");
+// صف الملف مش على الديسك مالوش بصمة مقيسة، وده مش تناقض: الغياب بيتسجل في file_state
+// (not_on_disk · no_file) والصف بيدخل بـsha_from_log. اللي بيفشّل هو صف ملفه على الديسك وبلا بصمة.
+const offNoShaAll = OFFSETS ? OFFSETS.filter((r) => r.file && !r.file_sha256) : [];
+const offNoSha = offNoShaAll.filter((r) => {
+  const st = (r.file_state || "").trim();
+  return st !== "not_on_disk" && st !== "no_file";
+});
+const offNoShaAbsent = offNoShaAll.length - offNoSha.length;
+line(offNoSha.length ? `FAIL ٢. ${offNoSha.length} صف إزاحات بملف على الديسك وبلا file_sha256 — ${[...new Set(offNoSha.map((r) => r.code))].slice(0, 6).join(" · ")}` : `OK ٢. كل صف إزاحات ملفه على الديسك له بصمة${offNoShaAbsent ? ` · ${offNoShaAbsent} صف ملفه مش على الديسك وبلا بصمة (sha_from_log)` : ""}`);
 if (offNoSha.length) fail += 1;
 
 // ٣. نفس الكود: بصمة المانيفست لازم تكون واحدة من بصمات صفوفه في جدول الإزاحات.
