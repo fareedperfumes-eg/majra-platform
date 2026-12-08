@@ -122,7 +122,7 @@ export const waterCharacteristicsLesson: Lesson = {
     steps: [
       {
         title: "1. تركيز أيون الهيدروجين",
-        latex: "[H^{+}] = 10^{-\\mathrm{pH}} = 10^{-7.6} = 2.51\\times10^{-8}\\ \\text{mol/L}",
+        latex: "\\begin{aligned} [H^{+}] &= 10^{-\\mathrm{pH}} = 10^{-7.6} \\\\ &= 2.51\\times10^{-8}\\ \\mathrm{mol/L} \\end{aligned}",
         note: "الأس السالب لـpH بيدي التركيز مباشرة.",
       },
       {

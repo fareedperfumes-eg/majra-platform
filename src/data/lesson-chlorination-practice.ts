@@ -130,12 +130,12 @@ export const chlorinationPracticeLesson: Lesson = {
       },
       {
         title: "2. مجموع النتائج الأربعة",
-        latex: "0.08 + 0.11 + 0.13 + 0.10 = 0.42\\ \\text{mg/L}",
+        latex: "\\begin{gathered} 0.08{+}0.11{+}0.13{+}0.10 \\\\ = 0.42\\ \\text{mg/L} \\end{gathered}",
         note: "قاعدة الجدول: متوسط سنوي جارٍ من 4 عينات على الأقل لكل ربع سنة لكل محطة.",
       },
       {
         title: "3. المتوسط السنوي الجاري",
-        latex: "\\bar{x} = \\frac{0.42}{4} = 0.105\\ \\text{mg/L} = 105\\ \\mu\\text{g/L}",
+        latex: "\\begin{aligned} \\bar{x} &= \\frac{0.42}{4} = 0.105\\ \\text{mg/L} \\\\ &= 105\\ \\mu\\text{g/L} \\end{aligned}",
         note: "المتوسط 105 ميكروجرام/لتر.",
       },
       {
