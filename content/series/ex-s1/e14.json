@@ -455,7 +455,8 @@
    "source_id": "SRC/153-USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "page_pdf": 15
+   "page_pdf": 15,
+   "printed": "2-15"
   },
   {
    "v": "⁦3⁩",
@@ -464,7 +465,8 @@
    "source_id": "SRC/153-USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "page_pdf": 15
+   "page_pdf": 15,
+   "printed": "2-15"
   },
   {
    "v": "⁦35⁩",
@@ -473,7 +475,8 @@
    "source_id": "SRC/153-USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "page_pdf": 27
+   "page_pdf": 27,
+   "printed": "2-27"
   },
   {
    "v": "⁦14⁩",
@@ -482,7 +485,8 @@
    "source_id": "SRC/153-USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "page_pdf": 27
+   "page_pdf": 27,
+   "printed": "2-27"
   },
   {
    "v": "⁦21⁩",
@@ -491,7 +495,8 @@
    "source_id": "SRC/153-USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "page_pdf": 27
+   "page_pdf": 27,
+   "printed": "2-27"
   },
   {
    "v": "⁦4288⁩",
@@ -500,7 +505,8 @@
    "source_id": "SRC/153-USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "page_pdf": 18
+   "page_pdf": 18,
+   "printed": "2-18"
   }
  ],
  "rules": [

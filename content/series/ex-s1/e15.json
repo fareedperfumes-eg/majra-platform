@@ -184,7 +184,8 @@
    "source_id": "SRC/153",
    "code": "153",
    "code_source": "src_dash",
-   "page_pdf": 19
+   "page_pdf": 19,
+   "printed": "2-19"
   },
   {
    "v": "⁦3⁩",
@@ -195,7 +196,8 @@
    "source_id": "SRC/153",
    "code": "153",
    "code_source": "src_dash",
-   "page_pdf": 15
+   "page_pdf": 15,
+   "printed": "2-15"
   },
   {
    "v": "⁦10⁩",
@@ -206,7 +208,8 @@
    "source_id": "SRC/153",
    "code": "153",
    "code_source": "src_dash",
-   "page_pdf": 15
+   "page_pdf": 15,
+   "printed": "2-15"
   }
  ],
  "rules": [

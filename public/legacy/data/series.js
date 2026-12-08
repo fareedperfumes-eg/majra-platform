@@ -5150,6 +5150,7 @@ window.SERIES = {
        "v": "⁦18 inches⁩",
        "what": "أقل عمق ردم مدموك مطلوب تحت المنشأ",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-2 «Effect of excavation and structural configuration on backfill operations» — ص 2-4 (PDF 8)",
+       "printed": "2-4",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -5158,6 +5159,7 @@ window.SERIES = {
        "v": "⁦من 3 إلى 4 percentage points⁩",
        "what": "فرق الرطوبة تحت المثلى في الردم المتماسك اللي بيسبب هبوط كبير",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3a(1) «Critical zones» — ص 2-4 (PDF 8)",
+       "printed": "2-4",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -5166,6 +5168,7 @@ window.SERIES = {
        "v": "⁦من 2 إلى 3 feet⁩",
        "what": "مقدار تخفيض منسوب المياه الجوفية تحت أقل منسوب ردم في التربة الحبيبية",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3b «Groundwater» — ص 2-5 (PDF 9)",
+       "printed": "2-5",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -5174,6 +5177,7 @@ window.SERIES = {
        "v": "⁦من 5 إلى 10 feet⁩",
        "what": "نفس التخفيض في التربة الناعمة",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3b «Groundwater» — ص 2-5 (PDF 9)",
+       "printed": "2-5",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -5182,6 +5186,7 @@ window.SERIES = {
        "v": "⁦4 percent⁩",
        "what": "أقل نسبة فتحات مسموحة لقماش الفلتر (EOS)",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
+       "printed": "2-6",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -5190,6 +5195,7 @@ window.SERIES = {
        "v": "⁦No.100⁩",
        "what": "المنخل المرجعي لمقاس فتحة قماش الفلتر",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
+       "printed": "2-6",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -5198,6 +5204,7 @@ window.SERIES = {
        "v": "⁦0.0059 inch⁩",
        "what": "مقاس فتحة منخل No.100",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
+       "printed": "2-6",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -5206,6 +5213,7 @@ window.SERIES = {
        "v": "⁦6 inches⁩",
        "what": "أقرب مسافة تشتغل بيها معدات الدمك الثقيلة من الحائط",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3d(1) — ص 2-6 (PDF 10)",
+       "printed": "2-6",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -5214,6 +5222,7 @@ window.SERIES = {
        "v": "⁦4 feet⁩",
        "what": "سماكة ركام حبيبي غير مدموك فوق قاعدة الحائط لتقليل الضغط الجانبي",
        "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3d(4) — ص 2-6 (PDF 10)",
+       "printed": "2-6",
        "code": 192,
        "code_source": "manifest_id",
        "unverified": false
@@ -8474,6 +8483,7 @@ window.SERIES = {
        "v": "⁦10⁩",
        "what": "نسبة مراجعة الحكومة لتقديمات «للإعلام فقط»: 10 في المية",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15 — ص15 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-15",
        "code": 153,
        "code_source": "manifest_id",
        "page_pdf": 15,
@@ -8483,6 +8493,7 @@ window.SERIES = {
        "v": "⁦3⁩",
        "what": "مراحل التفتيش الثلاثة اللي التقديم لازم يسبقها",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15 — ص15 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-15",
        "code": 153,
        "code_source": "manifest_id",
        "page_pdf": 15,
@@ -8492,6 +8503,7 @@ window.SERIES = {
        "v": "⁦35⁩",
        "what": "مدة مراجعة الحكومة للتقديم: 35 يوم",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-27",
        "code": 153,
        "code_source": "manifest_id",
        "page_pdf": 27,
@@ -8501,6 +8513,7 @@ window.SERIES = {
        "v": "⁦14⁩",
        "what": "مدة توريد المواد: 14 يوم",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-27",
        "code": 153,
        "code_source": "manifest_id",
        "page_pdf": 27,
@@ -8510,6 +8523,7 @@ window.SERIES = {
        "v": "⁦21⁩",
        "what": "هامش توصيل المواد: 21 يوم",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-27",
        "code": 153,
        "code_source": "manifest_id",
        "page_pdf": 27,
@@ -8519,6 +8533,7 @@ window.SERIES = {
        "v": "⁦4288⁩",
        "what": "نموذج ENG Form 4288 لسجل التقديمات",
        "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-18 — ص18 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+       "printed": "2-18",
        "code": 153,
        "code_source": "manifest_id",
        "page_pdf": 18,
@@ -8853,6 +8868,7 @@ window.SERIES = {
        "v": "⁦30⁩",
        "what": "المدة اللي لو سبقها المقاول البرنامج، لازم تتسارع معاها عملية الإرسال (بالأيام)",
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-19",
+       "printed": "2-19",
        "code": "153",
        "code_source": "src_dash",
        "page_pdf": 19,
@@ -8862,6 +8878,7 @@ window.SERIES = {
        "v": "⁦3⁩",
        "what": "عدد مراحل عملية التفتيش اللي بيسبقها اعتماد الإرسال (تجهيز · تنفيذ · نهائي)",
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
+       "printed": "2-15",
        "code": "153",
        "code_source": "src_dash",
        "page_pdf": 15,
@@ -8871,6 +8888,7 @@ window.SERIES = {
        "v": "⁦10⁩",
        "what": "نسبة الإرسالات المعتمدة من المقاول والمرسلة للمعلومات فقط اللي بتراجعها الحكومة كإجراء ضمان جودة (في المية)",
        "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
+       "printed": "2-15",
        "code": "153",
        "code_source": "src_dash",
        "page_pdf": 15,
@@ -22976,162 +22994,180 @@ window.SERIES = {
        "what": "الطول المكافئ لصمام بوابة قطر أربع بوصات (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
+       "printed": "D-4",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦125⁩",
        "what": "الطول المكافئ لصمام جلوب قطر أربع بوصات (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
+       "printed": "D-4",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.0⁩",
        "what": "الطول المكافئ لصمام بوابة قطر ستة بوصات (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+       "printed": "D-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦165⁩",
        "what": "الطول المكافئ لصمام جلوب قطر ستة بوصات (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+       "printed": "D-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦20.0⁩",
        "what": "الطول المكافئ لكوع قياسي بزاوية قائمة قطر ستة بوصات (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+       "printed": "D-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦9.00⁩",
        "what": "الطول المكافئ لمدخل عادي لقطر ستة بوصات (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+       "printed": "D-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦16.00⁩",
        "what": "الطول المكافئ لتمدد مفاجئ في ماسورة قطر ستة بوصات (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
+       "printed": "D-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1000⁩",
        "what": "المسافة بين الوصلات اللي فوقها الطول المكافئ بيبقى مهمل (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
+       "printed": "E-4",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦230⁩",
        "what": "التصرف المطلوب في المثال (جالون في الدقيقة)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
+       "printed": "E-4",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦8.14⁩",
        "what": "الضغط المتاح المسموح بفقد عند نقطة الخدمة في المثال (رطل/بوصة مربعة)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
+       "printed": "E-4",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1300⁩",
        "what": "طول الخط في المثال قبل إضافة الطول المكافئ (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
+       "printed": "E-4",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.63⁩",
        "what": "الفقد المسموح لكل مية قدم بعد القسمة على طول الخط (رطل/بوصة مربعة)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+       "printed": "E-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2.6⁩",
        "what": "السرعة عند اختيار قطر ستة بوصات (قدم/ثانية)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+       "printed": "E-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.29⁩",
        "what": "الفقد الفعلي لكل مية قدم عند القطر المختار (رطل/بوصة مربعة)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+       "printed": "E-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦230.5⁩",
        "what": "الطول المكافئ الإجمالي للوصلات في المثال (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+       "printed": "E-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1530.5⁩",
        "what": "الطول الكلي اللي اتحسب عليه الفقد بعد إضافة الطول المكافئ (قدم)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+       "printed": "E-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4.44⁩",
        "what": "الفقد الفعلي على الطول الكلي (رطل/بوصة مربعة)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+       "printed": "E-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦23.7⁩",
        "what": "الضغط عند نقطة الخدمة بعد خصم الفقد الفعلي (رطل/بوصة مربعة)",
        "type": "source",
        "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
+       "printed": "E-5",
        "code": "245",
        "code_source": "lib_code",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [

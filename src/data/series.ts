@@ -4776,6 +4776,7 @@ export const seasons: Season[] = [
             "v": "⁦18 inches⁩",
             "what": "أقل عمق ردم مدموك مطلوب تحت المنشأ",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-2 «Effect of excavation and structural configuration on backfill operations» — ص 2-4 (PDF 8)",
+            "printed": "2-4",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -4784,6 +4785,7 @@ export const seasons: Season[] = [
             "v": "⁦من 3 إلى 4 percentage points⁩",
             "what": "فرق الرطوبة تحت المثلى في الردم المتماسك اللي بيسبب هبوط كبير",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3a(1) «Critical zones» — ص 2-4 (PDF 8)",
+            "printed": "2-4",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -4792,6 +4794,7 @@ export const seasons: Season[] = [
             "v": "⁦من 2 إلى 3 feet⁩",
             "what": "مقدار تخفيض منسوب المياه الجوفية تحت أقل منسوب ردم في التربة الحبيبية",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3b «Groundwater» — ص 2-5 (PDF 9)",
+            "printed": "2-5",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -4800,6 +4803,7 @@ export const seasons: Season[] = [
             "v": "⁦من 5 إلى 10 feet⁩",
             "what": "نفس التخفيض في التربة الناعمة",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3b «Groundwater» — ص 2-5 (PDF 9)",
+            "printed": "2-5",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -4808,6 +4812,7 @@ export const seasons: Season[] = [
             "v": "⁦4 percent⁩",
             "what": "أقل نسبة فتحات مسموحة لقماش الفلتر (EOS)",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
+            "printed": "2-6",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -4816,6 +4821,7 @@ export const seasons: Season[] = [
             "v": "⁦No.100⁩",
             "what": "المنخل المرجعي لمقاس فتحة قماش الفلتر",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
+            "printed": "2-6",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -4824,6 +4830,7 @@ export const seasons: Season[] = [
             "v": "⁦0.0059 inch⁩",
             "what": "مقاس فتحة منخل No.100",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
+            "printed": "2-6",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -4832,6 +4839,7 @@ export const seasons: Season[] = [
             "v": "⁦6 inches⁩",
             "what": "أقرب مسافة تشتغل بيها معدات الدمك الثقيلة من الحائط",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3d(1) — ص 2-6 (PDF 10)",
+            "printed": "2-6",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -4840,6 +4848,7 @@ export const seasons: Season[] = [
             "v": "⁦4 feet⁩",
             "what": "سماكة ركام حبيبي غير مدموك فوق قاعدة الحائط لتقليل الضغط الجانبي",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3d(4) — ص 2-6 (PDF 10)",
+            "printed": "2-6",
             "unverified": false,
             "code": 192,
             "code_source": "manifest_id"
@@ -7914,6 +7923,7 @@ export const seasons: Season[] = [
             "v": "⁦10⁩",
             "what": "نسبة مراجعة الحكومة لتقديمات «للإعلام فقط»: 10 في المية",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15 — ص15 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+            "printed": "2-15",
             "unverified": false,
             "code": 153,
             "code_source": "manifest_id",
@@ -7923,6 +7933,7 @@ export const seasons: Season[] = [
             "v": "⁦3⁩",
             "what": "مراحل التفتيش الثلاثة اللي التقديم لازم يسبقها",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15 — ص15 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+            "printed": "2-15",
             "unverified": false,
             "code": 153,
             "code_source": "manifest_id",
@@ -7932,6 +7943,7 @@ export const seasons: Season[] = [
             "v": "⁦35⁩",
             "what": "مدة مراجعة الحكومة للتقديم: 35 يوم",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+            "printed": "2-27",
             "unverified": false,
             "code": 153,
             "code_source": "manifest_id",
@@ -7941,6 +7953,7 @@ export const seasons: Season[] = [
             "v": "⁦14⁩",
             "what": "مدة توريد المواد: 14 يوم",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+            "printed": "2-27",
             "unverified": false,
             "code": 153,
             "code_source": "manifest_id",
@@ -7950,6 +7963,7 @@ export const seasons: Season[] = [
             "v": "⁦21⁩",
             "what": "هامش توصيل المواد: 21 يوم",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+            "printed": "2-27",
             "unverified": false,
             "code": 153,
             "code_source": "manifest_id",
@@ -7959,6 +7973,7 @@ export const seasons: Season[] = [
             "v": "⁦4288⁩",
             "what": "نموذج ENG Form 4288 لسجل التقديمات",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-18 — ص18 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
+            "printed": "2-18",
             "unverified": false,
             "code": 153,
             "code_source": "manifest_id",
@@ -8247,6 +8262,7 @@ export const seasons: Season[] = [
             "v": "⁦30⁩",
             "what": "المدة اللي لو سبقها المقاول البرنامج، لازم تتسارع معاها عملية الإرسال (بالأيام)",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-19",
+            "printed": "2-19",
             "unverified": false,
             "code": "153",
             "code_source": "src_dash",
@@ -8256,6 +8272,7 @@ export const seasons: Season[] = [
             "v": "⁦3⁩",
             "what": "عدد مراحل عملية التفتيش اللي بيسبقها اعتماد الإرسال (تجهيز · تنفيذ · نهائي)",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
+            "printed": "2-15",
             "unverified": false,
             "code": "153",
             "code_source": "src_dash",
@@ -8265,6 +8282,7 @@ export const seasons: Season[] = [
             "v": "⁦10⁩",
             "what": "نسبة الإرسالات المعتمدة من المقاول والمرسلة للمعلومات فقط اللي بتراجعها الحكومة كإجراء ضمان جودة (في المية)",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
+            "printed": "2-15",
             "unverified": false,
             "code": "153",
             "code_source": "src_dash",
@@ -20824,7 +20842,8 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لصمام بوابة قطر أربع بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
-            "unverified": true,
+            "printed": "D-4",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20833,7 +20852,8 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لصمام جلوب قطر أربع بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (Allowance for equivalent length of pipe for friction loss) — ص 4 (مطبوعة D-4)",
-            "unverified": true,
+            "printed": "D-4",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20842,7 +20862,8 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لصمام بوابة قطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": true,
+            "printed": "D-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20851,7 +20872,8 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لصمام جلوب قطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": true,
+            "printed": "D-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20860,7 +20882,8 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لكوع قياسي بزاوية قائمة قطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": true,
+            "printed": "D-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20869,7 +20892,8 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لمدخل عادي لقطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": true,
+            "printed": "D-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20878,7 +20902,8 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ لتمدد مفاجئ في ماسورة قطر ستة بوصات (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق D، الجدول D-3 (تكملة) والجدول D-4 (Head loss, equivalent length of pipe) — ص 5 (مطبوعة D-5)",
-            "unverified": true,
+            "printed": "D-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20887,7 +20912,8 @@ export const seasons: Season[] = [
             "what": "المسافة بين الوصلات اللي فوقها الطول المكافئ بيبقى مهمل (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
-            "unverified": true,
+            "printed": "E-4",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20896,7 +20922,8 @@ export const seasons: Season[] = [
             "what": "التصرف المطلوب في المثال (جالون في الدقيقة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
-            "unverified": true,
+            "printed": "E-4",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20905,7 +20932,8 @@ export const seasons: Season[] = [
             "what": "الضغط المتاح المسموح بفقد عند نقطة الخدمة في المثال (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
-            "unverified": true,
+            "printed": "E-4",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20914,7 +20942,8 @@ export const seasons: Season[] = [
             "what": "طول الخط في المثال قبل إضافة الطول المكافئ (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-8 الخطوة 7 (الطول المكافئ للوصلات) — ص 4 (مطبوعة E-4)",
-            "unverified": true,
+            "printed": "E-4",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20923,7 +20952,8 @@ export const seasons: Season[] = [
             "what": "الفقد المسموح لكل مية قدم بعد القسمة على طول الخط (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": true,
+            "printed": "E-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20932,7 +20962,8 @@ export const seasons: Season[] = [
             "what": "السرعة عند اختيار قطر ستة بوصات (قدم/ثانية)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": true,
+            "printed": "E-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20941,7 +20972,8 @@ export const seasons: Season[] = [
             "what": "الفقد الفعلي لكل مية قدم عند القطر المختار (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": true,
+            "printed": "E-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20950,7 +20982,8 @@ export const seasons: Season[] = [
             "what": "الطول المكافئ الإجمالي للوصلات في المثال (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": true,
+            "printed": "E-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20959,7 +20992,8 @@ export const seasons: Season[] = [
             "what": "الطول الكلي اللي اتحسب عليه الفقد بعد إضافة الطول المكافئ (قدم)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": true,
+            "printed": "E-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20968,7 +21002,8 @@ export const seasons: Season[] = [
             "what": "الفقد الفعلي على الطول الكلي (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": true,
+            "printed": "E-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           },
@@ -20977,7 +21012,8 @@ export const seasons: Season[] = [
             "what": "الضغط عند نقطة الخدمة بعد خصم الفقد الفعلي (رطل/بوصة مربعة)",
             "type": "source",
             "src": "المجلد: TM 3-34.70/MCRP 3-17.7E — Plumbing, Pipe Fitting, and Sewerage (Headquarters, Department of the Army, 23 July 2012) — كود المكتبة 245 — الملحق E، البند E-9 (Example — Water Line Design 1) — ص 5 (مطبوعة E-5)",
-            "unverified": true,
+            "printed": "E-5",
+            "unverified": false,
             "code": "245",
             "code_source": "lib_code"
           }
@@ -148451,7 +148487,7 @@ export const seasons: Season[] = [
         "n": 3,
         "title": "AutoCAD",
         "idea": "الحلقة بتجاوب على سؤال بيتسأل في كل مكتب: ليه الرسم بيتقري في مكتب ومش بيتقري في مكتب تاني؟ الإجابة في تلات قرارات مقاسة: وزن الخط بالمليمتر، واللون بقيمته الرقمية مش برقمه في البرنامج، ونسبة التظليل. ومعاها قاعدة نص صريحة: خط واحد مسموح.",
-        "minutes": 10,
+        "minutes": 12,
         "topic": "",
         "poster": "",
         "video": "",
@@ -148462,7 +148498,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 212,
-            "title": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» — §3 «Graphic Concepts» — ص28 إلى ص31",
+            "title": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» — §3 «Graphic Concepts» ص28 إلى ص31 · §4 «Level/Layer Assignments» ص32 إلى ص35 · §5 «Standard Symbology» ص36",
             "topic": ""
           }
         ],
@@ -148470,7 +148506,7 @@ export const seasons: Season[] = [
           {
             "code": "21-03",
             "title": "AutoCAD",
-            "part": true
+            "part": false
           }
         ],
         "transcript": [
@@ -148554,15 +148590,62 @@ export const seasons: Season[] = [
           },
           {
             "t": "h",
+            "ar": "اسم الطبقة هو عنوان، مش اسم"
+          },
+          {
+            "t": "p",
+            "ar": "لحد هنا الحلقة اتكلمت عن الخط واللون والتظليل، وكلها قرارات بتحصل جوه الرسم. الطبقة حاجة تانية: هي اللي بتفصل الرسم لمجموعات، كل مجموعة بتاعة تخصص أو نوع معلومة. المعيار بيشبّهها بالشفايف في الرسم اليدوي القديم، اللي كانت بتتحط فوق بعضها."
+          },
+          {
+            "t": "p",
+            "ar": "والمعيار مبيسيبش الاسم للذوق. الاسم بيتكتب بترتيب ثابت: كود التخصص بحرفين، والتاني منهم شرطة، وبعده المجموعة الكبرى بأربع حروف، وبعدها المجموعة الصغرى بأربع حروف، وبين كل مجموعة والتانية شرطة. يعني الاسم بيقرا نفسه: أول حرفين بيقولوا التخصص، واللي بعدهم بيقول النوع، واللي بعدهم بيقول الجزء بالظبط."
+          },
+          {
+            "t": "p",
+            "ar": "ولما تحتاج تفصيل أكتر، المعيار بيسمح بمجموعة صغرى تانية بنفس الطول، والفرق بين النسختين يبقى واضح من الاسم نفسه: جدار خارجي بكامل ارتفاعه وجدار داخلي بكامل ارتفاعه ليهم الاسمين المختلفين، ومش محتاج تفتح الرسم عشان تعرف مين مين."
+          },
+          {
+            "t": "p",
+            "ar": "وفيه استثناء بيتكرر: الطبقات العامة اللي بتتستخدم في أي تخصص بتاخد كود التخصص العام مهما كان التخصص اللي بيستخدمها، مش كود التخصص اللي شغال عليه. الأبعاد والنصوص مثالهما، ولو كل تخصص سمّاهم بكوده الخاص، الرسم اللي فيه أكتر من تخصص بيبقى فيه نسخ من نفس الطبقة بأسماء مختلفة."
+          },
+          {
+            "t": "h",
+            "ar": "الحالة مش طبقة تانية"
+          },
+          {
+            "t": "p",
+            "ar": "فيه حاجة بتتلخبط مع التسمية: حالة العنصر. عنصر موجود وعايز يتشال، أو عنصر جديد، أو عنصر مؤقت. المعيار بيحل ده بكود حالة بيتحط في آخر الاسم، مش بطبقة جديدة، عشان العنصر يفضل في مكانه الصحيح والتاريخ بتاعه يبقى مقروء من اسمه."
+          },
+          {
+            "t": "p",
+            "ar": "والأكواد دي محدودة ومعدودة في جدول، مش كلام حر: حروف قليلة لكل حالة، وأرقام للمراحل، وكود من حرفين لمستوى جودة التحريات تحت السطحية. واللي مش في الجدول مش حالة."
+          },
+          {
+            "t": "h",
+            "ar": "مكتبة الرموز: أربع حاجات مش حاجة"
+          },
+          {
+            "t": "p",
+            "ar": "المعيار بيقسم مكتبة الرموز لأربع أنواع: أنواع الخطوط، والأنماط، والرموز، والكائنات. والبلوك في أوتوكاد (والخلية في ميكروستيشن) هو مجموعة عناصر رسومية بتتحرك ككيان واحد، زي شباك أو باب أو مفتاح مقياس."
+          },
+          {
+            "t": "p",
+            "ar": "والفرق بين الرمز والكائن إن الرمز بيمثل حاجة، والكائن مجموعة عناصر بتمثل حاجة أكبر. والمكسب إن الرمز بيتكتب مرة واحدة ويتستخدم في كل التخصصات، بدل ما كل تخصص يعمل نسخته."
+          },
+          {
+            "t": "p",
+            "ar": "والقاعدة العملية اللي بتوفر وقت: لو محتاج طبقة أو رمز مش موجود، امشي على نفس الصيغة وسجّل اللي عملته مع تسليم المشروع. السكوت عن الإضافة هو اللي بيخلق معايير خاصة وسط المشروع."
+          },
+          {
+            "t": "h",
             "ar": "اللي الحلقة دي ما بتحلوش"
           },
           {
             "t": "ul",
             "items": [
-              "قاعدة تسمية الطبقات نفسها: وحدة فاتت، والرسوميات هنا بتتطبق عليها مش العكس.",
-              "مكتبة الرموز والبلوكات: المعيار بيحددها كجزء من معيار الرسم، ومش في السلسلة المنشورة حلقة بتغطيها.",
-              "إعدادات الطباعة التفصيلية لكل جهة: المعيار بيقول إن كل جهة تعمل إعداداتها من الأصل، والحلقة دي بتشرح القاعدة مش الإعداد.",
-              "دليل AutoCAD الرسمي من Autodesk مش مصدر حر: الحلقة بتشرح المعيار الهندسي اللي بيمشي عليه الرسم، مش أوامر البرنامج."
+              "إعدادات الطباعة التفصيلية لكل جهة: المعيار بيقول إن كل جهة تعمل إعداداتها، والحلقة بتشرح المبدأ مش إعداد جهة بعينها.",
+              "دليل أوتوكاد الرسمي من الشركة المنتجة مش مصدر حر، فالحلقة بتشرح المعيار الهندسي اللي بيحكم الرسم مش أوامر البرنامج.",
+              "جداول التخصيص الكاملة للطبقات: موجودة في ملحق المعيار، والحلقة بتشرح قاعدة التسمية اللي بتقرا الجدول مش بتحفظه."
             ]
           },
           {
@@ -148635,6 +148718,61 @@ export const seasons: Season[] = [
             "unverified": false,
             "code": "212",
             "code_source": "registry"
+          },
+          {
+            "v": "⁦2⁩",
+            "what": "عدد حروف كود التخصص في اسم الطبقة، والتاني منهم شرطة",
+            "type": "source",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4 — ص33",
+            "unverified": false,
+            "code": "212",
+            "code_source": "registry",
+            "page": "33",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦4⁩",
+            "what": "عدد حروف المجموعة الكبرى في اسم الطبقة",
+            "type": "source",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4 — ص33",
+            "unverified": false,
+            "code": "212",
+            "code_source": "registry",
+            "page": "33",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦4⁩",
+            "what": "عدد حروف المجموعة الصغرى في اسم الطبقة",
+            "type": "source",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4 — ص33",
+            "unverified": false,
+            "code": "212",
+            "code_source": "registry",
+            "page": "33",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦8⁩",
+            "what": "عدد أكواد الحالة المكتوبة بحرف واحد في جدول الحالات",
+            "type": "source",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4 — ص35",
+            "unverified": false,
+            "code": "212",
+            "code_source": "registry",
+            "page": "35",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦4⁩",
+            "what": "عدد أنواع عناصر مكتبة الرموز في المعيار",
+            "type": "source",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4 — ص36",
+            "unverified": false,
+            "code": "212",
+            "code_source": "registry",
+            "page": "36",
+            "page_source": "prose"
           }
         ],
         "rules": [
@@ -148657,6 +148795,26 @@ export const seasons: Season[] = [
           {
             "rule": "ممنوع أي خط غير قياسي أو مملوك في مجموعة الرسم الإنشائي، والمسموح خط واحد بس عشان الترجمة بين البرامج تنجح.",
             "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — الفصل 3 §3.2 — ص31"
+          },
+          {
+            "rule": "اسم الطبقة بيتكتب بترتيب ثابت: كود تخصص بحرفين والتاني شرطة، ثم مجموعة كبرى بأربع حروف، ثم مجموعة صغرى بأربع حروف، وشرطة بين كل مجموعتين.",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4.1 — ص33"
+          },
+          {
+            "rule": "الطبقات العامة بتاخد كود التخصص العام في أي تخصص بتتستخدم فيه، عشان الرسم متعدد التخصصات مايبقاش فيه نسخ من نفس الطبقة بأسماء مختلفة.",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4.2.1 — ص34"
+          },
+          {
+            "rule": "حالة العنصر بتتكتب كود في آخر اسم الطبقة من جدول الحالات، مش طبقة جديدة؛ واللي مش في الجدول مش حالة.",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4.2.2 — ص35"
+          },
+          {
+            "rule": "أي طبقة أو رمز جديد بيتكتب بنفس صيغة المعيار ويتسجل كاستثناء مع تسليم المشروع.",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4.1 — ص33"
+          },
+          {
+            "rule": "كود الحالة بيتستخدم بحدود، لأنه بيضاعف عدد الطبقات في الملف؛ البديل في أغلب الحالات ملف مرجعي أو تغيير نوع الخط.",
+            "src": "ERDC/ITL SR-24-3 «A/E/C CAD Standard R6.2» (2024) — §4.2.2 — ص35"
           }
         ],
         "script": {
@@ -148720,6 +148878,18 @@ export const seasons: Season[] = [
               "dur": 60,
               "vo": "وآخر قاعدة وأقساها: ممنوع أي خط غير قياسي أو مملوك، بما في ذلك خطوط الرموز والشعارات. والمسموح في مجموعة الرسم الإنشائي خط واحد بس، عشان الترجمة بين البرامج تنجح.",
               "screen": "خط واحد مسموح، وخطوط تانية عليها علامات رفض."
+            },
+            {
+              "n": 11,
+              "dur": 55,
+              "vo": "واسم الطبقة في المعيار مش اسم، هو عنوان: كود التخصص، وبعده المجموعة الكبرى، وبعدها الصغرى، وشرطة بين كل واحدة والتانية.",
+              "screen": "اسم طبقة مفكوك لأجزائه: كود التخصص ثم المجموعة الكبرى ثم المجموعة الصغرى"
+            },
+            {
+              "n": 12,
+              "dur": 65,
+              "vo": "ولو محتاج تفصيل أكتر، مجموعة صغرى تانية بنفس الطول. ولو حالة العنصر اتغيرت، الحالة بتتكتب كود في الآخر، مش طبقة جديدة.",
+              "screen": "نفس الاسم ومعه كود الحالة في آخره، وجدول الحالات جانبه"
             }
           ]
         },
@@ -148767,6 +148937,17 @@ export const seasons: Season[] = [
             ],
             "a": 0,
             "why": "المعيار بيمنع أي خط غير قياسي أو مملوك، وبيسمح بخط واحد عشان الترجمة المباشرة بين البرامج."
+          },
+          {
+            "q": "ليه الطبقات العامة بتاخد كود التخصص العام مهما كان التخصص اللي بيستخدمها؟",
+            "options": [
+              "لأنها أقدم طبقات المشروع",
+              "عشان الرسم متعدد التخصصات مايبقاش فيه نسخ من نفس الطبقة بأسماء مختلفة",
+              "لأن المعيار بيمنع تخصيص الطبقات العامة",
+              "عشان يقل عدد الطبقات في الملف"
+            ],
+            "a": 1,
+            "why": "الكود الموحد بيخلي الطبقة واحدة في كل التخصصات بدل نسخ متعددة بنفس المعنى."
           }
         ]
       },
@@ -151753,7 +151934,7 @@ export const seasons: Season[] = [
         "n": 13,
         "title": "WaterCAD وWaterGEMS عند توافر الترخيص",
         "idea": "الفيزياء اللي جوه أي برنامج شبكات مياه: معادلة فقد الطاقة في الخط واستمرارية الكتلة عند كل عقدة، وتلات طرق لحل نفس النظام، ونموذجين للطلب، وإزاي النتيجة بتتعرض وتتساءل. البرنامج التجاري بيغلف الحساب ده، مش بيغيّره.",
-        "minutes": 10,
+        "minutes": 12,
         "topic": "",
         "poster": "",
         "video": "",
@@ -151763,8 +151944,8 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 227,
-            "title": "EPA EPANET 2.2 User Manual — الفصل 13 والفصل 9",
+            "n": 40,
+            "title": "EPA EPANET 2.2 User Manual — §3.1 «Physical Components» ص15 إلى ص19 · الفصل 9 ص82 · الفصل 13 ص108",
             "topic": ""
           }
         ],
@@ -151772,7 +151953,7 @@ export const seasons: Season[] = [
           {
             "code": "21-13",
             "title": "WaterCAD وWaterGEMS عند توافر الترخيص",
-            "part": true
+            "part": false
           }
         ],
         "transcript": [
@@ -151852,15 +152033,50 @@ export const seasons: Season[] = [
           },
           {
             "t": "h",
+            "ar": "الشبكة مش خطوط، الشبكة وصلات ونقط"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة لحد هنا اتكلمت عن الحل والنتائج، وسابت الحاجة اللي البرنامج بيبدأ منها: إزاي بيوصف الشبكة نفسها. والوصف بسيط أكتر مما تتوقع: مجموعة وصلات موصولة بنقط."
+          },
+          {
+            "t": "p",
+            "ar": "الوصلات تلاتة: ماسورة، ومضخة، ومحبس تحكم. والنقط تلاتة: وصلة عادية، وخزان، ومصدر. وأي شبكة في أي برنامج تجاري بتتوصف بنفس التلاتات دي، والفرق في السعر والواجهة مش في التصنيف."
+          },
+          {
+            "t": "p",
+            "ar": "والفرق العملي بين النقط مش شكلي. الوصلة العادية نقطة بيلتقي فيها وصلتين وبتدخل أو تخرج منها مية. والخزان والمصدر نقط حدود: المصدر بيمثل بحيرة أو نهر أو بئر أو وصلة لشبكة تانية، ورأسه ومنسوب المية فيه ثابتين ومش بيتأثرو باللي بيحصل جوه الشبكة."
+          },
+          {
+            "t": "p",
+            "ar": "يعني لو حطيت المصدر في مكان غلط، النتيجة كلها هتطلع مظبوطة رياضيًا وغلط هندسيًا، لأن البرنامج هيحل شبكة حدودها غلط. وده أشهر خطأ في أول نموذج بيعمله حد."
+          },
+          {
+            "t": "h",
+            "ar": "الخسارة الصغيرة اللي بتتنسي"
+          },
+          {
+            "t": "p",
+            "ar": "الماسورة في البرنامج مش خط على الشاشة، لها مقاومة. الخسارة الأساسية بالاحتكاك، وفيه خسارة تانية عند المحابس والكواع والوصلات، وليها معامل بيتضرب في ارتفاع السرعة."
+          },
+          {
+            "t": "p",
+            "ar": "والمعاملات دي مش تقديرات: ليها جدول في نفس الوثيقة. محبس كروي مفتوح بالكامل معامله كبير جدًا مقارنة بمحبس بوابي مفتوح، والكوع الطويل أنعم من القصير. ومعنى كده إن اختيار المحبس مش تفصيلة تنفيذ، هو رقم بيدخل الحساب."
+          },
+          {
+            "t": "p",
+            "ar": "ونفس الفكرة في الاحتكاك: الوثيقة بتقسم منطقة الجريان لتلات حالات حسب رقم رينولدز، وبتستخدم صيغة مختلفة في كل حالة، وفي الوسط بتاخد تقدير من المخطط. يعني النتيجة بتتغير لو أنت في الحالة الوسطى وافترضت إنك في طرف."
+          },
+          {
+            "t": "h",
             "ar": "اللي الحلقة دي ما بتحلوش"
           },
           {
             "t": "ul",
             "items": [
-              "WaterCAD وWaterGEMS أداة Bentley تجارية، والمصدر هنا هو الخوارزميات اللي بتشتغل جواها مش دليلها: واجهة البرنامج وأدواته وتراخيصه مش في الحلقة.",
-              "اشتقاق الطريقة المتدرجة خطوة بخطوة: الحلقة بتسمي الطرق وتشرح الفكرة، والاشتقاق الرياضي الكامل مش في نطاقها.",
-              "معايرة الشبكة على قياسات ميدانية: مش في الصفحات اللي اشتغلنا عليها.",
-              "تصميم الشبكات وتحديد الأقطار: الحلقة عن الحل والتحقق، مش عن التصميم."
+              "WaterCAD وWaterGEMS أدوات تجارية، والمصدر هنا هو الخوارزميات اللي بتشتغل جواها — يعني الحلقة بتشرح الفكرة اللي بتتحكم في البرنامج مش أزراره.",
+              "معايرة الشبكة على قياسات ميدانية: محتاجة بيانات حقل، ومكانها وحدة تانية.",
+              "تصميم الشبكات وتحديد الأقطار: الحلقة عن وصف الشبكة وحلها، مش عن اختيار المقاسات."
             ]
           },
           {
@@ -151923,6 +152139,72 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 82,
             "page_source": "prose"
+          },
+          {
+            "v": "⁦3⁩",
+            "what": "عدد أنواع الوصلات في نموذج الشبكة",
+            "type": "source",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص15",
+            "unverified": true,
+            "code": "40",
+            "code_source": "registry",
+            "page": "15",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦3⁩",
+            "what": "عدد أنواع النقط في نموذج الشبكة",
+            "type": "source",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص15",
+            "unverified": true,
+            "code": "40",
+            "code_source": "registry",
+            "page": "15",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦2000⁩",
+            "what": "حد رقم رينولدز اللي تحته الجريان صفحي وبتتستخدم صيغة هاجن-بويزي",
+            "type": "source",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص18",
+            "unverified": true,
+            "code": "40",
+            "code_source": "registry",
+            "page": "18",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦4000⁩",
+            "what": "حد رقم رينولدز اللي فوقه الجريان مضطرب بالكامل وبتتستخدم تقريب سوامي-جاين",
+            "type": "source",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص18",
+            "unverified": true,
+            "code": "40",
+            "code_source": "registry",
+            "page": "18",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦10.0⁩",
+            "what": "معامل الخسارة لمحبس كروي مفتوح بالكامل",
+            "type": "source",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص19",
+            "unverified": true,
+            "code": "40",
+            "code_source": "registry",
+            "page": "19",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦0.2⁩",
+            "what": "معامل الخسارة لمحبس بوابي مفتوح بالكامل",
+            "type": "source",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص19",
+            "unverified": true,
+            "code": "40",
+            "code_source": "registry",
+            "page": "19",
+            "page_source": "prose"
           }
         ],
         "rules": [
@@ -151941,6 +152223,22 @@ export const seasons: Season[] = [
           {
             "rule": "استعلام الخريطة بيقارن بارامتر واحد بشرط واحد، والمعيار هو اللي بيحدد المقبول من غير المقبول.",
             "src": "EPANET 2.2 User's Manual (EPA/600/R-20/133) — الفصل 9 «Viewing Results» — ص82"
+          },
+          {
+            "rule": "أي شبكة تتوصف بوصلات موصولة بنقط: الوصلات ماسورة أو مضخة أو محبس تحكم، والنقط وصلة أو خزان أو مصدر.",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص15"
+          },
+          {
+            "rule": "المصدر والخزان نقط حدود: رأسهم ومنسوبهم مش بيتأثرو باللي بيحصل جوه الشبكة، فمكانهم في النموذج قرار هندسي مش تفصيلة إدخال.",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص16"
+          },
+          {
+            "rule": "الخسارة الموضعية بتتحسب بمعامل بيتضرب في ارتفاع السرعة، والمعامل من جدول في الوثيقة — محبس كروي مفتوح بالكامل مش زي محبس بوابي مفتوح.",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص19"
+          },
+          {
+            "rule": "معامل الاحتكاك بيتحسب بصيغة مختلفة حسب حالة الجريان، والوسط بيتقدّر من المخطط، فالنتيجة بتتأثر بافتراض الحالة.",
+            "src": "EPA EPANET 2.2 User Manual (EPA/600/R-20/133) — §3.1 — ص18"
           }
         ],
         "script": {
@@ -152004,6 +152302,18 @@ export const seasons: Season[] = [
               "dur": 60,
               "vo": "والاستعلام بيتعمل في تلات خطوات: فترة زمنية، وأمر الاستعلام، وبعدين تبحث في العقد ولا الخطوط وبأي شرط، والمثال في الدليل ضغط أقل من عشرين باوند وسرعة أعلى من اتنين قدم.",
               "screen": "نافذة استعلام بتتملي في تلات خطوات، ومثال المعيار مكتوب تحتها."
+            },
+            {
+              "n": 11,
+              "dur": 55,
+              "vo": "الشبكة في أي برنامج مش خطوط على الشاشة: وصلات موصولة بنقط. الوصلات ماسورة أو مضخة أو محبس تحكم، والنقط وصلة أو خزان أو مصدر.",
+              "screen": "شبكة صغيرة مسمّاة: وصلات ونقط، وكل نوع بلونه"
+            },
+            {
+              "n": 12,
+              "dur": 65,
+              "vo": "والمصدر والخزان نقط حدود، رأسهم مش بيتأثر بالشبكة. لو حطيتهم غلط، الحل يطلع مظبوط رياضيًا وغلط هندسيًا.",
+              "screen": "مصدر على طرف الشبكة وسهم بيوضح إن رأسه ثابت"
             }
           ]
         },
@@ -152051,6 +152361,17 @@ export const seasons: Season[] = [
             ],
             "a": 1,
             "why": "الخطوات بتحدد بارامتر واحد وشرط أكبر أو أصغر أو يساوي."
+          },
+          {
+            "q": "ليه مكان المصدر في النموذج قرار هندسي مش تفصيلة إدخال؟",
+            "options": [
+              "لأن البرنامج بيرفض النموذج لو المصدر في مكان غلط",
+              "لأن رأس المصدر حد ثابت مش بيتأثر بالشبكة، فمكانه بيحدد الحد اللي الشبكة بتتحل عنده",
+              "لأن المصدر بيزوّد عدد الوصلات",
+              "لأن المصدر بيغيّر معامل الاحتكاك"
+            ],
+            "a": 1,
+            "why": "المصدر حدّي: النتيجة بتتحل بالنسبة له، فوضعه الغلط بيدي حلًا متسقًا لكن غير مطابق للواقع."
           }
         ]
       },
@@ -152059,7 +152380,7 @@ export const seasons: Season[] = [
         "n": 14,
         "title": "Revit وBIM",
         "idea": "الحلقة بتفكك خطة تنفيذ BIM: مين بيكتبها، ومين بيعتمد عليها، وإيه اللي لازم يكون جواها، وليه خطة المقاول مبنية على خطة المصمم مش موازية ليها. وبعدها بتحدد شخص واحد مسؤول، وتسع مهام مكتوبة بالاسم، وبتحط الفرق بين التسليم اللي بيتسلم والتسليم اللي بيتسلّم لوحده.",
-        "minutes": 12,
+        "minutes": 13,
         "topic": "",
         "poster": "",
         "video": "",
@@ -152070,7 +152391,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 213,
-            "title": "VA BIM Manual «VA BIM STANDARD» (Rev. November 1, 2023) — §1.3.3 خطة تنفيذ BIM · §1.4 مسؤوليات مدير النموذج · §2 المقدمة — ص5 إلى ص6",
+            "title": "VA BIM Standard «VA BIM Manual V 2.0» (Rev. November 1, 2023) — §1.3.3 خطة تنفيذ BIM · §1.4 مسؤوليات مدير النموذج · §2.9 الأصل الجغرافي · §2.10 فحص النماذج · §2.13 المساحات والإحالات. الوثيقة بلا ترقيم مطبوع، فالإحالة بالقسم ورقم صفحة PDF",
             "topic": ""
           }
         ],
@@ -152078,7 +152399,7 @@ export const seasons: Season[] = [
           {
             "code": "21-14",
             "title": "Revit وBIM",
-            "part": true
+            "part": false
           }
         ],
         "transcript": [
@@ -152215,6 +152536,38 @@ export const seasons: Season[] = [
           {
             "t": "p",
             "ar": "وصيغ العرض الخفيفة بتولد معلومة إجرائية لكنها مش بتشملها، فمش بديل عن صيغة التبادل، وأي نسخة مشتقة لازم تبقى صحيحة وكاملة وغير قابلة للتأويل."
+          },
+          {
+            "t": "h",
+            "ar": "النموذج له أصل واحد، ولو مش متحدد بيبقى مش قابل للقياس"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة اتكلمت عن الخطة والمسؤوليات والتسليم، وسابت السؤال اللي أي حد بيرسم بيسأله في أول يوم: النموذج ده بيبدأ منين على الخريطة؟"
+          },
+          {
+            "t": "p",
+            "ar": "الوثيقة بتحسم السؤال ده بقاعدة واحدة: كل نموذج لازم يكون فيه معلومات جغرافية مربوطة بنقطة مساحية ثابتة على الأرض، من علامة مساحية دائمة، والنظام الإحداثي المستخدم هو نظام الولاية اللي المشروع فيها. والنقطة دي بتتقابل مع نقطة الأصل داخل برنامج الرسم."
+          },
+          {
+            "t": "p",
+            "ar": "واللي بيخلي القاعدة مهمة إنها مش تفصيلة إعداد. النموذج اللي أصله مش متحدد بيبان سليم على الشاشة، وأي قياس مسافة أو منسوب منه بيفضل تقريبي، ولما تيجي تربطه بنموذج تخصص تاني أو بموقع حقيقي، الأجزاء بتزح عن بعضها بمقادير مفيش حد بيشوفها غير في الموقع."
+          },
+          {
+            "t": "h",
+            "ar": "التخصصات بتحيل على بعض، مش بتتجمع"
+          },
+          {
+            "t": "p",
+            "ar": "وكل نماذج التخصصات لازم تحيل على بعض، والإحالات دي مكتوبة في خطة تنفيذ المشروع نفسها. يعني المرجع مش اتفاق شفوي بين الراسمين، هو بند في مستند."
+          },
+          {
+            "t": "p",
+            "ar": "والفرق بين الإحالة والدمج إن الإحالة بتسيب كل نموذج في ملفه ومسؤوليته، والدمج بيلخبط المسؤولية. والوثيقة كمان بتحمّل المصمم والمقاول مسؤولية فحص نماذجهم وبياناتهم قبل التسليم، مش بس تسليمها."
+          },
+          {
+            "t": "p",
+            "ar": "وفيه تفصيلة بتنسي: الغرف والأقسام والمساحات الميكانيكية لازم تتجمع في أقسام حسب تنظيم المركز الطبي، ومتلوّنة عشان تتفرق. المساحة نفسها بتتقاس من النموذج، فالنموذج بيبقى مصدر رقم مساحة، مش رسم توضيحي."
           },
           {
             "t": "h",
@@ -152841,6 +153194,18 @@ export const seasons: Season[] = [
           {
             "rule": "التحقق من البيانات مكوّن أساسي في النمذجة القائمة على النموذج، مش خطوة إضافية بعد التسليم.",
             "src": "NISTIR 7796 «Model Based Engineering Standardization and Validation» — الفصل 1 «تقنية النمذجة والعرض المرئي» — §1 — ص4"
+          },
+          {
+            "rule": "كل نموذج لازم يكون فيه أصل جغرافي مربوط بعلامة مساحية دائمة في نظام إحداثي محدد، ومتقابل مع نقطة الأصل جوه البرنامج.",
+            "src": "VA BIM Standard — VA BIM Manual V 2.0 (Rev. November 1, 2023) — §2.9 — PDF 14"
+          },
+          {
+            "rule": "نماذج التخصصات بتحيل على بعض حسب ما هو مكتوب في خطة تنفيذ المشروع، مش باتفاق شفوي.",
+            "src": "VA BIM Standard — VA BIM Manual V 2.0 (Rev. November 1, 2023) — §2.13.5 — PDF 16"
+          },
+          {
+            "rule": "المصمم والمقاول مسؤولين عن فحص نماذجهم وبياناتهم قبل التسليم، والمسؤولية دي مش على جهة الاستلام.",
+            "src": "VA BIM Standard — VA BIM Manual V 2.0 (Rev. November 1, 2023) — §2.10 — PDF 14"
           }
         ],
         "script": {
@@ -152916,6 +153281,12 @@ export const seasons: Season[] = [
               "dur": 60,
               "vo": "والصيغة المحلية للملف مش صيغة تبادل: الصيغة المحايدة هي اللي بتنقل الهندسة وتعليقات التصنيع لبرنامج تاني، وصيغ العرض الخفيفة بتولد صورة مش معلومة كاملة.",
               "screen": "ملف بيتحول لصيغة محايدة وبيتفتح في برنامج مختلف، وجنبه صيغة عرض خفيفة بتبان ناقصة."
+            },
+            {
+              "n": 13,
+              "dur": 60,
+              "vo": "وكل نموذج لازم يكون له أصل جغرافي واحد مربوط بعلامة مساحية ثابتة. النموذج اللي أصله مش متحدد بيبان سليم، وأي مسافة منه تفضل تقريبية.",
+              "screen": "نقطة أصل على الموقع ونفس النقطة جوه البرنامج، وخط بينهم"
             }
           ]
         },
@@ -152963,6 +153334,17 @@ export const seasons: Season[] = [
             ],
             "a": 1,
             "why": "المعيار بيقول إن مسؤولية تأمين الأنظمة والوصول على المصمم والمقاول، وبتتوثق في خطة أمن البيانات."
+          },
+          {
+            "q": "إيه اللي بيحصل لو النموذج اترسم من غير أصل جغرافي متحدد؟",
+            "options": [
+              "البرنامج بيرفض الحفظ",
+              "القياسات بتفضل تقريبية والأجزاء بتزح عن بعضها لما تتربط بموقع أو نموذج تاني",
+              "الألوان بتتغير",
+              "عدد الغرف بيقل"
+            ],
+            "a": 1,
+            "why": "الأصل هو اللي بيربط إحداثيات البرنامج بإحداثيات الأرض، ومن غيره كل ربط خارجي بيزح."
           }
         ]
       },
@@ -153561,13 +153943,13 @@ export const seasons: Season[] = [
             "topic": ""
           },
           {
-            "n": 138,
-            "title": "Mathematics for Machine Learning — الفصل 6 الاحتمال والتوزيعات — ص172",
+            "n": 51,
+            "title": "EPA SWMM 5.2 User's Manual — الفصل 9 عرض النتائج — ص161",
             "topic": ""
           },
           {
-            "n": 51,
-            "title": "EPA SWMM 5.2 User's Manual — الفصل 9 عرض النتائج — ص161",
+            "n": 272,
+            "title": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25 (الاحتمال السنوي للزيادة وBulletin 17B)",
             "topic": ""
           }
         ],
@@ -153627,15 +154009,35 @@ export const seasons: Season[] = [
           },
           {
             "t": "h",
-            "ar": "قبل التوزيع، فيه فضاء احتمال"
+            "ar": "قبل التوزيع، فيه احتمال سنوي للزيادة"
           },
           {
             "t": "p",
-            "ar": "والخطوة اللي بعد الوصف هي السؤال الاحتمالي نفسه. وهنا مرجع الرياضيات بيبدأ من تحت خالص: عشان تتكلم عن توزيع، لازم يكون عندك فضاء احتمال، وده بيتعرف بتلات حاجات: فضاء العينة والأحداث واحتمال الحدث."
+            "ar": "الخطوة اللي بعد وصف البيانات هي السؤال الاحتمالي نفسه. ودليل HEC-HMS بيبدأه من مكان المعيار مش من مكان الرياضيات: معايير التصميم بتحدّد الخطر بتقييد المتوسط الزمني الطويل بين تجاوزات سعة منشآت الصرف."
           },
           {
             "t": "p",
-            "ar": "وبعد التلاتة دول بييجي المفهوم الرابع: المتغير العشوائي، وهو الدالة اللي بتحوّل النتائج لأرقام، وعليها بيتعرّف التوزيع. الترتيب ده مش تفصيلة أكاديمية: أي جدول أو رسم بيستخدم توزيع، لازم يكون واخد باله إن التوزيع ده مبني على فضاء احتمال معرّف."
+            "ar": "المثال اللي بيضربه صريح: معيار بيقيد التطوير في السهل الفيضي بحيث إن الاحتمال السنوي ألّا ترتفع المية فوق أول دور في المباني ما يزيدش على واحد من مية. الحد ده اسمه الاحتمال السنوي للزيادة، ولتحقيقه لازم يتقدّر التصريف والمنسوب عنده، مش بس الاحتمال."
+          },
+          {
+            "t": "p",
+            "ar": "ولما يبقى فيه بيانات تصريف كافية للمجرى، التصريف التصميمي لاحتمال معيّن بيتقدّر بطرق تحليل إحصائي. الدليل الأمريكي في الحالة دي هو Bulletin 17B: بياخد القيم العظمى السنوية المسجلة، ويعاير بها نموذج log-Pearson من النوع الثالث، وبعدين يستخدم النموذج المُعاير للتنبؤ بالتصريفات عند احتمالات مختارة. والتصميم على عدم تجاوز التصريف ده هو اللي بيحقق المعيار."
+          },
+          {
+            "t": "p",
+            "ar": "والدليل مش بيبيع الإجراء ده كحل عام، بيعدّد تلات أسباب بتخليه محدود:"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "المحطات المرصودة قليلة، واللي منها عادةً سجله مش طويل كفاية لتركيب النموذج بدقة.",
+              "تغيّر استخدام الأرض بيغيّر استجابة الحوض، فتصريف محسوب من ظروف غير متطورة أو طبيعية مش بيمثل الظروف المتطورة.",
+              "الإجراء الإحصائي مش بيدي معلومة عن حجم الجريان ولا توقيته."
+            ]
+          },
+          {
+            "t": "p",
+            "ar": "وفيه فرق جوهري بين السؤالين: التوزيع بيوصف الشكل، والاحتمال السنوي للزيادة هو اللي بيتكتب في المعيار ويتحاسب عليه التصميم. الحلقة دي بتوقف عند الأول وتقول إن التاني هو اللي جاي."
           },
           {
             "t": "h",
@@ -153750,28 +154152,6 @@ export const seasons: Season[] = [
             "page_source": "prose"
           },
           {
-            "v": "⁦3⁩",
-            "what": "عدد المفاهيم اللي بتعرّف فضاء الاحتمال: فضاء العينة والأحداث واحتمال الحدث",
-            "type": "source",
-            "src": "Mathematics for Machine Learning (Draft 2024-01-15) — الفصل 6 «Probability and Distributions» — §6.1 — ص172",
-            "unverified": false,
-            "code": "138",
-            "code_source": "registry",
-            "page": 172,
-            "page_source": "prose"
-          },
-          {
-            "v": "⁦4⁩",
-            "what": "ترتيب المتغير العشوائي كمفهوم رابع بعد التلاتة",
-            "type": "source",
-            "src": "Mathematics for Machine Learning (Draft 2024-01-15) — الفصل 6 «Probability and Distributions» — §6.1 — ص172",
-            "unverified": false,
-            "code": "138",
-            "code_source": "registry",
-            "page": 172,
-            "page_source": "prose"
-          },
-          {
             "v": "⁦9⁩",
             "what": "رقم فصل عرض النتائج في دليل SWMM",
             "type": "source",
@@ -153780,6 +154160,39 @@ export const seasons: Season[] = [
             "code": "51",
             "code_source": "registry",
             "page": 161,
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦0.01⁩",
+            "what": "حد الاحتمال السنوي للزيادة في مثال السهل الفيضي (واحد من مية)",
+            "type": "source",
+            "src": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25",
+            "unverified": false,
+            "code": "272",
+            "code_source": "registry",
+            "page": 25,
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦3⁩",
+            "what": "عدد أسباب محدودية إجراء Bulletin 17B كما بيعدّدها الدليل",
+            "type": "source",
+            "src": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25",
+            "unverified": false,
+            "code": "272",
+            "code_source": "registry",
+            "page": 25,
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦17B⁩",
+            "what": "رقم إصدار الدليل الإحصائي الأمريكي Bulletin 17B (1982) اللي بيحكم تحليل التصريفات",
+            "type": "source",
+            "src": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25",
+            "unverified": false,
+            "code": "272",
+            "code_source": "registry",
+            "page": 25,
             "page_source": "prose"
           }
         ],
@@ -153797,12 +154210,16 @@ export const seasons: Season[] = [
             "src": "USGS TM 4-A3 «Statistical Methods in Water Resources» — الفصل 3 «Describing Uncertainty» — ص59"
           },
           {
-            "rule": "أي توزيع مبني على فضاء احتمال معرّف بفضاء العينة والأحداث واحتمال الحدث، والمتغير العشوائي هو اللي بيوصل النتائج للأرقام.",
-            "src": "Mathematics for Machine Learning (Draft 2024-01-15) — الفصل 6 «Probability and Distributions» — §6.1 — ص172"
+            "rule": "معيار التصميم بيتحكم في الخطر بتقييد المتوسط الزمني الطويل بين تجاوزات السعة، والحد بيتكتب كاحتمال سنوي للزيادة لازم يتقدّر عنده التصريف والمنسوب.",
+            "src": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25"
           },
           {
             "rule": "تقرير الحالة بيتقري قبل أي خريطة نتائج، لأنه بيقول الأخطاء والتحذيرات وأخطاء الاتصال الكتلي اللي بتخلي النتيجة غير موثوقة.",
             "src": "EPA SWMM 5.2 User's Manual — الفصل 9 «Viewing Results» — ص161"
+          },
+          {
+            "rule": "إجراء Bulletin 17B بيعاير نموذج log-Pearson III على القيم العظمى السنوية، ومحدود بثلاثة أسباب: قلة المحطات وقصر السجل، وتغيّر استخدام الأرض، وإنه مش بيدي حجم الجريان ولا توقيته.",
+            "src": "HEC-HMS Technical Reference Manual (CPD-74B) — القسم «Describing Precipitation» — ص25"
           }
         ],
         "script": {
@@ -154874,7 +155291,7 @@ export const seasons: Season[] = [
         "n": 21,
         "title": "التحقق المستقل من نتائج البرامج: الرسالة اللي بتقولك النتيجة مش صالحة",
         "idea": "الحلقة بتعلم إزاي تتحقق من نتيجة برنامج من غير ما تعيد الحساب بإيدك: تقرا كود الخطأ، وتفهم شرط التشغيل اللي البرنامج بيحتاجه، وتعرف إن الرسالة نفسها دليل مش عقبة. وبتشرح إن قائمة الأخطاء في الملحق هي خريطة لأسباب الفشل الشائعة، وإن الحد الأدنى للمتطلبات هو حد للفشل مش حد للجودة.",
-        "minutes": 10,
+        "minutes": 12,
         "topic": "",
         "poster": "",
         "video": "",
@@ -154892,13 +155309,18 @@ export const seasons: Season[] = [
             "n": 48,
             "title": "HEC-HMS 4.12 User's Manual — الفصل 4 التثبيت والتشغيل — ص63",
             "topic": ""
+          },
+          {
+            "n": 51,
+            "title": "EPA SWMM 5.2 User's Manual — «Excessive Continuity Errors» و«Unstable Flow Routing Results» ص158 إلى ص159",
+            "topic": ""
           }
         ],
         "units": [
           {
             "code": "21-21",
             "title": "التحقق المستقل من نتائج البرامج",
-            "part": true
+            "part": false
           }
         ],
         "transcript": [
@@ -154966,15 +155388,50 @@ export const seasons: Season[] = [
           },
           {
             "t": "h",
+            "ar": "البرنامج بيقول على نفسه رقم"
+          },
+          {
+            "t": "p",
+            "ar": "الحلقة لحد هنا كانت عن الرسائل اللي بتمنع التشغيل: خطأ إدخال، أو شرط لازم يتحقق قبل ما الحساب يبدأ. وفيه نوع تالت من الرسائل أخطر، لأنه مش بيمنع التشغيل: البرنامج بيشتغل، ويطلع نتيجة، ويحذّرك في نفس الوقت."
+          },
+          {
+            "t": "p",
+            "ar": "أشهر واحدة في المية اللي بتقيس الفرق بين اللي دخل واللي طلع على مستوى الشبكة كلها: التخزين الابتدائي زائد كل الداخل، مقابل التخزين النهائي زائد كل الخارج. الرقم ده نسبة مش كمية، ولو عدى حد معقول، صلاحية النتيجة كلها بتبقى محل سؤال — مش تفصيلة."
+          },
+          {
+            "t": "p",
+            "ar": "والوثيقة بتسمي أشهر سببين للرقم الكبير: خطوة زمنية طويلة أكتر من اللازم، أو مواسير قصيرة أكتر من اللازم. الاتنين مش أخطاء إدخال بالمعنى المألوف — النموذج شكله سليم، والخطأ في علاقة الخطوة الزمنية بأبعاد الشبكة."
+          },
+          {
+            "t": "p",
+            "ar": "ونفس الفكرة بتنزل لمستوى النقطة: تقرير الحالة بيعرض النقط اللي عندها أكبر فروق في الاستمرارية. والسؤال الأول مش إزاي نقللها، هو هل النقطة دي أصلًا مهمة لغرض المحاكاة. النقطة اللي مش مؤثرة في القرار، خطؤها الكبير مش أولوية."
+          },
+          {
+            "t": "h",
+            "ar": "الرسم اللي بيكدب على العين"
+          },
+          {
+            "t": "p",
+            "ar": "وفيه نوع تاني من النتائج الغلط مش بيبان في الأرقام: التذبذب. في طرق الحل الصريحة، التصرفات أو الأعماق ممكن تتأرجح لفترات قصيرة، والبرنامج مش بيكتشف ده لوحده — المسؤولية على المستخدم."
+          },
+          {
+            "t": "p",
+            "ar": "والوثيقة بتدي مقياس كمي بدل الإحساس: مؤشر بعدد مرات انقلاب التصرف في الوصلة، متطبع على المتوقع من سلسلة عشوائية، وليه مدى معروف. وتقرير الحالة بيعرض الوصلات اللي عندها أعلى قيم للمؤشر، فتقدر تبدأ منها بدل ما تفتش الشبكة كلها."
+          },
+          {
+            "t": "p",
+            "ar": "والشرط اللي بيخلي الكشف ممكن: خطوة تقرير قصيرة. لو رسمت النتائج كل ساعة، التذبذب اللي بيحصل في دقايق مش هيبان خالص. والمثال في الوثيقة بيوضح إن نفس الوصلة اللي طلعت غير مستقرة بخطوة ثابتة، طلعت مستقرة لما الخطوة اتغيّرت — يعني المشكلة كانت في إعداد الحل مش في الشبكة."
+          },
+          {
+            "t": "h",
             "ar": "اللي الحلقة دي ما بتحلوش"
           },
           {
             "t": "ul",
             "items": [
-              "قائمة الأخطاء كاملة: الصفحة اللي اشتغلنا عليها فيها أول تسع رسائل، والملحق أطول من كده بكتير، والباقي مش متحقَّق عندنا.",
-              "التحقق الرياضي المستقل بمقارنة مع حل تحليلي أو قياسات حقلية: الحلقة بتشرح التحقق من صحة التشغيل، مش بتشرح إثبات مطابقة الفيزياء.",
-              "تفسير كل كود على حدة وإصلاحه: الأكواد بتتذكر كأمثلة، ومفيش هنا دليل إصلاح.",
-              "متطلبات العتاد للنماذج الكبيرة بالأرقام: الدليل بيقول إنها أعلى، ومش بيحدد جدول لكل حجم."
+              "تشغيل البرامج نفسها خطوة بخطوة: الحلقة عن قراءة نتيجتها والحكم عليها، مش عن إعدادها.",
+              "معايرة النموذج على قياسات ميدانية: محتاجة بيانات حقل، ومكانها وحدة تانية.",
+              "مقارنة برنامجين مختلفين على نفس الشبكة: الحلقة بتعلمك تتحقق من نتيجة برنامج واحد، مش تحكم بين برنامجين."
             ]
           },
           {
@@ -155070,6 +155527,72 @@ export const seasons: Season[] = [
             "code_source": "registry",
             "page": 63,
             "page_source": "prose"
+          },
+          {
+            "v": "⁦10⁩",
+            "what": "حد خطأ الاستمرارية اللي فوقه صلاحية النتيجة بتبقى محل سؤال (في المية)",
+            "type": "source",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Excessive Continuity Errors» — ص158",
+            "unverified": false,
+            "code": "51",
+            "code_source": "registry",
+            "page": "158",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦150⁩",
+            "what": "أعلى قيمة لمؤشر عدم استقرار التصرف",
+            "type": "source",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Unstable Flow Routing Results» — ص159",
+            "unverified": false,
+            "code": "51",
+            "code_source": "registry",
+            "page": "159",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦1⁩",
+            "what": "أقصى خطوة تقرير موصى بها للفحص الأولي للتذبذب (بالدقيقة)",
+            "type": "source",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Unstable Flow Routing Results» — ص159",
+            "unverified": false,
+            "code": "51",
+            "code_source": "registry",
+            "page": "159",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦5⁩",
+            "what": "عدد الوصلات اللي تقرير الحالة بيعرضها بأعلى مؤشر عدم استقرار",
+            "type": "source",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Unstable Flow Routing Results» — ص159",
+            "unverified": false,
+            "code": "51",
+            "code_source": "registry",
+            "page": "159",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦100⁩",
+            "what": "قيمة المؤشر في مثال الوثيقة للوصلة غير المستقرة",
+            "type": "source",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Unstable Flow Routing Results» — ص159",
+            "unverified": false,
+            "code": "51",
+            "code_source": "registry",
+            "page": "159",
+            "page_source": "prose"
+          },
+          {
+            "v": "⁦30⁩",
+            "what": "الخطوة الزمنية الثابتة المستخدمة في مثال الوثيقة (بالثانية)",
+            "type": "source",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Unstable Flow Routing Results» — ص159",
+            "unverified": false,
+            "code": "51",
+            "code_source": "registry",
+            "page": "159",
+            "page_source": "prose"
           }
         ],
         "rules": [
@@ -155092,6 +155615,22 @@ export const seasons: Season[] = [
           {
             "rule": "النسخ القديمة من البرنامج مش مدعومة، وممكن تشتغل بغلط مع أنظمة التشغيل الحالية، فالنسخة جزء من التحقق.",
             "src": "HEC-HMS 4.12 User's Manual — الفصل 4 «Installing and Running the Program» — §4.3 — ص63"
+          },
+          {
+            "rule": "خطأ الاستمرارية على مستوى الشبكة هو النسبة بين الفرق في الميزانية المائية والتصرف الداخل، ولو عدى حد معقول زي عشرة في المية صلاحية النتيجة كلها بتبقى محل سؤال.",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Excessive Continuity Errors» — ص158"
+          },
+          {
+            "rule": "أشهر سببين لخطأ استمرارية كبير: خطوة زمنية طويلة أو مواسير قصيرة — وده عيب في علاقة الخطوة بأبعاد الشبكة مش في الإدخال.",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Excessive Continuity Errors» — ص158"
+          },
+          {
+            "rule": "البرنامج مش بيكتشف التذبذب لوحده؛ المؤشر بيعد انقلابات التصرف ومتطبع على المتوقع عشوائيًا، وتقرير الحالة بيعرض أعلى الوصلات بيه.",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Unstable Flow Routing Results» — ص159"
+          },
+          {
+            "rule": "خطوة التقرير لازم تكون قصيرة كفاية، دقيقة أو أقل، عشان التذبذب القصير يبان أصلًا.",
+            "src": "EPA SWMM 5.2 User's Manual — القسم «Unstable Flow Routing Results» — ص159"
           }
         ],
         "script": {
@@ -155155,6 +155694,18 @@ export const seasons: Season[] = [
               "dur": 60,
               "vo": "ولو الحوض أكبر أو المحاكاة مستمرة لفترة طويلة، محتاج عتاد أقوى. يعني الحد الأدنى بيقولك إمتى البرنامج بيفشل، مش إمتى النتيجة تبقى كويسة.",
               "screen": "حوض صغير وحوض كبير، وسهم بيقارن متطلباتهم."
+            },
+            {
+              "n": 11,
+              "dur": 60,
+              "vo": "أول رقم تقراه في أي نتيجة مش الرقم اللي على الشاشة، هو رقم البرنامج عن نفسه: خطأ الاستمرارية. لو عدى حد معقول، النتيجة كلها بتبقى محل سؤال.",
+              "screen": "شبكة بداخلها ميزانية مائية: داخل، خارج، فرق بالنسبة المئوية"
+            },
+            {
+              "n": 12,
+              "dur": 60,
+              "vo": "وفيه غلط مش بيبان في الأرقام: التذبذب. البرنامج مش بيكتشفه لوحده، ولازم خطوة تقرير قصيرة عشان يبان.",
+              "screen": "رسم تصرف متذبذب فوقه مؤشر عدم الاستقرار وقيمة عالية"
             }
           ]
         },
@@ -155202,6 +155753,17 @@ export const seasons: Season[] = [
             ],
             "a": 1,
             "why": "الدليل بيقول إن الحد الأدنى مناسب لنموذج بعدد محدود من العناصر، وإن الأحواض الكبيرة أو المحاكاة المستمرة بتحتاج عتاد أقوى."
+          },
+          {
+            "q": "ليه خطوة التقرير القصيرة شرط للتحقق مش رفاهية؟",
+            "options": [
+              "لأنها بتقلل وقت التشغيل",
+              "لأن التذبذب بيحصل في فترات قصيرة ومش بيبان لو النتائج مرسومة على فترات طويلة",
+              "لأنها بتزود دقة معادلات الحل",
+              "لأنها بتلغي أخطاء الإدخال"
+            ],
+            "a": 1,
+            "why": "التذبذب ظاهرة قصيرة المدى؛ خطوة تقرير طويلة بتخفيها وبتخلي النتيجة تبان مستقرة."
           }
         ]
       },
