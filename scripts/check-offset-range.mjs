@@ -24,7 +24,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   if (!rows.has(code)) rows.set(code, []);
   if (/^(Ch)?\d+$|^ملحق/.test(ch)) secCodes.add(code);
   if (/^[+-]\d+$/.test(off) && rng && !excerpt)
-    rows.get(code).push({ a: rng[0] - +off, b: rng[1] - +off, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس") });
+    rows.get(code).push({ a: rng[0] - +off, b: rng[1] - +off, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")) });
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
   if (fm && /^\d+$/.test(ch)) {
@@ -62,7 +62,10 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       if (!cand.length) { st.skipNoRange++; continue; }
       const meas = cand.filter((r) => r.measured);
       if (meas.some((r) => page >= r.a && pEnd <= r.b)) cand = meas;
-      const n = cand.filter((r) => page >= r.a && pEnd <= r.b).length;
+      const hits = cand.filter((r) => page >= r.a && pEnd <= r.b);
+      // تداخل معلن في الوثيقة نفسها (رقم مطبوع مكرر) — مقبول بسبب مكتوب في الصف
+      const dupOk = hits.length > 1 && hits.every((r) => r.dup);
+      const n = dupOk ? 1 : hits.length;
       if (n === 1) st.ok++;
       else if (n === 0) st.none.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)}`);
       else st.two.push(`${card.unit_id} كود ${code} ${ref.replace(/^.*?ص/, "ص").slice(0, 28)} (${n} صفوف: ${cand.filter((r) => page >= r.a && pEnd <= r.b).map((r) => r.ch).join(" || ")})`);
