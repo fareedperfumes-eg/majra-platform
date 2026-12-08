@@ -117,6 +117,48 @@ ok(json.covered === covered.size && json.total === total && json.percent === per
 ok(json.episodes === episodes && json.series === seriesSet.size,
   `coverage.json: ${json.episodes} حلقة في ${json.series} سلاسل = المحسوب ${episodes} في ${seriesSet.size}`);
 
+// ── كل وحدة إحالة لازم تطبع حالتها من الفهرس زي ما هي، مش محسوبة ولا فاضية.
+// من غير السطر ده، أي وحدة إحالة جديدة بلا حالة هتعدّي في صمت.
+{
+  const IDX = path.join(ROOT, "docs/الوحدات-الناقصة.csv");
+  const idxStatus = new Map();
+  if (fs.existsSync(IDX)) {
+    const lines = read("docs/الوحدات-الناقصة.csv").replace(/^\uFEFF/, "").split("\n");
+    const head = lines.shift().split(",");
+    const ci = head.indexOf("كود الوحدة");
+    const si = head.indexOf("الحالة في الفهرس");
+    for (const line of lines) {
+      if (!line.trim()) continue;
+      const cells = line.split(",");
+      idxStatus.set(cells[ci], (cells[si] ?? "").trim());
+    }
+  }
+  const emptyIdx = [...idxStatus].filter(([, st]) => !st).map(([c]) => c);
+  ok(idxStatus.size > 0 && emptyIdx.length === 0,
+    `الفهرس: ${idxStatus.size} وحدة، صفر حالة فاضية${emptyIdx.length ? ` (فاضي: ${emptyIdx.slice(0, 5).join(" · ")})` : ""}`);
+
+  const toAr = (v) => String(v).replace(/\d/g, (d) => AR[Number(d)]);
+  const refUnits = json.referredUnits ?? [];
+  const missing = refUnits.filter((u) => !String(u.status ?? "").trim());
+  ok(missing.length === 0, `coverage.json: ${refUnits.length} وحدة إحالة كلها بحالة${missing.length ? ` (بلا حالة: ${missing.map((u) => u.code).join(" · ")})` : ""}`);
+  for (const u of refUnits) {
+    const fromIdx = idxStatus.get(u.code) ?? "";
+    ok(String(u.status ?? "").trim() === fromIdx && fromIdx !== "",
+      `coverage.json: حالة ${u.code} = «${u.status}» زي الفهرس`);
+  }
+  for (const page of ["out/series/index.html", "out/curriculum/index.html"]) {
+    if (!fs.existsSync(path.join(ROOT, page))) continue;
+    const text = read(page).replace(/<!-- -->/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+    for (const u of refUnits) {
+      const at = text.indexOf(toAr(u.code));
+      const near = at >= 0 ? text.slice(at, at + 200) : "";
+      const st = idxStatus.get(u.code) ?? "";
+      ok(at >= 0 && st !== "" && near.includes(st),
+        `${page}: وحدة الإحالة ${u.code} بتطبع حالتها «${st}»`);
+    }
+  }
+}
+
 if (fails.length) {
   console.error(`\nفشل فحص التغطية: ${fails.length}`);
   process.exit(1);

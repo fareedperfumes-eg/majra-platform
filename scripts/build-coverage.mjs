@@ -69,20 +69,23 @@ const referredUnits = [];
 {
   const idxPath = path.join(ROOT, "docs/الوحدات-الناقصة.csv");
   const titles = new Map();
+  const statuses = new Map();
   if (fs.existsSync(idxPath)) {
     const lines = fs.readFileSync(idxPath, "utf8").replace(/^\uFEFF/, "").split("\n");
     const head = lines.shift().split(",");
     const ci = head.indexOf("كود الوحدة");
     const ti = head.indexOf("العنوان");
+    const si = head.indexOf("الحالة في الفهرس");
     for (const line of lines) {
       if (!line.trim()) continue;
       const cells = line.split(",");
       if (ci < 0 || ti < 0) continue;
       titles.set(cells[ci], cells[ti]);
+      statuses.set(cells[ci], (cells[si] ?? "").trim());
     }
   }
   for (const r of referredCodes) {
-    referredUnits.push({ code: r.code, title: titles.get(r.code) ?? "", series: r.series, eps: r.eps });
+    referredUnits.push({ code: r.code, title: titles.get(r.code) ?? "", series: r.series, eps: r.eps, status: statuses.get(r.code) ?? "" });
   }
 }
 

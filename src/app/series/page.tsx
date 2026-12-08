@@ -30,7 +30,7 @@ export default function SeriesPage() {
         {coverage.referredUnits?.length ? (
           <p className="mt-1 text-[10px] leading-6 text-muted">
             وحدات متغطّاة بالإحالة، مش بحلقة في السلسلة نفسها:{" "}
-            {coverage.referredUnits.map((u) => `${ar(u.code)} «${u.title}» ← ${u.series} ${u.eps.map((n) => ar(n)).join(" · ")}`).join(" · ")}.
+            {coverage.referredUnits.map((u) => `${ar(u.code)} «${u.title}» ← ${u.series} ${u.eps.map((n) => ar(n)).join(" · ")} · ${u.status}`).join(" · ")}.
           </p>
         ) : null}
         <p className="mt-1 text-[10px] leading-6 text-muted">
