@@ -4812,8 +4812,7 @@ window.SERIES = {
       {
        "code": "20-09",
        "title": "تركيب خطوط الأنابيب",
-       "part": true,
-       "part_status": "missing_work"
+       "part": true
       }
      ],
      "material": [

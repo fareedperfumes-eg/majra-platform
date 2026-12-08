@@ -21,6 +21,9 @@ const partial = new Set();
 const KNOWN_PART_STATUS = new Set(["missing_work", "declared_boundary", "source_not_held"]);
 const partDeclaredBoundary = new Set();
 const partSourceNotHeld = new Set();
+// «جزئي» و«شغل ناقص» مش نفس الحاجة: الوحدة ممكن تكون جزئية لأن الملف المصدر جزء من وثيقة أكبر
+// (part: true)، من غير ما يكون فيها شغل ناقص مسجل. العدّاد لازم يفرّقهم، مش يجمعهم تحت اسم واحد.
+const partMissingWork = new Set();
 const badPartStatus = [];
 const seriesDir = path.join(ROOT, "content/series");
 let episodes = 0;
@@ -37,6 +40,7 @@ for (const s of fs.readdirSync(seriesDir)) {
       const st = typeof u === "object" ? String(u.part_status || "").trim() : "";
       if (st && !KNOWN_PART_STATUS.has(st)) { badPartStatus.push(`${ep.id || f}: ${code} «${st}»`); continue; }
       const isPart = typeof u === "object" && u.part === true;
+      if (st === "missing_work") partMissingWork.add(code);
       if (st === "declared_boundary") partDeclaredBoundary.add(code);
       else if (st === "source_not_held") partSourceNotHeld.add(code);
       else if (isPart || st === "missing_work") partial.add(code);
@@ -45,7 +49,7 @@ for (const s of fs.readdirSync(seriesDir)) {
   }
 }
 // الوحدة اللي ليها حلقة كاملة مابتتحسبش جزئية
-for (const code of covered) { partial.delete(code); partDeclaredBoundary.delete(code); partSourceNotHeld.delete(code); }
+for (const code of covered) { partial.delete(code); partDeclaredBoundary.delete(code); partSourceNotHeld.delete(code); partMissingWork.delete(code); }
 
 // ── وحدات متغطّاة بالإحالة: series.json بيفرّض referrals (كود وحدة + سلسلة + حلقات)
 //    الوحدة بتتحسب مغطّاة لأنها مشروحة بالكامل في سلسلة تانية، والحلقة مش بتتكرر.
@@ -140,7 +144,7 @@ const out = {
   generated: "scripts/build-coverage.mjs",
 };
 fs.writeFileSync(path.join(ROOT, "src/data/coverage.json"), JSON.stringify(out, null, 1) + "\n");
-console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · حلقة مخصّصة: ${out.dedicated}/${out.total} (${percentDedicated}%) · المعيار الأوسع: ${out.wideCovered}/${out.total} (${out.percentWide}%) · ${partial.size} وحدة جزئي (شغل ناقص) · ${partDeclaredBoundary.size} حدودها معلنة · ${partSourceNotHeld.size} مصدرها مش عندنا · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
+console.log(`coverage: ${out.covered}/${out.total} (${percent}%) · حلقة مخصّصة: ${out.dedicated}/${out.total} (${percentDedicated}%) · المعيار الأوسع: ${out.wideCovered}/${out.total} (${out.percentWide}%) · ${partial.size} وحدة جزئي — منها ${partMissingWork.size} شغل ناقص مسجل · ${partDeclaredBoundary.size} حدودها معلنة · ${partSourceNotHeld.size} مصدرها مش عندنا · ${partial.size - partMissingWork.size - partDeclaredBoundary.size - partSourceNotHeld.size} ملف جزء (part: true) بلا سبب مسجل · ${episodes} حلقة في ${out.series} سلاسل · ${referred} وحدة بالإحالة (${referredUnits.map((u) => u.code).join(" · ")})`);
 if (badPartStatus.length) {
   console.error(`FAIL: part_status بقيمة مش معروفة (${badPartStatus.length}): ${badPartStatus.slice(0, 8).join(" · ")} — القيم المسموحة: missing_work · declared_boundary · source_not_held`);
   process.exit(1);
