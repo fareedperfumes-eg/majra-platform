@@ -1,13 +1,17 @@
 // qa-render.js <ep> — الفحص الثامن: بيقيس اللي اترسم فعلًا (مش النص المكتوب).
 // بيعترض fillText في كل مشهد ويتأكد: (أ) كل مقطع لاتيني جوه عزل واحد LRI..PDI كامل،
 // (ب) في صفوف المعادلة الترتيب من اليمين: تسمية ثم علامة ثم رقم (x نازل)،
-// (ج) مفيش عزل متداخل أو مفتوح من غير قفل.
+// (ج) مفيش عزل متداخل أو مفتوح من غير قفل، (د) النص كله جوه الإطار،
+// (هـ) كل مشهد فيه عنصر واحد على الأقل في العمود الشمال (x<975).
 const puppeteer=require('puppeteer-core');const fs=require('fs');
 (async()=>{const ep=process.argv[2]; const V=__dirname;
-const tl=JSON.parse(fs.readFileSync(`${V}/timelines/${ep}_timeline.json`,'utf8'));
+const tlPath=`${V}/timelines/${ep}_timeline.json`;
 const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage']});
 const p=await b.newPage(); await p.setViewport({width:1920,height:1080});
 await p.goto('file://'+`${V}/videos/${ep}.html`,{waitUntil:'networkidle0'});
+// لو مفيش تايم‌لاين محفوظ، المدد بتتاخد من SCENES نفسها اللي في الصفحة.
+const tl=fs.existsSync(tlPath)?JSON.parse(fs.readFileSync(tlPath,'utf8'))
+  :{scenes:await p.evaluate(()=>SCENES.map(s=>({dur:s.dur})))};
 await p.evaluate(async(tl)=>{await document.fonts.ready; tl.scenes.forEach((s,i)=>{SCENES[i].dur=s.dur;});},tl);
 let bad=0; const say=(m)=>{bad++;console.log('  ✗ '+m);};
 for(let si=0;si<tl.scenes.length;si++){
@@ -38,6 +42,11 @@ for(let si=0;si<tl.scenes.length;si++){
       const isSrc=/المصدر/.test(plain) || k.y>1000;
       say(`مشهد ${si+1}: ${isSrc?'سطر المصدر':'نص'} بره الإطار (x=${x} · عرض=${w} · شمال=${Math.round(left)} · يمين=${Math.round(right)}) «${plain}»`);
     }
+  }
+  // (هـ) العمود الشمال: القالب بيقول مشهد بعمودين، فأي مشهد مالوش ولا عنصر x<975
+  // هو عمود شمال فاضي — وده مش تحذير، ده FAIL.
+  if(!calls.some(k=>k.x<975)){
+    say(`مشهد ${si+1}: مفيش ولا عنصر في العمود الشمال (كل عناصر المشهد x ≥ ٩٧٥) — القالب بيقول عمودين`);
   }
   // ترتيب صفوف المعادلة: علامة = لاتينية لوحدها؛ لازم تيجي بين التسمية (يمين) والرقم (شمال)
   calls.forEach(sg=>{
