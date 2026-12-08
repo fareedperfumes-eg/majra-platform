@@ -50,3 +50,4 @@
 | 279 | USBR Design Standards No. 6 — Hydraulic and Mechanical Equipment | Public domain | استشهاد فقط |
 | 281 | USDA Forest Service — Low-Water Crossings | Public domain | استشهاد فقط |
 | 282 | NRCS AH-590 — Ponds | Public domain | استشهاد فقط: البرك والسدود الترابية فقط — مش السدود التحققية |
+| 78 | USBR Drainage Manual (1978) | public-domain | استشهاد فقط: أرقام ومعادلات مقروءة من الصفحات المطبوعة، بلا نقل جدول أو شكل |
