@@ -21,7 +21,7 @@
     "check"
   ],
   "chapter_count": 18,
-  "card_count": 1190,
+  "card_count": 1101,
   "figures_dir": "figures/",
   "chapters": [
     {
@@ -38,7 +38,7 @@
       "file": "ch01/cards.json",
       "title_ar": "مدخل إلى هندسة السيول",
       "title_en": "Introduction to Flood Engineering",
-      "count": 99
+      "count": 10
     },
     {
       "order": 2,
