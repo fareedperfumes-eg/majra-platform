@@ -51,7 +51,7 @@
 54,chapter_page,footer/header,arabic/dotted,,unknown,unknown,,PDF 158 = 8-42 · PDF 315 = 3,text_layer,
 55,chapter_page,footer/header,arabic/roman,5,yes,constant,,probe 6 صفحات: إزاحة 5 على 5 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
 56,book_page,header,arabic,7,yes,constant,,PDF 17 = 10 · PDF 33 = 26,text_layer,إزاحة موحدة +7
-57,book_page,footer/header,arabic,13,yes,constant,,probe 6 صفحات: إزاحة 13 على 4 صفحات,text_layer,الإزاحة مش موحدة — يتقاس محليًا
+57,book_page,header (يمين على الزوجي · شمال على الفردي),arabic,13,yes,constant,,probe 6 صفحات: إزاحة 13 على 4 صفحات,text_layer,الرقم في الترويسة، وعلى الصفحة الزوجية يمين والفردية شمال — قص ناحية واحدة بياخد رقم الصفحة اللي جنبها. إزاحة واحدة +13 على 156 صفحة، و4 قراءات غلط في الطبقة (PDF 18 · 69 · 100 · 180). صف +14 اتشال: كان قراية على ناحية واحدة، والتسلسل 49·50·51 سليم.
 58,chapter_page,footer/header,arabic/roman,,unknown,unknown,,PDF 4 = IV · PDF 59 = 48 · PDF 116 = c,text_layer,
 59,book_page,footer,roman,,unknown,unknown,,PDF 4 = IV · PDF 126 = c · PDF 250 = c,text_layer,
 60,chapter_page,footer/header,arabic/roman,9,yes,constant,,PDF 4 = V · PDF 53 = 44 · PDF 104 = 95,text_layer,إزاحة موحدة +9
@@ -256,7 +256,7 @@
 265,chapter_page,footer,composite/dotted,,no,per_chapter,3:+70,PDF 72 = 3.2 (drawn) · PDF 170 = 7.4 · PDF 338 = E.6,drawn,ترقيم فصل-صفحة بالنقطة (3.2) — البطاقات بتكتبه بالشرطة (3-2)
 266,book_page,footer,arabic,10,yes,constant,,PDF 37 = 27 · PDF 73 = 63,text_layer,إزاحة موحدة +10
 267,chapter_page,footer,composite,,unknown,unknown,,PDF 599 = 9-4,text_layer,
-268,book_page,footer,arabic,4,no,unknown,,PDF 7 = ص3 (إزاحة 4) · PDF 20 = ص15 (إزاحة 5) — نقطة تحول بينهم. لقطة: docs/footers/268-pdf20-printed15.png,drawn,نقطة تحول مقيسة بالعين: الإزاحة ٤ قبل PDF 7 و٥ من PDF 20. مسجّلة unknown بقرار المالك لحد ما نقطة التحول تتحدد بالضبط.
+268,book_page,footer,arabic,4,no,unknown,,PDF 7 = ص3 (إزاحة 4) · PDF 20 = ص15 (إزاحة 5) — نقطة تحول بينهم. لقطة: docs/footers/268-pdf20-printed15.png,drawn,نقطة تحول مقيسة بالعين: الإزاحة ٤ قبل PDF 7 و٥ من PDF 20. مسجّلة unknown بقرار المالك لحد ما نقطة التحول تتحدد بالضبط. · ص 11 مطبوعة مرتين (PDF 15 بإزاحة +4 وPDF 16 بإزاحة +5) وص 33 كمان (PDF 38 · PDF 39) — أي استشهاد بالرقم ده مش حاسم بين النسختين
 269,unknown,none,unknown,,unknown,unknown,,,text_layer,مفيش رقم في طبقة النص — يحتاج رسم
 270,book_page,none,arabic,0,yes,constant,,PDF 1 = ص1 (بلا رقم مطبوع) · ترقيم المقال من 1,drawn,
 271,chapter_page,footer,composite,8,yes,constant,,probe 6 صفحات: إزاحة 8 على 4 صفحات,text_layer,
@@ -302,7 +302,7 @@
 312,book_page,header_left,arabic,2,yes,constant,,PDF 36 = Page 34 · PDF 39 = Page 37,drawn,الرقم أول سطر فوق بالشكل «Page N»
 313,chapter_page,footer/header,arabic/composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 4 صفحات,text_layer,
 314,chapter_page,footer/header,arabic/composite,10,yes,constant,,probe 6 صفحات: إزاحة 10 على 4 صفحات,text_layer,
-315,appendix_page,footer,composite,,no,per_chapter,F:+157,PDF 161 = F-4 · PDF 162 = F-6 (drawn),drawn,F-5 مش موجودة في الملف — بينط من F-4 لـF-6 · F-6 فيها اقتباس Isbach 0.86 · الترويسة EM 1110-2-1601 · 1 July 91
+315,appendix_page,footer,composite,,no,shift_inside_document,F:+157|G:+175|H:+177|I:+179,PDF 161 = F-4 · PDF 162 = F6 · PDF 163 = F-6 · PDF 176 = G-1 · PDF 177 = G-3 · PDF 178 = H-1 · PDF 180 = I-1 · PDF 172 = F15 · PDF 174 = F-17 (فوتير مدوّر ٩٠°),eye+library,١٨٣ صفحة مش ٣٢٣. تلات أشكال ترقيم في وثيقة واحدة: ملاحق بحروف · صفحات عرض بفوتير مدوّر على الهامش (F15 PDF 172 · F-17 PDF 174) · ورقم بينط. F-5 ناقصة وF-6 مطبوعة مرتين (PDF 162 وPDF 163). G-2 ناقصة (PDF 176 = G-1 · PDF 177 = G-3). بعد G التتابع سليم: H-1 PDF 178 · I-1 PDF 180.
 317,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = A-1 · PDF 87 = 60-9 · PDF 173 = A-3,text_layer,
 318,chapter_page,footer,composite/dotted,,unknown,unknown,,PDF 4 = 5-5 · PDF 81 = 5–41,text_layer,
 319,chapter_page,footer,composite/dotted,,no,per_chapter,3:+70,PDF 72 = 3.2 (drawn) · PDF 170 = 7.4 · PDF 338 = E.6,drawn,نفس ملف 265 بالبصمة 223462a63e — نفس الإزاحة (3:+70) بالظبط

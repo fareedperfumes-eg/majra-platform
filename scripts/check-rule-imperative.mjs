@@ -1,0 +1,77 @@
+// بوابة الوسم: `rule` لازم يكون فيها إلزام.
+// السؤال الحاكم: لو القارئ خالف البطاقة، فيه حاجة «بتتحصّل»؟ لو أيوه → rule. لو لأ → concept.
+// المعادلة لوحدها مش إلزام: «X = …» بتقول إيه الشيء وإزاي بيتحسب، مش إنك لازم تعمل إيه.
+// والفلتر الميكانيكي ده فلتر أول بس: بيصطاد الغلط المؤكد، ومش بيثبت الصح —
+// قاعدة مكتوبة بصيغة وصفية بتعدّي من غير كلمة إلزام، والحكم فيها للسؤال الحاكم.
+// وسقف مش حيطة: الدين القديم متسجّل في docs/rule-imperative-baseline.txt، والبوابة
+// بتفشّل البطاقة الجديدة بس، وبتنزل بالرقم لوحدها كل ما حد يصلّح واحدة.
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+import { execFileSync } from "node:child_process";
+
+const ROOT = process.cwd();
+const SELF = "scripts/check-rule-imperative.mjs";
+const BASELINE = "docs/rule-imperative-baseline.txt";
+// الكلمات اللي بتخلي الجملة إلزام: يجب · لا يجوز · يمنع · مسموح · حد أقصى/أدنى · شرط · «استخدم X لا Y».
+const IMPERATIVE = /يجب|لا يجوز|يمنع|مسموح|حد\s*أقصى|حد\s*أدنى|شرط|استخدم[^.]{0,60}\sلا\s/;
+
+const vols = fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d));
+const offenders = [];
+const byVol = new Map();
+let rules = 0;
+for (const v of vols.sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)))) {
+  const vd = path.join(ROOT, "content/encyclopedia", v);
+  for (const ch of fs.readdirSync(vd)) {
+    const f = path.join(vd, ch, "cards.json");
+    if (!fs.existsSync(f)) continue;
+    let doc;
+    try { doc = JSON.parse(fs.readFileSync(f, "utf8")); } catch { console.log(`NOMES ${v}/${ch}. cards.json مش مقروء`); continue; }
+    for (const c of doc.cards || []) {
+      if (String(c.type || "").trim() !== "rule") continue;
+      rules += 1;
+      if (IMPERATIVE.test(String(c.body || ""))) continue;
+      offenders.push(c.unit_id);
+      byVol.set(v, (byVol.get(v) || 0) + 1);
+    }
+  }
+}
+const cur = offenders.sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
+const bfile = path.join(ROOT, BASELINE);
+const base = fs.existsSync(bfile)
+  ? fs.readFileSync(bfile, "utf8").split(/\r?\n/).map((s) => s.trim()).filter((s) => s && !s.startsWith("#"))
+  : [];
+const baseSet = new Set(base);
+const fresh = cur.filter((u) => !baseSet.has(u));
+const fixed = base.filter((u) => !cur.includes(u));
+const HEAD = `# سقف الدين: بطاقات type=rule بلا كلمة إلزام (يجب · لا يجوز · يمنع · مسموح · حد أقصى/أدنى · شرط · «استخدم X لا Y»).\n# البوابة بتفشّل أي بطاقة جديدة فوق السقف، وبتنزل بالرقم لوحدها لما حد يصلّح. الفلتر أول مرشّح، والحكم للسؤال الحاكم: لو مخالفة القارئ بتحصّل حاجة → rule، وإلا concept.`;
+
+console.log(`▶ بوابة الإلزام في rule · ${rules} بطاقة rule · ${cur.length} بلا كلمة إلزام · السقف المسجل ${base.length}`);
+if (byVol.size) console.log(`  التوزيع: ${[...byVol.entries()].map(([v, n]) => `${v} ${n}`).join(" · ")}`);
+
+if (!base.length) {
+  fs.writeFileSync(bfile, HEAD + "\n" + cur.join("\n") + "\n");
+  console.log(`OK · السقف اتأسس: ${cur.length} بطاقة دين قديم · أي بطاقة جديدة فوقهم = FAIL`);
+  console.log(`RESULT: OK (baseline-new ${cur.length}) (${SELF} on commit ${commit()} · checker ${sha()})`);
+  process.exit(0);
+}
+if (fresh.length) {
+  console.log(`FAIL · بطاقة rule جديدة بلا كلمة إلزام: ${fresh.slice(0, 12).join(" · ")}${fresh.length > 12 ? ` … و${fresh.length - 12}` : ""}`);
+  console.log(`  السؤال قبل التصليح: فيه حاجة بتتحصّل لو القارئ خالف البطاقة؟ لو لأ، الوسم الصح concept مش rule.`);
+  console.log(`RESULT: FAIL (new ${fresh.length}) (${SELF} on commit ${commit()} · checker ${sha()})`);
+  process.exit(1);
+}
+if (cur.length < base.length) {
+  fs.writeFileSync(bfile, HEAD + "\n" + cur.join("\n") + "\n");
+  console.log(`OK · السقف نزل: ${base.length} → ${cur.length}${fixed.length ? ` (اتصلّح ${fixed.length}: ${fixed.slice(0, 8).join(" · ")})` : ""}`);
+} else {
+  console.log(`OK · مفيش بطاقة جديدة · الدين ${cur.length} زي السقف`);
+}
+console.log(`RESULT: OK (debt ${cur.length}) (${SELF} on commit ${commit()} · checker ${sha()})`);
+
+function commit() {
+  try { return execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(); } catch { return "?"; }
+}
+function sha() {
+  try { return crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, SELF))).digest("hex"); } catch { return "?"; }
+}
