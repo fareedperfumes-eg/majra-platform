@@ -15,7 +15,13 @@
 //   measured          → رقم الصفحة مسموح.
 //   edition-mismatch  → رقم الصفحة ممنوع إلا لو البطاقة بتحيل على قسم/بند أو معلّمة page_reference_unverified.
 //   no-text / extract → مفيش نص نقيس عليه: كل إحالة صفحة لازم تكون معلّمة page_reference_unverified.
+//                       استثناء (قرار فريد ٨ ديسمبر): extract + ترقيم باب-صفحة (II.5-20) = مسموح —
+//                       ده ترقيم الوثيقة نفسها، محصّن ضد الطبعة زي ترقيم FAR؛ extract معناها نسختنا مقتطف،
+//                       مش إن الترقيم غلط.
 //   FAIL لو غير كده · NOT_MEASURED لو الملف مش موجود أو عمود لازم ناقص (مش تعدّي بصمت).
+//
+// النطاق: بطاقات الموسوعة (٨٥٩١) بس. ادعاءات الدروس في src/data/lessons.ts (٦٧٦) ليها نظام SRC
+// مختلف مفروض باختبار تاني، ومشكلة رقم الصفحة مش مشكلتها — فمش داخلة هنا. الأخضر هنا مش بيغطيها.
 import fs from "node:fs";
 import path from "node:path";
 import { readCsvObjects } from "./lib/csv.mjs";
@@ -87,6 +93,8 @@ if (fs.existsSync(cardsDir)) walk(cardsDir);
 const PAGE_RE = /(?:^|[\s·(])ص(?:فحة|فحات)?\s*[٠-٩\d]+/;
 const SECTION_RE = /(?:القسم|قسم|البند|بند|§|section)\s*[٠-٩\d]/i;
 const CODE_RE = /كود\s*([٠-٩\d]+)/;
+// ترقيم باب-صفحة (II.5-20 · IV.3-7): ترقيم الوثيقة نفسها، مش رقم على طبعة.
+const PART_PAGE_RE = /[IVX]{1,4}\s*\.\s*\d+\s*-\s*\d+/;
 const toAsciiDigits = (s) => s.replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d)));
 
 const stat = {
@@ -97,11 +105,12 @@ const stat = {
   mmPageBare: 0, // edition-mismatch · صفحة بلا علامة وبلا قسم → FAIL
   ntPageFlagged: 0, // no-text/extract · ممنوع ومعلّم
   ntPageBare: 0, // no-text/extract · ممنوع ومش معلّم → FAIL
+  partPage: 0, // extract · باب-صفحة (II.5-20) → مسموح
   noPage: 0,
 };
 const failMm = [];
 const failNt = [];
-const samples = { mmPageSection: [], mmPageFlagged: [], ntPageFlagged: [] };
+const samples = { mmPageSection: [], mmPageFlagged: [], ntPageFlagged: [], partPage: [] };
 
 for (const file of cardFiles) {
   let parsed;
@@ -133,7 +142,10 @@ for (const file of cardFiles) {
       else if (flagged) { stat.mmPageFlagged++; if (samples.mmPageFlagged.length < 5) samples.mmPageFlagged.push(`${id} — ${ref}`); }
       else { stat.mmPageBare++; failMm.push(`${id}: ${ref} (حالته ${row.status} · ${row.pages})`); }
     } else {
-      if (flagged) { stat.ntPageFlagged++; if (samples.ntPageFlagged.length < 5) samples.ntPageFlagged.push(`${id} — ${ref}`); }
+      if (row.status === "extract" && PART_PAGE_RE.test(ref)) {
+        stat.partPage++;
+        if (samples.partPage.length < 5) samples.partPage.push(`${id} — ${ref}`);
+      } else if (flagged) { stat.ntPageFlagged++; if (samples.ntPageFlagged.length < 5) samples.ntPageFlagged.push(`${id} — ${ref}`); }
       else { stat.ntPageBare++; failNt.push(`${id}: ${ref} (حالته ${row.status} · ${row.pages})`); }
     }
   }
@@ -145,13 +157,15 @@ console.log(`المدخل: docs/doc-status.csv · ${statusRows.length} صف · $
 console.log(`حد البوابة: doc_status مبني على نسخة المكتبة — «measured» = مقيس على نسختنا، مش مطابق للطبعة الرسمية. البوابة بتمنع الحالات المعروفة، مش بتثبت التطابق.`);
 console.log(`بطاقات اتفحصت في الوثائق المحظورة: ${stat.scanned} في ${cardFiles.length} ملف · بلا إحالة صفحة: ${stat.noPage}`);
 console.log(`edition-mismatch: صفحة+قسم ${stat.mmPageSection} (مسموح، الموضع مش صفحة) · صفحة معلّمة ${stat.mmPageFlagged} · صفحة بلا علامة ${stat.mmPageBare} ← FAIL`);
-console.log(`no-text/extract: ممنوع ومعلّم ${stat.ntPageFlagged} · ممنوع ومش معلّم ${stat.ntPageBare} ← FAIL`);
+console.log(`no-text/extract: ممنوع ومعلّم ${stat.ntPageFlagged} · ممنوع ومش معلّم ${stat.ntPageBare} ← FAIL · extract بترقيم باب-صفحة ${stat.partPage} (مسموح)`);
+console.log(`النطاق: بطاقات الموسوعة بس (${cardFiles.length} ملف). ادعاءات الدروس (٦٧٦) مش داخلة — الأخضر هنا مش بيغطيها.`);
 for (const s of samples.mmPageSection) console.log(`   ↪ mm صفحة+قسم: ${s}`);
 for (const s of samples.mmPageFlagged) console.log(`   ↪ mm معلّمة: ${s}`);
 for (const s of samples.ntPageFlagged) console.log(`   ↪ nt معلّمة: ${s}`);
+for (const s of samples.partPage) console.log(`   ↪ extract باب-صفحة: ${s}`);
 for (const b of failMm.slice(0, 8)) console.log(`   ✗ ${b}`);
 for (const b of failNt.slice(0, 8)) console.log(`   ✗ ${b}`);
 
 const fails = stat.mmPageBare + stat.ntPageBare + failNt.filter((f) => f.kind === "json").length;
-console.log(`RESULT: ${fails ? "FAIL" : "OK"} · ${stat.scanned} بطاقة في ${watched.length} وثيقة محظورة · FAIL ${fails} (mm ${stat.mmPageBare} · no-text/extract ${stat.ntPageBare}) · مسموح ${stat.mmPageSection + stat.mmPageFlagged + stat.ntPageFlagged}`);
+console.log(`RESULT: ${fails ? "FAIL" : "OK"} · ${stat.scanned} بطاقة في ${watched.length} وثيقة محظورة · FAIL ${fails} (mm ${stat.mmPageBare} · no-text/extract ${stat.ntPageBare}) · مسموح ${stat.mmPageSection + stat.mmPageFlagged + stat.ntPageFlagged + stat.partPage} (mm قسم ${stat.mmPageSection} · معلّم ${stat.mmPageFlagged + stat.ntPageFlagged} · باب-صفحة ${stat.partPage})`);
 process.exitCode = fails ? 1 : 0;

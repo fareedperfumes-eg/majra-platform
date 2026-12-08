@@ -75,14 +75,24 @@ function asciiPage(ref: string): string {
 }
 
 let srcRefs: Map<string, string> | null = null;
+let srcUnverified: Set<string> | null = null;
+// علامة مخفية في الداتا مش علامة: البطاقة اللي صفحتها غير متحققة بتقولها للطالب تحت الإحالة.
+function pageUnverified(v: number, key: string, id: string): boolean {
+  if (!srcUnverified) return false;
+  return srcUnverified.has(`${v}/${key}|${id}`);
+}
 function sourceRef(v: number, key: string, id: string): string | undefined {
   if (!srcRefs) {
     srcRefs = new Map();
     try {
       const raw = fs.readFileSync(path.join(process.cwd(), "src/data/encyclopedia-admin.json"), "utf8");
-      const all = JSON.parse(raw) as Record<string, Array<{ id: string; source_ref?: string }>>;
+      const all = JSON.parse(raw) as Record<string, Array<{ id: string; source_ref?: string; page_reference_unverified?: boolean }>>;
+      srcUnverified = new Set();
       for (const [chapterKey, cards] of Object.entries(all)) {
-        for (const c of cards) if (c.source_ref) srcRefs.set(`${chapterKey}|${c.id}`, c.source_ref);
+        for (const c of cards) {
+          if (c.source_ref) srcRefs.set(`${chapterKey}|${c.id}`, c.source_ref);
+          if (c.page_reference_unverified === true) srcUnverified.add(`${chapterKey}|${c.id}`);
+        }
       }
     } catch {
       // لو الملف مش موجود، الصفحة تشتغل زي ما هي من غير سطر المصدر.
@@ -220,6 +230,11 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
               >
                 {"المصدر: "}
                 {sourceRef(v.v, chapter, c.id)}
+              </p>
+            ) : null}
+            {pageUnverified(v.v, chapter, c.id) ? (
+              <p dir="auto" className="mt-1 text-[11px] leading-5 text-muted">
+                الصفحة غير متحققة
               </p>
             ) : null}
           </article>
