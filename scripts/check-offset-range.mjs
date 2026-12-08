@@ -15,6 +15,7 @@ function rangeOf(ch) {
 }
 const schemeOf = (ch) => /\d{1,2}A/.test(ch) ? "appendix_page" : (/\d+-\d+/.test(ch) || /II\.\d+/.test(ch)) ? "section_page" : "book_page";
 const offsetRows = { n: 0 };
+const schemeStat = { fallback: 0, disagree: 0, agree: 0 };
 const offsetParse = { ok: 0, bare_zero: 0, formula: 0, refusal: 0, empty: 0, piecewise: 0, other: 0, no_code: 0, excerpt: 0, no_range: 0 };
 /** يصنّف خلية الإزاحة. المطلوب رقم بإشارة (أو صفر عريان = صفر حقيقي). أي شكل تاني بيتعدّ بسبب مسمّى، مش بيسقط بصمت. */
 function classifyOffset(raw) {
@@ -50,7 +51,15 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
   else if (!rng) offsetParse.no_range++;
   // الصف بيتسجل حتى لو المدى مش معروف — عشان نفرّق بين «بلا إزاحة» و«إزاحة بلا مدى».
   if ((okind === "ok" || okind === "bare_zero") && !excerpt)
-    rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: schemeOf(ch), measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim() });
+    {
+      // الصيغة من العمود لو مكتوبة؛ schemeOf بقت fallback بيتعدّ، مش مصنّف صامت.
+      const sch = schemeOf(ch);
+      const col = (c[19] || "").trim();
+      if (!col || col === "unclear") schemeStat.fallback++;
+      else if (col === sch) schemeStat.agree++;
+      else schemeStat.disagree++;
+      rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim() });
+    }
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
   if (fm && /^\d+$/.test(ch)) {
@@ -59,7 +68,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { explain: [], noRangeEx: [], skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
+const st = { explain: [], noRangeEx: [], schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -129,6 +138,7 @@ console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric}
 console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange}`);
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
+console.log(`scheme: العمود يطابق اسم الباب في ${schemeStat.agree} صف · يختلف في ${schemeStat.disagree} · واسم الباب هو اللي بيصنّف (العمود للتوثيق)`);
 console.log(`offset_parse: ok ${offsetParse.ok} · bare_zero ${offsetParse.bare_zero} · formula ${offsetParse.formula} · refusal ${offsetParse.refusal} · empty ${offsetParse.empty} · piecewise ${offsetParse.piecewise} · other ${offsetParse.other} — المجموع ${opTotal}`);
 console.log(`متخطاة قبل الفحص: ${skippedBefore} من ${st.seen} بطاقة (${Math.round((skippedBefore / (st.seen || 1)) * 100)}٪) — بلا كود ${st.skipNoCode} · كود بلا صفحة ${st.skipCodeNoPage} · صفحة بادئتها حرف/كلمة مش رقم ${st.skipLetterPage}`);
 if (opTotal !== offsetRows.n) console.log(`🔴 المقام مش مطابق: المصنّف ${opTotal} والصفوف المقروءة ${offsetRows.n}`);
