@@ -242,11 +242,20 @@ for (const c of shapeCards) {
 }
 if (sheetBad.length && SOURCED) bad("4د", "استشهاد «ورقة» لكود له ترقيم مطبوع: " + sheetBad.slice(0, 8).join(" · "));
 const printOnNoPrint = shapeCards.filter(c => {
-  const m = /^كود\s+(\d+)\s+·\s+ص\s/.exec(String(c.source_ref || "").trim());
-  return m && noPrintCodes.has(normCode(m[1]));
+  const ref = String(c.source_ref || "").trim();
+  const m = /كود\s+(\d+)/.exec(ref);
+  return m && noPrintCodes.has(normCode(m[1])) && /·\s*ص\s/.test(ref) && !/·\s*ص\s*PDF/i.test(ref);
 }).map(c => c.unit_id);
-if (printOnNoPrint.length) warn("4د", `استشهاد «ص …» لكود بلا ترقيم مطبوع (${printOnNoPrint.slice(0, 6).join(" · ")}) — راجع فهم المصدر`);
-const shapeBad = shapeCards.filter(c => !srcShape.test(c.source_ref || "") && !sheetRe.test(String(c.source_ref || "").trim())).map(c => c.unit_id);
+// قرار المالك: «بلا ترقيم مطبوع» + «ص N» = FAIL — الرقم غير قابل للتحقق على سكان. الإسناد بالفصل والقسم.
+if (printOnNoPrint.length && SOURCED) bad("4د", `استشهاد «ص …» لكود بلا ترقيم مطبوع (${printOnNoPrint.length} بطاقة: ${printOnNoPrint.slice(0, 6).join(" · ")}) — الإسناد بالفصل والقسم`);
+// صيغة «كود N · الفصل … · القسم …» مقبولة لأكواد بلا ترقيم مطبوع فقط.
+const chapRe = /كود\s+(\d+)\s*·\s*(?:الفصل|القسم)\s+\S/;
+const shapeBad = shapeCards.filter(c => {
+  const ref = String(c.source_ref || "").trim();
+  if (srcShape.test(ref) || sheetRe.test(ref)) return false;
+  const m = chapRe.exec(ref);
+  return !(m && noPrintCodes.has(normCode(m[1])));
+}).map(c => c.unit_id);
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
 shapeBad.length && SOURCED
