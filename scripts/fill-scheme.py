@@ -12,7 +12,7 @@ import csv, io, re, sys, collections
 
 PATH = 'docs/page-offsets.csv'
 AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
-SEC = re.compile(r'ص\s*[A-Za-z]?\d+\s*-\s*\d+|[IVX]{1,4}-\d+-\d+|\d+\.\d+')
+SEC = re.compile(r'ص\s*[A-Za-z]?\d+\s*-\s*\d+|[IVX]{1,4}-\d+-\d+|\d+\.\d+|(?<![\d–-])\d+-\d+(?![\d–-])')
 APP = re.compile(r'\bApp\b|ملحق\s*[A-Z]|(?:^|[^A-Za-z])[A-Z]-\d+')
 BOOK = re.compile(r'ص\s*\d+|PDF\s*\d+\s*=\s*\d+')
 

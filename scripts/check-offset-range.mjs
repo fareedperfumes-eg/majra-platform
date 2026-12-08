@@ -60,7 +60,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
       if (!col || col === "unclear") schemeStat.fallback++;
       else if (col === sch) schemeStat.agree++;
       else schemeStat.disagree++;
-      rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim() });
+      rows.get(code).push({ a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[19] || "").trim() });
     }
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
@@ -70,7 +70,7 @@ for (const line of fs.readFileSync(path.join(ROOT, "docs/page-offsets.csv"), "ut
     secCodes.add(code);
   }
 }
-const st = { explain: [], noRangeEx: [], matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
+const st = { explain: [], noRangeEx: [], schemeUnverified: 0, matchedCertain: 0, matchedGuessed: 0, guessedSingleRow: 0, guessedMultiRow: 0, schemeFallback: 0, skipNotAcquired: 0, skipRangeUnknown: 0, cards: 0, ok: 0, none: [], two: [], unclear: [], byScheme: {}, skipNoNumeric: 0, skipNoRange: 0, seen: 0, skipNoCode: 0, skipCodeNoPage: 0, skipLetterPage: 0 };
 for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
   for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^ch\d+$/.test(d))) {
     const doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8"));
@@ -107,6 +107,12 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       if (rsAll.every((r) => r.rs === "not_acquired")) { st.skipNotAcquired++; note("غير قابل للفحص", "الملف مش موجود (not_acquired)"); continue; }
       if (!rs.length) { st.skipRangeUnknown++; note("غير قابل للفحص", "إزاحة بلا مدى — المدى مش معروف"); continue; }
       if (!rs.some((r) => r.scheme === scheme)) {
+        // الصف موجود بس صيغته غير موثّقة (العمود unclear) — مش صف ناقص.
+        if (rs.some((r) => !r.col || r.col === "unclear")) {
+          st.schemeUnverified++;
+          note("غير قابل للفحص", `صيغة الصف غير موثّقة — البطاقة ${scheme} والصف مش موثّق`);
+          continue;
+        }
         st.skipNoRange++;
         const have = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف";
         note("متخطاة", `صيغة بلا صف مطابق — البطاقة ${scheme} والجدول ${have}`);
@@ -116,6 +122,11 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       let cand = rs.filter((r) => r.scheme === scheme);
       if (key) cand = cand.filter((r) => r.ch.includes(key));
       if (!cand.length) {
+        if (rs.some((r) => !r.col || r.col === "unclear")) {
+          st.schemeUnverified++;
+          note("غير قابل للفحص", `صيغة الصف غير موثّقة — البطاقة ${scheme} والصف مش موثّق`);
+          continue;
+        }
         st.skipNoRange++;
         const have = [...new Set(rs.map((r) => r.scheme))].join("/") || "لا صف";
         note("متخطاة", `صيغة بلا صف مطابق بعد فلتر المفتاح — البطاقة ${scheme} والجدول ${have}`);
@@ -147,7 +158,7 @@ console.log("السؤال: كل صفحة مطبوعة قابلة للوصول م
 console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى واحد: ${st.ok} · صفر مدى: ${st.none.length} · تداخل: ${st.two.length} · unclear: ${st.unclear.length}`);
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
 console.log(`غير قابلة للفحص: بلا إزاحة ${st.skipNoNumeric} · إزاحة بلا مدى ${st.skipRangeUnknown} · ملف مش موجود ${st.skipNotAcquired}`);
-console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange}`);
+console.log(`بطاقات متخطاة بعد تحديد الصيغة: صيغة بلا صف مطابق ${st.skipNoRange} · صيغة الصف غير موثّقة ${st.schemeUnverified}`);
 const skippedBefore = st.skipNoCode + st.skipCodeNoPage + st.skipLetterPage;
 const opTotal = offsetParse.ok + offsetParse.bare_zero + offsetParse.formula + offsetParse.refusal + offsetParse.empty + offsetParse.piecewise + offsetParse.other;
 console.log(`تعرّض التصنيف: بدليل ترقيم ${st.matchedCertain} · مخمّن ${st.matchedGuessed} (منهم على كود بصف واحد ${st.guessedSingleRow} — التخمين مش مؤثر · على كود بأكتر من صف ${st.guessedMultiRow} — التخمين هو اللي اختار الصف)`);
