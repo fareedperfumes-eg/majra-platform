@@ -9,10 +9,15 @@ const ROOT = process.cwd();
 const EXPLAIN = process.argv.slice(2).filter((a) => /^\d+$/.test(a));
 const AR = (s) => s.replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660));
 function rangeOf(ch) {
-  let m = /PDF\s*(\d+)\s*[–—-]\s*(\d+)/.exec(ch); if (m) return [+m[1], +m[2]];
-  m = /حتى\s*PDF\s*(\d+)/.exec(ch); if (m) return [1, +m[1]];
-  m = /من\s*PDF\s*(\d+)/.exec(ch); if (m) return [+m[1], Infinity];
-  return null;
+  // خلية الباب ممكن تحمل أكتر من مدى («٣ أجزاء: PDF ١٦٦–١٧٢ · PDF ١٧٣–١٨٢ · PDF ١٨٣–٢٠٤»)
+  // وأرقامها ممكن تكون هندية. القارئ القديم بياخد أول مدى بس، ولو الأرقام هندية بيرجع null
+  // فيسقط على مدى الملف كله — يعني «داخل المدى» على صفحة مش مقيسة. حالة ١٦ في silent-skip-audit.
+  const s0 = AR(ch || "");
+  const rs = [...s0.matchAll(/PDF\s*(\d+)\s*[–—-]\s*(\d+)/g)].map((m) => [+m[1], +m[2]]);
+  if (!rs.length) { const m = /حتى\s*PDF\s*(\d+)/.exec(s0); if (m) rs.push([1, +m[1]]); }
+  if (!rs.length) { const m = /من\s*PDF\s*(\d+)/.exec(s0); if (m) rs.push([+m[1], Infinity]); }
+  if (!rs.length) return null;
+  return [Math.min(...rs.map((r) => r[0])), Math.max(...rs.map((r) => r[1]))];
 }
 const schemeOf = (ch) => /\d{1,2}A/.test(ch) ? "appendix_page" : (/\d+-\d+/.test(ch) || /II\.\d+/.test(ch)) ? "section_page" : "book_page";
 const offsetRows = { n: 0 };
