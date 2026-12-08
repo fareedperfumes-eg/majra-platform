@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-08T23:41:44.638Z",
+ "generated_at": "2026-12-08T23:45:44.361Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 62,
+  "units_with_video": 63,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -990,7 +990,7 @@
     {
      "code": "20-10",
      "title": "تنفيذ الترع وأعمال التبطين",
-     "state": "text",
+     "state": "video",
      "ep": 10
     },
     {
@@ -1137,6 +1137,12 @@
      "id": "ex-s1-e9",
      "n": 9,
      "title": "تركيب خطوط الأنابيب: الجريان والغطاء ومقاومة الدفع",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e10",
+     "n": 10,
+     "title": "تنفيذ الترع وأعمال التبطين: من الوتد لحد الخرسانة",
      "units": 1
     }
    ]
