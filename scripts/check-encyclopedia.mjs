@@ -720,6 +720,23 @@ for (const c of cards) {
   }
 }
 if (!SOURCED) { notes.push(`نوع الفصل: ${CHAPTER_TYPE} — بنود ٤ · ٤ب · ٤ج · ٦ · ٧ معفاة`); }
+// ٤ج-ب: بطاقة بتستشهد بكود 78 لازم بابها يكون من الأبواب السبعة في docs/doc-78-toc.md — مش اسم مخترع.
+{
+  let tocNames = [];
+  try {
+    const toc = fs.readFileSync(path.join(process.cwd(), "docs/doc-78-toc.md"), "utf8");
+    tocNames = [...toc.matchAll(/^\|\s*([IVX]+|APPENDIX)\s*\|\s*([^|]+?)\s*\|/gm)].map((m) => `الباب ${m[1]} — ${m[2]}`);
+  } catch { /* مفيش فهرس: البوابة تسكت وتقول */ }
+  if (tocNames.length) {
+    const bad78 = cards.filter((c) => /كود\s+78\b/.test(String(c.source_ref || ""))).filter((c) => {
+      const ref = String(c.source_ref || "");
+      const m = /الباب\s+([IVX]+|APPENDIX)\s*—\s*([^·]+)/.exec(ref);
+      if (!m) return true;
+      return !tocNames.some((n) => n.startsWith(`الباب ${m[1]} —`) && n.includes(m[2].trim()));
+    });
+    if (bad78.length) bad("4ج-ب", `بطاقات كود 78 بلا باب من الفهرس السبعة: ${bad78.slice(0, 6).map((c) => c.unit_id).join(" · ")}${bad78.length > 6 ? ` … و${bad78.length - 6}` : ""}`);
+  }
+}
 multiBad.length && SOURCED
   ? bad("4ج", `استشهاد بكود متعدد الإزاحات بلا تحديد القسم/الباب: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""} — قابل للحل آليًا: ${autoResolvable} (الصفحة بتقع في صف واحد) · محتاج بشر: ${needHuman}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
