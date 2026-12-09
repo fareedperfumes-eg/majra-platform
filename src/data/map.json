@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:50:10.991Z",
+ "generated_at": "2026-12-09T02:50:42.371Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 114,
+  "units_with_video": 115,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -1195,7 +1195,7 @@
     {
      "code": "20-23",
      "title": "HSE والسلامة",
-     "state": "text",
+     "state": "video",
      "ep": 23
     },
     {
@@ -1342,6 +1342,12 @@
      "id": "ex-s1-e22",
      "n": 22,
      "title": "العقود والمشتريات والمطالبات: الضمانات اللي بتحمي الطرفين",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e23",
+     "n": 23,
+     "title": "HSE والسلامة: العتبة اللي عندها تبدأ الحماية",
      "units": 1
     }
    ]
