@@ -1,576 +1,576 @@
 {
-  "id": "cl-s1-e9",
-  "n": 9,
-  "title": {
-    "ar": "الأغشية الجيوممبرين: نفس المادة بتفشل مكشوفة وتنجح مدفونة",
-    "en": "Geomembranes: the same material fails exposed and works buried"
+ "id": "cl-s1-e9",
+ "n": 9,
+ "title": {
+  "ar": "الأغشية الجيوممبرين: نفس المادة بتفشل مكشوفة وتنجح مدفونة",
+  "en": "Geomembranes: the same material fails exposed and works buried"
+ },
+ "idea": {
+  "ar": "الحلقة بتعرض الغشاء الصناعي كشريحة بتمنع المية، وبتفصل بين سلوكين: المكشوف اللي فشل ميدانياً بعد سنتين لأربع سنين، والمدفون اللي شغال في سبع مشروعات. وبعدين تدخل على المعمل: اختبارات الدفن من سنة ألف وتسعمية وسبعة وأربعين بتقول إن التحلل البكتيري مش المشكلة، وإن القيد الحقيقي هو مقاومة الثقب والغطاء، مع تحذير الجذور اللي بتخترق الفيلم الرقيق.",
+  "en": ""
+ },
+ "minutes": 11,
+ "units": [
+  {
+   "code": "09-09",
+   "title": "الأغشية الجيوممبرين"
+  }
+ ],
+ "material": [
+  {
+   "n": 75,
+   "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber (ص 68)، والفصل V §41 Plastics and Synthetic Rubbers — ص 87 إلى 91",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "wsgv113",
+ "poster": "",
+ "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e9-8451b218.mp4",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": ""
   },
-  "idea": {
-    "ar": "الحلقة بتعرض الغشاء الصناعي كشريحة بتمنع المية، وبتفصل بين سلوكين: المكشوف اللي فشل ميدانياً بعد سنتين لأربع سنين، والمدفون اللي شغال في سبع مشروعات. وبعدين تدخل على المعمل: اختبارات الدفن من سنة ألف وتسعمية وسبعة وأربعين بتقول إن التحلل البكتيري مش المشكلة، وإن القيد الحقيقي هو مقاومة الثقب والغطاء، مع تحذير الجذور اللي بتخترق الفيلم الرقيق.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "الغشاء الجيوممبرين (geomembrane): شريحة صناعية من البلاستيك أو المطاط، وظيفتها منع مرور المية مش حمل التراب.",
+     "en": ""
+    },
+    {
+     "ar": "الغشاء المكشوف (exposed membrane): غشاء معرّض للشمس والهوا والمعدات من غير غطاء.",
+     "en": ""
+    },
+    {
+     "ar": "الغشاء المدفون (buried membrane): غشاء مغطى بتراب أو حصى، والغطاء هو اللي بيحميه من الشمس والمعدات.",
+     "en": ""
+    },
+    {
+     "ar": "السماكة بالمل (mil): واحد من ألف من البوصة، ومكتوبة على رول الغشاء وبتتقاس بالعين على المقطع.",
+     "en": ""
+    },
+    {
+     "ar": "مقاومة الثقب (puncture resistance): قدرة الغشاء إنه يستحمل الحصى والحواف الحادة تحت الضغط.",
+     "en": ""
+    },
+    {
+     "ar": "التراكب واللزق (lap and cement): شريحة بتتراكب على اللي جنبها وبتتلزق، والفاصل ده هو أخطر نقطة في الغشاء.",
+     "en": ""
+    },
+    {
+     "ar": "الدفن المسرّع (compost burial): اختبار بيدفن العينات في كومبوست عشان يتقاس تحللها بالميكروبات على السنين.",
+     "en": ""
+    }
+   ]
   },
-  "minutes": 11,
-  "units": [
-    {
-      "code": "09-09",
-      "title": "الأغشية الجيوممبرين"
-    }
-  ],
-  "material": [
-    {
-      "n": 75,
-      "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV §32 Exposed Plastics and Synthetic Rubber (ص 68)، والفصل V §41 Plastics and Synthetic Rubbers — ص 87 إلى 91",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "wsgv113",
-  "poster": "",
-  "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e9-8451b218.mp4",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "الغشاء الجيوممبرين (geomembrane): شريحة صناعية من البلاستيك أو المطاط، وظيفتها منع مرور المية مش حمل التراب.",
-          "en": ""
-        },
-        {
-          "ar": "الغشاء المكشوف (exposed membrane): غشاء معرّض للشمس والهوا والمعدات من غير غطاء.",
-          "en": ""
-        },
-        {
-          "ar": "الغشاء المدفون (buried membrane): غشاء مغطى بتراب أو حصى، والغطاء هو اللي بيحميه من الشمس والمعدات.",
-          "en": ""
-        },
-        {
-          "ar": "السماكة بالمل (mil): واحد من ألف من البوصة، ومكتوبة على رول الغشاء وبتتقاس بالعين على المقطع.",
-          "en": ""
-        },
-        {
-          "ar": "مقاومة الثقب (puncture resistance): قدرة الغشاء إنه يستحمل الحصى والحواف الحادة تحت الضغط.",
-          "en": ""
-        },
-        {
-          "ar": "التراكب واللزق (lap and cement): شريحة بتتراكب على اللي جنبها وبتتلزق، والفاصل ده هو أخطر نقطة في الغشاء.",
-          "en": ""
-        },
-        {
-          "ar": "الدفن المسرّع (compost burial): اختبار بيدفن العينات في كومبوست عشان يتقاس تحللها بالميكروبات على السنين.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "h",
-      "ar": "الغشاء مش نوع واحد",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "التقرير بيعامل البلاستيك والمطاط الصناعي كنوع واحد في الفكرة واتنين في السلوك: الاتنين شريحة رقيقة بتمنع المية، لكن واحد بيتحط مكشوف والتاني بيتحط مدفون، والفرق بينهم هو الفرق بين الفشل والنجاح في نفس المادة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وأول تركيب للمكتب كان شرائح أو لفات بعرض أقصى حوالي خمسة قدم، والشرائح المجاورة بتتراكب حوالي تلات بوصات وتتلزق. يعني الغشاء مش لوح واحد، هو شرائح متلزقة، وكل فاصل بينهم فرصة لتسرب.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المكشوف: الأرقام مش مبشرة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "التقرير بيقول النتيجة بصراحة: البلاستيك لما بيتحط مكشوف، بتكلفة حوالي دولارين للياردة المربعة، كانت حالته سيئة جداً بعد سنتين لأربع سنين. مش عيب في التركيب، ده سلوك المادة تحت الشمس والجو والنحر.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والبولي إيثيلين بسماكة سبعتاشر ونص من الألف بوصة، والتاني بعشرين من الألف، فشل بعد تلات سنين. والبلاستيك الأنحف من كده بيمشي أسرع في نفس الطريق. الرقم هنا مش تفصيلة فنية، ده عمر افتراضي قصير جداً بالنسبة لتكلفة التبطين.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المدفون: نفس المادة بنتيجة تانية",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "نفس المواد لما بتتدفن تحت تراب أو حصى بتشتغل. التقرير بيقول إن التركيبات المدفونة في مشروعات ألتوس وجيلا وهانتلي وبويسي وياكيما وتوكومكاري وشوشون كانت شغالة بشكل مُرضٍ جداً. وأحدث التركيبات كانت في ألتوس وتوكومكاري في ربيع سنة ألف وتسعمية وواحد وستين، بسماكة عشرة مل من البولي فينيل والبولي إيثيلين.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والفرق مش في المادة، الفرق في اللي فوقها. الغطاء بيعزل الشمس والمعدات والأغنام، والغشاء تحت الغطاء بيفضل بارد ورطب ومحمي، وده كل اللي المادة محتاجاه.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المطاط المطبق على الفايبرجلاس",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "فيه مادة واحدة في التقرير نجحت مكشوفة: المطاط المطبق على الفايبرجلاس. تركيب في يوتا على مصرف صغير فضل صالح للخدمة بعد اتناشر سنة. المشكلة مش الأداء، المشكلة السعر: المطاط الصناعي والمواد المطاطة غالية، والسعر العالي هو اللي بيحد انتشارها.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المعمل: التحلل مش المشكلة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "من سنة ألف وتسعمية وسبعة وأربعين المكتب بيدفن عينات في كومبوست ويقيسها كل فترة: مقاومة الثقب، وقوة الشد، والاستطالة. العينات اتراوحت بين واحد مل وخمسة وعشرين مل، وبعد عشر سنين دفن كانت قوة الشد والمرونة ما اتأثرتش تقريباً.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والنتيجة دي مهمة لأنها بتقفل باب الأعذار: التحلل البكتيري مش هو اللي بياكل الغشاء، اللي بياكله الشمس والمعدات والحواف الحادة. وعشان كده الحل مش مادة أغلى، الحل غطاء أو سماكة كفاية.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "السماكة: قرارين مش قرار واحد",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "التقرير بيفصل بين حاجتين: المنع والتحمل. الفيلم حتى بسماكة بوصة ونص بيمنع المية فعلياً، يعني المنع مش هو اللي بيحدد السماكة. اللي بيحددها هو مقاومة الثقب: فيلم أنحف من ستة لتمانية مل بيتأثر بسهولة على قاع خشن مغطى بحصى حاد.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وفي نفس الصفحة تحذير تاني: نجميل بيخترق فيلم بسماكة تمانية مل. يعني في أرض فيها نجميل، السماكة لازم تزيد أو الغشاء يتغطى، وإلا الجذور هي اللي هتفتح الفتحة اللي المية هتلاقيها.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "أغشية البنتونيت والجيوسينثيتيك كلاي لاينر: ليها حلقة لوحدها بعد دي.",
-          "en": ""
-        },
-        {
-          "ar": "تفاصيل لحام واختبار اللحامات: مكانها حلقة الفواصل والتفاصيل.",
-          "en": ""
-        },
-        {
-          "ar": "حساب السماكة والفاقد لترعة معينة: دي مادة حلقة اختيار المواد والسماكات.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: الغشاء مادة ممتازة في المكان الغلط بتفشل بسرعة. المادة اللي فشلت مكشوفة بعد تلات سنين هي نفسها اللي شغالة مدفونة من غير مشاكل، والقرار اللي بيفرق مش سعر الرول، ده وجود الغطاء وسماكة كفاية للثقب.",
-      "en": ""
-    }
-  ],
-  "numbers": [
-    {
-      "v": "⁦5⁩",
-      "what": "أقصى عرض لشرائح أو لفات الغشاء البلاستيكي اللي اتركبت في أول برنامج تبطين (قدم)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §32 Exposed Plastics and Synthetic Rubber — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦3⁩",
-      "what": "مقدار تراكب الشرائح المجاورة قبل لزقها (بوصة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §32 Exposed Plastics and Synthetic Rubber — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦2⁩",
-      "what": "تكلفة الياردة المربعة من البلاستيك المكشوف (دولار)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦2⁩",
-      "what": "أقل مدة خدمة للبلاستيك المكشوف قبل ما تدهور حالته (سنة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦4⁩",
-      "what": "أعلى مدة خدمة للبلاستيك المكشوف قبل ما تدهور حالته (سنة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.0175⁩",
-      "what": "سماكة البولي إيثيلين اللي فشل في التبطين المكشوف (بوصة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.020⁩",
-      "what": "السماكة التانية لنفس البولي إيثيلين (بوصة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦3⁩",
-      "what": "مدة فشل البولي إيثيلين في التبطين المكشوف (سنة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦12⁩",
-      "what": "مدة خدمة الفايبرجلاس المطبق بالمطاط البوتيل كغشاء مكشوف (سنة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 68,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦10⁩",
-      "what": "سماكة البولي فينيل والبولي إيثيلين المدفونة في ألتوس وتوكومكاري (مل)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §41 Plastics and Synthetic Rubbers — ص 87",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf100.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 87,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1961⁩",
-      "what": "سنة تركيب أحدث الأغشية المدفونة في ألتوس وتوكومكاري (سنة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §41 Plastics and Synthetic Rubbers — ص 87",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf100.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 87,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1947⁩",
-      "what": "بداية الاختبارات المعملية المنظمة للبلاستيك في معامل المكتب (سنة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 91,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1⁩",
-      "what": "أقل سماكة بين العينات المختبرة (مل)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 91,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦25⁩",
-      "what": "أعلى سماكة بين العينات المختبرة (مل)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 91,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦10⁩",
-      "what": "مدة الدفن في الكومبوست اللي بعدها لسه القوة والمرونة زي ما هما (سنة)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 91,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1.5⁩",
-      "what": "سماكة الفيلم اللي بيمنع المية فعلياً (مل)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 91,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦6⁩",
-      "what": "أقل سماكة تقاوم الثقب عند الفرش على قاع خشن (مل)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 91,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦8⁩",
-      "what": "أعلى سماكة تقاوم الثقب في نفس الحالة (مل)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 91,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦8⁩",
-      "what": "السماكة اللي نجميل بيخترقها (مل)",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
-      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-LIC",
-      "type": "source",
-      "code": "75",
-      "code_source": "madda",
-      "page": 91,
-      "page_source": "prose"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "الغشاء البلاستيكي بيمنع المية بسماكة رقيقة جداً، لكن السماكة اللي بتتقاس عليها مش المنع، هي مقاومة الثقب والمناولة، والا الغشاء بيوصل الترعة مثقوب.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
-    },
-    {
-      "rule": "البلاستيك المكشوف فشل ميدانياً: أغشية بلاستيكية بتكلفة دولارين للياردة المربعة كانت في حالة سيئة بعد سنتين لأربع سنين، والسبب الشمس والجو والنحر.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
-    },
-    {
-      "rule": "البولي إيثيلين بسماكة سبعتاشر ونص من الألف وخشرين من الألف بوصة فشل بعد تلات سنين، والبلاستيك الأنحف من كده بيتحلل أسرع مع التعرض للشمس.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
-    },
-    {
-      "rule": "نفس البلاستيك لما بيتدفن تحت تراب أو حصى بيدي نتائج مُرضية جداً، والتقرير بيقول إن الأغشية المدفونة في سبع مشروعات كانت شغالة كويس.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 87"
-    },
-    {
-      "rule": "المطاط المطبق على الفايبرجلاس أداؤه أحسن من البلاستيك المكشوف: تركيب في يوتا فضل صالح للخدمة بعد اتناشر سنة، والسعر العالي للمطاط الصناعي هو اللي بيحد استخدامه.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
-    },
-    {
-      "rule": "الاختبارات المعملية من سنة ألف وتسعمية وسبعة وأربعين بتدفن العينات في كومبوست، وبعد عشر سنين دفن القوة والمرونة ما اتأثرتش تقريباً، يعني التحلل البكتيري مش هو المشكلة.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
-    },
-    {
-      "rule": "التعزيز بالورق أو الخيش أو القماش مش مرغوب فيه، لأن الألياف العضوية بتتاكل بالميكروبات إلا لو اتشبعت بالراتنج بالكامل، والتعزيز بالفيبرجلاس هو اللي بيتفضل.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
-    },
-    {
-      "rule": "الأعشاب العادية مش بتخترق البلاستيك بالسماكات المستخدمة، لكن نجميل بيخترق فيلم بسماكة تمانية مل، وده بند تصميم مش بند صيانة.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
-    },
-    {
-      "rule": "الشرائح بتتراكب وتتلزق، والتراكب واللزق هما نقطة الضعف في أي غشاء، لأن الفاصل هو المكان اللي المية بتلاقيه.",
-      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 60,
-        "vo": "الغشاء الجيوممبرين شريحة صناعية بتمنع المية، والتقرير بيعرضها كنوع واحد في الفكرة واتنين في السلوك: مكشوف ومدفون. الفرق بينهم هو الفرق بين الفشل والنجاح في نفس المادة.",
-        "screen": "رول غشاء بيتفرد في ترعة، ومقطع بيبين غشاء مكشوف وغشاء مدفون."
-      },
-      {
-        "n": 2,
-        "dur": 60,
-        "vo": "أول تركيب كان شرائح بعرض خمسة قدم، بتتراكب تلات بوصات وتتلزق. يعني الغشاء مش لوح واحد، هو شرائح متلزقة، وكل فاصل بينهم فرصة لتسرب.",
-        "screen": "شريحتين غشاء متراكبتين وسهم على مقدار التراكب."
-      },
-      {
-        "n": 3,
-        "dur": 60,
-        "vo": "والبلاستيك المكشوف فشل: تكلفة دولارين للياردة المربعة، وحالة سيئة بعد سنتين لأربع سنين. مش عيب تركيب، ده سلوك المادة تحت الشمس والنحر.",
-        "screen": "غشاء مكشوف متشقق وشمس فوقه، وسنة على الشاشة."
-      },
-      {
-        "n": 4,
-        "dur": 60,
-        "vo": "والبولي إيثيلين بسماكة سبعتاشر ونص من الألف وعشرين من الألف بوصة فشل بعد تلات سنين. الرقم ده عمر قصير جداً بالنسبة لتكلفة أي تبطين.",
-        "screen": "مقطع غشاء بسماكة مكتوبة، وعداد سنين بيقف عند تلاتة."
-      },
-      {
-        "n": 5,
-        "dur": 60,
-        "vo": "نفس المواد لما بتتدفن بتشتغل: التركيبات المدفونة في سبع مشروعات كانت مُرضية جداً، وأحدثها في ألتوس وتوكومكاري سنة ألف وتسعمية وواحد وستين بسماكة عشرة مل.",
-        "screen": "خريطة بسبع نقاط، ومقطع غشاء مغطى بتراب."
-      },
-      {
-        "n": 6,
-        "dur": 60,
-        "vo": "والفرق مش في المادة، الفرق في اللي فوقها: الغطاء بيعزل الشمس والمعدات والحيوانات، والغشاء تحته بيفضل بارد ورطب ومحمي، وده كل اللي المادة محتاجاه عشان تعيش.",
-        "screen": "غطاء ترابي بيتحط فوق الغشاء بمعدة."
-      },
-      {
-        "n": 7,
-        "dur": 60,
-        "vo": "مادة واحدة نجحت مكشوفة: المطاط المطبق على الفايبرجلاس، اللي فضل صالح بعد اتناشر سنة في يوتا. المشكلة مش الأداء، المشكلة السعر.",
-        "screen": "شريحة مطاط مطبق على فيبرجلاس وسعر عالي على الشاشة."
-      },
-      {
-        "n": 8,
-        "dur": 60,
-        "vo": "وفي المعمل من سنة ألف وتسعمية وسبعة وأربعين بيدفنوا عينات في كومبوست، من واحد مل لخمسة وعشرين مل، وبعد عشر سنين دفن القوة والمرونة ما اتأثرتش.",
-        "screen": "عينات في كومبوست واختبار شد."
-      },
-      {
-        "n": 9,
-        "dur": 60,
-        "vo": "النتيجة دي بتقفل باب الأعذار: التحلل البكتيري مش المشكلة، الشمس والمعدات والحواف الحادة هي المشكلة. والحل غطاء أو سماكة، مش مادة أغلى.",
-        "screen": "مقارنة بين غشاء متآكل بالشمس وغشاء سليم تحت تراب."
-      },
-      {
-        "n": 10,
-        "dur": 60,
-        "vo": "والسماكة قرارين: المنع والتحمل. الفيلم بيمنع المية حتى بسماكة بوصة ونص، لكن مقاومة الثقب محتاجة من ستة لتمانية مل على قاع خشن.",
-        "screen": "مقطع غشاء رقيق وأخر أسمك فوق حصى حاد."
-      },
-      {
-        "n": 11,
-        "dur": 60,
-        "vo": "وفي نفس الصفحة تحذير: نجميل بيخترق فيلم بسماكة تمانية مل. في أرض فيها نجميل السماكة تزيد أو الغشاء يتغطى، وإلا الجذور هي اللي هتفتح الفتحة.",
-        "screen": "جذور نجميل بتخترق مقطع غشاء."
-      }
-    ]
+  {
+   "t": "h",
+   "ar": "الغشاء مش نوع واحد",
+   "en": ""
   },
-  "quiz": [
+  {
+   "t": "p",
+   "ar": "التقرير بيعامل البلاستيك والمطاط الصناعي كنوع واحد في الفكرة واتنين في السلوك: الاتنين شريحة رقيقة بتمنع المية، لكن واحد بيتحط مكشوف والتاني بيتحط مدفون، والفرق بينهم هو الفرق بين الفشل والنجاح في نفس المادة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وأول تركيب للمكتب كان شرائح أو لفات بعرض أقصى حوالي خمسة قدم، والشرائح المجاورة بتتراكب حوالي تلات بوصات وتتلزق. يعني الغشاء مش لوح واحد، هو شرائح متلزقة، وكل فاصل بينهم فرصة لتسرب.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المكشوف: الأرقام مش مبشرة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "التقرير بيقول النتيجة بصراحة: البلاستيك لما بيتحط مكشوف، بتكلفة حوالي دولارين للياردة المربعة، كانت حالته سيئة جداً بعد سنتين لأربع سنين. مش عيب في التركيب، ده سلوك المادة تحت الشمس والجو والنحر.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والبولي إيثيلين بسماكة سبعتاشر ونص من الألف بوصة، والتاني بعشرين من الألف، فشل بعد تلات سنين. والبلاستيك الأنحف من كده بيمشي أسرع في نفس الطريق. الرقم هنا مش تفصيلة فنية، ده عمر افتراضي قصير جداً بالنسبة لتكلفة التبطين.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المدفون: نفس المادة بنتيجة تانية",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "نفس المواد لما بتتدفن تحت تراب أو حصى بتشتغل. التقرير بيقول إن التركيبات المدفونة في مشروعات ألتوس وجيلا وهانتلي وبويسي وياكيما وتوكومكاري وشوشون كانت شغالة بشكل مُرضٍ جداً. وأحدث التركيبات كانت في ألتوس وتوكومكاري في ربيع سنة ألف وتسعمية وواحد وستين، بسماكة عشرة مل من البولي فينيل والبولي إيثيلين.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والفرق مش في المادة، الفرق في اللي فوقها. الغطاء بيعزل الشمس والمعدات والأغنام، والغشاء تحت الغطاء بيفضل بارد ورطب ومحمي، وده كل اللي المادة محتاجاه.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المطاط المطبق على الفايبرجلاس",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "فيه مادة واحدة في التقرير نجحت مكشوفة: المطاط المطبق على الفايبرجلاس. تركيب في يوتا على مصرف صغير فضل صالح للخدمة بعد اتناشر سنة. المشكلة مش الأداء، المشكلة السعر: المطاط الصناعي والمواد المطاطة غالية، والسعر العالي هو اللي بيحد انتشارها.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المعمل: التحلل مش المشكلة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "من سنة ألف وتسعمية وسبعة وأربعين المكتب بيدفن عينات في كومبوست ويقيسها كل فترة: مقاومة الثقب، وقوة الشد، والاستطالة. العينات اتراوحت بين واحد مل وخمسة وعشرين مل، وبعد عشر سنين دفن كانت قوة الشد والمرونة ما اتأثرتش تقريباً.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والنتيجة دي مهمة لأنها بتقفل باب الأعذار: التحلل البكتيري مش هو اللي بياكل الغشاء، اللي بياكله الشمس والمعدات والحواف الحادة. وعشان كده الحل مش مادة أغلى، الحل غطاء أو سماكة كفاية.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "السماكة: قرارين مش قرار واحد",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "التقرير بيفصل بين حاجتين: المنع والتحمل. الفيلم حتى بسماكة بوصة ونص بيمنع المية فعلياً، يعني المنع مش هو اللي بيحدد السماكة. اللي بيحددها هو مقاومة الثقب: فيلم أنحف من ستة لتمانية مل بيتأثر بسهولة على قاع خشن مغطى بحصى حاد.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي نفس الصفحة تحذير تاني: نجميل بيخترق فيلم بسماكة تمانية مل. يعني في أرض فيها نجميل، السماكة لازم تزيد أو الغشاء يتغطى، وإلا الجذور هي اللي هتفتح الفتحة اللي المية هتلاقيها.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "غشاء بلاستيكي فشل مكشوف بعد تلات سنين، ونفس المادة شغالة في مكان تاني من غير مشاكل. إيه الفرق؟",
-      "options": [
-        "سماكة أكبر بكتير",
-        "إنه في الحالة التانية مدفون تحت غطاء ترابي",
-        "إنه في الحالة التانية بلون فاتح",
-        "إنه في الحالة التانية أفقري"
-      ],
-      "a": 1,
-      "why": "التقرير بيقول إن نفس المواد المدفونة تحت تراب أو حصى كانت مُرضية جداً، والغطاء هو اللي بيعزل الشمس والمعدات والحواف الحادة."
+     "ar": "أغشية البنتونيت والجيوسينثيتيك كلاي لاينر: ليها حلقة لوحدها بعد دي.",
+     "en": ""
     },
     {
-      "q": "الفيلم بيمنع المية بسماكة بوصة ونص، فليه بنستخدم ستة لتمانية مل على الأقل؟",
-      "options": [
-        "لأن المنع محتاج سماكة أكبر",
-        "لأن مقاومة الثقب والمناولة هي اللي بتحدد السماكة",
-        "لأن السماكة الأكبر أرخص",
-        "لأن الشمس بتخترق الأنحف أسرع"
-      ],
-      "a": 1,
-      "why": "المنع مش هو القيد، الفيلم الرقيق بيمنع المية فعلياً، لكن الأنحف من ستة لتمانية مل بيتأثر بالحصى والحواف الحادة والغطاء."
+     "ar": "تفاصيل لحام واختبار اللحامات: مكانها حلقة الفواصل والتفاصيل.",
+     "en": ""
     },
     {
-      "q": "ليه التعزيز بالخيش أو الورق مرفوض في الأغشية المدعمة؟",
-      "options": [
-        "لأنه غالي",
-        "لأن الألياف العضوية بتتاكل بالميكروبات إلا لو اتشبعت بالراتنج بالكامل",
-        "لأنه بيمنع اللزق",
-        "لأنه بيزود الوزن"
-      ],
-      "a": 1,
-      "why": "التقرير بيقول إن التعزيز بالألياف العضوية عرضة لهجوم الميكروبات إلا لو اتشبع بالراتنج بالكامل، وعشان كده التعزيز بالفيبرجلاس هو المفضل."
+     "ar": "حساب السماكة والفاقد لترعة معينة: دي مادة حلقة اختيار المواد والسماكات.",
+     "en": ""
     }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: الغشاء مادة ممتازة في المكان الغلط بتفشل بسرعة. المادة اللي فشلت مكشوفة بعد تلات سنين هي نفسها اللي شغالة مدفونة من غير مشاكل، والقرار اللي بيفرق مش سعر الرول، ده وجود الغطاء وسماكة كفاية للثقب.",
+   "en": ""
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦5⁩",
+   "what": "أقصى عرض لشرائح أو لفات الغشاء البلاستيكي اللي اتركبت في أول برنامج تبطين (قدم)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §32 Exposed Plastics and Synthetic Rubber — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦3⁩",
+   "what": "مقدار تراكب الشرائح المجاورة قبل لزقها (بوصة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV «Exposed Linings» §32 Exposed Plastics and Synthetic Rubber — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "تكلفة الياردة المربعة من البلاستيك المكشوف (دولار)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقل مدة خدمة للبلاستيك المكشوف قبل ما تدهور حالته (سنة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦4⁩",
+   "what": "أعلى مدة خدمة للبلاستيك المكشوف قبل ما تدهور حالته (سنة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦0.0175⁩",
+   "what": "سماكة البولي إيثيلين اللي فشل في التبطين المكشوف (بوصة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦0.020⁩",
+   "what": "السماكة التانية لنفس البولي إيثيلين (بوصة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦3⁩",
+   "what": "مدة فشل البولي إيثيلين في التبطين المكشوف (سنة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦12⁩",
+   "what": "مدة خدمة الفايبرجلاس المطبق بالمطاط البوتيل كغشاء مكشوف (سنة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 Exposed Plastics and Synthetic Rubber، فقرة الأداء الميداني — ص 68",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf81.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 68,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦10⁩",
+   "what": "سماكة البولي فينيل والبولي إيثيلين المدفونة في ألتوس وتوكومكاري (مل)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §41 Plastics and Synthetic Rubbers — ص 87",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf100.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 87,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦1961⁩",
+   "what": "سنة تركيب أحدث الأغشية المدفونة في ألتوس وتوكومكاري (سنة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §41 Plastics and Synthetic Rubbers — ص 87",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf100.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 87,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦1947⁩",
+   "what": "بداية الاختبارات المعملية المنظمة للبلاستيك في معامل المكتب (سنة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 91,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦1⁩",
+   "what": "أقل سماكة بين العينات المختبرة (مل)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 91,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦25⁩",
+   "what": "أعلى سماكة بين العينات المختبرة (مل)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 91,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦10⁩",
+   "what": "مدة الدفن في الكومبوست اللي بعدها لسه القوة والمرونة زي ما هما (سنة)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 91,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦1.5⁩",
+   "what": "سماكة الفيلم اللي بيمنع المية فعلياً (مل)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 91,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦6⁩",
+   "what": "أقل سماكة تقاوم الثقب عند الفرش على قاع خشن (مل)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 91,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦8⁩",
+   "what": "أعلى سماكة تقاوم الثقب في نفس الحالة (مل)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 91,
+   "page_source": "prose"
+  },
+  {
+   "v": "⁦8⁩",
+   "what": "السماكة اللي نجميل بيخترقها (مل)",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 Plastics and Synthetic Rubbers، اختبارات المعمل والدفن — ص 91",
+   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-LIC",
+   "type": "source",
+   "code": "75",
+   "code_source": "madda",
+   "page": 91,
+   "page_source": "prose"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "الغشاء البلاستيكي بيمنع المية بسماكة رقيقة جداً، لكن السماكة اللي بتتقاس عليها مش المنع، هي مقاومة الثقب والمناولة، والا الغشاء بيوصل الترعة مثقوب.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
+  },
+  {
+   "rule": "البلاستيك المكشوف فشل ميدانياً: أغشية بلاستيكية بتكلفة دولارين للياردة المربعة كانت في حالة سيئة بعد سنتين لأربع سنين، والسبب الشمس والجو والنحر.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
+  },
+  {
+   "rule": "البولي إيثيلين بسماكة سبعتاشر ونص من الألف وخشرين من الألف بوصة فشل بعد تلات سنين، والبلاستيك الأنحف من كده بيتحلل أسرع مع التعرض للشمس.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
+  },
+  {
+   "rule": "نفس البلاستيك لما بيتدفن تحت تراب أو حصى بيدي نتائج مُرضية جداً، والتقرير بيقول إن الأغشية المدفونة في سبع مشروعات كانت شغالة كويس.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 87"
+  },
+  {
+   "rule": "المطاط المطبق على الفايبرجلاس أداؤه أحسن من البلاستيك المكشوف: تركيب في يوتا فضل صالح للخدمة بعد اتناشر سنة، والسعر العالي للمطاط الصناعي هو اللي بيحد استخدامه.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
+  },
+  {
+   "rule": "الاختبارات المعملية من سنة ألف وتسعمية وسبعة وأربعين بتدفن العينات في كومبوست، وبعد عشر سنين دفن القوة والمرونة ما اتأثرتش تقريباً، يعني التحلل البكتيري مش هو المشكلة.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
+  },
+  {
+   "rule": "التعزيز بالورق أو الخيش أو القماش مش مرغوب فيه، لأن الألياف العضوية بتتاكل بالميكروبات إلا لو اتشبعت بالراتنج بالكامل، والتعزيز بالفيبرجلاس هو اللي بيتفضل.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
+  },
+  {
+   "rule": "الأعشاب العادية مش بتخترق البلاستيك بالسماكات المستخدمة، لكن نجميل بيخترق فيلم بسماكة تمانية مل، وده بند تصميم مش بند صيانة.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §41 — ص 91"
+  },
+  {
+   "rule": "الشرائح بتتراكب وتتلزق، والتراكب واللزق هما نقطة الضعف في أي غشاء، لأن الفاصل هو المكان اللي المية بتلاقيه.",
+   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §32 — ص 68"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 60,
+    "vo": "الغشاء الجيوممبرين شريحة صناعية بتمنع المية، والتقرير بيعرضها كنوع واحد في الفكرة واتنين في السلوك: مكشوف ومدفون. الفرق بينهم هو الفرق بين الفشل والنجاح في نفس المادة.",
+    "screen": "رول غشاء بيتفرد في ترعة، ومقطع بيبين غشاء مكشوف وغشاء مدفون."
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "أول تركيب كان شرائح بعرض خمسة قدم، بتتراكب تلات بوصات وتتلزق. يعني الغشاء مش لوح واحد، هو شرائح متلزقة، وكل فاصل بينهم فرصة لتسرب.",
+    "screen": "شريحتين غشاء متراكبتين وسهم على مقدار التراكب."
+   },
+   {
+    "n": 3,
+    "dur": 60,
+    "vo": "والبلاستيك المكشوف فشل: تكلفة دولارين للياردة المربعة، وحالة سيئة بعد سنتين لأربع سنين. مش عيب تركيب، ده سلوك المادة تحت الشمس والنحر.",
+    "screen": "غشاء مكشوف متشقق وشمس فوقه، وسنة على الشاشة."
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "والبولي إيثيلين بسماكة سبعتاشر ونص من الألف وعشرين من الألف بوصة فشل بعد تلات سنين. الرقم ده عمر قصير جداً بالنسبة لتكلفة أي تبطين.",
+    "screen": "مقطع غشاء بسماكة مكتوبة، وعداد سنين بيقف عند تلاتة."
+   },
+   {
+    "n": 5,
+    "dur": 60,
+    "vo": "نفس المواد لما بتتدفن بتشتغل: التركيبات المدفونة في سبع مشروعات كانت مُرضية جداً، وأحدثها في ألتوس وتوكومكاري سنة ألف وتسعمية وواحد وستين بسماكة عشرة مل.",
+    "screen": "خريطة بسبع نقاط، ومقطع غشاء مغطى بتراب."
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "والفرق مش في المادة، الفرق في اللي فوقها: الغطاء بيعزل الشمس والمعدات والحيوانات، والغشاء تحته بيفضل بارد ورطب ومحمي، وده كل اللي المادة محتاجاه عشان تعيش.",
+    "screen": "غطاء ترابي بيتحط فوق الغشاء بمعدة."
+   },
+   {
+    "n": 7,
+    "dur": 60,
+    "vo": "مادة واحدة نجحت مكشوفة: المطاط المطبق على الفايبرجلاس، اللي فضل صالح بعد اتناشر سنة في يوتا. المشكلة مش الأداء، المشكلة السعر.",
+    "screen": "شريحة مطاط مطبق على فيبرجلاس وسعر عالي على الشاشة."
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "وفي المعمل من سنة ألف وتسعمية وسبعة وأربعين بيدفنوا عينات في كومبوست، من واحد مل لخمسة وعشرين مل، وبعد عشر سنين دفن القوة والمرونة ما اتأثرتش.",
+    "screen": "عينات في كومبوست واختبار شد."
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "النتيجة دي بتقفل باب الأعذار: التحلل البكتيري مش المشكلة، الشمس والمعدات والحواف الحادة هي المشكلة. والحل غطاء أو سماكة، مش مادة أغلى.",
+    "screen": "مقارنة بين غشاء متآكل بالشمس وغشاء سليم تحت تراب."
+   },
+   {
+    "n": 10,
+    "dur": 60,
+    "vo": "والسماكة قرارين: المنع والتحمل. الفيلم بيمنع المية حتى بسماكة بوصة ونص، لكن مقاومة الثقب محتاجة من ستة لتمانية مل على قاع خشن.",
+    "screen": "مقطع غشاء رقيق وأخر أسمك فوق حصى حاد."
+   },
+   {
+    "n": 11,
+    "dur": 60,
+    "vo": "وفي نفس الصفحة تحذير: نجميل بيخترق فيلم بسماكة تمانية مل. في أرض فيها نجميل السماكة تزيد أو الغشاء يتغطى، وإلا الجذور هي اللي هتفتح الفتحة.",
+    "screen": "جذور نجميل بتخترق مقطع غشاء."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "غشاء بلاستيكي فشل مكشوف بعد تلات سنين، ونفس المادة شغالة في مكان تاني من غير مشاكل. إيه الفرق؟",
+   "options": [
+    "سماكة أكبر بكتير",
+    "إنه في الحالة التانية مدفون تحت غطاء ترابي",
+    "إنه في الحالة التانية بلون فاتح",
+    "إنه في الحالة التانية أفقري"
+   ],
+   "a": 1,
+   "why": "التقرير بيقول إن نفس المواد المدفونة تحت تراب أو حصى كانت مُرضية جداً، والغطاء هو اللي بيعزل الشمس والمعدات والحواف الحادة."
+  },
+  {
+   "q": "الفيلم بيمنع المية بسماكة بوصة ونص، فليه بنستخدم ستة لتمانية مل على الأقل؟",
+   "options": [
+    "لأن المنع محتاج سماكة أكبر",
+    "لأن مقاومة الثقب والمناولة هي اللي بتحدد السماكة",
+    "لأن السماكة الأكبر أرخص",
+    "لأن الشمس بتخترق الأنحف أسرع"
+   ],
+   "a": 1,
+   "why": "المنع مش هو القيد، الفيلم الرقيق بيمنع المية فعلياً، لكن الأنحف من ستة لتمانية مل بيتأثر بالحصى والحواف الحادة والغطاء."
+  },
+  {
+   "q": "ليه التعزيز بالخيش أو الورق مرفوض في الأغشية المدعمة؟",
+   "options": [
+    "لأنه غالي",
+    "لأن الألياف العضوية بتتاكل بالميكروبات إلا لو اتشبعت بالراتنج بالكامل",
+    "لأنه بيمنع اللزق",
+    "لأنه بيزود الوزن"
+   ],
+   "a": 1,
+   "why": "التقرير بيقول إن التعزيز بالألياف العضوية عرضة لهجوم الميكروبات إلا لو اتشبع بالراتنج بالكامل، وعشان كده التعزيز بالفيبرجلاس هو المفضل."
+  }
+ ]
 }
