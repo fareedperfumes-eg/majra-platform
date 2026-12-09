@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:59:14.507Z",
+ "generated_at": "2026-12-09T03:00:57.271Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 123,
+  "units_with_video": 124,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -265,7 +265,7 @@
     {
      "code": "09-09",
      "title": "الأغشية الجيوممبرين",
-     "state": "text",
+     "state": "video",
      "ep": 9
     },
     {
@@ -406,6 +406,12 @@
      "id": "cl-s1-e8",
      "n": 8,
      "title": "البلاطات سابقة الصب: تبطين بيتعمل بالإيد، وحدوده واضحة",
+     "units": 1
+    },
+    {
+     "id": "cl-s1-e9",
+     "n": 9,
+     "title": "الأغشية الجيوممبرين: نفس المادة بتفشل مكشوفة وتنجح مدفونة",
      "units": 1
     }
    ]

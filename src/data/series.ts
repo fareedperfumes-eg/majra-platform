@@ -115734,7 +115734,7 @@ export const seasons: Season[] = [
         "minutes": 11,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e9-8451b218.mp4",
         "videos": [],
         "status": "available",
         "comes_from": null,
