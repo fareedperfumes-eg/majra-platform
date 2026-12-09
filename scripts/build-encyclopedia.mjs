@@ -27,6 +27,7 @@ const TOKENS = buildTokens(ROOT);
 const SRC = path.join(ROOT, "content/encyclopedia");
 const OUT_DATA = path.join(ROOT, "public/data/encyclopedia");
 const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check", "absence"]);
+const DERIVATIONS = new Set(["source", "inference", "advisory"]);
 let bad = 0;
 const fail = (m) => {
   console.error(`✗ ${m}`);
@@ -83,11 +84,19 @@ for (const dir of vols) {
       // جسم فاضي مسموح بس لو البطاقة شكل (figure) — ٨٥ بطاقة في الموسوعة كده.
       if (!c.body && !c.figure) fail(`${where}: جسم فاضي ومفيش شكل`);
       if (!TYPES.has(c.type)) fail(`${where}: نوع غير معروف ${c.type}`);
+      // قرار المالك (٩ ديسمبر ٢٠٢٦): البطاقة اللي مضمونها مش نص الوثيقة بتتعلّم على المنصة، مش بتتشال.
+      // و«إسناد لصفحة» على بطاقة استنتاج أو إرشاد تناقض: الصفحة مش مصدر المضمون.
+      if (c.derivation !== undefined && !DERIVATIONS.has(c.derivation)) fail(`${where}: derivation غير معروف ${c.derivation}`);
+      if (c.duplicate_of !== undefined) {
+        const dup = String(c.duplicate_of).trim();
+        if (!/^V\d+\.\d+\.\d+$/.test(dup)) fail(`${where}: duplicate_of مش معرّف بطاقة: ${dup}`);
+        if (dup === c.unit_id) fail(`${where}: duplicate_of بيشاور على البطاقة نفسها`);
+      }
       if (seen.has(c.unit_id)) fail(`${where}: unit_id مكرر ${c.unit_id}`);
       seen.add(c.unit_id);
       const unk = unknownTokens(c.body);
       if (unk.length) fail(`${where}: توكن مش معروف ${unk.join(" · ")} — الرقم المحسوب بيتكتب {{…}}، والتوكن الغلط ميطلعش حرفيًا على الصفحة`);
-      pub.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined });
+      pub.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, derivation: c.derivation || undefined, duplicate_of: c.duplicate_of ? String(c.duplicate_of).trim() : undefined });
       // كود 39 = AASHTO MBE طبعة 2011 (مؤرشفة): HEC-22 الرابعة (فبراير ٢٠٢٤) استبدلتها.
       // العبارة بتتضاف على مستوى سطر المصدر، مرة واحدة هنا، فبتغطي كل المجلدات.
       const srcCode = (/^كود\s+([0-9]+)/.exec(String(c.source_ref).trim()) || [])[1] || "";
