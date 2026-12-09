@@ -5,8 +5,8 @@
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · المسار ٢١ · النمذجة وإدارة البيانات الهندسية',ep:'ir-s1 · bm-s1 · e5',
- title:'GIS وQGIS وArcGIS: الرقم اللي بيبقى مكان',en:'GIS, QGIS AND ARCGIS: WHEN A NUMBER BECOMES A PLACE',
- src:'الدرس: GIS وQGIS وArcGIS · مَجْرَى',src2:'المصدر: ⁦QGIS Desktop 3.44 User Guide⁩ — الفصل 6 أنظمة الإحداثيات — ص⁦113⁩ إلى ص⁦115⁩',
+ title:'GIS · QGIS · ArcGIS: الرقم اللي بيبقى مكان',en:'GIS, QGIS AND ARCGIS: WHEN A NUMBER BECOMES A PLACE',
+ src:'الدرس: GIS · QGIS · ArcGIS · مَجْرَى',src2:'المصدر: ⁦QGIS Desktop 3.44 User Guide⁩ — الفصل 6 أنظمة الإحداثيات — ص⁦113⁩ إلى ص⁦115⁩',
  next:{label:'الحلقة الجاية',title:'HEC-HMS: نموذج الحوض اللي بيمشي في اتجاه واحد'}};
 const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
 let _db=null;
@@ -130,9 +130,10 @@ const SCENES=[
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
    row(1790,392,'فالمشكلة مش قلة الخيارات',WH,seg(p,0.06,0.26),44);
-   row(1790,470,'7 — قائمة أنظمة طويلة بتتمرر بسرعة',WH,seg(p,0.11,0.31),30);
+   row(1790,470,'قائمة أنظمة طويلة بتتمرر بسرعة',WH,seg(p,0.11,0.31),30);
    row(1790,544,'وواحد بيتوقف عليه',WH,seg(p,0.16,0.36),30);
-   {const a=seg(p,0.21,0.41);
+   row(1790,600,'7000 — عدد أنظمة الإحداثيات القياسية',GOLD,seg(p,0.21,0.41),26);
+   {const a=seg(p,0.26,0.46);
     {const a=seg(p,0.06,0.26);
     const docLine=(words,hl,y,size)=>{ctx.save();ctx.textAlign='right';ctx.textBaseline='middle';let x=830;for(const w of words){const hi=(w===hl||w.replace(/^و/,'')===hl);ctx.font=(hi?'700 ':'400 ')+size+'px '+AR;ctx.fillStyle=hi?GOLD:WH;const t=fixNums(w);ctx.fillText(t,x,y);x-=ctx.measureText(t).width+13;}ctx.restore();};
     docLine(["والبرنامج", "بيدعم", "حوالي"],"",430,40);
@@ -182,9 +183,10 @@ const SCENES=[
  {caption:'والاختيار الخطير هو السكوت', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
-   row(1790,470,'طبقة بتقع في المحيط بدل المدينة',WH,seg(p,0.06,0.26),30);
-   row(1790,544,'وتحذير على الشاشة',WH,seg(p,0.11,0.31),30);
-   {const a=seg(p,0.16,0.36);
+   row(1790,392,'وتحذير على الشاشة',WH,seg(p,0.06,0.26),44);
+   row(1790,470,'طبقة بتقع في المحيط بدل المدينة',WH,seg(p,0.11,0.31),30);
+   row(1790,544,'وتحذير على الشاشة',WH,seg(p,0.16,0.36),30);
+   {const a=seg(p,0.21,0.41);
     {const a=seg(p,0.06,0.26);
     const docLine=(words,hl,y,size)=>{ctx.save();ctx.textAlign='right';ctx.textBaseline='middle';let x=830;for(const w of words){const hi=(w===hl||w.replace(/^و/,'')===hl);ctx.font=(hi?'700 ':'400 ')+size+'px '+AR;ctx.fillStyle=hi?GOLD:WH;const t=fixNums(w);ctx.fillText(t,x,y);x-=ctx.measureText(t).width+13;}ctx.restore();};
     docLine(["الطبقة", "المجهولة", "بتتعامل"],"",430,40);
@@ -196,9 +198,10 @@ const SCENES=[
  {caption:'وفيه حاجة لازم تتقال', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
-   row(1790,470,'ملف البيانات ثابت',WH,seg(p,0.06,0.26),30);
-   row(1790,544,'والعرض بس هو اللي بيتغير',WH,seg(p,0.11,0.31),30);
-   {const a=seg(p,0.16,0.36);
+   row(1790,392,'ملف البيانات ثابت',WH,seg(p,0.06,0.26),44);
+   row(1790,470,'ملف البيانات ثابت',WH,seg(p,0.11,0.31),30);
+   row(1790,544,'والعرض بس هو اللي بيتغير',WH,seg(p,0.16,0.36),30);
+   {const a=seg(p,0.21,0.41);
     {const a=seg(p,0.06,0.26);
     const docLine=(words,hl,y,size)=>{ctx.save();ctx.textAlign='right';ctx.textBaseline='middle';let x=830;for(const w of words){const hi=(w===hl||w.replace(/^و/,'')===hl);ctx.font=(hi?'700 ':'400 ')+size+'px '+AR;ctx.fillStyle=hi?GOLD:WH;const t=fixNums(w);ctx.fillText(t,x,y);x-=ctx.measureText(t).width+13;}ctx.restore();};
     docLine(["تغيير", "نظام", "الإحداثيات", "في"],"",430,40);

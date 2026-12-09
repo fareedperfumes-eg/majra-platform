@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T01:26:42.523Z",
+ "generated_at": "2026-12-09T01:32:20.056Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 89,
+  "units_with_video": 90,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -1068,7 +1068,7 @@
     {
      "code": "20-18",
      "title": "As-Built Drawings",
-     "state": "text",
+     "state": "video",
      "ep": 18
     },
     {
@@ -1209,6 +1209,12 @@
      "id": "ex-s1-e16",
      "n": 16,
      "title": "ITP وضبط الجودة: خطة الفحص مكتوبة قبل أول بند",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e18",
+     "n": 18,
+     "title": "As-Built Drawings: الخريطة اللي بتوصف اللي اتبنى فعلاً",
      "units": 1
     }
    ]
