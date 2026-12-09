@@ -57,7 +57,17 @@ function cap(t,a){
 }
 function row(xr,y,text,color,a,size){
   if(a<=0.01)return;
-  txt(ctx,text,xr,y,{size:size||34,weight:700,family:AR,color:color||WH,align:'right',alpha:a});
+  let sz=size||34;
+  const leftB = xr>1200 ? 985 : 90;
+  const maxW = xr - leftB - 10;
+  const w=t=>measure(ctx,t,sz,700,AR);
+  if(w(text)<=maxW){ txt(ctx,text,xr,y,{size:sz,weight:700,family:AR,color:color||WH,align:'right',alpha:a}); return; }
+  while(sz>28 && w(text)>maxW) sz-=1;
+  if(w(text)<=maxW){ txt(ctx,text,xr,y,{size:sz,weight:700,family:AR,color:color||WH,align:'right',alpha:a}); return; }
+  const words=String(text).split(/\s+/), lines=[]; let cur='';
+  for(const wd of words){ const t=cur?cur+' '+wd:wd; if(w(t)>maxW && cur){ lines.push(cur); cur=wd; } else cur=t; }
+  if(cur) lines.push(cur);
+  lines.slice(0,2).forEach((ln,k)=>txt(ctx,ln,xr,y+k*62,{size:sz,weight:700,family:AR,color:color||WH,align:'right',alpha:a}));
 }
 function sub(xr,y,text,a){
   if(a<=0.01)return;
@@ -65,13 +75,43 @@ function sub(xr,y,text,a){
 }
 function eqRow(y,sign,numTxt,arTxt,color,a,size){
   if(a<=0.01)return;
-  const sz=size||48, gap=16; let x=1790;
-  const wS=measure(ctx,sign,sz,700,LA), wN=measure(ctx,numTxt,sz,700,LA), wA=measure(ctx,arTxt,sz,700,AR);
-  txt(ctx,arTxt,x,y,{size:sz,weight:700,family:AR,color:color,align:'right',alpha:a}); x-=wA+gap;
-  txt(ctx,sign,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a}); x-=wS+gap;
-  txt(ctx,numTxt,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a});
+  const XR=1790, gap=16, MAXW=805;
+  let sz=size||48;
+  const wS=z=>measure(ctx,sign,z,700,LA), wN=z=>measure(ctx,numTxt,z,700,LA), wA=z=>measure(ctx,arTxt,z,700,AR);
+  const wOf=z=>wA(z)+wS(z)+wN(z)+gap*2;
+  while(sz>40 && wOf(sz)>MAXW) sz-=2;
+  if(wOf(sz)<=MAXW){
+    let x=XR;
+    txt(ctx,arTxt,x,y,{size:sz,weight:700,family:AR,color:color,align:'right',alpha:a}); x-=wA(sz)+gap;
+    txt(ctx,sign,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a}); x-=wS(sz)+gap;
+    txt(ctx,numTxt,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a});
+    return;
+  }
+  txt(ctx,arTxt,XR,y,{size:sz,weight:700,family:AR,color:color,align:'right',alpha:a});
+  let x=XR, yy=y+52;
+  txt(ctx,sign,x,yy,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a}); x-=wS(sz)+gap;
+  txt(ctx,numTxt,x,yy,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a});
+}
+function rowc(y,text,color,a,size){
+  if(a<=0.01)return;
+  let sz=size||34;
+  const CX=960, maxW=1640;
+  const w=t=>measure(ctx,t,sz,700,AR);
+  if(w(text)>maxW){
+    const words=String(text).split(/\s+/), lines=[]; let cur='';
+    for(const wd of words){ const t=cur?cur+' '+wd:wd; if(w(t)>maxW && cur){ lines.push(cur); cur=wd; } else cur=t; }
+    if(cur) lines.push(cur);
+    lines.slice(0,4).forEach((ln,k)=>txt(ctx,ln,CX,y+k*62,{size:sz,weight:700,family:AR,color:color||WH,align:'center',alpha:a}));
+    return;
+  }
+  txt(ctx,text,CX,y,{size:sz,weight:700,family:AR,color:color||WH,align:'center',alpha:a});
+}
+function subc(y,text,a){
+  if(a<=0.01)return;
+  txt(ctx,text,960,y,{size:26,weight:600,family:ARB,color:SOFT,align:'center',alpha:a});
 }
 function box(x,y,w,h,label,color,a,size){
+  if(window.markBB) window.markBB(x,y,w,h);
   card(x,y,w,h,a,color);
   txt(ctx,label,x+w/2,y+h/2+((size||32)*0.35),{size:size||32,weight:700,family:AR,color:color||WH,alpha:a});
 }
@@ -86,6 +126,7 @@ function dots(idx,total){
     rrect(ctx,x0+i*(w+gap),y,w,7,3.5,i<=idx?WH:SOFT,null);ctx.restore();}
 }
 function bar(x,y,w,h,frac,color,a,label){
+  if(window.markBB) window.markBB(x,y,w,h);
   ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
   rrect(ctx,x,y,w,h,8,'rgba(246,243,236,0.10)',null);
   rrect(ctx,x,y,w*frac,h,8,color,null);
@@ -94,6 +135,7 @@ function bar(x,y,w,h,frac,color,a,label){
 }
 // --- diagram helpers ---
 function rectFill(x,y,w,h,fill,stroke,a){
+  if(window.markBB) window.markBB(x,y,w,h);
   ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
   rrect(ctx,x,y,w,h,8,fill,stroke||null,3);ctx.restore();
 }
@@ -101,14 +143,18 @@ function lbl(t,x,y,color,size,a,align){
   txt(ctx,t,x,y,{size:size||26,weight:700,family:ARB,color:color||WH,alpha:(a==null?1:a),align:align||'center'});
 }
 function line2(x1,y1,x2,y2,color,w,a){
+  if(window.markBB) window.markBB(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));
   ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
   ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||4;ctx.strokeStyle=color;ctx.lineCap='round';ctx.stroke();ctx.restore();
 }
 function dash(x1,y1,x2,y2,color,w,a){
+  if(window.markBB) window.markBB(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));
   ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.setLineDash([12,12]);
   ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||3;ctx.strokeStyle=color;ctx.stroke();ctx.restore();
 }
 function arw(x1,y1,x2,y2,color,w,head,a){
+  if(window.markBB){ const hd=head||16;
+    window.markBB(Math.min(x1,x2)-hd,Math.min(y1,y2)-hd,Math.abs(x2-x1)+2*hd,Math.abs(y2-y1)+2*hd); }
   ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
   arrow(ctx,x1,y1,x2,y2,color,w||5,head||16);ctx.restore();
 }
