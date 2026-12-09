@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T00:07:19.480Z",
+ "generated_at": "2026-12-09T00:15:22.969Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 67,
+  "units_with_video": 69,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -406,7 +406,7 @@
     {
      "code": "18-09",
      "title": "الحوائط البحرية Seawalls",
-     "state": "text",
+     "state": "video",
      "ep": 9
     },
     {
@@ -493,6 +493,12 @@
      "id": "co-s1-e8",
      "n": 8,
      "title": "حواجز الأمواج: الحاجز مش حيطة، الحاجز قرار وظيفي",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e9",
+     "n": 9,
+     "title": "الحوائط البحرية: الحماية مش وش واحد، الحماية طبقات",
      "units": 1
     },
     {
@@ -1020,7 +1026,7 @@
     {
      "code": "20-12",
      "title": "Shop Drawings",
-     "state": "text",
+     "state": "video",
      "ep": 12
     },
     {
@@ -1167,6 +1173,12 @@
      "id": "ex-s1-e11",
      "n": 11,
      "title": "تنفيذ محطات الرفع: الحدود اللي بتحكم الحوض والبوابات والطلمبة",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e12",
+     "n": 12,
+     "title": "Shop Drawings: أرقام الرسم ودورة المراجعة والاعتماد",
      "units": 1
     }
    ]
