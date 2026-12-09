@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T04:04:40.345Z",
+ "generated_at": "2026-12-09T04:34:38.316Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 151,
+  "units_with_video": 154,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -301,13 +301,13 @@
     {
      "code": "09-14",
      "title": "Waterstops والتفاصيل",
-     "state": "text",
+     "state": "video",
      "ep": 14
     },
     {
      "code": "09-15",
      "title": "تجهيز التربة والدمك والفرشة",
-     "state": "text",
+     "state": "video",
      "ep": 15
     },
     {
@@ -442,6 +442,18 @@
      "id": "cl-s1-e13",
      "n": 13,
      "title": "الفواصل الإنشائية والتمدد: إزاي نجبر الشق يحصل في المكان اللي إحنا عايزينه",
+     "units": 1
+    },
+    {
+     "id": "cl-s1-e14",
+     "n": 14,
+     "title": "Waterstops والتفاصيل: الفاصل تلات أنواع، والحشو هو اللي بيحكم",
+     "units": 1
+    },
+    {
+     "id": "cl-s1-e15",
+     "n": 15,
+     "title": "تجهيز التربة والدمك والفرشة: اللي تحت التبطين هو اللي بيشيله",
      "units": 1
     }
    ]
@@ -2437,7 +2449,7 @@
     {
      "code": "14-26",
      "title": "الرسومات والتفاصيل والحصر",
-     "state": "text",
+     "state": "video",
      "ep": 28
     },
     {
@@ -2608,6 +2620,12 @@
      "id": "hs-s1-e27",
      "n": 27,
      "title": "الأساسات والتربة: تعرف الأرض قبل ما تحسب الخرسانة",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e28",
+     "n": 28,
+     "title": "الرسومات والحصر: الرسم اللي بيوصف الحاجة قبل ما تتبني",
      "units": 1
     },
     {
