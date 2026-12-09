@@ -247,7 +247,7 @@
   },
   {
    "code": "43",
-   "pdf_source": "043_كتاب ميكانيكا الموائع للدكتور محمد تقي الكامل الطبعة الثالثه pdf - جزء 1 من 2.pdf",
+   "pdf_source": "43 CEM — Coastal Engineering Manual (Part II Ch.02 Meteorology and Wave Climate)",
    "text_file": "text/43.txt",
    "role": "alt_copy",
    "canonical": "yes",
@@ -267,7 +267,8 @@
    "publishable_in_public_repo": true,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "note_ar": "الاسم القديم (043_كتاب ميكانيكا الموائع) كان غلط — البطاقات بتستشهد بترقيم II-2-x وهو ترقيم CEM Part II Ch.2"
   },
   {
    "code": "48",

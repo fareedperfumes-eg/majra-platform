@@ -28,7 +28,7 @@
   "sheet-locator-not-page": 14
  },
  "source_not_held": 208,
- "unverified_file_state": 408,
+ "unverified_file_state": 117,
  "cards": [
   {
    "card_id": "V1.0.001",
@@ -2262,8 +2262,7 @@
    "printed_page": "10-19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.096",
@@ -2276,8 +2275,7 @@
    "printed_page": "10-19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.097",
@@ -2290,8 +2288,7 @@
    "printed_page": "10-19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.098",
@@ -2304,8 +2301,7 @@
    "printed_page": "10-19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.099",
@@ -2318,8 +2314,7 @@
    "printed_page": "10-19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.100",
@@ -2332,8 +2327,7 @@
    "printed_page": "10-19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.101",
@@ -2655,8 +2649,7 @@
    "printed_page": "10-19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.125",
@@ -10223,8 +10216,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.1.004",
@@ -10406,8 +10398,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.1.018",
@@ -20328,8 +20319,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.002",
@@ -20342,8 +20332,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.003",
@@ -20356,8 +20345,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.004",
@@ -20370,8 +20358,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.005",
@@ -20384,8 +20371,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.006",
@@ -20398,8 +20384,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.007",
@@ -20412,8 +20397,7 @@
    "printed_page": "10-10",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.008",
@@ -20426,8 +20410,7 @@
    "printed_page": "10-10",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.009",
@@ -20440,8 +20423,7 @@
    "printed_page": "10-10",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.010",
@@ -20454,8 +20436,7 @@
    "printed_page": "10-10",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.011",
@@ -20468,8 +20449,7 @@
    "printed_page": "10-7",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.012",
@@ -20482,8 +20462,7 @@
    "printed_page": "10-7",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.013",
@@ -20496,8 +20475,7 @@
    "printed_page": "10-11",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.014",
@@ -20510,8 +20488,7 @@
    "printed_page": "10-11",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.015",
@@ -20524,8 +20501,7 @@
    "printed_page": "10-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.016",
@@ -20538,8 +20514,7 @@
    "printed_page": "10-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.017",
@@ -20552,8 +20527,7 @@
    "printed_page": "10-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.018",
@@ -20566,8 +20540,7 @@
    "printed_page": "10-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.019",
@@ -20632,8 +20605,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.024",
@@ -20646,8 +20618,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.025",
@@ -20660,8 +20631,7 @@
    "printed_page": "10-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.026",
@@ -20674,8 +20644,7 @@
    "printed_page": "10-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.027",
@@ -20688,8 +20657,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.028",
@@ -20702,8 +20670,7 @@
    "printed_page": "10-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.16.029",
@@ -20716,8 +20683,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V2.17.001",
@@ -28316,8 +28282,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.8.001",
@@ -29305,8 +29270,7 @@
    "printed_page": "10-3",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.9.032",
@@ -29319,8 +29283,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.9.033",
@@ -29333,8 +29296,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.9.034",
@@ -29347,8 +29309,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.9.035",
@@ -29361,8 +29322,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.9.036",
@@ -29375,8 +29335,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.9.037",
@@ -30469,8 +30428,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.11.010",
@@ -33862,8 +33820,7 @@
    "printed_page": "10-3",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.038",
@@ -33876,8 +33833,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.039",
@@ -33890,8 +33846,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.040",
@@ -33904,8 +33859,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.041",
@@ -33918,8 +33872,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.042",
@@ -33932,8 +33885,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.043",
@@ -33946,8 +33898,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.044",
@@ -33960,8 +33911,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.045",
@@ -33974,8 +33924,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.046",
@@ -33988,8 +33937,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.047",
@@ -34002,8 +33950,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.048",
@@ -34016,8 +33963,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V3.15.049",
@@ -34571,8 +34517,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V4.A.019",
@@ -34585,8 +34530,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V4.A.020",
@@ -34599,8 +34543,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V4.A.021",
@@ -42250,8 +42193,7 @@
    "printed_page": "2-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.004",
@@ -42278,8 +42220,7 @@
    "printed_page": "5-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.006",
@@ -42292,8 +42233,7 @@
    "printed_page": "5-14",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.007",
@@ -42306,8 +42246,7 @@
    "printed_page": "2-15",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.008",
@@ -42320,8 +42259,7 @@
    "printed_page": "2-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.009",
@@ -42334,8 +42272,7 @@
    "printed_page": "2-16",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.010",
@@ -42348,8 +42285,7 @@
    "printed_page": "2-16",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.011",
@@ -42362,8 +42298,7 @@
    "printed_page": "2-12",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.012",
@@ -42376,8 +42311,7 @@
    "printed_page": "2-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.013",
@@ -42516,8 +42450,7 @@
    "printed_page": "3-12",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.023",
@@ -42558,8 +42491,7 @@
    "printed_page": "2-12",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.3.026",
@@ -50474,8 +50406,7 @@
    "printed_page": "3-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.004",
@@ -50488,8 +50419,7 @@
    "printed_page": "F-5",
    "page_scheme": "letter_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.005",
@@ -50502,8 +50432,7 @@
    "printed_page": "F-5",
    "page_scheme": "letter_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.006",
@@ -50516,8 +50445,7 @@
    "printed_page": "3-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.007",
@@ -50530,8 +50458,7 @@
    "printed_page": "3-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.008",
@@ -50557,8 +50484,7 @@
    "printed_page": "3-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.010",
@@ -50654,8 +50580,7 @@
    "printed_page": "3-11",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.017",
@@ -50710,8 +50635,7 @@
    "printed_page": "3-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.021",
@@ -50778,8 +50702,7 @@
    "printed_page": "F-5",
    "page_scheme": "letter_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.026",
@@ -50959,8 +50882,7 @@
    "printed_page": "3-11",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.039",
@@ -50973,8 +50895,7 @@
    "printed_page": "3-8",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.040",
@@ -51042,8 +50963,7 @@
    "printed_page": "3-8",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.045",
@@ -51210,8 +51130,7 @@
    "printed_page": "3-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.057",
@@ -51280,8 +51199,7 @@
    "printed_page": "F-5",
    "page_scheme": "letter_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.062",
@@ -57029,8 +56947,7 @@
    "printed_page": "5-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.17.012",
@@ -57099,8 +57016,7 @@
    "printed_page": "5-14",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.17.017",
@@ -57113,8 +57029,7 @@
    "printed_page": "2-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.17.018",
@@ -57127,8 +57042,7 @@
    "printed_page": "2-16",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.17.019",
@@ -57487,8 +57401,7 @@
    "printed_page": "5-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.17.045",
@@ -57501,8 +57414,7 @@
    "printed_page": "5-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.17.046",
@@ -57515,8 +57427,7 @@
    "printed_page": "2-16",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.17.047",
@@ -65249,8 +65160,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.008",
@@ -65332,8 +65242,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.014",
@@ -65346,8 +65255,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.015",
@@ -65360,8 +65268,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.016",
@@ -65374,8 +65281,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.017",
@@ -65388,8 +65294,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.018",
@@ -65402,8 +65307,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.019",
@@ -65416,8 +65320,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.020",
@@ -65430,8 +65333,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.021",
@@ -65444,8 +65346,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.022",
@@ -65458,8 +65359,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.023",
@@ -65472,8 +65372,7 @@
    "printed_page": "10-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.024",
@@ -65486,8 +65385,7 @@
    "printed_page": "10-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.025",
@@ -65500,8 +65398,7 @@
    "printed_page": "10-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.026",
@@ -65514,8 +65411,7 @@
    "printed_page": "10-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.027",
@@ -65528,8 +65424,7 @@
    "printed_page": "10-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.028",
@@ -65542,8 +65437,7 @@
    "printed_page": "10-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.029",
@@ -65556,8 +65450,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.030",
@@ -65570,8 +65463,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.031",
@@ -65584,8 +65476,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.032",
@@ -65598,8 +65489,7 @@
    "printed_page": "10-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.033",
@@ -66068,8 +65958,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.069",
@@ -66136,8 +66025,7 @@
    "printed_page": "10-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.074",
@@ -66164,8 +66052,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.076",
@@ -66234,8 +66121,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.081",
@@ -66248,8 +66134,7 @@
    "printed_page": "10-1",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V6.8.082",
@@ -84384,8 +84269,7 @@
    "printed_page": "2",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.002",
@@ -84398,8 +84282,7 @@
    "printed_page": "2",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.003",
@@ -84412,8 +84295,7 @@
    "printed_page": "2",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.004",
@@ -84426,8 +84308,7 @@
    "printed_page": "2",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.005",
@@ -84440,8 +84321,7 @@
    "printed_page": "5",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.006",
@@ -84454,8 +84334,7 @@
    "printed_page": "5",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.007",
@@ -84468,8 +84347,7 @@
    "printed_page": "5",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.008",
@@ -84482,8 +84360,7 @@
    "printed_page": "5",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.009",
@@ -84496,8 +84373,7 @@
    "printed_page": "6",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.010",
@@ -84510,8 +84386,7 @@
    "printed_page": "6",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.011",
@@ -84524,8 +84399,7 @@
    "printed_page": "6",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.012",
@@ -84538,8 +84412,7 @@
    "printed_page": "6",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.013",
@@ -84552,8 +84425,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.014",
@@ -84566,8 +84438,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.015",
@@ -84580,8 +84451,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.016",
@@ -84594,8 +84464,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.017",
@@ -84608,8 +84477,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.018",
@@ -84622,8 +84490,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.019",
@@ -84636,8 +84503,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.8.020",
@@ -84730,8 +84596,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.002",
@@ -84757,8 +84622,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.004",
@@ -84771,8 +84635,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.005",
@@ -84785,8 +84648,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.006",
@@ -84813,8 +84675,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.008",
@@ -84880,8 +84741,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.013",
@@ -84894,8 +84754,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.014",
@@ -84908,8 +84767,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.015",
@@ -84922,8 +84780,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.016",
@@ -84936,8 +84793,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.017",
@@ -84950,8 +84806,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.018",
@@ -84964,8 +84819,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.019",
@@ -84978,8 +84832,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.020",
@@ -85019,8 +84872,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.023",
@@ -85033,8 +84885,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.024",
@@ -85077,8 +84928,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.027",
@@ -85181,8 +85031,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.034",
@@ -85195,8 +85044,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.035",
@@ -85238,8 +85086,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.038",
@@ -85252,8 +85099,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.039",
@@ -85266,8 +85112,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.040",
@@ -85280,8 +85125,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.041",
@@ -85309,8 +85153,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.043",
@@ -85338,8 +85181,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.045",
@@ -85352,8 +85194,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.046",
@@ -85366,8 +85207,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.047",
@@ -85395,8 +85235,7 @@
    "printed_page": "7",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.049",
@@ -85409,8 +85248,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.9.050",
@@ -85438,8 +85276,7 @@
    "printed_page": "8",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.10.001",
@@ -86147,8 +85984,7 @@
    "printed_page": "1-30",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.002",
@@ -86161,8 +85997,7 @@
    "printed_page": "7-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.003",
@@ -86175,8 +86010,7 @@
    "printed_page": "3-17",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.004",
@@ -86189,8 +86023,7 @@
    "printed_page": "3-18",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.005",
@@ -86203,8 +86036,7 @@
    "printed_page": "3-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.006",
@@ -86217,8 +86049,7 @@
    "printed_page": "7-7",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.007",
@@ -86231,8 +86062,7 @@
    "printed_page": "3-7",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.008",
@@ -86245,8 +86075,7 @@
    "printed_page": "6-21",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.009",
@@ -86259,8 +86088,7 @@
    "printed_page": "5-32",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.010",
@@ -86287,8 +86115,7 @@
    "printed_page": "7-7",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.012",
@@ -86341,8 +86168,7 @@
    "printed_page": "6-18",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.016",
@@ -86368,8 +86194,7 @@
    "printed_page": "4-3",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.018",
@@ -86382,8 +86207,7 @@
    "printed_page": "7-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.019",
@@ -86396,8 +86220,7 @@
    "printed_page": "3-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.020",
@@ -86410,8 +86233,7 @@
    "printed_page": "7-26",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.021",
@@ -86482,8 +86304,7 @@
    "printed_page": "7-23",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.026",
@@ -86496,8 +86317,7 @@
    "printed_page": "2-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.027",
@@ -86525,8 +86345,7 @@
    "printed_page": "6-16",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.11.029",
@@ -87106,8 +86925,7 @@
    "printed_page": "3-10",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.12.017",
@@ -87394,8 +87212,7 @@
    "printed_page": "3-10",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V7.12.038",
@@ -94219,8 +94036,7 @@
    "printed_page": "10-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.030",
@@ -94233,8 +94049,7 @@
    "printed_page": "10-3",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.031",
@@ -94247,8 +94062,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.032",
@@ -94261,8 +94075,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.033",
@@ -94275,8 +94088,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.034",
@@ -94289,8 +94101,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.035",
@@ -94303,8 +94114,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.036",
@@ -94317,8 +94127,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.037",
@@ -94331,8 +94140,7 @@
    "printed_page": "10-10",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.038",
@@ -94345,8 +94153,7 @@
    "printed_page": "10-11",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.039",
@@ -94359,8 +94166,7 @@
    "printed_page": "10-12",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.040",
@@ -94373,8 +94179,7 @@
    "printed_page": "10-13",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.041",
@@ -94413,8 +94218,7 @@
    "printed_page": "10-12",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.044",
@@ -94427,8 +94231,7 @@
    "printed_page": "10-17",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.045",
@@ -94441,8 +94244,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.046",
@@ -94455,8 +94257,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.047",
@@ -94469,8 +94270,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.048",
@@ -95276,8 +95076,7 @@
    "printed_page": "10-19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.110",
@@ -95355,8 +95154,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.4.116",
@@ -95782,8 +95580,7 @@
    "printed_page": "10-11",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.029",
@@ -95796,8 +95593,7 @@
    "printed_page": "10-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.030",
@@ -95810,8 +95606,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.031",
@@ -95824,8 +95619,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.032",
@@ -95838,8 +95632,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.033",
@@ -95852,8 +95645,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.034",
@@ -95866,8 +95658,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.035",
@@ -95880,8 +95671,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.036",
@@ -95894,8 +95684,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.5.037",
@@ -97467,8 +97256,7 @@
    "printed_page": "10-3",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.6.013",
@@ -97481,8 +97269,7 @@
    "printed_page": "10-4",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.6.014",
@@ -97495,8 +97282,7 @@
    "printed_page": "10-5",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.6.015",
@@ -97509,8 +97295,7 @@
    "printed_page": "10-9",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.6.016",
@@ -97523,8 +97308,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.6.017",
@@ -99331,8 +99115,7 @@
    "printed_page": "2",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.7.064",
@@ -99345,8 +99128,7 @@
    "printed_page": "2",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.7.065",
@@ -99359,8 +99141,7 @@
    "printed_page": "3",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.7.066",
@@ -100436,8 +100217,7 @@
    "printed_page": "2",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.9.014",
@@ -100450,8 +100230,7 @@
    "printed_page": "2",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.9.015",
@@ -101643,8 +101422,7 @@
    "printed_page": "29",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.002",
@@ -101657,8 +101435,7 @@
    "printed_page": "31",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.003",
@@ -101671,8 +101448,7 @@
    "printed_page": "32",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.004",
@@ -101685,8 +101461,7 @@
    "printed_page": "34",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.005",
@@ -101713,8 +101488,7 @@
    "printed_page": "347",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.007",
@@ -101727,8 +101501,7 @@
    "printed_page": "347",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.008",
@@ -101741,8 +101514,7 @@
    "printed_page": "348",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.009",
@@ -101755,8 +101527,7 @@
    "printed_page": "348",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.010",
@@ -101769,8 +101540,7 @@
    "printed_page": "345",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.011",
@@ -101783,8 +101553,7 @@
    "printed_page": "347",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.012",
@@ -101797,8 +101566,7 @@
    "printed_page": "346",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.013",
@@ -101811,8 +101579,7 @@
    "printed_page": "346",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.014",
@@ -101825,8 +101592,7 @@
    "printed_page": "346",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.015",
@@ -101839,8 +101605,7 @@
    "printed_page": "346",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.016",
@@ -101853,8 +101618,7 @@
    "printed_page": "345",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.017",
@@ -101867,8 +101631,7 @@
    "printed_page": "345",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.018",
@@ -101881,8 +101644,7 @@
    "printed_page": "347",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.019",
@@ -101895,8 +101657,7 @@
    "printed_page": "345",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.020",
@@ -101909,8 +101670,7 @@
    "printed_page": "346",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.021",
@@ -101979,8 +101739,7 @@
    "printed_page": "662",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.026",
@@ -101993,8 +101752,7 @@
    "printed_page": "662",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.027",
@@ -102007,8 +101765,7 @@
    "printed_page": "666",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.028",
@@ -102021,8 +101778,7 @@
    "printed_page": "669",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.029",
@@ -102035,8 +101791,7 @@
    "printed_page": "666",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.030",
@@ -102049,8 +101804,7 @@
    "printed_page": "666",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.031",
@@ -102063,8 +101817,7 @@
    "printed_page": "672",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.032",
@@ -102077,8 +101830,7 @@
    "printed_page": "673",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.033",
@@ -102091,8 +101843,7 @@
    "printed_page": "673",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.034",
@@ -102105,8 +101856,7 @@
    "printed_page": "669",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.035",
@@ -102119,8 +101869,7 @@
    "printed_page": "451",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.036",
@@ -102133,8 +101882,7 @@
    "printed_page": "451",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.037",
@@ -102147,8 +101895,7 @@
    "printed_page": "444",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.038",
@@ -102175,8 +101922,7 @@
    "printed_page": "230",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.040",
@@ -102189,8 +101935,7 @@
    "printed_page": "230",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.041",
@@ -102203,8 +101948,7 @@
    "printed_page": "692",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.042",
@@ -102217,8 +101961,7 @@
    "printed_page": "692",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.043",
@@ -102231,8 +101974,7 @@
    "printed_page": "693",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.044",
@@ -102245,8 +101987,7 @@
    "printed_page": "694",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.045",
@@ -102259,8 +102000,7 @@
    "printed_page": "168",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.046",
@@ -102273,8 +102013,7 @@
    "printed_page": "168",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.047",
@@ -102287,8 +102026,7 @@
    "printed_page": "169",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.048",
@@ -102301,8 +102039,7 @@
    "printed_page": "297",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.049",
@@ -102315,8 +102052,7 @@
    "printed_page": "302",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.050",
@@ -102329,8 +102065,7 @@
    "printed_page": "266",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.051",
@@ -102399,8 +102134,7 @@
    "printed_page": "347",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.056",
@@ -102413,8 +102147,7 @@
    "printed_page": "666",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.057",
@@ -102427,8 +102160,7 @@
    "printed_page": "444",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.058",
@@ -102441,8 +102173,7 @@
    "printed_page": "230",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.059",
@@ -102455,8 +102186,7 @@
    "printed_page": "693",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.060",
@@ -102469,8 +102199,7 @@
    "printed_page": "168",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.061",
@@ -102483,8 +102212,7 @@
    "printed_page": "32",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.062",
@@ -102497,8 +102225,7 @@
    "printed_page": "347",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.063",
@@ -102511,8 +102238,7 @@
    "printed_page": "666",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.064",
@@ -102525,8 +102251,7 @@
    "printed_page": "692",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.065",
@@ -102539,8 +102264,7 @@
    "printed_page": "672",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.066",
@@ -102553,8 +102277,7 @@
    "printed_page": "663",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.067",
@@ -102567,8 +102290,7 @@
    "printed_page": "345",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.068",
@@ -102581,8 +102303,7 @@
    "printed_page": "345",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.069",
@@ -102595,8 +102316,7 @@
    "printed_page": "669",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.070",
@@ -102609,8 +102329,7 @@
    "printed_page": "346",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.071",
@@ -102623,8 +102342,7 @@
    "printed_page": "347",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.072",
@@ -102637,8 +102355,7 @@
    "printed_page": "662",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.073",
@@ -102651,8 +102368,7 @@
    "printed_page": "673",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.074",
@@ -102665,8 +102381,7 @@
    "printed_page": "451",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.11.075",
@@ -102832,8 +102547,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.12.012",
@@ -102846,8 +102560,7 @@
    "printed_page": "10-14",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.12.013",
@@ -102860,8 +102573,7 @@
    "printed_page": "10-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.12.014",
@@ -103110,8 +102822,7 @@
    "printed_page": "10-6",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.12.032",
@@ -103124,8 +102835,7 @@
    "printed_page": "10-2",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.12.033",
@@ -103167,8 +102877,7 @@
    "printed_page": "10-14",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V8.12.036",
