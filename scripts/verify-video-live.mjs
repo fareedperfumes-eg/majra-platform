@@ -42,7 +42,7 @@ for (const r of rows) {
   let verdict;
   if (err) verdict = 'FAIL ' + err;
   else if (!dom) verdict = 'FAIL مفيش mp4 في الصفحة';
-  else if (dom.split(',').length > 1) verdict = 'FAIL أكتر من sha: ' + dom;
+  else if (dom.includes(',')) verdict = 'FAIL أكتر من sha: ' + dom;
   else verdict = dom === r.sha ? 'OK' : 'FAIL';
 
   if (verdict === 'OK') ok++; else bad.push(`${slug}  متوقع ${r.sha} · موجود ${dom || '—'}  ${err}`);
