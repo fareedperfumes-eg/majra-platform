@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T01:09:01.591Z",
+ "generated_at": "2026-12-09T01:15:18.566Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 73,
+  "units_with_video": 74,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -180,6 +180,12 @@
      "id": "bm-s1-e2",
      "n": 2,
      "title": "Excel الأساسي والمتقدم",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e3",
+     "n": 3,
+     "title": "AutoCAD",
      "units": 1
     },
     {

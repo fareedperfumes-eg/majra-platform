@@ -4,7 +4,7 @@
 <script src="../engine.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
-const META={series:'مَجْرَى · مَجْرَى · السدود والخزانات · dm-s1',ep:'dm-s1 · e5',
+const META={series:'مَجْرَى · السدود والخزانات · dm-s1',ep:'dm-s1 · e5',
  title:'دراسات الهيدرولوجيا: من المطر للتصريف',en:'FLOOD HYDROLOGY STUDIES: FROM RAINFALL TO RUNOFF',
  src:'الدرس: دراسات الهيدرولوجيا · مَجْرَى',src2:'USBR — Design of Small Dams · الفصل 3',
  next:{label:'الحلقة الجاية',title:'سعة الخزانات ومنحنيات التخزين'}};
@@ -258,12 +258,12 @@ rectFill(180,580,220,80,'rgba(79,195,192,0.12)',TQ);
 lbl('0.33',290,630,TQ,26);
 rectFill(180,690,140,80,'rgba(79,195,192,0.12)',TQ);
 lbl('0.33',250,740,TQ,26);
-lbl('نفس الأس لكل حوض',480,540,SOFT,22);
-lbl('والمعامل C من متوسط n للشبكة',480,700,SOFT,22);
+lbl('نفس الأس لكل حوض',560,540,SOFT,22);
+lbl('والمعامل (C) من متوسط (n) للشبكة',560,700,SOFT,22);
    }
    row(1790,360,'ثابتين من التحليلات',TQ,seg(p,0.066,0.186),30);
-   eqRow(560,'=','0.33','الأس N',TQ,seg(p,0.092,0.212));
-   eqRow(680,'=','26','المعامل C',GOLD,seg(p,0.118,0.238));
+   eqRow(560,'=','0.33','الأس (N)',TQ,seg(p,0.092,0.212));
+   eqRow(680,'=','26','المعامل (C)',GOLD,seg(p,0.118,0.238));
  }},
  {caption:'وقيمة المعامل مش رقم واحد', draw(p){
    card(80,232,1760,604,seg(p,0,0.18),GOLD);
