@@ -149572,7 +149572,7 @@ export const seasons: Season[] = [
         "minutes": 10,
         "topic": "",
         "poster": "",
-        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-bm-s1-e2-2a55c172.mp4",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-bm-s1-e2-e09524ea.mp4",
         "videos": [],
         "status": "available",
         "comes_from": null,

@@ -165913,7 +165913,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-bm-s1-e2-2a55c172.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-bm-s1-e2-e09524ea.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
