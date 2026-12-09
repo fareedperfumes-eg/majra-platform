@@ -3,6 +3,7 @@ import { iso } from "@/lib/bidi";
 import { tracks } from "@/data/tracks";
 import { lessons, publishedLessons } from "@/data/lessons";
 import { sources } from "@/data/sources";
+import { selfStats } from "@/data/self-stats";
 import { TrackCard } from "@/components/home/TrackCard";
 import { ProgressCard } from "@/components/home/ProgressCard";
 import { Pipeline } from "@/components/home/Pipeline";
@@ -17,7 +18,7 @@ export default function HomePage() {
 
   const stats = [
     { label: "مسارات تعليمية", value: tracks.length, note: "من التأسيس للبحث" },
-    { label: "حاسبات مهندسية", value: 3, note: "مانينج · فرويد · هدار" },
+    { label: "حاسبات مهندسية", value: selfStats.calculators, note: "مانينج · فرويد · هدار" },
     { label: "مصادر بـSRC", value: sources.length, note: "بطبقة وحالة وصول" },
     { label: "دروس في الفهرس", value: lessons.length, note: `${publishedLessons.length} منشور` },
   ];
@@ -218,16 +219,12 @@ export default function HomePage() {
           </div>
           <div className="grid grid-cols-2 gap-3 text-center">
             <div className="rounded-md border border-line bg-surface-2 p-3">
-              <p className="num font-display text-xl font-bold text-ink">0</p>
-              <p className="text-[10px] text-muted">سيرفر مطلوب</p>
-            </div>
-            <div className="rounded-md border border-line bg-surface-2 p-3">
-              <p className="num font-display text-xl font-bold text-ink">15</p>
+              <p className="num font-display text-xl font-bold text-ink">{selfStats.prismaModels}</p>
               <p className="text-[10px] text-muted">جدول في نموذج المحتوى</p>
             </div>
             <div className="rounded-md border border-line bg-surface-2 p-3">
-              <p className="num font-display text-xl font-bold text-ink">29</p>
-              <p className="text-[10px] text-muted">اختبار وحدة</p>
+              <p className="num font-display text-xl font-bold text-ink">{selfStats.testCases}</p>
+              <p className="text-[10px] text-muted">حالة اختبار وحدة</p>
             </div>
             <div className="rounded-md border border-line bg-surface-2 p-3">
               <p className="num font-display text-xl font-bold text-ink">RTL</p>
