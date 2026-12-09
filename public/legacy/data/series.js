@@ -167588,7 +167588,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-bm-s1-e6-22e4b19a.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,

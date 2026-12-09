@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:07:51.953Z",
+ "generated_at": "2026-12-09T02:14:04.180Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 100,
+  "units_with_video": 101,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -69,7 +69,7 @@
     {
      "code": "21-06",
      "title": "HEC-HMS",
-     "state": "text",
+     "state": "video",
      "ep": 6
     },
     {
@@ -198,6 +198,12 @@
      "id": "bm-s1-e5",
      "n": 5,
      "title": "GIS وQGIS وArcGIS: الرقم اللي بيبقى مكان",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e6",
+     "n": 6,
+     "title": "HEC-HMS: نموذج الحوض اللي بيمشي في اتجاه واحد",
      "units": 1
     }
    ]
