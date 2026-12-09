@@ -304,6 +304,8 @@ if (!argTarget || argTarget === "--all") {
   const knownChapters = new Set(knownRows.map((r) => r.chapter));
   const knownCards = knownRows.reduce((a, r) => a + (Number(r.cards) || 0), 0);
   const newRed = redChapters.filter((c) => !knownChapters.has(c));
+  // تشخيص: أي بند ولّع في كل فصل أحمر — الفصل ← البند، قبل أي تعديل.
+  for (const ch of redChapters) console.log(`تفصيل أحمر · ${ch} · البنود: ${(redItemMap.get(ch) || []).join(" · ") || "؟"}`);
   {
     // البند اللي بيقع على عشرات الفصول مش بيكشف عشرات عيوب — بيكشف عيب واحد في الفاحص.
     const dist = new Map();
