@@ -179,7 +179,7 @@
    "crop": "/downloads/rt-s1-crops/22-19-p135-e19-1.png",
    "crop_kind": "page",
    "source_id": "SRC/ORI-RCR-INTRO",
-   "type": "source",
+   "type": "source_unheld",
    "code": null,
    "page": 135,
    "page_source": "prose",

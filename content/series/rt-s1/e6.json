@@ -377,7 +377,7 @@
    "crop": "/downloads/rt-s1-crops/22-06-p13-e6-1.png",
    "crop_kind": "page",
    "source_id": "SRC/NIST-IR-8356-2025",
-   "type": "source",
+   "type": "source_unheld",
    "code": null,
    "page": 13,
    "page_source": "prose",

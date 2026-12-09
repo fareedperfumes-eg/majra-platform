@@ -183,7 +183,7 @@
    "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634",
-   "type": "source",
+   "type": "source_unheld",
    "code": null,
    "id": "n-1"
   },
@@ -194,7 +194,7 @@
    "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634",
-   "type": "source",
+   "type": "source_unheld",
    "code": null,
    "id": "n-2"
   },
@@ -205,7 +205,7 @@
    "crop": "/downloads/fm-s1-crops/01-14-neh-homog-e14-07.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634",
-   "type": "source",
+   "type": "source_unheld",
    "code": null,
    "id": "n-3"
   },
@@ -216,7 +216,7 @@
    "crop": "/downloads/fm-s1-crops/01-14-neh-p4-e14-05.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634",
-   "type": "source",
+   "type": "source_unheld",
    "code": null,
    "id": "n-4"
   },
@@ -227,7 +227,7 @@
    "crop": "/downloads/fm-s1-crops/01-14-neh-p4-e14-05.png",
    "crop_kind": "page",
    "source_id": "SRC/NRCS-NEH-634",
-   "type": "source",
+   "type": "source_unheld",
    "code": null,
    "id": "n-5"
   }
