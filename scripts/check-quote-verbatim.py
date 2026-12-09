@@ -233,16 +233,23 @@ def main(selftest=False):
         row = None
         page_no = pg[0] if pg else None
         if pg:
+            def _flat(v):
+                t = ar_digits(str(v or "")).strip()
+                for ch in "\u2010\u2011\u2012\u2013\u2014\u2015\u2212":
+                    t = t.replace(ch, "-")
+                return t
             def _span_ok(r):
-                pf = str(r.get("page_from") or "").strip()
-                pt = str(r.get("page_to") or "").strip()
+                pf = _flat(r.get("page_from"))
+                pt = _flat(r.get("page_to"))
                 if not pf.startswith(f"{pg[0]}-"):
                     return False
                 a1 = _int(pf.split("-", 1)[1]); a2 = _int(pt.split("-", 1)[1]) if "-" in pt else a1
                 return a1 is not None and a2 is not None and a1 <= pg[1] <= a2
+            def _chap_no(r):
+                return _flat(re.sub(r"[^0-9\u0660-\u0669]", "", str(r.get("chapter") or "")))
             chap = [r for r in rows
-                    if str(r.get("chapter") or "").strip() == str(pg[0])
-                    and str(r.get("key") or "").strip() == str(pg[0])
+                    if _chap_no(r) == str(pg[0])
+                    and _flat(r.get("key")) == str(pg[0])
                     and _span_ok(r)]
             if chap and pg[1] != pg[0]:
                 row, page_no = chap[0], pg[1]
