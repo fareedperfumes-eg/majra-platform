@@ -125,3 +125,79 @@ function stamp(ctx,text,x,y,color=PAL.accent,alpha=1,rot=-0.06){
   txt(ctx,text,0,18,{size:52,weight:700,color});
   ctx.restore();
 }
+
+// ---- source line (footer): per-segment direction, measured, never overflows ----
+// السطر بيتقسم لسجلات عربي/لاتيني، وكل سجل بيترسم باتجاهه وموضعه محسوب من اليمين،
+// والفاصل بين السجلات بيترسم زي ما هو (مسافة أو شرطة أو قوس) — مش بيتحسب مسافة عمياء.
+function srcSegs(s){
+  s=String(s||'');
+  const isAR=ch=>/[\u0600-\u06FF\u0750-\u077F]/.test(ch);
+  const isLAT=ch=>/[A-Za-z0-9]/.test(ch);
+  const runs=[]; let cur='', dir=null;
+  for(const ch of s){
+    const d=isAR(ch)?'rtl':(isLAT(ch)?'ltr':(/[()\[\]\u00a7%\/\-]/.test(ch)&&dir?dir:'n')); // PARENS_GLUE
+    if(dir && d!==dir){runs.push({t:cur,dir:dir});cur='';dir=d;}
+    if(!dir)dir=d;
+    cur+=ch;
+  }
+  if(cur)runs.push({t:cur,dir:dir});
+  // rebuild separators aligned: seps[i] sits between segs[i] and segs[i+1]
+  const out=[], sp=[];
+  const order=[]; let lastDir=null, sepAcc='';
+  for(const r of runs){
+    if(r.dir==='n'){sepAcc+=r.t;continue;}
+    if(lastDir!==null && r.dir!==lastDir){order.push({t:sepAcc,sep:true});sepAcc='';}
+    else if(lastDir!==null){/* same dir merged below */}
+    if(order.length && !order[order.length-1].sep && order[order.length-1].dir===r.dir){
+      order[order.length-1].t+=sepAcc+r.t; sepAcc='';
+    } else {
+      if(sepAcc){order.push({t:sepAcc,sep:true});sepAcc='';}
+      order.push({t:r.t,dir:r.dir});
+    }
+    lastDir=r.dir;
+  }
+  // NEUTRAL_GLUE: neutral في الآخر يتلزق بآخر مجموعة حقيقية (وإلا بيتقسم run لوحده)
+  if(sepAcc){
+    let k=order.length-1; while(k>=0&&order[k].sep)k--;
+    if(k>=0) order[k].t+=sepAcc; else order.push({t:sepAcc,sep:true});
+    sepAcc='';
+  }
+  return order.map(g=>g.sep?({t:g.t,dir:'ltr',sep:true}):({t:'\u2066'+g.t+'\u2069',dir:g.dir||'ltr',sep:false}));
+}
+function _cleanSrc(s){
+  s=String(s||'');
+  s=s.replace(/\u00a7{2,}/g,'\u00a7').replace(/\s*[|]\s*$/,'').replace(/\s{2,}/g,' ').trim();
+  const parts=s.split(/\s*\u00b7\s*/), seen=new Set(), uniq=[];
+  for(const p of parts){ const k=p.trim(); if(!k||seen.has(k)) continue; seen.add(k); uniq.push(k); }
+  return uniq.join(' \u00b7 ');
+}
+function srcLine(ctx,s,xRight,y,o){
+  s=_cleanSrc(s);
+  o=o||{};
+  const fam=o.family||ARB, weight=o.weight||700, color=o.color||'rgba(246,243,236,0.92)',
+        maxW=o.maxW||1600, minSize=o.minSize||15;
+  let parts=srcSegs(s);
+  let size=o.size||26;
+  const fontOf=sz=>`${weight} ${sz}px ${fam},'Noto Sans'`;
+  const wOf=(g,sz)=>{ctx.save();ctx.font=fontOf(sz);ctx.direction=g.sep?'ltr':g.dir;const w=ctx.measureText(g.t).width;ctx.restore();return w;};
+  const totalOf=sz=>parts.reduce((a,g)=>a+wOf(g,sz),0);
+  let total=totalOf(size);
+  while(size>minSize && total>maxW){size-=1;total=totalOf(size);}
+  while(total>maxW && parts.filter(g=>!g.sep).length>1){
+    let k=parts.length-1; while(k>=0 && parts[k].sep)k--; parts.splice(k,1);
+    let j=parts.length-1; while(j>=0 && parts[j].sep)j--;
+    if(j>=0)parts[j].t+='\u2026';
+    total=totalOf(size);
+  }
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(o.a==null?1:o.a);ctx.fillStyle=color;ctx.textBaseline='alphabetic';
+  let x=xRight;const placed=[];
+  for(const g of parts){
+    const w=wOf(g,size);
+    ctx.save();ctx.font=fontOf(size);ctx.direction=g.sep?'ltr':g.dir;ctx.textAlign='right';
+    ctx.fillText(g.t,x,y);ctx.restore();
+    placed.push({t:g.t,dir:g.sep?'sep':g.dir,xRight:x,w:w});
+    x-=w;
+  }
+  ctx.restore();
+  return {segs:placed,size:size,total:total,left:x};
+}
