@@ -6,13 +6,17 @@ const LAY = {pad: 60, minW: 480, minH: 240, maxScale: 1.8, splitX: 975, gapMin: 
 
 let _ROWQ = [], _COLLECT = false;
 let _PREP = false, _PREPPING = false;
+let _MEASURING = false;
 
 function _installHooks() {
   if (typeof window === 'undefined') return;
   if (window.row && !window.row._hooked) {
     const o = window.row;
     const h = function (xr, y, text, color, a, size) {
-      if (_COLLECT) _ROWQ.push([y, 'row', text, color, a, size || 34]);
+      if (_COLLECT) {
+        _ROWQ.push([y, 'row', text, color, a, size || 34]);
+        if (!_MEASURING) return;      // اتسجّل — _drawRowsJustified هيرسمه مرة واحدة
+      }
       return o(xr, y, text, color, a, size);
     };
     h._hooked = true; window.row = h;
@@ -20,7 +24,10 @@ function _installHooks() {
   if (window.sub && !window.sub._hooked) {
     const o2 = window.sub;
     const h2 = function (xr, y, text, a) {
-      if (_COLLECT) _ROWQ.push([y, 'sub', text, null, a, 26]);
+      if (_COLLECT) {
+        _ROWQ.push([y, 'sub', text, null, a, 26]);
+        if (!_MEASURING) return;
+      }
       return o2(xr, y, text, a);
     };
     h2._hooked = true; window.sub = h2;
@@ -44,14 +51,23 @@ function _prepareAll() {
   _PREPPING = false; _PREP = true;
 }
 
+let _MB = null;
+function markBB(x, y, w, h) {
+  if (x == null) return;
+  const b = {x0: x, y0: y, x1: x + (w || 0), y1: y + (h || 0)};
+  if (!_MB) { _MB = b; return; }
+  _MB.x0 = Math.min(_MB.x0, b.x0); _MB.y0 = Math.min(_MB.y0, b.y0);
+  _MB.x1 = Math.max(_MB.x1, b.x1); _MB.y1 = Math.max(_MB.y1, b.y1);
+}
+
 function measureScene(i) {
   if (!_PREP && !_PREPPING) _prepareAll();
   if (_BB[i]) return _BB[i];
   const s = SCENES[i];
   _installHooks();
-  _ROWQ = []; _COLLECT = true;           // بنسجّل السطور وبنرسمها في نفس الوقت
+  _ROWQ = []; _COLLECT = true; _MB = null; _MEASURING = true;   // قياس: نسجّل ونرسم
   try { s.draw(1, 0, s.dur || 10); } catch (e) { }
-  _COLLECT = false;
+  _COLLECT = false; _MEASURING = false;
   const rowCount = _ROWQ.filter(r => r[1] === 'row').length;
   _ROWQ = [];
 
@@ -69,6 +85,12 @@ function measureScene(i) {
       if (X < LAY.splitX) hasL = true; else hasR = true;
     }
   }
+  if (_MB) {   // حدود الأشكال المسجّلة (drawlib) — القياس بالبكسل لوحده بيضيّع الخطوط الرفيعة
+    if (_MB.x0 < x0) x0 = _MB.x0; if (_MB.y0 < y0) y0 = _MB.y0;
+    if (_MB.x1 > x1) x1 = _MB.x1; if (_MB.y1 > y1) y1 = _MB.y1;
+    if (_MB.x0 < LAY.splitX) hasL = true;
+    if (_MB.x1 >= LAY.splitX) hasR = true;
+  }
   // فجوة حقيقية: أطول مقطع فاضي بيغطي منطقة الفاصل
   const sx = LAY.splitX - PANEL.x;
   let gapL = -1, gapR = -1, runStart = -1;
@@ -83,6 +105,9 @@ function measureScene(i) {
       runStart = -1;
     }
   }
+  // CLR_AFTER_MEASURE: مسح الكانفس بعد القياس — الرسم بيحصل تاني في drawSceneInPanel
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.clearRect(0, 0, 1920, 1080);
   const empty = x1 < 0;
   const m = empty
     ? {x0: PANEL.x, y0: PANEL.y, x1: PANEL.x + PANEL.w - 1, y1: PANEL.y + PANEL.h - 1,
