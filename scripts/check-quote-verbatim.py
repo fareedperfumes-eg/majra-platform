@@ -228,12 +228,31 @@ def main(selftest=False):
         code = code_of(c)
         pg = printed_page(c)
         rows = by_code.get(code) or []
-        row = row_for(rows, pg[0]) if pg else None
+        # ترقيم «فصل-صفحة» (ص 4-71): الرقم الأول فصل، والتاني هو الصفحة المطبوعة.
+        # صف الإزاحة بيتطابق على رقم الصفحة، وصف الفصل بيقول الإزاحة الصح للفصل ده.
+        row = None
+        page_no = pg[0] if pg else None
+        if pg:
+            def _span_ok(r):
+                pf = str(r.get("page_from") or "").strip()
+                pt = str(r.get("page_to") or "").strip()
+                if not pf.startswith(f"{pg[0]}-"):
+                    return False
+                a1 = _int(pf.split("-", 1)[1]); a2 = _int(pt.split("-", 1)[1]) if "-" in pt else a1
+                return a1 is not None and a2 is not None and a1 <= pg[1] <= a2
+            chap = [r for r in rows
+                    if str(r.get("chapter") or "").strip() == str(pg[0])
+                    and str(r.get("key") or "").strip() == str(pg[0])
+                    and _span_ok(r)]
+            if chap and pg[1] != pg[0]:
+                row, page_no = chap[0], pg[1]
+            else:
+                row = row_for(rows, pg[0])
         pdf = find_pdf(row.get("file") or "") if row else None
         text = None
-        if pdf and pg:
+        if pdf and page_no is not None:
             offset = _int(ar_digits(row.get("offset") or 0)) or 0
-            text = page_text(pdf, max(1, pg[0] + offset))
+            text = page_text(pdf, max(1, page_no + offset))
         if text is None or len(norm(text)) < 40:
             not_measured += 1
             continue

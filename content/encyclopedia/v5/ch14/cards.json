@@ -525,7 +525,8 @@
       "type": "concept",
       "title": "خطأ — تباعد واحد لكل الشارع",
       "body": "استعمال تباعد واحد لكل الشارع رغم تزايد التصريف المتجمع: التباعد يتغير مدخلاً بمدخل لأن التصريف المتجمع يزيد في اتجاه الجريان.",
-      "source_ref": "كود 39 · §4.4.6 · ص 4-71"
+      "source_ref": "كود 39 · §4.4.6 · ص 4-71",
+      "quote": "Repeat steps 19 through 27 for each subsequent inlet down to the low point."
     },
     {
       "unit_id": "V5.14.075",
