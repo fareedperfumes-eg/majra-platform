@@ -20,7 +20,7 @@ function wordsToNumbers(text){
   const val0=w=>{let x=String(w).replace(/[أإآ]/g,'ا'); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبفك]/.test(x)) break; x=x.slice(1);} return null;};
   const sumPh=ph=>{let v=0,hit=false; for(const w of ph.split(/\s+/)){ const x=val0(w); if(x!=null){v+=x;hit=true;} } return hit?v:null;};
   const pre=[];
-  let T=String(text);
+  let T=String(text).replace(/[،؛]/g,' CUT ');   // حد جملة: بيفصل رقم عن رقم، وبيمنع تكملة الكسر
   // «بوصة ونص» = 1.5 · «سنتين ونص» = 2.5 (الوحدة قبل «ونص» بتدي الواحد الضمني)
   T=T.replace(/(^|[\s،])(بوصة|قدم|متر|سنة|سنه|ساعة|ميل|ياردة|رطل|مل|سنتيمتر|شهر|قيراط)\s+ونص(?!\s*[\u0621-\u064A])/g,(m,p1,u)=>p1+'واحد ونص '+u);
   T=T.replace(/(^|[\s،])(بوصتين|سنتين|ساعتين|قدمين|مترين)\s+ونص(?!\s*[\u0621-\u064A])/g,(m,p1,u)=>p1+'اتنين ونص '+u);
@@ -105,7 +105,13 @@ function wordsToNumbers(text){
           }
           // «ستة عشر» = 16 في الكسر العشري كمان
           if(j<W.length && W[j]==='عشر' && fv>=3 && fv<=9){ fv+=10; j++; }
-          frac=String(fv); }
+          frac=String(fv);
+          // الأرقام المفردة بعد الفاصلة تتلزق واحد ورا التاني: «فاصلة تسعة تسعة ستة أربعة» = 0.9964
+          // والصفر بعد الفاصلة رقم زي أي رقم: «فاصلة صفر خمسة» = 0.05
+          // رقم مفرد بيلزق في الكسر دائمًا. اللي قبله «و» بيلزق بس لو الكسر بقى رقمين،
+          // عشان «فاصلة خمسة، وتسعة» تفضل 1.5 و9 مش 1.59.
+          while(j<W.length){ const w=W[j], bare=w.replace(/^و/,''), dg=DIG[bare];
+            if(dg==null) break; if(/^و/.test(w) && frac.length<2) break; frac+=dg; j++; } }
         if(frac) cur=parseFloat((Math.trunc(cur)+'.'+frac));
       }
       if(j<W.length && MUL[W[j]] && (cur===0 || cur<1000)){ total+=(cur||1)*MUL[W[j]]; cur=0; j++; parts++; scaled=true; }
