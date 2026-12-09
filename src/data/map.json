@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:29:14.207Z",
+ "generated_at": "2026-12-09T02:34:20.584Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 105,
+  "units_with_video": 108,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -645,7 +645,7 @@
     {
      "code": "15-11",
      "title": "معالجة الأساسات",
-     "state": "text",
+     "state": "video",
      "ep": 11
     },
     {
@@ -657,13 +657,13 @@
     {
      "code": "15-13",
      "title": "الرصد وأجهزة القياس",
-     "state": "text",
+     "state": "video",
      "ep": 13
     },
     {
      "code": "15-14",
      "title": "سلامة السدود وخطط الطوارئ",
-     "state": "text",
+     "state": "video",
      "ep": 14
     },
     {
@@ -747,9 +747,27 @@
      "units": 1
     },
     {
+     "id": "dm-s1-e11",
+     "n": 11,
+     "title": "معالجة الأساسات: حقن الصخر والستائر",
+     "units": 1
+    },
+    {
      "id": "dm-s1-e12",
      "n": 12,
      "title": "الفلاتر والـCutoffs: إزاي تقطع طريق التسرب",
+     "units": 1
+    },
+    {
+     "id": "dm-s1-e13",
+     "n": 13,
+     "title": "الرصد وأجهزة القياس",
+     "units": 1
+    },
+    {
+     "id": "dm-s1-e14",
+     "n": 14,
+     "title": "سلامة السدود وخطط الطوارئ",
      "units": 1
     }
    ]
