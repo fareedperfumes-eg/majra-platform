@@ -66,6 +66,14 @@ async function ranged(url) {
   return { status: r.status, range: r.headers.get("content-range") };
 }
 
+/* الحجم اللي المتصفح هيشيله فعلًا — من رابط التحميل نفسه، مش من الـAPI. */
+async function wireSize(url) {
+  const r = await fetch(url, { method: "GET", redirect: "follow" });
+  const len = r.headers.get("content-length");
+  try { await r.body?.cancel(); } catch {}
+  return len == null ? null : Number(len);
+}
+
 function videoLine(txt) {
   const m = /\n(\s{1,2})"video": "([^"]*)",?/.exec(txt);
   return m ? { index: m.index + 1, indent: m[1], url: m[2], text: m[0].slice(1) } : null;
@@ -94,13 +102,17 @@ for (const row of rows) {
     const digest = (a.digest || "").replace(/^sha256:/, "");
     if (!digest) throw new Error("الأصل مالوش digest — مينفعش أتحقق");
     if (!digest.startsWith(row.sha)) throw new Error(`digest مش مطابق (${digest.slice(0, 8)})`);
-    if (row.size != null && a.size !== row.size) throw new Error(`الحجم ${a.size} مش ${row.size}`);
+    const dl = a.browser_download_url || a.url;
+    const wire = await wireSize(dl);
+    if (wire == null) throw new Error("الرابط مش بيرجّع content-length — مفيش قياس");
+    if (row.size != null && wire !== row.size) throw new Error(`content-length ${wire} مش ${row.size}`);
+    if (a.size != null && a.size !== wire) throw new Error(`size في API (${a.size}) مش مطابق للرابط (${wire})`);
 
-    const rg = await ranged(a.browser_download_url || a.url);
+    const rg = await ranged(dl);
     if (rg.status !== 206) throw new Error(`range GET رد ${rg.status} مش 206`);
 
     res.status = "OK";
-    res.note = `${a.size} بايت · 206 · ${a.name}`;
+    res.note = `${wire} بايت (content-length) · 206 · ${a.name}`;
 
     if (APPLY) {
       const url = a.browser_download_url || a.url;
