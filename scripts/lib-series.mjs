@@ -5,14 +5,21 @@ import { fileURLToPath } from "node:url";
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const SERIES_DIR = path.join(ROOT, "content/series");
 
+import { readReleaseMap } from "./lib/videos.mjs";
+
 export function readSeasons() {
+  const RELEASES = readReleaseMap(ROOT);
   const dirs = fs.readdirSync(SERIES_DIR).filter((d) => fs.statSync(path.join(SERIES_DIR, d)).isDirectory());
   const seasons = dirs.map((d) => {
     const meta = JSON.parse(fs.readFileSync(path.join(SERIES_DIR, d, "series.json"), "utf8"));
     const eps = fs
       .readdirSync(path.join(SERIES_DIR, d))
       .filter((f) => /^e\d+\.json$/.test(f))
-      .map((f) => JSON.parse(fs.readFileSync(path.join(SERIES_DIR, d, f), "utf8")))
+      .map((f) => {
+        const ep = JSON.parse(fs.readFileSync(path.join(SERIES_DIR, d, f), "utf8"));
+        ep.video = RELEASES.get(`${d}/${f.replace(/\.json$/, "")}`) || "";
+        return ep;
+      })
       .sort((a, b) => a.n - b.n);
     return { ...meta, episodes: eps };
   });

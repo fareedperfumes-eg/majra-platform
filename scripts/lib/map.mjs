@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { parseCsvLine } from "./csv.mjs";
 import { computeCoverage } from "./coverage.mjs";
+import { readReleaseMap } from "./videos.mjs";
 
 // الحالات كلها من قاعدتين: التغطية (scripts/lib/coverage.mjs) والفيديو (content/series).
 // «مكتوبة» = مغطّاة بحلقة كاملة، نفس معنى الرقم اللي في /curriculum/.
@@ -17,6 +18,7 @@ export const STATES = {
 
 export function computeMap(ROOT) {
   const seriesDir = path.join(ROOT, "content/series");
+  const RELEASES = readReleaseMap(ROOT);
   // الفهرس = خطة المنهج: كل وحدة بكودها وعنوانها.
   const indexPath = path.join(ROOT, "docs/الوحدات-الناقصة.csv");
   const index = new Map();
@@ -46,7 +48,8 @@ export function computeMap(ROOT) {
       episodes++;
       fam.eps++;
       const ep = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
-      if (String(ep.video || "").trim()) {
+      const epVideo = RELEASES.get(`${s}/${f.replace(/\.json$/, "")}`) || "";
+      if (epVideo) {
         episodesWithVideo++;
         // الحلقة نفسها بتتعرض كرابط لصفحتها — الرقم اللي فوق لازم يوصل للحاجة اللي بيعدها.
         fam.videoEps.push({ id: ep.id || `${s}-e${ep.n}`, n: ep.n ?? f.replace(/\D/g, ""), title: typeof ep.title === "string" ? ep.title : (ep.title?.ar || ep.title?.en || ""), units: (ep.units ?? []).map((u) => (typeof u === "string" ? u : u.code)).filter(Boolean).length });
@@ -54,7 +57,7 @@ export function computeMap(ROOT) {
       for (const u of ep.units ?? []) {
         const code = typeof u === "string" ? u : u.code;
         if (!code) continue;
-        const state = String(ep.video || "").trim() ? "video" : "text";
+        const state = epVideo ? "video" : "text";
         const prev = unitState.get(code);
         // الوحدة ممكن تكون في أكتر من حلقة: الفيديو بيكسب، وبعده الحلقة الأقدم.
         if (!prev || (state === "video" && prev.state !== "video")) {
