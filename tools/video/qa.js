@@ -14,7 +14,7 @@ const H=fs.existsSync(htmlPath)?fs.readFileSync(htmlPath,'utf8'):null;
 const out=[]; const fail=m=>out.push({level:'FAIL',m}); const warn=m=>out.push({level:'WARN',m}); const ok=m=>out.push({level:'OK',m});
 
 // ---------- helpers ----------
-const {toLatin,digitsIn,norm,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers,near,unitsIn,scalesFor}=require('./numbers.js');
+const {toLatin,digitsIn,norm,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers,near,unitsIn,scalesFor,readings}=require('./numbers.js');
 const {runNumberTests}=require('./qa-numbers.test.js');
 
 // ---------- 1) كل مشهد في الملف له مشهد على الشاشة ----------
@@ -69,7 +69,10 @@ else{
     const extraNotShown=extra.filter(n=>!EPI_SCREEN.has(n)&&!near(n,[...EPI_SCREEN],SCN)&&!shownAsWord(n));
     const extraElsewhere=extra.filter(n=>!extraNotShown.includes(n));
     if(extraElsewhere.length) warn(`مشهد ${i+1}: رقم منطوق مش على شاشة المشهد (معروض في مشهد تاني) → ${extraElsewhere.map(norm).join(', ')}`);
-    if(extraNotShown.length) fail(`مشهد ${i+1}: رقم منطوق مش على الشاشة في أي مشهد → ${extraNotShown.map(norm).join(', ')}`);
+    // الصيغة الغامضة «X وY من عشرة» ليها أكتر من قراءة: المشهد يعدّي لو الشاشة غطّت أي قراءة كاملة
+    const RDS=readings(vo), allScreen=[...EPI_SCREEN];
+    const readingOk=RDS.length>1 && RDS.some(r=>r.every(n=>allScreen.includes(n)||near(n,allScreen,SCN)||nearM(n)||shownAsWord(n)));
+    if(extraNotShown.length && !readingOk) fail(`مشهد ${i+1}: رقم منطوق مش على الشاشة في أي مشهد → ${extraNotShown.map(norm).join(', ')}`);
   });
 
   // ---------- 3) علامات = + − لازم تترسم بـeqRow مش نص حر ----------
