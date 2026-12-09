@@ -1,9 +1,9 @@
 {
  "chapters": {
   "total": 144,
-  "ok": 139,
+  "ok": 136,
   "not_measured": 4,
-  "fail": 1,
+  "fail": 4,
   "known_fail": 1
  },
  "not_measured_detail": [
@@ -13,10 +13,13 @@
   "v8/ch12 · 6. هوية مش مسجّلة (مش غلط): 278: بصمة sha256 — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف"
  ],
  "fail_chapters": [
+  "v5/ch15",
+  "v7/ch04",
+  "v7/ch05",
   "v8/ch07"
  ],
  "citation_only": 1,
- "head_sha": "4cd4c5eefcdc864b0ed9ddd158908fd48d6e9277",
+ "head_sha": "45630cb1fb6216248030eb43f4678b8250964b7b",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
  "checker_sha256": "9503fa182dda9dbf535b1baade20ef2455ea6765e3a83dcf2386ef436618585e",
  "baselines": {
