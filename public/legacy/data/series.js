@@ -110875,7 +110875,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e29-a7a7fcac.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -111491,7 +111491,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e30-08df5602.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
