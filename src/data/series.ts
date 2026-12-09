@@ -8705,7 +8705,7 @@ export const seasons: Season[] = [
         "minutes": 12,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e16-e1455391.mp4",
         "videos": [],
         "status": "available",
         "comes_from": {
@@ -124467,7 +124467,7 @@ export const seasons: Season[] = [
         "minutes": 12,
         "topic": "",
         "poster": "",
-        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e6-1a4a5522.mp4",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e6-c15a3eea.mp4",
         "videos": [],
         "status": "available",
         "comes_from": null,

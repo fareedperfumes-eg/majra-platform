@@ -4,7 +4,7 @@
 <script src="../engine.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
-const META={series:'مَجْرَى · مَجْرَى · السدود والخزانات · dm-s1',ep:'dm-s1 · e6',
+const META={series:'مَجْرَى · السدود والخزانات · dm-s1',ep:'dm-s1 · e6',
  title:'سعة الخزانات ومنحنيات التخزين: المساحة بتتحول حجم',en:'RESERVOIR CAPACITY AND STORAGE CURVES',
  src:'الدرس: سعة الخزانات ومنحنيات التخزين · مَجْرَى',src2:'USBR ACAP85 — Area-Capacity Computation Program',
  next:{label:'الحلقة الجاية',title:'توجيه الفيضان والتصرفات التصميمية'}};
@@ -211,7 +211,7 @@ lbl('وإعادة التحليل',760,700,SOFT,22);
    row(1790,630,'ولو زاد عن الحد',WH,seg(p,0.144,0.264),28);
    row(1790,710,'بيسقط آخر فترة بيانات',WH,seg(p,0.170,0.290),24);
  }},
- {caption:'وcubic spline دالة تكعيبية بين كل زوج نقاط', draw(p){
+ {caption:'دالة cubic spline تكعيبية بين كل زوج نقاط', draw(p){
    card(80,232,1760,604,seg(p,0,0.18),GOLD);
    divider(seg(p,0.05,0.24));
    {const a=seg(p,0.040,0.160);

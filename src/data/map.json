@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T00:57:00.557Z",
+ "generated_at": "2026-12-09T01:09:01.591Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 72,
+  "units_with_video": 73,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -1050,7 +1050,7 @@
     {
      "code": "20-16",
      "title": "ITPs وQA/QC",
-     "state": "text",
+     "state": "video",
      "ep": 16
     },
     {
@@ -1197,6 +1197,12 @@
      "id": "ex-s1-e15",
      "n": 15,
      "title": "Method Statement: وصف طريقة التنفيذ قبل ما تبدأ",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e16",
+     "n": 16,
+     "title": "ITP وضبط الجودة: خطة الفحص مكتوبة قبل أول بند",
      "units": 1
     }
    ]
