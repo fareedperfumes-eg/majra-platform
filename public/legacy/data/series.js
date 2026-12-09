@@ -160062,7 +160062,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-gt-s1-e9-b429f0d6.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {

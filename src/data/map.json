@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T22:10:37.924Z",
+ "generated_at": "2026-12-09T22:15:04.352Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 200,
+  "units_with_video": 201,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -2083,7 +2083,7 @@
     {
      "code": "19-09",
      "title": "الحوائط الساندة والـSheet Piles",
-     "state": "text",
+     "state": "video",
      "ep": 9
     },
     {
@@ -2206,6 +2206,12 @@
      "id": "gt-s1-e8",
      "n": 8,
      "title": "ثبات الميول والمنحدرات: كل حالة تحميل ليها معامل أمانها",
+     "units": 1
+    },
+    {
+     "id": "gt-s1-e9",
+     "n": 9,
+     "title": "الحوائط الساندة والـSheet Piles: مين بينهار فين، وإيه اللي بيمنعه",
      "units": 1
     }
    ]
