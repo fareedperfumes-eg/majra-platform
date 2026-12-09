@@ -246,7 +246,10 @@ const ts = `/** مخرَج من scripts/build-encyclopedia.mjs — لا يُحر
  *  فهرس المجلدات والفصول فقط. بطاقات كل فصل في public/data/encyclopedia/v<N>/<chapter>.json،
  *  وsource_ref في src/data/encyclopedia-admin.json (للأدمن، مش مستورد في أي صفحة). */
 export type EncCardType = "concept" | "rule" | "number" | "example" | "mistake" | "check";
-export type EncCard = { id: string; type: EncCardType; title: string; body: string; figure?: string };
+export type EncCardDerivation = "source" | "inference" | "advisory";
+/** derivation: من أين جاء مضمون البطاقة — نص الوثيقة، أو استنتاج فريق المنصة، أو إرشاد منه.
+ *  duplicate_of: معرّف البطاقة اللي نفس المضمون بيتكرر معاها في فصل تاني. */
+export type EncCard = { id: string; type: EncCardType; title: string; body: string; figure?: string; derivation?: EncCardDerivation; duplicate_of?: string };
 export type EncChapterMeta = { key: string; order: number; titleAr: string; titleEn: string; count: number };
 export type EncVolume = { v: number; titleAr: string; titleEn: string; chapters: EncChapterMeta[] };
 
