@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T00:34:27.829Z",
+ "generated_at": "2026-12-09T00:46:05.340Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 70,
+  "units_with_video": 71,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -1185,6 +1185,12 @@
      "id": "ex-s1-e13",
      "n": 13,
      "title": "حصر الكميات وBOQ: أربع طرق لحساب رقم واحد",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e14",
+     "n": 14,
+     "title": "المواصفات الفنية: النص اللي بيحدد المقبول من المرفوض",
      "units": 1
     }
    ]
