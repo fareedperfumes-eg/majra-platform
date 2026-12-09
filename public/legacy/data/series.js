@@ -105839,7 +105839,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e19-5d7601c9.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -106426,7 +106426,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e20-0271237b.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -106864,7 +106864,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e21-f2599d5f.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {

@@ -95795,7 +95795,7 @@ export const seasons: Season[] = [
         "minutes": 11,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e19-5d7601c9.mp4",
         "videos": [],
         "status": "available",
         "comes_from": {
@@ -96349,7 +96349,7 @@ export const seasons: Season[] = [
         "minutes": 11,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e20-0271237b.mp4",
         "videos": [],
         "status": "available",
         "comes_from": {
@@ -96753,7 +96753,7 @@ export const seasons: Season[] = [
         "minutes": 10,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e21-f2599d5f.mp4",
         "videos": [],
         "status": "available",
         "comes_from": {

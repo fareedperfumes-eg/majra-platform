@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T01:50:46.851Z",
+ "generated_at": "2026-12-09T01:56:25.794Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 93,
+  "units_with_video": 96,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -2208,13 +2208,13 @@
     {
      "code": "14-18",
      "title": "منشآت قياس التصرف",
-     "state": "text",
+     "state": "video",
      "ep": 19
     },
     {
      "code": "14-19",
      "title": "منشآت التحكم في الرواسب",
-     "state": "text",
+     "state": "video",
      "ep": 20
     },
     {
@@ -2226,7 +2226,7 @@
     {
      "code": "14-21",
      "title": "تقاطعات الطرق والسكك الحديدية",
-     "state": "text",
+     "state": "video",
      "ep": 21
     },
     {
@@ -2361,6 +2361,24 @@
      "id": "hs-s1-e18",
      "n": 18,
      "title": "المأخذ: أول منشأ في القناة الفرعية",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e19",
+     "n": 19,
+     "title": "القياس: تعرف التصرف إزاي",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e20",
+     "n": 20,
+     "title": "التحكم في الرواسب: تمنعها تدخل ولا تنظّفها بعدين",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e21",
+     "n": 21,
+     "title": "تقاطعات الطرق والسكك: القناة تعدّي تحت",
      "units": 1
     }
    ]
