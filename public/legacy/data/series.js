@@ -93923,7 +93923,7 @@ window.SERIES = {
      ],
      "topic": "wsgv107",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/majra-platform/releases/download/videos-v1/majra-ir-s1-e8-57c45f45.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ir-s1-e8-89314bf5.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -94294,7 +94294,7 @@ window.SERIES = {
      ],
      "topic": "wsgv107",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/majra-platform/releases/download/videos-v1/majra-ir-s1-e9-36048c8d.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ir-s1-e9-dc205085.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -95077,7 +95077,7 @@ window.SERIES = {
      ],
      "topic": "wsgv107",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/majra-platform/releases/download/videos-v1/majra-ir-s1-e11-963f335a.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ir-s1-e11-d2976afc.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
