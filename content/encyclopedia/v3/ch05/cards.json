@@ -376,8 +376,8 @@
       "unit_id": "V3.5.052",
       "type": "absence",
       "title": "فجوة معلنة: عائلة القيم المتطرفة المعممة",
-      "body": "لا يوجد في المكتبة مصدر يشرح عائلة القيم المتطرفة المعممة GEV كعائلة واحدة: كل ذكرها في دليل الممارسات الهيدرولوجية داخل قوائم مراجع لا شرحاً.",
-      "source_ref": "كود 70 · ص 4",
+      "body": "عائلة القيم المتطرفة المعممة GEV مشروحة في المكتبة كعائلة واحدة، لا كنوع منفرد: كود 174 (WMO-168 Vol II) §5.3.2 عنوانه «Extreme value distributions: Gumbel, generalized extreme value and Weibull» (ص II.5-4 إلى II.5-6) ويعطي دالة كثافة GEV؛ وكود 312 (WMO WCDMP-72 Extreme Value Analysis) يعرّفها بثلاثة معاملات — location وscale وshape — ويقدّرها بأقصى الإمكان أو بعزوم L، ويُفضّل الأخير للعينات الصغيرة. فـGumbel وGEV وWeibull أنواع لعائلة توزيعات واحدة، وهذا هو الترابط الذي كانت البطاقة تنفي وجوده.",
+      "source_ref": "كود 174 · §5.3.2 · ص II.5-4–II.5-6 + كود 312 · Extreme Value Analysis",
       "scope": "whole_document",
       "scanned": "325 صفحة، كلها",
       "terms": [
