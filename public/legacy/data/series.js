@@ -170100,7 +170100,7 @@ window.SERIES = {
      ],
      "topic": "tool-swmm",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e10-a396f12a.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,

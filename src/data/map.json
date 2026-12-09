@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T22:17:22.121Z",
+ "generated_at": "2026-12-09T22:22:10.011Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 203,
+  "units_with_video": 204,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -93,7 +93,7 @@
     {
      "code": "21-10",
      "title": "SWMM",
-     "state": "text",
+     "state": "video",
      "ep": 10
     },
     {
@@ -222,6 +222,12 @@
      "id": "bm-s1-e9",
      "n": 9,
      "title": "EPANET: الخزان اللي بيقف لوحده والوصلة اللي بتسأل عن الضغط",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e10",
+     "n": 10,
+     "title": "SWMM: البرنامج اللي بيحسب اللي بيحصل لمية المطر في المدينة",
      "units": 1
     }
    ]
