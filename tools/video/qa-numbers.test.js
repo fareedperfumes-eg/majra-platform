@@ -1,6 +1,6 @@
 // qa-numbers.test.js — اختبار المفكك نفسه. كل حالة هنا اتكسرت مرة في حلقة حقيقية.
 // usage: node qa-numbers.test.js   (وبيتشغّل أوتوماتيك جوه qa.js)
-const {wordsToNumbers,voNumbers,near,digitsIn,scalesFor}=require('./numbers.js');
+const {wordsToNumbers,voNumbers,near,digitsIn,scalesFor,readings}=require('./numbers.js');
 
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const T=[];
@@ -118,6 +118,14 @@ T.push(['«صفر فاصلة ستة عشر» = 0.16', wordsToNumbers('صفر ف�
 function runNumberTests(){
   return T.filter(([,got,want])=>!eq(got,want)).map(([name,got,want])=>`${name} → طلع ${JSON.stringify(got)} والمتوقع ${JSON.stringify(want)}`);
 }
+
+// القراءات: الصيغة الغامضة «X وY من عشرة» ليها قراءتين، والبوابة تقبل أي واحدة
+const hasR=(rs,want)=>rs.some(r=>JSON.stringify(r)===JSON.stringify(want));
+T.push(['قراءات: «واحد واتنين من عشرة» فيها [1.2]', hasR(readings('واحد واتنين من عشرة'),[1.2]), true]);
+T.push(['قراءات: «واحد واتنين من عشرة» فيها [1, 0.2]', hasR(readings('واحد واتنين من عشرة'),[1,0.2]), true]);
+T.push(['قراءات: «ستة وتسعة من عشرة» فيها [6, 0.9]', hasR(readings('ستة وتسعة من عشرة'),[6,0.9]), true]);
+T.push(['قراءات: «ستة وتسعة من عشرة» فيها [6.9]', hasR(readings('ستة وتسعة من عشرة'),[6.9]), true]);
+T.push(['قراءات: «مية تلاتة وخمسين متر وستين» قراءة واحدة', readings('مية تلاتة وخمسين متر وستين'), [[153.6]]]);
 module.exports={runNumberTests,cases:T};
 // جدول صيغ العشري: وحدة+و · وفاصلة · من عشرة/مية/ألف
 for(const [txt,exp] of [

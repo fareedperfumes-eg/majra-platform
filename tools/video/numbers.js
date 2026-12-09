@@ -247,4 +247,21 @@ function scalesFor(voText,scrText){
 // رقم مقرّب على الشاشة لرقم بوحدة تانية = نفس الحاجة (96 سم = 0.96 متر)
 const near=(n,arr,scales)=>arr.some(x=>(scales||[1,1e6,1e9]).some(k=>Math.abs(n-x*k)<=TOL*Math.max(Math.abs(x*k),1e-9)));
 
-module.exports={toLatin,digitsIn,norm,near,unitsIn,scalesFor,UNITMAP,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers};
+// قراءات محتملة للنص: الصيغة الغامضة «X وY من عشرة» ليها قراءتين
+function readings(text){
+  const out=[];
+  const re=new RegExp('([\u0621-\u064A]+(?:\\s+(?:و)?[\u0621-\u064A]+)*?)\\s+من\\s+(عشرة|مية|مائة|ألف|الف)(?![\u0621-\u064A])');
+  const m=String(text).match(re);
+  if(m){
+    const div=(/عشرة/.test(m[2]))?10:(/مية|مائة/.test(m[2]))?100:1000;
+    const nums=wordsToNumbers(m[1]);
+    if(nums.length===2 && nums[1]<10 && div===10){
+      out.push([nums[0]+nums[1]/10]);
+      out.push([nums[0], nums[1]/10]);
+    }
+  }
+  if(!out.length) out.push(wordsToNumbers(text));
+  return out;
+}
+
+module.exports={readings,toLatin,digitsIn,norm,near,unitsIn,scalesFor,UNITMAP,NUMWORDS,MIDDLE_QA,SCALES,TOL,wordsToNumbers,voNumbers};
