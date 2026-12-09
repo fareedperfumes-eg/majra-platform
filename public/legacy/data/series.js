@@ -107397,7 +107397,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e22-26513200.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -107811,7 +107811,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e23-2712aeeb.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -108065,7 +108065,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e24-fbb49d6b.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -108520,7 +108520,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e25-c74d4441.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -108991,7 +108991,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e26-eb7c6ac0.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -109665,7 +109665,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e27-d25a9dde.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -142107,7 +142107,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e17-83ca280f.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -147884,7 +147884,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e14-28b86035.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e14-5a4aaae9.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,

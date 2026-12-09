@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:54:38.189Z",
+ "generated_at": "2026-12-09T02:59:14.507Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 116,
+  "units_with_video": 123,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -705,7 +705,7 @@
     {
      "code": "15-17",
      "title": "دراسات الحالة والفشل",
-     "state": "text",
+     "state": "video",
      "ep": 17
     }
    ],
@@ -804,6 +804,12 @@
      "id": "dm-s1-e16",
      "n": 16,
      "title": "التنفيذ وإعادة التأهيل",
+     "units": 1
+    },
+    {
+     "id": "dm-s1-e17",
+     "n": 17,
+     "title": "دراسات الحالة والفشل",
      "units": 1
     }
    ]
@@ -2310,7 +2316,7 @@
     {
      "code": "14-15",
      "title": "Aqueducts",
-     "state": "text",
+     "state": "video",
      "ep": 22
     },
     {
@@ -2352,25 +2358,25 @@
     {
      "code": "14-22",
      "title": "Escapes ومنشآت الحماية",
-     "state": "text",
+     "state": "video",
      "ep": 24
     },
     {
      "code": "14-23",
      "title": "التسرب والرفع والانزلاق والانقلاب",
-     "state": "text",
+     "state": "video",
      "ep": 25
     },
     {
      "code": "14-24",
      "title": "النحر والتآكل والحماية",
-     "state": "text",
+     "state": "video",
      "ep": 26
     },
     {
      "code": "14-25",
      "title": "الأساسات والتربة والتفاعل الإنشائي",
-     "state": "text",
+     "state": "video",
      "ep": 27
     },
     {
@@ -2499,6 +2505,42 @@
      "id": "hs-s1-e21",
      "n": 21,
      "title": "تقاطعات الطرق والسكك: القناة تعدّي تحت",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e22",
+     "n": 22,
+     "title": "الأكيدكت: القناة تعدّي فوق المجرى",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e23",
+     "n": 23,
+     "title": "Superpassage: المجرى يعدّي فوق القناة",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e24",
+     "n": 24,
+     "title": "Escapes: البوابة اللي بتطلّع الزيادة قبل ما البنك يقع",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e25",
+     "n": 25,
+     "title": "التسرب والرفع والانزلاق والانقلاب: أربع طرق يقع بيها المنشأ",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e26",
+     "n": 26,
+     "title": "النحر: الحماية اللي بتشتري بيها المنشأ",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e27",
+     "n": 27,
+     "title": "الأساسات والتربة: تعرف الأرض قبل ما تحسب الخرسانة",
      "units": 1
     }
    ]
