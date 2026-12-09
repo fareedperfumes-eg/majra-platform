@@ -697,7 +697,9 @@ for (const row of offsets) {
   // أو وثيقة معرَّفة بلا ترقيم. الاستشهاد بورقة مش استشهاد ناقص في الحالتين.
   if (/^(multi_file_station_sheets|no_pagination)$/.test(String(row[17] || "").trim())) noPrintCodes.add(normCode(row[0]));
 }
-const sheetRe = /^كود\s+(\d+)\s+·\s+ورقة\s+\S.*$/;
+// الإصدار بين الكود والورقة جزء من الصيغة: «كود 274 (1991-2020) · ورقة CairoAP» — الوثيقة بلا ترقيم
+// مطبوع، فالورقة هي المرجع الصح. من غير الإصدار كانت الصيغة بتتقري «استشهاد بلا صيغة».
+const sheetRe = /^كود\s+(\d+)\s*(?:[(（][^)）]*[)）]\s*)?·\s+ورقة\s+\S.*$/;
 const sheetBad = [];
 for (const c of shapeCards) {
   const m = sheetRe.exec(String(c.source_ref || "").trim());
