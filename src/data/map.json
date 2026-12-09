@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T15:43:17.341Z",
+ "generated_at": "2026-12-09T15:55:36.480Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 175,
+  "units_with_video": 181,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -81,7 +81,7 @@
     {
      "code": "21-08",
      "title": "HEC-RAS 2D",
-     "state": "text",
+     "state": "video",
      "ep": 8
     },
     {
@@ -210,6 +210,12 @@
      "id": "bm-s1-e7",
      "n": 7,
      "title": "HEC-RAS بعد واحد: أربع طرق تقول للبرنامج إيه اللي بيحصل عند آخر النهر",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e8",
+     "n": 8,
+     "title": "HEC-RAS بعدين: القرار اللي بياخده الموديلر قبل أول خلية",
      "units": 1
     }
    ]
@@ -901,7 +907,7 @@
     {
      "code": "12-05",
      "title": "معايير التصميم",
-     "state": "text",
+     "state": "video",
      "ep": 5
     },
     {
@@ -994,6 +1000,12 @@
      "id": "dr-s1-e4",
      "n": 4,
      "title": "الصرف المغطى",
+     "units": 1
+    },
+    {
+     "id": "dr-s1-e5",
+     "n": 5,
+     "title": "معايير التصميم",
      "units": 1
     }
    ]
@@ -2017,7 +2029,7 @@
     {
      "code": "19-04",
      "title": "النفاذية والتسرب",
-     "state": "text",
+     "state": "video",
      "ep": 4
     },
     {
@@ -2140,6 +2152,12 @@
      "id": "gt-s1-e3",
      "n": 3,
      "title": "الإجهادات في التربة: الإجهاد الفعّال هو اللي بيحكم، مش الكلي",
+     "units": 1
+    },
+    {
+     "id": "gt-s1-e4",
+     "n": 4,
+     "title": "النفاذية والتسرب: كام مية بتعدي من تحت، وإيه اللي بيوقفها",
      "units": 1
     }
    ]
@@ -3129,13 +3147,13 @@
     {
      "code": "03-05",
      "title": "الجريان الحرج ورقم Froude",
-     "state": "text",
+     "state": "video",
      "ep": 4
     },
     {
      "code": "03-06",
      "title": "الطاقة النوعية (Specific Energy)",
-     "state": "text",
+     "state": "video",
      "ep": 4
     },
     {
@@ -3240,6 +3258,12 @@
      "id": "oc-s1-e3",
      "n": 3,
      "title": "مانينغ: التصرف من ستة أرقام",
+     "units": 2
+    },
+    {
+     "id": "oc-s1-e4",
+     "n": 4,
+     "title": "هادي ولا سريع؟ رقم فرود",
      "units": 2
     }
    ]
@@ -3861,7 +3885,7 @@
     {
      "code": "17-04",
      "title": "مكونات شبكات التوزيع",
-     "state": "text",
+     "state": "video",
      "ep": 9
     },
     {
@@ -3921,7 +3945,7 @@
     {
      "code": "17-14",
      "title": "إعادة التأهيل وإدارة الأصول",
-     "state": "text",
+     "state": "video",
      "ep": 8
     }
    ],
@@ -3966,6 +3990,18 @@
      "id": "wd-s1-e7",
      "n": 7,
      "title": "مين اللي بيختار شكل الشبكة؟",
+     "units": 1
+    },
+    {
+     "id": "wd-s1-e8",
+     "n": 8,
+     "title": "الماسورة بتتاكل من بره",
+     "units": 1
+    },
+    {
+     "id": "wd-s1-e9",
+     "n": 9,
+     "title": "المحبس مدفون، فمحتاج غرفة",
      "units": 1
     }
    ]
