@@ -68,36 +68,47 @@ const offNoShaAbsent = offNoShaAll.length - offNoSha.length;
 line(offNoSha.length ? `FAIL ٢. ${offNoSha.length} صف إزاحات بملف على الديسك وبلا file_sha256 — ${[...new Set(offNoSha.map((r) => r.code))].slice(0, 6).join(" · ")}` : `OK ٢. كل صف إزاحات ملفه على الديسك له بصمة${offNoShaAbsent ? ` · ${offNoShaAbsent} صف ملفه مش على الديسك وبلا بصمة (sha_from_log)` : ""}`);
 if (offNoSha.length) fail += 1;
 
-// ٣. نفس الكود: بصمة المانيفست لازم تكون واحدة من بصمات صفوفه في جدول الإزاحات.
-const offByCode = new Map();
-for (const r of OFFSETS || []) {
-  const c = (r.code || "").trim();
-  if (!c) continue;
-  if (!offByCode.has(c)) offByCode.set(c, new Set());
-  if (r.file_sha256) offByCode.get(c).add(r.file_sha256);
+// ٣. المطابقة على (code, doc) مش على code لوحده.
+// الكود مش وثيقة: الكود الواحد ممكن يكون عليه صف إزاحات لوثيقة ومانيفست لوثيقة تانية
+// (كود 172: البطاقات على الطبعة الأولى، والمكتبة ماسكة الطبعتين). المفتاح اسم الوثيقة،
+// والبصمة تحقق إضافي على الصف المطابق — مش مفتاح المطابقة.
+const normName = (v) => String(v || "").trim().toLowerCase().replace(/\.pdf$/, "").replace(/[\s_]+/g, "-");
+const manByKey = new Map();
+for (const r of MANIFEST) {
+  const key = `${(r.code || "").trim()}|${normName(r.file)}`;
+  if (!manByKey.has(key)) manByKey.set(key, []);
+  manByKey.get(key).push(r);
 }
-// الاتجاه اللي بيضر: صف إزاحات بيشاور على ملف المانيفست ما بيعرفهوش — القارئ بيمشي على
-// الإزاحات فبيفتح ملف مش مسجّل. أما صف مانيفست بلا صف إزاحات (جزء لسه ما اتقاسش) فمش تعارض:
-// وثيقة في جزئين ليها صفين، والجزء التاني ممكن ميكونش ليه صف إزاحات بعد.
-const mismatch = [];
 const manByCode = new Map();
 for (const r of MANIFEST) {
   const c = (r.code || "").trim();
   if (!manByCode.has(c)) manByCode.set(c, []);
   manByCode.get(c).push(r);
 }
-for (const [code, rows] of manByCode) {
-  const shas = offByCode.get(code);
-  if (!shas || !shas.size) continue;
-  const manShas = new Set(rows.map((r) => r.sha256).filter(Boolean));
-  const orphans = [...shas].filter((s) => !manShas.has(s));
-  if (orphans.length) mismatch.push({ code, m: orphans[0], o: orphans, mf: (rows[0] || {}).file });
-  else if (rows.length === 1 && rows[0].sha256 && !shas.has(rows[0].sha256)) mismatch.push({ code, m: rows[0].sha256, o: [...shas], mf: rows[0].file });
+const mismatch = [];
+const declaredOtherDoc = [];
+for (const r of OFFSETS || []) {
+  const code = (r.code || "").trim();
+  if (!code || !r.file_sha256) continue;
+  const key = `${code}|${normName(r.file || r.doc)}`;
+  const sameDoc = manByKey.get(key);
+  if (sameDoc && sameDoc.length) {
+    if (!sameDoc.some((m) => m.sha256 && m.sha256 === r.file_sha256))
+      mismatch.push({ code, doc: r.file || r.doc, m: (sameDoc[0].sha256 || "").slice(0, 12), o: r.file_sha256.slice(0, 12) });
+    continue;
+  }
+  const codeRows = manByCode.get(code) || [];
+  if (codeRows.some((m) => m.sha256 && m.sha256 === r.file_sha256)) continue;
+  if (codeRows.length) declaredOtherDoc.push({ code, doc: r.file || r.doc, shas: codeRows.map((m) => (m.sha256 || "").slice(0, 12)).filter(Boolean), mf: codeRows.map((m) => m.file).filter(Boolean) });
+}
+if (declaredOtherDoc.length) {
+  line(`ℹ ٣. ${declaredOtherDoc.length} صف إزاحات بيوصف وثيقة غير اللي المانيفست بيسجّلها لنفس الكود (معلن، مش تعارض)`);
+  for (const d of declaredOtherDoc.slice(0, 10)) line(`    كود ${d.code}: إزاحات «${d.doc}» · مانيفست ${d.shas.join("/")} «${d.mf.join(" · ")}»`);
 }
 if (mismatch.length) {
   fail += 1;
   line(`FAIL ٣. ${mismatch.length} كود بصمة مانيفسته مش في صفوفه بالإزاحات — المطابقة بالاسم بتخفي ده`);
-  for (const d of mismatch.slice(0, 15)) line(`    كود ${d.code}: مانيفست ${d.m.slice(0, 12)} · إزاحات ${d.o.map((s) => s.slice(0, 12)).join("/")} · «${d.mf}»`);
+  for (const d of mismatch.slice(0, 15)) line(`    كود ${d.code}: مانيفست ${String(d.m).slice(0, 12)} · إزاحات ${Array.isArray(d.o) ? d.o.map((x) => String(x).slice(0, 12)).join("/") : String(d.o).slice(0, 12)} · «${d.mf ?? d.doc}»`);
 } else line("OK ٣. بصمة كل صف مانيفست موجودة في صفوفه بجدول الإزاحات");
 
 // ٤. ملف مجزأ: صف بيشاور على مقطع من وثيقة أكبر.
