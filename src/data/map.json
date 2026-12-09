@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:05:51.304Z",
+ "generated_at": "2026-12-09T02:07:51.953Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 99,
+  "units_with_video": 100,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -229,7 +229,7 @@
     {
      "code": "09-04",
      "title": "تقدير فواقد المياه",
-     "state": "text",
+     "state": "video",
      "ep": 4
     },
     {
@@ -358,6 +358,12 @@
      "id": "cl-s1-e2",
      "n": 2,
      "title": "التسرب مش نوع واحد: من الفاقد اللي بيرجع للغمر اللي بيقتل الأرض",
+     "units": 1
+    },
+    {
+     "id": "cl-s1-e4",
+     "n": 4,
+     "title": "تقدير فواقد المياه: الرقم اللي بيفرّق بين مبطّن وغير مبطّن",
      "units": 1
     }
    ]
