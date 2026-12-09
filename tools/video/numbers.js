@@ -24,8 +24,9 @@ function wordsToNumbers(text){
   // النقطة/النقطتين/الشرطة المائلة حدود كمان — إلا لو بين رقمين (0.4 · 11:30)
   T=T.replace(/(?<![\d\u0660-\u0669])[.:\/](?![\d\u0660-\u0669])/g,' قطع ');   // حد جملة: بيفصل رقم عن رقم، وبيمنع تكملة الكسر
   // «بوصة ونص» = 1.5 · «سنتين ونص» = 2.5 (الوحدة قبل «ونص» بتدي الواحد الضمني)
-  T=T.replace(/(^|[\s،])(بوصة|قدم|متر|سنة|سنه|ساعة|ميل|ياردة|رطل|مل|سنتيمتر|شهر|قيراط)\s+ونص(?!\s*[\u0621-\u064A])/g,(m,p1,u)=>p1+'واحد ونص '+u);
-  T=T.replace(/(^|[\s،])(بوصتين|سنتين|ساعتين|قدمين|مترين)\s+ونص(?!\s*[\u0621-\u064A])/g,(m,p1,u)=>p1+'اتنين ونص '+u);
+  const NOSF='(?:ونص|ونصف)(?!\\s+(?:ال)?(?:صيف|شتا|شتاء|طريق|حقل|يوم|موسم|نوبة|فصل|اسبوع|شهر|سنة|سنه|ليل|نهار)(?![\\u0621-\\u064A]))';
+  T=T.replace(new RegExp('(^|[\\s،])(بوصة|قدم|متر|سنة|سنه|ساعة|ميل|ياردة|رطل|مل|سنتيمتر|شهر|قيراط)\\s+'+NOSF,'g'),(m,p1,u)=>p1+'واحد ونص '+u);
+  T=T.replace(new RegExp('(^|[\\s،])(بوصتين|سنتين|ساعتين|قدمين|مترين)\\s+'+NOSF,'g'),(m,p1,u)=>p1+'اتنين ونص '+u);
   // الأجزاء من الألف: «سبعتاشر ونص من الألف» = 0.0175 · «بعشرين من الألف» = 0.020
   T=T.replace(/([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+من\s+(?:ال)?[اأ]لف(?![\u0621-\u064A])/g,(m,ph)=>{
     const v=sumPh(ph); if(v==null) return m;
@@ -90,7 +91,7 @@ function wordsToNumbers(text){
   }
   const out=[...pre]; let i=0;
   while(i<W.length){
-    let total=0,cur=0,j=i,parts=0,scaled=false;
+    let total=0,cur=0,j=i,parts=0,scaled=false,yearFold=false;
     while(j<W.length){
       const bare=W[j].replace(/^[ولبفك]+/,'');
       // «نص الصيف» · «نص الطريق» = وسط، مش 0.5
@@ -107,7 +108,13 @@ function wordsToNumbers(text){
         else if(tv<tp){
           // «خمسة وتلاتين وسبعة وعشرين» = 35 و27: آحاد بعده عشرات يبدأ رقم جديد مش جمع
           const nx=(j+1<W.length)?val(W[j+1]):null;
-          if(cur>=10 && cur%10>=1 && cur%10<=9 && nx!=null && nx>=20 && nx<=90 && nx%10===0) break;
+          // نهاية نطاق السنة: «وخمسين» بعد 1949 = 1950، مش جمع (1999)
+          if(yearFold && total+cur>=1000 && total+cur<=2100 && v<100 && /^و/.test(W[j])) break;
+          if(cur>=10 && cur%10>=1 && cur%10<=9 && nx!=null && nx>=20 && nx<=90 && nx%10===0){
+            // نطاق سنة: «ألف وتسعمية وتسعة وأربعين» = 1949 مش 1909 + 40
+            if(total+cur>=1000 && total+cur<=2100){ yearFold=true; }
+            else break;
+          }
           cur+=v; }                                          // نازل: مية وتمانين = 180
         else break;                                         // قايمة: خمسين وأربعين
         parts++; j++;
@@ -147,6 +154,11 @@ function wordsToNumbers(text){
     // «مية» لوحدها في العامية = مية الشرب، مش ١٠٠
     if(parts===1 && !scaled && /^[ولبف]*مية$/.test(W[i])){ i=j; continue; }
     out.push(total); i=j;
+    // نهاية نطاق السنة: «وخمسين» بعد 1949 = 1950 (نفس القرن)
+    if(yearFold && total>=1000 && total<=2100){
+      const nn=val(W[j]||'');
+      if(nn!=null && nn>0 && nn<100 && /^و/.test(W[j]||'')){ out.push(Math.floor(total/100)*100+nn); i=++j; }
+    }
   }
   return out;
 }
