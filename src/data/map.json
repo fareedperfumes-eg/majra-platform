@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:23:14.021Z",
+ "generated_at": "2026-12-09T02:29:14.207Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 104,
+  "units_with_video": 105,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -229,7 +229,7 @@
     {
      "code": "09-03",
      "title": "آليات التسرب خلال التربة",
-     "state": "text",
+     "state": "video",
      "ep": 3
     },
     {
@@ -370,6 +370,12 @@
      "id": "cl-s1-e2",
      "n": 2,
      "title": "التسرب مش نوع واحد: من الفاقد اللي بيرجع للغمر اللي بيقتل الأرض",
+     "units": 1
+    },
+    {
+     "id": "cl-s1-e3",
+     "n": 3,
+     "title": "آليات التسرب: نفاذية التربة وهي بتتحول من وصف لرقم",
      "units": 1
     },
     {
