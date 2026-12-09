@@ -29099,7 +29099,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e5-dee78a88.mp4",
      "audio": "",
      "status": "draft",
      "comes_from": null,
@@ -29606,7 +29606,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-oc-s1-e6-a7f65ddf.mp4",
      "audio": "",
      "status": "draft",
      "comes_from": null,
@@ -48083,7 +48083,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "خزان حر مساحته 5,000,000 m² ومساميته الفعالة 0.15 وهبط منسوبه 2 m بيسيب 1,500,000.0 m³ مية قابلة للسحب. الرقم ده هو اللي بيتقارن باحتياج سنة كاملة، وهو اللي بيقول هل الخزان ده مورد ولا مخزون بيخلص.",
+       "ar": "خزان حر مساحته 5,000,000 m² ومساميته الفعالة 0.15 وهبط منسوبه 2 m بيسيب 1,500,000 m³ مية قابلة للسحب. الرقم ده هو اللي بيتقارن باحتياج سنة كاملة، وهو اللي بيقول هل الخزان ده مورد ولا مخزون بيخلص.",
        "en": ""
       },
       {
@@ -48133,7 +48133,7 @@ window.SERIES = {
        "unverified": false
       },
       {
-       "v": "1,500,000.0 m³",
+       "v": "1,500,000 m³",
        "what": "حجم الماء المخزون القابل للسحب",
        "type": "source",
        "src": "مجلد هندسة المياه الجوفية — الفصل 101 «مدخل إلى هندسة المياه الجوفية» — ناتج V = A · S_y · Δh، والخطوات على الصفحة",
@@ -48176,7 +48176,7 @@ window.SERIES = {
        {
         "n": 2,
         "dur": 75,
-        "vo": "الحجم القابل للسحب بيتحسب من تلات حاجات: المساحة، والمسامية الفعالة، وهبوط المنسوب. 5,000,000 m² في 0.15 في 2 m بيدوا 1,500,000.0 m³، وده مخزون مش تصرف.",
+        "vo": "الحجم القابل للسحب بيتحسب من تلات حاجات: المساحة، والمسامية الفعالة، وهبوط المنسوب. 5,000,000 m² في 0.15 في 2 m بيدوا 1,500,000 m³، وده مخزون مش تصرف.",
         "screen": "صندوق معادلة الحجم، وثلاث مدخلات بتتجمع في رقم واحد."
        },
        {
@@ -48965,7 +48965,7 @@ window.SERIES = {
        "unverified": false
       },
       {
-       "v": "1.0000000000000002e-06",
+       "v": "1.0×10⁻⁶",
        "what": "التدفق النوعي المحسوب",
        "type": "source",
        "src": "مجلد هندسة المياه الجوفية — الفصل 112 «السريان: دارسي والسرعة الفعلية» — ناتج q = K · i، والخطوات على الصفحة",
@@ -48981,7 +48981,7 @@ window.SERIES = {
        "unverified": false
       },
       {
-       "v": "5e-06",
+       "v": "5.0×10⁻⁶",
        "what": "السرعة الفعلية المحسوبة",
        "type": "source",
        "src": "مجلد هندسة المياه الجوفية — الفصل 112 «السريان: دارسي والسرعة الفعلية» — ناتج v = q / n_e، والخطوات على الصفحة",
@@ -49268,7 +49268,7 @@ window.SERIES = {
        "unverified": false
       },
       {
-       "v": "0.0004931506849315068",
+       "v": "0.000493",
        "what": "التغذية المحسوبة بالمتر في اليوم",
        "type": "source",
        "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — ناتج R = S_y · Δh / Δt، والخطوات على الصفحة",
@@ -50280,7 +50280,7 @@ window.SERIES = {
      ],
      "numbers": [
       {
-       "v": "1e-05",
+       "v": "1.0×10⁻⁵",
        "what": "التوصيل الهيدروليكي للطبقة، معطى",
        "type": "source",
        "src": "مجلد هندسة المياه الجوفية — الفصل 112 «السريان: دارسي والسرعة الفعلية» — معادلة Q = K · A · i، والتوصيل معطى معلن",
@@ -50304,7 +50304,7 @@ window.SERIES = {
        "unverified": false
       },
       {
-       "v": "0.00024000000000000003",
+       "v": "0.00024",
        "what": "التصرف المحسوب بالمتر المكعب في الثانية",
        "type": "source",
        "src": "مجلد هندسة المياه الجوفية — الفصل 112 «السريان: دارسي والسرعة الفعلية» — ناتج Q = K · A · i، والخطوات على الصفحة",
@@ -82347,7 +82347,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e10-5a68c0ab.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -82766,7 +82766,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e11-36e76c9d.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -83193,7 +83193,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e12-1ff7df97.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -83568,7 +83568,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e13-a2163000.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -83910,7 +83910,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e14-78c13acb.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -84267,7 +84267,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e15-1caf0f26.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -86965,7 +86965,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e6-f64fce34.mp4",
      "audio": "",
      "status": "draft",
      "comes_from": null,
@@ -87477,7 +87477,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e7-8e1db457.mp4",
      "audio": "",
      "status": "draft",
      "comes_from": null,
@@ -87862,7 +87862,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dr-s1-e8-666a0056.mp4",
      "audio": "",
      "status": "draft",
      "comes_from": null,
@@ -101607,7 +101607,7 @@ window.SERIES = {
      ],
      "topic": "wsgv107",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e8-0eeb60f8.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-hs-s1-e8-ba9c2a52.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -102170,7 +102170,7 @@ window.SERIES = {
      ],
      "topic": "wsgv107",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e9-ac55020e.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-hs-s1-e9-71ef2b3f.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -103143,7 +103143,7 @@ window.SERIES = {
      ],
      "topic": "wsgv107",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e11-1900c8de.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-hs-s1-e11-de698a03.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -103677,7 +103677,7 @@ window.SERIES = {
      ],
      "topic": "flvv108",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e12-c6c0b732.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-hs-s1-e12-ff7cfa4f.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -104128,7 +104128,7 @@ window.SERIES = {
      ],
      "topic": "wsgv107",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e13-56ac1ae4.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-hs-s1-e13-78ea27b6.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -124001,7 +124001,7 @@ window.SERIES = {
      ],
      "topic": "cl-seepage",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-cl-s1-e1-bdae3b0a.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-cl-s1-e1-0be05ae3.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -125584,7 +125584,7 @@ window.SERIES = {
      ],
      "topic": "cl-seepage",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-cl-s1-e4-6273486d.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-cl-s1-e4-1a1a275e.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -126787,7 +126787,7 @@ window.SERIES = {
      ],
      "topic": "cl-seepage",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e6-5fa4eac2.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-cl-s1-e6-d6bfef1c.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -139707,7 +139707,7 @@ window.SERIES = {
      ],
      "topic": "wsgv108",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e9-247da251.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dm-s1-e9-295a935b.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -140129,7 +140129,7 @@ window.SERIES = {
      ],
      "topic": "wsgv113",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e10-fadb4af9.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dm-s1-e10-e8bc6bc4.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -140591,7 +140591,7 @@ window.SERIES = {
      ],
      "topic": "wsgv112",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e11-60ae4d19.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-dm-s1-e11-1c65d10b.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -158430,7 +158430,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-gt-s1-e5-06f57067.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -158845,7 +158845,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-gt-s1-e6-fb7fbf2c.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -159246,7 +159246,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-gt-s1-e7-c516f992.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -159633,7 +159633,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-gt-s1-e8-f0d44576.mp4",
      "audio": "",
      "status": "available",
      "comes_from": {
@@ -166995,7 +166995,7 @@ window.SERIES = {
      ],
      "topic": "tool-excel",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e2-4f868d2b.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e2-ec66f67e.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -167860,7 +167860,7 @@ window.SERIES = {
      ],
      "topic": "tool-civil3d",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e4-0bfb7a67.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e4-12448744.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -168303,7 +168303,7 @@ window.SERIES = {
      ],
      "topic": "tool-gis",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e5-d2750e5f.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e5-a2b6a210.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -168670,7 +168670,7 @@ window.SERIES = {
      ],
      "topic": "tool-hec-hms",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e6-fa77c800.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e6-cd4d97ed.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -169020,7 +169020,7 @@ window.SERIES = {
      ],
      "topic": "tool-hec-ras-1d",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e7-568cc1f2.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e7-e489496b.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -169722,7 +169722,7 @@ window.SERIES = {
      ],
      "topic": "tool-epanet",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-bm-s1-e9-e8426330.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -177522,7 +177522,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-rt-s1-e4-e528f333.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -178081,7 +178081,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-rt-s1-e5-89628c1d.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -178545,7 +178545,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-rt-s1-e6-f1f7a0b0.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
@@ -181620,7 +181620,7 @@ window.SERIES = {
       "en": "Engineering data analysis: one value changes everything"
      },
      "idea": {
-      "ar": "الحلقة بتشرح الفرق بين المقاييس الحسّاسة للشواذ والمقاييس المقاومة، بمثال من المصدر: تغيير قيمة واحدة من 12 لـ120 خلى الانحراف المعياري يقفز من 3.804759 لـ42.65699 بينما المدى الربيعي والانحراف المطلق الوسيط ما اتحركوش. والدرس إن الملخص الرقمي قرار هندسي لازم يتكتب صريح.",
+      "ar": "الحلقة بتشرح الفرق بين المقاييس الحسّاسة للشواذ والمقاييس المقاومة، بمثال من المصدر: تغيير قيمة واحدة من 12 لـ120 خلى الانحراف المعياري يقفز من 3.80 لـ42.7 بينما المدى الربيعي والانحراف المطلق الوسيط ما اتحركوش. والدرس إن الملخص الرقمي قرار هندسي لازم يتكتب صريح.",
       "en": ""
      },
      "minutes": 12,
@@ -181690,7 +181690,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "المتوسط والانحراف المعياري مبنيين على جمع كل القيم، وعشان كده قيمة واحدة غريبة بتقدر تحركهم كلهم. والمصدر بيشرح الفكرة بمجموعة بيانات صغيرة فيها سبع قيم: المدى الربيعي 7، والانحراف المطلق الوسيط 2، والانحراف المعياري 3.804759.",
+       "ar": "المتوسط والانحراف المعياري مبنيين على جمع كل القيم، وعشان كده قيمة واحدة غريبة بتقدر تحركهم كلهم. والمصدر بيشرح الفكرة بمجموعة بيانات صغيرة فيها سبع قيم: المدى الربيعي 7، والانحراف المطلق الوسيط 2، والانحراف المعياري 3.80.",
        "en": ""
       },
       {
@@ -181700,7 +181700,7 @@ window.SERIES = {
       },
       {
        "t": "p",
-       "ar": "والنتيجة إن المدى الربيعي فضل 7، والانحراف المطلق الوسيط فضل 2، لكن الانحراف المعياري قفز لـ42.65699. يعني المقياس اللي بيوصف التشتت اتغيّر بأكتر من عشرة أضعاف بسبب قيمة واحدة.",
+       "ar": "والنتيجة إن المدى الربيعي فضل 7، والانحراف المطلق الوسيط فضل 2، لكن الانحراف المعياري قفز لـ42.7. يعني المقياس اللي بيوصف التشتت اتغيّر بأكتر من عشرة أضعاف بسبب قيمة واحدة.",
        "en": ""
       },
       {
@@ -181805,7 +181805,7 @@ window.SERIES = {
        "unverified": false
       },
       {
-       "v": "⁦3.804759⁩",
+       "v": "⁦3.80⁩",
        "what": "الانحراف المعياري للمجموعة قبل تغيير القيمة",
        "type": "source",
        "src": "USGS Techniques and Methods 4-A3 — Statistical Methods in Water Resources (Helsel et al., 2020) — الفصل 1 §1.3.2 — ص10",
@@ -181816,7 +181816,7 @@ window.SERIES = {
        "unverified": false
       },
       {
-       "v": "⁦42.65699⁩",
+       "v": "⁦42.7⁩",
        "what": "الانحراف المعياري للمجموعة بعد تغيير القيمة",
        "type": "source",
        "src": "USGS Techniques and Methods 4-A3 — Statistical Methods in Water Resources (Helsel et al., 2020) — الفصل 1 §1.3.2 — ص10",
@@ -181884,7 +181884,7 @@ window.SERIES = {
        {
         "n": 3,
         "dur": 48,
-        "vo": "وفي المصدر مثال صغير جدًا بيشرح الفكرة في سطور: مجموعة بيانات فيها سبع قيم، والمقاييس التلاتة اتحسبت عليها. النتيجة إن المدى الربيعي 7، والانحراف المطلق الوسيط 2، والانحراف المعياري 3.804759.",
+        "vo": "وفي المصدر مثال صغير جدًا بيشرح الفكرة في سطور: مجموعة بيانات فيها سبع قيم، والمقاييس التلاتة اتحسبت عليها. النتيجة إن المدى الربيعي 7، والانحراف المطلق الوسيط 2، والانحراف المعياري 3.80.",
         "screen": "تلات أرقام على الشاشة."
        },
        {
@@ -181896,7 +181896,7 @@ window.SERIES = {
        {
         "n": 5,
         "dur": 48,
-        "vo": "والنتيجة إن المدى الربيعي فضل 7، والانحراف المطلق الوسيط فضل 2، لكن الانحراف المعياري قفز من 3.804759 لـ42.65699. تلات مقاييس على نفس البيانات، وواحد منهم بس اللي اتحرك.",
+        "vo": "والنتيجة إن المدى الربيعي فضل 7، والانحراف المطلق الوسيط فضل 2، لكن الانحراف المعياري قفز من 3.80 لـ42.7. تلات مقاييس على نفس البيانات، وواحد منهم بس اللي اتحرك.",
         "screen": "تلات أرقام قبل التغيير وتلات بعد، والفرق واضح في التالت."
        },
        {
