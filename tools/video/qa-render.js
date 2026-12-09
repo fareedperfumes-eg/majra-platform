@@ -2,10 +2,17 @@
 // بيعترض fillText في كل مشهد ويتأكد: (أ) كل مقطع لاتيني جوه عزل واحد LRI..PDI كامل،
 // (ب) في صفوف المعادلة الترتيب من اليمين: تسمية ثم علامة ثم رقم (x نازل)،
 // (ج) مفيش عزل متداخل أو مفتوح من غير قفل، (د) النص كله جوه الإطار،
-// (هـ) كل مشهد فيه عنصر واحد على الأقل في العمود الشمال (x<975).
+// (هـ) كل مشهد فيه عنصر واحد على الأقل في العمود الشمال (x < فاصل tpl_head.py).
 const puppeteer=require('puppeteer-core');const fs=require('fs');
 (async()=>{const ep=process.argv[2]; const V=__dirname;
 const tlPath=`${V}/timelines/${ep}_timeline.json`;
+// فاصل العمودين: الرقم بيتقرا من القالب نفسه (tpl_head.py) مش رقم ثابت هنا.
+let LEFT_X=975, leftSrc='fallback';
+try{const tpl=fs.readFileSync(V+'/gen/tpl_head.py','utf8');
+  const mm=/moveTo\((\d+),300\)/.exec(tpl);
+  if(mm){LEFT_X=Number(mm[1]); leftSrc='tpl_head.py';}
+}catch(e){}
+
 const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage']});
 const p=await b.newPage(); await p.setViewport({width:1920,height:1080});
 await p.goto('file://'+`${V}/videos/${ep}.html`,{waitUntil:'networkidle0'});
@@ -47,11 +54,11 @@ for(let si=0;si<tl.scenes.length;si++){
   // هو عمود شمال فاضي — وده مش تحذير، ده FAIL.
   // عناصر العمود الشمال = نص محتوى في نطاق المحتوى. شارة الحلقة («e5»@96,90) وسطر
   // المصدر في الشريط السفلي مش عمود شمال، ولو اتحسبوا الفحص بيعدّي على مشهد فاضي.
-  const isContent=k=>k.x<975 && k.y>=140 && k.y<=940 && !/^e\d+$/i.test(k.t.replace(/[\u2066\u2069]/g,'').trim());
+  const isContent=k=>k.x<LEFT_X && k.y>=140 && k.y<=940 && !/^e\d+$/i.test(k.t.replace(/[\u2066\u2069]/g,'').trim());
   const left=calls.filter(isContent);
   if(process.env.QA_LEFT_REPORT) console.log(`  · مشهد ${si+1}: ${left.length} شمال / ${calls.length} إجمالي` + (left.length?` — ${left.slice(0,3).map(k=>`«${k.t.replace(/[\u2066\u2069]/g,'').slice(0,18)}»@${k.x},${k.y}`).join(' · ')}`:''));
   if(!left.length){
-    say(`مشهد ${si+1}: مفيش ولا عنصر في العمود الشمال (كل عناصر المشهد x ≥ ٩٧٥) — القالب بيقول عمودين`);
+    say(`مشهد ${si+1}: مفيش ولا عنصر في العمود الشمال (كل عناصر المشهد x ≥ ${LEFT_X}) — القالب بيقول عمودين`);
   }
   // ترتيب صفوف المعادلة: علامة = لاتينية لوحدها؛ لازم تيجي بين التسمية (يمين) والرقم (شمال)
   calls.forEach(sg=>{
