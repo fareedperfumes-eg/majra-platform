@@ -247,7 +247,7 @@ line2(180,720,880,720,SOFT,4);
 line2(280,720,420,500,WH,5);
 line2(800,720,660,500,WH,5);
 line2(420,500,660,500,WH,5);
-ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;ctx.beginPath();ctx.arc(540,700,230,Math.PI*1.15,Math.PI*1.85);ctx.lineWidth=4;ctx.strokeStyle='#D6A756';ctx.stroke();ctx.restore();
+ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;ctx.beginPath();for(let q=0;q<=40;q++){const ang=Math.PI*1.15+(Math.PI*1.85-Math.PI*1.15)*q/40;const px=540+230*Math.cos(ang),py=700+230*Math.sin(ang);q?ctx.lineTo(px,py):ctx.moveTo(px,py);}ctx.lineWidth=4;ctx.strokeStyle='#D6A756';ctx.stroke();ctx.restore();
 for(let i=0;i<6;i++){line2(400+i*70,560+i*10,400+i*70,720-i*6,SOFT,2);}
 lbl('قوس الانهيار',540,430,GOLD,24);
    }
@@ -265,9 +265,9 @@ line2(180,740,880,740,SOFT,4);
 line2(280,740,420,520,WH,5);
 line2(800,740,660,520,WH,5);
 line2(420,520,660,520,WH,5);
-ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;ctx.beginPath();ctx.arc(540,700,180,Math.PI*1.2,Math.PI*1.8);ctx.lineWidth=3;ctx.strokeStyle='#9AB0C2';ctx.stroke();
-ctx.beginPath();ctx.arc(540,700,250,Math.PI*1.15,Math.PI*1.85);ctx.lineWidth=3;ctx.strokeStyle='#9AB0C2';ctx.stroke();
-ctx.beginPath();ctx.arc(560,720,210,Math.PI*1.1,Math.PI*1.9);ctx.lineWidth=4;ctx.strokeStyle='#4FC3C0';ctx.stroke();ctx.restore();
+ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;ctx.beginPath();for(let q=0;q<=40;q++){const ang=Math.PI*1.2+(Math.PI*1.8-Math.PI*1.2)*q/40;const px=540+180*Math.cos(ang),py=700+180*Math.sin(ang);q?ctx.lineTo(px,py):ctx.moveTo(px,py);}ctx.lineWidth=3;ctx.strokeStyle='#9AB0C2';ctx.stroke();
+ctx.beginPath();for(let q=0;q<=40;q++){const ang=Math.PI*1.15+(Math.PI*1.85-Math.PI*1.15)*q/40;const px=540+250*Math.cos(ang),py=700+250*Math.sin(ang);q?ctx.lineTo(px,py):ctx.moveTo(px,py);}ctx.lineWidth=3;ctx.strokeStyle='#9AB0C2';ctx.stroke();
+ctx.beginPath();for(let q=0;q<=40;q++){const ang=Math.PI*1.1+(Math.PI*1.9-Math.PI*1.1)*q/40;const px=560+210*Math.cos(ang),py=720+210*Math.sin(ang);q?ctx.lineTo(px,py):ctx.moveTo(px,py);}ctx.lineWidth=4;ctx.strokeStyle='#4FC3C0';ctx.stroke();ctx.restore();
 lbl('الأقل ← الحرج',560,430,TQ,24);
 lbl('مش أول قوس',560,470,SOFT,20);
    }
@@ -277,7 +277,7 @@ lbl('مش أول قوس',560,470,SOFT,20);
    row(1790,620,'أول قوس مش هو الحرج',WH,seg(p,0.144,0.264),28);
    row(1790,710,'ولو تحت الردم طمي أو طين',WH,seg(p,0.170,0.290),26);
  }},
- {caption:'والردم الصخري نفس المنطق بغشاء عازل', draw(p){
+ {caption:'والردم الصخري نفس المنطق · تلات مجموعات', draw(p){
    card(80,232,1760,604,seg(p,0,0.18),GOLD);
    divider(seg(p,0.05,0.24));
    {const a=seg(p,0.040,0.160);
