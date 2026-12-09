@@ -452,6 +452,33 @@ const NUMBER_WORDS = [
 
 // ---------- ١. الكود من المانيفست ----------
 const normCode = (x) => String(x).trim().replace(/^0+(?=\d)/, "");
+
+// pdf:N — موضع في الملف، مش رقم صفحة مطبوع (docs/card-audit-method.md §21).
+// مقبولة كصيغة إسناد فقط لما خريطة الإزاحة ماتقدرش تطلّع صفحة مطبوع للصفحة دي.
+// لو الصفحة ليها مقابل مطبوع في docs/page-offsets.csv، pdf:N مرفوضة والصفحة المطبوعة هي المطلوبة —
+// من غير الحاجز ده تبقى باب خلفي يتخطى التحقق كله.
+const pdfRe = /كود\s+([0-9\u0660-\u0669]+)[^·]*·\s*pdf\s*:\s*([0-9\u0660-\u0669]+)\s*$/i;
+const arToInt = (v) => Number(String(v).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)));
+const rowsForCode = new Map();
+for (const row of offsets) {
+  const c = normCode(row[0]);
+  if (!c || String(row[0]).trim().startsWith("#")) continue;
+  if (!rowsForCode.has(c)) rowsForCode.set(c, []);
+  rowsForCode.get(c).push(row);
+}
+const printedPageExists = (code, n) => {
+  for (const r of rowsForCode.get(normCode(code)) || []) {
+    const d = offsetDelta(r[3]);
+    if (!d.parsed) continue;
+    for (const v of d.ds) if (n - v >= 1) return true;
+  }
+  return false;
+};
+const pdfRefOk = (ref) => {
+  const m = pdfRe.exec(String(ref).trim());
+  if (!m) return false;
+  return !printedPageExists(m[1], arToInt(m[2]));
+};
 // القراءة بالاسم مش بالرقم: العمود اللي بيتقرا برقم بيكسر في صمت أول ما عمود يتضاف قبله.
 const manHdr = (srcManifest[0] || []).map((x) => String(x).trim());
 const manCol = (name) => manHdr.indexOf(name);
@@ -649,6 +676,7 @@ for (const c of cards) {
     || ref.startsWith("إحالة داخلية") || ref.startsWith("المجلد") || ref.startsWith("قياس داخلي")
     || (ref.startsWith("معطيات تمرين") && /معطيات\s+(?:افتراضية|التمرين)/.test(body))
     || (String(c.source_kind || "") === "external" && String(c.external_url || "").trim() !== "")
+    || pdfRefOk(ref)
     || /المصدر المطلوب\s*:/.test(body);
   if (covered) numCovered4 += 1; else numBad4.push(c.unit_id);
 }
@@ -776,7 +804,7 @@ for (const [code, rows] of rowsByCode) {
 const chapRe = /كود\s+(\d+)\s*·\s*(?:الفصل|القسم)\s+\S/;
 const shapeBad = shapeCards.filter(c => {
   const ref = String(c.source_ref || "").trim();
-  if (srcShape.test(ref) || sheetRe.test(ref)) return false;
+  if (srcShape.test(ref) || sheetRe.test(ref) || pdfRefOk(ref)) return false;
   const m = chapRe.exec(ref);
   // حكم المالك: «قسم الإحالة == قسم البطاقة ⇒ علامة موقع ⇒ شيل الصفحة».
   // كود متعدد الإزاحات الصفحة فيه تحتمل موضعين، فاسم القسم هو المُعرِّب — يقبل بلا صفحة.
