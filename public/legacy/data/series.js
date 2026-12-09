@@ -48,7 +48,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-project-lifecycle",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e1-afa490bd.mp4",
      "audio": "",
@@ -420,7 +420,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-documents",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e2-90cc4fbd.mp4",
      "audio": "",
@@ -779,7 +779,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-site-handover",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e3-1cb1cf3a.mp4",
      "audio": "",
@@ -1200,7 +1200,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-earthworks",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e4-d8594873.mp4",
      "audio": "",
@@ -2385,7 +2385,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-dewatering",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e5-1401f4a2.mp4",
      "audio": "",
@@ -3273,7 +3273,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-concrete-works",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e6-107d78f7.mp4",
      "audio": "",
@@ -3679,7 +3679,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-curing-joints",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e7-11287d28.mp4",
      "audio": "",
@@ -4439,7 +4439,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-water-structures",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e8-6ad85cf0.mp4",
      "audio": "",
@@ -4853,7 +4853,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-pipelines",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e9-ecfb5dfd.mp4",
      "audio": "",
@@ -5623,7 +5623,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-canals-lining",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e10-635fe16b.mp4",
      "audio": "",
@@ -6900,7 +6900,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-pumping-stations",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e11-26985bbd.mp4",
      "audio": "",
@@ -7278,7 +7278,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-shop-drawings",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e12-e385bea5.mp4",
      "audio": "",
@@ -8114,7 +8114,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-specifications",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e14-17f2cac0.mp4",
      "audio": "",
@@ -8952,7 +8952,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-method-statement",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e15-8e148a8c.mp4",
      "audio": "",
@@ -9342,7 +9342,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-itp-qc",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e16-e1455391.mp4",
      "audio": "",
@@ -9712,7 +9712,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-submittals-rfi",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e17-bee2444e.mp4",
      "audio": "",
@@ -10124,7 +10124,7 @@ window.SERIES = {
        "source_unheld": true
       }
      ],
-     "topic": "",
+     "topic": "exec-as-built",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e18-c2caa37f.mp4",
      "audio": "",
@@ -10550,7 +10550,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-payment-reports",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e19-f25d2334.mp4",
      "audio": "",
@@ -10968,7 +10968,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-scheduling",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e20-23ed67e8.mp4",
      "audio": "",
@@ -11832,7 +11832,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-contracts-claims",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e22-754b2693.mp4",
      "audio": "",
@@ -12267,7 +12267,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-hse",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e23-2f196ce4.mp4",
      "audio": "",
@@ -12676,7 +12676,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-testing-handover",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e24-55ea0b6d.mp4",
      "audio": "",
@@ -13073,7 +13073,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-site-management",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e25-9fc3228e.mp4",
      "audio": "",
@@ -96020,7 +96020,7 @@ window.SERIES = {
        "doc": "كتاب شبكات الري والصرف"
       }
      ],
-     "topic": "",
+     "topic": "wsgv106",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/majra-platform/releases/download/videos-v1/majra-ir-s1-e14-ae1fa1d0.mp4",
      "audio": "",
@@ -96554,7 +96554,7 @@ window.SERIES = {
        "doc": "كتاب شبكات الري والصرف"
       }
      ],
-     "topic": "",
+     "topic": "ir-canal-design",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/majra-platform/releases/download/videos-v1/majra-ir-s1-e16-b0c46215.mp4",
      "audio": "",
@@ -97326,7 +97326,7 @@ window.SERIES = {
        "doc": "كتاب شبكات الري والصرف"
       }
      ],
-     "topic": "",
+     "topic": "ir-operation",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ir-s1-e19-6d1779d6.mp4",
      "audio": "",
@@ -102814,7 +102814,7 @@ window.SERIES = {
        "doc": "USBR Design of Small Dams"
       }
      ],
-     "topic": "",
+     "topic": "flvv108",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e12-c6c0b732.mp4",
      "audio": "",
@@ -110157,7 +110157,7 @@ window.SERIES = {
        "doc": "USBR Design of Small Dams 1973"
       }
      ],
-     "topic": "",
+     "topic": "wsgv116",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e28-334717c3.mp4",
      "audio": "",
@@ -110873,7 +110873,7 @@ window.SERIES = {
        "doc": "USBR Design of Small Dams 1973"
       }
      ],
-     "topic": "",
+     "topic": "exec-inspection-operation",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e29-a7a7fcac.mp4",
      "audio": "",
@@ -111489,7 +111489,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-failure-rehab",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/hs-s1-e30-08df5602.mp4",
      "audio": "",
@@ -112430,7 +112430,7 @@ window.SERIES = {
        "doc": "Stitz-Zeager Precalculus"
       }
      ],
-     "topic": "",
+     "topic": "math-algebra",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-fd-s1-e2-1d93872e.mp4",
      "audio": "",
@@ -130249,7 +130249,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "exec-joints",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e13-c51c3757.mp4",
      "audio": "",
@@ -135484,7 +135484,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "dam-types",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e1-aa9decea.mp4",
      "audio": "",
@@ -136319,7 +136319,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "dam-concrete",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e3-a08f6d38.mp4",
      "audio": "",
@@ -140788,7 +140788,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "dam-safety",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e14-c58a4fd4.mp4",
      "audio": "",
@@ -141705,7 +141705,7 @@ window.SERIES = {
        "doc": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)"
       }
      ],
-     "topic": "",
+     "topic": "dam-construction",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e16-eab25c83.mp4",
      "audio": "",
@@ -142105,7 +142105,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "dam-failures",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-dm-s1-e17-83ca280f.mp4",
      "audio": "",
@@ -142617,7 +142617,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "coast-environment",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e1-90d2686f.mp4",
      "audio": "",
@@ -143020,7 +143020,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "coast-waves",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e2-424b008d.mp4",
      "audio": "",
@@ -143421,7 +143421,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "coast-tides",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e3-bc0e9244.mp4",
      "audio": "",
@@ -143817,7 +143817,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "coast-currents",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e4-12b5e670.mp4",
      "audio": "",
@@ -144191,7 +144191,7 @@ window.SERIES = {
        "n_verified": true
       }
      ],
-     "topic": "",
+     "topic": "coast-wave-transformation",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e5-ebb02673.mp4",
      "audio": "",
@@ -145395,7 +145395,7 @@ window.SERIES = {
        "source_unheld": true
       }
      ],
-     "topic": "",
+     "topic": "coast-breakwaters",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e8-c2a9c8c7.mp4",
      "audio": "",
@@ -145813,7 +145813,7 @@ window.SERIES = {
        "source_unheld": true
       }
      ],
-     "topic": "",
+     "topic": "coast-seawalls",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e9-88a14527.mp4",
      "audio": "",
@@ -146212,7 +146212,7 @@ window.SERIES = {
        "doc": "USACE EM 1110-2-1100 (CEM)"
       }
      ],
-     "topic": "",
+     "topic": "coast-protection",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e10-0c38d431.mp4",
      "audio": "",
@@ -146583,7 +146583,7 @@ window.SERIES = {
        "doc": "USACE EM 1110-2-1100 (CEM)"
       }
      ],
-     "topic": "",
+     "topic": "port-hydraulics",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e11-18f511d6.mp4",
      "audio": "",
@@ -147027,7 +147027,7 @@ window.SERIES = {
        "doc": "USACE EM 1110-2-1100 (CEM)"
       }
      ],
-     "topic": "",
+     "topic": "port-basins",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e12-5bd566fd.mp4",
      "audio": "",
@@ -148350,7 +148350,7 @@ window.SERIES = {
        "doc": "IPCC AR6 WG1 Chapter 9"
       }
      ],
-     "topic": "",
+     "topic": "coast-adaptation",
      "poster": "",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e15-9f1ad8f2.mp4",
      "audio": "",
