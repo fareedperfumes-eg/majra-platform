@@ -3,7 +3,7 @@
 // (٢) نص أطول من الصندوق المخصص له (maxWidth) = فشل، مش قص صامت.
 // (٣) حرف عربي ملزوق بحرف لاتيني = فشل (bidi بيكسر الترتيب).
 // قائمة عناصر القالب مكتوبة صريحة هنا — مش مستنتجة من التكرار.
-const puppeteer=require('/tmp/vid/node_modules/puppeteer-core');
+const puppeteer=require('puppeteer-core');
 const FR={x0:80,y0:232,x1:1840,y1:836};
 const TOL=6;
 const TEMPLATE={
