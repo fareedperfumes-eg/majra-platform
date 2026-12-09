@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:34:20.584Z",
+ "generated_at": "2026-12-09T02:36:13.834Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 108,
+  "units_with_video": 109,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -241,7 +241,7 @@
     {
      "code": "09-05",
      "title": "التحريات الجيوتقنية وخواص التربة",
-     "state": "text",
+     "state": "video",
      "ep": 5
     },
     {
@@ -382,6 +382,12 @@
      "id": "cl-s1-e4",
      "n": 4,
      "title": "تقدير فواقد المياه: الرقم اللي بيفرّق بين مبطّن وغير مبطّن",
+     "units": 1
+    },
+    {
+     "id": "cl-s1-e5",
+     "n": 5,
+     "title": "التحريات وخواص التربة: من حبيبات العينة لرقم يدخل في التصميم",
      "units": 1
     }
    ]
