@@ -5,6 +5,7 @@
 // وصفّان على ريبو majra-platform نفسه مش rafid)، والاشتقاق كان بيكسر ٢٠ صف بصمت.
 import fs from "node:fs";
 import path from "node:path";
+import { parseCsvLine } from "./csv.mjs";
 
 export const RELEASE_CSV = "docs/videos-release.csv";
 
@@ -12,12 +13,12 @@ export function readReleaseRows(ROOT) {
   const f = path.join(ROOT, RELEASE_CSV);
   if (!fs.existsSync(f)) return [];
   const lines = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
-  const head = lines[0].split(",").map((s) => s.trim());
+  const head = parseCsvLine(lines[0]).map((s) => s.trim());
   const iE = head.indexOf("episode"), iR = head.indexOf("release"), iA = head.indexOf("asset");
   const iU = head.indexOf("url"), iB = head.indexOf("bytes"), iD = head.indexOf("duration_s");
   if ([iE, iR, iA, iU].includes(-1)) return [];
   return lines.slice(1).map((line) => {
-    const c = line.split(",");
+    const c = parseCsvLine(line);
     const ep = (c[iE] || "").trim();
     const m = /^(.*)-(e\d+)$/.exec(ep);
     return {
