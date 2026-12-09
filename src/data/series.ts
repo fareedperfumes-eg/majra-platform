@@ -517,6 +517,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد النسخ المطلوبة مع أصل المراسلة الرسمية (الأصل + ثلاث نسخ)، والنسخ بالفاكس لا تُحتسب منها",
+            "type": "source",
             "src": "USACE Contractor's Guide to Contract Administration (Sacramento District، يوليو 2002) — الفصل 2، المراسلات، البند 4 — ص2-7",
             "unverified": false,
             "code": "153",
@@ -855,6 +856,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أقصى دقة قراءة مطلوبة للتيودوليت المتكرر: ست ثوانٍ قوسية أو أحسن",
+            "type": "source",
             "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ب) الأجهزة — ص3-2",
             "unverified": false,
             "code": "120",
@@ -863,6 +865,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "دقة القراءة المطلوبة للتيودوليت الاتجاهي: ثانية قوسية واحدة",
+            "type": "source",
             "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ب) الأجهزة — ص3-2",
             "unverified": false,
             "code": "120",
@@ -871,6 +874,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1:10000⁩",
             "what": "دقة جهاز قياس المسافة الإلكتروني: واحد إلى عشرة آلاف",
+            "type": "source",
             "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ب) الأجهزة — ص3-2",
             "unverified": false,
             "code": "120",
@@ -879,6 +883,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أقصى بعد لعلامة مرجعية عن نقطة التحكم (بالقدم)، وأقصى بعد للمعالم في رسم النقطة، وطول الشريط الصلب المعاير (بالقدم)",
+            "type": "source",
             "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ج) التثبيت — ص3-2",
             "unverified": false,
             "code": "120",
@@ -887,6 +892,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "الحد الأدنى لعدد العلامات المرجعية لكل نقطة تحكم أساسية، والحد الأدنى لعدد قياسات الزاوية المتكررة والقراءات لكل وضع جهاز",
+            "type": "source",
             "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(ج) و(د) — ص3-2",
             "unverified": false,
             "code": "120",
@@ -895,6 +901,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.01⁩",
             "what": "دقة قياس ارتفاع الجهاز وارتفاع العاكس (بالقدم) المطلوبة قبل التسجيل",
+            "type": "source",
             "src": "USACE EM 1110-1-1005 (1 يناير 2007) — Control and Topographic Surveying — الفصل 3، البند 3-2(د) التكرار — ص3-2",
             "unverified": false,
             "code": "120",
@@ -1201,6 +1208,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "مساحة فتحات فلتر الأقمشة: أقل من 4 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1210,6 +1218,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦No.100⁩",
             "what": "أقصى مقاس فتحة في فلتر الأقمشة: منخل No.100",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1219,6 +1228,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.0059⁩",
             "what": "مقاس فتحة منخل No.100 بالبوصة: 0.0059",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1228,6 +1238,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "مسافة تشغيل معدات الدمك من الحائط: 5 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1237,6 +1248,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "ردم حبيبي غير مدموك فوق قاعدة الحائط: 4 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1246,6 +1258,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أسطوانة ناعمة في شكل 2-5: 10 طن",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1255,6 +1268,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.9⁩",
             "what": "العمق الحرج لأسطوانة 10 طن: 1.9 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1264,6 +1278,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦420⁩",
             "what": "الضغط الجانبي الحرج لأسطوانة 10 طن: 420 psf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1273,6 +1288,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3.2⁩",
             "what": "أسطوانة اهتزازية في شكل 2-5: 3.2 طن",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1282,6 +1298,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.7⁩",
             "what": "العمق الحرج للأسطوانة الاهتزازية 3.2 طن: 1.7 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1291,6 +1308,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦400⁩",
             "what": "الضغط الجانبي الحرج للأسطوانة 3.2 طن: 400 psf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1300,6 +1318,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.4⁩",
             "what": "أسطوانة اهتزازية صغيرة في شكل 2-5: 1.4 طن",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1309,6 +1328,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.2⁩",
             "what": "العمق الحرج للأسطوانة 1.4 طن: 1.2 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1318,6 +1338,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦260⁩",
             "what": "الضغط الجانبي الحرج للأسطوانة 1.4 طن: 260 psf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1327,6 +1348,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦400⁩",
             "what": "بلاطة دمك في شكل 2-5: 400 كجم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1336,6 +1358,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "العمق الحرج لبلاطة 400 كجم: 1.5 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1345,6 +1368,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦340⁩",
             "what": "الضغط الجانبي الحرج لبلاطة 400 كجم: 340 psf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1354,6 +1378,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦120⁩",
             "what": "بلاطة دمك صغيرة في شكل 2-5: 120 كجم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1363,6 +1388,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.0⁩",
             "what": "العمق الحرج لبلاطة 120 كجم: 1.0 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1372,6 +1398,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦240⁩",
             "what": "الضغط الجانبي الحرج لبلاطة 120 كجم: 240 psf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1381,6 +1408,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.1⁩",
             "what": "أسطوانة مزدوجة في شكل 2-5: 2.1 طن",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1390,6 +1418,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2100⁩",
             "what": "الوزن الساكن للأسطوانة المزدوجة: 2100 رطل لكل أسطوانة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1399,6 +1428,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7380⁩",
             "what": "القوة الديناميكية للأسطوانة المزدوجة: 7380 رطل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1408,6 +1438,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "أقرب مسافة للأسطوانة المزدوجة: 1.5 متر",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1417,6 +1448,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "غطاء فوق مواسير المرافق الصغيرة: 2 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-8 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1426,6 +1458,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "الحد الأدنى لغطاء المواسير: 6 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-8 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1435,6 +1468,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "تربة متأثرة بالصقيع: 3 في المية أو أكثر أدق من 0.02 مم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-8 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1444,6 +1478,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.02⁩",
             "what": "حد الحبيبة الدقيقة في تربة متأثرة بالصقيع: 0.02 مم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 2، ص2-8 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1453,6 +1488,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦55⁩",
             "what": "بروكتور القياسي المستخدم كأساس: CE 55",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1462,6 +1498,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦125⁩",
             "what": "جدول 3-1، أقصى كثافة جافة لتربة GW: 125 pcf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1471,6 +1508,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦135⁩",
             "what": "جدول 3-1، أقصى كثافة جافة لتربة GW: 135 pcf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1480,6 +1518,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95⁩",
             "what": "جدول 3-1، أقصى كثافة جافة لتربة CL: 95 pcf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1489,6 +1528,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦120⁩",
             "what": "جدول 3-1، أقصى كثافة جافة لتربة CL: 120 pcf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1498,6 +1538,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80⁩",
             "what": "جدول 3-1، أقصى كثافة جافة لتربة CH: 80 pcf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1507,6 +1548,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦105⁩",
             "what": "جدول 3-1، أقصى كثافة جافة لتربة CH: 105 pcf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1516,6 +1558,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦75⁩",
             "what": "جدول 3-1، أقصى كثافة جافة لتربة OH: 75 pcf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1525,6 +1568,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "جدول 3-1، أقصى كثافة جافة لتربة OH: 100 pcf",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1534,6 +1578,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "جدول 3-1، مقاومة الانضغاط مقاسة عند 20 psi",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1543,6 +1588,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "جدول 3-1، مقاومة الانضغاط مقاسة عند 50 psi",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1552,6 +1598,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "اختبار الجار-سليك: 6 درجات وصفية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1561,6 +1608,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦24⁩",
             "what": "نقع الشرائح في اختبار الجار-سليك: 24 ساعة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1570,6 +1618,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "قيم L_j للشرائح اللي لازم تتغطى: من 1",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1579,6 +1628,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "قيم L_j للشرائح اللي لازم تتغطى: لحد 3",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1588,6 +1638,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "أقصى مقاس لتربة حبيبية نظيفة متدرجة: 1 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1597,6 +1648,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95⁩",
             "what": "نسبة المار من منخل No.4: 95 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1606,6 +1658,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "منخل No.4 في مواصفة التدرج",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1615,6 +1668,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "نسبة المار من منخل No.200: 5 في المية أو أقل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1624,6 +1678,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200⁩",
             "what": "منخل No.200 في مواصفة التدرج",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-5 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1633,6 +1688,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "رماد متطاير كردم خفيف خلف حائط: 25 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1642,6 +1698,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "تعديل المحتوى المائي على طبقات: 12 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1651,6 +1708,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦18⁩",
             "what": "تعديل المحتوى المائي على طبقات: 18 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 3، ص3-7 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1660,6 +1718,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "بلاطة دمك اهتزازية بوزن ساكن: 100 رطل على الأقل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-1 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1669,6 +1728,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15,000⁩",
             "what": "هراسات مطاطية من فئة حمل: 15,000 رطل وأكثر",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-1 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1678,6 +1738,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "طبقة مفككة بتطلع بعد الدمك: 6 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-1 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1687,6 +1748,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "طبقة مفككة في تربة متماسكة: 10 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1696,6 +1758,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8⁩",
             "what": "طبقة مفككة في تربة حبيبية: 8 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1705,6 +1768,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "طبقة مفككة حبيبية بمعدات اهتزازية تقيلة: 12 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1714,6 +1778,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "طبقة مفككة حبيبية بمعدات اهتزازية تقيلة: 15 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1723,6 +1788,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أماكن محصورة، حبيبية نظيفة: طبقة 4 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1732,6 +1798,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أماكن محصورة، متماسكة بمكابس: الطبقة لا تزيد عن 4 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1741,6 +1808,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦90⁩",
             "what": "درجة الدمك في المناطق المفتوحة: 90 في المية من CE 55",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1750,6 +1818,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95⁩",
             "what": "درجة الدمك تحت المنشآت، حبيبية: 95 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1759,6 +1828,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "درجة الدمك تحت المنشآت، حبيبية: 100 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1768,6 +1838,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95⁩",
             "what": "درجة الدمك تحت المنشآت، متماسكة: 95 في المية على الأقل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1777,6 +1848,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦90⁩",
             "what": "جدول 5-1، تربة حرة الصرف: 90 في المية CE 55",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1786,6 +1858,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95⁩",
             "what": "جدول 5-1، تربة حرة الصرف: 95 في المية CE 55",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1795,6 +1868,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦75⁩",
             "what": "جدول 5-1، كثافة نسبية في مقطع حر الصرف: 75 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1804,6 +1878,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦85⁩",
             "what": "جدول 5-1، كثافة نسبية في مقطع حر الصرف: 85 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1813,6 +1888,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "جدول 5-1، تغطيات الهراس المطاطي: من 2",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1822,6 +1898,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "جدول 5-1، تغطيات الهراس المطاطي: لحد 5",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1831,6 +1908,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "جدول 5-1، سماكة الطبقة مع الهراس المطاطي: 12 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1840,6 +1918,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8⁩",
             "what": "جدول 5-1، سماكة الطبقة مع الزاحف: 8 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1849,6 +1928,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "جدول 5-1، سماكة الطبقة مع المكبس اليدوي: 6 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1858,6 +1938,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "جدول 5-1، تمريرات الحافر الغنمي تحت المنشآت: من 4",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1867,6 +1948,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8⁩",
             "what": "جدول 5-1، تمريرات الحافر الغنمي: لحد 8",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1876,6 +1958,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "جدول 5-1، سماكة الطبقة مع الهراس المطاطي عند 85 لـ 90: 10 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1885,6 +1968,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "جدول 5-1، تغطيات الزاحف: 3",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1894,6 +1978,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦18,000⁩",
             "what": "حاشية جدول 5-1، حمل عجلة الهراس المطاطي: 18,000 رطل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1903,6 +1988,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25,000⁩",
             "what": "حاشية جدول 5-1، حمل عجلة الهراس المطاطي: 25,000 رطل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1912,6 +1998,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80⁩",
             "what": "حاشية جدول 5-1، ضغط إطار الهراس المطاطي: 80 psi",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1921,6 +2008,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "حاشية جدول 5-1، ضغط إطار الهراس المطاطي: 100 psi",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1930,6 +2018,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20,000⁩",
             "what": "حاشية جدول 5-1، وزن الزاحف: 20,000 رطل على الأقل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1939,6 +2028,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6.5⁩",
             "what": "حاشية جدول 5-1، ضغط قدم الزاحف: 6.5 psi على الأقل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1948,6 +2038,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦250⁩",
             "what": "حاشية جدول 5-1، ضغط قدم الحافر الغنمي: 250 psi",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1957,6 +2048,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦500⁩",
             "what": "حاشية جدول 5-1، ضغط قدم الحافر الغنمي: 500 psi",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1966,6 +2058,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7⁩",
             "what": "حاشية جدول 5-1، طول قدم الحافر الغنمي: 7 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1975,6 +2068,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "حاشية جدول 5-1، طول قدم الحافر الغنمي: 10 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1984,6 +2078,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦16⁩",
             "what": "حاشية جدول 5-1، مساحة وجه القدم: 16 بوصة مربعة",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-3 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -1993,6 +2088,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "عمق إزالة الصخر تحت قاع المنشأة: 6 بوصة على الأقل",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -2002,6 +2098,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "المحتوى المائي في طريقة السلويس: 15 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -2011,6 +2108,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦18⁩",
             "what": "المحتوى المائي في طريقة السلويس: 18 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -2020,6 +2118,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "ضغط فوهة الخرسانة في طريقة السلويس: 40 psi",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -2029,6 +2128,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "الارتداد والفوهة رأسية: 25 في المية بالحجم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -2038,6 +2138,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "الارتداد والفوهة أفقية: 50 في المية بالحجم",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 5، ص5-4 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -2047,6 +2148,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "عمق الخدش والدمك في تجهيز الأساس: 12 بوصة عادةً",
+            "type": "source",
             "src": "⁦TM 5-818-4/AFM 88-5⁩، الفصل 6، ص6-2 — ملف 192 — 636,076 بايت",
             "unverified": false,
             "code": 192,
@@ -2326,6 +2428,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "قطر ماسورة الرفع في الـwellpoint (1½ في الأصل): 1.5 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2335,6 +2438,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "قطر ماسورة الرفع الكبيرة في الـwellpoint: 2 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2344,6 +2448,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل مسافة بين الـwellpoints على الخط: 3 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2353,6 +2458,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقصى مسافة بين الـwellpoints على الخط: 10 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2362,6 +2468,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقل قطر لشبكة الـwellpoint: 2 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2371,6 +2478,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أقصى قطر لشبكة الـwellpoint: 4 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2380,6 +2488,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أقصى طول لشبكة الـwellpoint: 5 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2389,6 +2498,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أقصى قطر لماسورة الرفع في حالات خاصة: 6 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2398,6 +2508,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "أقصى طول لماسورة الرفع في حالات خاصة: 25 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2407,6 +2518,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "المرحلة الواحدة من الـwellpoints بتنزل المية: 15 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2416,6 +2528,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "عمق الحفر اللي بعده يتحول للنزح العميق: 30 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2425,6 +2538,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "عمق الحفر اللي بعده يتحول للنزح العميق: 40 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-2 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2434,6 +2548,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.05⁩",
             "what": "أقصى مقاس حبيبة للسلت اللي يقبل النزح بالفاكيوم: 0.05 مم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2443,6 +2558,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.1⁩",
             "what": "أقل نفاذية للتربة اللي يقبلها الفاكيوم: 0.1×10⁻⁴ سم/ث",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2452,6 +2568,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أعلى نفاذية للتربة اللي يقبلها الفاكيوم: 10×10⁻⁴ سم/ث",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2461,6 +2578,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أقصى خفض للمية بالـjet-eductor من قمة الحفر: 100 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2470,6 +2588,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "الرفع اللي فوقه تأثير الفاكيوم بيضعف: 15 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-4 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2479,6 +2598,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300⁩",
             "what": "أقصى عمق حفر بالآبار العميقة: 300 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2488,6 +2608,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أقل قطر لشبكة البئر العميق: 6 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2497,6 +2618,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦24⁩",
             "what": "أقصى قطر لشبكة البئر العميق: 24 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2506,6 +2628,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300⁩",
             "what": "أقصى طول لشبكة البئر العميق: 300 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2515,6 +2638,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "قطر ماسورة الشريحة الرملية (1½ في الأصل): 1.5 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2524,6 +2648,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "قطر ماسورة الشريحة الرملية البديل: 2 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2533,6 +2658,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "الفاكيوم في الهيدر عند شكل 2-5: 25 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2542,6 +2668,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "الفاكيوم عند الـwellpoint في شكل 2-5: حوالي 10 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-5 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2551,6 +2678,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أقل ضغط في خط الضغط لنظام الإيدكتور: 100 psi",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2560,6 +2688,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦150⁩",
             "what": "أعلى ضغط في خط الضغط لنظام الإيدكتور: 150 psi",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2569,6 +2698,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقل ضغط في خط الرجوع: 10 psi",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2578,6 +2708,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أعلى ضغط في خط الرجوع: 15 psi",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2587,6 +2718,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "أقصى فاكيوم في نظام الإيدكتور: 25 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2596,6 +2728,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.25⁩",
             "what": "قطر ماسورة الرفع في الإيدكتور (1¼ في الأصل): 1.25 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2605,6 +2738,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "قطر الإيدكتور والـwellpoint (1½ في الأصل): 1.5 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-6 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2614,6 +2748,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد خطوط الحقن اللي بيمنع الرشح: 3 خطوط أو أكثر",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-7 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2623,6 +2758,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "خفض منسوب المية اللي فوقه يتحول لإيدكتور أو آبار: 20 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-10 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2632,6 +2768,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "خفض منسوب المية اللي فوقه يتحول لإيدكتور أو آبار: 30 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-10 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2641,6 +2778,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "رقم جدول 2-1: ملخص طرق التحكم في المية الجوفية",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-11 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2650,6 +2788,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "جدول 2-1، حد المرحلة الواحدة للـwellpoints: 15 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-11 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2659,6 +2798,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "جدول 2-1، حد الـjet-eductor: 100 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-11 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2668,6 +2808,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "خفض المية عند خط الـwellpoints: من 15 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2677,6 +2818,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "خفض المية عند خط الـwellpoints: لحد 20 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2686,6 +2828,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أقل تصرف لنظام نزح: 5 جالون في الدقيقة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2695,6 +2838,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50,000⁩",
             "what": "أعلى تصرف لنظام نزح: 50,000 جالون في الدقيقة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2704,6 +2848,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل قطر لمضخة الآبار العميقة: 3 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2713,6 +2858,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "أقصى قطر لمضخة الآبار العميقة: 14 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2722,6 +2868,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5000⁩",
             "what": "أقصى تصرف لمضخة البئر العميق: 5000 جالون في الدقيقة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2731,6 +2878,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦500⁩",
             "what": "أقصى رأس لمضخة البئر العميق: 500 قدم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2740,6 +2888,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أقل قطر لمضخة الـwellpoint: 6 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2749,6 +2898,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "أقصى قطر لمضخة الـwellpoint: 12 بوصة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2758,6 +2908,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل تصرف لمضخة الإيدكتور: 3 جالون في الدقيقة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2767,6 +2918,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "أقصى تصرف لمضخة الإيدكتور: 20 جالون في الدقيقة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-12 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2776,6 +2928,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.005⁩",
             "what": "شكل 2-12، أول مقاس على المحور: 0.005 مم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-13 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2785,6 +2938,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.05⁩",
             "what": "شكل 2-12، مقاس الحبيبة بين السلت والرمل الناعم: 0.05 مم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-13 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2794,6 +2948,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.1⁩",
             "what": "شكل 2-12، مقاس الحبيبة عند حد النزح بالجاذبية: 0.1 مم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-13 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2803,6 +2958,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.5⁩",
             "what": "شكل 2-12، مقاس الحبيبة في الرمل المتوسط: 0.5 مم",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 2، ص2-13 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2812,6 +2968,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "شبكة السريان، اختراق جزئي: 2 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 4، ص4-29 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2821,6 +2978,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "شبكة السريان، اختراق جزئي: 50 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 4، ص4-29 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2830,6 +2988,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80⁩",
             "what": "نسبة الاختراق اللي فوقها نتائج الشبكة دقيقة: 80 في المية",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل 4، ص4-29 — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2839,6 +2998,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أقصى نسبة رمل مسموحة في المية المسحوبة: 5 أجزاء في المليون",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2848,6 +3008,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أقل مدة تشغيل أسبوعية للمضخة غير التشغيلية: 15 دقيقة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2857,6 +3018,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦75⁩",
             "what": "حد تجديد المضخة: 75 في المية من السعة أو الرأس المقنن",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2866,6 +3028,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦24⁩",
             "what": "مدة تسليم التقارير للـC.O.R.: 24 ساعة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -2875,6 +3038,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1200⁩",
             "what": "أقصى تصرف مسموح لكل بئر: 1200 جالون في الدقيقة",
+            "type": "source",
             "src": "⁦TM 5-818-5/AFM 88-5⁩، الفصل G، صG-22 — ص155 في ملف الـPDF — ملف 191 — 5,141,539 بايت",
             "unverified": false,
             "code": 191,
@@ -3116,6 +3280,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦16 mm⁩",
             "what": "أقل تخانة لأبلكاش شدات الخرسانة المطابق للمواصفة القياسية",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 2.1.1.1 «Concrete Form Plywood (Standard Rough)» — ص 28 (PDF 28)",
             "unverified": false,
             "code": 251,
@@ -3124,6 +3289,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1/240⁩",
             "what": "حد ترخيم بطانة الشدة للخرسانة الإنشائية كنسبة من المسافة بين الدعامات",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 2.1 «FORMWORK MATERIALS» — ص 28 (PDF 28)",
             "unverified": false,
             "code": 251,
@@ -3132,6 +3298,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1/400⁩",
             "what": "حد ترخيم بطانة الشدة للخرسانة المعمارية الظاهرة",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 2.1 «FORMWORK MATERIALS» — ص 28 (PDF 28)",
             "unverified": false,
             "code": 251,
@@ -3140,6 +3307,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50 mm⁩",
             "what": "أقل عمق لقطع ذيل رابطة الشدة الحديدية داخل الخرسانة",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 2.2.1 «Form Ties» — ص 29 (PDF 29)",
             "unverified": false,
             "code": 251,
@@ -3148,6 +3316,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦19 mm⁩",
             "what": "العمق اللي تحته لازم تكون الرابطة مغطاة أو مقاومة للتآكل",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 2.2.1 «Form Ties» — ص 29 (PDF 29)",
             "unverified": false,
             "code": 251,
@@ -3156,6 +3325,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2 percent⁩",
             "what": "أقصى نسبة مساحة تلف مسموح بها في تغطية الحديد المجلفن في كل قدم طولي",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 2.7.1.1 «Galvanized Reinforcing Bars» — ص 54 (PDF 54)",
             "unverified": false,
             "code": 251,
@@ -3164,6 +3334,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15 minutes⁩",
             "what": "أقصى زمن بين تفريغ الخرسانة وصبها في معدة غير قابلة للتقليب",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.7 «PLACING CONCRETE» — ص 74 (PDF 74)",
             "unverified": false,
             "code": 251,
@@ -3172,6 +3343,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50 mm⁩",
             "what": "أقصى هبوط مسموح بفقده في الخلطة أثناء الضخ",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.7.2 «Pumping» — ص 74 (PDF 74)",
             "unverified": false,
             "code": 251,
@@ -3180,6 +3352,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦33 percent⁩",
             "what": "أقصى مقاس للركام الخشن كنسبة من قطر ماسورة الضخ",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.7.2 «Pumping» — ص 74 (PDF 74)",
             "unverified": false,
             "code": 251,
@@ -3188,6 +3361,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40 percent⁩",
             "what": "أقصى مقاس للركام المدور كنسبة من قطر ماسورة الضخ",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.7.2 «Pumping» — ص 74 (PDF 74)",
             "unverified": false,
             "code": 251,
@@ -3196,6 +3370,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦330 kg/m³⁩",
             "what": "أقل محتوى أسمنت في الخرسانة الخفيفة المعدة للضخ",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.7.2.1 «Pumping Lightweight Concrete» — ص 74 (PDF 74)",
             "unverified": false,
             "code": 251,
@@ -3204,6 +3379,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100 mm⁩",
             "what": "أقل زيادة في عرض حفر القواعد عن المقاس المرسوم",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.7.1 «Footing Placement» — ص 74 (PDF 74)",
             "unverified": false,
             "code": 251,
@@ -3212,6 +3388,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10 days⁩",
             "what": "مدة المعالجة لحوائط السند والأرصفة والمداخن",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.13.2 «Curing Periods» — ص 87 (PDF 87)",
             "unverified": false,
             "code": 251,
@@ -3220,6 +3397,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦72 hours⁩",
             "what": "أقل مدة معالجة للأسمنت عالي المقاومة المبكرة",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.13.1 «Requirements for Type III, High-Early-Strength Portland Cement» — ص 87 (PDF 87)",
             "unverified": false,
             "code": 251,
@@ -3228,6 +3406,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5 °C⁩",
             "what": "حرارة الجو اللي عندها أو أقل تنطبق حدود حرارة الخرسانة أثناء المعالجة",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.13.5 «Temperature of Concrete During Curing» — ص 88 (PDF 88)",
             "unverified": false,
             "code": 251,
@@ -3236,6 +3415,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦13 °C⁩",
             "what": "أقل حرارة مسموح بها للخرسانة أثناء المعالجة لما الجو عند حد الحرارة المنخفض",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.13.5 «Temperature of Concrete During Curing» — ص 88 (PDF 88)",
             "unverified": false,
             "code": 251,
@@ -3244,6 +3424,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3 °C⁩",
             "what": "أقصى تغير مسموح في حرارة الخرسانة في الساعة",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.13.5 «Temperature of Concrete During Curing» — ص 88 (PDF 88)",
             "unverified": false,
             "code": 251,
@@ -3252,6 +3433,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦27 °C⁩",
             "what": "أقصى تغير مسموح في حرارة الخرسانة في أربع وعشرين ساعة، وكذلك حرارة الجو اللي عندها تنطبق حدود الوقاية من الجفاف",
+            "type": "source",
             "src": "UFGS 03 30 00 «Cast-In-Place Concrete» (NAVFAC، إصدار نوفمبر 2026) — القسم 3.13.5 «Temperature of Concrete During Curing» — ص 88 (PDF 88)",
             "unverified": false,
             "code": 251,
@@ -3530,6 +3712,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "فاصل الصب الأفقي في الجدران عند ACI: 30 قدم كحد أقصى أو ارتفاع دور",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص8",
             "unverified": false,
             "code": 76,
@@ -3539,6 +3722,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "فاصل الصب الرأسي في الجدران عند ACI: 40 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص8",
             "unverified": false,
             "code": 76,
@@ -3548,6 +3732,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أدنى سماكة طبقة صب في الخرسانة الكتلية عند Reclamation: 5 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص9",
             "unverified": false,
             "code": 76,
@@ -3557,6 +3742,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7.5⁩",
             "what": "أقصى سماكة طبقة صب في الخرسانة الكتلية: 7.5 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص9",
             "unverified": false,
             "code": 76,
@@ -3566,6 +3752,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "المسافة الرأسية بين فواصل الصب في السدود القوسية الرقيقة: 10 قدم أو أكثر",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الصب، ص9",
             "unverified": false,
             "code": 76,
@@ -3575,6 +3762,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦24⁩",
             "what": "حد أدنى لمسافة فاصل الانكماش في البلاطات: 24 مرة السمك",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
             "unverified": false,
             "code": 76,
@@ -3584,6 +3772,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦36⁩",
             "what": "حد أقصى لمسافة فاصل الانكماش في البلاطات: 36 مرة السمك",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
             "unverified": false,
             "code": 76,
@@ -3593,6 +3782,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أدنى مسافة لفاصل انكماش في مفيض خرساني: 15 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
             "unverified": false,
             "code": 76,
@@ -3602,6 +3792,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "أقصى مسافة لفاصل انكماش في مفيض خرساني: 40 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
             "unverified": false,
             "code": 76,
@@ -3611,6 +3802,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.25⁩",
             "what": "نسبة أضلاع البلاطة المستطيلة المقبولة: 1.25",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
             "unverified": false,
             "code": 76,
@@ -3620,6 +3812,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "نسبة أضلاع البلاطة المستطيلة المقبولة: 1.5",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص11",
             "unverified": false,
             "code": 76,
@@ -3629,6 +3822,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أقصى مسافة لفاصل الانكماش في البلاطات عند PCA: 15 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل الانكماش، ص12",
             "unverified": false,
             "code": 76,
@@ -3638,6 +3832,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦125⁩",
             "what": "سمك بلاطة في جدول مسافات الانكماش: 125 مم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
             "unverified": false,
             "code": 76,
@@ -3647,6 +3842,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3.0⁩",
             "what": "مسافة فاصل الانكماش لبلاطة سمكها 125 مم: 3.0 متر",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
             "unverified": false,
             "code": 76,
@@ -3656,6 +3852,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦250⁩",
             "what": "سمك بلاطة في جدول مسافات الانكماش: 250 مم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
             "unverified": false,
             "code": 76,
@@ -3665,6 +3862,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7.5⁩",
             "what": "مسافة فاصل الانكماش لبلاطة سمكها 250 مم: 7.5 متر",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
             "unverified": false,
             "code": 76,
@@ -3674,6 +3872,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4.5⁩",
             "what": "الحد اللي فوقه نقل الحمل بين البلاطتين بيقل: 4.5 متر",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
             "unverified": false,
             "code": 76,
@@ -3683,6 +3882,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "فرق الحرارة اللي بيحتاج تقصير المسافة: 6 درجات مئوية",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
             "unverified": false,
             "code": 76,
@@ -3692,6 +3892,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "هبوط الخرسانة اللي بيسمح بزيادة المسافة: 100 مم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
             "unverified": false,
             "code": 76,
@@ -3701,6 +3902,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "زيادة المسافة المسموحة عند هبوط أقل من 100 مم: 20 في المية",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم جدول مسافات فواصل الانكماش، ص13",
             "unverified": false,
             "code": 76,
@@ -3710,6 +3912,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "أقصى مسافة لفاصل الانكماش في التبطين المسلح عند Reclamation: 25 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
             "unverified": false,
             "code": 76,
@@ -3719,6 +3922,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "سمك تبطين قناة عند ACI: 2 بوصة",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
             "unverified": false,
             "code": 76,
@@ -3728,6 +3932,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4.5⁩",
             "what": "سمك تبطين قناة عند ACI: 4.5 بوصة",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
             "unverified": false,
             "code": 76,
@@ -3737,6 +3942,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "أدنى مسافة لتبطين سمكه 4.5 بوصة: 12 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
             "unverified": false,
             "code": 76,
@@ -3746,6 +3952,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أقصى مسافة لتبطين سمكه 4.5 بوصة: 15 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
             "unverified": false,
             "code": 76,
@@ -3755,6 +3962,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7.5⁩",
             "what": "أدنى مسافة لتبطين سمكه 2 بوصة: 7.5 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
             "unverified": false,
             "code": 76,
@@ -3764,6 +3972,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقصى مسافة لتبطين سمكه 2 بوصة: 10 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تبطين القنوات، ص14",
             "unverified": false,
             "code": 76,
@@ -3773,6 +3982,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "مسافة فواصل الانكماش المعتادة في الخرسانة الكتلية: 50 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
             "unverified": false,
             "code": 76,
@@ -3782,6 +3992,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "أدنى مسافة فعلية لفواصل الانكماش في سدود Reclamation: 30 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
             "unverified": false,
             "code": 76,
@@ -3791,6 +4002,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80⁩",
             "what": "أقصى مسافة فعلية لفواصل الانكماش في سدود Reclamation: 80 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
             "unverified": false,
             "code": 76,
@@ -3800,6 +4012,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "نسبة الطول للعرض المفضلة في كتلة السد: 2",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
             "unverified": false,
             "code": 76,
@@ -3809,6 +4022,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "نسبة الطول للعرض المفضلة في كتلة السد: 1",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم الخرسانة الكتلية، ص15",
             "unverified": false,
             "code": 76,
@@ -3818,6 +4032,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "حد أدنى لعمق أخدود فاصل التحكم عند PCA: 1 بوصة",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم تحضير فاصل الانكماش، ص16",
             "unverified": false,
             "code": 76,
@@ -3827,6 +4042,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أدنى مسافة لفاصل التحكم في المفيض عند Reclamation: 15 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التحكم، ص17",
             "unverified": false,
             "code": 76,
@@ -3836,6 +4052,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "أقصى مسافة لفاصل التحكم في المفيض عند Reclamation: 40 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التحكم، ص17",
             "unverified": false,
             "code": 76,
@@ -3845,6 +4062,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200⁩",
             "what": "أدنى مسافة لفاصل التمدد في الجدران الطويلة عند ACI: 200 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
             "unverified": false,
             "code": 76,
@@ -3854,6 +4072,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300⁩",
             "what": "أقصى مسافة لفاصل التمدد في الجدران الطويلة عند ACI: 300 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
             "unverified": false,
             "code": 76,
@@ -3863,6 +4082,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦150⁩",
             "what": "مسافة فاصل التمدد في المباني عند Reclamation: 150 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
             "unverified": false,
             "code": 76,
@@ -3872,6 +4092,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦250⁩",
             "what": "أقصى مسافة لفاصل التمدد في تبطين القنوات: 250 قدم",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
             "unverified": false,
             "code": 76,
@@ -3881,6 +4102,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "فراغ فاصل التمدد الموصى به عند Reclamation: 1 بوصة",
+            "type": "source",
             "src": "USBR Joint Spacing for Concrete Structures (2016) — ملف 76 — القسم فواصل التمدد، ص18",
             "unverified": false,
             "code": 76,
@@ -3890,6 +4112,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "فتحة التقاطع في شريط قاطع المياه المركب أولاً: 3 بوصة",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس مانعات المياه، ص331",
             "unverified": false,
             "code": 77,
@@ -3898,6 +4121,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80⁩",
             "what": "أدنى حرارة تسليم للحشو السريع: 80 درجة فهرنهايت",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس حشو الفواصل، ص332",
             "unverified": false,
             "code": 77,
@@ -3906,6 +4130,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أقصى حرارة تسليم للحشو السريع: 100 درجة فهرنهايت",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس حشو الفواصل، ص332",
             "unverified": false,
             "code": 77,
@@ -3914,6 +4139,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "تفاوت نسبة الخلط المسموح: 10 في المية",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس حشو الفواصل، ص332",
             "unverified": false,
             "code": 77,
@@ -3922,6 +4148,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "تكرار فحص نسب الخلط: كل 2 ساعة",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس حشو الفواصل، ص332",
             "unverified": false,
             "code": 77,
@@ -3930,6 +4157,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "مدة المعالجة الرطبة المطلوبة في مواصفات المكتب: 14 يوم",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس المعالجة، ص376",
             "unverified": false,
             "code": 77,
@@ -3938,6 +4166,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "مدة بقاء الشدة اللي تكفي الأسطح المحبوسة: 4 أيام",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس المعالجة، ص376",
             "unverified": false,
             "code": 77,
@@ -3946,6 +4175,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦28⁩",
             "what": "مدة بقاء الغشاء المحكم اللي يعادل المعالجة الرطبة: 28 يوم",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس المعالجة، ص376",
             "unverified": false,
             "code": 77,
@@ -3954,6 +4184,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "أقصى انخفاض في حرارة السطح بسبب المركب الأبيض: 40 درجة فهرنهايت",
+            "type": "source",
             "src": "USBR Concrete Manual (الطبعة الثامنة) — ملف 77 — الباب السادس مركبات المعالجة، ص377",
             "unverified": false,
             "code": 77,
@@ -4192,6 +4423,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100 mm⁩",
             "what": "عمق الخلخلة (scarify) لسطح ما قبل الردم قبل وضع طبقة الردم",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.1 «General Requirements» — ص 32 (PDF 32)",
             "unverified": false,
             "code": 252,
@@ -4200,6 +4432,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200 mm⁩",
             "what": "عمق الخلخلة لما السطح يكون جزء ردم وجزء أرض طبيعية",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.1 «General Requirements» — ص 32 (PDF 32)",
             "unverified": false,
             "code": 252,
@@ -4208,6 +4441,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95 percent⁩",
             "what": "نسبة الدمك المطلوبة للردم تحت المنشآت والأرصفة من الكثافة الجافة القصوى المعملية",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.2 «Subgrade for Structures, Spread Footings, and Concrete Slabs» — ص 32 (PDF 32)",
             "unverified": false,
             "code": 252,
@@ -4216,6 +4450,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦90 percent⁩",
             "what": "نسبة الدمك المطلوبة لفرشة السكة الحديد في التربة المتماسكة",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.3 «Subgrade for Railroads» — ص 32 (PDF 32)",
             "unverified": false,
             "code": 252,
@@ -4224,6 +4459,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15 mm⁩",
             "what": "أقصى انحراف مسموح في سطح الفرشة تحت مسطرة طولها 4 متر",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.2 «Subgrade for Structures, Spread Footings, and Concrete Slabs» — ص 32 (PDF 32)",
             "unverified": false,
             "code": 252,
@@ -4232,6 +4468,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4 m⁩",
             "what": "طول المسطرة اللي بيتقاس تحتها انحراف سطح الفرشة",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.2 «Subgrade for Structures, Spread Footings, and Concrete Slabs» — ص 32 (PDF 32)",
             "unverified": false,
             "code": 252,
@@ -4240,6 +4477,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300 mm⁩",
             "what": "سماكة الطبقة العليا من فرشة الرصف اللي بتتدمك للنسبة المطلوبة",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.4 «Subgrade for Pavements» — ص 32 (PDF 32)",
             "unverified": false,
             "code": 252,
@@ -4248,6 +4486,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50 mm⁩",
             "what": "أكبر قطر حجر بيتشال قبل فرش قماش الفلتر",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.7 «Subgrade Filter Fabric» — ص 33 (PDF 33)",
             "unverified": false,
             "code": 252,
@@ -4256,6 +4495,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1 m⁩",
             "what": "أقل تراكب مطلوب لقماش الفلتر في كل الاتجاهات وعند الوصلات",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.5.7 «Subgrade Filter Fabric» — ص 33 (PDF 33)",
             "unverified": false,
             "code": 252,
@@ -4264,6 +4504,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦150 mm⁩",
             "what": "أقصى سماكة طبقة مفكوكة لمواد الإحلال في قاع الخندق",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.6.1.2 «Replacement of Unstable Material» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
@@ -4272,6 +4513,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦600 mm⁩",
             "what": "أقل ارتفاع ردم فوق الماسورة قبل اختبار الضغط",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.6.1 «Trench Backfill» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
@@ -4280,6 +4522,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦75 mm⁩",
             "what": "أكبر قطر حجر مسموح بوجوده في قاع الخندق قبل الفرشة",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.4.2.1 «Bottom Preparation» — ص 28 (PDF 28)",
             "unverified": false,
             "code": 252,
@@ -4288,6 +4531,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25 mm⁩",
             "what": "أقصى مقاس ركام للفرشة لكل 300 mm من قطر الماسورة",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — القسم 3.6.1.3 «Bedding and Initial Backfill» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
@@ -4296,6 +4540,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20 feet⁩",
             "what": "أقل عرض لقاع خندق القطع (cutoff trench) عشان المعدات تشتغل",
+            "type": "source",
             "src": "USBR «Design of Small Dams» (ط3) — الفصل 6 «Earthfill Dams» — القسم 6.10 «Methods of Treating Sand and Gravel Foundations» — البند (b) Cutoff Trenches — ص 206 (PDF 251)",
             "unverified": false,
             "code": 74,
@@ -4304,6 +4549,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50 percent⁩",
             "what": "امتداد خندق قطع جزئي بيقلل الرشح بنسبة 25 percent بس",
+            "type": "source",
             "src": "USBR «Design of Small Dams» (ط3) — الفصل 6 «Earthfill Dams» — القسم 6.10 — البند (c) Partial Cutoff Trenches — ص 207 (PDF 252)",
             "unverified": false,
             "code": 74,
@@ -4312,6 +4558,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80 percent⁩",
             "what": "نسبة الاختراق المطلوبة عشان الرشح يقل للنصف",
+            "type": "source",
             "src": "USBR «Design of Small Dams» (ط3) — الفصل 6 «Earthfill Dams» — القسم 6.10 — البند (c) Partial Cutoff Trenches — ص 207 (PDF 252)",
             "unverified": false,
             "code": 74,
@@ -4320,6 +4567,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦90 percent⁩",
             "what": "أعلى كفاءة متوقعة لستارة الشدات المعدنية في منع الرشح، وأقلها 80 percent",
+            "type": "source",
             "src": "USBR «Design of Small Dams» (ط3) — الفصل 6 «Earthfill Dams» — القسم 6.10 — البند (d) Steel Sheet Piling Cutoffs — ص 208 (PDF 253)",
             "unverified": false,
             "code": 74,
@@ -4328,6 +4576,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦58 feet⁩",
             "what": "أقصى عمق مسجل لستارة خلط في الموقع في المثال المنشور",
+            "type": "source",
             "src": "USBR «Design of Small Dams» (ط3) — الفصل 6 «Earthfill Dams» — القسم 6.10 — البند (e) Cement-Bound and Jet-Grouted Curtain Cutoffs — ص 209 (PDF 254)",
             "unverified": false,
             "code": 74,
@@ -4336,6 +4585,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦من 3 إلى 10 feet⁩",
             "what": "عرض خندق الستارة الطينية (slurry trench): أقله 3 feet وأقصاه 10 feet",
+            "type": "source",
             "src": "USBR «Design of Small Dams» (ط3) — الفصل 6 «Earthfill Dams» — القسم 6.10 — البند (f) Slurry Trench Cutoffs — ص 209 (PDF 254)",
             "unverified": false,
             "code": 74,
@@ -4611,6 +4861,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.486⁩",
             "what": "ثابت Cu في النظام الإنجليزي في معادلة Manning للأنابيب",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
             "printed": "634-4.2",
             "unverified": true,
@@ -4620,6 +4871,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.0⁩",
             "what": "ثابت Cu في النظام الدولي في نفس المعادلة",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 «Manning's Equation for Pipelines» — ص 634-4.2 (PDF 7)",
             "printed": "634-4.2",
             "unverified": true,
@@ -4629,6 +4881,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3.0 in⁩",
             "what": "قطر الأنبوب في المثال 4-1 (يساوي 0.25 ft)",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
             "printed": "634-4.3",
             "unverified": true,
@@ -4638,6 +4891,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100 ft⁩",
             "what": "طول الأنبوب في المثال 4-1",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
             "printed": "634-4.3",
             "unverified": true,
@@ -4647,6 +4901,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10 ft⁩",
             "what": "فقد الطاقة اللي بيتشتت في الطول ده في المثال 4-1",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
             "printed": "634-4.3",
             "unverified": true,
@@ -4656,6 +4911,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.015⁩",
             "what": "معامل خشونة Manning المستخدم في المثال 4-1",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
             "printed": "634-4.3",
             "unverified": true,
@@ -4665,6 +4921,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.24 cfs⁩",
             "what": "التصريف الناتج في المثال 4-1",
+            "type": "derived",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند H — المثال 4-1 — ص 634-4.3 (PDF 8)",
             "printed": "634-4.3",
             "unverified": true,
@@ -4674,6 +4931,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4.84 ft/sec⁩",
             "what": "السرعة الناتجة لنفس الأنبوب في المثال 4-2",
+            "type": "derived",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند I — المثال 4-2 — ص 634-4.4 (PDF 9)",
             "printed": "634-4.4",
             "unverified": true,
@@ -4683,6 +4941,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.012⁩",
             "what": "معامل خشونة Manning التصميمي لأنبوب حديد مطيل غير مبطن",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
             "printed": "634-4.5",
             "unverified": true,
@@ -4692,6 +4951,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦من 0.009 إلى 0.011⁩",
             "what": "مدى معامل الخشونة لأنابيب PVC",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
             "printed": "634-4.5",
             "unverified": true,
@@ -4701,6 +4961,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.010⁩",
             "what": "أقل معامل خشونة مسجل للخرسانة والسطح الأسمنتي الناعم",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — الشكل 4-3 «Values of Manning's resistance coefficient for pipe» — ص 634-4.5 (PDF 10)",
             "printed": "634-4.5",
             "unverified": true,
@@ -4710,6 +4971,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦24 in⁩",
             "what": "قطر الأنبوب في المثال 4-4",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
             "printed": "634-4.5",
             "unverified": true,
@@ -4719,6 +4981,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1500 ft⁩",
             "what": "طول الأنبوب في المثال 4-4",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
             "printed": "634-4.5",
             "unverified": true,
@@ -4728,6 +4991,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10 cfs⁩",
             "what": "التصريف في المثال 4-4",
+            "type": "source",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
             "printed": "634-4.5",
             "unverified": true,
@@ -4737,6 +5001,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3.9 ft⁩",
             "what": "فقد الاحتكاك الناتج في المثال 4-4",
+            "type": "derived",
             "src": "NRCS «National Engineering Handbook» Part 634 «Hydraulics» — الفصل 4 «Pipe Flow» (ط1، فبراير 2022) — §634.0402 — البند K — المثال 4-4 — ص 634-4.5 (PDF 10)",
             "printed": "634-4.5",
             "unverified": true,
@@ -4746,6 +5011,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦75 mm⁩",
             "what": "أكبر قطر حجر مسموح بوجوده في قاع الخندق قبل الفرشة",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.2.1 «Bottom Preparation» — ص 28 (PDF 28)",
             "unverified": false,
             "code": 252,
@@ -4756,6 +5022,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50 mm⁩",
             "what": "أكبر قطر حجر بيتشال من السطح قبل فرش قماش الفلتر",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.5.7 «Subgrade Filter Fabric» — ص 33 (PDF 33)",
             "unverified": false,
             "code": 252,
@@ -4766,6 +5033,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1 m⁩",
             "what": "أقل تراكب مطلوب لقماش الفلتر في كل الاتجاهات وعند الوصلات",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.5.7 «Subgrade Filter Fabric» — ص 33 (PDF 33)",
             "unverified": false,
             "code": 252,
@@ -4776,6 +5044,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25 mm⁩",
             "what": "أقصى مقاس ركام للفرشة لكل 300 mm من قطر الماسورة",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1.3 «Bedding and Initial Backfill» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
@@ -4786,6 +5055,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300 mm⁩",
             "what": "وحدة قطر الماسورة اللي بيتنسب لها مقاس ركام الفرشة",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1.3 «Bedding and Initial Backfill» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
@@ -4796,6 +5066,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦600 mm⁩",
             "what": "أقل ارتفاع ردم فوق الماسورة قبل اختبار الضغط",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.6.1 «Trench Backfill» — ص 35 (PDF 35)",
             "unverified": false,
             "code": 252,
@@ -4806,6 +5077,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦18 inches⁩",
             "what": "أقل عمق ردم مدموك مطلوب تحت المنشأ",
+            "type": "source",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-2 «Effect of excavation and structural configuration on backfill operations» — ص 2-4 (PDF 8)",
             "printed": "2-4",
             "unverified": false,
@@ -4824,6 +5096,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦من 2 إلى 3 feet⁩",
             "what": "مقدار تخفيض منسوب المياه الجوفية تحت أقل منسوب ردم في التربة الحبيبية",
+            "type": "source",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3b «Groundwater» — ص 2-5 (PDF 9)",
             "printed": "2-5",
             "unverified": false,
@@ -4833,6 +5106,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦من 5 إلى 10 feet⁩",
             "what": "نفس التخفيض في التربة الناعمة",
+            "type": "source",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3b «Groundwater» — ص 2-5 (PDF 9)",
             "printed": "2-5",
             "unverified": false,
@@ -4842,6 +5116,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4 percent⁩",
             "what": "أقل نسبة فتحات مسموحة لقماش الفلتر (EOS)",
+            "type": "source",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
             "printed": "2-6",
             "unverified": false,
@@ -4851,6 +5126,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦No.100⁩",
             "what": "المنخل المرجعي لمقاس فتحة قماش الفلتر",
+            "type": "source",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
             "printed": "2-6",
             "unverified": false,
@@ -4860,6 +5136,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.0059 inch⁩",
             "what": "مقاس فتحة منخل No.100",
+            "type": "source",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3c(2) «Filter cloths» — ص 2-6 (PDF 10)",
             "printed": "2-6",
             "unverified": false,
@@ -4869,6 +5146,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6 inches⁩",
             "what": "أقرب مسافة تشتغل بيها معدات الدمك الثقيلة من الحائط",
+            "type": "source",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3d(1) — ص 2-6 (PDF 10)",
             "printed": "2-6",
             "unverified": false,
@@ -4878,6 +5156,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4 feet⁩",
             "what": "سماكة ركام حبيبي غير مدموك فوق قاعدة الحائط لتقليل الضغط الجانبي",
+            "type": "source",
             "src": "USACE TM 5-818-4 «Backfill for Subsurface Structures» (يونيو 1983) — §2-3d(4) — ص 2-6 (PDF 10)",
             "printed": "2-6",
             "unverified": false,
@@ -4887,6 +5166,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.5 feet⁩",
             "what": "أقل غطاء فوق ماسورة المياه، وهو الأشدى من عدة شروط منشورة",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
@@ -4897,6 +5177,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦750 mm⁩",
             "what": "نفس الحد الأدنى للغطاء بالمليمتر",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
@@ -4907,6 +5188,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦18 inches⁩",
             "what": "أقل عرض خندق، أو قطر الماسورة الخارجي",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
@@ -4917,6 +5199,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦450 mm⁩",
             "what": "نفس الحد الأدنى لعرض الخندق بالمليمتر",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
@@ -4927,6 +5210,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12 inches⁩",
             "what": "الزيادة على قطر الماسورة الخارجي في تحديد عرض الخندق",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
@@ -4937,6 +5221,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300 mm⁩",
             "what": "نفس الزيادة بالمليمتر",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "unverified": false,
             "code": 151,
@@ -4947,6 +5232,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦45°⁩",
             "what": "الزاوية في معادلة طول الفصل لمقاومة الدفع: L = D × tan(45° + φ/2)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.3.1 «Separation for Thrust Blocking» — ص 25 (PDF 35)",
             "unverified": false,
             "code": 151,
@@ -4957,6 +5243,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "أقل معامل أمان في حساب مقاومة الدفع",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.4 «Thrust Restraint» — ص 25 (PDF 35)",
             "unverified": false,
             "code": 151,
@@ -4967,6 +5254,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10 feet⁩",
             "what": "أقل فصل أفقي بين خط المياه ومجاري الجاذبية والصرف",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.1 «Normal Condition» — ص 26 (PDF 36)",
             "unverified": false,
             "code": 151,
@@ -4977,6 +5265,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3.0 m⁩",
             "what": "نفس الفصل الأفقي بالمتر",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.1 «Normal Condition» — ص 26 (PDF 36)",
             "unverified": false,
             "code": 151,
@@ -4987,6 +5276,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦150 psi⁩",
             "what": "أقل ضغط ساكن تصميمي لماسورة الصرف في الحالة غير العادية، وتتاختبر في الموقع قبل الردم",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-8.1.2 «Unusual Condition» — ص 26 (PDF 36)",
             "unverified": false,
             "code": 151,
@@ -4997,6 +5287,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦AWWA C600⁩",
             "what": "السلسلة اللي بتحيل عليها المواصفة لاختبار ضغط كل نوع ماسورة",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.5 «Testing» — ص 25 (PDF 35)",
             "unverified": false,
             "code": 151,
@@ -5007,6 +5298,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦NFPA 24⁩",
             "what": "المعيار اللي بتحيل عليه لاختبار ضغط خطوط الحريق",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.5 «Testing» — ص 25 (PDF 35)",
             "unverified": false,
             "code": 151,
@@ -5354,6 +5646,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8⁩",
             "what": "رقم جدول 8: وصف درجات الخرسانة المختلفة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5363,6 +5656,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "جدول 8، درجة الخرسانة 5: blinding للـrough stooing",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5372,6 +5666,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7⁩",
             "what": "جدول 8، درجة 7: خرسانة كتلية خشنة للأساسات والقواعد",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5381,6 +5676,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "جدول 8، درجة 10: خرسانة كتلية للقواعد والحوائط",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5390,6 +5686,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "جدول 8، درجة 15: خرسانة غير مسلحة للقواعد الكبيرة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5399,6 +5696,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "جدول 8، درجة 20: خرسانة إنشائية قياسية",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5408,6 +5706,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "جدول 8، درجة 25: خرسانة عالية المقاومة للوحدات الجاهزة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5417,6 +5716,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "جدول 8، درجة 30: خرسانة عالية المقاومة للأعضاء المسلحة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5426,6 +5726,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "زمن تعبئة الخلاطة: 3 دقائق",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5435,6 +5736,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "زمن الخلط في الخلاطة: 2 دقيقة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5444,6 +5746,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "زمن تفريغ الخلاطة: 3 دقائق",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5453,6 +5756,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "زمن إضافي في دورة الخلط: 2 دقيقة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5462,6 +5766,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "أقل زمن خلط عادةً: 1.5 دقيقة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5471,6 +5776,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦500⁩",
             "what": "سعة الخلاطة الصغيرة: لحد 500 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5480,6 +5786,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "رقم مثال 3: خلطة 1:2:3 بسعة 500 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5489,6 +5796,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1:2:3⁩",
             "what": "نسبة خلطة مثال 3: أسمنت ورمل وحجر 1:2:3",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5498,6 +5806,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦19⁩",
             "what": "مقاس الحجر في مثال 3: 19 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5507,6 +5816,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "درجة الخرسانة في مثال 3: 20",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5516,6 +5826,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.67⁩",
             "what": "نسبة الماء للأسمنت في مثال 3: 1.67",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5525,6 +5836,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6.8⁩",
             "what": "أسمنت مثال 3: 6.8 شيكارة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5534,6 +5846,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.58⁩",
             "what": "رمل مثال 3: 0.58 متر مكعب",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5543,6 +5856,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦580⁩",
             "what": "رمل مثال 3 باللتر: 580 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5552,6 +5866,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.82⁩",
             "what": "حجر مثال 3: 0.82 متر مكعب",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5561,6 +5876,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦820⁩",
             "what": "حجر مثال 3 باللتر: 820 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5570,6 +5886,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦272⁩",
             "what": "حجم الأسمنت السايب: 6.8 × 40 = 272 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5579,6 +5896,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "حجم الشيكارة الواحدة: 40 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5588,6 +5906,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦163⁩",
             "what": "ماء مثال 3: 163 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5597,6 +5916,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1835⁩",
             "what": "إجمالي المواد السايبة في مثال 3: 1835 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5606,6 +5926,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦60⁩",
             "what": "الـ60 في المية من سعة الخلاطة اللي بيدّي ناتج فعلي",
+            "type": "derived",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5615,6 +5936,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1101⁩",
             "what": "الناتج الفعلي للخلطة: 1101 لتر",
+            "type": "derived",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5624,6 +5946,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.45⁩",
             "what": "معامل التصحيح: 500 ÷ 1101 = 0.45",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5633,6 +5956,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3.06⁩",
             "what": "الأسمنت لكل خلطة بعد التصحيح: 3.06 شيكارة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5642,6 +5966,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.26⁩",
             "what": "الرمل لكل خلطة بعد التصحيح: 0.26 متر مكعب",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5651,6 +5976,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.37⁩",
             "what": "الحجر لكل خلطة بعد التصحيح: 0.37 متر مكعب",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5660,6 +5986,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦73⁩",
             "what": "الماء لكل خلطة بعد التصحيح: 73 لتر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5669,6 +5996,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7⁩",
             "what": "الشكاير المستخدمة فعلياً 7 بدل 6.8 والفرق بسيط",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص22 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5678,6 +6006,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أقل عدد قطع للتفتيش من الشحنة: 4 قطع",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5687,6 +6016,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦16⁩",
             "what": "أكبر عدد قطع للتفتيش من الشحنة: 16 قطعة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5696,6 +6026,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أقل حجم شحنة عليها التفتيش: 100 قطعة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5705,6 +6036,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10000⁩",
             "what": "أكبر حجم شحنة عليها التفتيش: 10 000 قطعة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5714,6 +6046,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "أقصى ارتفاع لتخزين مواسير uPVC: 1.5 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5723,6 +6056,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7⁩",
             "what": "أقصى عدد طبقات مواسير uPVC: حوالي 7 طبقات",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص25 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5732,6 +6066,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "أقصى ارتفاع لتكديس مواسير AC: 1 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5741,6 +6076,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "عرض العوارض تحت مواسير AC: 100 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5750,6 +6086,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦75⁩",
             "what": "سُمك العوارض تحت مواسير AC: 75 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5759,6 +6096,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أقل قطر لمواسير AC تتدحرج بالحبال: 100 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5768,6 +6106,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦400⁩",
             "what": "أكبر قطر لمواسير AC تتدحرج بالحبال: 400 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5777,6 +6116,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦450⁩",
             "what": "أقل قطر يحتاج معدات ميكانيكية للتنزيل: 450 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5786,6 +6126,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦600⁩",
             "what": "أكبر قطر يحتاج معدات ميكانيكية للتنزيل: 600 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5795,6 +6136,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.3⁩",
             "what": "المسافة بين المواسير على جانب الخندق: 0.3 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5804,6 +6146,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200⁩",
             "what": "القطر اللي تحت 200 مم ينزل بالخندق باليد",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 4، ص26 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5813,6 +6156,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "المسافة بين أوتاد التخطيط على طول الترعة: 10 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5822,6 +6166,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "سماكة أرضية التبطين في الترع الصغيرة: 50 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5831,6 +6176,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.00⁩",
             "what": "ارتفاع الـtraveler: 1.00 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5840,6 +6186,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "رقم مثال 5: حساب ارتفاع الوتد على محطة 370 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5849,6 +6196,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦370⁩",
             "what": "محطة القطاع الطولي في مثال 5: 370 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5858,6 +6206,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100.61⁩",
             "what": "منسوب الأرض الطبيعية في مثال 5: 100.61 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5867,6 +6216,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100.53⁩",
             "what": "منسوب قاع الترعة التصميمي: 100.53 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5876,6 +6226,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.40⁩",
             "what": "ارتفاع البنك فوق القاع: 0.40 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5885,6 +6236,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100.93⁩",
             "what": "منسوب البنك: 100.93 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5894,6 +6246,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.60⁩",
             "what": "قراءة الـtraveler عند البنك: 0.60 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5903,6 +6256,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.92⁩",
             "what": "ارتفاع ضلع الوتد فوق الأرض: 0.92 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص27 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5912,6 +6266,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦60⁩",
             "what": "زاوية ميل جوانب القالب: 60 درجة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5921,6 +6276,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "سُمك صاج القالب: 3 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5930,6 +6286,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "عرض فلاتة التسليح: 25 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5939,6 +6296,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "سُمك فلاتة التسليح: 5 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5948,6 +6306,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "قطر قضيب المقبض: 10 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5957,6 +6316,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "القالب أعرض من قاع الترعة بـ50 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5966,6 +6326,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7850⁩",
             "what": "وزن المتر المربع من الصلب: 7850 كجم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5975,6 +6336,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦250⁩",
             "what": "أصغر عرض قاع ترعة شائع: 250 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5984,6 +6346,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300⁩",
             "what": "عرض قاع ترعة شائع: 300 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -5993,6 +6356,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦350⁩",
             "what": "عرض قاع ترعة شائع: 350 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6002,6 +6366,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦400⁩",
             "what": "عرض قاع ترعة شائع: 400 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6011,6 +6376,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦500⁩",
             "what": "أكبر عرض قاع ترعة شائع: 500 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص28 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6020,6 +6386,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦171⁩",
             "what": "شكل 19، بعد أفقي في المسقط الأمامي: 171 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6029,6 +6396,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦202⁩",
             "what": "شكل 19، بعد أفقي في المسقط الأمامي: 202 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6038,6 +6406,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200⁩",
             "what": "شكل 19، ارتفاع القالب: 200 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6047,6 +6416,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300⁩",
             "what": "شكل 19، بعد رأسي في القطاع: 300 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص29 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6056,6 +6426,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "طول القالب المستخدم في التشكيل: 3 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6065,6 +6436,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "أبعاد القالب الخارجية أكبر 50 مم من الداخلية",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6074,6 +6446,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أقل سُمك لطبقة الدمك حوالين القالب: 100 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6083,6 +6456,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦150⁩",
             "what": "أكبر سُمك لطبقة الدمك حوالين القالب: 150 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6092,6 +6466,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "رقم مثال 6: حساب حجوم الحفر والردم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6101,6 +6476,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.23⁩",
             "what": "مثال 6: عرض مثلث الحفر 0.23 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6110,6 +6486,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.73⁩",
             "what": "مثال 6: ظل الزاوية 60 درجة = 1.73",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6119,6 +6496,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.26⁩",
             "what": "مثال 6: عرض القطاع عند السطح 1.26 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6128,6 +6506,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.25⁩",
             "what": "مثال 6: مساحة الحفر 0.25 متر مربع",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6137,6 +6516,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.32⁩",
             "what": "مثال 6: ارتفاع الردم فوق الأرض 0.32 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6146,6 +6526,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.39⁩",
             "what": "مثال 6: عرض قاعدة الردم أ = 0.39 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6155,6 +6536,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.50⁩",
             "what": "مثال 6: عرض الشريط الكلي 2.50 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6164,6 +6546,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.72⁩",
             "what": "مثال 6: عرض قاعدة الردم ب = 1.72 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6173,6 +6556,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.08⁩",
             "what": "مثال 6: عرض قمة الردم ج = 1.08 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6182,6 +6566,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.45⁩",
             "what": "مثال 6: حجم الردم 0.45 متر مكعب للمتر الطولي",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6191,6 +6576,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦45⁩",
             "what": "زاوية ميل جسم الردم: 45 درجة",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص30 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6200,6 +6586,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "المسافة بين فواصل التمدد: 2 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6209,6 +6596,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "أقل سماكة تبطين خرساني في الظروف العادية: 50 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6218,6 +6606,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦70⁩",
             "what": "أكبر سماكة تبطين خرساني في الظروف العادية: 70 مم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6227,6 +6616,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أقل مسافة لفحص منسوب القاع: 5 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6236,6 +6626,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أكبر مسافة لفحص منسوب القاع: 10 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6245,6 +6636,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "طول شدة الصب: 4 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6254,6 +6646,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "المسافة بين حواف التسوية: 2 متر",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6263,6 +6656,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقصى مدة رشح للمعالجة: 3 أسابيع",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6272,6 +6666,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "ملء الترعة بالماء بعد الشك الابتدائي: أسبوعين",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص31 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6281,6 +6676,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "شكل 22، أقل سُمك للوح الشدة الخشبي: 5 سم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص32 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6290,6 +6686,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7⁩",
             "what": "شكل 22، أكبر سُمك للوح الشدة الخشبي: 7 سم",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 13 «Construction of irrigation schemes»، الفصل 5، ص32 — ملف 144 — 1,251,704 بايت",
             "unverified": false,
             "code": 144,
@@ -6527,6 +6924,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5 m/sec⁩",
             "what": "أقصى سرعة مسموحة للمية عبر بوابات السحب قبل الطلمبة",
+            "type": "source",
             "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
             "unverified": true,
             "code": 127,
@@ -6535,6 +6933,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5 fps⁩",
             "what": "نفس الحد بالوحدات الأمريكية",
+            "type": "source",
             "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
             "unverified": true,
             "code": 127,
@@ -6543,6 +6942,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15 min⁩",
             "what": "أقل فترة مسموحة بين تشغيلين متتاليين لنفس الطلمبة",
+            "type": "source",
             "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
             "unverified": true,
             "code": 127,
@@ -6551,6 +6951,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.5⁩",
             "what": "نسبة التصريف المفترضة عند حساب دورة التشغيل: نصف تصريف الطلمبة",
+            "type": "source",
             "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
             "unverified": true,
             "code": 127,
@@ -6559,6 +6960,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦110 N⁩",
             "what": "أقصى قوة شد يدوية مسموحة على مشغل صمام التحويل",
+            "type": "source",
             "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
             "unverified": true,
             "code": 127,
@@ -6567,6 +6969,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25 lb⁩",
             "what": "نفس الحد بالوحدات الأمريكية",
+            "type": "source",
             "src": "EM 1110-2-3102 «General Principles of Pumping Station Design and Layout» — الفصل 6 «Sump Design» — ص 6-2",
             "unverified": true,
             "code": 127,
@@ -6575,6 +6978,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.37 m/sec⁩",
             "what": "أقصى سرعة متوسطة في الحوض قبل الطلمبة للتشغيل المستمر",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — Section B-4 «Formed Suction Intakes» — ص B-22 (PDF 120)",
             "unverified": false,
             "code": 128,
@@ -6583,6 +6987,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.2 fps⁩",
             "what": "نفس الحد بالوحدات الأمريكية",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — Section B-4 «Formed Suction Intakes» — ص B-22 (PDF 120)",
             "unverified": false,
             "code": 128,
@@ -6591,6 +6996,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.49 m/sec⁩",
             "what": "أقصى سرعة في الحوض للتشغيل المتقطع",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — Section B-4 «Formed Suction Intakes» — ص B-22 (PDF 120)",
             "unverified": false,
             "code": 128,
@@ -6599,6 +7005,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200 hours⁩",
             "what": "حد التشغيل المتقطع في السنة اللي بيسمح بالسرعة الأعلى",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — Section B-4 «Formed Suction Intakes» — ص B-22 (PDF 120)",
             "unverified": false,
             "code": 128,
@@ -6607,6 +7014,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2 tube diameters⁩",
             "what": "عرض الحوض المساوي لقطر ماسورة الطلمبة مرتين",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — Section B-4 «Formed Suction Intakes» — ص B-22 (PDF 120)",
             "unverified": false,
             "code": 128,
@@ -6615,6 +7023,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40 in⁩",
             "what": "قطر ماسورة الطلمبة AF-S-1 في المثال المحلول",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — الملحق B — Fig. B-10 «منحنى طلمبة AF-S-1» — ص B-20 (PDF 118)",
             "unverified": false,
             "code": 128,
@@ -6623,6 +7032,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦705 rpm⁩",
             "what": "سرعة دوران الطلمبة AF-S-1 عند زاوية ريشة 20 درجة",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — الملحق B — Fig. B-10 «منحنى طلمبة AF-S-1» — ص B-20 (PDF 118)",
             "unverified": false,
             "code": 128,
@@ -6631,6 +7041,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦48 in⁩",
             "what": "قطر ماسورة الطلمبة AF-S-2 في المثال المحلول",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — الملحق B — Fig. B-11 «منحنى طلمبة AF-S-2» — ص B-21 (PDF 119)",
             "unverified": false,
             "code": 128,
@@ -6639,6 +7050,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦590 rpm⁩",
             "what": "سرعة دوران الطلمبة AF-S-2 عند زاوية ريشة 10 درجة",
+            "type": "source",
             "src": "EM 1110-2-3105 «Mechanical and Electrical Design of Pumping Stations» — الملحق B — Fig. B-11 «منحنى طلمبة AF-S-2» — ص B-21 (PDF 119)",
             "unverified": false,
             "code": 128,
@@ -6906,6 +7318,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12 in.⁩",
             "what": "أقصى مسافة مركز لمركز بين الأسياخ الأساسية والثانوية، ويساوي 30 cm",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-6 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6914,6 +7327,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30 cm⁩",
             "what": "نفس الحد بالسنتيمتر",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-6 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6922,6 +7336,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.5 inches⁩",
             "what": "سقف الغطاء المستخدم في حساب المسافة القصوى: الأقل بينه وبين الغطاء الفعلي",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-6 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6930,6 +7345,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2/3 fy⁩",
             "what": "نسبة إجهاد الخدمة المسموح بها في حساب المسافة القصوى لحالة الأحمال غير العادية",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-6 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6938,6 +7354,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4 in.⁩",
             "what": "أدنى غطاء خرساني للأسطح غير المصبوبة الملامسة للأساس، ويساوي 10 cm",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6946,6 +7363,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6 in.⁩",
             "what": "أدنى غطاء للأسطح المعرضة للتكهف أو التآكل، ويساوي 15 cm",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6954,6 +7372,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦24 in.⁩",
             "what": "حد السماكة الأعلى في حالة الغطاء 3 in.: سطح سماكته أكبر من 12 in وأقل من 24 in",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6962,6 +7381,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15 cm⁩",
             "what": "الغطاء 6 in. بالسنتيمتر",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6970,6 +7390,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3 in.⁩",
             "what": "أدنى غطاء لسطح مصبوب سماكته أكبر من 12 in وأقل من 24 in، ويساوي 7.5 cm",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6978,6 +7399,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5 times⁩",
             "what": "أدنى غطاء لا يقل عن مرة ونصف أكبر مقاس ركام",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6986,6 +7408,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.5 times⁩",
             "what": "أدنى غطاء لا يقل عن مرتين ونصف أكبر قطر سيخ",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
             "unverified": false,
             "code": 101,
@@ -6994,6 +7417,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦No. 11⁩",
             "what": "حد المقاس اللي فوقه ممنوع الوصل بالتراكب",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-8 (PDF 6)",
             "unverified": false,
             "code": 101,
@@ -7002,6 +7426,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5 ft⁩",
             "what": "أدنى إزاحة طولية بين وصلات التلاحم الميكانيكي للأسياخ الأكبر من No. 11، ويساوي 1.5 m",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-8 (PDF 6)",
             "unverified": false,
             "code": 101,
@@ -7010,6 +7435,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5 m⁩",
             "what": "نفس الإزاحة بالمتر",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-8 (PDF 6)",
             "unverified": false,
             "code": 101,
@@ -7018,6 +7444,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.003⁩",
             "what": "أدنى نسبة حديد لدرجة الحرارة والانكماش من المساحة الإجمالية للمقطع",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-9 (PDF 6)",
             "unverified": false,
             "code": 101,
@@ -7026,6 +7453,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦45 degrees⁩",
             "what": "زاوية الأسياخ المائلة عند أركان الفتحات في التفصيل النمطي",
+            "type": "source",
             "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-10 (PDF 16)",
             "unverified": false,
             "code": 101,
@@ -7034,6 +7462,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦19⁩",
             "what": "عدد أوصاف الإرسالات (Submittal Descriptions) في برنامج SpecsIntact",
+            "type": "source",
             "src": "USACE «Contractor's Guide to Contract Administration» (2002) — §2 «Submittals» — البند E — ص 2-24 (PDF 24)",
             "unverified": false,
             "code": 153,
@@ -7042,6 +7471,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "عدد أوصاف الإرسالات المستخدمة في عقود سلاح المهندسين، والبحرية بتستخدم تسعة",
+            "type": "source",
             "src": "USACE «Contractor's Guide to Contract Administration» (2002) — §2 «Submittals» — البند E — ص 2-24 (PDF 24)",
             "unverified": false,
             "code": 153,
@@ -7050,6 +7480,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦35⁩",
             "what": "فترة المراجعة الحكومية النموذجية بالأيام التقويمية، بدون وقت البريد",
+            "type": "source",
             "src": "USACE «Contractor's Guide to Contract Administration» (2002) — §2 «Submittals» — البند K — ص 2-28 (PDF 28)",
             "unverified": false,
             "code": 153,
@@ -7058,6 +7489,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦90⁩",
             "what": "فترة المراجعة بالأيام التقويمية لرسومات الحديد الإنشائي والمباني المعدنية سابقة التجهيز",
+            "type": "source",
             "src": "USACE «Contractor's Guide to Contract Administration» (2002) — §2 «Submittals» — البند K — ص 2-28 (PDF 28)",
             "unverified": false,
             "code": 153,
@@ -7066,6 +7498,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "نموذج خطة ضبط الجودة: تسليم عينات واختبارات المواد وخطة الخلطة للمهندس قبل بدء العمل بـ30 يوم على الأقل",
+            "type": "source",
             "src": "FHWA «Construction Program Management and Inspection Guide» (2004) — Appendix B «Quality Assurance Resources» — SAMPLE، البند 10 و11 — ص B-13 (PDF 52)",
             "unverified": true,
             "code": 99,
@@ -7350,6 +7783,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3.1416⁩",
             "what": "قيمة π المستخدمة في حجم الأسطوانة",
+            "type": "source",
             "src": "NRCS NEH Part 645 — الفصل 5 «Construction Surveying and Quantity Computations» — Fig. 5-9 «Cylinder» — ص 5-13 (PDF 17)",
             "unverified": false,
             "code": 228,
@@ -7358,6 +7792,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.2618⁩",
             "what": "المعامل في معادلة حجم المخروط الناقص",
+            "type": "source",
             "src": "NRCS NEH Part 645 — الفصل 5 — Fig. 5-10 «Frustum of a cone» — ص 5-13 (PDF 17)",
             "unverified": false,
             "code": 228,
@@ -7366,6 +7801,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1,550⁩",
             "what": "المقسوم عليه في معادلة تصحيح الانحناء (ياردة مكعبة لكل محطة لكل 100 قدم طولي)",
+            "type": "source",
             "src": "NRCS NEH Part 645 — الفصل 5 — eq. 5-13 «curve correction» — ص 5-15 (PDF 19)",
             "unverified": false,
             "code": 228,
@@ -7374,6 +7810,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100 linear feet⁩",
             "what": "أساس الطول في تصحيح الانحناء: لكل 100 قدم طولي",
+            "type": "source",
             "src": "NRCS NEH Part 645 — الفصل 5 — eq. 5-13 — ص 5-15 (PDF 19)",
             "unverified": false,
             "code": 228,
@@ -7382,6 +7819,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100 feet⁩",
             "what": "تباعد النقاط في شبكة حصر الحفر والردم في طريقة الشبكة",
+            "type": "source",
             "src": "NRCS NEH Part 645 — الفصل 5 — «Grid method» — ص 5-15 (PDF 19)",
             "unverified": false,
             "code": 228,
@@ -7723,6 +8161,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦9001⁩",
             "what": "شهادة الجودة ISO 9001 المطلوبة من مصنع المواسير",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7732,6 +8171,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦164⁩",
             "what": "القرار الوزاري رقم 164 لسنة 2015 الحاكم للصناعة",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7741,6 +8181,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2015⁩",
             "what": "سنة القرار الوزاري 164: 2015",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7750,6 +8191,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقل ضغط تشغيل تتحمله المواسير: 10 كجم/سم²",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7759,6 +8201,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "ضغط اختبار المواسير بالموقع: 15 كجم/سم²",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7768,6 +8211,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.00⁩",
             "what": "أقل مسافة بين خطين في نفس الخندق للزهر المرن: 1.00 متر",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7777,6 +8221,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.50⁩",
             "what": "أقل مسافة بين خطين في نفس الخندق لأنواع أخرى: 1.50 متر",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/2 — ص4 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7786,6 +8231,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦28600⁩",
             "what": "مواصفة DIN 28600 لمواسير الزهر المرن المطيل",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/3 — ص5 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7795,6 +8241,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقل ضغط تشغيل للمواسير: 10 كجم/سم² (تكرار البند في نفس الصفحة)",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-1، ص1/3 — ص5 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7804,6 +8251,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "مكعب العينة لاختبار الصخر: 15×15×15 سم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7813,6 +8261,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "مكعب العينة البديل: 10×10×10 سم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7822,6 +8271,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦70⁩",
             "what": "أقل إجهاد كسر للعينة الجافة: 70 كجم/سم²",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7831,6 +8281,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "أقل إجهاد كسر للعينة المشبعة: 40 كجم/سم²",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7840,6 +8291,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.00⁩",
             "what": "أقل حجم يعتبر صخراً للدفع: 1.00 متر مكعب",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-6، ص1/26 — ص28 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7849,6 +8301,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقصى مسافة بين ركائز استناد المواسير: 2 متر",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-9، ص1/30 — ص32 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7858,6 +8311,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "أقل سُمك للتغليف الخرساني حول الماسورة: 20 سم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-9، ص1/30 — ص32 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7867,6 +8321,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "سُمك سد مدخل ومخرج الفاروق بالطوب: 1.5 طوبة",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-9، ص1/30 — ص32 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7876,6 +8331,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "سُمك أول طبقة فرشة فوق الماسورة: 15 سم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-7، ص1/32 — ص34 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7885,6 +8341,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "سُمك الطبقات التالية لحد سطح الطريق: 25 سم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-7، ص1/32 — ص34 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7894,6 +8351,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦90⁩",
             "what": "أقل كثافة جافة مطلوبة للردم: 90 في المية",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-7، ص1/32 — ص34 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7903,6 +8361,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.80⁩",
             "what": "زلط في خلطة الدعامات: 0.80 متر مكعب",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7912,6 +8371,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.40⁩",
             "what": "رمل في خلطة الدعامات: 0.40 متر مكعب",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7921,6 +8381,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦400⁩",
             "what": "أسمنت في خلطة الدعامات المسلحة: 400 كجم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7930,6 +8391,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦28⁩",
             "what": "سن المقاومة: 28 يوم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7939,6 +8401,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦350⁩",
             "what": "أقل مقاومة كسر للدعامات المسلحة: 350 كجم/سم²",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7948,6 +8411,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل مدة ترك الشدة: 3 أسابيع من الصب",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-10، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7957,6 +8421,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦350⁩",
             "what": "أسمنت الخرسانة العادية لغرف المحابس: 350 كجم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7966,6 +8431,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦250⁩",
             "what": "أقل مقاومة كسر للخرسانة العادية: 250 كجم/سم²",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7975,6 +8441,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "سُمك مونة الأسمنت للبياض: 2 سم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7984,6 +8451,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "حمل غطاء الغرفة من الـGRC: 20 طن",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -7993,6 +8461,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7.25⁩",
             "what": "أقل وزن لسلم الحديد الزهر: 7.25 كجم",
+            "type": "source",
             "src": "المواصفات الفنية — شبكات مياه الشرب والري والصرف، العاصمة الإدارية، المجلد الأول (أبريل 2016)، الفصل 1-11، ص1/33 — ص35 في ملف الـPDF — ملف 19 — 867,136 بايت",
             "unverified": false,
             "code": 19,
@@ -8002,6 +8471,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "نسبة مراجعة الحكومة لتقديمات «للإعلام فقط»: 10 في المية",
+            "type": "source",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15 — ص15 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-15",
             "unverified": false,
@@ -8012,6 +8482,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "مراحل التفتيش الثلاثة اللي التقديم لازم يسبقها",
+            "type": "source",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-15 — ص15 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-15",
             "unverified": false,
@@ -8022,6 +8493,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦35⁩",
             "what": "مدة مراجعة الحكومة للتقديم: 35 يوم",
+            "type": "source",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-27",
             "unverified": false,
@@ -8032,6 +8504,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "مدة توريد المواد: 14 يوم",
+            "type": "source",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-27",
             "unverified": false,
@@ -8042,6 +8515,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦21⁩",
             "what": "هامش توصيل المواد: 21 يوم",
+            "type": "source",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-27 — ص27 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-27",
             "unverified": false,
@@ -8052,6 +8526,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4288⁩",
             "what": "نموذج ENG Form 4288 لسجل التقديمات",
+            "type": "source",
             "src": "Contractor's Guide to Contract Administration، الفصل 2، Page 2-18 — ص18 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-18",
             "unverified": false,
@@ -8062,6 +8537,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أقصى ضغط تشغيل موصى به لشبكة التوزيع: 100 psi (689 kPa)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2 «Distribution System Pressure» — ص 20 (PDF 30)",
             "printed": "20",
             "unverified": false,
@@ -8072,6 +8548,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦689⁩",
             "what": "ما يعادل 100 psi بالكيلوباسكال: 689 kPa",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2 «Distribution System Pressure» — ص 20 (PDF 30)",
             "printed": "20",
             "unverified": false,
@@ -8082,6 +8559,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦172⁩",
             "what": "ما يعادل 25 psi بالكيلوباسكال: 172 kPa",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2.1 «Without Fire Demand» — ص 20 (PDF 30)",
             "printed": "20",
             "unverified": false,
@@ -8092,6 +8570,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦276⁩",
             "what": "ما يعادل 40 psi بالكيلوباسكال: 276 kPa",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.2.2 «With Fire Demand» — ص 20 (PDF 30)",
             "printed": "20",
             "unverified": false,
@@ -8102,6 +8581,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.5⁩",
             "what": "أقل غطاء فوق ماسورة المياه: 2.5 قدم (750 مم)، وهو الأشدى من أربع شروط منشورة",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
             "printed": "24",
             "unverified": false,
@@ -8112,6 +8592,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦750⁩",
             "what": "ما يعادل 2.5 قدم: 750 مم",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.1 «Minimum Cover» — ص 24 (PDF 34)",
             "printed": "24",
             "unverified": false,
@@ -8122,6 +8603,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦18⁩",
             "what": "أقل عرض خندق: 18 بوصة (450 مم)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "printed": "24",
             "unverified": false,
@@ -8132,6 +8614,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦450⁩",
             "what": "ما يعادل 18 بوصة: 450 مم",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "printed": "24",
             "unverified": false,
@@ -8142,6 +8625,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "اللي بيتضاف على القطر الخارجي للماسورة في عرض الخندق: 12 بوصة (300 مم)، والأكبر بينه وبين 18 بوصة هو الحاكم",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "printed": "24",
             "unverified": false,
@@ -8152,6 +8636,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300⁩",
             "what": "ما يعادل 12 بوصة: 300 مم",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-7.2 «Minimum Trench Width» — ص 24 (PDF 34)",
             "printed": "24",
             "unverified": false,
@@ -8162,6 +8647,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦150⁩",
             "what": "أول حد لعمق سحب السطح المعرض تحت المبنى أو الرصف قبل الدمك: 150 مم",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.5 «Structural Excavation» — ص 31 (PDF 31)",
             "unverified": false,
             "code": 252,
@@ -8172,6 +8658,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200⁩",
             "what": "آخر حد لعمق سحب السطح المعرض تحت المبنى أو الرصف قبل الدمك: 200 مم",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.5 «Structural Excavation» — ص 31 (PDF 31)",
             "unverified": false,
             "code": 252,
@@ -8182,6 +8669,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95⁩",
             "what": "نسبة الدمك المطلوبة للسطح المعرض تحت المبنى أو الرصف: 95 في المية من أقصى كثافة جافة معملية",
+            "type": "source",
             "src": "UFGS 31 00 00 «Earthwork» (USACE، إصدار أغسطس 2023) — §3.4.5 «Structural Excavation» — ص 31 (PDF 31)",
             "unverified": false,
             "code": 252,
@@ -8496,6 +8984,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "المدة اللي لو سبقها المقاول البرنامج، لازم تتسارع معاها عملية الإرسال (بالأيام)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-19",
             "printed": "2-19",
             "unverified": false,
@@ -8506,6 +8995,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد مراحل عملية التفتيش اللي بيسبقها اعتماد الإرسال (تجهيز · تنفيذ · نهائي)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
             "printed": "2-15",
             "unverified": false,
@@ -8516,6 +9006,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "نسبة الإرسالات المعتمدة من المقاول والمرسلة للمعلومات فقط اللي بتراجعها الحكومة كإجراء ضمان جودة (في المية)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، القسم الإرسالات — ص2-15",
             "printed": "2-15",
             "unverified": false,
@@ -9190,6 +9681,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦19⁩",
             "what": "عدد أوصاف الإرسال (أنواع الإرسال) في نظام المواصفات القياسي",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفاصيل الإرسال ونوع الإرسال — ص2-24",
             "unverified": false,
             "code": "153",
@@ -9199,6 +9691,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "عدد أوصاف الإرسال المستخدمة في عقود الجهة (من الـ19)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، نوع الإرسال — ص2-24",
             "unverified": false,
             "code": "153",
@@ -9208,6 +9701,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦9⁩",
             "what": "عدد أوصاف الإرسال المستخدمة في عقود البحرية (من الـ19)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، نوع الإرسال — ص2-24",
             "unverified": false,
             "code": "153",
@@ -9536,6 +10030,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد مجموعات النسخ المعلّمة بالأحمر اللي بتتسلم على مراحل بعد اكتمال العمل",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
             "unverified": false,
             "code": "153",
@@ -9545,6 +10040,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "نسبة أول مرحلة تسليم للنسخ المعلّمة، مرتبطة باعتماد المستخلصات (في المية)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
             "unverified": false,
             "code": "153",
@@ -9554,6 +10050,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "نسبة المرحلة التانية لتسليم النسخ المعلّمة (في المية)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
             "unverified": false,
             "code": "153",
@@ -9563,6 +10060,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦75⁩",
             "what": "نسبة المرحلة التالتة لتسليم النسخ المعلّمة (في المية)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
             "unverified": false,
             "code": "153",
@@ -9572,6 +10070,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "نسبة المرحلة الأخيرة لتسليم النسخ المعلّمة (في المية)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، لوحات الـas-built — ص2-56",
             "unverified": false,
             "code": "153",
@@ -9581,6 +10080,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "المدة اللي قبل التفتيش النهائي اللي لازم تتسلم فيها لوحات as-built بصيغة التصميم والمواصفات (بالأيام)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع النهائي — ص2-57",
             "unverified": false,
             "code": "153",
@@ -9590,6 +10090,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "المدة بعد اعتماد الإرسال لتسليم كتيبات التشغيل وقطع الغيار وتقارير الاختبارات (بالأيام)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع النهائي — ص2-57",
             "unverified": false,
             "code": "153",
@@ -9933,6 +10434,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦27⁩",
             "what": "آخر يوم في الشهر لتكملة ورقة طلب الدفع (قبل السابع والعشرين)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفصيل التكلفة وطلب الدفع — ص2-14",
             "unverified": false,
             "code": "153",
@@ -9942,6 +10444,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "آخر يوم في الشهر لتكملة الطلب الرسمي والملف الإلكتروني والمستندات المساندة (قبل الخامس)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، تفصيل التكلفة وطلب الدفع — ص2-14",
             "unverified": false,
             "code": "153",
@@ -9951,6 +10454,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "اليوم اللي بتتقدم فيه مستندات الدفع الشهري إلكترونياً من نظام ضبط الجودة (أول كل شهر)",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
             "unverified": false,
             "code": "153",
@@ -9960,6 +10464,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد نسخ مخطط التقدم (أو البرنامج الشبكي مع التقرير السردي) وعدد نسخ طلب الدفع",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
             "unverified": false,
             "code": "153",
@@ -9969,6 +10474,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "عدد نسخ شهادة الدفع الفوري المطلوبة مع الحزمة الشهرية",
+            "type": "source",
             "src": "USACE Contractor’s Guide to Contract Administration (Sacramento District، يوليو 2002، 108 ص) — الفصل 2، مستندات الدفع الشهري — ص2-55",
             "unverified": false,
             "code": "153",
@@ -10306,6 +10812,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أقصى مدة أصلية للبند بأيام العمل قبل ما تحتاج موافقة المهندس",
+            "type": "source",
             "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 4، قواعد الأنشطة: مُدد الأنشطة — ص60",
             "unverified": false,
             "code": "220",
@@ -10316,6 +10823,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقصى زمن فاصل مسموح على الرابط المنطقي بين بندين (بالأيام)",
+            "type": "source",
             "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 4، قواعد الأنشطة: علاقات الأنشطة — ص60",
             "unverified": false,
             "code": "220",
@@ -10326,6 +10834,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "مدة نظرة الثلاثين يوم اللي بتراجعها الجهة في كل تحديث برنامج (بالأيام)",
+            "type": "source",
             "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 5، مراجعة نظرة الثلاثين يوم — ص83",
             "unverified": false,
             "code": "220",
@@ -10336,6 +10845,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "عدد أسابيع التواريخ الفعلية اللي بتتراجع في كل تحديث",
+            "type": "source",
             "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 5، التواريخ الفعلية — ص83",
             "unverified": false,
             "code": "220",
@@ -10346,6 +10856,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "نسبة نطاق المشروع اللي لازم يظهر في البرنامج عند المراجعة التفصيلية (في المية)",
+            "type": "source",
             "src": "NYSDOT Oracle Primavera P6 CPM User Guide (2017، 220 ص) — ملف 220 — الفصل 5، المراجعة التفصيلية — ص83",
             "unverified": false,
             "code": "220",
@@ -10672,6 +11183,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "الحد الأدنى لانحراف تقدير مقارنة المشروعات (سالب خمسة وعشرين في المية) — ويظهر كذلك كحد أعلى لتقدير المساحة",
+            "type": "source",
             "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تقدير مقارنة المشروعات — ص5",
             "unverified": false,
             "code": "146",
@@ -10682,6 +11194,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "الحد الأعلى لانحراف تقدير مقارنة المشروعات (زائد أربعين في المية)",
+            "type": "source",
             "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تقدير مقارنة المشروعات — ص5",
             "unverified": false,
             "code": "146",
@@ -10692,6 +11205,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "الحد الأدنى لانحراف تقدير المساحة (سالب خمسة عشر في المية) — ويظهر كحد أعلى للتقدير البارامتري",
+            "type": "source",
             "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تقدير المساحة — ص5",
             "unverified": false,
             "code": "146",
@@ -10702,6 +11216,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦35⁩",
             "what": "أقصى نسبة اكتمال للرسومات اللي بيتعمل عندها التقدير البارامتري (في المية)",
+            "type": "source",
             "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، التقدير البارامتري — ص5",
             "unverified": false,
             "code": "146",
@@ -10712,6 +11227,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "الحد الأدنى لانحراف التقدير البارامتري (سالب عشرة في المية) — ويظهر كأقل نسبة اكتمال للرسومات، وكحد أعلى لحصر الكميات",
+            "type": "source",
             "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، التقدير البارامتري وحصر الكميات — ص6",
             "unverified": false,
             "code": "146",
@@ -10722,6 +11238,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7.5⁩",
             "what": "الحد الأدنى لانحراف تقدير حصر الكميات (سالب سبعة ونص في المية)",
+            "type": "source",
             "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، حصر الكميات — ص6",
             "unverified": false,
             "code": "146",
@@ -10732,6 +11249,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80⁩",
             "what": "نسبة تكلفة المشروع الموجودة في أقلية البنود (قاعدة 80/20) — في المية",
+            "type": "source",
             "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تحليل بنود التنفيذ — ص6",
             "unverified": false,
             "code": "146",
@@ -10742,6 +11260,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "نسبة البنود اللي بتحتوي على أغلب تكلفة المشروع (قاعدة 80/20) — في المية",
+            "type": "source",
             "src": "UFC 3-740-05 Handbook: Construction Cost Estimating (8 نوفمبر 2010، تغيير 2 أبريل 2020، 124 ص) — ملف 146 — الفصل 2، تحليل بنود التنفيذ — ص6",
             "unverified": false,
             "code": "146",
@@ -11072,6 +11591,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "نسبة ضمانة التقديم من قيمة العرض في نموذج العقد (في المية)",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: الضمانات — ص12",
             "unverified": false,
             "code": "143",
@@ -11082,6 +11602,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "نسبة ضمانة الأداء، ونسبة الدفعة المقدمة، ونسبة المحتجز من قيمة العقد (في المية)",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: الضمانات — ص12",
             "unverified": false,
             "code": "143",
@@ -11092,6 +11613,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "عدد الأيام لتقديم ضمانة الأداء من تاريخ الطلب، وعدد الأيام لبدء العمل من تاريخ الإخطار",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد — ص12",
             "unverified": false,
             "code": "143",
@@ -11102,6 +11624,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أقل قيمة للشهادة الشهرية كنسبة من المبلغ المقدم (في المية)",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد — ص12",
             "unverified": false,
             "code": "143",
@@ -11112,6 +11635,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦60⁩",
             "what": "مدة صلاحية العرض من تاريخ الإقفال (بالأيام)",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: صلاحية العرض — ص12",
             "unverified": false,
             "code": "143",
@@ -11122,6 +11646,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "نسبة شرط الجزاء عن كل أسبوع تأخير من قيمة العقد (في المية)",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: شرط الجزاء — ص12",
             "unverified": false,
             "code": "143",
@@ -11132,6 +11657,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "مدة الدفع بعد قبول الشهادة (بالأيام)",
+            "type": "source",
             "src": "FAO Irrigation Manual — Module 12: Guidelines for the Preparation of Tender Documents (66 ص) — ملف 143 — الفصل 3، نموذج العقد: مدة الدفع — ص12",
             "unverified": false,
             "code": "143",
@@ -11470,6 +11996,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "عتبة الارتفاع اللي عندها تبدأ الحماية من السقوط (بالقدم)",
+            "type": "source",
             "src": "OSHA 2202 Construction Industry Digest (2015، 80 ص) — ملف 100، القسم — قسم الحماية من السقوط — ص24",
             "unverified": false,
             "code": "100",
@@ -11480,6 +12007,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "عمق الحفر اللي تحتيه يجوز الاستغناء عن نظام الحماية بشرط فحص شخص كفء (بالقدم)",
+            "type": "source",
             "src": "OSHA 2202 Construction Industry Digest (2015، 80 ص) — ملف 100، القسم — قسم الحفر والخنادق — ص21",
             "unverified": false,
             "code": "100",
@@ -11490,6 +12018,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقل مسافة تتحفظ بيها المواد والمعدات من حرف الحفر (بالقدم)",
+            "type": "source",
             "src": "OSHA 2202 Construction Industry Digest (2015، 80 ص) — ملف 100، القسم — قسم الحفر والخنادق — ص21",
             "unverified": false,
             "code": "100",
@@ -11838,6 +12367,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أقصى فترة بين فحوص عميقة دورية للمنشأ (بالسنوات) — على الأقل كل خمس سنين",
+            "type": "source",
             "src": "USBR Design of Small Dams (ط3) — ملف 74 المقتطع (Ch.11 end + Ch.12 O&M + Ch.13 start، PDF 529–569، 41 ص · 3,601,134 بايت، الإزاحة على المقتطع: المطبوع = PDF + 484) — الفصل 12، البند 12.1 برنامج التشغيل والصيانة — ص505",
             "unverified": false,
             "code": "74",
@@ -11848,6 +12378,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "الفترة الموصى بها للفحص تحت الماء للأجزاء غير المرئية (بالسنوات)",
+            "type": "source",
             "src": "USBR Design of Small Dams (ط3) — ملف 74 المقتطع (Ch.11 end + Ch.12 O&M + Ch.13 start، PDF 529–569، 41 ص · 3,601,134 بايت، الإزاحة على المقتطع: المطبوع = PDF + 484) — الفصل 12، البند 12.1 — ص505",
             "unverified": false,
             "code": "74",
@@ -12250,6 +12781,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "المدة المستهدفة لتجهيز التقرير وتوزيعه بعد نهاية المراجعة الميدانية (بالأسابيع)",
+            "type": "source",
             "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-5",
             "unverified": true,
             "code": "99",
@@ -12258,6 +12790,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "عدد خطوات التقييم اللي بتبني عليها استنتاجات التقرير",
+            "type": "source",
             "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-3",
             "unverified": true,
             "code": "99",
@@ -12266,6 +12799,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "أقل عدد مستويات مراجعة إدارية قبل إصدار التقرير",
+            "type": "source",
             "src": "FHWA «Construction Program Management and Inspection Guide» — ملف 99، الفصل الرابع — ص4-5",
             "unverified": true,
             "code": "99",
@@ -17390,7 +17924,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.486⁩",
             "what": "ثابت C في معادلة مانينج بالنظام الإنجليزي",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NRCS National Engineering Handbook — الفصل 634 §634.0103 — ص 634-1.4",
             "unverified": false,
             "code": null
@@ -17398,7 +17932,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.0⁩",
             "what": "ثابت C في معادلة مانينج بالنظام الدولي",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NRCS National Engineering Handbook — الفصل 634 §634.0103 — ص 634-1.4",
             "unverified": false,
             "code": null
@@ -17406,7 +17940,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2/3⁩",
             "what": "أس نصف القطر الهيدروليكي في معادلة مانينج",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NRCS National Engineering Handbook — الفصل 634 §634.0103 — معادلة 1-3 — ص 634-1.4",
             "unverified": false,
             "code": null
@@ -17414,7 +17948,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦9.806 m/s²⁩",
             "what": "عجلة الجذب بالأبعاد الدولية",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NRCS National Engineering Handbook — الفصل 634 §634.0101 — ص 634-1.2",
             "unverified": false,
             "code": null
@@ -17422,7 +17956,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦32.2 ft/s²⁩",
             "what": "عجلة الجذب بالنظام الإنجليزي",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NRCS National Engineering Handbook — الفصل 634 §634.0101 — ص 634-1.2",
             "unverified": false,
             "code": null
@@ -17643,6 +18177,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2000⁩",
             "what": "حد رقم رينولدز اللي تحته الجريان صفحي",
+            "type": "source",
             "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» — ص 729 (PDF 729)",
             "unverified": false,
             "code": "202",
@@ -17651,6 +18186,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3000⁩",
             "what": "حد رقم رينولدز اللي فوقه الجريان مضطرب",
+            "type": "source",
             "src": "OpenStax University Physics Vol. 1 — الفصل 14 — ص 729 (PDF 729)",
             "unverified": false,
             "code": "202",
@@ -17659,6 +18195,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.065 N/m⁩",
             "what": "الطرف الأسفل لمحور الشد السطحي في شكل الشد البيني",
+            "type": "source",
             "src": "USBR Engineering Monograph No. 41 — الفصل «Open Channel Flow» — ص 26 (PDF 40)",
             "unverified": true,
             "code": "206",
@@ -17667,6 +18204,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.085 N/m⁩",
             "what": "الطرف الأعلى لمحور الشد السطحي في نفس الشكل",
+            "type": "source",
             "src": "USBR Engineering Monograph No. 41 — الفصل «Open Channel Flow» — ص 26 (PDF 40)",
             "unverified": true,
             "code": "206",
@@ -17675,6 +18213,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.25 m³/sec⁩",
             "what": "تصريف الطلمبة النموذج في مثال التشابه",
+            "type": "source",
             "src": "Bar-Meir «Basics of Fluid Mechanics» — الفصل 9 «Dimensional Analysis» — ص 316 (PDF 378)",
             "unverified": true,
             "code": "187",
@@ -17683,6 +18222,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2 Bar⁩",
             "what": "فرق الضغط للطلمبة النموذج",
+            "type": "source",
             "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
             "unverified": true,
             "code": "187",
@@ -17691,6 +18231,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2500 kW⁩",
             "what": "القدرة المستهلكة في الطلمبة النموذج",
+            "type": "source",
             "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
             "unverified": true,
             "code": "187",
@@ -17699,6 +18240,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "معامل التكبير: الطلمبة الجديدة أكبر من النموذج أربع مرات",
+            "type": "source",
             "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
             "unverified": true,
             "code": "187",
@@ -17707,6 +18249,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦16 m³/sec⁩",
             "what": "تصريف الطلمبة المكبّرة = 0.25 × 4³",
+            "type": "source",
             "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
             "unverified": true,
             "code": "187",
@@ -17951,6 +18494,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2000⁩",
             "what": "حد رقم رينولدز اللي تحته الجريان صفحي",
+            "type": "source",
             "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» — ص 729 (PDF 729)",
             "unverified": false,
             "code": "202",
@@ -17959,6 +18503,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3000⁩",
             "what": "حد رقم رينولدز اللي فوقه الجريان مضطرب",
+            "type": "source",
             "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» — ص 729 (PDF 729)",
             "unverified": false,
             "code": "202",
@@ -17967,6 +18512,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.4⁩",
             "what": "ثابت فون كارمان في قانون اللوغاريتم للحائط، قيمة تجريبية",
+            "type": "source",
             "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
             "unverified": true,
             "code": "188",
@@ -17975,6 +18521,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "ثابت التكامل في قانون اللوغاريتم للحائط، قيمة تجريبية",
+            "type": "source",
             "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
             "unverified": true,
             "code": "188",
@@ -17983,6 +18530,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "حد الطبقة اللزوجية: y+ أصغر من أو يساوي الرقم ده",
+            "type": "source",
             "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
             "unverified": true,
             "code": "188",
@@ -17991,6 +18539,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "حد منطقة الانتقال: فوقه يبدأ المدى اللوغاريتمي",
+            "type": "source",
             "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
             "unverified": true,
             "code": "188",
@@ -24001,6 +24550,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1000⁩",
             "what": "لتر في المتر المكعب الواحد",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 (PDF 18، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24009,6 +24559,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "التصرف في المثال المرسوم (لتر في الثانية) داخلًا وخارجًا",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 (PDF 18، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24017,6 +24568,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.75⁩",
             "what": "معامل الاختزال من السرعة السطحية للمتوسطة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24025,6 +24577,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "الطول المقاس في التمرين (متر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24033,6 +24586,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "زمن الرحلة في التمرين (ثانية)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24041,6 +24595,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.40⁩",
             "what": "السرعة السطحية الناتجة في التمرين (متر في الثانية)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24049,6 +24604,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.30⁩",
             "what": "السرعة المتوسطة الناتجة في التمرين (متر في الثانية)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24057,6 +24613,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.20⁩",
             "what": "المساحة الحرة للعمق أربعين سنتيمتر أو أقل (متر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 12 (PDF 23، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24065,6 +24622,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.40⁩",
             "what": "عمق المية اللي بيتغير عنده حساب المساحة الحرة (متر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 12 (PDF 23، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24073,6 +24631,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "نسبة ارتفاع الجسر للعمق لما العمق أربعين سنتيمتر أو أكتر",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 12 (PDF 23، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24081,6 +24640,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "الوحدة الأفقية مقابل وحدة رأسية في منحدر الجانب 1:2",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 12 (PDF 23، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24089,6 +24649,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦133⁩",
             "what": "صفحة بيانات الجريان الدائم في البرنامج",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الفصل 5 «Basic Data Requirements» — ص 133",
             "unverified": false,
             "code": "49",
@@ -24407,6 +24968,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "طول القطعة المقاسة في التمرين (متر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24415,6 +24977,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "عدد مرات تكرار كل قياس في التمرين",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24423,6 +24986,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦52⁩",
             "what": "متوسط زمن الرحلة في التمرين (ثانية)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24431,6 +24995,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.43⁩",
             "what": "متوسط عرض القاع في التمرين (متر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24439,6 +25004,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.99⁩",
             "what": "متوسط عرض سطح المية في التمرين (متر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24447,6 +25013,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.30⁩",
             "what": "متوسط عمق المية في التمرين (متر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24455,6 +25022,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.213⁩",
             "what": "مساحة المقطع المبلل الناتجة في التمرين (متر مربع)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24463,6 +25031,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.38⁩",
             "what": "السرعة السطحية الناتجة في التمرين (متر في الثانية)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24471,6 +25040,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.29⁩",
             "what": "السرعة المتوسطة الناتجة في التمرين (متر في الثانية)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24479,6 +25049,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.062⁩",
             "what": "التصرف الناتج في التمرين (متر مكعب في الثانية)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24487,6 +25058,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦62⁩",
             "what": "التصرف الناتج في التمرين (لتر في الثانية)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24495,6 +25067,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1000⁩",
             "what": "معامل التحويل من متر مكعب في الثانية إلى لتر في الثانية",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 17 (PDF 28، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24869,6 +25442,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "تصرف المثال المطبوع في أول الفصل (لتر في الثانية) — لو قريته متر مكعب بدل لتر، بتسلّم تصرف أكبر بألف مرة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 (PDF 18، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24877,6 +25451,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1000⁩",
             "what": "معامل التحويل المطبوع من متر مكعب إلى لتر — من غيره التصرف بيتكتب بوحدة والتقرير بيقراه بوحدة تانية",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 (PDF 18، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24885,6 +25460,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أدنى خطأ متوقع في طريقة الجسم العايم (في المية) — من غيره التصرف المقدَّر بيتسلّم كأنه مقاس",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 9 (PDF 20، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24893,6 +25469,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "نسبة زيادة عرض القاع والعمق في مثال السعة (في المية) — لو حسبت إن السعة تزيد بنفس النسبة، بتقدّر سعة أقل من الحقيقية بتلت",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 18 (PDF 29، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24901,6 +25478,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "زيادة السعة المقابلة لزيادة الأبعاد عشرة في المية — لو حسبت السعة خط مستقيم مع الأبعاد، بتقلل السعة المحسوبة بتلت",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 18 (PDF 29، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24909,6 +25487,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "نسبة الزيادة التانية في نفس مثال السعة — من غيرها مفيش سلم للزيادة، والرقم اللي بعدها بيبقى بلا مرجع",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 18 (PDF 29، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24917,6 +25496,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦60⁩",
             "what": "زيادة السعة المقابلة لعشرين في المية — لو استخدمت نسبة زيادة الأبعاد نفسها للسعة، بتقلل السعة المحسوبة",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 18 (PDF 29، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24925,6 +25505,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "زيادة السعة المقابلة لتلاتين في المية — السعة بتتضاعف، وده اللي بيخلي قرار التوسيع قرار سعة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 18 (PDF 29، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24933,6 +25514,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "نقص سعة القناة لما تبقى مهملة (في المية) — مطبوع «some 40%»، تقدير ترتيب مش قانون",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 19 (PDF 30، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24941,6 +25523,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.1⁩",
             "what": "الميل المطبوع: متر كل ألف متر (في المية) — من غيره الميل بيتكتب نسبة من غير وحدة ويبقى رقم مش مفهوم",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 19 (PDF 30، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24949,6 +25532,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.05⁩",
             "what": "أدنى ميل في المدى المطبوع لميول القنوات — لو الميل أقل من كده، القناة مش هتشيل تصرفها بمقطعها ده وتحتاج مقطع أكبر",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 19 (PDF 30، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24957,6 +25541,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.15⁩",
             "what": "أعلى ميل في المدى المطبوع — فوقه القناة بتبقى حالة تانية مش قناة ري عادية",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 19 (PDF 30، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24965,6 +25550,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "زيادة الميل في مثال السعة (في المية) — لو قارنت ميلين من غير ما تقول الزيادة قد إيه، المقارنة مش مقارنة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24973,6 +25559,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "زيادة السعة المقابلة لزيادة الميل عشرة في المية — أقل من زيادة الميل لأن السعة بتتناسب مع جذر الميل",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24981,6 +25568,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "طول القطعة المقاسة في تمرين السرعة — لو القطعة قصيرة، الجسم العايم بيقطعها في ثانية والزمن بيتقرأ غلط",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24989,6 +25577,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "زمن الرحلة في تمرين السرعة — الزمن القصير بيخلي غلطة نص ثانية تغير السرعة بنسبة كبيرة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -24997,6 +25586,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.40⁩",
             "what": "السرعة السطحية الناتجة في التمرين (متر في الثانية) — لو استخدمتها كسرعة متوسطة، التصرف يطلع أكبر بتلاتة وتلاتين في المية",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25005,6 +25595,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.75⁩",
             "what": "معامل الاختزال من السرعة السطحية للمتوسطة — مطبوع «about 0.75»، معامل متعارف عليه مش ثابت طبيعي؛ لو استخدمت واحد صحيح بدله، التصرف يطلع أعلى بتلت",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25013,6 +25604,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.30⁩",
             "what": "السرعة المتوسطة الناتجة في التمرين (متر في الثانية) — دي اللي بتدخل في صيغة التصرف؛ لو دخلت السطحية مكانها، التصرف يطلع أعلى بتلاتة وتلاتين في المية",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25021,6 +25613,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦33⁩",
             "what": "زيادة التصرف المحسوب لو استخدمت السرعة السطحية بدل المتوسطة (في المية) — الخطوات: 0.40 ÷ 0.30 = 1.33، يعني زيادة 33%. لو استخدمتها، بتسلّم تصرف أعلى بتلت من الحقيقي.",
+            "type": "derived",
             "src": "مشتق من FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (القسمة على رقمين مطبوعين على الصفحة نفسها)",
             "unverified": false,
             "code": null
@@ -25028,6 +25621,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.486⁩",
             "what": "الثابت المطبوع في صيغة التوصيلية — موجود عشان الوحدات إنجليزية؛ لو دخلت أرقام بالمتر في صيغة مكتوبة للأقدام، الناتج بيبوظ من الثابت مش من المعادلة",
+            "type": "derived",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Cross Section Subdivision for Conveyance Calculations» — ص 26 (PDF 26، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25036,6 +25630,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.208⁩",
             "what": "الثابت المطبوع في صيغة ميل الطاقة — نفس الحاجة في مكان تاني: 1.486 × 1.486 = 2.208، فلو غيّرت واحد منهم بس، الصيغتين يبقوا مش متطابقين",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Chezy and Manning friction equations» — ص 45 (PDF 45، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25044,6 +25639,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.030⁩",
             "what": "الخشونة العادية لقناة طبيعية نضيفة مستقيمة من الجدول — لو خدت الحد الأقصى بدلها، بتحسب تصرف أقل من الحقيقي",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الجدول 3-1 «Manning's n Values» — ص 124 (PDF 124، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25052,6 +25648,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.070⁩",
             "what": "الخشونة العادية لقناة بطيئة مليانة حشيش وبرك عميقة — الفرق عن 0.030 أكتر من الضعف",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — الجدول 3-1 «Manning's n Values» — ص 124 (PDF 124، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25060,6 +25657,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦57⁩",
             "what": "نقص التصرف عند انتقال الخشونة من 0.030 لـ0.070 عند نفس المساحة ونفس الميل (في المية) — الخطوات: 0.030 ÷ 0.070 = 0.43، وناقص واحد = 0.57، يعني نقص 57%. لو تجاهلته، بتفترض إن القناة المهملة بتشيل نفس التصرف.",
+            "type": "source",
             "src": "مشتق من HEC-RAS Hydraulic Reference Manual 6.6 — الجدول 3-1 «Manning's n Values» — ص 124 (PDF 124، إزاحة صفر) — الجدول 3-1، ص 124",
             "unverified": false,
             "code": null
@@ -25067,6 +25665,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4.9⁩",
             "what": "زيادة السعة المحسوبة من جذر زيادة الميل عشرة في المية (في المية) — الخطوات: 1.10 جذرها 1.049، يعني 4.9%، ومقاربة للرقم المطبوع خمسة في المية، وده اتفاق مصدرين مش رقم جديد",
+            "type": "derived",
             "src": "مشتق من HEC-RAS Hydraulic Reference Manual 6.6 — البند «Cross Section Subdivision for Conveyance Calculations» — ص 26 (PDF 26، إزاحة صفر) — ص 26 (جذر الميل في صيغة التوصيلية)",
             "unverified": false,
             "code": null
@@ -25448,6 +26047,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦9.81⁩",
             "what": "تسارع الجاذبية بالمتر على مربع الثانية كما هو مطبوع في تعريف رقم فرود — لو استخدمت رقم تاني (زي الوحدات الإنجليزية) النتيجة تختلف، والفرق كله في المقام",
+            "type": "source",
             "src": "FAO Irrigation and Drainage Paper 62 — البند «Normal flow and inundation» في الملحق العاشر (Annex 10 «Calculations regarding elements of the main drainage system») — ص 151 (PDF 171، الإزاحة +20)",
             "unverified": false,
             "code": "86",
@@ -25456,6 +26056,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "حد الفصل المطبوع بين الهادي والسريع — أقل من واحد هادي وأكبر من واحد سريع؛ من غيره مفيش تعريف للحالة، وأي رقم فرود بيبقى بلا معنى",
+            "type": "source",
             "src": "FAO Irrigation and Drainage Paper 62 — البند «Normal flow and inundation» في الملحق العاشر (Annex 10 «Calculations regarding elements of the main drainage system») — ص 151 (PDF 171، الإزاحة +20)",
             "unverified": false,
             "code": "86",
@@ -25464,6 +26065,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.30⁩",
             "what": "عمق المية في قناة التمرين (متر) — لو غلط، هيد السرعة ورقم فرود الاتنين يغلطوا في اتجاهين متعاكسين",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25472,6 +26074,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.30⁩",
             "what": "السرعة المتوسطة في نفس التمرين (متر في الثانية) — لو استخدمت السرعة السطحية بدلها، رقم فرود يطلع أعلى بتلاتة وتلاتين في المية",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 10 (PDF 21، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25480,6 +26083,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.94⁩",
             "what": "حد رقم فرود اللي البرنامج بيفحص بيه النظام الهادي — حد تشغيلي لأن حساب فرود في القنوات غير المنتظمة مش دقيق؛ لو خدته حد طبيعي، بتبني على قرار برمجي",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Critical Depth Determination» — ص 33 (PDF 33، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25488,6 +26092,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.1⁩",
             "what": "تسامح الخطأ الافتراضي في منسوب المية (متر) — تحته البرنامج بيقبل المنسوب؛ من غيره مفيش معيار للقبول",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Critical Depth Determination» — ص 33 (PDF 33، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25496,6 +26101,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.003⁩",
             "what": "التسامح اللي بتقف عنده طريقة القطع المكافئ في تغير العمق (متر) — لو كبرته، العمق الحرج يطلع مش محسوب للآخر",
+            "type": "derived",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Parabolic Method» و«Secant Method» — ص 35 (PDF 35، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25504,6 +26110,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "عدد الشرائح اللي طريقة القاطع بتقطع بيها المقطع — من غيره الجدول مش موجود والبحث عن الحد الأدنى مش ممكن",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Parabolic Method» و«Secant Method» — ص 35 (PDF 35، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25512,6 +26119,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "نسبة أقصى ارتفاع المقطع لأقصى ارتفاع القناة الرئيسية اللي بتحدد طريقة التقطيع — لو النسبة اتغيرت، التقطيع يتغير والعمق الحرج يطلع مختلف",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Parabolic Method» و«Secant Method» — ص 35 (PDF 35، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25520,6 +26128,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "شرائح من القاع لأعلى بنك القناة في حالة المقطع غير المتساوي — من غير التقسيم ده الشريحة الواحدة تبقى كبيرة والحد الأدنى يضيع",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Parabolic Method» و«Secant Method» — ص 35 (PDF 35، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25528,6 +26137,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "شرائح من بنك القناة لأعلى المقطع في نفس الحالة — الخمسة دول اللي بيمسكوا البنوك الواسعة المسطحة",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Parabolic Method» و«Secant Method» — ص 35 (PDF 35، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25536,6 +26146,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.6⁩",
             "what": "رقم فرود اللي فوقه تهوية الهوا بتبقى مؤثرة — لو تجاهلته، المنسوب اللي بتحسبه أقل من اللي هتشوفه في القناة",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Air Entrainment in High Velocity Streams» — ص 39 (PDF 39، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25544,6 +26155,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8.2⁩",
             "what": "الحد الأعلى اللي معادلة التهوية المطبوعة صالحة لحد عنده — فوقه المعادلة مش مطبقة، والاستخدام براها استقراء",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual 6.6 — البند «Air Entrainment in High Velocity Streams» — ص 39 (PDF 39، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -25552,6 +26164,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.72⁩",
             "what": "جذر (الجاذبية في العمق) بالمتر في الثانية لقناة التمرين — الخطوات: 9.81 × 0.30 = 2.943، وجذرها = 1.72. لو حسبته غلط، رقم فرود كله غلط.",
+            "type": "source",
             "src": "مشتق من FAO Irrigation and Drainage Paper 62 — البند «Normal flow and inundation» في الملحق العاشر (Annex 10 «Calculations regarding elements of the main drainage system») — ص 151 (العمق 0.30 من ص 10 في 900)",
             "unverified": false,
             "code": null
@@ -25559,6 +26172,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.17⁩",
             "what": "رقم فرود لقناة التمرين — الخطوات: 0.30 ÷ 1.72 = 0.17. أقل من واحد بكتير، يعني القناة هادية؛ لو طلع فوق واحد بالغلط، بتصمم منشآت سريع مش محتاجها.",
+            "type": "source",
             "src": "مشتق من FAO Irrigation and Drainage Paper 62 — البند «Normal flow and inundation» في الملحق العاشر (Annex 10 «Calculations regarding elements of the main drainage system») — ص 151 (المعادلة الخامسة على أرقام ص 10 في 900)",
             "unverified": false,
             "code": null
@@ -25566,6 +26180,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.0046⁩",
             "what": "هيد السرعة لقناة التمرين بالمتر — الخطوات: 0.30 × 0.30 = 0.09، على (2 × 9.81) = 19.62، يساوي 0.0046. لو شلته من الطاقة النوعية، الطاقة تطلع أقل من الحقيقية.",
+            "type": "source",
             "src": "مشتق من HEC-RAS Hydraulic Reference Manual 6.6 — البند «Equations for Basic Profile Calculations» — ص 24 (PDF 24، إزاحة صفر) — ص 24 (حد السرعة في معادلة الطاقة)",
             "unverified": false,
             "code": null
@@ -25573,6 +26188,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.3046⁩",
             "what": "الطاقة النوعية لقناة التمرين بالمتر — الخطوات: 0.30 + 0.0046 = 0.3046. الرقم ده هو اللي بيتقارن بيه المناسيب عند نفس التصرف.",
+            "type": "source",
             "src": "مشتق من HEC-RAS Hydraulic Reference Manual 6.6 — البند «Equations for Basic Profile Calculations» — ص 24 (PDF 24، إزاحة صفر) — ص 24 (معادلة الطاقة)",
             "unverified": false,
             "code": null
@@ -25580,6 +26196,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.015⁩",
             "what": "نصيب هيد السرعة من العمق في قناة التمرين — الخطوات: 0.0046 ÷ 0.30 = 0.015، يعني واحد ونص في المية. لو النسبة دي كبيرة (قناة سريعة) تجاهل هيد السرعة بيبقى غلط كبير.",
+            "type": "source",
             "src": "مشتق من HEC-RAS Hydraulic Reference Manual 6.6 — البند «Equations for Basic Profile Calculations» — ص 24 (PDF 24، إزاحة صفر) — ص 24 (معادلة الطاقة على أرقام ص 10 في 900)",
             "unverified": false,
             "code": null
@@ -25587,6 +26204,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.41⁩",
             "what": "مضاعف رقم فرود لما العمق يقل للنص بنفس السرعة — الخطوات: جذر 2 = 1.41، لأن فرود بيتناسب عكسي مع جذر العمق. لو تجاهلته، بتفتكر القناة الضحلة هادية وهي قرّبت من الحد.",
+            "type": "source",
             "src": "مشتق من FAO Irrigation and Drainage Paper 62 — البند «Normal flow and inundation» في الملحق العاشر (Annex 10 «Calculations regarding elements of the main drainage system») — ص 151 (العمق تحت الجذر في المعادلة الخامسة)",
             "unverified": false,
             "code": null
@@ -25903,6 +26521,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "أقل سعة في جدول الأبعاد (لتر في الثانية) — تحتها الجدول مش بيقول حاجة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25911,6 +26530,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200⁩",
             "what": "أكبر سعة في الجدول (لتر في الثانية) — فوقها الأبعاد مش مغطاة والاستخدام استقراء",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25919,6 +26539,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "أدنى عرض قاع لشبه منحرف غير مبطن عند أقل سعة (سنتيمتر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25927,6 +26548,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "أعلى عرض قاع لنفس الحالة (سنتيمتر) — الفرق بين الحدين هو أثر الصيانة والميل",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25935,6 +26557,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أدنى عرض قاع لشبه منحرف مبطن عند أقل سعة (سنتيمتر) — أضيق من غير المبطن، وده ربح التبطين",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25943,6 +26566,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "أعلى عرض قاع للمبطن (سنتيمتر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25951,6 +26575,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أدنى عمق لغير المبطن (سنتيمتر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25959,6 +26584,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "أعلى عمق لغير المبطن (سنتيمتر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25967,6 +26593,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "أعلى عمق للمبطن شبه المنحرف (سنتيمتر) — التبطين ضيّق القاع وزوّد العمق، والرقمين دول هما المقايضة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25975,6 +26602,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "أعلى عمق للمستطيل المبطن (سنتيمتر) — أعمق الأشكال التلاتة عند نفس السعة، لأنه بلا ميل جانبي",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25983,6 +26611,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.05⁩",
             "what": "أدنى ميل طولي الجدول صالح عنده (في المية) — تحته الأبعاد تطلع أكبر من اللازم",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25991,6 +26620,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.15⁩",
             "what": "أعلى ميل طولي الجدول صالح عنده (في المية) — فوقه الأبعاد تطلع أكبر من اللازم والقناة بتتوسّع بلا داعي",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -25999,6 +26629,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1:2⁩",
             "what": "أشد ميل جانبي مطبوع لغير المبطن — أخف ميل في الجدول، ومحتاج أرض أوسع",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 12 (PDF 23، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26007,6 +26638,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1:1⁩",
             "what": "أشد ميل جانبي مسموح لغير المبطن — بيحتاج مادة متماسكة، ومقابله أرض أقل",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26015,6 +26647,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5:1⁩",
             "what": "أقل ميل جانبي للمبطن — فوقه (أشد) ممكن يوصل للرأسي في الخرسانة والطوب",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 20 (PDF 31، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26023,6 +26656,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.20⁩",
             "what": "المساحة الحرة للعمق لحد أربعين سنتيمتر (متر) — قاعدة تقريبية مطبوعة، مش قانون",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 12 (PDF 23، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26031,6 +26665,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.40⁩",
             "what": "العمق اللي فوقه بتتغير قاعدة المساحة الحرة لنص العمق (متر) — لو غلطت في الحد، الجسر يطلع أقصر من اللازم",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 12 (PDF 23، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26039,6 +26674,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "نقص سعة القناة لما تبقى مهملة (في المية) — بيخلي اختيار المقطع مربوط بحالة الصيانة مش بالورق",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 19 (PDF 30، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26362,6 +26998,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.30⁩",
             "what": "عمق المية المقاس في القناة (متر) — لو غلط، المساحة والسرعة والنسبة p كلهم يغلطوا",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26370,6 +27007,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.56⁩",
             "what": "ارتفاع الجسر من القاع (متر) — هو السقف اللي بيتحدد منه أقصى منسوب؛ لو قرأته من سطح الأرض بدل القاع، السعة تطلع أكبر من الحقيقية",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26378,6 +27016,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.20⁩",
             "what": "المساحة الحرة المطلوبة للعمق ده (متر) — لو نقصتها، أقصى منسوب يطلع أعلى من المسموح والقناة تبقى معرّضة للطفح",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26386,6 +27025,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.36⁩",
             "what": "أقصى منسوب مسموح الناتج (متر) — السقف اللي كل الحساب بيقف عنده",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26394,6 +27034,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.90⁩",
             "what": "عرض سطح المية (متر) — بيدخل في مساحة المقطع وفي حساب الميل الجانبي",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26402,6 +27043,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.30⁩",
             "what": "عرض القاع (متر) — بيدخل في المساحة وفي الميل الجانبي، وهو الرقم اللي بيتغير لو اخترت زيادة العرض",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26410,6 +27052,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.18⁩",
             "what": "مساحة المقطع المبلل (متر مربع) — لو غلطت فيها، التصرف الحالي كله غلط",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26418,6 +27061,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "طول القطعة المقاسة بالجسم العايم (متر)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26426,6 +27070,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦35⁩",
             "what": "متوسط زمن الرحلة (ثانية) — الزمن ده أطول من اللي في الحلقة السابقة لأن القطعة أقصر والجسم أبطأ",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26434,6 +27079,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.29⁩",
             "what": "السرعة السطحية الناتجة (متر في الثانية)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26442,6 +27088,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.75⁩",
             "what": "معامل الاختزال من السطحية للمتوسطة — نفس المعامل المطبوع في الفصل التالت",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26450,6 +27097,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.22⁩",
             "what": "السرعة المتوسطة الناتجة (متر في الثانية)",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26458,6 +27106,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦39⁩",
             "what": "التصرف الحالي المقاس (لتر في الثانية) — هو الأساس اللي كل نسبة بتتحسب عليه؛ لو غلط، السعة الجديدة غلط بنفس النسبة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26466,6 +27115,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.15⁩",
             "what": "أقل عمق مسموح للطريقة: نص عرض القاع (متر) — برا الحد ده الطريقة مش صالحة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26474,6 +27124,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.45⁩",
             "what": "أعلى منسوب مسموح للطريقة: واحد ونص عرض القاع (متر) — فوقه لازم تروح لزيادة العرض",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26482,6 +27133,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "معامل الميل الجانبي المحسوب من الأبعاد — لو غلط، عمود الجدول اللي بتقرأ فيه غلط",
+            "type": "derived",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26490,6 +27142,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.20⁩",
             "what": "نسبة أقصى منسوب للعمق الحالي (p) — مدخل الجدول؛ قراءة الجدول على نسبة غلط بتدي معامل غلط",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26498,6 +27151,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.43⁩",
             "what": "معامل السعة من الجدول عند النسبة دي — لو خدت معامل صف تاني، السعة تطلع مختلفة بنسبة كبيرة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26506,6 +27160,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦56⁩",
             "what": "السعة الحالية للقناة (لتر في الثانية) — الفرق بينها وبين التصرف الحالي هو السعة اللي في القناة ومش مستغلة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 (PDF 72، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26514,6 +27169,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80⁩",
             "what": "السعة المطلوبة بعد توسيع المشروع (لتر في الثانية) — هو الهدف اللي التصميم بيشتغل عليه",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 64 (PDF 75، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26522,6 +27178,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.05⁩",
             "what": "نسبة السعة الجديدة للقديمة (f) — مدخل الجدول التاني؛ لو حسبتها على السعة بدل التصرف الحالي، النتيجة تغلط",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 64 (PDF 75، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26530,6 +27187,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.45⁩",
             "what": "نسبة المنسوبين المقابلة من الجدول — هي اللي بتدي المنسوب الجديد",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 64 (PDF 75، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26538,6 +27196,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.44⁩",
             "what": "أقصى منسوب جديد (متر) — لو عدّ واحد ونص عرض القاع، الطريقة تترفض ولازم تزوّد العرض",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 64 (PDF 75، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26546,6 +27205,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.22⁩",
             "what": "المساحة الحرة الجديدة: نص العمق الجديد (متر) — لو استخدمت المساحة الحرة القديمة، الجسر الجديد يطلع أقل من اللازم",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 64 (PDF 75، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26554,6 +27214,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.66⁩",
             "what": "ارتفاع الجسر الجديد المطلوب (متر) — هو مجموع المنسوب الجديد والمساحة الحرة الجديدة",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 64 (PDF 75، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26562,6 +27223,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.10⁩",
             "what": "الزيادة المطلوبة في ارتفاع الجسر (متر) — الخيار الأول للتنفيذ",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 64 (PDF 75، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26570,6 +27232,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.14⁩",
             "what": "التخفيض المطلوب في قاع القناة (متر) — الخيار التاني: تسيب المنسوب وتنزل القاع، والاختيار بينهم تنفيذي مش هيدروليكي",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 64 (PDF 75، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -26578,6 +27241,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦43⁩",
             "what": "نسبة الزيادة في السعة بين الحالة المقاسة والتصميم (في المية) — الخطوات: 80 ÷ 56 = 1.43، يعني زيادة 43%. لو قلت للناس «هنوسّع شوية» من غير الرقم، مش هيبقى فيه قرار.",
+            "type": "source",
             "src": "مشتق من FAO Training manual no. 7 «CANALS» — الملحق 1، القسم «How to enlarge the capacity of an existing canal» — ص 61 و64 (نسبة بين رقمين مطبوعين على الصفحتين)",
             "unverified": false,
             "code": null
@@ -26892,6 +27556,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1:10⁩",
             "what": "أقصى ميل صالح عنده افتراض الضغط الهيدروستاتيكي — فوقه التصحيح بيتغير والمعادلة محتاجة تصحيح الميل",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Applications of the Momentum Equation» — ص 37 (PDF 37، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -26900,6 +27565,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.995⁩",
             "what": "معامل تصحيح الميل عند 1:10 — قريب من الواحد، وده اللي بيبرر إهماله",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Applications of the Momentum Equation» — ص 37 (PDF 37، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -26908,6 +27574,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "الزاوية بالدرجات المقابلة لميل 1:10 (تقريبًا) — الرقم ده مطبوع في المرجع نفسه كمرجع للزاوية",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Applications of the Momentum Equation» — ص 37 (PDF 37، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -26916,6 +27583,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.0⁩",
             "what": "معامل التصحيح المستخدم فعليًا لميول القنوات العادية — استبدال المطبوعة، وإهماله غلط في الميول الحادة",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Applications of the Momentum Equation» — ص 37 (PDF 37، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -26924,6 +27592,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أقل طول لحوض التهدئة = أربعة أمثال العمق بعد القفزة في منشآت القنوات — أقصر من كده الحوض مش بيستوعب القفزة",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -26932,6 +27601,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل طول للمصارف والمجاري ذات التدفق المتقطع = تلاتة أمثال العمق — الرقم أقل لأن التدفق مش مستمر",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -26940,6 +27610,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "نسبة تخفيض معامل الخشونة عند حساب العمق في قناة متحكم فيها (في المية) — بيغيّر خط الطاقة تحت وبالتالي طول الحوض",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -26948,6 +27619,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2:1⁩",
             "what": "ميل الوش العلوي للسد النهائي — الوش التاني رأسي، والميل ده بيحمي السد من النحر",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -26956,6 +27628,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200⁩",
             "what": "أقل طول منحدر بتظهر عنده الموجات (قدم) — فوقه الحوض مش مبدد فعّال",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -26964,6 +27637,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "أقصى ميل منحدر بتظهر عنده الموجات (درجة) — أشد من كده الموجات مش هي القيد",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -26972,6 +27646,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقصى ارتفاع موجة متوقع = ضعف العمق الطبيعي — لو الحوائط متصممة على العمق بس، المية بتعليها",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -26980,6 +27655,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقصى سعة دفق انزلاقي = ضعف السعة الطبيعية — بيحدد سعة المنحدر مش سعة القناة العادية",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 2 «Conveyance Structures» / حوض التهدئة — ص 108 (PDF 131، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27288,6 +27964,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.01⁩",
             "what": "أدنى تصرف ممكن قياسه بالبارشال (قدم مكعبة/ثانية) — تحته المنشأ مش بيقيس",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27296,6 +27973,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3,000⁩",
             "what": "أقصى تصرف مطبوع للبارشال (قدم مكعبة/ثانية) — فوقه لازم نوع تاني",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27304,6 +27982,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.05⁩",
             "what": "أدنى تصرف في نطاق الفلومات الصغيرة اللي بيغطيه المرجع (قدم مكعبة/ثانية)",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27312,6 +27991,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦139.5⁩",
             "what": "أقصى تصرف في نطاق الفلومات الصغيرة (قدم مكعبة/ثانية) — الحد اللي بعده الفلوم مش «صغير»",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27320,6 +28000,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أصغر عرض رقبة في النطاق المغطى (بوصة) — دقته وحدة الغمر بتختلف عن العروض الكبيرة",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27328,6 +28009,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8⁩",
             "what": "أكبر عرض رقبة في النطاق المغطى (قدم)",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27336,6 +28018,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦60⁩",
             "what": "أقصى درجة غمر للتدفق الحر في عروق 6 و9 بوصة (في المية) — فوقها لازم قراءتين",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27344,6 +28027,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦70⁩",
             "what": "أقصى درجة غمر للتدفق الحر في عروق من 1 لـ8 أقدام (في المية) — الحد بيختلف مع العرض، ولو خدت حد واحد للكل، قراءاتك تغلط",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27352,6 +28036,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "دقة القياس في التدفق الحر (في المية) — الرقم ده هو اللي بتقارن بيه أي منشأ تاني",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27360,6 +28045,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "دقة القياس في التدفق المغمور (في المية) — الفرق عن 2% هو تمن القراءة التانية",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 5 «Water Measurement Structures» / البند 5-1 إلى 5-4 (Parshall Flumes) — ص 245 (PDF 268، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -27660,6 +28346,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦97⁩",
             "what": "عدد مجموعات البيانات في مقارنة الدقة المطبوعة — عشان تعرف إن الفرق ده مقاس مش رأي",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27668,6 +28355,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2048⁩",
             "what": "عدد مواقع المقاطع في المقارنة — حجم العينة اللي بتتكلم عنه",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27676,6 +28364,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "احتمال الحدث المستخدم في المقارنة (في المية) — يعني التصرف الكبير مش التصرف العادي",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27684,6 +28373,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦47.5⁩",
             "what": "نسبة المقاطع اللي الفرق فيها جوه 0.10 قدم (في المية) — أقل من النص، فالنص التاني بيفرق أكتر",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27692,6 +28382,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.10⁩",
             "what": "حد الفرق الأول (قدم) — 3 سنتيمتر تقريبًا، وده اللي بيتقال عليه «متطابق» في الشغل العملي",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27700,6 +28391,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦71⁩",
             "what": "نسبة المقاطع جوه 0.20 قدم (في المية) — الفرق بيتراكم مع الطول مش مع المقطع",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27708,6 +28400,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦94.4⁩",
             "what": "نسبة المقاطع جوه 0.4 قدم (في المية) — من هنا الفرق بيبقى مشكلة في قرارات التصميم",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27716,6 +28409,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦99.4⁩",
             "what": "نسبة المقاطع جوه 1.0 قدم (في المية) — يعني 6 من كل ألف مقطع برا القدم",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27724,6 +28418,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.75⁩",
             "what": "أقصى فرق مطبوع بين الطريقتين (قدم) — الفرق ده لو ظهر في مقطع حرج بيغيّر التصميم",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -27732,6 +28427,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.84⁩",
             "what": "أقصى فرق بالمتر (مطبوعة كتحويل في المرجع نفسه)",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 «Theoretical Basis…» / 1D Steady Flow Water Surface Profiles — ص 27 (PDF 27، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28030,6 +28726,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦13⁩",
             "what": "رقم صيغة «متوسط التصرف» — الصيغة الافتراضية، والرقم ده هو اللي بتلاقيه في تقرير النموذج",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 / «Overview of Optional Capabilities» — معادلات الفقد الاحتكاكي واختيارها حسب نوع المنحنى — ص 137 (PDF 137، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28038,6 +28735,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "رقم صيغة «الميل الاحتكاكي المتوسط» — المخصصة لمنحنى M1 حسب البحث المطبوع",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 / «Overview of Optional Capabilities» — معادلات الفقد الاحتكاكي واختيارها حسب نوع المنحنى — ص 137 (PDF 137، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28046,6 +28744,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "رقم صيغة «المتوسط الهندسي» — المستخدمة في برنامج فيدرالي تاني، واللي بتاخدها منحنيات فوق حرجة بميل متناقص",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 / «Overview of Optional Capabilities» — معادلات الفقد الاحتكاكي واختيارها حسب نوع المنحنى — ص 137 (PDF 137، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28054,6 +28753,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦16⁩",
             "what": "رقم صيغة «المتوسط التوافقي» — المخصصة لمنحنى M2",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 / «Overview of Optional Capabilities» — معادلات الفقد الاحتكاكي واختيارها حسب نوع المنحنى — ص 137 (PDF 137، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28062,6 +28762,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1976⁩",
             "what": "سنة البحث اللي المرجع بينسب له التخصيص — عشان تعرف إن التوصية مش من فراغ",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 / «Overview of Optional Capabilities» — معادلات الفقد الاحتكاكي واختيارها حسب نوع المنحنى — ص 137 (PDF 137، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28070,6 +28771,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1990⁩",
             "what": "سنة مرجع البرنامج الفيدرالي التاني اللي بيستخدم المتوسط الهندسي",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4 / «Overview of Optional Capabilities» — معادلات الفقد الاحتكاكي واختيارها حسب نوع المنحنى — ص 137 (PDF 137، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28371,6 +29073,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "أقل عدد قيم تصرف مطلوبة لكل وصلة — أقل من كده الحساب مش بيكمل، والتصرف بيفضل ثابت لحد أول قيمة تانية",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — البند «شروط الحدود والتصرفات» في «Basic Data Requirements» — ص 134 (PDF 134، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28686,6 +29389,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8.2⁩",
             "what": "رقم فروود اللي فوقه المية بتحمل هواء وبيتحسب عمق أكبر — لو أهملته، المساحة الحرة والحوائط تطلع قصيرة",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4: معادلة كمية الحركة وحدود النموذج — ص 40 (PDF 40، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28694,6 +29398,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.718282⁩",
             "what": "الثابت العددي في علاقة العمق بالتهوية (أساس اللوغاريتم الطبيعي كما هو مطبوع) — رقم بيقولك العلاقة أسية مش خطية",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4: معادلة كمية الحركة وحدود النموذج — ص 40 (PDF 40، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -28702,6 +29407,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1:10⁩",
             "what": "حد الميل اللي فوقه افتراض الضغط الهيدروستاتيكي بيسقط — فوقه النموذج نفسه بيبقى خارج نطاقه",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4: معادلة كمية الحركة وحدود النموذج — ص 40 (PDF 40، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -29015,6 +29721,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.4⁩",
             "what": "معامل فقد المدخل في الانتقال المكسور الظهر — بيدخل مضروب في فرق الطاقة الحركية، ولو أهملته فرق المنسوب يطلع أصغر",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 7 «Transitions» / البند 7-1 إلى 7-3 — ص 336 (PDF 359، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29023,6 +29730,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.7⁩",
             "what": "معامل فقد المخرج في المكسور الظهر — أكبر من المدخل لأن التباطؤ بيولّد اضطراب أكتر",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 7 «Transitions» / البند 7-1 إلى 7-3 — ص 336 (PDF 359، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29031,6 +29739,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.5⁩",
             "what": "معامل فقد المدخل في الانتقال من قناة لبربخ — أعلى من المكسور الظهر لأن الهندسة أقل انسيابية",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 7 «Transitions» / البند 7-1 إلى 7-3 — ص 336 (PDF 359، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29039,6 +29748,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.0⁩",
             "what": "معامل فقد المخرج في الانتقال لبربخ — الفقد بيساوي فرق الطاقة الحركية بالكامل، مش جزء منه",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 7 «Transitions» / البند 7-1 إلى 7-3 — ص 336 (PDF 359، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29047,6 +29757,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1/6⁩",
             "what": "أقصى غمر مسموح قبل ما الحالة تتغير (سُدس العمق) — حد مطبوع مش تقدير",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 7 «Transitions» / البند 7-1 إلى 7-3 — ص 336 (PDF 359، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29055,6 +29766,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد أنواع الانتقالات المطبوعة في الفصل (متسلسل ناعم · مستقيم · مكسور الظهر) — النوع الرابع بيستخدم لحالة خاصة",
+            "type": "source",
             "src": "HEC-RAS Hydraulic Reference Manual v6.6 (كود 49) — الفصل 4: تقسيم التصرف ومعامل تصحيح السرعة — ص 335 (PDF 335، إزاحة صفر)",
             "unverified": false,
             "code": "49",
@@ -29361,6 +30073,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "مقام نسبة قطر حجارة الحماية لعرض الحوض (واحد على عشرين) — لو الحجارة أصغر، الحماية بتتشال مع أول تصرف كبير",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 6 «Energy Dissipators» / البند 6-7 إلى 6-9 (الرواسب والحماية وتصميم العرض) — ص 321 (PDF 344، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29369,6 +30082,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "مقاس الحصى الخشن أو الربراب في التركيب النموذجي (بوصة) — الرقم ده هو اللي بيتقارن بيه حجم الحماية المطلوب",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 6 «Energy Dissipators» / البند 6-7 إلى 6-9 (الرواسب والحماية وتصميم العرض) — ص 321 (PDF 344، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29377,6 +30091,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "سُمك فرشة الرمل والحصى تحت الربراب (بوصة) — بدونها الحجارة بتغرس في القاع والطبقة بتتشال",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 6 «Energy Dissipators» / البند 6-7 إلى 6-9 (الرواسب والحماية وتصميم العرض) — ص 321 (PDF 344، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29385,6 +30100,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "حد السرعة النظرية للأحواض ذات الحواجز (قدم/ثانية) — فوقه المنشأ خارج نطاقه والاختيار نوع تاني",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 6 «Energy Dissipators» / البند 6-7 إلى 6-9 (الرواسب والحماية وتصميم العرض) — ص 321 (PDF 344، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29393,6 +30109,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1/6⁩",
             "what": "نسبة قطر فتحة التهوية لقطر البربخ (سُدس) — بتتحسب لما منسوب المدخل يغمر أعلى البربخ",
+            "type": "source",
             "src": "USBR Design of Small Canal Structures (1978) (كود 72) — الفصل 6 «Energy Dissipators» / البند 6-7 إلى 6-9 (الرواسب والحماية وتصميم العرض) — ص 321 (PDF 344، الإزاحة +23)",
             "unverified": false,
             "code": "72",
@@ -29703,6 +30420,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "أدنى مضاعف لسرعة التدفق في قناة مبطنة مقابل غير مبطنة (نفس الميل ونفس المقاس) — الرقم ده هو أساس تصغير المقطع",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» (كود 900) — الفصل 5 «Maintenance and repair works» والفصل 6 «Canal lining» — ص 41 (PDF 52، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -29711,6 +30429,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقصى مضاعف للسرعة في القناة المبطنة — فوقه المقطع أصغر بكتير والميل بيبقى القيد",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» (كود 900) — الفصل 5 «Maintenance and repair works» والفصل 6 «Canal lining» — ص 41 (PDF 52، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -29719,6 +30438,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "أدنى تصرف في المدى اللي المصدر بيذكر له نسبة فقد (لتر/ثانية)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» (كود 900) — الفصل 5 «Maintenance and repair works» والفصل 6 «Canal lining» — ص 41 (PDF 52، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -29727,6 +30447,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦150⁩",
             "what": "أقصى تصرف في نفس المدى (لتر/ثانية) — فوقه نسبة الفقد مش منقولة عن المصدر ده",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» (كود 900) — الفصل 5 «Maintenance and repair works» والفصل 6 «Canal lining» — ص 41 (PDF 52، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -29735,6 +30456,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أدنى نسبة فقد بالترشيح واستهلاك الحشائش في القنوات غير المبطنة (في المية)",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» (كود 900) — الفصل 5 «Maintenance and repair works» والفصل 6 «Canal lining» — ص 41 (PDF 52، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -29743,6 +30465,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أقصى نسبة فقد في نفس المدى (في المية) — لو حسبت أعلى من كده، التوفير المتوقع بيطلع مبالغ فيه",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» (كود 900) — الفصل 5 «Maintenance and repair works» والفصل 6 «Canal lining» — ص 41 (PDF 52، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -29751,6 +30474,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦60⁩",
             "what": "أدنى نسبة توفير من الفقد عند التبطين الصلب (في المية) — الفقد بيقل ومش بيختفي",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» (كود 900) — الفصل 5 «Maintenance and repair works» والفصل 6 «Canal lining» — ص 41 (PDF 52، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -29759,6 +30483,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦80⁩",
             "what": "أقصى نسبة توفير متوقعة (في المية) — الفرق بين 60 و100 هو الفقد اللي بيفضل بعد التبطين",
+            "type": "source",
             "src": "FAO Training manual no. 7 «CANALS» (كود 900) — الفصل 5 «Maintenance and repair works» والفصل 6 «Canal lining» — ص 41 (PDF 52، الإزاحة +11)",
             "unverified": false,
             "code": "900",
@@ -30078,7 +30803,7 @@ export const seasons: Season[] = [
           {
             "v": "250,000 نسمة",
             "what": "عدد السكان المعطى في المثال",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30086,7 +30811,7 @@ export const seasons: Season[] = [
           {
             "v": "200 L/cap/day",
             "what": "معدل الاستهلاك للفرد في اليوم، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30094,7 +30819,7 @@ export const seasons: Season[] = [
           {
             "v": "1.3",
             "what": "معامل التغير اليومي K_d، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30102,7 +30827,7 @@ export const seasons: Season[] = [
           {
             "v": "65,000 m³/day",
             "what": "الطلب اليومي الناتج من المعادلة",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30110,7 +30835,7 @@ export const seasons: Season[] = [
           {
             "v": "0.15",
             "what": "نسبة الفاقد L، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30118,7 +30843,7 @@ export const seasons: Season[] = [
           {
             "v": "76,471 m³/day",
             "what": "التصرف الداخل للمحطة بعد الفاقد",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30126,7 +30851,7 @@ export const seasons: Season[] = [
           {
             "v": "800 µS/cm",
             "what": "التوصيل الكهربي للمياه الخام، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30134,7 +30859,7 @@ export const seasons: Season[] = [
           {
             "v": "0.6",
             "what": "معامل التحويل من التوصيل إلى الأملاح الذائبة، معطى داخل النطاق المطبوع",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30142,7 +30867,7 @@ export const seasons: Season[] = [
           {
             "v": "480 mg/L",
             "what": "الأملاح الذائبة الناتجة",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30150,7 +30875,7 @@ export const seasons: Season[] = [
           {
             "v": "60 mg/L",
             "what": "الكالسيوم في التحليل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30158,7 +30883,7 @@ export const seasons: Season[] = [
           {
             "v": "18 mg/L",
             "what": "الماغنسيوم في التحليل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30166,7 +30891,7 @@ export const seasons: Season[] = [
           {
             "v": "223.9 mg/L as CaCO3",
             "what": "العسر الكلي الناتج",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30174,7 +30899,7 @@ export const seasons: Season[] = [
           {
             "v": "180 mg/L",
             "what": "البيكربونات في التحليل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30182,7 +30907,7 @@ export const seasons: Season[] = [
           {
             "v": "12 mg/L",
             "what": "الكربونات في التحليل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30190,7 +30915,7 @@ export const seasons: Season[] = [
           {
             "v": "167.5 mg/L as CaCO3",
             "what": "القلوية الكلية الناتجة",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30409,7 +31134,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95%⁩",
             "what": "مستوى الثقة المرتبط بمعامل الثقة 1.96",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30471,7 +31196,7 @@ export const seasons: Season[] = [
           {
             "v": "1.96",
             "what": "معامل الثقة للحد 95%، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30479,7 +31204,7 @@ export const seasons: Season[] = [
           {
             "v": "25 NTU",
             "what": "الانحراف المعياري للعكارة من بيانات سابقة، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30487,7 +31212,7 @@ export const seasons: Season[] = [
           {
             "v": "40 NTU",
             "what": "متوسط العكارة المتوقع، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30495,7 +31220,7 @@ export const seasons: Season[] = [
           {
             "v": "0.1",
             "what": "الدقة النسبية المطلوبة، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30503,7 +31228,7 @@ export const seasons: Season[] = [
           {
             "v": "150 عينة",
             "what": "عدد العينات المطلوب لتقدير المتوسط بالدقة المطلوبة",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30511,7 +31236,7 @@ export const seasons: Season[] = [
           {
             "v": "6.2",
             "what": "مجموع الكاتيونات بالملّي مكافئ، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30519,7 +31244,7 @@ export const seasons: Season[] = [
           {
             "v": "6.45",
             "what": "مجموع الأنيونات بالملّي مكافئ، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30527,7 +31252,7 @@ export const seasons: Season[] = [
           {
             "v": "-1.98%",
             "what": "نسبة اختلاف ميزان الشحنات",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30535,7 +31260,7 @@ export const seasons: Season[] = [
           {
             "v": "65,000 m³/day",
             "what": "أقصى تصرف يومي مسجل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30543,7 +31268,7 @@ export const seasons: Season[] = [
           {
             "v": "0.1",
             "what": "هامش التصميم، معطى ومبرر",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30551,7 +31276,7 @@ export const seasons: Season[] = [
           {
             "v": "71,500 m³/day",
             "what": "التصرف التصميمي الناتج",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30559,7 +31284,7 @@ export const seasons: Season[] = [
           {
             "v": "3%",
             "what": "خطأ تقدير العينة، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30567,7 +31292,7 @@ export const seasons: Season[] = [
           {
             "v": "4%",
             "what": "خطأ المعايرة، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30575,7 +31300,7 @@ export const seasons: Season[] = [
           {
             "v": "5%",
             "what": "الخطأ الكلي الناتج من انتشار الخطأ",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30838,7 +31563,7 @@ export const seasons: Season[] = [
           {
             "v": "30 mg/L",
             "what": "جرعة الشب المستخدمة، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30846,7 +31571,7 @@ export const seasons: Season[] = [
           {
             "v": "594",
             "what": "الوزن الجزيئي للمخثر، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30854,7 +31579,7 @@ export const seasons: Season[] = [
           {
             "v": "6",
             "what": "عدد مكافئات التفاعل للمخثر، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30862,7 +31587,7 @@ export const seasons: Season[] = [
           {
             "v": "0.303 meq/L",
             "what": "القلوية المستهلكة بالملّي مكافئ",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30870,7 +31595,7 @@ export const seasons: Season[] = [
           {
             "v": "15.2 mg/L as CaCO3",
             "what": "القلوية المستهلكة معبرًا عنها بكربونات الكالسيوم",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30878,7 +31603,7 @@ export const seasons: Season[] = [
           {
             "v": "800 W",
             "what": "القدرة المدخلة في الخلط السريع، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30886,7 +31611,7 @@ export const seasons: Season[] = [
           {
             "v": "0.001 Pa·s",
             "what": "اللزوجة الديناميكية للماء، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30894,7 +31619,7 @@ export const seasons: Season[] = [
           {
             "v": "20 m³",
             "what": "حجم حوض الخلط، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30902,7 +31627,7 @@ export const seasons: Season[] = [
           {
             "v": "200 s⁻¹",
             "what": "تدرج السرعة في الخلط السريع",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30910,7 +31635,7 @@ export const seasons: Season[] = [
           {
             "v": "1000 kg/m³",
             "what": "كثافة الماء، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30918,7 +31643,7 @@ export const seasons: Season[] = [
           {
             "v": "9.81 m/s²",
             "what": "عجلة الجاذبية، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30926,7 +31651,7 @@ export const seasons: Season[] = [
           {
             "v": "0.3 m³/s",
             "what": "التصرف في الخلط الهيدروليكي، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30934,7 +31659,7 @@ export const seasons: Season[] = [
           {
             "v": "0.25 m",
             "what": "فقد المنسوب في الخلط الهيدروليكي، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30942,7 +31667,7 @@ export const seasons: Season[] = [
           {
             "v": "735.8 W",
             "what": "القدرة الناتجة من فقد المنسوب",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30950,7 +31675,7 @@ export const seasons: Season[] = [
           {
             "v": "192 s⁻¹",
             "what": "التدرج الناتج من فقد المنسوب",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30958,7 +31683,7 @@ export const seasons: Season[] = [
           {
             "v": "60 s⁻¹",
             "what": "تدرج السرعة المطلوب في التلبيد، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30966,7 +31691,7 @@ export const seasons: Season[] = [
           {
             "v": "600 m³",
             "what": "حجم حوض التلبيد، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30974,7 +31699,7 @@ export const seasons: Season[] = [
           {
             "v": "0.73 m",
             "what": "فقد المنسوب المطلوب للتلبيد",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -30982,7 +31707,7 @@ export const seasons: Season[] = [
           {
             "v": "30 mg/L",
             "what": "جرعة المندّف التجاري، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30990,7 +31715,7 @@ export const seasons: Season[] = [
           {
             "v": "0.16",
             "what": "نسبة المادة الفعالة في المندّف، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -30998,7 +31723,7 @@ export const seasons: Season[] = [
           {
             "v": "187.5 mg/L",
             "what": "الجرعة المكافئة بالمادة الفعالة",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31273,7 +31998,7 @@ export const seasons: Season[] = [
           {
             "v": "71,500 m³/day",
             "what": "التصرف التصميمي الداخل للترسيب، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31281,7 +32006,7 @@ export const seasons: Season[] = [
           {
             "v": "30 m³/m²·day",
             "what": "معدل التحميل السطحي المطلوب، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31289,7 +32014,7 @@ export const seasons: Season[] = [
           {
             "v": "2,383 m²",
             "what": "المساحة السطحية المطلوبة للترسيب",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31297,7 +32022,7 @@ export const seasons: Season[] = [
           {
             "v": "250 m³/m·day",
             "what": "معدل التحميل على الهدار، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31305,7 +32030,7 @@ export const seasons: Season[] = [
           {
             "v": "286 m",
             "what": "طول الهدار المطلوب",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31313,7 +32038,7 @@ export const seasons: Season[] = [
           {
             "v": "500 m²",
             "what": "المساحة الأفقية لأحواض الترويق، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31321,7 +32046,7 @@ export const seasons: Season[] = [
           {
             "v": "1.0 m",
             "what": "طول الصفيحة المائلة، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31329,7 +32054,7 @@ export const seasons: Season[] = [
           {
             "v": "0.5",
             "what": "جيب تمام زاوية الميل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31337,7 +32062,7 @@ export const seasons: Season[] = [
           {
             "v": "0.05 m",
             "what": "المسافة بين الصفائح، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31345,7 +32070,7 @@ export const seasons: Season[] = [
           {
             "v": "5,000 m²",
             "what": "المساحة الفعالة للمروّقات",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31353,7 +32078,7 @@ export const seasons: Season[] = [
           {
             "v": "14.3 m/day",
             "what": "سرعة الصعود الناتجة",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31599,7 +32324,7 @@ export const seasons: Season[] = [
           {
             "v": "71,500 m³/day",
             "what": "التصرف التصميمي اليومي، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31607,7 +32332,7 @@ export const seasons: Season[] = [
           {
             "v": "2,979.2 m³/h",
             "what": "التصرف بالساعة، ناتج قسمة التصرف اليومي على ساعات اليوم",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31615,7 +32340,7 @@ export const seasons: Season[] = [
           {
             "v": "5 m/h",
             "what": "معدل الترشيح المطلوب، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31623,7 +32348,7 @@ export const seasons: Season[] = [
           {
             "v": "595.8 m²",
             "what": "مساحة وسط الترشيح المطلوبة",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31631,7 +32356,7 @@ export const seasons: Season[] = [
           {
             "v": "0.04",
             "what": "معامل الاحتكاك، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31639,7 +32364,7 @@ export const seasons: Season[] = [
           {
             "v": "0.42",
             "what": "مسامية الوسط، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31647,7 +32372,7 @@ export const seasons: Season[] = [
           {
             "v": "0.9 m",
             "what": "سمك طبقة الرمل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31655,7 +32380,7 @@ export const seasons: Season[] = [
           {
             "v": "0.001 m",
             "what": "قطر حبيبات الرمل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31663,7 +32388,7 @@ export const seasons: Season[] = [
           {
             "v": "0.0 m",
             "what": "فقد المنسوب في الوسط النظيف",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31671,7 +32396,7 @@ export const seasons: Season[] = [
           {
             "v": "0.9 m",
             "what": "سمك الطبقة قبل الغسيل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31679,7 +32404,7 @@ export const seasons: Season[] = [
           {
             "v": "1.17 m",
             "what": "سمك الطبقة بعد التمدد، معطى",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31687,7 +32412,7 @@ export const seasons: Season[] = [
           {
             "v": "30%",
             "what": "نسبة تمدد الطبقة في الغسيل",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -31949,7 +32674,7 @@ export const seasons: Season[] = [
           {
             "v": "1.5 mg/L",
             "what": "تركيز الكلور المتبقي، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31957,7 +32682,7 @@ export const seasons: Season[] = [
           {
             "v": "30 min",
             "what": "زمن التلامس، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31965,7 +32690,7 @@ export const seasons: Season[] = [
           {
             "v": "45 mg·min/L",
             "what": "قيمة CT الناتجة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31973,7 +32698,7 @@ export const seasons: Season[] = [
           {
             "v": "0.1 L/mg·min",
             "what": "ثابت سرعة التعطيل، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31981,7 +32706,7 @@ export const seasons: Season[] = [
           {
             "v": "4.5",
             "what": "اللوغاريتم الطبيعي لنسبة البقاء، ناتج",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31989,7 +32714,7 @@ export const seasons: Season[] = [
           {
             "v": "1.95",
             "what": "التعطيل بالوحدات اللوغاريتمية العشرية",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -31997,7 +32722,7 @@ export const seasons: Season[] = [
           {
             "v": "0.6",
             "what": "معامل التصحيح BF، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32005,7 +32730,7 @@ export const seasons: Season[] = [
           {
             "v": "120 m³",
             "what": "حجم حوض التماس، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32013,7 +32738,7 @@ export const seasons: Season[] = [
           {
             "v": "0.828 m³/s",
             "what": "التصرف بالثانية، ناتج تحويل",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32021,7 +32746,7 @@ export const seasons: Season[] = [
           {
             "v": "87.0 s",
             "what": "زمن التلامس الفعلي t₁₀",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32288,7 +33013,7 @@ export const seasons: Season[] = [
           {
             "v": "30 mg/L",
             "what": "الجرعة المطلوبة، معطاة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32296,7 +33021,7 @@ export const seasons: Season[] = [
           {
             "v": "71,500 m³/day",
             "what": "تصرف المحطة، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32304,7 +33029,7 @@ export const seasons: Season[] = [
           {
             "v": "50,000 mg/L",
             "what": "تركيز المحلول التجاري، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32312,7 +33037,7 @@ export const seasons: Season[] = [
           {
             "v": "42,900 L/day",
             "what": "تصرف محلول الجرعة المطلوب في اليوم",
-            "type": "source",
+            "type": "derived",
             "src": "ناتج حساب من المعادلة، والخطوات في نص الحلقة",
             "unverified": false,
             "code": null
@@ -32320,7 +33045,7 @@ export const seasons: Season[] = [
           {
             "v": "8.5 m",
             "what": "المنسوب الداخل للمحطة، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32328,7 +33053,7 @@ export const seasons: Season[] = [
           {
             "v": "5.2 m",
             "what": "مجموع الفواقد الهيدروليكية، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32336,7 +33061,7 @@ export const seasons: Season[] = [
           {
             "v": "1.0 m",
             "what": "المنسوب المطلوب عند الخروج، معطى",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -32344,7 +33069,7 @@ export const seasons: Season[] = [
           {
             "v": "2.3 m",
             "what": "المنسوب المتاح للمحطة",
-            "type": "source",
+            "type": "given",
             "src": "معطى توضيحي معلن في الحلقة — اختيارنا مش قيمة منشورة",
             "unverified": false,
             "code": null
@@ -38837,7 +39562,7 @@ export const seasons: Season[] = [
           {
             "v": "2",
             "what": "معامل فانت هوف لكلوريد الصوديوم، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 102 «أساسيات علوم المياه» — معادلة الضغط الأسموزي، والمعامل معطى معلن",
             "unverified": false,
             "code": null
@@ -38845,7 +39570,7 @@ export const seasons: Season[] = [
           {
             "v": "600 mol/m³",
             "what": "التركيز المولي الكلي، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 102 «أساسيات علوم المياه» — معادلة الضغط الأسموزي، والتركيز معطى معلن",
             "unverified": false,
             "code": null
@@ -38853,7 +39578,7 @@ export const seasons: Season[] = [
           {
             "v": "8.314 J/mol·K",
             "what": "ثابت الغازات، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 102 «أساسيات علوم المياه» — معادلة الضغط الأسموزي، والثابت معطى معلن",
             "unverified": false,
             "code": null
@@ -38861,7 +39586,7 @@ export const seasons: Season[] = [
           {
             "v": "298 K",
             "what": "درجة الحرارة المطلقة، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 102 «أساسيات علوم المياه» — معادلة الضغط الأسموزي، ودرجة الحرارة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -38869,7 +39594,7 @@ export const seasons: Season[] = [
           {
             "v": "29.7 bar",
             "what": "الضغط الأسموزي الناتج",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 102 «أساسيات علوم المياه» — ناتج التعويض في π = i × C × R × T، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -38877,7 +39602,7 @@ export const seasons: Season[] = [
           {
             "v": "1,000 m³/day",
             "what": "تصرف التغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — معادلة الاتزان الكتلي، والتصرف معطى معلن",
             "unverified": false,
             "code": null
@@ -38885,7 +39610,7 @@ export const seasons: Season[] = [
           {
             "v": "450 m³/day",
             "what": "تصرف الناتج، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — معادلة الاتزان الكتلي، وتصرف الناتج معطى معلن",
             "unverified": false,
             "code": null
@@ -38893,7 +39618,7 @@ export const seasons: Season[] = [
           {
             "v": "35,000 mg/L",
             "what": "تركيز التغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 103 «كيمياء مياه البحر» — معادلة الاتزان الكتلي، وتركيز التغذية معطى معلن",
             "unverified": false,
             "code": null
@@ -38901,7 +39626,7 @@ export const seasons: Season[] = [
           {
             "v": "350 mg/L",
             "what": "تركيز الناتج، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 103 «كيمياء مياه البحر» — معادلة الاتزان الكتلي، وتركيز الناتج معطى معلن",
             "unverified": false,
             "code": null
@@ -38909,7 +39634,7 @@ export const seasons: Season[] = [
           {
             "v": "63,350 mg/L",
             "what": "تركيز الرجيع الملحي الناتج",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — ناتج التعويض في Q_f × C_f = Q_p × C_p + Q_c × C_c، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -38917,7 +39642,7 @@ export const seasons: Season[] = [
           {
             "v": "600.0 mol/L",
             "what": "القوة الأيونية للمحلول",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 103 «كيمياء مياه البحر» — ناتج التعويض في I = ½ Σ m_i z_i²، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39107,7 +39832,7 @@ export const seasons: Season[] = [
           {
             "v": "1.0 L/m²·h·bar",
             "what": "نفاذية الغشاء للماء، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 107 «الأسس العلمية للتناضح العكسي» — معادلة فيض الماء، والنفاذية معطاة معلنة",
             "unverified": false,
             "code": null
@@ -39115,7 +39840,7 @@ export const seasons: Season[] = [
           {
             "v": "60 bar",
             "what": "فرق الضغط التشغيلي، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 107 «الأسس العلمية للتناضح العكسي» — معادلة فيض الماء، والضغط معطى معلن",
             "unverified": false,
             "code": null
@@ -39123,7 +39848,7 @@ export const seasons: Season[] = [
           {
             "v": "29.7 bar",
             "what": "فرق الضغط الأسموزي، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 107 «الأسس العلمية للتناضح العكسي» — معادلة فيض الماء، والفرق الأسموزي معطى معلن",
             "unverified": false,
             "code": null
@@ -39131,7 +39856,7 @@ export const seasons: Season[] = [
           {
             "v": "30.3 L/m²·h",
             "what": "فيض الماء الناتج",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 107 «الأسس العلمية للتناضح العكسي» — ناتج التعويض في J_w = A (ΔP - Δπ)، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39139,7 +39864,7 @@ export const seasons: Season[] = [
           {
             "v": "18,750 L/h",
             "what": "تصرف الناتج بالساعة، ناتج تحويل",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 205 «هندسة الأغشية» — تحويل تصرف الناتج إلى ساعة قبل حساب المساحة، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39147,7 +39872,7 @@ export const seasons: Season[] = [
           {
             "v": "618.8 m²",
             "what": "مساحة الأغشية المطلوبة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 205 «هندسة الأغشية» — ناتج التعويض في J_w = Q_p / S، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39155,7 +39880,7 @@ export const seasons: Season[] = [
           {
             "v": "35,000 mg/L",
             "what": "تركيز التغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 107 «الأسس العلمية للتناضح العكسي» — معادلة الرفض، وتركيز التغذية معطى معلن",
             "unverified": false,
             "code": null
@@ -39163,7 +39888,7 @@ export const seasons: Season[] = [
           {
             "v": "350 mg/L",
             "what": "تركيز الناتج، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 107 «الأسس العلمية للتناضح العكسي» — معادلة الرفض، وتركيز الناتج معطى معلن",
             "unverified": false,
             "code": null
@@ -39171,7 +39896,7 @@ export const seasons: Season[] = [
           {
             "v": "99.0%",
             "what": "نسبة الرفض الناتجة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 107 «الأسس العلمية للتناضح العكسي» — ناتج التعويض في Rej = 1 - C_p / C_f، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39179,7 +39904,7 @@ export const seasons: Season[] = [
           {
             "v": "65 bar",
             "what": "ضغط التغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 205 «هندسة الأغشية» — معادلة الضغط الصافي الدافع، وضغط التغذية معطى معلن",
             "unverified": false,
             "code": null
@@ -39187,7 +39912,7 @@ export const seasons: Season[] = [
           {
             "v": "2 bar",
             "what": "فقد الضغط في وعاء الأغشية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 205 «هندسة الأغشية» — معادلة الضغط الصافي الدافع، والفقد معطى معلن",
             "unverified": false,
             "code": null
@@ -39195,7 +39920,7 @@ export const seasons: Season[] = [
           {
             "v": "32 bar",
             "what": "الضغط الأسموزي لمحلول التغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 205 «هندسة الأغشية» — معادلة الضغط الصافي الدافع، والقيمة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -39203,7 +39928,7 @@ export const seasons: Season[] = [
           {
             "v": "1.5 bar",
             "what": "الضغط الأسموزي للناتج، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 205 «هندسة الأغشية» — معادلة الضغط الصافي الدافع، والقيمة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -39211,7 +39936,7 @@ export const seasons: Season[] = [
           {
             "v": "33.5 bar",
             "what": "الضغط الصافي الدافع",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 205 «هندسة الأغشية» — ناتج التعويض في NDP = P_f - ΔP_fc/2 - π_fb + π_p، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39219,7 +39944,7 @@ export const seasons: Season[] = [
           {
             "v": "45%",
             "what": "نسبة الاسترجاع",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — ناتج التعويض في R = Q_p / Q_f، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39409,7 +40134,7 @@ export const seasons: Season[] = [
           {
             "v": "0.4",
             "what": "استرجاع المرحلة الأولى، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 206 «تشكيلات أنظمة SWRO» — معادلة الاسترجاع الكلي، واسترجاع المرحلة معطى معلن",
             "unverified": false,
             "code": null
@@ -39417,7 +40142,7 @@ export const seasons: Season[] = [
           {
             "v": "0.5",
             "what": "استرجاع المرحلة الثانية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 206 «تشكيلات أنظمة SWRO» — معادلة الاسترجاع الكلي، واسترجاع المرحلة الثانية معطى معلن",
             "unverified": false,
             "code": null
@@ -39425,7 +40150,7 @@ export const seasons: Season[] = [
           {
             "v": "70.0%",
             "what": "الاسترجاع الكلي للمرحلتين",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 206 «تشكيلات أنظمة SWRO» — ناتج التعويض في R_tot = r1 + (1 - r1) × r2، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39433,7 +40158,7 @@ export const seasons: Season[] = [
           {
             "v": "60%",
             "what": "الفاضل بعد المرحلة الأولى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 206 «تشكيلات أنظمة SWRO» — ناتج طرح استرجاع المرحلة الأولى من مية في المية، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39441,7 +40166,7 @@ export const seasons: Season[] = [
           {
             "v": "90%",
             "what": "جمع الاسترجاعين جمعًا بسيطًا، للمقارنة فقط",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 206 «تشكيلات أنظمة SWRO» — ناتج جمع استرجاعي المرحلتين للمقارنة، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39449,7 +40174,7 @@ export const seasons: Season[] = [
           {
             "v": "1,000 m³/day",
             "what": "تصرف التغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — معادلة الاسترجاع، والتصرف معطى معلن",
             "unverified": false,
             "code": null
@@ -39457,7 +40182,7 @@ export const seasons: Season[] = [
           {
             "v": "700 m³/day",
             "what": "تصرف الناتج، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — معادلة الاسترجاع، والناتج معطى معلن",
             "unverified": false,
             "code": null
@@ -39465,7 +40190,7 @@ export const seasons: Season[] = [
           {
             "v": "70%",
             "what": "الاسترجاع المحسوب من التصرفات",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — ناتج التعويض في R = Q_p / Q_f، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39473,7 +40198,7 @@ export const seasons: Season[] = [
           {
             "v": "300 m³/day",
             "what": "تصرف الرجيع الناتج عن الفرق",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — ناتج طرح الناتج من التغذية في ميزان التصرفات، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39663,7 +40388,7 @@ export const seasons: Season[] = [
           {
             "v": "2,000 m³/day",
             "what": "تصرف المضخة اليومي، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة قدرة المضخة، والتصرف معطى معلن",
             "unverified": false,
             "code": null
@@ -39671,7 +40396,7 @@ export const seasons: Season[] = [
           {
             "v": "0.0231 m³/s",
             "what": "التصرف بالثانية، ناتج تحويل",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — تحويل التصرف اليومي إلى ثانية، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39679,7 +40404,7 @@ export const seasons: Season[] = [
           {
             "v": "65.0 bar",
             "what": "فرق الضغط، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة قدرة المضخة، والضغط معطى معلن",
             "unverified": false,
             "code": null
@@ -39687,7 +40412,7 @@ export const seasons: Season[] = [
           {
             "v": "150.5 kW",
             "what": "القدرة الهيدروليكية الناتجة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — ناتج التعويض في P_h = Q × ΔP، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39695,7 +40420,7 @@ export const seasons: Season[] = [
           {
             "v": "0.85",
             "what": "كفاءة المضخة، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة قدرة العمود، والكفاءة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -39703,7 +40428,7 @@ export const seasons: Season[] = [
           {
             "v": "177.0 kW",
             "what": "قدرة العمود الناتجة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — ناتج التعويض في P_shaft = P_h / η_pump، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39711,7 +40436,7 @@ export const seasons: Season[] = [
           {
             "v": "0.95",
             "what": "كفاءة المحرك، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة القدرة الكهربية، والكفاءة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -39719,7 +40444,7 @@ export const seasons: Season[] = [
           {
             "v": "186.3 kW",
             "what": "القدرة الكهربية الناتجة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — ناتج التعويض في P_el = P_shaft / η_motor، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39727,7 +40452,7 @@ export const seasons: Season[] = [
           {
             "v": "0.02",
             "what": "معامل الاحتكاك، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 202 «هندسة مآخذ مياه البحر» — معادلة فقد الاحتكاك، والمعامل معطى معلن",
             "unverified": false,
             "code": null
@@ -39735,7 +40460,7 @@ export const seasons: Season[] = [
           {
             "v": "200 m",
             "what": "طول خط الطرد، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 202 «هندسة مآخذ مياه البحر» — معادلة فقد الاحتكاك، والطول معطى معلن",
             "unverified": false,
             "code": null
@@ -39743,7 +40468,7 @@ export const seasons: Season[] = [
           {
             "v": "0.3 m",
             "what": "قطر الخط، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 202 «هندسة مآخذ مياه البحر» — معادلة فقد الاحتكاك، والقطر معطى معلن",
             "unverified": false,
             "code": null
@@ -39751,7 +40476,7 @@ export const seasons: Season[] = [
           {
             "v": "1.5 m/s",
             "what": "سرعة المياه في الخط، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 202 «هندسة مآخذ مياه البحر» — معادلة فقد الاحتكاك، والسرعة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -39759,7 +40484,7 @@ export const seasons: Season[] = [
           {
             "v": "1.53 m",
             "what": "فقد الاحتكاك الناتج",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 202 «هندسة مآخذ مياه البحر» — ناتج التعويض في h_f = f × (L / D) × v² / (2g)، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39767,7 +40492,7 @@ export const seasons: Season[] = [
           {
             "v": "101325 Pa",
             "what": "الضغط الجوي، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة NPSH المتاح، والضغط الجوي معطى معلن",
             "unverified": false,
             "code": null
@@ -39775,7 +40500,7 @@ export const seasons: Season[] = [
           {
             "v": "2339 Pa",
             "what": "ضغط بخار الماء عند درجة التشغيل، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة NPSH المتاح، وضغط البخار معطى معلن",
             "unverified": false,
             "code": null
@@ -39783,7 +40508,7 @@ export const seasons: Season[] = [
           {
             "v": "1025 kg/m³",
             "what": "كثافة مياه البحر، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة NPSH المتاح، والكثافة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -39791,7 +40516,7 @@ export const seasons: Season[] = [
           {
             "v": "-2 m",
             "what": "منسوب السحب بالنسبة للمضخة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة NPSH المتاح، والمنسوب معطى معلن",
             "unverified": false,
             "code": null
@@ -39799,7 +40524,7 @@ export const seasons: Season[] = [
           {
             "v": "1.5 m",
             "what": "فواقد السحب، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — معادلة NPSH المتاح، والفواقد معطاة معلنة",
             "unverified": false,
             "code": null
@@ -39807,7 +40532,7 @@ export const seasons: Season[] = [
           {
             "v": "6.3 m",
             "what": "NPSH المتاح",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — ناتج التعويض في معادلة NPSH المتاح، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -39815,7 +40540,7 @@ export const seasons: Season[] = [
           {
             "v": "0.9",
             "what": "نسبة السرعة الجديدة للقديمة، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 207 «المضخات عالية الضغط والهيدروليكا» — قوانين التشابه، ونسبة السرعة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -40000,7 +40725,7 @@ export const seasons: Season[] = [
           {
             "v": "0.08",
             "what": "سعر الخصم، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 213 «الطاقة والاقتصاد» — معادلة معامل استرداد رأس المال، وسعر الخصم معطى معلن",
             "unverified": false,
             "code": null
@@ -40008,7 +40733,7 @@ export const seasons: Season[] = [
           {
             "v": "20",
             "what": "عمر المشروع بالسنوات، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 213 «الطاقة والاقتصاد» — معادلة معامل استرداد رأس المال، والعمر معطى معلن",
             "unverified": false,
             "code": null
@@ -40016,7 +40741,7 @@ export const seasons: Season[] = [
           {
             "v": "0.1019",
             "what": "معامل استرداد رأس المال",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 213 «الطاقة والاقتصاد» — ناتج التعويض في CRF = i(1+i)^n / ((1+i)^n - 1)، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40024,7 +40749,7 @@ export const seasons: Season[] = [
           {
             "v": "12,000,000 USD",
             "what": "التكلفة الرأسمالية، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 213 «الطاقة والاقتصاد» — معادلة تكلفة المتر المكعب، والتكلفة الرأسمالية معطاة معلنة",
             "unverified": false,
             "code": null
@@ -40032,7 +40757,7 @@ export const seasons: Season[] = [
           {
             "v": "900,000 USD/year",
             "what": "التشغيل السنوي، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 213 «الطاقة والاقتصاد» — معادلة تكلفة المتر المكعب، والتشغيل معطى معلن",
             "unverified": false,
             "code": null
@@ -40040,7 +40765,7 @@ export const seasons: Season[] = [
           {
             "v": "10,000 m³/day",
             "what": "الناتج اليومي، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 213 «الطاقة والاقتصاد» — معادلة تكلفة المتر المكعب، والناتج معطى معلن",
             "unverified": false,
             "code": null
@@ -40048,7 +40773,7 @@ export const seasons: Season[] = [
           {
             "v": "0.95",
             "what": "معامل التوافرية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 213 «الطاقة والاقتصاد» — معادلة تكلفة المتر المكعب، والتوافرية معطاة معلنة",
             "unverified": false,
             "code": null
@@ -40056,7 +40781,7 @@ export const seasons: Season[] = [
           {
             "v": "0.612 USD/m³",
             "what": "تكلفة المتر المكعب على دورة الحياة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 213 «الطاقة والاقتصاد» — ناتج التعويض في LCOW = (CRF × CAPEX + OPEX) / (Q_p × 365 × AF)، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40236,7 +40961,7 @@ export const seasons: Season[] = [
           {
             "v": "1,000 m³/day",
             "what": "تصرف التغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — معادلة الاسترجاع R = Q_p / Q_f، والتصرف معطى معلن",
             "unverified": false,
             "code": null
@@ -40244,7 +40969,7 @@ export const seasons: Season[] = [
           {
             "v": "450 m³/day",
             "what": "تصرف الناتج، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — معادلة الاسترجاع، والناتج معطى معلن",
             "unverified": false,
             "code": null
@@ -40252,7 +40977,7 @@ export const seasons: Season[] = [
           {
             "v": "45%",
             "what": "الاسترجاع المحسوب",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — ناتج التعويض في R = Q_p / Q_f × 100%، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40260,7 +40985,7 @@ export const seasons: Season[] = [
           {
             "v": "550 m³/day",
             "what": "تصرف الرجيع من ميزان التصرفات",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — ناتج طرح الناتج من التغذية، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40268,7 +40993,7 @@ export const seasons: Season[] = [
           {
             "v": "35,000 mg/L",
             "what": "تركيز الملح في التغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — معادلة مرور الملح، والتركيز معطى معلن",
             "unverified": false,
             "code": null
@@ -40276,7 +41001,7 @@ export const seasons: Season[] = [
           {
             "v": "200 mg/L",
             "what": "تركيز الملح في الناتج، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — معادلة مرور الملح، والتركيز معطى معلن",
             "unverified": false,
             "code": null
@@ -40284,7 +41009,7 @@ export const seasons: Season[] = [
           {
             "v": "0.57%",
             "what": "مرور الملح المحسوب",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — ناتج التعويض في Salt passage = C_p / C_f × 100%، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40292,7 +41017,7 @@ export const seasons: Season[] = [
           {
             "v": "99.43%",
             "what": "الاحتجاز المحسوب",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — ناتج Rejection = 100% − passage، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40495,7 +41220,7 @@ export const seasons: Season[] = [
           {
             "v": "7.6",
             "what": "أس هيدروجيني مقيس للتغذية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 303 «تلوث الأغشية والترسبات» — معادلة LSI = pH − pH_s، والأس معطى معلن",
             "unverified": false,
             "code": null
@@ -40503,7 +41228,7 @@ export const seasons: Season[] = [
           {
             "v": "7.1",
             "what": "أس التشبع المحسوب من الحرارة وTDS والكالسيوم والقلوية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 303 «تلوث الأغشية والترسبات» — معادلة LSI، وأس التشبع معطى معلن",
             "unverified": false,
             "code": null
@@ -40511,7 +41236,7 @@ export const seasons: Season[] = [
           {
             "v": "0.5",
             "what": "مؤشر تشبع لانجيلير المحسوب",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 303 «تلوث الأغشية والترسبات» — ناتج LSI = pH − pH_s، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40519,7 +41244,7 @@ export const seasons: Season[] = [
           {
             "v": "0.45",
             "what": "استرجاع المحطة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — معادلة الاسترجاع، والاسترجاع معطى معلن",
             "unverified": false,
             "code": null
@@ -40527,7 +41252,7 @@ export const seasons: Season[] = [
           {
             "v": "1.82",
             "what": "معامل التركيز في الرجيع",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 201 «نظرة شاملة على التناضح العكسي» — ناتج ميزان التصرفات C_c = C_f / (1 − R)، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40535,7 +41260,7 @@ export const seasons: Season[] = [
           {
             "v": "0.57%",
             "what": "مرور الملح قبل التلوث، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — معادلة مرور الملح، والقياس معطى معلن",
             "unverified": false,
             "code": null
@@ -40543,7 +41268,7 @@ export const seasons: Season[] = [
           {
             "v": "0.9%",
             "what": "مرور الملح بعد التلوث، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — معادلة مرور الملح، والقياس معطى معلن",
             "unverified": false,
             "code": null
@@ -40551,7 +41276,7 @@ export const seasons: Season[] = [
           {
             "v": "99.43%",
             "what": "الاحتجاز قبل التلوث",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — ناتج Rejection = 100% − passage، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40559,7 +41284,7 @@ export const seasons: Season[] = [
           {
             "v": "99.1%",
             "what": "الاحتجاز بعد التلوث",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 302 «مراقبة أداء التناضح العكسي» — ناتج Rejection = 100% − passage، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40754,7 +41479,7 @@ export const seasons: Season[] = [
           {
             "v": "3 mg/L",
             "what": "جرعة المادة الكيميائية المطلوبة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — معادلة Q_chem = (C · Q_water) / (w · ρ)، والجرعة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -40762,7 +41487,7 @@ export const seasons: Season[] = [
           {
             "v": "1,000 m³/day",
             "what": "تصرف المية المعالجة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — معادلة Q_chem، والتصرف معطى معلن",
             "unverified": false,
             "code": null
@@ -40770,7 +41495,7 @@ export const seasons: Season[] = [
           {
             "v": "0.4",
             "what": "كسر المادة الفعالة في المحلول التجاري، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — معادلة Q_chem، والكسر معطى معلن من ورقة المصنّع",
             "unverified": false,
             "code": null
@@ -40778,7 +41503,7 @@ export const seasons: Season[] = [
           {
             "v": "1.42 kg/L",
             "what": "كثافة المحلول التجاري، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — معادلة Q_chem، والكثافة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -40786,7 +41511,7 @@ export const seasons: Season[] = [
           {
             "v": "3.0 kg/day",
             "what": "كتلة المادة الفعالة المطلوبة يوميًا",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — ناتج الجرعة في التصرف مع تحويل الوحدات، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40794,7 +41519,7 @@ export const seasons: Season[] = [
           {
             "v": "7.5 kg/day",
             "what": "كتلة المحلول التجاري المطلوبة يوميًا",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — ناتج قسمة المادة الفعالة على الكسر w، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -40802,7 +41527,7 @@ export const seasons: Season[] = [
           {
             "v": "5.28 L/day",
             "what": "حجم المحلول التجاري المطلوب يوميًا",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — ناتج قسمة الكتلة على الكثافة ρ، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41005,7 +41730,7 @@ export const seasons: Season[] = [
           {
             "v": "80 mg/L",
             "what": "القلوية المطلوب إضافتها معبَّرًا عنها ككربونات كالسيوم، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — مثال محلول 9-1 «الكالسيت: ثاني أكسيد الكربون لإضافة 80 ملغم/لتر»، والقيمة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -41013,7 +41738,7 @@ export const seasons: Season[] = [
           {
             "v": "100 g/mol",
             "what": "الكتلة المولية لكربونات الكالسيوم، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — معادلة CaCO₃ + CO₂ + H₂O، والكتلة المولية قياسية معلنة",
             "unverified": false,
             "code": null
@@ -41021,7 +41746,7 @@ export const seasons: Season[] = [
           {
             "v": "44 g/mol",
             "what": "الكتلة المولية لثاني أكسيد الكربون، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — معادلة الكالسيت، والكتلة المولية قياسية معلنة",
             "unverified": false,
             "code": null
@@ -41029,7 +41754,7 @@ export const seasons: Season[] = [
           {
             "v": "0.8",
             "what": "عدد المليمولات في اللتر",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — ناتج قسمة الجرعة على الكتلة المولية، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41037,7 +41762,7 @@ export const seasons: Season[] = [
           {
             "v": "35.2 mg/L",
             "what": "جرعة ثاني أكسيد الكربون المحسوبة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — ناتج الضرب في الكتلة المولية بنسبة واحد لواحد، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41045,7 +41770,7 @@ export const seasons: Season[] = [
           {
             "v": "10,000 m³/day",
             "what": "تصرف الناتج، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — معادلة الكالسيت، والتصرف معطى معلن",
             "unverified": false,
             "code": null
@@ -41053,7 +41778,7 @@ export const seasons: Season[] = [
           {
             "v": "352.0 kg/day",
             "what": "كتلة ثاني أكسيد الكربون اليومية",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — ناتج الجرعة في التصرف مع تحويل الوحدات، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41061,7 +41786,7 @@ export const seasons: Season[] = [
           {
             "v": "7.4",
             "what": "أس هيدروجيني بعد التمعدن، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — مثال محلول 9-2 «التحقق من LSI»، والأس معطى معلن",
             "unverified": false,
             "code": null
@@ -41069,7 +41794,7 @@ export const seasons: Season[] = [
           {
             "v": "6.9",
             "what": "أس التشبع بعد التمعدن، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — مثال محلول 9-2 «التحقق من LSI»، وأس التشبع معطى معلن",
             "unverified": false,
             "code": null
@@ -41077,7 +41802,7 @@ export const seasons: Season[] = [
           {
             "v": "0.5",
             "what": "مؤشر لانجيلير بعد التمعدن",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 209 «هندسة المعالجة اللاحقة» — ناتج LSI = pH − pH_s، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41085,7 +41810,7 @@ export const seasons: Season[] = [
           {
             "v": "1 mg/L",
             "what": "الكلور المتبقي المطلوب إزالته، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — معادلة الاختزال HOCl + NaHSO₃، والكلور المتبقي معطى معلن",
             "unverified": false,
             "code": null
@@ -41093,7 +41818,7 @@ export const seasons: Season[] = [
           {
             "v": "1.46",
             "what": "نسبة كتلة بيكبريتيت الصوديوم إلى الكلور في التفاعل",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — ناتج نسبة الكتل المولية للطرفين في معادلة الاختزال، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41101,7 +41826,7 @@ export const seasons: Season[] = [
           {
             "v": "14.6 kg/day",
             "what": "كتلة بيكبريتيت الصوديوم اليومية لإزالة الكلور",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 204 «منظومات الجرعات الكيميائية» — ناتج ضرب الكلور المتبقي في التصرف في النسبة، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41290,7 +42015,7 @@ export const seasons: Season[] = [
           {
             "v": "10,000 m³/day",
             "what": "الناتج المطلوب من المحطة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 404 «مشروع تصميم SWRO تعليمي كامل» — معادلة المساحة A = Q_p / J، والناتج معطى معلن",
             "unverified": false,
             "code": null
@@ -41298,7 +42023,7 @@ export const seasons: Season[] = [
           {
             "v": "15 L/m²·h",
             "what": "فيض التصميم، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 404 «مشروع تصميم SWRO تعليمي كامل» — معادلة A = Q_p / J، والفيض معطى معلن",
             "unverified": false,
             "code": null
@@ -41306,7 +42031,7 @@ export const seasons: Season[] = [
           {
             "v": "27,778 m²",
             "what": "المساحة المطلوبة من الأغشية",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 404 «مشروع تصميم SWRO تعليمي كامل» — ناتج A = Q_p / J مع تحويل الوحدات، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41314,7 +42039,7 @@ export const seasons: Season[] = [
           {
             "v": "37 m²",
             "what": "مساحة العنصر الواحد، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 404 «مشروع تصميم SWRO تعليمي كامل» — معادلة N = A / a_e، ومساحة العنصر معطاة معلنة",
             "unverified": false,
             "code": null
@@ -41322,7 +42047,7 @@ export const seasons: Season[] = [
           {
             "v": "751",
             "what": "عدد العناصر بعد التقريب لأعلى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 404 «مشروع تصميم SWRO تعليمي كامل» — ناتج N = A / a_e بالتقريب لأعلى، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41330,7 +42055,7 @@ export const seasons: Season[] = [
           {
             "v": "6",
             "what": "عدد العناصر في الوعاء الواحد، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 404 «مشروع تصميم SWRO تعليمي كامل» — معادلة V = N / n_v، والعدد معطى معلن",
             "unverified": false,
             "code": null
@@ -41338,7 +42063,7 @@ export const seasons: Season[] = [
           {
             "v": "126",
             "what": "عدد الأوعية بعد التقريب لأعلى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 404 «مشروع تصميم SWRO تعليمي كامل» — ناتج V = N / n_v بالتقريب لأعلى، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41346,7 +42071,7 @@ export const seasons: Season[] = [
           {
             "v": "27,787 m²",
             "what": "المساحة الفعلية بعد التقريب",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 404 «مشروع تصميم SWRO تعليمي كامل» — ناتج ضرب عدد العناصر في مساحة العنصر، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41773,7 +42498,7 @@ export const seasons: Season[] = [
           {
             "v": "80 bar",
             "what": "مدى جهاز قياس الضغط، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 307 «القياس والتحكم» — معادلة حلقة التحكم، والمدى معطى معلن من ورقة الجهاز",
             "unverified": false,
             "code": null
@@ -41781,7 +42506,7 @@ export const seasons: Season[] = [
           {
             "v": "0.5%",
             "what": "دقة الجهاز كنسبة من المدى، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 307 «القياس والتحكم» — معادلة حلقة التحكم، والدقة معطاة معلنة من ورقة الجهاز",
             "unverified": false,
             "code": null
@@ -41789,7 +42514,7 @@ export const seasons: Season[] = [
           {
             "v": "0.4 bar",
             "what": "أقصى خطأ في القراءة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 307 «القياس والتحكم» — ناتج الدقة في المدى، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -41797,7 +42522,7 @@ export const seasons: Season[] = [
           {
             "v": "5%",
             "what": "انحراف القيمة المقيسة عن المطلوبة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 307 «القياس والتحكم» — معادلة u(t) = K_p·e(t) + ...، والانحراف معطى معلن",
             "unverified": false,
             "code": null
@@ -41805,7 +42530,7 @@ export const seasons: Season[] = [
           {
             "v": "2",
             "what": "معامل التناسب في الحلقة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 307 «القياس والتحكم» — معادلة PID، والمعامل معطى معلن من ضبط الحلقة",
             "unverified": false,
             "code": null
@@ -41813,7 +42538,7 @@ export const seasons: Season[] = [
           {
             "v": "10%",
             "what": "مخرج الحد التناسبي من الحلقة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 307 «القياس والتحكم» — ناتج K_p في الانحراف، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -42004,7 +42729,7 @@ export const seasons: Season[] = [
           {
             "v": "8,000 h",
             "what": "زمن التشغيل الكلي، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 309 «هندسة الصيانة» — معادلة MTBF = زمن التشغيل / عدد الأعطال، والزمن معطى معلن",
             "unverified": false,
             "code": null
@@ -42012,7 +42737,7 @@ export const seasons: Season[] = [
           {
             "v": "4",
             "what": "عدد الأعطال، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 309 «هندسة الصيانة» — معادلة MTBF، وعدد الأعطال معطى معلن",
             "unverified": false,
             "code": null
@@ -42020,7 +42745,7 @@ export const seasons: Season[] = [
           {
             "v": "2,000 h",
             "what": "متوسط الزمن بين الأعطال",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 309 «هندسة الصيانة» — ناتج MTBF = زمن التشغيل / عدد الأعطال، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -42028,7 +42753,7 @@ export const seasons: Season[] = [
           {
             "v": "40 h",
             "what": "زمن التوقف الكلي للإصلاح، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 309 «هندسة الصيانة» — معادلة MTTR = زمن الإصلاح / عدد الأعطال، والزمن معطى معلن",
             "unverified": false,
             "code": null
@@ -42036,7 +42761,7 @@ export const seasons: Season[] = [
           {
             "v": "10 h",
             "what": "متوسط زمن الإصلاح",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 309 «هندسة الصيانة» — ناتج MTTR = زمن الإصلاح / عدد الأعطال، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -42044,7 +42769,7 @@ export const seasons: Season[] = [
           {
             "v": "99.5%",
             "what": "الجَهوزية المحسوبة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 309 «هندسة الصيانة» — ناتج A = MTBF / (MTBF + MTTR) × 100%، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -42246,7 +42971,7 @@ export const seasons: Season[] = [
           {
             "v": "4,000 m³/day",
             "what": "الناتج اليومي للمحطة الحرارية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 401 «التحلية الحرارية بالتفصيل» — معادلة GOR = D / S، والناتج معطى معلن",
             "unverified": false,
             "code": null
@@ -42254,7 +42979,7 @@ export const seasons: Season[] = [
           {
             "v": "1,000 m³/day",
             "what": "مكافئ البخار المستهلك، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 401 «التحلية الحرارية بالتفصيل» — معادلة GOR = D / S، والبخار معطى معلن",
             "unverified": false,
             "code": null
@@ -42262,7 +42987,7 @@ export const seasons: Season[] = [
           {
             "v": "4.0",
             "what": "نسبة المكسب المكتسب",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 401 «التحلية الحرارية بالتفصيل» — ناتج GOR = D / S، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -42270,7 +42995,7 @@ export const seasons: Season[] = [
           {
             "v": "10",
             "what": "فرق الحرارة عند طرف، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 401 «التحلية الحرارية بالتفصيل» — معادلة LMTD = (ΔT₁ − ΔT₂) / ln(ΔT₁ / ΔT₂)، والفرق معطى معلن",
             "unverified": false,
             "code": null
@@ -42278,7 +43003,7 @@ export const seasons: Season[] = [
           {
             "v": "4",
             "what": "فرق الحرارة عند الطرف التاني، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 401 «التحلية الحرارية بالتفصيل» — معادلة LMTD، والفرق معطى معلن",
             "unverified": false,
             "code": null
@@ -42286,7 +43011,7 @@ export const seasons: Season[] = [
           {
             "v": "6.55",
             "what": "متوسط الفرق الحراري اللوغاريتمي",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة تحلية المياه — الفصل 401 «التحلية الحرارية بالتفصيل» — ناتج LMTD = (ΔT₁ − ΔT₂) / ln(ΔT₁ / ΔT₂)، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -43069,7 +43794,7 @@ export const seasons: Season[] = [
           {
             "v": "0.86 m³/day",
             "what": "نفس التصرف باليوم",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 108 «النفاذية والتوصيل الهيدروليكي» — ناتج تحويل الوحدات من الثانية لليوم، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -43567,7 +44292,7 @@ export const seasons: Season[] = [
           {
             "v": "0.432",
             "what": "السرعة الفعلية بالمتر في اليوم",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 112 «السريان: دارسي والسرعة الفعلية» — ناتج تحويل الوحدات، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -43793,7 +44518,7 @@ export const seasons: Season[] = [
           {
             "v": "0.15",
             "what": "المسامية الفعالة، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — معادلة R = S_y · Δh / Δt، والمسامية معطاة معلنة",
             "unverified": false,
             "code": null
@@ -43801,7 +44526,7 @@ export const seasons: Season[] = [
           {
             "v": "1.2 m",
             "what": "تمدّد المنسوب في السنة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — معادلة التغذية، والتمدّد معطى معلن",
             "unverified": false,
             "code": null
@@ -43809,7 +44534,7 @@ export const seasons: Season[] = [
           {
             "v": "365 day",
             "what": "زمن الفترة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — معادلة التغذية، والزمن معطى معلن",
             "unverified": false,
             "code": null
@@ -43825,7 +44550,7 @@ export const seasons: Season[] = [
           {
             "v": "180 mm/year",
             "what": "التغذية السنوية بالمليمتر",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — ناتج تحويل الوحدات، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -44296,7 +45021,7 @@ export const seasons: Season[] = [
           {
             "v": "2.303",
             "what": "معامل التحويل من اللوغاريتم الطبيعي للأساس عشرة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 116 «الرياضيات والوحدات والتحليل الإحصائي» — معادلة ln x = 2.303 · log₁₀ x، والمعامل معلن",
             "unverified": false,
             "code": null
@@ -44747,7 +45472,7 @@ export const seasons: Season[] = [
           {
             "v": "20.74 m³/day",
             "what": "التصرف باليوم",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 112 «السريان: دارسي والسرعة الفعلية» — ناتج تحويل الوحدات، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -44960,7 +45685,7 @@ export const seasons: Season[] = [
           {
             "v": "100 m",
             "what": "مقاس الخلية، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 113 «معادلات السريان والظروف الحدية» — تقسيم النطاق لخلايا، والمقاس معطى معلن",
             "unverified": false,
             "code": null
@@ -44968,7 +45693,7 @@ export const seasons: Season[] = [
           {
             "v": "80",
             "what": "عدد الخلايا في الاتجاه الطولي",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 113 «معادلات السريان والظروف الحدية» — ناتج قسمة الطول على مقاس الخلية، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -44976,7 +45701,7 @@ export const seasons: Season[] = [
           {
             "v": "60",
             "what": "عدد الخلايا في الاتجاه العرضي",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 113 «معادلات السريان والظروف الحدية» — ناتج قسمة العرض على مقاس الخلية، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -44984,7 +45709,7 @@ export const seasons: Season[] = [
           {
             "v": "4,800",
             "what": "عدد الخلايا الكلي",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 113 «معادلات السريان والظروف الحدية» — ناتج ضرب الصفوف في الأعمدة، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -45000,7 +45725,7 @@ export const seasons: Season[] = [
           {
             "v": "12",
             "what": "عدد فترات الإجهاد، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 113 «معادلات السريان والظروف الحدية» — تقسيم الزمن لفترات، والعدد معطى معلن",
             "unverified": false,
             "code": null
@@ -45194,7 +45919,7 @@ export const seasons: Season[] = [
           {
             "v": "3,500 mg/L",
             "what": "كلوريد العينة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 104 «جيولوجيا مصر الإقليمية والخزانات الجوفية» — معادلة نسبة مياه البحر f_sea، والتركيز معطى معلن",
             "unverified": false,
             "code": null
@@ -45202,7 +45927,7 @@ export const seasons: Season[] = [
           {
             "v": "50 mg/L",
             "what": "كلوريد المية العذبة، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 104 «جيولوجيا مصر الإقليمية والخزانات الجوفية» — معادلة f_sea، والتركيز معطى معلن",
             "unverified": false,
             "code": null
@@ -45210,7 +45935,7 @@ export const seasons: Season[] = [
           {
             "v": "19,000 mg/L",
             "what": "كلوريد مياه البحر، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 104 «جيولوجيا مصر الإقليمية والخزانات الجوفية» — معادلة f_sea، والتركيز معطى معلن",
             "unverified": false,
             "code": null
@@ -45218,7 +45943,7 @@ export const seasons: Season[] = [
           {
             "v": "18.2%",
             "what": "نسبة مياه البحر في العينة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 104 «جيولوجيا مصر الإقليمية والخزانات الجوفية» — ناتج f_sea = (C_sample − C_fresh)/(C_sea − C_fresh)، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -45436,7 +46161,7 @@ export const seasons: Season[] = [
           {
             "v": "20,000 m²",
             "what": "مساحة حوض التغذية، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — معادلة التغذية من المساحة ومعدل الرشح، والمساحة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -45444,7 +46169,7 @@ export const seasons: Season[] = [
           {
             "v": "0.5",
             "what": "معدل الرشح في الحوض، معطى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — معادلة التغذية، والمعدل معطى معلن من تجربة الحوض",
             "unverified": false,
             "code": null
@@ -45452,7 +46177,7 @@ export const seasons: Season[] = [
           {
             "v": "10,000.0 m³/day",
             "what": "التغذية اليومية من الحوض",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — ناتج ضرب المساحة في معدل الرشح، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -45673,7 +46398,7 @@ export const seasons: Season[] = [
           {
             "v": "50 km²",
             "what": "مساحة منطقة المراقبة، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 211 «أخذ العينات وتحليل المياه» — شبكة المراقبة، والمساحة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -45681,7 +46406,7 @@ export const seasons: Season[] = [
           {
             "v": "5 km²",
             "what": "مساحة البئر الواحد في الشبكة، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 211 «أخذ العينات وتحليل المياه» — شبكة المراقبة، والكثافة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -45689,7 +46414,7 @@ export const seasons: Season[] = [
           {
             "v": "10",
             "what": "عدد آبار المراقبة المطلوب",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 211 «أخذ العينات وتحليل المياه» — ناتج قسمة المساحة على كثافة الشبكة، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -45697,7 +46422,7 @@ export const seasons: Season[] = [
           {
             "v": "180 mm/year",
             "what": "التغذية السنوية، معطاة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "مجلد هندسة المياه الجوفية — الفصل 114 «التغذية والتفريغ والينابيع» — معادلة التغذية، والقيمة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -47111,7 +47836,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.08⁩",
             "what": "معامل التحويل في معادلة ذروة الهيدروغراف (النظام الدولي، العمق بالسنتيمتر)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff» — ص55",
             "external_source": "SRC-901",
             "unverified": false,
@@ -47122,7 +47847,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦29⁩",
             "what": "أقصى نسبة للخطوة الزمنية من زمن التأخر",
-            "type": "source",
+            "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff» — ص55",
             "external_source": "SRC-901",
             "unverified": false,
@@ -47133,7 +47858,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "أدنى نسبة بين زمن التأخر وزمن التركيز",
-            "type": "source",
+            "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff» — ص55",
             "external_source": "SRC-901",
             "unverified": false,
@@ -47144,7 +47869,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦75⁩",
             "what": "أقصى نسبة بين زمن التأخر وزمن التركيز",
-            "type": "source",
+            "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff» — ص55",
             "external_source": "SRC-901",
             "unverified": false,
@@ -47458,7 +48183,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.5⁩",
             "what": "الحد الأقصى لمعامل الوزن X في ماسكينج (عنده مفيش توهين)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
             "external_source": "SRC-901",
             "unverified": false,
@@ -51700,39 +52425,43 @@ export const seasons: Season[] = [
           {
             "v": "120 mm",
             "what": "الهطول السنوي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — معادلة P = ET + Q + ΔS، والهطول معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           },
           {
             "v": "80 mm",
             "what": "التبخر والنتح، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — معادلة الميزان، والقيمة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           },
           {
             "v": "25 mm",
             "what": "الجريان السطحي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — معادلة الميزان، والقيمة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           },
           {
             "v": "15 mm",
             "what": "تغيّر المخزون المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — ناتج P − ET − Q، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           },
           {
             "v": "20.8%",
             "what": "معامل الجريان المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — ناتج C_r = Q / P، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -51926,7 +52655,7 @@ export const seasons: Season[] = [
           {
             "v": "120 mm",
             "what": "الهطول السنوي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — معادلة I_m = P / ET₀، والهطول معطى معلن",
             "unverified": false,
             "code": null
@@ -51934,7 +52663,7 @@ export const seasons: Season[] = [
           {
             "v": "2,400 mm",
             "what": "التبخر المرجعي السنوي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — معادلة مؤشر الرطوبة، والقيمة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -51942,7 +52671,7 @@ export const seasons: Season[] = [
           {
             "v": "0.05",
             "what": "مؤشر الرطوبة المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الماء في الطبيعة والدورة الهيدرولوجية» — ناتج I_m = P / ET₀، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -51950,7 +52679,7 @@ export const seasons: Season[] = [
           {
             "v": "120 mm",
             "what": "قراءة مقياس المطر، معطاة",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 115 «القياس وعدم اليقين» — معادلة نقل الخطأ النسبي، والقراءة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -51958,7 +52687,7 @@ export const seasons: Season[] = [
           {
             "v": "2%",
             "what": "دقة مقياس المطر، معطاة",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 115 «القياس وعدم اليقين» — معادلة نقل الخطأ، والدقة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -51966,10 +52695,11 @@ export const seasons: Season[] = [
           {
             "v": "2.4 mm",
             "what": "الخطأ المطلق في القراءة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 115 «القياس وعدم اليقين» — ناتج ضرب القراءة في الدقة، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           }
         ],
         "rules": [],
@@ -52160,42 +52890,47 @@ export const seasons: Season[] = [
           {
             "v": "75",
             "what": "رقم المنحنى، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة S = 25400 / CN − 254، ورقم المنحنى معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "84.7 mm",
             "what": "أقصى احتفاظ محسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج S = 25400 / CN − 254، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "16.9 mm",
             "what": "الفواقد الأولية المحسوبة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج I_a = 0.2 S، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "60 mm",
             "what": "عمق العاصفة، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة الجريان، والعمق معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "14.5 mm",
             "what": "عمق الجريان المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج Q = (P − 0.2S)² / (P + 0.8S)، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           }
         ],
         "rules": [],
@@ -52386,7 +53121,7 @@ export const seasons: Season[] = [
           {
             "v": "3,000 m",
             "what": "طول المسار المائي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة t_c = 0.0195 · L^0.77 · S^−0.385، والطول معطى معلن",
             "unverified": false,
             "code": null
@@ -52394,7 +53129,7 @@ export const seasons: Season[] = [
           {
             "v": "0.005",
             "what": "ميل الحوض، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة زمن التركيز، والميل معطى معلن",
             "unverified": false,
             "code": null
@@ -52402,7 +53137,7 @@ export const seasons: Season[] = [
           {
             "v": "71.3 min",
             "what": "زمن التركيز المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج t_c، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -52410,10 +53145,11 @@ export const seasons: Season[] = [
           {
             "v": "25 km²",
             "what": "مساحة الحوض، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة التصرف، والمساحة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           }
         ],
         "rules": [],
@@ -52604,7 +53340,7 @@ export const seasons: Season[] = [
           {
             "v": "14.5",
             "what": "عمق الجريان، معطى",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة V = P · A، والعمق معطى معلن",
             "unverified": false,
             "code": null
@@ -52612,7 +53348,7 @@ export const seasons: Season[] = [
           {
             "v": "25 km²",
             "what": "مساحة الحوض، معطاة",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة حجم الجريان، والمساحة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -52620,7 +53356,7 @@ export const seasons: Season[] = [
           {
             "v": "362,500 m³",
             "what": "حجم الجريان المحسوب",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج V = P · A، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -52628,34 +53364,38 @@ export const seasons: Season[] = [
           {
             "v": "0.5",
             "what": "معامل الجريان، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة Q = C · i · A / 360، والمعامل معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "20 mm/h",
             "what": "شدة المطر، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة التصرف، والشدة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "2,500 ha",
             "what": "المساحة بالهكتار، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة التصرف، والمساحة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "69.4 m³/s",
             "what": "ذروة التصرف المحسوبة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج Q = C · i · A / 360، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           }
         ],
         "rules": [],
@@ -52846,23 +53586,25 @@ export const seasons: Season[] = [
           {
             "v": "100 year",
             "what": "فترة الرجوع، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — معادلة P(X ≥ x_T) = 1/T، والفترة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "70",
+            "page": 8
           },
           {
             "v": "30 year",
             "what": "عمر المشروع، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — معادلة الاحتمال التراكمي، والعمر معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "70",
+            "page": 8
           },
           {
             "v": "0.26",
             "what": "احتمال التجاوز خلال العمر",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — ناتج R = 1 − (1 − 1/T)^n، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -52870,7 +53612,7 @@ export const seasons: Season[] = [
           {
             "v": "4.6",
             "what": "المتغير المخفض المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — ناتج y = −ln(−ln(1 − 1/T))، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -52878,7 +53620,7 @@ export const seasons: Season[] = [
           {
             "v": "3.14",
             "what": "معامل التكرار المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — ناتج K = (y − 0.5772) / 1.2825، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -52886,7 +53628,7 @@ export const seasons: Season[] = [
           {
             "v": "45 mm",
             "what": "متوسط السلسلة، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — معادلة x_T = x̄ + K σ، والمتوسط معطى معلن",
             "unverified": false,
             "code": null
@@ -52894,7 +53636,7 @@ export const seasons: Season[] = [
           {
             "v": "12 mm",
             "what": "الانحراف المعياري، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — معادلة القيمة التصميمية، والانحراف معطى معلن",
             "unverified": false,
             "code": null
@@ -52902,7 +53644,7 @@ export const seasons: Season[] = [
           {
             "v": "82.7 mm",
             "what": "القيمة التصميمية المحسوبة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 109 «الهيدرولوجيا الإحصائية» — ناتج x_T = x̄ + K σ، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53091,7 +53833,7 @@ export const seasons: Season[] = [
           {
             "v": "60 min",
             "what": "مدة العاصفة، معطاة",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — منحنى الشدة والمدة والتكرار، والمدة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -53099,7 +53841,7 @@ export const seasons: Season[] = [
           {
             "v": "1,200",
             "what": "ثابت المنحنى، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — صيغة i = B / (d + 20)^0.75، والثابت معطى معلن",
             "unverified": false,
             "code": null
@@ -53107,7 +53849,7 @@ export const seasons: Season[] = [
           {
             "v": "0.75",
             "what": "أس المنحنى، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — صيغة الشدة، والأس معطى معلن",
             "unverified": false,
             "code": null
@@ -53115,7 +53857,7 @@ export const seasons: Season[] = [
           {
             "v": "44.9 mm/h",
             "what": "الشدة المحسوبة لمدة ساعة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج i = B / (d + 20)^0.75، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53123,7 +53865,7 @@ export const seasons: Season[] = [
           {
             "v": "80.0 mm/h",
             "what": "شدة معروفة لمدة أقصر، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — علاقة الشدة بالمدة، والشدة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -53131,7 +53873,7 @@ export const seasons: Season[] = [
           {
             "v": "30 min",
             "what": "المدة الأولى، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — علاقة i₂ = i₁ (d₁/d₂)^e، والمدة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -53139,7 +53881,7 @@ export const seasons: Season[] = [
           {
             "v": "60 min",
             "what": "المدة الثانية، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — علاقة التحويل بين المدد، والمدة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -53147,7 +53889,7 @@ export const seasons: Season[] = [
           {
             "v": "0.6",
             "what": "أس التحويل، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — علاقة الشدة بالمدة، والأس معطى معلن",
             "unverified": false,
             "code": null
@@ -53155,7 +53897,7 @@ export const seasons: Season[] = [
           {
             "v": "52.8 mm/h",
             "what": "الشدة المحولة لمدة أطول",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج i₂ = i₁ (d₁/d₂)^e، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53349,47 +54091,52 @@ export const seasons: Season[] = [
           {
             "v": "0.65",
             "what": "معامل الجريان، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة Q = C · i · A / 360، والمعامل معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "65 mm/h",
             "what": "شدة المطر عند زمن التركيز، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة الطريقة العقلانية، والشدة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "12 ha",
             "what": "مساحة الحوض، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة التصرف، والمساحة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "1.41 m³/s",
             "what": "التصرف الأقصى المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج Q = C · i · A / 360، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "360",
             "what": "ثابت التحويل في المعادلة، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معادلة Q = C · i · A / 360، والثابت معلن في المعادلة",
             "unverified": false,
-            "code": null
+            "code": "39",
+            "page": 3
           },
           {
             "v": "1,410 L/s",
             "what": "التصرف الأقصى بالوحدة الصغيرة",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — تحويل الوحدة من m³/s إلى L/s، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53397,7 +54144,7 @@ export const seasons: Season[] = [
           {
             "v": "20 min",
             "what": "زمن التركيز، معطى",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — اختيار مدة الشدة، والزمن معطى معلن",
             "unverified": false,
             "code": null
@@ -53596,55 +54343,61 @@ export const seasons: Season[] = [
           {
             "v": "2.0 h",
             "what": "زمن الترحيل، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معاملات التوجيه، والزمن معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "page": 68
           },
           {
             "v": "0.2",
             "what": "معامل الترجيح، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معاملات التوجيه، والمعامل معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "page": 68
           },
           {
             "v": "1.0 h",
             "what": "خطوة الزمن، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — معاملات التوجيه، والخطوة معطاة معلنة",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "page": 68
           },
           {
             "v": "0.048",
             "what": "معامل التوجيه الأول",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج C₀، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "page": 68
           },
           {
             "v": "0.429",
             "what": "معامل التوجيه الثاني",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج C₁، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "page": 68
           },
           {
             "v": "0.524",
             "what": "معامل التوجيه الثالث",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — ناتج C₂، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "272",
+            "page": 68
           },
           {
             "v": "1.001",
             "what": "مجموع المعاملات، للتحقق",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 110 «المطر والجريان» — شرط أن مجموع المعاملات يساوي الواحد، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53652,42 +54405,47 @@ export const seasons: Season[] = [
           {
             "v": "120 mm",
             "what": "الهطول السنوي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — معادلة الموازنة P = ET + Q + ΔS، والهطول معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           },
           {
             "v": "95 mm",
             "what": "النتح التبخري، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — معادلة الموازنة، والنتح معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           },
           {
             "v": "15 mm",
             "what": "الجريان، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — معادلة الموازنة، والجريان معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           },
           {
             "v": "10 mm",
             "what": "التغير في المخزون، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — معادلة الموازنة، والتغير معطى معلن",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           },
           {
             "v": "0 mm",
             "what": "فرق الموازنة المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — ناتج P − ET − Q − ΔS، والخطوات على الصفحة",
             "unverified": false,
-            "code": null
+            "code": "104",
+            "page": 76
           }
         ],
         "rules": [],
@@ -53873,7 +54631,7 @@ export const seasons: Season[] = [
           {
             "v": "250 L/day",
             "what": "نصيب الفرد اليومي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — حساب الطلب المائي، والنصيب معطى معلن",
             "unverified": false,
             "code": null
@@ -53881,7 +54639,7 @@ export const seasons: Season[] = [
           {
             "v": "200,000 person",
             "what": "عدد السكان، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — حساب الطلب المائي، وعدد السكان معطى معلن",
             "unverified": false,
             "code": null
@@ -53889,7 +54647,7 @@ export const seasons: Season[] = [
           {
             "v": "50,000 m³/day",
             "what": "الطلب اليومي المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — ناتج الطلب = النصيب × السكان، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53897,7 +54655,7 @@ export const seasons: Season[] = [
           {
             "v": "42,000 m³/day",
             "what": "الإمداد اليومي، معطى",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — مقارنة الإمداد بالطلب، والإمداد معطى معلن",
             "unverified": false,
             "code": null
@@ -53905,7 +54663,7 @@ export const seasons: Season[] = [
           {
             "v": "8,000 m³/day",
             "what": "العجز اليومي المحسوب",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — ناتج الفرق بين الطلب والإمداد، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53913,7 +54671,7 @@ export const seasons: Season[] = [
           {
             "v": "16.0",
             "what": "نسبة العجز، محسوبة",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — ناتج العجز مقسومًا على الطلب، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53921,7 +54679,7 @@ export const seasons: Season[] = [
           {
             "v": "500,000 EGP/year",
             "what": "التكلفة السنوية، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 116 «الاقتصاد والكميات» — معادلة PV = C · [(1 − (1+r)^−n) / r]، والتكلفة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -53929,7 +54687,7 @@ export const seasons: Season[] = [
           {
             "v": "0.08",
             "what": "سعر الخصم، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 116 «الاقتصاد والكميات» — معادلة القيمة الحالية، وسعر الخصم معطى معلن",
             "unverified": false,
             "code": null
@@ -53937,7 +54695,7 @@ export const seasons: Season[] = [
           {
             "v": "25 year",
             "what": "عدد السنوات، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 116 «الاقتصاد والكميات» — معادلة القيمة الحالية، وعدد السنوات معطى معلن",
             "unverified": false,
             "code": null
@@ -53945,7 +54703,7 @@ export const seasons: Season[] = [
           {
             "v": "10.675",
             "what": "معامل القيمة الحالية المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 116 «الاقتصاد والكميات» — ناتج [(1 − (1+r)^−n) / r]، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -53953,7 +54711,7 @@ export const seasons: Season[] = [
           {
             "v": "5,337,500 EGP",
             "what": "القيمة الحالية المحسوبة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 116 «الاقتصاد والكميات» — ناتج PV = C × المعامل، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -54142,7 +54900,7 @@ export const seasons: Season[] = [
           {
             "v": "120 mm",
             "what": "الهطول السنوي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — معادلة Im = P / ET₀، والهطول معطى معلن",
             "unverified": false,
             "code": null
@@ -54150,7 +54908,7 @@ export const seasons: Season[] = [
           {
             "v": "1,800 mm",
             "what": "النتح التبخري المرجعي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — معادلة معامل الجفاف، والنتح معطى معلن",
             "unverified": false,
             "code": null
@@ -54158,7 +54916,7 @@ export const seasons: Season[] = [
           {
             "v": "0.067",
             "what": "معامل الجفاف المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — ناتج Im = P / ET₀، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -54166,7 +54924,7 @@ export const seasons: Season[] = [
           {
             "v": "20 year",
             "what": "عدد سنوات السجل، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — حساب الموثوقية، وعدد السنوات معطى معلن",
             "unverified": false,
             "code": null
@@ -54174,7 +54932,7 @@ export const seasons: Season[] = [
           {
             "v": "5 year",
             "what": "سنوات النقص، معطاة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — حساب الموثوقية، وسنوات النقص معطاة معلنة",
             "unverified": false,
             "code": null
@@ -54182,7 +54940,7 @@ export const seasons: Season[] = [
           {
             "v": "75.0",
             "what": "الموثوقية المحسوبة، بالنسبة المئوية",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — ناتج (السجل − النقص) / السجل، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -54190,7 +54948,7 @@ export const seasons: Season[] = [
           {
             "v": "25",
             "what": "نسبة النقص في الإمداد، معطاة",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — أثر الجفاف على الإمداد، والنسبة معطاة معلنة",
             "unverified": false,
             "code": null
@@ -54198,7 +54956,7 @@ export const seasons: Season[] = [
           {
             "v": "31,500 m³/day",
             "what": "الإمداد بعد النقص، محسوب",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — ناتج الإمداد × (1 − النقص)، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -54387,7 +55145,7 @@ export const seasons: Season[] = [
           {
             "v": "1,200,000 m³",
             "what": "حجم المخزون، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — معادلة زمن المكوث Tr = V / Q، والمخزون معطى معلن",
             "unverified": false,
             "code": null
@@ -54395,7 +55153,7 @@ export const seasons: Season[] = [
           {
             "v": "40,000 m³/day",
             "what": "التصرف الخارج، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — معادلة زمن المكوث، والتصرف معطى معلن",
             "unverified": false,
             "code": null
@@ -54403,7 +55161,7 @@ export const seasons: Season[] = [
           {
             "v": "30.0 day",
             "what": "زمن المكوث المحسوب",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — ناتج Tr = V / Q، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -54411,7 +55169,7 @@ export const seasons: Season[] = [
           {
             "v": "1.5",
             "what": "التوصيل الكهربي، معطى",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 114 «كيمياء المياه» — معادلة TDS ≈ 640 × EC، والتوصيل معطى معلن",
             "unverified": false,
             "code": null
@@ -54419,7 +55177,7 @@ export const seasons: Season[] = [
           {
             "v": "960 mg/L",
             "what": "الأملاح الذائبة المحسوبة",
-            "type": "source",
+            "type": "inference",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 114 «كيمياء المياه» — ناتج TDS ≈ 640 × EC، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -54427,7 +55185,7 @@ export const seasons: Season[] = [
           {
             "v": "70",
             "what": "نصيب الزراعة، معطى",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — توزيع الحصص، والنصيب معطى معلن",
             "unverified": false,
             "code": null
@@ -54435,7 +55193,7 @@ export const seasons: Season[] = [
           {
             "v": "20",
             "what": "نصيب المنازل، معطى",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — توزيع الحصص، والنصيب معطى معلن",
             "unverified": false,
             "code": null
@@ -54443,7 +55201,7 @@ export const seasons: Season[] = [
           {
             "v": "10",
             "what": "نصيب الصناعة، معطى",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — توزيع الحصص، والنصيب معطى معلن",
             "unverified": false,
             "code": null
@@ -54451,7 +55209,7 @@ export const seasons: Season[] = [
           {
             "v": "100",
             "what": "مجموع الحصص، للتحقق",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 101 «الدورة الهيدرولوجية» — شرط أن مجموع الحصص مئة في المية، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -54459,7 +55217,7 @@ export const seasons: Season[] = [
           {
             "v": "1.8",
             "what": "إنتاجية المية، معطاة",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 116 «الاقتصاد والكميات» — حساب الإنتاجية، والإنتاجية معطاة معلنة",
             "unverified": false,
             "code": null
@@ -54467,7 +55225,7 @@ export const seasons: Season[] = [
           {
             "v": "50 million m³",
             "what": "حجم المية المخصصة، معطى",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 116 «الاقتصاد والكميات» — حساب الإنتاجية، والحجم معطى معلن",
             "unverified": false,
             "code": null
@@ -54475,7 +55233,7 @@ export const seasons: Season[] = [
           {
             "v": "90 thousand tonne",
             "what": "الإنتاج المحسوب",
-            "type": "source",
+            "type": "advisory",
             "src": "مجلد الهيدرولوجيا والموارد المائية — الفصل 116 «الاقتصاد والكميات» — ناتج الإنتاجية × الحجم، والخطوات على الصفحة",
             "unverified": false,
             "code": null
@@ -70966,7 +71724,7 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e2-9b219556.mp4",
         "videos": [],
         "status": "available",
         "comes_from": null,
@@ -71418,7 +72176,7 @@ export const seasons: Season[] = [
         "minutes": 8,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e3-b9d7e1be.mp4",
         "videos": [],
         "status": "available",
         "comes_from": null,
@@ -71734,6 +72492,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقل سرعة تصميم في خطوط التوزيع: 2 قدم في الثانية (0.6 م/ث)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.3.1 «Velocity» — ص 21 (PDF 31)",
             "printed": "21",
             "unverified": false,
@@ -71744,6 +72503,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "أعلى سرعة تصميم في خطوط التوزيع: 5 قدم في الثانية (1.5 م/ث)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.3.1 «Velocity» — ص 21 (PDF 31)",
             "printed": "21",
             "unverified": false,
@@ -71754,6 +72514,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقل مسافة بين أي خط مدفون جديد وأساس مبنى: 10 قدم (3.0 م)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.5 «System Layout» — ص 21 (PDF 31)",
             "printed": "21",
             "unverified": false,
@@ -71764,6 +72525,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أقل قطر رئيسي مسموح بتوصيل حنفية حريق عليه: 6 بوصة",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-3.5 «System Layout» — ص 21 (PDF 31)",
             "printed": "21",
             "unverified": false,
@@ -71885,7 +72647,7 @@ export const seasons: Season[] = [
         "minutes": 8,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e4-9cfd9230.mp4",
         "videos": [],
         "status": "available",
         "comes_from": null,
@@ -72135,6 +72897,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5000⁩",
             "what": "أقصى مسافة بين محابس القطع في الخطوط الطويلة: 5000 قدم (1524 م)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-4.1 «Shutoff Valves» — ص 23 (PDF 33)",
             "printed": "23",
             "unverified": false,
@@ -72145,6 +72908,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1500⁩",
             "what": "أقصى مسافة بين محابس القطع على الحلقات: 1500 قدم (457 م)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-4.1 «Shutoff Valves» — ص 23 (PDF 33)",
             "printed": "23",
             "unverified": false,
@@ -72165,6 +72929,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أقل قطر لماسورة تصريف تابعة لحنفية حريق: 4 بوصة (100 مم)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-5.2 «With Fire Demand» — ص 23 (PDF 33)",
             "printed": "23",
             "unverified": false,
@@ -72175,6 +72940,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "أقصى مسافة بين محبس القطع وحنفية الغسيل: 20 قدم (6.1 م)",
+            "type": "source",
             "src": "UFC 3-230-01 «Water Storage and Distribution» (2018، تغيير 3 في 2021) — §5-5.3.1 «Flushing Hydrants and Blow-Off Assemblies» — ص 23 (PDF 33)",
             "printed": "23",
             "unverified": false,
@@ -72285,7 +73051,7 @@ export const seasons: Season[] = [
         "minutes": 7,
         "topic": "",
         "poster": "",
-        "video": "",
+        "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-wd-s1-e5-87c947be.mp4",
         "videos": [],
         "status": "available",
         "comes_from": null,
@@ -97372,6 +98138,7 @@ export const seasons: Season[] = [
             "what": "أقل نسبة تخنيق للقناة من عرض القاع (٪)",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٣ النوع ذو الحوض — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97379,6 +98146,7 @@ export const seasons: Season[] = [
             "what": "ميل الانتقال في الاتجاه اللي فوق (أفقي إلى رأسي)",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٣ النوع ذو الحوض — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97386,6 +98154,7 @@ export const seasons: Season[] = [
             "what": "ميل الانتقال في الاتجاه اللي تحت (أفقي إلى رأسي)",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٣ النوع ذو الحوض — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97393,6 +98162,7 @@ export const seasons: Season[] = [
             "what": "ميل برميل السحارة المقلوبة فوق (أفقي إلى رأسي)",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٣ النوع البرميلي — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97400,6 +98170,7 @@ export const seasons: Season[] = [
             "what": "ميل برميل السحارة المقلوبة تحت (أفقي إلى رأسي)",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٣ النوع البرميلي — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97407,6 +98178,7 @@ export const seasons: Season[] = [
             "what": "طول الانتقال بأمثال فرق العرض",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٦ الانتقالات — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97414,6 +98186,7 @@ export const seasons: Season[] = [
             "what": "معامل الحد الأول في معادلة طول الانتقال",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٦ الانتقالات — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97421,6 +98194,7 @@ export const seasons: Season[] = [
             "what": "معامل الحد التاني في معادلة طول الانتقال",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٦ الانتقالات — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97428,6 +98202,7 @@ export const seasons: Season[] = [
             "what": "الثابت في معادلة معامل المنحنى n",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٦ الانتقالات — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97435,6 +98210,7 @@ export const seasons: Season[] = [
             "what": "معامل التصحيح في معادلة معامل المنحنى n",
             "type": "source_unheld",
             "src": "NPTEL / IIT Kharagpur — Irrigation Engineering Principles, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» — البند ٣-٨-٦ الانتقالات — الفصل المذكور",
+            "external_source": "SRC-904",
             "unverified": false
           },
           {
@@ -97442,6 +98218,7 @@ export const seasons: Season[] = [
             "what": "الوحدة في نسبة الميل (أفقي : رأسي) — الميل بيتكتب كـ 3 أفقي لأ 1 رأسي",
             "type": "source_unheld",
             "src": "NPTEL — Water Resources Engineering — الباب الخاص بتصميم القنوات والانتقالات — القسم عن انتقالات المقطع",
+            "external_source": "SRC-904",
             "unverified": false
           }
         ],
@@ -104033,6 +104810,7 @@ export const seasons: Season[] = [
             "what": "الدالة اللي اشتقها الكتاب من التعريف",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Example 1",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -104040,6 +104818,7 @@ export const seasons: Season[] = [
             "what": "حجم المياه في الخزان كدالة في الزمن",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -104075,6 +104854,7 @@ export const seasons: Season[] = [
             "what": "دالة مثال قواعد الاشتقاق",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -104082,6 +104862,7 @@ export const seasons: Season[] = [
             "what": "مشتقة نفس الدالة",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -104089,6 +104870,7 @@ export const seasons: Season[] = [
             "what": "دالة مثال الأس السالب",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -104096,6 +104878,7 @@ export const seasons: Season[] = [
             "what": "مشتقة نفس الدالة",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
+            "external_source": "SRC-902",
             "unverified": false
           }
         ],
@@ -104396,6 +105179,7 @@ export const seasons: Season[] = [
             "what": "الدالة اللي بيدور التكامل على أصلها",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 1",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -104410,6 +105194,7 @@ export const seasons: Season[] = [
             "what": "دالة مثال التكامل المباشر",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -104748,6 +105533,7 @@ export const seasons: Season[] = [
             "what": "المعادلة التفاضلية في مثال الحل الصريح",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1",
+            "external_source": "SRC-903",
             "unverified": false
           },
           {
@@ -104762,6 +105548,7 @@ export const seasons: Season[] = [
             "what": "الشرط الابتدائي الأول في مثال المسألة الابتدائية",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3",
+            "external_source": "SRC-903",
             "unverified": false
           },
           {
@@ -104769,6 +105556,7 @@ export const seasons: Season[] = [
             "what": "الشرط الابتدائي التاني على المشتقة",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3",
+            "external_source": "SRC-903",
             "unverified": false
           },
           {
@@ -104776,6 +105564,7 @@ export const seasons: Season[] = [
             "what": "معادلة من الرتبة الأولى في مثال تاني",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4",
+            "external_source": "SRC-903",
             "unverified": false
           },
           {
@@ -104783,6 +105572,7 @@ export const seasons: Season[] = [
             "what": "شرطها الابتدائي الوحيد",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4",
+            "external_source": "SRC-903",
             "unverified": false
           },
           {
@@ -104790,6 +105580,7 @@ export const seasons: Season[] = [
             "what": "حل ضمني للمعادلة ⁦y′ = t/y⁩ بشرط ابتدائي",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 7",
+            "external_source": "SRC-903",
             "unverified": false
           },
           {
@@ -104797,6 +105588,7 @@ export const seasons: Season[] = [
             "what": "سرعة التوازن في مثال السقوط بمقاومة الهواء — متر لكل ثانية",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.2⁩ البند Direction Fields",
+            "external_source": "SRC-903",
             "unverified": false
           }
         ],
@@ -105483,6 +106275,7 @@ export const seasons: Season[] = [
             "what": "الدالة اللي الكتاب بيشتقها جزئيًا في المثال",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -105490,6 +106283,7 @@ export const seasons: Season[] = [
             "what": "المشتقة الجزئية بالنسبة لـx لنفس الدالة",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -105497,6 +106291,7 @@ export const seasons: Season[] = [
             "what": "المشتقة الجزئية بالنسبة لـy لنفس الدالة",
             "type": "source_unheld",
             "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
+            "external_source": "SRC-902",
             "unverified": false
           },
           {
@@ -118963,6 +119758,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "أقل ضغط اتذكر لمنع انتفاخ التربة الطينية في بعض أنواعها (رطل لكل بوصة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) Subgrade: التربة الانتفاخية والصخر والردم — ص 30",
             "unverified": false,
             "code": "75",
@@ -118973,6 +119769,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦150⁩",
             "what": "أعلى ضغط اتذكر لمنع انتفاخ التربة الطينية في أنواع تانية (رطل لكل بوصة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) Subgrade: التربة الانتفاخية والصخر والردم — ص 30",
             "unverified": false,
             "code": "75",
@@ -118983,6 +119780,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦24⁩",
             "what": "أقل عمق حفر بالعين لإزالة طبقة الطين الانتفاخي واستبدالها بحصى (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) Subgrade: التربة الانتفاخية والصخر والردم — ص 30",
             "unverified": false,
             "code": "75",
@@ -118993,6 +119791,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "عدد السنين اللي أثبت فيها حل ترعة جيتواي في مشروع ويبر بيسن بولاية يوتا فاعليته (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(a) Subgrade: التربة الانتفاخية والصخر والردم — ص 30",
             "unverified": false,
             "code": "75",
@@ -119003,6 +119802,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أقل عمق لازم تتقلب فيه التربة تحت الردم المدكوك قبل الدمك (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) Embankments: الردم المدكوك ومتطلبات الكثافة — ص 30",
             "unverified": false,
             "code": "75",
@@ -119013,6 +119813,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أعلى سماكة طبقة ردم بعد الدمك (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) Embankments: الردم المدكوك ومتطلبات الكثافة — ص 30",
             "unverified": false,
             "code": "75",
@@ -119023,6 +119824,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦95⁩",
             "what": "أقل كثافة جافة للتربة في الردم المدكوك كنسبة من أقصى كثافة معملية (بالمية)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(b) Embankments: الردم المدكوك ومتطلبات الكثافة — ص 30",
             "unverified": false,
             "code": "75",
@@ -119033,6 +119835,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل مسافة لازم يبقى فيها قاع الترعة فوق مستوى المية الجوفية في المناخ البارد (قدم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20: موقع قاع الترعة بالنسبة لمستوى المية الجوفية — ص 31",
             "unverified": false,
             "code": "75",
@@ -119811,6 +120614,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أقل قطر لماسورة الصرف السفلي في النوع الأول (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains: أنواع الصرف السفلي والفلتر — ص 31",
             "unverified": false,
             "code": "75",
@@ -119821,6 +120625,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أكبر قطر لنفس المواسير (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains: أنواع الصرف السفلي والفلتر — ص 31",
             "unverified": false,
             "code": "75",
@@ -119831,6 +120636,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقل مسافة بين الصمامات القلابة في قاع الترعة للنوع التاني (قدم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains: أنواع الصرف السفلي والفلتر — ص 31",
             "unverified": false,
             "code": "75",
@@ -119841,6 +120647,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "أكبر مسافة بين الصمامات القلابة في القاع (قدم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains: أنواع الصرف السفلي والفلتر — ص 31",
             "unverified": false,
             "code": "75",
@@ -119851,6 +120658,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "قطر ماسورة الصمام القلاب المفرد في الشكل 5 (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32",
             "unverified": false,
             "code": "75",
@@ -119861,6 +120669,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "سماكة طبقة الحصى الناعم في فلتر الصمام (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32",
             "unverified": false,
             "code": "75",
@@ -119871,6 +120680,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.75⁩",
             "what": "أقل مقاس للحصى الخشن في الفلتر (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32",
             "unverified": false,
             "code": "75",
@@ -119881,6 +120691,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "أكبر مقاس للحصى الخشن في الفلتر (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32",
             "unverified": false,
             "code": "75",
@@ -119891,6 +120702,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.5⁩",
             "what": "قطر ثقوب ماسورة الصرف في الشكل 5 (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32",
             "unverified": false,
             "code": "75",
@@ -119901,6 +120713,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "المسافة بين ثقوب الماسورة على طولها (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32",
             "unverified": false,
             "code": "75",
@@ -119911,6 +120724,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "قطر قرص الصمام النحاسي (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32",
             "unverified": false,
             "code": "75",
@@ -119921,6 +120735,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1/8⁩",
             "what": "أقل سماكة لقرص الصمام النحاسي (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV §20(d) Underdrains والشكل 5: صمام قلاب لتربة رملية وحصى ناعم — ص 32",
             "unverified": false,
             "code": "75",
@@ -120178,6 +120993,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "معامل التمدد الحراري للخرسانة اللي بيوصي بيه المعهد الأمريكي للخرسانة (× عشرة أس سالب ستة لكل درجة فهرنهايت)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Reasons for Joints: Shrinkage وThermal Expansion or Contraction — ص 6",
             "unverified": false,
             "code": "76",
@@ -120188,6 +121004,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦53⁩",
             "what": "طول أكبر بلاطة صبت بمعالج انكماش حديث في سد إيكو (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Reasons for Joints: Shrinkage وThermal Expansion or Contraction — ص 6",
             "unverified": false,
             "code": "76",
@@ -120198,6 +121015,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5.5⁩",
             "what": "سماكة نفس البلاطة في سد إيكو (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Reasons for Joints: Shrinkage وThermal Expansion or Contraction — ص 6",
             "unverified": false,
             "code": "76",
@@ -120208,6 +121026,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦500⁩",
             "what": "أقصى تصرف للترعة اللي تتغطى ببطانة سماكتها اتنين ونص بوصة (قدم مكعب لكل ثانية)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120218,6 +121037,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1500⁩",
             "what": "أقصى تصرف لسماكة تلاتة بوصات (قدم مكعب لكل ثانية)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120228,6 +121048,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3500⁩",
             "what": "أقصى تصرف لسماكة تلاتة ونص (قدم مكعب لكل ثانية)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120238,6 +121059,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7500⁩",
             "what": "أقصى تصرف لسماكة أربعة بوصات (قدم مكعب لكل ثانية)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120248,6 +121070,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20000⁩",
             "what": "أقصى تصرف لسماكة أربعة ونص (قدم مكعب لكل ثانية)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120258,6 +121081,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "مسافة الفاصل العرضي للبطانة اللي سماكتها اتنين ونص بوصة (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120268,6 +121092,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "مسافة الفاصل العرضي لسماكة تلاتة بوصات (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120278,6 +121103,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "مسافة الفاصل العرضي لسماكة تلاتة ونص (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120288,6 +121114,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "مسافة الفاصل العرضي لسماكة أربعة أو أربعة ونص (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120298,6 +121125,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "عرض القاع اللي فوقه الفاصل الطولي بياخد نفس مسافة الفاصل العرضي (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Contraction Joints: الشكل 5 «Contraction Joint Spacing for Unreinforced concrete linings» — ص 14",
             "unverified": false,
             "code": "76",
@@ -120308,6 +121136,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "أقصى مسافة لفواصل الانكماش في البطانة الخرسانية المسلحة عند الاستصلاح (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Summary of Joint Spacing: الجدول 4 «Recommended Joint Spacing for Concrete Canal Lining» — ص 23",
             "unverified": false,
             "code": "76",
@@ -120318,6 +121147,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦250⁩",
             "what": "أقصى مسافة لفواصل التمدد عند الاستصلاح (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Summary of Joint Spacing: الجدول 4 «Recommended Joint Spacing for Concrete Canal Lining» — ص 23",
             "unverified": false,
             "code": "76",
@@ -120328,6 +121158,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7.5⁩",
             "what": "أقل مسافة عرضية عند المعهد الأمريكي للخرسانة لبطانة سماكتها بوصتين (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Summary of Joint Spacing: الجدول 4 «Recommended Joint Spacing for Concrete Canal Lining» — ص 23",
             "unverified": false,
             "code": "76",
@@ -120338,6 +121169,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أعلى مسافة عرضية لنفس السماكة عند نفس المعهد (قدم)",
+            "type": "source",
             "src": "مادة 76 «USBR Joint Spacing for Concrete Structures (2016)» — القسم Summary of Joint Spacing: الجدول 4 «Recommended Joint Spacing for Concrete Canal Lining» — ص 23",
             "unverified": false,
             "code": "76",
@@ -120587,6 +121419,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "متوسط العمر التشغيلي للبطانة الخرسانية المصممة والمنفذة والصيانة صح (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47",
             "unverified": false,
             "code": "75",
@@ -120597,6 +121430,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل سماكة للبطانة اللي فضلت بحالة جيدة من صبات ألف وتسعمية وعشرة (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47",
             "unverified": false,
             "code": "75",
@@ -120607,6 +121441,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أعلى سماكة لنفس المجموعة (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47",
             "unverified": false,
             "code": "75",
@@ -120617,6 +121452,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1910⁩",
             "what": "أول سنة صب في المجموعة اللي اتفحصت بعد عشرات السنين (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47",
             "unverified": false,
             "code": "75",
@@ -120627,6 +121463,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1916⁩",
             "what": "آخر سنة صب في نفس المجموعة (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 Portland Cement Concrete Linings: (a) Service History — ص 47",
             "unverified": false,
             "code": "75",
@@ -120637,6 +121474,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "عدد سنين خدمة الحذاء النصفي الأسفلتي وهو لسه بحالة جيدة (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: إصلاح بطانة خرسانية قديمة بالأسفلت الساخن ومدة خدمته — ص 58",
             "unverified": false,
             "code": "75",
@@ -120647,6 +121485,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1944⁩",
             "what": "سنة تنفيذ الإصلاح الأسفلتي في القناة الرئيسية لمشروع بويسي (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكل 25: عمر الخدمة بعد إعادة التبطين — ص 59",
             "unverified": false,
             "code": "75",
@@ -120657,6 +121496,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "عدد سنين خدمة بطانة تانية بحالة جيدة وقت الفحص (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكل 25: عمر الخدمة بعد إعادة التبطين — ص 59",
             "unverified": false,
             "code": "75",
@@ -120667,6 +121507,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100000⁩",
             "what": "مساحة التبطين الأسفلتي الساخن اللي اتحط كإصلاح لبطانة خرسانية (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكل 25: عمر الخدمة بعد إعادة التبطين — ص 59",
             "unverified": false,
             "code": "75",
@@ -120677,6 +121518,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "مدة تعرض مواد منع التسرب في الفواصل قبل تقييمها (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: مواد منع التسرب في الفواصل والشقوق وتقييمها — ص 54",
             "unverified": false,
             "code": "75",
@@ -120926,6 +121768,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "عدد السنين اللي كانت فيها ماكينات السليب فورم على قضبان مستخدمة بشكل عام وقت التقرير (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الترع الكبيرة وماكينات السليب فورم على قضبان — ص 49",
             "unverified": false,
             "code": "75",
@@ -120936,6 +121779,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4000⁩",
             "what": "أقل تردد لهزاز الخرسانة في ماكينة التبطين (دورة في الدقيقة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51",
             "unverified": false,
             "code": "75",
@@ -120946,6 +121790,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقل مساحة تبطين لكل قدم طولي في الترع الكبيرة (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51",
             "unverified": false,
             "code": "75",
@@ -120956,6 +121801,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "أعلى مساحة تبطين لكل قدم طولي في الترع الكبيرة (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51",
             "unverified": false,
             "code": "75",
@@ -120966,6 +121812,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1000⁩",
             "what": "أقل معدل تبطين يومي بيتحقق في الترع الكبيرة (قدم طولي في اليوم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51",
             "unverified": false,
             "code": "75",
@@ -120976,6 +121823,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1915⁩",
             "what": "سنة أول استخدام معروف للسليب فورم الموجه بالقاع في مشروع أوما تيلا (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(c) Construction Methods and Equipment: الهزاز ومعدلات التبطين والسليب فورم الموجه بالقاع — ص 51",
             "unverified": false,
             "code": "75",
@@ -120986,6 +121834,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦40⁩",
             "what": "محيط التبطين اللي عنده السليب فورم الموجه بالقاع بيبقى أقل عملية (قدم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52",
             "unverified": false,
             "code": "75",
@@ -120996,6 +121845,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦600⁩",
             "what": "معدل التبطين اليومي في مشروع جيلا قبل استخدام معمل الخلط المتحرك (ياردة مربعة في اليوم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52",
             "unverified": false,
             "code": "75",
@@ -121006,6 +121856,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4000⁩",
             "what": "المعدل اليومي في نفس المشروع بعد معمل الخلط المتحرك (ياردة مربعة في اليوم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52",
             "unverified": false,
             "code": "75",
@@ -121016,6 +121867,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.25⁩",
             "what": "مساحة التبطين لكل قدم طولي في حالة مشروع جيلا (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52",
             "unverified": false,
             "code": "75",
@@ -121026,6 +121878,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "سماكة البطانة اللي اتنفذت بماكينات في ترع فينيكس (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52",
             "unverified": false,
             "code": "75",
@@ -121036,6 +121889,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "معدل التبطين اليومي في ترع فينيكس (ميل في اليوم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(d) Construction Methods and Equipment: الترع الصغيرة والترع الزراعية ومعدلات التنفيذ — ص 52",
             "unverified": false,
             "code": "75",
@@ -121293,6 +122147,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦400⁩",
             "what": "درجة حرارة تسخين الأسفلت قبل الرش (درجة فهرنهايت)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VI القسم 37: ضبط جودة الأسفلت للممبرين وشهادات التحليل وأخذ العينات — ص 81",
             "unverified": false,
             "code": "75",
@@ -121303,6 +122158,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "ضغط الرش عند الفوهات (رطل لكل بوصة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VI القسم 37: ضبط جودة الأسفلت للممبرين وشهادات التحليل وأخذ العينات — ص 81",
             "unverified": false,
             "code": "75",
@@ -121313,6 +122169,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقل عدد مرات رش على الميول الجانبية (مرة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VI القسم 37: عدد مرات الرش وتفتيش الفتحات قبل الغطاء — ص 82",
             "unverified": false,
             "code": "75",
@@ -121323,6 +122180,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "عدد مرات الرش في قاع الترعة عادة (مرة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل VI القسم 37: عدد مرات الرش وتفتيش الفتحات قبل الغطاء — ص 82",
             "unverified": false,
             "code": "75",
@@ -121333,6 +122191,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "نسبة الهواء المحتوي اللي فوقها بيبدأ الانكماش يزيد (بالمية)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(k): الهواء المحتوي وأثره على الانكماش — ص 55",
             "unverified": false,
             "code": "75",
@@ -121343,6 +122202,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦7⁩",
             "what": "نسبة الهواء اللي عندها العينات بدأت تتشرخ (بالمية)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28(k): الهواء المحتوي وأثره على الانكماش — ص 55",
             "unverified": false,
             "code": "75",
@@ -121594,6 +122454,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1945⁩",
             "what": "سنة تنفيذ البطانة اللي اتفحصت بعد سنة وكانت لسه طرية (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: بطانة نفذت سنة 1945 وفحصت بعد سنة والتلف من المية المضطربة — ص 44",
             "unverified": false,
             "code": "75",
@@ -121604,6 +122465,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "عدد السنين بين التنفيذ والفحص في الحالة دي (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: بطانة نفذت سنة 1945 وفحصت بعد سنة والتلف من المية المضطربة — ص 44",
             "unverified": false,
             "code": "75",
@@ -121614,6 +122476,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "كمية الأسفلت اللي اتطبقت لكل ياردة مربعة في نظام الطبقة الأولية (جالون)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
             "unverified": false,
             "code": "75",
@@ -121624,6 +122487,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "أقل عمق نفاذ اتحقق في ظروف مناسبة (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
             "unverified": false,
             "code": "75",
@@ -121634,6 +122498,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أعلى عمق نفاذ اتحقق في نفس الظروف (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
             "unverified": false,
             "code": "75",
@@ -121644,6 +122509,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦85⁩",
             "what": "أقل درجة اختراق للأسفلت الساخن اللي ات sprayed فوق السطح (وحدة اختراق)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
             "unverified": false,
             "code": "75",
@@ -121654,6 +122520,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "أعلى درجة اختراق لنفس الأسفلت (وحدة اختراق)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
             "unverified": false,
             "code": "75",
@@ -121664,6 +122531,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقل نسبة دياتوماسيوس إيرث في الأسفلت الساخن (بالمية)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
             "unverified": false,
             "code": "75",
@@ -121674,6 +122542,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦20⁩",
             "what": "أعلى نسبة دياتوماسيوس إيرث (بالمية)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
             "unverified": false,
             "code": "75",
@@ -121684,6 +122553,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "أقل تكلفة لنظام الطبقة الأولية لكل ياردة مربعة (دولار)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V القسم 23: نظام الطبقة الأولية وحالات الفشل السريع والتكلفة — ص 45",
             "unverified": false,
             "code": "75",
@@ -121935,6 +122805,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "عدد سنين خدمة الحذاء النصفي الأسفلتي وهو لسه بحالة جيدة (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: الحذاء النصفي الأسفلتي وإصلاح البطانة القديمة — ص 58",
             "unverified": false,
             "code": "75",
@@ -121945,6 +122816,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2⁩",
             "what": "أقل سماكة مدكوكة للأسفلت على الميول والقاع (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكلان 25 و26: سماكات إعادة التبطين ومساحاته وحدود الفشل — ص 59",
             "unverified": false,
             "code": "75",
@@ -121955,6 +122827,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "أقل سماكة لطبقة إعادة التبطين في مشروع بويسي (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكلان 25 و26: سماكات إعادة التبطين ومساحاته وحدود الفشل — ص 59",
             "unverified": false,
             "code": "75",
@@ -121965,6 +122838,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أعلى سماكة لنفس طبقة إعادة التبطين (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكلان 25 و26: سماكات إعادة التبطين ومساحاته وحدود الفشل — ص 59",
             "unverified": false,
             "code": "75",
@@ -121975,6 +122849,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100000⁩",
             "what": "مساحة البطانة القديمة اللي اتعاد تبطينها بالأسفلت الساخن (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28 والشكلان 25 و26: سماكات إعادة التبطين ومساحاته وحدود الفشل — ص 59",
             "unverified": false,
             "code": "75",
@@ -121985,6 +122860,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦37⁩",
             "what": "عمر البطانة الخرسانية اللي اتصلحت بالشوتكريت وقت الإصلاح (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: إصلاح بالشوتكريت ونتيجته بعد سنين الخدمة وإعادة تبطين بويسي — ص 61",
             "unverified": false,
             "code": "75",
@@ -121995,6 +122871,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.5⁩",
             "what": "سماكة طبقة الشوتكريت في ذلك الإصلاح (بوصة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: إصلاح بالشوتكريت ونتيجته بعد سنين الخدمة وإعادة تبطين بويسي — ص 61",
             "unverified": false,
             "code": "75",
@@ -122005,6 +122882,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1947⁩",
             "what": "سنة تنفيذ إصلاح الشوتكريت (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: إصلاح بالشوتكريت ونتيجته بعد سنين الخدمة وإعادة تبطين بويسي — ص 61",
             "unverified": false,
             "code": "75",
@@ -122015,6 +122893,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8⁩",
             "what": "عدد السنين بعدها ظهر التقشر في طبقة الشوتكريت (سنة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: إصلاح بالشوتكريت ونتيجته بعد سنين الخدمة وإعادة تبطين بويسي — ص 61",
             "unverified": false,
             "code": "75",
@@ -122025,6 +122904,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100000⁩",
             "what": "مساحة إعادة التبطين في مشروع بويسي من سنة ألف وتسعمية وستة وخمسين (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV القسم 28: إصلاح بالشوتكريت ونتيجته بعد سنين الخدمة وإعادة تبطين بويسي — ص 61",
             "unverified": false,
             "code": "75",
@@ -122293,6 +123173,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦23690000⁩",
             "what": "كمية بطانة الخرسانة الأسمنتية غير المسلحة المنفذة (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I الجدول 1: كميات البطانات المنفذة على مشروعات المكتب — ص 2",
             "unverified": false,
             "code": "75",
@@ -122303,6 +123184,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1077.5⁩",
             "what": "طول البطانة غير المسلحة المنفذة (ميل)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I الجدول 1: كميات البطانات المنفذة على مشروعات المكتب — ص 2",
             "unverified": false,
             "code": "75",
@@ -122313,6 +123195,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦59980000⁩",
             "what": "إجمالي كميات البطانات المنفذة على مشروعات المكتب (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I الجدول 1: كميات البطانات المنفذة على مشروعات المكتب — ص 2",
             "unverified": false,
             "code": "75",
@@ -122323,6 +123206,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2993.8⁩",
             "what": "إجمالي أطوال البطانات المنفذة (ميل)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I الجدول 1: كميات البطانات المنفذة على مشروعات المكتب — ص 2",
             "unverified": false,
             "code": "75",
@@ -122333,6 +123217,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦144000⁩",
             "what": "كمية البند المجمّع: إعادة تبطين قديم وضخ أسفلتي ومواسير خرسانة مكان البطانة (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I الجدول 1: كميات البطانات المنفذة على مشروعات المكتب — ص 2",
             "unverified": false,
             "code": "75",
@@ -122343,6 +123228,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦10⁩",
             "what": "أقل نسبة توفير في التكلفة الكلية من إلغاء حديد التسليح (في المية)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I الجدول 1: كميات البطانات المنفذة على مشروعات المكتب — ص 2",
             "unverified": false,
             "code": "75",
@@ -122353,6 +123239,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "أعلى نسبة توفير في التكلفة الكلية من إلغاء حديد التسليح (في المية)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I الجدول 1: كميات البطانات المنفذة على مشروعات المكتب — ص 2",
             "unverified": false,
             "code": "75",
@@ -122363,6 +123250,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4604⁩",
             "what": "رقم المواصفة لبند ترعة أبر ميكر — أول صف في جدول الخرسانة المسلحة (رقم)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV الجدول 7: تكاليف بطانة خرسانة مسلحة على أسعار العقود وكميات المواصفات — ص 55",
             "unverified": false,
             "code": "75",
@@ -122373,6 +123261,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12.18⁩",
             "what": "التكلفة الكلية للياردة المربعة في بند ترعة أبر ميكر (دولار لكل ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV الجدول 7: تكاليف بطانة خرسانة مسلحة على أسعار العقود وكميات المواصفات — ص 55",
             "unverified": false,
             "code": "75",
@@ -122383,6 +123272,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1⁩",
             "what": "تكلفة بند قص التسوية تحت البطانة في نفس البند (دولار لكل ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV الجدول 7: تكاليف بطانة خرسانة مسلحة على أسعار العقود وكميات المواصفات — ص 55",
             "unverified": false,
             "code": "75",
@@ -122393,6 +123283,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦889⁩",
             "what": "كمية بند الشوتكريت في مشروع جيلا سنة ألف وتسعمية وخمسة وأربعين (ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV الجدول 9: تكاليف الشوتكريت على أسعار العقود وكميات المواصفات — ص 66",
             "unverified": false,
             "code": "75",
@@ -122403,6 +123294,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.31⁩",
             "what": "التكلفة الكلية للياردة المربعة في بند الشوتكريت بمشروع جيلا (دولار لكل ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV الجدول 9: تكاليف الشوتكريت على أسعار العقود وكميات المواصفات — ص 66",
             "unverified": false,
             "code": "75",
@@ -122413,6 +123305,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.45⁩",
             "what": "تكلفة بند قص التسوية تحت الشوتكريت في نفس البند (دولار لكل ياردة مربعة)",
+            "type": "source",
             "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل IV الجدول 9: تكاليف الشوتكريت على أسعار العقود وكميات المواصفات — ص 66",
             "unverified": false,
             "code": "75",
@@ -122423,6 +123316,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد أطقم المراجعات الحمراء (red-line) لمستند المنفذ: 3 أطقم تُسلَّم على مراحل الإنجاز",
+            "type": "source",
             "src": "USACE «Contractor's Guide to Contract Administration» (2002) — الفصل 2، Page 2-56 — ص56 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-56",
             "unverified": false,
@@ -122433,6 +123327,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦25⁩",
             "what": "نسبة الإنجاز اللي عندها يُسلَّم طقم مراجعات المنفذ: كل 25 في المية مع اعتماد المستخلصات",
+            "type": "source",
             "src": "USACE «Contractor's Guide to Contract Administration» (2002) — الفصل 2، Page 2-56 — ص56 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-56",
             "unverified": false,
@@ -122443,6 +123338,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦14⁩",
             "what": "المدة اللي قبل الفحص النهائي اللي بتتسلَّم فيها رسومات المنفذ: 14 يوم",
+            "type": "source",
             "src": "USACE «Contractor's Guide to Contract Administration» (2002) — الفصل 2، Page 2-57 — ص57 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-57",
             "unverified": false,
@@ -122453,6 +123349,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "المدة بعد اعتماد التقديم اللي بيتسلَّم فيها دليل التشغيل والصيانة: 30 يوم",
+            "type": "source",
             "src": "USACE «Contractor's Guide to Contract Administration» (2002) — الفصل 2، Page 2-57 — ص57 في ملف الـPDF — ملف 153 — 5,238,702 بايت",
             "printed": "2-57",
             "unverified": false,
@@ -147464,6 +148361,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3500⁩",
             "what": "أدنى مقاومة شد للمطاط الطبيعي في وصلة الماء (رطل/بوصة مربعة)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
             "unverified": false,
             "code": 74,
@@ -147472,6 +148370,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3000⁩",
             "what": "أدنى مقاومة شد للمطاط الصناعي في وصلة الماء (رطل/بوصة مربعة)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
             "unverified": false,
             "code": 74,
@@ -147480,6 +148379,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦500⁩",
             "what": "أدنى استطالة عند القطع للمطاط الطبيعي (في المية)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
             "unverified": false,
             "code": 74,
@@ -147488,6 +148388,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦450⁩",
             "what": "أدنى استطالة عند القطع للمطاط الصناعي (في المية)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-15 — ص801",
             "unverified": false,
             "code": 74,
@@ -147496,6 +148397,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2000⁩",
             "what": "أدنى مقاومة شد للـPVC في وصلة الماء (رطل/بوصة مربعة)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
             "unverified": false,
             "code": 74,
@@ -147504,6 +148406,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300⁩",
             "what": "أدنى استطالة نهائية للـPVC (في المية)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
             "unverified": false,
             "code": 74,
@@ -147512,6 +148415,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦18⁩",
             "what": "أدنى عمق تحقين لوصلة الماء في الأساس (بوصة)",
+            "type": "source",
             "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
             "unverified": false,
             "code": 93,
@@ -147528,6 +148432,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "أدنى قطر للمصرف المشكّل بين خطي الوصلات (بوصة)",
+            "type": "source",
             "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
             "unverified": false,
             "code": 93,
@@ -147536,6 +148441,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8⁩",
             "what": "أقصى قطر للمصرف المشكّل بين خطي الوصلات (بوصة)",
+            "type": "source",
             "src": "USACE EM 1110-2-2200 Gravity Dam Design (1995، 88 ص) — ملف 93، الفصل السابع — ص7-1",
             "unverified": false,
             "code": 93,
@@ -147544,6 +148450,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦600⁩",
             "what": "أدنى صلابة انحناء للـPVC في وصلة الماء (رطل/بوصة مربعة)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، الملحق G «Sample Specifications» — الجدول G-17 — ص805",
             "unverified": false,
             "code": 74,
@@ -148081,6 +148988,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.5:1⁩",
             "what": "ميل الوش الأمامي للردمي المتجانس من تربة GC/GM/SC/SM في حالة التخزين بلا سحب سريع",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
             "unverified": false,
             "code": 74,
@@ -148089,6 +148997,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4:1⁩",
             "what": "ميل الوش الأمامي للردمي المتجانس المعدّل من تربة CH/MH مع سحب سريع",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
             "unverified": false,
             "code": 74,
@@ -148097,6 +149006,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2:1⁩",
             "what": "ميل الوش الأمامي والخلفي للردمي المنطّق بأدنى قلب A لأي غرض",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-6 — ص252",
             "unverified": false,
             "code": 74,
@@ -148105,6 +149015,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦6⁩",
             "what": "معدل السحب اللي بيعرّف السحب السريع (بوصة في اليوم) بعد تخزين طويل على منسوب عالي",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-5 — ص250",
             "unverified": false,
             "code": 74,
@@ -148113,6 +149024,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "أقصى ارتفاع للسد الردمي فوق أدنى نقطة في المجرى يُعتبر عنده ميل 2:1 مستقر (قدم)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-6 — ص252",
             "unverified": false,
             "code": 74,
@@ -148121,6 +149033,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦100⁩",
             "what": "سرعة الرياح التصميمية اللي بيتحسب عليها الفريبورد العادي (ميل في الساعة)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — القسم 6.21 — ص257",
             "unverified": false,
             "code": 74,
@@ -148129,6 +149042,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦50⁩",
             "what": "سرعة الرياح اللي بيتحسب عليها الفريبورد الأدنى (ميل في الساعة)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — القسم 6.21 — ص257",
             "unverified": false,
             "code": 74,
@@ -148137,6 +149051,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2.5⁩",
             "what": "حد الـfetch اللي فوقه بتزيد سماكة الردم الصخري (ميل)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
             "unverified": false,
             "code": 74,
@@ -148145,6 +149060,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦30⁩",
             "what": "سماكة الردم الصخري على ميل 3:1 لو الـfetch 2.5 ميل أو أقل (بوصة)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
             "unverified": false,
             "code": 74,
@@ -148153,6 +149069,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦36⁩",
             "what": "سماكة الردم الصخري على ميل 3:1 لو الـfetch أكتر من 2.5 ميل (بوصة)",
+            "type": "source",
             "src": "USBR Design of Small Dams (1973) — ملف 74، فصل السدود الردمية — الجدول 6-9 — ص263",
             "unverified": false,
             "code": 74,
@@ -159928,7 +160845,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦5⁩",
             "what": "عدد الخصائص الجديدة على الأقل اللي محتاجة اعتبارات أمنية خاصة في التوأم",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) — الفصل 7 §7.1 — ص13",
             "unverified": false,
             "code": null,
@@ -160233,7 +161150,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦15⁩",
             "what": "الحد الأعلى للإطار الزمني لقرارات الحماية والتنفيذ المرتبط بيها (مللي ثانية)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.3 — ص42",
             "unverified": false,
             "code": null,
@@ -160243,7 +161160,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦28⁩",
             "what": "عدد تعاونيات التوزيع التابعة لشركة Great River Energy في مثال مينيسوتا",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
             "unverified": false,
             "code": null,
@@ -160253,7 +161170,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦700000⁩",
             "what": "عدد المشتركين اللي بتخدمهم التعاونيات في المثال",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
             "unverified": false,
             "code": null,
@@ -160263,7 +161180,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦200000⁩",
             "what": "عدد المشتركين المشاركين في برامج استجابة الطلب",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
             "unverified": false,
             "code": null,
@@ -160273,7 +161190,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦400⁩",
             "what": "قدرة استجابة الطلب في المثال (ميجاوات)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
             "unverified": false,
             "code": null,
@@ -160283,7 +161200,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦12⁩",
             "what": "نسبة قدرة استجابة الطلب من موارد التوليد عند التعاونية (بالمية)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
             "unverified": false,
             "code": null,
@@ -160293,7 +161210,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦8⁩",
             "what": "نسبة الوفر من إجمالي الإيرادات في برامج إدارة الأحمال عند Dakota Electric (بالمية)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
             "unverified": false,
             "code": null,
@@ -160303,7 +161220,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦500⁩",
             "what": "نسبة خطأ القياس اللي رصدتها دراسة قديمة على عدادات ذكية (بالمية)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.4.1 — ص44",
             "unverified": false,
             "code": null,
@@ -160979,7 +161896,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦96569⁩",
             "what": "مياه الري المستهلكة في المساحة التقليدية خلال الموسم (لتر)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1 — ص12",
             "unverified": false,
             "code": null,
@@ -160989,7 +161906,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦44290⁩",
             "what": "مياه الري المستهلكة في المساحة المروية بالنظام الذكي (لتر)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1 — ص12",
             "unverified": false,
             "code": null,
@@ -160999,7 +161916,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦52279⁩",
             "what": "المياه الموفرة بين الطريقتين (لتر)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1 — ص12",
             "unverified": false,
             "code": null,
@@ -161009,7 +161926,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦46⁩",
             "what": "نسبة المياه الموفرة من استهلاك الطريقة التقليدية (بالمية)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1 — ص12",
             "unverified": false,
             "code": null,
@@ -161019,7 +161936,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦91⁩",
             "what": "إنتاج الليمون لكل شجرة في المساحة المروية بالنظام الذكي (كيلو جرام)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.2 — ص12",
             "unverified": false,
             "code": null,
@@ -161029,7 +161946,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦9⁩",
             "what": "مدة الدراسة على بستان الليمون (شهور)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 — ص12",
             "unverified": false,
             "code": null,
@@ -162107,7 +163024,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.881⁩",
             "what": "معامل التحديد لطريقة تجميع الأشجار (الأعلى في المقارنة)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 Discussion of Results — ص12",
             "unverified": false,
             "code": null,
@@ -162117,7 +163034,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.872⁩",
             "what": "معامل التحديد للغابة العشوائية",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 — ص12",
             "unverified": false,
             "code": null,
@@ -162127,7 +163044,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.853⁩",
             "what": "معامل التحديد للشبكة العصبية",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 — ص12",
             "unverified": false,
             "code": null,
@@ -162137,7 +163054,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.809⁩",
             "what": "معامل التحديد لدالة الدعم المتجهات",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 — ص12",
             "unverified": false,
             "code": null,
@@ -162147,7 +163064,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.318⁩",
             "what": "معامل التحديد للمشتركين السكنيين قبل الجائحة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
             "unverified": false,
             "code": null,
@@ -162157,7 +163074,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.280⁩",
             "what": "معامل التحديد للمشتركين السكنيين بعد الجائحة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
             "unverified": false,
             "code": null,
@@ -162167,7 +163084,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.205⁩",
             "what": "معامل التحديد للمشتركين التجاريين قبل الجائحة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
             "unverified": false,
             "code": null,
@@ -162177,7 +163094,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.132⁩",
             "what": "معامل التحديد للمشتركين التجاريين بعد الجائحة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
             "unverified": false,
             "code": null,
@@ -162187,7 +163104,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.616⁩",
             "what": "معامل التحديد للمشتركين الرسميين قبل الجائحة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
             "unverified": false,
             "code": null,
@@ -162197,7 +163114,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.607⁩",
             "what": "معامل التحديد للمشتركين الرسميين بعد الجائحة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
             "unverified": false,
             "code": null,
@@ -162207,7 +163124,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.439⁩",
             "what": "معامل التحديد للمشتركين الرسميين في وسط الجائحة",
-            "type": "source",
+            "type": "source_unheld",
             "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
             "unverified": false,
             "code": null,
@@ -163250,7 +164167,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦2007⁩",
             "what": "سنة العاصفة اللي اتاخدت عليها حالة أوريجون (ديسمبر 2007)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
             "unverified": false,
             "code": null,
@@ -163260,7 +164177,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦129⁩",
             "what": "سرعة الرياح المسجلة على الساحل في عاصفة ديسمبر 2007 (ميل في الساعة)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
             "unverified": false,
             "code": null,
@@ -163270,7 +164187,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦18⁩",
             "what": "عدد الوفيات المنسوبة للعاصفة (على الأقل)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
             "unverified": false,
             "code": null,
@@ -163280,7 +164197,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦300⁩",
             "what": "إجمالي الخسائر المباشرة المقدّرة (مليون دولار)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
             "unverified": false,
             "code": null,
@@ -163290,7 +164207,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦62⁩",
             "what": "أضرار البنية التحتية من الخسائر المباشرة (مليون دولار)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
             "unverified": false,
             "code": null,
@@ -163300,7 +164217,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦1.5⁩",
             "what": "الخسائر غير المباشرة المقدّرة (مليار دولار، على الأقل)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
             "unverified": false,
             "code": null,
@@ -163593,7 +164510,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦65⁩",
             "what": "السرعة اللي بتسمح بيها القاعدة في المثال (ميل في الساعة)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 1 §1d — ص14",
             "unverified": false,
             "code": null,
@@ -163603,7 +164520,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦55⁩",
             "what": "السرعة الأأمن في بعض الظروف بحسب المثال (ميل في الساعة)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 1 §1d — ص14",
             "unverified": false,
             "code": null,
@@ -163909,7 +164826,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦16⁩",
             "what": "عدد بنود قائمة التحقق اللي بيشير ليها المصدر لتوثيق استراتيجية البحث",
-            "type": "source",
+            "type": "source_unheld",
             "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Documenting the search strategy — ص147",
             "unverified": false,
             "code": null,
@@ -163919,7 +164836,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد الطرق اللي بيسمّيها المصدر لتحسين نص البحث (أولًا/ثانيًا/ثالثًا)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Documenting the search strategy — ص147",
             "unverified": false,
             "code": null,
@@ -163929,7 +164846,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦4⁩",
             "what": "أول صف دراسي في خانة السكان بمثال مصطلحات البحث",
-            "type": "source",
+            "type": "source_unheld",
             "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Crafting the search string — ص146",
             "unverified": false,
             "code": null,
@@ -164228,7 +165145,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد الطرق اللي بيسردها المصدر لاستيفاء شرط التكافؤ عند خط الأساس",
-            "type": "source",
+            "type": "source_unheld",
             "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §Step 4. Baseline equivalence standard — ص53",
             "unverified": false,
             "code": null,
@@ -164238,7 +165155,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.05⁩",
             "what": "حد حجم الأثر عند خط الأساس اللي يستوفي شرط التكافؤ تلقائيًا (أو أقل)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations — ص53",
             "unverified": false,
             "code": null,
@@ -164248,7 +165165,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦0.25⁩",
             "what": "أقصى فرق عند خط الأساس يقبل التعديل الإحصائي، وفوقه الشرط مش بيتوّفى",
-            "type": "source",
+            "type": "source_unheld",
             "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations — ص54",
             "unverified": false,
             "code": null,
@@ -164538,7 +165455,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦3⁩",
             "what": "عدد شروط التأليف المجتمعة اللي بيرقمها المصدر (1 و2 و3) واللي لازم تتوفر مع بعض",
-            "type": "source",
+            "type": "source_unheld",
             "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 9 «Authorship and Publication» §9a. Authorship — ص135",
             "unverified": false,
             "code": null,
@@ -164825,7 +165742,7 @@ export const seasons: Season[] = [
           {
             "v": "⁦500,000⁩",
             "what": "عتبة التكاليف المباشرة في السنة الواحدة اللي بتستدعي خطة لمشاركة البيانات (دولار)",
-            "type": "source",
+            "type": "source_unheld",
             "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 6 «Data Management Practices» §6d. Data Sharing (NIH Data Sharing Policy) — ص96",
             "unverified": false,
             "code": null,

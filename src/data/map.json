@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T04:34:38.316Z",
+ "generated_at": "2026-12-09T15:35:02.059Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 154,
+  "units_with_video": 158,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -3785,7 +3785,7 @@
     {
      "code": "17-06",
      "title": "الضغط والتصرفات",
-     "state": "text",
+     "state": "video",
      "ep": 2
     },
     {
@@ -3837,7 +3837,32 @@
      "ep": 8
     }
    ],
-   "videoEps": []
+   "videoEps": [
+    {
+     "id": "wd-s1-e2",
+     "n": 2,
+     "title": "الماسورة مش بتاكل مية، بتاكل طاقة",
+     "units": 1
+    },
+    {
+     "id": "wd-s1-e3",
+     "n": 3,
+     "title": "معادلة واحدة بتحكم كل قطر في الشبكة",
+     "units": 1
+    },
+    {
+     "id": "wd-s1-e4",
+     "n": 4,
+     "title": "المعامل f مش رقم ثابت",
+     "units": 1
+    },
+    {
+     "id": "wd-s1-e5",
+     "n": 5,
+     "title": "الحريقة هي اللي بتحكم قطر الشارع",
+     "units": 1
+    }
+   ]
   },
   {
    "id": "wt-s1",
