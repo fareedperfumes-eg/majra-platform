@@ -83,7 +83,11 @@ function wordsToNumbers(text){
         const tv=tier(v), tp=(cur===0&&total>0)?tier(total):tier(cur);
         if(v<1){ cur+=v; }                                  // كسر بيلزق: اتنين وربع = 2.25
         else if(tp===1 && tv===2 && cur<=9){ cur=v+cur; }   // مركّب: خمسة وعشرين = 25
-        else if(tv<tp){ cur+=v; }                           // نازل: مية وتمانين = 180
+        else if(tv<tp){
+          // «خمسة وتلاتين وسبعة وعشرين» = 35 و27: آحاد بعده عشرات يبدأ رقم جديد مش جمع
+          const nx=(j+1<W.length)?val(W[j+1]):null;
+          if(cur>=10 && cur%10>=1 && cur%10<=9 && nx!=null && nx>=20 && nx<=90 && nx%10===0) break;
+          cur+=v; }                                          // نازل: مية وتمانين = 180
         else break;                                         // قايمة: خمسين وأربعين
         parts++; j++;
       } else { cur+=v; parts++; j++; }
