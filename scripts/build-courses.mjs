@@ -203,14 +203,15 @@ for (const c of courses) {
     }
   }
 }
+/* موضوعات مش في أي كورس: بتفضل صفحات مستقلة (src/app/topic/[id]) ومالهاش علاقة ببناء الكورسات.
+   العدد بيتطبع وبيتصدّر في courses.ts عشان يفضل مقيس، ومش بيفشل البناء. */
 const missing = topics.filter((t) => !assigned.has(t.id)).map((t) => t.id);
-if (missing.length) fail(`موضوعات مش في أي كورس (${missing.length}): ${missing.slice(0, 8).join(", ")}`);
 
 const totalUnits = curriculum.series.reduce((a, s) => a + s.units.length, 0);
 const courseUnits = courses.reduce((a, c) => a + c.units, 0);
 
 const header = `/* مولَّد آليًا — scripts/build-courses.mjs — لا يُعدَّل يدويًا.
-   المصادر: public/legacy/data/spine.js (١٧ مستوى و${assigned.size} موضوعًا) ·
+   المصادر: public/legacy/data/spine.js (١٧ مستوى · ${assigned.size} موضوعًا في كورسات و${missing.length} موضوعًا مستقلًا) ·
    src/data/curriculum.ts (${curriculum.series.length} سلسلة، ${totalUnits} وحدة) ·
    src/data/tracks.ts (${courses.length} مسارات). */
 
@@ -246,11 +247,15 @@ export const capstone = ${JSON.stringify(
 
 export const courses: Course[] = `;
 
-const body = JSON.stringify(courses, null, 1) + ";\n";
+const body =
+  JSON.stringify(courses, null, 1) +
+  ";\n\n/** موضوعات مالهاش كورس — صفحاتها مستقلة على /topic/<id> ومش بتتحسب في أي كورس. */\nexport const standaloneTopics = " +
+  JSON.stringify(missing, null, 1) +
+  " as const;\n";
 
 fs.writeFileSync(path.join(ROOT, "src/data/courses.ts"), header + body, "utf8");
 
-console.log(`✓ ${courses.length} كورسات · ${assigned.size} موضوعًا · ${courseUnits} وحدة في الكورسات من ${totalUnits}`);
+console.log(`✓ ${courses.length} كورسات · ${assigned.size} موضوعًا في كورسات · ${missing.length} موضوعًا مستقلًا (صفحة /topic/<id> بلا كورس) · ${courseUnits} وحدة في الكورسات من ${totalUnits}`);
 for (const c of courses) {
   console.log(`  ${c.code} ${c.ar} — ${c.levels.length} مستوى · ${c.topics} موضوعًا · ${c.series.length} سلسلة · ${c.units} وحدة (${c.linkedUnits} مربوطة بموضوع) · ${c.hoursMin}–${c.hoursMax} ساعة`);
 }

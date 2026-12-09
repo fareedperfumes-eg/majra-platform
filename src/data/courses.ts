@@ -1,5 +1,5 @@
 /* مولَّد آليًا — scripts/build-courses.mjs — لا يُعدَّل يدويًا.
-   المصادر: public/legacy/data/spine.js (١٧ مستوى و186 موضوعًا) ·
+   المصادر: public/legacy/data/spine.js (١٧ مستوى · 186 موضوعًا في كورسات و45 موضوعًا مستقلًا) ·
    src/data/curriculum.ts (24 سلسلة، 470 وحدة) ·
    src/data/tracks.ts (6 مسارات). */
 
@@ -2899,3 +2899,52 @@ export const courses: Course[] = [
   "topics": 0
  }
 ];
+
+/** موضوعات مالهاش كورس — صفحاتها مستقلة على /topic/<id> ومش بتتحسب في أي كورس. */
+export const standaloneTopics = [
+ "dam-types",
+ "dam-concrete",
+ "dam-safety",
+ "dam-construction",
+ "dam-failures",
+ "coast-environment",
+ "coast-waves",
+ "coast-tides",
+ "coast-currents",
+ "coast-wave-transformation",
+ "coast-breakwaters",
+ "coast-seawalls",
+ "coast-protection",
+ "port-hydraulics",
+ "port-basins",
+ "coast-adaptation",
+ "exec-project-lifecycle",
+ "exec-documents",
+ "exec-site-handover",
+ "exec-earthworks",
+ "exec-dewatering",
+ "exec-concrete-works",
+ "exec-curing-joints",
+ "exec-water-structures",
+ "exec-pipelines",
+ "exec-canals-lining",
+ "exec-pumping-stations",
+ "exec-shop-drawings",
+ "exec-specifications",
+ "exec-method-statement",
+ "exec-itp-qc",
+ "exec-submittals-rfi",
+ "exec-as-built",
+ "exec-payment-reports",
+ "exec-scheduling",
+ "exec-contracts-claims",
+ "exec-hse",
+ "exec-testing-handover",
+ "exec-site-management",
+ "exec-inspection-operation",
+ "exec-failure-rehab",
+ "exec-joints",
+ "math-algebra",
+ "ir-canal-design",
+ "ir-operation"
+] as const;
