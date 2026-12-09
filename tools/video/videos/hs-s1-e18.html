@@ -1,0 +1,388 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · المنشآت الهيدروليكية من الكتاب · hs-s1',ep:'hs-s1 · e18',
+ title:'المأخذ: أول منشأ في القناة الفرعية',en:'THE INTAKE: THE FIRST STRUCTURE ON A BRANCH CANAL',
+ src:'FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures — الفصل ٣ المآخذ',src2:'',
+ next:{label:'الحلقة الجاية',title:'القياس: تعرف التصرف إزاي'}};
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+// --- screen rule: Latin digits only, numeric runs isolated LTR inside RTL lines ---
+const _TXT=txt;
+function fixNums(s){
+  if(typeof s!=='string')return s;
+  s=s.replace(/[\u0660-\u0669]/g,d=>String(d.charCodeAt(0)-0x0660)).replace(/\u066B/g,'.').replace(/\u066A/g,'%');
+  if(!/[A-Za-z0-9]/.test(s)) return s;
+  const T='[A-Za-z0-9\\u00B2\\u00B3\\u00B5\\u00B0%][A-Za-z0-9\\u00B2\\u00B3\\u00B5\\u00B0%.,:\\/\\u2013-]*', R=new RegExp(T+'(?: (?:[\\u00D7\\u00F7=+\\u2212] )?'+T+')*','g');
+  return s.replace(R,m=>'\u2066'+m+'\u2069');
+}
+txt=function(ctx,s,x,y,o){return _TXT(ctx,fixNums(s),x,y,Object.assign({},o,{iso:false,family:((o&&o.family)||AR)+",'Noto Sans'"}));};
+
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1920;off.height=1080;
+  const g=off.getContext('2d'); g.fillStyle=BG;g.fillRect(0,0,1920,1080);
+  const rg=g.createRadialGradient(960,420,120,960,560,1300);
+  rg.addColorStop(0,'rgba(214,167,86,0.10)');rg.addColorStop(1,'rgba(11,22,34,0)');
+  g.fillStyle=rg;g.fillRect(0,0,1920,1080);
+  g.strokeStyle='rgba(214,167,86,0.07)';g.lineWidth=1;
+  for(let y=0;y<1080;y+=72){g.beginPath();g.moveTo(0,y);g.lineTo(1920,y);g.stroke();}
+  _db=off; ctx.drawImage(_db,0,0);
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function topBar(i,total){
+  txt(ctx,META.series,1840,64,{size:24,weight:600,family:ARB,color:SOFT,align:'right'});
+  ctx.save();ctx.beginPath();ctx.arc(96,80,42,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep.split('·').pop().trim(),96,90,{size:28,weight:700,color:WH});
+  let ts=46; const tw=measure(ctx,META.title,ts,700,AR); if(tw>980) ts=Math.floor(ts*980/tw);
+  txt(ctx,META.title,1840,164,{size:ts,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,1840,204,{size:18,weight:600,color:GOLD,align:'right',ls:5});
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=1700; let size=52;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(30,Math.floor(size*maxW/w));
+  txt(ctx,t,960,984,{size,weight:700,color:WH,alpha:a});
+}
+function row(xr,y,text,color,a,size){
+  if(a<=0.01)return;
+  txt(ctx,text,xr,y,{size:size||34,weight:700,family:AR,color:color||WH,align:'right',alpha:a});
+}
+function sub(xr,y,text,a){
+  if(a<=0.01)return;
+  txt(ctx,text,xr,y,{size:26,weight:600,family:ARB,color:SOFT,align:'right',alpha:a});
+}
+function eqRow(y,sign,numTxt,arTxt,color,a,size){
+  if(a<=0.01)return;
+  const sz=size||48, gap=16; let x=1790;
+  const wS=measure(ctx,sign,sz,700,LA), wN=measure(ctx,numTxt,sz,700,LA), wA=measure(ctx,arTxt,sz,700,AR);
+  txt(ctx,arTxt,x,y,{size:sz,weight:700,family:AR,color:color,align:'right',alpha:a}); x-=wA+gap;
+  txt(ctx,sign,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a}); x-=wS+gap;
+  txt(ctx,numTxt,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a});
+}
+function box(x,y,w,h,label,color,a,size){
+  card(x,y,w,h,a,color);
+  txt(ctx,label,x+w/2,y+h/2+((size||32)*0.35),{size:size||32,weight:700,family:AR,color:color||WH,alpha:a});
+}
+function divider(a){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.35;
+  ctx.beginPath();ctx.moveTo(975,300);ctx.lineTo(975,770);ctx.lineWidth=2;ctx.strokeStyle='rgba(214,167,86,0.8)';ctx.stroke();ctx.restore();
+}
+function dots(idx,total){
+  const w=44,gap=12,tot=total*w+(total-1)*gap,x0=960-tot/2,y=1038;
+  for(let i=0;i<total;i++){ctx.save();ctx.globalAlpha=(i===idx?1:0.28);
+    rrect(ctx,x0+i*(w+gap),y,w,7,3.5,i<=idx?WH:SOFT,null);ctx.restore();}
+}
+function bar(x,y,w,h,frac,color,a,label){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,8,'rgba(246,243,236,0.10)',null);
+  rrect(ctx,x,y,w*frac,h,8,color,null);
+  ctx.restore();
+  if(label) txt(ctx,label,x+w+18,y+h*0.72,{size:26,weight:700,family:ARB,color:color,align:'right',alpha:a});
+}
+// --- diagram helpers ---
+function rectFill(x,y,w,h,fill,stroke,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  rrect(ctx,x,y,w,h,8,fill,stroke||null,3);ctx.restore();
+}
+function lbl(t,x,y,color,size,a,align){
+  txt(ctx,t,x,y,{size:size||26,weight:700,family:ARB,color:color||WH,alpha:(a==null?1:a),align:align||'center'});
+}
+function line2(x1,y1,x2,y2,color,w,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||4;ctx.strokeStyle=color;ctx.lineCap='round';ctx.stroke();ctx.restore();
+}
+function dash(x1,y1,x2,y2,color,w,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.setLineDash([12,12]);
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||3;ctx.strokeStyle=color;ctx.stroke();ctx.restore();
+}
+function arw(x1,y1,x2,y2,color,w,head,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  arrow(ctx,x1,y1,x2,y2,color,w||5,head||16);ctx.restore();
+}
+const SCENES=[
+ {caption:'قناة أم وقناة فرعية والمأخذ بينهم.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('1',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('قناة أم وقناة فرعية والمأخذ',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('بينهم.',520,438,WH,30);
+   }
+   row(1790,340,'المأخذ أول منشأ بتقابله في القناة الفرعية: بيسمح',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'بمرور تصرف محدّد من القناة الأم، وينظّمه، وبيقيسه',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'كمان في معظم الأنواع، وده اللي بيخلي المشغّل عارف',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'إيه اللي داخل الفرعية.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'1 متر مكعب/ث على سهم التصرف.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('2',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('1 متر مكعب/ث على سهم التصرف.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'1',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'نطاق الفصل محدد: المآخذ الصغيرة والمتوسطة اللي',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'تصرفها واحد متر مكعب في الثانية أو أقل، والقناة الأم',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'ممكن تكون نهر أو ترعة رئيسية أو ترعة فرعية،',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'فالمعايير واحدة في التلات حالات.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'25% كخط فاصل على مقطع القناة الأم.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('3',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('25% كخط فاصل على مقطع القناة',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('الأم.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'25',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'ولو تصرف المأخذ عدّى 25% من سعة القناة الأم، المنشأ',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'مش مأخذ بسيط: اسمه منشأ تقسيم، وليه فصل لوحده لأنه',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'بيوزّع على أكتر من فرعية مش بياخد لفرعية واحدة.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'شجرة قرار من حالتين.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('4',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('شجرة قرار من حالتين.',520,390,WH,30);
+   }
+   row(1790,340,'الاختيار بيتبع حالة القناة الأم: تصرف ثابت ومنسوب',WH,seg(p,0.23,0.45),28);
+   row(1790,390,'شبه ثابت معناها مأخذ مقياس بيشتغل يدوي أو أوتوماتيك،',WH,seg(p,0.28,0.50),28);
+   row(1790,440,'ولو القناة الأم بتشتغل بتصرف منخفض فترات لازم منشأ',WH,seg(p,0.34,0.56),28);
+   row(1790,490,'تحكم أو هدار يرفع المنسوب قبل المأخذ.',WH,seg(p,0.39,0.61),28);
+ }},
+ {caption:'شكل 3-15 على نهر واسع.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('5',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('شكل 3-15 على نهر واسع.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'3 · 15 · 600',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'لو المية محمّلة برسابة، فيه أجهزة استبعاد رسابة',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'مخصوصة. شكل 3-15 بيستخدم في أنهار واسعة القاع اللي',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'عرض قاعها يوصل 600 قدم، لأن هدار على العرض الكامل في',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'النهر ده بيبقى مكلف.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'فرق منسوب من 3 إلى 4.5 سم على مقطع المأخذ.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('6',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('فرق منسوب من 3 إلى 4.5 سم على',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('مقطع المأخذ.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'3 · 20 · 4.5',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'وشكل 3-20 (المنصات الرسابية) ينفع بس لما القناة الأم',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'تكون عميقة، والنسخة (b) بتعمل فرق منسوب صغير من 3',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'لـ4.5 سنتيمتر عند المأخذ، وده بيرفع السرعة ويمنع',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'ترسيب الرسابة في أول القناة الفرعية.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'قناة صغيرة عرض قاعها أقل من 3 أمتار.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('7',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('قناة صغيرة عرض قاعها أقل من 3',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('أمتار.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'3 · 22',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'وشكل 3-22 للقنوات الصغيرة اللي عرض قاعها أقل من 3',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'أمتار، وبيحتاج تصرف زيادة يتصرف للفرعية عشان يشتغل،',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'فمش بينفع في قناة مقطوعة من التصرف.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'جدول C بزاويتين وتصرفين.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('8',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('جدول C بزاويتين وتصرفين.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'60 · 1.6 · 0.56 · 1.61 · 0.57 · 1.4 · 45 · 1.63',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'معامل التصرف بيتغير بالزاوية: زاوية 60 درجة تعطي',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'1.60 للتصرف لحد 0.56 متر مكعب في الثانية و1.61 من',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'0.57 لـ1.4، وزاوية 45 درجة تعطي 1.61 و1.63، فالفرق',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'صغير لكنه بيدخل في حساب الفتحة.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'Q = 0.0403 B H √H.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('9',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('Q = 0.0403 B H √H.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'0.0403',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'ومعادلة النوع القابل للضبط APF مطبوعة: التصرف بيساوي',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'0.0403 في عرض الحلق في ارتفاع الفتحة في جذر ارتفاع',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'الفتحة، فالتصرف مش خط مستقيم مع الارتفاع، بيزيد',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'بسرعة أكتر من الارتفاع.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'المدى على مقطع القناة الأم.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('10',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('المدى على مقطع القناة الأم.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'0.375 · 0.48',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'وارتفاع أسفل الكتلة السقفية لازم يقع بين 0.375 و0.48',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'من عمق القناة الأم، ولو خرج عن المدى ده المأخذ بيفقد',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'التناسب اللي اتصمم عشانه وبيبقى تصرفه مش متوقّع.',WH,seg(p,0.39,0.61),28);
+ }},
+ {caption:'ثلاث خطوات مرقّمة.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('11',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('ثلاث خطوات مرقّمة.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'0.67 · 3 · 1',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'وحساب الحوض خطوة بخطوة: كثافة التصرف عند موجة الوقوف',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'بتساوي التصرف على عرض الحلق مضروب في 0.67، وبعدها',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'العمق الحرج من الكثافة دي، وبعدها نسبة فرق المنسوب',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'للعمق الحرج تدخل جدول 3-1 تطلع نسبة عمق الحوض.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'ميل الجليسس والمنحنى.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('12',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('ميل الجليسس والمنحنى.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'2.5 · 1 · 0.6',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'والجليسس السفلي ميله 2.5 لأ 1، وبيوصل بأعلى المنشأ',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'بمنحنى نصف قطره 0.60 متر، وطوله بيساوي 2.5 في عمق',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'أرضية الحوض تحت العلو، فكل ما العلو زاد الحوض احتاج',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'عمق أكبر.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'قايمة اللي ما اتحلش.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('13',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('قايمة اللي ما اتحلش.',520,390,WH,30);
+   }
+   row(1790,340,'اللي الحلقة دي ما بتحلوش: تصميم أجهزة استبعاد',WH,seg(p,0.23,0.45),28);
+   row(1790,390,'الرسابة بالتفصيل، وحساب المأخذ على نهر بمنسوب متغير،',WH,seg(p,0.28,0.50),28);
+   row(1790,440,'والتحقق الهيدروليكي ببرنامج، والحلقة دي عن المعايير',WH,seg(p,0.34,0.56),28);
+   row(1790,490,'والأرقام المطبوعة بس.',WH,seg(p,0.39,0.61),28);
+ }}
+];
+
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
+  s.draw(clamp(t/dur),t,dur);
+  cap(s.caption,eo(seg(t,0.05,0.45)));
+  dots(i,SCENES.length);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

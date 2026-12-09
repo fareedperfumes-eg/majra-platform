@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T01:15:18.566Z",
+ "generated_at": "2026-12-09T01:26:42.523Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 74,
+  "units_with_video": 89,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -2087,43 +2087,43 @@
     {
      "code": "14-02",
      "title": "البيانات والموقع والظروف الهيدرولوجية",
-     "state": "text",
+     "state": "video",
      "ep": 12
     },
     {
      "code": "14-03",
      "title": "الهدارات الحادة والعريضة",
-     "state": "text",
+     "state": "video",
      "ep": 2
     },
     {
      "code": "14-04",
      "title": "البوابات المنزلقة Sluice Gates",
-     "state": "text",
+     "state": "video",
      "ep": 3
     },
     {
      "code": "14-05",
      "title": "البوابات الشعاعية Radial Gates",
-     "state": "text",
+     "state": "video",
      "ep": 4
     },
     {
      "code": "14-06",
      "title": "القناطر الأمامية والخلفية",
-     "state": "text",
+     "state": "video",
      "ep": 5
     },
     {
      "code": "14-07",
      "title": "السقوط والـDrops",
-     "state": "text",
+     "state": "video",
      "ep": 7
     },
     {
      "code": "14-08",
      "title": "الـChutes والمزالق",
-     "state": "text",
+     "state": "video",
      "ep": 8
     },
     {
@@ -2135,31 +2135,31 @@
     {
      "code": "14-10",
      "title": "أحواض التهدئة Stilling Basins",
-     "state": "text",
+     "state": "video",
      "ep": 11
     },
     {
      "code": "14-11",
      "title": "تبديد الطاقة",
-     "state": "text",
+     "state": "video",
      "ep": 13
     },
     {
      "code": "14-12",
      "title": "العبارات Culverts",
-     "state": "text",
+     "state": "video",
      "ep": 9
     },
     {
      "code": "14-13",
      "title": "السحارات Siphons",
-     "state": "text",
+     "state": "video",
      "ep": 14
     },
     {
      "code": "14-14",
      "title": "السحارات المقلوبة",
-     "state": "text",
+     "state": "video",
      "ep": 15
     },
     {
@@ -2177,7 +2177,7 @@
     {
      "code": "14-17",
      "title": "المآخذ والمخارج",
-     "state": "text",
+     "state": "video",
      "ep": 18
     },
     {
@@ -2195,7 +2195,7 @@
     {
      "code": "14-20",
      "title": "الانتقالات والتغيرات الهندسية",
-     "state": "text",
+     "state": "video",
      "ep": 17
     },
     {
@@ -2247,7 +2247,98 @@
      "ep": 30
     }
    ],
-   "videoEps": []
+   "videoEps": [
+    {
+     "id": "hs-s1-e2",
+     "n": 2,
+     "title": "الهدار: حر ولا مغمور",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e3",
+     "n": 3,
+     "title": "البوابة: المية تعدي من فوق ولا من تحت",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e4",
+     "n": 4,
+     "title": "ليه البوابة القطرية بتغلب المستوية",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e5",
+     "n": 5,
+     "title": "قنطرة تحكم في إيه: التصرف ولا المنسوب؟",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e6",
+     "n": 6,
+     "title": "معامل التصرف مش رقم واحد",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e7",
+     "n": 7,
+     "title": "السقوط: من المنسوب للرقم",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e8",
+     "n": 8,
+     "title": "المزلاق: لما الهبوط يطول",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e9",
+     "n": 9,
+     "title": "العبارة: مين اللي بيحكم؟",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e11",
+     "n": 11,
+     "title": "حوض التهدئة: القفزة اللي بتوقف الماء",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e12",
+     "n": 12,
+     "title": "قبل أي خرسانة: البيانات والموقع والحوض",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e13",
+     "n": 13,
+     "title": "تبديد الطاقة: الحواجز اللي بتاكل السرعة",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e14",
+     "n": 14,
+     "title": "السحارة: أنبوب بيشتغل بالفرق مش بالمضخة",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e15",
+     "n": 15,
+     "title": "السحارة المقلوبة: ماسورة بتشتغل مليانة",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e17",
+     "n": 17,
+     "title": "الانتقال: المكان اللي بتتغير فيه السرعة",
+     "units": 1
+    },
+    {
+     "id": "hs-s1-e18",
+     "n": 18,
+     "title": "المأخذ: أول منشأ في القناة الفرعية",
+     "units": 1
+    }
+   ]
   },
   {
    "id": "hy-s1",

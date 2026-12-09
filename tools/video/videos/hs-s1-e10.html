@@ -1,0 +1,398 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · المنشآت الهيدروليكية من الكتاب · hs-s1',ep:'hs-s1 · e10',
+ title:'المفيض: الرقم اللي بيحمي السد',en:'THE SPILLWAY: THE NUMBER THAT PROTECTS THE DAM',
+ src:'USBR Design of Small Dams — الفصل ٩ المفيضات',src2:'',
+ next:{label:'الحلقة الجاية',title:'حوض التهدئة: القفزة اللي بتوقف الماء'}};
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+// --- screen rule: Latin digits only, numeric runs isolated LTR inside RTL lines ---
+const _TXT=txt;
+function fixNums(s){
+  if(typeof s!=='string')return s;
+  s=s.replace(/[\u0660-\u0669]/g,d=>String(d.charCodeAt(0)-0x0660)).replace(/\u066B/g,'.').replace(/\u066A/g,'%');
+  if(!/[A-Za-z0-9]/.test(s)) return s;
+  const T='[A-Za-z0-9\\u00B2\\u00B3\\u00B5\\u00B0%][A-Za-z0-9\\u00B2\\u00B3\\u00B5\\u00B0%.,:\\/\\u2013-]*', R=new RegExp(T+'(?: (?:[\\u00D7\\u00F7=+\\u2212] )?'+T+')*','g');
+  return s.replace(R,m=>'\u2066'+m+'\u2069');
+}
+txt=function(ctx,s,x,y,o){return _TXT(ctx,fixNums(s),x,y,Object.assign({},o,{iso:false,family:((o&&o.family)||AR)+",'Noto Sans'"}));};
+
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1920;off.height=1080;
+  const g=off.getContext('2d'); g.fillStyle=BG;g.fillRect(0,0,1920,1080);
+  const rg=g.createRadialGradient(960,420,120,960,560,1300);
+  rg.addColorStop(0,'rgba(214,167,86,0.10)');rg.addColorStop(1,'rgba(11,22,34,0)');
+  g.fillStyle=rg;g.fillRect(0,0,1920,1080);
+  g.strokeStyle='rgba(214,167,86,0.07)';g.lineWidth=1;
+  for(let y=0;y<1080;y+=72){g.beginPath();g.moveTo(0,y);g.lineTo(1920,y);g.stroke();}
+  _db=off; ctx.drawImage(_db,0,0);
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function topBar(i,total){
+  txt(ctx,META.series,1840,64,{size:24,weight:600,family:ARB,color:SOFT,align:'right'});
+  ctx.save();ctx.beginPath();ctx.arc(96,80,42,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep.split('·').pop().trim(),96,90,{size:28,weight:700,color:WH});
+  let ts=46; const tw=measure(ctx,META.title,ts,700,AR); if(tw>980) ts=Math.floor(ts*980/tw);
+  txt(ctx,META.title,1840,164,{size:ts,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,1840,204,{size:18,weight:600,color:GOLD,align:'right',ls:5});
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=1700; let size=52;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(30,Math.floor(size*maxW/w));
+  txt(ctx,t,960,984,{size,weight:700,color:WH,alpha:a});
+}
+function row(xr,y,text,color,a,size){
+  if(a<=0.01)return;
+  txt(ctx,text,xr,y,{size:size||34,weight:700,family:AR,color:color||WH,align:'right',alpha:a});
+}
+function sub(xr,y,text,a){
+  if(a<=0.01)return;
+  txt(ctx,text,xr,y,{size:26,weight:600,family:ARB,color:SOFT,align:'right',alpha:a});
+}
+function eqRow(y,sign,numTxt,arTxt,color,a,size){
+  if(a<=0.01)return;
+  const sz=size||48, gap=16; let x=1790;
+  const wS=measure(ctx,sign,sz,700,LA), wN=measure(ctx,numTxt,sz,700,LA), wA=measure(ctx,arTxt,sz,700,AR);
+  txt(ctx,arTxt,x,y,{size:sz,weight:700,family:AR,color:color,align:'right',alpha:a}); x-=wA+gap;
+  txt(ctx,sign,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a}); x-=wS+gap;
+  txt(ctx,numTxt,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a});
+}
+function box(x,y,w,h,label,color,a,size){
+  card(x,y,w,h,a,color);
+  txt(ctx,label,x+w/2,y+h/2+((size||32)*0.35),{size:size||32,weight:700,family:AR,color:color||WH,alpha:a});
+}
+function divider(a){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.35;
+  ctx.beginPath();ctx.moveTo(975,300);ctx.lineTo(975,770);ctx.lineWidth=2;ctx.strokeStyle='rgba(214,167,86,0.8)';ctx.stroke();ctx.restore();
+}
+function dots(idx,total){
+  const w=44,gap=12,tot=total*w+(total-1)*gap,x0=960-tot/2,y=1038;
+  for(let i=0;i<total;i++){ctx.save();ctx.globalAlpha=(i===idx?1:0.28);
+    rrect(ctx,x0+i*(w+gap),y,w,7,3.5,i<=idx?WH:SOFT,null);ctx.restore();}
+}
+function bar(x,y,w,h,frac,color,a,label){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,8,'rgba(246,243,236,0.10)',null);
+  rrect(ctx,x,y,w*frac,h,8,color,null);
+  ctx.restore();
+  if(label) txt(ctx,label,x+w+18,y+h*0.72,{size:26,weight:700,family:ARB,color:color,align:'right',alpha:a});
+}
+// --- diagram helpers ---
+function rectFill(x,y,w,h,fill,stroke,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  rrect(ctx,x,y,w,h,8,fill,stroke||null,3);ctx.restore();
+}
+function lbl(t,x,y,color,size,a,align){
+  txt(ctx,t,x,y,{size:size||26,weight:700,family:ARB,color:color||WH,alpha:(a==null?1:a),align:align||'center'});
+}
+function line2(x1,y1,x2,y2,color,w,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||4;ctx.strokeStyle=color;ctx.lineCap='round';ctx.stroke();ctx.restore();
+}
+function dash(x1,y1,x2,y2,color,w,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.setLineDash([12,12]);
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||3;ctx.strokeStyle=color;ctx.stroke();ctx.restore();
+}
+function arw(x1,y1,x2,y2,color,w,head,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  arrow(ctx,x1,y1,x2,y2,color,w||5,head||16);ctx.restore();
+}
+const SCENES=[
+ {caption:'خزان ومفيض بيصرّف على النهر.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('1',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('خزان ومفيض بيصرّف على النهر.',520,390,WH,30);
+   }
+   row(1790,340,'المفيض بيصرّف الماء الزايد اللي الخزان ما يستوعبهوش،',WH,seg(p,0.23,0.45),28);
+   row(1790,390,'أو بيعدّي الفيضان بعيد عن منظومة الري. الماء بيتاخد',WH,seg(p,0.28,0.50),28);
+   row(1790,440,'من أعلى الخزان ويرجع للنهر أو لمصرف طبيعي، والمنشأة',WH,seg(p,0.34,0.56),28);
+   row(1790,490,'اللي بتعمل ده هي المفيض.',WH,seg(p,0.39,0.61),28);
+ }},
+ {caption:'مقارنة: تعمير فوق سد ترابي وسد خرساني.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('2',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('مقارنة: تعمير فوق سد ترابي وسد',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('خرساني.',520,438,WH,30);
+   }
+   row(1790,340,'وكتير من انهيارات السدود سببها مفيض مصمم غلط أو سعة',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'مش كفاية. السد الترابي والصخري بيتدمر لو اتعمّر',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'فوقه، والخرساني ممكن يتحمل تعمير متوسط، فالسعة عند',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'الترابي مسألة حياة أو موت.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'منحنى تكلفة مقابل سعة.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('3',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('منحنى تكلفة مقابل سعة.',520,390,WH,30);
+   }
+   row(1790,340,'والتكلفة مش طردية: مفيض بسعة مريحة غالبًا أغلى شوية',WH,seg(p,0.23,0.45),28);
+   row(1790,390,'بس من مفيض صغير أوي. والمفيض لازم يكون سليم',WH,seg(p,0.28,0.50),28);
+   row(1790,440,'هيدروليكيًا وإنشائيًا، ومكانه ما ينحرش تحت كعب السد،',WH,seg(p,0.34,0.56),28);
+   row(1790,490,'وأسطحه تقاوم سرعات النحر.',WH,seg(p,0.39,0.61),28);
+ }},
+ {caption:'فئتين خطر، وتحتهما تحذير المصدر.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('4',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('فئتين خطر، وتحتهما تحذير',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('المصدر.',520,438,WH,30);
+   }
+   row(1790,340,'تصنيف الخطر: سدود كبيرة على أنهار رئيسية خطر عالي،',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'وسدود صغيرة معزولة خطر منخفض. بس المصدر بيحذّر إن',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'فيه حالات كتير سد صغير بسعة صغيرة انهياره ودّى أرواح',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'وخسائر كبيرة.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'مدى فرصة الفيضان وشرطه.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('5',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('مدى فرصة الفيضان وشرطه.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'1 · 50 · 200',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'فيضان التصميم لسد صغير بتخزين معتبر ممكن يبقى بفرصة',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'من ١ في ٥٠ لـ ١ في ٢٠٠ سنة. وده مش قاعدة لكل السدود،',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'المصدر بيحددها بنوع السد وحجم التخزين وفئة الخطر.',WH,seg(p,0.39,0.61),28);
+ }},
+ {caption:'هيدروغراف داخل وخارج، والمعادلة.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('6',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('هيدروغراف داخل وخارج،',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('والمعادلة.',520,438,WH,30);
+   }
+   row(1790,340,'ولو فيه سعة تخزين فوق المنسوب، جزء من حجم الفيضان',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'بيتخزن والسعة بتقل. والتخزين المتراكم = (متوسط',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'التصرف الداخل − متوسط التصرف الخارج) × الفاصل',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'الزمني، والحساب بيحتاج منحنى تصرف داخلي ومنحنى',WH,seg(p,0.45,0.67),28);
+   row(1790,540,'تصريف.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'سقوط حر، وحفرة نحر تحت الحوض.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('7',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('سقوط حر، وحفرة نحر تحت الحوض.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'20',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'أول نوع: السقوط الحر، وفي العادي ما يتحمّلش سقوط ٢٠',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'قدم أو أكتر. والحاجة المضادة للتوقع: مقاومة النحر',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'للتربة والبِدروك بتأثر في زمن تكوّن الحفرة مش في',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'حجمها، والحجم بيتحدد بالتصريف وارتفاع السقوط وعمق',WH,seg(p,0.45,0.67),28);
+   row(1790,540,'الماء تحت.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'قطاع Ogee والنافثة عليه.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('8',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('قطاع Ogee والنافثة عليه.',520,390,WH,30);
+   }
+   row(1790,340,'النوع التاني Ogee: وشه على شكل حرف S وبيتبع شكل',WH,seg(p,0.23,0.45),28);
+   row(1790,390,'النافثة السفلية لسقوط من حرف حاد. الهوا بيمنع وصوله',WH,seg(p,0.28,0.50),28);
+   row(1790,440,'لتحت النافثة فالتدفق يلتصق بالوش، والتصريف بيوصل',WH,seg(p,0.34,0.56),28);
+   row(1790,490,'لكفاءة قريبة من أقصى ما توصله المنشأة.',WH,seg(p,0.39,0.61),28);
+ }},
+ {caption:'مسقط أفقي للقناة الجانبية، ومفيض متعرج.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('9',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('مسقط أفقي للقناة الجانبية،',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('ومفيض متعرج.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'90',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'النوع التالت القناة الجانبية: منشأة تحكم على طول',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'وبوازي الجزء العلوي من قناة التصريف، والماء بيلف ٩٠',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'درجة تقريبًا قبل ما يدخل القناة. والنوع الرابع',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'المتعرج: حرفه بيتحط أعلى من الحرف المستقيم وهو لسه',WH,seg(p,0.50,0.72),28);
+   row(1790,540,'بيعدّي نفس التصريف.',WH,seg(p,0.55,0.78),28);
+ }},
+ {caption:'صور مفيض Ute وأرقامه على الشاشة.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('10',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('صور مفيض Ute وأرقامه على',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('الشاشة.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'14 · 3360 · 840 · 30 · 590000 · 19',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'ومثال Ute الحقيقي: مفيض متعرج بـ١٤ دورة، طول كلي',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'٣٣٦٠ قدم جوه عرض ٨٤٠ قدم، ارتفاع ٣٠ قدم، وتصريف',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'تصميمي ٥٩٠٠٠٠ قدم مكعب في الثانية تحت عمق تصميم ١٩',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'قدم. ده اللي بيفرق بين مفيض كبير ومفيض متعرج مصمم.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'مكونات المزلق الخمسة على قطاع.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('11',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('مكونات المزلق الخمسة على قطاع.',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+txt(ctx,'2 · 1 · 5',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'النوع الخامس المزلق: تصريفه في قناة مفتوحة على جنب',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'السد أو منخفض، وأكتر استخدامًا مع السدود الترابية.',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'مكوناته خمسة: قناة مدخل، منشأة تحكم، قناة تصريف،',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'منشأة طرفية، قناة مخرج. والميل العادي ٢:١ أو أقل،',WH,seg(p,0.45,0.67),28);
+   row(1790,540,'والأشد محتاج اختبار موديل.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'نفق تصريف، ومدخل سقوط على شكل قمع.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('12',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('نفق تصريف، ومدخل سقوط على شكل',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('قمع.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'75',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'النوع السادس النفق والقناة المقفولة: جريان جزئي على',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'الطول كله، ونسبة مساحة الجريان للنفق حوالي ٧٥٪ لضمان',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'جريان حر، ومعاها تهوية إجبارية. والنوع السابع مدخل',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'السقوط: هدار علوي وانتقال رأسي وقناة مقفولة، ونقطة',WH,seg(p,0.50,0.72),28);
+   row(1790,540,'التحكم بتتنقل مع العمق.',WH,seg(p,0.55,0.78),28);
+ }},
+ {caption:'مزلق مكتّم بحواجزه، وقايمة اللي ما اتحلش.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('13',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('مزلق مكتّم بحواجزه، وقايمة',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('اللي ما اتحلش.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'10 · 80 · 78 · 150 · 4 · 12',520,640,{size:34,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'والنوع التامن المزلق المكتّم: حواجز بتعترض الجريان',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'فتبدد الطاقة، وسعته من أقل من ١٠ لأكتر من ٨٠ قدم',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'مكعب في الثانية لكل قدم عرض، وفي Conconully اتصمم',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'لـ٧٨ وبيشتغل بكفاءة عند ١٥٠. وأقل من ٤ صفوف مش',WH,seg(p,0.50,0.72),28);
+   row(1790,540,'مضمونة، وأول صف ما يبعدش عن ١٢ بوصة تحت الحرف. واللي',WH,seg(p,0.55,0.78),28);
+   row(1790,590,'الحلقة دي ما بتحلوش: توجيه فيضان كامل، وتصميم منشأة',WH,seg(p,0.61,0.83),28);
+   row(1790,640,'التحكم، وأبعاد قناة التصريف، وحساب حوض التهدئة.',WH,seg(p,0.67,0.89),28);
+ }}
+];
+
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
+  s.draw(clamp(t/dur),t,dur);
+  cap(s.caption,eo(seg(t,0.05,0.45)));
+  dots(i,SCENES.length);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

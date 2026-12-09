@@ -1,0 +1,334 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · المنشآت الهيدروليكية من الكتاب · hs-s1',ep:'hs-s1 · e7',
+ title:'السقوط: من المنسوب للرقم',en:'THE DROP, FROM ELEVATION TO NUMBER',
+ src:'USBR Small Canal Structures — السقوط المائل المستطيل وسقوط المواسير',src2:'',
+ next:{label:'الحلقة الجاية',title:'المزلاق: لما الهبوط يطول'}};
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+// --- screen rule: Latin digits only, numeric runs isolated LTR inside RTL lines ---
+const _TXT=txt;
+function fixNums(s){
+  if(typeof s!=='string')return s;
+  s=s.replace(/[\u0660-\u0669]/g,d=>String(d.charCodeAt(0)-0x0660)).replace(/\u066B/g,'.').replace(/\u066A/g,'%');
+  if(!/[A-Za-z0-9]/.test(s)) return s;
+  const T='[A-Za-z0-9\\u00B2\\u00B3\\u00B5\\u00B0%][A-Za-z0-9\\u00B2\\u00B3\\u00B5\\u00B0%.,:\\/\\u2013-]*', R=new RegExp(T+'(?: (?:[\\u00D7\\u00F7=+\\u2212] )?'+T+')*','g');
+  return s.replace(R,m=>'\u2066'+m+'\u2069');
+}
+txt=function(ctx,s,x,y,o){return _TXT(ctx,fixNums(s),x,y,Object.assign({},o,{iso:false,family:((o&&o.family)||AR)+",'Noto Sans'"}));};
+
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1920;off.height=1080;
+  const g=off.getContext('2d'); g.fillStyle=BG;g.fillRect(0,0,1920,1080);
+  const rg=g.createRadialGradient(960,420,120,960,560,1300);
+  rg.addColorStop(0,'rgba(214,167,86,0.10)');rg.addColorStop(1,'rgba(11,22,34,0)');
+  g.fillStyle=rg;g.fillRect(0,0,1920,1080);
+  g.strokeStyle='rgba(214,167,86,0.07)';g.lineWidth=1;
+  for(let y=0;y<1080;y+=72){g.beginPath();g.moveTo(0,y);g.lineTo(1920,y);g.stroke();}
+  _db=off; ctx.drawImage(_db,0,0);
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function topBar(i,total){
+  txt(ctx,META.series,1840,64,{size:24,weight:600,family:ARB,color:SOFT,align:'right'});
+  ctx.save();ctx.beginPath();ctx.arc(96,80,42,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep.split('·').pop().trim(),96,90,{size:28,weight:700,color:WH});
+  let ts=46; const tw=measure(ctx,META.title,ts,700,AR); if(tw>980) ts=Math.floor(ts*980/tw);
+  txt(ctx,META.title,1840,164,{size:ts,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,1840,204,{size:18,weight:600,color:GOLD,align:'right',ls:5});
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=1700; let size=52;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(30,Math.floor(size*maxW/w));
+  txt(ctx,t,960,984,{size,weight:700,color:WH,alpha:a});
+}
+function row(xr,y,text,color,a,size){
+  if(a<=0.01)return;
+  txt(ctx,text,xr,y,{size:size||34,weight:700,family:AR,color:color||WH,align:'right',alpha:a});
+}
+function sub(xr,y,text,a){
+  if(a<=0.01)return;
+  txt(ctx,text,xr,y,{size:26,weight:600,family:ARB,color:SOFT,align:'right',alpha:a});
+}
+function eqRow(y,sign,numTxt,arTxt,color,a,size){
+  if(a<=0.01)return;
+  const sz=size||48, gap=16; let x=1790;
+  const wS=measure(ctx,sign,sz,700,LA), wN=measure(ctx,numTxt,sz,700,LA), wA=measure(ctx,arTxt,sz,700,AR);
+  txt(ctx,arTxt,x,y,{size:sz,weight:700,family:AR,color:color,align:'right',alpha:a}); x-=wA+gap;
+  txt(ctx,sign,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a}); x-=wS+gap;
+  txt(ctx,numTxt,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a});
+}
+function box(x,y,w,h,label,color,a,size){
+  card(x,y,w,h,a,color);
+  txt(ctx,label,x+w/2,y+h/2+((size||32)*0.35),{size:size||32,weight:700,family:AR,color:color||WH,alpha:a});
+}
+function divider(a){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.35;
+  ctx.beginPath();ctx.moveTo(975,300);ctx.lineTo(975,770);ctx.lineWidth=2;ctx.strokeStyle='rgba(214,167,86,0.8)';ctx.stroke();ctx.restore();
+}
+function dots(idx,total){
+  const w=44,gap=12,tot=total*w+(total-1)*gap,x0=960-tot/2,y=1038;
+  for(let i=0;i<total;i++){ctx.save();ctx.globalAlpha=(i===idx?1:0.28);
+    rrect(ctx,x0+i*(w+gap),y,w,7,3.5,i<=idx?WH:SOFT,null);ctx.restore();}
+}
+function bar(x,y,w,h,frac,color,a,label){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,8,'rgba(246,243,236,0.10)',null);
+  rrect(ctx,x,y,w*frac,h,8,color,null);
+  ctx.restore();
+  if(label) txt(ctx,label,x+w+18,y+h*0.72,{size:26,weight:700,family:ARB,color:color,align:'right',alpha:a});
+}
+// --- diagram helpers ---
+function rectFill(x,y,w,h,fill,stroke,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  rrect(ctx,x,y,w,h,8,fill,stroke||null,3);ctx.restore();
+}
+function lbl(t,x,y,color,size,a,align){
+  txt(ctx,t,x,y,{size:size||26,weight:700,family:ARB,color:color||WH,alpha:(a==null?1:a),align:align||'center'});
+}
+function line2(x1,y1,x2,y2,color,w,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||4;ctx.strokeStyle=color;ctx.lineCap='round';ctx.stroke();ctx.restore();
+}
+function dash(x1,y1,x2,y2,color,w,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.setLineDash([12,12]);
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||3;ctx.strokeStyle=color;ctx.stroke();ctx.restore();
+}
+function arw(x1,y1,x2,y2,color,w,head,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  arrow(ctx,x1,y1,x2,y2,color,w||5,head||16);ctx.restore();
+}
+const SCENES=[
+ {caption:'قناة بميل طويل، وبعدين نفس الهبوط متجمّع في منشأة واحدة.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('1',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('قناة بميل طويل، وبعدين نفس',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('الهبوط متجمّع في منشأة واحدة.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'1',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'القناة بتمشي والأرض بتنزل، ولو سيبنا الميل الطبيعي',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'على طول المسافة الطاقة بتتحول سرعة، والسرعة بتحفر',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'القاع. السقوط بياخد الهبوط في مكان واحد وبيبدد',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'الطاقة في حوض مصمم للغرض ده.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'مقطع السقوط المائل جنب مقطع سقوط الماسورة، ومكتوب حد الهبوط.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('2',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('مقطع السقوط المائل جنب مقطع',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('سقوط الماسورة، ومكتوب حد',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+lbl('الهبوط.',520,486,WH,30);
+   }
+   {const a=seg(p,0.34,0.56);
+txt(ctx,'15 · 4.57',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'شكلين أساسيين: السقوط المائل المستطيل بقناة مائلة',WH,seg(p,0.39,0.61),28);
+   row(1790,390,'قصيرة، وسقوط الماسورة بماسورة وجزء منخفض عند المخرج.',WH,seg(p,0.45,0.67),28);
+   row(1790,440,'والسقوط الواحد ما ياخدش أكتر من حوالي ١٥ قدم في',WH,seg(p,0.50,0.72),28);
+   row(1790,490,'منسوب الماء، يعني 4.57 متر.',WH,seg(p,0.55,0.78),28);
+ }},
+ {caption:'فتحة التحكم بعمقها ومنسوب قمتها، وسهم السرعة.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('3',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('فتحة التحكم بعمقها ومنسوب',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('قمتها، وسهم السرعة.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'20 · 3.5 · 4 · 1',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'المدخل هو اللي بيحكم. فتحة تحكم بعمق قريب من عمق',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'السريان الطبيعي، بتتصمم للتصرف ولمية ٢٠٪ منه، وسرعة',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'الفتحة ما تعديش ٣.٥ قدم في الثانية، وميل قاعها ما',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'يزيدش عن ٤ رأسي لأفقي واحد.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'الحوض بأبعاده، والمعادلة مكتوبة تحته.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('4',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('الحوض بأبعاده، والمعادلة',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('مكتوبة تحته.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'0.8 · 1 · 2',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'الميل غالبًا واحد رأسي لأتنين. وحوض التهدئة الطول',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'الأدنى فيه أربع أمثال العمق d₂، والمسافة بين الكتل',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'ما تقلش عن ثمانية أمثال d₂، وعرضه من معادلة فيها',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'التصرف، وبنحسب أدنى منسوب طاقة بمعامل خشونة ٠.٨ من',WH,seg(p,0.50,0.72),28);
+   row(1790,540,'المفترض.',WH,seg(p,0.55,0.78),28);
+ }},
+ {caption:'جدول صغير: المعطيات، وبعدين منسوب القاع وسطح الماء والطاقة.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('5',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('جدول صغير: المعطيات، وبعدين',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('منسوب القاع وسطح الماء',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+lbl('والطاقة.',520,486,WH,30);
+   }
+   {const a=seg(p,0.34,0.56);
+txt(ctx,'50 · 5 · 2.83 · 0.0005 · 0.025',520,600,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.39,0.61);
+txt(ctx,'· 1.91 · 0.06 · 2.89 · 5406 ·',520,640,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.45,0.67);
+txt(ctx,'5408.83 · 5408.89',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'المثال: تصرف ٥٠، عرض قناة ٥ أقدام، عمق 2.83، ميل',WH,seg(p,0.50,0.72),28);
+   row(1790,390,'0.0005، معامل خشونة 0.025. طلعت سرعة 1.91 وارتفاع',WH,seg(p,0.55,0.78),28);
+   row(1790,440,'سرعة 0.06 وطاقة 2.89. ومنسوب القاع 5406.00 بيدي سطح',WH,seg(p,0.61,0.83),28);
+   row(1790,490,'ماء 5408.83 وطاقة 5408.89.',WH,seg(p,0.67,0.89),28);
+ }},
+ {caption:'المقطع السفلي وحساباته، والأرقام بتظهر جنب كل خطوة.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('6',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('المقطع السفلي وحساباته،',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('والأرقام بتظهر جنب كل خطوة.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'5392 · 5394.83 · 5394.89 ·',520,600,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.34,0.56);
+txt(ctx,'14.28 · 15 · 30.1 · 2.53 ·',520,640,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.39,0.61);
+txt(ctx,'22.25 · 2.25 · 2.61',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'وفي المقطع السفلي: القاع 5392.00، وسط الماء 5394.83،',WH,seg(p,0.45,0.67),28);
+   row(1790,390,'والطاقة 5394.89. الفرق 14.28، والقيمة المستخدمة ١٥.',WH,seg(p,0.50,0.72),28);
+   row(1790,440,'وبمعامل خشونة مخفّض طلعت 30.1، والعمق 2.53، والمساحة',WH,seg(p,0.55,0.78),28);
+   row(1790,490,'22.25، والسرعة 2.25، والطاقة 2.61.',WH,seg(p,0.61,0.83),28);
+ }},
+ {caption:'منسوب الطاقة، فقاع الحوض، فعرض الحوض.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('7',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('منسوب الطاقة، فقاع الحوض، فعرض',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('الحوض.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'5394.61 · 4.02 · 5390.59 ·',520,640,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.34,0.56);
+txt(ctx,'2545.6 · 400 · 6.36 · 1.94',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'أدنى منسوب طاقة عند المقطع السفلي 5394.61. ننزل منه',WH,seg(p,0.39,0.61),28);
+   row(1790,390,'بقيمة 4.02، فيطلع قاع الحوض 5390.59. ولو عرض الحوض',WH,seg(p,0.45,0.67),28);
+   row(1790,440,'من المعادلة، البسط 2545.6 على المقام 400 يطلع 6.36',WH,seg(p,0.50,0.72),28);
+   row(1790,490,'قدم، يعني حوالي 1.94 متر.',WH,seg(p,0.55,0.78),28);
+ }},
+ {caption:'قايمة اللي ما اتحلش، والمنشأة في الخلفية.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('8',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('قايمة اللي ما اتحلش، والمنشأة',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('في الخلفية.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'15',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'اللي الحلقة دي ما بتحلوش: التسليح، وأبعاد الجدران من',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'الجداول القياسية، وحساب خط الزحف رقميًا، واختيار',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'سقوطين لما الهبوط يعدي ١٥ قدم. دي خطوات بعد ما',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'المنسوب والتصرف يبقوا معروفين.',WH,seg(p,0.50,0.72),28);
+ }}
+];
+
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
+  s.draw(clamp(t/dur),t,dur);
+  cap(s.caption,eo(seg(t,0.05,0.45)));
+  dots(i,SCENES.length);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>

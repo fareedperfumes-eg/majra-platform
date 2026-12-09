@@ -1,0 +1,324 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../engine.js"></script>
+<script>
+const c=document.getElementById('c'), ctx=c.getContext('2d');
+const META={series:'مَجْرَى · المنشآت الهيدروليكية من الكتاب · hs-s1',ep:'hs-s1 · e8',
+ title:'المزلاق: لما الهبوط يطول',en:'THE CHUTE, WHEN THE FALL IS LONG',
+ src:'USBR Small Canal Structures - المزالق المفتوحة',src2:'',
+ next:{label:'الحلقة الجاية',title:'العبارة: مين اللي بيحكم؟'}};
+const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
+let _db=null;
+// --- screen rule: Latin digits only, numeric runs isolated LTR inside RTL lines ---
+const _TXT=txt;
+function fixNums(s){
+  if(typeof s!=='string')return s;
+  s=s.replace(/[\u0660-\u0669]/g,d=>String(d.charCodeAt(0)-0x0660)).replace(/\u066B/g,'.').replace(/\u066A/g,'%');
+  if(!/[A-Za-z0-9]/.test(s)) return s;
+  const T='[A-Za-z0-9\\u00B2\\u00B3\\u00B5\\u00B0%][A-Za-z0-9\\u00B2\\u00B3\\u00B5\\u00B0%.,:\\/\\u2013-]*', R=new RegExp(T+'(?: (?:[\\u00D7\\u00F7=+\\u2212] )?'+T+')*','g');
+  return s.replace(R,m=>'\u2066'+m+'\u2069');
+}
+txt=function(ctx,s,x,y,o){return _TXT(ctx,fixNums(s),x,y,Object.assign({},o,{iso:false,family:((o&&o.family)||AR)+",'Noto Sans'"}));};
+
+function darkBg(){
+  if(_db){ctx.drawImage(_db,0,0);return;}
+  const off=document.createElement('canvas');off.width=1920;off.height=1080;
+  const g=off.getContext('2d'); g.fillStyle=BG;g.fillRect(0,0,1920,1080);
+  const rg=g.createRadialGradient(960,420,120,960,560,1300);
+  rg.addColorStop(0,'rgba(214,167,86,0.10)');rg.addColorStop(1,'rgba(11,22,34,0)');
+  g.fillStyle=rg;g.fillRect(0,0,1920,1080);
+  g.strokeStyle='rgba(214,167,86,0.07)';g.lineWidth=1;
+  for(let y=0;y<1080;y+=72){g.beginPath();g.moveTo(0,y);g.lineTo(1920,y);g.stroke();}
+  _db=off; ctx.drawImage(_db,0,0);
+}
+function card(x,y,w,h,a,accent){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,22,CARD,accent||'rgba(214,167,86,0.45)',2.5);
+  ctx.restore();
+}
+function topBar(i,total){
+  txt(ctx,META.series,1840,64,{size:24,weight:600,family:ARB,color:SOFT,align:'right'});
+  ctx.save();ctx.beginPath();ctx.arc(96,80,42,0,Math.PI*2);ctx.lineWidth=3;ctx.strokeStyle=GOLD;ctx.stroke();ctx.restore();
+  num(ctx,META.ep.split('·').pop().trim(),96,90,{size:28,weight:700,color:WH});
+  let ts=46; const tw=measure(ctx,META.title,ts,700,AR); if(tw>980) ts=Math.floor(ts*980/tw);
+  txt(ctx,META.title,1840,164,{size:ts,weight:700,color:WH,align:'right'});
+  num(ctx,META.en,1840,204,{size:18,weight:600,color:GOLD,align:'right',ls:5});
+}
+function cap(t,a){
+  if(a<=0.01)return;
+  const maxW=1700; let size=52;
+  const w=measure(ctx,t,size,700,AR);
+  if(w>maxW) size=Math.max(30,Math.floor(size*maxW/w));
+  txt(ctx,t,960,984,{size,weight:700,color:WH,alpha:a});
+}
+function row(xr,y,text,color,a,size){
+  if(a<=0.01)return;
+  txt(ctx,text,xr,y,{size:size||34,weight:700,family:AR,color:color||WH,align:'right',alpha:a});
+}
+function sub(xr,y,text,a){
+  if(a<=0.01)return;
+  txt(ctx,text,xr,y,{size:26,weight:600,family:ARB,color:SOFT,align:'right',alpha:a});
+}
+function eqRow(y,sign,numTxt,arTxt,color,a,size){
+  if(a<=0.01)return;
+  const sz=size||48, gap=16; let x=1790;
+  const wS=measure(ctx,sign,sz,700,LA), wN=measure(ctx,numTxt,sz,700,LA), wA=measure(ctx,arTxt,sz,700,AR);
+  txt(ctx,arTxt,x,y,{size:sz,weight:700,family:AR,color:color,align:'right',alpha:a}); x-=wA+gap;
+  txt(ctx,sign,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a}); x-=wS+gap;
+  txt(ctx,numTxt,x,y,{size:sz,weight:700,family:LA,color:color,align:'right',dir:'ltr',alpha:a});
+}
+function box(x,y,w,h,label,color,a,size){
+  card(x,y,w,h,a,color);
+  txt(ctx,label,x+w/2,y+h/2+((size||32)*0.35),{size:size||32,weight:700,family:AR,color:color||WH,alpha:a});
+}
+function divider(a){
+  if(a<=0.01)return;
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a*0.35;
+  ctx.beginPath();ctx.moveTo(975,300);ctx.lineTo(975,770);ctx.lineWidth=2;ctx.strokeStyle='rgba(214,167,86,0.8)';ctx.stroke();ctx.restore();
+}
+function dots(idx,total){
+  const w=44,gap=12,tot=total*w+(total-1)*gap,x0=960-tot/2,y=1038;
+  for(let i=0;i<total;i++){ctx.save();ctx.globalAlpha=(i===idx?1:0.28);
+    rrect(ctx,x0+i*(w+gap),y,w,7,3.5,i<=idx?WH:SOFT,null);ctx.restore();}
+}
+function bar(x,y,w,h,frac,color,a,label){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*a;
+  rrect(ctx,x,y,w,h,8,'rgba(246,243,236,0.10)',null);
+  rrect(ctx,x,y,w*frac,h,8,color,null);
+  ctx.restore();
+  if(label) txt(ctx,label,x+w+18,y+h*0.72,{size:26,weight:700,family:ARB,color:color,align:'right',alpha:a});
+}
+// --- diagram helpers ---
+function rectFill(x,y,w,h,fill,stroke,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  rrect(ctx,x,y,w,h,8,fill,stroke||null,3);ctx.restore();
+}
+function lbl(t,x,y,color,size,a,align){
+  txt(ctx,t,x,y,{size:size||26,weight:700,family:ARB,color:color||WH,alpha:(a==null?1:a),align:align||'center'});
+}
+function line2(x1,y1,x2,y2,color,w,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||4;ctx.strokeStyle=color;ctx.lineCap='round';ctx.stroke();ctx.restore();
+}
+function dash(x1,y1,x2,y2,color,w,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.setLineDash([12,12]);
+  ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.lineWidth=w||3;ctx.strokeStyle=color;ctx.stroke();ctx.restore();
+}
+function arw(x1,y1,x2,y2,color,w,head,a){
+  ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);
+  arrow(ctx,x1,y1,x2,y2,color,w||5,head||16);ctx.restore();
+}
+const SCENES=[
+ {caption:'سقوط قصير جنب مزلاق طويل، وسهم السرعة بيكبر في المزلاق.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('1',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('سقوط قصير جنب مزلاق طويل، وسهم',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('السرعة بيكبر في المزلاق.',520,438,WH,30);
+   }
+   row(1790,340,'السقوط بياخد الهبوط في منشأة قصيرة، والمزلاق بياخده',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'على مسافة مائلة طويلة. والفرق مش في الطول بس: في',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'المزلاق الماء بيكسب سرعة كبيرة، وده بيفتح مشاكل',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'موجات وهوا وسريان بيتذبذب.',WH,seg(p,0.45,0.67),28);
+ }},
+ {caption:'انتقال بزاوية، والزاوية بتتقلّص لحد ما الموجة تختفي.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('2',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('انتقال بزاوية، والزاوية',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('بتتقلّص لحد ما الموجة تختفي.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'3.375 · 30 · 25 · 0.5',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'أول خطر الموجات. ظل تمام زاوية انحراف سطح الماء ما',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'يقلش عن 3.375 أمثال رقم فرود، وأقصى زاوية ٣٠ درجة في',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'الانتقال العلوي و٢٥ في السفلي، ومعامل التعجيل K بحد',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'أقصى ٠.٥.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'معادلة برنولي بين مقطعين، ومعاملين خشونة مكتوبين جنب بعض.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('3',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('معادلة برنولي بين مقطعين،',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('ومعاملين خشونة مكتوبين جنب',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+lbl('بعض.',520,486,WH,30);
+   }
+   {const a=seg(p,0.34,0.56);
+txt(ctx,'30 · 0.01 · 0.014',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'المقطع الغالب مستطيل. المزلاق الأقصر من ٣٠ قدم',WH,seg(p,0.39,0.61),28);
+   row(1790,390,'بيتحسب من غير احتكاك، والأطول بيدخل الفقد بمعامل',WH,seg(p,0.45,0.67),28);
+   row(1790,440,'0.010 ، لكن الجدران بتتحسب بمعامل 0.014 لأنها بتتصمم',WH,seg(p,0.50,0.72),28);
+   row(1790,490,'على الأسوأ.',WH,seg(p,0.55,0.78),28);
+ }},
+ {caption:'مقطع المزلاق بالعمق ومسافة الأمان، وهوا بيدخل الماء.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('4',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('مقطع المزلاق بالعمق ومسافة',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('الأمان، وهوا بيدخل الماء.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'0.4 · 12 · 30',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'ارتفاع الجدار أقصى عمق زائد مسافة أمان، أو ٠.٤ من',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'العمق الحرج زائد مسافة الأمان، أيهما أكبر. وأقل',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'مسافة أمان ١٢ بوصة، وعند سرعة أكبر من ٣٠ قدم في',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'الثانية الماء بيسحب هوا وبيزيد حجمه.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'مسار منحني بيوصل المزلاق بالحوض، وموجة بتتكوّن.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('5',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('مسار منحني بيوصل المزلاق',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('بالحوض، وموجة بتتكوّن.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'1.5 · 1 · 3 · 2 · 6 · 0.5',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'المسار ميله بين واحد ونص لواحد وتلاتة لواحد، والمفضل',WH,seg(p,0.34,0.56),28);
+   row(1790,390,'واحد لأتنين، وما ينفعش أفل من واحد لستة. ولو الميل',WH,seg(p,0.39,0.61),28);
+   row(1790,440,'شديد بيظهر سريان نابض، وعلاجه حوض أطول وجدران أعلى',WH,seg(p,0.45,0.67),28);
+   row(1790,490,'أو مدخل أفضل.',WH,seg(p,0.50,0.72),28);
+ }},
+ {caption:'المعطيات، وبعدها المقطع ① والمقطع الحرج بأرقامهم.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('6',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('المعطيات، وبعدها المقطع ①',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('والمقطع الحرج بأرقامهم.',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+txt(ctx,'35 · 6 · 2.4 · 0.025 · 0.00035',520,600,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.34,0.56);
+txt(ctx,'· 23.04 · 1.52 · 2.44 ·',520,640,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.39,0.61);
+txt(ctx,'3705.62 · 3 · 1.62 · 2.42',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'المثال: تصرف ٣٥، عرض ٦ أقدام، عمق 2.40 ، خشونة 0.025',WH,seg(p,0.45,0.67),28);
+   row(1790,390,'، ميل 0.00035. المقطع ① بيدي مساحة 23.04 وسرعة 1.52',WH,seg(p,0.50,0.72),28);
+   row(1790,440,'وطاقة 2.44 ، ومنسوب طاقة 3705.62. وبعرض مزلاق ٣',WH,seg(p,0.55,0.78),28);
+   row(1790,490,'أقدام العمق الحرج 1.62 والطاقة 2.42.',WH,seg(p,0.61,0.83),28);
+ }},
+ {caption:'منسوب المدخل، فالمزلاق بأرقامه، فارتفاع الجدار والمسار.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('7',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('منسوب المدخل، فالمزلاق',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('بأرقامه، فارتفاع الجدار',520,438,WH,30);
+   }
+   {const a=seg(p,0.28,0.50);
+lbl('والمسار.',520,486,WH,30);
+   }
+   {const a=seg(p,0.34,0.56);
+txt(ctx,'0.15 · 0.02 · 3703.03 · 0.5 ·',520,600,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.39,0.61);
+txt(ctx,'0.08163 · 170 · 16.3 · 16.18 ·',520,640,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   {const a=seg(p,0.45,0.67);
+txt(ctx,'24 · 25',520,680,{size:26,weight:700,family:ARB,color:GOLD,alpha:a});
+   }
+   row(1790,340,'الفواقد 0.15 و 0.02 ، فمنسوب قاع المدخل 3703.03.',WH,seg(p,0.50,0.72),28);
+   row(1790,390,'وبعدين العمق المنتظم 0.50 على ميل 0.08163 عند مسافة',WH,seg(p,0.55,0.78),28);
+   row(1790,440,'170.0 قدم، والطاقة 16.30 ، والتحقق 16.18. والجدار ٢٤',WH,seg(p,0.61,0.83),28);
+   row(1790,490,'بوصة، والمسار 25.0 قدم.',WH,seg(p,0.67,0.89),28);
+ }},
+ {caption:'قايمة اللي ما اتحلش، والمزلاق في الخلفية.', draw(p){
+   card(80,232,1760,604,seg(p,0,0.24),GOLD);
+   divider(seg(p,0.08,0.30));
+   {const a=seg(p,0.06,0.28);
+lbl('8',520,290,GOLD,110);
+   }
+   {const a=seg(p,0.11,0.34);
+line2(360,330,680,330,TQ,3);
+   }
+   {const a=seg(p,0.17,0.39);
+lbl('قايمة اللي ما اتحلش، والمزلاق',520,390,WH,30);
+   }
+   {const a=seg(p,0.23,0.45);
+lbl('في الخلفية.',520,438,WH,30);
+   }
+   row(1790,340,'اللي الحلقة دي ما بتحلوش: تصميم حوض التهدئة وكتل',WH,seg(p,0.28,0.50),28);
+   row(1790,390,'التبديد، وحساب السريان النابض رقميًا، والمقارنة',WH,seg(p,0.34,0.56),28);
+   row(1790,440,'بالتكلفة، والتسليح. دي خطوات ليها حلقاتها، وإحنا هنا',WH,seg(p,0.39,0.61),28);
+   row(1790,490,'وصلنا لحد منسوب الطاقة والجدار.',WH,seg(p,0.45,0.67),28);
+ }}
+];
+
+window.renderFrame=(i,t)=>{
+  const s=SCENES[i], dur=s.dur;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
+  darkBg(); topBar(i,SCENES.length);
+  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
+  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
+  s.draw(clamp(t/dur),t,dur);
+  cap(s.caption,eo(seg(t,0.05,0.45)));
+  dots(i,SCENES.length);
+};
+window.META=META; window.SCENES=SCENES;
+</script></body></html>
