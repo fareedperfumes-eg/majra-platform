@@ -128311,7 +128311,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e10-5b612faf.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,

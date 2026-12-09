@@ -1,621 +1,621 @@
 {
- "id": "cl-s1-e10",
- "n": 10,
- "title": {
-  "ar": "الجيوتكستايل وGCL: البنتونيت اللي بيقفل التسرب بالانتفاخ",
-  "en": "Geotextiles and GCLs: bentonite that seals by swelling"
- },
- "idea": {
-  "ar": "الحلقة بتعرض أصل فكرة الـGCL في التقرير: بنتونيت بيتفرد على القاع ويتغطى. وبتفكك الشروط اللي بتفرق: نوع البنتونيت وكميته، ونعومته ورطوبته، وسماكة الغشاء والغطاء. وتقارن تجربتين: فرنشتاون بغشاء نص بوصة وغطاء خمس بوصات وفشلت بعد سبع سنين، وهانتلي بغشاء بوصتين وغطاء اتناشر بوصة ونجحت.",
-  "en": ""
- },
- "minutes": 10,
- "units": [
-  {
-   "code": "09-10",
-   "title": "الجيوتكستايل وGCL"
-  }
- ],
- "material": [
-  {
-   "n": 75,
-   "title": "USBR Linings for Irrigation Canals (1976) — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91 إلى 92",
-   "topic": "",
-   "n_verified": true
-  }
- ],
- "topic": "",
- "poster": "",
- "video": "",
- "audio": "",
- "status": "available",
- "transcript": [
-  {
-   "t": "h",
-   "ar": "مصطلحات الحلقة",
-   "en": ""
+  "id": "cl-s1-e10",
+  "n": 10,
+  "title": {
+    "ar": "الجيوتكستايل وGCL: البنتونيت اللي بيقفل التسرب بالانتفاخ",
+    "en": "Geotextiles and GCLs: bentonite that seals by swelling"
   },
-  {
-   "t": "ul",
-   "items": [
+  "idea": {
+    "ar": "الحلقة بتعرض أصل فكرة الـGCL في التقرير: بنتونيت بيتفرد على القاع ويتغطى. وبتفكك الشروط اللي بتفرق: نوع البنتونيت وكميته، ونعومته ورطوبته، وسماكة الغشاء والغطاء. وتقارن تجربتين: فرنشتاون بغشاء نص بوصة وغطاء خمس بوصات وفشلت بعد سبع سنين، وهانتلي بغشاء بوصتين وغطاء اتناشر بوصة ونجحت.",
+    "en": ""
+  },
+  "minutes": 10,
+  "units": [
     {
-     "ar": "البنتونيت (bentonite): طين طبيعي فيه نسبة عالية من مونتموريلونيت الصوديوم، وبينتفخ ويبقى غير منفذ لما يتبل.",
-     "en": ""
-    },
-    {
-     "ar": "غشاء البنتونيت (bentonite membrane): طبقة بنتونيت مفرودة على القاع ومغطاة بتراب أو حصى، وهي أصل فكرة الـGCL الحديث.",
-     "en": ""
-    },
-    {
-     "ar": "الجيوتكستايل (geotextile): قماش صناعي بيتحط تحت أو فوق الغشاء، وظيفته الحماية والفصل والتصريف، مش منع المية.",
-     "en": ""
-    },
-    {
-     "ar": "الجيوسينثيتيك كلاي لاينر (GCL): بنتونيت محبوس بين طبقتين من الجيوتكستايل، وده الشكل الحديث لنفس فكرة التقرير.",
-     "en": ""
-    },
-    {
-     "ar": "الغطاء الواقي (protective blanket): طبقة تراب أو حصى فوق الغشاء بتحميه من المعدات والنحر ومن الشمس.",
-     "en": ""
-    },
-    {
-     "ar": "التدرج (gradation): توزيع مقاسات حبيبات البنتونيت، وبيتحدد بالمناخل لأنه اللي بيحدد انتفاخه وكثافته.",
-     "en": ""
+      "code": "09-10",
+      "title": "الجيوتكستايل وGCL"
     }
-   ]
-  },
-  {
-   "t": "h",
-   "ar": "البنتونيت مش غشاء صناعي",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "التقرير بيحط البنتونيت في مكان مختلف عن البلاستيك والمطاط: هو مادة ترابية طبيعية فيها نسبة عالية من مونتموريلونيت الصوديوم، وخصيصتها إنها بتشرب مية وتنتفخ وتقفل. يعني الحاجز مش شريحة مصنوعة، الحاجز طين اتحول لجل.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "والقيمة الاقتصادية جاية من إنه ممكن يتجاب من رواسب محلية رخيصة، فمش محتاج مصنع ولا شحن. وده اللي خلى الفكرة تنتشر في مشروعات كتير قبل ما تظهر الأغشية الصناعية.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "الشكل الأساسي: طبقة وغطاء",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "الاستخدام المعتاد في التقرير: بنتونيت بيتفرد على القاع بسماكة من بوصة لاتنين أو أكتر، وبعدين بيتغطى بغطاء ترابي أو حصوي من ستة لاتناشر بوصة. الغطاء مش تفصيلة: هو اللي بيحمي الغشاء من المعدات والحيوانات والنحر، وبيحافظ على البنتونيت في مكانه.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "والغطاء بيعمل حاجة تانية: بيضغط على البنتونيت، فالانتفاخ بيحصل تحت حمل، والجل بيتحبس في المسام بدل ما يتفرد. ولو الغطاء خفيف أو مش موجود، المية بتحمل البنتونيت وتشيله.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "نوع البنتونيت بيفرق في الكمية",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "التقرير بيقسم البنتونيت لمجموعتين على أساس الانتفاخ: بنتونيت وايومنج، وهو مونتموريلونيت صوديوم عالي الانتفاخ وبياخد مية كتير، ومجموعة الأطيان قليلة الانتفاخ زي مونتموريلونيت الكالسيوم والبيلديليت.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "والفرق بينهم مش أكاديمي: بالنوع قليل الانتفاخ ممكن توصل لنفس تقليل التسرب، بس بكمية أكبر بكتير. يعني المقارنة بينهم مقارنة سعر للمتر المكعب مش سعر للطن.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "المواصفات: نعومة ورطوبة",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "البنتونيت الناعم هو الأنسب لشغل الأغشية، والخشن أو اللي جاي من المحجر ينفع لو تدرجه كويس، بس بيحتاج كمية أكبر لنفس النتيجة. والبنتونيت الأنعم من منخل رقم تلاتين ينفع من غير ما تتشرط ليه تدرجة.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "وفي شرط تاني على الرطوبة: التقرير بيحدد أقصى محتوى رطوبة بحوالي عشرين بالمية، وسماكة الغشاء بتزيد مع الرطوبة، لأن البنتونيت الأرطب بيبقى فيه مواد صلبة أقل بعد الجفاف.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "فرنشتاون: التجربة اللي فشلت",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "في مشروع فرنشتاون سنة ألف وتسعمية وأربعين، اتعمل تبطين بحوالي ألفين وستماية ياردة مربعة، بغشاء بنتونيت سماكته نص بوصة بس، وغطاء سماكته خمس بوصات. وبعد سبع سنين تشغيل، الفاقد من الترعة رجع زي ما كان قبل التبطين.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "والتقرير مش بيقول إن الفكرة فاشلة، بيقول إن التنفيذ كان خفيف: غشاء نص بوصة رقيق، وغطاء خمس بوصات مش كفاية. يعني التجربة دي دليل على إن السماكة والغطاء هما التصميم، مش إضافات.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "هانتلي: نفس الفكرة بتنفيذ تقيل",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "في هانتلي بمونتانا، التبطين اتعمل سنة ألف وتسعمية وواحد وأربعين بغشاء سماكته بوصتين وغطاء ترابي سماكته اتناشر بوصة. والقاع كان طمي رملي بسمك قدمين فوق رمل وحصى نضيف، فالتسرب كان عالي قبل التبطين، والقاع اتحفر زيادة واتسوى.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "والبنتونيت اتجفف في الهوا واتطحن عشان كله يعدي منخل رقم تمانية، بحيث حوالي عشرين بالمية بتعدي منخل رقم ثمانية وأربعين وخمسة بالمية بتعدي منخل رقم ميتين. وبعدين اتحط بالإيد، وفوقه غطاء من تراب ورمل وحصى بسماكة بوصتين.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "وبعدين اتحط غطاء إضافي بعشرة بوصات بمعدة، ولما اتفحص سنة ألف وتسعمية وتمانين، كان بنفس كفاءته وقت ما اتبنى. والتقرير بيضيف نتيجة عملية: بيوت في بلدة على بعد ربع ميل لميل كانت بتتغرق في مواسم الري، وبعد التبطين نشفت وفضلت ناشفة.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "التكلفة: الأرقام اللي بتفرق",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "تبطين هانتلي بغشاء بسماكة بوصتين كان تكلفته في حدود تلاتين سنت للياردة المربعة. وفي وحدة أنجوستورا، تبطين بحوالي مية وسبعة وخمسين ألف ياردة مربعة اتعمل بالعقد بين سنة ألف وتسعمية وأربعة وخمسين وستة وخمسين، بمتوسط دولار وأربعة وعشرين سنت للياردة.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "الأرقام دي أقل من أي غشاء صناعي أو خرسانة، وعشان كده النوع ده اتنشر. بس الثمن الحقيقي مش في البنتونيت، الثمن في الغطاء: كل بوصة غطاء بتتحسب، والتجربة اللي اتقتصد فيها في الغطاء هي اللي فشلت.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "اللي الحلقة دي ما بتحلوش",
-   "en": ""
-  },
-  {
-   "t": "ul",
-   "items": [
+  ],
+  "material": [
     {
-     "ar": "تصنيع الـGCL الحديث ومواصفاته القياسية: التقرير بيوصف البنتونيت المفرود، مش المنتج المصنع.",
-     "en": ""
-    },
-    {
-     "ar": "اختبارات النفاذية المعملية للبنتونيت: مكانها حلقة ضبط الجودة والاختبارات.",
-     "en": ""
-    },
-    {
-     "ar": "حساب السماكة والكمية لترعة معينة: دي مادة حلقة اختيار المواد والسماكات.",
-     "en": ""
+      "n": 75,
+      "title": "USBR Linings for Irrigation Canals (1976) — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91 إلى 92",
+      "topic": "",
+      "n_verified": true
     }
-   ]
+  ],
+  "topic": "",
+  "poster": "",
+  "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e10-5b612faf.mp4",
+  "audio": "",
+  "status": "available",
+  "transcript": [
+    {
+      "t": "h",
+      "ar": "مصطلحات الحلقة",
+      "en": ""
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "البنتونيت (bentonite): طين طبيعي فيه نسبة عالية من مونتموريلونيت الصوديوم، وبينتفخ ويبقى غير منفذ لما يتبل.",
+          "en": ""
+        },
+        {
+          "ar": "غشاء البنتونيت (bentonite membrane): طبقة بنتونيت مفرودة على القاع ومغطاة بتراب أو حصى، وهي أصل فكرة الـGCL الحديث.",
+          "en": ""
+        },
+        {
+          "ar": "الجيوتكستايل (geotextile): قماش صناعي بيتحط تحت أو فوق الغشاء، وظيفته الحماية والفصل والتصريف، مش منع المية.",
+          "en": ""
+        },
+        {
+          "ar": "الجيوسينثيتيك كلاي لاينر (GCL): بنتونيت محبوس بين طبقتين من الجيوتكستايل، وده الشكل الحديث لنفس فكرة التقرير.",
+          "en": ""
+        },
+        {
+          "ar": "الغطاء الواقي (protective blanket): طبقة تراب أو حصى فوق الغشاء بتحميه من المعدات والنحر ومن الشمس.",
+          "en": ""
+        },
+        {
+          "ar": "التدرج (gradation): توزيع مقاسات حبيبات البنتونيت، وبيتحدد بالمناخل لأنه اللي بيحدد انتفاخه وكثافته.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "ar": "البنتونيت مش غشاء صناعي",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "التقرير بيحط البنتونيت في مكان مختلف عن البلاستيك والمطاط: هو مادة ترابية طبيعية فيها نسبة عالية من مونتموريلونيت الصوديوم، وخصيصتها إنها بتشرب مية وتنتفخ وتقفل. يعني الحاجز مش شريحة مصنوعة، الحاجز طين اتحول لجل.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "والقيمة الاقتصادية جاية من إنه ممكن يتجاب من رواسب محلية رخيصة، فمش محتاج مصنع ولا شحن. وده اللي خلى الفكرة تنتشر في مشروعات كتير قبل ما تظهر الأغشية الصناعية.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "الشكل الأساسي: طبقة وغطاء",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "الاستخدام المعتاد في التقرير: بنتونيت بيتفرد على القاع بسماكة من بوصة لاتنين أو أكتر، وبعدين بيتغطى بغطاء ترابي أو حصوي من ستة لاتناشر بوصة. الغطاء مش تفصيلة: هو اللي بيحمي الغشاء من المعدات والحيوانات والنحر، وبيحافظ على البنتونيت في مكانه.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "والغطاء بيعمل حاجة تانية: بيضغط على البنتونيت، فالانتفاخ بيحصل تحت حمل، والجل بيتحبس في المسام بدل ما يتفرد. ولو الغطاء خفيف أو مش موجود، المية بتحمل البنتونيت وتشيله.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "نوع البنتونيت بيفرق في الكمية",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "التقرير بيقسم البنتونيت لمجموعتين على أساس الانتفاخ: بنتونيت وايومنج، وهو مونتموريلونيت صوديوم عالي الانتفاخ وبياخد مية كتير، ومجموعة الأطيان قليلة الانتفاخ زي مونتموريلونيت الكالسيوم والبيلديليت.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "والفرق بينهم مش أكاديمي: بالنوع قليل الانتفاخ ممكن توصل لنفس تقليل التسرب، بس بكمية أكبر بكتير. يعني المقارنة بينهم مقارنة سعر للمتر المكعب مش سعر للطن.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "المواصفات: نعومة ورطوبة",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "البنتونيت الناعم هو الأنسب لشغل الأغشية، والخشن أو اللي جاي من المحجر ينفع لو تدرجه كويس، بس بيحتاج كمية أكبر لنفس النتيجة. والبنتونيت الأنعم من منخل رقم تلاتين ينفع من غير ما تتشرط ليه تدرجة.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "وفي شرط تاني على الرطوبة: التقرير بيحدد أقصى محتوى رطوبة بحوالي عشرين بالمية، وسماكة الغشاء بتزيد مع الرطوبة، لأن البنتونيت الأرطب بيبقى فيه مواد صلبة أقل بعد الجفاف.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "فرنشتاون: التجربة اللي فشلت",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "في مشروع فرنشتاون سنة ألف وتسعمية وأربعين، اتعمل تبطين بحوالي ألفين وستماية ياردة مربعة، بغشاء بنتونيت سماكته نص بوصة بس، وغطاء سماكته خمس بوصات. وبعد سبع سنين تشغيل، الفاقد من الترعة رجع زي ما كان قبل التبطين.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "والتقرير مش بيقول إن الفكرة فاشلة، بيقول إن التنفيذ كان خفيف: غشاء نص بوصة رقيق، وغطاء خمس بوصات مش كفاية. يعني التجربة دي دليل على إن السماكة والغطاء هما التصميم، مش إضافات.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "هانتلي: نفس الفكرة بتنفيذ تقيل",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "في هانتلي بمونتانا، التبطين اتعمل سنة ألف وتسعمية وواحد وأربعين بغشاء سماكته بوصتين وغطاء ترابي سماكته اتناشر بوصة. والقاع كان طمي رملي بسمك قدمين فوق رمل وحصى نضيف، فالتسرب كان عالي قبل التبطين، والقاع اتحفر زيادة واتسوى.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "والبنتونيت اتجفف في الهوا واتطحن عشان كله يعدي منخل رقم تمانية، بحيث حوالي عشرين بالمية بتعدي منخل رقم ثمانية وأربعين وخمسة بالمية بتعدي منخل رقم ميتين. وبعدين اتحط بالإيد، وفوقه غطاء من تراب ورمل وحصى بسماكة بوصتين.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "وبعدين اتحط غطاء إضافي بعشرة بوصات بمعدة، ولما اتفحص سنة ألف وتسعمية وتمانين، كان بنفس كفاءته وقت ما اتبنى. والتقرير بيضيف نتيجة عملية: بيوت في بلدة على بعد ربع ميل لميل كانت بتتغرق في مواسم الري، وبعد التبطين نشفت وفضلت ناشفة.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "التكلفة: الأرقام اللي بتفرق",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "تبطين هانتلي بغشاء بسماكة بوصتين كان تكلفته في حدود تلاتين سنت للياردة المربعة. وفي وحدة أنجوستورا، تبطين بحوالي مية وسبعة وخمسين ألف ياردة مربعة اتعمل بالعقد بين سنة ألف وتسعمية وأربعة وخمسين وستة وخمسين، بمتوسط دولار وأربعة وعشرين سنت للياردة.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "الأرقام دي أقل من أي غشاء صناعي أو خرسانة، وعشان كده النوع ده اتنشر. بس الثمن الحقيقي مش في البنتونيت، الثمن في الغطاء: كل بوصة غطاء بتتحسب، والتجربة اللي اتقتصد فيها في الغطاء هي اللي فشلت.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "اللي الحلقة دي ما بتحلوش",
+      "en": ""
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "تصنيع الـGCL الحديث ومواصفاته القياسية: التقرير بيوصف البنتونيت المفرود، مش المنتج المصنع.",
+          "en": ""
+        },
+        {
+          "ar": "اختبارات النفاذية المعملية للبنتونيت: مكانها حلقة ضبط الجودة والاختبارات.",
+          "en": ""
+        },
+        {
+          "ar": "حساب السماكة والكمية لترعة معينة: دي مادة حلقة اختيار المواد والسماكات.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "ar": "اللي تاخده معاك: البنتونيت بيقفل التسرب بالانتفاخ، والانتفاخ محتاج حمل وغطاء وسماكة. نفس الفكرة نجحت في هانتلي وفشلت في فرنشتاون، والفرق كان في السماكة والغطاء، مش في الطين.",
+      "en": ""
+    }
+  ],
+  "numbers": [
+    {
+      "v": "⁦1⁩",
+      "what": "أقل سماكة لغشاء البنتونيت المفرود على القاع (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 91,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦2⁩",
+      "what": "أعلى سماكة لنفس الغشاء في الاستخدام المعتاد (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 91,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦6⁩",
+      "what": "أقل سماكة للغطاء الترابي أو الحصوي فوق غشاء البنتونيت (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 91,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦12⁩",
+      "what": "أعلى سماكة لنفس الغطاء (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 91,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦30⁩",
+      "what": "رقم المنخل اللي البنتونيت الأنعم منه مش محتاج تدرج (رقم منخل)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، المواصفات والتدرج — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦20⁩",
+      "what": "أقصى محتوى رطوبة مسموح في البنتونيت عند التوريد (بالمية)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، المواصفات والتدرج — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1940⁩",
+      "what": "سنة أول تبطين بغشاء بنتونيت في مشروع فرنشتاون (سنة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦2600⁩",
+      "what": "مساحة التبطين بغشاء البنتونيت في فرنشتاون (ياردة مربعة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦0.5⁩",
+      "what": "سماكة الغشاء في فرنشتاون (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦5⁩",
+      "what": "سماكة الغطاء فوقه في فرنشتاون (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦7⁩",
+      "what": "سنين التشغيل اللي بعدها الفاقد رجع زي ما كان قبل التبطين (سنة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1941⁩",
+      "what": "آخر سنة لتبطين هانتلي بالبنتونيت (سنة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦2⁩",
+      "what": "سماكة غشاء البنتونيت في هانتلي (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦12⁩",
+      "what": "سماكة الغطاء الترابي فوق غشاء هانتلي (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦8⁩",
+      "what": "رقم المنخل اللي البنتونيت في هانتلي كان كله بيعديه (رقم منخل)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦20⁩",
+      "what": "نسبة البنتونيت اللي كانت بتعدي منخل رقم ٤٨ (بالمية)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦5⁩",
+      "what": "نسبة البنتونيت اللي كانت بتعدي منخل رقم ٢٠٠ (بالمية)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦10⁩",
+      "what": "الغطاء الإضافي اللي اتحط فوق تبطين هانتلي بعدين (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1958⁩",
+      "what": "سنة فحص تبطين هانتلي ومقارنته بحالته الأولى (سنة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦157628⁩",
+      "what": "مساحة تبطين البنتونيت في وحدة أنجوستورا بالعقد (ياردة مربعة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1.24⁩",
+      "what": "متوسط تكلفة الياردة المربعة في أنجوستورا (دولار)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 92,
+      "page_source": "prose"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "البنتونيت بيقفل التسرب لأنه بينتفخ ويبقى غير منفذ لما يتبل، فقيمته في إنه مادة ترابية محلية رخيصة، مش في إنه غشاء صناعي.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
+    },
+    {
+      "rule": "نوع البنتونيت بيفرق: بنتونيت وايومنج عالي الانتفاخ بياخد مية أكتر وبيعمل حاجز أكفأ، والبنتونيت قليل الانتفاخ محتاج كمية أكبر بكتير لنفس تقليل التسرب.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
+    },
+    {
+      "rule": "الغشاء بيتفرد بسماكة من بوصة لاتنين على القاع ويتغطى بغطاء من ستة لاتناشر بوصة، والغطاء مش رفاهية: هو اللي بيحمي الغشاء من المعدات والنحر ويحافظ عليه في مكانه.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
+    },
+    {
+      "rule": "البنتونيت الناعم هو الأنسب لشغل الأغشية، والخشن أو اللي جاي من المحجر ينفع لو تدرجه كويس، بس بيكلف كمية أكبر لنفس النتيجة.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
+    },
+    {
+      "rule": "تحذير مهم في التقرير: الغشاء الجيلي اللي بيتكوّن مع الرطوبة ممكن يتسرب خلال قاع خشن جداً أو مشقق، فالتربة اللي تحت الغشاء جزء من التصميم.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
+    },
+    {
+      "rule": "سماكة الغشاء بتزيد مع رطوبة البنتونيت: البنتونيت الأرطب محتاج سماكة أكبر عشان يفضل فيه مواد صلبة كفاية بعد الجفاف.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
+    },
+    {
+      "rule": "تجربة فرنشتاون فشلت: غشاء بنص بوصة وغطاء بخمس بوصات، وبعد سبع سنين الفاقد رجع زي ما كان، والتقرير بيرجع السبب لسماكة الغشاء القليلة والغطاء غير الكافي.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
+    },
+    {
+      "rule": "تجربة هانتلي نجحت: غشاء بسماكة بوصتين وغطاء باتناشر بوصة، والقاع اتعمله حفر زيادة وتسوية، والبنتونيت اتجفف واتطحن واتفرش بالإيد، وبعد سنين الفحص كان بنفس كفاءته الأولى.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
+    },
+    {
+      "rule": "الغطاء ممكن يتحسن بعد التركيب: في هانتلي اتضاف غطاء إضافي بعشرة بوصات بمعدة، والتبطين كمّل شغل بنفس الكفاءة، وده أرخص من إعادة الغشاء.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
+    },
+    {
+      "rule": "التكلفة بتوضح ليه النوع ده اتنشر: تبطين هانتلي كان بحدود تلاتين سنت للياردة، وأنجوستورا بالعقد بحوالي دولار وربع، وهي أرقام أقل من أي غشاء صناعي أو خرسانة.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
+    }
+  ],
+  "script": {
+    "scenes": [
+      {
+        "n": 1,
+        "dur": 60,
+        "vo": "البنتونيت مش غشاء صناعي: هو طين طبيعي فيه مونتموريلونيت صوديوم، بيشرب مية وينتفخ ويقفل. الحاجز هنا طين اتحول لجل، مش شريحة مصنوعة.",
+        "screen": "حبيبات بنتونيت جافة وبتنتفخ لما مية تتضاف."
+      },
+      {
+        "n": 2,
+        "dur": 60,
+        "vo": "والقيمة الاقتصادية إنه بيتجاب من رواسب محلية رخيصة، فمش محتاج مصنع ولا شحن. وده اللي خلى الفكرة تنتشر قبل ما تظهر الأغشية الصناعية.",
+        "screen": "محجر بنتونيت محلي وجنبه غشاء صناعي بسعر عالي."
+      },
+      {
+        "n": 3,
+        "dur": 60,
+        "vo": "الشكل الأساسي: بنتونيت بيتفرد بسماكة من بوصة لاتنين، وبيتغطى بغطاء من ستة لاتناشر بوصة. الغطاء هو اللي بيحمي الغشاء ويحافظ عليه في مكانه.",
+        "screen": "مقطع: قاع، طبقة بنتونيت، وغطاء ترابي فوقها."
+      },
+      {
+        "n": 4,
+        "dur": 60,
+        "vo": "ونوع البنتونيت بيفرق: وايومنج عالي الانتفاخ بياخد مية أكتر وبيعمل حاجز أكفأ، والقليل الانتفاخ بيوصل لنفس النتيجة بكمية أكبر بكتير.",
+        "screen": "حبيبتين بنتونيت بمقدار انتفاخ مختلف."
+      },
+      {
+        "n": 5,
+        "dur": 60,
+        "vo": "والبنتونيت الناعم هو الأنسب، والخشن ينفع لو تدرجه كويس بس بياخد كمية أكبر. والأنعم من منخل رقم تلاتين ينفع من غير شرط تدرج.",
+        "screen": "مناخل بتدرج حبيبات البنتونيت."
+      },
+      {
+        "n": 6,
+        "dur": 60,
+        "vo": "وفي شرط على الرطوبة: أقصى محتوى رطوبة عشرين بالمية، وسماكة الغشاء بتزيد مع الرطوبة، لأن الأرطب فيه مواد صلبة أقل بعد الجفاف.",
+        "screen": "قياس رطوبة بنتونيت وسماكة غشاء بتزيد."
+      },
+      {
+        "n": 7,
+        "dur": 60,
+        "vo": "فرنشتاون سنة ألف وتسعمية وأربعين: ألفين وستماية ياردة مربعة بغشاء نص بوصة وغطاء خمس بوصات، وبعد سبع سنين الفاقد رجع زي ما كان.",
+        "screen": "مقطع غشاء رقيق وغطاء خفيف، وسهم فاقد بيرجع."
+      },
+      {
+        "n": 8,
+        "dur": 60,
+        "vo": "والتقرير مش بيقول الفكرة فاشلة، بيقول التنفيذ خفيف. نفس الفكرة في هانتلي بغشاء بوصتين وغطاء اتناشر بوصة نجحت، والقاع اتحفر زيادة واتسوى.",
+        "screen": "مقارنة مقطعين: رقيق فاشل وتقيل ناجح."
+      },
+      {
+        "n": 9,
+        "dur": 60,
+        "vo": "وفي هانتلي البنتونيت اتجفف واتطحن واتفرش بالإيد، وبعدين اتضاف غطاء إضافي بعشرة بوصات بمعدة، ولما اتفحص سنة ألف وتسعمية وتمانين كان بنفس كفاءته الأولى.",
+        "screen": "معدة بتحط غطاء إضافي فوق تبطين قديم."
+      },
+      {
+        "n": 10,
+        "dur": 60,
+        "vo": "والتكلفة بتوضح الانتشار: تلاتين سنت للياردة في هانتلي، ودولار وأربعة وعشرين سنت في أنجوستورا. الثمن الحقيقي في الغطاء، والتجربة اللي اتقتصد فيها في الغطاء هي اللي فشلت.",
+        "screen": "شريط تكلفة: بنتونيت، غطاء، إجمالي."
+      }
+    ]
   },
-  {
-   "t": "p",
-   "ar": "اللي تاخده معاك: البنتونيت بيقفل التسرب بالانتفاخ، والانتفاخ محتاج حمل وغطاء وسماكة. نفس الفكرة نجحت في هانتلي وفشلت في فرنشتاون، والفرق كان في السماكة والغطاء، مش في الطين.",
-   "en": ""
-  }
- ],
- "numbers": [
-  {
-   "v": "⁦1⁩",
-   "what": "أقل سماكة لغشاء البنتونيت المفرود على القاع (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 91,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦2⁩",
-   "what": "أعلى سماكة لنفس الغشاء في الاستخدام المعتاد (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 91,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦6⁩",
-   "what": "أقل سماكة للغطاء الترابي أو الحصوي فوق غشاء البنتونيت (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 91,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦12⁩",
-   "what": "أعلى سماكة لنفس الغطاء (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V «Buried Membrane Linings» §42 Bentonite-Membrane Linings — ص 91",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf102.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 91,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦30⁩",
-   "what": "رقم المنخل اللي البنتونيت الأنعم منه مش محتاج تدرج (رقم منخل)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، المواصفات والتدرج — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦20⁩",
-   "what": "أقصى محتوى رطوبة مسموح في البنتونيت عند التوريد (بالمية)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، المواصفات والتدرج — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦1940⁩",
-   "what": "سنة أول تبطين بغشاء بنتونيت في مشروع فرنشتاون (سنة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦2600⁩",
-   "what": "مساحة التبطين بغشاء البنتونيت في فرنشتاون (ياردة مربعة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦0.5⁩",
-   "what": "سماكة الغشاء في فرنشتاون (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦5⁩",
-   "what": "سماكة الغطاء فوقه في فرنشتاون (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦7⁩",
-   "what": "سنين التشغيل اللي بعدها الفاقد رجع زي ما كان قبل التبطين (سنة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦1941⁩",
-   "what": "آخر سنة لتبطين هانتلي بالبنتونيت (سنة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦2⁩",
-   "what": "سماكة غشاء البنتونيت في هانتلي (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦12⁩",
-   "what": "سماكة الغطاء الترابي فوق غشاء هانتلي (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦8⁩",
-   "what": "رقم المنخل اللي البنتونيت في هانتلي كان كله بيعديه (رقم منخل)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦20⁩",
-   "what": "نسبة البنتونيت اللي كانت بتعدي منخل رقم ٤٨ (بالمية)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦5⁩",
-   "what": "نسبة البنتونيت اللي كانت بتعدي منخل رقم ٢٠٠ (بالمية)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦10⁩",
-   "what": "الغطاء الإضافي اللي اتحط فوق تبطين هانتلي بعدين (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦1958⁩",
-   "what": "سنة فحص تبطين هانتلي ومقارنته بحالته الأولى (سنة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦157628⁩",
-   "what": "مساحة تبطين البنتونيت في وحدة أنجوستورا بالعقد (ياردة مربعة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦1.24⁩",
-   "what": "متوسط تكلفة الياردة المربعة في أنجوستورا (دولار)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 Bentonite-Membrane Linings، التجارب الميدانية والتكلفة — ص 92",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf103.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 92,
-   "page_source": "prose"
-  }
- ],
- "rules": [
-  {
-   "rule": "البنتونيت بيقفل التسرب لأنه بينتفخ ويبقى غير منفذ لما يتبل، فقيمته في إنه مادة ترابية محلية رخيصة، مش في إنه غشاء صناعي.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
-  },
-  {
-   "rule": "نوع البنتونيت بيفرق: بنتونيت وايومنج عالي الانتفاخ بياخد مية أكتر وبيعمل حاجز أكفأ، والبنتونيت قليل الانتفاخ محتاج كمية أكبر بكتير لنفس تقليل التسرب.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
-  },
-  {
-   "rule": "الغشاء بيتفرد بسماكة من بوصة لاتنين على القاع ويتغطى بغطاء من ستة لاتناشر بوصة، والغطاء مش رفاهية: هو اللي بيحمي الغشاء من المعدات والنحر ويحافظ عليه في مكانه.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 91"
-  },
-  {
-   "rule": "البنتونيت الناعم هو الأنسب لشغل الأغشية، والخشن أو اللي جاي من المحجر ينفع لو تدرجه كويس، بس بيكلف كمية أكبر لنفس النتيجة.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
-  },
-  {
-   "rule": "تحذير مهم في التقرير: الغشاء الجيلي اللي بيتكوّن مع الرطوبة ممكن يتسرب خلال قاع خشن جداً أو مشقق، فالتربة اللي تحت الغشاء جزء من التصميم.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
-  },
-  {
-   "rule": "سماكة الغشاء بتزيد مع رطوبة البنتونيت: البنتونيت الأرطب محتاج سماكة أكبر عشان يفضل فيه مواد صلبة كفاية بعد الجفاف.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
-  },
-  {
-   "rule": "تجربة فرنشتاون فشلت: غشاء بنص بوصة وغطاء بخمس بوصات، وبعد سبع سنين الفاقد رجع زي ما كان، والتقرير بيرجع السبب لسماكة الغشاء القليلة والغطاء غير الكافي.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
-  },
-  {
-   "rule": "تجربة هانتلي نجحت: غشاء بسماكة بوصتين وغطاء باتناشر بوصة، والقاع اتعمله حفر زيادة وتسوية، والبنتونيت اتجفف واتطحن واتفرش بالإيد، وبعد سنين الفحص كان بنفس كفاءته الأولى.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
-  },
-  {
-   "rule": "الغطاء ممكن يتحسن بعد التركيب: في هانتلي اتضاف غطاء إضافي بعشرة بوصات بمعدة، والتبطين كمّل شغل بنفس الكفاءة، وده أرخص من إعادة الغشاء.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
-  },
-  {
-   "rule": "التكلفة بتوضح ليه النوع ده اتنشر: تبطين هانتلي كان بحدود تلاتين سنت للياردة، وأنجوستورا بالعقد بحوالي دولار وربع، وهي أرقام أقل من أي غشاء صناعي أو خرسانة.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل V §42 — ص 92"
-  }
- ],
- "script": {
-  "scenes": [
-   {
-    "n": 1,
-    "dur": 60,
-    "vo": "البنتونيت مش غشاء صناعي: هو طين طبيعي فيه مونتموريلونيت صوديوم، بيشرب مية وينتفخ ويقفل. الحاجز هنا طين اتحول لجل، مش شريحة مصنوعة.",
-    "screen": "حبيبات بنتونيت جافة وبتنتفخ لما مية تتضاف."
-   },
-   {
-    "n": 2,
-    "dur": 60,
-    "vo": "والقيمة الاقتصادية إنه بيتجاب من رواسب محلية رخيصة، فمش محتاج مصنع ولا شحن. وده اللي خلى الفكرة تنتشر قبل ما تظهر الأغشية الصناعية.",
-    "screen": "محجر بنتونيت محلي وجنبه غشاء صناعي بسعر عالي."
-   },
-   {
-    "n": 3,
-    "dur": 60,
-    "vo": "الشكل الأساسي: بنتونيت بيتفرد بسماكة من بوصة لاتنين، وبيتغطى بغطاء من ستة لاتناشر بوصة. الغطاء هو اللي بيحمي الغشاء ويحافظ عليه في مكانه.",
-    "screen": "مقطع: قاع، طبقة بنتونيت، وغطاء ترابي فوقها."
-   },
-   {
-    "n": 4,
-    "dur": 60,
-    "vo": "ونوع البنتونيت بيفرق: وايومنج عالي الانتفاخ بياخد مية أكتر وبيعمل حاجز أكفأ، والقليل الانتفاخ بيوصل لنفس النتيجة بكمية أكبر بكتير.",
-    "screen": "حبيبتين بنتونيت بمقدار انتفاخ مختلف."
-   },
-   {
-    "n": 5,
-    "dur": 60,
-    "vo": "والبنتونيت الناعم هو الأنسب، والخشن ينفع لو تدرجه كويس بس بياخد كمية أكبر. والأنعم من منخل رقم تلاتين ينفع من غير شرط تدرج.",
-    "screen": "مناخل بتدرج حبيبات البنتونيت."
-   },
-   {
-    "n": 6,
-    "dur": 60,
-    "vo": "وفي شرط على الرطوبة: أقصى محتوى رطوبة عشرين بالمية، وسماكة الغشاء بتزيد مع الرطوبة، لأن الأرطب فيه مواد صلبة أقل بعد الجفاف.",
-    "screen": "قياس رطوبة بنتونيت وسماكة غشاء بتزيد."
-   },
-   {
-    "n": 7,
-    "dur": 60,
-    "vo": "فرنشتاون سنة ألف وتسعمية وأربعين: ألفين وستماية ياردة مربعة بغشاء نص بوصة وغطاء خمس بوصات، وبعد سبع سنين الفاقد رجع زي ما كان.",
-    "screen": "مقطع غشاء رقيق وغطاء خفيف، وسهم فاقد بيرجع."
-   },
-   {
-    "n": 8,
-    "dur": 60,
-    "vo": "والتقرير مش بيقول الفكرة فاشلة، بيقول التنفيذ خفيف. نفس الفكرة في هانتلي بغشاء بوصتين وغطاء اتناشر بوصة نجحت، والقاع اتحفر زيادة واتسوى.",
-    "screen": "مقارنة مقطعين: رقيق فاشل وتقيل ناجح."
-   },
-   {
-    "n": 9,
-    "dur": 60,
-    "vo": "وفي هانتلي البنتونيت اتجفف واتطحن واتفرش بالإيد، وبعدين اتضاف غطاء إضافي بعشرة بوصات بمعدة، ولما اتفحص سنة ألف وتسعمية وتمانين كان بنفس كفاءته الأولى.",
-    "screen": "معدة بتحط غطاء إضافي فوق تبطين قديم."
-   },
-   {
-    "n": 10,
-    "dur": 60,
-    "vo": "والتكلفة بتوضح الانتشار: تلاتين سنت للياردة في هانتلي، ودولار وأربعة وعشرين سنت في أنجوستورا. الثمن الحقيقي في الغطاء، والتجربة اللي اتقتصد فيها في الغطاء هي اللي فشلت.",
-    "screen": "شريط تكلفة: بنتونيت، غطاء، إجمالي."
-   }
+  "quiz": [
+    {
+      "q": "غشاء بنتونيت فشل والفاقد رجع زي الأول بعد سبع سنين، وإيه اللي التقرير بيرجعه للسبب؟",
+      "options": [
+        "نوع البنتونيت كان قليل الانتفاخ بس",
+        "السماكة كانت نص بوصة والغطاء خمس بوصات، وده مش كفاية",
+        "القاع كان صخري",
+        "المية كانت مالحة"
+      ],
+      "a": 1,
+      "why": "التقرير بيرجع فشل فرنشتاون لسماكة الغشاء القليلة والغطاء غير الكافي، مش لنوع البنتونيت نفسه، لأن نفس الفكرة نجحت في هانتلي بسماكة وغطاء أكبر."
+    },
+    {
+      "q": "إيه دور الجيوتكستايل في نظام البنتونيت؟",
+      "options": [
+        "إنه بيمنع المية لوحده",
+        "إنه بيحمل البنتونيت ويحميه ويفصله، لكن منع المية وظيفة البنتونيت",
+        "إنه بيزود الانتفاخ",
+        "إنه بيقلل التكلفة"
+      ],
+      "a": 1,
+      "why": "الجيوتكستايل قماش بيحمل طبقة البنتونيت ويحميها من الفصل والنحر والخلط بالتراب، والحاجز الفعلي هو البنتونيت المنتفخ."
+    },
+    {
+      "q": "ليه بنتونيت وايومنج بيتفضل على الأطيان قليلة الانتفاخ؟",
+      "options": [
+        "لأنه أرخص في الطن",
+        "لأنه بينتفخ أكتر فبيعمل نفس الحاجز بكمية أقل",
+        "لأنه أسهل في الفرش",
+        "لأنه مش بيتأثر بالرطوبة"
+      ],
+      "a": 1,
+      "why": "التقرير بيقول إنه بنفس تقليل التسرب، الأطيان قليلة الانتفاخ محتاجة كمية أكبر بكتير، فالمقارنة الاقتصادية بتبقى على الكمية الكلية مش على سعر الطن."
+    }
   ]
- },
- "quiz": [
-  {
-   "q": "غشاء بنتونيت فشل والفاقد رجع زي الأول بعد سبع سنين، وإيه اللي التقرير بيرجعه للسبب؟",
-   "options": [
-    "نوع البنتونيت كان قليل الانتفاخ بس",
-    "السماكة كانت نص بوصة والغطاء خمس بوصات، وده مش كفاية",
-    "القاع كان صخري",
-    "المية كانت مالحة"
-   ],
-   "a": 1,
-   "why": "التقرير بيرجع فشل فرنشتاون لسماكة الغشاء القليلة والغطاء غير الكافي، مش لنوع البنتونيت نفسه، لأن نفس الفكرة نجحت في هانتلي بسماكة وغطاء أكبر."
-  },
-  {
-   "q": "إيه دور الجيوتكستايل في نظام البنتونيت؟",
-   "options": [
-    "إنه بيمنع المية لوحده",
-    "إنه بيحمل البنتونيت ويحميه ويفصله، لكن منع المية وظيفة البنتونيت",
-    "إنه بيزود الانتفاخ",
-    "إنه بيقلل التكلفة"
-   ],
-   "a": 1,
-   "why": "الجيوتكستايل قماش بيحمل طبقة البنتونيت ويحميها من الفصل والنحر والخلط بالتراب، والحاجز الفعلي هو البنتونيت المنتفخ."
-  },
-  {
-   "q": "ليه بنتونيت وايومنج بيتفضل على الأطيان قليلة الانتفاخ؟",
-   "options": [
-    "لأنه أرخص في الطن",
-    "لأنه بينتفخ أكتر فبيعمل نفس الحاجز بكمية أقل",
-    "لأنه أسهل في الفرش",
-    "لأنه مش بيتأثر بالرطوبة"
-   ],
-   "a": 1,
-   "why": "التقرير بيقول إنه بنفس تقليل التسرب، الأطيان قليلة الانتفاخ محتاجة كمية أكبر بكتير، فالمقارنة الاقتصادية بتبقى على الكمية الكلية مش على سعر الطن."
-  }
- ]
 }
