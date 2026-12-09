@@ -15,4 +15,11 @@ for ep in "$@"; do
     echo "✗ $ep: الفحص ٨ فشل — الربط مرفوض"; grep '✗' /tmp/prebind-$ep.log | head -3; bad=$((bad+1))
   fi
 done
+# بوابة نصية (qa-text.js): رقمين بينهم «/» وعليهم مسافات، أو «<» «>» «≤» «≥» في أي نص.
+for ep in "$@"; do
+  [ -f "tools/video/videos/$ep.html" ] || continue
+  if ! NODE_PATH="$PWD/node_modules" node tools/video/qa-text.js "$ep" >/tmp/prebind-text-$ep.log 2>/dev/null; then
+    echo "✗ $ep: البوابة النصية فشلت — $(head -c 200 /tmp/prebind-text-$ep.log)"; bad=$((bad+1))
+  fi
+done
 [ "$bad" -eq 0 ] || { echo "الربط مرفوض: $bad حلقة مش عدّت البوابة"; exit 1; }
