@@ -22,4 +22,11 @@ for ep in "$@"; do
     echo "✗ $ep: البوابة النصية فشلت — $(head -c 200 /tmp/prebind-text-$ep.log)"; bad=$((bad+1))
   fi
 done
+# بوابة تحميل (qa-load.test.js): الصفحة بتفتح فعلًا و SCENES/META معرّفين وعدد المشاهد مطابق.
+for ep in "$@"; do
+  [ -f "tools/video/videos/$ep.html" ] || continue
+  if ! NODE_PATH="$PWD/node_modules" node tools/video/qa-load.test.js "$ep" >/tmp/prebind-load-$ep.log 2>/dev/null; then
+    echo "✗ $ep: الصفحة واقعة — $(head -c 200 /tmp/prebind-load-$ep.log)"; bad=$((bad+1))
+  fi
+done
 [ "$bad" -eq 0 ] || { echo "الربط مرفوض: $bad حلقة مش عدّت البوابة"; exit 1; }
