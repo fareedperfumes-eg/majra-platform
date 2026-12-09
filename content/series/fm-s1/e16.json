@@ -107,7 +107,8 @@
    "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» — ص 729 (PDF 729)",
    "source_id": "SRC/OPENSTAX-UP1",
    "code": "202",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "202-1"
   },
   {
    "v": "⁦3000⁩",
@@ -115,7 +116,8 @@
    "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» — ص 729 (PDF 729)",
    "source_id": "SRC/OPENSTAX-UP1",
    "code": "202",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "202-2"
   },
   {
    "v": "⁦0.4⁩",
@@ -123,7 +125,8 @@
    "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
    "source_id": "SRC/REIN-FM",
    "code": "188",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "188-1"
   },
   {
    "v": "⁦5⁩",
@@ -131,7 +134,8 @@
    "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
    "source_id": "SRC/REIN-FM",
    "code": "188",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "188-2"
   },
   {
    "v": "⁦5⁩",
@@ -139,7 +143,8 @@
    "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
    "source_id": "SRC/REIN-FM",
    "code": "188",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "188-3"
   },
   {
    "v": "⁦30⁩",
@@ -147,27 +152,32 @@
    "src": "Rein — الفصل 7 «Boundary layers» — ص 169 (PDF 179)",
    "source_id": "SRC/REIN-FM",
    "code": "188",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "188-4"
   },
   {
    "v": "⁦0.05 m/sec⁩",
    "what": "سرعة الاحتكاك في المثال التوضيحي",
-   "type": "given"
+   "type": "given",
+   "id": "n-1"
   },
   {
    "v": "⁦0.001 m⁩",
    "what": "المسافة عن الحائط في المثال التوضيحي",
-   "type": "given"
+   "type": "given",
+   "id": "n-2"
   },
   {
    "v": "⁦0.000001 m²/sec⁩",
    "what": "اللزوجة الحركية للماء في المثال التوضيحي",
-   "type": "given"
+   "type": "given",
+   "id": "n-3"
   },
   {
    "v": "⁦50⁩",
    "what": "المسافة المكافئة y+ = 0.001 × 0.05 ÷ 0.000001 = 50، أي في المدى اللوغاريتمي",
-   "type": "derived"
+   "type": "derived",
+   "id": "n-4"
   }
  ],
  "rules": [

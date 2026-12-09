@@ -1,536 +1,557 @@
 {
-  "id": "fi-s1-e6",
-  "n": 6,
-  "title": {
-    "ar": "كفاءة الري — الفرق بين مية بتوصل ومية بتنفع، ومن الكفاءة للجرعة الإجمالية",
-    "en": "Irrigation efficiency: from conveyance and field application to the gross irrigation requirement"
+ "id": "fi-s1-e6",
+ "n": 6,
+ "title": {
+  "ar": "كفاءة الري — الفرق بين مية بتوصل ومية بتنفع، ومن الكفاءة للجرعة الإجمالية",
+  "en": "Irrigation efficiency: from conveyance and field application to the gross irrigation requirement"
+ },
+ "idea": {
+  "ar": "الحلقة بتفكك كلمة «كفاءة» لأربع كفايات بتتضرب في بعض: نقل، وترعة حقلية، وتطبيق حقلي، والكفاءة الكلية. بعد كده بتقارن الأنواع: سطحي ورش وموضعي، وبتوضح إن الفرق الحقيقي في كفاءة التطبيق مش في النقل. وآخر خطوة عملية: الكفاءة هي اللي بتحوّل الجرعة الصافية لإجمالية، وهي اللي بتحدد مساحة المشروع من مصدر مية ثابت.",
+  "en": ""
+ },
+ "minutes": 10,
+ "units": [
+  {
+   "code": "11-06",
+   "title": "كفاءة الري وتقييم الأداء",
+   "part": false
+  }
+ ],
+ "material": [
+  {
+   "n": 88,
+   "title": "FAO Irrigation Manual — Module 1: الفصل 3 «Criteria for the selection of an irrigation system» — §3.2 كفاءات النقل والتطبيق وجداول 2 و4 و5 (ص24–27)",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة"
   },
-  "idea": {
-    "ar": "الحلقة بتفكك كلمة «كفاءة» لأربع كفايات بتتضرب في بعض: نقل، وترعة حقلية، وتطبيق حقلي، والكفاءة الكلية. بعد كده بتقارن الأنواع: سطحي ورش وموضعي، وبتوضح إن الفرق الحقيقي في كفاءة التطبيق مش في النقل. وآخر خطوة عملية: الكفاءة هي اللي بتحوّل الجرعة الصافية لإجمالية، وهي اللي بتحدد مساحة المشروع من مصدر مية ثابت.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "كفاءة النقل (conveyance efficiency): نسبة المية اللي بتوصل لمدخل مجموعة الحقول للمية اللي خرجت من المأخذ.",
+     "en": ""
+    },
+    {
+     "ar": "كفاءة الترعة الحقلية (field canal efficiency): نسبة المية اللي بتوصل لمدخل الحقل للمية اللي وصلت لمدخل المجموعة.",
+     "en": ""
+    },
+    {
+     "ar": "كفاءة التطبيق الحقلي (field application efficiency): نسبة المية اللي بتوفرها للمحصول للمية اللي دخلت الحقل.",
+     "en": ""
+    },
+    {
+     "ar": "كفاءة شبكة التوزيع (distribution efficiency): حاصل ضرب كفاءة النقل في كفاءة الترعة الحقلية.",
+     "en": ""
+    },
+    {
+     "ar": "كفاءة المزرعة (farm efficiency): حاصل ضرب كفاءة الترعة الحقلية في كفاءة التطبيق.",
+     "en": ""
+    },
+    {
+     "ar": "الكفاءة الكلية أو كفاءة المشروع (project efficiency): من المأخذ لحد الجذر، وحاصل ضرب التلاتة في بعض.",
+     "en": ""
+    },
+    {
+     "ar": "الجرعة الإجمالية (gross irrigation requirement): الصافي مقسوم على الكفاءة، وده اللي بيتطلب من المصدر.",
+     "en": ""
+    },
+    {
+     "ar": "الري الموضعي (localized irrigation): تنقيط أو رش موضعي أو بابلر، والمية بتروح لنقطة محددة عند النبات.",
+     "en": ""
+    }
+   ]
   },
-  "minutes": 10,
-  "units": [
-    {
-      "code": "11-06",
-      "title": "كفاءة الري وتقييم الأداء",
-      "part": false
-    }
-  ],
-  "material": [
-    {
-      "n": 88,
-      "title": "FAO Irrigation Manual — Module 1: الفصل 3 «Criteria for the selection of an irrigation system» — §3.2 كفاءات النقل والتطبيق وجداول 2 و4 و5 (ص24–27)",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "كفاءة النقل (conveyance efficiency): نسبة المية اللي بتوصل لمدخل مجموعة الحقول للمية اللي خرجت من المأخذ.",
-          "en": ""
-        },
-        {
-          "ar": "كفاءة الترعة الحقلية (field canal efficiency): نسبة المية اللي بتوصل لمدخل الحقل للمية اللي وصلت لمدخل المجموعة.",
-          "en": ""
-        },
-        {
-          "ar": "كفاءة التطبيق الحقلي (field application efficiency): نسبة المية اللي بتوفرها للمحصول للمية اللي دخلت الحقل.",
-          "en": ""
-        },
-        {
-          "ar": "كفاءة شبكة التوزيع (distribution efficiency): حاصل ضرب كفاءة النقل في كفاءة الترعة الحقلية.",
-          "en": ""
-        },
-        {
-          "ar": "كفاءة المزرعة (farm efficiency): حاصل ضرب كفاءة الترعة الحقلية في كفاءة التطبيق.",
-          "en": ""
-        },
-        {
-          "ar": "الكفاءة الكلية أو كفاءة المشروع (project efficiency): من المأخذ لحد الجذر، وحاصل ضرب التلاتة في بعض.",
-          "en": ""
-        },
-        {
-          "ar": "الجرعة الإجمالية (gross irrigation requirement): الصافي مقسوم على الكفاءة، وده اللي بيتطلب من المصدر.",
-          "en": ""
-        },
-        {
-          "ar": "الري الموضعي (localized irrigation): تنقيط أو رش موضعي أو بابلر، والمية بتروح لنقطة محددة عند النبات.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "كل مناقشة عن توفير المية بتبدأ بكلمة كفاءة، وبتنتهي من غير رقم. الحلقة دي بتفكك الكلمة لأربع أجزاء، وبعدين بتحولها لقرار."
-    },
-    {
-      "t": "h",
-      "ar": "الكفاءة مش رقم واحد — هي سلسلة بتتضرب"
-    },
-    {
-      "t": "p",
-      "ar": "المية بتخرج من المأخذ، وتعدي على الترع، وتوصل لمدخل الحقل، وبعدين تتوزع على سطح الحقل. في كل خطوة فيه فاقد، وكل خطوة ليها كفاءة. الكفاءة الكلية هي حاصل ضرب التلاتة: نقل، وترعة حقلية، وتطبيق."
-    },
-    {
-      "t": "h",
-      "ar": "كفاءة النقل: بتتحكم فيها الإدارة مش التربة"
-    },
-    {
-      "t": "p",
-      "ar": "النقل بيتأثر بحجم المساحة، وحجم وحدة المناوبة، وعدد المحاصيل، ونوع الترع، وقدرة الإدارة على التحكم. في الجدول: تغذية مستمرة من غير تغير في التصرف 0.9، ومناوبة منظمة في مشروعات متوسطة 0.8، وجدول مسبق 0.7، وطلب متأخر 0.65."
-    },
-    {
-      "t": "h",
-      "ar": "الترعة الحقلية: البطانة بتفرق"
-    },
-    {
-      "t": "p",
-      "ar": "نفس الترعة بكفاءة مختلفة حسب حجم البلوك ونوع البطانة. بلوك أكبر من 20 هكتار غير مبطن 0.8، ومبطن أو مواسير 0.9. وبلوك لحد 20 هكتار غير مبطن 0.7، ومبطن 0.8."
-    },
-    {
-      "t": "h",
-      "ar": "كفاءة التطبيق: هنا الفرق الحقيقي بين الأنظمة"
-    },
-    {
-      "t": "p",
-      "ar": "التطبيق الحقلي هو اللي بيتغير كتير من نظام لنظام. في الري السطحي الأرقام بتتحرك مع نوع التربة: تربة خفيفة 0.55، ومتوسطة 0.70، وثقيلة 0.60. والرز رقمه لوحده: 0.32."
-    },
-    {
-      "t": "p",
-      "ar": "في الرش، الأرقام بتتحرك مع المناخ: جو حار جاف 0.60، معتدل 0.70، رطب بارد 0.80. ولما النظام يكون مُدار كويس وانتظام توزيعه عالي، الجدول بيرفع الرقم لحد 0.85 في جو بارد أو رطب ورياح قليلة، وينزل لـ0.80 في الظروف العادية، ولـ0.60 في أنظمة القطرات الصغيرة والرياح القوية."
-    },
-    {
-      "t": "p",
-      "ar": "في الموضعي، الكفاءة الكلية في الجدول 0.85 في الجو الحار الجاف، و0.90 في المعتدل، و0.95 في الرطب — وده بافتراض إن مفيش فاقد في شبكة التوزيع."
-    },
-    {
-      "t": "h",
-      "ar": "ترتيب الأنظمة — والرقم اللي بيحدد المساحة"
-    },
-    {
-      "t": "p",
-      "ar": "بالأرقام: الموضعي كفاءة تطبيقه من 85 لـ95 بالمئة، والرش من 60 لـ85، والسطحي من 55 لـ80. الفرق ده مش تفصيلة: نفس المصدر بيروي مساحة أكبر بالموضعي بنسبة من 12 لـ42 بالمئة عن الرش، ومن 19 لـ55 بالمئة عن السطحي."
-    },
-    {
-      "t": "p",
-      "ar": "والحقيقة اللي بتزعج أي خطة توفير: السطحي لسه بيغطي حوالي 95 بالمئة من المساحة المروية في العالم. يعني أكبر مساحة وأقل كفاءة تطبيق."
-    },
-    {
-      "t": "h",
-      "ar": "من الكفاءة للجرعة — الخطوة العملية"
-    },
-    {
-      "t": "p",
-      "ar": "الصافي هو اللي المحصول محتاجه، والإجمالي هو اللي لازم يتسحب من المصدر. الإجمالي = الصافي ÷ الكفاءة. لو الكفاءة نص، فكل ملليمتر صافي بيكلف ملليمترين في المصدر، والفرق ده هو اللي بيدخل في حساب مساحة المشروع."
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "قياس الكفاءة في الحقل بالأحواض والتصريف: محتاج حلقة قياس مستقلة.",
-          "en": ""
-        },
-        {
-          "ar": "تقييم الأداء بمؤشرات الإنتاج لكل وحدة مية: في حلقة التقييم الاقتصادي والمائي.",
-          "en": ""
-        },
-        {
-          "ar": "اختيار النظام نفسه حسب التربة والمناخ: مذكور في الحلقة بس مش محسوب هنا.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: الكفاءة مش رقم تفتخر بيه، هي معامل بتحسب بيه الجرعة الإجمالية والمساحة. واللي مش مقاس في الحقل يبقى تقدير، ولازم يتكتب إنه تقدير."
-    }
-  ],
-  "numbers": [
-    {
-      "v": "0.9",
-      "what": "كفاءة نقل في حالة التغذية المستمرة من غير تغير في التصرف",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.8",
-      "what": "كفاءة نقل في المناوبة المنظمة بمشروعات متوسطة",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.7",
-      "what": "كفاءة نقل عند التوزيع بجدول مسبق",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.65",
-      "what": "كفاءة نقل عند التوزيع بالطلب المتأخر",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "20",
-      "what": "حد حجم البلوك اللي بيتغير عنده تصنيف كفاءة الترعة الحقلية بالهكتار",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.55",
-      "what": "كفاءة تطبيق الري السطحي في تربة خفيفة",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.70",
-      "what": "كفاءة تطبيق الري السطحي في تربة متوسطة",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.60",
-      "what": "كفاءة تطبيق الري السطحي في تربة ثقيلة، وكفاءة الرش في جو حار جاف",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.32",
-      "what": "كفاءة تطبيق الرز",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.80",
-      "what": "كفاءة تطبيق الرش في جو رطب بارد، وكفاءة الترعة الحقلية المبطنة للبلوكات الصغيرة",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26، جدول 2",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.85",
-      "what": "كفاءة تطبيق الرش المُدار بانتظام عالي، وكفاءة المشروع في الموضعي بالجو الحار الجاف",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26، جدول 4",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.90",
-      "what": "كفاءة المشروع في الري الموضعي بالجو المعتدل",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26، جدول 5",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "0.95",
-      "what": "كفاءة المشروع في الري الموضعي بالجو الرطب، ونسبة مساحة السطحي من المساحة المروية عالميًا",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26، جدول 5",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry"
-    },
-    {
-      "v": "85",
-      "what": "الحد الأعلى لكفاءة تطبيق الري الموضعي بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "95",
-      "what": "الحد الأعلى لنفس المدى بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "60",
-      "what": "الحد الأدنى لكفاءة تطبيق الرش بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "55",
-      "what": "الحد الأدنى لكفاءة تطبيق الري السطحي بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "12",
-      "what": "الحد الأدنى لزيادة المساحة بالموضعي مقارنة بالرش بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "42",
-      "what": "الحد الأعلى لنفس الزيادة بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "19",
-      "what": "الحد الأدنى لزيادة المساحة بالموضعي مقارنة بالسطحي بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "80",
-      "what": "الحد الأعلى لكفاءة تطبيق الري السطحي بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
-      "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M1",
-      "type": "source",
-      "code": "88",
-      "code_source": "registry",
-      "page": 26,
-      "page_source": "prose"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "الكفاءة الكلية = كفاءة النقل × كفاءة الترعة الحقلية × كفاءة التطبيق.",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص25"
-    },
-    {
-      "rule": "كفاءة النقل وكفاءة الترعة الحقلية بيتحكموا في الإدارة وحالة الشبكة، وكفاءة التطبيق هي اللي بتختلف جوهريًا بين الأنظمة.",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص25"
-    },
-    {
-      "rule": "الجرعة الإجمالية = الجرعة الصافية ÷ الكفاءة، والكفاءة هي معامل التخطيط اللي بيحدد مساحة المشروع.",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص24"
-    },
-    {
-      "rule": "ترتيب الأنظمة بالكفاءة ثابت: الموضعي أعلى، ثم الرش، ثم السطحي.",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص26"
-    },
-    {
-      "rule": "كفاءة الرش بتتأثر بالمناخ والرياح وانتظام التوزيع، مش بنوع الرشاش بس.",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص26"
-    },
-    {
-      "rule": "نسبة كبيرة من المساحة المروية عالميًا لسه تحت الري السطحي، فتحسين كفاءته هو أكبر أثر ممكن.",
-      "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص24"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 55,
-        "vo": "مية بتدخل المشروع، ومية بتوصل للحقل، ومية بتشربها النبتة. التلاتة مش نفس الرقم، والفرق بينهم مش تسريب في مكان واحد، الفرق بيتراكم على طول الطريق، وده موضوع الحلقة.",
-        "screen": "خط بياني: مصدر، ترعة، حقل، جذر، وكل خطوة فيها سهم فاقد."
-      },
-      {
-        "n": 2,
-        "dur": 60,
-        "vo": "كلمة كفاءة بتتقال كأنها رقم واحد. هي في الحقيقة تلات كفايات: نقل، وترعة حقلية، وتطبيق حقلي، وكل واحدة بتتقاس على حدود مختلفة.",
-        "screen": "شاشة بتقسم الكلمة لتلات مربعات، كل مربع له حدوده."
-      },
-      {
-        "n": 3,
-        "dur": 65,
-        "vo": "الكفاءة الكلية هي حاصل ضرب التلاتة. ولو كل واحدة فيهم تسعة من عشرة، الضرب مش تسعة من عشرة، الضرب أقل، وده اللي بيخلي الفاقد بيتراكم.",
-        "screen": "مربعات بتتضرب في بعض، والناتج بينزل على الشاشة."
-      },
-      {
-        "n": 4,
-        "dur": 60,
-        "vo": "كفاءة النقل بتتحكم فيها الإدارة: تغذية مستمرة، ولا مناوبة، ولا جدول مسبق، ولا طلب متأخر. نفس الترع، ونتايج مختلفة، لأن اللي بيتغير هو التحكم مش الطبيعة.",
-        "screen": "أربع حالات تشغيل جنب بعض، وكل حالة ليها رقمها."
-      },
-      {
-        "n": 5,
-        "dur": 60,
-        "vo": "الترعة الحقلية بتتحكم فيها البطانة وحجم البلوك. البلوك الكبير غير المبطن بيفقد أكتر، والمبطن أو المواسير بيقلل الفاقد، والبلوك الصغير ظروفه أصعب.",
-        "screen": "مقطع ترعة ترابية ومبطنة، والبلوكات مقاسة على الخريطة."
-      },
-      {
-        "n": 6,
-        "dur": 65,
-        "vo": "كفاءة التطبيق هي بطل الفرق. السطحي بيتحرك مع التربة، والرز لوحده في القاع، والرش بيتحرك مع المناخ والرياح، والموضعي بيقرب من القمة.",
-        "screen": "أعمدة لكل نظام على محور واحد، وكل عمود متقسم بظروفه."
-      },
-      {
-        "n": 7,
-        "dur": 60,
-        "vo": "الرش مش رقم واحد. نفس النظام في جو حار جاف بيفقد أكتر من نفس النظام في جو رطب، وانتظام التوزيع بيحرك الرقم لفوق ولتحت.",
-        "screen": "نفس الرشاش في تلات مناخات، والرقم بيتغير مع كل مناخ."
-      },
-      {
-        "n": 8,
-        "dur": 60,
-        "vo": "والنتيجة على المساحة مباشرة. نفس المصدر لو راح لموضعي بيروي مساحة أكبر بفرق واضح عن الرش، وفرق أكبر عن السطحي. الكفاءة مش شهادة، الكفاءة مساحة.",
-        "screen": "مصدر مية واحد، وتلات خرائط مساحة بأحجام مختلفة."
-      },
-      {
-        "n": 9,
-        "dur": 60,
-        "vo": "وفي الآخر الحساب اللي بيتنسى: الجرعة الإجمالية هي الصافي مقسوم على الكفاءة. الكفاءة النص معناها إن كل ملليمتر صافي بيكلف ملليمترين من المصدر.",
-        "screen": "معادلة الجرعة الإجمالية، وسهم من الصافي للإجمالي بيتضاعف."
-      },
-      {
-        "n": 10,
-        "dur": 55,
-        "vo": "عشان كده تقييم الأداء لازم يبدأ بقياس في الحقل، مش بجدول من كتاب. الجدول يديك المدى المتوقع، والقياس يديك رقمك أنت.",
-        "screen": "حقل بيتقاس، وجدول جنبه، وسهم بيقارن بين الاتنين."
-      }
-    ]
+  {
+   "t": "p",
+   "ar": "كل مناقشة عن توفير المية بتبدأ بكلمة كفاءة، وبتنتهي من غير رقم. الحلقة دي بتفكك الكلمة لأربع أجزاء، وبعدين بتحولها لقرار."
   },
-  "quiz": [
+  {
+   "t": "h",
+   "ar": "الكفاءة مش رقم واحد — هي سلسلة بتتضرب"
+  },
+  {
+   "t": "p",
+   "ar": "المية بتخرج من المأخذ، وتعدي على الترع، وتوصل لمدخل الحقل، وبعدين تتوزع على سطح الحقل. في كل خطوة فيه فاقد، وكل خطوة ليها كفاءة. الكفاءة الكلية هي حاصل ضرب التلاتة: نقل، وترعة حقلية، وتطبيق."
+  },
+  {
+   "t": "h",
+   "ar": "كفاءة النقل: بتتحكم فيها الإدارة مش التربة"
+  },
+  {
+   "t": "p",
+   "ar": "النقل بيتأثر بحجم المساحة، وحجم وحدة المناوبة، وعدد المحاصيل، ونوع الترع، وقدرة الإدارة على التحكم. في الجدول: تغذية مستمرة من غير تغير في التصرف 0.9، ومناوبة منظمة في مشروعات متوسطة 0.8، وجدول مسبق 0.7، وطلب متأخر 0.65."
+  },
+  {
+   "t": "h",
+   "ar": "الترعة الحقلية: البطانة بتفرق"
+  },
+  {
+   "t": "p",
+   "ar": "نفس الترعة بكفاءة مختلفة حسب حجم البلوك ونوع البطانة. بلوك أكبر من 20 هكتار غير مبطن 0.8، ومبطن أو مواسير 0.9. وبلوك لحد 20 هكتار غير مبطن 0.7، ومبطن 0.8."
+  },
+  {
+   "t": "h",
+   "ar": "كفاءة التطبيق: هنا الفرق الحقيقي بين الأنظمة"
+  },
+  {
+   "t": "p",
+   "ar": "التطبيق الحقلي هو اللي بيتغير كتير من نظام لنظام. في الري السطحي الأرقام بتتحرك مع نوع التربة: تربة خفيفة 0.55، ومتوسطة 0.70، وثقيلة 0.60. والرز رقمه لوحده: 0.32."
+  },
+  {
+   "t": "p",
+   "ar": "في الرش، الأرقام بتتحرك مع المناخ: جو حار جاف 0.60، معتدل 0.70، رطب بارد 0.80. ولما النظام يكون مُدار كويس وانتظام توزيعه عالي، الجدول بيرفع الرقم لحد 0.85 في جو بارد أو رطب ورياح قليلة، وينزل لـ0.80 في الظروف العادية، ولـ0.60 في أنظمة القطرات الصغيرة والرياح القوية."
+  },
+  {
+   "t": "p",
+   "ar": "في الموضعي، الكفاءة الكلية في الجدول 0.85 في الجو الحار الجاف، و0.90 في المعتدل، و0.95 في الرطب — وده بافتراض إن مفيش فاقد في شبكة التوزيع."
+  },
+  {
+   "t": "h",
+   "ar": "ترتيب الأنظمة — والرقم اللي بيحدد المساحة"
+  },
+  {
+   "t": "p",
+   "ar": "بالأرقام: الموضعي كفاءة تطبيقه من 85 لـ95 بالمئة، والرش من 60 لـ85، والسطحي من 55 لـ80. الفرق ده مش تفصيلة: نفس المصدر بيروي مساحة أكبر بالموضعي بنسبة من 12 لـ42 بالمئة عن الرش، ومن 19 لـ55 بالمئة عن السطحي."
+  },
+  {
+   "t": "p",
+   "ar": "والحقيقة اللي بتزعج أي خطة توفير: السطحي لسه بيغطي حوالي 95 بالمئة من المساحة المروية في العالم. يعني أكبر مساحة وأقل كفاءة تطبيق."
+  },
+  {
+   "t": "h",
+   "ar": "من الكفاءة للجرعة — الخطوة العملية"
+  },
+  {
+   "t": "p",
+   "ar": "الصافي هو اللي المحصول محتاجه، والإجمالي هو اللي لازم يتسحب من المصدر. الإجمالي = الصافي ÷ الكفاءة. لو الكفاءة نص، فكل ملليمتر صافي بيكلف ملليمترين في المصدر، والفرق ده هو اللي بيدخل في حساب مساحة المشروع."
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش"
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "الكفاءة الكلية للمشروع بتتحسب إزاي؟",
-      "options": [
-        "متوسط حسابي للكفايات التلاتة",
-        "حاصل ضرب كفاءة النقل والترعة الحقلية والتطبيق",
-        "كفاءة التطبيق لوحدها"
-      ],
-      "a": 1,
-      "why": "الفاقد بيتراكم على مراحل، فالكفاءة الكلية هي حاصل ضرب الكفايات مش متوسطها."
+     "ar": "قياس الكفاءة في الحقل بالأحواض والتصريف: محتاج حلقة قياس مستقلة.",
+     "en": ""
     },
     {
-      "q": "إيه أثر الكفاءة على الجرعة الإجمالية؟",
-      "options": [
-        "الإجمالي = الصافي × الكفاءة",
-        "الإجمالي = الصافي ÷ الكفاءة",
-        "الكفاءة مش بتأثر على الجرعة"
-      ],
-      "a": 1,
-      "why": "الكفاءة أقل من واحد، فالقسمة على الكفاءة بتكبّر الجرعة المطلوبة من المصدر."
+     "ar": "تقييم الأداء بمؤشرات الإنتاج لكل وحدة مية: في حلقة التقييم الاقتصادي والمائي.",
+     "en": ""
     },
     {
-      "q": "ليه كفاءة التطبيق هي اللي بتفرق بين الأنظمة؟",
-      "options": [
-        "لأن كفاءة النقل متساوية دايمًا",
-        "لأن طريقة إيصال المية للحقل هي اللي بتحدد الفاقد عند السطح والجذر",
-        "لأن الأنظمة ليها نفس التكلفة"
-      ],
-      "a": 1,
-      "why": "النقل والترع بتتشابه في الظروف، لكن توزيع المية على سطح الحقل هو اللي بيختلف جوهريًا."
+     "ar": "اختيار النظام نفسه حسب التربة والمناخ: مذكور في الحلقة بس مش محسوب هنا.",
+     "en": ""
     }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: الكفاءة مش رقم تفتخر بيه، هي معامل بتحسب بيه الجرعة الإجمالية والمساحة. واللي مش مقاس في الحقل يبقى تقدير، ولازم يتكتب إنه تقدير."
+  }
+ ],
+ "numbers": [
+  {
+   "v": "0.9",
+   "what": "كفاءة نقل في حالة التغذية المستمرة من غير تغير في التصرف",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-1"
+  },
+  {
+   "v": "0.8",
+   "what": "كفاءة نقل في المناوبة المنظمة بمشروعات متوسطة",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-2"
+  },
+  {
+   "v": "0.7",
+   "what": "كفاءة نقل عند التوزيع بجدول مسبق",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-3"
+  },
+  {
+   "v": "0.65",
+   "what": "كفاءة نقل عند التوزيع بالطلب المتأخر",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-4"
+  },
+  {
+   "v": "20",
+   "what": "حد حجم البلوك اللي بيتغير عنده تصنيف كفاءة الترعة الحقلية بالهكتار",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-5"
+  },
+  {
+   "v": "0.55",
+   "what": "كفاءة تطبيق الري السطحي في تربة خفيفة",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-6"
+  },
+  {
+   "v": "0.70",
+   "what": "كفاءة تطبيق الري السطحي في تربة متوسطة",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-7"
+  },
+  {
+   "v": "0.60",
+   "what": "كفاءة تطبيق الري السطحي في تربة ثقيلة، وكفاءة الرش في جو حار جاف",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-8"
+  },
+  {
+   "v": "0.32",
+   "what": "كفاءة تطبيق الرز",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص25، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p25-e6-039.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-9"
+  },
+  {
+   "v": "0.80",
+   "what": "كفاءة تطبيق الرش في جو رطب بارد، وكفاءة الترعة الحقلية المبطنة للبلوكات الصغيرة",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26، جدول 2",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-10"
+  },
+  {
+   "v": "0.85",
+   "what": "كفاءة تطبيق الرش المُدار بانتظام عالي، وكفاءة المشروع في الموضعي بالجو الحار الجاف",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26، جدول 4",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-11"
+  },
+  {
+   "v": "0.90",
+   "what": "كفاءة المشروع في الري الموضعي بالجو المعتدل",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26، جدول 5",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-12"
+  },
+  {
+   "v": "0.95",
+   "what": "كفاءة المشروع في الري الموضعي بالجو الرطب، ونسبة مساحة السطحي من المساحة المروية عالميًا",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26، جدول 5",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "id": "88-13"
+  },
+  {
+   "v": "85",
+   "what": "الحد الأعلى لكفاءة تطبيق الري الموضعي بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "page": 26,
+   "page_source": "prose",
+   "id": "88-14"
+  },
+  {
+   "v": "95",
+   "what": "الحد الأعلى لنفس المدى بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "page": 26,
+   "page_source": "prose",
+   "id": "88-15"
+  },
+  {
+   "v": "60",
+   "what": "الحد الأدنى لكفاءة تطبيق الرش بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "page": 26,
+   "page_source": "prose",
+   "id": "88-16"
+  },
+  {
+   "v": "55",
+   "what": "الحد الأدنى لكفاءة تطبيق الري السطحي بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "page": 26,
+   "page_source": "prose",
+   "id": "88-17"
+  },
+  {
+   "v": "12",
+   "what": "الحد الأدنى لزيادة المساحة بالموضعي مقارنة بالرش بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "page": 26,
+   "page_source": "prose",
+   "id": "88-18"
+  },
+  {
+   "v": "42",
+   "what": "الحد الأعلى لنفس الزيادة بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "page": 26,
+   "page_source": "prose",
+   "id": "88-19"
+  },
+  {
+   "v": "19",
+   "what": "الحد الأدنى لزيادة المساحة بالموضعي مقارنة بالسطحي بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "page": 26,
+   "page_source": "prose",
+   "id": "88-20"
+  },
+  {
+   "v": "80",
+   "what": "الحد الأعلى لكفاءة تطبيق الري السطحي بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3 «Criteria for the selection of an irrigation system» — ص26",
+   "crop": "/downloads/ir-s1-crops/11-06-p26-e6-040.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M1",
+   "type": "source",
+   "code": "88",
+   "code_source": "registry",
+   "page": 26,
+   "page_source": "prose",
+   "id": "88-21"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "الكفاءة الكلية = كفاءة النقل × كفاءة الترعة الحقلية × كفاءة التطبيق.",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص25"
+  },
+  {
+   "rule": "كفاءة النقل وكفاءة الترعة الحقلية بيتحكموا في الإدارة وحالة الشبكة، وكفاءة التطبيق هي اللي بتختلف جوهريًا بين الأنظمة.",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص25"
+  },
+  {
+   "rule": "الجرعة الإجمالية = الجرعة الصافية ÷ الكفاءة، والكفاءة هي معامل التخطيط اللي بيحدد مساحة المشروع.",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص24"
+  },
+  {
+   "rule": "ترتيب الأنظمة بالكفاءة ثابت: الموضعي أعلى، ثم الرش، ثم السطحي.",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص26"
+  },
+  {
+   "rule": "كفاءة الرش بتتأثر بالمناخ والرياح وانتظام التوزيع، مش بنوع الرشاش بس.",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص26"
+  },
+  {
+   "rule": "نسبة كبيرة من المساحة المروية عالميًا لسه تحت الري السطحي، فتحسين كفاءته هو أكبر أثر ممكن.",
+   "src": "FAO Irrigation Manual — Module 1 «Irrigation development: a multifaceted process» — الفصل 3، ص24"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 55,
+    "vo": "مية بتدخل المشروع، ومية بتوصل للحقل، ومية بتشربها النبتة. التلاتة مش نفس الرقم، والفرق بينهم مش تسريب في مكان واحد، الفرق بيتراكم على طول الطريق، وده موضوع الحلقة.",
+    "screen": "خط بياني: مصدر، ترعة، حقل، جذر، وكل خطوة فيها سهم فاقد."
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "كلمة كفاءة بتتقال كأنها رقم واحد. هي في الحقيقة تلات كفايات: نقل، وترعة حقلية، وتطبيق حقلي، وكل واحدة بتتقاس على حدود مختلفة.",
+    "screen": "شاشة بتقسم الكلمة لتلات مربعات، كل مربع له حدوده."
+   },
+   {
+    "n": 3,
+    "dur": 65,
+    "vo": "الكفاءة الكلية هي حاصل ضرب التلاتة. ولو كل واحدة فيهم تسعة من عشرة، الضرب مش تسعة من عشرة، الضرب أقل، وده اللي بيخلي الفاقد بيتراكم.",
+    "screen": "مربعات بتتضرب في بعض، والناتج بينزل على الشاشة."
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "كفاءة النقل بتتحكم فيها الإدارة: تغذية مستمرة، ولا مناوبة، ولا جدول مسبق، ولا طلب متأخر. نفس الترع، ونتايج مختلفة، لأن اللي بيتغير هو التحكم مش الطبيعة.",
+    "screen": "أربع حالات تشغيل جنب بعض، وكل حالة ليها رقمها."
+   },
+   {
+    "n": 5,
+    "dur": 60,
+    "vo": "الترعة الحقلية بتتحكم فيها البطانة وحجم البلوك. البلوك الكبير غير المبطن بيفقد أكتر، والمبطن أو المواسير بيقلل الفاقد، والبلوك الصغير ظروفه أصعب.",
+    "screen": "مقطع ترعة ترابية ومبطنة، والبلوكات مقاسة على الخريطة."
+   },
+   {
+    "n": 6,
+    "dur": 65,
+    "vo": "كفاءة التطبيق هي بطل الفرق. السطحي بيتحرك مع التربة، والرز لوحده في القاع، والرش بيتحرك مع المناخ والرياح، والموضعي بيقرب من القمة.",
+    "screen": "أعمدة لكل نظام على محور واحد، وكل عمود متقسم بظروفه."
+   },
+   {
+    "n": 7,
+    "dur": 60,
+    "vo": "الرش مش رقم واحد. نفس النظام في جو حار جاف بيفقد أكتر من نفس النظام في جو رطب، وانتظام التوزيع بيحرك الرقم لفوق ولتحت.",
+    "screen": "نفس الرشاش في تلات مناخات، والرقم بيتغير مع كل مناخ."
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "والنتيجة على المساحة مباشرة. نفس المصدر لو راح لموضعي بيروي مساحة أكبر بفرق واضح عن الرش، وفرق أكبر عن السطحي. الكفاءة مش شهادة، الكفاءة مساحة.",
+    "screen": "مصدر مية واحد، وتلات خرائط مساحة بأحجام مختلفة."
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "وفي الآخر الحساب اللي بيتنسى: الجرعة الإجمالية هي الصافي مقسوم على الكفاءة. الكفاءة النص معناها إن كل ملليمتر صافي بيكلف ملليمترين من المصدر.",
+    "screen": "معادلة الجرعة الإجمالية، وسهم من الصافي للإجمالي بيتضاعف."
+   },
+   {
+    "n": 10,
+    "dur": 55,
+    "vo": "عشان كده تقييم الأداء لازم يبدأ بقياس في الحقل، مش بجدول من كتاب. الجدول يديك المدى المتوقع، والقياس يديك رقمك أنت.",
+    "screen": "حقل بيتقاس، وجدول جنبه، وسهم بيقارن بين الاتنين."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "الكفاءة الكلية للمشروع بتتحسب إزاي؟",
+   "options": [
+    "متوسط حسابي للكفايات التلاتة",
+    "حاصل ضرب كفاءة النقل والترعة الحقلية والتطبيق",
+    "كفاءة التطبيق لوحدها"
+   ],
+   "a": 1,
+   "why": "الفاقد بيتراكم على مراحل، فالكفاءة الكلية هي حاصل ضرب الكفايات مش متوسطها."
+  },
+  {
+   "q": "إيه أثر الكفاءة على الجرعة الإجمالية؟",
+   "options": [
+    "الإجمالي = الصافي × الكفاءة",
+    "الإجمالي = الصافي ÷ الكفاءة",
+    "الكفاءة مش بتأثر على الجرعة"
+   ],
+   "a": 1,
+   "why": "الكفاءة أقل من واحد، فالقسمة على الكفاءة بتكبّر الجرعة المطلوبة من المصدر."
+  },
+  {
+   "q": "ليه كفاءة التطبيق هي اللي بتفرق بين الأنظمة؟",
+   "options": [
+    "لأن كفاءة النقل متساوية دايمًا",
+    "لأن طريقة إيصال المية للحقل هي اللي بتحدد الفاقد عند السطح والجذر",
+    "لأن الأنظمة ليها نفس التكلفة"
+   ],
+   "a": 1,
+   "why": "النقل والترع بتتشابه في الظروف، لكن توزيع المية على سطح الحقل هو اللي بيختلف جوهريًا."
+  }
+ ]
 }

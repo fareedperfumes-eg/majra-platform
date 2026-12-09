@@ -1,556 +1,571 @@
 {
-  "id": "pp-s1-e14",
-  "n": 14,
-  "title": {
-    "ar": "التصميم والتنفيذ والاختبارات: المعايير اللي بتحكم الخط",
-    "en": "Design, installation and testing: the criteria that govern the main"
+ "id": "pp-s1-e14",
+ "n": 14,
+ "title": {
+  "ar": "التصميم والتنفيذ والاختبارات: المعايير اللي بتحكم الخط",
+  "en": "Design, installation and testing: the criteria that govern the main"
+ },
+ "idea": {
+  "ar": "الحلقة بتجمع معايير التصميم والتنفيذ والاختبار لخطوط المية: ضغوط التشغيل والضغوط المتبقية، والقطر الأدنى، ومسافات صمامات العزل والصنابير، وفصل خطوط المية عن الصرف، وشرط الاختبار قبل الردم.",
+  "en": ""
+ },
+ "minutes": 12,
+ "units": [
+  {
+   "code": "02-17",
+   "title": "التصميم الهيدروليكي والتنفيذ والاختبارات",
+   "part": false
+  }
+ ],
+ "material": [
+  {
+   "n": 151,
+   "title": "UFC 3-230-01 Water Storage and Distribution (US DoD, 2018, Change 3, 2021) (ملكية عامة أمريكية) — الفصل 5 ص 20 و23 و26",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "auth-02-17",
+ "poster": "",
+ "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-pp-s1-e14-46504d83.mp4",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": ""
   },
-  "idea": {
-    "ar": "الحلقة بتجمع معايير التصميم والتنفيذ والاختبار لخطوط المية: ضغوط التشغيل والضغوط المتبقية، والقطر الأدنى، ومسافات صمامات العزل والصنابير، وفصل خطوط المية عن الصرف، وشرط الاختبار قبل الردم.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "الضغط المتبقي (residual pressure): الضغط الفاضل عند نقطة في الشبكة بعد خصم كل الفواقد.",
+     "en": ""
+    },
+    {
+     "ar": "طلب الحريق (fire demand): تصرف إضافي بتطلبه الشبكة وقت الحريق، وهو اللي بيحدد أصغر قطر.",
+     "en": ""
+    },
+    {
+     "ar": "صمام العزل (shutoff valve): صمام بيقطع جزء من الشبكة عشان الصيانة من غير قطع الخدمة عن الكل.",
+     "en": ""
+    },
+    {
+     "ar": "الفصل الأفقي والرأسي (horizontal/vertical separation): أقل مسافة بين خط مية وخط صرف أو خزان تحليل.",
+     "en": ""
+    },
+    {
+     "ar": "الأنبوب المقنن بضغط (pressure rated pipe): أنبوب مصنّف لتحمل ضغط تشغيل واختبار، مش أنبوب صرف عادي.",
+     "en": ""
+    },
+    {
+     "ar": "اختبار قبل الردم (test before backfill): اختبار ضغط على الخط في مكانه والوصلة مكشوفة.",
+     "en": ""
+    }
+   ],
+   "en": ""
   },
-  "minutes": 12,
-  "units": [
-    {
-      "code": "02-17",
-      "title": "التصميم الهيدروليكي والتنفيذ والاختبارات",
-      "part": false
-    }
-  ],
-  "material": [
-    {
-      "n": 151,
-      "title": "UFC 3-230-01 Water Storage and Distribution (US DoD, 2018, Change 3, 2021) (ملكية عامة أمريكية) — الفصل 5 ص 20 و23 و26",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "auth-02-17",
-  "poster": "",
-  "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-pp-s1-e14-46504d83.mp4",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "الضغط المتبقي (residual pressure): الضغط الفاضل عند نقطة في الشبكة بعد خصم كل الفواقد.",
-          "en": ""
-        },
-        {
-          "ar": "طلب الحريق (fire demand): تصرف إضافي بتطلبه الشبكة وقت الحريق، وهو اللي بيحدد أصغر قطر.",
-          "en": ""
-        },
-        {
-          "ar": "صمام العزل (shutoff valve): صمام بيقطع جزء من الشبكة عشان الصيانة من غير قطع الخدمة عن الكل.",
-          "en": ""
-        },
-        {
-          "ar": "الفصل الأفقي والرأسي (horizontal/vertical separation): أقل مسافة بين خط مية وخط صرف أو خزان تحليل.",
-          "en": ""
-        },
-        {
-          "ar": "الأنبوب المقنن بضغط (pressure rated pipe): أنبوب مصنّف لتحمل ضغط تشغيل واختبار، مش أنبوب صرف عادي.",
-          "en": ""
-        },
-        {
-          "ar": "اختبار قبل الردم (test before backfill): اختبار ضغط على الخط في مكانه والوصلة مكشوفة.",
-          "en": ""
-        }
-      ],
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "التصميم الهيدروليكي مش حساب فقد بس، هو معايير ضغط وقطر ومسافات بتتحول لورق تنفيذ. الحلقة دي بتجمع معايير التصميم والتنفيذ والاختبار من دليل هندسي حكومي مطبوع.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "معايير الضغط",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الدليل بيوصي بحد أقصى لضغط التشغيل 100 رطل على البوصة المربعة، والمواد والأجهزة بتتحدد بدرجة ضغط تزيد على ضغط التشغيل زائد الاندفاع.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ومن غير طلب حريق، الشبكة بتتصمم تحافظ على 25 رطل على الأقل عند التصرف التصميمي، وده اللي بيحدد أصغر قطر ممكن يوصّل المية للعميل.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ومع طلب الحريق: 40 رطل عند صنابير الحريق في يوم متوسط، و30 رطل عند التصرف التصميمي، و20 رطل على الأقل وقت توريد تصرف الحريق.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "القطر الأدنى",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "أي شبكة بتغذي حريق لازم أقل قطر فيها 6 بوصة، وأقل قطر للخطوط الرئيسية 3 بوصة، وأي قطر بينهم محتاج تحليل هيدروليكي وموافقة صريحة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الصمامات والصنابير",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المسافة بين صمامات العزل متتعداش 5000 قدم على الخطوط الطويلة، و1500 قدم على الحلقات، والرقمين دول هما اللي بيحددوا عدد الصناديق في الشبكة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وكل صندوق حريق أو مجموعة تصريف لازم يكون جنبها صمام عزل على مسافة متتعداش 20 قدم، وأقل قطر لصنبور التصريف 2 بوصة، ولو فيه طلب حريق أقل قطر لمجموعة التصريف 4 بوصة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الفصل عن الصرف",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الفصل الأفقي 10 أقدام على الأقل بين خط المية وأي صرف بالجاذبية أو خزان تحليل. ولو المسافة مش ممكنة، الفصل الرأسي 18 بوصة فوق الصرف في خندق منفصل.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وعند التقاطعات الفصل الرأسي 18 بوصة بين أسفل الأنبوب الأعلى وأعلى الأنبوب الأسفل، والقياس من الحرف الخارجي للحرف الخارجي.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ولو الشرطين مش ممكنين، البديل إن الصرف نفسه يتحوّل لأنبوب مقنن بضغط ويتحمل 150 رطل على البوصة المربعة على الأقل.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الاختبار",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الأنبوب المقنن بيتختبر في مكانه من غير تسريب قبل الردم، مش بعد ما الخندق يتقفل، لأن الردم بيغطي الوصلات والتكلفة بتتضاعف لو ظهر تسريب بعد كده.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "صيغة التسريب المسموح ومدة اختبار الضغط بالتفصيل: في معايير AWWA المحمية بحقوق، ومش هنستشهد بيها هنا.",
-          "en": ""
-        },
-        {
-          "ar": "تطهير الخط بعد الاختبار وجرعة الكلور وزمن التلامس: محال على معايير AWWA، ومش في المصدر المستخدم.",
-          "en": ""
-        },
-        {
-          "ar": "تصميم مقاومة الدفع عند الاكواع والصمامات (thrust restraint): موضوع تصميمي مستقل.",
-          "en": ""
-        },
-        {
-          "ar": "اختيار المواد وأسعارها: حلقة 02-16.",
-          "en": ""
-        }
-      ],
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: معايير الضغط والقطر بتحكم التصميم، والمسافات والصمامات بتحكم التنفيذ، والاختبار قبل الردم بيثبت إن الشغل سليم.",
-      "en": ""
-    }
-  ],
-  "numbers": [
-    {
-      "v": "⁦100⁩",
-      "what": "ضغط التشغيل الأقصى الموصى به للشبكة (رطل/بوصة مربعة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
-      "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 20,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦25⁩",
-      "what": "أقل ضغط مطلوب عند التصرف التصميمي من غير طلب حريق (رطل/بوصة مربعة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
-      "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 20,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦40⁩",
-      "what": "أقل ضغط متبقي عند صنابير الحريق في يوم متوسط (رطل/بوصة مربعة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
-      "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 20,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦30⁩",
-      "what": "أقل ضغط متبقي عند التصرف التصميمي مع طلب الحريق (رطل/بوصة مربعة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
-      "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 20,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦20⁩",
-      "what": "أقل ضغط متبقي عند صنابير الحريق وقت توريد تصرف الحريق (رطل/بوصة مربعة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
-      "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 20,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦6⁩",
-      "what": "أقل قطر لخط رئيسي بيغذي حريق (بوصة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
-      "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 20,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦3⁩",
-      "what": "أقل قطر لخطوط التوزيع الرئيسية (بوصة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
-      "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 20,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦5000⁩",
-      "what": "أقصى مسافة بين صمامات العزل على الخطوط الطويلة (قدم)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
-      "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 23,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1500⁩",
-      "what": "أقصى مسافة بين صمامات العزل على الحلقات (قدم)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
-      "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 23,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦20⁩",
-      "what": "أقصى مسافة بين صمام العزل وصندوق الحريق أو مجموعة التصريف (قدم)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
-      "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 23,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦2⁩",
-      "what": "أقل قطر لصنبور تصريف أو مجموعة تصريف (بوصة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
-      "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 23,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦4⁩",
-      "what": "أقل قطر لمجموعة التصريف لما يكون فيه طلب حريق (بوصة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
-      "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 23,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦10⁩",
-      "what": "الفصل الأفقي الأدنى بين خط المية والصرف بالجاذبية (قدم)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-8 (Separation Distances from Contamination Sources) — ص 26",
-      "crop": "/downloads/pp-s1-crops/02-17-p26-e14-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦18⁩",
-      "what": "الفصل الرأسي الأدنى فوق الصرف وعند التقاطعات (بوصة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-8 (Separation Distances from Contamination Sources) — ص 26",
-      "crop": "/downloads/pp-s1-crops/02-17-p26-e14-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 26,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦150⁩",
-      "what": "الضغط الساكن الأدنى اللي يتحمله أنبوب الصرف المقنن في الحالة البديلة (رطل/بوصة مربعة)",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-8 (Separation Distances from Contamination Sources) — ص 26",
-      "crop": "/downloads/pp-s1-crops/02-17-p26-e14-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/UFC-3-230-01",
-      "kind": "source",
-      "type": "source",
-      "code": "151",
-      "code_source": "lib_code",
-      "page": 26,
-      "page_source": "prose"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "الشبكة بتتصمم على ضغط تشغيل أقصى موصى به 100 رطل/بوصة²، وأقل ضغط متبقي 25 رطل/بوصة² من غير طلب حريق.",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20"
-    },
-    {
-      "rule": "مع طلب الحريق الضغوط المتبقية 40 رطل في اليوم المتوسط و30 رطل عند التصرف التصميمي و20 رطل على الأقل وقت توريد تصرف الحريق.",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20"
-    },
-    {
-      "rule": "أقل قطر 6 بوصة للخطوط اللي بتغذي حريق و3 بوصة لخطوط التوزيع، وأي قطر بينهم محتاج تحليل هيدروليكي وموافقة.",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20"
-    },
-    {
-      "rule": "المسافة بين صمامات العزل متتعداش 5000 قدم على الخطوط الطويلة و1500 قدم على الحلقات، وصمام العزل بيبعد عن صندوق الحريق 20 قدم على الأكثر.",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23"
-    },
-    {
-      "rule": "الفصل الأفقي عن الصرف 10 أقدام والرأسي 18 بوصة، ولو مش ممكن يتحول الصرف لأنبوب مقنن بضغط يتحمل 150 رطل/بوصة² ويتختبر قبل الردم من غير تسريب.",
-      "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-8 (Separation Distances from Contamination Sources) — ص 26"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 48,
-        "vo": "التصميم الهيدروليكي مش حساب فقد بس، هو معايير ضغط وقطر ومسافات بتتحول لورق تنفيذ. الحلقة دي بتجمع معايير التصميم والتنفيذ والاختبار من دليل هندسي حكومي مطبوع.",
-        "screen": "لوحة معايير على مكتب مصمم."
-      },
-      {
-        "n": 2,
-        "dur": 48,
-        "vo": "أول معيار هو ضغط التشغيل الأقصى. الدليل بيوصي بحد أقصى 100 رطل على البوصة المربعة، والمواد والأجهزة بتتحدد بدرجة ضغط تزيد على ضغط التشغيل زائد الاندفاع.",
-        "screen": "سقف ضغط على مقياس."
-      },
-      {
-        "n": 3,
-        "dur": 48,
-        "vo": "ومن غير طلب حريق، الشبكة بتتصمم تحافظ على 25 رطل على الأقل عند التصرف التصميمي، وده اللي بيحدد أصغر قطر ممكن يوصّل المية للعميل.",
-        "screen": "ضغط عند أبعد نقطة."
-      },
-      {
-        "n": 4,
-        "dur": 48,
-        "vo": "ومع طلب الحريق الأرقام بتختلف: 40 رطل عند صنابير الحريق في يوم متوسط، و30 رطل عند التصرف التصميمي، و20 رطل على الأقل وقت توريد تصرف الحريق.",
-        "screen": "تلات أرقام ضغط في جدول."
-      },
-      {
-        "n": 5,
-        "dur": 48,
-        "vo": "والقطر الأدنى مرتبط بالحريق: أي شبكة بتغذي حريق لازم أقل قطر فيها 6 بوصة، وأقل قطر للخطوط الرئيسية 3 بوصة، وأقل من 6 بوصة محتاج تحليل هيدروليكي وموافقة.",
-        "screen": "مقاطع أقطار متدرجة."
-      },
-      {
-        "n": 6,
-        "dur": 48,
-        "vo": "والتنفيذ بيبدأ من الصمامات: المسافة بين صمامات العزل متتعداش 5000 قدم على الخطوط الطويلة، و1500 قدم على الحلقات، والرقمين دول هما اللي بيحددوا عدد الصناديق.",
-        "screen": "خط طويل وحلقة."
-      },
-      {
-        "n": 7,
-        "dur": 48,
-        "vo": "وكل صندوق حريق أو مجموعة تصريف لازم يكون جنبها صمام عزل على مسافة متتعداش 20 قدم، عشان فرقة الصيانة تعزل الجزء اللي بتشتغل فيه من غير ما تقطع الشبكة.",
-        "screen": "صمام جنب صندوق حريق."
-      },
-      {
-        "n": 8,
-        "dur": 48,
-        "vo": "ومقاس التصريف نفسه مش تفصيلة: أقل قطر لصنبور التصريف 2 بوصة، ولو فيه طلب حريق أقل قطر لمجموعة التصريف 4 بوصة، لأنها لازم تعدّي تصرف أكبر.",
-        "screen": "مقاسين جنب بعض."
-      },
-      {
-        "n": 9,
-        "dur": 48,
-        "vo": "والمسافات بين مية الشرب والصرف الصحي هي اللي بتحدد إذا كان الخط مقبول: فصل أفقي 10 أقدام على الأقل عن أي صرف بالجاذبية أو خزان تحليل.",
-        "screen": "مسافة أفقية على مقطع."
-      },
-      {
-        "n": 10,
-        "dur": 48,
-        "vo": "ولو المسافة الأفقية مش ممكنة، الفصل الرأسي 18 بوصة فوق الصرف، والخط يتحط في خندق منفصل عشان مايبقاش فيه مسار مشترك.",
-        "screen": "فصل رأسي في خندقين."
-      },
-      {
-        "n": 11,
-        "dur": 48,
-        "vo": "وعند التقاطعات الفصل الرأسي 18 بوصة بين أسفل الأنبوب الأعلى وأعلى الأنبوب الأسفل، والقياس من الحرف الخارجي للحرف الخارجي مش من المحور.",
-        "screen": "تقاطع بأنبوبين."
-      },
-      {
-        "n": 12,
-        "dur": 48,
-        "vo": "ولو الشرطين مش ممكنين، البديل إن الصرف نفسه يتحوّل لأنبوب مقنن بضغط ويتحمل 150 رطل على البوصة المربعة على الأقل.",
-        "screen": "تحويل نوع الأنبوب."
-      },
-      {
-        "n": 13,
-        "dur": 48,
-        "vo": "والاختبار هو الفاصل بين تنفيذ مقبول وتنفيذ مش مقبول: الأنبوب المقنن بيتختبر في مكانه من غير تسريب قبل الردم، مش بعد ما الخندق يتقفل.",
-        "screen": "اختبار ضغط قبل الردم."
-      },
-      {
-        "n": 14,
-        "dur": 48,
-        "vo": "والاختبار قبل الردم مقصود، لأن الردم بيغطي الوصلات. ولو ظهر تسريب بعد الردم التكلفة بتتضاعف، والحل بيبقى حفر تاني وقطع للطريق.",
-        "screen": "تكلفة الحفر التاني."
-      },
-      {
-        "n": 15,
-        "dur": 48,
-        "vo": "اللي تاخده معاك: معايير الضغط والقطر بتحكم التصميم، والمسافات والصمامات بتحكم التنفيذ، والاختبار قبل الردم بيثبت إن الشغل سليم.",
-        "screen": "كارت الحلقة القادمة."
-      }
-    ]
+  {
+   "t": "p",
+   "ar": "التصميم الهيدروليكي مش حساب فقد بس، هو معايير ضغط وقطر ومسافات بتتحول لورق تنفيذ. الحلقة دي بتجمع معايير التصميم والتنفيذ والاختبار من دليل هندسي حكومي مطبوع.",
+   "en": ""
   },
-  "quiz": [
+  {
+   "t": "h",
+   "ar": "معايير الضغط",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الدليل بيوصي بحد أقصى لضغط التشغيل 100 رطل على البوصة المربعة، والمواد والأجهزة بتتحدد بدرجة ضغط تزيد على ضغط التشغيل زائد الاندفاع.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ومن غير طلب حريق، الشبكة بتتصمم تحافظ على 25 رطل على الأقل عند التصرف التصميمي، وده اللي بيحدد أصغر قطر ممكن يوصّل المية للعميل.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ومع طلب الحريق: 40 رطل عند صنابير الحريق في يوم متوسط، و30 رطل عند التصرف التصميمي، و20 رطل على الأقل وقت توريد تصرف الحريق.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "القطر الأدنى",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "أي شبكة بتغذي حريق لازم أقل قطر فيها 6 بوصة، وأقل قطر للخطوط الرئيسية 3 بوصة، وأي قطر بينهم محتاج تحليل هيدروليكي وموافقة صريحة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الصمامات والصنابير",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المسافة بين صمامات العزل متتعداش 5000 قدم على الخطوط الطويلة، و1500 قدم على الحلقات، والرقمين دول هما اللي بيحددوا عدد الصناديق في الشبكة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وكل صندوق حريق أو مجموعة تصريف لازم يكون جنبها صمام عزل على مسافة متتعداش 20 قدم، وأقل قطر لصنبور التصريف 2 بوصة، ولو فيه طلب حريق أقل قطر لمجموعة التصريف 4 بوصة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الفصل عن الصرف",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الفصل الأفقي 10 أقدام على الأقل بين خط المية وأي صرف بالجاذبية أو خزان تحليل. ولو المسافة مش ممكنة، الفصل الرأسي 18 بوصة فوق الصرف في خندق منفصل.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وعند التقاطعات الفصل الرأسي 18 بوصة بين أسفل الأنبوب الأعلى وأعلى الأنبوب الأسفل، والقياس من الحرف الخارجي للحرف الخارجي.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ولو الشرطين مش ممكنين، البديل إن الصرف نفسه يتحوّل لأنبوب مقنن بضغط ويتحمل 150 رطل على البوصة المربعة على الأقل.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الاختبار",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الأنبوب المقنن بيتختبر في مكانه من غير تسريب قبل الردم، مش بعد ما الخندق يتقفل، لأن الردم بيغطي الوصلات والتكلفة بتتضاعف لو ظهر تسريب بعد كده.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "الضغط الأقصى الموصى به للتشغيل كام؟",
-      "options": [
-        "100 رطل على البوصة المربعة",
-        "150 رطل على البوصة المربعة",
-        "40 رطل على البوصة المربعة",
-        "25 رطل على البوصة المربعة"
-      ],
-      "a": 0,
-      "why": "الدليل بيوصي بحد أقصى 100 رطل/بوصة²، والمواد بتتحدد بدرجة ضغط تزيد عليه زائد الاندفاع."
+     "ar": "صيغة التسريب المسموح ومدة اختبار الضغط بالتفصيل: في معايير AWWA المحمية بحقوق، ومش هنستشهد بيها هنا.",
+     "en": ""
     },
     {
-      "q": "أقل قطر لخط رئيسي بيغذي حريق كام؟",
-      "options": [
-        "6 بوصة",
-        "3 بوصة",
-        "2 بوصة",
-        "4 بوصة"
-      ],
-      "a": 0,
-      "why": "الخطوط اللي بتغذي حريق أقل قطر فيها 6 بوصة، وأقل قطر لخطوط التوزيع 3 بوصة."
+     "ar": "تطهير الخط بعد الاختبار وجرعة الكلور وزمن التلامس: محال على معايير AWWA، ومش في المصدر المستخدم.",
+     "en": ""
     },
     {
-      "q": "المسافة القصوى بين صمامات العزل على الخطوط الطويلة؟",
-      "options": [
-        "5000 قدم",
-        "1500 قدم",
-        "20 قدم",
-        "10 أقدام"
-      ],
-      "a": 0,
-      "why": "5000 قدم على الخطوط الطويلة و1500 قدم على الحلقات."
+     "ar": "تصميم مقاومة الدفع عند الاكواع والصمامات (thrust restraint): موضوع تصميمي مستقل.",
+     "en": ""
     },
     {
-      "q": "إمتى بيتعمل اختبار الضغط للأنبوب المقنن؟",
-      "options": [
-        "قبل الردم",
-        "بعد الردم",
-        "بعد سنة تشغيل",
-        "وقت التصميم فقط"
-      ],
-      "a": 0,
-      "why": "الدليل بيشترط اختبار في المكان من غير تسريب قبل الردم، لأن الردم بيغطي الوصلات."
+     "ar": "اختيار المواد وأسعارها: حلقة 02-16.",
+     "en": ""
     }
+   ],
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: معايير الضغط والقطر بتحكم التصميم، والمسافات والصمامات بتحكم التنفيذ، والاختبار قبل الردم بيثبت إن الشغل سليم.",
+   "en": ""
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦100⁩",
+   "what": "ضغط التشغيل الأقصى الموصى به للشبكة (رطل/بوصة مربعة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
+   "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 20,
+   "page_source": "prose",
+   "id": "151-1"
+  },
+  {
+   "v": "⁦25⁩",
+   "what": "أقل ضغط مطلوب عند التصرف التصميمي من غير طلب حريق (رطل/بوصة مربعة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
+   "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 20,
+   "page_source": "prose",
+   "id": "151-2"
+  },
+  {
+   "v": "⁦40⁩",
+   "what": "أقل ضغط متبقي عند صنابير الحريق في يوم متوسط (رطل/بوصة مربعة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
+   "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 20,
+   "page_source": "prose",
+   "id": "151-3"
+  },
+  {
+   "v": "⁦30⁩",
+   "what": "أقل ضغط متبقي عند التصرف التصميمي مع طلب الحريق (رطل/بوصة مربعة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
+   "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 20,
+   "page_source": "prose",
+   "id": "151-4"
+  },
+  {
+   "v": "⁦20⁩",
+   "what": "أقل ضغط متبقي عند صنابير الحريق وقت توريد تصرف الحريق (رطل/بوصة مربعة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
+   "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 20,
+   "page_source": "prose",
+   "id": "151-5"
+  },
+  {
+   "v": "⁦6⁩",
+   "what": "أقل قطر لخط رئيسي بيغذي حريق (بوصة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
+   "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 20,
+   "page_source": "prose",
+   "id": "151-6"
+  },
+  {
+   "v": "⁦3⁩",
+   "what": "أقل قطر لخطوط التوزيع الرئيسية (بوصة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20",
+   "crop": "/downloads/pp-s1-crops/02-17-p20-e14-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 20,
+   "page_source": "prose",
+   "id": "151-7"
+  },
+  {
+   "v": "⁦5000⁩",
+   "what": "أقصى مسافة بين صمامات العزل على الخطوط الطويلة (قدم)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
+   "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 23,
+   "page_source": "prose",
+   "id": "151-8"
+  },
+  {
+   "v": "⁦1500⁩",
+   "what": "أقصى مسافة بين صمامات العزل على الحلقات (قدم)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
+   "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 23,
+   "page_source": "prose",
+   "id": "151-9"
+  },
+  {
+   "v": "⁦20⁩",
+   "what": "أقصى مسافة بين صمام العزل وصندوق الحريق أو مجموعة التصريف (قدم)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
+   "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 23,
+   "page_source": "prose",
+   "id": "151-10"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقل قطر لصنبور تصريف أو مجموعة تصريف (بوصة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
+   "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 23,
+   "page_source": "prose",
+   "id": "151-11"
+  },
+  {
+   "v": "⁦4⁩",
+   "what": "أقل قطر لمجموعة التصريف لما يكون فيه طلب حريق (بوصة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23",
+   "crop": "/downloads/pp-s1-crops/02-17-p23-e14-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 23,
+   "page_source": "prose",
+   "id": "151-12"
+  },
+  {
+   "v": "⁦10⁩",
+   "what": "الفصل الأفقي الأدنى بين خط المية والصرف بالجاذبية (قدم)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-8 (Separation Distances from Contamination Sources) — ص 26",
+   "crop": "/downloads/pp-s1-crops/02-17-p26-e14-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 26,
+   "page_source": "prose",
+   "id": "151-13"
+  },
+  {
+   "v": "⁦18⁩",
+   "what": "الفصل الرأسي الأدنى فوق الصرف وعند التقاطعات (بوصة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-8 (Separation Distances from Contamination Sources) — ص 26",
+   "crop": "/downloads/pp-s1-crops/02-17-p26-e14-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 26,
+   "page_source": "prose",
+   "id": "151-14"
+  },
+  {
+   "v": "⁦150⁩",
+   "what": "الضغط الساكن الأدنى اللي يتحمله أنبوب الصرف المقنن في الحالة البديلة (رطل/بوصة مربعة)",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-8 (Separation Distances from Contamination Sources) — ص 26",
+   "crop": "/downloads/pp-s1-crops/02-17-p26-e14-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/UFC-3-230-01",
+   "kind": "source",
+   "type": "source",
+   "code": "151",
+   "code_source": "lib_code",
+   "page": 26,
+   "page_source": "prose",
+   "id": "151-15"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "الشبكة بتتصمم على ضغط تشغيل أقصى موصى به 100 رطل/بوصة²، وأقل ضغط متبقي 25 رطل/بوصة² من غير طلب حريق.",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20"
+  },
+  {
+   "rule": "مع طلب الحريق الضغوط المتبقية 40 رطل في اليوم المتوسط و30 رطل عند التصرف التصميمي و20 رطل على الأقل وقت توريد تصرف الحريق.",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20"
+  },
+  {
+   "rule": "أقل قطر 6 بوصة للخطوط اللي بتغذي حريق و3 بوصة لخطوط التوزيع، وأي قطر بينهم محتاج تحليل هيدروليكي وموافقة.",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-3 (System Design) وبند 5-3.2 (Distribution System Pressure) و5-3.3 (Diameter) — ص 20"
+  },
+  {
+   "rule": "المسافة بين صمامات العزل متتعداش 5000 قدم على الخطوط الطويلة و1500 قدم على الحلقات، وصمام العزل بيبعد عن صندوق الحريق 20 قدم على الأكثر.",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-4 (Valves) والقسم 5-5 (Hydrants) — ص 23"
+  },
+  {
+   "rule": "الفصل الأفقي عن الصرف 10 أقدام والرأسي 18 بوصة، ولو مش ممكن يتحول الصرف لأنبوب مقنن بضغط يتحمل 150 رطل/بوصة² ويتختبر قبل الردم من غير تسريب.",
+   "src": "المجلد: UFC 3-230-01 «Water Storage and Distribution» (US Department of Defense, 1 September 2018, Change 3, 1 July 2021) — كود المكتبة 151 — الفصل 5، القسم 5-8 (Separation Distances from Contamination Sources) — ص 26"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 48,
+    "vo": "التصميم الهيدروليكي مش حساب فقد بس، هو معايير ضغط وقطر ومسافات بتتحول لورق تنفيذ. الحلقة دي بتجمع معايير التصميم والتنفيذ والاختبار من دليل هندسي حكومي مطبوع.",
+    "screen": "لوحة معايير على مكتب مصمم."
+   },
+   {
+    "n": 2,
+    "dur": 48,
+    "vo": "أول معيار هو ضغط التشغيل الأقصى. الدليل بيوصي بحد أقصى 100 رطل على البوصة المربعة، والمواد والأجهزة بتتحدد بدرجة ضغط تزيد على ضغط التشغيل زائد الاندفاع.",
+    "screen": "سقف ضغط على مقياس."
+   },
+   {
+    "n": 3,
+    "dur": 48,
+    "vo": "ومن غير طلب حريق، الشبكة بتتصمم تحافظ على 25 رطل على الأقل عند التصرف التصميمي، وده اللي بيحدد أصغر قطر ممكن يوصّل المية للعميل.",
+    "screen": "ضغط عند أبعد نقطة."
+   },
+   {
+    "n": 4,
+    "dur": 48,
+    "vo": "ومع طلب الحريق الأرقام بتختلف: 40 رطل عند صنابير الحريق في يوم متوسط، و30 رطل عند التصرف التصميمي، و20 رطل على الأقل وقت توريد تصرف الحريق.",
+    "screen": "تلات أرقام ضغط في جدول."
+   },
+   {
+    "n": 5,
+    "dur": 48,
+    "vo": "والقطر الأدنى مرتبط بالحريق: أي شبكة بتغذي حريق لازم أقل قطر فيها 6 بوصة، وأقل قطر للخطوط الرئيسية 3 بوصة، وأقل من 6 بوصة محتاج تحليل هيدروليكي وموافقة.",
+    "screen": "مقاطع أقطار متدرجة."
+   },
+   {
+    "n": 6,
+    "dur": 48,
+    "vo": "والتنفيذ بيبدأ من الصمامات: المسافة بين صمامات العزل متتعداش 5000 قدم على الخطوط الطويلة، و1500 قدم على الحلقات، والرقمين دول هما اللي بيحددوا عدد الصناديق.",
+    "screen": "خط طويل وحلقة."
+   },
+   {
+    "n": 7,
+    "dur": 48,
+    "vo": "وكل صندوق حريق أو مجموعة تصريف لازم يكون جنبها صمام عزل على مسافة متتعداش 20 قدم، عشان فرقة الصيانة تعزل الجزء اللي بتشتغل فيه من غير ما تقطع الشبكة.",
+    "screen": "صمام جنب صندوق حريق."
+   },
+   {
+    "n": 8,
+    "dur": 48,
+    "vo": "ومقاس التصريف نفسه مش تفصيلة: أقل قطر لصنبور التصريف 2 بوصة، ولو فيه طلب حريق أقل قطر لمجموعة التصريف 4 بوصة، لأنها لازم تعدّي تصرف أكبر.",
+    "screen": "مقاسين جنب بعض."
+   },
+   {
+    "n": 9,
+    "dur": 48,
+    "vo": "والمسافات بين مية الشرب والصرف الصحي هي اللي بتحدد إذا كان الخط مقبول: فصل أفقي 10 أقدام على الأقل عن أي صرف بالجاذبية أو خزان تحليل.",
+    "screen": "مسافة أفقية على مقطع."
+   },
+   {
+    "n": 10,
+    "dur": 48,
+    "vo": "ولو المسافة الأفقية مش ممكنة، الفصل الرأسي 18 بوصة فوق الصرف، والخط يتحط في خندق منفصل عشان مايبقاش فيه مسار مشترك.",
+    "screen": "فصل رأسي في خندقين."
+   },
+   {
+    "n": 11,
+    "dur": 48,
+    "vo": "وعند التقاطعات الفصل الرأسي 18 بوصة بين أسفل الأنبوب الأعلى وأعلى الأنبوب الأسفل، والقياس من الحرف الخارجي للحرف الخارجي مش من المحور.",
+    "screen": "تقاطع بأنبوبين."
+   },
+   {
+    "n": 12,
+    "dur": 48,
+    "vo": "ولو الشرطين مش ممكنين، البديل إن الصرف نفسه يتحوّل لأنبوب مقنن بضغط ويتحمل 150 رطل على البوصة المربعة على الأقل.",
+    "screen": "تحويل نوع الأنبوب."
+   },
+   {
+    "n": 13,
+    "dur": 48,
+    "vo": "والاختبار هو الفاصل بين تنفيذ مقبول وتنفيذ مش مقبول: الأنبوب المقنن بيتختبر في مكانه من غير تسريب قبل الردم، مش بعد ما الخندق يتقفل.",
+    "screen": "اختبار ضغط قبل الردم."
+   },
+   {
+    "n": 14,
+    "dur": 48,
+    "vo": "والاختبار قبل الردم مقصود، لأن الردم بيغطي الوصلات. ولو ظهر تسريب بعد الردم التكلفة بتتضاعف، والحل بيبقى حفر تاني وقطع للطريق.",
+    "screen": "تكلفة الحفر التاني."
+   },
+   {
+    "n": 15,
+    "dur": 48,
+    "vo": "اللي تاخده معاك: معايير الضغط والقطر بتحكم التصميم، والمسافات والصمامات بتحكم التنفيذ، والاختبار قبل الردم بيثبت إن الشغل سليم.",
+    "screen": "كارت الحلقة القادمة."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "الضغط الأقصى الموصى به للتشغيل كام؟",
+   "options": [
+    "100 رطل على البوصة المربعة",
+    "150 رطل على البوصة المربعة",
+    "40 رطل على البوصة المربعة",
+    "25 رطل على البوصة المربعة"
+   ],
+   "a": 0,
+   "why": "الدليل بيوصي بحد أقصى 100 رطل/بوصة²، والمواد بتتحدد بدرجة ضغط تزيد عليه زائد الاندفاع."
+  },
+  {
+   "q": "أقل قطر لخط رئيسي بيغذي حريق كام؟",
+   "options": [
+    "6 بوصة",
+    "3 بوصة",
+    "2 بوصة",
+    "4 بوصة"
+   ],
+   "a": 0,
+   "why": "الخطوط اللي بتغذي حريق أقل قطر فيها 6 بوصة، وأقل قطر لخطوط التوزيع 3 بوصة."
+  },
+  {
+   "q": "المسافة القصوى بين صمامات العزل على الخطوط الطويلة؟",
+   "options": [
+    "5000 قدم",
+    "1500 قدم",
+    "20 قدم",
+    "10 أقدام"
+   ],
+   "a": 0,
+   "why": "5000 قدم على الخطوط الطويلة و1500 قدم على الحلقات."
+  },
+  {
+   "q": "إمتى بيتعمل اختبار الضغط للأنبوب المقنن؟",
+   "options": [
+    "قبل الردم",
+    "بعد الردم",
+    "بعد سنة تشغيل",
+    "وقت التصميم فقط"
+   ],
+   "a": 0,
+   "why": "الدليل بيشترط اختبار في المكان من غير تسريب قبل الردم، لأن الردم بيغطي الوصلات."
+  }
+ ]
 }

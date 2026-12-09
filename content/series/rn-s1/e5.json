@@ -1,599 +1,626 @@
 {
-  "id": "rn-s1-e5",
-  "n": 5,
-  "title": {
-    "ar": "خواص الرواسب وحركة الحبيبات — من ميكرون الطين لمليمتر الجلاميد",
-    "en": "Sediment properties and particle motion: from a micron of clay to a millimetre of gravel"
+ "id": "rn-s1-e5",
+ "n": 5,
+ "title": {
+  "ar": "خواص الرواسب وحركة الحبيبات — من ميكرون الطين لمليمتر الجلاميد",
+  "en": "Sediment properties and particle motion: from a micron of clay to a millimetre of gravel"
+ },
+ "idea": {
+  "ar": "قبل أي حساب نقل، لازم تعرف المادة اللي بتتنقل: حجمها، وشكلها، وكثافتها، وسرعة ترسيبها. الحلقة بتفتح جدول تصنيف الحبيبات بأرقامه، وجدول الكثافة النوعية للصخور، وبتوضح إمتى تفضل الحبيبة معلقة وإمتى تقعد على القاع.",
+  "en": ""
+ },
+ "minutes": 11,
+ "units": [
+  {
+   "code": "16-05",
+   "title": "خواص الرواسب وحركة الحبيبات"
+  }
+ ],
+ "material": [
+  {
+   "n": 107,
+   "title": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» (ص44 إلى ص70)",
+   "source_verified": true,
+   "topic": "",
+   "n_verified": true
   },
-  "idea": {
-    "ar": "قبل أي حساب نقل، لازم تعرف المادة اللي بتتنقل: حجمها، وشكلها، وكثافتها، وسرعة ترسيبها. الحلقة بتفتح جدول تصنيف الحبيبات بأرقامه، وجدول الكثافة النوعية للصخور، وبتوضح إمتى تفضل الحبيبة معلقة وإمتى تقعد على القاع.",
-    "en": ""
+  {
+   "n": 109,
+   "title": "USGS TWRI 3-C2 Field Methods for Measurement of Fluvial Sediment — قياس الحمل النهري في الحقل",
+   "source_verified": true,
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": ""
   },
-  "minutes": 11,
-  "units": [
+  {
+   "t": "ul",
+   "items": [
     {
-      "code": "16-05",
-      "title": "خواص الرواسب وحركة الحبيبات"
+     "ar": "الراسب (sediment): حبيبات صلبة اتفتت من صخر ونقلها الماء أو الهوا وترسبت في مكان جديد.",
+     "en": ""
+    },
+    {
+     "ar": "التصنيف الحجمي (size classification): تقسيم الحبيبات لمجموعات بأسماء، من الطين حتى الجلاميد، بحدود حجم متفق عليها.",
+     "en": ""
+    },
+    {
+     "ar": "المتوسط الهندسي (geometric mean): الجذر التربيعي لحاصل ضرب حدّي فئة الحجم، وهو الرقم اللي بيمثل الفئة في الحساب.",
+     "en": ""
+    },
+    {
+     "ar": "الكثافة النوعية (specific gravity): نسبة كثافة الحبيبة لكثافة الماء، وهي اللي بتحدد وزنها المغمور.",
+     "en": ""
+    },
+    {
+     "ar": "الكروية والاستدارة (sphericity and roundness): مقياسان لشكل الحبيبة، الأول لقربها من الكورة والتاني لنعومة حوافها.",
+     "en": ""
+    },
+    {
+     "ar": "سرعة الترسيب (fall velocity): السرعة اللي بتوصلها الحبيبة لما قوة السحب تساوي وزنها المغمور، وهي المفتاح في تحديد هل تفضل معلقة ولا ترسب.",
+     "en": ""
     }
-  ],
-  "material": [
-    {
-      "n": 107,
-      "title": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties» (ص44 إلى ص70)",
-      "source_verified": true,
-      "topic": "",
-      "n_verified": true
-    },
-    {
-      "n": 109,
-      "title": "USGS TWRI 3-C2 Field Methods for Measurement of Fluvial Sediment — قياس الحمل النهري في الحقل",
-      "source_verified": true,
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "الراسب (sediment): حبيبات صلبة اتفتت من صخر ونقلها الماء أو الهوا وترسبت في مكان جديد.",
-          "en": ""
-        },
-        {
-          "ar": "التصنيف الحجمي (size classification): تقسيم الحبيبات لمجموعات بأسماء، من الطين حتى الجلاميد، بحدود حجم متفق عليها.",
-          "en": ""
-        },
-        {
-          "ar": "المتوسط الهندسي (geometric mean): الجذر التربيعي لحاصل ضرب حدّي فئة الحجم، وهو الرقم اللي بيمثل الفئة في الحساب.",
-          "en": ""
-        },
-        {
-          "ar": "الكثافة النوعية (specific gravity): نسبة كثافة الحبيبة لكثافة الماء، وهي اللي بتحدد وزنها المغمور.",
-          "en": ""
-        },
-        {
-          "ar": "الكروية والاستدارة (sphericity and roundness): مقياسان لشكل الحبيبة، الأول لقربها من الكورة والتاني لنعومة حوافها.",
-          "en": ""
-        },
-        {
-          "ar": "سرعة الترسيب (fall velocity): السرعة اللي بتوصلها الحبيبة لما قوة السحب تساوي وزنها المغمور، وهي المفتاح في تحديد هل تفضل معلقة ولا ترسب.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "كل حساب نقل رسوبي بيبدأ بسؤال عن المادة نفسها: الحبيبة قد إيه، وشكلها إيه، وكثافتها كام، وبتنزل بسرعة قد إيه؟ الحلقة دي بتجاوب على الأربعة من جداول المصدر، مش من الذاكرة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "التصنيف الحجمي",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المصدر بيستخدم تصنيف الجمعية الجيوفيزيائية الأمريكية. الجدول بيمشي من الطين الناعم جدًا لحد الجلاميد الكبيرة، ولكل فئة حدّين ومتوسط هندسي. المتوسط مش متوسط حسابي، هو الجذر التربيعي لحاصل ضرب الحدّين، لأن الحدود نفسها متسلسلة هندسيًا.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الحد الفاصل بين الرمل والسلت عند 0.0625 mm. الرمل الخشن من 1.0 إلى 0.5 mm، والرمل المتوسط من 0.5 إلى 0.25 mm بمتوسط هندسي 354 µm، والرمل الناعم من 0.25 إلى 0.125 mm بمتوسط 177 µm.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والرمل الخشن جدًا من 2.0 إلى 1.0 mm بمتوسط هندسي 1.41 mm. والسلت الخشن من 0.0625 إلى 0.031 mm بمتوسط 44.1 µm. والطين الناعم جدًا من 0.0005 إلى 0.00024 mm بمتوسط 0.345 µm.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وفي الاتجاه التاني، الحصى الخشن جدًا من 64 إلى 32 mm بمتوسط 45.3 mm. الفرق بين طين 0.345 µm وحصى 45.3 mm أربع مرات بالأس عشرة تقريبًا، وده اللي بيخلّي معاملة الرواسب مختلفة تمامًا عن معاملة الماء.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الشكل: مش كورة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الحبيبة الطبيعية مش كورة. الكروية بتقيس قربها من الكورة، والقيم لمعظم الرواسب الرسوبية من 0.3 إلى 0.9. والاستدارة بتقيس نعومة الحواف: أقل من 0.25 بتعتبر زاوية، وأقل من 0.17 زاوية جدًا. وكل ما الحبيبة تتنقل أبعد، كل ما الاستدارة تزيد.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الكثافة النوعية",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الكثافة النوعية هي نسبة كثافة الحبيبة لكثافة الماء. في الجدول: الكوارتز من 2.60 إلى 2.70، والحجر الجيري من 2.60 إلى 2.80، والبازلت من 2.70 إلى 2.90، والماجنتيت من 3.20 إلى 3.50، والبلاستيك من 1.14 إلى 1.25.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ومعظم الرمل والحصى في الأنهار كوارتز، فالقيمة 2.65 بتتفرض لخلائط الرواسب الخشنة. لكن الافتراض ده بيسقط لما الحبيبات جاية من صخور بركانية أو مناطق تعدين، وساعتها لازم قياس للموقع. الفرق بين 2.65 و3.20 بيفرق في الوزن المغمور بنسبة كبيرة، ومنه في سرعة الترسيب.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "سرعة الترسيب",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "سرعة الترسيب هي السرعة اللي عندها قوة السحب بتساوي الوزن المغمور للحبيبة. السرعة القياسية بتتقاس في ماء مقطر ساكن عند 24 °C، والحبيبة بتفضل معلقة طالما المركبة الرأسية لاضطراب القاع أكبر من سرعة ترسيبها. يعني نفس الحبيبة تفضل معلقة في نهر مضطرب وتقعد على القاع في ماء هادي.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والطين حالة خاصة: حبيباته رقائقية وبتميل تتجمّع في كتل أكبر، وده بيغيّر سرعة ترسيبها بشكل كبير. عشان كده قياس الطين والسلت بيتعمل بظروف مختلفة عن الرمل، والنتيجة بتعتمد على الطريقة مش على الحبيبة لوحدها.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "بدء الحركة وقوى القص وحساب الإجهاد الحاكم للنقل: ليها حلقة لوحدها.",
-          "en": ""
-        },
-        {
-          "ar": "معادلات النقل الرسوبي المعلّق والقاعي وحساب الحمل: حلقة لوحدها.",
-          "en": ""
-        },
-        {
-          "ar": "طرق القياس الحقلي بأجهزة السحب والقياسات المتقاطعة: ليها حلقة في النمذجة والقياس.",
-          "en": ""
-        },
-        {
-          "ar": "الكثافة الكلية والمسامية والانضغاط: الحلقة بتذكر إنها خواص للراسب المجمّع، ومابتكملش حسابها.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: الحبيبة ليها أربع أرقام بتحدد سلوكها — الحجم، والشكل، والكثافة النوعية، وسرعة الترسيب. أي حساب نقل من غير الأربعة دول تقدير مش حساب.",
-      "en": ""
-    }
-  ],
-  "numbers": [
-    {
-      "v": "⁦0.0625⁩",
-      "what": "الحد الفاصل بين الرمل والسلت في تصنيف الجمعية الجيوفيزيائية الأمريكية",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1.0⁩",
-      "what": "الحد الأعلى لفئة الرمل الخشن جدًا بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.5⁩",
-      "what": "الحد الأعلى لفئة الرمل المتوسط بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.25⁩",
-      "what": "الحد الأعلى لفئة الرمل الناعم بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1.41 mm⁩",
-      "what": "المتوسط الهندسي لفئة الرمل الخشن جدًا",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦354 µm⁩",
-      "what": "المتوسط الهندسي لفئة الرمل المتوسط",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦177 µm⁩",
-      "what": "المتوسط الهندسي لفئة الرمل الناعم",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦44.1 µm⁩",
-      "what": "المتوسط الهندسي لفئة السلت الخشن",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.345 µm⁩",
-      "what": "المتوسط الهندسي لفئة الطين الناعم جدًا",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦45.3 mm⁩",
-      "what": "المتوسط الهندسي لفئة الحصى الخشن جدًا",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.3 to 0.9⁩",
-      "what": "مدى الكروية لمعظم الحبيبات الرسوبية",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.25⁩",
-      "what": "حد الاستدارة اللي تحته الحبيبة بتعتبر زاوية",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.17⁩",
-      "what": "حد الاستدارة اللي تحته الحبيبة بتعتبر زاوية جدًا",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2.65⁩",
-      "what": "الكثافة النوعية اللي بتتفرض لخلائط الرواسب الخشنة الكوارتزية",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2.60 to 2.70⁩",
-      "what": "مدى الكثافة النوعية للكوارتز",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2.70 to 2.90⁩",
-      "what": "مدى الكثافة النوعية للبازلت",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦3.20 to 3.50⁩",
-      "what": "مدى الكثافة النوعية للماجنتيت",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1.14 to 1.25⁩",
-      "what": "مدى الكثافة النوعية لمادة البلاستيك المستخدمة في النماذج المادية",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦24 °C⁩",
-      "what": "درجة حرارة الماء القياسية اللي بتتقاس عندها سرعة الترسيب القياسية",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص57",
-      "crop": "/downloads/rn-s1-crops/16-05-p57-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2.0⁩",
-      "what": "الحد الأعلى لفئة الرمل الخشن جدًا في الجدول، والحد الفاصل بين الرمل والحصى الناعم",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.125⁩",
-      "what": "الحد الأسفل لفئة الرمل الناعم بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.031⁩",
-      "what": "الحد الأسفل لفئة السلت الخشن بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.0005⁩",
-      "what": "الحد الأعلى لفئة الطين الناعم جدًا بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.00024⁩",
-      "what": "الحد الأسفل لفئة الطين الناعم جدًا بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦64⁩",
-      "what": "الحد الأعلى لفئة الحصى الخشن جدًا بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦32⁩",
-      "what": "الحد الأسفل لفئة الحصى الخشن جدًا بالمليمتر",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
-      "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2.60 to 2.80⁩",
-      "what": "مدى الكثافة النوعية للحجر الجيري",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
-      "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/EM1110-2-4000",
-      "type": "source",
-      "code": "107",
-      "code_source": "registry"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "تصنيف الجمعية الجيوفيزيائية الأمريكية بيقسم الرواسب من الطين الناعم جدًا للجلاميد الكبيرة بحدود حجم، والمتوسط الهندسي لكل فئة هو الجذر التربيعي لحاصل ضرب حدّيها، ومش متوسط حسابي.",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص50، جدول 3-1"
-    },
-    {
-      "rule": "الكثافة النوعية للكوارتز من 2.60 إلى 2.70، والقيمة 2.65 بتتفرض لخلائط الرواسب الخشنة، والافتراض بيسقط لما الحبيبات مش كوارتزية فلازم قياس للموقع.",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص56، جدول 3-4"
-    },
-    {
-      "rule": "الكروية لمعظم الحبيبات الرسوبية من 0.3 إلى 0.9، والاستدارة أقل من 0.25 بتعتبر زاوية وأقل من 0.17 زاوية جدًا، والحبيبات بتزيد استدارتها كل ما اتنقلت أبعد.",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص56"
-    },
-    {
-      "rule": "سرعة الترسيب هي السرعة اللي عندها قوة السحب بتساوي الوزن المغمور، والسرعة القياسية بتتقاس في ماء مقطر ساكن عند 24 °C، والحبيبة تفضل معلقة طالما المركبة الرأسية للاضطراب أكبر من سرعة ترسيبها.",
-      "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص57"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 60,
-        "vo": "حفنة طين وحفنة حصى، الاتنين راسب، والاتنين بيتنقلوا بالماء. الفرق بينهم في الحجم بأكتر من أربع مرات بالأس عشرة، والفرق ده بيغيّر كل حساب بعد كده. الحلقة دي عن المادة نفسها.",
-        "screen": "حفنة طين وحفنة حصى جنب بعض، ومقياس حجم بينهم."
-      },
-      {
-        "n": 2,
-        "dur": 60,
-        "vo": "المصدر بيستخدم تصنيف الجمعية الجيوفيزيائية الأمريكية. الجدول بيمشي من الطين الناعم جدًا للجلاميد الكبيرة، ولكل فئة حدّين ومتوسط هندسي، والمتوسط ده هو الرقم اللي بيدخل الحساب.",
-        "screen": "جدول التصنيف على الشاشة، والصفوف بتتحرك من فوق لتحت."
-      },
-      {
-        "n": 3,
-        "dur": 65,
-        "vo": "الحد الفاصل بين الرمل والسلت عند 0.0625 mm. الرمل الخشن من 1.0 إلى 0.5 mm، والمتوسط من 0.5 إلى 0.25 mm بمتوسط هندسي 354 µm، والناعم من 0.25 إلى 0.125 mm بمتوسط 177 µm.",
-        "screen": "الجزء الرملي من الجدول مكبّر، والحدود والمتوسطات بتظهر على الشاشة."
-      },
-      {
-        "n": 4,
-        "dur": 60,
-        "vo": "والرمل الخشن جدًا من 2.0 إلى 1.0 mm بمتوسط 1.41 mm. والسلت الخشن بمتوسط 44.1 µm. والطين الناعم جدًا بمتوسط 0.345 µm. والحصى الخشن جدًا بمتوسط 45.3 mm.",
-        "screen": "مقياس لوغاريتمي للحبيبات، وكل فئة بتظهر على مكانها."
-      },
-      {
-        "n": 5,
-        "dur": 55,
-        "vo": "المتوسط الهندسي مش متوسط حسابي. الحدود نفسها متسلسلة هندسيًا، فالمتوسط هو الجذر التربيعي لحاصل ضرب الحدّين. لو استخدمت المتوسط الحسابي، الفئة الكبيرة بتسحب الرقم لتحت وتبقى غلط.",
-        "screen": "مقارنة بين متوسط حسابي ومتوسط هندسي على نفس الفئة، والفرق مكتوب."
-      },
-      {
-        "n": 6,
-        "dur": 60,
-        "vo": "الحبيبة الطبيعية مش كورة. الكروية بتقيس قربها من الكورة، والقيم لمعظم الرواسب من 0.3 إلى 0.9. والاستدارة أقل من 0.25 بتعتبر زاوية، وأقل من 0.17 زاوية جدًا. وكل ما الحبيبة تتنقل أبعد، حوافها بتتلمّع.",
-        "screen": "صور حبيبات تحت الميكروسكوب: زاوية ومستديرة، ومقياس الكروية جنبها."
-      },
-      {
-        "n": 7,
-        "dur": 65,
-        "vo": "الكثافة النوعية نسبة كثافة الحبيبة لكثافة الماء. الكوارتز من 2.60 إلى 2.70، والبازلت من 2.70 إلى 2.90، والماجنتيت من 3.20 إلى 3.50، والبلاستيك من 1.14 إلى 1.25.",
-        "screen": "جدول الكثافة النوعية، وأعمدة بتقارن الصخور ببعضها."
-      },
-      {
-        "n": 8,
-        "dur": 60,
-        "vo": "ومعظم رمل وحصى الأنهار كوارتز، فالقيمة 2.65 بتتفرض للخلائط الخشنة. لكن الافتراض بيسقط في المناطق البركانية ومناطق التعدين، وساعتها الفرق بين 2.65 و3.20 بيغيّر الوزن المغمور وسرعة الترسيب.",
-        "screen": "حبيبتين بنفس الحجم وكثافة مختلفة، وسهم بيوضح اختلاف سرعة النزول."
-      },
-      {
-        "n": 9,
-        "dur": 60,
-        "vo": "سرعة الترسيب هي السرعة اللي عندها قوة السحب بتساوي الوزن المغمور. القياس القياسي في ماء مقطر ساكن عند 24 °C. والحبيبة تفضل معلقة طالما المركبة الرأسية للاضطراب أكبر من سرعة ترسيبها.",
-        "screen": "حبيبة بتنزل في عمود ماء، وسهم اضطراب لفوق وسهم ترسيب لتحت."
-      },
-      {
-        "n": 10,
-        "dur": 55,
-        "vo": "والطين حالة خاصة. حبيباته رقائقية وبتتجمّع في كتل، والكتل بتترسب أسرع من الحبيبة المفردة. عشان كده قياس الطين بيتعمل بظروف مختلفة، والنتيجة بتعتمد على الطريقة مش على الحبيبة لوحدها.",
-        "screen": "حبيبات طين رقائقية بتتكتل، ومقياسين: حبيبة مفردة وكتلة."
-      },
-      {
-        "n": 11,
-        "dur": 60,
-        "vo": "اللي تاخده معاك: الحبيبة ليها أربع أرقام بتحدد سلوكها — الحجم، والشكل، والكثافة النوعية، وسرعة الترسيب. وأي حساب نقل من غير الأربعة دول تقدير مش حساب.",
-        "screen": "أربع كروت: حجم، شكل، كثافة نوعية، سرعة ترسيب، وتحتها سهم لخانة النقل الرسوبي."
-      }
-    ]
+   ]
   },
-  "quiz": [
+  {
+   "t": "p",
+   "ar": "كل حساب نقل رسوبي بيبدأ بسؤال عن المادة نفسها: الحبيبة قد إيه، وشكلها إيه، وكثافتها كام، وبتنزل بسرعة قد إيه؟ الحلقة دي بتجاوب على الأربعة من جداول المصدر، مش من الذاكرة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "التصنيف الحجمي",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المصدر بيستخدم تصنيف الجمعية الجيوفيزيائية الأمريكية. الجدول بيمشي من الطين الناعم جدًا لحد الجلاميد الكبيرة، ولكل فئة حدّين ومتوسط هندسي. المتوسط مش متوسط حسابي، هو الجذر التربيعي لحاصل ضرب الحدّين، لأن الحدود نفسها متسلسلة هندسيًا.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الحد الفاصل بين الرمل والسلت عند 0.0625 mm. الرمل الخشن من 1.0 إلى 0.5 mm، والرمل المتوسط من 0.5 إلى 0.25 mm بمتوسط هندسي 354 µm، والرمل الناعم من 0.25 إلى 0.125 mm بمتوسط 177 µm.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والرمل الخشن جدًا من 2.0 إلى 1.0 mm بمتوسط هندسي 1.41 mm. والسلت الخشن من 0.0625 إلى 0.031 mm بمتوسط 44.1 µm. والطين الناعم جدًا من 0.0005 إلى 0.00024 mm بمتوسط 0.345 µm.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي الاتجاه التاني، الحصى الخشن جدًا من 64 إلى 32 mm بمتوسط 45.3 mm. الفرق بين طين 0.345 µm وحصى 45.3 mm أربع مرات بالأس عشرة تقريبًا، وده اللي بيخلّي معاملة الرواسب مختلفة تمامًا عن معاملة الماء.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الشكل: مش كورة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الحبيبة الطبيعية مش كورة. الكروية بتقيس قربها من الكورة، والقيم لمعظم الرواسب الرسوبية من 0.3 إلى 0.9. والاستدارة بتقيس نعومة الحواف: أقل من 0.25 بتعتبر زاوية، وأقل من 0.17 زاوية جدًا. وكل ما الحبيبة تتنقل أبعد، كل ما الاستدارة تزيد.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الكثافة النوعية",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الكثافة النوعية هي نسبة كثافة الحبيبة لكثافة الماء. في الجدول: الكوارتز من 2.60 إلى 2.70، والحجر الجيري من 2.60 إلى 2.80، والبازلت من 2.70 إلى 2.90، والماجنتيت من 3.20 إلى 3.50، والبلاستيك من 1.14 إلى 1.25.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ومعظم الرمل والحصى في الأنهار كوارتز، فالقيمة 2.65 بتتفرض لخلائط الرواسب الخشنة. لكن الافتراض ده بيسقط لما الحبيبات جاية من صخور بركانية أو مناطق تعدين، وساعتها لازم قياس للموقع. الفرق بين 2.65 و3.20 بيفرق في الوزن المغمور بنسبة كبيرة، ومنه في سرعة الترسيب.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "سرعة الترسيب",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "سرعة الترسيب هي السرعة اللي عندها قوة السحب بتساوي الوزن المغمور للحبيبة. السرعة القياسية بتتقاس في ماء مقطر ساكن عند 24 °C، والحبيبة بتفضل معلقة طالما المركبة الرأسية لاضطراب القاع أكبر من سرعة ترسيبها. يعني نفس الحبيبة تفضل معلقة في نهر مضطرب وتقعد على القاع في ماء هادي.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والطين حالة خاصة: حبيباته رقائقية وبتميل تتجمّع في كتل أكبر، وده بيغيّر سرعة ترسيبها بشكل كبير. عشان كده قياس الطين والسلت بيتعمل بظروف مختلفة عن الرمل، والنتيجة بتعتمد على الطريقة مش على الحبيبة لوحدها.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "المتوسط الهندسي لفئة الرمل المتوسط اللي حدودها 0.5 و0.25 mm هو أنهي قيمة في الجدول؟",
-      "options": [
-        "177 µm",
-        "354 µm",
-        "44.1 µm",
-        "1.41 mm"
-      ],
-      "a": 1,
-      "why": "المتوسط الهندسي هو الجذر التربيعي لحاصل ضرب حدّي الفئة، فيقع بين 0.25 و0.5، والجدول بيدّي 354 µm، مش المتوسط الحسابي."
+     "ar": "بدء الحركة وقوى القص وحساب الإجهاد الحاكم للنقل: ليها حلقة لوحدها.",
+     "en": ""
     },
     {
-      "q": "إمتى الحبيبة تفضل معلقة في النهر؟",
-      "options": [
-        "لما كثافتها تقل عن كثافة الماء",
-        "لما المركبة الرأسية لاضطراب القاع تزيد عن سرعة ترسيبها",
-        "لما قطرها يزيد عن 1.41 mm",
-        "لما الميل يزيد عن 0.0625"
-      ],
-      "a": 1,
-      "why": "الحبيبة تفضل معلقة طالما المركبة الرأسية للاضطراب أكبر من سرعة ترسيبها، وده اللي بيربط الترسيب بهيدروليكا النهر."
+     "ar": "معادلات النقل الرسوبي المعلّق والقاعي وحساب الحمل: حلقة لوحدها.",
+     "en": ""
     },
     {
-      "q": "ليه القيمة 2.65 للكثافة النوعية مش كفاية لكل الرواسب؟",
-      "options": [
-        "لأنها صح للكوارتز بس، والرواسب البركانية أو المعدنية ممكن توصل 3.20 وأكتر",
-        "لأنها تتغير مع الحرارة كل ساعة",
-        "لأنها تنفع للطين بس",
-        "لأنها مش موجودة في الجدول"
-      ],
-      "a": 0,
-      "why": "2.65 قيمة شائعة لخلائط الكوارتز، لكن الماجنتيت مثلًا من 3.20 إلى 3.50، والافتراض بيسقط لما المصدر مش كوارتز."
+     "ar": "طرق القياس الحقلي بأجهزة السحب والقياسات المتقاطعة: ليها حلقة في النمذجة والقياس.",
+     "en": ""
+    },
+    {
+     "ar": "الكثافة الكلية والمسامية والانضغاط: الحلقة بتذكر إنها خواص للراسب المجمّع، ومابتكملش حسابها.",
+     "en": ""
     }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: الحبيبة ليها أربع أرقام بتحدد سلوكها — الحجم، والشكل، والكثافة النوعية، وسرعة الترسيب. أي حساب نقل من غير الأربعة دول تقدير مش حساب.",
+   "en": ""
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦0.0625⁩",
+   "what": "الحد الفاصل بين الرمل والسلت في تصنيف الجمعية الجيوفيزيائية الأمريكية",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-1"
+  },
+  {
+   "v": "⁦1.0⁩",
+   "what": "الحد الأعلى لفئة الرمل الخشن جدًا بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-2"
+  },
+  {
+   "v": "⁦0.5⁩",
+   "what": "الحد الأعلى لفئة الرمل المتوسط بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-3"
+  },
+  {
+   "v": "⁦0.25⁩",
+   "what": "الحد الأعلى لفئة الرمل الناعم بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-4"
+  },
+  {
+   "v": "⁦1.41 mm⁩",
+   "what": "المتوسط الهندسي لفئة الرمل الخشن جدًا",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-5"
+  },
+  {
+   "v": "⁦354 µm⁩",
+   "what": "المتوسط الهندسي لفئة الرمل المتوسط",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-6"
+  },
+  {
+   "v": "⁦177 µm⁩",
+   "what": "المتوسط الهندسي لفئة الرمل الناعم",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-7"
+  },
+  {
+   "v": "⁦44.1 µm⁩",
+   "what": "المتوسط الهندسي لفئة السلت الخشن",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-8"
+  },
+  {
+   "v": "⁦0.345 µm⁩",
+   "what": "المتوسط الهندسي لفئة الطين الناعم جدًا",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-9"
+  },
+  {
+   "v": "⁦45.3 mm⁩",
+   "what": "المتوسط الهندسي لفئة الحصى الخشن جدًا",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-10"
+  },
+  {
+   "v": "⁦0.3 to 0.9⁩",
+   "what": "مدى الكروية لمعظم الحبيبات الرسوبية",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-11"
+  },
+  {
+   "v": "⁦0.25⁩",
+   "what": "حد الاستدارة اللي تحته الحبيبة بتعتبر زاوية",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-12"
+  },
+  {
+   "v": "⁦0.17⁩",
+   "what": "حد الاستدارة اللي تحته الحبيبة بتعتبر زاوية جدًا",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-13"
+  },
+  {
+   "v": "⁦2.65⁩",
+   "what": "الكثافة النوعية اللي بتتفرض لخلائط الرواسب الخشنة الكوارتزية",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-14"
+  },
+  {
+   "v": "⁦2.60 to 2.70⁩",
+   "what": "مدى الكثافة النوعية للكوارتز",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-15"
+  },
+  {
+   "v": "⁦2.70 to 2.90⁩",
+   "what": "مدى الكثافة النوعية للبازلت",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-16"
+  },
+  {
+   "v": "⁦3.20 to 3.50⁩",
+   "what": "مدى الكثافة النوعية للماجنتيت",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-17"
+  },
+  {
+   "v": "⁦1.14 to 1.25⁩",
+   "what": "مدى الكثافة النوعية لمادة البلاستيك المستخدمة في النماذج المادية",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-18"
+  },
+  {
+   "v": "⁦24 °C⁩",
+   "what": "درجة حرارة الماء القياسية اللي بتتقاس عندها سرعة الترسيب القياسية",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص57",
+   "crop": "/downloads/rn-s1-crops/16-05-p57-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-19"
+  },
+  {
+   "v": "⁦2.0⁩",
+   "what": "الحد الأعلى لفئة الرمل الخشن جدًا في الجدول، والحد الفاصل بين الرمل والحصى الناعم",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-20"
+  },
+  {
+   "v": "⁦0.125⁩",
+   "what": "الحد الأسفل لفئة الرمل الناعم بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-21"
+  },
+  {
+   "v": "⁦0.031⁩",
+   "what": "الحد الأسفل لفئة السلت الخشن بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-22"
+  },
+  {
+   "v": "⁦0.0005⁩",
+   "what": "الحد الأعلى لفئة الطين الناعم جدًا بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-23"
+  },
+  {
+   "v": "⁦0.00024⁩",
+   "what": "الحد الأسفل لفئة الطين الناعم جدًا بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-24"
+  },
+  {
+   "v": "⁦64⁩",
+   "what": "الحد الأعلى لفئة الحصى الخشن جدًا بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-25"
+  },
+  {
+   "v": "⁦32⁩",
+   "what": "الحد الأسفل لفئة الحصى الخشن جدًا بالمليمتر",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص50، جدول 3-1",
+   "crop": "/downloads/rn-s1-crops/16-05-p50-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-26"
+  },
+  {
+   "v": "⁦2.60 to 2.80⁩",
+   "what": "مدى الكثافة النوعية للحجر الجيري",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3 «Sediment Properties»، القسم 3-2، ص56، جدول 3-4",
+   "crop": "/downloads/rn-s1-crops/16-05-p56-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/EM1110-2-4000",
+   "type": "source",
+   "code": "107",
+   "code_source": "registry",
+   "id": "107-27"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "تصنيف الجمعية الجيوفيزيائية الأمريكية بيقسم الرواسب من الطين الناعم جدًا للجلاميد الكبيرة بحدود حجم، والمتوسط الهندسي لكل فئة هو الجذر التربيعي لحاصل ضرب حدّيها، ومش متوسط حسابي.",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص50، جدول 3-1"
+  },
+  {
+   "rule": "الكثافة النوعية للكوارتز من 2.60 إلى 2.70، والقيمة 2.65 بتتفرض لخلائط الرواسب الخشنة، والافتراض بيسقط لما الحبيبات مش كوارتزية فلازم قياس للموقع.",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص56، جدول 3-4"
+  },
+  {
+   "rule": "الكروية لمعظم الحبيبات الرسوبية من 0.3 إلى 0.9، والاستدارة أقل من 0.25 بتعتبر زاوية وأقل من 0.17 زاوية جدًا، والحبيبات بتزيد استدارتها كل ما اتنقلت أبعد.",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص56"
+  },
+  {
+   "rule": "سرعة الترسيب هي السرعة اللي عندها قوة السحب بتساوي الوزن المغمور، والسرعة القياسية بتتقاس في ماء مقطر ساكن عند 24 °C، والحبيبة تفضل معلقة طالما المركبة الرأسية للاضطراب أكبر من سرعة ترسيبها.",
+   "src": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs — الفصل 3، القسم 3-2، ص57"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 60,
+    "vo": "حفنة طين وحفنة حصى، الاتنين راسب، والاتنين بيتنقلوا بالماء. الفرق بينهم في الحجم بأكتر من أربع مرات بالأس عشرة، والفرق ده بيغيّر كل حساب بعد كده. الحلقة دي عن المادة نفسها.",
+    "screen": "حفنة طين وحفنة حصى جنب بعض، ومقياس حجم بينهم."
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "المصدر بيستخدم تصنيف الجمعية الجيوفيزيائية الأمريكية. الجدول بيمشي من الطين الناعم جدًا للجلاميد الكبيرة، ولكل فئة حدّين ومتوسط هندسي، والمتوسط ده هو الرقم اللي بيدخل الحساب.",
+    "screen": "جدول التصنيف على الشاشة، والصفوف بتتحرك من فوق لتحت."
+   },
+   {
+    "n": 3,
+    "dur": 65,
+    "vo": "الحد الفاصل بين الرمل والسلت عند 0.0625 mm. الرمل الخشن من 1.0 إلى 0.5 mm، والمتوسط من 0.5 إلى 0.25 mm بمتوسط هندسي 354 µm، والناعم من 0.25 إلى 0.125 mm بمتوسط 177 µm.",
+    "screen": "الجزء الرملي من الجدول مكبّر، والحدود والمتوسطات بتظهر على الشاشة."
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "والرمل الخشن جدًا من 2.0 إلى 1.0 mm بمتوسط 1.41 mm. والسلت الخشن بمتوسط 44.1 µm. والطين الناعم جدًا بمتوسط 0.345 µm. والحصى الخشن جدًا بمتوسط 45.3 mm.",
+    "screen": "مقياس لوغاريتمي للحبيبات، وكل فئة بتظهر على مكانها."
+   },
+   {
+    "n": 5,
+    "dur": 55,
+    "vo": "المتوسط الهندسي مش متوسط حسابي. الحدود نفسها متسلسلة هندسيًا، فالمتوسط هو الجذر التربيعي لحاصل ضرب الحدّين. لو استخدمت المتوسط الحسابي، الفئة الكبيرة بتسحب الرقم لتحت وتبقى غلط.",
+    "screen": "مقارنة بين متوسط حسابي ومتوسط هندسي على نفس الفئة، والفرق مكتوب."
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "الحبيبة الطبيعية مش كورة. الكروية بتقيس قربها من الكورة، والقيم لمعظم الرواسب من 0.3 إلى 0.9. والاستدارة أقل من 0.25 بتعتبر زاوية، وأقل من 0.17 زاوية جدًا. وكل ما الحبيبة تتنقل أبعد، حوافها بتتلمّع.",
+    "screen": "صور حبيبات تحت الميكروسكوب: زاوية ومستديرة، ومقياس الكروية جنبها."
+   },
+   {
+    "n": 7,
+    "dur": 65,
+    "vo": "الكثافة النوعية نسبة كثافة الحبيبة لكثافة الماء. الكوارتز من 2.60 إلى 2.70، والبازلت من 2.70 إلى 2.90، والماجنتيت من 3.20 إلى 3.50، والبلاستيك من 1.14 إلى 1.25.",
+    "screen": "جدول الكثافة النوعية، وأعمدة بتقارن الصخور ببعضها."
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "ومعظم رمل وحصى الأنهار كوارتز، فالقيمة 2.65 بتتفرض للخلائط الخشنة. لكن الافتراض بيسقط في المناطق البركانية ومناطق التعدين، وساعتها الفرق بين 2.65 و3.20 بيغيّر الوزن المغمور وسرعة الترسيب.",
+    "screen": "حبيبتين بنفس الحجم وكثافة مختلفة، وسهم بيوضح اختلاف سرعة النزول."
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "سرعة الترسيب هي السرعة اللي عندها قوة السحب بتساوي الوزن المغمور. القياس القياسي في ماء مقطر ساكن عند 24 °C. والحبيبة تفضل معلقة طالما المركبة الرأسية للاضطراب أكبر من سرعة ترسيبها.",
+    "screen": "حبيبة بتنزل في عمود ماء، وسهم اضطراب لفوق وسهم ترسيب لتحت."
+   },
+   {
+    "n": 10,
+    "dur": 55,
+    "vo": "والطين حالة خاصة. حبيباته رقائقية وبتتجمّع في كتل، والكتل بتترسب أسرع من الحبيبة المفردة. عشان كده قياس الطين بيتعمل بظروف مختلفة، والنتيجة بتعتمد على الطريقة مش على الحبيبة لوحدها.",
+    "screen": "حبيبات طين رقائقية بتتكتل، ومقياسين: حبيبة مفردة وكتلة."
+   },
+   {
+    "n": 11,
+    "dur": 60,
+    "vo": "اللي تاخده معاك: الحبيبة ليها أربع أرقام بتحدد سلوكها — الحجم، والشكل، والكثافة النوعية، وسرعة الترسيب. وأي حساب نقل من غير الأربعة دول تقدير مش حساب.",
+    "screen": "أربع كروت: حجم، شكل، كثافة نوعية، سرعة ترسيب، وتحتها سهم لخانة النقل الرسوبي."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "المتوسط الهندسي لفئة الرمل المتوسط اللي حدودها 0.5 و0.25 mm هو أنهي قيمة في الجدول؟",
+   "options": [
+    "177 µm",
+    "354 µm",
+    "44.1 µm",
+    "1.41 mm"
+   ],
+   "a": 1,
+   "why": "المتوسط الهندسي هو الجذر التربيعي لحاصل ضرب حدّي الفئة، فيقع بين 0.25 و0.5، والجدول بيدّي 354 µm، مش المتوسط الحسابي."
+  },
+  {
+   "q": "إمتى الحبيبة تفضل معلقة في النهر؟",
+   "options": [
+    "لما كثافتها تقل عن كثافة الماء",
+    "لما المركبة الرأسية لاضطراب القاع تزيد عن سرعة ترسيبها",
+    "لما قطرها يزيد عن 1.41 mm",
+    "لما الميل يزيد عن 0.0625"
+   ],
+   "a": 1,
+   "why": "الحبيبة تفضل معلقة طالما المركبة الرأسية للاضطراب أكبر من سرعة ترسيبها، وده اللي بيربط الترسيب بهيدروليكا النهر."
+  },
+  {
+   "q": "ليه القيمة 2.65 للكثافة النوعية مش كفاية لكل الرواسب؟",
+   "options": [
+    "لأنها صح للكوارتز بس، والرواسب البركانية أو المعدنية ممكن توصل 3.20 وأكتر",
+    "لأنها تتغير مع الحرارة كل ساعة",
+    "لأنها تنفع للطين بس",
+    "لأنها مش موجودة في الجدول"
+   ],
+   "a": 0,
+   "why": "2.65 قيمة شائعة لخلائط الكوارتز، لكن الماجنتيت مثلًا من 3.20 إلى 3.50، والافتراض بيسقط لما المصدر مش كوارتز."
+  }
+ ]
 }

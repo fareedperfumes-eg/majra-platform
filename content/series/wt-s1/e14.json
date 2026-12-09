@@ -1,572 +1,594 @@
 {
-  "id": "wt-s1-e14",
-  "n": 14,
-  "title": {
-    "ar": "معالجة المخلفات والحمأة: الحاجة اللي بتفضل في الآخر",
-    "en": "Residuals and sludge: what is left at the end"
+ "id": "wt-s1-e14",
+ "n": 14,
+ "title": {
+  "ar": "معالجة المخلفات والحمأة: الحاجة اللي بتفضل في الآخر",
+  "en": "Residuals and sludge: what is left at the end"
+ },
+ "idea": {
+  "ar": "كل محطة بتنضّف مياه، وبالتالي بتطلّع حاجة تانية. الحلقة بتتبع المخلفات من لحظة سحبها: نسبة الجوامد، إزاي تتحرك، إيه اللي بيتعمل فيها قبل النزع، وإمتى تبقى مادة تنفع مش مشكلة تتشال.",
+  "en": ""
+ },
+ "minutes": 13,
+ "note": "المصدر: TM 5-814-3/AFM 88-11 Vol. III (1988)، 254 صفحة، 4,227,345 بايت، ترقيم بالفصل والصفحة (PDF = صفحة الفصل + 143 في الفصل 16). المصدر ده دليل فني عسكري من 1988 مش معيار ساري؛ الأرقام هي اللي منشورة فيه، والقارئ اللي بيصمّم منشأة دلوقتي لازم يرجع للمعيار الساري. الدرس بيوري منطق التصميم، مش بياخدله قرار.",
+ "symbols": [
+  "TM",
+  "AFM",
+  "UFC",
+  "FeCl3",
+  "CaO"
+ ],
+ "units": [
+  {
+   "code": "08-11",
+   "title": "معالجة المخلفات والحمأة"
+  }
+ ],
+ "material": [
+  {
+   "n": 180,
+   "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 16 «Sludge Handling, Treatment, and Disposal» (ص16-1 إلى ص16-19)",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": ""
   },
-  "idea": {
-    "ar": "كل محطة بتنضّف مياه، وبالتالي بتطلّع حاجة تانية. الحلقة بتتبع المخلفات من لحظة سحبها: نسبة الجوامد، إزاي تتحرك، إيه اللي بيتعمل فيها قبل النزع، وإمتى تبقى مادة تنفع مش مشكلة تتشال.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "المخلفات (residuals): كل حاجة المحطة بتطلعها غير المياه المعالجة.",
+     "en": ""
+    },
+    {
+     "ar": "الحمأة الابتدائية (primary sludge): اللي بتترسب في أحواض الترسيب الأولى.",
+     "en": ""
+    },
+    {
+     "ar": "التكييف (conditioning): معالجة كيميائية أو حرارية بتخلي الحمأة تسلّم مياهها أسهل.",
+     "en": ""
+    },
+    {
+     "ar": "نزع المياه (dewatering): طلّع أكبر كمية مياه من الحمأة قبل النقل أو التخلص.",
+     "en": ""
+    },
+    {
+     "ar": "كعكة الحمأة (sludge cake): الناتج الصلب بعد نزع المياه.",
+     "en": ""
+    }
+   ]
   },
-  "minutes": 13,
-  "note": "المصدر: TM 5-814-3/AFM 88-11 Vol. III (1988)، 254 صفحة، 4,227,345 بايت، ترقيم بالفصل والصفحة (PDF = صفحة الفصل + 143 في الفصل 16). المصدر ده دليل فني عسكري من 1988 مش معيار ساري؛ الأرقام هي اللي منشورة فيه، والقارئ اللي بيصمّم منشأة دلوقتي لازم يرجع للمعيار الساري. الدرس بيوري منطق التصميم، مش بياخدله قرار.",
-  "symbols": [
-    "TM",
-    "AFM",
-    "UFC",
-    "FeCl3",
-    "CaO"
-  ],
-  "units": [
-    {
-      "code": "08-11",
-      "title": "معالجة المخلفات والحمأة"
-    }
-  ],
-  "material": [
-    {
-      "n": 180,
-      "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 16 «Sludge Handling, Treatment, and Disposal» (ص16-1 إلى ص16-19)",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "المخلفات (residuals): كل حاجة المحطة بتطلعها غير المياه المعالجة.",
-          "en": ""
-        },
-        {
-          "ar": "الحمأة الابتدائية (primary sludge): اللي بتترسب في أحواض الترسيب الأولى.",
-          "en": ""
-        },
-        {
-          "ar": "التكييف (conditioning): معالجة كيميائية أو حرارية بتخلي الحمأة تسلّم مياهها أسهل.",
-          "en": ""
-        },
-        {
-          "ar": "نزع المياه (dewatering): طلّع أكبر كمية مياه من الحمأة قبل النقل أو التخلص.",
-          "en": ""
-        },
-        {
-          "ar": "كعكة الحمأة (sludge cake): الناتج الصلب بعد نزع المياه.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "h",
-      "ar": "الفكرة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المحطة بتاخد مياه وتطلّع مياه، بس مش بتختفي حاجة. كل اللي اتشال من المياه بيتجمع في مكان تاني، والحلقة دي بتتبع الحاجة دي من لحظة سحبها لحد ما تخرج من المحطة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والمستند بيقول الهدف بصراحة: تقليل حجم المخلفات وتجهيزها للتخلص النهائي. وفيه هدف تاني بيضيفه: استخدام الغاز لو اخترت الهضم اللاهوائي، ومحاولة تسويق المخلفات كمحسّن للتربة بدل ما تدفع فلوس تتخلص منها.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "نسبة الجوامد هي الرقم اللي بيحكم",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الحمأة الابتدائية فيها من 3 لـ6 في المية جوامد. الرقم ده هو اللي بيحدد كل حاجة بعد كده: المضخة، والماسورة، وحجم الحوض، وطريقة النزع.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ولو الحمأة أقل من 10 في المية جوامد، ممكن تتحرك في مواسير طرد. وتحت 2 في المية خصائصها الهيدروليكية قريبة من المياه. بس فوق 2 في المية، الفواقد بالاحتكاك بتزيد من مرة ونص لأربع مرات مقارنة بالمياه.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والسرعة لازم تفضل فوق 2 قدم في الثانية، لأن السرعة القليلة بتخلي الجوامد تترسب في الماسورة وتسدها. والحرارة بتزوّد الفواقد كمان، فالماسورة اللي شغالة في الشتا غير الصيف.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "قبل النزع: التكييف",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الحمأة مش بتسلّم مياهها بسهولة، فلازم تكييف. التكييف الكيميائي بأملاح حديد أو جير أو بوليمرات، والتكييف الحراري بالحرارة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والتكييف الحراري بيشتغل على 350 لـ390 درجة فهرنهايت، لمدة 30 دقيقة، وضغط من 180 لـ210 رطل لكل بوصة مربعة. بعدها الحمأة بتتحسّن قابلية نزع المياه منها بشكل كبير.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والهدف من كل ده إن الرطوبة توصل لـ60 لـ80 في المية، حسب طريقة التخلص. الرقم ده هو اللي بيحدد إنت هتنقل مياه ولا هتنقل جوامد.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "النزع والتخلص",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وفيه طرق نزع كتير، والاختيار بينهم مش ذوق. مكبس الترشيح بيطلع كعكة فيها من 35 لـ42 في المية جوامد، والمكبس الغشائي بيوصل لـ38 لـ47 في المية. والطرد المركزي بيطلع من 15 لـ21 في المية.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والفرق بين 40 في المية و18 في المية مش تفصيلة: الحمأة اللي فيها 40 في المية جوامد نصها تقريبًا جوامد، فالفلوس اللي بتتدفع في النقل أقل بكتير. بس المكبس بيحتاج تكييف كيميائي أكتر وتشغيل أدق.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والسائل اللي بيتفصل من النزع مش بيترمي، بيرجع لرأس المحطة ويتعالج تاني. ده معناه إن النزع مش بيخلص من الحمل، ده بينقله في صورة مركزة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "اختيار طريقة التخلص النهائي ودراسة الجدوى الاقتصادية: الحلقة بتشرح سلسلة المعالجة، والقرار النهائي بيعتمد على موقع المنشأة واللوائح المحلية.",
-          "en": ""
-        },
-        {
-          "ar": "تصميم المكبس أو الطرد المركزي بالتفصيل: المستند بيحيل لجداول المزايا والعيوب ومثال تصميم في الملحق.",
-          "en": ""
-        },
-        {
-          "ar": "جودة الحمأة من ناحية المعادن الثقيلة والممرضات: مش في الفصل ده.",
-          "en": ""
-        },
-        {
-          "ar": "المعايير الحالية: ده دليل فني قديم مش معيار ساري، والمعيار الساري دلوقتي بيحيل للمعايير الصناعية، فأي قرار تصميم بيتاخد من المعيار الساري مش من الدرس.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: المخلفات مش نهاية القصة، دي بداية مسار تاني. نسبة الجوامد هي اللي بتحدد المضخة والحجم وطريقة النزع، وكل خطوة في المسار بتغيّر الرقم اللي بعدها.",
-      "en": ""
-    }
-  ],
-  "numbers": [
-    {
-      "v": "⁦3⁩",
-      "what": "أقل نسبة جوامد في الحمأة الابتدائية (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-1 General considerations» — ص16-1",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦6⁩",
-      "what": "أعلى نسبة جوامد في الحمأة الابتدائية (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-1 General considerations» — ص16-1",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦10⁩",
-      "what": "حد الجوامد اللي تحته تتحرك الحمأة في مواسير طرد (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2⁩",
-      "what": "نسبة الجوامد اللي فوقها الفواقد بالاحتكاك بتزيد (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1.5⁩",
-      "what": "أقل مضاعف لفواقد الاحتكاك مقارنة بالمياه",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦4⁩",
-      "what": "أعلى مضاعف لفواقد الاحتكاك مقارنة بالمياه",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2⁩",
-      "what": "أقل سرعة مسموحة في ماسورة الحمأة (قدم في الثانية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦350⁩",
-      "what": "أقل حرارة للتكييف الحراري (درجة فهرنهايت)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦390⁩",
-      "what": "أعلى حرارة للتكييف الحراري (درجة فهرنهايت)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦30⁩",
-      "what": "مدة التكييف الحراري (دقيقة)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦180⁩",
-      "what": "أقل ضغط للتكييف الحراري (رطل لكل بوصة مربعة)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦210⁩",
-      "what": "أعلى ضغط للتكييف الحراري (رطل لكل بوصة مربعة)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦60⁩",
-      "what": "أقل رطوبة مستهدفة بعد النزع (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦80⁩",
-      "what": "أعلى رطوبة مستهدفة بعد النزع (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦35⁩",
-      "what": "أقل نسبة جوامد في كعكة مكبس الترشيح (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦42⁩",
-      "what": "أعلى نسبة جوامد في كعكة مكبس الترشيح (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦38⁩",
-      "what": "أقل نسبة جوامد في كعكة المكبس الغشائي (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦47⁩",
-      "what": "أعلى نسبة جوامد في كعكة المكبس الغشائي (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦15⁩",
-      "what": "أقل نسبة جوامد من الطرد المركزي ذي الوعاء الصلب (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-17.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦21⁩",
-      "what": "أعلى نسبة جوامد من الطرد المركزي ذي الوعاء الصلب (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-17.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦18⁩",
-      "what": "نسبة الجوامد في المثال المقارن (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-17.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦40⁩",
-      "what": "نسبة الجوامد في المثال المقارن (في المية)",
-      "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
-      "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
-      "crop_kind": "page",
-      "source_id": "SRC/TM-5-814-3",
-      "type": "source",
-      "code": "180",
-      "code_source": "registry"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "الهدف من معالجة المخلفات تقليل الحجم وتجهيزها للتخلص النهائي، مع محاولة استخدام الغاز لو فيه هضم لاهوائي والاستفادة من المخلفات كمحسّن تربة بدل دفع تكلفة تخلص.",
-      "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-1 General considerations» — ص16-1"
-    },
-    {
-      "rule": "نسبة الجوامد هي اللي بتحكم النقل والنزع: تحت 10 في المية ممكن الطرد في مواسير، وفوق 2 في المية فواقد الاحتكاك بتزيد من مرة ونص لأربع مرات، والسرعة ما تقلش عن 2 قدم في الثانية.",
-      "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-2 Sludge pumping» — ص16-1"
-    },
-    {
-      "rule": "التكييف الحراري على 350 لـ390 درجة فهرنهايت لمدة 30 دقيقة وضغط 180 لـ210 رطل لكل بوصة مربعة.",
-      "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
-    },
-    {
-      "rule": "الرطوبة المستهدفة بعد النزع من 60 لـ80 في المية حسب طريقة التخلص.",
-      "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
-    },
-    {
-      "rule": "طريقة النزع بتحدد نسبة الجوامد في الكعكة: مكبس الترشيح أعلى من الطرد المركزي، ومقابلها تكييف كيميائي وتشغيل أدق.",
-      "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 60,
-        "vo": "المحطة بتاخد مياه وتطلّع مياه، بس مش بتختفي حاجة. كل اللي اتشال من المياه بيتجمع في مكان تاني، والحلقة دي بتتبع الحاجة دي من لحظة سحبها لحد ما تخرج من المحطة.",
-        "screen": "خط المعالجة كامل، وسهم بيتجه لأسفل عند كل وحدة بيجمّع مخلفات"
-      },
-      {
-        "n": 2,
-        "dur": 60,
-        "vo": "والمستند بيقول الهدف بصراحة: تقليل حجم المخلفات وتجهيزها للتخلص النهائي. وفيه هدف تاني: استخدام الغاز لو فيه هضم لاهوائي، ومحاولة الاستفادة من المخلفات كمحسّن تربة بدل ما تدفع فلوس تتخلص منها.",
-        "screen": "ثلاث أهداف مكتوبة: تقليل الحجم، استغلال الغاز، الاستفادة كمحسّن تربة"
-      },
-      {
-        "n": 3,
-        "dur": 60,
-        "vo": "الحمأة الابتدائية فيها من 3 لـ6 في المية جوامد. الرقم ده هو اللي بيحدد كل حاجة بعد كده: المضخة، والماسورة، وحجم الحوض، وطريقة النزع.",
-        "screen": "عينة حمأة في مخبار مدرج، والنسبة مكتوبة جنبها"
-      },
-      {
-        "n": 4,
-        "dur": 60,
-        "vo": "ولو الحمأة أقل من 10 في المية جوامد، ممكن تتحرك في مواسير طرد. وتحت 2 في المية خصائصها الهيدروليكية قريبة من المياه، فالماسورة بتتصرف زي أي ماسورة مياه.",
-        "screen": "مقارنة بين ماسورة مياه وماسورة حمأة سائلة، والتدفق متشابه"
-      },
-      {
-        "n": 5,
-        "dur": 60,
-        "vo": "بس فوق 2 في المية، الفواقد بالاحتكاك بتزيد من مرة ونص لأربع مرات مقارنة بالمياه. يعني نفس المضخة بنفس القدرة مش هتوصّل نفس المسافة، والمصمم لازم يحسب على الرقم الأعلى.",
-        "screen": "منحنى فواقد بيتصاعد مع زيادة نسبة الجوامد"
-      },
-      {
-        "n": 6,
-        "dur": 60,
-        "vo": "والسرعة لازم تفضل فوق 2 قدم في الثانية، لأن السرعة القليلة بتخلي الجوامد تترسب في الماسورة وتسدها. والحرارة بتزوّد الفواقد كمان، فماسورة الشتا غير الصيف.",
-        "screen": "مقطع ماسورة فيها ترسيب عند السرعة القليلة، وسريان منتظم عند السرعة الكافية"
-      },
-      {
-        "n": 7,
-        "dur": 60,
-        "vo": "والمخلفات مش بتسلّم مياهها بسهولة، فلازم تكييف قبل النزع. التكييف الكيميائي بأملاح حديد أو جير أو بوليمرات، والتكييف الحراري بالحرارة والضغط، وكل واحد فيهم بيغيّر شكل الحمأة قبل ما تدخل على جهاز النزع.",
-        "screen": "ثلاث قنوات تكييف جانب بعض: أملاح حديد، جير، حرارة"
-      },
-      {
-        "n": 8,
-        "dur": 60,
-        "vo": "والتكييف الحراري بيشتغل على 350 لـ390 درجة فهرنهايت، لمدة 30 دقيقة، وضغط من 180 لـ210 رطل لكل بوصة مربعة. بعدها الحمأة بتتحسّن قابلية نزع المياه منها بشكل كبير.",
-        "screen": "مفاعل ضغط بحرارة، والأرقام التلاتة على لوحة التحكم"
-      },
-      {
-        "n": 9,
-        "dur": 60,
-        "vo": "والهدف من كل ده إن الرطوبة توصل لـ60 لـ80 في المية حسب طريقة التخلص. الرقم ده هو اللي بيحدد إنت هتنقل مياه ولا هتنقل جوامد.",
-        "screen": "كعكة حمأة بتتقاس رطوبتها، وجدول بطرق التخلص والرطوبة المناسبة"
-      },
-      {
-        "n": 10,
-        "dur": 60,
-        "vo": "والطرق مختلفة في الناتج. مكبس الترشيح بيطلع كعكة فيها من 35 لـ42 في المية جوامد، والمكبس الغشائي بيوصل لـ38 لـ47 في المية، والطرد المركزي بيطلع من 15 لـ21 في المية.",
-        "screen": "ثلاث صور للكعكة الناتجة من كل جهاز، ونسبة الجوامد مكتوبة تحت كل واحدة"
-      },
-      {
-        "n": 11,
-        "dur": 60,
-        "vo": "والفرق بين 40 في المية و18 في المية مش تفصيلة. الحمأة اللي فيها 40 في المية جوامد نصها تقريبًا جوامد، فالفلوس اللي بتتدفع في النقل أقل بكتير، بس المكبس بيحتاج تكييف كيميائي أكتر وتشغيل أدق.",
-        "screen": "مقارنة حجم النقل بين الكعكتين، وفرق التكلفة ظاهر"
-      },
-      {
-        "n": 12,
-        "dur": 60,
-        "vo": "والسائل اللي بيتفصل من النزع مش بيترمي، بيرجع لرأس المحطة ويتعالج تاني. ده معناه إن النزع مش بيخلص من الحمل، ده بينقله في صورة مركزة.",
-        "screen": "سهم رجوع من وحدة النزع لرأس المحطة، والحمل مكتوب عليه"
-      },
-      {
-        "n": 13,
-        "dur": 60,
-        "vo": "اللي تاخده معاك: المخلفات مش نهاية القصة، دي بداية مسار تاني. نسبة الجوامد هي اللي بتحدد المضخة والحجم وطريقة النزع، وكل خطوة في المسار بتغيّر الرقم اللي بعدها.",
-        "screen": "خريطة مسار المخلفات من السحب لحد الخروج، وكل خطوة مكتوب جنبها رقمها"
-      }
-    ]
+  {
+   "t": "h",
+   "ar": "الفكرة",
+   "en": ""
   },
-  "quiz": [
+  {
+   "t": "p",
+   "ar": "المحطة بتاخد مياه وتطلّع مياه، بس مش بتختفي حاجة. كل اللي اتشال من المياه بيتجمع في مكان تاني، والحلقة دي بتتبع الحاجة دي من لحظة سحبها لحد ما تخرج من المحطة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والمستند بيقول الهدف بصراحة: تقليل حجم المخلفات وتجهيزها للتخلص النهائي. وفيه هدف تاني بيضيفه: استخدام الغاز لو اخترت الهضم اللاهوائي، ومحاولة تسويق المخلفات كمحسّن للتربة بدل ما تدفع فلوس تتخلص منها.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "نسبة الجوامد هي الرقم اللي بيحكم",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الحمأة الابتدائية فيها من 3 لـ6 في المية جوامد. الرقم ده هو اللي بيحدد كل حاجة بعد كده: المضخة، والماسورة، وحجم الحوض، وطريقة النزع.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ولو الحمأة أقل من 10 في المية جوامد، ممكن تتحرك في مواسير طرد. وتحت 2 في المية خصائصها الهيدروليكية قريبة من المياه. بس فوق 2 في المية، الفواقد بالاحتكاك بتزيد من مرة ونص لأربع مرات مقارنة بالمياه.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والسرعة لازم تفضل فوق 2 قدم في الثانية، لأن السرعة القليلة بتخلي الجوامد تترسب في الماسورة وتسدها. والحرارة بتزوّد الفواقد كمان، فالماسورة اللي شغالة في الشتا غير الصيف.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "قبل النزع: التكييف",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الحمأة مش بتسلّم مياهها بسهولة، فلازم تكييف. التكييف الكيميائي بأملاح حديد أو جير أو بوليمرات، والتكييف الحراري بالحرارة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والتكييف الحراري بيشتغل على 350 لـ390 درجة فهرنهايت، لمدة 30 دقيقة، وضغط من 180 لـ210 رطل لكل بوصة مربعة. بعدها الحمأة بتتحسّن قابلية نزع المياه منها بشكل كبير.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والهدف من كل ده إن الرطوبة توصل لـ60 لـ80 في المية، حسب طريقة التخلص. الرقم ده هو اللي بيحدد إنت هتنقل مياه ولا هتنقل جوامد.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "النزع والتخلص",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفيه طرق نزع كتير، والاختيار بينهم مش ذوق. مكبس الترشيح بيطلع كعكة فيها من 35 لـ42 في المية جوامد، والمكبس الغشائي بيوصل لـ38 لـ47 في المية. والطرد المركزي بيطلع من 15 لـ21 في المية.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والفرق بين 40 في المية و18 في المية مش تفصيلة: الحمأة اللي فيها 40 في المية جوامد نصها تقريبًا جوامد، فالفلوس اللي بتتدفع في النقل أقل بكتير. بس المكبس بيحتاج تكييف كيميائي أكتر وتشغيل أدق.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والسائل اللي بيتفصل من النزع مش بيترمي، بيرجع لرأس المحطة ويتعالج تاني. ده معناه إن النزع مش بيخلص من الحمل، ده بينقله في صورة مركزة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "ليه نسبة الجوامد هي أهم رقم في مسار المخلفات؟",
-      "options": [
-        "لأنها بتحدد لون الحمأة",
-        "لأنها بتحدد المضخة والحجم وطريقة النزع",
-        "لأنها بتحدد عدد العمال",
-        "لأنها بتحدد سعر الكهرباء"
-      ],
-      "a": 1,
-      "why": "المستند بيربط كل قرار في المسار بنسبة الجوامد."
+     "ar": "اختيار طريقة التخلص النهائي ودراسة الجدوى الاقتصادية: الحلقة بتشرح سلسلة المعالجة، والقرار النهائي بيعتمد على موقع المنشأة واللوائح المحلية.",
+     "en": ""
     },
     {
-      "q": "إيه اللي بيحصل لفواقد الاحتكاك فوق 2 في المية جوامد؟",
-      "options": [
-        "بتقل",
-        "بتفضل زي المياه",
-        "بتزيد من مرة ونص لأربع مرات",
-        "بتختفي"
-      ],
-      "a": 2,
-      "why": "البند 16-2 بيذكر المضاعف صريح."
+     "ar": "تصميم المكبس أو الطرد المركزي بالتفصيل: المستند بيحيل لجداول المزايا والعيوب ومثال تصميم في الملحق.",
+     "en": ""
     },
     {
-      "q": "ليه السرعة ما تقلش عن 2 قدم في الثانية؟",
-      "options": [
-        "لتقليل الصوت",
-        "عشان الجوامد ما تترسبش وتسد الماسورة",
-        "لزيادة الضغط",
-        "لتبريد الحمأة"
-      ],
-      "a": 1,
-      "why": "السرعة القليلة بتسمح بالترسيب داخل الماسورة."
+     "ar": "جودة الحمأة من ناحية المعادن الثقيلة والممرضات: مش في الفصل ده.",
+     "en": ""
     },
     {
-      "q": "السائل المفصول من النزع بيروح فين؟",
-      "options": [
-        "بيترمي في المصرف",
-        "بيرجع لرأس المحطة",
-        "بيتبخر",
-        "بيتخزن للأبد"
-      ],
-      "a": 1,
-      "why": "المستند بيقول إن سوائل النزع بترجع لرأس المحطة."
+     "ar": "المعايير الحالية: ده دليل فني قديم مش معيار ساري، والمعيار الساري دلوقتي بيحيل للمعايير الصناعية، فأي قرار تصميم بيتاخد من المعيار الساري مش من الدرس.",
+     "en": ""
     }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: المخلفات مش نهاية القصة، دي بداية مسار تاني. نسبة الجوامد هي اللي بتحدد المضخة والحجم وطريقة النزع، وكل خطوة في المسار بتغيّر الرقم اللي بعدها.",
+   "en": ""
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦3⁩",
+   "what": "أقل نسبة جوامد في الحمأة الابتدائية (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-1 General considerations» — ص16-1",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-1"
+  },
+  {
+   "v": "⁦6⁩",
+   "what": "أعلى نسبة جوامد في الحمأة الابتدائية (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-1 General considerations» — ص16-1",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-2"
+  },
+  {
+   "v": "⁦10⁩",
+   "what": "حد الجوامد اللي تحته تتحرك الحمأة في مواسير طرد (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-3"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "نسبة الجوامد اللي فوقها الفواقد بالاحتكاك بتزيد (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-4"
+  },
+  {
+   "v": "⁦1.5⁩",
+   "what": "أقل مضاعف لفواقد الاحتكاك مقارنة بالمياه",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-5"
+  },
+  {
+   "v": "⁦4⁩",
+   "what": "أعلى مضاعف لفواقد الاحتكاك مقارنة بالمياه",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-6"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقل سرعة مسموحة في ماسورة الحمأة (قدم في الثانية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 Sludge Handling, Treatment, and Disposal — 16-2 Sludge pumping» — ص16-1",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-7"
+  },
+  {
+   "v": "⁦350⁩",
+   "what": "أقل حرارة للتكييف الحراري (درجة فهرنهايت)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-8"
+  },
+  {
+   "v": "⁦390⁩",
+   "what": "أعلى حرارة للتكييف الحراري (درجة فهرنهايت)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-9"
+  },
+  {
+   "v": "⁦30⁩",
+   "what": "مدة التكييف الحراري (دقيقة)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-10"
+  },
+  {
+   "v": "⁦180⁩",
+   "what": "أقل ضغط للتكييف الحراري (رطل لكل بوصة مربعة)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-11"
+  },
+  {
+   "v": "⁦210⁩",
+   "what": "أعلى ضغط للتكييف الحراري (رطل لكل بوصة مربعة)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-12"
+  },
+  {
+   "v": "⁦60⁩",
+   "what": "أقل رطوبة مستهدفة بعد النزع (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-13"
+  },
+  {
+   "v": "⁦80⁩",
+   "what": "أعلى رطوبة مستهدفة بعد النزع (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-4.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-14"
+  },
+  {
+   "v": "⁦35⁩",
+   "what": "أقل نسبة جوامد في كعكة مكبس الترشيح (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-15"
+  },
+  {
+   "v": "⁦42⁩",
+   "what": "أعلى نسبة جوامد في كعكة مكبس الترشيح (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-16"
+  },
+  {
+   "v": "⁦38⁩",
+   "what": "أقل نسبة جوامد في كعكة المكبس الغشائي (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-17"
+  },
+  {
+   "v": "⁦47⁩",
+   "what": "أعلى نسبة جوامد في كعكة المكبس الغشائي (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-18"
+  },
+  {
+   "v": "⁦15⁩",
+   "what": "أقل نسبة جوامد من الطرد المركزي ذي الوعاء الصلب (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-17.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-19"
+  },
+  {
+   "v": "⁦21⁩",
+   "what": "أعلى نسبة جوامد من الطرد المركزي ذي الوعاء الصلب (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-17.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-20"
+  },
+  {
+   "v": "⁦18⁩",
+   "what": "نسبة الجوامد في المثال المقارن (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8c(2) Solid bowl centrifuge» — ص16-17",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-17.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-21"
+  },
+  {
+   "v": "⁦40⁩",
+   "what": "نسبة الجوامد في المثال المقارن (في المية)",
+   "src": "[180] TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19",
+   "crop": "/downloads/wt-s1-crops/180-tm-p16-19.png",
+   "crop_kind": "page",
+   "source_id": "SRC/TM-5-814-3",
+   "type": "source",
+   "code": "180",
+   "code_source": "registry",
+   "id": "180-22"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "الهدف من معالجة المخلفات تقليل الحجم وتجهيزها للتخلص النهائي، مع محاولة استخدام الغاز لو فيه هضم لاهوائي والاستفادة من المخلفات كمحسّن تربة بدل دفع تكلفة تخلص.",
+   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-1 General considerations» — ص16-1"
+  },
+  {
+   "rule": "نسبة الجوامد هي اللي بتحكم النقل والنزع: تحت 10 في المية ممكن الطرد في مواسير، وفوق 2 في المية فواقد الاحتكاك بتزيد من مرة ونص لأربع مرات، والسرعة ما تقلش عن 2 قدم في الثانية.",
+   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-2 Sludge pumping» — ص16-1"
+  },
+  {
+   "rule": "التكييف الحراري على 350 لـ390 درجة فهرنهايت لمدة 30 دقيقة وضغط 180 لـ210 رطل لكل بوصة مربعة.",
+   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+  },
+  {
+   "rule": "الرطوبة المستهدفة بعد النزع من 60 لـ80 في المية حسب طريقة التخلص.",
+   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-4b Physical conditioning» — ص16-4"
+  },
+  {
+   "rule": "طريقة النزع بتحدد نسبة الجوامد في الكعكة: مكبس الترشيح أعلى من الطرد المركزي، ومقابلها تكييف كيميائي وتشغيل أدق.",
+   "src": "TM 5-814-3/AFM 88-11 Vol. III «Domestic Wastewater Treatment» (1988) — الفصل «Chapter 16 — 16-8e Filter presses» — ص16-19"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 60,
+    "vo": "المحطة بتاخد مياه وتطلّع مياه، بس مش بتختفي حاجة. كل اللي اتشال من المياه بيتجمع في مكان تاني، والحلقة دي بتتبع الحاجة دي من لحظة سحبها لحد ما تخرج من المحطة.",
+    "screen": "خط المعالجة كامل، وسهم بيتجه لأسفل عند كل وحدة بيجمّع مخلفات"
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "والمستند بيقول الهدف بصراحة: تقليل حجم المخلفات وتجهيزها للتخلص النهائي. وفيه هدف تاني: استخدام الغاز لو فيه هضم لاهوائي، ومحاولة الاستفادة من المخلفات كمحسّن تربة بدل ما تدفع فلوس تتخلص منها.",
+    "screen": "ثلاث أهداف مكتوبة: تقليل الحجم، استغلال الغاز، الاستفادة كمحسّن تربة"
+   },
+   {
+    "n": 3,
+    "dur": 60,
+    "vo": "الحمأة الابتدائية فيها من 3 لـ6 في المية جوامد. الرقم ده هو اللي بيحدد كل حاجة بعد كده: المضخة، والماسورة، وحجم الحوض، وطريقة النزع.",
+    "screen": "عينة حمأة في مخبار مدرج، والنسبة مكتوبة جنبها"
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "ولو الحمأة أقل من 10 في المية جوامد، ممكن تتحرك في مواسير طرد. وتحت 2 في المية خصائصها الهيدروليكية قريبة من المياه، فالماسورة بتتصرف زي أي ماسورة مياه.",
+    "screen": "مقارنة بين ماسورة مياه وماسورة حمأة سائلة، والتدفق متشابه"
+   },
+   {
+    "n": 5,
+    "dur": 60,
+    "vo": "بس فوق 2 في المية، الفواقد بالاحتكاك بتزيد من مرة ونص لأربع مرات مقارنة بالمياه. يعني نفس المضخة بنفس القدرة مش هتوصّل نفس المسافة، والمصمم لازم يحسب على الرقم الأعلى.",
+    "screen": "منحنى فواقد بيتصاعد مع زيادة نسبة الجوامد"
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "والسرعة لازم تفضل فوق 2 قدم في الثانية، لأن السرعة القليلة بتخلي الجوامد تترسب في الماسورة وتسدها. والحرارة بتزوّد الفواقد كمان، فماسورة الشتا غير الصيف.",
+    "screen": "مقطع ماسورة فيها ترسيب عند السرعة القليلة، وسريان منتظم عند السرعة الكافية"
+   },
+   {
+    "n": 7,
+    "dur": 60,
+    "vo": "والمخلفات مش بتسلّم مياهها بسهولة، فلازم تكييف قبل النزع. التكييف الكيميائي بأملاح حديد أو جير أو بوليمرات، والتكييف الحراري بالحرارة والضغط، وكل واحد فيهم بيغيّر شكل الحمأة قبل ما تدخل على جهاز النزع.",
+    "screen": "ثلاث قنوات تكييف جانب بعض: أملاح حديد، جير، حرارة"
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "والتكييف الحراري بيشتغل على 350 لـ390 درجة فهرنهايت، لمدة 30 دقيقة، وضغط من 180 لـ210 رطل لكل بوصة مربعة. بعدها الحمأة بتتحسّن قابلية نزع المياه منها بشكل كبير.",
+    "screen": "مفاعل ضغط بحرارة، والأرقام التلاتة على لوحة التحكم"
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "والهدف من كل ده إن الرطوبة توصل لـ60 لـ80 في المية حسب طريقة التخلص. الرقم ده هو اللي بيحدد إنت هتنقل مياه ولا هتنقل جوامد.",
+    "screen": "كعكة حمأة بتتقاس رطوبتها، وجدول بطرق التخلص والرطوبة المناسبة"
+   },
+   {
+    "n": 10,
+    "dur": 60,
+    "vo": "والطرق مختلفة في الناتج. مكبس الترشيح بيطلع كعكة فيها من 35 لـ42 في المية جوامد، والمكبس الغشائي بيوصل لـ38 لـ47 في المية، والطرد المركزي بيطلع من 15 لـ21 في المية.",
+    "screen": "ثلاث صور للكعكة الناتجة من كل جهاز، ونسبة الجوامد مكتوبة تحت كل واحدة"
+   },
+   {
+    "n": 11,
+    "dur": 60,
+    "vo": "والفرق بين 40 في المية و18 في المية مش تفصيلة. الحمأة اللي فيها 40 في المية جوامد نصها تقريبًا جوامد، فالفلوس اللي بتتدفع في النقل أقل بكتير، بس المكبس بيحتاج تكييف كيميائي أكتر وتشغيل أدق.",
+    "screen": "مقارنة حجم النقل بين الكعكتين، وفرق التكلفة ظاهر"
+   },
+   {
+    "n": 12,
+    "dur": 60,
+    "vo": "والسائل اللي بيتفصل من النزع مش بيترمي، بيرجع لرأس المحطة ويتعالج تاني. ده معناه إن النزع مش بيخلص من الحمل، ده بينقله في صورة مركزة.",
+    "screen": "سهم رجوع من وحدة النزع لرأس المحطة، والحمل مكتوب عليه"
+   },
+   {
+    "n": 13,
+    "dur": 60,
+    "vo": "اللي تاخده معاك: المخلفات مش نهاية القصة، دي بداية مسار تاني. نسبة الجوامد هي اللي بتحدد المضخة والحجم وطريقة النزع، وكل خطوة في المسار بتغيّر الرقم اللي بعدها.",
+    "screen": "خريطة مسار المخلفات من السحب لحد الخروج، وكل خطوة مكتوب جنبها رقمها"
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "ليه نسبة الجوامد هي أهم رقم في مسار المخلفات؟",
+   "options": [
+    "لأنها بتحدد لون الحمأة",
+    "لأنها بتحدد المضخة والحجم وطريقة النزع",
+    "لأنها بتحدد عدد العمال",
+    "لأنها بتحدد سعر الكهرباء"
+   ],
+   "a": 1,
+   "why": "المستند بيربط كل قرار في المسار بنسبة الجوامد."
+  },
+  {
+   "q": "إيه اللي بيحصل لفواقد الاحتكاك فوق 2 في المية جوامد؟",
+   "options": [
+    "بتقل",
+    "بتفضل زي المياه",
+    "بتزيد من مرة ونص لأربع مرات",
+    "بتختفي"
+   ],
+   "a": 2,
+   "why": "البند 16-2 بيذكر المضاعف صريح."
+  },
+  {
+   "q": "ليه السرعة ما تقلش عن 2 قدم في الثانية؟",
+   "options": [
+    "لتقليل الصوت",
+    "عشان الجوامد ما تترسبش وتسد الماسورة",
+    "لزيادة الضغط",
+    "لتبريد الحمأة"
+   ],
+   "a": 1,
+   "why": "السرعة القليلة بتسمح بالترسيب داخل الماسورة."
+  },
+  {
+   "q": "السائل المفصول من النزع بيروح فين؟",
+   "options": [
+    "بيترمي في المصرف",
+    "بيرجع لرأس المحطة",
+    "بيتبخر",
+    "بيتخزن للأبد"
+   ],
+   "a": 1,
+   "why": "المستند بيقول إن سوائل النزع بترجع لرأس المحطة."
+  }
+ ]
 }

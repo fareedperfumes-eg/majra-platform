@@ -189,7 +189,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 2,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-1"
   },
   {
    "v": "⁦1077.5⁩",
@@ -201,7 +202,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 2,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-2"
   },
   {
    "v": "⁦59980000⁩",
@@ -213,7 +215,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 2,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-3"
   },
   {
    "v": "⁦2993.8⁩",
@@ -225,7 +228,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 2,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-4"
   },
   {
    "v": "⁦144000⁩",
@@ -237,7 +241,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 2,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-5"
   },
   {
    "v": "⁦10⁩",
@@ -249,7 +254,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 2,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-6"
   },
   {
    "v": "⁦15⁩",
@@ -261,7 +267,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 2,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-7"
   },
   {
    "v": "⁦4604⁩",
@@ -273,7 +280,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 55,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-8"
   },
   {
    "v": "⁦12.18⁩",
@@ -285,7 +293,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 55,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-9"
   },
   {
    "v": "⁦1⁩",
@@ -297,7 +306,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 55,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-10"
   },
   {
    "v": "⁦889⁩",
@@ -309,7 +319,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 66,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-11"
   },
   {
    "v": "⁦2.31⁩",
@@ -321,7 +332,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 66,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-12"
   },
   {
    "v": "⁦0.45⁩",
@@ -333,7 +345,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 66,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-13"
   },
   {
    "v": "⁦3⁩",
@@ -343,7 +356,8 @@
    "code": 153,
    "code_source": "manifest_id",
    "page_pdf": 56,
-   "printed": "2-56"
+   "printed": "2-56",
+   "id": "153-1"
   },
   {
    "v": "⁦25⁩",
@@ -353,7 +367,8 @@
    "code": 153,
    "code_source": "manifest_id",
    "page_pdf": 56,
-   "printed": "2-56"
+   "printed": "2-56",
+   "id": "153-2"
   },
   {
    "v": "⁦14⁩",
@@ -363,7 +378,8 @@
    "code": 153,
    "code_source": "manifest_id",
    "page_pdf": 57,
-   "printed": "2-57"
+   "printed": "2-57",
+   "id": "153-3"
   },
   {
    "v": "⁦30⁩",
@@ -373,7 +389,8 @@
    "code": 153,
    "code_source": "manifest_id",
    "page_pdf": 57,
-   "printed": "2-57"
+   "printed": "2-57",
+   "id": "153-4"
   }
  ],
  "rules": [

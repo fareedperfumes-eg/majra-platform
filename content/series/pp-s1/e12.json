@@ -1,579 +1,597 @@
 {
-  "id": "pp-s1-e12",
-  "n": 12,
-  "title": {
-    "ar": "المطرقة المائية: موجة ضغط بتمشي وترجع",
-    "en": "Water hammer: the pressure wave that travels and returns"
+ "id": "pp-s1-e12",
+ "n": 12,
+ "title": {
+  "ar": "المطرقة المائية: موجة ضغط بتمشي وترجع",
+  "en": "Water hammer: the pressure wave that travels and returns"
+ },
+ "idea": {
+  "ar": "الحلقة بتشرح الاندفاع الهيدروليكي: إزاي إغلاق صمام أو فشل مضخة بيعمل موجة ضغط بسرعة عالية بتنعكس وبتتكرر، وإزاي ارتفاع الضغط بيتحسب من معادلة منشورة، مع مثال كامل بالأرقام وقيم المرونة لكل مادة.",
+  "en": ""
+ },
+ "minutes": 12,
+ "units": [
+  {
+   "code": "02-14",
+   "title": "المطرقة المائية (Water Hammer)",
+   "part": false
+  }
+ ],
+ "material": [
+  {
+   "n": 177,
+   "title": "NRCS National Engineering Handbook, Part 634 Hydraulics, Chapter 4 «Pipe Flow» (USDA, 1st Ed., Feb 2022) (ملكية عامة أمريكية) — §634.0410 ص 634-4.51 إلى 634-4.53",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "auth-02-14",
+ "poster": "",
+ "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-pp-s1-e12-249d2f50.mp4",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": ""
   },
-  "idea": {
-    "ar": "الحلقة بتشرح الاندفاع الهيدروليكي: إزاي إغلاق صمام أو فشل مضخة بيعمل موجة ضغط بسرعة عالية بتنعكس وبتتكرر، وإزاي ارتفاع الضغط بيتحسب من معادلة منشورة، مع مثال كامل بالأرقام وقيم المرونة لكل مادة.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "الاندفاع الهيدروليكي (hydraulic transient): تغيّر سريع في التصرف والضغط مع الزمن في خط أنابيب.",
+     "en": ""
+    },
+    {
+     "ar": "المطرقة المائية (water hammer): موجة ضغط ناتجة عن تغيّر مفاجئ في السرعة، بتسمع صوت طرق.",
+     "en": ""
+    },
+    {
+     "ar": "سرعة الموجة (wave speed): السرعة اللي بينتقل بيها تغيّر الضغط في الخط، وبتعتمد على مرونة المية والأنبوب.",
+     "en": ""
+    },
+    {
+     "ar": "غرفة الاندفاع (surge chamber): حجرة رأسية بتستوعب زيادة الضغط وترجّعها للخط بهدوء.",
+     "en": ""
+    },
+    {
+     "ar": "معامل المرونة (modulus of elasticity): مقياس صلابة المادة، وكل ما زاد قلت سرعة الموجة.",
+     "en": ""
+    },
+    {
+     "ar": "ضغط التشغيل (operating pressure): الضغط اللي الخط شغال عليه، وضغط الاندفاع بيتضاف عليه مش بداله.",
+     "en": ""
+    }
+   ],
+   "en": ""
   },
-  "minutes": 12,
-  "units": [
-    {
-      "code": "02-14",
-      "title": "المطرقة المائية (Water Hammer)",
-      "part": false
-    }
-  ],
-  "material": [
-    {
-      "n": 177,
-      "title": "NRCS National Engineering Handbook, Part 634 Hydraulics, Chapter 4 «Pipe Flow» (USDA, 1st Ed., Feb 2022) (ملكية عامة أمريكية) — §634.0410 ص 634-4.51 إلى 634-4.53",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "auth-02-14",
-  "poster": "",
-  "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-pp-s1-e12-249d2f50.mp4",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "الاندفاع الهيدروليكي (hydraulic transient): تغيّر سريع في التصرف والضغط مع الزمن في خط أنابيب.",
-          "en": ""
-        },
-        {
-          "ar": "المطرقة المائية (water hammer): موجة ضغط ناتجة عن تغيّر مفاجئ في السرعة، بتسمع صوت طرق.",
-          "en": ""
-        },
-        {
-          "ar": "سرعة الموجة (wave speed): السرعة اللي بينتقل بيها تغيّر الضغط في الخط، وبتعتمد على مرونة المية والأنبوب.",
-          "en": ""
-        },
-        {
-          "ar": "غرفة الاندفاع (surge chamber): حجرة رأسية بتستوعب زيادة الضغط وترجّعها للخط بهدوء.",
-          "en": ""
-        },
-        {
-          "ar": "معامل المرونة (modulus of elasticity): مقياس صلابة المادة، وكل ما زاد قلت سرعة الموجة.",
-          "en": ""
-        },
-        {
-          "ar": "ضغط التشغيل (operating pressure): الضغط اللي الخط شغال عليه، وضغط الاندفاع بيتضاف عليه مش بداله.",
-          "en": ""
-        }
-      ],
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المطرقة المائية مش صوت في الماسورة، هي موجة ضغط بتمشي وتنعكس. الحلقة دي بتفكك من فين بتيجي، وبتحسب ارتفاع الضغط من معادلة منشورة في دليل حكومي مطبوع.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "من فين بتيجي الموجة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الموجة بتبدأ لما السرعة تتغير بسرعة: صمام بيتقفل فجأة، أو مضخة بتفصل، أو طلب على الشبكة بيزيد في لحظة. الضغط بيتغير في نفس اللحظة على طول الخط.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والموجة بتسير بسرعة عالية جدًا، حوالي 1440 متر في التانية أو 4700 قدم في التانية، وعشان كده زمن القفل هو اللي بيحدد إذا كان الضغط هيطلع ولا لأ.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والموجة بتوصل لآخر الخط، تنعكس من الخزان أو من وصلة الشبكة، وترجع للصمام، والضغط يبني تاني، والدورة تتكرر لحد ما الاحتكاك يخمدها ويختفي الصوت.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الأثر والوقاية",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الأثر مش صوت بس: وصلات بتتشوّه، وحوامل بتترخى، وتشققات في نقاط مش متوقعة، لأن الخط بيتأثر بضغط أعلى من ضغط التشغيل للحظة قصيرة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والوقاية بتتحقق بصمام عدم رجوع، وصمام تنفيس بيفتح عند ضغط محدد، وغرفة اندفاع بتستوعب الموجة وترجعها بهدوء؛ والقفل البطيء بيوزع فرق السرعة على زمن أطول.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والخط المدفون أو المثبت كويس بيتحمل اندفاع أعلى من خط مكشوف، لأن التثبيت بيمنع الحركة اللي بتزيد الإجهاد عند الوصلات.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المعادلة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "التحليل الرسمي محتاج حل معادلتين تفاضليتين في نفس الوقت، والدليل بيقول إن ده برّه نطاقه. اللي بيديه بداله معادلة 4-55 لارتفاع الضغط اللحظي: الزيادة بتساوي فرق السرعة مضروب في جذر كسر، بسطه وزن المية على عجلة الجاذبية، ومقامه مرونة المية ومرونة الأنبوب مع تخانة الحائط.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والثوابت في المية: الوزن النوعي 62.4 رطل لكل قدم مكعب، وعجلة الجاذبية 32.2 قدم في التانية مربعة، ومرونة المية 311000 رطل على البوصة المربعة عند 60 درجة فهرنهايت.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والمرونة بتيجي من المادة: الصلب 30 مليون رطل على البوصة المربعة، والـPVC 400000، فكل ما الأنبوب يبقى أطرى سرعة الموجة تقل والضغط الناتج يقل معاها.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المثال بالأرقام",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "في المثال: ماسورة صلب تخانة 0.25 بوصة، يعني 0.02 قدم، وقطر 0.5 قدم، والسرعة نزلت من 2.5 إلى 0.5 قدم في التانية.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "فرق السرعة = 2.5 ناقص 0.5 = 2 قدم في التانية، وده اللي بيتضرب في جذر الكسر.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والناتج المنشور 16,604 رطل لكل قدم مربع، واللي يساوي 115 رطل على البوصة المربعة بعد القسمة على 144.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وده تقريبًا ثمانية أضعاف الضغط الجوي اللي هو 14.7، وبيتضاف على ضغط التشغيل مش بداله.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ولو رجعنا من الرقم المنشور نقدر نطلع سرعة الموجة اللي استخدمها المثال: سرعة الموجة = (16,604 × 32.2) ÷ (62.4 × 2) = 4284 قدم في التانية، وهي قريبة من القيمة النموذجية 4700.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "الحل الرقمي بمعادلتين تفاضليتين (طريقة الخصائص): الدليل بيقول إنها برّه نطاقه، ومحتاجة برنامج متخصص.",
-          "en": ""
-        },
-        {
-          "ar": "حساب غرفة الاندفاع ومقاسها: ليه حلقة مستقلة بعد كده.",
-          "en": ""
-        },
-        {
-          "ar": "الكهانة والفواقد عند الصمامات أثناء القفل التدريجي: مش في المصدر المستخدم.",
-          "en": ""
-        },
-        {
-          "ar": "تصنيف ضغط الأنابيب واختيارها: حلقة 02-16.",
-          "en": ""
-        }
-      ],
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: الاندفاع موجة، سرعتها عالية، وبتنعكس، وارتفاع ضغطها بيتحسب من فرق السرعة ومرونة الأنبوب، وبيتضاف على ضغط التشغيل.",
-      "en": ""
-    }
-  ],
-  "numbers": [
-    {
-      "v": "⁦1440⁩",
-      "what": "سرعة موجة الضغط في المية بالمتر في التانية (رتبة المقدار)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-51-e12-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦4700⁩",
-      "what": "سرعة موجة الضغط في المية بالقدم في التانية (رتبة المقدار)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-51-e12-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦62.4⁩",
-      "what": "الوزن النوعي للمية (رطل/قدم مكعب)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦32.2⁩",
-      "what": "عجلة الجاذبية (قدم/ثانية مربعة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦311000⁩",
-      "what": "معامل مرونة المية عند 60 درجة فهرنهايت (رطل/بوصة مربعة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦30⁩",
-      "what": "معامل مرونة الصلب (مليون رطل/بوصة مربعة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦400000⁩",
-      "what": "معامل مرونة PVC (رطل/بوصة مربعة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦60⁩",
-      "what": "درجة الحرارة اللي عندها قيمة مرونة المية (فهرنهايت)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.25⁩",
-      "what": "تخانة حائط ماسورة الصلب في المثال (بوصة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.02⁩",
-      "what": "نفس التخانة بالقدم (0.25 بوصة ÷ 12)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.5⁩",
-      "what": "قطر الماسورة في المثال (قدم) وسرعة النهاية Vf (قدم/ثانية)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦2.5⁩",
-      "what": "السرعة الابتدائية V في المثال (قدم/ثانية)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦16,604⁩",
-      "what": "زيادة الضغط المحسوبة في المثال (رطل/قدم مربع)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦144⁩",
-      "what": "معامل التحويل من رطل/قدم مربع إلى رطل/بوصة مربعة (بوصة مربعة/قدم مربع)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦115⁩",
-      "what": "زيادة الضغط بعد التحويل (رطل/بوصة مربعة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦14.7⁩",
-      "what": "الضغط الجوي القياسي للمقارنة (رطل/بوصة مربعة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "kind": "source",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦2⁩",
-      "what": "فرق السرعة في المثال (قدم/ثانية)",
-      "kind": "derived",
-      "steps": "فرق السرعة = 2.5 ناقص 0.5 = 2 قدم/ثانية (في نص الحلقة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦4284⁩",
-      "what": "سرعة الموجة المستنتجة من الرقم المنشور (قدم/ثانية)",
-      "kind": "derived",
-      "steps": "سرعة الموجة = (16,604 × 32.2) ÷ (62.4 × 2) = 4284 قدم/ثانية (في نص الحلقة)",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
-      "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-CH4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "الاندفاع الهيدروليكي تغيّر سريع في التصرف والضغط، مصادره إغلاق صمام أو فشل مضخة أو زيادة مفاجئة في الطلب؛ الموجة بتسير بسرعة حوالي 1440 م/ث أو 4700 قدم/ث، وبتنعكس عند طرفي الخط وتتكرر لحد ما الاحتكاك يخمدها.",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51"
-    },
-    {
-      "rule": "الوقاية بتتحقق بصمامات عدم الرجوع وصمامات التنفيس وغرف الاندفاع، والقفل البطيء بيقلل الاندفاع، والدفن أو التثبيت بيحسّن تحمّل الخط.",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند B–C — ص 634-4.52"
-    },
-    {
-      "rule": "ارتفاع الضغط اللحظي = فرق السرعة × جذر( (ω/g) ÷ (1/Ev + D/(tE)) )؛ فمرونة الأنبوب وتخانته بيدخلوا في الحساب، والأنبوب الأطرى بيدي موجة أبطأ وضغط أقل.",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53"
-    },
-    {
-      "rule": "في المثال: ماسورة صلب تخانة 0.25 بوصة وقطر 0.5 قدم، والسرعة نزلت من 2.5 إلى 0.5، فطلعت الزيادة 16,604 رطل/قدم² = 115 رطل/بوصة².",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53"
-    },
-    {
-      "rule": "ضغط الاندفاع بيتضاف على ضغط التشغيل، فلازم تصنيف ضغط الأنابيب يستوعب المجموع؛ و115 رطل تعادل تقريبًا ثمانية أضعاف الضغط الجوي 14.7.",
-      "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 48,
-        "vo": "المطرقة المائية مش صوت في الماسورة، هي موجة ضغط بتمشي وتنعكس. الحلقة دي بتفكك من فين بتيجي، وبتحسب ارتفاع الضغط من معادلة منشورة في دليل حكومي مطبوع.",
-        "screen": "موجة ضغط ماشية في ماسورة."
-      },
-      {
-        "n": 2,
-        "dur": 48,
-        "vo": "الموجة بتبدأ لما السرعة تتغير بسرعة: صمام بيتقفل فجأة، أو مضخة بتفصل، أو طلب على الشبكة بيزيد في لحظة. الضغط بيتغير في نفس اللحظة على طول الخط.",
-        "screen": "تلات أسباب للاندفاع."
-      },
-      {
-        "n": 3,
-        "dur": 48,
-        "vo": "والموجة بتسير بسرعة عالية جدًا، حوالي 1440 متر في التانية أو 4700 قدم في التانية. عشان كده الزمن اللي بيتاخد في القفل هو اللي بيحدد إذا كان الضغط هيطلع ولا لأ.",
-        "screen": "سرعة الموجة على مقياس."
-      },
-      {
-        "n": 4,
-        "dur": 48,
-        "vo": "والموجة مش بتمشي في اتجاه واحد. بتوصل لآخر الخط، تنعكس من الخزان أو من وصلة الشبكة، وترجع للصمام، والضغط يبني تاني، والدورة تتكرر.",
-        "screen": "انعكاس الموجة بين الطرفين."
-      },
-      {
-        "n": 5,
-        "dur": 48,
-        "vo": "وكل دورة بتفقد طاقة بالاحتكاك، فالموجة بتضعف لحد ما تختفي. وده اللي بيفسّر الصوت المتكرر اللي بيتسمع، واسم الظاهرة جاي من الصوت ده.",
-        "screen": "تضاؤل الموجة مع الدورات."
-      },
-      {
-        "n": 6,
-        "dur": 48,
-        "vo": "والأثر مش صوت بس: وصلات بتتشوّه، وحوامل بتترخى، وتشققات في نقاط مش متوقعة. الخط اللي اتحسب على ضغط تشغيل بس بيتأثر بضغط أعلى منه كتير للحظة قصيرة.",
-        "screen": "تشوّه عند وصلة."
-      },
-      {
-        "n": 7,
-        "dur": 48,
-        "vo": "والوقاية بتتحقق بحاجات معروفة: صمام عدم رجوع بيمنع الرجوع المفاجئ، وصمام تنفيس بيفتح عند ضغط محدد، وغرفة اندفاع بتستوعب الموجة وترجعها بهدوء.",
-        "screen": "تلات أدوات حماية على خط واحد."
-      },
-      {
-        "n": 8,
-        "dur": 48,
-        "vo": "والقفل البطيء أرخص حماية موجودة. لو الصمام بيتقفل على مراحل، فرق السرعة بيوزع على زمن أطول، والضغط الناتج بينزل معاه.",
-        "screen": "قفل تدريجي على منحنى."
-      },
-      {
-        "n": 9,
-        "dur": 48,
-        "vo": "والخط المدفون أو المثبت كويس بيتحمل اندفاع أعلى من خط مكشوف، لأن التثبيت بيمنع الحركة اللي بتزيد الإجهاد عند الوصلات.",
-        "screen": "ماسورة مدفونة مقابل مكشوفة."
-      },
-      {
-        "n": 10,
-        "dur": 48,
-        "vo": "والتحليل الرسمي للظاهرة محتاج حل معادلتين تفاضليتين في نفس الوقت، والدليل بيقول صراحة إن ده برّه نطاقه، واللي بيديه بداله معادلة ارتفاع الضغط اللحظي.",
-        "screen": "معادلتين تفاضليتين في إطار ممنوع."
-      },
-      {
-        "n": 11,
-        "dur": 48,
-        "vo": "المعادلة بتقول إن الزيادة بتساوي فرق السرعة مضروب في جذر كسر: بسطه وزن المية على عجلة الجاذبية، ومقامه مرونة المية ومرونة الأنبوب مع تخانة الحائط.",
-        "screen": "أجزاء المعادلة مفتوحة."
-      },
-      {
-        "n": 12,
-        "dur": 48,
-        "vo": "والأرقام في المية: الوزن النوعي 62.4 رطل لكل قدم مكعب، وعجلة الجاذبية 32.2 قدم في التانية مربعة، ومرونة المية 311000 رطل على البوصة المربعة عند 60 درجة فهرنهايت.",
-        "screen": "تلات ثوابت في جدول."
-      },
-      {
-        "n": 13,
-        "dur": 48,
-        "vo": "والمرونة بتيجي من المادة: الصلب 30 مليون رطل على البوصة المربعة، والـPVC 400000. كل ما الأنبوب يبقى أطرى، سرعة الموجة تقل، والضغط الناتج يقل معاها.",
-        "screen": "مقارنة مادتين."
-      },
-      {
-        "n": 14,
-        "dur": 48,
-        "vo": "وفي المثال: ماسورة صلب تخانة 0.25 بوصة، يعني 0.02 قدم، وقطر 0.5 قدم، والسرعة نزلت من 2.5 إلى 0.5 قدم في التانية. الناتج 16,604 رطل لكل قدم مربع، واللي يساوي 115 رطل على البوصة المربعة بعد القسمة على 144.",
-        "screen": "خطوات المثال على الشاشة."
-      },
-      {
-        "n": 15,
-        "dur": 48,
-        "vo": "وده تقريبًا ثمانية أضعاف الضغط الجوي اللي هو 14.7، وبيتضاف على ضغط التشغيل مش بداله.",
-        "screen": "كارت الحلقة القادمة."
-      }
-    ]
+  {
+   "t": "p",
+   "ar": "المطرقة المائية مش صوت في الماسورة، هي موجة ضغط بتمشي وتنعكس. الحلقة دي بتفكك من فين بتيجي، وبتحسب ارتفاع الضغط من معادلة منشورة في دليل حكومي مطبوع.",
+   "en": ""
   },
-  "quiz": [
+  {
+   "t": "h",
+   "ar": "من فين بتيجي الموجة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الموجة بتبدأ لما السرعة تتغير بسرعة: صمام بيتقفل فجأة، أو مضخة بتفصل، أو طلب على الشبكة بيزيد في لحظة. الضغط بيتغير في نفس اللحظة على طول الخط.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والموجة بتسير بسرعة عالية جدًا، حوالي 1440 متر في التانية أو 4700 قدم في التانية، وعشان كده زمن القفل هو اللي بيحدد إذا كان الضغط هيطلع ولا لأ.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والموجة بتوصل لآخر الخط، تنعكس من الخزان أو من وصلة الشبكة، وترجع للصمام، والضغط يبني تاني، والدورة تتكرر لحد ما الاحتكاك يخمدها ويختفي الصوت.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الأثر والوقاية",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الأثر مش صوت بس: وصلات بتتشوّه، وحوامل بتترخى، وتشققات في نقاط مش متوقعة، لأن الخط بيتأثر بضغط أعلى من ضغط التشغيل للحظة قصيرة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والوقاية بتتحقق بصمام عدم رجوع، وصمام تنفيس بيفتح عند ضغط محدد، وغرفة اندفاع بتستوعب الموجة وترجعها بهدوء؛ والقفل البطيء بيوزع فرق السرعة على زمن أطول.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والخط المدفون أو المثبت كويس بيتحمل اندفاع أعلى من خط مكشوف، لأن التثبيت بيمنع الحركة اللي بتزيد الإجهاد عند الوصلات.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المعادلة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "التحليل الرسمي محتاج حل معادلتين تفاضليتين في نفس الوقت، والدليل بيقول إن ده برّه نطاقه. اللي بيديه بداله معادلة 4-55 لارتفاع الضغط اللحظي: الزيادة بتساوي فرق السرعة مضروب في جذر كسر، بسطه وزن المية على عجلة الجاذبية، ومقامه مرونة المية ومرونة الأنبوب مع تخانة الحائط.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والثوابت في المية: الوزن النوعي 62.4 رطل لكل قدم مكعب، وعجلة الجاذبية 32.2 قدم في التانية مربعة، ومرونة المية 311000 رطل على البوصة المربعة عند 60 درجة فهرنهايت.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والمرونة بتيجي من المادة: الصلب 30 مليون رطل على البوصة المربعة، والـPVC 400000، فكل ما الأنبوب يبقى أطرى سرعة الموجة تقل والضغط الناتج يقل معاها.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المثال بالأرقام",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "في المثال: ماسورة صلب تخانة 0.25 بوصة، يعني 0.02 قدم، وقطر 0.5 قدم، والسرعة نزلت من 2.5 إلى 0.5 قدم في التانية.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "فرق السرعة = 2.5 ناقص 0.5 = 2 قدم في التانية، وده اللي بيتضرب في جذر الكسر.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والناتج المنشور 16,604 رطل لكل قدم مربع، واللي يساوي 115 رطل على البوصة المربعة بعد القسمة على 144.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وده تقريبًا ثمانية أضعاف الضغط الجوي اللي هو 14.7، وبيتضاف على ضغط التشغيل مش بداله.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ولو رجعنا من الرقم المنشور نقدر نطلع سرعة الموجة اللي استخدمها المثال: سرعة الموجة = (16,604 × 32.2) ÷ (62.4 × 2) = 4284 قدم في التانية، وهي قريبة من القيمة النموذجية 4700.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "المطرقة المائية بتبدأ من إيه؟",
-      "options": [
-        "إغلاق صمام مفاجئ أو فشل مضخة",
-        "زيادة خشونة الأنبوب",
-        "تغيّر لون المية",
-        "نقص طول الخط"
-      ],
-      "a": 0,
-      "why": "الدليل بيسمي تلات مصادر: إغلاق صمام، فشل مضخة، وزيادة مفاجئة في الطلب."
+     "ar": "الحل الرقمي بمعادلتين تفاضليتين (طريقة الخصائص): الدليل بيقول إنها برّه نطاقه، ومحتاجة برنامج متخصص.",
+     "en": ""
     },
     {
-      "q": "سرعة موجة الضغط في المية تقريبًا كام؟",
-      "options": [
-        "1440 متر في التانية",
-        "32.2 متر في التانية",
-        "62.4 متر في التانية",
-        "14.7 متر في التانية"
-      ],
-      "a": 0,
-      "why": "الدليل بيقول إن سرعة الموجة في حدود 1440 م/ث أو 4700 قدم/ث."
+     "ar": "حساب غرفة الاندفاع ومقاسها: ليه حلقة مستقلة بعد كده.",
+     "en": ""
     },
     {
-      "q": "في المثال، زيادة الضغط طلعت كام؟",
-      "options": [
-        "115 رطل على البوصة المربعة",
-        "14.7 رطل على البوصة المربعة",
-        "2.5 رطل على البوصة المربعة",
-        "4700 رطل على البوصة المربعة"
-      ],
-      "a": 0,
-      "why": "الناتج المنشور 16,604 رطل/قدم²، واللي يساوي 115 رطل/بوصة² بعد القسمة على 144."
+     "ar": "الكهانة والفواقد عند الصمامات أثناء القفل التدريجي: مش في المصدر المستخدم.",
+     "en": ""
     },
     {
-      "q": "إيه اللي بيقلل ضغط الاندفاع؟",
-      "options": [
-        "إغلاق الصمام على مراحل",
-        "زيادة السرعة قبل القفل",
-        "تقليل تخانة الحائط",
-        "تشغيل المضخة فجأة"
-      ],
-      "a": 0,
-      "why": "القفل البطيء بيوزع فرق السرعة على زمن أطول، والضغط الناتج بينزل معاه."
+     "ar": "تصنيف ضغط الأنابيب واختيارها: حلقة 02-16.",
+     "en": ""
     }
+   ],
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: الاندفاع موجة، سرعتها عالية، وبتنعكس، وارتفاع ضغطها بيتحسب من فرق السرعة ومرونة الأنبوب، وبيتضاف على ضغط التشغيل.",
+   "en": ""
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦1440⁩",
+   "what": "سرعة موجة الضغط في المية بالمتر في التانية (رتبة المقدار)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-51-e12-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-1"
+  },
+  {
+   "v": "⁦4700⁩",
+   "what": "سرعة موجة الضغط في المية بالقدم في التانية (رتبة المقدار)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-51-e12-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-2"
+  },
+  {
+   "v": "⁦62.4⁩",
+   "what": "الوزن النوعي للمية (رطل/قدم مكعب)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-3"
+  },
+  {
+   "v": "⁦32.2⁩",
+   "what": "عجلة الجاذبية (قدم/ثانية مربعة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-4"
+  },
+  {
+   "v": "⁦311000⁩",
+   "what": "معامل مرونة المية عند 60 درجة فهرنهايت (رطل/بوصة مربعة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-5"
+  },
+  {
+   "v": "⁦30⁩",
+   "what": "معامل مرونة الصلب (مليون رطل/بوصة مربعة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-6"
+  },
+  {
+   "v": "⁦400000⁩",
+   "what": "معامل مرونة PVC (رطل/بوصة مربعة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-7"
+  },
+  {
+   "v": "⁦60⁩",
+   "what": "درجة الحرارة اللي عندها قيمة مرونة المية (فهرنهايت)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-8"
+  },
+  {
+   "v": "⁦0.25⁩",
+   "what": "تخانة حائط ماسورة الصلب في المثال (بوصة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-9"
+  },
+  {
+   "v": "⁦0.02⁩",
+   "what": "نفس التخانة بالقدم (0.25 بوصة ÷ 12)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-10"
+  },
+  {
+   "v": "⁦0.5⁩",
+   "what": "قطر الماسورة في المثال (قدم) وسرعة النهاية Vf (قدم/ثانية)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-11"
+  },
+  {
+   "v": "⁦2.5⁩",
+   "what": "السرعة الابتدائية V في المثال (قدم/ثانية)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-12"
+  },
+  {
+   "v": "⁦16,604⁩",
+   "what": "زيادة الضغط المحسوبة في المثال (رطل/قدم مربع)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-13"
+  },
+  {
+   "v": "⁦144⁩",
+   "what": "معامل التحويل من رطل/قدم مربع إلى رطل/بوصة مربعة (بوصة مربعة/قدم مربع)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-14"
+  },
+  {
+   "v": "⁦115⁩",
+   "what": "زيادة الضغط بعد التحويل (رطل/بوصة مربعة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-15"
+  },
+  {
+   "v": "⁦14.7⁩",
+   "what": "الضغط الجوي القياسي للمقارنة (رطل/بوصة مربعة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "kind": "source",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-16"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "فرق السرعة في المثال (قدم/ثانية)",
+   "kind": "derived",
+   "steps": "فرق السرعة = 2.5 ناقص 0.5 = 2 قدم/ثانية (في نص الحلقة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-17"
+  },
+  {
+   "v": "⁦4284⁩",
+   "what": "سرعة الموجة المستنتجة من الرقم المنشور (قدم/ثانية)",
+   "kind": "derived",
+   "steps": "سرعة الموجة = (16,604 × 32.2) ÷ (62.4 × 2) = 4284 قدم/ثانية (في نص الحلقة)",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53",
+   "crop": "/downloads/pp-s1-crops/02-14-p4-53-e12-3.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-CH4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-18"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "الاندفاع الهيدروليكي تغيّر سريع في التصرف والضغط، مصادره إغلاق صمام أو فشل مضخة أو زيادة مفاجئة في الطلب؛ الموجة بتسير بسرعة حوالي 1440 م/ث أو 4700 قدم/ث، وبتنعكس عند طرفي الخط وتتكرر لحد ما الاحتكاك يخمدها.",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410 (Hydraulic Transients — Water Hammer)، بند A — ص 634-4.51"
+  },
+  {
+   "rule": "الوقاية بتتحقق بصمامات عدم الرجوع وصمامات التنفيس وغرف الاندفاع، والقفل البطيء بيقلل الاندفاع، والدفن أو التثبيت بيحسّن تحمّل الخط.",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند B–C — ص 634-4.52"
+  },
+  {
+   "rule": "ارتفاع الضغط اللحظي = فرق السرعة × جذر( (ω/g) ÷ (1/Ev + D/(tE)) )؛ فمرونة الأنبوب وتخانته بيدخلوا في الحساب، والأنبوب الأطرى بيدي موجة أبطأ وضغط أقل.",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند D — معادلة 4-55 وقيم المرونة — ص 634-4.53"
+  },
+  {
+   "rule": "في المثال: ماسورة صلب تخانة 0.25 بوصة وقطر 0.5 قدم، والسرعة نزلت من 2.5 إلى 0.5، فطلعت الزيادة 16,604 رطل/قدم² = 115 رطل/بوصة².",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53"
+  },
+  {
+   "rule": "ضغط الاندفاع بيتضاف على ضغط التشغيل، فلازم تصنيف ضغط الأنابيب يستوعب المجموع؛ و115 رطل تعادل تقريبًا ثمانية أضعاف الضغط الجوي 14.7.",
+   "src": "المجلد: NRCS National Engineering Handbook, Title 210 — Part 634 Hydraulics (USDA, 1st Ed., Feb 2022) — كود المكتبة 177 — الفصل 4 «Pipe Flow» §634.0410، بند F — المثال 4-36 (Pressure increase with sudden closing of a valve) — ص 634-4.53"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 48,
+    "vo": "المطرقة المائية مش صوت في الماسورة، هي موجة ضغط بتمشي وتنعكس. الحلقة دي بتفكك من فين بتيجي، وبتحسب ارتفاع الضغط من معادلة منشورة في دليل حكومي مطبوع.",
+    "screen": "موجة ضغط ماشية في ماسورة."
+   },
+   {
+    "n": 2,
+    "dur": 48,
+    "vo": "الموجة بتبدأ لما السرعة تتغير بسرعة: صمام بيتقفل فجأة، أو مضخة بتفصل، أو طلب على الشبكة بيزيد في لحظة. الضغط بيتغير في نفس اللحظة على طول الخط.",
+    "screen": "تلات أسباب للاندفاع."
+   },
+   {
+    "n": 3,
+    "dur": 48,
+    "vo": "والموجة بتسير بسرعة عالية جدًا، حوالي 1440 متر في التانية أو 4700 قدم في التانية. عشان كده الزمن اللي بيتاخد في القفل هو اللي بيحدد إذا كان الضغط هيطلع ولا لأ.",
+    "screen": "سرعة الموجة على مقياس."
+   },
+   {
+    "n": 4,
+    "dur": 48,
+    "vo": "والموجة مش بتمشي في اتجاه واحد. بتوصل لآخر الخط، تنعكس من الخزان أو من وصلة الشبكة، وترجع للصمام، والضغط يبني تاني، والدورة تتكرر.",
+    "screen": "انعكاس الموجة بين الطرفين."
+   },
+   {
+    "n": 5,
+    "dur": 48,
+    "vo": "وكل دورة بتفقد طاقة بالاحتكاك، فالموجة بتضعف لحد ما تختفي. وده اللي بيفسّر الصوت المتكرر اللي بيتسمع، واسم الظاهرة جاي من الصوت ده.",
+    "screen": "تضاؤل الموجة مع الدورات."
+   },
+   {
+    "n": 6,
+    "dur": 48,
+    "vo": "والأثر مش صوت بس: وصلات بتتشوّه، وحوامل بتترخى، وتشققات في نقاط مش متوقعة. الخط اللي اتحسب على ضغط تشغيل بس بيتأثر بضغط أعلى منه كتير للحظة قصيرة.",
+    "screen": "تشوّه عند وصلة."
+   },
+   {
+    "n": 7,
+    "dur": 48,
+    "vo": "والوقاية بتتحقق بحاجات معروفة: صمام عدم رجوع بيمنع الرجوع المفاجئ، وصمام تنفيس بيفتح عند ضغط محدد، وغرفة اندفاع بتستوعب الموجة وترجعها بهدوء.",
+    "screen": "تلات أدوات حماية على خط واحد."
+   },
+   {
+    "n": 8,
+    "dur": 48,
+    "vo": "والقفل البطيء أرخص حماية موجودة. لو الصمام بيتقفل على مراحل، فرق السرعة بيوزع على زمن أطول، والضغط الناتج بينزل معاه.",
+    "screen": "قفل تدريجي على منحنى."
+   },
+   {
+    "n": 9,
+    "dur": 48,
+    "vo": "والخط المدفون أو المثبت كويس بيتحمل اندفاع أعلى من خط مكشوف، لأن التثبيت بيمنع الحركة اللي بتزيد الإجهاد عند الوصلات.",
+    "screen": "ماسورة مدفونة مقابل مكشوفة."
+   },
+   {
+    "n": 10,
+    "dur": 48,
+    "vo": "والتحليل الرسمي للظاهرة محتاج حل معادلتين تفاضليتين في نفس الوقت، والدليل بيقول صراحة إن ده برّه نطاقه، واللي بيديه بداله معادلة ارتفاع الضغط اللحظي.",
+    "screen": "معادلتين تفاضليتين في إطار ممنوع."
+   },
+   {
+    "n": 11,
+    "dur": 48,
+    "vo": "المعادلة بتقول إن الزيادة بتساوي فرق السرعة مضروب في جذر كسر: بسطه وزن المية على عجلة الجاذبية، ومقامه مرونة المية ومرونة الأنبوب مع تخانة الحائط.",
+    "screen": "أجزاء المعادلة مفتوحة."
+   },
+   {
+    "n": 12,
+    "dur": 48,
+    "vo": "والأرقام في المية: الوزن النوعي 62.4 رطل لكل قدم مكعب، وعجلة الجاذبية 32.2 قدم في التانية مربعة، ومرونة المية 311000 رطل على البوصة المربعة عند 60 درجة فهرنهايت.",
+    "screen": "تلات ثوابت في جدول."
+   },
+   {
+    "n": 13,
+    "dur": 48,
+    "vo": "والمرونة بتيجي من المادة: الصلب 30 مليون رطل على البوصة المربعة، والـPVC 400000. كل ما الأنبوب يبقى أطرى، سرعة الموجة تقل، والضغط الناتج يقل معاها.",
+    "screen": "مقارنة مادتين."
+   },
+   {
+    "n": 14,
+    "dur": 48,
+    "vo": "وفي المثال: ماسورة صلب تخانة 0.25 بوصة، يعني 0.02 قدم، وقطر 0.5 قدم، والسرعة نزلت من 2.5 إلى 0.5 قدم في التانية. الناتج 16,604 رطل لكل قدم مربع، واللي يساوي 115 رطل على البوصة المربعة بعد القسمة على 144.",
+    "screen": "خطوات المثال على الشاشة."
+   },
+   {
+    "n": 15,
+    "dur": 48,
+    "vo": "وده تقريبًا ثمانية أضعاف الضغط الجوي اللي هو 14.7، وبيتضاف على ضغط التشغيل مش بداله.",
+    "screen": "كارت الحلقة القادمة."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "المطرقة المائية بتبدأ من إيه؟",
+   "options": [
+    "إغلاق صمام مفاجئ أو فشل مضخة",
+    "زيادة خشونة الأنبوب",
+    "تغيّر لون المية",
+    "نقص طول الخط"
+   ],
+   "a": 0,
+   "why": "الدليل بيسمي تلات مصادر: إغلاق صمام، فشل مضخة، وزيادة مفاجئة في الطلب."
+  },
+  {
+   "q": "سرعة موجة الضغط في المية تقريبًا كام؟",
+   "options": [
+    "1440 متر في التانية",
+    "32.2 متر في التانية",
+    "62.4 متر في التانية",
+    "14.7 متر في التانية"
+   ],
+   "a": 0,
+   "why": "الدليل بيقول إن سرعة الموجة في حدود 1440 م/ث أو 4700 قدم/ث."
+  },
+  {
+   "q": "في المثال، زيادة الضغط طلعت كام؟",
+   "options": [
+    "115 رطل على البوصة المربعة",
+    "14.7 رطل على البوصة المربعة",
+    "2.5 رطل على البوصة المربعة",
+    "4700 رطل على البوصة المربعة"
+   ],
+   "a": 0,
+   "why": "الناتج المنشور 16,604 رطل/قدم²، واللي يساوي 115 رطل/بوصة² بعد القسمة على 144."
+  },
+  {
+   "q": "إيه اللي بيقلل ضغط الاندفاع؟",
+   "options": [
+    "إغلاق الصمام على مراحل",
+    "زيادة السرعة قبل القفل",
+    "تقليل تخانة الحائط",
+    "تشغيل المضخة فجأة"
+   ],
+   "a": 0,
+   "why": "القفل البطيء بيوزع فرق السرعة على زمن أطول، والضغط الناتج بينزل معاه."
+  }
+ ]
 }

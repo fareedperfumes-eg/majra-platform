@@ -1,753 +1,789 @@
 {
-  "id": "fi-s1-e9",
-  "n": 9,
-  "title": {
-    "ar": "الري بالتنقيط — مية قليلة كل يوم، لكن حسابها مش قليل",
-    "en": "Drip irrigation: small daily volumes, but the design arithmetic behind them"
+ "id": "fi-s1-e9",
+ "n": 9,
+ "title": {
+  "ar": "الري بالتنقيط — مية قليلة كل يوم، لكن حسابها مش قليل",
+  "en": "Drip irrigation: small daily volumes, but the design arithmetic behind them"
+ },
+ "idea": {
+  "ar": "التنقيط بيشتغل بمنطق مختلف عن السطحي والرش: مية قليلة كل يوم عند نقطة محددة. الحلقة بتحسب الطلب الصافي مع معامل تغطية الأرض، وبعدين الكفاءة اللي بتطلع من انتظام التوزيع، وبعدين الاحتياج الإضافي للغسيل عشان الملح ما يتراكمش. وبعد كده الهندسة: نسبة المساحة المبللة، وعدد النقاطات للنبات، والمسافة بينها.",
+  "en": ""
+ },
+ "minutes": 10,
+ "units": [
+  {
+   "code": "11-09",
+   "title": "الري بالتنقيط",
+   "part": false
+  }
+ ],
+ "material": [
+  {
+   "n": 94,
+   "title": "FAO Irrigation Manual — Module 9 «Localized irrigation»: الفصل 2 «Preliminary design steps» — الطلب والكفاءة والغسيل والمساحة المبللة وعدد النقاطات (ص3–14)",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة"
   },
-  "idea": {
-    "ar": "التنقيط بيشتغل بمنطق مختلف عن السطحي والرش: مية قليلة كل يوم عند نقطة محددة. الحلقة بتحسب الطلب الصافي مع معامل تغطية الأرض، وبعدين الكفاءة اللي بتطلع من انتظام التوزيع، وبعدين الاحتياج الإضافي للغسيل عشان الملح ما يتراكمش. وبعد كده الهندسة: نسبة المساحة المبللة، وعدد النقاطات للنبات، والمسافة بينها.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "الطلب الصافي (net irrigation requirement): العمق المطلوب للمحصول بعد خصم مية المطر وإضافة مية الغسيل.",
+     "en": ""
+    },
+    {
+     "ar": "معامل تغطية الأرض (ground cover reduction factor): معامل بيقلل الطلب لأن التنقيط مش بيغطي كل المساحة.",
+     "en": ""
+    },
+    {
+     "ar": "انتظام التوزيع (emission uniformity): رقم بيوصف اختلاف تصرف النقاطات على الخط، وبيتحكم في الكفاءة.",
+     "en": ""
+    },
+    {
+     "ar": "كفاءة التطبيق (field application efficiency): حاصل ضرب معامل التربة في انتظام التوزيع.",
+     "en": ""
+    },
+    {
+     "ar": "احتياج الغسيل (leaching requirement): مية زيادة بتتشال بيها الأملاح من منطقة الجذور قبل ما تتراكم.",
+     "en": ""
+    },
+    {
+     "ar": "نسبة المساحة المبللة (percentage wetted area): نسبة المساحة المبللة في أول 30 سنتيمتر من الجذور للمساحة المزروعة.",
+     "en": ""
+    },
+    {
+     "ar": "مساحة البلل للنقّاط (area wetted by one emitter): مساحة السطح المبلل حول النقّاط، وبتتحرك مع نوع التربة.",
+     "en": ""
+    },
+    {
+     "ar": "عدد النقاطات للنبات (number of emitters per plant): عدد النقاطات المطلوبة عشان تغطي مساحة النبات بالنسبة المطلوبة.",
+     "en": ""
+    },
+    {
+     "ar": "التصرف الاسمي (emitter discharge): تصرف النقّاط باللتر في الساعة عند ضغط معين.",
+     "en": ""
+    }
+   ]
   },
-  "minutes": 10,
-  "units": [
-    {
-      "code": "11-09",
-      "title": "الري بالتنقيط",
-      "part": false
-    }
-  ],
-  "material": [
-    {
-      "n": 94,
-      "title": "FAO Irrigation Manual — Module 9 «Localized irrigation»: الفصل 2 «Preliminary design steps» — الطلب والكفاءة والغسيل والمساحة المبللة وعدد النقاطات (ص3–14)",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "الطلب الصافي (net irrigation requirement): العمق المطلوب للمحصول بعد خصم مية المطر وإضافة مية الغسيل.",
-          "en": ""
-        },
-        {
-          "ar": "معامل تغطية الأرض (ground cover reduction factor): معامل بيقلل الطلب لأن التنقيط مش بيغطي كل المساحة.",
-          "en": ""
-        },
-        {
-          "ar": "انتظام التوزيع (emission uniformity): رقم بيوصف اختلاف تصرف النقاطات على الخط، وبيتحكم في الكفاءة.",
-          "en": ""
-        },
-        {
-          "ar": "كفاءة التطبيق (field application efficiency): حاصل ضرب معامل التربة في انتظام التوزيع.",
-          "en": ""
-        },
-        {
-          "ar": "احتياج الغسيل (leaching requirement): مية زيادة بتتشال بيها الأملاح من منطقة الجذور قبل ما تتراكم.",
-          "en": ""
-        },
-        {
-          "ar": "نسبة المساحة المبللة (percentage wetted area): نسبة المساحة المبللة في أول 30 سنتيمتر من الجذور للمساحة المزروعة.",
-          "en": ""
-        },
-        {
-          "ar": "مساحة البلل للنقّاط (area wetted by one emitter): مساحة السطح المبلل حول النقّاط، وبتتحرك مع نوع التربة.",
-          "en": ""
-        },
-        {
-          "ar": "عدد النقاطات للنبات (number of emitters per plant): عدد النقاطات المطلوبة عشان تغطي مساحة النبات بالنسبة المطلوبة.",
-          "en": ""
-        },
-        {
-          "ar": "التصرف الاسمي (emitter discharge): تصرف النقّاط باللتر في الساعة عند ضغط معين.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "التنقيط مش «مية قليلة كل يوم» وبس. هو نظام بيشتغل على نقطة، وكل حساب فيه متعلق بنقطة: نقطة بلل، ونقطة تصرف، ونقطة ملح."
-    },
-    {
-      "t": "h",
-      "ar": "الطلب الصافي: معامل التغطية بيدخل الحساب"
-    },
-    {
-      "t": "p",
-      "ar": "الطلب الصافي = (الاستهلاك × معامل التغطية) − المطر + الغسيل. معامل التغطية موجود لأن النظام مش بيبلل كل المساحة، فمش كل الاستهلاك بيتحسب على المساحة كلها. في المثال: استهلاك 7.1، ومعامل 0.85، فالصافي 6.04 ملليمتر في اليوم."
-    },
-    {
-      "t": "h",
-      "ar": "الكفاءة: مش رقم من الكتاب، هي حاصل ضرب"
-    },
-    {
-      "t": "p",
-      "ar": "كفاءة التطبيق = معامل التربة × انتظام التوزيع. معامل التربة بيتحرك مع قوامها: رمل خشن 0.87، ورمل 0.91، وسلت 0.95، ولوام وطين 1.00. والدليل بيطلب إن انتظام التوزيع التصميمي ما يقلش عن 0.90."
-    },
-    {
-      "t": "p",
-      "ar": "في المثال: 0.95 × 0.90 = 0.86. وبالقسمة على الكفاءة، الطلب الإجمالي 7.02 ملليمتر في اليوم. لاحظ إن الكفاءة هنا اتحسبت من التربة والانتظام، مش اتاخدت من جدول مناخ."
-    },
-    {
-      "t": "h",
-      "ar": "الملح: التنقيط بيبلل جزء، فبيخلّي الملح يتركز"
-    },
-    {
-      "t": "p",
-      "ar": "في التنقيط المية قليلة ومحدودة المكان، فالأملاح بتبتعد عن نقطة البلل وبتتركز على الحدود. عشان كده الغسيل مش رفاهية. الدليل بيستخدم أقصى تحمل للمحصول: البرتقال أقصى قيمة 8، والقطن 27، والطماطم 12.5 — كلها بوحدة القياس دي للتربة المشبعة."
-    },
-    {
-      "t": "p",
-      "ar": "مثال: مية ري بتركيز 2، والبرتقال أقصاه 8، وأقله 1.7. نسبة الإنتاج المتوقع تطلع 0.95. واحتياج الغسيل 0.13، والعمق المطلوب للغسيل 0.91 ملليمتر في اليوم، فيبقى الإجمالي 7.93."
-    },
-    {
-      "t": "h",
-      "ar": "نسبة المساحة المبللة: الرقم اللي بيحدد عدد النقاطات"
-    },
-    {
-      "t": "p",
-      "ar": "نسبة المساحة المبللة بتتقاس في أول 30 سنتيمتر من عمق الجذور. للمحاصيل المتباعدة الدليل بيحدد مدى من 33 لـ67 بالمئة، وبيقترح 50 لـ60 في المناطق قليلة المطر، و40 في المناطق كثيرة المطر. وللمحاصيل المتقاربة النسبة بتقرب من 100."
-    },
-    {
-      "t": "p",
-      "ar": "مساحة البلل للنقّاط بتتحرك مع التربة: رملية من 0.5 لـ2 متر مربع، ولوامية من 2 لـ6، وطينية من 6 لـ15. والنقّاط القياسي في الجداول تصرفه 4 لتر في الساعة."
-    },
-    {
-      "t": "p",
-      "ar": "عدد النقاطات = (المساحة لكل نبات × نسبة البلل) ÷ مساحة البلل للنقّاط. مثال: مسافة 6 في 6 متر، ونسبة 50 بالمئة، ومساحة بلل 4 متر مربع، فالناتج 4.5 — يعني 5 نقاطات. ولو النسبة كانت 60، الناتج 5.4 — يعني 6."
-    },
-    {
-      "t": "p",
-      "ar": "بعد كده المسافة بين النقاطات = المسافة بين النباتات ÷ عدد النقاطات. خمس نقاطات على مسافة 6 متر بتدي 1.2 متر بين النقاطات. وبعد الحساب بيتعمل فحص أخير: هل النسبة المبللة فعلاً في المدى؟ في المثال طلعت 38 بالمئة، أقل من المطلوب، فالحل خط تاني."
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "تصميم الشبكة والقطاعات وحساب الضغوط على الخط: في حلقة شبكات الحقل.",
-          "en": ""
-        },
-        {
-          "ar": "اختيار النقّاط من الكتالوج ومعامل الاختلاف المصنّعي: في حلقة اختيار المعدات.",
-          "en": ""
-        },
-        {
-          "ar": "جودة المية نفسها ومعاييرها الكاملة: حلقة جودة المياه والملوحة.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: التنقيط بيوفر مية لأنه بيبلل جزء، ونفس السبب هو اللي بيخلي الملح مشكلة. أي حساب بيحسب التوفير من غير ما يحسب الغسيل، حساب ناقص."
-    }
-  ],
-  "numbers": [
-    {
-      "v": "7.1",
-      "what": "الاستهلاك المرجعي للمحصول في مثال الحساب بالملليمتر في اليوم",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.85",
-      "what": "معامل تغطية الأرض المستخدم في المثال",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "6.04",
-      "what": "الطلب الصافي الناتج في المثال بالملليمتر في اليوم",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.87",
-      "what": "معامل التربة للرمل الخشن أو التربة السطحية الخفيفة",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.91",
-      "what": "معامل التربة للرمل",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.95",
-      "what": "معامل التربة للسلت، ونسبة الإنتاج المتوقعة للبرتقال في مثال الغسيل",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "1.00",
-      "what": "معامل التربة للوام والطين",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.90",
-      "what": "الحد الأدنى المطلوب لانتظام التوزيع التصميمي",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.86",
-      "what": "كفاءة التطبيق الناتجة من ضرب معامل التربة في انتظام التوزيع",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "7.02",
-      "what": "الطلب الإجمالي الناتج قبل الغسيل بالملليمتر في اليوم",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
-      "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 4,
-      "page_source": "prose"
-    },
-    {
-      "v": "8",
-      "what": "أقصى قيمة تحمل للبرتقال في جدول الأملاح",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 2 — ص5",
-      "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 5,
-      "page_source": "prose"
-    },
-    {
-      "v": "1.7",
-      "what": "أقل قيمة تحمل للبرتقال في نفس الجدول",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 2 — ص5",
-      "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 5,
-      "page_source": "prose"
-    },
-    {
-      "v": "27",
-      "what": "أقصى قيمة تحمل للقطن في نفس الجدول",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 2 — ص5",
-      "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 5,
-      "page_source": "prose"
-    },
-    {
-      "v": "12.5",
-      "what": "أقصى قيمة تحمل للطماطم في نفس الجدول",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 2 — ص5",
-      "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 5,
-      "page_source": "prose"
-    },
-    {
-      "v": "2",
-      "what": "تركيز مية الري في مثال الغسيل",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 3 — ص5",
-      "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 5,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.13",
-      "what": "نسبة الغسيل المحسوبة في المثال",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص5",
-      "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 5,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.91",
-      "what": "عمق مية الغسيل المطلوب بالملليمتر في اليوم",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص5",
-      "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 5,
-      "page_source": "prose"
-    },
-    {
-      "v": "7.93",
-      "what": "الطلب الإجمالي بعد إضافة الغسيل بالملليمتر في اليوم",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص5",
-      "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 5,
-      "page_source": "prose"
-    },
-    {
-      "v": "30",
-      "what": "عمق الطبقة اللي بتتقاس عندها نسبة المساحة المبللة بالسنتيمتر",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "33",
-      "what": "الحد الأدنى لنسبة المساحة المبللة للمحاصيل المتباعدة بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "67",
-      "what": "الحد الأعلى لنفس النسبة بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "50",
-      "what": "الحد الأدنى للنسبة المقترحة في المناطق قليلة المطر بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "60",
-      "what": "الحد الأعلى للنسبة المقترحة في المناطق قليلة المطر بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "40",
-      "what": "النسبة المقترحة في المناطق كثيرة المطر بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "100",
-      "what": "النسبة اللي بتقرب منها المساحة المبللة للمحاصيل المتقاربة",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.5",
-      "what": "الحد الأدنى لمساحة البلل للنقّاط في التربة الرملية بالمتر المربع",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "2",
-      "what": "الحد الأعلى لمساحة البلل في التربة الرملية، والحد الأدنى في اللوامية بالمتر المربع",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "6",
-      "what": "الحد الأعلى لمساحة البلل في اللوامية، والحد الأدنى في الطينية بالمتر المربع",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "15",
-      "what": "الحد الأعلى لمساحة البلل في التربة الطينية بالمتر المربع",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص6",
-      "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 6,
-      "page_source": "prose"
-    },
-    {
-      "v": "4",
-      "what": "مساحة البلل المستخدمة في مثال عدد النقاطات بالمتر المربع، وتصرف النقّاط باللتر في الساعة",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
-      "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 7,
-      "page_source": "prose"
-    },
-    {
-      "v": "4.5",
-      "what": "عدد النقاطات المحسوب عند نسبة 50 بالمئة",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
-      "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 7,
-      "page_source": "prose"
-    },
-    {
-      "v": "5",
-      "what": "عدد النقاطات بعد التقريب عند نسبة 50 بالمئة",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
-      "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 7,
-      "page_source": "prose"
-    },
-    {
-      "v": "5.4",
-      "what": "عدد النقاطات المحسوب عند نسبة 60 بالمئة",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
-      "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 7,
-      "page_source": "prose"
-    },
-    {
-      "v": "1.2",
-      "what": "المسافة بين النقاطات على الخط بالمتر",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
-      "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 7,
-      "page_source": "prose"
-    },
-    {
-      "v": "38",
-      "what": "نسبة المساحة المبللة الناتجة من الفحص الأخير بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص8",
-      "crop": "/downloads/ir-s1-crops/11-09-p8-e9-022.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 8,
-      "page_source": "prose"
-    },
-    {
-      "v": "80",
-      "what": "النسبة القصوى لتباعد خطوط النقاطات من قطر البلل بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص8",
-      "crop": "/downloads/ir-s1-crops/11-09-p8-e9-022.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M9",
-      "type": "source",
-      "code": "94",
-      "code_source": "registry",
-      "page": 8,
-      "page_source": "prose"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "الطلب الصافي = (الاستهلاك × معامل التغطية) − المطر + الغسيل.",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص4"
-    },
-    {
-      "rule": "كفاءة التطبيق = معامل التربة × انتظام التوزيع، والانتظام التصميمي ما يقلش عن 0.90.",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص4"
-    },
-    {
-      "rule": "الغسيل جزء من الحساب في التنقيط، لأن البلل الموضعي بيركّز الملح على حدود منطقة البلل.",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص5"
-    },
-    {
-      "rule": "نسبة المساحة المبللة بتتقاس في أول 30 سنتيمتر من عمق الجذور، ومش نسبة من السطح.",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص6"
-    },
-    {
-      "rule": "عدد النقاطات = (المساحة لكل نبات × نسبة البلل) ÷ مساحة البلل للنقّاط، وبعد التقريب لازم تعيد فحص النسبة.",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص7"
-    },
-    {
-      "rule": "تباعد خطوط النقاطات ما يزيدش عن 80 بالمئة من قطر البلل.",
-      "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص8"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 60,
-        "vo": "قطرة، وقطرة، وقطرة. التنقيط مش بيغرق الحقل، هو بيحط المية عند نقطة محددة، وده اللي بيخليه يوفر، وهو نفسه اللي بيخلق مشاكل جديدة.",
-        "screen": "نقّاط بينقط على جذر، ومقطع للتربة حواليه."
-      },
-      {
-        "n": 2,
-        "dur": 60,
-        "vo": "أول حساب هو الطلب. الاستهلاك مضروب في معامل تغطية الأرض، لأن النظام مش بيبلل كل المساحة، وبعدين المطر بيتخصم، والغسيل بيتضاف.",
-        "screen": "معادلة الطلب الصافي بأربع حدود، وكل حد بيتملي برقمه."
-      },
-      {
-        "n": 3,
-        "dur": 60,
-        "vo": "الكفاءة هنا مش رقم من كتاب مناخ. هي حاصل ضرب معامل تربة في انتظام توزيع. التربة بتحدد قد إيه المية بتنتشر، والانتظام بيحدد قد إيه النقاطات بتتشابه.",
-        "screen": "مربعين بيتضربوا، واحد للتربة وواحد للانتظام، والناتج كفاءة."
-      },
-      {
-        "n": 4,
-        "dur": 60,
-        "vo": "والملح هو الفاتورة الخفية. المية بتبلل جزء من التربة، والملح بيتبعد عن نقطة البلل وبيتركز على الحدود. لو مش بتحسب غسيل، الملح بيزيد كل موسم.",
-        "screen": "مقطع عرضي: نقطة بلل، وسهم ملح بيتحرك للحدود، وتراكم على السطح."
-      },
-      {
-        "n": 5,
-        "dur": 60,
-        "vo": "حساب الغسيل بيبدأ من تحمل المحصول. كل محصول له أقصى تركيز يتحمله، ولو مية الري قريبة من الحد، الإنتاج بيقل. والغسيل هو اللي بيرجع الحساب لتوازن.",
-        "screen": "جدول تحمل محاصيل، وسهم بيوضح الفرق بين مية الري والحد الأقصى."
-      },
-      {
-        "n": 6,
-        "dur": 60,
-        "vo": "بعد الحساب المائي بييجي الحساب الهندسي. نسبة المساحة المبللة هي اللي بتحدد كام نقطة لكل نبات. مش رقم كمالي، هو رقم تصميمي.",
-        "screen": "مساحة نبات مربعة، وجواها دايرة بلل، والنسبة بتتحسب."
-      },
-      {
-        "n": 7,
-        "dur": 60,
-        "vo": "ومساحة البلل بتتحرك مع التربة. الرملية بللها صغير لأن المية بتنزل لتحت بسرعة، والطينية بللها كبير لأن المية بتنتشر على الجنب. نفس النقّاط في ترستين مختلفتين بيدي مساحتين مختلفتين، وده بيغيّر عدد النقاطات كله.",
-        "screen": "مقارنة بين ترستين تحت نفس النقّاط."
-      },
-      {
-        "n": 8,
-        "dur": 60,
-        "vo": "عدد النقاطات بيطلع من قسمة، وبعدين بيتقرب. والتقريب مش تفصيلة: بيغيّر المسافة بين النقاطات، وبيغيّر نسبة البلل، فلازم تعيد الفحص بعد التقريب.",
-        "screen": "قسمة، وتقريب، ومسافة جديدة، وفحص تاني."
-      },
-      {
-        "n": 9,
-        "dur": 60,
-        "vo": "ولو الفحص طلع أقل من المطلوب، الحل مش زيادة تصرف النقّاط، الحل خط تاني أو مسافة أقل. التصرف مش بديل عن التغطية.",
-        "screen": "حقل فيه خط واحد، ثم خط تاني بيتضاف، والنسبة بتتحسن."
-      },
-      {
-        "n": 10,
-        "dur": 60,
-        "vo": "اللي تاخده معاك: التنقيط بيوفر لأنه بيبلل جزء، وبيعقّد الحساب لنفس السبب. أي رقم توفير من غير غسيل ومن غير نسبة بلل هو رقم ناقص.",
-        "screen": "ورقة حساب فيها الطلب والغسيل ونسبة البلل، وعلامة صح على التلاتة."
-      }
-    ]
+  {
+   "t": "p",
+   "ar": "التنقيط مش «مية قليلة كل يوم» وبس. هو نظام بيشتغل على نقطة، وكل حساب فيه متعلق بنقطة: نقطة بلل، ونقطة تصرف، ونقطة ملح."
   },
-  "quiz": [
+  {
+   "t": "h",
+   "ar": "الطلب الصافي: معامل التغطية بيدخل الحساب"
+  },
+  {
+   "t": "p",
+   "ar": "الطلب الصافي = (الاستهلاك × معامل التغطية) − المطر + الغسيل. معامل التغطية موجود لأن النظام مش بيبلل كل المساحة، فمش كل الاستهلاك بيتحسب على المساحة كلها. في المثال: استهلاك 7.1، ومعامل 0.85، فالصافي 6.04 ملليمتر في اليوم."
+  },
+  {
+   "t": "h",
+   "ar": "الكفاءة: مش رقم من الكتاب، هي حاصل ضرب"
+  },
+  {
+   "t": "p",
+   "ar": "كفاءة التطبيق = معامل التربة × انتظام التوزيع. معامل التربة بيتحرك مع قوامها: رمل خشن 0.87، ورمل 0.91، وسلت 0.95، ولوام وطين 1.00. والدليل بيطلب إن انتظام التوزيع التصميمي ما يقلش عن 0.90."
+  },
+  {
+   "t": "p",
+   "ar": "في المثال: 0.95 × 0.90 = 0.86. وبالقسمة على الكفاءة، الطلب الإجمالي 7.02 ملليمتر في اليوم. لاحظ إن الكفاءة هنا اتحسبت من التربة والانتظام، مش اتاخدت من جدول مناخ."
+  },
+  {
+   "t": "h",
+   "ar": "الملح: التنقيط بيبلل جزء، فبيخلّي الملح يتركز"
+  },
+  {
+   "t": "p",
+   "ar": "في التنقيط المية قليلة ومحدودة المكان، فالأملاح بتبتعد عن نقطة البلل وبتتركز على الحدود. عشان كده الغسيل مش رفاهية. الدليل بيستخدم أقصى تحمل للمحصول: البرتقال أقصى قيمة 8، والقطن 27، والطماطم 12.5 — كلها بوحدة القياس دي للتربة المشبعة."
+  },
+  {
+   "t": "p",
+   "ar": "مثال: مية ري بتركيز 2، والبرتقال أقصاه 8، وأقله 1.7. نسبة الإنتاج المتوقع تطلع 0.95. واحتياج الغسيل 0.13، والعمق المطلوب للغسيل 0.91 ملليمتر في اليوم، فيبقى الإجمالي 7.93."
+  },
+  {
+   "t": "h",
+   "ar": "نسبة المساحة المبللة: الرقم اللي بيحدد عدد النقاطات"
+  },
+  {
+   "t": "p",
+   "ar": "نسبة المساحة المبللة بتتقاس في أول 30 سنتيمتر من عمق الجذور. للمحاصيل المتباعدة الدليل بيحدد مدى من 33 لـ67 بالمئة، وبيقترح 50 لـ60 في المناطق قليلة المطر، و40 في المناطق كثيرة المطر. وللمحاصيل المتقاربة النسبة بتقرب من 100."
+  },
+  {
+   "t": "p",
+   "ar": "مساحة البلل للنقّاط بتتحرك مع التربة: رملية من 0.5 لـ2 متر مربع، ولوامية من 2 لـ6، وطينية من 6 لـ15. والنقّاط القياسي في الجداول تصرفه 4 لتر في الساعة."
+  },
+  {
+   "t": "p",
+   "ar": "عدد النقاطات = (المساحة لكل نبات × نسبة البلل) ÷ مساحة البلل للنقّاط. مثال: مسافة 6 في 6 متر، ونسبة 50 بالمئة، ومساحة بلل 4 متر مربع، فالناتج 4.5 — يعني 5 نقاطات. ولو النسبة كانت 60، الناتج 5.4 — يعني 6."
+  },
+  {
+   "t": "p",
+   "ar": "بعد كده المسافة بين النقاطات = المسافة بين النباتات ÷ عدد النقاطات. خمس نقاطات على مسافة 6 متر بتدي 1.2 متر بين النقاطات. وبعد الحساب بيتعمل فحص أخير: هل النسبة المبللة فعلاً في المدى؟ في المثال طلعت 38 بالمئة، أقل من المطلوب، فالحل خط تاني."
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش"
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "ليه معامل تغطية الأرض بيدخل في حساب الطلب في التنقيط؟",
-      "options": [
-        "لأن النظام بيبلل جزء من المساحة مش كلها",
-        "لأن المية أقل جودة",
-        "لأن الضغط أقل"
-      ],
-      "a": 0,
-      "why": "الاستهلاك بيتوزع على مساحة أقل من مساحة الحقل، فمعامل التغطية بيعدّل الرقم."
+     "ar": "تصميم الشبكة والقطاعات وحساب الضغوط على الخط: في حلقة شبكات الحقل.",
+     "en": ""
     },
     {
-      "q": "ليه الغسيل جزء أساسي من حساب التنقيط؟",
-      "options": [
-        "لأن البلل الموضعي بيركّز الملح على حدود منطقة البلل",
-        "لأن النقّاطات بتتسد بالملح",
-        "لأن المطر مش بيدخل"
-      ],
-      "a": 0,
-      "why": "المية بتبلل جزء فقط، فالملح بيتركز عند الحدود ويحتاج مية زيادة تشيله."
+     "ar": "اختيار النقّاط من الكتالوج ومعامل الاختلاف المصنّعي: في حلقة اختيار المعدات.",
+     "en": ""
     },
     {
-      "q": "بعد تقريب عدد النقاطات، إيه الخطوة اللي مينفعش تتخطى؟",
-      "options": [
-        "تغيير نوع النقّاط",
-        "إعادة فحص نسبة المساحة المبللة",
-        "زيادة الضغط"
-      ],
-      "a": 1,
-      "why": "التقريب بيغيّر المسافة بين النقاطات، فلازم تتأكد إن النسبة المبللة لسه في المدى المطلوب."
+     "ar": "جودة المية نفسها ومعاييرها الكاملة: حلقة جودة المياه والملوحة.",
+     "en": ""
     }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: التنقيط بيوفر مية لأنه بيبلل جزء، ونفس السبب هو اللي بيخلي الملح مشكلة. أي حساب بيحسب التوفير من غير ما يحسب الغسيل، حساب ناقص."
+  }
+ ],
+ "numbers": [
+  {
+   "v": "7.1",
+   "what": "الاستهلاك المرجعي للمحصول في مثال الحساب بالملليمتر في اليوم",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-1"
+  },
+  {
+   "v": "0.85",
+   "what": "معامل تغطية الأرض المستخدم في المثال",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-2"
+  },
+  {
+   "v": "6.04",
+   "what": "الطلب الصافي الناتج في المثال بالملليمتر في اليوم",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-3"
+  },
+  {
+   "v": "0.87",
+   "what": "معامل التربة للرمل الخشن أو التربة السطحية الخفيفة",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-4"
+  },
+  {
+   "v": "0.91",
+   "what": "معامل التربة للرمل",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-5"
+  },
+  {
+   "v": "0.95",
+   "what": "معامل التربة للسلت، ونسبة الإنتاج المتوقعة للبرتقال في مثال الغسيل",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-6"
+  },
+  {
+   "v": "1.00",
+   "what": "معامل التربة للوام والطين",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-7"
+  },
+  {
+   "v": "0.90",
+   "what": "الحد الأدنى المطلوب لانتظام التوزيع التصميمي",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-8"
+  },
+  {
+   "v": "0.86",
+   "what": "كفاءة التطبيق الناتجة من ضرب معامل التربة في انتظام التوزيع",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-9"
+  },
+  {
+   "v": "7.02",
+   "what": "الطلب الإجمالي الناتج قبل الغسيل بالملليمتر في اليوم",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 2 — ص4",
+   "crop": "/downloads/ir-s1-crops/11-09-p4-e9-018.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 4,
+   "page_source": "prose",
+   "id": "94-10"
+  },
+  {
+   "v": "8",
+   "what": "أقصى قيمة تحمل للبرتقال في جدول الأملاح",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 2 — ص5",
+   "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 5,
+   "page_source": "prose",
+   "id": "94-11"
+  },
+  {
+   "v": "1.7",
+   "what": "أقل قيمة تحمل للبرتقال في نفس الجدول",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 2 — ص5",
+   "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 5,
+   "page_source": "prose",
+   "id": "94-12"
+  },
+  {
+   "v": "27",
+   "what": "أقصى قيمة تحمل للقطن في نفس الجدول",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 2 — ص5",
+   "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 5,
+   "page_source": "prose",
+   "id": "94-13"
+  },
+  {
+   "v": "12.5",
+   "what": "أقصى قيمة تحمل للطماطم في نفس الجدول",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 2 — ص5",
+   "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 5,
+   "page_source": "prose",
+   "id": "94-14"
+  },
+  {
+   "v": "2",
+   "what": "تركيز مية الري في مثال الغسيل",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 3 — ص5",
+   "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 5,
+   "page_source": "prose",
+   "id": "94-15"
+  },
+  {
+   "v": "0.13",
+   "what": "نسبة الغسيل المحسوبة في المثال",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص5",
+   "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 5,
+   "page_source": "prose",
+   "id": "94-16"
+  },
+  {
+   "v": "0.91",
+   "what": "عمق مية الغسيل المطلوب بالملليمتر في اليوم",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص5",
+   "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 5,
+   "page_source": "prose",
+   "id": "94-17"
+  },
+  {
+   "v": "7.93",
+   "what": "الطلب الإجمالي بعد إضافة الغسيل بالملليمتر في اليوم",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 4 — ص5",
+   "crop": "/downloads/ir-s1-crops/11-09-p5-e9-019.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 5,
+   "page_source": "prose",
+   "id": "94-18"
+  },
+  {
+   "v": "30",
+   "what": "عمق الطبقة اللي بتتقاس عندها نسبة المساحة المبللة بالسنتيمتر",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-19"
+  },
+  {
+   "v": "33",
+   "what": "الحد الأدنى لنسبة المساحة المبللة للمحاصيل المتباعدة بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-20"
+  },
+  {
+   "v": "67",
+   "what": "الحد الأعلى لنفس النسبة بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-21"
+  },
+  {
+   "v": "50",
+   "what": "الحد الأدنى للنسبة المقترحة في المناطق قليلة المطر بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-22"
+  },
+  {
+   "v": "60",
+   "what": "الحد الأعلى للنسبة المقترحة في المناطق قليلة المطر بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-23"
+  },
+  {
+   "v": "40",
+   "what": "النسبة المقترحة في المناطق كثيرة المطر بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-24"
+  },
+  {
+   "v": "100",
+   "what": "النسبة اللي بتقرب منها المساحة المبللة للمحاصيل المتقاربة",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-25"
+  },
+  {
+   "v": "0.5",
+   "what": "الحد الأدنى لمساحة البلل للنقّاط في التربة الرملية بالمتر المربع",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-26"
+  },
+  {
+   "v": "2",
+   "what": "الحد الأعلى لمساحة البلل في التربة الرملية، والحد الأدنى في اللوامية بالمتر المربع",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-27"
+  },
+  {
+   "v": "6",
+   "what": "الحد الأعلى لمساحة البلل في اللوامية، والحد الأدنى في الطينية بالمتر المربع",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-28"
+  },
+  {
+   "v": "15",
+   "what": "الحد الأعلى لمساحة البلل في التربة الطينية بالمتر المربع",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، جدول 3 — ص6",
+   "crop": "/downloads/ir-s1-crops/11-09-p6-e9-020.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 6,
+   "page_source": "prose",
+   "id": "94-29"
+  },
+  {
+   "v": "4",
+   "what": "مساحة البلل المستخدمة في مثال عدد النقاطات بالمتر المربع، وتصرف النقّاط باللتر في الساعة",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 7,
+   "page_source": "prose",
+   "id": "94-30"
+  },
+  {
+   "v": "4.5",
+   "what": "عدد النقاطات المحسوب عند نسبة 50 بالمئة",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 7,
+   "page_source": "prose",
+   "id": "94-31"
+  },
+  {
+   "v": "5",
+   "what": "عدد النقاطات بعد التقريب عند نسبة 50 بالمئة",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 7,
+   "page_source": "prose",
+   "id": "94-32"
+  },
+  {
+   "v": "5.4",
+   "what": "عدد النقاطات المحسوب عند نسبة 60 بالمئة",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 7,
+   "page_source": "prose",
+   "id": "94-33"
+  },
+  {
+   "v": "1.2",
+   "what": "المسافة بين النقاطات على الخط بالمتر",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص7",
+   "crop": "/downloads/ir-s1-crops/11-09-p7-e9-021.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 7,
+   "page_source": "prose",
+   "id": "94-34"
+  },
+  {
+   "v": "38",
+   "what": "نسبة المساحة المبللة الناتجة من الفحص الأخير بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، مثال 5 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-09-p8-e9-022.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 8,
+   "page_source": "prose",
+   "id": "94-35"
+  },
+  {
+   "v": "80",
+   "what": "النسبة القصوى لتباعد خطوط النقاطات من قطر البلل بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2 — ص8",
+   "crop": "/downloads/ir-s1-crops/11-09-p8-e9-022.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M9",
+   "type": "source",
+   "code": "94",
+   "code_source": "registry",
+   "page": 8,
+   "page_source": "prose",
+   "id": "94-36"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "الطلب الصافي = (الاستهلاك × معامل التغطية) − المطر + الغسيل.",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص4"
+  },
+  {
+   "rule": "كفاءة التطبيق = معامل التربة × انتظام التوزيع، والانتظام التصميمي ما يقلش عن 0.90.",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص4"
+  },
+  {
+   "rule": "الغسيل جزء من الحساب في التنقيط، لأن البلل الموضعي بيركّز الملح على حدود منطقة البلل.",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص5"
+  },
+  {
+   "rule": "نسبة المساحة المبللة بتتقاس في أول 30 سنتيمتر من عمق الجذور، ومش نسبة من السطح.",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص6"
+  },
+  {
+   "rule": "عدد النقاطات = (المساحة لكل نبات × نسبة البلل) ÷ مساحة البلل للنقّاط، وبعد التقريب لازم تعيد فحص النسبة.",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص7"
+  },
+  {
+   "rule": "تباعد خطوط النقاطات ما يزيدش عن 80 بالمئة من قطر البلل.",
+   "src": "FAO Irrigation Manual — Module 9 «Localized irrigation: planning, design, operation and maintenance» — الفصل 2، ص8"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 60,
+    "vo": "قطرة، وقطرة، وقطرة. التنقيط مش بيغرق الحقل، هو بيحط المية عند نقطة محددة، وده اللي بيخليه يوفر، وهو نفسه اللي بيخلق مشاكل جديدة.",
+    "screen": "نقّاط بينقط على جذر، ومقطع للتربة حواليه."
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "أول حساب هو الطلب. الاستهلاك مضروب في معامل تغطية الأرض، لأن النظام مش بيبلل كل المساحة، وبعدين المطر بيتخصم، والغسيل بيتضاف.",
+    "screen": "معادلة الطلب الصافي بأربع حدود، وكل حد بيتملي برقمه."
+   },
+   {
+    "n": 3,
+    "dur": 60,
+    "vo": "الكفاءة هنا مش رقم من كتاب مناخ. هي حاصل ضرب معامل تربة في انتظام توزيع. التربة بتحدد قد إيه المية بتنتشر، والانتظام بيحدد قد إيه النقاطات بتتشابه.",
+    "screen": "مربعين بيتضربوا، واحد للتربة وواحد للانتظام، والناتج كفاءة."
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "والملح هو الفاتورة الخفية. المية بتبلل جزء من التربة، والملح بيتبعد عن نقطة البلل وبيتركز على الحدود. لو مش بتحسب غسيل، الملح بيزيد كل موسم.",
+    "screen": "مقطع عرضي: نقطة بلل، وسهم ملح بيتحرك للحدود، وتراكم على السطح."
+   },
+   {
+    "n": 5,
+    "dur": 60,
+    "vo": "حساب الغسيل بيبدأ من تحمل المحصول. كل محصول له أقصى تركيز يتحمله، ولو مية الري قريبة من الحد، الإنتاج بيقل. والغسيل هو اللي بيرجع الحساب لتوازن.",
+    "screen": "جدول تحمل محاصيل، وسهم بيوضح الفرق بين مية الري والحد الأقصى."
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "بعد الحساب المائي بييجي الحساب الهندسي. نسبة المساحة المبللة هي اللي بتحدد كام نقطة لكل نبات. مش رقم كمالي، هو رقم تصميمي.",
+    "screen": "مساحة نبات مربعة، وجواها دايرة بلل، والنسبة بتتحسب."
+   },
+   {
+    "n": 7,
+    "dur": 60,
+    "vo": "ومساحة البلل بتتحرك مع التربة. الرملية بللها صغير لأن المية بتنزل لتحت بسرعة، والطينية بللها كبير لأن المية بتنتشر على الجنب. نفس النقّاط في ترستين مختلفتين بيدي مساحتين مختلفتين، وده بيغيّر عدد النقاطات كله.",
+    "screen": "مقارنة بين ترستين تحت نفس النقّاط."
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "عدد النقاطات بيطلع من قسمة، وبعدين بيتقرب. والتقريب مش تفصيلة: بيغيّر المسافة بين النقاطات، وبيغيّر نسبة البلل، فلازم تعيد الفحص بعد التقريب.",
+    "screen": "قسمة، وتقريب، ومسافة جديدة، وفحص تاني."
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "ولو الفحص طلع أقل من المطلوب، الحل مش زيادة تصرف النقّاط، الحل خط تاني أو مسافة أقل. التصرف مش بديل عن التغطية.",
+    "screen": "حقل فيه خط واحد، ثم خط تاني بيتضاف، والنسبة بتتحسن."
+   },
+   {
+    "n": 10,
+    "dur": 60,
+    "vo": "اللي تاخده معاك: التنقيط بيوفر لأنه بيبلل جزء، وبيعقّد الحساب لنفس السبب. أي رقم توفير من غير غسيل ومن غير نسبة بلل هو رقم ناقص.",
+    "screen": "ورقة حساب فيها الطلب والغسيل ونسبة البلل، وعلامة صح على التلاتة."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "ليه معامل تغطية الأرض بيدخل في حساب الطلب في التنقيط؟",
+   "options": [
+    "لأن النظام بيبلل جزء من المساحة مش كلها",
+    "لأن المية أقل جودة",
+    "لأن الضغط أقل"
+   ],
+   "a": 0,
+   "why": "الاستهلاك بيتوزع على مساحة أقل من مساحة الحقل، فمعامل التغطية بيعدّل الرقم."
+  },
+  {
+   "q": "ليه الغسيل جزء أساسي من حساب التنقيط؟",
+   "options": [
+    "لأن البلل الموضعي بيركّز الملح على حدود منطقة البلل",
+    "لأن النقّاطات بتتسد بالملح",
+    "لأن المطر مش بيدخل"
+   ],
+   "a": 0,
+   "why": "المية بتبلل جزء فقط، فالملح بيتركز عند الحدود ويحتاج مية زيادة تشيله."
+  },
+  {
+   "q": "بعد تقريب عدد النقاطات، إيه الخطوة اللي مينفعش تتخطى؟",
+   "options": [
+    "تغيير نوع النقّاط",
+    "إعادة فحص نسبة المساحة المبللة",
+    "زيادة الضغط"
+   ],
+   "a": 1,
+   "why": "التقريب بيغيّر المسافة بين النقاطات، فلازم تتأكد إن النسبة المبللة لسه في المدى المطلوب."
+  }
+ ]
 }

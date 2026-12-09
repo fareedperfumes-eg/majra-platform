@@ -1,567 +1,586 @@
 {
-  "id": "dr-s1-e10",
-  "n": 10,
-  "title": {
-    "ar": "المصارف الحقلية والمجمعة والرئيسية",
-    "en": "Field, collector and main drains"
+ "id": "dr-s1-e10",
+ "n": 10,
+ "title": {
+  "ar": "المصارف الحقلية والمجمعة والرئيسية",
+  "en": "Field, collector and main drains"
+ },
+ "idea": {
+  "ar": "كل مصرف في الشبكة بياخد حصة مختلفة من المية، والسعة والميول والمنشآت بتتحدد على أساس الحمل التراكمي مش الحمل المحلي.",
+  "en": ""
+ },
+ "minutes": 9,
+ "units": [
+  {
+   "code": "12-10",
+   "title": "المصارف الحقلية والمجمعة والرئيسية"
+  }
+ ],
+ "material": [
+  {
+   "n": 78,
+   "title": "USBR Drainage Manual (1993 SI) — Chapter V §5-13 و§5-21 إلى §5-28 و§5-33 — ص 173 إلى 174 · ص 193 إلى 205",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "draft",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "المصارف الحقلية والمجمعة والرئيسية",
+   "en": ""
   },
-  "idea": {
-    "ar": "كل مصرف في الشبكة بياخد حصة مختلفة من المية، والسعة والميول والمنشآت بتتحدد على أساس الحمل التراكمي مش الحمل المحلي.",
-    "en": ""
+  {
+   "t": "p",
+   "ar": "لحد هنا كل حساب عملناه لمصرف واحد. الحلقة دي عن الشبكة: مصرف حقلي بياخد من التربة، ومصرف مجمع بياخد من مجموعة حقول، ومصرف رئيسي بيوصل للتصريف. والفرق بينهم مش في الشكل، في اللي بيدخلهم من مية.",
+   "en": ""
   },
-  "minutes": 9,
-  "units": [
-    {
-      "code": "12-10",
-      "title": "المصارف الحقلية والمجمعة والرئيسية"
-    }
-  ],
-  "material": [
-    {
-      "n": 78,
-      "title": "USBR Drainage Manual (1993 SI) — Chapter V §5-13 و§5-21 إلى §5-28 و§5-33 — ص 173 إلى 174 · ص 193 إلى 205",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "draft",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "المصارف الحقلية والمجمعة والرئيسية",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "لحد هنا كل حساب عملناه لمصرف واحد. الحلقة دي عن الشبكة: مصرف حقلي بياخد من التربة، ومصرف مجمع بياخد من مجموعة حقول، ومصرف رئيسي بيوصل للتصريف. والفرق بينهم مش في الشكل، في اللي بيدخلهم من مية.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "كل مصرف بياخد حصته من المية",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الدليل بيبني التصميم على إجمالي ما بيتجمع في المصرف: التسرب العميق من الري، وأي تدفق من تحت الحدود أو تسرب من مسطح مائي مجاور. الاتنين بيتجمعوا، والمصرف لازم يستوعب المجموع، مش الأعلى من الاتنين.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والفرق العملي إن التسرب العميق معروف تقريبا من بيانات الري والتربة، لكن التدفق الجانبي ممكن يكون مجهول أو متغير مع السنة. عشان كده في الحساب الواحد لازم تقرر: تاخد قيمة متوسطة، ولا قيمة حدية عالية وواطية، وتوضح القرار ده في التصميم. وبيانات المنسوب لازم تكون متاحة لفترة سنة على الأقل عشان التقدير يبقى له معنى.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وفيه حالة بتتنسى كتير: القناة غير المبطنة. تسربها بيرفع احتياج الصرف في الأراضي المجاورة، ولو التبطين مطلوب ومتعملش، ممكن تحتاج مصارف إضافية تحمي المحاصيل المجاورة. والتبطين نفسه ما بيلغيش التسرب تماما، بيقلله.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المصرف الحقلي: أخف حمل",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المصرف الحقلي هو اللي بيستقبل التغذية من قطعة واحدة، وتصرفه محسوب من التباعد والعمق والتوصيل. في الشبكة المفتوحة، المقاطع بتتصمم على أساس التصرف ده، والميل بيتحدد من المناسيب، والمقطع بيتحدد من التصرف والخشونة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والميول الجانبية في المصارف المفتوحة بتتحكم فيها خواص التربة: لازم تكون أقل من زاوية الاستقرار الطبيعي للتربة المشبعة، على الأقل لغاية أعلى منسوب للمية الجوفية. وده اللي بيمنع انهيار الجوانب، وخصوصا في التربة الرملية اللي محتاجة ميل شديد الانحدار.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والعرض الأدنى للقاع مش اختيار هندسي، هو قيد معدات: الحفر والصيانة بيحتاجوا عرض معين، ولو معدات الحفر بالكابل، العرض الأدنى بيتحدد بطبيعة المعدة. ولو صممت أضيق، مقدرتش تحفر ولا تنضف.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المصرف المجمع: بياخد من كذا مصرف",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المصرف المجمع بيستقبل تصرف المصارف الحقلية اللي بتصب فيه، وكمان مية الري السطحية الزايدة والعاصفة. عشان كده تصميمه مختلف: لازم يستوعب مجموع التصرفات، مش تصرف مصرف واحد، والمقطع بيكبر مع الطول تدريجيا.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والملاحظة المهمة في التصميم: حمل المصرف المجمع بيزيد كل ما ننزل في الاتجاه، لأن كل مصرف حقلي بيضيف تصرفه. عشان كده المقطع أو الميل بيتغيروا على مراحل، والحساب بيتعمل من أعلى لأسفل، والقطاعات بتتحدد على أساس التصرف التراكمي مش التصرف المحلي.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والعواصف بتدخل في التصميم بتردد معروف. الدليل بيفترض عاصفة لتردد خمس سنين إلا لو فيه معلومات تبرر غير كده، وبيحط حد أدنى لسعة المصارف السطحية. والتقدير لازم ياخد في الحساب إمكانية التجميع في الحقل، مع قيد إن التجميع على أرض زراعية مايزيدش عن مدة محددة، لأن المحاصيل اللي بتفضل مغمورة أطول من كده بتقل إنتاجيتها وبعضها بيموت.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المنشآت على المصارف المفتوحة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المصرف المفتوح مش خندق بس: عليه مداخل للمية، ومناسيب هبوط، ومعابر للطرق والسكك والقنوات. والمدخل بيتصمم بماسورة بمعامل خشونة مناسب، ومقاس أدنى يقلل تكاليف التشغيل والصيانة، وسرعة قصوى تمنع التآكل، وميل أدنى يضمن الجريان. وطرف الماسورة لازم يبعد عن حافة المية في المصرف مسافة معينة عشان المية ما تحفرش البنك.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والهبوط في المنسوب بيتعالج حسب فرق الهبوط: فروق صغيرة بتتعالج بحماية بسيطة، وفروق متوسطة بهبوط متدرج بحماية، وفروق كبيرة بمنشأ هبوط هندسي. والمعابر بتتصمم لترددات مختلفة حسب أهمية المعبر: طريق سريع أو سكة حديد أو قناة بتردد عالي، ومعبر داخل حقل أو مصرف مزرعي بتردد أقل.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والقيد الأخير مهم: المواسير المدفونة تحت المعابر ليها حد أقصى لنسبة القطر اللي تحت المنسوب، والحد الأقصى المفضل أقل منه بكتير، لأن القطر اللي تحت المنسوب بيقلل السعة وبيزود فرصة السدد. والماسورة لازم تمتد بعد نهاية الردم، وتبقى محمية من التآكل لو التربة أو المية عدوانية.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المصرف الرئيسي: تصريف الشبكة كلها",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المصرف الرئيسي بيستقبل من المجمعات، وتصرفه هو مجموع كل اللي قبله. وهنا بيظهر فرق مهم عن المصرف الحقلي: المصرف الرئيسي بيتصمم على التصرف الكلي في أسوأ حالة متوقعة، والتحقق من المنسوب فيه هو اللي بيقرر هل الشبكة كلها شغالة ولا لأ، لأن أي ارتفاع في منسوب المصرف الرئيسي بيرجع المية في الشبكة كلها.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والقناة الطبيعية ممكن تستخدم كمصرف رئيسي، لكن استخدامها بيغير نظامها. القناة اللي كانت بتجري موسميا بقت بتجري بصفة مستمرة، وده بيغير حالة البنوك، والتربة المشبعة في البنك بتقلل استقراره وقت الفيضان. عشان كده الاستقرار لازم يتحقق بطريقة حسابية على أساس قوى الشد، مش بالملاحظة، وبيتحقق لحالة فيضان بتردد محدد مضاف إليه تصرف مية الري.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وفيه حالة خاصة بتظهر في المشروعات: مية ورش القنوات اللي بتتحول لمصرف مفتوح بدل ما تتشال لوحدها. ساعتها سعة المصرف لازم تتحسب على أساس كمية الورشة المتوقعة، واللي بتكون عادة سعة القناة نفسها. لو أغفلت البند ده، المصرف بيطفح في أوقات الري.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي مش بتحله",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الحلقة بتشرح تجميع التصرف في الشبكة، وقواعد سعة كل نوع مصرف، والميول الجانبية والعرض الأدنى، والمنشآت على المصارف المفتوحة. ومش بتعطي معادلات تصرف المصرف المجمع بالتفصيل، ولا تصميم المنشآت إنشائيا، ولا حساب الشبكة على الحاسب. الحاجات دي في بنود تالية وفي مصادر مساعدة، والوحدة دي بتخليك تعرف إيه اللي بيدخل كل مصرف في الشبكة.",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "المصرف الحقلي (Field drain) — مصرف بيستقبل التغذية من قطعة واحدة.",
-          "en": ""
-        },
-        {
-          "ar": "المصرف المجمع (Collector drain) — مصرف بيستقبل تصرف مجموعة مصارف حقلية وبيزيد حمله بالطول.",
-          "en": ""
-        },
-        {
-          "ar": "المصرف الرئيسي (Main drain) — مصرف بيستقبل من المجمعات وبيوصل للتصريف النهائي.",
-          "en": ""
-        },
-        {
-          "ar": "التدفق الجانبي (Underflow) — مية بتيجي من تحت حدود المنطقة أو من مسطح مائي مجاور، وبتتضاف للتسرب العميق.",
-          "en": ""
-        },
-        {
-          "ar": "قوة الشد (Tractive force) — القوة اللي المية بتبذلها على جزيئات القاع والجوانب، وبيتحقق بيها استقرار القناة الطبيعية.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "callout",
-      "kind": "note",
-      "title": "الخلاصة",
-      "ar": "كل مصرف في الشبكة بياخد حصة مختلفة من المية: الحقلي أخف حمل، والمجمع بيزيد بالطول، والرئيسي بيحمل الكل. والسعة والميول والمنشآت بتتحدد على أساس الحمل التراكمي مش الحمل المحلي.",
-      "en": ""
-    }
-  ],
-  "numbers": [
-    {
-      "v": "⁦3⁩",
-      "what": "أدنى ميل جانبي في التربة الرملية (أفقية إلى رأسية)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-21 — ص 194",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 194,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.9⁩",
-      "what": "العرض الأدنى لقاع المصرف عند استخدام الحفر بالكابل (متر)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-21 — ص 194",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 194,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.4⁩",
-      "what": "التصرف اللي فوقه يلزم تقويس ميل القاع عند نقطة الالتقاء (متر مكعب في الثانية)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-23 — ص 194",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 194,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦3⁩",
-      "what": "أدنى طول لتغيير المقطع تدريجيا (متر)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-25 — ص 194",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 194,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦5⁩",
-      "what": "تردد العاصفة المفترض لتصميم المصارف السطحية (سنوات)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.08⁩",
-      "what": "أدنى سعة للمصرف السطحي (متر مكعب في الثانية)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.14⁩",
-      "what": "أعلى قيمة في مدى أدنى سعة للمصرف السطحي (متر مكعب في الثانية)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦48⁩",
-      "what": "أقصى مدة تجميع مسموحة على الأرض الزراعية (ساعة)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.021⁩",
-      "what": "معامل الخشونة التصميمي لمواسير المداخل",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦450⁩",
-      "what": "أدنى قطر لماسورة المدخل (مليمتر)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦3⁩",
-      "what": "أقصى سرعة مسموحة في ماسورة المدخل (متر في الثانية)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.01⁩",
-      "what": "أدنى ميل لماسورة المدخل",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦300⁩",
-      "what": "امتداد ماسورة المدخل بعد حافة المية في المصرف (مليمتر)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 199,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.6⁩",
-      "what": "أقصى فرق هبوط بيتعالج بحماية بسيطة (متر)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ب) — ص 200",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 200,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1.5⁩",
-      "what": "فرق الهبوط اللي فوقه يلزم منشأ هبوط هندسي (متر)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ب) — ص 200",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 200,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦25⁩",
-      "what": "تردد العاصفة لتصميم معابر الطرق السريعة والسكك والقنوات (سنوات)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 200,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦50⁩",
-      "what": "أقصى نسبة من قطر الماسورة ممكن تكون تحت المنسوب (في المية)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 200,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦25⁩",
-      "what": "النسبة المفضلة كحد أقصى تحت المنسوب (في المية)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 200,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1.5⁩",
-      "what": "أقصى سرعة في ماسورة معبر ممتلئة (متر في الثانية)",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200",
-      "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
-      "crop_kind": "page",
-      "source_id": "SRC/USBR-DM",
-      "type": "source",
-      "code": "78",
-      "code_source": "registry",
-      "page": 200,
-      "page_source": "prose"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "تصرف المصرف هو مجموع التسرب العميق والتدفق الجانبي، والتصميم لازم يستوعب المجموع لا الأعلى من الاتنين.",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-13 — ص 173"
-    },
-    {
-      "rule": "المصرف المجمع بيتصمم على التصرف التراكمي من أعلى لأسفل، فالمقطع أو الميل بيتغيروا على مراحل مع الطول.",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199"
-    },
-    {
-      "rule": "المصارف السطحية بتتصمم لعاصفة خمس سنين ولها حد أدنى للسعة، والتجميع على الأرض الزراعية مايزيدش عن 48 ساعة.",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199"
-    },
-    {
-      "rule": "معابر الطرق السريعة والسكك والقنوات بتتصمم لعاصفة 25 سنة، والمعابر الأقل أهمية لعشر سنين، وداخل الحقول لخمس سنين.",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200"
-    },
-    {
-      "rule": "القناة الطبيعية المستخدمة كمصرف لازم يتحقق استقرارها بقوى الشد لحالة فيضان خمس سنين مضاف إليه تصرف مية الري.",
-      "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-28 — ص 200"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 50,
-        "vo": "لحد هنا كل حساب عملناه لمصرف واحد. الحلقة دي عن الشبكة: مصرف حقلي بياخد من التربة، ومجمع بياخد من مجموعة حقول، ورئيسي بيوصل للتصريف، والفرق بينهم في المية اللي بتدخلهم.",
-        "screen": "شبكة مصارف: حقلي ومجمع ورئيسي."
-      },
-      {
-        "n": 2,
-        "dur": 50,
-        "vo": "الدليل بيبني التصميم على إجمالي اللي بيتجمع: التسرب العميق من الري، وأي تدفق من تحت الحدود أو من مسطح مائي مجاور. الاتنين بيتجمعوا، والمصرف لازم يستوعب المجموع.",
-        "screen": "معادلة تجميع التصرف على الشاشة."
-      },
-      {
-        "n": 3,
-        "dur": 50,
-        "vo": "والتسرب العميق معروف تقريبا من بيانات الري والتربة، لكن التدفق الجانبي ممكن يكون مجهول أو متغير مع السنة، فلازم تقرر تاخد قيمة متوسطة ولا حدية، وتوضح القرار.",
-        "screen": "جدول قيم متوسطة وحدية للتدفق الجانبي."
-      },
-      {
-        "n": 4,
-        "dur": 50,
-        "vo": "وفيه حالة بتتنسى: القناة غير المبطنة. تسربها بيرفع احتياج الصرف في الأراضي المجاورة، ولو التبطين مطلوب ومتعملش، ممكن تحتاج مصارف إضافية تحمي المحاصيل.",
-        "screen": "قناة غير مبطنة وأرض مجاورة بمنسوب عالي."
-      },
-      {
-        "n": 5,
-        "dur": 50,
-        "vo": "المصرف الحقلي أخف حمل في الشبكة، لأن تصرفه محسوب من التباعد والعمق والتوصيل. في الشبكة المفتوحة المقطع بيتحدد من التصرف، والميل من المناسيب.",
-        "screen": "مقطع مصرف حقلي بأبعاده."
-      },
-      {
-        "n": 6,
-        "dur": 45,
-        "vo": "والميول الجانبية بتتحكم فيها التربة: لازم تكون أقل من زاوية الاستقرار للتربة المشبعة، على الأقل لغاية أعلى منسوب للمية الجوفية، وإلا الجوانب بتنهار.",
-        "screen": "ميل جانبي وانهيار محتمل."
-      },
-      {
-        "n": 7,
-        "dur": 50,
-        "vo": "والعرض الأدنى للقاع مش اختيار هندسي، هو قيد معدات. الحفر والصيانة بيحتاجوا عرض معين، ولو صممت أضيق، مقدرتش تحفر ولا تنضف المصرف بعد كده.",
-        "screen": "معدة حفر في مصرف ضيق."
-      },
-      {
-        "n": 8,
-        "dur": 50,
-        "vo": "المصرف المجمع بيستقبل تصرف المصارف الحقلية ومية الري الزايدة والعاصفة مع بعض، فتصميمه مختلف عن الحقلي: بيستوعب مجموع التصرفات، والمقطع بيكبر مع الطول تدريجيا.",
-        "screen": "مصارف حقلية بتصب في مجمع."
-      },
-      {
-        "n": 9,
-        "dur": 50,
-        "vo": "والحمل بيزيد كل ما ننزل في الاتجاه، فالمقطع أو الميل بيتغيروا على مراحل، والحساب بيتعمل من أعلى لأسفل على التصرف التراكمي مش المحلي.",
-        "screen": "قطاع طولي بمقاطع متزايدة."
-      },
-      {
-        "n": 10,
-        "dur": 50,
-        "vo": "والعواصف بتدخل بتردد معروف، والدليل بيفترض عاصفة خمس سنين إلا لو فيه معلومات تبرر غير كده، مع حد أدنى لسعة المصارف السطحية.",
-        "screen": "تردد العاصفة وحد السعة على الشاشة."
-      },
-      {
-        "n": 11,
-        "dur": 45,
-        "vo": "والتجميع في الحقل ممكن يتحسب، لكن على أرض زراعية مايزيدش عن 48 ساعة، لأن المحاصيل اللي بتفضل مغمورة أطول من كده بتقل إنتاجيتها وبعضها بيموت.",
-        "screen": "أرض مغمورة ومحصول متأثر."
-      }
-    ]
+  {
+   "t": "h",
+   "ar": "كل مصرف بياخد حصته من المية",
+   "en": ""
   },
-  "quiz": [
+  {
+   "t": "p",
+   "ar": "الدليل بيبني التصميم على إجمالي ما بيتجمع في المصرف: التسرب العميق من الري، وأي تدفق من تحت الحدود أو تسرب من مسطح مائي مجاور. الاتنين بيتجمعوا، والمصرف لازم يستوعب المجموع، مش الأعلى من الاتنين.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والفرق العملي إن التسرب العميق معروف تقريبا من بيانات الري والتربة، لكن التدفق الجانبي ممكن يكون مجهول أو متغير مع السنة. عشان كده في الحساب الواحد لازم تقرر: تاخد قيمة متوسطة، ولا قيمة حدية عالية وواطية، وتوضح القرار ده في التصميم. وبيانات المنسوب لازم تكون متاحة لفترة سنة على الأقل عشان التقدير يبقى له معنى.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفيه حالة بتتنسى كتير: القناة غير المبطنة. تسربها بيرفع احتياج الصرف في الأراضي المجاورة، ولو التبطين مطلوب ومتعملش، ممكن تحتاج مصارف إضافية تحمي المحاصيل المجاورة. والتبطين نفسه ما بيلغيش التسرب تماما، بيقلله.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المصرف الحقلي: أخف حمل",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المصرف الحقلي هو اللي بيستقبل التغذية من قطعة واحدة، وتصرفه محسوب من التباعد والعمق والتوصيل. في الشبكة المفتوحة، المقاطع بتتصمم على أساس التصرف ده، والميل بيتحدد من المناسيب، والمقطع بيتحدد من التصرف والخشونة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والميول الجانبية في المصارف المفتوحة بتتحكم فيها خواص التربة: لازم تكون أقل من زاوية الاستقرار الطبيعي للتربة المشبعة، على الأقل لغاية أعلى منسوب للمية الجوفية. وده اللي بيمنع انهيار الجوانب، وخصوصا في التربة الرملية اللي محتاجة ميل شديد الانحدار.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والعرض الأدنى للقاع مش اختيار هندسي، هو قيد معدات: الحفر والصيانة بيحتاجوا عرض معين، ولو معدات الحفر بالكابل، العرض الأدنى بيتحدد بطبيعة المعدة. ولو صممت أضيق، مقدرتش تحفر ولا تنضف.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المصرف المجمع: بياخد من كذا مصرف",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المصرف المجمع بيستقبل تصرف المصارف الحقلية اللي بتصب فيه، وكمان مية الري السطحية الزايدة والعاصفة. عشان كده تصميمه مختلف: لازم يستوعب مجموع التصرفات، مش تصرف مصرف واحد، والمقطع بيكبر مع الطول تدريجيا.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والملاحظة المهمة في التصميم: حمل المصرف المجمع بيزيد كل ما ننزل في الاتجاه، لأن كل مصرف حقلي بيضيف تصرفه. عشان كده المقطع أو الميل بيتغيروا على مراحل، والحساب بيتعمل من أعلى لأسفل، والقطاعات بتتحدد على أساس التصرف التراكمي مش التصرف المحلي.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والعواصف بتدخل في التصميم بتردد معروف. الدليل بيفترض عاصفة لتردد خمس سنين إلا لو فيه معلومات تبرر غير كده، وبيحط حد أدنى لسعة المصارف السطحية. والتقدير لازم ياخد في الحساب إمكانية التجميع في الحقل، مع قيد إن التجميع على أرض زراعية مايزيدش عن مدة محددة، لأن المحاصيل اللي بتفضل مغمورة أطول من كده بتقل إنتاجيتها وبعضها بيموت.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المنشآت على المصارف المفتوحة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المصرف المفتوح مش خندق بس: عليه مداخل للمية، ومناسيب هبوط، ومعابر للطرق والسكك والقنوات. والمدخل بيتصمم بماسورة بمعامل خشونة مناسب، ومقاس أدنى يقلل تكاليف التشغيل والصيانة، وسرعة قصوى تمنع التآكل، وميل أدنى يضمن الجريان. وطرف الماسورة لازم يبعد عن حافة المية في المصرف مسافة معينة عشان المية ما تحفرش البنك.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والهبوط في المنسوب بيتعالج حسب فرق الهبوط: فروق صغيرة بتتعالج بحماية بسيطة، وفروق متوسطة بهبوط متدرج بحماية، وفروق كبيرة بمنشأ هبوط هندسي. والمعابر بتتصمم لترددات مختلفة حسب أهمية المعبر: طريق سريع أو سكة حديد أو قناة بتردد عالي، ومعبر داخل حقل أو مصرف مزرعي بتردد أقل.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والقيد الأخير مهم: المواسير المدفونة تحت المعابر ليها حد أقصى لنسبة القطر اللي تحت المنسوب، والحد الأقصى المفضل أقل منه بكتير، لأن القطر اللي تحت المنسوب بيقلل السعة وبيزود فرصة السدد. والماسورة لازم تمتد بعد نهاية الردم، وتبقى محمية من التآكل لو التربة أو المية عدوانية.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المصرف الرئيسي: تصريف الشبكة كلها",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المصرف الرئيسي بيستقبل من المجمعات، وتصرفه هو مجموع كل اللي قبله. وهنا بيظهر فرق مهم عن المصرف الحقلي: المصرف الرئيسي بيتصمم على التصرف الكلي في أسوأ حالة متوقعة، والتحقق من المنسوب فيه هو اللي بيقرر هل الشبكة كلها شغالة ولا لأ، لأن أي ارتفاع في منسوب المصرف الرئيسي بيرجع المية في الشبكة كلها.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والقناة الطبيعية ممكن تستخدم كمصرف رئيسي، لكن استخدامها بيغير نظامها. القناة اللي كانت بتجري موسميا بقت بتجري بصفة مستمرة، وده بيغير حالة البنوك، والتربة المشبعة في البنك بتقلل استقراره وقت الفيضان. عشان كده الاستقرار لازم يتحقق بطريقة حسابية على أساس قوى الشد، مش بالملاحظة، وبيتحقق لحالة فيضان بتردد محدد مضاف إليه تصرف مية الري.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفيه حالة خاصة بتظهر في المشروعات: مية ورش القنوات اللي بتتحول لمصرف مفتوح بدل ما تتشال لوحدها. ساعتها سعة المصرف لازم تتحسب على أساس كمية الورشة المتوقعة، واللي بتكون عادة سعة القناة نفسها. لو أغفلت البند ده، المصرف بيطفح في أوقات الري.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي مش بتحله",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الحلقة بتشرح تجميع التصرف في الشبكة، وقواعد سعة كل نوع مصرف، والميول الجانبية والعرض الأدنى، والمنشآت على المصارف المفتوحة. ومش بتعطي معادلات تصرف المصرف المجمع بالتفصيل، ولا تصميم المنشآت إنشائيا، ولا حساب الشبكة على الحاسب. الحاجات دي في بنود تالية وفي مصادر مساعدة، والوحدة دي بتخليك تعرف إيه اللي بيدخل كل مصرف في الشبكة.",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "تصرف المصرف بيتحسب إزاي؟",
-      "options": [
-        "التسرب العميق بس",
-        "التدفق الجانبي بس",
-        "مجموع التسرب العميق والتدفق الجانبي",
-        "أعلى قيمة من الاتنين"
-      ],
-      "a": 2,
-      "why": "الدليل بيجمع التسرب العميق والتدفق الجانبي في معادلة واحدة، والمصرف لازم يستوعب المجموع لأن الاتنين بيوصلوا له في نفس الوقت."
+     "ar": "المصرف الحقلي (Field drain) — مصرف بيستقبل التغذية من قطعة واحدة.",
+     "en": ""
     },
     {
-      "q": "ليه المصرف المجمع بيتصمم على التصرف التراكمي؟",
-      "options": [
-        "لأن كل مصرف حقلي بيضيف تصرفه، فالحمل بيزيد بالطول",
-        "لأن الميل ثابت",
-        "لأن العاصفة واحدة",
-        "لأن المقطع واحد"
-      ],
-      "a": 0,
-      "why": "كل مصرف حقلي بيصب في المجمع وبيضيف تصرفه، فالحمل التراكمي هو اللي بيحدد المقطع، وده اللي بيخلي المقطع أو الميل يتغيروا على مراحل."
+     "ar": "المصرف المجمع (Collector drain) — مصرف بيستقبل تصرف مجموعة مصارف حقلية وبيزيد حمله بالطول.",
+     "en": ""
     },
     {
-      "q": "قناة طبيعية بتستخدم كمصرف رئيسي. إيه اللي لازم يتحقق؟",
-      "options": [
-        "لون المية",
-        "استقرار البنوك بقوى الشد لحالة فيضان خمس سنين مضاف إليه تصرف الري",
-        "عرض القناة بس",
-        "سرعة الريح"
-      ],
-      "a": 1,
-      "why": "الدليل بيطلب تحقق الاستقرار بقوى الشد لحالة فيضان خمس سنين مضاف إليه تصرف مية الري، لأن الجريان المستمر بيغير حالة البنوك."
+     "ar": "المصرف الرئيسي (Main drain) — مصرف بيستقبل من المجمعات وبيوصل للتصريف النهائي.",
+     "en": ""
+    },
+    {
+     "ar": "التدفق الجانبي (Underflow) — مية بتيجي من تحت حدود المنطقة أو من مسطح مائي مجاور، وبتتضاف للتسرب العميق.",
+     "en": ""
+    },
+    {
+     "ar": "قوة الشد (Tractive force) — القوة اللي المية بتبذلها على جزيئات القاع والجوانب، وبيتحقق بيها استقرار القناة الطبيعية.",
+     "en": ""
     }
-  ],
-  "symbols": [
-    "q",
-    "qp",
-    "qu"
+   ]
+  },
+  {
+   "t": "callout",
+   "kind": "note",
+   "title": "الخلاصة",
+   "ar": "كل مصرف في الشبكة بياخد حصة مختلفة من المية: الحقلي أخف حمل، والمجمع بيزيد بالطول، والرئيسي بيحمل الكل. والسعة والميول والمنشآت بتتحدد على أساس الحمل التراكمي مش الحمل المحلي.",
+   "en": ""
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦3⁩",
+   "what": "أدنى ميل جانبي في التربة الرملية (أفقية إلى رأسية)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-21 — ص 194",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 194,
+   "page_source": "prose",
+   "id": "78-1"
+  },
+  {
+   "v": "⁦0.9⁩",
+   "what": "العرض الأدنى لقاع المصرف عند استخدام الحفر بالكابل (متر)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-21 — ص 194",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 194,
+   "page_source": "prose",
+   "id": "78-2"
+  },
+  {
+   "v": "⁦0.4⁩",
+   "what": "التصرف اللي فوقه يلزم تقويس ميل القاع عند نقطة الالتقاء (متر مكعب في الثانية)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-23 — ص 194",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 194,
+   "page_source": "prose",
+   "id": "78-3"
+  },
+  {
+   "v": "⁦3⁩",
+   "what": "أدنى طول لتغيير المقطع تدريجيا (متر)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-25 — ص 194",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p194-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 194,
+   "page_source": "prose",
+   "id": "78-4"
+  },
+  {
+   "v": "⁦5⁩",
+   "what": "تردد العاصفة المفترض لتصميم المصارف السطحية (سنوات)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-5"
+  },
+  {
+   "v": "⁦0.08⁩",
+   "what": "أدنى سعة للمصرف السطحي (متر مكعب في الثانية)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-6"
+  },
+  {
+   "v": "⁦0.14⁩",
+   "what": "أعلى قيمة في مدى أدنى سعة للمصرف السطحي (متر مكعب في الثانية)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-7"
+  },
+  {
+   "v": "⁦48⁩",
+   "what": "أقصى مدة تجميع مسموحة على الأرض الزراعية (ساعة)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-8"
+  },
+  {
+   "v": "⁦0.021⁩",
+   "what": "معامل الخشونة التصميمي لمواسير المداخل",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-9"
+  },
+  {
+   "v": "⁦450⁩",
+   "what": "أدنى قطر لماسورة المدخل (مليمتر)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-10"
+  },
+  {
+   "v": "⁦3⁩",
+   "what": "أقصى سرعة مسموحة في ماسورة المدخل (متر في الثانية)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-11"
+  },
+  {
+   "v": "⁦0.01⁩",
+   "what": "أدنى ميل لماسورة المدخل",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-12"
+  },
+  {
+   "v": "⁦300⁩",
+   "what": "امتداد ماسورة المدخل بعد حافة المية في المصرف (مليمتر)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(أ) — ص 199",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p199-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 199,
+   "page_source": "prose",
+   "id": "78-13"
+  },
+  {
+   "v": "⁦0.6⁩",
+   "what": "أقصى فرق هبوط بيتعالج بحماية بسيطة (متر)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ب) — ص 200",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 200,
+   "page_source": "prose",
+   "id": "78-14"
+  },
+  {
+   "v": "⁦1.5⁩",
+   "what": "فرق الهبوط اللي فوقه يلزم منشأ هبوط هندسي (متر)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ب) — ص 200",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 200,
+   "page_source": "prose",
+   "id": "78-15"
+  },
+  {
+   "v": "⁦25⁩",
+   "what": "تردد العاصفة لتصميم معابر الطرق السريعة والسكك والقنوات (سنوات)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 200,
+   "page_source": "prose",
+   "id": "78-16"
+  },
+  {
+   "v": "⁦50⁩",
+   "what": "أقصى نسبة من قطر الماسورة ممكن تكون تحت المنسوب (في المية)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 200,
+   "page_source": "prose",
+   "id": "78-17"
+  },
+  {
+   "v": "⁦25⁩",
+   "what": "النسبة المفضلة كحد أقصى تحت المنسوب (في المية)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 200,
+   "page_source": "prose",
+   "id": "78-18"
+  },
+  {
+   "v": "⁦1.5⁩",
+   "what": "أقصى سرعة في ماسورة معبر ممتلئة (متر في الثانية)",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200",
+   "crop": "/downloads/page-crops/dm-s1/USBR-DM-p200-full.png",
+   "crop_kind": "page",
+   "source_id": "SRC/USBR-DM",
+   "type": "source",
+   "code": "78",
+   "code_source": "registry",
+   "page": 200,
+   "page_source": "prose",
+   "id": "78-19"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "تصرف المصرف هو مجموع التسرب العميق والتدفق الجانبي، والتصميم لازم يستوعب المجموع لا الأعلى من الاتنين.",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-13 — ص 173"
+  },
+  {
+   "rule": "المصرف المجمع بيتصمم على التصرف التراكمي من أعلى لأسفل، فالمقطع أو الميل بيتغيروا على مراحل مع الطول.",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199"
+  },
+  {
+   "rule": "المصارف السطحية بتتصمم لعاصفة خمس سنين ولها حد أدنى للسعة، والتجميع على الأرض الزراعية مايزيدش عن 48 ساعة.",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-26 — ص 199"
+  },
+  {
+   "rule": "معابر الطرق السريعة والسكك والقنوات بتتصمم لعاصفة 25 سنة، والمعابر الأقل أهمية لعشر سنين، وداخل الحقول لخمس سنين.",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-27(ج) — ص 200"
+  },
+  {
+   "rule": "القناة الطبيعية المستخدمة كمصرف لازم يتحقق استقرارها بقوى الشد لحالة فيضان خمس سنين مضاف إليه تصرف مية الري.",
+   "src": "USBR Drainage Manual (1993 SI) — «Drainage Manual: A Guide to Integrating Plant, Soil, and Water Relationships» — الفصل V §5-28 — ص 200"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 50,
+    "vo": "لحد هنا كل حساب عملناه لمصرف واحد. الحلقة دي عن الشبكة: مصرف حقلي بياخد من التربة، ومجمع بياخد من مجموعة حقول، ورئيسي بيوصل للتصريف، والفرق بينهم في المية اللي بتدخلهم.",
+    "screen": "شبكة مصارف: حقلي ومجمع ورئيسي."
+   },
+   {
+    "n": 2,
+    "dur": 50,
+    "vo": "الدليل بيبني التصميم على إجمالي اللي بيتجمع: التسرب العميق من الري، وأي تدفق من تحت الحدود أو من مسطح مائي مجاور. الاتنين بيتجمعوا، والمصرف لازم يستوعب المجموع.",
+    "screen": "معادلة تجميع التصرف على الشاشة."
+   },
+   {
+    "n": 3,
+    "dur": 50,
+    "vo": "والتسرب العميق معروف تقريبا من بيانات الري والتربة، لكن التدفق الجانبي ممكن يكون مجهول أو متغير مع السنة، فلازم تقرر تاخد قيمة متوسطة ولا حدية، وتوضح القرار.",
+    "screen": "جدول قيم متوسطة وحدية للتدفق الجانبي."
+   },
+   {
+    "n": 4,
+    "dur": 50,
+    "vo": "وفيه حالة بتتنسى: القناة غير المبطنة. تسربها بيرفع احتياج الصرف في الأراضي المجاورة، ولو التبطين مطلوب ومتعملش، ممكن تحتاج مصارف إضافية تحمي المحاصيل.",
+    "screen": "قناة غير مبطنة وأرض مجاورة بمنسوب عالي."
+   },
+   {
+    "n": 5,
+    "dur": 50,
+    "vo": "المصرف الحقلي أخف حمل في الشبكة، لأن تصرفه محسوب من التباعد والعمق والتوصيل. في الشبكة المفتوحة المقطع بيتحدد من التصرف، والميل من المناسيب.",
+    "screen": "مقطع مصرف حقلي بأبعاده."
+   },
+   {
+    "n": 6,
+    "dur": 45,
+    "vo": "والميول الجانبية بتتحكم فيها التربة: لازم تكون أقل من زاوية الاستقرار للتربة المشبعة، على الأقل لغاية أعلى منسوب للمية الجوفية، وإلا الجوانب بتنهار.",
+    "screen": "ميل جانبي وانهيار محتمل."
+   },
+   {
+    "n": 7,
+    "dur": 50,
+    "vo": "والعرض الأدنى للقاع مش اختيار هندسي، هو قيد معدات. الحفر والصيانة بيحتاجوا عرض معين، ولو صممت أضيق، مقدرتش تحفر ولا تنضف المصرف بعد كده.",
+    "screen": "معدة حفر في مصرف ضيق."
+   },
+   {
+    "n": 8,
+    "dur": 50,
+    "vo": "المصرف المجمع بيستقبل تصرف المصارف الحقلية ومية الري الزايدة والعاصفة مع بعض، فتصميمه مختلف عن الحقلي: بيستوعب مجموع التصرفات، والمقطع بيكبر مع الطول تدريجيا.",
+    "screen": "مصارف حقلية بتصب في مجمع."
+   },
+   {
+    "n": 9,
+    "dur": 50,
+    "vo": "والحمل بيزيد كل ما ننزل في الاتجاه، فالمقطع أو الميل بيتغيروا على مراحل، والحساب بيتعمل من أعلى لأسفل على التصرف التراكمي مش المحلي.",
+    "screen": "قطاع طولي بمقاطع متزايدة."
+   },
+   {
+    "n": 10,
+    "dur": 50,
+    "vo": "والعواصف بتدخل بتردد معروف، والدليل بيفترض عاصفة خمس سنين إلا لو فيه معلومات تبرر غير كده، مع حد أدنى لسعة المصارف السطحية.",
+    "screen": "تردد العاصفة وحد السعة على الشاشة."
+   },
+   {
+    "n": 11,
+    "dur": 45,
+    "vo": "والتجميع في الحقل ممكن يتحسب، لكن على أرض زراعية مايزيدش عن 48 ساعة، لأن المحاصيل اللي بتفضل مغمورة أطول من كده بتقل إنتاجيتها وبعضها بيموت.",
+    "screen": "أرض مغمورة ومحصول متأثر."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "تصرف المصرف بيتحسب إزاي؟",
+   "options": [
+    "التسرب العميق بس",
+    "التدفق الجانبي بس",
+    "مجموع التسرب العميق والتدفق الجانبي",
+    "أعلى قيمة من الاتنين"
+   ],
+   "a": 2,
+   "why": "الدليل بيجمع التسرب العميق والتدفق الجانبي في معادلة واحدة، والمصرف لازم يستوعب المجموع لأن الاتنين بيوصلوا له في نفس الوقت."
+  },
+  {
+   "q": "ليه المصرف المجمع بيتصمم على التصرف التراكمي؟",
+   "options": [
+    "لأن كل مصرف حقلي بيضيف تصرفه، فالحمل بيزيد بالطول",
+    "لأن الميل ثابت",
+    "لأن العاصفة واحدة",
+    "لأن المقطع واحد"
+   ],
+   "a": 0,
+   "why": "كل مصرف حقلي بيصب في المجمع وبيضيف تصرفه، فالحمل التراكمي هو اللي بيحدد المقطع، وده اللي بيخلي المقطع أو الميل يتغيروا على مراحل."
+  },
+  {
+   "q": "قناة طبيعية بتستخدم كمصرف رئيسي. إيه اللي لازم يتحقق؟",
+   "options": [
+    "لون المية",
+    "استقرار البنوك بقوى الشد لحالة فيضان خمس سنين مضاف إليه تصرف الري",
+    "عرض القناة بس",
+    "سرعة الريح"
+   ],
+   "a": 1,
+   "why": "الدليل بيطلب تحقق الاستقرار بقوى الشد لحالة فيضان خمس سنين مضاف إليه تصرف مية الري، لأن الجريان المستمر بيغير حالة البنوك."
+  }
+ ],
+ "symbols": [
+  "q",
+  "qp",
+  "qu"
+ ]
 }

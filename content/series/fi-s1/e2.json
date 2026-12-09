@@ -1,974 +1,1033 @@
 {
-  "id": "fi-s1-e2",
-  "n": 2,
-  "title": {
-    "ar": "الاحتياجات المائية للمحاصيل — من البخرنتح للاحتياج الكلي",
-    "en": "Crop water requirements: from evapotranspiration to gross requirement"
+ "id": "fi-s1-e2",
+ "n": 2,
+ "title": {
+  "ar": "الاحتياجات المائية للمحاصيل — من البخرنتح للاحتياج الكلي",
+  "en": "Crop water requirements: from evapotranspiration to gross requirement"
+ },
+ "idea": {
+  "ar": "الحلقة بتمشي في سلسلة الحساب من أولها: احتياج المحصول غير احتياج الري، والمطر لازم يتحسب باحتمال مش بمتوسط، والجزء الفعال منه بس هو اللي بيدخل المعادلة. بعد كده متطلب الغسيل والماء الجوفي والمخزون، وبعدها الصافي والإجمالي بالكفاءة، وفي الآخر مثال مشروع كامل بعشرة هكتار بيتحوّل من ملليمترات لمتر مكعب.",
+  "en": ""
+ },
+ "minutes": 10,
+ "units": [
+  {
+   "code": "11-02",
+   "title": "الاحتياجات المائية للمحاصيل"
+  }
+ ],
+ "material": [
+  {
+   "n": 92,
+   "title": "FAO Irrigation Manual — Module 4: §5 حساب احتياجات الري — المطر المعتمد والفعال والماء الجوفي ومتطلب الغسيل والصافي والإجمالي (ص57–66)",
+   "topic": "",
+   "n_verified": true
   },
-  "idea": {
-    "ar": "الحلقة بتمشي في سلسلة الحساب من أولها: احتياج المحصول غير احتياج الري، والمطر لازم يتحسب باحتمال مش بمتوسط، والجزء الفعال منه بس هو اللي بيدخل المعادلة. بعد كده متطلب الغسيل والماء الجوفي والمخزون، وبعدها الصافي والإجمالي بالكفاءة، وفي الآخر مثال مشروع كامل بعشرة هكتار بيتحوّل من ملليمترات لمتر مكعب.",
-    "en": ""
+  {
+   "n": 92,
+   "title": "FAO Irrigation Manual — Module 4: §6 حساب الاحتياجات بالبرامج — مثال حيازات المشروع الصغير والبرنامج المحصولي ومخرجات CROPWAT (ص67–78)",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": ""
   },
-  "minutes": 10,
-  "units": [
+  {
+   "t": "ul",
+   "items": [
     {
-      "code": "11-02",
-      "title": "الاحتياجات المائية للمحاصيل"
+     "ar": "احتياج المحصول المائي (crop ⁦water⁩ ⁦requirement⁩): الماء اللي المحصول بيستهلكه في البناء والنتح، ومش شرط يوصله من الري.",
+     "en": ""
+    },
+    {
+     "ar": "احتياج الري الصافي (net ⁦irrigation⁩ ⁦requirement⁩): الماء اللي لازم الشبكة توصله عشان المحصول ياخد احتياجه كامل، بعد خصم اللي جاي من المطر والمخزون والماء الجوفي.",
+     "en": ""
+    },
+    {
+     "ar": "احتياج الري الإجمالي (gross ⁦irrigation⁩ ⁦requirement⁩): الصافي مقسوم على كفاءة المشروع، وده اللي بيحدد سعة الشبكة والمصدر.",
+     "en": ""
+    },
+    {
+     "ar": "المطر المعتمد (dependable ⁦rainfall⁩): عمق المطر اللي بيتوقع حدوثه باحتمال معين، وبيتحسب من سلسلة سنين مش من متوسط.",
+     "en": ""
+    },
+    {
+     "ar": "المطر الفعال (effective ⁦rainfall⁩): الجزء من المطر اللي بيفضل في منطقة الجذور وينفع للمحصول، بعد الرشح السطحي والرشح العميق والتبخر.",
+     "en": ""
+    },
+    {
+     "ar": "مساهمة الماء الجوفي (groundwater ⁦contribution⁩): الماء الصاعد من سطح ماء جوفي قريب لمنطقة الجذور، وبيتحسب من منحنيات حسب نوع التربة والعمق.",
+     "en": ""
+    },
+    {
+     "ar": "متطلب الغسيل (leaching ⁦requirement⁩): ماء زيادة بيتضاف عشان يغسل الأملاح تحت منطقة الجذور، وبيتحسب من ملوحة ماء الري ومقاومة المحصول.",
+     "en": ""
+    },
+    {
+     "ar": "كفاءة المشروع الكلية (overall ⁦project⁩ ⁦efficiency⁩): نسبة الماء المستفاد به للماء المسحوب من المصدر، وبتشمل الفقد في الترع وفي الحقل.",
+     "en": ""
+    },
+    {
+     "ar": "برنامج المحاصيل (cropping ⁦pattern⁩): توزيع المحاصيل على مساحة المشروع وتواريخ زراعتها وحصادها، وده اللي بيحدد شكل الطلب على الماء في السنة.",
+     "en": ""
     }
-  ],
-  "material": [
-    {
-      "n": 92,
-      "title": "FAO Irrigation Manual — Module 4: §5 حساب احتياجات الري — المطر المعتمد والفعال والماء الجوفي ومتطلب الغسيل والصافي والإجمالي (ص57–66)",
-      "topic": "",
-      "n_verified": true
-    },
-    {
-      "n": 92,
-      "title": "FAO Irrigation Manual — Module 4: §6 حساب الاحتياجات بالبرامج — مثال حيازات المشروع الصغير والبرنامج المحصولي ومخرجات CROPWAT (ص67–78)",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "احتياج المحصول المائي (crop ⁦water⁩ ⁦requirement⁩): الماء اللي المحصول بيستهلكه في البناء والنتح، ومش شرط يوصله من الري.",
-          "en": ""
-        },
-        {
-          "ar": "احتياج الري الصافي (net ⁦irrigation⁩ ⁦requirement⁩): الماء اللي لازم الشبكة توصله عشان المحصول ياخد احتياجه كامل، بعد خصم اللي جاي من المطر والمخزون والماء الجوفي.",
-          "en": ""
-        },
-        {
-          "ar": "احتياج الري الإجمالي (gross ⁦irrigation⁩ ⁦requirement⁩): الصافي مقسوم على كفاءة المشروع، وده اللي بيحدد سعة الشبكة والمصدر.",
-          "en": ""
-        },
-        {
-          "ar": "المطر المعتمد (dependable ⁦rainfall⁩): عمق المطر اللي بيتوقع حدوثه باحتمال معين، وبيتحسب من سلسلة سنين مش من متوسط.",
-          "en": ""
-        },
-        {
-          "ar": "المطر الفعال (effective ⁦rainfall⁩): الجزء من المطر اللي بيفضل في منطقة الجذور وينفع للمحصول، بعد الرشح السطحي والرشح العميق والتبخر.",
-          "en": ""
-        },
-        {
-          "ar": "مساهمة الماء الجوفي (groundwater ⁦contribution⁩): الماء الصاعد من سطح ماء جوفي قريب لمنطقة الجذور، وبيتحسب من منحنيات حسب نوع التربة والعمق.",
-          "en": ""
-        },
-        {
-          "ar": "متطلب الغسيل (leaching ⁦requirement⁩): ماء زيادة بيتضاف عشان يغسل الأملاح تحت منطقة الجذور، وبيتحسب من ملوحة ماء الري ومقاومة المحصول.",
-          "en": ""
-        },
-        {
-          "ar": "كفاءة المشروع الكلية (overall ⁦project⁩ ⁦efficiency⁩): نسبة الماء المستفاد به للماء المسحوب من المصدر، وبتشمل الفقد في الترع وفي الحقل.",
-          "en": ""
-        },
-        {
-          "ar": "برنامج المحاصيل (cropping ⁦pattern⁩): توزيع المحاصيل على مساحة المشروع وتواريخ زراعتها وحصادها، وده اللي بيحدد شكل الطلب على الماء في السنة.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "h",
-      "ar": "احتياج المحصول مش احتياج الري",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الاحتياج المائي للمحصول هو البخرنتح، يعني الماء اللي بيطلع من النبات والتربة. لكن احتياج الري حاجة تانية: هو الماء اللي الشبكة لازم توفره عشان المحصول ياخد احتياجه كامل. لو المطر شايل جزء، أو في ماء جوفي بيساهم، أو التربة فيها مخزون من ريّة سابقة، احتياج الري بيقل عن احتياج المحصول. ولو الري هو المصدر الوحيد، احتياج الري بيساوي احتياج المحصول أو أكبر منه، لأن الفقد في الشبكة لازم يتعوّض.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المطر المعتمد: احتمال مش متوسط",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "أول غلطة في الحساب إنك تاخد متوسط الأمطار. الدليل بيقول لو عندك سلسلة سنين كفاية، اشتغل باحتمال: المطر اللي بيتوقع حدوثه في أربع من كل خمس سنين، يعني احتمال ثمانين في المية. وفي محاصيل حساسة للإجهاد المائي، بيرفعوا الاحتمال لتسعة من كل عشرة. والطريقة إنك تجمّع بيانات الشهر في مجموعات بعرض ثابت وتعدّ تكرار كل مجموعة، وبعدها تقرا القيمة اللي عندها الاحتمال المطلوب.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المطر الفعال: الجزء اللي بيفضل في الجذور",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المطر المعتمد مش كله فعال. جزء بيترقرق على السطح، وجزء بينزل أعمق من الجذور، وجزء بيتبخر. الدليل بيعرض طريقة خدمة حفظ التربة الأميركية في جدول بيربط المطر الشهري بمتوسط البخرنتح الشهري، وبيدي المطر الفعال. الجدول مبني على عمق صافي بيستقر في التربة عند الري، ولو سعة التخزين أقل من العمق ده، بيتضرب في معامل تصحيح بيزيد مع سعة التخزين. والجدول مش بيحسب سرعة الرشح ولا شدة المطر، فلو الرشح ضعيف والمطر غزير، الفقد في الرشح السطحي بيطلع أكبر من اللي الجدول فاكره.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الماء الجوفي والمخزون في التربة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "لو سطح الماء الجوفي قريب من منطقة الجذور، النبات بياخد منه جزء. الدليل بيدي منحنيات للمساهمة حسب نوع التربة وعمق السطح، والمساهمة بتزيد كل ما السطح يقرب. أما الماء المخزون في التربة من ريّة سابقة، فمش كله مستفاد: الفعالية بتتراوح بين أربعين وتسعين في المية، لأن جزء بيتبخر وجزء بيرشح. وفي معظم مشروعات الحيازات الصغيرة في المناطق الجافة، الاتنين بيتجاهلوا في الحساب وبيتعاملوا كصفر، وده قرار لازم يتكتب في الفرضيات مش يتساب ضمني.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "متطلب الغسيل: ماء زيادة مقصود",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الأملاح في ماء الري لازم تخرج من منطقة الجذور، وإلا بتتراكم. متطلب الغسيل هو الماء الزيادة اللي بيدخل عشان يغسلها. حسابه محتاج ملوحة ماء الري، ومقاومة المحصول للملوحة عند نسبة إنتاج مقبولة، وكفاءة غسيل مقاسة للحقل. وكفاءة الغسيل مش ثابتة: بتتغير مع نوع التربة والصرف الداخلي، والدليل بيقول إنها لازم تتقاس للموقع. وفي الري الموضعي بيتغير المقام، لأن الغسيل بيتم في حجم تربة صغير حوالين النقطة، فالمعادلة بتستخدم مقاومة المحصول مضروبة في اثنين بدل خمسة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "من الصافي للإجمالي",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "معادلة الصافي بسيطة لو اتقرت بإشاراتها: احتياج الري الصافي بيساوي البخرنتح ناقص مجموع المطر الفعال ومساهمة الماء الجوفي والمخزون، وزائد متطلب الغسيل. يعني كل بند بيقلل الطلب بيتشال، ومتطلب الغسيل بيتزاد لأنه ماء مقصود للغسيل مش للمحصول. وبعد كده الإجمالي بيساوي الصافي مقسوم على كفاءة المشروع الكلية، والكفاءة دي هي اللي بتحوّل رقم الحقل لرقم شبكة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "مثال كامل: مشروع بعشرة هكتار",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الدليل بيمشي مثال حيازات صغيرة من الزراعة لتصميم المشروع. البرنامج المحصولي فيه ست محاصيل، وكل محصول واخد نفس النسبة من المساحة، والطلب بيتحسب شهر بشهر، والشهور اللي فيها ذروة بيتضاف لها معامل تصحيح للطلب الأقصى. بعدها الإجمالي بالهكتار بيتضرب في المساحة، والنتيجة بتطلع بالمتر المكعب في السنة، وده الرقم اللي بيدخل على مصدر الماء. والفرق بين الحساب اليدوي وحساب البرنامج بيظهر في آخر الحلقة كتحذير على الدقة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "حساب البخرنتح المرجعي من بيانات المناخ: الفصل اللي قبله، والحلقة دي بتستلم الرقم جاهز.",
-          "en": ""
-        },
-        {
-          "ar": "منحنيات معامل المحصول على مدار مراحل النمو: موجودة في فصل تاني من الدليل، ومش في إيد الحلقة دي.",
-          "en": ""
-        },
-        {
-          "ar": "علاقة الإنتاج بالماء ومنحنيات الاستجابة: فصل متخصص في الدليل، ومحله حلقة لوحده.",
-          "en": ""
-        },
-        {
-          "ar": "جداول أمطار لمحطة محلية عند القارئ: اللي هنا محطة بحثية في زيمبابوي، والحلقة بتشرح الطريقة ومش بتنقل جدول لمصر.",
-          "en": ""
-        },
-        {
-          "ar": "حدود تحمل المحاصيل للملوحة بالتفصيل: الحلقة بتاخد منها رقم مقاومة واحد للمثال بس، والتفصيل في وحدة جودة مياه الري.",
-          "en": ""
-        },
-        {
-          "ar": "أبعاد الشبكة والقنايا من الإجمالي: وحدات التصميم، مش هنا.",
-          "en": ""
-        },
-        {
-          "ar": "الجدولة اليومية أو العشرية لمواعيد الري: فصل الجدولة، ومحل حلقة مستقلة.",
-          "en": ""
-        }
-      ]
-    }
-  ],
-  "numbers": [
-    {
-      "v": "⁦4⁩",
-      "what": "المطر المعتمد بيتوقع في 4 من كل 5 سنين",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦5⁩",
-      "what": "عدد السنين في احتمال المطر المعتمد",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦3⁩",
-      "what": "المطر المعتمد بيتوقع في 3 من كل 4 سنين",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦9⁩",
-      "what": "احتمال أعلى للمحاصيل الحساسة: 9 من كل 10 سنين",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦10⁩",
-      "what": "عدد السنين في الاحتمال الأعلى، وعرض مجموعات التجميع بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦75⁩",
-      "what": "احتمال 3 من كل 4 سنين بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦80⁩",
-      "what": "احتمال 4 من كل 5 سنين بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦90⁩",
-      "what": "احتمال 9 من كل 10 سنين بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦516.2⁩",
-      "what": "أعلى مطر شهري مسجل لشهر يناير في المحطة",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦117.1⁩",
-      "what": "أدنى مطر شهري مسجل لنفس الشهر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦171⁩",
-      "what": "المطر المعتمد عند احتمال 80 في المية لشهر يناير",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦8⁩",
-      "what": "عدد السنين اللي تعدت فيها أمطار يناير قيمة المطر المعتمد",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
-      "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦75⁩",
-      "what": "العمق الصافي المفترض في جدول المطر الفعال بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
-      "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦20⁩",
-      "what": "أقل سعة تخزين في جدول معاملات التصحيح بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
-      "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦200⁩",
-      "what": "أعلى سعة تخزين في جدول معاملات التصحيح بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
-      "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.73⁩",
-      "what": "معامل تصحيح المطر الفعال عند أقل سعة تخزين",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
-      "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1.08⁩",
-      "what": "معامل تصحيح المطر الفعال عند أعلى سعة تخزين",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
-      "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦160⁩",
-      "what": "الماء المتاح في التربة الطينية بالمليمتر لكل متر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.75⁩",
-      "what": "عمق جذور الذرة عند ذروة الطلب بالمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦60⁩",
-      "what": "سعة التخزين المحسوبة عند الري بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦145.0⁩",
-      "what": "البخرنتح لشهر ديسمبر في المثال بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦135⁩",
-      "what": "المطر المعتمد لشهر ديسمبر بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦94.5⁩",
-      "what": "المطر الفعال المقروء من الجدول عند سعة تخزين 75 مم",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.958⁩",
-      "what": "معامل التصحيح للسعة الأقل من العمق الصافي",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦90.5⁩",
-      "what": "المطر الفعال لشهر يناير بعد التصحيح بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦80⁩",
-      "what": "عمق سطح الماء الجوفي تحت منطقة الجذور في المثال بالسنتيمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2.7⁩",
-      "what": "مساهمة الماء الجوفي في المثال بالمليمتر في اليوم",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
-      "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦40⁩",
-      "what": "أقل فعالية للماء المخزون في التربة بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
-      "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦90⁩",
-      "what": "أعلى فعالية للماء المخزون في التربة بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
-      "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦30⁩",
-      "what": "أقل كفاءة غسيل في الدليل بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
-      "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦100⁩",
-      "what": "أعلى كفاءة غسيل في الدليل بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
-      "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1.2⁩",
-      "what": "ملوحة ماء الري في مثال الغسيل بالديسيسيمنز لكل متر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
-      "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.7⁩",
-      "what": "كفاءة الغسيل المقاسة في المثال",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
-      "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2.5⁩",
-      "what": "مقاومة المحصول المقروءة من جدول التحمل عند 90 في المية إنتاج",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
-      "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.15⁩",
-      "what": "نسبة الغسيل المحسوبة للمثال",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
-      "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦155.0⁩",
-      "what": "البخرنتح لشهر يناير في مثال الغسيل بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
-      "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦25.0⁩",
-      "what": "متطلب الغسيل لشهر يناير بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
-      "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦397.8⁩",
-      "what": "إجمالي احتياج الري الصافي للموسم بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
-      "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦45⁩",
-      "what": "كفاءة الري السطحي الكلية بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
-      "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦75⁩",
-      "what": "كفاءة الري بالرش الكلية بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
-      "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦90⁩",
-      "what": "كفاءة الري الموضعي الكلية بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
-      "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦884.0⁩",
-      "what": "الإجمالي للموسم لو المشروع سطحي بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
-      "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦530.4⁩",
-      "what": "الإجمالي للموسم لو المشروع بالرش بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
-      "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦0.5⁩",
-      "what": "أقل مساحة حيازة في مشروعات الحيازات الصغيرة بالهكتار",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
-      "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1.5⁩",
-      "what": "أعلى مساحة حيازة في نفس المشروعات بالهكتار",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
-      "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦2⁩",
-      "what": "أقل عدد محاصيل في الموسم للحيازة الصغيرة",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
-      "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦4⁩",
-      "what": "أعلى عدد محاصيل في الموسم للحيازة الصغيرة",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
-      "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦726.5⁩",
-      "what": "إجمالي البخرنتح للذرة الخضراء في المثال بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
-      "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦164.8⁩",
-      "what": "إجمالي المطر الفعال للذرة الخضراء بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
-      "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦561.7⁩",
-      "what": "إجمالي احتياج الري للذرة الخضراء بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
-      "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦10⁩",
-      "what": "مساحة المشروع في المثال بالهكتار",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
-      "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦848.3⁩",
-      "what": "إجمالي احتياج الري الصافي لكل هكتار بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
-      "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1310⁩",
-      "what": "الإجمالي بالرش لكل هكتار بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
-      "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦113100⁩",
-      "what": "احتياج المشروع الإجمالي في السنة بالمتر المكعب",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
-      "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦1.15⁩",
-      "what": "معامل تصحيح الطلب في شهور الذروة",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
-      "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦33.3⁩",
-      "what": "نسبة كل محصول من مساحة المشروع بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
-      "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦6.72⁩",
-      "what": "ذروة البخرنتح اليومي في أكتوبر بالمليمتر في اليوم",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
-      "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦804⁩",
-      "what": "إجمالي الصافي اللي طلع من حساب البرنامج بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص78",
-      "crop": "/downloads/ir-s1-crops/11-02-p78-e2-088.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    },
-    {
-      "v": "⁦44⁩",
-      "what": "الفرق بين الحساب اليدوي وحساب البرنامج بالمليمتر",
-      "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص78",
-      "crop": "/downloads/ir-s1-crops/11-02-p78-e2-088.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M4",
-      "type": "source",
-      "code": "92",
-      "code_source": "registry"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "احتياج الري الصافي بيساوي البخرنتح ناقص مجموع المطر الفعال ومساهمة الماء الجوفي والمخزون في التربة، زائد متطلب الغسيل؛ والإجمالي بيساوي الصافي مقسوم على كفاءة المشروع الكلية.",
-      "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص57"
-    },
-    {
-      "rule": "المطر المعتمد بيتحسب من سلسلة سنين باحتمال: أربع من كل خمس سنين للحالة العادية، وتسعة من كل عشرة للمحاصيل الحساسة للإجهاد، ومتوسط الأمطار مش بديل عن الاحتمال لما تكون السلسلة متاحة.",
-      "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص58"
-    },
-    {
-      "rule": "المطر الفعال بيتقرا من جدول بيربط المطر الشهري بمتوسط البخرنتح الشهري، والجدول مبني على عمق صافي 75 مم، ولو سعة تخزين التربة أقل بيتضرب في معامل تصحيح، والجدول مش بيحسب الرشح السطحي.",
-      "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص59"
-    },
-    {
-      "rule": "متطلب الغسيل بيتحسب من ملوحة ماء الري ومقاومة المحصول وكفاءة الغسيل: للسطحي والرش المقام خمسة أمثال مقاومة المحصول ناقص ملوحة الماء، وللموضعي المقام ضعف مقاومة المحصول، وكفاءة الغسيل لازم تتقاس للموقع لأنها بتتغير مع التربة والصرف.",
-      "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص61"
-    },
-    {
-      "rule": "الماء المخزون في التربة من ريّة سابقة مش كله مستفاد: فعالياته بين أربعين وتسعين في المية، وفي المشروعات الصغيرة بالمناطق الجافة بيتجاهلوه مع مساهمة الماء الجوفي وبيسجّلوه كفرض في الحساب.",
-      "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص61"
-    },
-    {
-      "rule": "الإجمالي بيتحسب بقسمة الصافي على كفاءة المشروع: السطحي 45 في المية والرش 75 في المية والموضعي 90 في المية، والفرق بينهم هو اللي بيحدد حجم المصدر مش حجم احتياج المحصول.",
-      "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص65"
-    },
-    {
-      "rule": "في المشروع المختلط كل محصول واخد نسبة من المساحة، والطلب بيتحسب شهر بشهر، وشهور الذروة بيتضاف لها معامل تصحيح 1.15، والفرق بين الحساب اليدوي والبرنامج في المثال 44 مم على السنة.",
-      "src": "FAO Irrigation Manual — Module 4 — الفصل 6، ص77"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 55,
-        "vo": "قبل أي حساب، افصل بين حاجتين: احتياج المحصول واحتياج الري. المحصول بيستهلك البخرنتح، لكن اللي الشبكة لازم توفره ممكن يكون أقل لو في مطر أو ماء جوفي أو مخزون، وأكبر لو في فقد في الشبكة. الخلط بينهم هو أشهر سبب لمشروع سعته مش مظبوطة.",
-        "screen": "ميزان بين احتياج المحصول واحتياج الري، وبينهم خصم وإضافة."
-      },
-      {
-        "n": 2,
-        "dur": 60,
-        "vo": "المطر بيتحسب باحتمال مش بمتوسط. الدليل بيقول المطر المعتمد هو اللي بيتوقع في أربع من كل خمس سنين، يعني احتمال ⁦80⁩ في المية، وللمحاصيل الحساسة تسعة من كل عشرة. وفي مثال المحطة، أمطار يناير تراوحت بين ⁦516.2⁩ و⁦117.1⁩ ملليمتر، والقيمة المعتمدة طلعت ⁦171⁩ ملليمتر لأن ⁦8⁩ سنين من ⁦10⁩ عدّوها.",
-        "screen": "سلسلة أعمدة أمطار يناير، وخط أفقي عند القيمة المعتمدة."
-      },
-      {
-        "n": 3,
-        "dur": 60,
-        "vo": "المطر المعتمد مش كله بيفضل في الجذور. جدول المطر الفعال بيربط المطر الشهري بالبخرنتح الشهري، ومبني على عمق صافي ⁦75⁩ ملليمتر. ولو سعة تخزين التربة أقل، بيتضرب في معامل تصحيح: ⁦0.73⁩ عند سعة ⁦20⁩ ملليمتر، و⁦1.08⁩ عند سعة ⁦200⁩ ملليمتر. والجدول مش بيحسب الرشح السطحي، فالمطر الغزير على تربة بطيئة الدخول بيفقد أكتر من اللي فيه.",
-        "screen": "جدول بشبكة قيم، وسهمين على ⁦20⁩ و⁦200⁩ ملليمتر."
-      },
-      {
-        "n": 4,
-        "dur": 55,
-        "vo": "الماء الجوفي بيساهم لو سطحه قريب من الجذور. في المثال، تربة رملية طفلية وسطح ماء على عمق ⁦80⁩ سنتيمتر تحت الجذور بيدّي ⁦2.7⁩ ملليمتر في اليوم. والمخزون من ريّة سابقة فعالياته بين ⁦40⁩ و⁦90⁩ في المية بس. وفي المناطق الجافة بيتجاهلوا الاتنين ويسجّلوا ده كفرض في التصميم.",
-        "screen": "مقطع تربة بسطح ماء جوفي وسهم صاعد للجذور."
-      },
-      {
-        "n": 5,
-        "dur": 65,
-        "vo": "الأملاح لازم تخرج من منطقة الجذور، ومتطلب الغسيل هو الماء الزيادة اللي بيغسلها. المثال: ماء ري بملوحة ⁦1.2⁩ ديسيسيمنز لكل متر، وكفاءة غسيل ⁦0.7⁩، ومقاومة محصول ⁦2.5⁩ عند تسعين في المية إنتاج، فنسبة الغسيل طلعت ⁦0.15⁩، وبخرنتح ⁦155.0⁩ ملليمتر لشهر يناير بيدي متطلب غسيل ⁦25.0⁩ ملليمتر.",
-        "screen": "أربع خانات داخلة وخانة ناتجة، وسهم ماء بينزل تحت الجذور."
-      },
-      {
-        "n": 6,
-        "dur": 60,
-        "vo": "معادلة الصافي بتتقرا بإشاراتها: البخرنتح، ناقص المطر الفعال، ناقص مساهمة الماء الجوفي، ناقص المخزون، زائد متطلب الغسيل. النواتج دي في المثال وصلت ⁦397.8⁩ ملليمتر للموسم. أي بند بيتجاهل لازم يتكتب، لأن تجاهل بند مش صفر حقيقي، ده فرض بيغيّر الرقم.",
-        "screen": "سطر حساب بأربع إشارات سالبة وإشارة موجبة واحدة."
-      },
-      {
-        "n": 7,
-        "dur": 60,
-        "vo": "الإجمالي هو الصافي مقسوم على الكفاءة. ونفس المشروع بيتغير رقمه حسب النظام: كفاءة سطحي ⁦45⁩ في المية، ورش ⁦75⁩، وموضعي ⁦90⁩. في المثال، الإجمالي للموسم طلع ⁦884.0⁩ ملليمتر لو المشروع سطحي، و⁦530.4⁩ ملليمتر لو بالرش، واحتياج المحصول زي ما هو في الحالتين.",
-        "screen": "ثلاث شرائح كفاءة، وسهم بيتحوّل لرقم إجمالي مختلف لكل نظام."
-      },
-      {
-        "n": 8,
-        "dur": 65,
-        "vo": "المثال الكامل مشروع بعشرة هكتار، ست محاصيل، وكل محصول واخد ⁦33.3⁩ في المية من المساحة. الطلب الشهري اتجمع، وشهور الذروة اتضربت في معامل ⁦1.15⁩، والصافي لكل هكتار طلع ⁦848.3⁩ ملليمتر، والإجمالي بالرش ⁦1310⁩ ملليمتر، واحتياج المشروع في السنة ⁦113100⁩ متر مكعب. وذروة البخرنتح اليومي كانت ⁦6.72⁩ ملليمتر في أكتوبر.",
-        "screen": "جدول شهري بيتجمّع في صف إجمالي، وتحته رقم المشروع بالمتر المكعب."
-      },
-      {
-        "n": 9,
-        "dur": 55,
-        "vo": "البرنامج بيختصر الحساب لكنه مش بيغيّر منطقه. الحيازة الصغيرة بين نصف هكتار وهكتار ونصف، وفيها من محصولين لأربعة في الموسم. للذرة الخضراء طلع بخرنتح ⁦726.5⁩ ملليمتر، ومطر فعال ⁦164.8⁩، واحتياج ري ⁦561.7⁩. ولما اتقارن حساب البرنامج بالحساب اليدوي على المشروع، الفرق كان ⁦44⁩ ملليمتر في السنة.",
-        "screen": "مخرجات برنامج في جدول، وجنبها فرق صغير مظلل."
-      },
-      {
-        "n": 10,
-        "dur": 65,
-        "vo": "الحلقة دي ركّبت سلسلة الحساب كاملة: من احتياج المحصول، للمطر المعتمد والفعال، للماء الجوفي والمخزون، لمتطلب الغسيل، للصافي، للإجمالي بالكفاءة، لرقم المشروع بالمتر المكعب. واللي ما اتحلش مكتوب بالاسم في آخر الحلقة.",
-        "screen": "سلسلة من سبع خطوات، وآخر خطوة بتطلع متر مكعب في السنة."
-      }
-    ]
+   ]
   },
-  "quiz": [
+  {
+   "t": "h",
+   "ar": "احتياج المحصول مش احتياج الري",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الاحتياج المائي للمحصول هو البخرنتح، يعني الماء اللي بيطلع من النبات والتربة. لكن احتياج الري حاجة تانية: هو الماء اللي الشبكة لازم توفره عشان المحصول ياخد احتياجه كامل. لو المطر شايل جزء، أو في ماء جوفي بيساهم، أو التربة فيها مخزون من ريّة سابقة، احتياج الري بيقل عن احتياج المحصول. ولو الري هو المصدر الوحيد، احتياج الري بيساوي احتياج المحصول أو أكبر منه، لأن الفقد في الشبكة لازم يتعوّض.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المطر المعتمد: احتمال مش متوسط",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "أول غلطة في الحساب إنك تاخد متوسط الأمطار. الدليل بيقول لو عندك سلسلة سنين كفاية، اشتغل باحتمال: المطر اللي بيتوقع حدوثه في أربع من كل خمس سنين، يعني احتمال ثمانين في المية. وفي محاصيل حساسة للإجهاد المائي، بيرفعوا الاحتمال لتسعة من كل عشرة. والطريقة إنك تجمّع بيانات الشهر في مجموعات بعرض ثابت وتعدّ تكرار كل مجموعة، وبعدها تقرا القيمة اللي عندها الاحتمال المطلوب.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المطر الفعال: الجزء اللي بيفضل في الجذور",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المطر المعتمد مش كله فعال. جزء بيترقرق على السطح، وجزء بينزل أعمق من الجذور، وجزء بيتبخر. الدليل بيعرض طريقة خدمة حفظ التربة الأميركية في جدول بيربط المطر الشهري بمتوسط البخرنتح الشهري، وبيدي المطر الفعال. الجدول مبني على عمق صافي بيستقر في التربة عند الري، ولو سعة التخزين أقل من العمق ده، بيتضرب في معامل تصحيح بيزيد مع سعة التخزين. والجدول مش بيحسب سرعة الرشح ولا شدة المطر، فلو الرشح ضعيف والمطر غزير، الفقد في الرشح السطحي بيطلع أكبر من اللي الجدول فاكره.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الماء الجوفي والمخزون في التربة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "لو سطح الماء الجوفي قريب من منطقة الجذور، النبات بياخد منه جزء. الدليل بيدي منحنيات للمساهمة حسب نوع التربة وعمق السطح، والمساهمة بتزيد كل ما السطح يقرب. أما الماء المخزون في التربة من ريّة سابقة، فمش كله مستفاد: الفعالية بتتراوح بين أربعين وتسعين في المية، لأن جزء بيتبخر وجزء بيرشح. وفي معظم مشروعات الحيازات الصغيرة في المناطق الجافة، الاتنين بيتجاهلوا في الحساب وبيتعاملوا كصفر، وده قرار لازم يتكتب في الفرضيات مش يتساب ضمني.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "متطلب الغسيل: ماء زيادة مقصود",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الأملاح في ماء الري لازم تخرج من منطقة الجذور، وإلا بتتراكم. متطلب الغسيل هو الماء الزيادة اللي بيدخل عشان يغسلها. حسابه محتاج ملوحة ماء الري، ومقاومة المحصول للملوحة عند نسبة إنتاج مقبولة، وكفاءة غسيل مقاسة للحقل. وكفاءة الغسيل مش ثابتة: بتتغير مع نوع التربة والصرف الداخلي، والدليل بيقول إنها لازم تتقاس للموقع. وفي الري الموضعي بيتغير المقام، لأن الغسيل بيتم في حجم تربة صغير حوالين النقطة، فالمعادلة بتستخدم مقاومة المحصول مضروبة في اثنين بدل خمسة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "من الصافي للإجمالي",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "معادلة الصافي بسيطة لو اتقرت بإشاراتها: احتياج الري الصافي بيساوي البخرنتح ناقص مجموع المطر الفعال ومساهمة الماء الجوفي والمخزون، وزائد متطلب الغسيل. يعني كل بند بيقلل الطلب بيتشال، ومتطلب الغسيل بيتزاد لأنه ماء مقصود للغسيل مش للمحصول. وبعد كده الإجمالي بيساوي الصافي مقسوم على كفاءة المشروع الكلية، والكفاءة دي هي اللي بتحوّل رقم الحقل لرقم شبكة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "مثال كامل: مشروع بعشرة هكتار",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الدليل بيمشي مثال حيازات صغيرة من الزراعة لتصميم المشروع. البرنامج المحصولي فيه ست محاصيل، وكل محصول واخد نفس النسبة من المساحة، والطلب بيتحسب شهر بشهر، والشهور اللي فيها ذروة بيتضاف لها معامل تصحيح للطلب الأقصى. بعدها الإجمالي بالهكتار بيتضرب في المساحة، والنتيجة بتطلع بالمتر المكعب في السنة، وده الرقم اللي بيدخل على مصدر الماء. والفرق بين الحساب اليدوي وحساب البرنامج بيظهر في آخر الحلقة كتحذير على الدقة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش",
+   "en": ""
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "ليه مينفعش تاخد متوسط الأمطار في حساب احتياج الري؟",
-      "options": [
-        "لأن المتوسط بيطلع دايمًا أعلى من الحقيقة",
-        "لأن المتوسط مش بيقول احتمال التكرار، فسنة جافة واحدة بتكسر المشروع",
-        "لأن الأمطار بتتقاس بالمليمتر مش بالمتر",
-        "لأن المتوسط بيتحسب على سنين قليلة بس"
-      ],
-      "a": 1,
-      "why": "الدليل بيطلب اختيار مستوى معتمد باحتمال، أربع من كل خمس سنين أو أعلى، لأن التصميم لازم يقف على احتمال مش على متوسط."
+     "ar": "حساب البخرنتح المرجعي من بيانات المناخ: الفصل اللي قبله، والحلقة دي بتستلم الرقم جاهز.",
+     "en": ""
     },
     {
-      "q": "مشروع احتياجه الصافي ثابت، واتغير نظام الري من سطحي لموضعي: إيه اللي بيحصل للاحتياج الإجمالي؟",
-      "options": [
-        "بيقل، لأن كفاءة الموضعي ⁦90⁩ في المية مقابل ⁦45⁩ للسطحي",
-        "بيزيد، لأن الموضعي بيستهلك أكتر",
-        "بيفضل زي ما هو، لأن احتياج المحصول ما اتغيرش",
-        "بيقل للنص بالظبط"
-      ],
-      "a": 0,
-      "why": "الإجمالي هو الصافي مقسوم على الكفاءة، والموضعي كفاءته أعلى، فالماء المسحوب من المصدر بيقل مع نفس احتياج المحصول."
+     "ar": "منحنيات معامل المحصول على مدار مراحل النمو: موجودة في فصل تاني من الدليل، ومش في إيد الحلقة دي.",
+     "en": ""
     },
     {
-      "q": "امتى متطلب الغسيل يزيد؟",
-      "options": [
-        "لما المطر يزيد",
-        "لما ملوحة ماء الري تزيد أو كفاءة الغسيل تقل",
-        "لما عمق الجذور يزيد",
-        "لما البخرنتح يقل"
-      ],
-      "a": 1,
-      "why": "المعادلة بتحسب نسبة الغسيل من ملوحة ماء الري مقسومة على مقاومة المحصول وكفاءة الغسيل، فزيادة الملوحة أو نقص الكفاءة بيرفع النسبة والمتطلب."
+     "ar": "علاقة الإنتاج بالماء ومنحنيات الاستجابة: فصل متخصص في الدليل، ومحله حلقة لوحده.",
+     "en": ""
+    },
+    {
+     "ar": "جداول أمطار لمحطة محلية عند القارئ: اللي هنا محطة بحثية في زيمبابوي، والحلقة بتشرح الطريقة ومش بتنقل جدول لمصر.",
+     "en": ""
+    },
+    {
+     "ar": "حدود تحمل المحاصيل للملوحة بالتفصيل: الحلقة بتاخد منها رقم مقاومة واحد للمثال بس، والتفصيل في وحدة جودة مياه الري.",
+     "en": ""
+    },
+    {
+     "ar": "أبعاد الشبكة والقنايا من الإجمالي: وحدات التصميم، مش هنا.",
+     "en": ""
+    },
+    {
+     "ar": "الجدولة اليومية أو العشرية لمواعيد الري: فصل الجدولة، ومحل حلقة مستقلة.",
+     "en": ""
     }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦4⁩",
+   "what": "المطر المعتمد بيتوقع في 4 من كل 5 سنين",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-1"
+  },
+  {
+   "v": "⁦5⁩",
+   "what": "عدد السنين في احتمال المطر المعتمد",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-2"
+  },
+  {
+   "v": "⁦3⁩",
+   "what": "المطر المعتمد بيتوقع في 3 من كل 4 سنين",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-3"
+  },
+  {
+   "v": "⁦9⁩",
+   "what": "احتمال أعلى للمحاصيل الحساسة: 9 من كل 10 سنين",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-4"
+  },
+  {
+   "v": "⁦10⁩",
+   "what": "عدد السنين في الاحتمال الأعلى، وعرض مجموعات التجميع بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-5"
+  },
+  {
+   "v": "⁦75⁩",
+   "what": "احتمال 3 من كل 4 سنين بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-6"
+  },
+  {
+   "v": "⁦80⁩",
+   "what": "احتمال 4 من كل 5 سنين بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-7"
+  },
+  {
+   "v": "⁦90⁩",
+   "what": "احتمال 9 من كل 10 سنين بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-8"
+  },
+  {
+   "v": "⁦516.2⁩",
+   "what": "أعلى مطر شهري مسجل لشهر يناير في المحطة",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-9"
+  },
+  {
+   "v": "⁦117.1⁩",
+   "what": "أدنى مطر شهري مسجل لنفس الشهر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-10"
+  },
+  {
+   "v": "⁦171⁩",
+   "what": "المطر المعتمد عند احتمال 80 في المية لشهر يناير",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-11"
+  },
+  {
+   "v": "⁦8⁩",
+   "what": "عدد السنين اللي تعدت فيها أمطار يناير قيمة المطر المعتمد",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص58",
+   "crop": "/downloads/ir-s1-crops/11-02-p58-e2-068.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-12"
+  },
+  {
+   "v": "⁦75⁩",
+   "what": "العمق الصافي المفترض في جدول المطر الفعال بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
+   "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-13"
+  },
+  {
+   "v": "⁦20⁩",
+   "what": "أقل سعة تخزين في جدول معاملات التصحيح بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
+   "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-14"
+  },
+  {
+   "v": "⁦200⁩",
+   "what": "أعلى سعة تخزين في جدول معاملات التصحيح بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
+   "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-15"
+  },
+  {
+   "v": "⁦0.73⁩",
+   "what": "معامل تصحيح المطر الفعال عند أقل سعة تخزين",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
+   "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-16"
+  },
+  {
+   "v": "⁦1.08⁩",
+   "what": "معامل تصحيح المطر الفعال عند أعلى سعة تخزين",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص59",
+   "crop": "/downloads/ir-s1-crops/11-02-p59-e2-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-17"
+  },
+  {
+   "v": "⁦160⁩",
+   "what": "الماء المتاح في التربة الطينية بالمليمتر لكل متر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-18"
+  },
+  {
+   "v": "⁦0.75⁩",
+   "what": "عمق جذور الذرة عند ذروة الطلب بالمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-19"
+  },
+  {
+   "v": "⁦60⁩",
+   "what": "سعة التخزين المحسوبة عند الري بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-20"
+  },
+  {
+   "v": "⁦145.0⁩",
+   "what": "البخرنتح لشهر ديسمبر في المثال بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-21"
+  },
+  {
+   "v": "⁦135⁩",
+   "what": "المطر المعتمد لشهر ديسمبر بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-22"
+  },
+  {
+   "v": "⁦94.5⁩",
+   "what": "المطر الفعال المقروء من الجدول عند سعة تخزين 75 مم",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-23"
+  },
+  {
+   "v": "⁦0.958⁩",
+   "what": "معامل التصحيح للسعة الأقل من العمق الصافي",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-24"
+  },
+  {
+   "v": "⁦90.5⁩",
+   "what": "المطر الفعال لشهر يناير بعد التصحيح بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-25"
+  },
+  {
+   "v": "⁦80⁩",
+   "what": "عمق سطح الماء الجوفي تحت منطقة الجذور في المثال بالسنتيمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-26"
+  },
+  {
+   "v": "⁦2.7⁩",
+   "what": "مساهمة الماء الجوفي في المثال بالمليمتر في اليوم",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص60",
+   "crop": "/downloads/ir-s1-crops/11-02-p60-e2-070.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-27"
+  },
+  {
+   "v": "⁦40⁩",
+   "what": "أقل فعالية للماء المخزون في التربة بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
+   "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-28"
+  },
+  {
+   "v": "⁦90⁩",
+   "what": "أعلى فعالية للماء المخزون في التربة بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
+   "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-29"
+  },
+  {
+   "v": "⁦30⁩",
+   "what": "أقل كفاءة غسيل في الدليل بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
+   "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-30"
+  },
+  {
+   "v": "⁦100⁩",
+   "what": "أعلى كفاءة غسيل في الدليل بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص61",
+   "crop": "/downloads/ir-s1-crops/11-02-p61-e2-071.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-31"
+  },
+  {
+   "v": "⁦1.2⁩",
+   "what": "ملوحة ماء الري في مثال الغسيل بالديسيسيمنز لكل متر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
+   "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-32"
+  },
+  {
+   "v": "⁦0.7⁩",
+   "what": "كفاءة الغسيل المقاسة في المثال",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
+   "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-33"
+  },
+  {
+   "v": "⁦2.5⁩",
+   "what": "مقاومة المحصول المقروءة من جدول التحمل عند 90 في المية إنتاج",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
+   "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-34"
+  },
+  {
+   "v": "⁦0.15⁩",
+   "what": "نسبة الغسيل المحسوبة للمثال",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
+   "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-35"
+  },
+  {
+   "v": "⁦155.0⁩",
+   "what": "البخرنتح لشهر يناير في مثال الغسيل بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
+   "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-36"
+  },
+  {
+   "v": "⁦25.0⁩",
+   "what": "متطلب الغسيل لشهر يناير بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
+   "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-37"
+  },
+  {
+   "v": "⁦397.8⁩",
+   "what": "إجمالي احتياج الري الصافي للموسم بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص64",
+   "crop": "/downloads/ir-s1-crops/11-02-p64-e2-074.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-38"
+  },
+  {
+   "v": "⁦45⁩",
+   "what": "كفاءة الري السطحي الكلية بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
+   "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-39"
+  },
+  {
+   "v": "⁦75⁩",
+   "what": "كفاءة الري بالرش الكلية بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
+   "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-40"
+  },
+  {
+   "v": "⁦90⁩",
+   "what": "كفاءة الري الموضعي الكلية بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
+   "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-41"
+  },
+  {
+   "v": "⁦884.0⁩",
+   "what": "الإجمالي للموسم لو المشروع سطحي بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
+   "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-42"
+  },
+  {
+   "v": "⁦530.4⁩",
+   "what": "الإجمالي للموسم لو المشروع بالرش بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص65",
+   "crop": "/downloads/ir-s1-crops/11-02-p65-e2-075.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-43"
+  },
+  {
+   "v": "⁦0.5⁩",
+   "what": "أقل مساحة حيازة في مشروعات الحيازات الصغيرة بالهكتار",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
+   "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-44"
+  },
+  {
+   "v": "⁦1.5⁩",
+   "what": "أعلى مساحة حيازة في نفس المشروعات بالهكتار",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
+   "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-45"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "أقل عدد محاصيل في الموسم للحيازة الصغيرة",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
+   "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-46"
+  },
+  {
+   "v": "⁦4⁩",
+   "what": "أعلى عدد محاصيل في الموسم للحيازة الصغيرة",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص67",
+   "crop": "/downloads/ir-s1-crops/11-02-p67-e2-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-47"
+  },
+  {
+   "v": "⁦726.5⁩",
+   "what": "إجمالي البخرنتح للذرة الخضراء في المثال بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
+   "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-48"
+  },
+  {
+   "v": "⁦164.8⁩",
+   "what": "إجمالي المطر الفعال للذرة الخضراء بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
+   "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-49"
+  },
+  {
+   "v": "⁦561.7⁩",
+   "what": "إجمالي احتياج الري للذرة الخضراء بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص76",
+   "crop": "/downloads/ir-s1-crops/11-02-p76-e2-086.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-50"
+  },
+  {
+   "v": "⁦10⁩",
+   "what": "مساحة المشروع في المثال بالهكتار",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
+   "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-51"
+  },
+  {
+   "v": "⁦848.3⁩",
+   "what": "إجمالي احتياج الري الصافي لكل هكتار بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
+   "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-52"
+  },
+  {
+   "v": "⁦1310⁩",
+   "what": "الإجمالي بالرش لكل هكتار بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
+   "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-53"
+  },
+  {
+   "v": "⁦113100⁩",
+   "what": "احتياج المشروع الإجمالي في السنة بالمتر المكعب",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
+   "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-54"
+  },
+  {
+   "v": "⁦1.15⁩",
+   "what": "معامل تصحيح الطلب في شهور الذروة",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
+   "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-55"
+  },
+  {
+   "v": "⁦33.3⁩",
+   "what": "نسبة كل محصول من مساحة المشروع بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
+   "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-56"
+  },
+  {
+   "v": "⁦6.72⁩",
+   "what": "ذروة البخرنتح اليومي في أكتوبر بالمليمتر في اليوم",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص77",
+   "crop": "/downloads/ir-s1-crops/11-02-p77-e2-087.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-57"
+  },
+  {
+   "v": "⁦804⁩",
+   "what": "إجمالي الصافي اللي طلع من حساب البرنامج بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص78",
+   "crop": "/downloads/ir-s1-crops/11-02-p78-e2-088.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-58"
+  },
+  {
+   "v": "⁦44⁩",
+   "what": "الفرق بين الحساب اليدوي وحساب البرنامج بالمليمتر",
+   "src": "FAO Irrigation Manual — Module 4 «Crop Water Requirements and Irrigation Scheduling» — الفصل 7، ص78",
+   "crop": "/downloads/ir-s1-crops/11-02-p78-e2-088.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M4",
+   "type": "source",
+   "code": "92",
+   "code_source": "registry",
+   "id": "92-59"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "احتياج الري الصافي بيساوي البخرنتح ناقص مجموع المطر الفعال ومساهمة الماء الجوفي والمخزون في التربة، زائد متطلب الغسيل؛ والإجمالي بيساوي الصافي مقسوم على كفاءة المشروع الكلية.",
+   "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص57"
+  },
+  {
+   "rule": "المطر المعتمد بيتحسب من سلسلة سنين باحتمال: أربع من كل خمس سنين للحالة العادية، وتسعة من كل عشرة للمحاصيل الحساسة للإجهاد، ومتوسط الأمطار مش بديل عن الاحتمال لما تكون السلسلة متاحة.",
+   "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص58"
+  },
+  {
+   "rule": "المطر الفعال بيتقرا من جدول بيربط المطر الشهري بمتوسط البخرنتح الشهري، والجدول مبني على عمق صافي 75 مم، ولو سعة تخزين التربة أقل بيتضرب في معامل تصحيح، والجدول مش بيحسب الرشح السطحي.",
+   "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص59"
+  },
+  {
+   "rule": "متطلب الغسيل بيتحسب من ملوحة ماء الري ومقاومة المحصول وكفاءة الغسيل: للسطحي والرش المقام خمسة أمثال مقاومة المحصول ناقص ملوحة الماء، وللموضعي المقام ضعف مقاومة المحصول، وكفاءة الغسيل لازم تتقاس للموقع لأنها بتتغير مع التربة والصرف.",
+   "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص61"
+  },
+  {
+   "rule": "الماء المخزون في التربة من ريّة سابقة مش كله مستفاد: فعالياته بين أربعين وتسعين في المية، وفي المشروعات الصغيرة بالمناطق الجافة بيتجاهلوه مع مساهمة الماء الجوفي وبيسجّلوه كفرض في الحساب.",
+   "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص61"
+  },
+  {
+   "rule": "الإجمالي بيتحسب بقسمة الصافي على كفاءة المشروع: السطحي 45 في المية والرش 75 في المية والموضعي 90 في المية، والفرق بينهم هو اللي بيحدد حجم المصدر مش حجم احتياج المحصول.",
+   "src": "FAO Irrigation Manual — Module 4 — الفصل 5، ص65"
+  },
+  {
+   "rule": "في المشروع المختلط كل محصول واخد نسبة من المساحة، والطلب بيتحسب شهر بشهر، وشهور الذروة بيتضاف لها معامل تصحيح 1.15، والفرق بين الحساب اليدوي والبرنامج في المثال 44 مم على السنة.",
+   "src": "FAO Irrigation Manual — Module 4 — الفصل 6، ص77"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 55,
+    "vo": "قبل أي حساب، افصل بين حاجتين: احتياج المحصول واحتياج الري. المحصول بيستهلك البخرنتح، لكن اللي الشبكة لازم توفره ممكن يكون أقل لو في مطر أو ماء جوفي أو مخزون، وأكبر لو في فقد في الشبكة. الخلط بينهم هو أشهر سبب لمشروع سعته مش مظبوطة.",
+    "screen": "ميزان بين احتياج المحصول واحتياج الري، وبينهم خصم وإضافة."
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "المطر بيتحسب باحتمال مش بمتوسط. الدليل بيقول المطر المعتمد هو اللي بيتوقع في أربع من كل خمس سنين، يعني احتمال ⁦80⁩ في المية، وللمحاصيل الحساسة تسعة من كل عشرة. وفي مثال المحطة، أمطار يناير تراوحت بين ⁦516.2⁩ و⁦117.1⁩ ملليمتر، والقيمة المعتمدة طلعت ⁦171⁩ ملليمتر لأن ⁦8⁩ سنين من ⁦10⁩ عدّوها.",
+    "screen": "سلسلة أعمدة أمطار يناير، وخط أفقي عند القيمة المعتمدة."
+   },
+   {
+    "n": 3,
+    "dur": 60,
+    "vo": "المطر المعتمد مش كله بيفضل في الجذور. جدول المطر الفعال بيربط المطر الشهري بالبخرنتح الشهري، ومبني على عمق صافي ⁦75⁩ ملليمتر. ولو سعة تخزين التربة أقل، بيتضرب في معامل تصحيح: ⁦0.73⁩ عند سعة ⁦20⁩ ملليمتر، و⁦1.08⁩ عند سعة ⁦200⁩ ملليمتر. والجدول مش بيحسب الرشح السطحي، فالمطر الغزير على تربة بطيئة الدخول بيفقد أكتر من اللي فيه.",
+    "screen": "جدول بشبكة قيم، وسهمين على ⁦20⁩ و⁦200⁩ ملليمتر."
+   },
+   {
+    "n": 4,
+    "dur": 55,
+    "vo": "الماء الجوفي بيساهم لو سطحه قريب من الجذور. في المثال، تربة رملية طفلية وسطح ماء على عمق ⁦80⁩ سنتيمتر تحت الجذور بيدّي ⁦2.7⁩ ملليمتر في اليوم. والمخزون من ريّة سابقة فعالياته بين ⁦40⁩ و⁦90⁩ في المية بس. وفي المناطق الجافة بيتجاهلوا الاتنين ويسجّلوا ده كفرض في التصميم.",
+    "screen": "مقطع تربة بسطح ماء جوفي وسهم صاعد للجذور."
+   },
+   {
+    "n": 5,
+    "dur": 65,
+    "vo": "الأملاح لازم تخرج من منطقة الجذور، ومتطلب الغسيل هو الماء الزيادة اللي بيغسلها. المثال: ماء ري بملوحة ⁦1.2⁩ ديسيسيمنز لكل متر، وكفاءة غسيل ⁦0.7⁩، ومقاومة محصول ⁦2.5⁩ عند تسعين في المية إنتاج، فنسبة الغسيل طلعت ⁦0.15⁩، وبخرنتح ⁦155.0⁩ ملليمتر لشهر يناير بيدي متطلب غسيل ⁦25.0⁩ ملليمتر.",
+    "screen": "أربع خانات داخلة وخانة ناتجة، وسهم ماء بينزل تحت الجذور."
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "معادلة الصافي بتتقرا بإشاراتها: البخرنتح، ناقص المطر الفعال، ناقص مساهمة الماء الجوفي، ناقص المخزون، زائد متطلب الغسيل. النواتج دي في المثال وصلت ⁦397.8⁩ ملليمتر للموسم. أي بند بيتجاهل لازم يتكتب، لأن تجاهل بند مش صفر حقيقي، ده فرض بيغيّر الرقم.",
+    "screen": "سطر حساب بأربع إشارات سالبة وإشارة موجبة واحدة."
+   },
+   {
+    "n": 7,
+    "dur": 60,
+    "vo": "الإجمالي هو الصافي مقسوم على الكفاءة. ونفس المشروع بيتغير رقمه حسب النظام: كفاءة سطحي ⁦45⁩ في المية، ورش ⁦75⁩، وموضعي ⁦90⁩. في المثال، الإجمالي للموسم طلع ⁦884.0⁩ ملليمتر لو المشروع سطحي، و⁦530.4⁩ ملليمتر لو بالرش، واحتياج المحصول زي ما هو في الحالتين.",
+    "screen": "ثلاث شرائح كفاءة، وسهم بيتحوّل لرقم إجمالي مختلف لكل نظام."
+   },
+   {
+    "n": 8,
+    "dur": 65,
+    "vo": "المثال الكامل مشروع بعشرة هكتار، ست محاصيل، وكل محصول واخد ⁦33.3⁩ في المية من المساحة. الطلب الشهري اتجمع، وشهور الذروة اتضربت في معامل ⁦1.15⁩، والصافي لكل هكتار طلع ⁦848.3⁩ ملليمتر، والإجمالي بالرش ⁦1310⁩ ملليمتر، واحتياج المشروع في السنة ⁦113100⁩ متر مكعب. وذروة البخرنتح اليومي كانت ⁦6.72⁩ ملليمتر في أكتوبر.",
+    "screen": "جدول شهري بيتجمّع في صف إجمالي، وتحته رقم المشروع بالمتر المكعب."
+   },
+   {
+    "n": 9,
+    "dur": 55,
+    "vo": "البرنامج بيختصر الحساب لكنه مش بيغيّر منطقه. الحيازة الصغيرة بين نصف هكتار وهكتار ونصف، وفيها من محصولين لأربعة في الموسم. للذرة الخضراء طلع بخرنتح ⁦726.5⁩ ملليمتر، ومطر فعال ⁦164.8⁩، واحتياج ري ⁦561.7⁩. ولما اتقارن حساب البرنامج بالحساب اليدوي على المشروع، الفرق كان ⁦44⁩ ملليمتر في السنة.",
+    "screen": "مخرجات برنامج في جدول، وجنبها فرق صغير مظلل."
+   },
+   {
+    "n": 10,
+    "dur": 65,
+    "vo": "الحلقة دي ركّبت سلسلة الحساب كاملة: من احتياج المحصول، للمطر المعتمد والفعال، للماء الجوفي والمخزون، لمتطلب الغسيل، للصافي، للإجمالي بالكفاءة، لرقم المشروع بالمتر المكعب. واللي ما اتحلش مكتوب بالاسم في آخر الحلقة.",
+    "screen": "سلسلة من سبع خطوات، وآخر خطوة بتطلع متر مكعب في السنة."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "ليه مينفعش تاخد متوسط الأمطار في حساب احتياج الري؟",
+   "options": [
+    "لأن المتوسط بيطلع دايمًا أعلى من الحقيقة",
+    "لأن المتوسط مش بيقول احتمال التكرار، فسنة جافة واحدة بتكسر المشروع",
+    "لأن الأمطار بتتقاس بالمليمتر مش بالمتر",
+    "لأن المتوسط بيتحسب على سنين قليلة بس"
+   ],
+   "a": 1,
+   "why": "الدليل بيطلب اختيار مستوى معتمد باحتمال، أربع من كل خمس سنين أو أعلى، لأن التصميم لازم يقف على احتمال مش على متوسط."
+  },
+  {
+   "q": "مشروع احتياجه الصافي ثابت، واتغير نظام الري من سطحي لموضعي: إيه اللي بيحصل للاحتياج الإجمالي؟",
+   "options": [
+    "بيقل، لأن كفاءة الموضعي ⁦90⁩ في المية مقابل ⁦45⁩ للسطحي",
+    "بيزيد، لأن الموضعي بيستهلك أكتر",
+    "بيفضل زي ما هو، لأن احتياج المحصول ما اتغيرش",
+    "بيقل للنص بالظبط"
+   ],
+   "a": 0,
+   "why": "الإجمالي هو الصافي مقسوم على الكفاءة، والموضعي كفاءته أعلى، فالماء المسحوب من المصدر بيقل مع نفس احتياج المحصول."
+  },
+  {
+   "q": "امتى متطلب الغسيل يزيد؟",
+   "options": [
+    "لما المطر يزيد",
+    "لما ملوحة ماء الري تزيد أو كفاءة الغسيل تقل",
+    "لما عمق الجذور يزيد",
+    "لما البخرنتح يقل"
+   ],
+   "a": 1,
+   "why": "المعادلة بتحسب نسبة الغسيل من ملوحة ماء الري مقسومة على مقاومة المحصول وكفاءة الغسيل، فزيادة الملوحة أو نقص الكفاءة بيرفع النسبة والمتطلب."
+  }
+ ]
 }

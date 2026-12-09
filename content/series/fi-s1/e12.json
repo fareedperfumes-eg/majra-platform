@@ -1,666 +1,695 @@
 {
-  "id": "fi-s1-e12",
-  "n": 12,
-  "title": {
-    "ar": "تصميم الشبكات الحقلية — التصرف والميل والمقطع، والفاقد اللي بيحدد الاختيار",
-    "en": "Designing field networks: discharge, slope and section, and the loss that decides the choice"
+ "id": "fi-s1-e12",
+ "n": 12,
+ "title": {
+  "ar": "تصميم الشبكات الحقلية — التصرف والميل والمقطع، والفاقد اللي بيحدد الاختيار",
+  "en": "Designing field networks: discharge, slope and section, and the loss that decides the choice"
+ },
+ "idea": {
+  "ar": "الحلقة بتتعامل مع الشبكة اللي بين المأخذ والحقل: ترع حقلية أو مواسير. التصميم بيبدأ من تصرف محسوب، وبيتحرك على معادلة مانينج اللي بتوازن المقطع والميل والخشونة. وبعد كده القيود اللي بتحمي الشبكة: ميل أقصى، وسرعة، ورقم فروود، وفاقد رشح بيتحسب لكل متر مربع مبلل، والقرار بين ترعة وماسورة.",
+  "en": ""
+ },
+ "minutes": 10,
+ "units": [
+  {
+   "code": "11-12",
+   "title": "تصميم الشبكات الحقلية",
+   "part": false
+  }
+ ],
+ "material": [
+  {
+   "n": 89,
+   "title": "FAO Irrigation Manual — Module 7 «Surface irrigation systems»: الفصل 5 — تصميم الترع والمواسير وميل الترع الحقلية وفاقد الرشح (ص37–60)",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة"
   },
-  "idea": {
-    "ar": "الحلقة بتتعامل مع الشبكة اللي بين المأخذ والحقل: ترع حقلية أو مواسير. التصميم بيبدأ من تصرف محسوب، وبيتحرك على معادلة مانينج اللي بتوازن المقطع والميل والخشونة. وبعد كده القيود اللي بتحمي الشبكة: ميل أقصى، وسرعة، ورقم فروود، وفاقد رشح بيتحسب لكل متر مربع مبلل، والقرار بين ترعة وماسورة.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "التصرف (discharge): الحجم اللي بيعدي في الثانية، وبيتقاس بالمتر المكعب في الثانية أو اللتر في الثانية.",
+     "en": ""
+    },
+    {
+     "ar": "المقطع المبلل (wetted cross-section): مساحة المية في مقطع الترعة، وبتتحسب من العرض والعمق والميل الجانبي.",
+     "en": ""
+    },
+    {
+     "ar": "المحيط المبلل (wetted perimeter): طول الحد اللي المية بتلمسه، وبيعتمد على شكل المقطع.",
+     "en": ""
+    },
+    {
+     "t": "h",
+     "ar": ""
+    },
+    {
+     "ar": "نصف القطر الهيدروليكي (hydraulic radius): المقطع المبلل مقسوم على المحيط المبلل.",
+     "en": ""
+    },
+    {
+     "ar": "معامل الخشونة (roughness coefficient): رقم بيوصف مقاومة السطح للجريان، وبيتحول لمعامل مانينج.",
+     "en": ""
+    },
+    {
+     "ar": "رقم فروود (Froude number): رقم بيوصف حالة الجريان: تحت حرج، وحرج، وفوق حرج.",
+     "en": ""
+    },
+    {
+     "ar": "فاقد الرشح (seepage loss): المية اللي بتتسرب من الترعة الترابية للتربة، وبتتقاس لكل متر مربع مبلل في اليوم.",
+     "en": ""
+    },
+    {
+     "ar": "المنسوب المانح (command): الفرق بين منسوب المية ومنسوب الأرض اللي لازم يتغطى، ولازم يكفي للري.",
+     "en": ""
+    }
+   ]
   },
-  "minutes": 10,
-  "units": [
-    {
-      "code": "11-12",
-      "title": "تصميم الشبكات الحقلية",
-      "part": false
-    }
-  ],
-  "material": [
-    {
-      "n": 89,
-      "title": "FAO Irrigation Manual — Module 7 «Surface irrigation systems»: الفصل 5 — تصميم الترع والمواسير وميل الترع الحقلية وفاقد الرشح (ص37–60)",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "التصرف (discharge): الحجم اللي بيعدي في الثانية، وبيتقاس بالمتر المكعب في الثانية أو اللتر في الثانية.",
-          "en": ""
-        },
-        {
-          "ar": "المقطع المبلل (wetted cross-section): مساحة المية في مقطع الترعة، وبتتحسب من العرض والعمق والميل الجانبي.",
-          "en": ""
-        },
-        {
-          "ar": "المحيط المبلل (wetted perimeter): طول الحد اللي المية بتلمسه، وبيعتمد على شكل المقطع.",
-          "en": ""
-        },
-        {
-          "t": "h",
-          "ar": ""
-        },
-        {
-          "ar": "نصف القطر الهيدروليكي (hydraulic radius): المقطع المبلل مقسوم على المحيط المبلل.",
-          "en": ""
-        },
-        {
-          "ar": "معامل الخشونة (roughness coefficient): رقم بيوصف مقاومة السطح للجريان، وبيتحول لمعامل مانينج.",
-          "en": ""
-        },
-        {
-          "ar": "رقم فروود (Froude number): رقم بيوصف حالة الجريان: تحت حرج، وحرج، وفوق حرج.",
-          "en": ""
-        },
-        {
-          "ar": "فاقد الرشح (seepage loss): المية اللي بتتسرب من الترعة الترابية للتربة، وبتتقاس لكل متر مربع مبلل في اليوم.",
-          "en": ""
-        },
-        {
-          "ar": "المنسوب المانح (command): الفرق بين منسوب المية ومنسوب الأرض اللي لازم يتغطى، ولازم يكفي للري.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "الشبكة الحقلية هي الجزء اللي بينتهي عنده التخطيط ويبدأ عنده الحقل: ترعة أو ماسورة بتوصل التصرف لمدخل البلوك. الاختيار بينهم مش ذوق، هو حساب فاقد وحساب منسوب."
-    },
-    {
-      "t": "h",
-      "ar": "مانينج: معادلة واحدة فيها كل المتغيرات"
-    },
-    {
-      "t": "p",
-      "ar": "التصرف = معامل مانينج × المقطع المبلل × نصف القطر الهيدروليكي أس تلتين × جذر الميل. المعامل هو مقلوب معامل الخشونة، وكل ما السطح أملس، المعامل يكبر والتصرف يزيد لنفس المقطع."
-    },
-    {
-      "t": "p",
-      "ar": "وفي الجدول: مواسير ومواد ملساء معاملها من 65 لـ100، والخرسانة المصبوبة من 65 لـ85، والبطانة الخشنة من 40 لـ60، والحجر من 30 لـ40، والحشائش الكثيفة في القنوات العميقة من 25 لـ35، والحشائش اللي بطول عمق الجريان من 8 لـ20."
-    },
-    {
-      "t": "h",
-      "ar": "الميل: أقصى حد بيحمي القاع"
-    },
-    {
-      "t": "p",
-      "ar": "الميل الموصى به في الترع الحقلية الصغيرة من 0.2 لـ0.33 بالمئة، يعني من 1:500 لـ1:300. وفوق الميل ده الجريان بيبقى فوق حرج، والانتقال من فوق حرج لتحت حرج بيعمل قفزة هيدروليكية وتآكل. عشان كده الشرط إن رقم فروود يفضل 1 أو أقل، وبتعجيل الجاذبية 9.81."
-    },
-    {
-      "t": "h",
-      "ar": "المقطع: التراب مش زي الخرسانة"
-    },
-    {
-      "t": "p",
-      "ar": "شكل المقطع بيتحدد بالتربة. الطين الصلب بيمسك ميل جانبي من 1 لـ2، والطين اللوحي من 1.5 لـ2، والرمل الناعم من 2 لـ3، والرمل الخشن من 1.5 لـ3. الميل الجانبي مش شكل جمالي، هو اللي بيمنع انهيار الجنب."
-    },
-    {
-      "t": "p",
-      "ar": "وفيه قاعدة مهمة: لأي مساحة مقطع، المقطع اللي بيلمس أكبر محيط مش هو الأكفأ. المقطع اللي بيلمس أقل محيط هو اللي بيدي أكبر نصف قطر هيدروليكي، وبالتالي أكبر تصرف لنفس المساحة."
-    },
-    {
-      "t": "h",
-      "ar": "الترعة الحقلية: الميل والدرجة والمنسوب"
-    },
-    {
-      "t": "p",
-      "ar": "الترع الحقلية في المشروعات الصغيرة بتشتغل بميل من 0.2 لـ0.33 بالمئة، والدرجة الشائعة 0.15 متر. ولازم يفضل منسوب كافي للري بالخرطوم أو السيفون، والحد الأدنى 0.15 لـ0.20 متر فوق الأرض."
-    },
-    {
-      "t": "p",
-      "ar": "ولو الترعة وصلت لمنسوب الأرض بعد التسوية، المية مش هتوصل للحقل. هنا بتتحول الترعة لماسورة أو بيتعمل تعديل في المنسوب، وده اللي بيخلي الاختيار بين ترعة وماسورة قرار منسوب مش قرار سعر."
-    },
-    {
-      "t": "h",
-      "ar": "الفاقد: الرقم اللي بيفرق بين الترعة والماسورة"
-    },
-    {
-      "t": "p",
-      "ar": "الرشح من الترع الترابية بيتقاس لكل متر مربع مبلل في اليوم. في الجدول: طيني لوحي غير منفذ من 0.07 لـ0.10، وطيني لوحي وسلتي من 0.15 لـ0.23، وطيني رملي من 0.30 لـ0.45، ورمل من 0.45 لـ0.55، ورمل بحصى من 0.55 لـ0.75، وحصى منفذ من 0.75 لـ0.90."
-    },
-    {
-      "t": "p",
-      "ar": "الفرق بين 0.07 و0.90 هو الفرق بين ترعة بتوصل مية وترعة بتصرف مية. والماسورة بتشيل الرقم ده من الحساب، وبتشيل معاه البخر ومشاكل الحشائش والقوارض."
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "تصميم المنشآت على الشبكة (هدارات وبدالات): في فصل المنشآت الهيدروليكية.",
-          "en": ""
-        },
-        {
-          "ar": "الرفع والطلمبات عند المأخذ: في سلسلة الطلمبات.",
-          "en": ""
-        },
-        {
-          "ar": "تسوية الأرض وحساب المنسوب بعد التسوية: موضوع مستقل.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: الشبكة الحقلية بتتصمم بمانينج، وبتتحكم بميل وسرعة ومنسوب، وبتتحسم بالفاقد. اللي يصمم على السعر بس بيدفع الفرق كل موسم."
-    }
-  ],
-  "numbers": [
-    {
-      "v": "65",
-      "what": "الحد الأدنى لمعامل مانينج للمواسير والمواد الملساء",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "100",
-      "what": "الحد الأعلى لمعامل مانينج للمواد الملساء",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "85",
-      "what": "الحد الأعلى لمعامل مانينج للخرسانة المصبوبة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "40",
-      "what": "الحد الأدنى لمعامل مانينج للبطانة الخشنة والحجر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "30",
-      "what": "الحد الأدنى لمعامل مانينج للحجر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "25",
-      "what": "الحد الأدنى لمعامل مانينج للحشائش الكثيفة في قنوات عميقة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "35",
-      "what": "الحد الأعلى لمعامل مانينج للحشائش الكثيفة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "8",
-      "what": "الحد الأدنى لمعامل مانينج للحشائش اللي بطول عمق الجريان",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "20",
-      "what": "الحد الأعلى لنفس الحالة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.33",
-      "what": "أقصى ميل موصى به للترع الحقلية بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "1",
-      "what": "قيمة رقم فروود للجريان الحرج",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "9.81",
-      "what": "تعجيل الجاذبية المستخدم في رقم فروود",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.2",
-      "what": "أقل ميل للترع الحقلية الصغيرة بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
-      "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 49,
-      "page_source": "prose"
-    },
-    {
-      "v": "500",
-      "what": "مقام نسبة الميل الأدنى للترع الحقلية",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
-      "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 49,
-      "page_source": "prose"
-    },
-    {
-      "v": "300",
-      "what": "مقام نسبة الميل الأقصى للترع الحقلية",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
-      "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 49,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.15",
-      "what": "الدرجة الشائعة في الترع الصغيرة بالمتر، والحد الأدنى للمنسوب المانح",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
-      "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 49,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.20",
-      "what": "الحد الأعلى للمنسوب المانح الأدنى بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
-      "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 49,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.07",
-      "what": "أقل فاقد رشح في التربة الطينية اللوحية غير المنفذة بالمتر المكعب لكل متر مربع في اليوم",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
-      "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 51,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.10",
-      "what": "أعلى فاقد رشح في نفس التربة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
-      "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 51,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.23",
-      "what": "أعلى فاقد رشح في التربة الطينية اللوحية والسلتية",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
-      "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 51,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.30",
-      "what": "أقل فاقد رشح في التربة الطينية الرملية",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
-      "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 51,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.45",
-      "what": "أعلى فاقد رشح في التربة الطينية الرملية وأقل فاقد في الرمل",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
-      "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 51,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.55",
-      "what": "أعلى فاقد رشح في الرمل وأقل فاقد في الرمل بالحصى",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
-      "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 51,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.75",
-      "what": "أعلى فاقد رشح في الرمل بالحصى وأقل فاقد في الحصى المنفذ",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
-      "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 51,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.90",
-      "what": "أعلى فاقد رشح في الحصى المنفذ",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
-      "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 51,
-      "page_source": "prose"
-    },
-    {
-      "v": "2",
-      "what": "الحد الأدنى للميل الجانبي في الطين الصلب",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 18 — ص40",
-      "crop": "/downloads/ir-s1-crops/11-12-p40-e12-058.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 40,
-      "page_source": "prose"
-    },
-    {
-      "v": "3",
-      "what": "الحد الأعلى للميل الجانبي في الرمل الناعم والخشن",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 18 — ص40",
-      "crop": "/downloads/ir-s1-crops/11-12-p40-e12-058.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 40,
-      "page_source": "prose"
-    },
-    {
-      "v": "60",
-      "what": "الحد الأعلى لمعامل مانينج للبطانة الخشنة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 39,
-      "page_source": "prose"
-    },
-    {
-      "v": "1.5",
-      "what": "أقل ميل جانبي في الطين اللوحي والرمل الخشن",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 18 — ص40",
-      "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 40,
-      "page_source": "prose"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "تصرف الترعة بيتحسب بمانينج من المقطع ونصف القطر الهيدروليكي والميل ومعامل الخشونة.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص37"
-    },
-    {
-      "rule": "الميل الأقصى الموصى به للترع الحقلية 0.33 بالمئة، وفوقه الجريان بيبقى فوق حرج.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص39"
-    },
-    {
-      "rule": "رقم فروود لازم يفضل 1 أو أقل عشان نتجنب القفزة الهيدروليكية والتآكل.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص39"
-    },
-    {
-      "rule": "الميل الجانبي بيتحدد بنوع التربة، وهو اللي بيمنع انهيار الجنب.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص40"
-    },
-    {
-      "rule": "لازم يفضل منسوب مانح كافي فوق الأرض بعد التسوية، وإلا الترعة مش هتوصل مية للحقل.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص49"
-    },
-    {
-      "rule": "فاقد الرشح بيتحسب لكل متر مربع مبلل في اليوم، والفرق بين أنواع التربة بيفرق في قرار ترعة أو ماسورة.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص51"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 60,
-        "vo": "بين المأخذ والحقل فيه شبكة. ممكن تكون ترعة ترابية مفتوحة، وممكن تكون ماسورة مدفونة. الاختيار بينهم مش ذوق، هو قرار بيحدد الفاقد والمنسوب والصيانة وتكلفة التشغيل لسنين طويلة، وبيتاخد في أول التصميم مش بعد أول موسم.",
-        "screen": "خريطة: مأخذ، شبكة، بلوكات حقول، وخيارين بلونين."
-      },
-      {
-        "n": 2,
-        "dur": 60,
-        "vo": "التصميم بيبدأ من تصرف محسوب. التصرف ده مش رقم مخترع، هو مجموع احتياجات البلوكات في وقت واحد، ومعه فاقد الشبكة.",
-        "screen": "جدول بلوكات وتصرفات، وسهم بيطلع تصرف تصميمي."
-      },
-      {
-        "n": 3,
-        "dur": 60,
-        "vo": "ومعادلة مانينج بتوازن خمسة حاجات في وقت واحد: التصرف، والمقطع المبلل، والمحيط المبلل، والميل، ومعامل الخشونة. لو عرفت أربعة منهم، الخامس بيتحسب. المعادلة مش تعقيد، هي طريقة تمنعك إنك تخمن مقاس الشبكة.",
-        "screen": "معادلة مانينج، والمتغيرات بتتحرك مع بعض."
-      },
-      {
-        "n": 4,
-        "dur": 60,
-        "vo": "الخشونة مش تفصيلة. نفس المقطع بمادة ملساء بيدي تصرف أكبر من مقطع ترابي فيه حشائش. والفرق بين المعاملين ممكن يوصل لأكتر من عشرة أضعاف.",
-        "screen": "مقطعان متماثلان بسطحين مختلفين، والتصرف مختلف."
-      },
-      {
-        "n": 5,
-        "dur": 60,
-        "vo": "والميل محكوم. في الترع الحقلية الصغيرة الميل من 0.2 لـ0.33 بالمئة. فوق كده الجريان بيبقى فوق حرج، وبيحصل تآكل وقفزة.",
-        "screen": "مقطع جانبي بميلين، وسهم بيوضح القفزة الهيدروليكية."
-      },
-      {
-        "n": 6,
-        "dur": 60,
-        "vo": "ورقم فروود هو الحارس. لازم يفضل واحد أو أقل. الرقم ده بيوصف حالة الجريان، ولما يعدي الواحد، التصميم بيحتاج مراجعة.",
-        "screen": "عداد رقم فروود، والمنطقة الآمنة والخطرية ملونة."
-      },
-      {
-        "n": 7,
-        "dur": 60,
-        "vo": "والمقطع بيتحدد بالتربة. الطين بيمسك ميل جانبي صغير، والرمل محتاج ميل أكبر. الميل ده مش شكل، هو اللي بيمنع انهيار الجنب في أول مية.",
-        "screen": "ثلاث مقاطع بتربة مختلفة، والميل الجانبي بيتغير."
-      },
-      {
-        "n": 8,
-        "dur": 60,
-        "vo": "والمنسوب هو اللي بيقرر أكتر من السعر. لو الترعة مش هتدي منسوب كافي بعد التسوية، المية مش هتوصل للحقل، والحل ماسورة أو تعديل منسوب.",
-        "screen": "مقطع طولي: ترعة، أرض، ومنسوب مية، ومنطقة مش مروية."
-      },
-      {
-        "n": 9,
-        "dur": 60,
-        "vo": "والفاقد هو الرقم اللي بيتنسى. الترعة الترابية بتفقد مية لكل متر مربع مبلل في اليوم، والفرق بين تربة وأخرى كبير. الماسورة بتشيل الفاقد ده من الحساب.",
-        "screen": "ترعة ترابية وماسورة جنبها، وأرقام الفاقد بتتحرك."
-      },
-      {
-        "n": 10,
-        "dur": 60,
-        "vo": "اللي تاخده معاك: الشبكة بتتصمم بمعادلة، وبتتحكم بقيود، وبتتحسم بفاقد. اللي بيختار على السعر بس بيدفع الفرق كل موسم في صورة مية وصيانة.",
-        "screen": "ورقة تصميم فيها المعادلة والقيود والفاقد، وقرار نهائي."
-      }
-    ]
+  {
+   "t": "p",
+   "ar": "الشبكة الحقلية هي الجزء اللي بينتهي عنده التخطيط ويبدأ عنده الحقل: ترعة أو ماسورة بتوصل التصرف لمدخل البلوك. الاختيار بينهم مش ذوق، هو حساب فاقد وحساب منسوب."
   },
-  "quiz": [
+  {
+   "t": "h",
+   "ar": "مانينج: معادلة واحدة فيها كل المتغيرات"
+  },
+  {
+   "t": "p",
+   "ar": "التصرف = معامل مانينج × المقطع المبلل × نصف القطر الهيدروليكي أس تلتين × جذر الميل. المعامل هو مقلوب معامل الخشونة، وكل ما السطح أملس، المعامل يكبر والتصرف يزيد لنفس المقطع."
+  },
+  {
+   "t": "p",
+   "ar": "وفي الجدول: مواسير ومواد ملساء معاملها من 65 لـ100، والخرسانة المصبوبة من 65 لـ85، والبطانة الخشنة من 40 لـ60، والحجر من 30 لـ40، والحشائش الكثيفة في القنوات العميقة من 25 لـ35، والحشائش اللي بطول عمق الجريان من 8 لـ20."
+  },
+  {
+   "t": "h",
+   "ar": "الميل: أقصى حد بيحمي القاع"
+  },
+  {
+   "t": "p",
+   "ar": "الميل الموصى به في الترع الحقلية الصغيرة من 0.2 لـ0.33 بالمئة، يعني من 1:500 لـ1:300. وفوق الميل ده الجريان بيبقى فوق حرج، والانتقال من فوق حرج لتحت حرج بيعمل قفزة هيدروليكية وتآكل. عشان كده الشرط إن رقم فروود يفضل 1 أو أقل، وبتعجيل الجاذبية 9.81."
+  },
+  {
+   "t": "h",
+   "ar": "المقطع: التراب مش زي الخرسانة"
+  },
+  {
+   "t": "p",
+   "ar": "شكل المقطع بيتحدد بالتربة. الطين الصلب بيمسك ميل جانبي من 1 لـ2، والطين اللوحي من 1.5 لـ2، والرمل الناعم من 2 لـ3، والرمل الخشن من 1.5 لـ3. الميل الجانبي مش شكل جمالي، هو اللي بيمنع انهيار الجنب."
+  },
+  {
+   "t": "p",
+   "ar": "وفيه قاعدة مهمة: لأي مساحة مقطع، المقطع اللي بيلمس أكبر محيط مش هو الأكفأ. المقطع اللي بيلمس أقل محيط هو اللي بيدي أكبر نصف قطر هيدروليكي، وبالتالي أكبر تصرف لنفس المساحة."
+  },
+  {
+   "t": "h",
+   "ar": "الترعة الحقلية: الميل والدرجة والمنسوب"
+  },
+  {
+   "t": "p",
+   "ar": "الترع الحقلية في المشروعات الصغيرة بتشتغل بميل من 0.2 لـ0.33 بالمئة، والدرجة الشائعة 0.15 متر. ولازم يفضل منسوب كافي للري بالخرطوم أو السيفون، والحد الأدنى 0.15 لـ0.20 متر فوق الأرض."
+  },
+  {
+   "t": "p",
+   "ar": "ولو الترعة وصلت لمنسوب الأرض بعد التسوية، المية مش هتوصل للحقل. هنا بتتحول الترعة لماسورة أو بيتعمل تعديل في المنسوب، وده اللي بيخلي الاختيار بين ترعة وماسورة قرار منسوب مش قرار سعر."
+  },
+  {
+   "t": "h",
+   "ar": "الفاقد: الرقم اللي بيفرق بين الترعة والماسورة"
+  },
+  {
+   "t": "p",
+   "ar": "الرشح من الترع الترابية بيتقاس لكل متر مربع مبلل في اليوم. في الجدول: طيني لوحي غير منفذ من 0.07 لـ0.10، وطيني لوحي وسلتي من 0.15 لـ0.23، وطيني رملي من 0.30 لـ0.45، ورمل من 0.45 لـ0.55، ورمل بحصى من 0.55 لـ0.75، وحصى منفذ من 0.75 لـ0.90."
+  },
+  {
+   "t": "p",
+   "ar": "الفرق بين 0.07 و0.90 هو الفرق بين ترعة بتوصل مية وترعة بتصرف مية. والماسورة بتشيل الرقم ده من الحساب، وبتشيل معاه البخر ومشاكل الحشائش والقوارض."
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش"
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "إيه اللي بيمنع الجريان فوق الحرج في الترع؟",
-      "options": [
-        "زيادة الخشونة",
-        "الحد الأقصى للميل ورقم فروود",
-        "زيادة العرض"
-      ],
-      "a": 1,
-      "why": "الميل المحدود ورقم فروود الأقل من واحد هما اللي بيمنعوا حالة الجريان فوق الحرج."
+     "ar": "تصميم المنشآت على الشبكة (هدارات وبدالات): في فصل المنشآت الهيدروليكية.",
+     "en": ""
     },
     {
-      "q": "ليه الميل الجانبي بيتغير مع نوع التربة؟",
-      "options": [
-        "لأنه بيمنع انهيار الجنب",
-        "لأنه بيقلل التصرف",
-        "لأنه بيزود الخشونة"
-      ],
-      "a": 0,
-      "why": "استقرار الجنب هو اللي بيحدد الميل، وكل تربة ليها ميل آمن."
+     "ar": "الرفع والطلمبات عند المأخذ: في سلسلة الطلمبات.",
+     "en": ""
     },
     {
-      "q": "إيه أهم رقم في قرار ترعة أو ماسورة؟",
-      "options": [
-        "سعر المتر",
-        "فاقد الرشح والمنسوب المانح",
-        "لون الماسورة"
-      ],
-      "a": 1,
-      "why": "الفاقد بيرفع تكلفة التشغيل، والمنسوب بيحدد هل الترعة توصل مية أصلًا."
+     "ar": "تسوية الأرض وحساب المنسوب بعد التسوية: موضوع مستقل.",
+     "en": ""
     }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: الشبكة الحقلية بتتصمم بمانينج، وبتتحكم بميل وسرعة ومنسوب، وبتتحسم بالفاقد. اللي يصمم على السعر بس بيدفع الفرق كل موسم."
+  }
+ ],
+ "numbers": [
+  {
+   "v": "65",
+   "what": "الحد الأدنى لمعامل مانينج للمواسير والمواد الملساء",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-1"
+  },
+  {
+   "v": "100",
+   "what": "الحد الأعلى لمعامل مانينج للمواد الملساء",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-2"
+  },
+  {
+   "v": "85",
+   "what": "الحد الأعلى لمعامل مانينج للخرسانة المصبوبة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-3"
+  },
+  {
+   "v": "40",
+   "what": "الحد الأدنى لمعامل مانينج للبطانة الخشنة والحجر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-4"
+  },
+  {
+   "v": "30",
+   "what": "الحد الأدنى لمعامل مانينج للحجر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-5"
+  },
+  {
+   "v": "25",
+   "what": "الحد الأدنى لمعامل مانينج للحشائش الكثيفة في قنوات عميقة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-6"
+  },
+  {
+   "v": "35",
+   "what": "الحد الأعلى لمعامل مانينج للحشائش الكثيفة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-7"
+  },
+  {
+   "v": "8",
+   "what": "الحد الأدنى لمعامل مانينج للحشائش اللي بطول عمق الجريان",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-8"
+  },
+  {
+   "v": "20",
+   "what": "الحد الأعلى لنفس الحالة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-9"
+  },
+  {
+   "v": "0.33",
+   "what": "أقصى ميل موصى به للترع الحقلية بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-10"
+  },
+  {
+   "v": "1",
+   "what": "قيمة رقم فروود للجريان الحرج",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-11"
+  },
+  {
+   "v": "9.81",
+   "what": "تعجيل الجاذبية المستخدم في رقم فروود",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-12"
+  },
+  {
+   "v": "0.2",
+   "what": "أقل ميل للترع الحقلية الصغيرة بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
+   "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 49,
+   "page_source": "prose",
+   "id": "89-13"
+  },
+  {
+   "v": "500",
+   "what": "مقام نسبة الميل الأدنى للترع الحقلية",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
+   "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 49,
+   "page_source": "prose",
+   "id": "89-14"
+  },
+  {
+   "v": "300",
+   "what": "مقام نسبة الميل الأقصى للترع الحقلية",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
+   "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 49,
+   "page_source": "prose",
+   "id": "89-15"
+  },
+  {
+   "v": "0.15",
+   "what": "الدرجة الشائعة في الترع الصغيرة بالمتر، والحد الأدنى للمنسوب المانح",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
+   "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 49,
+   "page_source": "prose",
+   "id": "89-16"
+  },
+  {
+   "v": "0.20",
+   "what": "الحد الأعلى للمنسوب المانح الأدنى بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، §5.1.6 — ص49",
+   "crop": "/downloads/ir-s1-crops/11-12-p49-e12-067.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 49,
+   "page_source": "prose",
+   "id": "89-17"
+  },
+  {
+   "v": "0.07",
+   "what": "أقل فاقد رشح في التربة الطينية اللوحية غير المنفذة بالمتر المكعب لكل متر مربع في اليوم",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
+   "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 51,
+   "page_source": "prose",
+   "id": "89-18"
+  },
+  {
+   "v": "0.10",
+   "what": "أعلى فاقد رشح في نفس التربة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
+   "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 51,
+   "page_source": "prose",
+   "id": "89-19"
+  },
+  {
+   "v": "0.23",
+   "what": "أعلى فاقد رشح في التربة الطينية اللوحية والسلتية",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
+   "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 51,
+   "page_source": "prose",
+   "id": "89-20"
+  },
+  {
+   "v": "0.30",
+   "what": "أقل فاقد رشح في التربة الطينية الرملية",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
+   "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 51,
+   "page_source": "prose",
+   "id": "89-21"
+  },
+  {
+   "v": "0.45",
+   "what": "أعلى فاقد رشح في التربة الطينية الرملية وأقل فاقد في الرمل",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
+   "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 51,
+   "page_source": "prose",
+   "id": "89-22"
+  },
+  {
+   "v": "0.55",
+   "what": "أعلى فاقد رشح في الرمل وأقل فاقد في الرمل بالحصى",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
+   "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 51,
+   "page_source": "prose",
+   "id": "89-23"
+  },
+  {
+   "v": "0.75",
+   "what": "أعلى فاقد رشح في الرمل بالحصى وأقل فاقد في الحصى المنفذ",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
+   "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 51,
+   "page_source": "prose",
+   "id": "89-24"
+  },
+  {
+   "v": "0.90",
+   "what": "أعلى فاقد رشح في الحصى المنفذ",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 23 — ص51",
+   "crop": "/downloads/ir-s1-crops/11-12-p51-e12-069.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 51,
+   "page_source": "prose",
+   "id": "89-25"
+  },
+  {
+   "v": "2",
+   "what": "الحد الأدنى للميل الجانبي في الطين الصلب",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 18 — ص40",
+   "crop": "/downloads/ir-s1-crops/11-12-p40-e12-058.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 40,
+   "page_source": "prose",
+   "id": "89-26"
+  },
+  {
+   "v": "3",
+   "what": "الحد الأعلى للميل الجانبي في الرمل الناعم والخشن",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 18 — ص40",
+   "crop": "/downloads/ir-s1-crops/11-12-p40-e12-058.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 40,
+   "page_source": "prose",
+   "id": "89-27"
+  },
+  {
+   "v": "60",
+   "what": "الحد الأعلى لمعامل مانينج للبطانة الخشنة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 17 — ص39",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 39,
+   "page_source": "prose",
+   "id": "89-28"
+  },
+  {
+   "v": "1.5",
+   "what": "أقل ميل جانبي في الطين اللوحي والرمل الخشن",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، جدول 18 — ص40",
+   "crop": "/downloads/ir-s1-crops/11-12-p39-e12-057.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 40,
+   "page_source": "prose",
+   "id": "89-29"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "تصرف الترعة بيتحسب بمانينج من المقطع ونصف القطر الهيدروليكي والميل ومعامل الخشونة.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص37"
+  },
+  {
+   "rule": "الميل الأقصى الموصى به للترع الحقلية 0.33 بالمئة، وفوقه الجريان بيبقى فوق حرج.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص39"
+  },
+  {
+   "rule": "رقم فروود لازم يفضل 1 أو أقل عشان نتجنب القفزة الهيدروليكية والتآكل.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص39"
+  },
+  {
+   "rule": "الميل الجانبي بيتحدد بنوع التربة، وهو اللي بيمنع انهيار الجنب.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص40"
+  },
+  {
+   "rule": "لازم يفضل منسوب مانح كافي فوق الأرض بعد التسوية، وإلا الترعة مش هتوصل مية للحقل.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص49"
+  },
+  {
+   "rule": "فاقد الرشح بيتحسب لكل متر مربع مبلل في اليوم، والفرق بين أنواع التربة بيفرق في قرار ترعة أو ماسورة.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص51"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 60,
+    "vo": "بين المأخذ والحقل فيه شبكة. ممكن تكون ترعة ترابية مفتوحة، وممكن تكون ماسورة مدفونة. الاختيار بينهم مش ذوق، هو قرار بيحدد الفاقد والمنسوب والصيانة وتكلفة التشغيل لسنين طويلة، وبيتاخد في أول التصميم مش بعد أول موسم.",
+    "screen": "خريطة: مأخذ، شبكة، بلوكات حقول، وخيارين بلونين."
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "التصميم بيبدأ من تصرف محسوب. التصرف ده مش رقم مخترع، هو مجموع احتياجات البلوكات في وقت واحد، ومعه فاقد الشبكة.",
+    "screen": "جدول بلوكات وتصرفات، وسهم بيطلع تصرف تصميمي."
+   },
+   {
+    "n": 3,
+    "dur": 60,
+    "vo": "ومعادلة مانينج بتوازن خمسة حاجات في وقت واحد: التصرف، والمقطع المبلل، والمحيط المبلل، والميل، ومعامل الخشونة. لو عرفت أربعة منهم، الخامس بيتحسب. المعادلة مش تعقيد، هي طريقة تمنعك إنك تخمن مقاس الشبكة.",
+    "screen": "معادلة مانينج، والمتغيرات بتتحرك مع بعض."
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "الخشونة مش تفصيلة. نفس المقطع بمادة ملساء بيدي تصرف أكبر من مقطع ترابي فيه حشائش. والفرق بين المعاملين ممكن يوصل لأكتر من عشرة أضعاف.",
+    "screen": "مقطعان متماثلان بسطحين مختلفين، والتصرف مختلف."
+   },
+   {
+    "n": 5,
+    "dur": 60,
+    "vo": "والميل محكوم. في الترع الحقلية الصغيرة الميل من 0.2 لـ0.33 بالمئة. فوق كده الجريان بيبقى فوق حرج، وبيحصل تآكل وقفزة.",
+    "screen": "مقطع جانبي بميلين، وسهم بيوضح القفزة الهيدروليكية."
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "ورقم فروود هو الحارس. لازم يفضل واحد أو أقل. الرقم ده بيوصف حالة الجريان، ولما يعدي الواحد، التصميم بيحتاج مراجعة.",
+    "screen": "عداد رقم فروود، والمنطقة الآمنة والخطرية ملونة."
+   },
+   {
+    "n": 7,
+    "dur": 60,
+    "vo": "والمقطع بيتحدد بالتربة. الطين بيمسك ميل جانبي صغير، والرمل محتاج ميل أكبر. الميل ده مش شكل، هو اللي بيمنع انهيار الجنب في أول مية.",
+    "screen": "ثلاث مقاطع بتربة مختلفة، والميل الجانبي بيتغير."
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "والمنسوب هو اللي بيقرر أكتر من السعر. لو الترعة مش هتدي منسوب كافي بعد التسوية، المية مش هتوصل للحقل، والحل ماسورة أو تعديل منسوب.",
+    "screen": "مقطع طولي: ترعة، أرض، ومنسوب مية، ومنطقة مش مروية."
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "والفاقد هو الرقم اللي بيتنسى. الترعة الترابية بتفقد مية لكل متر مربع مبلل في اليوم، والفرق بين تربة وأخرى كبير. الماسورة بتشيل الفاقد ده من الحساب.",
+    "screen": "ترعة ترابية وماسورة جنبها، وأرقام الفاقد بتتحرك."
+   },
+   {
+    "n": 10,
+    "dur": 60,
+    "vo": "اللي تاخده معاك: الشبكة بتتصمم بمعادلة، وبتتحكم بقيود، وبتتحسم بفاقد. اللي بيختار على السعر بس بيدفع الفرق كل موسم في صورة مية وصيانة.",
+    "screen": "ورقة تصميم فيها المعادلة والقيود والفاقد، وقرار نهائي."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "إيه اللي بيمنع الجريان فوق الحرج في الترع؟",
+   "options": [
+    "زيادة الخشونة",
+    "الحد الأقصى للميل ورقم فروود",
+    "زيادة العرض"
+   ],
+   "a": 1,
+   "why": "الميل المحدود ورقم فروود الأقل من واحد هما اللي بيمنعوا حالة الجريان فوق الحرج."
+  },
+  {
+   "q": "ليه الميل الجانبي بيتغير مع نوع التربة؟",
+   "options": [
+    "لأنه بيمنع انهيار الجنب",
+    "لأنه بيقلل التصرف",
+    "لأنه بيزود الخشونة"
+   ],
+   "a": 0,
+   "why": "استقرار الجنب هو اللي بيحدد الميل، وكل تربة ليها ميل آمن."
+  },
+  {
+   "q": "إيه أهم رقم في قرار ترعة أو ماسورة؟",
+   "options": [
+    "سعر المتر",
+    "فاقد الرشح والمنسوب المانح",
+    "لون الماسورة"
+   ],
+   "a": 1,
+   "why": "الفاقد بيرفع تكلفة التشغيل، والمنسوب بيحدد هل الترعة توصل مية أصلًا."
+  }
+ ]
 }

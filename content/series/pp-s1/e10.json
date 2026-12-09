@@ -212,7 +212,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "D-4"
+   "printed": "D-4",
+   "id": "245-1"
   },
   {
    "v": "⁦125⁩",
@@ -225,7 +226,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "D-4"
+   "printed": "D-4",
+   "id": "245-2"
   },
   {
    "v": "⁦4.0⁩",
@@ -238,7 +240,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "D-5"
+   "printed": "D-5",
+   "id": "245-3"
   },
   {
    "v": "⁦165⁩",
@@ -251,7 +254,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "D-5"
+   "printed": "D-5",
+   "id": "245-4"
   },
   {
    "v": "⁦20.0⁩",
@@ -264,7 +268,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "D-5"
+   "printed": "D-5",
+   "id": "245-5"
   },
   {
    "v": "⁦9.00⁩",
@@ -277,7 +282,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "D-5"
+   "printed": "D-5",
+   "id": "245-6"
   },
   {
    "v": "⁦16.00⁩",
@@ -290,7 +296,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "D-5"
+   "printed": "D-5",
+   "id": "245-7"
   },
   {
    "v": "⁦1000⁩",
@@ -303,7 +310,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-4"
+   "printed": "E-4",
+   "id": "245-8"
   },
   {
    "v": "⁦230⁩",
@@ -316,7 +324,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-4"
+   "printed": "E-4",
+   "id": "245-9"
   },
   {
    "v": "⁦8.14⁩",
@@ -329,7 +338,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-4"
+   "printed": "E-4",
+   "id": "245-10"
   },
   {
    "v": "⁦1300⁩",
@@ -342,7 +352,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-4"
+   "printed": "E-4",
+   "id": "245-11"
   },
   {
    "v": "⁦0.63⁩",
@@ -355,7 +366,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-5"
+   "printed": "E-5",
+   "id": "245-12"
   },
   {
    "v": "⁦2.6⁩",
@@ -368,7 +380,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-5"
+   "printed": "E-5",
+   "id": "245-13"
   },
   {
    "v": "⁦0.29⁩",
@@ -381,7 +394,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-5"
+   "printed": "E-5",
+   "id": "245-14"
   },
   {
    "v": "⁦230.5⁩",
@@ -394,7 +408,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-5"
+   "printed": "E-5",
+   "id": "245-15"
   },
   {
    "v": "⁦1530.5⁩",
@@ -407,7 +422,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-5"
+   "printed": "E-5",
+   "id": "245-16"
   },
   {
    "v": "⁦4.44⁩",
@@ -420,7 +436,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-5"
+   "printed": "E-5",
+   "id": "245-17"
   },
   {
    "v": "⁦23.7⁩",
@@ -433,7 +450,8 @@
    "type": "source",
    "code": "245",
    "code_source": "lib_code",
-   "printed": "E-5"
+   "printed": "E-5",
+   "id": "245-18"
   }
  ],
  "rules": [

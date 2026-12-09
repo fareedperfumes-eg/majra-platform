@@ -1,534 +1,554 @@
 {
-  "id": "fi-s1-e15",
-  "n": 15,
-  "title": {
-    "ar": "تحديث أنظمة الري — من الترعة للماسورة، وحساب اللي بتكسبه",
-    "en": "Upgrading irrigation systems: from canal to pipe, and counting what you gain"
+ "id": "fi-s1-e15",
+ "n": 15,
+ "title": {
+  "ar": "تحديث أنظمة الري — من الترعة للماسورة، وحساب اللي بتكسبه",
+  "en": "Upgrading irrigation systems: from canal to pipe, and counting what you gain"
+ },
+ "idea": {
+  "ar": "الحلقة بتفكك قرار التحديث: الترعة المفتوحة بتفقد بالرشح والبخر وبتاخد أرض وبتحتاج صيانة، والماسورة بتشيل الفاقد بس بتكلف تركيب. والحساب بيتعمل بجدول واحد: الطلب على الضغط مكوّناته، والقدرة المطلوبة، ومقارنة التكلفة على عمر المشروع.",
+  "en": ""
+ },
+ "minutes": 10,
+ "units": [
+  {
+   "code": "11-15",
+   "title": "تحديث أنظمة الري",
+   "part": true,
+   "part_status": "source_not_held"
+  }
+ ],
+ "material": [
+  {
+   "n": 89,
+   "title": "FAO Irrigation Manual — Module 7 «Surface irrigation systems»: الفصل 5 §5.2 — تصميم المواسير ومثال حساب الضغط والقدرة، §5.2.3 — مزايا وعيوب الأنظمة بالمواسير (ص59–60)",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة"
   },
-  "idea": {
-    "ar": "الحلقة بتفكك قرار التحديث: الترعة المفتوحة بتفقد بالرشح والبخر وبتاخد أرض وبتحتاج صيانة، والماسورة بتشيل الفاقد بس بتكلف تركيب. والحساب بيتعمل بجدول واحد: الطلب على الضغط مكوّناته، والقدرة المطلوبة، ومقارنة التكلفة على عمر المشروع.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "تحديث النظام (system upgrading): تغيير جزء من الشبكة أو كلها لتحسين الكفاءة أو السعة أو التحكم.",
+     "en": ""
+    },
+    {
+     "ar": "رفع السحب (suction lift): المسافة الرأسية اللي الطلمبة بترفع بيها المية من المصدر، وبتدخل في حساب الضغط الكلي.",
+     "en": ""
+    },
+    {
+     "ar": "فواقد الاحتكاك (friction losses): الضغط المفقود بسبب مرور المية في المواسير، وبيتحسب بمعادلة هيزن ويليامز.",
+     "en": ""
+    },
+    {
+     "ar": "مكوّنات الضغط الكلي (total head requirements): مجموع رفع السحب وفواقد المواسير والخرطوم وفروق المناسيب.",
+     "en": ""
+    },
+    {
+     "ar": "القدرة المطلوبة (power requirements): الكيلوواط اللازم لضخ التصرف على الضغط الكلي، ومربوطة بكفاءة الطلمبة.",
+     "en": ""
+    },
+    {
+     "ar": "معامل التخفيض (derating): زيادة على القدرة المحسوبة بتعوّض الفقد في نقل الحركة من الموتور للطلمبة.",
+     "en": ""
+    },
+    {
+     "ar": "الرشح والبخر (seepage and evaporation): الفاقد المباشر من الترع المفتوحة، وبيتشال بالكامل في الأنظمة بالمواسير.",
+     "en": ""
+    },
+    {
+     "ar": "التكلفة على العمر (life-cycle cost): مقارنة التكلفة الكاملة من التركيب للتشغيل والصيانة على عمر المشروع، مش سعر الإنشاء بس.",
+     "en": ""
+    }
+   ]
   },
-  "minutes": 10,
-  "units": [
-    {
-      "code": "11-15",
-      "title": "تحديث أنظمة الري",
-      "part": true,
-      "part_status": "source_not_held"
-    }
-  ],
-  "material": [
-    {
-      "n": 89,
-      "title": "FAO Irrigation Manual — Module 7 «Surface irrigation systems»: الفصل 5 §5.2 — تصميم المواسير ومثال حساب الضغط والقدرة، §5.2.3 — مزايا وعيوب الأنظمة بالمواسير (ص59–60)",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "تحديث النظام (system upgrading): تغيير جزء من الشبكة أو كلها لتحسين الكفاءة أو السعة أو التحكم.",
-          "en": ""
-        },
-        {
-          "ar": "رفع السحب (suction lift): المسافة الرأسية اللي الطلمبة بترفع بيها المية من المصدر، وبتدخل في حساب الضغط الكلي.",
-          "en": ""
-        },
-        {
-          "ar": "فواقد الاحتكاك (friction losses): الضغط المفقود بسبب مرور المية في المواسير، وبيتحسب بمعادلة هيزن ويليامز.",
-          "en": ""
-        },
-        {
-          "ar": "مكوّنات الضغط الكلي (total head requirements): مجموع رفع السحب وفواقد المواسير والخرطوم وفروق المناسيب.",
-          "en": ""
-        },
-        {
-          "ar": "القدرة المطلوبة (power requirements): الكيلوواط اللازم لضخ التصرف على الضغط الكلي، ومربوطة بكفاءة الطلمبة.",
-          "en": ""
-        },
-        {
-          "ar": "معامل التخفيض (derating): زيادة على القدرة المحسوبة بتعوّض الفقد في نقل الحركة من الموتور للطلمبة.",
-          "en": ""
-        },
-        {
-          "ar": "الرشح والبخر (seepage and evaporation): الفاقد المباشر من الترع المفتوحة، وبيتشال بالكامل في الأنظمة بالمواسير.",
-          "en": ""
-        },
-        {
-          "ar": "التكلفة على العمر (life-cycle cost): مقارنة التكلفة الكاملة من التركيب للتشغيل والصيانة على عمر المشروع، مش سعر الإنشاء بس.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "التحديث مش قرار هندسي بحت، هو قرار مقارنة بين نظامين بيلزموا نفس الأرض ونفس المحصول. ولازم المقارنة تتكتب بأرقام، وإلا بتتحول لتفضيل شخصي."
-    },
-    {
-      "t": "h",
-      "ar": "الترعة بتفقد في حاجات مش ظاهرة"
-    },
-    {
-      "t": "p",
-      "ar": "الترعة المفتوحة بتفقد بالرشح في القاع والجوانب، وبتفقد بالبخر من السطح، وبتاخد مساحة من الأرض على طول مسارها، وبتخلق مكان للمية الراكدة اللي بتبقى أرض لتكاثر البعوض والقواقع، وبتنمو فيها الحشائش اللي بتقلل السعة."
-    },
-    {
-      "t": "p",
-      "ar": "والماسورة بتشيل كل ده مرة واحدة: صفر رشح، وصفر بخر، ومفيش حشائش جوه الماسورة، والأرض اللي كانت مسار الترعة بترجع للزراعة، والحركة في الحقل بتبقى أسهل لأن اللي طالع من الأرض حنفيات بس."
-    },
-    {
-      "t": "h",
-      "ar": "والماسورة بتكلف: التركيب والحساب"
-    },
-    {
-      "t": "p",
-      "ar": "التكلفة مش سعر الماسورة بس. الماسورة مدفونة، والحفر في أرض صخرية ممكن يحتاج تفجير، وإصلاح حنفية مكسورة من تحت بيحتاج مهارة. والأهم إن النظام بيمشي بضغط، فمحتاج طلمبة بمواصفات."
-    },
-    {
-      "t": "p",
-      "ar": "وحساب الضغط الكلي هو اللي بيحدد الطلمبة. في مثال كامل: رفع سحب 2 متر، وخط تغذية 0.17 متر، وخط حقل 0.62 متر، وقايم 0.04 متر، وخرطوم 2.90 متر، ومصروفات متنوعة 10 بالمئة بتساوي 0.57 متر، وفرق مناسيب 5.13 متر. المجموع 11.43 متر."
-    },
-    {
-      "t": "p",
-      "ar": "والقدرة بتتحسب من التصرف في الضغط مقسوم على 360 في كفاءة الطلمبة، ومضروب في 1.2 كمعامل تخفيض. في المثال: تصرف 34.56 متر مكعب في الساعة، وضغط 11.43 متر، وكفاءة 0.5، فالنتيجة 2.63 كيلوواط."
-    },
-    {
-      "t": "p",
-      "ar": "ولاحظ إن أكبر بند في الضغط مش الماسورة، هو الخرطوم وفرق المنسوب. يعني التحديث اللي بيقلل طول الخرطوم أو بيقرب مصدر المية بيوفر طاقة أكتر من تغيير قطر الماسورة."
-    },
-    {
-      "t": "p",
-      "ar": "وفواقد الاحتكاك نفسها بتتحسب بمعادلة هيزن ويليامز بأس 1.852. وفي مثال قايم مجلفن بطول 1.5 متر وقطر داخلي 75 مللي ومعامل 80 لماسورة صاج قديمة، الفاقد لكل 100 متر طلع 0.035 متر، يعني حوالي 0.04 متر على الطول الفعلي."
-    },
-    {
-      "t": "h",
-      "ar": "إمتى التحديث ما يستاهلش"
-    },
-    {
-      "t": "p",
-      "ar": "لو الشبكة القديمة بتخدم مساحة صغيرة، والتكلفة بتتقارن بمكسب المية الموفرة، ممكن التحديث ما يستاهلش. والمكسب بيتحسب من الفاقد اللي هيتشال مضروب في سعر المية أو في قيمة المحصول الزيادة، ومقارن بالتكلفة على العمر."
-    },
-    {
-      "t": "p",
-      "ar": "ولو المشكلة في التوزيع مش في الفاقد، الحل ممكن يكون أرخص بكتير: تبطين جزء من الترعة، أو تثبيت المنسوب، أو تنظيم الأدوار. التحديث الكامل آخر خيار، مش أول خيار."
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "تصميم أقطار شبكة الضغط كاملة بالفواقد: في حلقة تصميم الشبكات.",
-          "en": ""
-        },
-        {
-          "ar": "اختيار الطلمبة ومنحنى الأداء: موضوع مستقل.",
-          "en": ""
-        },
-        {
-          "ar": "التقييم الاقتصادي الكامل للمشروع: في حلقة التقييم الاقتصادي والمائي.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "p",
-      "ar": "اللي تاخده معاك: التحديث قرار مقارنة، والضغط بيتحسب ببنوده، والقدرة بتتحسب من الضغط والتصرف والكفاءة. اللي بيشتري ماسورة من غير حساب بيشتري طلمبة غلط."
-    }
-  ],
-  "numbers": [
-    {
-      "v": "2",
-      "what": "رفع السحب في مثال الضغط الكلي بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.17",
-      "what": "فقد خط التغذية في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.62",
-      "what": "فقد خط الحقل في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.04",
-      "what": "فقد القايم في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "2.90",
-      "what": "فقد الخرطوم في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "10",
-      "what": "نسبة المصروفات المتنوعة في المثال بالنسبة المئوية",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.57",
-      "what": "قيمة المصروفات المتنوعة في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "5.13",
-      "what": "فرق المناسيب في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "11.43",
-      "what": "الضغط الكلي في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "34.56",
-      "what": "التصرف في مثال القدرة بالمتر المكعب في الساعة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "360",
-      "what": "معامل التحويل المستخدم في معادلة القدرة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.5",
-      "what": "كفاءة الطلمبة في المثال",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "1.2",
-      "what": "معامل التخفيض في معادلة القدرة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "2.63",
-      "what": "القدرة المطلوبة في المثال بالكيلوواط",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "1.852",
-      "what": "أس معادلة هيزن ويليامز للاحتكاك",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "1.5",
-      "what": "طول القايم المجلفن في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "75",
-      "what": "القطر الداخلي للقايم في المثال بالمللي",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "80",
-      "what": "معامل الاحتكاك C المستخدم لماسورة صاج قديمة",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.035",
-      "what": "الفاقد لكل 100 متر في المثال بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    },
-    {
-      "v": "100",
-      "what": "طول المسافة المرجعية لحساب الفاقد بالمتر",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
-      "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
-      "crop_kind": "page",
-      "source_id": "SRC/FAO-IM-M7",
-      "type": "source",
-      "code": "89",
-      "code_source": "registry",
-      "page": 59,
-      "page_source": "prose"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "المقارنة بين الترعة والماسورة بتتعمل على عمر المشروع، مش على سعر الإنشاء.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص60"
-    },
-    {
-      "rule": "الماسورة بتشيل الرشح والبخر والحشائش، لكن بتضيف تكلفة تركيب وضغط وتشغيل طلمبة.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص60"
-    },
-    {
-      "rule": "الضغط الكلي بيتجمع من بنوده: رفع السحب، وفواقد المواسير، والخرطوم، وفروق المناسيب.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص59"
-    },
-    {
-      "rule": "القدرة بتتحسب من التصرف والضغط وكفاءة الطلمبة، مع معامل تخفيض 1.2.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص59"
-    },
-    {
-      "rule": "لو المشكلة في التوزيع، أرخص حل ممكن يكون تبطين جزء أو تثبيت منسوب مش تحديث كامل.",
-      "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص60"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 60,
-        "vo": "التحديث قرار مقارنة. نظامين بياخدوا نفس الأرض ونفس المحصول، واحد بترعة والتاني بماسورة، والمقارنة بتتكتب بأرقام على عمر المشروع، مش على سعر الإنشاء.",
-        "screen": "مشروع واحد بنسختين، والأرقام بتتحرك على عمر عشرين سنة."
-      },
-      {
-        "n": 2,
-        "dur": 60,
-        "vo": "الترعة المفتوحة بتفقد في حاجات كتير في نفس الوقت: رشح في القاع والجوانب، وبخر من السطح، ومساحة أرض محجوزة، ومية راكدة، وحشائش بتقلل السعة.",
-        "screen": "مقطع ترعة بأسهم فاقد متعددة، ومساحة الأرض المحجوزة."
-      },
-      {
-        "n": 3,
-        "dur": 60,
-        "vo": "والماسورة بتشيل كل ده مرة واحدة. الأرض اللي كانت مسار ترعة بترجع للزراعة، والحركة في الحقل بتبقى أسهل، واللي طالع من الأرض حنفيات بس.",
-        "screen": "نفس المسار بعد الدفن، وحنفيات في الحقل وأرض مزروعة."
-      },
-      {
-        "n": 4,
-        "dur": 60,
-        "vo": "بس الماسورة بتكلف. حفر، وتركيب، وإصلاح حنفية مكسورة من تحت محتاج مهارة، والأهم إن النظام بيمشي بضغط فمحتاج طلمبة محسوبة.",
-        "screen": "حفر trench، وماسورة، وطلمبة، وفاتورة بنود."
-      },
-      {
-        "n": 5,
-        "dur": 60,
-        "vo": "وحساب الضغط الكلي هو اللي بيحدد الطلمبة. رفع سحب، وفواقد خط تغذية وخط حقل وقايم وخرطوم، ومصروفات متنوعة، وفرق مناسيب. كل بند ليه رقم.",
-        "screen": "جدول بنود الضغط، والمجموع بيتجمع."
-      },
-      {
-        "n": 6,
-        "dur": 60,
-        "vo": "وفي المثال الضغط الكلي طلع 11.43 متر، وأكبر بند فيه مش الماسورة، هو الخرطوم وفرق المنسوب. يعني تقصير الخرطوم بيوفر أكتر من تغيير القطر.",
-        "screen": "رسم بياني للنسبة لكل بند، والخرطوم أكبر عمود."
-      },
-      {
-        "n": 7,
-        "dur": 60,
-        "vo": "والقدرة بتتحسب من التصرف في الضغط مقسوم على 360 في كفاءة الطلمبة، ومضروب في 1.2. نفس المثال بيدي 2.63 كيلوواط، والكفاءة هنا نص.",
-        "screen": "معادلة القدرة، والأرقام بتتحط، والنتيجة بالكيلوواط."
-      },
-      {
-        "n": 8,
-        "dur": 60,
-        "vo": "وفواقد الاحتكاك ليها معادلة بأس 1.852. القايم المجلفن في المثال، بطول 1.5 متر وقطر 75 مللي ومعامل 80، فقد حوالي 0.04 متر.",
-        "screen": "قايم مجلفن، ومعادلة هيزن ويليامز، والفاقد."
-      },
-      {
-        "n": 9,
-        "dur": 60,
-        "vo": "وإمتى التحديث ما يستاهلش؟ لما المساحة صغيرة والمية الموفرة قيمتها أقل من التكلفة على العمر. الحساب هو اللي يقرر، مش الحماس للنظام الجديد.",
-        "screen": "مقارنة مكسب المية الموفرة بالتكلفة على العمر."
-      },
-      {
-        "n": 10,
-        "dur": 60,
-        "vo": "ولو المشكلة في التوزيع مش في الفاقد، الحل الأرخص تبطين جزء أو تثبيت منسوب أو تنظيم أدوار. التحديث الكامل آخر خيار مش أول خيار.",
-        "screen": "ثلاث حلول مرتبة من الأرخص للأغلى."
-      }
-    ]
+  {
+   "t": "p",
+   "ar": "التحديث مش قرار هندسي بحت، هو قرار مقارنة بين نظامين بيلزموا نفس الأرض ونفس المحصول. ولازم المقارنة تتكتب بأرقام، وإلا بتتحول لتفضيل شخصي."
   },
-  "quiz": [
+  {
+   "t": "h",
+   "ar": "الترعة بتفقد في حاجات مش ظاهرة"
+  },
+  {
+   "t": "p",
+   "ar": "الترعة المفتوحة بتفقد بالرشح في القاع والجوانب، وبتفقد بالبخر من السطح، وبتاخد مساحة من الأرض على طول مسارها، وبتخلق مكان للمية الراكدة اللي بتبقى أرض لتكاثر البعوض والقواقع، وبتنمو فيها الحشائش اللي بتقلل السعة."
+  },
+  {
+   "t": "p",
+   "ar": "والماسورة بتشيل كل ده مرة واحدة: صفر رشح، وصفر بخر، ومفيش حشائش جوه الماسورة، والأرض اللي كانت مسار الترعة بترجع للزراعة، والحركة في الحقل بتبقى أسهل لأن اللي طالع من الأرض حنفيات بس."
+  },
+  {
+   "t": "h",
+   "ar": "والماسورة بتكلف: التركيب والحساب"
+  },
+  {
+   "t": "p",
+   "ar": "التكلفة مش سعر الماسورة بس. الماسورة مدفونة، والحفر في أرض صخرية ممكن يحتاج تفجير، وإصلاح حنفية مكسورة من تحت بيحتاج مهارة. والأهم إن النظام بيمشي بضغط، فمحتاج طلمبة بمواصفات."
+  },
+  {
+   "t": "p",
+   "ar": "وحساب الضغط الكلي هو اللي بيحدد الطلمبة. في مثال كامل: رفع سحب 2 متر، وخط تغذية 0.17 متر، وخط حقل 0.62 متر، وقايم 0.04 متر، وخرطوم 2.90 متر، ومصروفات متنوعة 10 بالمئة بتساوي 0.57 متر، وفرق مناسيب 5.13 متر. المجموع 11.43 متر."
+  },
+  {
+   "t": "p",
+   "ar": "والقدرة بتتحسب من التصرف في الضغط مقسوم على 360 في كفاءة الطلمبة، ومضروب في 1.2 كمعامل تخفيض. في المثال: تصرف 34.56 متر مكعب في الساعة، وضغط 11.43 متر، وكفاءة 0.5، فالنتيجة 2.63 كيلوواط."
+  },
+  {
+   "t": "p",
+   "ar": "ولاحظ إن أكبر بند في الضغط مش الماسورة، هو الخرطوم وفرق المنسوب. يعني التحديث اللي بيقلل طول الخرطوم أو بيقرب مصدر المية بيوفر طاقة أكتر من تغيير قطر الماسورة."
+  },
+  {
+   "t": "p",
+   "ar": "وفواقد الاحتكاك نفسها بتتحسب بمعادلة هيزن ويليامز بأس 1.852. وفي مثال قايم مجلفن بطول 1.5 متر وقطر داخلي 75 مللي ومعامل 80 لماسورة صاج قديمة، الفاقد لكل 100 متر طلع 0.035 متر، يعني حوالي 0.04 متر على الطول الفعلي."
+  },
+  {
+   "t": "h",
+   "ar": "إمتى التحديث ما يستاهلش"
+  },
+  {
+   "t": "p",
+   "ar": "لو الشبكة القديمة بتخدم مساحة صغيرة، والتكلفة بتتقارن بمكسب المية الموفرة، ممكن التحديث ما يستاهلش. والمكسب بيتحسب من الفاقد اللي هيتشال مضروب في سعر المية أو في قيمة المحصول الزيادة، ومقارن بالتكلفة على العمر."
+  },
+  {
+   "t": "p",
+   "ar": "ولو المشكلة في التوزيع مش في الفاقد، الحل ممكن يكون أرخص بكتير: تبطين جزء من الترعة، أو تثبيت المنسوب، أو تنظيم الأدوار. التحديث الكامل آخر خيار، مش أول خيار."
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش"
+  },
+  {
+   "t": "ul",
+   "items": [
     {
-      "q": "إيه أكبر بند ممكن يطلع في الضغط الكلي؟",
-      "options": [
-        "قطر الماسورة",
-        "الخرطوم وفرق المناسيب",
-        "لون الحنفية"
-      ],
-      "a": 1,
-      "why": "الخرطوم وفروق المناسيب بيتحكموا في الضغط الكلي أكتر من الماسورة نفسها."
+     "ar": "تصميم أقطار شبكة الضغط كاملة بالفواقد: في حلقة تصميم الشبكات.",
+     "en": ""
     },
     {
-      "q": "إيه اللي الماسورة بتشيله من حساب الفاقد؟",
-      "options": [
-        "الرشح والبخر",
-        "فواقد الاحتكاك",
-        "كفاءة الطلمبة"
-      ],
-      "a": 0,
-      "why": "الرشح والبخر بيتشالوا، لكن الاحتكاك بيفضل موجود."
+     "ar": "اختيار الطلمبة ومنحنى الأداء: موضوع مستقل.",
+     "en": ""
     },
     {
-      "q": "القدرة المطلوبة بتعتمد على إيه؟",
-      "options": [
-        "التصرف والضغط وكفاءة الطلمبة",
-        "قطر الماسورة بس",
-        "نوع المحصول"
-      ],
-      "a": 0,
-      "why": "المعادلة بتربط التصرف بالضغط والكفاءة مع معامل تخفيض."
+     "ar": "التقييم الاقتصادي الكامل للمشروع: في حلقة التقييم الاقتصادي والمائي.",
+     "en": ""
     }
+   ]
+  },
+  {
+   "t": "p",
+   "ar": "اللي تاخده معاك: التحديث قرار مقارنة، والضغط بيتحسب ببنوده، والقدرة بتتحسب من الضغط والتصرف والكفاءة. اللي بيشتري ماسورة من غير حساب بيشتري طلمبة غلط."
+  }
+ ],
+ "numbers": [
+  {
+   "v": "2",
+   "what": "رفع السحب في مثال الضغط الكلي بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-1"
+  },
+  {
+   "v": "0.17",
+   "what": "فقد خط التغذية في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-2"
+  },
+  {
+   "v": "0.62",
+   "what": "فقد خط الحقل في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-3"
+  },
+  {
+   "v": "0.04",
+   "what": "فقد القايم في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-4"
+  },
+  {
+   "v": "2.90",
+   "what": "فقد الخرطوم في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-5"
+  },
+  {
+   "v": "10",
+   "what": "نسبة المصروفات المتنوعة في المثال بالنسبة المئوية",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-6"
+  },
+  {
+   "v": "0.57",
+   "what": "قيمة المصروفات المتنوعة في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-7"
+  },
+  {
+   "v": "5.13",
+   "what": "فرق المناسيب في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-8"
+  },
+  {
+   "v": "11.43",
+   "what": "الضغط الكلي في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-9"
+  },
+  {
+   "v": "34.56",
+   "what": "التصرف في مثال القدرة بالمتر المكعب في الساعة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-10"
+  },
+  {
+   "v": "360",
+   "what": "معامل التحويل المستخدم في معادلة القدرة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-11"
+  },
+  {
+   "v": "0.5",
+   "what": "كفاءة الطلمبة في المثال",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-12"
+  },
+  {
+   "v": "1.2",
+   "what": "معامل التخفيض في معادلة القدرة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-13"
+  },
+  {
+   "v": "2.63",
+   "what": "القدرة المطلوبة في المثال بالكيلوواط",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-14"
+  },
+  {
+   "v": "1.852",
+   "what": "أس معادلة هيزن ويليامز للاحتكاك",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-15"
+  },
+  {
+   "v": "1.5",
+   "what": "طول القايم المجلفن في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-16"
+  },
+  {
+   "v": "75",
+   "what": "القطر الداخلي للقايم في المثال بالمللي",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-17"
+  },
+  {
+   "v": "80",
+   "what": "معامل الاحتكاك C المستخدم لماسورة صاج قديمة",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-18"
+  },
+  {
+   "v": "0.035",
+   "what": "الفاقد لكل 100 متر في المثال بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-19"
+  },
+  {
+   "v": "100",
+   "what": "طول المسافة المرجعية لحساب الفاقد بالمتر",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5.2 — ص59",
+   "crop": "/downloads/ir-s1-crops/11-15-p59-e15-077.png",
+   "crop_kind": "page",
+   "source_id": "SRC/FAO-IM-M7",
+   "type": "source",
+   "code": "89",
+   "code_source": "registry",
+   "page": 59,
+   "page_source": "prose",
+   "id": "89-20"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "المقارنة بين الترعة والماسورة بتتعمل على عمر المشروع، مش على سعر الإنشاء.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص60"
+  },
+  {
+   "rule": "الماسورة بتشيل الرشح والبخر والحشائش، لكن بتضيف تكلفة تركيب وضغط وتشغيل طلمبة.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص60"
+  },
+  {
+   "rule": "الضغط الكلي بيتجمع من بنوده: رفع السحب، وفواقد المواسير، والخرطوم، وفروق المناسيب.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص59"
+  },
+  {
+   "rule": "القدرة بتتحسب من التصرف والضغط وكفاءة الطلمبة، مع معامل تخفيض 1.2.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص59"
+  },
+  {
+   "rule": "لو المشكلة في التوزيع، أرخص حل ممكن يكون تبطين جزء أو تثبيت منسوب مش تحديث كامل.",
+   "src": "FAO Irrigation Manual — Module 7 «Surface irrigation systems: planning, design, operation and maintenance» — الفصل 5، ص60"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 60,
+    "vo": "التحديث قرار مقارنة. نظامين بياخدوا نفس الأرض ونفس المحصول، واحد بترعة والتاني بماسورة، والمقارنة بتتكتب بأرقام على عمر المشروع، مش على سعر الإنشاء.",
+    "screen": "مشروع واحد بنسختين، والأرقام بتتحرك على عمر عشرين سنة."
+   },
+   {
+    "n": 2,
+    "dur": 60,
+    "vo": "الترعة المفتوحة بتفقد في حاجات كتير في نفس الوقت: رشح في القاع والجوانب، وبخر من السطح، ومساحة أرض محجوزة، ومية راكدة، وحشائش بتقلل السعة.",
+    "screen": "مقطع ترعة بأسهم فاقد متعددة، ومساحة الأرض المحجوزة."
+   },
+   {
+    "n": 3,
+    "dur": 60,
+    "vo": "والماسورة بتشيل كل ده مرة واحدة. الأرض اللي كانت مسار ترعة بترجع للزراعة، والحركة في الحقل بتبقى أسهل، واللي طالع من الأرض حنفيات بس.",
+    "screen": "نفس المسار بعد الدفن، وحنفيات في الحقل وأرض مزروعة."
+   },
+   {
+    "n": 4,
+    "dur": 60,
+    "vo": "بس الماسورة بتكلف. حفر، وتركيب، وإصلاح حنفية مكسورة من تحت محتاج مهارة، والأهم إن النظام بيمشي بضغط فمحتاج طلمبة محسوبة.",
+    "screen": "حفر trench، وماسورة، وطلمبة، وفاتورة بنود."
+   },
+   {
+    "n": 5,
+    "dur": 60,
+    "vo": "وحساب الضغط الكلي هو اللي بيحدد الطلمبة. رفع سحب، وفواقد خط تغذية وخط حقل وقايم وخرطوم، ومصروفات متنوعة، وفرق مناسيب. كل بند ليه رقم.",
+    "screen": "جدول بنود الضغط، والمجموع بيتجمع."
+   },
+   {
+    "n": 6,
+    "dur": 60,
+    "vo": "وفي المثال الضغط الكلي طلع 11.43 متر، وأكبر بند فيه مش الماسورة، هو الخرطوم وفرق المنسوب. يعني تقصير الخرطوم بيوفر أكتر من تغيير القطر.",
+    "screen": "رسم بياني للنسبة لكل بند، والخرطوم أكبر عمود."
+   },
+   {
+    "n": 7,
+    "dur": 60,
+    "vo": "والقدرة بتتحسب من التصرف في الضغط مقسوم على 360 في كفاءة الطلمبة، ومضروب في 1.2. نفس المثال بيدي 2.63 كيلوواط، والكفاءة هنا نص.",
+    "screen": "معادلة القدرة، والأرقام بتتحط، والنتيجة بالكيلوواط."
+   },
+   {
+    "n": 8,
+    "dur": 60,
+    "vo": "وفواقد الاحتكاك ليها معادلة بأس 1.852. القايم المجلفن في المثال، بطول 1.5 متر وقطر 75 مللي ومعامل 80، فقد حوالي 0.04 متر.",
+    "screen": "قايم مجلفن، ومعادلة هيزن ويليامز، والفاقد."
+   },
+   {
+    "n": 9,
+    "dur": 60,
+    "vo": "وإمتى التحديث ما يستاهلش؟ لما المساحة صغيرة والمية الموفرة قيمتها أقل من التكلفة على العمر. الحساب هو اللي يقرر، مش الحماس للنظام الجديد.",
+    "screen": "مقارنة مكسب المية الموفرة بالتكلفة على العمر."
+   },
+   {
+    "n": 10,
+    "dur": 60,
+    "vo": "ولو المشكلة في التوزيع مش في الفاقد، الحل الأرخص تبطين جزء أو تثبيت منسوب أو تنظيم أدوار. التحديث الكامل آخر خيار مش أول خيار.",
+    "screen": "ثلاث حلول مرتبة من الأرخص للأغلى."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "إيه أكبر بند ممكن يطلع في الضغط الكلي؟",
+   "options": [
+    "قطر الماسورة",
+    "الخرطوم وفرق المناسيب",
+    "لون الحنفية"
+   ],
+   "a": 1,
+   "why": "الخرطوم وفروق المناسيب بيتحكموا في الضغط الكلي أكتر من الماسورة نفسها."
+  },
+  {
+   "q": "إيه اللي الماسورة بتشيله من حساب الفاقد؟",
+   "options": [
+    "الرشح والبخر",
+    "فواقد الاحتكاك",
+    "كفاءة الطلمبة"
+   ],
+   "a": 0,
+   "why": "الرشح والبخر بيتشالوا، لكن الاحتكاك بيفضل موجود."
+  },
+  {
+   "q": "القدرة المطلوبة بتعتمد على إيه؟",
+   "options": [
+    "التصرف والضغط وكفاءة الطلمبة",
+    "قطر الماسورة بس",
+    "نوع المحصول"
+   ],
+   "a": 0,
+   "why": "المعادلة بتربط التصرف بالضغط والكفاءة مع معامل تخفيض."
+  }
+ ]
 }

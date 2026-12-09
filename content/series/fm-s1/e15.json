@@ -113,7 +113,8 @@
    "src": "OpenStax University Physics Vol. 1 — الفصل 14 «Fluid Mechanics» — ص 729 (PDF 729)",
    "source_id": "SRC/OPENSTAX-UP1",
    "code": "202",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "202-1"
   },
   {
    "v": "⁦3000⁩",
@@ -121,7 +122,8 @@
    "src": "OpenStax University Physics Vol. 1 — الفصل 14 — ص 729 (PDF 729)",
    "source_id": "SRC/OPENSTAX-UP1",
    "code": "202",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "202-2"
   },
   {
    "v": "⁦0.065 N/m⁩",
@@ -129,7 +131,8 @@
    "src": "USBR Engineering Monograph No. 41 — الفصل «Open Channel Flow» — ص 26 (PDF 40)",
    "source_id": "SRC/USBR-MONO-41",
    "code": "206",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "206-1"
   },
   {
    "v": "⁦0.085 N/m⁩",
@@ -137,7 +140,8 @@
    "src": "USBR Engineering Monograph No. 41 — الفصل «Open Channel Flow» — ص 26 (PDF 40)",
    "source_id": "SRC/USBR-MONO-41",
    "code": "206",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "206-2"
   },
   {
    "v": "⁦0.25 m³/sec⁩",
@@ -145,7 +149,8 @@
    "src": "Bar-Meir «Basics of Fluid Mechanics» — الفصل 9 «Dimensional Analysis» — ص 316 (PDF 378)",
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "187-1"
   },
   {
    "v": "⁦2 Bar⁩",
@@ -153,7 +158,8 @@
    "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "187-2"
   },
   {
    "v": "⁦2500 kW⁩",
@@ -161,7 +167,8 @@
    "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "187-3"
   },
   {
    "v": "⁦4⁩",
@@ -169,7 +176,8 @@
    "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "187-4"
   },
   {
    "v": "⁦16 m³/sec⁩",
@@ -177,27 +185,32 @@
    "src": "Bar-Meir — الفصل 9 — ص 316 (PDF 378)",
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "187-5"
   },
   {
    "v": "⁦32 Bar⁩",
    "what": "فرق الضغط الجديد = 2 × 4² لأن رقم أويلر يثبت",
-   "type": "derived"
+   "type": "derived",
+   "id": "n-1"
   },
   {
    "v": "⁦1024⁩",
    "what": "نسبة القدرة = 4⁵ لأن القدرة تتناسب مع القطر أس خمسة",
-   "type": "derived"
+   "type": "derived",
+   "id": "n-2"
   },
   {
    "v": "⁦64⁩",
    "what": "نسبة التصريف = 4³ لأن التصريف يتناسب مع القطر أس ثلاثة",
-   "type": "derived"
+   "type": "derived",
+   "id": "n-3"
   },
   {
    "v": "⁦2,560,000 kW⁩",
    "what": "القدرة الجديدة = 2500 × 1024",
-   "type": "derived"
+   "type": "derived",
+   "id": "n-4"
   }
  ],
  "rules": [

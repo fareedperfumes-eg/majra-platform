@@ -1,587 +1,609 @@
 {
-  "id": "pp-s1-e5",
-  "n": 5,
-  "title": {
-    "ar": "الفواقد الصغيرة اللي بتتجمع",
-    "en": "The minor losses that add up"
+ "id": "pp-s1-e5",
+ "n": 5,
+ "title": {
+  "ar": "الفواقد الصغيرة اللي بتتجمع",
+  "en": "The minor losses that add up"
+ },
+ "idea": {
+  "ar": "الحلقة بتقرأ معاملات الفقد الموضعي K من جدول مطبوع في دليل NRCS NEH 634، وبتقارن المحابس والاكواع والتفرعات، وبتجمّع ΣK في المثال المحلول لحد منسوب 16.77 قدم.",
+  "en": ""
+ },
+ "minutes": 7,
+ "units": [
+  {
+   "code": "02-06",
+   "title": "الفواقد الثانوية",
+   "part": false
+  }
+ ],
+ "material": [
+  {
+   "n": 177,
+   "title": "NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) (ملكية عامة أمريكية) — ص 634-4.17 و634-4.18",
+   "topic": "",
+   "n_verified": true
+  }
+ ],
+ "topic": "wsgv105",
+ "poster": "",
+ "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-pp-s1-e5-771ec8b3.mp4",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": ""
   },
-  "idea": {
-    "ar": "الحلقة بتقرأ معاملات الفقد الموضعي K من جدول مطبوع في دليل NRCS NEH 634، وبتقارن المحابس والاكواع والتفرعات، وبتجمّع ΣK في المثال المحلول لحد منسوب 16.77 قدم.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "الفقد الموضعي (minor loss): فقد طاقة عند وصلة أو محبس أو تغيّر قطر، مش عند جدار الماسورة الطويل.",
+     "en": ""
+    },
+    {
+     "ar": "معامل الفقد (K): رقم مطبوع لكل وصلة، بيتضرب في ارتفاع السرعة عشان يطلع الفقد.",
+     "en": ""
+    },
+    {
+     "ar": "محبس globe (globe valve): محبس بيفقد أكتر من أي وصلة تانية، لأن الماء بيمر جواه في مسار متعرّج.",
+     "en": ""
+    },
+    {
+     "ar": "محبس gate (gate valve): محبس بوابة بيتحرك كليًا بره المسار، فأقل فقد وهو مفتوح تمامًا.",
+     "en": ""
+    },
+    {
+     "ar": "محبس ball (ball valve): كرة مثقوبة بتلف، وفقده أقل من الاتنين لما يكون مفتوح.",
+     "en": ""
+    },
+    {
+     "ar": "مجموع ΣK (sum of K): مجموع معاملات كل الوصلات على الخط، وهو اللي بيدخل في معادلة الطاقة.",
+     "en": ""
+    }
+   ],
+   "en": ""
   },
-  "minutes": 7,
-  "units": [
-    {
-      "code": "02-06",
-      "title": "الفواقد الثانوية",
-      "part": false
-    }
-  ],
-  "material": [
-    {
-      "n": 177,
-      "title": "NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) (ملكية عامة أمريكية) — ص 634-4.17 و634-4.18",
-      "topic": "",
-      "n_verified": true
-    }
-  ],
-  "topic": "wsgv105",
-  "poster": "",
-  "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-pp-s1-e5-771ec8b3.mp4",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة",
-      "en": ""
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "الفقد الموضعي (minor loss): فقد طاقة عند وصلة أو محبس أو تغيّر قطر، مش عند جدار الماسورة الطويل.",
-          "en": ""
-        },
-        {
-          "ar": "معامل الفقد (K): رقم مطبوع لكل وصلة، بيتضرب في ارتفاع السرعة عشان يطلع الفقد.",
-          "en": ""
-        },
-        {
-          "ar": "محبس globe (globe valve): محبس بيفقد أكتر من أي وصلة تانية، لأن الماء بيمر جواه في مسار متعرّج.",
-          "en": ""
-        },
-        {
-          "ar": "محبس gate (gate valve): محبس بوابة بيتحرك كليًا بره المسار، فأقل فقد وهو مفتوح تمامًا.",
-          "en": ""
-        },
-        {
-          "ar": "محبس ball (ball valve): كرة مثقوبة بتلف، وفقده أقل من الاتنين لما يكون مفتوح.",
-          "en": ""
-        },
-        {
-          "ar": "مجموع ΣK (sum of K): مجموع معاملات كل الوصلات على الخط، وهو اللي بيدخل في معادلة الطاقة.",
-          "en": ""
-        }
-      ],
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الفقد في أي خط مش كله احتكاك مع الجدار. جزء كبير منه بيحصل في لحظة: عند مدخل الخزان، وعند كل كوع، وعند كل محبس، وعند المخرج. الحلقة دي بتفكك الجزء اللحظي ده من جدول أرقام مطبوع، وبعدين تجمعه في مثال محلول كامل.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الفقد اللحظي بيتحسب بمعامل",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "القاعدة واحدة: فقد الوصلة = معامل K مضروب في ارتفاع السرعة. المعامل رقم مطبوع لكل وصلة، ومش بيتحسب، بيتقرأ من الجدول. فارتفاع السرعة هو المشترك، وK هو اللي بيفرّق وصلة عن وصلة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والدليل بيقول صريح إن الفقد الموضعي مصدره الوصلات والاكواع والمنحنيات وتغيّر الأقطار، وإن المعامل بيعتمد على طبيعة الوصلة نفسها.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الجدول: من عشرة إلى ستة من المية",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "أعلى رقم في جدول وصلات الدليل هو محبس globe مفتوح تمامًا: 10. وأقل رقم هو محبس ball مفتوح تمامًا: 0.06. الاتنين محابس، والاتنين مفتوحين، والفرق بينهم 166.7 مرة في الفقد عند نفس السرعة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وبينهم محبس gate: مفتوح تمامًا 0.19، ونصف مفتوح 2.06. يعني نفس المحبس، بمجرد ما تقفل نصفه، فقدُه يتضاعف 10.8 مرة. القفل مش بيمنع الماء بس، هو بيخلق فقد.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الاكواع والتفرعات",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الكوع القصير نصف القطر 0.90، والمتوسط 0.75، والطويل 0.60، وكوع خمسة وأربعين درجة 0.42. كل ما الانحناء يبقى أوسع، الرقم ينزل. والتفرعة المارّة من الفرع الجانبي 1.80، والكوع الراجع المقفول 2.20، ومحبس alfalfa أو stub 2.80.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والمعنى العملي: لو خط فيه كذا كوع، معاملاتهم بتتجمع. بس محبس globe واحد بمعامل 10 أكبر من عشرة أكواع قصيرة، فالحساب بيبدأ من الوصلة الغالية مش من الاكواع.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "المثال المحلول: من المعاملات إلى منسوب",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الدليل بياخد خط بين خزانين: طوله 550 قدم، وقطره 2 قدم، ومعامل مانينج فيه 0.012، والتصرف 35 قدم مكعب في الثانية. والوصلات على الخط خمس: مدخل، وكوعين، ومحبس، ومخرج.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المعاملات المطبوعة في المثال: المدخل الجرسي 0.04، والكوع الأول قصير نصف القطر 0.90، والكوع الثاني متوسط نصف القطر 0.75، والمحبس gate مفتوح تمامًا 0.19، والمخرج 1.00.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "المجموع جمع مباشر: 0.04 + 0.90 + 0.75 + 0.19 + 1.00 = 2.88. وده اللي بيتحط في معادلة الطاقة مع حد الاحتكاك، والناتج فرق مناسيب 16.77 قدم.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ولو المحبس في نفس المثال كان globe بدل gate، المجموع يبقى 0.04 + 0.90 + 0.75 + 10 + 1.00 = 12.69، يعني الفقد الموضعي بقى أكتر من أربع أضعاف، والمنسوب المطلوب بيزيد معاه. الوصلة الواحدة هي اللي عملت الفرق.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "اللي الحلقة دي ما بتحلوش",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الحلقة ما بتحسبش الفقد الاحتكاكي على طول الخط؛ ده موضوع معادلة مانينج ومعادلة دارسي، وليه حلقات تانية في السلسلة. والحلقة ما بتغطيش كل وصلات السوق: الجدول بيغطي وصلات مختارة، والدليل نفسه بيحيل على مراجع أوسع لبقية القيم.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وكذلك الحلقة ما بتقولش إزاي تصمّم خط جديد بمعامل مستهدف؛ هي بتقرأ المعاملات المطبوعة وبتجمعها، وبعد كده التصميم شغل تاني.",
-      "en": ""
-    }
-  ],
-  "numbers": [
-    {
-      "v": "⁦10⁩",
-      "what": "معامل الفقد K لمحبس globe مفتوح تمامًا (أعلى قيمة في الجدول)",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦2.06⁩",
-      "what": "معامل الفقد K لمحبس gate نصف مفتوح",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.19⁩",
-      "what": "معامل الفقد K لمحبس gate مفتوح تمامًا",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.06⁩",
-      "what": "معامل الفقد K لمحبس ball مفتوح تمامًا (أقل قيمة في الجدول)",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.90⁩",
-      "what": "معامل الفقد K لكوع قصير نصف القطر",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.60⁩",
-      "what": "معامل الفقد K لكوع طويل نصف القطر",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.42⁩",
-      "what": "معامل الفقد K لكوع خمسة وأربعين درجة",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦1.80⁩",
-      "what": "معامل الفقد K للتفرعة المارّة من الفرع الجانبي",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦2.20⁩",
-      "what": "معامل الفقد K للكوع الراجع المقفول (close-return bend)",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦2.80⁩",
-      "what": "معامل الفقد K لمحبس alfalfa أو stub",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.04⁩",
-      "what": "معامل فقد المدخل Ke في المثال المحلول (مدخل جرسي)",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.75⁩",
-      "what": "معامل فقد الكوع الثاني Kb2 في المثال (كوع متوسط نصف القطر)",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦1.00⁩",
-      "what": "معامل فقد المخرج Kd في المثال (القيمة القياسية للمخرج)",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦550⁩",
-      "what": "طول الخط L في المثال المحلول بالقدم",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦2⁩",
-      "what": "قطر الخط D في المثال المحلول بالقدم",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦0.012⁩",
-      "what": "معامل مانينج n في المثال المحلول",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦35⁩",
-      "what": "التصرف Q في المثال المحلول بالقدم المكعب في الثانية",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦2.88⁩",
-      "what": "مجموع معاملات الفقد ΣK في المثال المحلول",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦16.77⁩",
-      "what": "فرق المناسيب H الناتج من الحل بالقدم",
-      "kind": "source",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦10.8⁩",
-      "what": "كم ضعف بيتضاعف فقد محبس gate لما يبقى نصف مفتوح بدل مفتوح تمامًا",
-      "kind": "derived",
-      "steps": "2.06 ÷ 0.19 = 10.8 (في نص الحلقة)",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦166.7⁩",
-      "what": "كم ضعف بيفقد محبس globe بالنسبة لمحبس ball، والاتنين مفتوحين تمامًا",
-      "kind": "derived",
-      "steps": "10 ÷ 0.06 = 166.7 (في نص الحلقة)",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    },
-    {
-      "v": "⁦12.69⁩",
-      "what": "مجموع ΣK لو استبدلنا محبس gate بمحبس globe في نفس المثال",
-      "kind": "derived",
-      "steps": "0.04 + 0.90 + 0.75 + 10 + 1.00 = 12.69 (في نص الحلقة)",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
-      "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
-      "crop_kind": "page",
-      "source_id": "SRC/NRCS-NEH-634-Ch4",
-      "type": "source",
-      "code": "177",
-      "code_source": "lib_code"
-    }
-  ],
-  "rules": [
-    {
-      "rule": "فقد الوصلة الموضعي = معامل K مضروب في ارتفاع السرعة، والمعامل مطبوع لكل وصلة في جدول الدليل، وبيتجمع على الخط بالجمع مش بالمتوسط.",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17"
-    },
-    {
-      "rule": "المعامل بيتوقف على نوع الوصلة ووضعها، مش على القطر: نفس محبس gate بيفقد 2.06 وهو نصف مفتوح، و0.19 وهو مفتوح تمامًا.",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17"
-    },
-    {
-      "rule": "الفقد بيتناسب مع مربع السرعة، فلو السرعة اتضاعفت على نفس الوصلة الفقد يتضاعف أربع مرات.",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18"
-    },
-    {
-      "rule": "مجموع ΣK جمع بسيط لمعاملات الوصلات على الخط: 0.04 + 0.90 + 0.75 + 0.19 + 1.00 = 2.88 في مثال الدليل.",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18"
-    },
-    {
-      "rule": "الوصلة الغالية بتسيطر على المجموع: محبس globe واحد بمعامل 10 أكبر من عشرة أكواع قصيرة، فحسابه بيجي الأول قبل أي تحسين في باقي الوصلات.",
-      "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 28,
-        "vo": "الفقد في الخط مش احتكاك بس. جزء كبير منه بيحصل في لحظة واحدة عند وصلة أو محبس أو مدخل. الحلقة دي بتقرأ معاملات الفقد من جدول مطبوع وتجمعها في مثال كامل.",
-        "screen": "خط بوصلات مضيئة."
-      },
-      {
-        "n": 2,
-        "dur": 28,
-        "vo": "القاعدة واحدة: فقد الوصلة بيساوي معامل K مضروب في ارتفاع السرعة. المعامل مش بيتحسب، هو رقم مطبوع لكل وصلة، والسرعة هي المشترك بينهم كلهم.",
-        "screen": "معادلة على شاشة."
-      },
-      {
-        "n": 3,
-        "dur": 28,
-        "vo": "أعلى رقم في جدول الوصلات هو محبس globe مفتوح تمامًا بعشرة، وأقل رقم هو محبس ball مفتوح تمامًا بستة من المية. الاتنين محابس مفتوحة، والفرق بينهم مية وستة وستين ضعف.",
-        "screen": "مقارنة محبسين."
-      },
-      {
-        "n": 4,
-        "dur": 28,
-        "vo": "ونفس محبس البوابة بيتغير رقمه لما تقفله: مفتوح تمامًا تسعة عشر من المية، ونصف مفتوح اتنين فاصل ستة. القفل مش بيمنع الماء بس، هو بيخلق فقد.",
-        "screen": "محبس بيلف ونصفه مقفول."
-      },
-      {
-        "n": 5,
-        "dur": 28,
-        "vo": "والاكواع أرقامها أقل: القصير تسعون من المية، والمتوسط خمسة وسبعين، والطويل ستين، وكوع خمسة وأربعين درجة اتنين وأربعين من المية. كل ما الانحناء أوسع الرقم ينزل.",
-        "screen": "تلات اكواع بزوايا مختلفة."
-      },
-      {
-        "n": 6,
-        "dur": 28,
-        "vo": "والتفرعة المارّة من الفرع الجانبي واحد فاصل ثمانية، والكوع الراجع المقفول اتنين فاصل عشرين، ومحبس الفالفا اتنين فاصل ثمانين. الأرقام دي هي اللي بتتجمع على أي خط.",
-        "screen": "تفرعة وكوع راجع."
-      },
-      {
-        "n": 7,
-        "dur": 28,
-        "vo": "والمعنى العملي إن المجموع بيتجمع بالجمع مش بالمتوسط. خط فيه كذا كوع معاملاتهم بتضاف، ومحبس globe واحد بمعامل عشرة أكبر من عشرة اكواع قصيرة.",
-        "screen": "أرقام بتتجمع في عمود."
-      },
-      {
-        "n": 8,
-        "dur": 28,
-        "vo": "والمثال المحلول في الدليل بياخد خط بين خزانين: طوله خمسمية وخمسين قدم، وقطره اتنين قدم، ومعامل مانينج اتناشر من الألف، والتصرف خمسة وتلاتين قدم مكعب في الثانية.",
-        "screen": "خط بين خزانين."
-      },
-      {
-        "n": 9,
-        "dur": 28,
-        "vo": "والوصلات على الخط خمس: مدخل جرسي بأربعة من المية، وكوع قصير بتسعين من المية، وكوع متوسط بخمسة وسبعين، ومحبس بوابة بتسعة عشر، ومخرج بواحد صحيح.",
-        "screen": "خمس وصلات على رسمة."
-      },
-      {
-        "n": 10,
-        "dur": 28,
-        "vo": "والمجموع جمع مباشر: أربعة من المية زائد تسعين من المية زائد خمسة وسبعين زائد تسعة عشر زائد واحد صحيح، الناتج اتنين فاصل ثمانية وتمانين.",
-        "screen": "جمع على الشاشة."
-      },
-      {
-        "n": 11,
-        "dur": 28,
-        "vo": "والرقم ده بيدخل مع حد الاحتكاك في معادلة الطاقة، والناتج فرق مناسيب ستة عشر فاصل سبعة وسبعين قدم. يعني الوصلات لوحدها حرّكت المنسوب.",
-        "screen": "منسوب بيتحرك على الرسمة."
-      },
-      {
-        "n": 12,
-        "dur": 28,
-        "vo": "ولو المحبس في نفس المثال كان globe بدل بوابة، المجموع يبقى اتناشر فاصل تسعة وستين، أكتر من أربع أضعاف. وصلة واحدة عملت الفرق كله.",
-        "screen": "محبس واحد بيتحول."
-      },
-      {
-        "n": 13,
-        "dur": 28,
-        "vo": "فالترتيب في الحساب مهم: ابدأ بالوصلة الغالية، وبعدين شوف الاكواع. تحسين كوع واحد في خط فيه محبس globe مش هيتحس، لكن تغيير المحبس بيتحس فورًا.",
-        "screen": "ترتيب أولويات على شاشة."
-      },
-      {
-        "n": 14,
-        "dur": 28,
-        "vo": "والحلقة ما بتحسبش الفقد الاحتكاكي على الطول، ولا بتغطي كل وصلات السوق. الجدول مختار، والدليل نفسه بيحيل على مراجع أوسع لبقية القيم.",
-        "screen": "استثناءات في صندوق."
-      },
-      {
-        "n": 15,
-        "dur": 28,
-        "vo": "اللي تاخده معاك: الفقد اللحظي معامل مطبوع مضروب في ارتفاع السرعة، والمعامل بيتغير بنوع الوصلة ووضعها، والمجموع بيتجمع بالجمع، والوصلة الغالية بتحكم النتيجة.",
-        "screen": "كارت ختام الحلقة."
-      }
-    ]
+  {
+   "t": "p",
+   "ar": "الفقد في أي خط مش كله احتكاك مع الجدار. جزء كبير منه بيحصل في لحظة: عند مدخل الخزان، وعند كل كوع، وعند كل محبس، وعند المخرج. الحلقة دي بتفكك الجزء اللحظي ده من جدول أرقام مطبوع، وبعدين تجمعه في مثال محلول كامل.",
+   "en": ""
   },
-  "quiz": [
-    {
-      "q": "إزاي بيتحسب فقد الوصلة الموضعي؟",
-      "options": [
-        "معامل K مضروب في ارتفاع السرعة",
-        "معامل الاحتكاك مضروب في طول الخط",
-        "القطر مقسوم على الطول"
-      ],
-      "a": 0,
-      "why": "القاعدة في الدليل: الفقد الموضعي = معامل K مضروب في ارتفاع السرعة، وK رقم مطبوع لكل وصلة."
-    },
-    {
-      "q": "محبس gate نصف مفتوح بيفقد كام ضعف المفتوح تمامًا؟",
-      "options": [
-        "عشرة فاصل تمانية",
-        "مية وستة وستين",
-        "ضعف واحد بس"
-      ],
-      "a": 0,
-      "why": "2.06 ÷ 0.19 = 10.8، يعني نفس المحبس بفقد أكبر عشرة أضعاف بمجرد ما يتقفل نصفه."
-    },
-    {
-      "q": "في المثال المحلول، مجموع ΣK كام؟",
-      "options": [
-        "2.88",
-        "12.69",
-        "0.19"
-      ],
-      "a": 0,
-      "why": "0.04 + 0.90 + 0.75 + 0.19 + 1.00 = 2.88، وده اللي بيدخل في معادلة الطاقة مع حد الاحتكاك."
-    },
-    {
-      "q": "لو استبدلنا محبس البوابة في المثال بمحبس globe، إيه اللي يحصل للمجموع؟",
-      "options": [
-        "يوصل 12.69 لأن معامل المحبس عشرة",
-        "يفضل 2.88 زي ما هو",
-        "ينزل لأن globe أخف"
-      ],
-      "a": 0,
-      "why": "0.04 + 0.90 + 0.75 + 10 + 1.00 = 12.69، فالوصلة الغالية هي اللي بتحكم النتيجة."
-    }
+  {
+   "t": "h",
+   "ar": "الفقد اللحظي بيتحسب بمعامل",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "القاعدة واحدة: فقد الوصلة = معامل K مضروب في ارتفاع السرعة. المعامل رقم مطبوع لكل وصلة، ومش بيتحسب، بيتقرأ من الجدول. فارتفاع السرعة هو المشترك، وK هو اللي بيفرّق وصلة عن وصلة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والدليل بيقول صريح إن الفقد الموضعي مصدره الوصلات والاكواع والمنحنيات وتغيّر الأقطار، وإن المعامل بيعتمد على طبيعة الوصلة نفسها.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الجدول: من عشرة إلى ستة من المية",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "أعلى رقم في جدول وصلات الدليل هو محبس globe مفتوح تمامًا: 10. وأقل رقم هو محبس ball مفتوح تمامًا: 0.06. الاتنين محابس، والاتنين مفتوحين، والفرق بينهم 166.7 مرة في الفقد عند نفس السرعة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وبينهم محبس gate: مفتوح تمامًا 0.19، ونصف مفتوح 2.06. يعني نفس المحبس، بمجرد ما تقفل نصفه، فقدُه يتضاعف 10.8 مرة. القفل مش بيمنع الماء بس، هو بيخلق فقد.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الاكواع والتفرعات",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الكوع القصير نصف القطر 0.90، والمتوسط 0.75، والطويل 0.60، وكوع خمسة وأربعين درجة 0.42. كل ما الانحناء يبقى أوسع، الرقم ينزل. والتفرعة المارّة من الفرع الجانبي 1.80، والكوع الراجع المقفول 2.20، ومحبس alfalfa أو stub 2.80.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والمعنى العملي: لو خط فيه كذا كوع، معاملاتهم بتتجمع. بس محبس globe واحد بمعامل 10 أكبر من عشرة أكواع قصيرة، فالحساب بيبدأ من الوصلة الغالية مش من الاكواع.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "المثال المحلول: من المعاملات إلى منسوب",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الدليل بياخد خط بين خزانين: طوله 550 قدم، وقطره 2 قدم، ومعامل مانينج فيه 0.012، والتصرف 35 قدم مكعب في الثانية. والوصلات على الخط خمس: مدخل، وكوعين، ومحبس، ومخرج.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المعاملات المطبوعة في المثال: المدخل الجرسي 0.04، والكوع الأول قصير نصف القطر 0.90، والكوع الثاني متوسط نصف القطر 0.75، والمحبس gate مفتوح تمامًا 0.19، والمخرج 1.00.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "المجموع جمع مباشر: 0.04 + 0.90 + 0.75 + 0.19 + 1.00 = 2.88. وده اللي بيتحط في معادلة الطاقة مع حد الاحتكاك، والناتج فرق مناسيب 16.77 قدم.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ولو المحبس في نفس المثال كان globe بدل gate، المجموع يبقى 0.04 + 0.90 + 0.75 + 10 + 1.00 = 12.69، يعني الفقد الموضعي بقى أكتر من أربع أضعاف، والمنسوب المطلوب بيزيد معاه. الوصلة الواحدة هي اللي عملت الفرق.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "اللي الحلقة دي ما بتحلوش",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الحلقة ما بتحسبش الفقد الاحتكاكي على طول الخط؛ ده موضوع معادلة مانينج ومعادلة دارسي، وليه حلقات تانية في السلسلة. والحلقة ما بتغطيش كل وصلات السوق: الجدول بيغطي وصلات مختارة، والدليل نفسه بيحيل على مراجع أوسع لبقية القيم.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وكذلك الحلقة ما بتقولش إزاي تصمّم خط جديد بمعامل مستهدف؛ هي بتقرأ المعاملات المطبوعة وبتجمعها، وبعد كده التصميم شغل تاني.",
+   "en": ""
+  }
+ ],
+ "numbers": [
+  {
+   "v": "⁦10⁩",
+   "what": "معامل الفقد K لمحبس globe مفتوح تمامًا (أعلى قيمة في الجدول)",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-1"
+  },
+  {
+   "v": "⁦2.06⁩",
+   "what": "معامل الفقد K لمحبس gate نصف مفتوح",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-2"
+  },
+  {
+   "v": "⁦0.19⁩",
+   "what": "معامل الفقد K لمحبس gate مفتوح تمامًا",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-3"
+  },
+  {
+   "v": "⁦0.06⁩",
+   "what": "معامل الفقد K لمحبس ball مفتوح تمامًا (أقل قيمة في الجدول)",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-4"
+  },
+  {
+   "v": "⁦0.90⁩",
+   "what": "معامل الفقد K لكوع قصير نصف القطر",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-5"
+  },
+  {
+   "v": "⁦0.60⁩",
+   "what": "معامل الفقد K لكوع طويل نصف القطر",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-6"
+  },
+  {
+   "v": "⁦0.42⁩",
+   "what": "معامل الفقد K لكوع خمسة وأربعين درجة",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-7"
+  },
+  {
+   "v": "⁦1.80⁩",
+   "what": "معامل الفقد K للتفرعة المارّة من الفرع الجانبي",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-8"
+  },
+  {
+   "v": "⁦2.20⁩",
+   "what": "معامل الفقد K للكوع الراجع المقفول (close-return bend)",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-9"
+  },
+  {
+   "v": "⁦2.80⁩",
+   "what": "معامل الفقد K لمحبس alfalfa أو stub",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-10"
+  },
+  {
+   "v": "⁦0.04⁩",
+   "what": "معامل فقد المدخل Ke في المثال المحلول (مدخل جرسي)",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-11"
+  },
+  {
+   "v": "⁦0.75⁩",
+   "what": "معامل فقد الكوع الثاني Kb2 في المثال (كوع متوسط نصف القطر)",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-12"
+  },
+  {
+   "v": "⁦1.00⁩",
+   "what": "معامل فقد المخرج Kd في المثال (القيمة القياسية للمخرج)",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-13"
+  },
+  {
+   "v": "⁦550⁩",
+   "what": "طول الخط L في المثال المحلول بالقدم",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-14"
+  },
+  {
+   "v": "⁦2⁩",
+   "what": "قطر الخط D في المثال المحلول بالقدم",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-15"
+  },
+  {
+   "v": "⁦0.012⁩",
+   "what": "معامل مانينج n في المثال المحلول",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-16"
+  },
+  {
+   "v": "⁦35⁩",
+   "what": "التصرف Q في المثال المحلول بالقدم المكعب في الثانية",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-17"
+  },
+  {
+   "v": "⁦2.88⁩",
+   "what": "مجموع معاملات الفقد ΣK في المثال المحلول",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-18"
+  },
+  {
+   "v": "⁦16.77⁩",
+   "what": "فرق المناسيب H الناتج من الحل بالقدم",
+   "kind": "source",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-19"
+  },
+  {
+   "v": "⁦10.8⁩",
+   "what": "كم ضعف بيتضاعف فقد محبس gate لما يبقى نصف مفتوح بدل مفتوح تمامًا",
+   "kind": "derived",
+   "steps": "2.06 ÷ 0.19 = 10.8 (في نص الحلقة)",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-20"
+  },
+  {
+   "v": "⁦166.7⁩",
+   "what": "كم ضعف بيفقد محبس globe بالنسبة لمحبس ball، والاتنين مفتوحين تمامًا",
+   "kind": "derived",
+   "steps": "10 ÷ 0.06 = 166.7 (في نص الحلقة)",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-17-e5-1.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-21"
+  },
+  {
+   "v": "⁦12.69⁩",
+   "what": "مجموع ΣK لو استبدلنا محبس gate بمحبس globe في نفس المثال",
+   "kind": "derived",
+   "steps": "0.04 + 0.90 + 0.75 + 10 + 1.00 = 12.69 (في نص الحلقة)",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18",
+   "crop": "/downloads/pp-s1-crops/02-06-p4-18-e5-2.png",
+   "crop_kind": "page",
+   "source_id": "SRC/NRCS-NEH-634-Ch4",
+   "type": "source",
+   "code": "177",
+   "code_source": "lib_code",
+   "id": "177-22"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "فقد الوصلة الموضعي = معامل K مضروب في ارتفاع السرعة، والمعامل مطبوع لكل وصلة في جدول الدليل، وبيتجمع على الخط بالجمع مش بالمتوسط.",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17"
+  },
+  {
+   "rule": "المعامل بيتوقف على نوع الوصلة ووضعها، مش على القطر: نفس محبس gate بيفقد 2.06 وهو نصف مفتوح، و0.19 وهو مفتوح تمامًا.",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17"
+  },
+  {
+   "rule": "الفقد بيتناسب مع مربع السرعة، فلو السرعة اتضاعفت على نفس الوصلة الفقد يتضاعف أربع مرات.",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18"
+  },
+  {
+   "rule": "مجموع ΣK جمع بسيط لمعاملات الوصلات على الخط: 0.04 + 0.90 + 0.75 + 0.19 + 1.00 = 2.88 في مثال الدليل.",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E، المثال المحلول 4-17 (Example 4-17) — ص 634-4.18"
+  },
+  {
+   "rule": "الوصلة الغالية بتسيطر على المجموع: محبس globe واحد بمعامل 10 أكبر من عشرة أكواع قصيرة، فحسابه بيجي الأول قبل أي تحسين في باقي الوصلات.",
+   "src": "المجلد: NRCS National Engineering Handbook Part 634 Chapter 4 «Pipe Flow» (USDA NRCS, Title 210, 1st Ed., Feb 2022) — كود المكتبة 177 — القسم E «الفواقد في الوصلات» والجدول Figure 4-14 (Local loss coefficients for selected pipe fittings) — ص 634-4.17"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 28,
+    "vo": "الفقد في الخط مش احتكاك بس. جزء كبير منه بيحصل في لحظة واحدة عند وصلة أو محبس أو مدخل. الحلقة دي بتقرأ معاملات الفقد من جدول مطبوع وتجمعها في مثال كامل.",
+    "screen": "خط بوصلات مضيئة."
+   },
+   {
+    "n": 2,
+    "dur": 28,
+    "vo": "القاعدة واحدة: فقد الوصلة بيساوي معامل K مضروب في ارتفاع السرعة. المعامل مش بيتحسب، هو رقم مطبوع لكل وصلة، والسرعة هي المشترك بينهم كلهم.",
+    "screen": "معادلة على شاشة."
+   },
+   {
+    "n": 3,
+    "dur": 28,
+    "vo": "أعلى رقم في جدول الوصلات هو محبس globe مفتوح تمامًا بعشرة، وأقل رقم هو محبس ball مفتوح تمامًا بستة من المية. الاتنين محابس مفتوحة، والفرق بينهم مية وستة وستين ضعف.",
+    "screen": "مقارنة محبسين."
+   },
+   {
+    "n": 4,
+    "dur": 28,
+    "vo": "ونفس محبس البوابة بيتغير رقمه لما تقفله: مفتوح تمامًا تسعة عشر من المية، ونصف مفتوح اتنين فاصل ستة. القفل مش بيمنع الماء بس، هو بيخلق فقد.",
+    "screen": "محبس بيلف ونصفه مقفول."
+   },
+   {
+    "n": 5,
+    "dur": 28,
+    "vo": "والاكواع أرقامها أقل: القصير تسعون من المية، والمتوسط خمسة وسبعين، والطويل ستين، وكوع خمسة وأربعين درجة اتنين وأربعين من المية. كل ما الانحناء أوسع الرقم ينزل.",
+    "screen": "تلات اكواع بزوايا مختلفة."
+   },
+   {
+    "n": 6,
+    "dur": 28,
+    "vo": "والتفرعة المارّة من الفرع الجانبي واحد فاصل ثمانية، والكوع الراجع المقفول اتنين فاصل عشرين، ومحبس الفالفا اتنين فاصل ثمانين. الأرقام دي هي اللي بتتجمع على أي خط.",
+    "screen": "تفرعة وكوع راجع."
+   },
+   {
+    "n": 7,
+    "dur": 28,
+    "vo": "والمعنى العملي إن المجموع بيتجمع بالجمع مش بالمتوسط. خط فيه كذا كوع معاملاتهم بتضاف، ومحبس globe واحد بمعامل عشرة أكبر من عشرة اكواع قصيرة.",
+    "screen": "أرقام بتتجمع في عمود."
+   },
+   {
+    "n": 8,
+    "dur": 28,
+    "vo": "والمثال المحلول في الدليل بياخد خط بين خزانين: طوله خمسمية وخمسين قدم، وقطره اتنين قدم، ومعامل مانينج اتناشر من الألف، والتصرف خمسة وتلاتين قدم مكعب في الثانية.",
+    "screen": "خط بين خزانين."
+   },
+   {
+    "n": 9,
+    "dur": 28,
+    "vo": "والوصلات على الخط خمس: مدخل جرسي بأربعة من المية، وكوع قصير بتسعين من المية، وكوع متوسط بخمسة وسبعين، ومحبس بوابة بتسعة عشر، ومخرج بواحد صحيح.",
+    "screen": "خمس وصلات على رسمة."
+   },
+   {
+    "n": 10,
+    "dur": 28,
+    "vo": "والمجموع جمع مباشر: أربعة من المية زائد تسعين من المية زائد خمسة وسبعين زائد تسعة عشر زائد واحد صحيح، الناتج اتنين فاصل ثمانية وتمانين.",
+    "screen": "جمع على الشاشة."
+   },
+   {
+    "n": 11,
+    "dur": 28,
+    "vo": "والرقم ده بيدخل مع حد الاحتكاك في معادلة الطاقة، والناتج فرق مناسيب ستة عشر فاصل سبعة وسبعين قدم. يعني الوصلات لوحدها حرّكت المنسوب.",
+    "screen": "منسوب بيتحرك على الرسمة."
+   },
+   {
+    "n": 12,
+    "dur": 28,
+    "vo": "ولو المحبس في نفس المثال كان globe بدل بوابة، المجموع يبقى اتناشر فاصل تسعة وستين، أكتر من أربع أضعاف. وصلة واحدة عملت الفرق كله.",
+    "screen": "محبس واحد بيتحول."
+   },
+   {
+    "n": 13,
+    "dur": 28,
+    "vo": "فالترتيب في الحساب مهم: ابدأ بالوصلة الغالية، وبعدين شوف الاكواع. تحسين كوع واحد في خط فيه محبس globe مش هيتحس، لكن تغيير المحبس بيتحس فورًا.",
+    "screen": "ترتيب أولويات على شاشة."
+   },
+   {
+    "n": 14,
+    "dur": 28,
+    "vo": "والحلقة ما بتحسبش الفقد الاحتكاكي على الطول، ولا بتغطي كل وصلات السوق. الجدول مختار، والدليل نفسه بيحيل على مراجع أوسع لبقية القيم.",
+    "screen": "استثناءات في صندوق."
+   },
+   {
+    "n": 15,
+    "dur": 28,
+    "vo": "اللي تاخده معاك: الفقد اللحظي معامل مطبوع مضروب في ارتفاع السرعة، والمعامل بيتغير بنوع الوصلة ووضعها، والمجموع بيتجمع بالجمع، والوصلة الغالية بتحكم النتيجة.",
+    "screen": "كارت ختام الحلقة."
+   }
   ]
+ },
+ "quiz": [
+  {
+   "q": "إزاي بيتحسب فقد الوصلة الموضعي؟",
+   "options": [
+    "معامل K مضروب في ارتفاع السرعة",
+    "معامل الاحتكاك مضروب في طول الخط",
+    "القطر مقسوم على الطول"
+   ],
+   "a": 0,
+   "why": "القاعدة في الدليل: الفقد الموضعي = معامل K مضروب في ارتفاع السرعة، وK رقم مطبوع لكل وصلة."
+  },
+  {
+   "q": "محبس gate نصف مفتوح بيفقد كام ضعف المفتوح تمامًا؟",
+   "options": [
+    "عشرة فاصل تمانية",
+    "مية وستة وستين",
+    "ضعف واحد بس"
+   ],
+   "a": 0,
+   "why": "2.06 ÷ 0.19 = 10.8، يعني نفس المحبس بفقد أكبر عشرة أضعاف بمجرد ما يتقفل نصفه."
+  },
+  {
+   "q": "في المثال المحلول، مجموع ΣK كام؟",
+   "options": [
+    "2.88",
+    "12.69",
+    "0.19"
+   ],
+   "a": 0,
+   "why": "0.04 + 0.90 + 0.75 + 0.19 + 1.00 = 2.88، وده اللي بيدخل في معادلة الطاقة مع حد الاحتكاك."
+  },
+  {
+   "q": "لو استبدلنا محبس البوابة في المثال بمحبس globe، إيه اللي يحصل للمجموع؟",
+   "options": [
+    "يوصل 12.69 لأن معامل المحبس عشرة",
+    "يفضل 2.88 زي ما هو",
+    "ينزل لأن globe أخف"
+   ],
+   "a": 0,
+   "why": "0.04 + 0.90 + 0.75 + 10 + 1.00 = 12.69، فالوصلة الغالية هي اللي بتحكم النتيجة."
+  }
+ ]
 }

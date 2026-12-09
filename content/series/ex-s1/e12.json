@@ -37,7 +37,7 @@
    "n_verified": true
   }
  ],
-  "topic": "exec-shop-drawings",
+ "topic": "exec-shop-drawings",
  "poster": "",
  "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-ex-s1-e12-e385bea5.mp4",
  "audio": "",
@@ -152,7 +152,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-6 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-1"
   },
   {
    "v": "⁦30 cm⁩",
@@ -160,7 +161,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-6 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-2"
   },
   {
    "v": "⁦2.5 inches⁩",
@@ -168,7 +170,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-6 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-3"
   },
   {
    "v": "⁦2/3 fy⁩",
@@ -176,7 +179,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-6 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-4"
   },
   {
    "v": "⁦4 in.⁩",
@@ -184,7 +188,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-5"
   },
   {
    "v": "⁦6 in.⁩",
@@ -192,7 +197,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-6"
   },
   {
    "v": "⁦24 in.⁩",
@@ -200,7 +206,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-7"
   },
   {
    "v": "⁦15 cm⁩",
@@ -208,7 +215,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-8"
   },
   {
    "v": "⁦3 in.⁩",
@@ -216,7 +224,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-9"
   },
   {
    "v": "⁦1.5 times⁩",
@@ -224,7 +233,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-10"
   },
   {
    "v": "⁦2.5 times⁩",
@@ -232,7 +242,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-7 (PDF 5)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-11"
   },
   {
    "v": "⁦No. 11⁩",
@@ -240,7 +251,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-8 (PDF 6)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-12"
   },
   {
    "v": "⁦5 ft⁩",
@@ -248,7 +260,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-8 (PDF 6)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-13"
   },
   {
    "v": "⁦1.5 m⁩",
@@ -256,7 +269,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-8 (PDF 6)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-14"
   },
   {
    "v": "⁦0.003⁩",
@@ -264,7 +278,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-9 (PDF 6)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-15"
   },
   {
    "v": "⁦45 degrees⁩",
@@ -272,7 +287,8 @@
    "src": "EM 1110-2-2104 «Strength Design for Reinforced-Concrete Hydraulic Structures» — الفصل 2 «Details of Reinforcement» — ص 2-10 (PDF 16)",
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "101-16"
   },
   {
    "v": "⁦19⁩",
@@ -280,7 +296,8 @@
    "src": "USACE «Contractor's Guide to Contract Administration» (2002) — §2 «Submittals» — البند E — ص 2-24 (PDF 24)",
    "source_id": "SRC/USACE-CONTRACT-ADMIN",
    "code": 153,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "153-1"
   },
   {
    "v": "⁦10⁩",
@@ -288,7 +305,8 @@
    "src": "USACE «Contractor's Guide to Contract Administration» (2002) — §2 «Submittals» — البند E — ص 2-24 (PDF 24)",
    "source_id": "SRC/USACE-CONTRACT-ADMIN",
    "code": 153,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "153-2"
   },
   {
    "v": "⁦35⁩",
@@ -296,7 +314,8 @@
    "src": "USACE «Contractor's Guide to Contract Administration» (2002) — §2 «Submittals» — البند K — ص 2-28 (PDF 28)",
    "source_id": "SRC/USACE-CONTRACT-ADMIN",
    "code": 153,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "153-3"
   },
   {
    "v": "⁦90⁩",
@@ -304,7 +323,8 @@
    "src": "USACE «Contractor's Guide to Contract Administration» (2002) — §2 «Submittals» — البند K — ص 2-28 (PDF 28)",
    "source_id": "SRC/USACE-CONTRACT-ADMIN",
    "code": 153,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "153-4"
   },
   {
    "v": "⁦30⁩",
@@ -312,7 +332,8 @@
    "src": "FHWA «Construction Program Management and Inspection Guide» (2004) — Appendix B «Quality Assurance Resources» — SAMPLE، البند 10 و11 — ص B-13 (PDF 52)",
    "source_id": "SRC/FHWA-CONSTRUCTION-GUIDE",
    "code": 99,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "99-1"
   }
  ],
  "rules": [

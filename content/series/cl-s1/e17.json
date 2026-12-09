@@ -183,7 +183,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 31,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-1"
   },
   {
    "v": "⁦6⁩",
@@ -195,7 +196,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 31,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-2"
   },
   {
    "v": "⁦10⁩",
@@ -207,7 +209,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 31,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-3"
   },
   {
    "v": "⁦20⁩",
@@ -219,7 +222,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 31,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-4"
   },
   {
    "v": "⁦1.5⁩",
@@ -231,7 +235,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 32,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-5"
   },
   {
    "v": "⁦6⁩",
@@ -243,7 +248,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 32,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-6"
   },
   {
    "v": "⁦0.75⁩",
@@ -255,7 +261,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 32,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-7"
   },
   {
    "v": "⁦1.5⁩",
@@ -267,7 +274,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 32,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-8"
   },
   {
    "v": "⁦0.5⁩",
@@ -279,7 +287,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 32,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-9"
   },
   {
    "v": "⁦1⁩",
@@ -291,7 +300,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 32,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-10"
   },
   {
    "v": "⁦2⁩",
@@ -303,7 +313,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 32,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-11"
   },
   {
    "v": "⁦1/8⁩",
@@ -315,7 +326,8 @@
    "code": "75",
    "code_source": "madda",
    "page": 32,
-   "page_source": "prose"
+   "page_source": "prose",
+   "id": "75-12"
   }
  ],
  "rules": [

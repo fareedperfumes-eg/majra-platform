@@ -1,786 +1,820 @@
 {
-  "id": "fd-s1-e14",
-  "n": 14,
-  "title": {
-    "ar": "الأرقام المعنوية: الرقم اللي بتكتبه لازم يقول إنت متأكد منه قد إيه",
-    "en": "Significant figures: the digits you write are a claim about certainty"
+ "id": "fd-s1-e14",
+ "n": 14,
+ "title": {
+  "ar": "الأرقام المعنوية: الرقم اللي بتكتبه لازم يقول إنت متأكد منه قد إيه",
+  "en": "Significant figures: the digits you write are a claim about certainty"
+ },
+ "idea": {
+  "ar": "القياس مش رقم واحد، القياس رقم وشك. الحلقة بتفرّق بين الدقة والضبط، وتشرح عدم اليقين ونسبته، وقواعد الأرقام المعنوية في الضرب والجمع، ومتى الصفر بيبقى معنوي ومتى لأ.",
+  "en": ""
+ },
+ "minutes": 11,
+ "units": [
+  {
+   "code": "00-13",
+   "title": "الأرقام المعنوية والدقة والتقريب والأخطاء"
+  }
+ ],
+ "material": [
+  {
+   "n": 14,
+   "title": "OpenStax University Physics Vol 1 — ⁦§1.6⁩ (الدقة والضبط والأرقام المعنوية)",
+   "topic": "",
+   "n_verified": false,
+   "doc": "OpenStax University Physics Vol 1"
+  }
+ ],
+ "topic": "",
+ "poster": "",
+ "video": "",
+ "audio": "",
+ "status": "available",
+ "transcript": [
+  {
+   "t": "h",
+   "ar": "مصطلحات الحلقة",
+   "en": "The episode's terms"
   },
-  "idea": {
-    "ar": "القياس مش رقم واحد، القياس رقم وشك. الحلقة بتفرّق بين الدقة والضبط، وتشرح عدم اليقين ونسبته، وقواعد الأرقام المعنوية في الضرب والجمع، ومتى الصفر بيبقى معنوي ومتى لأ.",
-    "en": ""
+  {
+   "t": "ul",
+   "items": [
+    {
+     "ar": "الدقة (accuracy): قرب القياس من القيمة المرجعية المقبولة.",
+     "en": ""
+    },
+    {
+     "ar": "الضبط (precision): اتفاق القياسات المتكررة تحت نفس الظروف.",
+     "en": ""
+    },
+    {
+     "ar": "عدم اليقين (uncertainty): مقياس كمي لتباعد القياسات عن بعضها.",
+     "en": ""
+    },
+    {
+     "ar": "الفرق أو خطأ القياس (discrepancy): الفرق بين القياس والقيمة القياسية المتوقعة.",
+     "en": ""
+    },
+    {
+     "ar": "الأرقام المعنوية (significant figures): الأرقام اللي بتعبر عن دقة أداة القياس.",
+     "en": ""
+    }
+   ]
   },
-  "minutes": 11,
-  "units": [
-    {
-      "code": "00-13",
-      "title": "الأرقام المعنوية والدقة والتقريب والأخطاء"
-    }
-  ],
-  "material": [
-    {
-      "n": 14,
-      "title": "OpenStax University Physics Vol 1 — ⁦§1.6⁩ (الدقة والضبط والأرقام المعنوية)",
-      "topic": "",
-      "n_verified": false,
-      "doc": "OpenStax University Physics Vol 1"
-    }
-  ],
-  "topic": "",
-  "poster": "",
-  "video": "",
-  "audio": "",
-  "status": "available",
-  "transcript": [
-    {
-      "t": "h",
-      "ar": "مصطلحات الحلقة",
-      "en": "The episode's terms"
-    },
-    {
-      "t": "ul",
-      "items": [
-        {
-          "ar": "الدقة (accuracy): قرب القياس من القيمة المرجعية المقبولة.",
-          "en": ""
-        },
-        {
-          "ar": "الضبط (precision): اتفاق القياسات المتكررة تحت نفس الظروف.",
-          "en": ""
-        },
-        {
-          "ar": "عدم اليقين (uncertainty): مقياس كمي لتباعد القياسات عن بعضها.",
-          "en": ""
-        },
-        {
-          "ar": "الفرق أو خطأ القياس (discrepancy): الفرق بين القياس والقيمة القياسية المتوقعة.",
-          "en": ""
-        },
-        {
-          "ar": "الأرقام المعنوية (significant figures): الأرقام اللي بتعبر عن دقة أداة القياس.",
-          "en": ""
-        }
-      ]
-    },
-    {
-      "t": "h",
-      "ar": "القياس رقم وشك",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "القياس مش رقم، القياس رقم وشك. والحلقة دي عن الجزء التاني: إزاي تكتب الرقم بحيث يقول إنت متأكد منه قد إيه.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الدقة حاجة والضبط حاجة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الدقة حاجة، والضبط حاجة تانية. الدقة: القياس قريب من القيمة المرجعية. الضبط: القياسات المتكررة قريبة من بعضها.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والفرق مهم: الدقة محتاجة قيمة مرجعية مقبولة، لكن الضبط مش محتاج — الضبط بيتكلم عن القياسات اللي إنت عملتها بس.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "الكتاب بيشبه الموضوع بإصابة هدف: قياسات منتشرة حوالين المركز = ضبط منخفض ودقة عالية. وقياسات متجمعة بعيد عن المركز = ضبط عالي ودقة منخفضة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "عدم اليقين ونسبته",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وعدم اليقين مقياس كمي لتباعد القياسات، والفرق بين القياس والقيمة القياسية اسمه discrepancy.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وأبسط طريقة لعدم اليقين: المدى، يعني أكبر قيمة ناقص أصغر قيمة.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وفي المثال: كيس تفاح متوسط وزنه 5.1 رطل، وعدم اليقين فيه 0.2 رطل.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ونسبة عدم اليقين = عدم اليقين ÷ القيمة × 100%. بالتعويض: 0.2 ÷ 5.1 = 3.9% وتتقرّب لـ4%.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والنسبة دي بلا وحدة، لأن الرطل في البسط اتشال مع الرطل في المقام.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "نسبة عدم اليقين في الضرب والقسمة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ولو عندك عملية ضرب أو قسمة، نسبة عدم اليقين في النتيجة هي مجموع نسب عدم اليقين في العناصر.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "مثال الأرضية: طول 4.00 متر بعدم يقين 2%، وعرض 3.00 متر بعدم يقين 1%. المساحة 12.0 متر مربع بعدم يقين 3%.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "و3% من 12.0 = 0.36 متر مربع، وبتتقرّب لـ0.4 لأن المساحة نفسها معطاة لعُشر المتر المربع.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "الأرقام المعنوية: القاعدة والأصفار",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ننزل للأرقام المعنوية. المسطرة بتقيس لأقرب مليمتر، والقدمة بتقيس لأقرب 0.01 مليمتر، فالقدمة أدق.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والقاعدة: آخر رقم بتكتبه هو أول رقم فيه شك. لو قست بعود 36.7 سم، ده تلات أرقام معنوية، ومينفعش تكتب 36.71 لأن الأداة مش بتقيس المليمتر العاشر.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والأصفار ليها حكم خاص. في 0.053 الأصفار حاملة للمكان العشري ومش معنوية، فالرقم عنده رقمان معنويان.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وفي 10.053 الأصفار مش حاملة، فهي معنوية، والرقم عنده خمسة أرقام.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "و1300 مشكلة: ممكن تكون رقمان أو تلاتة أو أربعة. الحل إنك تكتبها بالأس العلمي: 1.3 × 10³ لرقمين، 1.30 × 10³ لتلاتة، 1.300 × 10³ لأربعة.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "قاعدتا الحساب والتقريب",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "وفي الحساب فيه قاعدتين: الضرب والقسمة → أقل عدد أرقام معنوية. الجمع والطرح → أقل عدد منازل عشرية.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "مثال الضرب: مساحة دايرة بنصف قطر 1.2 متر. الآلة الحاسبة بتطلع 4.5238934 متر مربع، بس نصف القطر فيه رقمان معنويان، فالنتيجة 4.5 متر مربع.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "ومثال الجمع: 7.56 كجم ناقص 6.052 كجم زائد 13.7 كجم = 15.208 كجم، والنتيجة 15.2 كجم لأن أقل دقة هي 0.1 كجم.",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "والأرقام المضبوطة زي 100 سم في المتر مش بتأثر على عدد الأرقام المعنوية، لأنها تعريف مش قياس.",
-      "en": ""
-    },
-    {
-      "t": "h",
-      "ar": "حدود الحلقة",
-      "en": ""
-    },
-    {
-      "t": "p",
-      "ar": "اللي الحلقة دي ما بتحلوش: حساب عدم اليقين بالانحراف المعياري، وانتشار الخطأ في الدوال المركبة، وتحليل الأخطاء العشوائية والمنتظمة. الحلقة دي عن قواعد الكتابة والتقريب.",
-      "en": ""
-    }
-  ],
-  "rules": [
-    {
-      "rule": "الدقة قرب القياس من القيمة المرجعية، والضبط اتفاق القياسات المتكررة؛ الضبط مش محتاج قيمة مرجعية.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الدقة والضبط — ص30"
-    },
-    {
-      "rule": "عدم اليقين مقياس كمي لتباعد القياسات، والفرق (discrepancy) بين القياس والقيمة القياسية.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين والفرق — ص30"
-    },
-    {
-      "rule": "نسبة عدم اليقين = عدم اليقين ÷ القيمة × 100%، وهي بلا وحدة.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ نسبة عدم اليقين — ص30"
-    },
-    {
-      "rule": "في الضرب والقسمة: نسبة عدم اليقين في النتيجة = مجموع نسب عدم اليقين في العناصر.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31"
-    },
-    {
-      "rule": "آخر رقم مكتوب في القياس هو أول رقم فيه شك؛ وعدد الأرقام المعنوية بيعبّر عن دقة الأداة.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ دقة أدوات القياس — ص31"
-    },
-    {
-      "rule": "الأصفار المعنوية: 0.053 فيه رقمان معنويان، و10.053 فيه خمسة.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأصفار — ص31"
-    },
-    {
-      "rule": "1300 غامضة، وبتتحل بالأس العلمي: 1.3 × 10³ أو 1.30 × 10³ أو 1.300 × 10³.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأصفار — ص31"
-    },
-    {
-      "rule": "الضرب والقسمة: النتيجة بأقل عدد أرقام معنوية في العناصر.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في الحسابات — ص31"
-    },
-    {
-      "rule": "الجمع والطرح: النتيجة بأقل عدد منازل عشرية في العناصر.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في الحسابات — ص32"
-    },
-    {
-      "rule": "الأرقام المضبوطة زي 100 سم في المتر مش بتأثر على عدد الأرقام المعنوية.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في هذا الكتاب — ص32"
-    },
-    {
-      "rule": "الكتاب بيفترض إن أغلب أرقامه تلات أرقام معنوية، والإجابات بتتقرّب على كده.",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في هذا الكتاب — ص32"
-    }
-  ],
-  "numbers": [
-    {
-      "v": "5.1",
-      "what": "متوسط وزن كيس التفاح في المثال (رطل)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ مثال 1.7 — ص30",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 30,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.2",
-      "what": "عدم اليقين في متوسط وزن الكيس (رطل)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ مثال 1.7 — ص30",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 30,
-      "page_source": "prose"
-    },
-    {
-      "v": "3.9",
-      "what": "نسبة عدم اليقين قبل التقريب (%)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ مثال 1.7 — ص30",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 30,
-      "page_source": "prose"
-    },
-    {
-      "v": "4",
-      "what": "نسبة عدم اليقين بعد التقريب (%)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ مثال 1.7 — ص30",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 30,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.05",
-      "what": "عدم يقين ساعة التوقيت في سؤال التحقق (ثانية)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ تحقق 1.8 — ص30",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 30,
-      "page_source": "prose"
-    },
-    {
-      "v": "2",
-      "what": "عدم يقين طول الأرضية (%)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_source": "prose"
-    },
-    {
-      "v": "1",
-      "what": "عدم يقين عرض الأرضية (%)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_source": "prose"
-    },
-    {
-      "v": "3",
-      "what": "نسبة عدم اليقين في المساحة = مجموع النسبتين (%)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.36",
-      "what": "عدم اليقين في المساحة قبل التقريب (متر مربع)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.01",
-      "what": "أدق قياس للقدمة (مليمتر)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ دقة أدوات القياس — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_source": "prose"
-    },
-    {
-      "v": "36.7",
-      "what": "الطول المقيس بالمسطرة، وتلات أرقام معنوية (سم)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ دقة أدوات القياس — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_source": "prose"
-    },
-    {
-      "v": "0.053",
-      "what": "الرقم اللي فيه رقمان معنويان فقط",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأصفار — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_source": "prose"
-    },
-    {
-      "v": "4.5",
-      "what": "مساحة الدايرة بعد التقريب لرقمين معنويين (متر مربع)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في الحسابات — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_source": "prose"
-    },
-    {
-      "v": "15.2",
-      "what": "وزن البطاطس بعد الجمع والطرح (كجم)",
-      "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في الحسابات — ص32",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 32,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦5⁩",
-      "what": "حجم كيس التفاح في المثال (رطل)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص30",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 30,
-      "page_pdf": 40,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦100⁩",
-      "what": "معامل التحويل إلى نسبة مئوية في قانون نسبة عدم اليقين",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص30",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 30,
-      "page_pdf": 40,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦4.00⁩",
-      "what": "طول الأرضية في المثال (متر)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦3.00⁩",
-      "what": "عرض الأرضية في المثال (متر)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦12.0⁩",
-      "what": "مساحة الأرضية (متر مربع)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.4⁩",
-      "what": "عدم اليقين في المساحة بعد التقريب (متر مربع)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦36.71⁩",
-      "what": "قراءة المسطرة الأدق للعود (سم)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦10.053⁩",
-      "what": "مثال الأصفار المعنوية بين رقمين (خمسة أرقام معنوية)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1300⁩",
-      "what": "العدد الملتبس في عدد أرقامه المعنوية",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1.3⁩",
-      "what": "كتابة 1300 بالأس العلمي برقمين معنويين",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1.30⁩",
-      "what": "كتابة 1300 بالأس العلمي بتلاتة أرقام معنوية",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1.300⁩",
-      "what": "كتابة 1300 بالأس العلمي بأربعة أرقام معنوية",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦1.2⁩",
-      "what": "نصف قطر الدايرة في مثال المساحة (متر)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦4.5238934⁩",
-      "what": "ناتج مساحة الدايرة بالحاسبة قبل التقريب (متر مربع)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦7.56⁩",
-      "what": "وزن البطاطس المقيس (كجم)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦6.052⁩",
-      "what": "الكمية المخصومة من البطاطس (كجم)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦13.7⁩",
-      "what": "الكمية المضافة للبطاطس (كجم)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦10⁩",
-      "what": "أساس الأس العلمي في كتابة الأعداد (10³)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص31",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 31,
-      "page_pdf": 41,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦15.208⁩",
-      "what": "ناتج جمع البطاطس قبل التقريب (كجم)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص32",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 32,
-      "page_pdf": 42,
-      "page_source": "prose"
-    },
-    {
-      "v": "⁦0.1⁩",
-      "what": "أقل مرتبة عشرية في القياس الأقل دقة (كجم)",
-      "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص32",
-      "source_id": "SRC/OPENSTAX-UP1",
-      "type": "source",
-      "code": "202",
-      "code_source": "registry",
-      "page": 32,
-      "page_pdf": 42,
-      "page_source": "prose"
-    }
-  ],
-  "script": {
-    "scenes": [
-      {
-        "n": 1,
-        "dur": 51,
-        "vo": "القياس مش رقم واحد، القياس رقم وشك. والحلقة دي عن الجزء التاني من الفكرة: إزاي تكتب الرقم بحيث يقول للقارئ إنت متأكد منه قد إيه، من غير ما تدّعي دقة أكتر من اللي أداتك بتديها.",
-        "screen": "مسطرة ورقم."
-      },
-      {
-        "n": 2,
-        "dur": 51,
-        "vo": "الدقة إن القياس قريب من القيمة المرجعية المقبولة، والضبط إن قياساتك المتكررة قريبة من بعضها. الاتنين مش نفس الحاجة، واللي بيخلط بينهم بياخد قرار غلط على مادة أو على جهاز.",
-        "screen": "هدف برصاصات."
-      },
-      {
-        "n": 3,
-        "dur": 51,
-        "vo": "والفرق العملي إن الضبط مش محتاج قيمة مرجعية أصلًا، لأنه بيتكلم عن قياساتك إنت. الدقة هي اللي محتاجة مرجع مقبول، فمينفعش تحكم على دقة جهاز من غير مرجع تاني مستقل عنه.",
-        "screen": "مقارنة الحالتين."
-      },
-      {
-        "n": 4,
-        "dur": 51,
-        "vo": "الكتاب بيشبه الحكاية بإصابة هدف: قياسات منتشرة حوالين المركز تبقى ضبط منخفض ودقة عالية، ومتجمعة بعيد عن المركز تبقى ضبط عالي ودقة منخفضة. الصورة دي بتفضل في الدماغ أسرع من أي تعريف.",
-        "screen": "مدى القياسات."
-      },
-      {
-        "n": 5,
-        "dur": 51,
-        "vo": "وعدم اليقين مقياس كمي للتباعد، والفرق بين قياسك والقيمة القياسية اسمه discrepancy. وأبسط تقدير لعدم اليقين هو المدى: أكبر قيمة ناقص أصغر قيمة في نفس مجموعة القياسات.",
-        "screen": "5.1 ± 0.2."
-      },
-      {
-        "n": 6,
-        "dur": 51,
-        "vo": "مثال كيس تفاح: متوسط الوزن خمسة فاصلة واحد رطل، وعدم اليقين فيه فاصلة اتنين رطل. النسبة بتتحسب بالقسمة على القيمة وضرب مية، فبتطلع تلاتة فاصلة تسعة في المية وتتقرّب لأربعة.",
-        "screen": "0.2 ÷ 5.1 × 100%."
-      },
-      {
-        "n": 7,
-        "dur": 51,
-        "vo": "والنسبة دي بلا وحدة، لأن الرطل اللي في البسط بيتشال مع الرطل اللي في المقام. ولو العملية ضرب أو قسمة، نسبة عدم اليقين في النتيجة هي مجموع نسب عدم اليقين في العناصر.",
-        "screen": "2% + 1% = 3%."
-      },
-      {
-        "n": 8,
-        "dur": 51,
-        "vo": "أرضية طولها أربعة متر بنسبة اتنين في المية وعرضها تلاتة متر بنسبة واحد في المية، المساحة بتاخد تلاتة في المية. والتقريب بيتحكم فيه الرقم نفسه: الناتج بيتقرّب لعُشر المتر لأن المساحة معطاة بالعُشر.",
-        "screen": "36.7 سم."
-      },
-      {
-        "n": 9,
-        "dur": 51,
-        "vo": "ننزل للأرقام المعنوية. المسطرة بتقيس لأقرب مليمتر والقدمة لأقرب جزء من مية مليمتر، فالقدمة أدق. والقاعدة إن آخر رقم بتكتبه هو أول رقم فيه شك، وأي رقم بعده ادّعاء مش مسنود بأداة.",
-        "screen": "0.053 / 10.053."
-      },
-      {
-        "n": 10,
-        "dur": 51,
-        "vo": "والأصفار ليها حكم خاص. في فاصلة صفر خمسة وتلاتة الأصفار حاملة للمكان العشري ومش معنوية، فالرقم عنده رقمان. في عشرة فاصلة صفر خمسة وتلاتة الأصفار مش حاملة، فهي معنوية والرقم عنده خمسة.",
-        "screen": "الأس العلمي."
-      },
-      {
-        "n": 11,
-        "dur": 50,
-        "vo": "ورقم زي ألف وتلاتمية مشكلة، لأنه ممكن يكون رقمان أو تلاتة أو أربعة، والقارئ مش هيقدر يعرف. الحل إنك تكتبه بالأس العلمي، فتحدد عدد الأرقام المعنوية بنفسك بدل ما تسيب الاحتمالات مفتوحة.",
-        "screen": "القاعدتين."
-      },
-      {
-        "n": 12,
-        "dur": 50,
-        "vo": "وفي الحساب قاعدتين: الضرب والقسمة بأقل عدد أرقام معنوية، والجمع والطرح بأقل عدد منازل عشرية. مساحة دايرة نصف قطرها واحد فاصلة اتنين متر بتطلع أربعة فاصلة خمسة، مش الرقم الطويل اللي في الآلة.",
-        "screen": "التقريب."
-      },
-      {
-        "n": 13,
-        "dur": 50,
-        "vo": "والأرقام المضبوطة زي مية سنتيمتر في المتر مش بتأثر على عدد الأرقام المعنوية، لأنها تعريف مش قياس. اللي الحلقة دي ما بتحلوش: الانحراف المعياري، وانتشار الخطأ في الدوال المركبة، وتحليل الأخطاء العشوائية والمنتظمة.",
-        "screen": "قايمة اللي ما اتحلش."
-      }
-    ]
+  {
+   "t": "h",
+   "ar": "القياس رقم وشك",
+   "en": ""
   },
-  "quiz": [
-    {
-      "q": "الفرق بين الدقة والضبط:",
-      "options": [
-        "الاتنين نفس الحاجة",
-        "الدقة قرب من المرجع والضبط اتفاق التكرار",
-        "الدقة اتفاق التكرار والضبط قرب من المرجع",
-        "الدقة للأجهزة الرقمية بس"
-      ],
-      "a": 1,
-      "why": "من ⁦§1.6⁩ ص30."
-    },
-    {
-      "q": "في الضرب والقسمة، النتيجة بتاخد:",
-      "options": [
-        "أقل عدد منازل عشرية",
-        "أقل عدد أرقام معنوية",
-        "أكتر عدد أرقام معنوية",
-        "عدد أرقام الآلة الحاسبة"
-      ],
-      "a": 1,
-      "why": "من ⁦§1.6⁩ ص31."
-    },
-    {
-      "q": "عدد الأرقام المعنوية في 0.053:",
-      "options": [
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "a": 0,
-      "why": "من ⁦§1.6⁩ ص31."
-    },
-    {
-      "q": "مساحة دايرة بنصف قطر 1.2 متر تُكتب:",
-      "options": [
-        "4.5238934 متر مربع",
-        "12.0 متر مربع",
-        "4.5 متر مربع",
-        "36.7 متر مربع"
-      ],
-      "a": 2,
-      "why": "من ⁦§1.6⁩ ص31."
-    }
-  ],
-  "comes_from": {
-    "series": "fd-s1",
-    "ep": 13,
-    "title": "الوحدات وتحليل الأبعاد: الرقم من غير وحدة مش قيمة"
+  {
+   "t": "p",
+   "ar": "القياس مش رقم، القياس رقم وشك. والحلقة دي عن الجزء التاني: إزاي تكتب الرقم بحيث يقول إنت متأكد منه قد إيه.",
+   "en": ""
   },
-  "leads_to": null
+  {
+   "t": "h",
+   "ar": "الدقة حاجة والضبط حاجة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الدقة حاجة، والضبط حاجة تانية. الدقة: القياس قريب من القيمة المرجعية. الضبط: القياسات المتكررة قريبة من بعضها.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والفرق مهم: الدقة محتاجة قيمة مرجعية مقبولة، لكن الضبط مش محتاج — الضبط بيتكلم عن القياسات اللي إنت عملتها بس.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "الكتاب بيشبه الموضوع بإصابة هدف: قياسات منتشرة حوالين المركز = ضبط منخفض ودقة عالية. وقياسات متجمعة بعيد عن المركز = ضبط عالي ودقة منخفضة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "عدم اليقين ونسبته",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وعدم اليقين مقياس كمي لتباعد القياسات، والفرق بين القياس والقيمة القياسية اسمه discrepancy.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وأبسط طريقة لعدم اليقين: المدى، يعني أكبر قيمة ناقص أصغر قيمة.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي المثال: كيس تفاح متوسط وزنه 5.1 رطل، وعدم اليقين فيه 0.2 رطل.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ونسبة عدم اليقين = عدم اليقين ÷ القيمة × 100%. بالتعويض: 0.2 ÷ 5.1 = 3.9% وتتقرّب لـ4%.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والنسبة دي بلا وحدة، لأن الرطل في البسط اتشال مع الرطل في المقام.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "نسبة عدم اليقين في الضرب والقسمة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ولو عندك عملية ضرب أو قسمة، نسبة عدم اليقين في النتيجة هي مجموع نسب عدم اليقين في العناصر.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "مثال الأرضية: طول 4.00 متر بعدم يقين 2%، وعرض 3.00 متر بعدم يقين 1%. المساحة 12.0 متر مربع بعدم يقين 3%.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "و3% من 12.0 = 0.36 متر مربع، وبتتقرّب لـ0.4 لأن المساحة نفسها معطاة لعُشر المتر المربع.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "الأرقام المعنوية: القاعدة والأصفار",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ننزل للأرقام المعنوية. المسطرة بتقيس لأقرب مليمتر، والقدمة بتقيس لأقرب 0.01 مليمتر، فالقدمة أدق.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والقاعدة: آخر رقم بتكتبه هو أول رقم فيه شك. لو قست بعود 36.7 سم، ده تلات أرقام معنوية، ومينفعش تكتب 36.71 لأن الأداة مش بتقيس المليمتر العاشر.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والأصفار ليها حكم خاص. في 0.053 الأصفار حاملة للمكان العشري ومش معنوية، فالرقم عنده رقمان معنويان.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي 10.053 الأصفار مش حاملة، فهي معنوية، والرقم عنده خمسة أرقام.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "و1300 مشكلة: ممكن تكون رقمان أو تلاتة أو أربعة. الحل إنك تكتبها بالأس العلمي: 1.3 × 10³ لرقمين، 1.30 × 10³ لتلاتة، 1.300 × 10³ لأربعة.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "قاعدتا الحساب والتقريب",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "وفي الحساب فيه قاعدتين: الضرب والقسمة → أقل عدد أرقام معنوية. الجمع والطرح → أقل عدد منازل عشرية.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "مثال الضرب: مساحة دايرة بنصف قطر 1.2 متر. الآلة الحاسبة بتطلع 4.5238934 متر مربع، بس نصف القطر فيه رقمان معنويان، فالنتيجة 4.5 متر مربع.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "ومثال الجمع: 7.56 كجم ناقص 6.052 كجم زائد 13.7 كجم = 15.208 كجم، والنتيجة 15.2 كجم لأن أقل دقة هي 0.1 كجم.",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "والأرقام المضبوطة زي 100 سم في المتر مش بتأثر على عدد الأرقام المعنوية، لأنها تعريف مش قياس.",
+   "en": ""
+  },
+  {
+   "t": "h",
+   "ar": "حدود الحلقة",
+   "en": ""
+  },
+  {
+   "t": "p",
+   "ar": "اللي الحلقة دي ما بتحلوش: حساب عدم اليقين بالانحراف المعياري، وانتشار الخطأ في الدوال المركبة، وتحليل الأخطاء العشوائية والمنتظمة. الحلقة دي عن قواعد الكتابة والتقريب.",
+   "en": ""
+  }
+ ],
+ "rules": [
+  {
+   "rule": "الدقة قرب القياس من القيمة المرجعية، والضبط اتفاق القياسات المتكررة؛ الضبط مش محتاج قيمة مرجعية.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الدقة والضبط — ص30"
+  },
+  {
+   "rule": "عدم اليقين مقياس كمي لتباعد القياسات، والفرق (discrepancy) بين القياس والقيمة القياسية.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين والفرق — ص30"
+  },
+  {
+   "rule": "نسبة عدم اليقين = عدم اليقين ÷ القيمة × 100%، وهي بلا وحدة.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ نسبة عدم اليقين — ص30"
+  },
+  {
+   "rule": "في الضرب والقسمة: نسبة عدم اليقين في النتيجة = مجموع نسب عدم اليقين في العناصر.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31"
+  },
+  {
+   "rule": "آخر رقم مكتوب في القياس هو أول رقم فيه شك؛ وعدد الأرقام المعنوية بيعبّر عن دقة الأداة.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ دقة أدوات القياس — ص31"
+  },
+  {
+   "rule": "الأصفار المعنوية: 0.053 فيه رقمان معنويان، و10.053 فيه خمسة.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأصفار — ص31"
+  },
+  {
+   "rule": "1300 غامضة، وبتتحل بالأس العلمي: 1.3 × 10³ أو 1.30 × 10³ أو 1.300 × 10³.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأصفار — ص31"
+  },
+  {
+   "rule": "الضرب والقسمة: النتيجة بأقل عدد أرقام معنوية في العناصر.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في الحسابات — ص31"
+  },
+  {
+   "rule": "الجمع والطرح: النتيجة بأقل عدد منازل عشرية في العناصر.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في الحسابات — ص32"
+  },
+  {
+   "rule": "الأرقام المضبوطة زي 100 سم في المتر مش بتأثر على عدد الأرقام المعنوية.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في هذا الكتاب — ص32"
+  },
+  {
+   "rule": "الكتاب بيفترض إن أغلب أرقامه تلات أرقام معنوية، والإجابات بتتقرّب على كده.",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في هذا الكتاب — ص32"
+  }
+ ],
+ "numbers": [
+  {
+   "v": "5.1",
+   "what": "متوسط وزن كيس التفاح في المثال (رطل)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ مثال 1.7 — ص30",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 30,
+   "page_source": "prose",
+   "id": "202-1"
+  },
+  {
+   "v": "0.2",
+   "what": "عدم اليقين في متوسط وزن الكيس (رطل)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ مثال 1.7 — ص30",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 30,
+   "page_source": "prose",
+   "id": "202-2"
+  },
+  {
+   "v": "3.9",
+   "what": "نسبة عدم اليقين قبل التقريب (%)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ مثال 1.7 — ص30",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 30,
+   "page_source": "prose",
+   "id": "202-3"
+  },
+  {
+   "v": "4",
+   "what": "نسبة عدم اليقين بعد التقريب (%)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ مثال 1.7 — ص30",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 30,
+   "page_source": "prose",
+   "id": "202-4"
+  },
+  {
+   "v": "0.05",
+   "what": "عدم يقين ساعة التوقيت في سؤال التحقق (ثانية)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ تحقق 1.8 — ص30",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 30,
+   "page_source": "prose",
+   "id": "202-5"
+  },
+  {
+   "v": "2",
+   "what": "عدم يقين طول الأرضية (%)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_source": "prose",
+   "id": "202-6"
+  },
+  {
+   "v": "1",
+   "what": "عدم يقين عرض الأرضية (%)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_source": "prose",
+   "id": "202-7"
+  },
+  {
+   "v": "3",
+   "what": "نسبة عدم اليقين في المساحة = مجموع النسبتين (%)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_source": "prose",
+   "id": "202-8"
+  },
+  {
+   "v": "0.36",
+   "what": "عدم اليقين في المساحة قبل التقريب (متر مربع)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ عدم اليقين في الحسابات — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_source": "prose",
+   "id": "202-9"
+  },
+  {
+   "v": "0.01",
+   "what": "أدق قياس للقدمة (مليمتر)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ دقة أدوات القياس — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_source": "prose",
+   "id": "202-10"
+  },
+  {
+   "v": "36.7",
+   "what": "الطول المقيس بالمسطرة، وتلات أرقام معنوية (سم)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ دقة أدوات القياس — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_source": "prose",
+   "id": "202-11"
+  },
+  {
+   "v": "0.053",
+   "what": "الرقم اللي فيه رقمان معنويان فقط",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأصفار — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_source": "prose",
+   "id": "202-12"
+  },
+  {
+   "v": "4.5",
+   "what": "مساحة الدايرة بعد التقريب لرقمين معنويين (متر مربع)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في الحسابات — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_source": "prose",
+   "id": "202-13"
+  },
+  {
+   "v": "15.2",
+   "what": "وزن البطاطس بعد الجمع والطرح (كجم)",
+   "src": "OpenStax — University Physics Volume 1 — الفصل 1 «Units and Measurement» — ⁦§1.6⁩ الأرقام المعنوية في الحسابات — ص32",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 32,
+   "page_source": "prose",
+   "id": "202-14"
+  },
+  {
+   "v": "⁦5⁩",
+   "what": "حجم كيس التفاح في المثال (رطل)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص30",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 30,
+   "page_pdf": 40,
+   "page_source": "prose",
+   "id": "202-15"
+  },
+  {
+   "v": "⁦100⁩",
+   "what": "معامل التحويل إلى نسبة مئوية في قانون نسبة عدم اليقين",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص30",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 30,
+   "page_pdf": 40,
+   "page_source": "prose",
+   "id": "202-16"
+  },
+  {
+   "v": "⁦4.00⁩",
+   "what": "طول الأرضية في المثال (متر)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-17"
+  },
+  {
+   "v": "⁦3.00⁩",
+   "what": "عرض الأرضية في المثال (متر)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-18"
+  },
+  {
+   "v": "⁦12.0⁩",
+   "what": "مساحة الأرضية (متر مربع)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-19"
+  },
+  {
+   "v": "⁦0.4⁩",
+   "what": "عدم اليقين في المساحة بعد التقريب (متر مربع)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-20"
+  },
+  {
+   "v": "⁦36.71⁩",
+   "what": "قراءة المسطرة الأدق للعود (سم)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-21"
+  },
+  {
+   "v": "⁦10.053⁩",
+   "what": "مثال الأصفار المعنوية بين رقمين (خمسة أرقام معنوية)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-22"
+  },
+  {
+   "v": "⁦1300⁩",
+   "what": "العدد الملتبس في عدد أرقامه المعنوية",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-23"
+  },
+  {
+   "v": "⁦1.3⁩",
+   "what": "كتابة 1300 بالأس العلمي برقمين معنويين",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-24"
+  },
+  {
+   "v": "⁦1.30⁩",
+   "what": "كتابة 1300 بالأس العلمي بتلاتة أرقام معنوية",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-25"
+  },
+  {
+   "v": "⁦1.300⁩",
+   "what": "كتابة 1300 بالأس العلمي بأربعة أرقام معنوية",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-26"
+  },
+  {
+   "v": "⁦1.2⁩",
+   "what": "نصف قطر الدايرة في مثال المساحة (متر)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-27"
+  },
+  {
+   "v": "⁦4.5238934⁩",
+   "what": "ناتج مساحة الدايرة بالحاسبة قبل التقريب (متر مربع)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-28"
+  },
+  {
+   "v": "⁦7.56⁩",
+   "what": "وزن البطاطس المقيس (كجم)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-29"
+  },
+  {
+   "v": "⁦6.052⁩",
+   "what": "الكمية المخصومة من البطاطس (كجم)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-30"
+  },
+  {
+   "v": "⁦13.7⁩",
+   "what": "الكمية المضافة للبطاطس (كجم)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures / 1.5 Uncertainty — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-31"
+  },
+  {
+   "v": "⁦10⁩",
+   "what": "أساس الأس العلمي في كتابة الأعداد (10³)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص31",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 31,
+   "page_pdf": 41,
+   "page_source": "prose",
+   "id": "202-32"
+  },
+  {
+   "v": "⁦15.208⁩",
+   "what": "ناتج جمع البطاطس قبل التقريب (كجم)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص32",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 32,
+   "page_pdf": 42,
+   "page_source": "prose",
+   "id": "202-33"
+  },
+  {
+   "v": "⁦0.1⁩",
+   "what": "أقل مرتبة عشرية في القياس الأقل دقة (كجم)",
+   "src": "OpenStax University Physics Vol. 1 (2018, CC BY 4.0) — Chapter 1 «Units and Measurement» — 1.6 Significant Figures — ص32",
+   "source_id": "SRC/OPENSTAX-UP1",
+   "type": "source",
+   "code": "202",
+   "code_source": "registry",
+   "page": 32,
+   "page_pdf": 42,
+   "page_source": "prose",
+   "id": "202-34"
+  }
+ ],
+ "script": {
+  "scenes": [
+   {
+    "n": 1,
+    "dur": 51,
+    "vo": "القياس مش رقم واحد، القياس رقم وشك. والحلقة دي عن الجزء التاني من الفكرة: إزاي تكتب الرقم بحيث يقول للقارئ إنت متأكد منه قد إيه، من غير ما تدّعي دقة أكتر من اللي أداتك بتديها.",
+    "screen": "مسطرة ورقم."
+   },
+   {
+    "n": 2,
+    "dur": 51,
+    "vo": "الدقة إن القياس قريب من القيمة المرجعية المقبولة، والضبط إن قياساتك المتكررة قريبة من بعضها. الاتنين مش نفس الحاجة، واللي بيخلط بينهم بياخد قرار غلط على مادة أو على جهاز.",
+    "screen": "هدف برصاصات."
+   },
+   {
+    "n": 3,
+    "dur": 51,
+    "vo": "والفرق العملي إن الضبط مش محتاج قيمة مرجعية أصلًا، لأنه بيتكلم عن قياساتك إنت. الدقة هي اللي محتاجة مرجع مقبول، فمينفعش تحكم على دقة جهاز من غير مرجع تاني مستقل عنه.",
+    "screen": "مقارنة الحالتين."
+   },
+   {
+    "n": 4,
+    "dur": 51,
+    "vo": "الكتاب بيشبه الحكاية بإصابة هدف: قياسات منتشرة حوالين المركز تبقى ضبط منخفض ودقة عالية، ومتجمعة بعيد عن المركز تبقى ضبط عالي ودقة منخفضة. الصورة دي بتفضل في الدماغ أسرع من أي تعريف.",
+    "screen": "مدى القياسات."
+   },
+   {
+    "n": 5,
+    "dur": 51,
+    "vo": "وعدم اليقين مقياس كمي للتباعد، والفرق بين قياسك والقيمة القياسية اسمه discrepancy. وأبسط تقدير لعدم اليقين هو المدى: أكبر قيمة ناقص أصغر قيمة في نفس مجموعة القياسات.",
+    "screen": "5.1 ± 0.2."
+   },
+   {
+    "n": 6,
+    "dur": 51,
+    "vo": "مثال كيس تفاح: متوسط الوزن خمسة فاصلة واحد رطل، وعدم اليقين فيه فاصلة اتنين رطل. النسبة بتتحسب بالقسمة على القيمة وضرب مية، فبتطلع تلاتة فاصلة تسعة في المية وتتقرّب لأربعة.",
+    "screen": "0.2 ÷ 5.1 × 100%."
+   },
+   {
+    "n": 7,
+    "dur": 51,
+    "vo": "والنسبة دي بلا وحدة، لأن الرطل اللي في البسط بيتشال مع الرطل اللي في المقام. ولو العملية ضرب أو قسمة، نسبة عدم اليقين في النتيجة هي مجموع نسب عدم اليقين في العناصر.",
+    "screen": "2% + 1% = 3%."
+   },
+   {
+    "n": 8,
+    "dur": 51,
+    "vo": "أرضية طولها أربعة متر بنسبة اتنين في المية وعرضها تلاتة متر بنسبة واحد في المية، المساحة بتاخد تلاتة في المية. والتقريب بيتحكم فيه الرقم نفسه: الناتج بيتقرّب لعُشر المتر لأن المساحة معطاة بالعُشر.",
+    "screen": "36.7 سم."
+   },
+   {
+    "n": 9,
+    "dur": 51,
+    "vo": "ننزل للأرقام المعنوية. المسطرة بتقيس لأقرب مليمتر والقدمة لأقرب جزء من مية مليمتر، فالقدمة أدق. والقاعدة إن آخر رقم بتكتبه هو أول رقم فيه شك، وأي رقم بعده ادّعاء مش مسنود بأداة.",
+    "screen": "0.053 / 10.053."
+   },
+   {
+    "n": 10,
+    "dur": 51,
+    "vo": "والأصفار ليها حكم خاص. في فاصلة صفر خمسة وتلاتة الأصفار حاملة للمكان العشري ومش معنوية، فالرقم عنده رقمان. في عشرة فاصلة صفر خمسة وتلاتة الأصفار مش حاملة، فهي معنوية والرقم عنده خمسة.",
+    "screen": "الأس العلمي."
+   },
+   {
+    "n": 11,
+    "dur": 50,
+    "vo": "ورقم زي ألف وتلاتمية مشكلة، لأنه ممكن يكون رقمان أو تلاتة أو أربعة، والقارئ مش هيقدر يعرف. الحل إنك تكتبه بالأس العلمي، فتحدد عدد الأرقام المعنوية بنفسك بدل ما تسيب الاحتمالات مفتوحة.",
+    "screen": "القاعدتين."
+   },
+   {
+    "n": 12,
+    "dur": 50,
+    "vo": "وفي الحساب قاعدتين: الضرب والقسمة بأقل عدد أرقام معنوية، والجمع والطرح بأقل عدد منازل عشرية. مساحة دايرة نصف قطرها واحد فاصلة اتنين متر بتطلع أربعة فاصلة خمسة، مش الرقم الطويل اللي في الآلة.",
+    "screen": "التقريب."
+   },
+   {
+    "n": 13,
+    "dur": 50,
+    "vo": "والأرقام المضبوطة زي مية سنتيمتر في المتر مش بتأثر على عدد الأرقام المعنوية، لأنها تعريف مش قياس. اللي الحلقة دي ما بتحلوش: الانحراف المعياري، وانتشار الخطأ في الدوال المركبة، وتحليل الأخطاء العشوائية والمنتظمة.",
+    "screen": "قايمة اللي ما اتحلش."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "الفرق بين الدقة والضبط:",
+   "options": [
+    "الاتنين نفس الحاجة",
+    "الدقة قرب من المرجع والضبط اتفاق التكرار",
+    "الدقة اتفاق التكرار والضبط قرب من المرجع",
+    "الدقة للأجهزة الرقمية بس"
+   ],
+   "a": 1,
+   "why": "من ⁦§1.6⁩ ص30."
+  },
+  {
+   "q": "في الضرب والقسمة، النتيجة بتاخد:",
+   "options": [
+    "أقل عدد منازل عشرية",
+    "أقل عدد أرقام معنوية",
+    "أكتر عدد أرقام معنوية",
+    "عدد أرقام الآلة الحاسبة"
+   ],
+   "a": 1,
+   "why": "من ⁦§1.6⁩ ص31."
+  },
+  {
+   "q": "عدد الأرقام المعنوية في 0.053:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 0,
+   "why": "من ⁦§1.6⁩ ص31."
+  },
+  {
+   "q": "مساحة دايرة بنصف قطر 1.2 متر تُكتب:",
+   "options": [
+    "4.5238934 متر مربع",
+    "12.0 متر مربع",
+    "4.5 متر مربع",
+    "36.7 متر مربع"
+   ],
+   "a": 2,
+   "why": "من ⁦§1.6⁩ ص31."
+  }
+ ],
+ "comes_from": {
+  "series": "fd-s1",
+  "ep": 13,
+  "title": "الوحدات وتحليل الأبعاد: الرقم من غير وحدة مش قيمة"
+ },
+ "leads_to": null
 }

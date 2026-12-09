@@ -101,7 +101,8 @@
    "src": "NRCS NEH Part 645 — الفصل 5 «Construction Surveying and Quantity Computations» — Fig. 5-9 «Cylinder» — ص 5-13 (PDF 17)",
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "228-1"
   },
   {
    "v": "⁦0.2618⁩",
@@ -109,7 +110,8 @@
    "src": "NRCS NEH Part 645 — الفصل 5 — Fig. 5-10 «Frustum of a cone» — ص 5-13 (PDF 17)",
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "228-2"
   },
   {
    "v": "⁦1,550⁩",
@@ -117,7 +119,8 @@
    "src": "NRCS NEH Part 645 — الفصل 5 — eq. 5-13 «curve correction» — ص 5-15 (PDF 19)",
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "228-3"
   },
   {
    "v": "⁦100 linear feet⁩",
@@ -125,7 +128,8 @@
    "src": "NRCS NEH Part 645 — الفصل 5 — eq. 5-13 — ص 5-15 (PDF 19)",
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "228-4"
   },
   {
    "v": "⁦100 feet⁩",
@@ -133,32 +137,38 @@
    "src": "NRCS NEH Part 645 — الفصل 5 — «Grid method» — ص 5-15 (PDF 19)",
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
-   "code_source": "manifest_id"
+   "code_source": "manifest_id",
+   "id": "228-5"
   },
   {
    "v": "⁦40 ft²⁩",
    "what": "مساحة المقطع الأول في مثال الحصر التوضيحي",
-   "type": "given"
+   "type": "given",
+   "id": "n-1"
   },
   {
    "v": "⁦64 ft²⁩",
    "what": "مساحة المقطع الثاني في مثال الحصر التوضيحي",
-   "type": "given"
+   "type": "given",
+   "id": "n-2"
   },
   {
    "v": "⁦100 ft⁩",
    "what": "المسافة بين المقطعين في المثال التوضيحي",
-   "type": "given"
+   "type": "given",
+   "id": "n-3"
   },
   {
    "v": "⁦52 ft²⁩",
    "what": "متوسط مساحتي المقطعين = (40 + 64) ÷ 2",
-   "type": "derived"
+   "type": "derived",
+   "id": "n-4"
   },
   {
    "v": "⁦5,200 ft³⁩",
    "what": "حجم الردم بين المقطعين = 52 × 100",
-   "type": "derived"
+   "type": "derived",
+   "id": "n-5"
   }
  ],
  "rules": [

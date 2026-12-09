@@ -199,113 +199,132 @@
    "v": "0.05",
    "what": "تصرف المحطة، الطلب اللي الحساب كله مبني عليه، معطى",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-1"
   },
   {
    "v": "50.0",
    "what": "التصرف باللتر = 0.05 × 1,000",
    "type": "derived",
-   "code": null
+   "code": null,
+   "id": "n-2"
   },
   {
    "v": "39.21",
    "what": "الرفع الديناميكي الكلي، جاي من حلقة ٤ «نقطة التشغيل»، معطى هنا",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-3"
   },
   {
    "v": "1,450",
    "what": "سرعة الدوران، معطاة",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-4"
   },
   {
    "v": "20.7",
    "what": "السرعة النوعية = 1,450 × √0.05 ÷ (39.21 أس ثلاثة أرباع)",
    "type": "derived",
-   "code": null
+   "code": null,
+   "id": "n-5"
   },
   {
    "v": "0.72",
    "what": "كفاءة الطلمبة، معطاة",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-6"
   },
   {
    "v": "19.2",
    "what": "القدرة الهيدروليكية = 1,000 × 0.05 × 39.21 ÷ 102",
    "type": "derived",
-   "code": null
+   "code": null,
+   "id": "n-7"
   },
   {
    "v": "26.7",
    "what": "قدرة العمود = 19.2 ÷ 0.72",
    "type": "derived",
-   "code": null
+   "code": null,
+   "id": "n-8"
   },
   {
    "v": "37",
    "what": "قدرة المحرك المختارة، معطاة",
-   "type": "given"
+   "type": "given",
+   "id": "n-9"
   },
   {
    "v": "6.68",
    "what": "NPSH المتاح، جاي من حلقة ٧ «التكهف»، معطى هنا",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-10"
   },
   {
    "v": "4.5",
    "what": "NPSH المطلوب، مقروء من منحنى شركة للتوضيح",
-   "type": "given"
+   "type": "given",
+   "id": "n-11"
   },
   {
    "v": "2.18",
    "what": "هامش NPSH = 6.68 − 4.5",
    "type": "derived",
-   "code": null
+   "code": null,
+   "id": "n-12"
   },
   {
    "v": "0.435",
    "what": "أقل عمق غمر لفوهة السحب، جاي من حلقة البيارة، معطى هنا",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-13"
   },
   {
    "v": "1,080.0",
    "what": "حجم الخزان الأرضي، جاي من حلقة ١١ «تخطيط المحطة»، معطى هنا",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-14"
   },
   {
    "v": "50",
    "what": "مقطع كابل المحرك، جاي من حلقة ١٢ «الكابل»، معطى هنا",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-15"
   },
   {
    "v": "29",
    "what": "زيادة التصرف بالتوازي، جاية من حلقة ٩ «التوازي»، معطاة هنا",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-16"
   },
   {
    "v": "105,850",
    "what": "التوفير السنوي من التحكم في السرعة، جاي من حلقة ١٠ «السرعة»، معطى هنا",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-17"
   },
   {
    "v": "1,000",
    "what": "لتر في المتر المكعب، معطى",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-18"
   },
   {
    "v": "102",
    "what": "معامل التحويل إلى كيلووات، معطى",
    "type": "given",
-   "code": null
+   "code": null,
+   "id": "n-19"
   }
  ],
  "script": {
