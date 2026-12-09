@@ -17,7 +17,7 @@ function wordsToNumbers(text){
   // الأسعار: عملة + كسر + سنت/قرش · «دولارين واتنين وتلاتين سنت» = 2.32 · «خمسة وعشرين سنت» = 0.25
   // «سنت» لازم تكون كلمة كاملة: «سنتيمتر» مش سنتات
   const CURV={'دولارين':2,'دولار':1,'جنيهين':2,'جنيه':1,'يورو':1,'ريال':1};
-  const val0=w=>{let x=String(w).replace(/[أإآ]/g,'ا'); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبف]/.test(x)) break; x=x.slice(1);} return null;};
+  const val0=w=>{let x=String(w).replace(/[أإآ]/g,'ا'); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبفك]/.test(x)) break; x=x.slice(1);} return null;};
   const sumPh=ph=>{let v=0,hit=false; for(const w of ph.split(/\s+/)){ const x=val0(w); if(x!=null){v+=x;hit=true;} } return hit?v:null;};
   const pre=[];
   let T=String(text);
@@ -71,7 +71,7 @@ function wordsToNumbers(text){
   while(i<W.length){
     let total=0,cur=0,j=i,parts=0,scaled=false;
     while(j<W.length){
-      const bare=W[j].replace(/^[ولبف]+/,'');
+      const bare=W[j].replace(/^[ولبفك]+/,'');
       // «نص الصيف» · «نص الطريق» = وسط، مش 0.5
       if((bare==='نص'||bare==='ربع') && j+1<W.length && MIDDLE.has(W[j+1].replace(/^و/,''))){ break; }
       const v=val(W[j]);
@@ -87,15 +87,21 @@ function wordsToNumbers(text){
         else break;                                         // قايمة: خمسين وأربعين
         parts++; j++;
       } else { cur+=v; parts++; j++; }
+      // «خمسة عشر» = 15 · «سبعة عشر» = 17 (المركّب من 11 لـ19)
+      if(cur>=3 && cur<=9 && j<W.length && (W[j]==='عشر'||W[j]==='عشرة')){ cur+=10; j++; }
       // كسر عشري منطوق: «واحد فاصلة ستة وخمسين» = 1.56
       if(j<W.length && W[j]==='فاصلة'){
         j++; let frac='';
         if(j<W.length && val(W[j])!=null){ let fv=val(W[j]); j++;
-          while(j<W.length && /^و/.test(W[j]) && val(W[j])!=null){ fv+=val(W[j]); j++; }
+          // قاعدة الكسر: كلمة رقم واحدة بعد «فاصلة». التانية تتضاف بس لو كانت عشرات
+          // («فاصلة خمسة وعشرين» = 1.25). أي حاجة تانية الكسر يقف عند الكلمة الأولى.
+          if(j<W.length && /^و/.test(W[j]) && val(W[j])!=null){
+            const tv2=val(W[j]);
+            if(tv2>=20 && tv2<=90 && tv2%10===0 && fv>=1 && fv<=9){ fv+=tv2; j++; }
+          }
           // «ستة عشر» = 16 في الكسر العشري كمان
           if(j<W.length && W[j]==='عشر' && fv>=3 && fv<=9){ fv+=10; j++; }
-          frac=String(fv);
-          while(j<W.length && DIG[W[j].replace(/^و/,'')]!=null){ frac+=DIG[W[j].replace(/^و/,'')]; j++; } }
+          frac=String(fv); }
         if(frac) cur=parseFloat((Math.trunc(cur)+'.'+frac));
       }
       if(j<W.length && MUL[W[j]] && (cur===0 || cur<1000)){ total+=(cur||1)*MUL[W[j]]; cur=0; j++; parts++; scaled=true; }

@@ -22,11 +22,33 @@ const tl=fs.existsSync(tlPath)?JSON.parse(fs.readFileSync(tlPath,'utf8'))
 await p.evaluate(async(tl)=>{await document.fonts.ready; tl.scenes.forEach((s,i)=>{SCENES[i].dur=s.dur;});},tl);
 let bad=0; const say=(m)=>{bad++;console.log('  ✗ '+m);};
 for(let si=0;si<tl.scenes.length;si++){
-  const calls=await p.evaluate((si,lt)=>{
-    const out=[]; const c=document.querySelector('canvas').getContext('2d');
+  const res=await p.evaluate((si,lt)=>{
+    const out=[]; const shapes=[]; const c=document.querySelector('canvas').getContext('2d');
     const orig=c.fillText.bind(c);
+    const oR=c.fillRect.bind(c), oSR=c.strokeRect.bind(c), oA=c.arc.bind(c);
+    const oB=c.beginPath.bind(c), oM=c.moveTo.bind(c), oL=c.lineTo.bind(c), oS=c.stroke.bind(c), oF=c.fill.bind(c);
+    let cur=null;
+    const addBox=(x0,y0,x1,y1)=>shapes.push({x0:Math.min(x0,x1),y0:Math.min(y0,y1),x1:Math.max(x0,x1),y1:Math.max(y0,y1)});
     c.fillText=function(t,x,y){out.push({t,x:Math.round(x),y:Math.round(y),w:Math.round(c.measureText(t).width),al:c.textAlign});return orig(t,x,y);};
-    window.renderFrame(si,lt); c.fillText=orig; return out;},si,tl.scenes[si].dur*0.95);
+    c.fillRect=function(x,y,w,h){addBox(x,y,x+w,y+h);return oR.apply(c,arguments);};
+    c.strokeRect=function(x,y,w,h){addBox(x,y,x+w,y+h);return oSR.apply(c,arguments);};
+    c.beginPath=function(){cur=null;return oB.apply(c,arguments);};
+    c.moveTo=function(x,y){cur=cur||{x0:x,y0:y,x1:x,y1:y};cur.x0=Math.min(cur.x0,x);cur.x1=Math.max(cur.x1,x);cur.y0=Math.min(cur.y0,y);cur.y1=Math.max(cur.y1,y);return oM.apply(c,arguments);};
+    c.lineTo=function(x,y){cur=cur||{x0:x,y0:y,x1:x,y1:y};cur.x0=Math.min(cur.x0,x);cur.x1=Math.max(cur.x1,x);cur.y0=Math.min(cur.y0,y);cur.y1=Math.max(cur.y1,y);return oL.apply(c,arguments);};
+    c.arc=function(cx,cy,r){cur=cur||{x0:cx-r,y0:cy-r,x1:cx+r,y1:cy+r};cur.x0=Math.min(cur.x0,cx-r);cur.x1=Math.max(cur.x1,cx+r);cur.y0=Math.min(cur.y0,cy-r);cur.y1=Math.max(cur.y1,cy+r);return oA.apply(c,arguments);};
+    const grow=(x,y)=>{cur=cur||{x0:x,y0:y,x1:x,y1:y};cur.x0=Math.min(cur.x0,x);cur.x1=Math.max(cur.x1,x);cur.y0=Math.min(cur.y0,y);cur.y1=Math.max(cur.y1,y);};
+    const oAT=c.arcTo.bind(c), oQ=c.quadraticCurveTo.bind(c), oBe=c.bezierCurveTo.bind(c), oRec=c.rect?c.rect.bind(c):null, oEl=c.ellipse?c.ellipse.bind(c):null;
+    c.arcTo=function(x1,y1,x2,y2){grow(x1,y1);grow(x2,y2);return oAT.apply(c,arguments);};
+    c.quadraticCurveTo=function(cx,cy,x,y){grow(cx,cy);grow(x,y);return oQ.apply(c,arguments);};
+    c.bezierCurveTo=function(a,b,cc,d,x,y){grow(a,b);grow(cc,d);grow(x,y);return oBe.apply(c,arguments);};
+    if(oRec)c.rect=function(x,y,w,h){grow(x,y);grow(x+w,y+h);return oRec.apply(c,arguments);};
+    if(oEl)c.ellipse=function(cx,cy,rx,ry){grow(cx-rx,cy-ry);grow(cx+rx,cy+ry);return oEl.apply(c,arguments);};
+    c.stroke=function(){if(cur)shapes.push({x0:cur.x0,y0:cur.y0,x1:cur.x1,y1:cur.y1});return oS.apply(c,arguments);};
+    c.fill=function(){if(cur)shapes.push({x0:cur.x0,y0:cur.y0,x1:cur.x1,y1:cur.y1});return oF.apply(c,arguments);};
+    window.renderFrame(si,lt);
+    c.fillText=orig; c.fillRect=oR; c.strokeRect=oSR; c.arc=oA; c.beginPath=oB; c.moveTo=oM; c.lineTo=oL; c.stroke=oS; c.fill=oF; c.arcTo=oAT; c.quadraticCurveTo=oQ; c.bezierCurveTo=oBe; if(oRec)c.rect=oRec; if(oEl)c.ellipse=oEl;
+    return {calls:out,shapes};},si,tl.scenes[si].dur*0.95);
+  const calls=res.calls, shapes=res.shapes;
   for(const k of calls){
     if(!/[A-Za-z0-9]/.test(k.t)) continue;
     const plain=k.t.replace(/[\u2066\u2069]/g,'');
@@ -54,11 +76,14 @@ for(let si=0;si<tl.scenes.length;si++){
   // هو عمود شمال فاضي — وده مش تحذير، ده FAIL.
   // عناصر العمود الشمال = نص محتوى في نطاق المحتوى. شارة الحلقة («e5»@96,90) وسطر
   // المصدر في الشريط السفلي مش عمود شمال، ولو اتحسبوا الفحص بيعدّي على مشهد فاضي.
-  const isContent=k=>k.x<LEFT_X && k.y>=140 && k.y<=940 && !/^e\d+$/i.test(k.t.replace(/[\u2066\u2069]/g,'').trim());
+  const boxL=k=>k.al==='right'?k.x-k.w:k.al==='center'?k.x-k.w/2:k.x;
+  const isContent=k=>boxL(k)<LEFT_X && k.y>=230 && k.y<=940 && !/^e\d+$/i.test(k.t.replace(/[\u2066\u2069]/g,'').trim());
   const left=calls.filter(isContent);
-  if(process.env.QA_LEFT_REPORT) console.log(`  · مشهد ${si+1}: ${left.length} شمال / ${calls.length} إجمالي` + (left.length?` — ${left.slice(0,3).map(k=>`«${k.t.replace(/[\u2066\u2069]/g,'').slice(0,18)}»@${k.x},${k.y}`).join(' · ')}`:''));
+  const leftShapes=shapes.filter(s=>s.x1<=LEFT_X+2 && s.y1>=230 && s.y1<=940 && (s.x1-s.x0)>4 && (s.y1-s.y0)>4);
+  if(process.env.QA_LEFT_REPORT) console.log(`  · مشهد ${si+1}: ${left.length} نص شمال · ${leftShapes.length} شكل شمال / ${calls.length} نص إجمالي` + (left.length?` — ${left.slice(0,3).map(k=>`«${k.t.replace(/[\u2066\u2069]/g,'').slice(0,18)}»@${k.x},${k.y}`).join(' · ')}`:''));
   if(!left.length){
-    say(`مشهد ${si+1}: مفيش ولا عنصر في العمود الشمال (كل عناصر المشهد x ≥ ${LEFT_X}) — القالب بيقول عمودين`);
+    if(leftShapes.length) say(`مشهد ${si+1}: العمود الشمال فيه ${leftShapes.length} شكل من غير ولا كلمة — أشكال من غير تسمية`);
+    else say(`مشهد ${si+1}: العمود الشمال فاضي تمامًا (مفيش نص ولا شكل) — القالب بيقول عمودين`);
   }
   // ترتيب صفوف المعادلة: علامة = لاتينية لوحدها؛ لازم تيجي بين التسمية (يمين) والرقم (شمال)
   calls.forEach(sg=>{
