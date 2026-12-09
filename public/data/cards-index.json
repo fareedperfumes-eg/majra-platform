@@ -28,7 +28,7 @@
   "sheet-locator-not-page": 14
  },
  "source_not_held": 208,
- "unverified_file_state": 117,
+ "unverified_file_state": 108,
  "cards": [
   {
    "card_id": "V1.0.001",
@@ -2496,8 +2496,7 @@
    "printed_page": "2-18",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.114",
@@ -2524,8 +2523,7 @@
    "printed_page": "2-18",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.116",
@@ -2538,8 +2536,7 @@
    "printed_page": "2-18",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.117",
@@ -2552,8 +2549,7 @@
    "printed_page": "2-32",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.118",
@@ -2566,8 +2562,7 @@
    "printed_page": "2-31",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.119",
@@ -2580,8 +2575,7 @@
    "printed_page": "2-33",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.120",
@@ -2594,8 +2588,7 @@
    "printed_page": "2-38",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.121",
@@ -2608,8 +2601,7 @@
    "printed_page": "2-38",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.122",
@@ -2622,8 +2614,7 @@
    "printed_page": "2-37",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "unverified_file_state": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V1.7.123",
