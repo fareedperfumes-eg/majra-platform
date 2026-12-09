@@ -188,7 +188,8 @@
    "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-1"
+   "id": "n-1",
+   "external_source": "SRC-903"
   },
   {
    "v": "⁦y = x⁻³⁄²⁩",
@@ -204,7 +205,8 @@
    "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-3"
+   "id": "n-3",
+   "external_source": "SRC-903"
   },
   {
    "v": "⁦y′(4) = −3/64⁩",
@@ -212,7 +214,8 @@
    "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 3",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-4"
+   "id": "n-4",
+   "external_source": "SRC-903"
   },
   {
    "v": "⁦2t·y′ + 4y = 3⁩",
@@ -220,7 +223,8 @@
    "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-5"
+   "id": "n-5",
+   "external_source": "SRC-903"
   },
   {
    "v": "⁦y(1) = −4⁩",
@@ -228,7 +232,8 @@
    "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 4",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-6"
+   "id": "n-6",
+   "external_source": "SRC-903"
   },
   {
    "v": "⁦y² = t² − 3⁩",
@@ -236,7 +241,8 @@
    "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.1⁩ البند Example 7",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-7"
+   "id": "n-7",
+   "external_source": "SRC-903"
   },
   {
    "v": "⁦v = 50⁩",
@@ -244,7 +250,8 @@
    "src": "Paul's Online Math Notes — Differential Equations (ملف DiffEQ.pdf) — الفصل 1 ⁦§1.2⁩ البند Direction Fields",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-8"
+   "id": "n-8",
+   "external_source": "SRC-903"
   }
  ],
  "script": {

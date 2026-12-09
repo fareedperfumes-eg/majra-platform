@@ -181,7 +181,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-1"
+   "id": "n-1",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦4xy³⁩",
@@ -189,7 +190,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-2"
+   "id": "n-2",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦6x²y²⁩",
@@ -197,7 +199,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 13 ⁦§13.2⁩ البند Partial Derivatives",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-3"
+   "id": "n-3",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦f_xx = −4cos(2x) − 2e^(5y)⁩",

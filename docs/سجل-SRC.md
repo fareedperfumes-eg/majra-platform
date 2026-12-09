@@ -18,3 +18,6 @@
 
 **روابط رسمية لأكواد مكتبة (مش من نطاق ٩٠٠):** كود **١٥٩** = FAO Irrigation and Drainage Paper 29 · «Water Quality for Agriculture» · Ayers & Westcot · ١٩٢ ص — المانيفست مسجّله `free-license` بس مفيش عمود رابط فيه؛ الرابط الرسمي: `https://www.fao.org/3/t0234e/t0234e.pdf`. كود **٢٠** «Standard Guide for Water and Waste Water Quality Measurement Methods» ترخيصه `all-rights-reserved` ومفيش له رابط ⇒ **ميتحسبش مصدر متحقَّق وميتستشهدش بيه** (مسجّل في `docs/rights-restricted.json`).
 
+| 902 | Paul's Online Math Notes — Calculus (Lamar University) | `Calculus.pdf` | 10316090 | 1357 | مش مقيسة | مستخدم في fd-s1-e11 وfd-s1-e7 وfd-s1-e8 |
+| 903 | Paul's Online Math Notes — Differential Equations (Lamar University) | `DiffEQ.pdf` | 4126617 | 577 | مش مقيسة | مستخدم في fd-s1-e9 |
+| 904 | NPTEL / IIT Kharagpur — Irrigation Engineering, Module 3 Lecture 8 «Conveyance Structures for Canal Flows» | `m3l08.pdf` | 1600693 | 22 | مش مقيسة | مستخدم في hs-s1-e22 |

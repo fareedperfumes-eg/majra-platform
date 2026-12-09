@@ -176,7 +176,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.1⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-1"
+   "id": "n-1",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦2t² − 16t + 35⁩",
@@ -184,7 +185,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.2⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-2"
+   "id": "n-2",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦4t − 16⁩",
@@ -224,7 +226,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-7"
+   "id": "n-7",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦1500x⁹⁹ − 36x¹¹ + 5⁩",
@@ -232,7 +235,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-8"
+   "id": "n-8",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦2t⁶ + 7t⁻⁶⁩",
@@ -240,7 +244,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-9"
+   "id": "n-9",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦12t⁵ − 42t⁻⁷⁩",
@@ -248,7 +253,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 3 ⁦§3.3⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-10"
+   "id": "n-10",
+   "external_source": "SRC-902"
   }
  ],
  "script": {

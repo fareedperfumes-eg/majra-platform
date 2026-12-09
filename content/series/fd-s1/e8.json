@@ -173,7 +173,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.1⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-1"
+   "id": "n-1",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦(1/5)x⁵ + (3/2)x² − 9x + c⁩",
@@ -189,7 +190,8 @@
    "src": "Paul's Online Math Notes — Calculus (ملف Calculus.pdf) — الفصل 5 ⁦§5.2⁩ البند Example 1",
    "source_id": "SRC/PAUL-CALC",
    "type": "source_unheld",
-   "id": "n-3"
+   "id": "n-3",
+   "external_source": "SRC-902"
   },
   {
    "v": "⁦(5/4)t⁴ + 2t⁻⁵ + 4t + c⁩",
