@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T00:01:01.037Z",
+ "generated_at": "2026-12-09T00:07:19.480Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 66,
+  "units_with_video": 67,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -442,7 +442,7 @@
     {
      "code": "18-15",
      "title": "الاستدامة والتكيف المناخي",
-     "state": "text",
+     "state": "video",
      "ep": 15
     }
    ],
@@ -523,6 +523,12 @@
      "id": "co-s1-e14",
      "n": 14,
      "title": "الفيضانات الساحلية وارتفاع مستوى البحر: الأرض بتنزل والماء بيطلع",
+     "units": 1
+    },
+    {
+     "id": "co-s1-e15",
+     "n": 15,
+     "title": "الاستدامة والتكيف: تصميم لعمر خدمة، مش لحالة واحدة",
      "units": 1
     }
    ]
