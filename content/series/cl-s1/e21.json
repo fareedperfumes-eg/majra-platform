@@ -174,7 +174,8 @@
    "code_source": "madda",
    "page": 81,
    "page_source": "prose",
-   "id": "75-1"
+   "id": "75-1",
+   "type": "source"
   },
   {
    "v": "⁦50⁩",
@@ -187,7 +188,8 @@
    "code_source": "madda",
    "page": 81,
    "page_source": "prose",
-   "id": "75-2"
+   "id": "75-2",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -200,7 +202,8 @@
    "code_source": "madda",
    "page": 82,
    "page_source": "prose",
-   "id": "75-3"
+   "id": "75-3",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -213,7 +216,8 @@
    "code_source": "madda",
    "page": 82,
    "page_source": "prose",
-   "id": "75-4"
+   "id": "75-4",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -226,7 +230,8 @@
    "code_source": "madda",
    "page": 55,
    "page_source": "prose",
-   "id": "75-5"
+   "id": "75-5",
+   "type": "source"
   },
   {
    "v": "⁦7⁩",
@@ -239,7 +244,8 @@
    "code_source": "madda",
    "page": 55,
    "page_source": "prose",
-   "id": "75-6"
+   "id": "75-6",
+   "type": "source"
   }
  ],
  "rules": [

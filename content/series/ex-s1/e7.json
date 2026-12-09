@@ -188,7 +188,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 13,
-   "id": "76-1"
+   "id": "76-1",
+   "type": "source"
   },
   {
    "v": "⁦40⁩",
@@ -200,7 +201,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 13,
-   "id": "76-2"
+   "id": "76-2",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -212,7 +214,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 14,
-   "id": "76-3"
+   "id": "76-3",
+   "type": "source"
   },
   {
    "v": "⁦7.5⁩",
@@ -224,7 +227,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 14,
-   "id": "76-4"
+   "id": "76-4",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -236,7 +240,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 14,
-   "id": "76-5"
+   "id": "76-5",
+   "type": "source"
   },
   {
    "v": "⁦24⁩",
@@ -248,7 +253,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 16,
-   "id": "76-6"
+   "id": "76-6",
+   "type": "source"
   },
   {
    "v": "⁦36⁩",
@@ -260,7 +266,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 16,
-   "id": "76-7"
+   "id": "76-7",
+   "type": "source"
   },
   {
    "v": "⁦15⁩",
@@ -272,7 +279,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 16,
-   "id": "76-8"
+   "id": "76-8",
+   "type": "source"
   },
   {
    "v": "⁦40⁩",
@@ -284,7 +292,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 16,
-   "id": "76-9"
+   "id": "76-9",
+   "type": "source"
   },
   {
    "v": "⁦1.25⁩",
@@ -296,7 +305,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 16,
-   "id": "76-10"
+   "id": "76-10",
+   "type": "source"
   },
   {
    "v": "⁦1.5⁩",
@@ -308,7 +318,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 16,
-   "id": "76-11"
+   "id": "76-11",
+   "type": "source"
   },
   {
    "v": "⁦15⁩",
@@ -320,7 +331,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "76-12"
+   "id": "76-12",
+   "type": "source"
   },
   {
    "v": "⁦125⁩",
@@ -332,7 +344,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "76-13"
+   "id": "76-13",
+   "type": "source"
   },
   {
    "v": "⁦3.0⁩",
@@ -344,7 +357,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "76-14"
+   "id": "76-14",
+   "type": "source"
   },
   {
    "v": "⁦250⁩",
@@ -356,7 +370,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "76-15"
+   "id": "76-15",
+   "type": "source"
   },
   {
    "v": "⁦7.5⁩",
@@ -368,7 +383,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "76-16"
+   "id": "76-16",
+   "type": "source"
   },
   {
    "v": "⁦4.5⁩",
@@ -380,7 +396,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "76-17"
+   "id": "76-17",
+   "type": "source"
   },
   {
    "v": "⁦6⁩",
@@ -392,7 +409,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "76-18"
+   "id": "76-18",
+   "type": "source"
   },
   {
    "v": "⁦100⁩",
@@ -404,7 +422,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "76-19"
+   "id": "76-19",
+   "type": "source"
   },
   {
    "v": "⁦20⁩",
@@ -416,7 +435,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "76-20"
+   "id": "76-20",
+   "type": "source"
   },
   {
    "v": "⁦25⁩",
@@ -428,7 +448,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "76-21"
+   "id": "76-21",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -440,7 +461,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "76-22"
+   "id": "76-22",
+   "type": "source"
   },
   {
    "v": "⁦4.5⁩",
@@ -452,7 +474,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "76-23"
+   "id": "76-23",
+   "type": "source"
   },
   {
    "v": "⁦12⁩",
@@ -464,7 +487,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "76-24"
+   "id": "76-24",
+   "type": "source"
   },
   {
    "v": "⁦15⁩",
@@ -476,7 +500,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "76-25"
+   "id": "76-25",
+   "type": "source"
   },
   {
    "v": "⁦7.5⁩",
@@ -488,7 +513,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "76-26"
+   "id": "76-26",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -500,7 +526,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "76-27"
+   "id": "76-27",
+   "type": "source"
   },
   {
    "v": "⁦50⁩",
@@ -512,7 +539,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 20,
-   "id": "76-28"
+   "id": "76-28",
+   "type": "source"
   },
   {
    "v": "⁦30⁩",
@@ -524,7 +552,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 20,
-   "id": "76-29"
+   "id": "76-29",
+   "type": "source"
   },
   {
    "v": "⁦80⁩",
@@ -536,7 +565,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 20,
-   "id": "76-30"
+   "id": "76-30",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -548,7 +578,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 20,
-   "id": "76-31"
+   "id": "76-31",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -560,7 +591,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 20,
-   "id": "76-32"
+   "id": "76-32",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -572,7 +604,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 21,
-   "id": "76-33"
+   "id": "76-33",
+   "type": "source"
   },
   {
    "v": "⁦15⁩",
@@ -584,7 +617,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 22,
-   "id": "76-34"
+   "id": "76-34",
+   "type": "source"
   },
   {
    "v": "⁦40⁩",
@@ -596,7 +630,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 22,
-   "id": "76-35"
+   "id": "76-35",
+   "type": "source"
   },
   {
    "v": "⁦200⁩",
@@ -608,7 +643,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 23,
-   "id": "76-36"
+   "id": "76-36",
+   "type": "source"
   },
   {
    "v": "⁦300⁩",
@@ -620,7 +656,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 23,
-   "id": "76-37"
+   "id": "76-37",
+   "type": "source"
   },
   {
    "v": "⁦150⁩",
@@ -632,7 +669,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 23,
-   "id": "76-38"
+   "id": "76-38",
+   "type": "source"
   },
   {
    "v": "⁦250⁩",
@@ -644,7 +682,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 23,
-   "id": "76-39"
+   "id": "76-39",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -656,7 +695,8 @@
    "code": 76,
    "code_source": "manifest_id",
    "page_pdf": 23,
-   "id": "76-40"
+   "id": "76-40",
+   "type": "source"
   },
   {
    "v": "⁦3⁩",
@@ -667,7 +707,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-1"
+   "id": "77-1",
+   "type": "source"
   },
   {
    "v": "⁦80⁩",
@@ -678,7 +719,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-2"
+   "id": "77-2",
+   "type": "source"
   },
   {
    "v": "⁦100⁩",
@@ -689,7 +731,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-3"
+   "id": "77-3",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -700,7 +743,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-4"
+   "id": "77-4",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -711,7 +755,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-5"
+   "id": "77-5",
+   "type": "source"
   },
   {
    "v": "⁦14⁩",
@@ -722,7 +767,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-6"
+   "id": "77-6",
+   "type": "source"
   },
   {
    "v": "⁦4⁩",
@@ -733,7 +779,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-7"
+   "id": "77-7",
+   "type": "source"
   },
   {
    "v": "⁦28⁩",
@@ -744,7 +791,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-8"
+   "id": "77-8",
+   "type": "source"
   },
   {
    "v": "⁦40⁩",
@@ -755,7 +803,8 @@
    "source_id": "SRC/77-USBR-CONCRETE-MANUAL",
    "code": 77,
    "code_source": "manifest_id",
-   "id": "77-9"
+   "id": "77-9",
+   "type": "source"
   }
  ],
  "rules": [

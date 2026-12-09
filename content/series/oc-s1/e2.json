@@ -197,7 +197,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-1"
+   "id": "900-1",
+   "type": "source"
   },
   {
    "v": "⁦4⁩",
@@ -208,7 +209,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-2"
+   "id": "900-2",
+   "type": "source"
   },
   {
    "v": "⁦52⁩",
@@ -219,7 +221,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-3"
+   "id": "900-3",
+   "type": "source"
   },
   {
    "v": "⁦0.43⁩",
@@ -230,7 +233,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-4"
+   "id": "900-4",
+   "type": "source"
   },
   {
    "v": "⁦0.99⁩",
@@ -241,7 +245,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-5"
+   "id": "900-5",
+   "type": "source"
   },
   {
    "v": "⁦0.30⁩",
@@ -252,7 +257,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-6"
+   "id": "900-6",
+   "type": "source"
   },
   {
    "v": "⁦0.213⁩",
@@ -263,7 +269,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-7"
+   "id": "900-7",
+   "type": "derived"
   },
   {
    "v": "⁦0.38⁩",
@@ -274,7 +281,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-8"
+   "id": "900-8",
+   "type": "derived"
   },
   {
    "v": "⁦0.29⁩",
@@ -285,7 +293,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-9"
+   "id": "900-9",
+   "type": "derived"
   },
   {
    "v": "⁦0.062⁩",
@@ -296,7 +305,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-10"
+   "id": "900-10",
+   "type": "derived"
   },
   {
    "v": "⁦62⁩",
@@ -307,7 +317,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-11"
+   "id": "900-11",
+   "type": "derived"
   },
   {
    "v": "⁦1000⁩",
@@ -318,7 +329,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-12"
+   "id": "900-12",
+   "type": "source"
   }
  ],
  "script": {

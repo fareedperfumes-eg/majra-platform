@@ -190,7 +190,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 10,
-   "id": "192-1"
+   "id": "192-1",
+   "type": "source"
   },
   {
    "v": "⁦No.100⁩",
@@ -202,7 +203,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 10,
-   "id": "192-2"
+   "id": "192-2",
+   "type": "source"
   },
   {
    "v": "⁦0.0059⁩",
@@ -214,7 +216,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 10,
-   "id": "192-3"
+   "id": "192-3",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -226,7 +229,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 10,
-   "id": "192-4"
+   "id": "192-4",
+   "type": "source"
   },
   {
    "v": "⁦4⁩",
@@ -238,7 +242,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 10,
-   "id": "192-5"
+   "id": "192-5",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -250,7 +255,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-6"
+   "id": "192-6",
+   "type": "source"
   },
   {
    "v": "⁦1.9⁩",
@@ -262,7 +268,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-7"
+   "id": "192-7",
+   "type": "source"
   },
   {
    "v": "⁦420⁩",
@@ -274,7 +281,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-8"
+   "id": "192-8",
+   "type": "source"
   },
   {
    "v": "⁦3.2⁩",
@@ -286,7 +294,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-9"
+   "id": "192-9",
+   "type": "source"
   },
   {
    "v": "⁦1.7⁩",
@@ -298,7 +307,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-10"
+   "id": "192-10",
+   "type": "source"
   },
   {
    "v": "⁦400⁩",
@@ -310,7 +320,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-11"
+   "id": "192-11",
+   "type": "source"
   },
   {
    "v": "⁦1.4⁩",
@@ -322,7 +333,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-12"
+   "id": "192-12",
+   "type": "source"
   },
   {
    "v": "⁦1.2⁩",
@@ -334,7 +346,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-13"
+   "id": "192-13",
+   "type": "source"
   },
   {
    "v": "⁦260⁩",
@@ -346,7 +359,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-14"
+   "id": "192-14",
+   "type": "source"
   },
   {
    "v": "⁦400⁩",
@@ -358,7 +372,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-15"
+   "id": "192-15",
+   "type": "source"
   },
   {
    "v": "⁦1.5⁩",
@@ -370,7 +385,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-16"
+   "id": "192-16",
+   "type": "source"
   },
   {
    "v": "⁦340⁩",
@@ -382,7 +398,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-17"
+   "id": "192-17",
+   "type": "source"
   },
   {
    "v": "⁦120⁩",
@@ -394,7 +411,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-18"
+   "id": "192-18",
+   "type": "source"
   },
   {
    "v": "⁦1.0⁩",
@@ -406,7 +424,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-19"
+   "id": "192-19",
+   "type": "source"
   },
   {
    "v": "⁦240⁩",
@@ -418,7 +437,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-20"
+   "id": "192-20",
+   "type": "source"
   },
   {
    "v": "⁦2.1⁩",
@@ -430,7 +450,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-21"
+   "id": "192-21",
+   "type": "source"
   },
   {
    "v": "⁦2100⁩",
@@ -442,7 +463,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-22"
+   "id": "192-22",
+   "type": "source"
   },
   {
    "v": "⁦7380⁩",
@@ -454,7 +476,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-23"
+   "id": "192-23",
+   "type": "source"
   },
   {
    "v": "⁦1.5⁩",
@@ -466,7 +489,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 11,
-   "id": "192-24"
+   "id": "192-24",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -478,7 +502,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 12,
-   "id": "192-25"
+   "id": "192-25",
+   "type": "source"
   },
   {
    "v": "⁦6⁩",
@@ -490,7 +515,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 12,
-   "id": "192-26"
+   "id": "192-26",
+   "type": "source"
   },
   {
    "v": "⁦3⁩",
@@ -502,7 +528,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 12,
-   "id": "192-27"
+   "id": "192-27",
+   "type": "source"
   },
   {
    "v": "⁦0.02⁩",
@@ -514,7 +541,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 12,
-   "id": "192-28"
+   "id": "192-28",
+   "type": "source"
   },
   {
    "v": "⁦55⁩",
@@ -526,7 +554,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 16,
-   "id": "192-29"
+   "id": "192-29",
+   "type": "source"
   },
   {
    "v": "⁦125⁩",
@@ -538,7 +567,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-30"
+   "id": "192-30",
+   "type": "source"
   },
   {
    "v": "⁦135⁩",
@@ -550,7 +580,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-31"
+   "id": "192-31",
+   "type": "source"
   },
   {
    "v": "⁦95⁩",
@@ -562,7 +593,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-32"
+   "id": "192-32",
+   "type": "source"
   },
   {
    "v": "⁦120⁩",
@@ -574,7 +606,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-33"
+   "id": "192-33",
+   "type": "source"
   },
   {
    "v": "⁦80⁩",
@@ -586,7 +619,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-34"
+   "id": "192-34",
+   "type": "source"
   },
   {
    "v": "⁦105⁩",
@@ -598,7 +632,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-35"
+   "id": "192-35",
+   "type": "source"
   },
   {
    "v": "⁦75⁩",
@@ -610,7 +645,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-36"
+   "id": "192-36",
+   "type": "source"
   },
   {
    "v": "⁦100⁩",
@@ -622,7 +658,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-37"
+   "id": "192-37",
+   "type": "source"
   },
   {
    "v": "⁦20⁩",
@@ -634,7 +671,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-38"
+   "id": "192-38",
+   "type": "source"
   },
   {
    "v": "⁦50⁩",
@@ -646,7 +684,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 17,
-   "id": "192-39"
+   "id": "192-39",
+   "type": "source"
   },
   {
    "v": "⁦6⁩",
@@ -658,7 +697,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "192-40"
+   "id": "192-40",
+   "type": "source"
   },
   {
    "v": "⁦24⁩",
@@ -670,7 +710,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "192-41"
+   "id": "192-41",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -682,7 +723,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "192-42"
+   "id": "192-42",
+   "type": "source"
   },
   {
    "v": "⁦3⁩",
@@ -694,7 +736,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 18,
-   "id": "192-43"
+   "id": "192-43",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -706,7 +749,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "192-44"
+   "id": "192-44",
+   "type": "source"
   },
   {
    "v": "⁦95⁩",
@@ -718,7 +762,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "192-45"
+   "id": "192-45",
+   "type": "source"
   },
   {
    "v": "⁦4⁩",
@@ -730,7 +775,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "192-46"
+   "id": "192-46",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -742,7 +788,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "192-47"
+   "id": "192-47",
+   "type": "source"
   },
   {
    "v": "⁦200⁩",
@@ -754,7 +801,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 19,
-   "id": "192-48"
+   "id": "192-48",
+   "type": "source"
   },
   {
    "v": "⁦25⁩",
@@ -766,7 +814,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 21,
-   "id": "192-49"
+   "id": "192-49",
+   "type": "source"
   },
   {
    "v": "⁦12⁩",
@@ -778,7 +827,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 21,
-   "id": "192-50"
+   "id": "192-50",
+   "type": "source"
   },
   {
    "v": "⁦18⁩",
@@ -790,7 +840,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 21,
-   "id": "192-51"
+   "id": "192-51",
+   "type": "source"
   },
   {
    "v": "⁦100⁩",
@@ -802,7 +853,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 25,
-   "id": "192-52"
+   "id": "192-52",
+   "type": "source"
   },
   {
    "v": "⁦15,000⁩",
@@ -814,7 +866,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 25,
-   "id": "192-53"
+   "id": "192-53",
+   "type": "source"
   },
   {
    "v": "⁦6⁩",
@@ -826,7 +879,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 25,
-   "id": "192-54"
+   "id": "192-54",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -838,7 +892,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-55"
+   "id": "192-55",
+   "type": "source"
   },
   {
    "v": "⁦8⁩",
@@ -850,7 +905,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-56"
+   "id": "192-56",
+   "type": "source"
   },
   {
    "v": "⁦12⁩",
@@ -862,7 +918,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-57"
+   "id": "192-57",
+   "type": "source"
   },
   {
    "v": "⁦15⁩",
@@ -874,7 +931,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-58"
+   "id": "192-58",
+   "type": "source"
   },
   {
    "v": "⁦4⁩",
@@ -886,7 +944,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-59"
+   "id": "192-59",
+   "type": "source"
   },
   {
    "v": "⁦4⁩",
@@ -898,7 +957,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-60"
+   "id": "192-60",
+   "type": "source"
   },
   {
    "v": "⁦90⁩",
@@ -910,7 +970,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-61"
+   "id": "192-61",
+   "type": "source"
   },
   {
    "v": "⁦95⁩",
@@ -922,7 +983,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-62"
+   "id": "192-62",
+   "type": "source"
   },
   {
    "v": "⁦100⁩",
@@ -934,7 +996,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-63"
+   "id": "192-63",
+   "type": "source"
   },
   {
    "v": "⁦95⁩",
@@ -946,7 +1009,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 26,
-   "id": "192-64"
+   "id": "192-64",
+   "type": "source"
   },
   {
    "v": "⁦90⁩",
@@ -958,7 +1022,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-65"
+   "id": "192-65",
+   "type": "source"
   },
   {
    "v": "⁦95⁩",
@@ -970,7 +1035,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-66"
+   "id": "192-66",
+   "type": "source"
   },
   {
    "v": "⁦75⁩",
@@ -982,7 +1048,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-67"
+   "id": "192-67",
+   "type": "source"
   },
   {
    "v": "⁦85⁩",
@@ -994,7 +1061,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-68"
+   "id": "192-68",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -1006,7 +1074,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-69"
+   "id": "192-69",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -1018,7 +1087,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-70"
+   "id": "192-70",
+   "type": "source"
   },
   {
    "v": "⁦12⁩",
@@ -1030,7 +1100,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-71"
+   "id": "192-71",
+   "type": "source"
   },
   {
    "v": "⁦8⁩",
@@ -1042,7 +1113,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-72"
+   "id": "192-72",
+   "type": "source"
   },
   {
    "v": "⁦6⁩",
@@ -1054,7 +1126,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-73"
+   "id": "192-73",
+   "type": "source"
   },
   {
    "v": "⁦4⁩",
@@ -1066,7 +1139,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-74"
+   "id": "192-74",
+   "type": "source"
   },
   {
    "v": "⁦8⁩",
@@ -1078,7 +1152,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-75"
+   "id": "192-75",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -1090,7 +1165,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-76"
+   "id": "192-76",
+   "type": "source"
   },
   {
    "v": "⁦3⁩",
@@ -1102,7 +1178,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-77"
+   "id": "192-77",
+   "type": "source"
   },
   {
    "v": "⁦18,000⁩",
@@ -1114,7 +1191,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-78"
+   "id": "192-78",
+   "type": "source"
   },
   {
    "v": "⁦25,000⁩",
@@ -1126,7 +1204,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-79"
+   "id": "192-79",
+   "type": "source"
   },
   {
    "v": "⁦80⁩",
@@ -1138,7 +1217,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-80"
+   "id": "192-80",
+   "type": "source"
   },
   {
    "v": "⁦100⁩",
@@ -1150,7 +1230,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-81"
+   "id": "192-81",
+   "type": "source"
   },
   {
    "v": "⁦20,000⁩",
@@ -1162,7 +1243,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-82"
+   "id": "192-82",
+   "type": "source"
   },
   {
    "v": "⁦6.5⁩",
@@ -1174,7 +1256,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-83"
+   "id": "192-83",
+   "type": "source"
   },
   {
    "v": "⁦250⁩",
@@ -1186,7 +1269,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-84"
+   "id": "192-84",
+   "type": "source"
   },
   {
    "v": "⁦500⁩",
@@ -1198,7 +1282,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-85"
+   "id": "192-85",
+   "type": "source"
   },
   {
    "v": "⁦7⁩",
@@ -1210,7 +1295,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-86"
+   "id": "192-86",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -1222,7 +1308,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-87"
+   "id": "192-87",
+   "type": "source"
   },
   {
    "v": "⁦16⁩",
@@ -1234,7 +1321,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 27,
-   "id": "192-88"
+   "id": "192-88",
+   "type": "source"
   },
   {
    "v": "⁦6⁩",
@@ -1246,7 +1334,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 28,
-   "id": "192-89"
+   "id": "192-89",
+   "type": "source"
   },
   {
    "v": "⁦15⁩",
@@ -1258,7 +1347,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 28,
-   "id": "192-90"
+   "id": "192-90",
+   "type": "source"
   },
   {
    "v": "⁦18⁩",
@@ -1270,7 +1360,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 28,
-   "id": "192-91"
+   "id": "192-91",
+   "type": "source"
   },
   {
    "v": "⁦40⁩",
@@ -1282,7 +1373,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 28,
-   "id": "192-92"
+   "id": "192-92",
+   "type": "source"
   },
   {
    "v": "⁦25⁩",
@@ -1294,7 +1386,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 28,
-   "id": "192-93"
+   "id": "192-93",
+   "type": "source"
   },
   {
    "v": "⁦50⁩",
@@ -1306,7 +1399,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 28,
-   "id": "192-94"
+   "id": "192-94",
+   "type": "source"
   },
   {
    "v": "⁦12⁩",
@@ -1318,7 +1412,8 @@
    "code": 192,
    "code_source": "manifest_id",
    "page_pdf": 31,
-   "id": "192-95"
+   "id": "192-95",
+   "type": "source"
   }
  ],
  "rules": [

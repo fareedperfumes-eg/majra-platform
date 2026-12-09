@@ -212,7 +212,8 @@
    "code_source": "src_dash",
    "page": 505,
    "page_source": "prose",
-   "id": "74-1"
+   "id": "74-1",
+   "type": "source"
   },
   {
    "v": "⁦6⁩",
@@ -225,7 +226,8 @@
    "code_source": "src_dash",
    "page": 505,
    "page_source": "prose",
-   "id": "74-2"
+   "id": "74-2",
+   "type": "source"
   }
  ],
  "rules": [

@@ -153,7 +153,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-1"
+   "id": "101-1",
+   "type": "source"
   },
   {
    "v": "⁦30 cm⁩",
@@ -162,7 +163,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-2"
+   "id": "101-2",
+   "type": "source"
   },
   {
    "v": "⁦2.5 inches⁩",
@@ -171,7 +173,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-3"
+   "id": "101-3",
+   "type": "source"
   },
   {
    "v": "⁦2/3 fy⁩",
@@ -180,7 +183,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-4"
+   "id": "101-4",
+   "type": "source"
   },
   {
    "v": "⁦4 in.⁩",
@@ -189,7 +193,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-5"
+   "id": "101-5",
+   "type": "source"
   },
   {
    "v": "⁦6 in.⁩",
@@ -198,7 +203,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-6"
+   "id": "101-6",
+   "type": "source"
   },
   {
    "v": "⁦24 in.⁩",
@@ -207,7 +213,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-7"
+   "id": "101-7",
+   "type": "source"
   },
   {
    "v": "⁦15 cm⁩",
@@ -216,7 +223,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-8"
+   "id": "101-8",
+   "type": "source"
   },
   {
    "v": "⁦3 in.⁩",
@@ -225,7 +233,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-9"
+   "id": "101-9",
+   "type": "source"
   },
   {
    "v": "⁦1.5 times⁩",
@@ -234,7 +243,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-10"
+   "id": "101-10",
+   "type": "source"
   },
   {
    "v": "⁦2.5 times⁩",
@@ -243,7 +253,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-11"
+   "id": "101-11",
+   "type": "source"
   },
   {
    "v": "⁦No. 11⁩",
@@ -252,7 +263,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-12"
+   "id": "101-12",
+   "type": "source"
   },
   {
    "v": "⁦5 ft⁩",
@@ -261,7 +273,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-13"
+   "id": "101-13",
+   "type": "source"
   },
   {
    "v": "⁦1.5 m⁩",
@@ -270,7 +283,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-14"
+   "id": "101-14",
+   "type": "source"
   },
   {
    "v": "⁦0.003⁩",
@@ -279,7 +293,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-15"
+   "id": "101-15",
+   "type": "source"
   },
   {
    "v": "⁦45 degrees⁩",
@@ -288,7 +303,8 @@
    "source_id": "SRC/USACE-EM2104",
    "code": 101,
    "code_source": "manifest_id",
-   "id": "101-16"
+   "id": "101-16",
+   "type": "source"
   },
   {
    "v": "⁦19⁩",
@@ -297,7 +313,8 @@
    "source_id": "SRC/USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "id": "153-1"
+   "id": "153-1",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -306,7 +323,8 @@
    "source_id": "SRC/USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "id": "153-2"
+   "id": "153-2",
+   "type": "source"
   },
   {
    "v": "⁦35⁩",
@@ -315,7 +333,8 @@
    "source_id": "SRC/USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "id": "153-3"
+   "id": "153-3",
+   "type": "source"
   },
   {
    "v": "⁦90⁩",
@@ -324,7 +343,8 @@
    "source_id": "SRC/USACE-CONTRACT-ADMIN",
    "code": 153,
    "code_source": "manifest_id",
-   "id": "153-4"
+   "id": "153-4",
+   "type": "source"
   },
   {
    "v": "⁦30⁩",
@@ -333,7 +353,8 @@
    "source_id": "SRC/FHWA-CONSTRUCTION-GUIDE",
    "code": 99,
    "code_source": "manifest_id",
-   "id": "99-1"
+   "id": "99-1",
+   "type": "source"
   }
  ],
  "rules": [

@@ -201,7 +201,8 @@
    "source_id": "SRC/120",
    "code": "120",
    "code_source": "src_dash",
-   "id": "120-1"
+   "id": "120-1",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -212,7 +213,8 @@
    "source_id": "SRC/120",
    "code": "120",
    "code_source": "src_dash",
-   "id": "120-2"
+   "id": "120-2",
+   "type": "source"
   },
   {
    "v": "⁦1:10000⁩",
@@ -223,7 +225,8 @@
    "source_id": "SRC/120",
    "code": "120",
    "code_source": "src_dash",
-   "id": "120-3"
+   "id": "120-3",
+   "type": "source"
   },
   {
    "v": "⁦100⁩",
@@ -234,7 +237,8 @@
    "source_id": "SRC/120",
    "code": "120",
    "code_source": "src_dash",
-   "id": "120-4"
+   "id": "120-4",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -245,7 +249,8 @@
    "source_id": "SRC/120",
    "code": "120",
    "code_source": "src_dash",
-   "id": "120-5"
+   "id": "120-5",
+   "type": "source"
   },
   {
    "v": "⁦0.01⁩",
@@ -256,7 +261,8 @@
    "source_id": "SRC/120",
    "code": "120",
    "code_source": "src_dash",
-   "id": "120-6"
+   "id": "120-6",
+   "type": "source"
   }
  ],
  "rules": [

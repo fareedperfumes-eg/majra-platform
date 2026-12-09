@@ -177,7 +177,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-1"
+   "id": "49-1",
+   "type": "source"
   },
   {
    "v": "⁦2048⁩",
@@ -190,7 +191,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-2"
+   "id": "49-2",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -203,7 +205,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-3"
+   "id": "49-3",
+   "type": "source"
   },
   {
    "v": "⁦47.5⁩",
@@ -216,7 +219,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-4"
+   "id": "49-4",
+   "type": "source"
   },
   {
    "v": "⁦0.10⁩",
@@ -229,7 +233,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-5"
+   "id": "49-5",
+   "type": "source"
   },
   {
    "v": "⁦71⁩",
@@ -242,7 +247,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-6"
+   "id": "49-6",
+   "type": "source"
   },
   {
    "v": "⁦94.4⁩",
@@ -255,7 +261,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-7"
+   "id": "49-7",
+   "type": "source"
   },
   {
    "v": "⁦99.4⁩",
@@ -268,7 +275,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-8"
+   "id": "49-8",
+   "type": "source"
   },
   {
    "v": "⁦2.75⁩",
@@ -281,7 +289,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-9"
+   "id": "49-9",
+   "type": "source"
   },
   {
    "v": "⁦0.84⁩",
@@ -294,7 +303,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-10"
+   "id": "49-10",
+   "type": "source"
   }
  ],
  "script": {

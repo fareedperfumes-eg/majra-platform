@@ -202,7 +202,8 @@
    "code_source": "src_dash",
    "page": 60,
    "page_source": "prose",
-   "id": "220-1"
+   "id": "220-1",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -215,7 +216,8 @@
    "code_source": "src_dash",
    "page": 60,
    "page_source": "prose",
-   "id": "220-2"
+   "id": "220-2",
+   "type": "source"
   },
   {
    "v": "⁦30⁩",
@@ -228,7 +230,8 @@
    "code_source": "src_dash",
    "page": 83,
    "page_source": "prose",
-   "id": "220-3"
+   "id": "220-3",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -241,7 +244,8 @@
    "code_source": "src_dash",
    "page": 83,
    "page_source": "prose",
-   "id": "220-4"
+   "id": "220-4",
+   "type": "source"
   },
   {
    "v": "⁦100⁩",
@@ -254,7 +258,8 @@
    "code_source": "src_dash",
    "page": 83,
    "page_source": "prose",
-   "id": "220-5"
+   "id": "220-5",
+   "type": "source"
   }
  ],
  "rules": [

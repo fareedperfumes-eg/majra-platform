@@ -108,7 +108,8 @@
    "source_id": "SRC/OPENSTAX-UP1",
    "code": "202",
    "code_source": "manifest_id",
-   "id": "202-1"
+   "id": "202-1",
+   "type": "source"
   },
   {
    "v": "⁦3000⁩",
@@ -117,7 +118,8 @@
    "source_id": "SRC/OPENSTAX-UP1",
    "code": "202",
    "code_source": "manifest_id",
-   "id": "202-2"
+   "id": "202-2",
+   "type": "source"
   },
   {
    "v": "⁦0.4⁩",
@@ -126,7 +128,8 @@
    "source_id": "SRC/REIN-FM",
    "code": "188",
    "code_source": "manifest_id",
-   "id": "188-1"
+   "id": "188-1",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -135,7 +138,8 @@
    "source_id": "SRC/REIN-FM",
    "code": "188",
    "code_source": "manifest_id",
-   "id": "188-2"
+   "id": "188-2",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -144,7 +148,8 @@
    "source_id": "SRC/REIN-FM",
    "code": "188",
    "code_source": "manifest_id",
-   "id": "188-3"
+   "id": "188-3",
+   "type": "source"
   },
   {
    "v": "⁦30⁩",
@@ -153,7 +158,8 @@
    "source_id": "SRC/REIN-FM",
    "code": "188",
    "code_source": "manifest_id",
-   "id": "188-4"
+   "id": "188-4",
+   "type": "source"
   },
   {
    "v": "⁦0.05 m/sec⁩",

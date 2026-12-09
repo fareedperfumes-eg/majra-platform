@@ -211,7 +211,8 @@
    "code": "153",
    "code_source": "src_dash",
    "page_pdf": 24,
-   "id": "153-1"
+   "id": "153-1",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -223,7 +224,8 @@
    "code": "153",
    "code_source": "src_dash",
    "page_pdf": 24,
-   "id": "153-2"
+   "id": "153-2",
+   "type": "source"
   },
   {
    "v": "⁦9⁩",
@@ -235,7 +237,8 @@
    "code": "153",
    "code_source": "src_dash",
    "page_pdf": 24,
-   "id": "153-3"
+   "id": "153-3",
+   "type": "source"
   }
  ],
  "rules": [

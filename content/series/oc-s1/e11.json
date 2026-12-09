@@ -183,7 +183,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-1"
+   "id": "49-1",
+   "type": "source"
   }
  ],
  "script": {

@@ -102,7 +102,8 @@
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
    "code_source": "manifest_id",
-   "id": "228-1"
+   "id": "228-1",
+   "type": "source"
   },
   {
    "v": "⁦0.2618⁩",
@@ -111,7 +112,8 @@
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
    "code_source": "manifest_id",
-   "id": "228-2"
+   "id": "228-2",
+   "type": "source"
   },
   {
    "v": "⁦1,550⁩",
@@ -120,7 +122,8 @@
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
    "code_source": "manifest_id",
-   "id": "228-3"
+   "id": "228-3",
+   "type": "source"
   },
   {
    "v": "⁦100 linear feet⁩",
@@ -129,7 +132,8 @@
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
    "code_source": "manifest_id",
-   "id": "228-4"
+   "id": "228-4",
+   "type": "source"
   },
   {
    "v": "⁦100 feet⁩",
@@ -138,7 +142,8 @@
    "source_id": "SRC/NRCS-NEH645-CH5",
    "code": 228,
    "code_source": "manifest_id",
-   "id": "228-5"
+   "id": "228-5",
+   "type": "source"
   },
   {
    "v": "⁦40 ft²⁩",

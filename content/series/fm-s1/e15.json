@@ -114,7 +114,8 @@
    "source_id": "SRC/OPENSTAX-UP1",
    "code": "202",
    "code_source": "manifest_id",
-   "id": "202-1"
+   "id": "202-1",
+   "type": "source"
   },
   {
    "v": "⁦3000⁩",
@@ -123,7 +124,8 @@
    "source_id": "SRC/OPENSTAX-UP1",
    "code": "202",
    "code_source": "manifest_id",
-   "id": "202-2"
+   "id": "202-2",
+   "type": "source"
   },
   {
    "v": "⁦0.065 N/m⁩",
@@ -132,7 +134,8 @@
    "source_id": "SRC/USBR-MONO-41",
    "code": "206",
    "code_source": "manifest_id",
-   "id": "206-1"
+   "id": "206-1",
+   "type": "source"
   },
   {
    "v": "⁦0.085 N/m⁩",
@@ -141,7 +144,8 @@
    "source_id": "SRC/USBR-MONO-41",
    "code": "206",
    "code_source": "manifest_id",
-   "id": "206-2"
+   "id": "206-2",
+   "type": "source"
   },
   {
    "v": "⁦0.25 m³/sec⁩",
@@ -150,7 +154,8 @@
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
    "code_source": "manifest_id",
-   "id": "187-1"
+   "id": "187-1",
+   "type": "source"
   },
   {
    "v": "⁦2 Bar⁩",
@@ -159,7 +164,8 @@
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
    "code_source": "manifest_id",
-   "id": "187-2"
+   "id": "187-2",
+   "type": "source"
   },
   {
    "v": "⁦2500 kW⁩",
@@ -168,7 +174,8 @@
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
    "code_source": "manifest_id",
-   "id": "187-3"
+   "id": "187-3",
+   "type": "source"
   },
   {
    "v": "⁦4⁩",
@@ -177,7 +184,8 @@
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
    "code_source": "manifest_id",
-   "id": "187-4"
+   "id": "187-4",
+   "type": "source"
   },
   {
    "v": "⁦16 m³/sec⁩",
@@ -186,7 +194,8 @@
    "source_id": "SRC/BAR-MEIR",
    "code": "187",
    "code_source": "manifest_id",
-   "id": "187-5"
+   "id": "187-5",
+   "type": "source"
   },
   {
    "v": "⁦32 Bar⁩",

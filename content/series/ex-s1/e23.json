@@ -202,7 +202,8 @@
    "code_source": "src_dash",
    "page": 24,
    "page_source": "prose",
-   "id": "100-1"
+   "id": "100-1",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -215,7 +216,8 @@
    "code_source": "src_dash",
    "page": 21,
    "page_source": "prose",
-   "id": "100-2"
+   "id": "100-2",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -228,7 +230,8 @@
    "code_source": "src_dash",
    "page": 21,
    "page_source": "prose",
-   "id": "100-3"
+   "id": "100-3",
+   "type": "source"
   }
  ],
  "rules": [

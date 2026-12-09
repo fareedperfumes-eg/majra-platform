@@ -415,7 +415,8 @@
    "source_id": "SRC/74",
    "code": 74,
    "code_source": "manifest_id",
-   "id": "74-1"
+   "id": "74-1",
+   "type": "source"
   },
   {
    "v": "⁦3000⁩",
@@ -426,7 +427,8 @@
    "source_id": "SRC/74",
    "code": 74,
    "code_source": "manifest_id",
-   "id": "74-2"
+   "id": "74-2",
+   "type": "source"
   },
   {
    "v": "⁦500⁩",
@@ -437,7 +439,8 @@
    "source_id": "SRC/74",
    "code": 74,
    "code_source": "manifest_id",
-   "id": "74-3"
+   "id": "74-3",
+   "type": "source"
   },
   {
    "v": "⁦450⁩",
@@ -448,7 +451,8 @@
    "source_id": "SRC/74",
    "code": 74,
    "code_source": "manifest_id",
-   "id": "74-4"
+   "id": "74-4",
+   "type": "source"
   },
   {
    "v": "⁦2000⁩",
@@ -459,7 +463,8 @@
    "source_id": "SRC/74",
    "code": 74,
    "code_source": "manifest_id",
-   "id": "74-5"
+   "id": "74-5",
+   "type": "source"
   },
   {
    "v": "⁦300⁩",
@@ -470,7 +475,8 @@
    "source_id": "SRC/74",
    "code": 74,
    "code_source": "manifest_id",
-   "id": "74-6"
+   "id": "74-6",
+   "type": "source"
   },
   {
    "v": "⁦18⁩",
@@ -481,7 +487,8 @@
    "source_id": "SRC/93",
    "code": 93,
    "code_source": "manifest_id",
-   "id": "93-1"
+   "id": "93-1",
+   "type": "source"
   },
   {
    "v": "⁦24⁩",
@@ -503,7 +510,8 @@
    "source_id": "SRC/93",
    "code": 93,
    "code_source": "manifest_id",
-   "id": "93-3"
+   "id": "93-3",
+   "type": "source"
   },
   {
    "v": "⁦8⁩",
@@ -514,7 +522,8 @@
    "source_id": "SRC/93",
    "code": 93,
    "code_source": "manifest_id",
-   "id": "93-4"
+   "id": "93-4",
+   "type": "source"
   },
   {
    "v": "⁦600⁩",
@@ -525,7 +534,8 @@
    "source_id": "SRC/74",
    "code": 74,
    "code_source": "manifest_id",
-   "id": "74-7"
+   "id": "74-7",
+   "type": "source"
   }
  ],
  "rules": [

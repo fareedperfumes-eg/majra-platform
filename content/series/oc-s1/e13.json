@@ -199,7 +199,8 @@
    "kind": "source",
    "code": "72",
    "code_source": "sid_num",
-   "id": "72-1"
+   "id": "72-1",
+   "type": "source"
   },
   {
    "v": "⁦0.7⁩",
@@ -212,7 +213,8 @@
    "kind": "source",
    "code": "72",
    "code_source": "sid_num",
-   "id": "72-2"
+   "id": "72-2",
+   "type": "source"
   },
   {
    "v": "⁦0.5⁩",
@@ -225,7 +227,8 @@
    "kind": "source",
    "code": "72",
    "code_source": "sid_num",
-   "id": "72-3"
+   "id": "72-3",
+   "type": "source"
   },
   {
    "v": "⁦1.0⁩",
@@ -238,7 +241,8 @@
    "kind": "source",
    "code": "72",
    "code_source": "sid_num",
-   "id": "72-4"
+   "id": "72-4",
+   "type": "source"
   },
   {
    "v": "⁦1/6⁩",
@@ -251,7 +255,8 @@
    "kind": "source",
    "code": "72",
    "code_source": "sid_num",
-   "id": "72-5"
+   "id": "72-5",
+   "type": "source"
   },
   {
    "v": "⁦3⁩",
@@ -264,7 +269,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-1"
+   "id": "49-1",
+   "type": "source"
   }
  ],
  "script": {

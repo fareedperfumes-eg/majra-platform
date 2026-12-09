@@ -264,7 +264,8 @@
    "source_id": "SRC/99",
    "code": "99",
    "code_source": "src_dash",
-   "id": "99-1"
+   "id": "99-1",
+   "type": "source"
   },
   {
    "v": "⁦6⁩",
@@ -275,7 +276,8 @@
    "source_id": "SRC/99",
    "code": "99",
    "code_source": "src_dash",
-   "id": "99-2"
+   "id": "99-2",
+   "type": "source"
   },
   {
    "v": "⁦1⁩",
@@ -286,7 +288,8 @@
    "source_id": "SRC/99",
    "code": "99",
    "code_source": "src_dash",
-   "id": "99-3"
+   "id": "99-3",
+   "type": "source"
   }
  ],
  "rules": [

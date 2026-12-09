@@ -282,7 +282,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-1"
+   "id": "900-1",
+   "type": "source"
   },
   {
    "v": "⁦1000⁩",
@@ -295,7 +296,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-2"
+   "id": "900-2",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -308,7 +310,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-3"
+   "id": "900-3",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -321,7 +324,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-4"
+   "id": "900-4",
+   "type": "source"
   },
   {
    "v": "⁦30⁩",
@@ -334,7 +338,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-5"
+   "id": "900-5",
+   "type": "derived"
   },
   {
    "v": "⁦20⁩",
@@ -347,7 +352,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-6"
+   "id": "900-6",
+   "type": "source"
   },
   {
    "v": "⁦60⁩",
@@ -360,7 +366,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-7"
+   "id": "900-7",
+   "type": "derived"
   },
   {
    "v": "⁦100⁩",
@@ -373,7 +380,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-8"
+   "id": "900-8",
+   "type": "source"
   },
   {
    "v": "⁦40⁩",
@@ -386,7 +394,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-9"
+   "id": "900-9",
+   "type": "source"
   },
   {
    "v": "⁦0.1⁩",
@@ -399,7 +408,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-10"
+   "id": "900-10",
+   "type": "source"
   },
   {
    "v": "⁦0.05⁩",
@@ -412,7 +422,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-11"
+   "id": "900-11",
+   "type": "source"
   },
   {
    "v": "⁦0.15⁩",
@@ -425,7 +436,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-12"
+   "id": "900-12",
+   "type": "source"
   },
   {
    "v": "⁦10⁩",
@@ -438,7 +450,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-13"
+   "id": "900-13",
+   "type": "source"
   },
   {
    "v": "⁦5⁩",
@@ -451,7 +464,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-14"
+   "id": "900-14",
+   "type": "source"
   },
   {
    "v": "⁦20⁩",
@@ -464,7 +478,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-15"
+   "id": "900-15",
+   "type": "source"
   },
   {
    "v": "⁦50⁩",
@@ -477,7 +492,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-16"
+   "id": "900-16",
+   "type": "source"
   },
   {
    "v": "⁦0.40⁩",
@@ -490,7 +506,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-17"
+   "id": "900-17",
+   "type": "derived"
   },
   {
    "v": "⁦0.75⁩",
@@ -503,7 +520,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-18"
+   "id": "900-18",
+   "type": "source"
   },
   {
    "v": "⁦0.30⁩",
@@ -516,7 +534,8 @@
    "kind": "source",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-19"
+   "id": "900-19",
+   "type": "derived"
   },
   {
    "v": "⁦33⁩",
@@ -528,7 +547,8 @@
    "printed_page": "",
    "kind": "derived",
    "code": null,
-   "id": "n-1"
+   "id": "n-1",
+   "type": "derived"
   },
   {
    "v": "⁦1.486⁩",
@@ -541,7 +561,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-1"
+   "id": "49-1",
+   "type": "derived"
   },
   {
    "v": "⁦2.208⁩",
@@ -554,7 +575,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-2"
+   "id": "49-2",
+   "type": "source"
   },
   {
    "v": "⁦0.030⁩",
@@ -567,7 +589,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-3"
+   "id": "49-3",
+   "type": "source"
   },
   {
    "v": "⁦0.070⁩",
@@ -580,7 +603,8 @@
    "kind": "source",
    "code": "49",
    "code_source": "sid_num",
-   "id": "49-4"
+   "id": "49-4",
+   "type": "source"
   },
   {
    "v": "⁦57⁩",
@@ -592,7 +616,8 @@
    "printed_page": "",
    "kind": "derived",
    "code": null,
-   "id": "n-2"
+   "id": "n-2",
+   "type": "source"
   },
   {
    "v": "⁦4.9⁩",
@@ -604,7 +629,8 @@
    "printed_page": "",
    "kind": "derived",
    "code": null,
-   "id": "n-3"
+   "id": "n-3",
+   "type": "derived"
   }
  ],
  "script": {

@@ -299,7 +299,8 @@
    "code_source": "manifest_id",
    "page_pdf": 33,
    "printed": "23",
-   "id": "151-1"
+   "id": "151-1",
+   "type": "source"
   },
   {
    "v": "⁦1500⁩",
@@ -310,7 +311,8 @@
    "code_source": "manifest_id",
    "page_pdf": 33,
    "printed": "23",
-   "id": "151-2"
+   "id": "151-2",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -332,7 +334,8 @@
    "code_source": "manifest_id",
    "page_pdf": 33,
    "printed": "23",
-   "id": "151-4"
+   "id": "151-4",
+   "type": "source"
   },
   {
    "v": "⁦20⁩",
@@ -343,7 +346,8 @@
    "code_source": "manifest_id",
    "page_pdf": 33,
    "printed": "23",
-   "id": "151-5"
+   "id": "151-5",
+   "type": "source"
   }
  ],
  "script": {

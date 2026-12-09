@@ -211,7 +211,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-1"
+   "id": "900-1",
+   "type": "source"
   },
   {
    "v": "⁦30⁩",
@@ -222,7 +223,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-2"
+   "id": "900-2",
+   "type": "source"
   },
   {
    "v": "⁦0.75⁩",
@@ -233,7 +235,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-3"
+   "id": "900-3",
+   "type": "source"
   },
   {
    "v": "⁦20⁩",
@@ -244,7 +247,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-4"
+   "id": "900-4",
+   "type": "source"
   },
   {
    "v": "⁦50⁩",
@@ -255,7 +259,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-5"
+   "id": "900-5",
+   "type": "source"
   },
   {
    "v": "⁦0.40⁩",
@@ -266,7 +271,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-6"
+   "id": "900-6",
+   "type": "derived"
   },
   {
    "v": "⁦0.30⁩",
@@ -277,7 +283,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-7"
+   "id": "900-7",
+   "type": "derived"
   },
   {
    "v": "⁦0.20⁩",
@@ -288,7 +295,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-8"
+   "id": "900-8",
+   "type": "source"
   },
   {
    "v": "⁦0.40⁩",
@@ -299,7 +307,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-9"
+   "id": "900-9",
+   "type": "source"
   },
   {
    "v": "⁦1.5⁩",
@@ -310,7 +319,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-10"
+   "id": "900-10",
+   "type": "source"
   },
   {
    "v": "⁦2⁩",
@@ -321,7 +331,8 @@
    "source_id": "SRC/900",
    "code": "900",
    "code_source": "sid_num",
-   "id": "900-11"
+   "id": "900-11",
+   "type": "source"
   },
   {
    "v": "⁦133⁩",
@@ -334,7 +345,8 @@
    "code_source": "sid_num",
    "page": 133,
    "page_source": "prose",
-   "id": "49-1"
+   "id": "49-1",
+   "type": "source"
   }
  ],
  "script": {
