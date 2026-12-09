@@ -5,8 +5,8 @@
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · المسار ٢١ · النمذجة وإدارة البيانات الهندسية',ep:'ir-s1 · bm-s1 · e4',
- title:'Civil 3D: سطح المنشأ وكميات الحفر والردم',en:'CIVIL 3D: THE SITE MODEL AND THE QUANTITIES THAT COM',
- src:'الدرس: Civil 3D · مَجْرَى',src2:'المصدر: ⁦ERDC/ITL SR-24-3⁩ — ⁦§2.2.1 Modeling Area⁩',
+ title:'Civil 3D: سطح المنشأ وكميات الحفر والردم',en:'CIVIL 3D: THE SITE MODEL AND THE QUANTITIES',
+ src:'الدرس: Civil 3D · مَجْرَى',src2:'المصدر: ⁦ERDC/ITL SR-24-3⁩ — ⁦⁦§2⁩.2.1 Modeling Area⁩',
  next:{label:'الحلقة الجاية',title:'GIS وQGIS وArcGIS: الرقم اللي بيبقى مكان'}};
 const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
 let _db=null;
@@ -126,9 +126,8 @@ const SCENES=[
  {caption:'والأمثلة في المعيار نفسه', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
-   row(1790,392,'والأمثلة في المعيار نفسه',WH,seg(p,0.06,0.26),44);
-   row(1790,470,'أيقونات المكوّنات بتتجمع في نفس الإطار',WH,seg(p,0.11,0.31),30);
-   {const a=seg(p,0.16,0.36);
+   row(1790,470,'أيقونات المكوّنات بتتجمع في نفس الإطار',WH,seg(p,0.06,0.26),30);
+   {const a=seg(p,0.11,0.31);
     {const a=seg(p,0.06,0.26);
     const docLine=(words,hl,y,size)=>{ctx.save();ctx.textAlign='right';ctx.textBaseline='middle';let x=830;for(const w of words){const hi=(w===hl||w.replace(/^و/,'')===hl);ctx.font=(hi?'700 ':'400 ')+size+'px '+AR;ctx.fillStyle=hi?GOLD:WH;const t=fixNums(w);ctx.fillText(t,x,y);x-=ctx.measureText(t).width+13;}ctx.restore();};
     docLine(["تضاريس", "وطرق", "وحواف", "أرصفة"],"",430,40);
@@ -154,9 +153,8 @@ const SCENES=[
  {caption:'والمعيار بيقول حاجة عملية', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
-   row(1790,392,'والمعيار بيقول حاجة عملية',WH,seg(p,0.06,0.26),44);
-   row(1790,470,'مقارنة بين ملف واحد بمنطقة واحدة وملف',WH,seg(p,0.11,0.31),30);
-   {const a=seg(p,0.16,0.36);
+   row(1790,470,'مقارنة بين ملف واحد بمنطقة واحدة وملف',WH,seg(p,0.06,0.26),30);
+   {const a=seg(p,0.11,0.31);
     {const a=seg(p,0.06,0.26);
     const docLine=(words,hl,y,size)=>{ctx.save();ctx.textAlign='right';ctx.textBaseline='middle';let x=830;for(const w of words){const hi=(w===hl||w.replace(/^و/,'')===hl);ctx.font=(hi?'700 ':'400 ')+size+'px '+AR;ctx.fillStyle=hi?GOLD:WH;const t=fixNums(w);ctx.fillText(t,x,y);x-=ctx.measureText(t).width+13;}ctx.restore();};
     docLine(["ملف", "AutoCAD", "الواحد", "فيه"],"",430,40);
@@ -236,15 +234,16 @@ const SCENES=[
  {caption:'وللحجوم غير المنتظمة في المشاريع الخطية زي', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
-   row(1790,392,'وللحجوم غير المنتظمة في المشاريع الخطية زي الطريق أو السد',WH,seg(p,0.06,0.26),44);
+   row(1790,392,'الطريقة الشائعة هي متوسط المساحات',WH,seg(p,0.06,0.26),44);
    row(1790,470,'مقطعين عرضيين بينهم مسافة',WH,seg(p,0.11,0.31),30);
    row(1790,544,'والمساحة بتتحسب',WH,seg(p,0.16,0.36),30);
    row(1790,618,'وسهم بيوضح زيادة المقطاع بتقلل الدقة',WH,seg(p,0.21,0.41),30);
    {const a=seg(p,0.26,0.46);
     {const a=seg(p,0.06,0.26);
     const docLine=(words,hl,y,size)=>{ctx.save();ctx.textAlign='right';ctx.textBaseline='middle';let x=830;for(const w of words){const hi=(w===hl||w.replace(/^و/,'')===hl);ctx.font=(hi?'700 ':'400 ')+size+'px '+AR;ctx.fillStyle=hi?GOLD:WH;const t=fixNums(w);ctx.fillText(t,x,y);x-=ctx.measureText(t).width+13;}ctx.restore();};
-    docLine(["الطريقة", "الشائعة", "هي", "متوسط"],"",430,40);
-    docLine(["المساحات"],"",516,40);
+    docLine(["وللحجوم", "غير", "المنتظمة", "في"],"",430,40);
+    docLine(["المشاريع", "الخطية", "زي"],"",516,40);
+    docLine(["الطريق", "أو", "السد"],"",602,40);
     }
    }
  }},
