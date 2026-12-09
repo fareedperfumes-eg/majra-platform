@@ -1,22 +1,17 @@
 {
  "chapters": {
   "total": 144,
-  "ok": 139,
-  "not_measured": 4,
+  "ok": 143,
+  "not_measured": 0,
   "fail": 1,
   "known_fail": 1
  },
- "not_measured_detail": [
-  "v8/ch08 · 6. هوية مش مسجّلة (مش غلط): 278: بصمة sha256 — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف",
-  "v8/ch09 · 6. هوية مش مسجّلة (مش غلط): 278: بصمة sha256 — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف",
-  "v8/ch10 · 6. هوية مش مسجّلة (مش غلط): 278: بصمة sha256 — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف",
-  "v8/ch12 · 6. هوية مش مسجّلة (مش غلط): 278: بصمة sha256 — الحجم بيتقاس من الملف نفسه (stat -c%s)، ومش مسجّل في الصف"
- ],
+ "not_measured_detail": [],
  "fail_chapters": [
   "v8/ch07"
  ],
  "citation_only": 1,
- "head_sha": "e025432a42243df6289e7d8a33aaf2e14abb9ad9",
+ "head_sha": "8d30a515db499ab3a4a807ddb39880b46dbfc6e0",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
  "checker_sha256": "9503fa182dda9dbf535b1baade20ef2455ea6765e3a83dcf2386ef436618585e",
  "baselines": {
