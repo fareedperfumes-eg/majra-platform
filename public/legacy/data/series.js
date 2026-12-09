@@ -82225,7 +82225,7 @@ window.SERIES = {
         "n": 3,
         "dur": 70,
         "vo": "زمن الرحلة هو زمن الموجة ذهابًا وإيابًا، وبيساوي 2 في الطول على سرعة الموجة. ماسورة 4800 متر وسرعة 1200 متر في الثانية، زمن الرحلة 8 ثواني.",
-        "screen": "الطول 4800 م على خط، والموجة رايحة جاية."
+        "screen": "الطول 4800 متر على خط، والموجة رايحة جاية."
        },
        {
         "n": 4,
@@ -105693,7 +105693,7 @@ window.SERIES = {
         "n": 2,
         "dur": 51,
         "vo": "نطاق الفصل محدد: المآخذ الصغيرة والمتوسطة اللي تصرفها واحد متر مكعب في الثانية أو أقل، والقناة الأم ممكن تكون نهر أو ترعة رئيسية أو ترعة فرعية، فالمعايير واحدة في التلات حالات.",
-        "screen": "1 م³/ث على سهم التصرف."
+        "screen": "1 متر مكعب/ث على سهم التصرف."
        },
        {
         "n": 3,
@@ -123672,7 +123672,7 @@ window.SERIES = {
      ],
      "topic": "cl-seepage",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e2-1e0147e9.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e2-3ec2db57.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
