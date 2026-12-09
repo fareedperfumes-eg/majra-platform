@@ -1,7 +1,8 @@
 // scripts/lib/videos.mjs — مصدر الفيديو الوحيد: docs/videos-release.csv
-// الأعمدة: series,episode,sha16,bytes,release
-// الـURL بيتبني من عمود release لأن جزء من الأصول على videos-v1 وجزء على videos-v2؛
-// تثبيت الإصدار في الكود بيكسر أحدهما بصمت (العدّ بينزل والحلقة بتفتح على لا شيء).
+// الأعمدة: episode,release,asset,url,bytes,duration_s
+// الـurl هو المرجع وبيتقري كما هو — مش بيتشتق من (series, episode, sha).
+// السبب مقيس: أسماء v1 القديمة مش قابلة للاشتقاق (hs-s1-e17 بلا بادئة majra- · majra_ep04-... ·
+// وصفّان على ريبو majra-platform نفسه مش rafid)، والاشتقاق كان بيكسر ٢٠ صف بصمت.
 import fs from "node:fs";
 import path from "node:path";
 
@@ -12,30 +13,29 @@ export function readReleaseRows(ROOT) {
   if (!fs.existsSync(f)) return [];
   const lines = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
   const head = lines[0].split(",").map((s) => s.trim());
-  const iS = head.indexOf("series"), iE = head.indexOf("episode"), iH = head.indexOf("sha16");
-  const iB = head.indexOf("bytes"), iR = head.indexOf("release");
-  if ([iS, iE, iH, iR].includes(-1)) return [];
+  const iE = head.indexOf("episode"), iR = head.indexOf("release"), iA = head.indexOf("asset");
+  const iU = head.indexOf("url"), iB = head.indexOf("bytes"), iD = head.indexOf("duration_s");
+  if ([iE, iR, iA, iU].includes(-1)) return [];
   return lines.slice(1).map((line) => {
     const c = line.split(",");
+    const ep = (c[iE] || "").trim();
+    const m = /^(.*)-(e\d+)$/.exec(ep);
     return {
-      series: (c[iS] || "").trim(),
-      episode: (c[iE] || "").trim(),
-      sha16: (c[iH] || "").trim(),
-      bytes: (c[iB] || "").trim(),
+      episode: ep,
+      series: m ? m[1] : "",
+      ep: m ? m[2] : "",
       release: (c[iR] || "").trim(),
+      asset: (c[iA] || "").trim(),
+      url: (c[iU] || "").trim(),
+      bytes: (c[iB] || "").trim(),
+      duration_s: iD >= 0 ? (c[iD] || "").trim() : "",
     };
-  }).filter((r) => r.series && r.episode && r.sha16 && r.release);
+  }).filter((r) => r.series && r.ep && r.url);
 }
 
-// اسم الأصل على الـrelease بيستخدم أول ٨ حروف من sha16 — مش الـ١٦ كلهم.
-// (مقيس: majra-bm-s1-e1-8a62e86d.mp4 -> 206 · majra-bm-s1-e1-8a62e86d8a31d2c0.mp4 -> 404)
-export function videoUrl(row) {
-  return `https://github.com/fareedperfumes-eg/rafid/releases/download/videos-${row.release}/majra-${row.series}-${row.episode}-${row.sha16.slice(0, 8)}.mp4`;
-}
-
-/** مفتاح الحلقة: "series/episode" زي "bm-s1/e1". */
+/** مفتاح الحلقة: "series/episode" زي "bm-s1/e1" — نفس شكل محتوى السلاسل. */
 export function readReleaseMap(ROOT) {
   const map = new Map();
-  for (const row of readReleaseRows(ROOT)) map.set(`${row.series}/${row.episode}`, videoUrl(row));
+  for (const row of readReleaseRows(ROOT)) map.set(`${row.series}/${row.ep}`, row.url);
   return map;
 }
