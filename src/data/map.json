@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T22:15:04.352Z",
+ "generated_at": "2026-12-09T22:17:22.121Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 201,
+  "units_with_video": 203,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -3249,7 +3249,7 @@
     {
      "code": "03-13",
      "title": "القفزة الهيدروليكية",
-     "state": "text",
+     "state": "video",
      "ep": 7
     },
     {
@@ -3330,6 +3330,12 @@
      "id": "oc-s1-e6",
      "n": 6,
      "title": "التصميم: القناة اللي بتعدّي الرقم المطلوب",
+     "units": 1
+    },
+    {
+     "id": "oc-s1-e7",
+     "n": 7,
+     "title": "القفزة: لما المية تقف فجأة",
      "units": 1
     }
    ]
@@ -3821,7 +3827,7 @@
     {
      "code": "22-07",
      "title": "الشبكات الذكية وSCADA",
-     "state": "text",
+     "state": "video",
      "ep": 7
     },
     {
@@ -3938,6 +3944,12 @@
      "id": "rt-s1-e6",
      "n": 6,
      "title": "التوأم الرقمي في شبكة مياه: الفرق بين 6267 و4769",
+     "units": 1
+    },
+    {
+     "id": "rt-s1-e7",
+     "n": 7,
+     "title": "الشبكات الذكية وSCADA: ليه التحكم نزل من المركز للميدان",
      "units": 1
     }
    ]
