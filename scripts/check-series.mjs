@@ -154,6 +154,7 @@ const keyToken = (raw) => {
   return s === String(raw).trim() && /^\D*$/.test(s) ? "" : s; // تسمية بلا رقم/حرف مفتاح
 };
 const argS = (() => { const i = process.argv.indexOf("--series"); return i > -1 ? process.argv[i + 1] : null; })();
+const argWB = process.argv.includes("--write-baseline");
 const seasonsAll = readSeasons();
 const OFFSETS = (() => {
   const supPath = path.join(ROOT, "docs/superseded.json");
@@ -629,7 +630,8 @@ if (ownPhrasing.length) {
   const mFixed = mBase.filter((x) => !mCur.has(x));
   // السقف على كل السلاسل: التشغيل بـ--series بيقارن بس ومش بيكتب الملف —
   // وإلا تشغيل سلسلة واحدة يمسح دين باقي السلاسل ويبان «نزل» وهو ما نزلش.
-  const mWrite = () => { if (argS) return; fs.writeFileSync(MBASE, MHEAD + "\n" + docMismatch.join("\n") + (docMismatch.length ? "\n" : "")); };
+  // والكتابة كمان بفلاج صريح --write-baseline: بوابة بتعدّل معيارها لوحدها في كل تشغيل مش بوابة.
+  const mWrite = () => { if (argS || !argWB) return false; fs.writeFileSync(MBASE, MHEAD + "\n" + docMismatch.join("\n") + (docMismatch.length ? "\n" : "")); return true; };
   if (!MANIFEST_INFO.hasFile) {
     console.log("\nℹ شرط ناقص: المانيفست مفيهوش عمود file — شرط «وثيقة الصف هي وثيقة المادة» مش قابل للتنفيذ، ومش «سليم»");
   } else if (docUncheckable) {
@@ -638,13 +640,14 @@ if (ownPhrasing.length) {
   if (!mSeeded) {
     mWrite();
     if (argS) console.log(`ℹ السقف مش متأسس بعد — شغّل من غير --series عشان يتكتب: ${docMismatch.length} مادة في ${scope}`);
-    console.log(`ℹ شرط تاني مسجّل: ${docMismatch.length} مادة رقمها في المانيفست لوثيقة تانية — السقف اتأسس في docs/material-number-doc-baseline.txt · أي زيادة = FAIL`);
+    else if (!argWB) console.log(`ℹ السقف مش متأسس بعد: ${docMismatch.length} مادة — شغّل بـ--write-baseline عشان يتأسس`);
+    else console.log(`ℹ شرط تاني مسجّل: ${docMismatch.length} مادة رقمها في المانيفست لوثيقة تانية — السقف اتأسس في docs/material-number-doc-baseline.txt · أي زيادة = FAIL`);
   } else if (mFresh.length) {
     console.error(`✗ شرط ناقص جديد: ${mFresh.length} مادة رقمها في المانيفست لوثيقة تانية (السقف ${mBase.length}) — ${mFresh.slice(0, 5).join(" · ")}`);
     fails.push(`شرط «وثيقة الصف هي وثيقة المادة»: ${mFresh.length} مادة جديدة رقمها في المانيفست لوثيقة تانية — ${mFresh.slice(0, 5).join(" · ")}`);
   } else if (mFixed.length && !argS) {
-    mWrite();
-    console.log(`ℹ شرط تاني نزل: ${mBase.length} → ${docMismatch.length} (اتصلح ${mFixed.length}) · اتكتب في docs/material-number-doc-baseline.txt`);
+    const wrote = mWrite();
+    console.log(`ℹ شرط تاني نزل: ${mBase.length} → ${docMismatch.length} (اتصلح ${mFixed.length}) · ${wrote ? "اتكتب في docs/material-number-doc-baseline.txt" : "الملف زي ما هو — شغّل بـ--write-baseline عشان يتكتب"}`);
   } else if (argS) {
     console.log(`ℹ شرط تاني في ${scope}: ${docMismatch.length} مادة من أصل ${mBase.length} على مستوى كل السلاسل · صفر جديد`);
   } else {
