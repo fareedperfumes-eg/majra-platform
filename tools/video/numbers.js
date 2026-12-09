@@ -21,6 +21,18 @@ function wordsToNumbers(text){
   const sumPh=ph=>{let v=0,hit=false; for(const w of ph.split(/\s+/)){ const x=val0(w); if(x!=null){v+=x;hit=true;} } return hit?v:null;};
   const pre=[];
   let T=String(text);
+  // «بوصة ونص» = 1.5 · «سنتين ونص» = 2.5 (الوحدة قبل «ونص» بتدي الواحد الضمني)
+  T=T.replace(/(^|[\s،])(بوصة|قدم|متر|سنة|سنه|ساعة|ميل|ياردة|رطل|مل|سنتيمتر|شهر|قيراط)\s+ونص(?!\s*[\u0621-\u064A])/g,(m,p1,u)=>p1+'واحد ونص '+u);
+  T=T.replace(/(^|[\s،])(بوصتين|سنتين|ساعتين|قدمين|مترين)\s+ونص(?!\s*[\u0621-\u064A])/g,(m,p1,u)=>p1+'اتنين ونص '+u);
+  // الأجزاء من الألف: «سبعتاشر ونص من الألف» = 0.0175 · «بعشرين من الألف» = 0.020
+  T=T.replace(/([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+من\s+(?:ال)?[اأ]لف(?![\u0621-\u064A])/g,(m,ph)=>{
+    const v=sumPh(ph); if(v==null) return m;
+    pre.push(+(v/1000).toFixed(6)); return ' '; });
+  // العملة بعدد قبلها: «اتنين دولار وتلاتة وستين سنت» = 2.63 · «بتلاتة دولار وأربعتاشر سنت» = 3.14
+  T=T.replace(/([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+(?:ب)?(دولار|جنيه|يورو|ريال)\s+و?([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+(سنت|قرش)(?![\u0621-\u064A])/g,(m,ph,cur,mid)=>{
+    const b=sumPh(ph); const v=sumPh(mid);
+    if(b==null||v==null||v>=100) return m;
+    pre.push(+(b+v/100).toFixed(2)); return ' '; });
   T=T.replace(/(?:ب)?(دولارين|دولار|جنيهين|جنيه|يورو|ريال)\s+و?([\u0621-\u064A]+(?:\s+و[\u0621-\u064A]+)*)\s+(سنت|قرش)(?![\u0621-\u064A])/g,(m,cur,mid)=>{
     const b=CURV[cur]; const v=sumPh(mid); if(b==null||v==null) return m;
     pre.push(+(b+v/100).toFixed(2)); return ' '; });
