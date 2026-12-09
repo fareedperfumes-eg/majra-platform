@@ -646,6 +646,23 @@ for (const c of cards) {
 }
 if (numBad4.length) bad("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · بلا مصدر ولا سطر مصدر مطلوب ${numBad4.length}${numBad4.length ? " — " + numBad4.slice(0, 6).join(" · ") + (numBad4.length > 6 ? ` … و${numBad4.length - 6}` : "") : ""}`);
 else ok("4هـ", `تقرير: ${numTotal4} بطاقة فيها رقم في المتن · مغطاة ${numCovered4} · بلا مصدر ولا سطر مصدر مطلوب 0`);
+{
+  const dv = new Map();
+  const perChapter = new Map();
+  for (const c of cards) {
+    const d = c.derivation || "source";
+    dv.set(d, (dv.get(d) || 0) + 1);
+    if (d !== "source") {
+      const k = `${c.volume || ""}/${c.chapter || ""}`;
+      perChapter.set(k, (perChapter.get(k) || 0) + 1);
+    }
+  }
+  const parts = ["source", "inference", "advisory"].map((k) => `${k} ${dv.get(k) || 0}`);
+  const unknown = [...dv.keys()].filter((k) => !["source", "inference", "advisory"].includes(k));
+  if (unknown.length) parts.push(`غير معروف ${unknown.map((k) => `${k}:${dv.get(k)}`).join(" · ")}`);
+  console.log(`توزيع التصنيفات (من ${cards.length} بطاقة): ${parts.join(" · ")}`);
+  console.log(`فصول فيها تصنيف غير source: ${perChapter.size ? [...perChapter.entries()].map(([k, n]) => `${k}=${n}`).join(" · ") : "مفيش"}`);
+}
 for (const c of (byTag["قيمة قياسية"] || [])) if (!/قيمة قياسية\s*·\s*\S/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: «قيمة قياسية» بلا اسم مرجع`);
 for (const c of (byTag["مفهوم"] || [])) if (hasNumber(`${c.title || ""} ${c.body || ""}`)) taggedBad.push(`${c.unit_id}: وسم «مفهوم» وفيه رقم`);
 for (const c of cards) {
@@ -865,6 +882,8 @@ const docNumState = (c) => {
 const pendingCards = [];
 
 const multiBad = [];
+// استنتاجات بسند صفحة على كود متعدد الإزاحات: شرعية بقرار المالك، وبتتطبع بالاسم كل بناء.
+const inferenceWithPage = [];
 let autoResolvable = 0, needHuman = 0;
 const isAbsence = (c) => String(c.type || "").trim() === "absence";
 let numVerified = 0, numUnchecked = 0;
@@ -914,6 +933,11 @@ for (const c of cards) {
       if (cover === 1) {
         autoResolvable++; autoResolvedIds.push(`${c.unit_id}(كود ${code} · ص ${pg})`);
         if (incompleteMulti.has(code)) uniqueButIncomplete++;
+      } else if (c.derivation === "inference") {
+        // قرار المالك (٩ ديسمبر ٢٠٢٦): بطاقة «استنتاج» بتفضل شايلة إسناد الصفحة —
+        // الإسناد بيقول من فين، والتصنيف بيقول إن الصياغة استنتاج. الحالة شرعية،
+        // بس بتتعدّ وتتطبع بالاسم: القبول مش بيتحول لصمت.
+        inferenceWithPage.push(`${c.unit_id}(كود ${code} · ص ${pg == null ? "?" : pg})`);
       } else {
         // استشهاد بلا صفحة: لو ده إثبات غياب فمكانه نوع `absence` بحقوله، مش مرساة غريبة.
         const hint = pg == null ? " ⟵ بلا صفحة: لو ده إثبات غياب اكتبه type=absence مع scope/scanned/terms/method، وإلا اكتب الصفحة" : "";
@@ -992,6 +1016,7 @@ if (SOURCED) {
 multiBad.length && SOURCED
   ? bad("4ج", `استشهاد بصفحة بتقع في أكتر من مدى أو بره كل المدايا: ${multiBad.slice(0, 10).join(" · ")}${multiBad.length > 10 ? ` … و${multiBad.length - 10}` : ""} — محتاج بشر: ${needHuman}`)
   : ok("4ج", multiOffset.size ? `أكواد متعددة الإزاحات (${[...multiOffset.keys()].sort().join(" · ")}) كل استشهاد بها يذكر القسم/الباب` : "لا أكواد متعددة الإزاحات");
+if (inferenceWithPage.length) console.log(`4ج · استنتاج بسند صفحة على كود متعدد الإزاحات (${inferenceWithPage.length}): ${inferenceWithPage.slice(0, 12).join(" · ")}${inferenceWithPage.length > 12 ? ` … و${inferenceWithPage.length - 12}` : ""}`);
 
 // عدّادات الرقم — تلاتة منفصلة، مش رقم واحد: «متحقق» و«غير مفحوص» و«معلّق» حالات مختلفة،
 // وجمعهم بيخلّي الفحص يبان أقوى أو أضعف من حقيقته.
