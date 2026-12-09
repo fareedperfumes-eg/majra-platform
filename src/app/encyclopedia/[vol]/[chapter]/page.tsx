@@ -246,6 +246,21 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
             {c.body ? (
               <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-[#1f2937]">{iso(c.body)}</p>
             ) : null}
+            {c.derivation === "inference" || c.derivation === "advisory" ? (
+              <p
+                className="mt-2 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-[12px] leading-6 text-amber-900"
+                data-derivation={c.derivation}
+              >
+                {c.derivation === "inference"
+                  ? "استنتاج من فريق المنصة، مش من الوثيقة."
+                  : "إرشاد من فريق المنصة، مش نص الوثيقة."}
+              </p>
+            ) : null}
+            {c.duplicate_of ? (
+              <p className="mt-2 text-[12px] leading-6 text-muted">
+                مكررة مع <span className="num font-mono" dir="ltr">{c.duplicate_of}</span>
+              </p>
+            ) : null}
             {c.figure ? (
               <img
                 src={`${BASE}/encyclopedia/v${v.v}/figures/${figureFile(c.figure)}`}

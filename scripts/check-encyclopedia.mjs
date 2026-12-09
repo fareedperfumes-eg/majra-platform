@@ -136,6 +136,9 @@ if (!argTarget || argTarget === "--all") {
   }
   const statusOf = (c) => {
     const r = String(c.source_ref || "").trim();
+  // الحقل الصريح (قرار المالك ٩ ديسمبر ٢٠٢٦) بيحكم قبل العُرف القديم في النص.
+  if (c.derivation === "advisory") return "إرشاد";
+  if (c.derivation === "inference") return "استنتاج";
   // الوسم في نص البطاقة يحكم قبل source_ref: «وهذا حكمنا، لا نص الوثيقة» = حكمنا، مش مسند.
   if (/حكمنا/.test(String(c.body || ""))) return "حكمنا";
     if (r.startsWith("إحالة داخلية") || r.startsWith("المجلد")) return "إحالة داخلية";
