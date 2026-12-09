@@ -27,7 +27,7 @@
  "by_reason": {
   "sheet-locator-not-page": 14
  },
- "source_not_held": 316,
+ "source_not_held": 309,
  "unverified_file_state": 0,
  "cards": [
   {
@@ -44443,8 +44443,7 @@
    "printed_page": "257-258",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.7.020",
@@ -44457,8 +44456,7 @@
    "printed_page": "369-370",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.7.021",
@@ -44484,8 +44482,7 @@
    "printed_page": "258",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.7.023",
@@ -49280,8 +49277,7 @@
    "printed_page": "451-452",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.11.004",
@@ -49307,8 +49303,7 @@
    "printed_page": "451-452",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.11.006",
@@ -50612,8 +50607,7 @@
    "printed_page": "731",
    "page_scheme": "book_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.12.020",
@@ -57074,8 +57068,7 @@
    "printed_page": "257-258",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.17.022",
