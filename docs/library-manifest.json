@@ -4240,6 +4240,25 @@
    "fetchable_from_official_url": "yes",
    "text_layer": "yes",
    "status": "ok"
+  },
+  {
+   "code": "173",
+   "pdf_source": "173-wmo168-vol1.pdf",
+   "text_file": "text/173.txt",
+   "role": "doc",
+   "canonical": "yes",
+   "pdf_sha256": "12dfa880cbe187e7c0d11d9ce6943e413e58e21bb0988d32acde57a62bcae8f4",
+   "pages": 296,
+   "pages_with_text": null,
+   "offset": null,
+   "offset_map": []
+  },
+  {
+   "code": "104",
+   "pdf_source": "104 USBR Ground Water Manual — الإجمالي (3 أجزاء)",
+   "role": "total",
+   "canonical": "no",
+   "pages": 695
   }
  ],
  "missing_codes": [

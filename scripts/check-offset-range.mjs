@@ -1079,9 +1079,41 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     console.log(`  · 305: ${c305 ? `ظاهر بـ${c305.n} بطاقة [${[...c305.sch].join("/")}]` : "مش موجود في التفكيك — بطاقاته إما داخل المدى أو متخطاة لسبب تاني"}`);
   }
 }
+  // فحص «صفحة مش في وثيقتها»: البوابة كانت بتقرا page-offsets.csv بس، ومش بتفتح
+  // عدد صفحات الوثيقة خالص — فكانت بتقول صفر وهي مش شايفة. القاعدة: عدد صفحات الكود
+  // = مجموع صفحات كل أجزائه في المانيفست (كود 104 = 240+240+215)، مش أول صف.
+  let overDoc = 0; const overDocList = []; let labelFmt = 0;
+  try {
+    const man = JSON.parse(fs.readFileSync(path.join(ROOT, "docs/library-manifest.json"), "utf8"));
+    const total = new Map();
+    for (const r of man.files || []) {
+      const c = String(r.code || "").trim(); if (!c) continue;
+      // لو الكود ليه سطر «إجمالي» صريح نستخدمه، وإلا بنجمع الأجزاء — عشان ميتعدّش مرتين.
+      if (String(r.role || "") === "total") { total.set(c, Number(r.pages || 0)); continue; }
+      total.set(c, (total.get(c) || 0) + Number(r.pages || 0));
+    }
+    const CODE_RX = /كود\s*([0-9]{1,3})(?![0-9])/;
+    const PAGE_RX = /ص\s*([0-9]{1,4})/;
+    for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((d) => /^v\d+$/.test(d)))
+      for (const ch of fs.readdirSync(path.join(ROOT, "content/encyclopedia", v)).filter((d) => /^(ch\d+|apx\w+)$/.test(d))) {
+        let doc; try { doc = JSON.parse(fs.readFileSync(path.join(ROOT, "content/encyclopedia", v, ch, "cards.json"), "utf8")); } catch (e) { continue; }
+        for (const c of doc.cards || []) {
+          const sr = String(c.source_ref || "");
+          const mc = CODE_RX.exec(sr), mp = PAGE_RX.exec(sr);
+          if (!mc || !mp) continue;
+          const tot = total.get(mc[1]); if (!tot) continue;
+          const after = sr.slice(mp.index + mp[0].length);
+          if (/^-\d+\.\d+/.test(after)) { labelFmt++; continue; }
+          if (Number(mp[1]) > tot) { overDoc++; if (overDocList.length < 8) overDocList.push(`${c.unit_id} · كود ${mc[1]} ص ${mp[1]} > ${tot}`); }
+        }
+      }
+  } catch (e) { console.log(`⚠ فحص عدد صفحات الوثيقة مش مقروء: ${e.message}`); }
+  console.log(`عدد صفحات الوثيقة (مجموع الأجزاء) · إحالة على صفحة أكبر من الوثيقة: ${overDoc} · تسمية مطبوعة مش صفحة: ${labelFmt}`);
+  for (const l of overDocList) console.log(`  ✗ ${l}`);
   console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · مقاس ${measured} من ${skipped + measured} · ${skipped} صف بلا إزاحة مسجّلة (NOT_MEASURED)`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
-    + ` · إحالة مسجّلة على صفحة مش في الوثيقة (جديدة): ${st.notInDocNew || 0}`);
+    + ` · إحالة مسجّلة على صفحة مش في الوثيقة (جديدة): ${st.notInDocNew || 0}`
+    + ` · صفحة أكبر من مجموع صفحات الوثيقة: ${overDoc} · تسمية مطبوعة: ${labelFmt}`);
   process.exit(fails ? 1 : 0);
 }
 console.log(`■ انتهى الفحص · ${new Date().toISOString()} · RESULT ${process.exitCode ? "FAIL" : "OK"}`);
