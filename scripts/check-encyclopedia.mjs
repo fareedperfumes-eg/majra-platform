@@ -544,6 +544,8 @@ const hasNumber = (t) => DIGITS.test(String(t || "")
 const declaredGap = /فُ?حصت|لا مصدر|غير متوفر/;
 const tagOf = (c) => {
   const r = String(c.source_ref || "").trim();
+  // بطاقة بلا وسم خالص (advisory): تعليق فريق المنصة، مش استشهاد — تُقرأ «إرشاد» مش «غير معروف».
+  if (!r) return "إرشاد";
   // الوسوم الصريحة أولًا: «مفهوم · شرح تعليمي بلا مصدر خارجي» بيطابق declaredGap («لا مصدر»)
   // وكان بيتحسب فجوة، فتضخم عدّ الفجوات. الحكم: الوسم الصريح يحكم على نفسه قبل أي نمط نصي.
   if (r.startsWith("مفهوم")) return "مفهوم";
@@ -1308,7 +1310,8 @@ nonExternal.length
 
 // ---------- بنود مساندة للشكل ----------
 // نوع خامس: «إثبات غياب» — دليله البحث نفسه مش صفحة، وله حقوله الإلزامية تحت.
-const TYPES = new Set([...(volManifest.types || []), "absence"]);
+// advisory = تعليق من فريق المنصة، مش مقتبس من الوثيقة (قرار المالك ٢٠٢٦-١٢-٠٩).
+const TYPES = new Set([...(volManifest.types || []), "absence", "advisory"]);
 const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c.type}`);
 // الملاحق مسارها apxB مش chNN — فالبادئة V4.B مش V4.NaN (فشل كاذب ×18 كان من هنا).
 const chSlug = String(target).split("/")[1] || "";

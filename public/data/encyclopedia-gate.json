@@ -16,9 +16,9 @@
   "v8/ch07"
  ],
  "citation_only": 1,
- "head_sha": "a19b3198c8ee27d4020eda6e81f6c906f485ae74",
+ "head_sha": "37f2a74d193f8d58a9cbec8ffad76110d32609e6",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "251e72b8c106180670d2951c29efb508c5e4fc613a9ed90c08f5850c2e9eb9f4",
+ "checker_sha256": "f6e60141943489104d3f21fa191701e2a9af4625587ac8bf47070170655af9fa",
  "baselines": {
   "check-offsets": {
    "fail": 424,
