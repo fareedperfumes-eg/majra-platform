@@ -67,12 +67,17 @@ function wordsToNumbers(text){
   T=T.replace(/وفاصلة/g,' فاصلة ');
   T=T.replace(new RegExp('([\u0621-\u064A]+(?:\\s+(?:و)?[\u0621-\u064A]+)*?)\\s+من\\s+(عشرة|مية|مائة|ألف|الف)(?![\u0621-\u064A])','g'),(m,ph,d)=>{
     const div=(/عشرة/.test(d))?10:(/مية|مائة/.test(d))?100:1000;
-    const nums=wordsToNumbers(ph);
+    let nums=wordsToNumbers(ph), rest='';
+    if(nums.length>1 && /فاصلة/.test(ph)){
+      const ws=ph.split(/\s+/);
+      nums=wordsToNumbers(ws[ws.length-1]);
+      rest=ws.slice(0,-1).join(' ')+' ';   // الأرقام اللي قبل «من» تفضل في النص
+    }
     let v=null;
     if(nums.length===1) v=nums[0]/div;
     else if(nums.length===2 && nums[1]<10) v=nums[0]+nums[1]/10;
     if(v==null) return m;
-    pre.push(+v.toFixed(6)); return ' ';
+    pre.push(+v.toFixed(6)); return rest;
   });
   const W=T.split(/[^\u0621-\u064A]+/).filter(Boolean).map(w=>w.replace(/[أإآ]/g,'ا'));
   const MUL={'الف':1000,'الاف':1000,'تلاف':1000,'الفين':2000,'مليون':1e6,'مليونين':2e6,'مليار':1e9,'مليارين':2e9};
