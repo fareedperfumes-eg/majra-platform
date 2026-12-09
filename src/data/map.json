@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:50:42.371Z",
+ "generated_at": "2026-12-09T02:54:38.189Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 115,
+  "units_with_video": 116,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -259,7 +259,7 @@
     {
      "code": "09-08",
      "title": "البلاطات الخرسانية سابقة الصب",
-     "state": "text",
+     "state": "video",
      "ep": 8
     },
     {
@@ -400,6 +400,12 @@
      "id": "cl-s1-e7",
      "n": 7,
      "title": "التبطين الخرساني المصبوب: التفاصيل اللي بتحدد إذا كان هيعيش ولا هيتشقق",
+     "units": 1
+    },
+    {
+     "id": "cl-s1-e8",
+     "n": 8,
+     "title": "البلاطات سابقة الصب: تبطين بيتعمل بالإيد، وحدوده واضحة",
      "units": 1
     }
    ]
