@@ -490,9 +490,10 @@
     {
       "unit_id": "V4.9.070",
       "type": "concept",
-      "title": "صفوف المكتبة ٤٥ من ٧٦",
+      "title": "صفوف المكتبة — ٣ صفوف (كود 172 · 173 · 174)",
       "body": "كود 172 — USBR Desalting and Water Treatment Membrane Manual — ٢٠٦ صفحة — ملكية عامة. كود 173 — WMO 168 Vol I Guide to Hydrological Practices — ٢٩٦ صفحة — رخصة حرة. كود 174 — WMO 168 Vol II Guide to Hydrological Practices — ٣٠٢ صفحة — رخصة حرة.",
-      "source_ref": "قياس داخلي · المانيفست · كود 172"
+      "source_ref": "قياس داخلي · المانيفست · كود 172",
+      "note": "ادعاء الفهرس غلط: العنوان كان بيقول «٤٥ من ٧٦» ومحتوى البطاقة ٣ صفوف بس. الأرقام بعد تصحيح المانيفست: 206 · 296 · 302."
     },
     {
       "unit_id": "V4.9.071",
