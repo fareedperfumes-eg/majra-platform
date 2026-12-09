@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T01:32:20.056Z",
+ "generated_at": "2026-12-09T01:36:56.422Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 90,
+  "units_with_video": 93,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -217,7 +217,7 @@
     {
      "code": "09-02",
      "title": "أنواع الفواقد والتسرب",
-     "state": "text",
+     "state": "video",
      "ep": 2
     },
     {
@@ -353,7 +353,14 @@
      "ep": 24
     }
    ],
-   "videoEps": []
+   "videoEps": [
+    {
+     "id": "cl-s1-e2",
+     "n": 2,
+     "title": "التسرب مش نوع واحد: من الفاقد اللي بيرجع للغمر اللي بيقتل الأرض",
+     "units": 1
+    }
+   ]
   },
   {
    "id": "co-s1",
@@ -1062,7 +1069,7 @@
     {
      "code": "20-17",
      "title": "Submittals وRFIs",
-     "state": "text",
+     "state": "video",
      "ep": 17
     },
     {
@@ -1074,7 +1081,7 @@
     {
      "code": "20-19",
      "title": "المستخلصات والتقارير",
-     "state": "text",
+     "state": "video",
      "ep": 19
     },
     {
@@ -1212,9 +1219,21 @@
      "units": 1
     },
     {
+     "id": "ex-s1-e17",
+     "n": 17,
+     "title": "Submittals وRFIs: السؤال المكتوب اللي بيمنع الغلط",
+     "units": 1
+    },
+    {
      "id": "ex-s1-e18",
      "n": 18,
      "title": "As-Built Drawings: الخريطة اللي بتوصف اللي اتبنى فعلاً",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e19",
+     "n": 19,
+     "title": "المستخلصات والتقارير: الفلوس بتمشي على ورق مكتوب",
      "units": 1
     }
    ]
