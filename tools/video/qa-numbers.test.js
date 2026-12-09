@@ -119,6 +119,16 @@ function runNumberTests(){
   return T.filter(([,got,want])=>!eq(got,want)).map(([name,got,want])=>`${name} → طلع ${JSON.stringify(got)} والمتوقع ${JSON.stringify(want)}`);
 }
 module.exports={runNumberTests,cases:T};
+// حدود الكسر: علامة ترقيم أو «لـ» بتقطع، المسافة بس بتلزق
+for(const [txt,exp] of [
+  ['صفر فاصلة أربعة وخمسة',[0.4,5]],
+  ['صفر فاصلة أربعة، خمسة',[0.4,5]],
+  ['صفر فاصلة أربعة. خمسة',[0.4,5]],
+  ['صفر فاصلة أربعة لخمسة',[0.4,5]],
+  ['حداشر فاصلة تسعة واتناشر',[11.9,12]],
+  ['حداشر فاصلة تسعة لاتناشر',[11.9,12]],
+]) T.push(['حد الكسر: «'+txt+'»', wordsToNumbers(txt), exp]);
+
 
 if(require.main===module){
   const bad=runNumberTests();

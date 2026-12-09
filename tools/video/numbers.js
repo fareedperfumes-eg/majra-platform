@@ -20,7 +20,9 @@ function wordsToNumbers(text){
   const val0=w=>{let x=String(w).replace(/[أإآ]/g,'ا'); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبفك]/.test(x)) break; x=x.slice(1);} return null;};
   const sumPh=ph=>{let v=0,hit=false; for(const w of ph.split(/\s+/)){ const x=val0(w); if(x!=null){v+=x;hit=true;} } return hit?v:null;};
   const pre=[];
-  let T=String(text).replace(/[،؛]/g,' CUT ');   // حد جملة: بيفصل رقم عن رقم، وبيمنع تكملة الكسر
+  let T=String(text).replace(/[،؛]/g,' قطع ');   // كلمة عربية: «CUT» كانت بتتشال في التنظيف
+  // النقطة/النقطتين/الشرطة المائلة حدود كمان — إلا لو بين رقمين (0.4 · 11:30)
+  T=T.replace(/(?<![\d\u0660-\u0669])[.:\/](?![\d\u0660-\u0669])/g,' قطع ');   // حد جملة: بيفصل رقم عن رقم، وبيمنع تكملة الكسر
   // «بوصة ونص» = 1.5 · «سنتين ونص» = 2.5 (الوحدة قبل «ونص» بتدي الواحد الضمني)
   T=T.replace(/(^|[\s،])(بوصة|قدم|متر|سنة|سنه|ساعة|ميل|ياردة|رطل|مل|سنتيمتر|شهر|قيراط)\s+ونص(?!\s*[\u0621-\u064A])/g,(m,p1,u)=>p1+'واحد ونص '+u);
   T=T.replace(/(^|[\s،])(بوصتين|سنتين|ساعتين|قدمين|مترين)\s+ونص(?!\s*[\u0621-\u064A])/g,(m,p1,u)=>p1+'اتنين ونص '+u);
@@ -105,6 +107,7 @@ function wordsToNumbers(text){
           const isTens=wv!=null && wv>=20 && wv<=90 && wv%10===0;
           const isConj=/^و/.test(w) && val(w.slice(1))!=null;   // «واحد» مش واو عطف
           if(isConj && frac.length<2 && !isTens) break;
+          if(/^ل/.test(w) && val(w.slice(1))!=null) break;      // «لخمسة» حدّ جديد، مش جزء عشري
           fracTxt = fracTxt ? fracTxt+' '+w : w; k++;
           frac = wordsToNumbers(fracTxt).map(n=>String(n)).join('');
         }
