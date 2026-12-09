@@ -59,7 +59,9 @@ function classifyOffset(raw) {
 // single_page اسم قديم لنفس معنى book_page (المكتبة بتكتب book_page، ومدى الصفحات بيكتب single_page).
 // numeric_page وroman_numeral اتضافوا 2026-12-08 بقرار فريد: المكتبة بتسمّي الترقيم الرقمي والروماني
 // باسمهم، والترجمة لـsingle_page/unclear بتضيّع الاسم. القاموس بيتوسّع، مفيش قيمة بتتشال.
-const SCHEME_DICT = new Set(["book_page", "chapter_page", "appendix_page", "section_page", "part_page", "composite", "multi_file_station_sheets", "pdf_range_only", "numeric_page", "roman_numeral"]);
+// index_page اتضاف 2026-12-09: الطبعة الأولى من دليل 172 مالهاش ترقيم مطبوع، والترقيم
+// بيتقرا من فهرس الوثيقة نفسها (PDF = المطبوع + 12). ده مش single_page ولا unclear.
+const SCHEME_DICT = new Set(["book_page", "chapter_page", "appendix_page", "section_page", "part_page", "composite", "multi_file_station_sheets", "pdf_range_only", "numeric_page", "roman_numeral", "index_page"]);
 const SCHEME_ALIAS = { single_page: "book_page" };
 const unknownScheme = [];
 // section_page تعريفه ضيق: <قسم>.<صفحة> بنقطة. أي حاجة تانية اسمها غلط.
@@ -1110,6 +1112,18 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   } catch (e) { console.log(`⚠ فحص عدد صفحات الوثيقة مش مقروء: ${e.message}`); }
   console.log(`عدد صفحات الوثيقة (مجموع الأجزاء) · إحالة على صفحة أكبر من الوثيقة: ${overDoc} · تسمية مطبوعة مش صفحة: ${labelFmt}`);
   for (const l of overDocList) console.log(`  ✗ ${l}`);
+  // بوابة بتفشل من غير ما تقول ليه = بوابة عمياء. الأربعة اللي بيحسبوا `fails`
+  // بيتطبعوا بعددهم وأول ٥ صفوف، سواء فشلوا أو لأ.
+  const why = [
+    ["keyMismatch", st.keyMismatch],
+    ["anchorBad", anchorBad],
+    ["unreadableOff", unreadableOff],
+    ["unknownScheme", unknownScheme],
+  ];
+  console.log("أسباب الفشل المحتملة (اللي بتجمّع fails):");
+  for (const [name, list] of why) {
+    console.log(`  ${name}: ${list.length}${list.length ? " — " + list.slice(0, 5).join(" · ") : ""}`);
+  }
   console.log(`RESULT: ${fails ? "FAIL" : "OK للشريحة المقاسة"} · مقاس ${measured} من ${skipped + measured} · ${skipped} صف بلا إزاحة مسجّلة (NOT_MEASURED)`
     + ` · مدى متداخل بإزاحتين: ${st.dupClash || 0} · بره المدى جديد: ${st.outsideNew || 0} · تداخل جديد: ${st.overlapNew || 0}`
     + ` · إحالة مسجّلة على صفحة مش في الوثيقة (جديدة): ${st.notInDocNew || 0}`
