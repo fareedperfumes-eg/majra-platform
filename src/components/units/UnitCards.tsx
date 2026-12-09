@@ -11,6 +11,7 @@ const TYPE_AR: Record<string, string> = {
   example: "مثال",
   mistake: "غلط شائع",
   check: "اختبر نفسك",
+  advisory: "إرشاد",
 };
 
 const KEY = (code: string) => `majra:unit:${code}`;

@@ -175,7 +175,7 @@ function firstPage(tok, ref) {
   return tok;
 }
 
-function classify(ref) {
+function classify(ref, type) {
   const codeM = /كود\s*(\d+)/.exec(ref);
   let code = codeM ? codeM[1] : "";
   // ملاحظة فحص بتمسح الوثيقة كلها: دي سجل غياب مش ادعاء بصفحة، فمش «صفحة مشوّهة».
@@ -183,6 +183,9 @@ function classify(ref) {
     const n = /\((\d+)\s*ص/.exec(ref);
     return { code, printed_page: "", page_scheme: "", parse_status: "not_document", unresolved_reason: "", source_kind: "absence", audit_pages: n ? n[1] : "" };
   }
+  // موضع في ملف PDF مش رقم صفحة مطبوع (docs/card-audit-method.md §21): pdf:5
+  const pdfM = /(?:^|[\s·])pdf\s*:\s*(\d+)/i.exec(ref);
+  if (pdfM) return { code, printed_page: `pdf:${pdfM[1]}`, page_scheme: "pdf_page", parse_status: "parsed", unresolved_reason: "" };
   let tok = "";
   let m = /(?:^|[\s·])ص\s+([^\s·]+)/.exec(ref);
   if (m) tok = m[1];
@@ -191,6 +194,9 @@ function classify(ref) {
     if (m) tok = m[1];
   }
   tok = firstPage(tok.replace(/[،,]+$/, ""), ref);
+  // عقد advisory (docs/card-audit-method.md): تعليق من فريق المنصة، ممنوع يكون معاه source_ref.
+  // بطاقة مالهاش سند بقاعدة معلنة مش فشل قراءة — والفهرس كان بيسمّيها no-code.
+  if (type === "advisory" && !tok) return { code, printed_page: "", page_scheme: "", parse_status: "not_document", unresolved_reason: "", source_kind: "advisory" };
   const kind = NON_DOCUMENT.find((x) => x.re.test(ref));
   if (kind && !tok) return { code, printed_page: "", page_scheme: "", parse_status: "not_document", unresolved_reason: "", source_kind: kind.kind };
   if (!code) {
@@ -201,7 +207,7 @@ function classify(ref) {
   if (!tok) {
     // ورقة بيانات مسماة (شيت في ملف بيانات) مش صفحة: المرجع كامل، والموضع اسم مش رقم.
     const sheet = /ورقة\s+([^\s·]+)/.exec(ref);
-    if (sheet) return { code, printed_page: sheet[1], page_scheme: "sheet", parse_status: "unresolved", unresolved_reason: "sheet-locator-not-page" };
+    if (sheet) return { code, printed_page: sheet[1], page_scheme: "sheet", parse_status: "parsed", unresolved_reason: "" };
     return { code, printed_page: "", page_scheme: "", parse_status: "unresolved", unresolved_reason: /(?:^|[\s·])ص\s*\S/.test(ref) ? "page-token-glued" : "no-page-field" };
   }
   for (const x of MALFORMED) if (x.re.test(tok)) return { code, printed_page: tok, page_scheme: "", parse_status: "malformed", unresolved_reason: x.reason };
@@ -240,7 +246,7 @@ for (const vol of dirs) {
       const ref = AR(rawRef);
       const rawTokM = /(?:^|[\s·])ص\s+([^\s·]+)/.exec(rawRef);
       const rawTok = rawTokM ? rawTokM[1] : "";
-      const cls = classify(ref);
+      const cls = classify(ref, c.type);
       const row = { card_id: c.unit_id, volume: vol, chapter: ch, source_ref: ref, printed_page_raw: rawTok, printed_page_kind: /^[A-Za-z\u0621-\u064A]+\s*-/.test(rawTok) ? "section" : "page", ...cls };
       // بطاقة مصدرها معرّفها هي: المعرّف ده مش سند، فميتعرضش في خانة المصدر.
       if (cls.source_kind === "self-reference-placeholder") {

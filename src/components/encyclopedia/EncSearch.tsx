@@ -17,6 +17,7 @@ const TYPE_AR: Record<string, string> = {
   mistake: "خطأ",
   check: "فحص",
   absence: "إثبات غياب",
+  advisory: "إرشاد",
 };
 
 function norm(s: string): string {

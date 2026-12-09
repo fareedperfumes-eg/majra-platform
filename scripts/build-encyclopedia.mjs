@@ -26,7 +26,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TOKENS = buildTokens(ROOT);
 const SRC = path.join(ROOT, "content/encyclopedia");
 const OUT_DATA = path.join(ROOT, "public/data/encyclopedia");
-const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check", "absence"]);
+// advisory = تعليق من فريق المنصة، مش مقتبس من الوثيقة (قرار المالك ٢٠٢٦-١٢-٠٩).
+const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check", "absence", "advisory"]);
 const DERIVATIONS = new Set(["source", "inference", "advisory"]);
 let bad = 0;
 const fail = (m) => {
@@ -78,9 +79,11 @@ for (const dir of vols) {
     const adm = [];
     for (const [k, c] of cards.entries()) {
       const where = `${dir}/${key} بطاقة ${k + 1}`;
-      for (const f of ["unit_id", "type", "title", "source_ref"]) {
+      const requiredFields = c.type === "advisory" ? ["unit_id", "type", "title"] : ["unit_id", "type", "title", "source_ref"];
+      for (const f of requiredFields) {
         if (!c[f]) fail(`${where}: ناقص ${f}`);
       }
+      if (c.type === "advisory" && c.source_ref) fail(`${where}: advisory معاها source_ref`);
       // جسم فاضي مسموح بس لو البطاقة شكل (figure) — ٨٥ بطاقة في الموسوعة كده.
       if (!c.body && !c.figure) fail(`${where}: جسم فاضي ومفيش شكل`);
       if (!TYPES.has(c.type)) fail(`${where}: نوع غير معروف ${c.type}`);
