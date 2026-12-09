@@ -1,660 +1,660 @@
 {
- "id": "cl-s1-e1",
- "n": 1,
- "title": {
-  "ar": "التبطين مش كسوة: قرار بيبدأ من مية ضايعة",
-  "en": "Lining is not a finish: a decision that starts with water lost"
- },
- "idea": {
-  "ar": "الحلقة بتبدأ من الفاقد بالتسرب كبند حقيقي في ميزانية الترعة، وبعدين تحكي برنامج التبطين منخفض التكلفة اللي اتعمل عشان يخفض سعر التبطين، بأرقامه: الأميال المنفذة، وكميات كل نوع، وتكلفة الياردة المربعة لكل نوع، والتلات قرارات اللي نزلت بالسعر. وتنتهي عند تعريف التكلفة الحقيقية اللي لسه ناقص بياناتها.",
-  "en": ""
- },
- "minutes": 11,
- "units": [
-  {
-   "code": "09-01",
-   "title": "مفهوم التبطين وأهدافه"
-  }
- ],
- "material": [
-  {
-   "n": 75,
-   "title": "USBR Linings for Irrigation Canals (1976) — الفصل I «Lower Cost Canal Lining Program» والفصل II «Planning»، البنود من 1 إلى 6 — ص 1 إلى 7",
-   "topic": "",
-   "n_verified": true
-  }
- ],
- "topic": "",
- "poster": "",
- "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e1-1e9525cf.mp4",
- "audio": "",
- "status": "available",
- "transcript": [
-  {
-   "t": "h",
-   "ar": "مصطلحات الحلقة",
-   "en": ""
+  "id": "cl-s1-e1",
+  "n": 1,
+  "title": {
+    "ar": "التبطين مش كسوة: قرار بيبدأ من مية ضايعة",
+    "en": "Lining is not a finish: a decision that starts with water lost"
   },
-  {
-   "t": "ul",
-   "items": [
+  "idea": {
+    "ar": "الحلقة بتبدأ من الفاقد بالتسرب كبند حقيقي في ميزانية الترعة، وبعدين تحكي برنامج التبطين منخفض التكلفة اللي اتعمل عشان يخفض سعر التبطين، بأرقامه: الأميال المنفذة، وكميات كل نوع، وتكلفة الياردة المربعة لكل نوع، والتلات قرارات اللي نزلت بالسعر. وتنتهي عند تعريف التكلفة الحقيقية اللي لسه ناقص بياناتها.",
+    "en": ""
+  },
+  "minutes": 11,
+  "units": [
     {
-     "ar": "التبطين (lining): طبقة صناعية أو ترابية مدكوكة بتقلل نفاذية مقطع الترعة وجوانبها، والهدف منها تقليل التسرب مش منعه تمامًا.",
-     "en": ""
-    },
-    {
-     "ar": "الفاقد بالتسرب (seepage loss): المية اللي بتخرج من المقطع ومن الجوانب للتربة اللي تحت الترعة، وهي فاقد مش بيوصل للأرض المزروعة.",
-     "en": ""
-    },
-    {
-     "ar": "التبطين السطحي المكشوف (exposed lining): طبقة معرّضة للمية والشمس مباشرة، زي الخرسانة والأسفلت والبلاطات.",
-     "en": ""
-    },
-    {
-     "ar": "التبطين الغشائي المدفون (buried membrane lining): غشاء رقيق بيتغطى بتراب أو حصى بيحميه من الشمس والمعدات.",
-     "en": ""
-    },
-    {
-     "ar": "التبطين الترابي (earth lining): تربة مختارة بتتفرش وتتدك لحد ما نفاذيتها تقل، من غير أي مادة صناعية.",
-     "en": ""
-    },
-    {
-     "ar": "خاتم التربة (soil sealant): مادة كيماوية أو طبيعية بتقلل نفاذية التربة في مكانها من غير طبقة جديدة.",
-     "en": ""
-    },
-    {
-     "ar": "خاتم التربة المحمول بالماء (waterborne sealant): مادة بتتحقن مع مية الترعة نفسها وبتترسب في مسام التربة على الطريق.",
-     "en": ""
+      "code": "09-01",
+      "title": "مفهوم التبطين وأهدافه"
     }
-   ]
-  },
-  {
-   "t": "h",
-   "ar": "المشكلة قبل الحل",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "أول ما تتحسب الترعة على إنها ماسورة مفتوحة، بيظهر بند مش في الحساب: المية اللي بتخرج من المقطع ومن الجوانب للتربة. البند ده مش فاقد صغير، في مشروعات كتير كان أكبر من كل الفواقد التانية، وبيزيد مع طول الترعة ومع نفاذية التربة اللي تحتها.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "ولما الفاقد يوصل لحد معين، الترعة بتفشل في وظيفتها الأساسية: منسوب المية بيقل قبل آخر الترعة، والمساحات اللي على النهاية مبقتش بتاخد حقها، والمزارع بيشتكي من نقص مية مش من نقص ترع.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "البرنامج اللي اتعمل عشان المشكلة دي",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "المكتب الفني للاستصلاح في أمريكا بدأ برنامج تبطين منخفض التكلفة في يونيو سنة 1946. الفكرة اللي وراه كانت واضحة: المشكلة مش إن التبطين مش معروف، المشكلة إن التبطين المعروف غالي على شبكة ترع كاملة.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "فالبرنامج اشتغل على أربع مسارات في نفس الوقت: أبحاث معملية ومكتبية، وحصر لتبطينات قايمة وقياس أدائها في الخدمة، وقياسات تسرب في الحقل، وتطوير معدات تنفيذ تخفض سعر المتر.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "بعد 16 سنة من الشغل المنظم، الحصيلة كانت 2,570 ميل من التبطين منخفض التكلفة. والرقم ده مستبعد منه 419.9 ميل خرسانة مسلحة لأنها مش من أنواع البرنامج، فالإجمالي في جدول الكميات أكبر من كده.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "الأرقام اللي بتوضح حجم التجربة",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "جدول الكميات بيسرد كل نوع لوحده. الإجمالي 59,980,000 ياردة مربعة. الخرسانة غير المسلحة لوحدها 23,690,000 ياردة مربعة، والتربة المدكوكة السميكة 12,152,000، والأسفلت المدفون المصبوب ساخن 5,839,000، والأسفلت الخرساني المكشوف 276,000 ياردة مربعة يعني 42.0 ميل.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "الرسالة مش في الأرقام الكبيرة، الرسالة في التنوع: أربع عائلات مختلفة، خرسانة وأسفلت وتربة وأغشية، كل واحدة فيهم اتجربت على طول حقيقي واتقاس أدائها في الخدمة مش في المعمل بس.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "التكلفة هي اللي بتحكم",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "جدول التكلفة هو قلب القرار. الأسفلت الخرساني سمك 2 بوصة بـ 2.30 دولار للياردة المربعة، والخرسانة غير المسلحة سمك 2 بوصة بـ 2.11، والشوتكريت نصف بوصة بـ 1.97، وخاتم التربة المحمول بالماء بـ 0.25.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "الفرق بين 2.30 و0.25 مش فرق في الجودة، ده فرق في الوظيفة: واحد بيبطّن الترعة كلها، والتاني بيعالج الجزء اللي بيسرب بس. والقرار الهندسي هنا اقتصادي بحت، ومحدش بيختار النوع الأغلى لمجرد إنه أقوى.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "تلات قرارات خفّضت السعر من غير ما تغيّر الفكرة",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "أول قرار: تحرير المواصفات. لما المواصفات بقت أقل تشددًا في استقامة الخط والميل وتشطيب السطح، المعدات الميكانيكية بقت تقدر تشتغل بكفاءة، وسعر العطاء نزل معاها.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "تاني قرار: إلغاء حديد التسليح. الحديد كان بياخد من 10 إلى 15 بالمئة من التكلفة الكلية، واتشال من التبطينات إلا في الحالات اللي الأمان الإنشائي فيها شرط.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "تالت قرار: توحيد أشكال الترع ومقاساتها في عرض قاع من 2 إلى 6 قدم. التوحيد خلّى المعدات تتوحّد، فالتكلفة الرأسمالية للمعدة اتوزعت على شغل أكتر، والتكلفة النهائية نزلت.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "الفايدة اللي مش في جدول التكلفة",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "التقرير بيحكي حالة: 2,100 فدان زراعة اتغرقت من التسرب والأرض اتسابت. لما الترع اتبطّنت والتسرب قل، المية الزيادة اتصرفت والأرض رجعت للزراعة. الفايدة هنا مش في جدول، الفايدة في أرض رجعت للإنتاج.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "ومثال تاني: ترعة في مشروع فورت سامنر كانت سعتها مش كفاية عشان توصل المية لآخرها في تربة رملية. التبطين رفع السعة الفعلية من غير ما حد يحفر مقطع أكبر أو يوسّع الترعة.",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "القرار اللي لسه مش محسوب",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "التقرير بيحط تعريف مهم للتكلفة الحقيقية: مجموع التكلفة الأصلية وتكلفة صيانة التبطين وهو شغال. وبيعترف بصراحة إن البيانات عن الصيانة وعن عمر التبطين قبل ما يحتاج استبدال لسه مش كفاية.",
-   "en": ""
-  },
-  {
-   "t": "p",
-   "ar": "يعني قرار التبطين مش «أرخص نوع»، القرار «أرخص نوع على مدى العمر»، والجزء التاني من المعادلة لسه ناقص البيانات،",
-   "en": ""
-  },
-  {
-   "t": "h",
-   "ar": "اللي الحلقة دي ما بتحلوش",
-   "en": ""
-  },
-  {
-   "t": "ul",
-   "items": [
+  ],
+  "material": [
     {
-     "ar": "أنواع الفواقد بالتفصيل وطرق قياس التسرب في ترعة قايمة: دي مادة حلقة تقدير فواقد المياه.",
-     "en": ""
-    },
-    {
-     "ar": "معايير اختيار النظام نفسه، ومقارنة الخرسانة بالأسفلت بالغشاء بالتربة: دي مادة حلقة معايير الاختيار.",
-     "en": ""
-    },
-    {
-     "ar": "الحساب الاقتصادي بالفايدة والخصم على مدى العمر: مش موجود في التقرير،",
-     "en": ""
+      "n": 75,
+      "title": "USBR Linings for Irrigation Canals (1976) — الفصل I «Lower Cost Canal Lining Program» والفصل II «Planning»، البنود من 1 إلى 6 — ص 1 إلى 7",
+      "topic": "",
+      "n_verified": true
     }
-   ]
+  ],
+  "topic": "cl-seepage",
+  "poster": "",
+  "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-cl-s1-e1-1e9525cf.mp4",
+  "audio": "",
+  "status": "available",
+  "transcript": [
+    {
+      "t": "h",
+      "ar": "مصطلحات الحلقة",
+      "en": ""
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "التبطين (lining): طبقة صناعية أو ترابية مدكوكة بتقلل نفاذية مقطع الترعة وجوانبها، والهدف منها تقليل التسرب مش منعه تمامًا.",
+          "en": ""
+        },
+        {
+          "ar": "الفاقد بالتسرب (seepage loss): المية اللي بتخرج من المقطع ومن الجوانب للتربة اللي تحت الترعة، وهي فاقد مش بيوصل للأرض المزروعة.",
+          "en": ""
+        },
+        {
+          "ar": "التبطين السطحي المكشوف (exposed lining): طبقة معرّضة للمية والشمس مباشرة، زي الخرسانة والأسفلت والبلاطات.",
+          "en": ""
+        },
+        {
+          "ar": "التبطين الغشائي المدفون (buried membrane lining): غشاء رقيق بيتغطى بتراب أو حصى بيحميه من الشمس والمعدات.",
+          "en": ""
+        },
+        {
+          "ar": "التبطين الترابي (earth lining): تربة مختارة بتتفرش وتتدك لحد ما نفاذيتها تقل، من غير أي مادة صناعية.",
+          "en": ""
+        },
+        {
+          "ar": "خاتم التربة (soil sealant): مادة كيماوية أو طبيعية بتقلل نفاذية التربة في مكانها من غير طبقة جديدة.",
+          "en": ""
+        },
+        {
+          "ar": "خاتم التربة المحمول بالماء (waterborne sealant): مادة بتتحقن مع مية الترعة نفسها وبتترسب في مسام التربة على الطريق.",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "ar": "المشكلة قبل الحل",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "أول ما تتحسب الترعة على إنها ماسورة مفتوحة، بيظهر بند مش في الحساب: المية اللي بتخرج من المقطع ومن الجوانب للتربة. البند ده مش فاقد صغير، في مشروعات كتير كان أكبر من كل الفواقد التانية، وبيزيد مع طول الترعة ومع نفاذية التربة اللي تحتها.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "ولما الفاقد يوصل لحد معين، الترعة بتفشل في وظيفتها الأساسية: منسوب المية بيقل قبل آخر الترعة، والمساحات اللي على النهاية مبقتش بتاخد حقها، والمزارع بيشتكي من نقص مية مش من نقص ترع.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "البرنامج اللي اتعمل عشان المشكلة دي",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "المكتب الفني للاستصلاح في أمريكا بدأ برنامج تبطين منخفض التكلفة في يونيو سنة 1946. الفكرة اللي وراه كانت واضحة: المشكلة مش إن التبطين مش معروف، المشكلة إن التبطين المعروف غالي على شبكة ترع كاملة.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "فالبرنامج اشتغل على أربع مسارات في نفس الوقت: أبحاث معملية ومكتبية، وحصر لتبطينات قايمة وقياس أدائها في الخدمة، وقياسات تسرب في الحقل، وتطوير معدات تنفيذ تخفض سعر المتر.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "بعد 16 سنة من الشغل المنظم، الحصيلة كانت 2,570 ميل من التبطين منخفض التكلفة. والرقم ده مستبعد منه 419.9 ميل خرسانة مسلحة لأنها مش من أنواع البرنامج، فالإجمالي في جدول الكميات أكبر من كده.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "الأرقام اللي بتوضح حجم التجربة",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "جدول الكميات بيسرد كل نوع لوحده. الإجمالي 59,980,000 ياردة مربعة. الخرسانة غير المسلحة لوحدها 23,690,000 ياردة مربعة، والتربة المدكوكة السميكة 12,152,000، والأسفلت المدفون المصبوب ساخن 5,839,000، والأسفلت الخرساني المكشوف 276,000 ياردة مربعة يعني 42.0 ميل.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "الرسالة مش في الأرقام الكبيرة، الرسالة في التنوع: أربع عائلات مختلفة، خرسانة وأسفلت وتربة وأغشية، كل واحدة فيهم اتجربت على طول حقيقي واتقاس أدائها في الخدمة مش في المعمل بس.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "التكلفة هي اللي بتحكم",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "جدول التكلفة هو قلب القرار. الأسفلت الخرساني سمك 2 بوصة بـ 2.30 دولار للياردة المربعة، والخرسانة غير المسلحة سمك 2 بوصة بـ 2.11، والشوتكريت نصف بوصة بـ 1.97، وخاتم التربة المحمول بالماء بـ 0.25.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "الفرق بين 2.30 و0.25 مش فرق في الجودة، ده فرق في الوظيفة: واحد بيبطّن الترعة كلها، والتاني بيعالج الجزء اللي بيسرب بس. والقرار الهندسي هنا اقتصادي بحت، ومحدش بيختار النوع الأغلى لمجرد إنه أقوى.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "تلات قرارات خفّضت السعر من غير ما تغيّر الفكرة",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "أول قرار: تحرير المواصفات. لما المواصفات بقت أقل تشددًا في استقامة الخط والميل وتشطيب السطح، المعدات الميكانيكية بقت تقدر تشتغل بكفاءة، وسعر العطاء نزل معاها.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "تاني قرار: إلغاء حديد التسليح. الحديد كان بياخد من 10 إلى 15 بالمئة من التكلفة الكلية، واتشال من التبطينات إلا في الحالات اللي الأمان الإنشائي فيها شرط.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "تالت قرار: توحيد أشكال الترع ومقاساتها في عرض قاع من 2 إلى 6 قدم. التوحيد خلّى المعدات تتوحّد، فالتكلفة الرأسمالية للمعدة اتوزعت على شغل أكتر، والتكلفة النهائية نزلت.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "الفايدة اللي مش في جدول التكلفة",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "التقرير بيحكي حالة: 2,100 فدان زراعة اتغرقت من التسرب والأرض اتسابت. لما الترع اتبطّنت والتسرب قل، المية الزيادة اتصرفت والأرض رجعت للزراعة. الفايدة هنا مش في جدول، الفايدة في أرض رجعت للإنتاج.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "ومثال تاني: ترعة في مشروع فورت سامنر كانت سعتها مش كفاية عشان توصل المية لآخرها في تربة رملية. التبطين رفع السعة الفعلية من غير ما حد يحفر مقطع أكبر أو يوسّع الترعة.",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "القرار اللي لسه مش محسوب",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "التقرير بيحط تعريف مهم للتكلفة الحقيقية: مجموع التكلفة الأصلية وتكلفة صيانة التبطين وهو شغال. وبيعترف بصراحة إن البيانات عن الصيانة وعن عمر التبطين قبل ما يحتاج استبدال لسه مش كفاية.",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ar": "يعني قرار التبطين مش «أرخص نوع»، القرار «أرخص نوع على مدى العمر»، والجزء التاني من المعادلة لسه ناقص البيانات،",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ar": "اللي الحلقة دي ما بتحلوش",
+      "en": ""
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "ar": "أنواع الفواقد بالتفصيل وطرق قياس التسرب في ترعة قايمة: دي مادة حلقة تقدير فواقد المياه.",
+          "en": ""
+        },
+        {
+          "ar": "معايير اختيار النظام نفسه، ومقارنة الخرسانة بالأسفلت بالغشاء بالتربة: دي مادة حلقة معايير الاختيار.",
+          "en": ""
+        },
+        {
+          "ar": "الحساب الاقتصادي بالفايدة والخصم على مدى العمر: مش موجود في التقرير،",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "ar": "اللي تاخده معاك: التبطين مش كسوة، ده قرار بيقارن مية مضافة بتكلفة، وأول خطوة فيه إنك تعرف المية بتتسرب منين وبكام قبل ما تختار نوع التبطين.",
+      "en": ""
+    }
+  ],
+  "numbers": [
+    {
+      "v": "⁦2,570⁩",
+      "what": "أميال التبطين منخفض التكلفة المنفذة في ستة عشر سنة من البرنامج (ميل)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 1,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦16⁩",
+      "what": "عدد سنوات العمل المنظم في برنامج التبطين منخفض التكلفة (سنة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 1,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1946⁩",
+      "what": "سنة بدء برنامج تبطين الترع منخفض التكلفة في المكتب الفني للاستصلاح",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I «Lower Cost Canal Lining Program» §1 Purpose of Program — ص 1",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 1,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦2,993.8⁩",
+      "what": "إجمالي أميال التبطين في جدول الكميات، وهو رقم أكبر من أميال البرنامج لأنه بيشمل تبطينات خارج البرنامج (ميل)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 1,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦419.9⁩",
+      "what": "أميال الخرسانة المسلحة الداخلة في الإجمالي ومستبعدة من رقم البرنامج (ميل)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 1,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦59,980,000⁩",
+      "what": "إجمالي مساحة التبطين المنفذة على مشروعات المكتب (ياردة مربعة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦23,690,000⁩",
+      "what": "مساحة الخرسانة غير المسلحة المصبوبة (ياردة مربعة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦12,152,000⁩",
+      "what": "مساحة التربة المدكوكة السميكة (ياردة مربعة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦5,839,000⁩",
+      "what": "مساحة الأسفلت المدفون المصبوب ساخن (ياردة مربعة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦276,000⁩",
+      "what": "مساحة الأسفلت الخرساني المكشوف (ياردة مربعة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦42.0⁩",
+      "what": "طول الأسفلت الخرساني المكشوف (ميل)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦10⁩",
+      "what": "أقل نسبة توفير من إلغاء حديد التسليح (بالمية من التكلفة الكلية)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) Elimination of Reinforcement — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦15⁩",
+      "what": "أعلى نسبة توفير من إلغاء حديد التسليح (بالمية من التكلفة الكلية)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) Elimination of Reinforcement — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦2⁩",
+      "what": "أقل عرض قاع في التوحيد القياسي لأشكال الترع (قدم)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) Standardization of Canal Shapes — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦6⁩",
+      "what": "أعلى عرض قاع في التوحيد القياسي لأشكال الترع (قدم)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) Standardization of Canal Shapes — ص 2",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 2,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦2.30⁩",
+      "what": "تكلفة الياردة المربعة من الأسفلت الخرساني الساخن سمك 2 بوصة (دولار)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf16.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 3,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦2.11⁩",
+      "what": "تكلفة الياردة المربعة من الخرسانة غير المسلحة سمك 2 بوصة (دولار)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf16.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 3,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦1.97⁩",
+      "what": "تكلفة الياردة المربعة من الشوتكريت غير المسلح سمك نصف بوصة (دولار)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf16.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 3,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦0.25⁩",
+      "what": "تكلفة الياردة المربعة من خاتم التربة المحمول بالماء (دولار)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf16.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 3,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦67⁩",
+      "what": "متوسط الانخفاض الفوري في فواقد التسرب بعد المعالجة بالخواتم المحمولة بالماء (بالمية)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(e) Use of New Lining Materials — ص 4",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf17.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 4,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦2,100⁩",
+      "what": "أفدنة زراعة اتغرقت من التسرب واتسابت قبل التبطين (فدان)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf17.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 4,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦24⁩",
+      "what": "أقل قطر لمواسير خرسانية مصبوبة في الموقع بدل التبطين (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf17.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 4,
+      "page_source": "prose"
+    },
+    {
+      "v": "⁦48⁩",
+      "what": "أعلى قطر لمواسير خرسانية مصبوبة في الموقع بدل التبطين (بوصة)",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4",
+      "crop": "/downloads/page-crops/cl-s1/LIC-pdf17.png",
+      "crop_kind": "page",
+      "source_id": "SRC/USBR-LIC",
+      "type": "source",
+      "code": "75",
+      "code_source": "madda",
+      "page": 4,
+      "page_source": "prose"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "التبطين مش منع كامل للتسرب، ده تقليل لنفاذية المقطع والجوانب لحد تكلفة مقبولة، والمية اللي بتفضل بتتسرب بند في الحساب مش خطأ.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §1 Purpose of Program — ص 1"
+    },
+    {
+      "rule": "برنامج التبطين منخفض التكلفة بدأ سنة 1946، وحصيلته بعد 16 سنة 2,570 ميل، من غير تبطينات المؤسسات اللي بتشتغل برة البرنامج.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 — ص 1"
+    },
+    {
+      "rule": "إلغاء حديد التسليح بيوفر من 10 إلى 15 بالمئة من التكلفة الكلية، ويُستثنى منه الحالات اللي الأمان الإنشائي فيها شرط.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) — ص 2"
+    },
+    {
+      "rule": "توحيد أشكال الترع ومقاساتها في عرض قاع من 2 إلى 6 قدم هو اللي خلّى المعدات قياسية والتكلفة تنزل.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) — ص 2"
+    },
+    {
+      "rule": "قرار التبطين بيتقارن بالتكلفة الحقيقية: التكلفة الأصلية زائد تكلفة الصيانة طول العمر، والتقرير بيعترف إن بيانات الصيانة والعمر لسه ناقصة.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §5 — ص 7"
+    },
+    {
+      "rule": "اختيار نوع التبطين مسؤولية المخطط والمصمم مع جهاز التشغيل والصيانة، وبيتطلب تقدير قيمة الأرض والمية مستقبلًا مش سعرها الحالي.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §6 — ص 7"
+    },
+    {
+      "rule": "المعالجة بخاتم محمول بالماء قللت فواقد التسرب فورًا بمتوسط 67 بالمئة، والفايدة بتقل مع الوقت فالنتيجة النهائية لسه تحت التقييم.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(e) — ص 4"
+    },
+    {
+      "rule": "التبطين بيرفع سعة الترعة من غير توسيعها، فترعة رملية مش موصّلة المية لآخرها بتتحل بالتبطين مش بحفر مقطع أكبر.",
+      "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 — ص 5"
+    }
+  ],
+  "script": {
+    "scenes": [
+      {
+        "n": 1,
+        "dur": 50,
+        "vo": "لو وقفت على ترعة قديمة في نص الصيف، هتلاقي المية على أولها منسوبها عالي، وعلى آخرها منسوبها واطي. الفرق ده مش بخار ولا سرقة، ده مية دخلت في التراب.",
+        "screen": "ترعة والماء بينقص تدريجيًا على الطول، وسهم بيتجه للأسفل عند الجوانب."
+      },
+      {
+        "n": 2,
+        "dur": 55,
+        "vo": "المية اللي بتتسرب من المقطع ومن الجوانب اسمها الفاقد بالتسرب. وهي مش فاقد صغير، في مشروعات كتير كان أكبر بند في الميزانية المائية كلها.",
+        "screen": "مقطع ترعة والجوانب والقاع، وأسهم تسرب للأسفل."
+      },
+      {
+        "n": 3,
+        "dur": 50,
+        "vo": "التبطين هو الطبقة اللي بتقلل النفاذية دي. مش بتمنع التسرب تمامًا، بتمنعه لحد تكلفة معقولة، والباقي بيفضل بند في الحساب.",
+        "screen": "طبقة تبطين على المقطع، وأسهم تسرب قليلة بجانب أسهم كثيرة في ترعة غير مبطنة."
+      },
+      {
+        "n": 4,
+        "dur": 55,
+        "vo": "الفكرة مش جديدة. الجديد إن المكتب الفني للاستصلاح بدأ برنامج تبطين منخفض التكلفة في يونيو سنة ألف وتسعمية وأربعين، عشان يحوّل التبطين من حل فاخر لحل قابل للتطبيق.",
+        "screen": "خط زمني وعليه سنة البدء، وصورة ترعة بتتبطن."
+      },
+      {
+        "n": 5,
+        "dur": 60,
+        "vo": "البرنامج اشتغل على أربع مسارات مع بعض: أبحاث في المعمل، وحصر لتبطينات قايمة، وقياس تسرب في الحقل، وتطوير معدات تنفيذ. أربع مسارات بتغذي قرار واحد.",
+        "screen": "أربع أيقونات: معمل، ترعة قايمة، عداد قياس، معدة تنفيذ."
+      },
+      {
+        "n": 6,
+        "dur": 55,
+        "vo": "بعد ستاشر سنة، الحصيلة كانت ألفين وخمسمية وسبعين ميل من التبطين. رقم كبير، بس الأهم منه إنه اتقاس على أنواع مختلفة مش على نوع واحد.",
+        "screen": "خريطة وعليها خطوط تبطين بألوان مختلفة، وعداد أميال."
+      },
+      {
+        "n": 7,
+        "dur": 60,
+        "vo": "جدول الكميات بيقسّم الشغل على الأنواع. الإجمالي تسعة وخمسين مليون وتسعمية وتمانين ألف ياردة مربعة. الخرسانة غير المسلحة لوحدها تلاتة وعشرين مليون وستمية وتسعين ألف ياردة.",
+        "screen": "جدول الكميات على الشاشة والصفوف بتتعلّم واحد ورا التاني."
+      },
+      {
+        "n": 8,
+        "dur": 55,
+        "vo": "وفي نفس الجدول أسفلت مدفون بستة مليون تقريبًا، وتربة مدكوكة سميكة باتناشر مليون، وأسفلت خرساني مكشوف بميتين وستة وسبعين ألف ياردة مربعة. التنوع ده هو اللي خلّى المقارنة ممكنة.",
+        "screen": "أعمدة بيانية للأنواع الأربعة على نفس المحور."
+      },
+      {
+        "n": 9,
+        "dur": 60,
+        "vo": "تعالى للتكلفة، لأنها هي اللي بتحكم. الأسفلت الخرساني سمك بوصتين بدولارين واتنين وتلاتين سنت للياردة المربعة، والخرسانة غير المسلحة بدولارين وأحداشر، والشوتكريت بدولار وسبعة وتسعين، وخاتم التربة المحمول بالماء بخمسة وعشرين سنت.",
+        "screen": "جدول تكلفة على الشاشة، والأسعار بتظهر صف ورا صف."
+      },
+      {
+        "n": 10,
+        "dur": 55,
+        "vo": "عشان السعر ينزل، البرنامج أخد تلات قرارات: حرّر المواصفات عشان المعدات تشتغل، وشال حديد التسليح ووفّر بيه من عشرة لخمستاشر بالمئة، ووحّد عرض القاع بين قدمين وستة أقدام عشان المعدة تبقى قياسية.",
+        "screen": "تلات كروت: مواصفات، حديد تسليح، توحيد المقاسات."
+      },
+      {
+        "n": 11,
+        "dur": 55,
+        "vo": "والفايدة مش كلها في الجدول. ألفين ومية فدان كانت غرقت من التسرب واتسابت، وبعد التبطين رجعت للزراعة. الأرض دي مش بند في جدول تكلفة، دي مية بتتحول لمحصول.",
+        "screen": "أرض غرقانة، وبعدها أرض مزروعة، وسهم بين الاتنين."
+      },
+      {
+        "n": 12,
+        "dur": 50,
+        "vo": "وفاضل حاجة واحدة مش محسوبة: التكلفة الحقيقية هي الأصلية زايد الصيانة طول العمر. والتقرير نفسه بيقول إن بيانات الصيانة والعمر لسه ناقصة، وده بالظبط اللي الحلقات الجاية بتشتغل عليه.",
+        "screen": "معادلة التكلفة الكلية على الشاشة، وجزء منها بعلامة استفهام."
+      }
+    ]
   },
-  {
-   "t": "p",
-   "ar": "اللي تاخده معاك: التبطين مش كسوة، ده قرار بيقارن مية مضافة بتكلفة، وأول خطوة فيه إنك تعرف المية بتتسرب منين وبكام قبل ما تختار نوع التبطين.",
-   "en": ""
-  }
- ],
- "numbers": [
-  {
-   "v": "⁦2,570⁩",
-   "what": "أميال التبطين منخفض التكلفة المنفذة في ستة عشر سنة من البرنامج (ميل)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 1,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦16⁩",
-   "what": "عدد سنوات العمل المنظم في برنامج التبطين منخفض التكلفة (سنة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 1,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦1946⁩",
-   "what": "سنة بدء برنامج تبطين الترع منخفض التكلفة في المكتب الفني للاستصلاح",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I «Lower Cost Canal Lining Program» §1 Purpose of Program — ص 1",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 1,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦2,993.8⁩",
-   "what": "إجمالي أميال التبطين في جدول الكميات، وهو رقم أكبر من أميال البرنامج لأنه بيشمل تبطينات خارج البرنامج (ميل)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 1,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦419.9⁩",
-   "what": "أميال الخرسانة المسلحة الداخلة في الإجمالي ومستبعدة من رقم البرنامج (ميل)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 Principal Program Accomplishments — ص 1",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf14.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 1,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦59,980,000⁩",
-   "what": "إجمالي مساحة التبطين المنفذة على مشروعات المكتب (ياردة مربعة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦23,690,000⁩",
-   "what": "مساحة الخرسانة غير المسلحة المصبوبة (ياردة مربعة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦12,152,000⁩",
-   "what": "مساحة التربة المدكوكة السميكة (ياردة مربعة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦5,839,000⁩",
-   "what": "مساحة الأسفلت المدفون المصبوب ساخن (ياردة مربعة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦276,000⁩",
-   "what": "مساحة الأسفلت الخرساني المكشوف (ياردة مربعة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦42.0⁩",
-   "what": "طول الأسفلت الخرساني المكشوف (ميل)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 1 «Quantities of canal linings placed on Bureau-operated projects» — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦10⁩",
-   "what": "أقل نسبة توفير من إلغاء حديد التسليح (بالمية من التكلفة الكلية)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) Elimination of Reinforcement — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦15⁩",
-   "what": "أعلى نسبة توفير من إلغاء حديد التسليح (بالمية من التكلفة الكلية)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) Elimination of Reinforcement — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦2⁩",
-   "what": "أقل عرض قاع في التوحيد القياسي لأشكال الترع (قدم)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) Standardization of Canal Shapes — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦6⁩",
-   "what": "أعلى عرض قاع في التوحيد القياسي لأشكال الترع (قدم)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) Standardization of Canal Shapes — ص 2",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf15.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 2,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦2.30⁩",
-   "what": "تكلفة الياردة المربعة من الأسفلت الخرساني الساخن سمك 2 بوصة (دولار)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf16.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 3,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦2.11⁩",
-   "what": "تكلفة الياردة المربعة من الخرسانة غير المسلحة سمك 2 بوصة (دولار)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf16.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 3,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦1.97⁩",
-   "what": "تكلفة الياردة المربعة من الشوتكريت غير المسلح سمك نصف بوصة (دولار)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf16.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 3,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦0.25⁩",
-   "what": "تكلفة الياردة المربعة من خاتم التربة المحمول بالماء (دولار)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2، الجدول 2 «Construction costs of canal linings based on bid prices» — ص 3",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf16.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 3,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦67⁩",
-   "what": "متوسط الانخفاض الفوري في فواقد التسرب بعد المعالجة بالخواتم المحمولة بالماء (بالمية)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(e) Use of New Lining Materials — ص 4",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf17.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 4,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦2,100⁩",
-   "what": "أفدنة زراعة اتغرقت من التسرب واتسابت قبل التبطين (فدان)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf17.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 4,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦24⁩",
-   "what": "أقل قطر لمواسير خرسانية مصبوبة في الموقع بدل التبطين (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf17.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 4,
-   "page_source": "prose"
-  },
-  {
-   "v": "⁦48⁩",
-   "what": "أعلى قطر لمواسير خرسانية مصبوبة في الموقع بدل التبطين (بوصة)",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 Some Direct Program Benefits — ص 4",
-   "crop": "/downloads/page-crops/cl-s1/LIC-pdf17.png",
-   "crop_kind": "page",
-   "source_id": "SRC/USBR-LIC",
-   "type": "source",
-   "code": "75",
-   "code_source": "madda",
-   "page": 4,
-   "page_source": "prose"
-  }
- ],
- "rules": [
-  {
-   "rule": "التبطين مش منع كامل للتسرب، ده تقليل لنفاذية المقطع والجوانب لحد تكلفة مقبولة، والمية اللي بتفضل بتتسرب بند في الحساب مش خطأ.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §1 Purpose of Program — ص 1"
-  },
-  {
-   "rule": "برنامج التبطين منخفض التكلفة بدأ سنة 1946، وحصيلته بعد 16 سنة 2,570 ميل، من غير تبطينات المؤسسات اللي بتشتغل برة البرنامج.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2 — ص 1"
-  },
-  {
-   "rule": "إلغاء حديد التسليح بيوفر من 10 إلى 15 بالمئة من التكلفة الكلية، ويُستثنى منه الحالات اللي الأمان الإنشائي فيها شرط.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(b) — ص 2"
-  },
-  {
-   "rule": "توحيد أشكال الترع ومقاساتها في عرض قاع من 2 إلى 6 قدم هو اللي خلّى المعدات قياسية والتكلفة تنزل.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(c) — ص 2"
-  },
-  {
-   "rule": "قرار التبطين بيتقارن بالتكلفة الحقيقية: التكلفة الأصلية زائد تكلفة الصيانة طول العمر، والتقرير بيعترف إن بيانات الصيانة والعمر لسه ناقصة.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §5 — ص 7"
-  },
-  {
-   "rule": "اختيار نوع التبطين مسؤولية المخطط والمصمم مع جهاز التشغيل والصيانة، وبيتطلب تقدير قيمة الأرض والمية مستقبلًا مش سعرها الحالي.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل II §6 — ص 7"
-  },
-  {
-   "rule": "المعالجة بخاتم محمول بالماء قللت فواقد التسرب فورًا بمتوسط 67 بالمئة، والفايدة بتقل مع الوقت فالنتيجة النهائية لسه تحت التقييم.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §2(e) — ص 4"
-  },
-  {
-   "rule": "التبطين بيرفع سعة الترعة من غير توسيعها، فترعة رملية مش موصّلة المية لآخرها بتتحل بالتبطين مش بحفر مقطع أكبر.",
-   "src": "مادة 75 «USBR Linings for Irrigation Canals» — الفصل I §3 — ص 5"
-  }
- ],
- "script": {
-  "scenes": [
-   {
-    "n": 1,
-    "dur": 50,
-    "vo": "لو وقفت على ترعة قديمة في نص الصيف، هتلاقي المية على أولها منسوبها عالي، وعلى آخرها منسوبها واطي. الفرق ده مش بخار ولا سرقة، ده مية دخلت في التراب.",
-    "screen": "ترعة والماء بينقص تدريجيًا على الطول، وسهم بيتجه للأسفل عند الجوانب."
-   },
-   {
-    "n": 2,
-    "dur": 55,
-    "vo": "المية اللي بتتسرب من المقطع ومن الجوانب اسمها الفاقد بالتسرب. وهي مش فاقد صغير، في مشروعات كتير كان أكبر بند في الميزانية المائية كلها.",
-    "screen": "مقطع ترعة والجوانب والقاع، وأسهم تسرب للأسفل."
-   },
-   {
-    "n": 3,
-    "dur": 50,
-    "vo": "التبطين هو الطبقة اللي بتقلل النفاذية دي. مش بتمنع التسرب تمامًا، بتمنعه لحد تكلفة معقولة، والباقي بيفضل بند في الحساب.",
-    "screen": "طبقة تبطين على المقطع، وأسهم تسرب قليلة بجانب أسهم كثيرة في ترعة غير مبطنة."
-   },
-   {
-    "n": 4,
-    "dur": 55,
-    "vo": "الفكرة مش جديدة. الجديد إن المكتب الفني للاستصلاح بدأ برنامج تبطين منخفض التكلفة في يونيو سنة ألف وتسعمية وأربعين، عشان يحوّل التبطين من حل فاخر لحل قابل للتطبيق.",
-    "screen": "خط زمني وعليه سنة البدء، وصورة ترعة بتتبطن."
-   },
-   {
-    "n": 5,
-    "dur": 60,
-    "vo": "البرنامج اشتغل على أربع مسارات مع بعض: أبحاث في المعمل، وحصر لتبطينات قايمة، وقياس تسرب في الحقل، وتطوير معدات تنفيذ. أربع مسارات بتغذي قرار واحد.",
-    "screen": "أربع أيقونات: معمل، ترعة قايمة، عداد قياس، معدة تنفيذ."
-   },
-   {
-    "n": 6,
-    "dur": 55,
-    "vo": "بعد ستاشر سنة، الحصيلة كانت ألفين وخمسمية وسبعين ميل من التبطين. رقم كبير، بس الأهم منه إنه اتقاس على أنواع مختلفة مش على نوع واحد.",
-    "screen": "خريطة وعليها خطوط تبطين بألوان مختلفة، وعداد أميال."
-   },
-   {
-    "n": 7,
-    "dur": 60,
-    "vo": "جدول الكميات بيقسّم الشغل على الأنواع. الإجمالي تسعة وخمسين مليون وتسعمية وتمانين ألف ياردة مربعة. الخرسانة غير المسلحة لوحدها تلاتة وعشرين مليون وستمية وتسعين ألف ياردة.",
-    "screen": "جدول الكميات على الشاشة والصفوف بتتعلّم واحد ورا التاني."
-   },
-   {
-    "n": 8,
-    "dur": 55,
-    "vo": "وفي نفس الجدول أسفلت مدفون بستة مليون تقريبًا، وتربة مدكوكة سميكة باتناشر مليون، وأسفلت خرساني مكشوف بميتين وستة وسبعين ألف ياردة مربعة. التنوع ده هو اللي خلّى المقارنة ممكنة.",
-    "screen": "أعمدة بيانية للأنواع الأربعة على نفس المحور."
-   },
-   {
-    "n": 9,
-    "dur": 60,
-    "vo": "تعالى للتكلفة، لأنها هي اللي بتحكم. الأسفلت الخرساني سمك بوصتين بدولارين واتنين وتلاتين سنت للياردة المربعة، والخرسانة غير المسلحة بدولارين وأحداشر، والشوتكريت بدولار وسبعة وتسعين، وخاتم التربة المحمول بالماء بخمسة وعشرين سنت.",
-    "screen": "جدول تكلفة على الشاشة، والأسعار بتظهر صف ورا صف."
-   },
-   {
-    "n": 10,
-    "dur": 55,
-    "vo": "عشان السعر ينزل، البرنامج أخد تلات قرارات: حرّر المواصفات عشان المعدات تشتغل، وشال حديد التسليح ووفّر بيه من عشرة لخمستاشر بالمئة، ووحّد عرض القاع بين قدمين وستة أقدام عشان المعدة تبقى قياسية.",
-    "screen": "تلات كروت: مواصفات، حديد تسليح، توحيد المقاسات."
-   },
-   {
-    "n": 11,
-    "dur": 55,
-    "vo": "والفايدة مش كلها في الجدول. ألفين ومية فدان كانت غرقت من التسرب واتسابت، وبعد التبطين رجعت للزراعة. الأرض دي مش بند في جدول تكلفة، دي مية بتتحول لمحصول.",
-    "screen": "أرض غرقانة، وبعدها أرض مزروعة، وسهم بين الاتنين."
-   },
-   {
-    "n": 12,
-    "dur": 50,
-    "vo": "وفاضل حاجة واحدة مش محسوبة: التكلفة الحقيقية هي الأصلية زايد الصيانة طول العمر. والتقرير نفسه بيقول إن بيانات الصيانة والعمر لسه ناقصة، وده بالظبط اللي الحلقات الجاية بتشتغل عليه.",
-    "screen": "معادلة التكلفة الكلية على الشاشة، وجزء منها بعلامة استفهام."
-   }
+  "quiz": [
+    {
+      "q": "ليه التقرير بيحسب أميال البرنامج 2,570 ميل بدل إجمالي 2,993.8 ميل؟",
+      "options": [
+        "لأن الإجمالي فيه تبطينات خارج البرنامج وخرسانة مسلحة مستبعدة",
+        "لأن الإجمالي غلط ومحدش صححه",
+        "لأن أميال البرنامج أقل من الحقيقة",
+        "لأن الإجمالي بيشمل الترع اللي لسه بتتبنى"
+      ],
+      "a": 0,
+      "why": "إجمالي جدول الكميات بيشمل تبطينات جهات تانية و419.9 ميل خرسانة مسلحة، والبرنامج بيحسب اللي اتعمل تحت مظلته بس."
+    },
+    {
+      "q": "الخاتم المحمول بالماء بـ 0.25 دولار للياردة المربعة. إيه اللي يخلي حد يختاره بدل الخرسانة بـ 2.11؟",
+      "options": [
+        "إنه أرخص بكتير وبيعالج الجزء اللي بيسرب بس",
+        "إنه أقوى من الخرسانة",
+        "إنه بيعمر أطول",
+        "إنه بيمنع التسرب تمامًا"
+      ],
+      "a": 0,
+      "why": "الخاتم بيترسب في مسام التربة مع مية الترعة، فبيعالج مساحة محدودة بتكلفة صغيرة، والقرار اقتصادي مش إنشائي."
+    },
+    {
+      "q": "ليه توحيد عرض قاع الترعة بين 2 و6 قدم خفّض التكلفة؟",
+      "options": [
+        "لأن المعدات بقت قياسية والتكلفة الرأسمالية اتوزعت على شغل أكتر",
+        "لأن الترع الصغيرة بتتسرب أقل",
+        "لأن الخرسانة بقت أرخص",
+        "لأن العمالة بقت أقل"
+      ],
+      "a": 0,
+      "why": "المقاس الموحد بيخلي المعدة الواحدة تخدم مساحات أكبر، فالتكلفة الرأسمالية بتتوزع، وسعر المتر ينزل."
+    }
   ]
- },
- "quiz": [
-  {
-   "q": "ليه التقرير بيحسب أميال البرنامج 2,570 ميل بدل إجمالي 2,993.8 ميل؟",
-   "options": [
-    "لأن الإجمالي فيه تبطينات خارج البرنامج وخرسانة مسلحة مستبعدة",
-    "لأن الإجمالي غلط ومحدش صححه",
-    "لأن أميال البرنامج أقل من الحقيقة",
-    "لأن الإجمالي بيشمل الترع اللي لسه بتتبنى"
-   ],
-   "a": 0,
-   "why": "إجمالي جدول الكميات بيشمل تبطينات جهات تانية و419.9 ميل خرسانة مسلحة، والبرنامج بيحسب اللي اتعمل تحت مظلته بس."
-  },
-  {
-   "q": "الخاتم المحمول بالماء بـ 0.25 دولار للياردة المربعة. إيه اللي يخلي حد يختاره بدل الخرسانة بـ 2.11؟",
-   "options": [
-    "إنه أرخص بكتير وبيعالج الجزء اللي بيسرب بس",
-    "إنه أقوى من الخرسانة",
-    "إنه بيعمر أطول",
-    "إنه بيمنع التسرب تمامًا"
-   ],
-   "a": 0,
-   "why": "الخاتم بيترسب في مسام التربة مع مية الترعة، فبيعالج مساحة محدودة بتكلفة صغيرة، والقرار اقتصادي مش إنشائي."
-  },
-  {
-   "q": "ليه توحيد عرض قاع الترعة بين 2 و6 قدم خفّض التكلفة؟",
-   "options": [
-    "لأن المعدات بقت قياسية والتكلفة الرأسمالية اتوزعت على شغل أكتر",
-    "لأن الترع الصغيرة بتتسرب أقل",
-    "لأن الخرسانة بقت أرخص",
-    "لأن العمالة بقت أقل"
-   ],
-   "a": 0,
-   "why": "المقاس الموحد بيخلي المعدة الواحدة تخدم مساحات أكبر، فالتكلفة الرأسمالية بتتوزع، وسعر المتر ينزل."
-  }
- ]
 }
