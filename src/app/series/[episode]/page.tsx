@@ -121,49 +121,47 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           اقرأها بطاقات
         </Link>
       </div>
-      <div className="grid gap-4 md:grid-cols-[1fr_240px] md:items-start">
-        {ep.idea ? (
-          <section className="card border-s-2 border-s-accent/50 p-4">
-            <p className="eyebrow">فكرة الحلقة</p>
-            <p className="mt-1 text-[13px] leading-8 text-ink">{iso(ep.idea)}</p>
-          </section>
-        ) : null}
-        <VideoFrame
-          className="mx-auto w-full max-w-[220px] md:mx-0 md:max-w-none"
-          src={videoSrc || undefined}
-          poster={posterSrc}
-          label={`فيديو الحلقة ${ep.n}: ${ep.title}`}
-          note="فيديو الحلقة — بيتشغّل من زر التشغيل، والصوت من زر المتصفح."
-        />
-        {ep.videos.length ? (
-          <figure className="card overflow-hidden">
-            <div className="relative aspect-video w-full bg-majra-navy">
-              <iframe
-                className="absolute inset-0 h-full w-full"
-                src={`https://www.youtube-nocookie.com/embed/${ep.videos[0].id}?rel=0&modestbranding=1&playsinline=1`}
-                title={ep.videos[0].title || `فيديو الحلقة ${ep.n}`}
-                loading="lazy"
-                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-                allowFullScreen
-              />
-            </div>
-            <figcaption className="p-3">
-              <p className="text-[11px] leading-6 text-muted">{iso(ep.videos[0].title)}</p>
-              {ep.videos.length > 1 ? (
-                <ul className="mt-2 space-y-1">
-                  {ep.videos.slice(1).map((v) => (
-                    <li key={v.id}>
-                      <a className="text-[11px] text-majra-aqua underline" href={`https://www.youtube-nocookie.com/embed/${v.id}`} target="_blank" rel="noreferrer">
-                        فيديو إضافي: {iso(v.title)}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-            </figcaption>
-          </figure>
-        ) : null}
-      </div>
+      <VideoFrame
+        className="mx-auto mb-4 w-full max-w-4xl"
+        src={videoSrc || undefined}
+        poster={posterSrc}
+        label={`فيديو الحلقة ${ep.n}: ${ep.title}`}
+        note="فيديو الحلقة — بيتشغّل من زر التشغيل، والصوت من زر المتصفح."
+      />
+      {ep.idea ? (
+        <section className="card mb-4 border-s-2 border-s-accent/50 p-4">
+          <p className="eyebrow">فكرة الحلقة</p>
+          <p className="mt-1 text-[13px] leading-8 text-ink">{iso(ep.idea)}</p>
+        </section>
+      ) : null}
+      {ep.videos.length ? (
+        <figure className="card overflow-hidden">
+          <div className="relative aspect-video w-full bg-majra-navy">
+            <iframe
+              className="absolute inset-0 h-full w-full"
+              src={`https://www.youtube-nocookie.com/embed/${ep.videos[0].id}?rel=0&modestbranding=1&playsinline=1`}
+              title={ep.videos[0].title || `فيديو الحلقة ${ep.n}`}
+              loading="lazy"
+              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+              allowFullScreen
+            />
+          </div>
+          <figcaption className="p-3">
+            <p className="text-[11px] leading-6 text-muted">{iso(ep.videos[0].title)}</p>
+            {ep.videos.length > 1 ? (
+              <ul className="mt-2 space-y-1">
+                {ep.videos.slice(1).map((v) => (
+                  <li key={v.id}>
+                    <a className="text-[11px] text-majra-aqua underline" href={`https://www.youtube-nocookie.com/embed/${v.id}`} target="_blank" rel="noreferrer">
+                      فيديو إضافي: {iso(v.title)}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </figcaption>
+        </figure>
+      ) : null}
 
 
       {ep.units.length ? (
