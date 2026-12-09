@@ -147441,7 +147441,7 @@ window.SERIES = {
      ],
      "topic": "",
      "poster": "",
-     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e13-e985cf53.mp4",
+     "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v1/majra-co-s1-e13-4b8a894d.mp4",
      "audio": "",
      "status": "available",
      "comes_from": null,
