@@ -251,7 +251,7 @@ if (!argTarget || argTarget === "--all") {
     }
     out.push(cur); return out;
   };
-  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة", "حالة خاصة", "citation_only", "citation_only"]);
+  const KNOWN_STATUS = new Set(["متحقق", "غير متحقق", "جزئي", "بلا ترقيم مطبوع", "ترقيم بأبواب", "بيانات-مش-وثيقة", "حالة خاصة", "citation_only", "contradicted", "متناقض"]);
   const badStatus = [];
   {
     const offRaw2 = fsx.readFileSync(px.join(process.cwd(), "docs/page-offsets.csv"), "utf8").replace(/^\uFEFF/, "").split("\n");
@@ -511,17 +511,21 @@ for (const c of cards) {
 termHits.length ? bad(3, termHits.join(" | ")) : ok(3, "لا خلط بين المصطلحات المتشابهة");
 
 // ---------- ٤. الصفحة المطبوعة وإزاحتها ----------
-// ثلاث حالات مسموحة: متحقق (verified) · جزئي (partial) · غير متحقق (unmeasured).
-// الغياب التام للصف = FAIL، والصدق عن نقص القياس = WARNING.
+// أربع حالات مسموحة: متحقق (verified) · جزئي (partial) · غير متحقق (unmeasured) · متناقض (contradicted).
+// الغياب التام للصف = FAIL، والصدق عن نقص القياس أو عن تعارض معلن = WARNING.
+// «متناقض» اتضافت بعد ما الحالة كانت بتتسمّى «غير متحقق» غلط: سطر الإزاحة كان بيقول
+// no_printed_numbering وملف إعادة الترقيم بيفترض ترقيم مطبوع — الحالتين مش واحد.
 const offsetVerified = new Set();
 const offsetPartial = new Set();
 const offsetUnmeasured = new Set();
+const offsetContradicted = new Set();
 for (const row of offsets) {
   const code = String(row[0] || "").trim();
   if (row.some(cell => String(cell).trim() === "متحقق")) offsetVerified.add(code);
   else if (row.some(cell => String(cell).trim() === "جزئي")) offsetPartial.add(code);
   else if (row.some(cell => String(cell).trim() === "غير متحقق")) offsetUnmeasured.add(code);
   else if (String(row[15] || "").trim().startsWith("بلا ترقيم")) offsetUnmeasured.add(code);
+  if (row.some(cell => ["contradicted", "متناقض"].includes(String(cell).trim()))) offsetContradicted.add(code);
 }
 const srcShape = /^(?:.*?[(（]\s*)?كود\s+(\d+).*·\s*ص\s+\S.*$/;
 // تصنيف الوسوم الأربعة (قرار المالك):
@@ -774,14 +778,16 @@ const shapeBad = shapeCards.filter(c => {
   // كود متعدد الإزاحات الصفحة فيه تحتمل موضعين، فاسم القسم هو المُعرِّب — يقبل بلا صفحة.
   return !(m && (noPrintCodes.has(normCode(m[1])) || multiOffset.has(normCode(m[1]))));
 }).map(c => c.unit_id);
-const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x));
+const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x) && !offsetContradicted.has(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
 shapeBad.length && SOURCED
   ? bad(4, `استشهاد بلا صيغة «كود N · ص صفحة مطبوعة»: ${shapeBad.join(" · ")}`)
   : (SOURCED && noOffset.length)
     ? bad(4, `أكواد بلا أي صف إزاحة في docs/page-offsets.csv: ${noOffset.join(" · ")}`)
-    : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) صف إزاحة`);
+    : ok(4, `كل استشهاد بصيغة «كود N · ص …»، ولكل كود (${[...usedCodes].sort().join(" · ")}) صف إزاحة`
+        + (offsetContradicted.size ? ` · إزاحة متناقضة معلنة (contradicted): ${[...offsetContradicted].sort().join(" · ")}` : ""));
 SOURCED && softOffset.length && warn(4, `إزاحة غير كاملة (جزئي/غير متحقق) — معلنة لا مخفية: ${softOffset.join(" · ")}`);
+SOURCED && offsetContradicted.size && warn(4, `إزاحة متناقضة معلنة (contradicted): ${[...offsetContradicted].sort().join(" · ")} — سطر الإزاحة وسطر الترقيم بيتناقضوا، والرقم مش متحقق`);
 // «اختيار هندسي» سطر على بطاقة نطاق، مش على تعريف رياضي ولا على نسبة ٠–١.
 const engChoice = cards.filter(c => /اختيار هندسي/.test(String(c.body || "")) &&
   (String(c.type || "").trim() === "concept" || /(^|[^\d])0?[.,]\d+/.test(String(c.body || ""))));
@@ -1113,7 +1119,7 @@ for (const code of [...usedCodes].sort()) {
   if (missingFileCodes.has(code)) { missingFileSeen.push(code); continue; }
   if (!rows.length) {
     // صف جزئي/غير متحقق = WARNING على الهوية، مش FAIL
-    if (offsetPartial.has(code) || offsetUnmeasured.has(code)) { idSoft.push(code); continue; }
+    if (offsetPartial.has(code) || offsetUnmeasured.has(code) || offsetContradicted.has(code)) { idSoft.push(code); continue; }
     idBad.push(code + ": بلا صف إزاحة"); continue;
   }
   const r = rows[rows.length - 1];
