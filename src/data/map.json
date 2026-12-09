@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:45:08.095Z",
+ "generated_at": "2026-12-09T02:50:10.991Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 112,
+  "units_with_video": 114,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -253,7 +253,7 @@
     {
      "code": "09-07",
      "title": "التبطين الخرساني المصبوب",
-     "state": "text",
+     "state": "video",
      "ep": 7
     },
     {
@@ -394,6 +394,12 @@
      "id": "cl-s1-e6",
      "n": 6,
      "title": "معايير اختيار نظام التبطين: كل نوع ليه شرط بيشتغل فيه",
+     "units": 1
+    },
+    {
+     "id": "cl-s1-e7",
+     "n": 7,
+     "title": "التبطين الخرساني المصبوب: التفاصيل اللي بتحدد إذا كان هيعيش ولا هيتشقق",
      "units": 1
     }
    ]
@@ -687,7 +693,7 @@
     {
      "code": "15-16",
      "title": "التنفيذ وإعادة التأهيل",
-     "state": "text",
+     "state": "video",
      "ep": 16
     },
     {
@@ -786,6 +792,12 @@
      "id": "dm-s1-e15",
      "n": 15,
      "title": "الترسيب وفقد السعة",
+     "units": 1
+    },
+    {
+     "id": "dm-s1-e16",
+     "n": 16,
+     "title": "التنفيذ وإعادة التأهيل",
      "units": 1
     }
    ]
