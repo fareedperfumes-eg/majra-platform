@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e13',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'بند الحفر فيه رقم، والحصر الغلط بيروح لطرف واحد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,520,620,300,CARD,SOFT,1);
 line2(230,580,790,580,SOFT,3,1);
@@ -132,8 +131,6 @@ lbl('الردم',300,755,WH,18);
    row(1790,590,'يا المقاول يا المالك',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'أول طريقة: الأشكال الهندسية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,260,160,CARD,TQ,1);
 rectFill(560,600,240,160,CARD,GOLD,1);
@@ -149,8 +146,6 @@ lbl('π × مربع نصف القطر × الارتفاع',680,850,TQ,16);
    row(1790,590,'الدليل بيستخدم π بـ3.1416',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'المخروط الناقص فيه معامل 0.2618', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(300,760,760,760,SOFT,5,1);
 line2(400,560,660,560,TQ,5,1);
@@ -168,8 +163,6 @@ lbl('في الارتفاع ومجموع مربعات القطرين',500,810,TQ,
    row(1790,590,'وفي مجموع مربعات القطرين وحاصل ضربهما',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'تاني طريقة: متوسط مساحتي المقطعين', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,600,160,180,CARD,TQ,1);
 rectFill(640,600,160,180,CARD,GOLD,1);
@@ -185,8 +178,6 @@ lbl('الأكثر استخداماً في المشروعات الخطية',480,8
    row(1790,590,'نصف المسافة في مجموع المساحتين',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'مثال: مقطعين 40 ft² · 64 ft² على مسافة 100 ft', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,540,580,260,CARD,SOFT,1);
 lbl('مقطع 40 ft²',380,590,GOLD,22);
@@ -201,8 +192,6 @@ lbl('والحجم 5200 ft³',380,790,WH,22);
    row(1790,590,'والحجم 52 × 100 يعني 5200 ft³',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'الطريقة تصلح لما المساحة تتغير شوية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,760,820,760,SOFT,4,1);
 line2(200,760,200,520,SOFT,4,1);
@@ -219,8 +208,6 @@ lbl('مقاطع أكتر هنا',480,800,WH,18);
    row(1790,590,'والدليل بيطلب مقاطع أكتر',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'تصحيح الانحناء: المساحة في اللامركزية في الدرجة على 1550', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,700,820,700,SOFT,4,1);
 line2(200,700,820,620,TQ,3,1);
@@ -237,8 +224,6 @@ lbl('لكل 100 linear feet',480,600,TQ,18);
    row(1790,590,'النتيجة لكل 100 linear feet',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'موجبة بره المنحنى وسالبة جوه', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,720,820,660,SOFT,4,1);
 rectFill(420,560,180,120,CARD,TQ,1);
@@ -252,8 +237,6 @@ lbl('جوه المنحنى',510,800,GOLD,20);
    row(1790,590,'نفس الرقم بيتجمع أو بيتطرح',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'رابع طريقة: الشبكة، نقاط متباعدة 100 feet', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,560,580,260,CARD,SOFT,1);
 line2(220,640,800,640,SOFT,2,1);
@@ -270,8 +253,6 @@ lbl('عمق عند كل نقطة',510,850,TQ,18);
    row(1790,590,'والعمق بيتضرب في مساحة النقطة',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'الحلقة بتغطي الحساب مش الإجراء اللي بيعتمد الرقم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,560,560,280,CARD,SOFT,1);
 rectFill(280,640,180,40,CARD,TQ,1);
@@ -287,8 +268,6 @@ lbl('أمر تغيير',640,800,TQ,18);
    row(1790,590,'وتسوية البنود بأمر تغيير',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'قبل ما تحط رقم في البنود: أنهي طريقة، ومسموحة ولا لأ', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,540,620,300,CARD,SOFT,1);
 line2(230,600,790,600,SOFT,3,1);
@@ -307,12 +286,13 @@ lbl('ومسموحة في العقد؟',510,730,GOLD,20);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

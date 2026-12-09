@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e7',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'تلات قرارات بتتاخد على الورق وبتنفذ في الموقع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(170,340,220,90,CARD,TQ,TQ,a);
 lbl('مسافة الفاصل',280,395,TQ,17,a);
@@ -133,8 +132,6 @@ lbl('الشرخ بيقرر مكانه لو انت ماقررتش',540,560,SOFT,1
    row(1790,570,'وكلها بتتنفذ في الموقع',SOFT,seg(p,0.34,0.56),22);
  }},
  {caption:'خمس فواصل، كل واحد ليه وظيفة مختلفة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,360,130,70,CARD,TQ,TQ,a);
 lbl('صب',225,400,TQ,17,a);
@@ -164,8 +161,6 @@ lbl('كل واحد بيفصل بسبب مختلف',525,640,WH,17,a);
    row(1790,570,'والتمدد بيفصل الأجزاء اللي بتتحرك',WH,seg(p,0.39,0.61),21);
  }},
  {caption:'الحدود في الجدران، والطبقة في الخرسانة الكتلية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,380,420,300,CARD,SOFT,a);
 dash(200,500,620,500,TQ,4,a);
@@ -185,8 +180,6 @@ lbl('القوسية الرقيقة: 10 قدم أو أكثر',760,670,GOLD,16,a);
    row(1790,530,'والسدود القوسية الرقيقة 10 قدم أو أكثر',TQ,seg(p,0.39,0.61),21);
  }},
  {caption:'مسافة الفاصل في البلاطات بتتقاس بسمك البلاطة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,420,240,50,CARD,TQ,TQ,a);
 lbl('بلاطة 125 مم',300,392,TQ,15,a);
@@ -212,8 +205,6 @@ lbl('فوق 4.5 متر نقل الحمل بيضعف',540,700,SOFT,16,a);
    row(1790,590,'وفوق 4.5 متر نقل الحمل بيضعف',TQ,seg(p,0.50,0.72),22);
  }},
  {caption:'فواصل الانكماش في السدود والتبطين المسلح', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(180,650,900,650,SOFT,5,a);
 dash(240,560,240,650,GOLD,3,a);
@@ -236,8 +227,6 @@ lbl('تبطين مسلح: 25 قدم',340,758,TQ,16,a);
    row(1790,540,'غير المسلحة: مسافة أقصر كل ما التصرف زاد',TQ,seg(p,0.39,0.61),21);
  }},
  {caption:'فاصل التمدد مسافته أطول والفراغ حوالي 1 بوصة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,400,260,220,CARD,TQ,TQ,a);
 lbl('جزء',330,515,TQ,17,a);
@@ -258,8 +247,6 @@ lbl('200 لـ 300 قدم في الجدران الطويلة',510,745,TQ,16,a);
    row(1790,570,'والفراغ حوالي 1 بوصة بحشوة قابلة للانضغاط',TQ,seg(p,0.39,0.61),20);
  }},
  {caption:'تحضير الفاصل هو اللي بيحدد النتيجة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,440,600,130,CARD,SOFT,a);
 lbl('بلاطة',500,515,SOFT,17,a);
@@ -279,8 +266,6 @@ lbl('الحديد مايعديش إلا لو محتاج',500,730,SOFT,16,a);
    row(1790,560,'وثلث السمك حد أقصى',TQ,seg(p,0.39,0.61),23);
  }},
  {caption:'قاطع المياه عند التقاطع وحرارة الحشو السريع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,560,900,560,SOFT,5,a);
 rectFill(430,500,140,120,CARD,GOLD,GOLD,a);
@@ -298,8 +283,6 @@ lbl('الفحص كل 2 ساعة',640,760,SOFT,16,a);
    row(1790,560,'والفحص كل 2 ساعة',TQ,seg(p,0.34,0.56),23);
  }},
  {caption:'أرقام المعالجة: 14 يوم رطبة و4 أيام شدات و28 يوم غشاء', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,700,900,700,SOFT,4,a);
    }
@@ -325,8 +308,6 @@ lbl('المركب الأبيض يقلل حرارة السطح لحد 40 درجة
    row(1790,560,'المركب الأبيض بيقلل حرارة السطح لحد 40 درجة',TQ,seg(p,0.50,0.72),20);
  }},
  {caption:'العزل مايغطيش فاصل سيء، والوقاية في التفصيلة والدمك', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,400,320,220,CARD,SOFT,SOFT,a);
 lbl('فاصل سيء',360,480,SOFT,17,a);
@@ -350,12 +331,13 @@ lbl('الوقاية: تفصيلة الفاصل والدمك',540,700,GOLD,17,a);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

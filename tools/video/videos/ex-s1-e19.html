@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e19',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'الرقم اللي في المستخلص جاي منين؟', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,260,200,CARD,TQ,1);
 rectFill(560,580,280,200,CARD,SOFT,1);
@@ -130,8 +129,6 @@ lbl('من الشغل للفلوس',480,820,TQ,18);
    row(1790,590,'بين الشغل والفلوس',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'القياس الشهري الأول، والتقرير بيتولد منه', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,560,50,CARD,TQ,1);
 rectFill(200,690,380,50,CARD,GOLD,1);
@@ -146,8 +143,6 @@ lbl('التقرير بياخد رقمه من القياس',480,830,TQ,16);
    row(1790,590,'وبعده يتولد تقرير الدفع',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'تقرير قبل التحديث = نقل لرقم قديم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,220,CARD,SOFT,1);
 line2(240,640,780,640,SOFT,3,1);
@@ -163,8 +158,6 @@ lbl('والمستخلص بيتوقف',510,830,TQ,17);
    row(1790,590,'والفرق بين مستخلص واقف وماشي',TQ,seg(p,0.28,0.50),18);
  }},
  {caption:'ورقة الطلب قبل 27 والطلب الرسمي قبل 5', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,620,240,CARD,SOFT,1);
 line2(240,620,780,620,SOFT,3,1);
@@ -182,8 +175,6 @@ lbl('الفرق وقت المراجعة',510,790,WH,18);
    row(1790,590,'والفرق بينهم وقت المراجعة',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'النسخة الورقية الموقعة هي اللي تحكم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,280,200,CARD,SOFT,1);
 rectFill(540,580,280,200,CARD,GOLD,1);
@@ -199,8 +190,6 @@ lbl('مش الأسرع',480,820,WH,18);
    row(1790,590,'الموقعة هي اللي تحكم',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'بند مش متوازن بيوقف المستخلص', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,620,240,CARD,SOFT,1);
 line2(240,620,780,620,SOFT,3,1);
@@ -217,8 +206,6 @@ lbl('البند اللي مش متوازن',510,790,GOLD,18);
    row(1790,590,'والتوقف بيتكرر كل شهر',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'حزمة خمس مستندات أول كل شهر', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,560,700,250,CARD,SOFT,1);
 line2(210,620,850,620,SOFT,3,1);
@@ -236,8 +223,6 @@ lbl('تحديث سجل الإرسالات',650,770,TQ,16);
    row(1790,590,'وتقرير سلامة وسجل إرسالات',TQ,seg(p,0.28,0.50),18);
  }},
  {caption:'النسخة الناقصة بتوقف الحزمة كلها', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,200,CARD,SOFT,1);
 rectFill(280,620,120,120,CARD,TQ,1);
@@ -253,8 +238,6 @@ lbl('الحزمة بتتقري كوحدة',480,820,WH,18);
    row(1790,590,'لأنها بتتقري كوحدة',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'المخطط بيقول إنت فين، والسرد بيقول ليه', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,720,820,720,SOFT,4,1);
 line2(200,720,200,540,SOFT,4,1);
@@ -270,8 +253,6 @@ lbl('رقم من غير سبب',400,830,TQ,17);
    row(1790,590,'من غير السرد الانحراف رقم',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'الشغل الزيادة مش بيتدفع قبل تعديل موقع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,300,200,CARD,GOLD,1);
 rectFill(540,580,280,200,CARD,SOFT,1);
@@ -288,8 +269,6 @@ lbl('مبلغ ونسبة إنجاز',680,700,WH,15);
    row(1790,590,'وبيتفصل كبند فرعي',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الشغل في الموقع قبل الورق، وفلوسه بعده', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(180,680,840,680,SOFT,5,1);
 rectFill(260,650,16,90,CARD,TQ,1);
@@ -306,8 +285,6 @@ lbl('كل شهر من غير تعديل = شغل بلا دفع',480,780,TQ,17);
    row(1790,590,'والشهر بيعدي من غير دفع',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'اللي تاخده معاك: 27 · 5 والموقعة والحزمة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,560,240,100,CARD,TQ,1);
 rectFill(450,560,240,100,CARD,SOFT,1);
@@ -331,12 +308,13 @@ lbl('توقيع التعديل',830,735,TQ,16);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

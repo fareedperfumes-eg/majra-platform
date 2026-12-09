@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · الأساسات · fd-s1',ep:'fd-s1 · e9',
@@ -113,8 +114,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 if(typeof cir!=='function'){var cir=function(x,y,r,fill,a){ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();ctx.restore();};}
 const SCENES=[
  {caption:'مجهولها دالة مش رقم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,240,110,'rgba(154,176,194,0.30)',SOFT,a);
 rectFill(560,470,240,110,'rgba(46,127,150,0.35)',TQ,a);
@@ -126,8 +125,6 @@ lbl('دالة',660,530,WH,20,a);
    row(1790,580,'والفرق بيغيّر شكل الإجابة',WH,seg(p,0.23,0.45),24);
  }},
  {caption:'قانون نيوتن التاني معادلة تفاضلية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('F = m a',200,800,WH,20,a);
 
@@ -137,8 +134,6 @@ lbl('F = m a',200,800,WH,20,a);
    eqRow(400,'=','m a','التسارع = مشتقة السرعة',TQ,seg(p,0.23,0.45));
  }},
  {caption:'الرتبة بتحدد عدد الشروط', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,260,110,'rgba(46,127,150,0.30)',TQ,a);
 rectFill(540,470,260,110,'rgba(214,167,86,0.30)',GOLD,a);
@@ -154,8 +149,6 @@ lbl('F = m a',200,800,WH,20,a);
    row(1790,580,'والرتبة 2 محتاجة شرطين',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'من غير شروط: عدد لا نهائي من الحلول', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 for(let i=0;i<4;i++){ rectFill(200+i*160,470,140,110,'rgba(46,127,150,0.22)',TQ,a); }
    }
@@ -168,8 +161,6 @@ lbl('عدد لا نهائي',200,800,WH,20,a);
    row(1790,580,'المجموعة الكاملة: الحل العام',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'الشرط الابتدائي بيختار فرد واحد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 cir(320,540,12,GOLD,a); cir(420,540,12,GOLD,a); cir(520,540,12,GOLD,a);
 cir(520,540,20,WH,a);
@@ -184,8 +175,6 @@ lbl('عدد لا نهائي',200,800,WH,20,a);
    row(1790,580,'العائلة تنهار لحل واحد',WH,seg(p,0.28,0.50),26);
  }},
  {caption:'عدد الشروط نتيجة الرتبة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,260,110,'rgba(46,127,150,0.30)',TQ,a);
 rectFill(540,470,260,110,'rgba(214,167,86,0.30)',GOLD,a);
@@ -197,8 +186,6 @@ lbl('شرط واحد',620,530,WH,18,a);
    row(1790,580,'شرطين لمعادلة أولى = غلط',WH,seg(p,0.23,0.45),24);
  }},
  {caption:'صريح وضمني: الشكل مختلف مش الصحة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,280,110,'rgba(46,127,150,0.30)',TQ,a);
 rectFill(560,470,280,110,'rgba(214,167,86,0.30)',GOLD,a);
@@ -210,8 +197,6 @@ lbl('F(x, y) = 0',620,530,WH,18,a);
    row(1790,580,'الفرق مش في الصحة',WH,seg(p,0.23,0.45),26);
  }},
  {caption:'مجال الصلاحية جزء من الإجابة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(320,600,720,600,GOLD,7,a);
@@ -222,8 +207,6 @@ lbl('فترة الصلاحية',420,660,GOLD,18,a);
    row(1790,580,'الإجابة من غير مجال ناقصة',WH,seg(p,0.23,0.45),24);
  }},
  {caption:'حقل الاتجاهات', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 for(let i=0;i<6;i++){ for(let k=0;k<5;k++){ arw(240+i*100,420+k*60,260+i*100,420+k*60+20,TQ,2,8,a); } }
    }
@@ -236,8 +219,6 @@ lbl('حقل الاتجاهات',200,800,WH,20,a);
    row(1790,580,'بيوريك الحل رايح فين',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'الميل صفر: سكون لحظي', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(200,340,200,700,SOFT,3,a);
@@ -253,8 +234,6 @@ lbl('حقل الاتجاهات',200,800,WH,20,a);
    row(1790,580,'السكون ده لحظي مش نهاية القصة',WH,seg(p,0.28,0.50),20);
  }},
  {caption:'ليه يهم المهندس', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,440,220,140,'rgba(46,127,150,0.25)',TQ,a);
 rectFill(440,440,220,140,'rgba(214,167,86,0.25)',GOLD,a);
@@ -269,8 +248,6 @@ lbl('ليه يهم المهندس',200,800,WH,20,a);
    row(1790,580,'ماسورة تصرفها بيقل',WH,seg(p,0.28,0.50),26);
  }},
  {caption:'اللي الحلقة ما بتحلوش', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(150,380,340,110,'طرق الحل',TQ,seg(p,0.06,0.28),22);
    box(530,380,340,110,'لابلاس والأنظمة',GOLD,seg(p,0.11,0.34),18);
    row(1790,400,'الخطية من الرتبة الأولى والقابلة للفصل',WH,seg(p,0.17,0.39),18);
@@ -281,12 +258,13 @@ lbl('ليه يهم المهندس',200,800,WH,20,a);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
   txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
   txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

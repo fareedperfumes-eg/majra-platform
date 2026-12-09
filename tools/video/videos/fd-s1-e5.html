@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · الأساسات · fd-s1',ep:'fd-s1 · e5',
@@ -113,8 +114,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 if(typeof cir!=='function'){var cir=function(x,y,r,fill,a){ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();ctx.restore();};}
 const SCENES=[
  {caption:'كل حساب إنشائي بيقف على زاوية وطول', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 arw(220,600,700,420,TQ,5,18,a);
 line2(220,600,220,380,SOFT,3,a);
@@ -126,8 +125,6 @@ lbl('θ',300,520,GOLD,24,a);
    row(1790,580,'والاتنين أساس أي حساب',WH,seg(p,0.23,0.45),26);
  }},
  {caption:'قياس الزاوية: مقدار الدوران', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 cir(520,540,180,'rgba(46,127,150,0.15)',TQ,a);
 line2(520,540,700,540,WH,3,a);
@@ -135,12 +132,10 @@ line2(520,540,600,380,GOLD,3,a);
 lbl('360',520,760,WH,20,a);
    }
    row(1790,380,'الدورة الكاملة 360 · نصها 180 · ربعها 90',WH,seg(p,0.11,0.34),22);
-   row(1790,480,'الحادة بين 0 و 90',WH,seg(p,0.17,0.39),26);
-   row(1790,580,'والمنفرجة بين 90 و 180',WH,seg(p,0.23,0.45),26);
+   row(1790,480,'الحادة بين 0 و90',WH,seg(p,0.17,0.39),26);
+   row(1790,580,'والمنفرجة بين 90 و180',WH,seg(p,0.23,0.45),26);
  }},
  {caption:'الراديان: طول القوس على نصف القطر', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('قوس ÷ نصف قطر',200,800,WH,20,a);
 
@@ -150,8 +145,6 @@ lbl('قوس ÷ نصف قطر',200,800,WH,20,a);
    eqRow(400,'=','طول القوس / نصف القطر','الراديان',TQ,seg(p,0.23,0.45));
  }},
  {caption:'الدورة بالراديان', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,400,700,70,'rgba(46,127,150,0.20)',TQ,a);
 rectFill(180,490,700,70,'rgba(214,167,86,0.20)',GOLD,a);
@@ -166,8 +159,6 @@ lbl('قوس ÷ نصف قطر',200,800,WH,20,a);
    row(1790,600,'وربعها π/2',WH,seg(p,0.28,0.50),28);
  }},
  {caption:'التحويل تناسب بسيط', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('تحويل بتناسب',200,800,WH,20,a);
 
@@ -177,8 +168,6 @@ lbl('تحويل بتناسب',200,800,WH,20,a);
    eqRow(400,'×','π/180 · و 180/π','درجة ↔ راديان',TQ,seg(p,0.23,0.45));
  }},
  {caption:'طول القوس', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('طول القوس',200,800,WH,20,a);
 
@@ -188,8 +177,6 @@ lbl('طول القوس',200,800,WH,20,a);
    eqRow(400,'=','نصف القطر × الزاوية','طول القوس',TQ,seg(p,0.23,0.45));
  }},
  {caption:'مسار دائري: سرعة خطية وزاوية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 cir(520,540,180,'rgba(46,127,150,0.12)',TQ,a);
 cir(700,540,10,GOLD,a);
@@ -205,8 +192,6 @@ lbl('دورة كاملة',200,800,WH,20,a);
    row(1790,580,'الزاوية = دورة كاملة على الزمن',WH,seg(p,0.28,0.50),22);
  }},
  {caption:'المثلث القائم: فيثاغورس والنسب', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(280,660,280,420,WH,3,a);
 line2(280,660,640,660,WH,3,a);
@@ -223,8 +208,6 @@ lbl('تحويل',200,800,WH,20,a);
    row(1790,580,'والزاويتين من النسب العكسية',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'تحقق داخلي: مجموع الزوايا', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(280,660,280,420,WH,3,a);
 line2(280,660,640,660,WH,3,a);
@@ -234,36 +217,30 @@ line2(280,420,640,660,TQ,3,a);
 lbl('مجموع الزوايا',200,800,WH,20,a);
 
    }
-   row(1790,380,'الزاويتين: 55.15 و 34.85',WH,seg(p,0.17,0.39),26);
+   row(1790,380,'الزاويتين: 55.15 و34.85',WH,seg(p,0.17,0.39),26);
    row(1790,480,'ومجموعهم 90',WH,seg(p,0.23,0.45),28);
    row(1790,580,'مجموع المثلث 180 · والقائمة 90',WH,seg(p,0.28,0.50),22);
  }},
  {caption:'قانون الجيوب', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('قانون الجيوب',200,800,WH,20,a);
 
    }
    row(1790,520,'نسبة واحدة بتحكم المثلث كله',WH,seg(p,0.11,0.34),24);
    row(1790,620,'تلاتة من ستة تعرف الباقي',WH,seg(p,0.17,0.39),24);
-   eqRow(400,'=','⁦sin A/a = sin B/b⁩','قانون الجيوب',TQ,seg(p,0.23,0.45));
+   eqRow(400,'=','sin A / a = sin B / b','قانون الجيوب',TQ,seg(p,0.23,0.45));
  }},
  {caption:'قانون جيوب التمام', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('جيوب التمام',200,800,WH,20,a);
 
    }
    row(1790,380,'عند 90 درجة بيرجع فيثاغورس',WH,seg(p,0.11,0.34),24);
-   row(1790,500,'زاوية 50 وضلعين 7 و 2',WH,seg(p,0.17,0.39),24);
+   row(1790,500,'زاوية 50 وضلعين 7 و2',WH,seg(p,0.17,0.39),24);
    row(1790,600,'الضلع التالت 5.92',GOLD,seg(p,0.23,0.45),26);
    eqRow(400,'=','c² = a² + b² − 2ab cos C','جيوب التمام',TQ,seg(p,0.28,0.50));
  }},
  {caption:'اللي الحلقة ما بتحلوش', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(150,380,340,110,'المجسمات',TQ,seg(p,0.06,0.28),22);
    box(530,380,340,110,'المتجهات',GOLD,seg(p,0.11,0.34),22);
    row(1790,400,'حجوم ومساحات الأشكال التلاتية الأبعاد',WH,seg(p,0.17,0.39),22);
@@ -274,12 +251,13 @@ lbl('جيوب التمام',200,800,WH,20,a);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
   txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
   txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

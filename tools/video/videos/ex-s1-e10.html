@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e10',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'الترعة منشأة ليها منسوب وميل وسماكة تبطين وفواصل', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,600,700,140,CARD,SOFT,1);
 lbl('منسوب',260,570,WH,20);
@@ -129,8 +128,6 @@ lbl('الخطأ بيظهر بعد دخول المية',450,800,SOFT,18);
    row(1790,590,'والإصلاح بيبقى حفر تاني',TQ,seg(p,0.28,0.50),24);
  }},
  {caption:'أول خطوة تخطيط: أوتاد كل 10 متر ومنسوب قمة أقل من التصميم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,700,900,700,SOFT,4,1);
 line2(300,700,300,560,GOLD,5,1);
@@ -147,8 +144,6 @@ lbl('أقل من التصميم بـ50 مم',470,800,WH,18);
    row(1790,590,'بسماكة أرضية التبطين 50 مم',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'ميزان خيط 1.00 متر، والمثال بيربط القراءة بضلع الوتد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(280,700,280,520,WH,5,1);
 line2(240,520,340,520,GOLD,5,1);
@@ -165,8 +160,6 @@ lbl('ضلع الوتد 0.92 متر',700,790,GOLD,18);
    row(1790,650,'وضلع الوتد طلع 0.92 متر',TQ,seg(p,0.34,0.56),22);
  }},
  {caption:'القالب المعدني بيشكل المقطع، والتربة بتتدمك حواليه في طبقات', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(220,700,520,700,WH,5,1);
 line2(520,700,620,600,WH,5,1);
@@ -181,8 +174,6 @@ lbl('طبقات 100 إلى 150 مم',420,800,SOFT,18);
    row(1790,590,'والدمك في طبقات 100 إلى 150 مم',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الترعة على جسم ردم: حفر 0.25 متر مربع وردم 0.45 متر مكعب', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,620,660,120,CARD,SOFT,1);
 line2(200,740,860,740,TQ,5,1);
@@ -197,8 +188,6 @@ lbl('وقمته 1.08 متر',740,700,GOLD,18);
    row(1790,590,'وحجم الردم 0.45 متر مكعب للمتر',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'درجات الخرسانة من 5 إلى 30 وأزمنة الخلط محددة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,560,240,150,CARD,TQ,1);
 rectFill(440,560,240,150,CARD,SOFT,1);
@@ -216,8 +205,6 @@ lbl('سعة الخلاطة',840,690,SOFT,16);
    row(1790,570,'والخلط نفسه من 1.5 إلى 2 دقيقة',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'من الخلطة للشكاير: مدخلات 1835 لتر وناتج 1101 لتر', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,560,320,110,CARD,TQ,1);
 rectFill(560,560,320,110,CARD,GOLD,1);
@@ -236,8 +223,6 @@ lbl('معامل التصحيح 0.45',450,790,WH,20);
    row(1790,740,'ومية 73 لتر',SOFT,seg(p,0.45,0.67),20);
  }},
  {caption:'تبطين 50 إلى 70 مم وفواصل كل 2 متر تتسفل بالبتومين', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,660,60,CARD,SOFT,1);
 rectFill(200,660,660,40,CARD,GOLD,1);
@@ -254,8 +239,6 @@ lbl('كل 2 متر',560,740,GOLD,18);
    row(1790,590,'وفواصل تمدد كل 2 متر بالبتومين',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'معالجة 2 إلى 3 أسابيع وفحص منسوب القاع كل 5 إلى 10 متر', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,600,700,110,CARD,SOFT,1);
 line2(180,600,880,600,TQ,4,1);
@@ -270,8 +253,6 @@ lbl('فحص كل 5 إلى 10 متر',380,760,TQ,18);
    row(1790,650,'uPVC بحد أقصى 1.5 متر أو 7 طبقات',TQ,seg(p,0.34,0.56),20);
  }},
  {caption:'الحلقة بتنفذ مش بتصمم: التصميم والكميات بره', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,560,320,160,CARD,TQ,1);
 rectFill(520,560,320,160,CARD,SOFT,1);
@@ -291,12 +272,13 @@ lbl('المنشآت على الترعة بره الحلقة',450,790,GOLD,18);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

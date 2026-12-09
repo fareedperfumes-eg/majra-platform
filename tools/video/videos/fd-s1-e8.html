@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · الأساسات · fd-s1',ep:'fd-s1 · e8',
@@ -113,8 +114,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 if(typeof cir!=='function'){var cir=function(x,y,r,fill,a){ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();ctx.restore();};}
 const SCENES=[
  {caption:'التكامل بيعكس الاشتقاق', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 arw(240,560,760,560,GOLD,5,18,a);
 lbl('اشتقاق',300,620,GOLD,20,a);
@@ -127,8 +126,6 @@ rectFill(560,440,280,80,'rgba(46,127,150,0.30)',TQ,a);
    row(1790,600,'التكامل غير المحدد = مشتقة عكسية',WH,seg(p,0.23,0.45),22);
  }},
  {caption:'الإجابة عائلة دوال مش دالة واحدة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,200,120,'rgba(46,127,150,0.25)',TQ,a);
 rectFill(440,470,200,120,'rgba(46,127,150,0.35)',TQ,a);
@@ -140,19 +137,15 @@ lbl('+ C',850,530,GOLD,20,a);
    row(1790,580,'والثابت مكتوب في آخر العائلة',WH,seg(p,0.23,0.45),24);
  }},
  {caption:'قاعدة القوة مقلوبة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('قاعدة مقلوبة',200,800,WH,20,a);
 
    }
    row(1790,520,'في الاشتقاق الأس ينزل',WH,seg(p,0.11,0.34),26);
    row(1790,620,'وفي التكامل الأس بيزيد واحد',WH,seg(p,0.17,0.39),24);
-   eqRow(400,'→','⁦x^(n+1)/(n+1)⁩','التكامل',TQ,seg(p,0.23,0.45));
+   eqRow(400,'→','x^(n+1) / (n+1)','التكامل',TQ,seg(p,0.23,0.45));
  }},
  {caption:'مثال بأس سالب', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,400,700,70,'rgba(46,127,150,0.20)',TQ,a);
 arw(520,480,520,560,GOLD,4,14,a);
@@ -167,8 +160,6 @@ lbl('قاعدة القوة',200,800,WH,20,a);
    row(1790,600,'وغلطة شايعة في الأس السالب',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'الـ dx مش علامة زينة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('معنى dx',200,800,WH,20,a);
 
@@ -178,8 +169,6 @@ lbl('معنى dx',200,800,WH,20,a);
    eqRow(400,'=','dx','متغير التكامل',GOLD,seg(p,0.23,0.45));
  }},
  {caption:'الخطية بتخلي الحساب ممكن', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,280,110,'rgba(46,127,150,0.28)',TQ,a);
 rectFill(560,470,280,110,'rgba(214,167,86,0.28)',GOLD,a);
@@ -193,8 +182,6 @@ lbl('بأس سالب',200,800,WH,20,a);
    row(1790,580,'مع قاعدة القوة: كل كثيرات الحدود',WH,seg(p,0.28,0.50),22);
  }},
  {caption:'محدد مقابل غير محدد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,280,110,'rgba(46,127,150,0.30)',TQ,a);
 rectFill(560,470,280,110,'rgba(214,167,86,0.30)',GOLD,a);
@@ -210,8 +197,6 @@ lbl('معنى dx',200,800,WH,20,a);
    row(1790,580,'والمحدد بيرجّع رقم',WH,seg(p,0.28,0.50),26);
  }},
  {caption:'تعريف المحدد: تجزئة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,660,860,660,SOFT,3,a);
 for(let i=0;i<8;i++){ rectFill(220+i*78,560,66,100,'rgba(46,127,150,0.30)',TQ,a); }
@@ -225,8 +210,6 @@ lbl('تجزئة',200,800,WH,20,a);
    row(1790,580,'وكل ما الأجزاء تكتر التقريب يقرب',WH,seg(p,0.28,0.50),20);
  }},
  {caption:'تجزئة من 0 لـ2', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,660,860,660,SOFT,3,a);
 for(let i=0;i<6;i++){ rectFill(220+i*100,540,90,120,'rgba(214,167,86,0.28)',GOLD,a); }
@@ -238,8 +221,6 @@ lbl('2',840,700,WH,18,a);
    row(1790,580,'والمجموع بيتحول لحساب بالقواعد',WH,seg(p,0.23,0.45),22);
  }},
  {caption:'الرقم = المساحة تحت المنحنى', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,660,860,660,SOFT,3,a);
 for(let i=0;i<20;i++){ const x=240+i*30, h=0.62*(600-((x-520)*(x-520))/160); rectFill(x,660-h,28,h,'rgba(46,127,150,0.25)',TQ,a); }
@@ -253,8 +234,6 @@ lbl('المساحة تحت المنحنى',200,800,WH,20,a);
    row(1790,580,'ومتوسط قيمة دالة والحجم',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'من المساحة للحجم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,640,860,640,SOFT,3,a);
 for(let i=0;i<10;i++){ cir(280+i*60,560,20,'rgba(214,167,86,0.35)',GOLD,a); }
@@ -268,8 +247,6 @@ lbl('من المساحة للحجم',200,800,WH,20,a);
    row(1790,580,'والمجموع تكامل تاني',WH,seg(p,0.28,0.50),26);
  }},
  {caption:'اللي الحلقة ما بتحلوش', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(150,380,340,110,'حجوم الدوران',TQ,seg(p,0.06,0.28),20);
    box(530,380,340,110,'التكامل بالتعويض',GOLD,seg(p,0.11,0.34),18);
    row(1790,400,'والمساحة بين منحنيين',WH,seg(p,0.17,0.39),26);
@@ -280,12 +257,13 @@ lbl('من المساحة للحجم',200,800,WH,20,a);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
   txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
   txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

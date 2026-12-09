@@ -2,9 +2,10 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
-const META={series:'مَجْرَى · السدود والخزانات · dm-s1',ep:'dm-s1 · e6',
+const META={series:'مَجْرَى · مَجْرَى · السدود والخزانات · dm-s1',ep:'dm-s1 · e6',
  title:'سعة الخزانات ومنحنيات التخزين: المساحة بتتحول حجم',en:'RESERVOIR CAPACITY AND STORAGE CURVES',
  src:'الدرس: سعة الخزانات ومنحنيات التخزين · مَجْرَى',src2:'USBR ACAP85 — Area-Capacity Computation Program',
  next:{label:'الحلقة الجاية',title:'توجيه الفيضان والتصرفات التصميمية'}};
@@ -211,7 +212,7 @@ lbl('وإعادة التحليل',760,700,SOFT,22);
    row(1790,630,'ولو زاد عن الحد',WH,seg(p,0.144,0.264),28);
    row(1790,710,'بيسقط آخر فترة بيانات',WH,seg(p,0.170,0.290),24);
  }},
- {caption:'دالة cubic spline تكعيبية بين كل زوج نقاط', draw(p){
+ {caption:'وcubic spline دالة تكعيبية بين كل زوج نقاط', draw(p){
    card(80,232,1760,604,seg(p,0,0.18),GOLD);
    divider(seg(p,0.05,0.24));
    {const a=seg(p,0.040,0.160);
@@ -303,12 +304,13 @@ txt(ctx,'من الفيضان لسعة المفيض',540,730,{size:22,weight:600,
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
   txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
   txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

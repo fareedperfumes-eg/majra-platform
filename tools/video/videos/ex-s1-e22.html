@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e22',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'كل رقم في العقد بيوزع مخاطرة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,240,150,CARD,SOFT,1);
 rectFill(600,580,240,150,CARD,GOLD,1);
@@ -129,8 +128,6 @@ lbl('الأرقام بتوزع المخاطرة',480,790,TQ,17);
    row(1790,590,'من ضمانة التقديم لحد مدة الدفع',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'الأرقام دي أمثلة معتمدة مش أحكام ملزمة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,280,140,CARD,SOFT,1);
 rectFill(540,580,280,140,CARD,GOLD,1);
@@ -146,8 +143,6 @@ lbl('الفرق بين مرجع وقانون',480,790,TQ,17);
    row(1790,590,'مش أحكام ملزمة في كل عقد',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'ضمانة التقديم: 2% من قيمة العرض', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,590,620,50,CARD,SOFT,1);
 lbl('قيمة العرض',340,615,WH,17);
@@ -162,8 +157,6 @@ lbl('الانسحاب بعد الترسية يبقى مكلف',480,805,TQ,15);
    row(1790,590,'والعرض يبقى جاد مش استطلاع أسعار',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'ضمانة الأداء: 10% خلال 14 يوم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,280,140,CARD,GOLD,1);
 lbl('10%',340,650,GOLD,26);
@@ -179,8 +172,6 @@ lbl('مهلة تجهيز بنكي',480,545,TQ,17);
    row(1790,590,'اللي بيبدأ قبلها تحت رحمة الغرامة',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'الضمانة ممتدة لحد شهادة الإنجاز', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,680,820,680,SOFT,4,1);
 rectFill(240,660,26,40,CARD,TQ,1);
@@ -197,8 +188,6 @@ lbl('مابتُفكّش بانتهاء المدة',480,800,WH,16);
    row(1790,590,'لسه بيتنفذ',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'الدفعة المقدمة مشروطة بضمانة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,240,130,CARD,SOFT,1);
 lbl('10%',320,645,WH,24);
@@ -215,8 +204,6 @@ lbl('الفلوس مابتتحركش قبل الضمانة',480,790,TQ,16);
    row(1790,590,'مش ثقة شخصية، التزام بنكي',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'المحتجز 10% بيتخصم تدريجياً', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,620,50,CARD,SOFT,1);
 rectFill(200,670,62,50,CARD,GOLD,1);
@@ -232,8 +219,6 @@ lbl('تأمين داخلي بسيط',480,810,TQ,16);
    row(1790,590,'بيتجمع بمرور الوقت مش مرة واحدة',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'أقل شهادة شهرية 5% من المبلغ المقدم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,60,CARD,SOFT,1);
 lbl('المبلغ المقدم',510,610,WH,17);
@@ -250,8 +235,6 @@ lbl('كل شهادة بتكلف وقت مراجعة',480,810,WH,15);
    row(1790,590,'لأن كل شهادة بتكلف مراجعة',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'صلاحية العرض 60 يوم من الإقفال', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,680,820,680,SOFT,4,1);
 rectFill(240,660,26,40,CARD,TQ,1);
@@ -269,8 +252,6 @@ lbl('العرض غير ملزم',480,812,WH,15);
    row(1790,590,'من غير تمديد مكتوب العرض غير ملزم',TQ,seg(p,0.28,0.50),15);
  }},
  {caption:'الجزاء 1% عن كل أسبوع تأخير', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,590,180,120,CARD,GOLD,1);
 lbl('1%',290,650,GOLD,26);
@@ -286,8 +267,6 @@ lbl('الجزاء أسبوعي بقصد',480,545,WH,17);
    row(1790,590,'اللي بيأخر شهر بيدفع 4 مرات',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'مدة الدفع 30 يوم بعد قبول الشهادة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,680,820,680,SOFT,4,1);
 rectFill(240,660,26,40,CARD,TQ,1);
@@ -304,8 +283,6 @@ lbl('وعليها بيتبني مطالبة التعطيل',480,805,TQ,15);
    row(1790,590,'وعليها بيتبني مطالبة تعطيل الفلوس',TQ,seg(p,0.28,0.50),15);
  }},
  {caption:'اللي تاخده: الضمانات بتحمي صاحب العمل', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,545,220,90,CARD,SOFT,1);
 rectFill(430,545,220,90,CARD,SOFT,1);
@@ -331,12 +308,13 @@ lbl('الضمانات لصاحب العمل والمدد للمقاول',480,815
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

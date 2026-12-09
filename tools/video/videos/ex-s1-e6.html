@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e6',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'تلات وثائق متفرقة اتلمّت في مواصفة واحدة سارية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(150,330,230,80,CARD,SOFT,a);
 lbl('الشدات',265,378,SOFT,18,a);
@@ -137,8 +136,6 @@ lbl('الوثائق القديمة اتلغت',710,522,SOFT,16,a);
    row(1790,570,'الحلقة بتاخد المتطلبات اللي بتحكم الشغل في الموقع',TQ,seg(p,0.39,0.61),20);
  }},
  {caption:'الشدات بتبدأ من المادة: 16 mm وتحديد للترخيم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,380,380,40,CARD,TQ,TQ,a);
 arw(600,350,600,420,WH,4,12,a);
@@ -162,8 +159,6 @@ lbl('السطح بيتشاف',760,660,SOFT,16,a);
    row(1790,530,'الرقم التاني أشد لأن السطح بيتشاف',TQ,seg(p,0.39,0.61),22);
  }},
  {caption:'ذيل الرابطة 50 mm جوّا الخرسانة، وأقل من 19 mm تغطية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(520,380,390,300,CARD,SOFT,a);
 lbl('خرسانة',715,540,SOFT,18,a);
@@ -182,8 +177,6 @@ lbl('لو العمق أقل من 19 mm: مغطاة أو مقاومة للتآك�
    row(1790,490,'عشان الصدأ ما يوصلش للسطح',TQ,seg(p,0.34,0.56),24);
  }},
  {caption:'الثني على البارد وعلامات التسليم وحدود تلف الجلفنة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,420,600,GOLD,7,a);
 line2(420,600,420,430,GOLD,7,a);
@@ -207,8 +200,6 @@ lbl('إعادة الثني ممنوعة',330,520,GOLD,17,a);
    row(1790,600,'أي زيادة: السيخ يترفض',TQ,seg(p,0.45,0.67),22);
  }},
  {caption:'الصب في حدود 15 minutes والهبوط ما يفقدش أكتر من 50 mm', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,400,240,140,CARD,SOFT,a);
 lbl('تفريغ',320,478,SOFT,18,a);
@@ -232,8 +223,6 @@ lbl('الهبوط: فقد أقل من 50 mm أثناء الضخ',550,710,TQ,17,a
    row(1790,560,'الهبوط ما يفقدش أكتر من 50 mm أثناء الضخ',TQ,seg(p,0.45,0.67),21);
  }},
  {caption:'مقاس الركام نسبة من قطر ماسورة الضخ', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(700,340,90,380,CARD,TQ,TQ,a);
 lbl('ماسورة الضخ',745,318,TQ,16,a);
@@ -256,8 +245,6 @@ lbl('330 kg/m³ للخرسانة الخفيفة المعدة للضخ',520,780,W
    row(1790,490,'الخفيفة المعدة للضخ: أسمنت 330 kg/m³ على الأقل',WH,seg(p,0.39,0.61),20);
  }},
  {caption:'عرض الحفر يزيد 100 mm عن المرسوم عشان الشدة تلاقي مكانها', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(320,430,300,250,CARD,SOFT,a);
 lbl('المقاس المرسوم',470,560,SOFT,16,a);
@@ -278,8 +265,6 @@ arw(620,370,700,370,TQ,3,10,a);
    row(1790,570,'والخرسانة تطلع بمقاس غلط',TQ,seg(p,0.39,0.61),24);
  }},
  {caption:'المعالجة: القاعدة العامة والاستثناءات وأسمنت المقاومة المبكرة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,350,320,90,CARD,SOFT,a);
 lbl('القاعدة العامة',320,382,SOFT,16,a);
@@ -305,8 +290,6 @@ lbl('المعالجة تبدأ بعد التشطيب فورًا',740,650,WH,16,a
    row(1790,560,'المعالجة بتبدأ بعد التشطيب فورًا',TQ,seg(p,0.45,0.67),22);
  }},
  {caption:'حرارة الصب: حدين للجو وحدود للتغير', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(230,360,60,300,CARD,SOFT,a);
 rectFill(215,640,90,80,GOLD,GOLD,a);
@@ -333,8 +316,6 @@ lbl('ولا 27 °C في 24 ساعة',500,750,GOLD,17,a);
    row(1790,560,'ولا 27 °C في 24 ساعة',TQ,seg(p,0.45,0.67),22);
  }},
  {caption:'الفحص مرة كل وردية، والقرار لما النتيجة تخرج عن الحدود', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,380,300,110,CARD,TQ,TQ,a);
 lbl('تحليل منخلي',350,442,TQ,18,a);
@@ -356,8 +337,6 @@ lbl('خارج الحدود: إعادة سحب واختبار · فشلت تان�
    row(1790,570,'فشلت تاني: الصب يتوقف ويتبلغ المسؤول',TQ,seg(p,0.39,0.61),21);
  }},
  {caption:'رسومات المصنعية: الوثيقة بتطلبها، والحلقة بتعلم مش بترسم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(250,350,430,300,CARD,SOFT,a);
 lbl('رسومات المصنعية للشدات والحدادة',465,392,SOFT,17,a);
@@ -378,8 +357,6 @@ lbl('الحلقة بتعلم المتطلبات مش بترسم اللوحة',46
    row(1790,560,'الحلقة بتعلم المتطلبات مش بترسم اللوحة',TQ,seg(p,0.39,0.61),21);
  }},
  {caption:'تلات مسؤوليات، وكل واحدة ليها رقم بيتقاس في الموقع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(150,370,240,230,CARD,TQ,TQ,a);
 lbl('الشدة',270,430,TQ,22,a);
@@ -407,12 +384,13 @@ lbl('3 مسؤوليات · كل واحدة ليها رقم بيتقاس في ا�
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

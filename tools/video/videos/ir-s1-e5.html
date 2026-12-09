@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · شبكات الري من الكتاب · ir-s1',ep:'ir-s1 · e5',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'أربع حاجات في المقطع — كل واحدة لها رقم من الكتاب', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(260,720,860,720,WH,6);
 line2(260,720,180,520,SOFT,5);
@@ -133,8 +132,6 @@ lbl('المسطح على الجنب',880,470,SOFT,20);
    sub(1790,660,'أربع أرقام من الكتاب مش من الذوق',seg(p,0.34,0.56));
  }},
  {caption:'الميل الجانبي بيرتبط بنوع التربة وبالعمق', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(180,700,380,700,WH,5);
 line2(180,700,140,600,SOFT,4);
@@ -152,8 +149,6 @@ lbl('رملية',700,745,TQ,22);
    sub(1790,660,'العمق والميل ماشيين مع بعض',seg(p,0.34,0.56));
  }},
  {caption:'ميل المصرف دايمًا أكبر من ميل الترعة في نفس الصف', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,720,420,720,WH,5);
 line2(200,720,150,620,SOFT,4);
@@ -171,8 +166,6 @@ dash(120,600,960,600,GOLD,2);
    sub(1790,610,'الفرق في عمودين جنب بعض في الجدول',seg(p,0.28,0.50));
  }},
  {caption:'الارتفاع الحر فوق أقصى منسوب — جدول المبطنة وغير المبطنة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,700,400,700,WH,5);
 line2(200,700,160,600,SOFT,4);
@@ -191,8 +184,6 @@ lbl('أقصى منسوب',330,730,SOFT,20);
    sub(1790,710,'الارتفاع الحر بيطلع مع التصرف',seg(p,0.45,0.67));
  }},
  {caption:'بعد الميل بيقف المسطح — وسكة الحديد بتحكم عرضه', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(220,720,900,720,WH,5);
 line2(220,720,160,600,SOFT,4);
@@ -211,8 +202,6 @@ lbl('أكبر من 3.0 متر',700,760,TQ,22);
    sub(1790,670,'المسطح مش رفاهية — بيحمي الجنب',seg(p,0.34,0.56));
  }},
  {caption:'آخر رقم: ميل خط الرشح من الترعة ناحية المصرف', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,560,560,560,TQ,5);
 lbl('الترعة',380,520,TQ,22);
@@ -233,12 +222,13 @@ lbl('7.0 أفقية',600,660,WH,20);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
   txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
   txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

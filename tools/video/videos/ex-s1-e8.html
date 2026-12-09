@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e8',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'عمر المنشأ المائي بيتحدد بالحفر والردم والرشح، مش بالخرسانة بس', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,560,720,200,CARD,SOFT,1);
 line2(160,620,880,620,SOFT,2,1);
@@ -128,8 +127,6 @@ lbl('خندق قطع تحت الأساس',420,810,TQ,20);
    row(1790,590,'تلات مقاييس، مش مقياس واحد',SOFT,seg(p,0.28,0.50),24);
  }},
  {caption:'قاع الخندق بيتنضف من الحجر الكبير قبل الفرشة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,640,230,CARD,SOFT,1);
 rectFill(280,610,260,80,CARD,GOLD,1);
@@ -144,8 +141,6 @@ lbl('قاع الخندق',300,820,SOFT,18);
    row(1790,580,'عشان الماسورة ما ترتكزش على نقطة',SOFT,seg(p,0.28,0.50),22);
  }},
  {caption:'فرشة الماسورة: مقاس الركام بيتحدد بقطر الماسورة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,660,640,90,CARD,SOFT,1);
 rectFill(260,600,520,70,CARD,GOLD,1);
@@ -159,8 +154,6 @@ lbl('لكل 300 mm من القطر',720,790,WH,20);
    row(1790,580,'ده اللي بيمنع الترسيب الموضعي',SOFT,seg(p,0.28,0.50),22);
  }},
  {caption:'تحت الأساسات: خلخلة السطح ودمك 95 percent وانحراف 15 mm', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(180,640,900,640,GOLD,6,1);
 line2(180,690,900,690,SOFT,4,1);
@@ -175,8 +168,6 @@ lbl('سطح الفرشة',330,745,WH,20);
    row(1790,580,'والانحراف 15 mm تحت مسطرة 4 m',SOFT,seg(p,0.28,0.50),24);
  }},
  {caption:'الردم طبقات: الطبقة المفكوكة 150 mm والدمك قبل اللي بعدها', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,620,700,60,CARD,TQ,1);
 rectFill(180,690,700,60,CARD,SOFT,1);
@@ -191,8 +182,6 @@ lbl('قبل الطبقة اللي بعدها',430,795,GOLD,20);
    row(1790,580,'والطبقة العليا 300 mm بـ 95 percent',SOFT,seg(p,0.28,0.50),22);
  }},
  {caption:'قماش الفلتر: تراكب 1 m وسطح نضيف من الحجر', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,600,420,70,CARD,TQ,1);
 rectFill(480,600,420,70,CARD,SOFT,1);
@@ -206,8 +195,6 @@ lbl('حجر أكبر من 50 mm بيتشال',560,800,TQ,18);
    row(1790,580,'في كل الاتجاهات وعند الوصلات',SOFT,seg(p,0.28,0.50),22);
  }},
  {caption:'اختبار الضغط مش على ماسورة مدفونة بالكامل', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,640,120,CARD,SOFT,1);
 rectFill(260,700,520,80,CARD,GOLD,1);
@@ -221,8 +208,6 @@ line2(790,700,790,780,GOLD,4,1);
    row(1790,580,'وبعد النجاح الردم بيكمل',SOFT,seg(p,0.28,0.50),24);
  }},
  {caption:'خندق القطع: عرض القاع 20 feet وبيتوسع بفرق المنسوب', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(160,520,900,520,WH,4,1);
 rectFill(160,520,740,110,CARD,SOFT,1);
@@ -238,8 +223,6 @@ lbl('أقل عرض للقاع',780,745,SOFT,18);
    row(1790,580,'والعمق مرتبط بفرق المنسوب',SOFT,seg(p,0.28,0.50),22);
  }},
  {caption:'الكفاءة مش خطية: نص الامتداد بيدي ربع النتيجة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,760,880,760,SOFT,4,1);
 line2(200,760,200,470,SOFT,4,1);
@@ -258,8 +241,6 @@ lbl('الرشح',120,600,SOFT,18);
    row(1790,580,'نص الشغل بيدي ربع النتيجة',SOFT,seg(p,0.28,0.50),22);
  }},
  {caption:'بدائل الخندق: ستارة شدات وخلط في الموقع وستارة طينية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(150,600,230,140,CARD,TQ,1);
 rectFill(420,600,230,140,CARD,SOFT,1);
@@ -277,8 +258,6 @@ lbl('من 3 إلى 10 feet',805,690,GOLD,17);
    row(1790,600,'كلها نفس منطق القطع',TQ,seg(p,0.28,0.50),26);
  }},
  {caption:'اللي الحلقة ما بتحلوش: شبكة الرشح وعوامل الأمان ورطوبة الردم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,560,880,560,SOFT,3,1);
 line2(200,760,880,760,SOFT,3,1);
@@ -295,8 +274,6 @@ lbl('عوامل الأمان مش في الحلقة',540,805,SOFT,18);
    row(1790,580,'الوثيقة بتحيل للفحص المعملي',SOFT,seg(p,0.28,0.50),22);
  }},
  {caption:'تلات مقاييس، وكل واحد له رقم منشور', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(150,560,230,150,CARD,TQ,1);
 rectFill(420,560,230,150,CARD,SOFT,1);
@@ -317,12 +294,13 @@ lbl('كفاءة القطع',805,745,SOFT,17);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · الأساسات · fd-s1',ep:'fd-s1 · e6',
@@ -113,8 +114,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 if(typeof cir!=='function'){var cir=function(x,y,r,fill,a){ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();ctx.restore();};}
 const SCENES=[
  {caption:'الرسم البياني قبل الكلام', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(200,340,200,700,SOFT,3,a);
@@ -129,8 +128,6 @@ lbl('الرسم الأول',200,800,WH,20,a);
    row(1790,580,'الحلقة دي بتعلمك تقراه',WH,seg(p,0.28,0.50),26);
  }},
  {caption:'اختبار الخط الرأسي', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(200,340,200,700,SOFT,3,a);
@@ -146,8 +143,6 @@ lbl('الخط الرأسي',200,800,WH,20,a);
    row(1790,580,'يبقى الرسم مش دالة',WH,seg(p,0.28,0.50),28);
  }},
  {caption:'المجال والمدى', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(200,340,200,700,SOFT,3,a);
@@ -162,8 +157,6 @@ lbl('المجال والمدى',200,800,WH,20,a);
    row(1790,580,'المجال 4 قيم · المدى قيمتين = 2',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'الترميز f(x) مش ضرب', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('ترميز f(x)',200,800,WH,20,a);
 
@@ -173,19 +166,15 @@ lbl('ترميز f(x)',200,800,WH,20,a);
    eqRow(400,'=','f(x)','قيمة الدالة عند x',TQ,seg(p,0.23,0.45));
  }},
  {caption:'المجال مش دايمًا كل الأعداد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('المجال',200,800,WH,20,a);
 
    }
    row(1790,520,'اللي تحت الجذر موجب أو صفر',WH,seg(p,0.11,0.34),24);
    row(1790,620,'والقسمة على صفر ممنوعة',WH,seg(p,0.17,0.39),26);
-   row(1790,400,'شرط الجذر التربيعي: x أصغر من أو يساوي 4/3',GOLD,seg(p,0.23,0.45),36);
+   eqRow(400,'≤','x ≤ 4/3','شرط الجذر التربيعي',GOLD,seg(p,0.23,0.45));
  }},
  {caption:'المجال التطبيقي من الواقع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 arw(260,660,420,380,TQ,5,18,a);
 arw(420,380,580,660,GOLD,5,18,a);
@@ -200,8 +189,6 @@ lbl('المجال الواقعي',200,800,WH,20,a);
    row(1790,580,'وبعدها الدالة بترجع صفر',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'تعويض 10 ثانية = 500 قدم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('تعويض ١٠ ثانية',200,800,WH,20,a);
 
@@ -211,8 +198,6 @@ lbl('تعويض ١٠ ثانية',200,800,WH,20,a);
    eqRow(400,'=','500 قدم','الارتفاع عند 10 ثانية',TQ,seg(p,0.23,0.45));
  }},
  {caption:'الأصفار: تقاطع مع المحور الأفقي', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(520,340,520,700,SOFT,3,a);
@@ -227,8 +212,6 @@ lbl('الأصفار حكم خاص',200,800,WH,20,a);
    row(1790,580,'وهي نفسها السينات عند التقاطع',WH,seg(p,0.28,0.50),22);
  }},
  {caption:'من الرسم تقرا السلوك', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(200,340,200,700,SOFT,3,a);
@@ -243,8 +226,6 @@ lbl('سلوك الدالة عند نقطة',200,800,WH,20,a);
    row(1790,580,'وبعدها بتقل',WH,seg(p,0.28,0.50),28);
  }},
  {caption:'إضافة للخرج تحرك الرسم لفوق', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,640,860,640,SOFT,3,a);
 for(let i=0;i<12;i++){ const x=280+i*44; cir(x,600-((x-540)*(x-540))/282,5,TQ,a); }
@@ -259,8 +240,6 @@ lbl('إزاحة رأسية',200,800,WH,20,a);
    row(1790,580,'والسلوك نفسه',WH,seg(p,0.28,0.50),28);
  }},
  {caption:'الإزاحة الأفقية عكس الاتجاه', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(520,340,520,700,SOFT,3,a);
@@ -276,8 +255,6 @@ lbl('إزاحة أفقية عكسية',200,800,WH,20,a);
    row(1790,580,'وضرب الخرج في −1 يعكس حول الأفقي',WH,seg(p,0.28,0.50),20);
  }},
  {caption:'اللي الحلقة ما بتحلوش', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(150,380,340,110,'التزايد والتناقص',TQ,seg(p,0.06,0.28),18);
    box(530,380,340,110,'الأسية واللوغاريتمية',GOLD,seg(p,0.11,0.34),16);
    row(1790,400,'القيم العظمى بالمعادلات: التفاضل',WH,seg(p,0.17,0.39),22);
@@ -288,12 +265,13 @@ lbl('إزاحة أفقية عكسية',200,800,WH,20,a);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
   txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
   txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

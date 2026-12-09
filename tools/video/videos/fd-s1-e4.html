@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · الأساسات · fd-s1',ep:'fd-s1 · e4',
@@ -113,8 +114,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 if(typeof cir!=='function'){var cir=function(x,y,r,fill,a){ctx.save();ctx.globalAlpha=ctx.globalAlpha*(a==null?1:a);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();ctx.restore();};}
 const SCENES=[
  {caption:'النسبة: قسمة كميتين على بعض', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('قسمة كميتين',200,800,WH,20,a);
 
@@ -124,8 +123,6 @@ lbl('قسمة كميتين',200,800,WH,20,a);
    eqRow(400,'=','كمية / كمية','النسبة',TQ,seg(p,0.23,0.45));
  }},
  {caption:'قراءتين حرارة على جبل', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(200,340,200,700,SOFT,3,a);
@@ -142,8 +139,6 @@ lbl('كميتين',200,800,WH,20,a);
    row(1790,580,'الميل: 2 فهرنهايت في الساعة',TQ,seg(p,0.28,0.50),24);
  }},
  {caption:'الميل قاعدة تنبؤ', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,600,860,600,SOFT,3,a);
 line2(200,340,200,700,SOFT,3,a);
@@ -156,8 +151,6 @@ lbl('توقع',720,380,GOLD,18,a);
    row(1790,580,'التوقع 36 · والواقع ممكن 33',WH,seg(p,0.23,0.45),24);
  }},
  {caption:'التناسب: نسبتين متساويتين', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,260,120,'rgba(46,127,150,0.30)',TQ,a);
 lbl('=',480,530,WH,30,a);
@@ -168,8 +161,6 @@ rectFill(520,470,260,120,'rgba(214,167,86,0.30)',GOLD,a);
    row(1790,580,'حالة خاصة من الميل',WH,seg(p,0.23,0.45),26);
  }},
  {caption:'معدل التغير المتوسط', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('متوسط التغير',200,800,WH,20,a);
 
@@ -179,8 +170,6 @@ lbl('متوسط التغير',200,800,WH,20,a);
    eqRow(400,'=','Δ المخرجات / Δ المدخلات','على فترة',TQ,seg(p,0.23,0.45));
  }},
  {caption:'مثال الإيراد: نسبة مختلفة كل فترة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,400,700,70,'rgba(46,127,150,0.20)',TQ,a);
 rectFill(180,490,700,70,'rgba(214,167,86,0.20)',GOLD,a);
@@ -195,19 +184,15 @@ lbl('الإيراد',200,800,WH,20,a);
    row(1790,600,'وبعدها: −125',WH,seg(p,0.28,0.50),26);
  }},
  {caption:'متوسط السرعة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('متوسط السرعة',200,800,WH,20,a);
 
    }
    row(1790,520,'نسبة إجمالية مش سرعة اللحظة',WH,seg(p,0.11,0.34),24);
    row(1790,620,'والكتاب بيوضح الفرق',WH,seg(p,0.17,0.39),26);
-   eqRow(400,'=','⁦100 ميل/ساعتين = 50⁩','متوسط السرعة',TQ,seg(p,0.23,0.45));
+   eqRow(400,'=','100 ميل / ساعتين = 50','متوسط السرعة',TQ,seg(p,0.23,0.45));
  }},
  {caption:'التحويل تناسب صريح', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,400,700,70,'rgba(46,127,150,0.20)',TQ,a);
 rectFill(180,490,700,70,'rgba(214,167,86,0.20)',GOLD,a);
@@ -221,19 +206,15 @@ lbl('متوسط التغير',200,800,WH,20,a);
    row(1790,600,'من النقطتين بيتبني التحويل كله',WH,seg(p,0.28,0.50),22);
  }},
  {caption:'معامل التحويل: تسعة على خمسة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('معامل ٩/٥',200,800,WH,20,a);
 
    }
    row(1790,520,'وبعدها النقطة المرجعية تثبت الثابت',WH,seg(p,0.11,0.34),24);
    row(1790,620,'والثابت هو 32',WH,seg(p,0.17,0.39),26);
-   eqRow(400,'=','⁦(212 − 32)/(100 − 0) = 9/5⁩','معامل التحويل',TQ,seg(p,0.23,0.45));
+   eqRow(400,'=','(212 − 32) / (100 − 0) = 9/5','معامل التحويل',TQ,seg(p,0.23,0.45));
  }},
  {caption:'حوّل بالدالة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,280,110,'rgba(46,127,150,0.30)',TQ,a);
 rectFill(560,470,280,110,'rgba(214,167,86,0.30)',GOLD,a);
@@ -245,12 +226,10 @@ lbl('الإيراد',200,800,WH,20,a);
 
    }
    row(1790,380,'20 سيلزيوس لفهرنهايت',WH,seg(p,0.17,0.39),26);
-   row(1790,480,'و 110 فهرنهايت لسيلزيوس',WH,seg(p,0.23,0.45),26);
+   row(1790,480,'و110 فهرنهايت لسيلزيوس',WH,seg(p,0.23,0.45),26);
    row(1790,580,'نفس المعادلة في شغل المواصفات',WH,seg(p,0.28,0.50),22);
  }},
  {caption:'ارجع للوحدة والمعنى', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,470,620,60,'rgba(214,167,86,0.28)',GOLD,a);
 rectFill(200,550,620,60,'rgba(46,127,150,0.25)',TQ,a);
@@ -264,8 +243,6 @@ lbl('الوحدة والمعنى',200,800,WH,20,a);
    row(1790,580,'مراجعة الوحدة أرخص من مراجعة الحساب',WH,seg(p,0.28,0.50),20);
  }},
  {caption:'اللي الحلقة ما بتحلوش', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(150,380,340,110,'الوحدات المركبة',TQ,seg(p,0.06,0.28),20);
    box(530,380,340,110,'المعادلات والمتباينات',GOLD,seg(p,0.11,0.34),18);
    row(1790,400,'قوة أو ضغط: وحدة تانية',WH,seg(p,0.17,0.39),26);
@@ -276,12 +253,13 @@ lbl('الوحدة والمعنى',200,800,WH,20,a);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
   txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
   txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

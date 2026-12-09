@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e21',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'أول سؤال في التقدير: وكم ممكن يغلط؟', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,570,620,210,CARD,SOFT,1);
 lbl('كام؟',300,660,WH,24);
@@ -128,8 +127,6 @@ lbl('سلم الطرق ونطاق دقة كل واحدة',480,700,WH,17);
    row(1790,590,'ونطاق الدقة اللي كل طريقة بتعترف بيه',TQ,seg(p,0.28,0.50),15);
  }},
  {caption:'الطرق مرتبة حسب المعلومات المتاحة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,600,40,CARD,SOFT,1);
 rectFill(240,660,560,40,CARD,SOFT,1);
@@ -147,8 +144,6 @@ lbl('معلومات أكتر ← دقة أضيق',300,540,GOLD,16);
    row(1790,590,'لما مايكونش معروف غير معاملات عامة',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'مقارنة المشروعات: مدى واسع بقصد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(220,660,820,660,SOFT,4,1);
 rectFill(300,650,340,20,CARD,GOLD,1);
@@ -164,8 +159,6 @@ lbl('محدش يبني قرار شراء على الرقم لوحده',480,810,W
    row(1790,590,'مش قرار شراء لوحده',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'تقدير المساحة: مساحة في سعر وحدة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,280,120,CARD,SOFT,1);
 lbl('مساحة',340,640,WH,19);
@@ -181,8 +174,6 @@ lbl('⁦-15%⁩ إلى ⁦+25%⁩',480,800,GOLD,20);
    row(1790,590,'والدقة من سالب 15% لزائد 25%',TQ,seg(p,0.28,0.50),18);
  }},
  {caption:'البارامتري: رسومات مكتملة من ⁦10%⁩ لـ⁦35%⁩', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,570,600,60,CARD,SOFT,1);
 lbl('رسومات مكتملة',500,600,WH,17);
@@ -199,8 +190,6 @@ lbl('حفر · شدات · حديد · خرسانة',480,815,TQ,16);
    row(1790,590,'في وحدة واحدة',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'البارامتري: من ⁦-10%⁩ لـ⁦+15%⁩', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(220,660,820,660,SOFT,4,1);
 rectFill(340,650,320,20,CARD,GOLD,1);
@@ -215,8 +204,6 @@ lbl('مش متوسطات عامة',480,805,TQ,17);
    row(1790,590,'مش متوسطات عامة',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'حصر الكميات: أضيق مدى في السلسلة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,570,180,70,CARD,SOFT,1);
 rectFill(400,570,180,70,CARD,SOFT,1);
@@ -236,8 +223,6 @@ lbl('العمل لأصغر وحدات',480,800,TQ,17);
    row(1790,590,'الدقة من سالب 7.5% لزائد 10%',TQ,seg(p,0.28,0.50),18);
  }},
  {caption:'حتى الأدق مش حصانة من السوق', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,200,CARD,SOFT,1);
 rectFill(240,620,180,40,CARD,TQ,1);
@@ -253,8 +238,6 @@ lbl('الطريقة الأدق بتوضح مصدر الانحراف',480,800,TQ,
    row(1790,590,'بدل ما تخبيه',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'اختيار الطريقة قرار عن المعلومات مش الكفاءة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,280,160,CARD,SOFT,1);
 rectFill(540,580,280,160,CARD,GOLD,1);
@@ -270,8 +253,6 @@ lbl('مقارنة على ⁦90%⁩ بتضيع معلومات',480,810,WH,15);
    row(1790,590,'ومقارنة مشروعات على رسومات 90%',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'⁦80%⁩ من التكلفة في ⁦20%⁩ من البنود', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,570,240,200,CARD,GOLD,1);
 lbl('⁦80%⁩',320,690,GOLD,26);
@@ -287,8 +268,6 @@ lbl('المراجعة المتساوية بتوزع الجهد',480,800,WH,15);
    row(1790,590,'والتساوي على الكل بيضيع الجهد',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'الاحتياطي مش تصعيد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,260,180,CARD,SOFT,1);
 rectFill(520,580,260,180,CARD,GOLD,1);
@@ -305,8 +284,6 @@ lbl('لو مدفون محدش يعرف بيمثل كام',480,800,TQ,16);
    row(1790,590,'لو مدفون محدش يعرف الفرق راح فين',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'اللي تاخده: نطاق كل طريقة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,560,220,90,CARD,SOFT,1);
 rectFill(430,560,220,90,CARD,SOFT,1);
@@ -332,12 +309,13 @@ lbl('الطريقة على قد المعلومات',480,810,GOLD,18);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

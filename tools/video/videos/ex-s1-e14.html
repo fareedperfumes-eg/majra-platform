@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e14',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'المواصفة بتحوّل كلمة مطابق لرقم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,580,300,190,CARD,TQ,1);
 rectFill(560,580,300,190,CARD,GOLD,1);
@@ -128,8 +127,6 @@ lbl('كل استلام من غيرها تفاوض',480,800,WH,18);
    row(1790,590,'الحلقة بتقرا مواصفة شبكات مياه',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'المواصفة بتبدأ من المصنع مش من الموقع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,580,240,150,CARD,TQ,1);
 rectFill(400,580,260,150,CARD,SOFT,1);
@@ -146,8 +143,6 @@ lbl('والاستلام تأكيد على اللي اتعمل',480,790,SOFT,18);
    row(1790,590,'ومواصفة قياسية DIN 28600',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'ضغط تشغيل 10 وضغط اختبار 15 كجم/سم مربع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,580,280,180,CARD,TQ,1);
 rectFill(560,580,280,180,CARD,GOLD,1);
@@ -162,8 +157,6 @@ lbl('الرقمين بيحددوا سُمك الماسورة',480,520,WH,18);
    row(1790,590,'الشرا على التشغيل بس = اختبار واقع',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'بين الخطين 1.00 متر أو 1.50 متر حسب النوع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,620,90,CARD,SOFT,1);
 line2(240,645,780,645,TQ,8,1);
@@ -179,8 +172,6 @@ lbl('زهر مرن أو نوع مختلف',480,510,SOFT,18);
    row(1790,590,'المسافة بتتقاس في الاستلام',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الصخر: عينة 15 سم · إجهاد 70 جافة · 40 مشبعة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,560,180,120,CARD,TQ,1);
 rectFill(430,560,180,120,CARD,SOFT,1);
@@ -196,8 +187,6 @@ lbl('وحجم أكبر من 1.00 متر مكعب',480,820,SOFT,18);
    row(1790,590,'وحجم أكبر من 1.00 متر مكعب',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'فرشة 15 سم وردم 25 سم وكثافة 90 في المية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(240,700,520,40,CARD,SOFT,1);
 rectFill(240,650,520,40,CARD,TQ,1);
@@ -213,8 +202,6 @@ lbl('الهبوط غير المنتظم هو اللي بيكسر',480,520,SOFT,1
    row(1790,590,'وكثافة جافة 90 في المية',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'ركائز كل 2 متر وتغليف 20 سم وسد 1.5 طوبة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,620,640,60,CARD,SOFT,1);
 rectFill(260,640,40,120,CARD,TQ,1);
@@ -230,8 +217,6 @@ lbl('سد الفوارغ 1.5 طوبة',620,790,TQ,20);
    row(1790,590,'وسد الفوارغ 1.5 طوبة',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الخلطة بالمكونات: 0.80 زلط · 0.40 رمل · 400 أسمنت', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,540,620,280,CARD,SOFT,1);
 lbl('زلط 0.80 متر مكعب',360,600,WH,20);
@@ -249,8 +234,6 @@ lbl('غطاء 20 طن',720,750,GOLD,18);
    row(1790,590,'والعادية 350 · 250 كجم/سم مربع',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'سجل تقديمات: مراجعة 10 في المية · 35 · 14 · 21', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,540,620,280,CARD,SOFT,1);
 line2(230,600,790,600,SOFT,3,1);
@@ -267,8 +250,6 @@ lbl('توريد 14 وهامش 21',510,780,WH,18);
    row(1790,590,'مراجعة 10 في المية للإعلام بس',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'قيم مرجعية: 100 psi · 2.5 قدم · 18 بوصة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,480,700,340,CARD,SOFT,1);
 lbl('100 psi يعني 689 kPa',520,540,GOLD,20);
@@ -287,12 +268,13 @@ lbl('أشدى من 4 شروط',520,790,GOLD,18);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

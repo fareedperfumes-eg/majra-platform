@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e5',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'الحفر تحت منسوب المية مشكلة ضغط، مش مشكلة مية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(190,330,360,110,'المية = ضغط',TQ,seg(p,0.06,0.28),26);
    box(610,330,360,110,'مش مشكلة مية',SOFT,seg(p,0.11,0.34),22);
    row(1790,340,'المية في القاع بتفقد التربة مقاومتها',WH,seg(p,0.17,0.39),24);
@@ -121,8 +120,6 @@ const SCENES=[
    row(1790,510,'الحل: نزّل المية قبل الحفر',TQ,seg(p,0.28,0.50),26);
  }},
  {caption:'أول خطوة: مصدر المية، ومجرى قريب ولا دايرة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(210,560,150,180,CARD,TQ,1);
 lbl('مجرى',285,770,TQ,20);
@@ -138,8 +135,6 @@ rectFill(880,600,90,140,CARD,SOFT,1);
    row(1790,500,'المسافة بتقارن بنصف R',TQ,seg(p,0.23,0.45),26);
  }},
  {caption:'سبع طرق في جدول 2-1، والاختيار يبدأ من التربة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(170,330,340,90,'مصارف وخنادق',TQ,seg(p,0.06,0.28),20);
    box(510,330,340,90,'wellpoints',TQ,seg(p,0.11,0.34),20);
    box(170,440,340,90,'فاكيوم',TQ,seg(p,0.17,0.39),20);
@@ -151,8 +146,6 @@ rectFill(880,600,90,140,CARD,SOFT,1);
    row(1790,510,'الاختيار يبدأ من التربة مش من المعدة',TQ,seg(p,0.50,0.72),24);
  }},
  {caption:'الـwellpoint: مسافات 3 لـ 10 قدم والمرحلة 15 قدم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,700,900,700,SOFT,4);
 for(let i=0;i<5;i++){line2(240+i*160,700,240+i*160,600,TQ,4,1);}
@@ -166,8 +159,6 @@ lbl('منسوب نازل 15 قدم',700,530,GOLD,20);
    row(1790,530,'أعمق من 30 أو 40 قدم: مراحل أو آبار',WH,seg(p,0.28,0.50),22);
  }},
  {caption:'الفاكيوم للسلت والرمل الناعم: حبيبة 0.05 مم ورفع لحد 15 قدم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,600,120,120,CARD,TQ,1);
 rectFill(360,640,90,80,CARD,SOFT,1);
@@ -182,8 +173,6 @@ lbl('مقاس الحبيبة',700,790,SOFT,20);
    row(1790,570,'فوق كده الفاكيوم بيضعف',TQ,seg(p,0.28,0.50),24);
  }},
  {caption:'الإيدكتور بضغط مية: 100 لـ 150 psi وينزل لحد 100 قدم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(210,560,260,180,CARD,GOLD,1);
 lbl('خط ضغط',340,780,GOLD,20);
@@ -197,8 +186,6 @@ lbl('نزول 100 قدم',820,780,TQ,16);
    row(1790,570,'للحفر العميقة الضيقة',TQ,seg(p,0.28,0.50),24);
  }},
  {caption:'الآبار العميقة توصل 300 قدم وشبكتها 6 لـ 24 بوصة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(420,420,120,380,CARD,SOFT,1);
 rectFill(450,420,60,380,CARD,TQ,1);
@@ -211,8 +198,6 @@ lbl('300 قدم',330,800,SOFT,20);
    row(1790,490,'ولما التصرف كبير أو مية محتجزة',TQ,seg(p,0.23,0.45),22);
  }},
  {caption:'لما الرشح نفسه يبقى المشكلة: اقطع الطريق بدل ما تسحب', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(170,330,340,90,'حقن 3 خطوط أو أكثر',TQ,seg(p,0.06,0.28),20);
    box(510,330,340,90,'حائط طين',TQ,seg(p,0.11,0.34),22);
    box(170,440,340,90,'حوائط متداخلة',GOLD,seg(p,0.17,0.39),20);
@@ -222,8 +207,6 @@ lbl('300 قدم',330,800,SOFT,20);
    row(1790,510,'القطع أرخص لما الرشح هو المشكلة',TQ,seg(p,0.39,0.61),22);
  }},
  {caption:'التصرف من 5 لـ 50000 جالون/دقيقة، والاحتياطي جزء من التصميم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,720,900,720,SOFT,4);
 rectFill(240,620,90,100,CARD,TQ,1);
@@ -239,8 +222,6 @@ lbl('50000',720,460,GOLD,18);
    row(1790,570,'الاحتياطي إجباري',TQ,seg(p,0.28,0.50),26);
  }},
  {caption:'المراقبة أرقامها في المواصفات', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    box(190,330,360,110,'5 أجزاء/مليون رمل',TQ,seg(p,0.06,0.28),20);
    box(610,330,360,110,'15 دقيقة أسبوعياً',TQ,seg(p,0.11,0.34),20);
    box(190,450,360,110,'75% تجديد المضخة',GOLD,seg(p,0.17,0.39),20);
@@ -253,12 +234,13 @@ lbl('50000',720,460,GOLD,18);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e12',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'الرسم التنفيذي بيتراجع بالأرقام: مسافة وغطاء ووصلة وإزاحة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,520,620,290,CARD,SOFT,1);
 line2(240,580,780,580,SOFT,3,1);
@@ -128,8 +127,6 @@ lbl('تعليقات بالقلم',510,790,WH,20);
    row(1790,590,'الرسم اللي مفيهوش الأرقام بيرجع',WH,seg(p,0.28,0.50),22);
  }},
  {caption:'أقصى مسافة مركز لمركز بين الأسياخ 12 in. يعني 30 cm', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,560,600,220,CARD,SOFT,1);
 rectFill(300,600,18,140,CARD,TQ,1);
@@ -147,8 +144,6 @@ lbl('مقطع خرساني',520,520,WH,20);
    row(1790,590,'مش للتحمل بس',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'في حساب المسافة يستخدم غطاء لا يزيد على 2.5 inches', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,560,600,220,CARD,SOFT,1);
 rectFill(320,600,18,140,CARD,TQ,1);
@@ -163,8 +158,6 @@ lbl('سقف الغطاء في الحساب',520,760,WH,20);
    row(1790,590,'وإلا المسافة تطلع أصغر من اللازم',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الأحمال غير العادية بتسمح بإجهاد 2/3 fy', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,560,340,240,CARD,SOFT,1);
 rectFill(560,560,340,240,CARD,GOLD,1);
@@ -180,8 +173,6 @@ lbl('مسافتين على نفس الرسم',470,800,WH,18);
    row(1790,590,'على نفس الرسم',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الغطاء أربع حالات: 4 in. · 6 in. · 3 in.', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,520,620,300,CARD,SOFT,1);
 line2(230,580,790,580,SOFT,3,1);
@@ -201,8 +192,6 @@ lbl('سماكة أكبر من 12 in وأقل من 24 in',560,730,WH,16);
    row(1790,590,'3 in. لسماكة أكبر من 12 in وأقل من 24 in',WH,seg(p,0.28,0.50),20);
  }},
  {caption:'الغطاء لا يقل عن 1.5 مرة أكبر ركام ولا 2.5 مرة أكبر سيخ', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(240,560,150,150,CARD,GOLD,1);
 lbl('ركام',315,530,WH,18);
@@ -218,8 +207,6 @@ lbl('الحد السفلي في أي حالة',480,800,WH,18);
    row(1790,590,'حتى لو الجدول ساكت',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الأسياخ الأكبر من No. 11 ممنوع تراكبها', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(220,620,720,620,TQ,10,1);
 rectFill(455,590,90,60,CARD,SOFT,1);
@@ -233,8 +220,6 @@ lbl('لازم وصلة تلاحم',500,760,TQ,20);
    row(1790,590,'والأصغر ينفع تراكب بتوزيع',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'إزاحة وصلات التلاحم لا تقل عن 5 ft يعني 1.5 m', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,580,800,580,TQ,8,1);
 rectFill(320,566,80,28,CARD,GOLD,1);
@@ -252,8 +237,6 @@ lbl('للأكبر من No. 11',500,820,TQ,18);
    row(1790,590,'والأكبر من No. 11 بلاحم بس',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'حديد الحرارة والانكماش لا يقل عن 0.003 من المساحة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(240,580,480,220,CARD,SOFT,1);
 rectFill(240,580,480,18,CARD,GOLD,1);
@@ -268,8 +251,6 @@ lbl('نصفه في كل وش',480,740,TQ,18);
    row(1790,590,'عشان الرقم بيحدد عدد الأسياخ',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'عند أركان الفتحات الأسياخ المائلة بزاوية 45 degrees', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(260,560,440,260,CARD,SOFT,1);
 rectFill(400,620,160,140,CARD,GOLD,2);
@@ -287,8 +268,6 @@ lbl('تسليح ركن',480,500,WH,20);
    row(1790,590,'الرقم ده بيمنع فتحة من غير تسليح',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الرسومات تصنيف لوحده جوه 19 وصف إرسال', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,520,620,300,CARD,SOFT,1);
 line2(230,580,790,580,SOFT,3,1);
@@ -305,8 +284,6 @@ lbl('الرسومات تصنيف لوحده',510,760,TQ,18);
    row(1790,590,'والرسم بند في السجل برقم ومراجع',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'المراجعة 35 يوم تقويمي و90 يوم لحديد إنشائي', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,680,820,680,SOFT,6,1);
 rectFill(300,620,16,120,CARD,GOLD,1);
@@ -322,8 +299,6 @@ lbl('90 يوم لحديد إنشائي',640,800,WH,18);
    row(1790,590,'و90 يوم لحديد إنشائي ومبنى معدني',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'مسارين: للعلم بس، واعتماد حكومي', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,560,300,200,CARD,SOFT,1);
 rectFill(540,560,300,200,CARD,GOLD,1);
@@ -337,8 +312,6 @@ lbl('توقيع مهندس مسجل',480,800,WH,18);
    row(1790,590,'والفرق في الفلوس مش في المحتوى',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'العينات وخطة الخلطة قبل بدء العمل 30 يوم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(220,700,820,700,SOFT,5,1);
 rectFill(360,640,16,120,CARD,TQ,1);
@@ -353,8 +326,6 @@ lbl('30 يوم على الأقل',490,770,WH,22);
    row(1790,590,'والإرسال مربوط بأول نشاط فيه فلوس',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'الحلقة بتغطي الأرقام والدورة، مش مهارة التفريد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,600,170,140,CARD,TQ,1);
 rectFill(350,600,170,140,CARD,SOFT,1);
@@ -375,12 +346,13 @@ lbl('مش حاجة واحدة',480,800,WH,18);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

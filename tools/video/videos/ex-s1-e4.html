@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e4',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'المنشآت المدفونة بتفشل من اللي وراها، مش من الخرسانة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 dash(140,545,930,545,SOFT,3,a);
 lbl('سطح الأرض',740,524,SOFT,18,a);
@@ -140,8 +139,6 @@ lbl('ضغط جانبي',840,680,GOLD,16,a);
    row(1790,510,'الترتيب: مصدر · حفر · طبقة · درجة',TQ,seg(p,0.55,0.78),26);
  }},
  {caption:'الردم مادة إنشائية بتتختار وبتتختبر زي الخرسانة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,340,230,90,CARD,TQ,a);
 lbl('كثافة جافة',275,395,TQ,18,a);
@@ -169,8 +166,6 @@ line2(280,770,660,770,SOFT,3,a);
    row(1790,580,'جدول 3-1: كثافة · محتوى مائي · مقاومة · نفاذية · CBR',TQ,seg(p,0.39,0.61),22);
  }},
  {caption:'مدى الكثافة الجافة لكل تصنيف، والمقاومة عند إجهادين', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(280,700,880,700,SOFT,3,a);
 line2(322,700,322,712,SOFT,3,a);
@@ -207,8 +202,6 @@ rectFill(322,620,213,48,CARD,GOLD,GOLD,a);
    row(1790,600,'المقاومة عند 20 psi و50 psi',TQ,seg(p,0.55,0.78),26);
  }},
  {caption:'قبل اعتماد المصدر: التدرج واللدونة والمتانة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(300,350,340,90,CARD,GOLD,a);
 lbl('أقصى مقاس 1 بوصة',470,404,GOLD,20,a);
@@ -234,8 +227,6 @@ lbl('حبيبية نظيفة متدرجة',550,720,TQ,18,a);
    row(1790,570,'حبيبية نظيفة متدرجة',TQ,seg(p,0.45,0.67),26);
  }},
  {caption:'الجار-سليك 6 درجات بعد نقع 24 ساعة، والمتانة نسبة بالوزن', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(190,400,190,260,CARD,SOFT,a);
 rectFill(205,470,160,175,'rgba(79,195,192,0.14)',TQ,a);
@@ -273,8 +264,6 @@ lbl('المتانة: نسبة بالوزن',655,692,GOLD,17,a);
    row(1790,570,'والمتانة نسبة مئوية بالوزن',TQ,seg(p,0.50,0.72),26);
  }},
  {caption:'الفلتر بيحمي الصرف: فتحات أقل من 4% وأقصى فتحة No.100', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,360,280,90,CARD,GOLD,a);
 lbl('فتحات أقل من 4%',300,415,GOLD,18,a);
@@ -301,8 +290,6 @@ lbl('6 بوصة',180,665,SOFT,17,a);
    row(1790,530,'والحد الأدنى 6 بوصة',WH,seg(p,0.45,0.67),24);
  }},
  {caption:'الصقيع والموقع: الحفر جاف والنزح شغال والمعدات بعيدة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,430,150,340,CARD,GOLD,a);
 lbl('حائط',235,400,GOLD,18,a);
@@ -330,8 +317,6 @@ lbl('5 قدم',520,280,SOFT,18,a);
    row(1790,570,'والمعدات على 5 قدم من الحائط',TQ,seg(p,0.45,0.67),24);
  }},
  {caption:'درجة الدمك بحسب المكان، والسماكة بحسب المعدة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(180,720,900,720,SOFT,3,a);
    }
@@ -361,8 +346,6 @@ lbl('فرشات وفلاتر',785,758,SOFT,16,a);
    row(1790,530,'السماكة: 10 بوصة لـ 6 · 8 لـ 6 · 12–15',WH,seg(p,0.50,0.72),22);
  }},
  {caption:'جدول 5-1 بيربط المعدة بالتغطيات والسماكة والوزن', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 lbl('هراس مطاطي',160,382,WH,18,a,'left');
 rectFill(430,352,50,44,CARD,TQ,TQ,a);
@@ -398,8 +381,6 @@ lbl('الوزن على العجلة والقدم هو اللي بيحدد الم
    row(1790,600,'عجلة 18,000–25,000 رطل · إطار 80–100 psi · قدم 250–500 psi',WH,seg(p,0.50,0.72),18);
  }},
  {caption:'المحصور والصخر: معدة أصغر وطبقة أرفع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,400,90,340,CARD,SOFT,a);
 rectFill(700,400,90,340,CARD,SOFT,a);
@@ -428,12 +409,13 @@ lbl('6 بوصة تحت قاع المنشأة',485,800,WH,16,a);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

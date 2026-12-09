@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e23',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'السلامة عتبات مكتوبة مش نصايح على لوحة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,680,820,680,SOFT,4,1);
 rectFill(240,660,26,40,CARD,SOFT,1);
@@ -129,8 +128,6 @@ lbl('وفوقها التزام بوسيلة محددة',480,780,TQ,17);
    row(1790,590,'وفوقها التزام بوسيلة محددة',TQ,seg(p,0.28,0.50),18);
  }},
  {caption:'قبل أي نظام حماية: تقييم السطح', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,620,40,CARD,SOFT,1);
 lbl('سطح الحركة',510,620,WH,17);
@@ -147,8 +144,6 @@ lbl('ممنوع الشغل قبل التقييم',480,545,GOLD,17);
    row(1790,590,'والعمال ممنوعين يشتغلوا قبله',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'نظام التوقيف بيحمي العامل مش السطح', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,280,160,CARD,SOFT,1);
 rectFill(540,580,280,160,CARD,GOLD,1);
@@ -165,8 +160,6 @@ lbl('الحالتين مختلفتين والحل مختلف',480,800,WH,15);
    row(1790,590,'الحالتين مختلفتين',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'عتبة السقوط: 6 أقدام من حرف غير محمي', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,620,50,CARD,SOFT,1);
 lbl('حرف غير محمي',510,625,WH,16);
@@ -186,8 +179,6 @@ lbl('توقيف شخصي',720,785,TQ,14);
    row(1790,590,'سور أو شبكة أو توقيف شخصي',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'الاختيار مش حر: المصدر بيفرض نتيجة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,60,CARD,SOFT,1);
 lbl('حرف ثابت',350,610,WH,17);
@@ -203,8 +194,6 @@ lbl('ومفيش مكان للسور؟ توقيف شخصي',480,790,TQ,16);
    row(1790,590,'وشبكة تحت شغل واسع',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'مرساة وموصلات وحزام جسم، وأحزمة الوسط ممنوعة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,180,120,CARD,SOFT,1);
 rectFill(410,580,180,120,CARD,SOFT,1);
@@ -222,8 +211,6 @@ lbl('أحزمة الوسط ممنوعة',480,815,GOLD,16);
    row(1790,590,'بتنقل القوة على منطقة واحدة فبتكسر',TQ,seg(p,0.28,0.50),15);
  }},
  {caption:'نفس العتبة في الرفع: 6 أقدام', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,620,50,CARD,GOLD,1);
 lbl('6 أقدام',510,625,GOLD,20);
@@ -238,8 +225,6 @@ lbl('لازم يكون مربوط بنظام توقيف',480,815,TQ,16);
    row(1790,590,'والعامل مال فوق الحرف',TQ,seg(p,0.28,0.50),18);
  }},
  {caption:'الفتحات والمنحدرات: نفس عتبة الستة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,60,CARD,SOFT,1);
 lbl('فتحة أعلى من 6 أقدام',510,610,WH,16);
@@ -257,8 +242,6 @@ lbl('والمنحدرات والممرات نفس العتبة بسور',480,790
    row(1790,590,'والمنحدرات نفس العتبة بسور',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'الحفر: العتبة 5 أقدام', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,620,50,CARD,GOLD,1);
 lbl('5 أقدام',510,625,GOLD,20);
@@ -273,8 +256,6 @@ lbl('أو فحص شخص كفء ولقى مفيش إشارة',480,815,TQ,14);
    row(1790,590,'أو أقل من 5 أقدام وفحص كفء',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'الاستثناء مش تصريح مفتوح', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,60,CARD,SOFT,1);
 lbl('فحص · شخص كفء · مفيش إشارة خطر',510,610,WH,15);
@@ -289,8 +270,6 @@ lbl('الاستثناء مشروط مش دائم',480,545,TQ,17);
    row(1790,590,'أي شرط ناقص النظام واجب',TQ,seg(p,0.28,0.50),18);
  }},
  {caption:'المواد على 2 قدم من الحرف على الأقل', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,700,820,700,SOFT,4,1);
 rectFill(240,680,26,40,CARD,GOLD,1);
@@ -307,8 +286,6 @@ lbl('أو الاتنين مع بعض',480,810,TQ,16);
    row(1790,590,'والنظام يقاوم كل الأحمال',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'اللي تاخده: عتبة 6 وعتبة 5 و2 قدم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,545,220,90,CARD,SOFT,1);
 rectFill(430,545,220,90,CARD,SOFT,1);
@@ -334,12 +311,13 @@ lbl('وأحزمة الوسط ممنوعة',480,815,TQ,15);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

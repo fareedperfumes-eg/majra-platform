@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e25',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'الجزء اللي بيتنسى في إدارة الموقع: التقرير', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,60,CARD,SOFT,1);
 lbl('هدف مكتوب قبل النزول',510,610,WH,16);
@@ -129,8 +128,6 @@ lbl('وقبل ما تمشي من الموقع',480,810,TQ,15);
    row(1790,590,'وتخلص بنتيجة اتكلمت مع المسؤول',TQ,seg(p,0.28,0.50),15);
  }},
  {caption:'أول خطوة: عايز أحقق إيه من وجودي هنا؟', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,70,CARD,GOLD,1);
 lbl('أنا عايز أحقق إيه؟',510,615,GOLD,19);
@@ -149,8 +146,6 @@ lbl('وبكفاءة وفاعلية',480,800,TQ,16);
    row(1790,590,'والهدف بيتراجع 3 مرات',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'وبعد الهدف: خطة مرنة بنقطة بداية', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,60,CARD,SOFT,1);
 lbl('نقطة بداية',510,610,WH,17);
@@ -168,8 +163,6 @@ lbl('في المراجعات الكبيرة مكتوبة',480,790,TQ,16);
    row(1790,590,'المهم إنها مرنة وليها أساس',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'قبل النزول: كلّم مهندس المشروع', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,280,150,CARD,SOFT,1);
 rectFill(540,580,280,150,CARD,GOLD,1);
@@ -185,8 +178,6 @@ lbl('من غير ملف = إجابات عامة',510,780,TQ,15);
    row(1790,590,'وتجمع البيانات الأولية',TQ,seg(p,0.28,0.50),18);
  }},
  {caption:'الكشكول مساعد مش منهج', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,590,620,50,CARD,SOFT,1);
 lbl('الكشكول',510,615,WH,19);
@@ -201,8 +192,6 @@ lbl('ومناطق حرجة تتوه',480,815,TQ,16);
    row(1790,590,'ومناطق حرجة تتوه',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'الملاحظات بتتكتب في نفس اليوم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,280,140,CARD,GOLD,1);
 rectFill(540,580,280,140,CARD,SOFT,1);
@@ -219,8 +208,6 @@ lbl('الكتابة من الذاكرة بتبقى رأي',510,780,TQ,15);
    row(1790,590,'بتبقى رأي مش سجل',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'التقييم في المصدر 6 خطوات مرتبة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,570,620,60,CARD,SOFT,1);
 lbl('سجل الحقائق',510,600,WH,16);
@@ -237,8 +224,6 @@ lbl('ومشورة · استنتاج · قرار وبلاغ',480,812,TQ,14);
    row(1790,590,'واستنتج وخد القرار وبلّغ',TQ,seg(p,0.28,0.50),16);
  }},
  {caption:'الخطوة الرابعة أخطر واحدة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,580,620,60,CARD,GOLD,1);
 lbl('4: المشورة في مكانها',510,610,GOLD,18);
@@ -255,8 +240,6 @@ lbl('المسؤولية اتنقلت',480,812,TQ,15);
    row(1790,590,'لو المشورة بقت أوامر المسؤولية اتنقلت',TQ,seg(p,0.28,0.50),14);
  }},
  {caption:'فرّق بين حقيقة وملاحظة وسماع ورأي', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,570,620,60,CARD,SOFT,1);
 lbl('حقيقة · ملاحظة · سماع · رأي',510,600,WH,16);
@@ -272,8 +255,6 @@ lbl('مش اقتراح للعلم',480,815,TQ,16);
    row(1790,590,'والتوصية بند ملزم بالرد',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'التقرير والتوزيع خلال أسبوعين', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,590,620,60,CARD,GOLD,1);
 lbl('2 أسبوع من نهاية المراجعة',510,620,GOLD,18);
@@ -288,8 +269,6 @@ lbl('مش إصلاح',480,812,TQ,17);
    row(1790,590,'والرد عليه دفاع مش إصلاح',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'مراجعة إدارية واحدة على الأقل قبل الإصدار', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,590,620,60,CARD,GOLD,1);
 lbl('1 مراجعة إدارية على الأقل',510,620,GOLD,17);
@@ -304,8 +283,6 @@ lbl('لمجرد تفضيل شخصي',480,812,TQ,16);
    row(1790,590,'بدل إعادة كتابة التقرير',TQ,seg(p,0.28,0.50),17);
  }},
  {caption:'اللي تاخده: هدف وخطة وتقرير في أسبوعين', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,545,220,90,CARD,SOFT,1);
 rectFill(430,545,220,90,CARD,SOFT,1);
@@ -331,12 +308,13 @@ lbl('التقرير اللي بيغيّر حاجة',480,815,GOLD,16);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

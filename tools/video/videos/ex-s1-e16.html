@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e16',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'الفحوصات مكتوبة قبل ما تبدأ ولا بعد ما المشكلة تظهر؟', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,560,280,220,CARD,SOFT,1);
 rectFill(560,560,260,220,CARD,TQ,1);
@@ -130,8 +129,6 @@ lbl('السؤال قبل أول بند',480,800,TQ,18);
    row(1790,590,'الحلقة عن خطة الفحص والاختبار',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'التفتيش ست خطوات، أولها التحضير المسبق', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(180,660,840,660,SOFT,5,1);
 rectFill(210,630,16,90,CARD,GOLD,1);
@@ -154,8 +151,6 @@ lbl('أول خطوة بتحدد الباقي',480,780,TQ,18);
    row(1790,590,'وتقرير وتوزيع وأرشفة',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'إيه اللي ناوي أعمله وأنا هنا؟', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,620,230,CARD,TQ,1);
 lbl('إيه اللي ناوي أعمله',510,650,GOLD,26);
@@ -169,8 +164,6 @@ lbl('بيقطع تفتيشات كتير',510,830,TQ,17);
    row(1790,590,'وقبل ما يخلص',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'قائمة الفحص أداة مش طريقة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,560,560,240,CARD,SOFT,1);
 line2(260,620,740,620,SOFT,3,1);
@@ -186,8 +179,6 @@ rectFill(600,700,26,26,CARD,TQ,2);
    row(1790,590,'ومش مطلوب تغطية كل بند',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'الوقائع هي اللي اتشاف واتسجل', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,620,250,CARD,SOFT,1);
 line2(510,560,510,810,SOFT,3,1);
@@ -205,8 +196,6 @@ lbl('أو قياس إضافي',665,740,WH,17);
    row(1790,590,'والمشاهدة الخلافية تتسند',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'التسجيل المتأخر بيفقد التفصيلة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(260,580,120,190,CARD,SOFT,1);
 rectFill(430,600,160,120,CARD,TQ,1);
@@ -222,8 +211,6 @@ lbl('صور ورسومات توثّق',480,800,GOLD,18);
    row(1790,590,'لتقليل جهد كتابة التقرير',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'القرار الخلافي بيتسند لمصدر موثوق', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,580,240,200,CARD,TQ,1);
 rectFill(520,580,300,200,CARD,SOFT,1);
@@ -240,8 +227,6 @@ lbl('القرار مش رأي شخصي',480,820,TQ,17);
    row(1790,590,'إن القرار مش رأي شخصي',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'مستندات التصميم بتحدد معايير القبول', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,620,240,CARD,SOFT,1);
 line2(240,620,780,620,SOFT,3,1);
@@ -258,8 +243,6 @@ lbl('معايير القبول',510,780,GOLD,20);
    row(1790,590,'ومعايير القبول قبل التنفيذ',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'درجة التحسن ممكن تكون صعبة القياس', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,620,240,CARD,SOFT,1);
 line2(240,620,780,620,SOFT,3,1);
@@ -273,8 +256,6 @@ lbl('صعب القياس كمياً',510,750,GOLD,20);
    row(1790,590,'والاعتراف ده أهم من رقم مخترع',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'الخطة بتقول إمتى، والمعيار بيقول بأي حد', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,560,290,240,CARD,TQ,1);
 rectFill(530,560,290,240,CARD,GOLD,1);
@@ -290,8 +271,6 @@ lbl('من غير التاني',480,830,SOFT,18);
    row(1790,590,'والمعيار بيبقى رأي',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'التفتيش بيتصنف بعمره: ابتدائي ومتوسط ونهائي', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(180,680,840,680,SOFT,5,1);
 rectFill(240,650,16,90,CARD,TQ,1);
@@ -308,8 +287,6 @@ lbl('عمر المشروع',510,780,SOFT,18);
    row(1790,590,'والتصنيف الغلط بيسد الباب',TQ,seg(p,0.28,0.50),20);
  }},
  {caption:'اللي تاخده معاك: ست قواعد للتفتيش', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,560,240,100,CARD,TQ,1);
 rectFill(450,560,240,100,CARD,SOFT,1);
@@ -333,12 +310,13 @@ lbl('تصنيف بالعمر',830,735,TQ,17);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

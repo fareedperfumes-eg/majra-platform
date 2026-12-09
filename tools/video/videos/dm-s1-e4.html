@@ -2,9 +2,10 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
-const META={series:'مَجْرَى · السدود والخزانات · dm-s1',ep:'dm-s1 · e4',
+const META={series:'مَجْرَى · مَجْرَى · السدود والخزانات · dm-s1',ep:'dm-s1 · e4',
  title:'اختيار الموقع والتحريات: البيانات قبل المثقاب',en:'SITE SELECTION AND INVESTIGATIONS',
  src:'الدرس: اختيار الموقع والتحريات · مَجْرَى',src2:'USBR — Design of Small Dams · الفصل 5 · القسم A',
  next:{label:'الحلقة الجاية',title:'دراسات الهيدرولوجيا'}};
@@ -226,23 +227,24 @@ lbl('جسات زيادة فوق وتحت',520,730,WH,22);
    row(1790,630,'فجسات زيادة فوق وتحت المحور',WH,seg(p,0.144,0.264),24);
    row(1790,720,'مرغوبة',WH,seg(p,0.170,0.290),28);
  }},
- {caption:'أدوات الحفر بتتختار على نوع الأرض', draw(p){
+ {caption:'أدوات الحفر بتتاختار على نوع الأرض', draw(p){
    card(80,232,1760,604,seg(p,0,0.18),GOLD);
    divider(seg(p,0.05,0.24));
    {const a=seg(p,0.040,0.160);
 box(160,470,180,110,'دوّار ببراميل',TQ,a,22);
 lbl('عينات قياسية',250,610,SOFT,20);
 box(370,470,180,110,'Denison',TQ,a,22);
-lbl('Pitcher',460,610,SOFT,20);
+lbl('و Pitcher',460,610,SOFT,20);
 box(580,470,180,110,'حفر بالدفع',TQ,a,22);
 lbl('مع اختبار اختراق',670,610,SOFT,20);
-box(770,470,150,110,'لب',GOLD,a,22);
-lbl('في الصخر',845,610,SOFT,20);
+box(790,470,90,110,'لبّ',GOLD,a,22);
+lbl('في الصخر',835,610,SOFT,20);
    }
    row(1790,360,'في التربة',TQ,seg(p,0.066,0.186),30);
    row(1790,440,'حفر دوّار ببراميل عينات',WH,seg(p,0.092,0.212),24);
-   row(1790,620,'أو دفع مع الاختراق القياسي',WH,seg(p,0.118,0.238),24);
-   row(1790,710,'وفي الصخر: براميل لبّ',WH,seg(p,0.144,0.264),24);
+   row(1790,530,'أو Denison و Pitcher',WH,seg(p,0.118,0.238),24);
+   row(1790,620,'أو دفع مع الاختراق القياسي',WH,seg(p,0.144,0.264),24);
+   row(1790,710,'وفي الصخر: براميل لبّ',WH,seg(p,0.170,0.290),24);
  }},
  {caption:'ومن غير تاريخ القياس المنسوب مش قيمة', draw(p){
    card(80,232,1760,604,seg(p,0,0.18),GOLD);
@@ -341,12 +343,13 @@ txt(ctx,'من المطر للتصريف',540,730,{size:22,weight:600,family:AR,c
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
   txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
   txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };

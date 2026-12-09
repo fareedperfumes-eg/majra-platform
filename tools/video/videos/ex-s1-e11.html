@@ -2,6 +2,7 @@
 <style>html,body{margin:0;background:#0B1622}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="../engine.js"></script>
+<script src="../layout.js"></script>
 <script>
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · التنفيذ والمكتب الفني من المستندات · ex-s1',ep:'ex-s1 · e11',
@@ -112,8 +113,6 @@ function arw(x1,y1,x2,y2,color,w,head,a){
 }
 const SCENES=[
  {caption:'محطة رفع: قناة داخلة وحوض وتلات طلمبات وماسورة طالعة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(160,600,700,140,CARD,SOFT,1);
 rectFill(260,640,120,60,CARD,TQ,1);
@@ -130,8 +129,6 @@ lbl('كل حاجة ليها سرعة حد',450,800,SOFT,18);
    row(1790,590,'وعدّي الحد = الحوض بيلف',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'السرعة عبر بوابة السحب ما تعديش 1.5 m/sec', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,580,120,180,CARD,TQ,1);
 arw(420,670,780,670,GOLD,5,16);
@@ -146,8 +143,6 @@ lbl('فوق الرقم ده دوامات',420,800,TQ,18);
    row(1790,590,'وتعمل دوامات على الطلمبة',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الطلمبة ما تتشغلش أكتر من مرة كل 15 min', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(180,660,900,660,SOFT,4,1);
 line2(300,660,300,560,GOLD,5,1);
@@ -165,8 +160,6 @@ lbl('الداخل 0.5 من التصريف',450,790,SOFT,18);
    row(1790,590,'لأنها أكبر عدد تشغيلات',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'الصمام اليدوي فوق 110 N بياخد مشغل طاقة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(240,600,90,160,CARD,SOFT,1);
 line2(330,680,520,680,WH,6,1);
@@ -181,8 +174,6 @@ lbl('حد بشري مش هيدروليكي',450,800,SOFT,18);
    row(1790,590,'الرقم حد بشري',TQ,seg(p,0.28,0.50),24);
  }},
  {caption:'متوسط السرعة قدام الطلمبة 0.37 m/sec للتشغيل المستمر', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,600,720,140,CARD,SOFT,1);
 arw(280,670,700,670,TQ,5,16);
@@ -197,8 +188,6 @@ lbl('السرعات المنخفضة بتقلل الدوامات',450,800,GOLD,1
    row(1790,590,'السبب: تقليل تكوين الدوامات',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'التشغيل المتقطع أقل من 200 hours بيرفع الحد لـ0.49 m/sec', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(180,600,720,140,CARD,SOFT,1);
 arw(280,670,760,670,GOLD,5,16);
@@ -212,8 +201,6 @@ lbl('نفس الحوض بسرعة أعلى',480,800,TQ,18);
    row(1790,590,'ده فرق تصميم مش تساهل',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'عرض الحوض = قطرين من ماسورة الطلمبة', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(200,600,560,140,CARD,SOFT,1);
 rectFill(200,600,280,140,CARD,TQ,1);
@@ -228,8 +215,6 @@ lbl('2 tube diameters',480,790,TQ,20);
    row(1790,590,'مش رقم حر يختاره المصمم',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'المثال المحلول: قطر 40 in وسرعة 705 rpm', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,760,880,760,SOFT,4,1);
 line2(200,760,200,500,SOFT,4,1);
@@ -247,8 +232,6 @@ lbl('نقطة التشغيل',480,660,WH,18);
    row(1790,590,'ومنه تتقرا نقطة التشغيل',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'البديل في نفس المثال: 48 in و590 rpm', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 line2(200,760,880,760,SOFT,4,1);
 line2(200,760,200,500,SOFT,4,1);
@@ -265,8 +248,6 @@ lbl('القطر كبر والسرعة قلت',450,660,WH,18);
    row(1790,590,'وده بيغيّر منحنى السحب',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'اللي الحلقة ما بتحلوش: موجة الضغط والتصميم الإنشائي والحمايات', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(150,560,230,160,CARD,TQ,1);
 rectFill(420,560,230,160,CARD,SOFT,1);
@@ -282,8 +263,6 @@ lbl('الحلقة بتقول الحدود الثابتة بس',450,790,GOLD,18);
    row(1790,590,'وتنسيق الحمايات الكهربائية',TQ,seg(p,0.28,0.50),22);
  }},
  {caption:'خمسة حدود قابلة للقياس بتتكتب في ورقة قبل أي رسم', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(220,540,520,300,CARD,WH,1);
 lbl('سرعة البوابة',480,600,WH,18);
@@ -299,8 +278,6 @@ lbl('ورقة واحدة',360,500,GOLD,20);
    row(1790,590,'وعرض الحوض',WH,seg(p,0.28,0.50),24);
  }},
  {caption:'متظبطة ولا لأ؟ تقارن رقم برقم، مش بالإحساس', draw(p){
-   card(80,232,1760,604,seg(p,0,0.24),GOLD);
-   divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
 rectFill(240,600,420,180,CARD,SOFT,1);
 line2(280,640,620,640,TQ,3,1);
@@ -317,12 +294,13 @@ lbl('مش بالإحساس',450,810,WH,20);
 
 window.renderFrame=(i,t)=>{
   const s=SCENES[i], dur=s.dur;
+  if(!_BB[i]){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);measureScene(i);}
   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,1920,1080);
   darkBg(); topBar(i,SCENES.length);
-  txt(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',align:'right'});
-  txt(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',align:'right'});
+  srcLine(ctx,META.src,1840,872,{size:26,weight:700,family:ARB,color:'rgba(246,243,236,0.92)',maxW:1600});
+  srcLine(ctx,META.src2,1840,906,{size:24,weight:700,family:ARB,color:'rgba(214,167,86,0.95)',maxW:1600});
   ctx.save();ctx.globalAlpha=0.55;sline(ctx,130,918,1840,918,11,{w:2.5,color:GOLD,jit:1});ctx.restore();
-  s.draw(clamp(t/dur),t,dur);
+  drawSceneInPanel(s,i,clamp(t/dur),t,dur);
   cap(s.caption,eo(seg(t,0.05,0.45)));
   dots(i,SCENES.length);
 };
