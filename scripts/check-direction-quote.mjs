@@ -84,6 +84,9 @@ let scanned = 0;
 let oldNoQuote = 0;
 let oldNoQuoteQuant = 0;
 const problems = [];
+let exemptGuidance = 0;
+const isGuidance = (c) => String(c.type || '').trim() === 'advisory' ||
+  String(c.source_ref || '').trim().startsWith('إرشاد · تعليق فريق المنصة');
 const quantProblems = [];
 for (const f of changed) {
   let doc;
@@ -102,6 +105,11 @@ for (const f of changed) {
     }
     scanned++;
     if (hasQuote) return;
+    // إعفاء الإرشاد: بطاقة مصدرها تعليق فريق المنصة (type = advisory، أو source_ref
+    // بيبدأ بـ«إرشاد · تعليق فريق المنصة، مش نص الوثيقة») مفيش اقتباس ممكن يوجد لها،
+    // لأن مفيش وثيقة تتقتبس منها. بوابة بتطلب اقتباس من وثيقة على بطاقة مصدرها إحنا
+    // = بوابة مستحيلة النجاح، والطريق الوحيد لعدّيها هو تأليف اقتباس — وده أسوأ من الفشل.
+    if (isGuidance(c)) { exemptGuidance++; return; }
     if (hasDirection(body)) problems.push(`${f} · ${c.unit_id || "?"}: ادعاء اتجاه بلا quote — «${String(body).slice(0, 70)}…»`);
     if (hasQuantifier(body)) quantProblems.push(`${f} · ${c.unit_id || "?"}: كلمة كمية بلا quote — «${String(body).slice(0, 70)}…»`);
   });
