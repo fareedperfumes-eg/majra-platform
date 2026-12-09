@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-09T02:00:02.624Z",
+ "generated_at": "2026-12-09T02:05:51.304Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 98,
+  "units_with_video": 99,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -1099,7 +1099,7 @@
     {
      "code": "20-20",
      "title": "التخطيط والبرامج الزمنية",
-     "state": "text",
+     "state": "video",
      "ep": 20
     },
     {
@@ -1246,6 +1246,12 @@
      "id": "ex-s1-e19",
      "n": 19,
      "title": "المستخلصات والتقارير: الفلوس بتمشي على ورق مكتوب",
+     "units": 1
+    },
+    {
+     "id": "ex-s1-e20",
+     "n": 20,
+     "title": "التخطيط والبرامج الزمنية: الجدول اللي بيتحاكم عليه",
      "units": 1
     }
    ]

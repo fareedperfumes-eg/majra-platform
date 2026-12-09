@@ -17,7 +17,7 @@ function wordsToNumbers(text){
   // الأسعار: عملة + كسر + سنت/قرش · «دولارين واتنين وتلاتين سنت» = 2.32 · «خمسة وعشرين سنت» = 0.25
   // «سنت» لازم تكون كلمة كاملة: «سنتيمتر» مش سنتات
   const CURV={'دولارين':2,'دولار':1,'جنيهين':2,'جنيه':1,'يورو':1,'ريال':1};
-  const val0=w=>{let x=String(w).replace(/[أإآ]/g,'ا'); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبفك]/.test(x)) break; x=x.slice(1);} return null;};
+  const val0=w=>{let x=String(w).replace(/[أإآ]/g,'ا'); for(let n=0;n<3;n++){ if(x in NUMWORDS) return NUMWORDS[x]; if(!/^[ولبف]/.test(x)) break; x=x.slice(1);} return null;};
   const sumPh=ph=>{let v=0,hit=false; for(const w of ph.split(/\s+/)){ const x=val0(w); if(x!=null){v+=x;hit=true;} } return hit?v:null;};
   const pre=[];
   let T=String(text);
@@ -60,14 +60,18 @@ function wordsToNumbers(text){
   // جمع المركّب ومضاعفاته: «ألف وستمبة وخمسين» = 1650 · «مية وخمسة وتلاتين ألف» = 135000
   const W=T.split(/[^\u0621-\u064A]+/).filter(Boolean).map(w=>w.replace(/[أإآ]/g,'ا'));
   const MUL={'الف':1000,'الاف':1000,'تلاف':1000,'الفين':2000,'مليون':1e6,'مليونين':2e6,'مليار':1e9,'مليارين':2e9};
-  const DIG={'صفر':0,'واحد':1,'اتنين':2,'تلاتة':3,'اربعة':4,'خمسة':5,'ستة':6,'سبعة':7,'تمانية':8,'تسعة':9};
+  const DIG={'صفر':0,'واحد':1,'اتنين':2,'تلاتة':3,'ثلاثة':3,'اربعة':4,'خمسة':5,'ستة':6,'سبعة':7,'تمانية':8,'ثمانية':8,'تسعة':9};
   const val=val0;
   const MIDDLE=MIDDLE_QA;
+  // «فاصلة» في أول الرقم من غير عدد قبلها = صفر فاصلة: «في فاصلة صفر خمسة وتلاتة» = 0.053
+  for(let k=W.length-1;k>=0;k--){
+    if(W[k]==='فاصلة' && (k===0 || val(W[k-1])==null)) W.splice(k,0,'صفر');
+  }
   const out=[...pre]; let i=0;
   while(i<W.length){
     let total=0,cur=0,j=i,parts=0,scaled=false;
     while(j<W.length){
-      const bare=W[j].replace(/^[ولبفك]+/,'');
+      const bare=W[j].replace(/^[ولبف]+/,'');
       // «نص الصيف» · «نص الطريق» = وسط، مش 0.5
       if((bare==='نص'||bare==='ربع') && j+1<W.length && MIDDLE.has(W[j+1].replace(/^و/,''))){ break; }
       const v=val(W[j]);
@@ -106,7 +110,7 @@ function wordsToNumbers(text){
     if(parts===0){ i++; continue; }
     total+=cur;
     // «مية» لوحدها في العامية = مية الشرب، مش ١٠٠
-    if(parts===1 && !scaled && /^[ولبفك]*مية$/.test(W[i])){ i=j; continue; }
+    if(parts===1 && !scaled && /^[ولبف]*مية$/.test(W[i])){ i=j; continue; }
     out.push(total); i=j;
   }
   return out;

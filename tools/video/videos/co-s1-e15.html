@@ -6,7 +6,7 @@
 const c=document.getElementById('c'), ctx=c.getContext('2d');
 const META={series:'مَجْرَى · الهندسة الساحلية · co-s1',ep:'co-s1 · e15',
  title:'الاستدامة والتكيف: تصميم لعمر خدمة، مش لحالة واحدة',en:'SUSTAINABILITY AND ADAPTATION: DESIGN FOR A SERVICE LIFE, NOT A SINGLE STATE',
- src:'المصدر: USACE EM 1110-2-1100 (CEM) — Part VIII, Ch.2 «Sustainability and Adaptation»',src2:'الفصل VIII-2 · معامل التضاعف · 2050 و2100 · الغطاء الجليدي',
+ src:'المصدر: USACE EM 1110-2-1100 (CEM) — Part VIII, Ch.2 «Sustainability and Adaptation»',src2:'الفصل VIII-2 · معامل التضاعف · 2050 و 2100 · الغطاء الجليدي',
  next:{label:'',title:''}};
 const BG='#0B1622', CARD='#132437', GOLD='#D6A756', TQ='#4FC3C0', WH='#F6F3EC', SOFT='#9AB0C2';
 let _db=null;
@@ -162,7 +162,7 @@ lbl('معامل التضاعف',450,720,WH,20,a);
    row(1790,620,'وتحت أقل سيناريو: 19',WH,seg(p,0.34,0.56),28);
    eqRow(400,'=','19 ×','معامل التضاعف 2050',TQ,seg(p,0.39,0.61));
  }},
- {caption:'الأعلى: 22 و30', draw(p){
+ {caption:'الأعلى: 22 و 30', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);
@@ -188,7 +188,7 @@ lbl('دلوقتي: مرة كل 3 لـ5 سنين',240,580,WH,18,a);
    row(1790,480,'لكنه بيتعرض ليها 20 ضعف · مرة كل 3 لـ5 سنين',WH,seg(p,0.17,0.39),22);
    row(1790,580,'والخطر بقى في العمر كله',WH,seg(p,0.23,0.45),26);
  }},
- {caption:'2100: 163 و325 و532', draw(p){
+ {caption:'2100: 163 و 325 و 532', draw(p){
    card(80,232,1760,604,seg(p,0,0.24),GOLD);
    divider(seg(p,0.08,0.30));
    {const a=seg(p,0.06,0.28);

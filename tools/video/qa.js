@@ -48,7 +48,10 @@ else{
   // نفس جدول numbers.js: الرقم اللي مكتوب على الشاشة بالكلمة (تلات · ست · خمس) يتحسب معروض
   const EPI_WORDS=new Set(EPI_TEXT.split(/[^\u0621-\u064A]+/).filter(Boolean));
   const WORDVAL={}; for(const [w0,v0] of Object.entries(NUMWORDS)){ const k0=String(w0).replace(/[أإآ]/g,'ا'); (WORDVAL[v0]=WORDVAL[v0]||[]).push(k0); }
-  const shownAsWord=n=>((WORDVAL[n]||[]).concat((ARW[n]||[]).map(w=>w.replace(/[أإآ]/g,'ا')))).some(w=>EPI_WORDS.has(w));
+  // النص الظاهر بيتفك بنفس بارسر الصوت: «مية ألف» على الشاشة = 100000
+  const EPI_PARSED=new Set();
+  blocks.forEach(b=>textsIn(b).forEach(t=>wordsToNumbers(t).forEach(n=>EPI_PARSED.add(n))));
+  const shownAsWord=n=>EPI_PARSED.has(n)||((WORDVAL[n]||[]).concat((ARW[n]||[]).map(w=>w.replace(/[أإآ]/g,'ا')))).some(w=>EPI_WORDS.has(w));
   const METRES=[];
   blocks.forEach((b,i)=>{
     const onScreen=new Set(); textsIn(b).forEach(t=>digitsIn(t).forEach(n=>onScreen.add(n)));
