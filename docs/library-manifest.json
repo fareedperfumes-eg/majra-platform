@@ -268,7 +268,8 @@
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
    "status": "ok",
-   "note_ar": "كود 43 في المكتبة = كتاب ميكانيكا الموائع. البطاقات بتستشهد بـCEM (ترقيم II-2-x) وCEM مش في المكتبة."
+   "note_ar": "كود 43 في المكتبة = كتاب ميكانيكا الموائع. البطاقات بتستشهد بـCEM (ترقيم II-2-x) وCEM مش في المكتبة.",
+   "official_url_status": "print_only"
   },
   {
    "code": "48",
@@ -310,13 +311,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.hec.usace.army.mil/software/hec-ras/documentation/HEC-RAS_Hydraulic_Reference_Manual_v6.6.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "50",
@@ -358,13 +360,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.epa.gov/water-research/storm-water-management-model-swmm",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "52",
@@ -453,13 +456,14 @@
    "offset_kind": "per_range",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/tm/06/a55/tm6a55.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "53",
@@ -501,13 +505,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/twri/twri3-b1/",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "57",
@@ -540,13 +545,14 @@
    "offset_kind": "per_range",
    "needs_review_offset": false,
    "matches_library_record": "no",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/twri/twri3-b2/",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "59",
@@ -614,13 +620,14 @@
    "offset_kind": "per_range",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/twri/twri3-b4/",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "61",
@@ -638,13 +645,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/twri/twri3-b5/",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "63",
@@ -662,13 +670,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/twri/twri-3_B8/",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "65",
@@ -686,13 +695,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/twri/twri1-d2/",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "66",
@@ -710,13 +720,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/publication/twri05A6",
    "licence": "محمي",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "70",
@@ -734,13 +745,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/twri/twri4a2/",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "71",
@@ -758,13 +770,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://pubs.usgs.gov/tm/04/a03/tm4a3.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "73",
@@ -782,13 +795,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "no",
-   "official_url": null,
+   "official_url": "https://openknowledge.fao.org/items/1c1088bd-0084-4457-aa6d-4cae03ffba22",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "73",
@@ -806,13 +820,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "no",
-   "official_url": null,
+   "official_url": "https://openknowledge.fao.org/items/1c1088bd-0084-4457-aa6d-4cae03ffba22",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "73",
@@ -830,13 +845,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "no",
-   "official_url": null,
+   "official_url": "https://openknowledge.fao.org/items/1c1088bd-0084-4457-aa6d-4cae03ffba22",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "partial",
-   "status": "partial"
+   "status": "partial",
+   "official_url_status": "verified"
   },
   {
    "code": "74",
@@ -900,13 +916,15 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/DrainMan.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified",
+   "note_ar": "الرابط الرسمي على usbr.gov محتاج User-Agent في الطلب، وإلا بيرجّع رفض."
   },
   {
    "code": "79",
@@ -1030,13 +1048,14 @@
    "offset_kind": "per_range",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif12004.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "95",
@@ -1102,13 +1121,15 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.fhwa.dot.gov/construction/cpmi04.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified",
+   "note_ar": "الإسناد الرسمي للنسخة الإنجليزية من FHWA؛ النسخة العربية اللي عندنا ترجمة، مش منشورة على موقع FHWA."
   },
   {
    "code": "104",
@@ -1246,13 +1267,15 @@
    "offset_kind": "per_range",
    "needs_review_offset": false,
    "matches_library_record": "no",
-   "official_url": null,
+   "official_url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/GndWater.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified",
+   "note_ar": "الرابط الرسمي على usbr.gov محتاج User-Agent في الطلب، وإلا بيرجّع رفض."
   },
   {
    "code": "104",
@@ -1390,13 +1413,15 @@
    "offset_kind": "per_range",
    "needs_review_offset": false,
    "matches_library_record": "no",
-   "official_url": null,
+   "official_url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/GndWater.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified",
+   "note_ar": "الرابط الرسمي على usbr.gov محتاج User-Agent في الطلب، وإلا بيرجّع رفض."
   },
   {
    "code": "104",
@@ -1534,13 +1559,15 @@
    "offset_kind": "per_range",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/GndWater.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified",
+   "note_ar": "الرابط الرسمي على usbr.gov محتاج User-Agent في الطلب، وإلا بيرجّع رفض."
   },
   {
    "code": "106",
@@ -1558,13 +1585,15 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "no",
-   "official_url": null,
+   "official_url": "https://vulcanhammer.net/",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "reproduction",
+   "note_ar": "الأصل UFC 30220-10N · ١٩٨٢ — النسخة دي إعادة طبع مشروحة على vulcanhammer.net، مش إصدار رسمي."
   },
   {
    "code": "107",
@@ -1582,13 +1611,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM%201110-2-4000_FINAL_14Feb2025.pdf",
    "licence": "public domain",
    "rights_holder": null,
    "publishable_in_public_repo": true,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "unverified_403"
   },
   {
    "code": "110",
@@ -1656,13 +1686,14 @@
    "offset_kind": "per_range",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-1902.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "unverified_403"
   },
   {
    "code": "113",
@@ -1686,7 +1717,8 @@
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "no",
-   "status": "scanned_needs_ocr"
+   "status": "scanned_needs_ocr",
+   "official_url_status": "print_only"
   },
   {
    "code": "118",
@@ -1704,13 +1736,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter09.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "verified"
   },
   {
    "code": "120",
@@ -1728,13 +1761,14 @@
    "offset_kind": "single",
    "needs_review_offset": false,
    "matches_library_record": "yes",
-   "official_url": null,
+   "official_url": "https://www.publications.usace.army.mil/portals/76/publications/engineermanuals/em_1110-1-1005.pdf",
    "licence": "غير مؤكد",
    "rights_holder": null,
    "publishable_in_public_repo": false,
    "fetchable_from_official_url": "no",
    "text_layer": "yes",
-   "status": "ok"
+   "status": "ok",
+   "official_url_status": "unverified_403"
   },
   {
    "code": "129",
@@ -4258,7 +4292,10 @@
    "pdf_source": "104 USBR Ground Water Manual — الإجمالي (3 أجزاء)",
    "role": "total",
    "canonical": "no",
-   "pages": 695
+   "pages": 695,
+   "official_url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/GndWater.pdf",
+   "official_url_status": "verified",
+   "note_ar": "الرابط الرسمي على usbr.gov محتاج User-Agent في الطلب، وإلا بيرجّع رفض."
   }
  ],
  "missing_codes": [
