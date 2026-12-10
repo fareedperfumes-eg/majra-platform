@@ -5,7 +5,6 @@ import { tracks } from "@/data/tracks";
 import { lessons, publishedLessons } from "@/data/lessons";
 import { selfStats } from "@/data/self-stats";
 import { TrackCard } from "@/components/home/TrackCard";
-import { VideoFrame } from "@/components/series/VideoFrame";
 
 export default function HomePage() {
   const featured = publishedLessons[0];
@@ -18,23 +17,6 @@ export default function HomePage() {
 
   return (
     <div className="space-y-8">
-      <section className="card p-4 md:p-5">
-        <div className="grid gap-4 md:grid-cols-[1fr_220px] md:items-center">
-          <div>
-            <p className="eyebrow">البوصلة</p>
-            <h2 className="mt-1 font-display text-lg font-bold text-ink">فيديو البوصلة</h2>
-            <p className="mt-1 max-w-2xl text-[12.5px] leading-8 text-muted">
-              مكان البوصلة في أول الرئيسية: فيديو رأسي واحد بيشرح الفكرة اللي المنصة مبنية عليها —
-              إن كل حاجة متربطة ببعض: الحلقة بالوحدة، والوحدة بالمسار، والمسار بالمنهج.
-            </p>
-          </div>
-          <VideoFrame
-            className="mx-auto w-full max-w-[150px] md:mx-0"
-            label="فيديو البوصلة"
-            note="فيديو الحلقة — بيتشغّل من زر التشغيل، والصوت من زر المتصفح."
-          />
-        </div>
-      </section>
 
       <section className="relative overflow-hidden rounded-2xl bg-majra-navy text-white">
         <div
