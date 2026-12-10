@@ -41,7 +41,8 @@
       "type": "concept",
       "title": "أسماء التصريف بحسب المصدر والشكل والتوقيت",
       "body": "المصطلح يُقسم بحسب مصدر الماء وشكل المنشأ: تصريف سطحي يزيل الماء من على سطح الأرض، وتصريف جوفي يزيل الماء من تحت السطح أو يتحكم فيه، والمصارف إما مفتوحة بسطح ماء ظاهر أو مواسير مدفونة، والتصريف المؤجل هو الذي يُنفَّذ بعد إنشاء المشروع وبدء الري. والاسم الأخير مهم لأنه يعترف بحقيقة: ليست كل مشكلة صرف تظهر قبل الري.",
-      "source_ref": "كود 78 · ص 8 · الباب I — INTRODUCTION"
+      "source_ref": "كود 78 · ص 8 · الباب I — INTRODUCTION",
+      "quote": "Drains may be either surface or subsurface, open or pipe, constructed concurrently with project development or deferred. They sometimes consist of wells (recharge, relief, or pumped) and may fall within various functional classifications. (SCS Drainage Manual, p.8)"
     },
     {
       "unit_id": "V9.10.006",
@@ -146,7 +147,8 @@
       "title": "التحقيق الجوفي يسير على ٤ مراحل",
       "body": "التحقيق الجوفي ٤ مراحل: التخطيط، ثم جمع البيانات والعمل الميداني، ثم تحليل البيانات، ثم إعداد التقرير. ولا يوجد مسار خطوة بخطوة ينجح مع كل الحالات، لأن لكل دراسة مشكلاتها وحلولها. والمراحل الأربع إطار، والتقدير الهندسي هو الذي يملأه.",
       "source_ref": "كود 104 · ص 29",
-      "figure": "V9_F40.svg"
+      "figure": "V9_F40.svg",
+      "quote": "Most ground-water investigations proceed in four stages: Planning · Data collection and field work · Data analysis · Report preparation … no single step-by-step approach will be very successful over the range of investigations encountered by ground-water professionals. (Ground Water Manual, p.29)"
     },
     {
       "unit_id": "V9.10.020",
@@ -160,7 +162,8 @@
       "type": "number",
       "title": "زمن التحقيق يتدرج مع حجم المسألة",
       "body": "التدرج الزمني صريح: موقع بئر صغير يمكن تحديده بزيارة استطلاع سريعة وفحص عدد من الآبار القائمة في يوم أو يومين؛ ونزح حفرة محدودة قد يحتاج بئر اختبار أو أكثر وتجربة ضخ، وهو ما يُنجز عادة في حدود أسابيع إلى أشهر؛ أما الحالات المعقدة على مساحة كبيرة فقد تحتاج شهورًا أو سنوات من الدراسة والتحقيق والنمذجة. والرقم هنا ليس تفصيلة، بل هو ما يحدد متى تبدأ التجهيزات قبل التنفيذ.",
-      "source_ref": "كود 104 · ص 30"
+      "source_ref": "كود 104 · ص 30",
+      "quote": "Investigation of a single small well may require only a cursory reconnaissance of an area and an examination of a few existing wells, all of which may be accomplished in a day or two. Investigations leading to dewatering of an excavation of limited size may require one or more test wells and a pumping test, which usually can be completed in several weeks to several months. (Ground Water Manual, p.30)"
     },
     {
       "unit_id": "V9.10.022",
@@ -240,7 +243,8 @@
       "type": "number",
       "title": "قطر الشبكة الأدنى والمسافة تحت الحصى",
       "body": "الحد الأدنى لقطر الشبكة وماسورة التوصيل ٤٥٠ ملليمترًا، مع أن مقاسات أصغر عملت في إمداد منزلي في بعض المناطق. وحين يُركَّب المعرض في قاع غير نافذ أو فوق قاعدة ضعيفة النفاذية، يجب أن يكون أسفل الشبكة على مسافة تساوي قطر الشبكة على الأقل فوق قاع الحفر. والرقمان يحددان تفصيلة تنفيذية تتحكم في عمر المنشأة.",
-      "source_ref": "كود 104 · ص 541"
+      "source_ref": "كود 104 · ص 541",
+      "quote": "Recommended minimum diameter of screen and conductor pipe is 450 millimeters (18 inches), although smaller sizes have been used successfully for domestic supplies in some areas. … the invert of the screen should be located a distance equal to at least 1 diameter of the screen above the bottom of the excavation. (Ground Water Manual, p.541)"
     },
     {
       "unit_id": "V9.10.033",
@@ -284,7 +288,8 @@
       "type": "rule",
       "title": "منسوب الماء أثناء التنفيذ يبقى تحت القاع بمسافة كافية",
       "body": "منسوب الماء الجوفي أثناء التنفيذ يجب أن يبقى على مسافة لا تقل عن من ٢ إلى ٣ أقدام (من ٠٫٦ إلى ٠٫٩ م)، تحت المنحدرات وقاع الحفر في معظم التربة الحبيبية، حتى تتحقق ظروف العمل الجافة. ومذكرة النزح العربية تحدد المسافة من زاوية أخرى: لا تقل عن ٠٫٥ م تحت قاع الحفر عند العمل بلا معدات ثقيلة، ومتر كامل عند وجود معدات ثقيلة تعمل في القاع. والفرق بين الرقمين ليس خلافًا، بل فرق في الغرض: الأول ثبات المنحدرات، والثاني ظروف تشغيل.",
-      "source_ref": "كود 191 · ص 1-1"
+      "source_ref": "كود 191 · ص 1-1",
+      "quote": "the groundwater table during construction should be maintained at least 2 to 3 feet below the slopes and bottom of an excavation in order to ensure dry working conditions. (TM 5-818-5, p.1-1)"
     },
     {
       "unit_id": "V9.10.039",
@@ -349,7 +354,8 @@
       "title": "المرحلة الواحدة تخفض نحو ١٥ قدمًا",
       "body": "المرحلة الواحدة من إبر الآبار، وهي الإبر المتصلة بمجمِّع على منسوب واحد، قادرة على خفض منسوب الماء الجوفي نحو ١٥ قدمًا (٤٫٦ م)، وأن خفض المنسوب أكثر من ذلك يستلزم عادة منظومة متعددة المراحل. وهذا سقف تشغيلي لا اختيار: من يتجاوزه في التصميم يجد الإبر تشفط هواءً بدل الماء.",
       "source_ref": "كود 191 · ص 2-2",
-      "figure": "V9_F42.svg"
+      "figure": "V9_F42.svg",
+      "quote": "A wellpoint system (wellpoints connected to a header at a common elevation) is capable of lowering the groundwater table about 15 feet; lowering the groundwater more than 15 feet generally requires a multistage installation of wellpoints. (TM 5-818-5, p.2-2)"
     },
     {
       "unit_id": "V9.10.048",
@@ -384,7 +390,8 @@
       "type": "rule",
       "title": "متى تُفضَّل الآبار العميقة على الإبر",
       "body": "معياران للاختيار: الإبر أنسب عندما تكون المساحة المتاحة لغمر المناخل صغيرة ويكون التقارب الشديد مطلوبًا لاعتراض التسرب؛ والآبار العميقة أنسب للحفر الكبيرة أو العميقة التي يزيد عمقها على ٣٠ أو ٤٠ قدمًا (من ٩ إلى ١٢ م)، أو عندما يلزم تخفيض ضغط ارتوازي في طبقة عميقة. وللآبار العميقة ميزة إضافية: تُركّب حول محيط الحفرة فتبقى مساحة العمل خالية من معدات النزح، ويمكن تجفيف الحفرة لكل عمقها قبل الحفر.",
-      "source_ref": "كود 191 · ص 2-4"
+      "source_ref": "كود 191 · ص 2-4",
+      "quote": "Wellpoints are more suitable than deep wells where the submergence available for the well screens is small and close spacing is required to intercept seepage … where artesian pressure in a deep aquifer must be reduced, it may be more practical to use eductor-type wellpoints or deep wells. (TM 5-818-5, p.2-4)"
     },
     {
       "unit_id": "V9.10.053",
@@ -503,7 +510,8 @@
       "type": "number",
       "title": "التصريف الابتدائي أعلى من المحسوب بـ ٣٠٪",
       "body": "معادلات التصميم في الدليل مبنية على حالة استقرار: سريان صفحي، وطبقة متجانسة ومتساوية النفاذية في كل الاتجاهات، وتصريف ثابت، وظروف تدفق مستتبة. لكن في المراحل الأولى من النزح يُسحب الماء من المخزون فيكون معدل التدفق أكبر من اللازم للحفاظ على الخفض المطلوب، ولذلك تكون معدلات الضخ الابتدائية على الأرجح أعلى بنحو ٣٠٪ من القيم المحسوبة. الرقم يفسر الفرق بين ما تحسبه وما تراه في الموقع.",
-      "source_ref": "كود 191 · ص 4-1"
+      "source_ref": "كود 191 · ص 4-1",
+      "quote": "initial pumping rates will probably be about 30 percent larger than computed values. (TM 5-818-5, p.4-1)"
     },
     {
       "unit_id": "V9.10.070",
@@ -633,21 +641,24 @@
       "type": "rule",
       "title": "نظّم التصريف من كل الآبار بدل إيقاف بعضها",
       "body": "في منظومة الآبار العميقة الأداء الأمثل يحتاج تشغيلًا مستمرًا بلا انقطاع لكل الآبار. فإذا أنتجت المضخات هبوطًا زائدًا في الآبار، فالأفضل تنظيم التصريف من كل الآبار ليطابق تصريف المنظومة، لا تقليل عدد الوحدات العاملة، لأن ذلك يخلق هبوطًا غير متساوٍ في المساحة المنزوح منها. ويكون التنظيم بتغيير سرعة المضخة أو بتغيير ضغط الطرد بمحبس في خط الطرد، والتصريف غير المنظم قد ينتج هبوطًا زائدًا داخل البئر نفسه.",
-      "source_ref": "كود 191 · ص 6-1"
+      "source_ref": "كود 191 · ص 6-1",
+      "quote": "it is preferable to regulate the flow from all of the wells to match the flow to the system, rather than reduce the number of units operating and thus create an uneven drawdown in the dewatered area. The discharge of the wells may be regulated by varying the pump speed. (TM 5-818-5, p.6-1)"
     },
     {
       "unit_id": "V9.10.088",
       "type": "rule",
       "title": "المعدات الاحتياطية تُشغَّل دوريًا لا تُخزَّن",
       "body": "تُوفَّر مضخات ووحدات قدرة احتياطية في حالة تشغيل، لتشغيلها عند تعطل وحدة ضخ أو أثناء الصيانة الدورية وتغيير الزيت، وأن تُشغَّل كل المعدات الاحتياطية دوريًا للتأكد من جاهزيتها. ويجوز إضافة بادئات أوتوماتيكية وقوابض ومحابس للنظام الاحتياطي، وأضواء إشارة أو أجراس إنذار تدل على تشغيل الوحدة أو تعطلها. وإذا كان التحكم في الماء حرجًا لسلامة الحفرة أو الأساس، فيجب وجود مشغلين على رأس العمل في كل الأوقات.",
-      "source_ref": "كود 191 · ص 6-2"
+      "source_ref": "كود 191 · ص 6-2",
+      "quote": "This equipment should also be designed with appropriate valves, crossovers, and standby units so that the system can operate continuously, regardless of interruption for routine maintenance or breakdown. (TM 5-818-5, p.6-2)"
     },
     {
       "unit_id": "V9.10.089",
       "type": "number",
       "title": "كم بييزومترًا تحتاج الحفرة؟",
       "body": "عدد البييزومترات يتحدد بحجم الحفرة وشكلها: من ٣ إلى ٨ في الحفر الكبيرة، ومن ٢ إلى ٣ في الحفر الصغيرة. وتُختار مواقعها بحيث تعطي صورة كاملة وموثوقة للخفض الناتج عن المنظومة، وتُركَّب عند حد الحفرة وخارجها لتحديد شكل منحنى الخفض والمصدر الفعّال للتسرب. وإذا كانت الطبقات النافذة متعددة ووُجد ضغط ارتوازي تحت الحفرة، فتُركَّب بييزومترات في كل طبقة مهمة.",
-      "source_ref": "كود 191 · ص 6-2"
+      "source_ref": "كود 191 · ص 6-2",
+      "quote": "Normally, three to eight piezometers are installed in large excavations and two to three in small excavations. (TM 5-818-5, p.6-2)"
     },
     {
       "unit_id": "V9.10.090",
@@ -675,7 +686,8 @@
       "type": "concept",
       "title": "الجار يهبط حين ينزل المنسوب",
       "body": "نزح الحفرة وسلامة المنشآت المجاورة مرتبطان في موضعين: مراقبة الهبوط عند الجيران واجبة، وإذا لزم تغذية الطبقة قرب منظومة النزح لمنع هبوط المنشآت المجاورة فتُركَّب بييزومترات تحكم في هذه المناطق لمتابعة أثر التغذية. والآلية الفيزيائية للهبوط: نقص الضغط المسامي يزيد الضغط الرأسي الفعّال على الطبقات، فتنضغط وتنخفض سطح الأرض، وقد يظهر الأثر في الأساسات القريبة قبل أن يظهر في أي قياس داخل الحفرة.",
-      "source_ref": "كود 191 · ص 6-2"
+      "source_ref": "كود 191 · ص 6-2",
+      "quote": "Where recharge of the aquifer near the dewatering system is required to prevent settlement of adjacent structures, control piezometers should be installed in these areas. (TM 5-818-5, p.6-2)"
     },
     {
       "unit_id": "V9.10.094",
