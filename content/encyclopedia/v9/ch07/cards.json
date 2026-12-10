@@ -443,7 +443,8 @@
       "title": "طريقتان للمعايرة",
       "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات وتختلفان في التنظيم لا في الهدف.",
       "source_ref": "كود 59 · القسم ١ · ص 5",
-      "quote": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst (كود 59، ص5)"
+      "quote": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst (كود 59، ص5)",
+      "authored_addendum": "تختلفان في التنظيم لا في الهدف"
     },
     {
       "unit_id": "V9.7.056",
@@ -464,8 +465,9 @@
     {
       "unit_id": "V9.7.058",
       "type": "rule",
-      "title": "شكل الدالة يحدد اتجاه التحسين",
-      "body": "لو غُيّرت إشارة دالة الهدف لصارت تُكبَّر بدل أن تُصغَّر، للزم أن تُغيَّر معها كل الدوال المرتبطة بها، وإلا انقلب معنى الحل. الاتجاه يتبع صيغة الدالة لا العكس.",
+      "title": "إشارة الدالة تحدد اتجاه التحسين",
+      "body": "تصغير أي من دوال الهدف بالنسبة لمعاملات النموذج يعطي حلاً هو أفضل تطابق مع البيانات وفق تلك الدالة. ولو غُيّرت إشارات الدوال، فإن التكبير يعطي النتيجة نفسها.",
+      "authored_addendum": "قاعدة عملية مننا: الاتجاه يتبع صيغة الدالة لا العكس. اختر صيغة دالة الهدف أولاً، وبعدها حدد هل تُصغَّر أم تُكبَّر.",
       "source_ref": "كود 59 · القسم ١ · ص 6",
       "quote": "If the signs of the functions were changed, maximization would produce the same result"
     },
@@ -499,7 +501,8 @@
       "title": "سؤال قبل تعديل أي معامل",
       "body": "قبل أن تحرّك معاملًا اسأل: هل الحركة داخل نطاقه المعقول، أم أنني أستخدم المعامل لأغطي خطأً في بنية النموذج أو في حدوده؟ التقرير يسمح بتعديل البنية أيضًا، فالاختيار بينهما قرار واعٍ.",
       "source_ref": "كود 59 · القسم ١ · ص 5",
-      "quote": "sometimes basic model structure"
+      "quote": "sometimes basic model structure",
+      "authored_addendum": "قبل أن تحرّك معاملًا اسأل: هل الحركة داخل نطاقه المعقول، أم أنني أستخدم المعامل لأغطي خطأً في بنية النموذج أو في حدوده؟"
     },
     {
       "unit_id": "V9.7.063",
@@ -562,7 +565,7 @@
       "type": "mistake",
       "title": "شريط مائل في مخطط البواقي يعني خطأ نموذج",
       "body": "الشريط المائل في مخطط البواقي لا ينتج عن الارتباط أو تفاوت التباين في نموذج خطي به حد ثابت. سببه الغالب إغفال الحد الثابت من النموذج، أي خطأ في بنية النموذج لا في بياناته.",
-      "source_ref": "كود 59 · القسم ٥ · ص 172",
+      "source_ref": "كود 59 · القسم ٥ · ص 171",
       "quote": "Sloping band… caused by omitting an intercept from the model. For a linear model having an intercept, a slope… cannot result from correlation and unequal variance",
       "figure": "V9_F28.svg"
     },
@@ -848,10 +851,11 @@
     {
       "unit_id": "V9.7.106",
       "type": "mistake",
-      "title": "فواصل منفردة تُقرأ كأنها مستقلة",
-      "body": "قراءة فاصل ثقة لكل معامل على حدة تتجاهل ارتباط المعاملات. المنطقة المشتركة قد تكون أوسع بكثير من اتحاد الفواصل المنفردة، والقرار المبني على الفردي قرار على معلومة ناقصة.",
-      "source_ref": "كود 59 · القسم ٥ · ص 173",
-      "quote": "r_ij … This measure gives an estimate of the degree of linear dependence of one parameter on another … an indication of the degree of linear dependency in the sensitivity matrix (5.4.4، ص167) · Equation 5.7-8 gives a simultaneous confidence interval (ص176)"
+      "title": "منطقة مشتركة على كل المعاملات، وفاصل فردي على معامل واحد",
+      "body": "للمعاملات نوعان من مناطق الثقة. المنطقة المشتركة تغطي كل المعاملات في وقت واحد، وتُرسم قطعًا ناقصًا في فضاء المعاملات متمركزًا حول التقدير، وحدودها عند أقصى وأدنى قيمة يقدرها معامل وهو باقٍ داخلها. والفاصل الفردي يخص معاملًا واحدًا، وهو حالة المنطقة المشتركة عندما يكون القيد على معامل واحد.",
+      "authored_addendum": "سؤال للقارئ: لو احتجت الحكم على معاملات معًا، هل يكفي فاصل فردي لكل واحد منها؟",
+      "source_ref": "كود 59 · القسم ٥ · ص 173 إلى 174",
+      "quote": "the confidence region is on all parameters simultaneously. This confidence region is called a joint confidence region on all parameters. … In the other case, q=1 … and the confidence region is on only one parameter. The confidence region for this case is termed an individual confidence interval on parameter βp."
     },
     {
       "unit_id": "V9.7.107",
