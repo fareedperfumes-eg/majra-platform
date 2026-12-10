@@ -476,8 +476,13 @@ def main(selftest=False):
         for uid, key, reason, _d in rule_bad:
             by_reason[reason] = by_reason.get(reason, 0) + 1
         print(f"قواعد الاقتباس: {len(rule_bad)} مخالفة — " + " · ".join(f"{k} {v}" for k, v in sorted(by_reason.items())))
+        with open(os.path.join(ROOT, "docs/quote-rule-violations.csv"), "w", encoding="utf-8-sig") as _f:
+            _f.write("card_id,field,reason,detail\n")
+            for uid, key, reason, d in rule_bad:
+                _f.write(uid + "," + key + "," + reason + ',"' + str(d).replace('"', "'") + '"\n')
         for uid, key, reason, d in rule_bad[:20]:
             print(f"✗ {uid} · {key} · {reason} — {d}")
+        print(f"القايمة الكاملة: docs/quote-rule-violations.csv ({len(rule_bad)} صف)")
         print(f"اقتباس مكرر في نفس الفصل: {len(dup_bad)}")
         for ch, ids in dup_bad[:10]:
             print(f"✗ {ch} · {ids}")
