@@ -18,7 +18,6 @@ export const wastewaterCharacteristicsLesson: Lesson = {
   summary:
     "كل تحجيم في محطة معالجة بيبدأ من رقمين: تصرف وحمل. الدليل الهندسي TM 5-814-3 بيدي التصرف والحمل للفرد، وبيحدد معامل التصرف الحاد لكل عنصر، وبيعطي تحليل مياه صرف منزلية عادية. الدرس ده بيحوّل الأرقام دي لتصرف وحمل ومحطات مقارنة في مثال محلول.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 30,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

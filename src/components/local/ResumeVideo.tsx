@@ -1,4 +1,7 @@
 "use client";
+
+/** كل كام مللي ثانية بيتحفظ موضع التشغيل. */
+export const SAVE_EVERY_MS = 3000;
 import { useEffect, useRef, useState } from "react";
 import { clearVideoSpot, saveVideoSpot, videoSpots } from "@/lib/local";
 
@@ -23,7 +26,7 @@ export function ResumeVideo({ src, file, className }: { src: string; file: strin
     let last = 0;
     const onTime = () => {
       const now = Date.now();
-      if (now - last < 3000) return;
+      if (now - last < SAVE_EVERY_MS) return;
       last = now;
       if (v.duration && !v.ended) saveVideoSpot(file, v.currentTime, v.duration);
     };

@@ -5,6 +5,7 @@ import { lessonBySlug, publishedLessons } from "@/data/lessons";
 import { sourceById } from "@/data/sources";
 import { formatDateAr } from "@/lib/format";
 import { ar } from "@/lib/ar";
+import { READING_WPM, readingMinutes } from "@/lib/reading";
 import { iso, keepUnits} from "@/lib/bidi";
 import { trackById } from "@/data/tracks";
 import { Math } from "@/components/ui/Math";
@@ -258,7 +259,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
       <header className="card p-5 md:p-6">
         <div className="flex flex-wrap items-center gap-2">
           <span className="chip">{lesson.level}</span>
-          <span className="chip">{ar(lesson.minutes)} دقيقة</span>
+          <span className="chip">≈ {ar(readingMinutes(lesson))} دقيقة قراءة (تقدير: عدد الكلمات ÷ {ar(READING_WPM)})</span>
           <span className="chip">
             المسار {track?.code} · {track?.nameAr}
           </span>

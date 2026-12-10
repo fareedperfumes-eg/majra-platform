@@ -14,7 +14,6 @@ export const chlorinationPracticeLesson: Lesson = {
   summary:
     "الحد الأقصى لـTTHM ومنطقه، وشكل الكلور المستخدم وأين يُضاف، ومعدات الهيبوكلوريت ومتى يتكرر تركيب المكونات الحرجة، والتحكم الأوتوماتيكي، والكلورة الفائقة ونزع الكلور. الأرقام من ص2-15 و2-16.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 30,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

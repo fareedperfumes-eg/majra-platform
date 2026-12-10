@@ -14,7 +14,6 @@ export const waterTreatmentSystemsLesson: Lesson = {
   summary:
     "البند 3 هو الإطار اللي بيتحدد قبله أي حساب: إيه هدف المحطة، إزاي تختار الموقع، إيه اللي بيحكم اختيار العمليات، قاعدة «اتنين أو أكتر» للموثوقية، واعتبارات التشغيل اللي بتتحسم وقت التصميم مش بعده.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 26,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

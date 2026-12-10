@@ -26,7 +26,7 @@ export default function MediaPage() {
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           {ar(media.videos.length)} فيديو و{ar(media.images.length)} صورة من مكتبة المصدر، كل ملف على
           مساره الحقيقي على المنصة — مش مخزّن في git ومش متحكيله. الصور المعروضة {ar(media.baseImages.length)}{" "}
-          مشهدًا؛ نسخ ٤٨٠ و٩٦٠ من نفس المشهد متاحة على مسارها لمن يحتاجها.
+          مشهدًا؛ نسخة أصغر وأخرى أكبر من نفس المشهد متاحة على مسارها لمن يحتاجها.
         </p>
       </header>
 

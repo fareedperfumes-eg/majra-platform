@@ -18,7 +18,6 @@ export const waterPlantBasisLesson: Lesson = {
   summary:
     "درس مبني على PART 2 من Recommended Standards for Water Works 2012، ص 9–11: أساس التصميم على أقصى طلب يومي في سنة التصميم، تخطيط الموقع والمباني، الطاقة الاحتياطية، ومعمل المحطة ومعدات اختباره بالأرقام.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 30,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

@@ -17,7 +17,6 @@ export const hardyCrossLesson: Lesson = {
   summary:
     "درس مبني على نشر هاردي كروس 1936: مسألة دايرة واحدة بتلات حالات للفاقد، قاعدة التصحيح بالبند 6، خصائص الطريقة بالبند 7، ومثال متقدم بالجدول المطبوع مع تحذير المؤلف على بطء التقارب.",
   level: "LEVEL 4 · متقدم",
-  minutes: 30,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

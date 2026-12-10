@@ -14,7 +14,6 @@ export const filterOperationLesson: Lesson = {
   summary:
     "كل مرشح محتاج خمس صمامات، وكل ماسورة في المرشح ليها سرعة تصميم، وكل مرشح محتاج أربع أدوات على الأقل. والدرس بيغطي كمان المرشحات المضغوطة ومرشحات الدياتوميت بمعدلاتها وحدودها.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 30,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

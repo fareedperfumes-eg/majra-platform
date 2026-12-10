@@ -14,7 +14,6 @@ export const waterCharacteristicsLesson: Lesson = {
   summary:
     "قبل أي معالجة، لازم تعرف المياه إيه: عوالقها قد إيه، وحمضيتها، وتوصيلها، وقلويتها. الدرس ده بيقرا تعريفات Hem وأرقامه في أربع خصائص، وبيفرّق بين اللي بيتقاس واللي بيتحسب.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 30,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

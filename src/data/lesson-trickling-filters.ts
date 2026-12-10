@@ -18,7 +18,6 @@ export const tricklingFiltersLesson: Lesson = {
   summary:
     "المرشح البيولوجي وحدة نمو معلق غير مغمورة، ونجاحها بيتحدد بتلات حاجات: انتظام توزيع المياه على السطح، عمق الوسيط ودرجته، وقدرة الصرف السفلي على تمرير الهوا والمياه. الدرس ده بيقرأ البند 91 من معايير Ten States ويحوّل أرقامه لخطوات تصميم.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 32,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

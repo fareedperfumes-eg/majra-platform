@@ -58,6 +58,8 @@ export function computeCounts() {
   let words = 0;
   for (const f of cardFiles) {
     for (const c of JSON.parse(fs.readFileSync(f, "utf8")).cards ?? []) {
+      /* نفس قاعدة build-encyclopedia: البطاقة المخفية أو المدموجة مش بتتخدم على المنصة. */
+      if (c.hidden === true || c.merged_into) continue;
       cards += 1;
       words += `${c.title ?? ""} ${c.body ?? ""}`.split(/\s+/).filter(Boolean).length;
     }

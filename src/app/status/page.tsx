@@ -5,13 +5,16 @@ import { arDigits } from "@/lib/format";
 import { contentStats } from "@/lib/content-stats";
 import { circularInternalRefCards, foundationLessons, foundationPublishedLessons, totalCards } from "@/data/defect-stats";
 import { MIN_TOPIC_QUESTIONS, PER_ROUND } from "@/lib/quiz";
+import { BACKUP_REMINDER_DAYS, ITER } from "@/lib/local";
+import { SAVE_EVERY_MS } from "@/components/local/ResumeVideo";
+import { ar } from "@/lib/ar";
 
 const publishedCount = arDigits(String(contentStats.lessonsPublished));
 
 export const metadata: Metadata = {
   title: "حالة المنصة: ما هو مبني وما يحتاج سيرفر",
   description:
-    "حكم صادق على كل اختبار من اختبارات القبول الثلاثة عشر، وما الذي يعمل محليًا اليوم، وما الذي يحتاج خادمًا فعليًا.",
+    "حكم صادق على اختبارات القبول كلها، وما الذي يعمل محليًا اليوم، وما الذي يحتاج خادمًا فعليًا.",
 };
 
 type Verdict = "ناجح" | "نصف ناجح" | "فاشل";
@@ -22,7 +25,7 @@ const tests: { n: number; title: string; verdict: Verdict; evidence: string }[] 
     title: "تسجيل واسترجاع حساب",
     verdict: "ناجح",
     evidence:
-      "حساب محلي على المتصفح: كلمة السر بتتحوّل لبصمة PBKDF2-SHA256 بملح عشوائي ١٢٠ ألف مرة، ومفتاح استرجاع بيتعرض مرة واحدة وبيتحفظ بصمته بس. متجرّب: تسجيل، دخول صحيح، رفض كلمة سر غلط، وتغيير كلمة السر بمفتاح الاسترجاع.",
+      `حساب محلي على المتصفح: كلمة السر بتتحوّل لبصمة PBKDF2-SHA256 بملح عشوائي ${ar(ITER)} مرة، ومفتاح استرجاع بيتعرض مرة واحدة وبيتحفظ بصمته بس. متجرّب: تسجيل، دخول صحيح، رفض كلمة سر غلط، وتغيير كلمة السر بمفتاح الاسترجاع.`,
   },
   {
     n: 2,
@@ -42,7 +45,7 @@ const tests: { n: number; title: string; verdict: Verdict; evidence: string }[] 
     title: "استكمال الفيديو من حيث توقف",
     verdict: "ناجح",
     evidence:
-      "مشغّل الوسائط بيحفظ الموضع كل ٣ ثواني أثناء التشغيل. متجرّب: وقف عند ٠:٤٥، إعادة تحميل الصفحة، ظهر «موضع محفوظ: 0:45»، وزر «كمّل من هنا» رجّع التشغيل عند ٠:٤٨.",
+      `مشغّل الوسائط بيحفظ الموضع كل ${ar(SAVE_EVERY_MS / 1000)} ثواني أثناء التشغيل. متجرّب: وقف عند ٠:٤٥، إعادة تحميل الصفحة، ظهر «موضع محفوظ: 0:45»، وزر «كمّل من هنا» رجّع التشغيل عند ٠:٤٨.`,
   },
   {
     n: 4,
@@ -98,20 +101,20 @@ const tests: { n: number; title: string; verdict: Verdict; evidence: string }[] 
     title: "المعادلات والمراجع متحقَّقة",
     verdict: "ناجح",
     evidence:
-      "درس مانينج فيه ٤ معادلات KaTeX، أولها V = (1/n) R^(2/3) S^(1/2)، وكل ادعاء مربوط برقم مصدره في سجل المصادر.",
+      "درس مانينج فيه معادلات KaTeX، أولها V = (1/n) R^(2/3) S^(1/2)، وكل ادعاء مربوط برقم مصدره في سجل المصادر.",
   },
   {
     n: 12,
     title: "مفيش زرار ميّت ولا صفحة ناقصة",
     verdict: "ناجح",
-    evidence: "٥٧ رابط داخلي من تسع صفحات، صفر مكسور، وصفر خطأ في الكونسول.",
+    evidence: "كل الروابط الداخلية بتتفحّص عند البناء (scripts/check-links.mjs): صفر مكسور، وصفر خطأ في الكونسول.",
   },
   {
     n: 13,
     title: "حماية البيانات والنسخ الاحتياطي",
     verdict: "نصف ناجح",
     evidence:
-      "النسخة اليدوية حقيقية: تنزيل كل البيانات المحلية في ملف JSON واسترجاعها منه، متجرّبة. اللي ناقص: النسخ التلقائي مستحيل من غير خادم، والموجود تنبيه بعد ٧ أيام من آخر نسخة.",
+      `النسخة اليدوية حقيقية: تنزيل كل البيانات المحلية في ملف JSON واسترجاعها منه، متجرّبة. اللي ناقص: النسخ التلقائي مستحيل من غير خادم، والموجود تنبيه بعد ${ar(BACKUP_REMINDER_DAYS)} يوم من آخر نسخة.`,
   },
 ];
 
@@ -123,7 +126,7 @@ const serverNeeds: { surface: string; today: string; withServer: string }[] = [
   },
   {
     surface: "النسخ الاحتياطي",
-    today: "تنزيل ملف يدوي، وتنبيه بعد ٧ أيام.",
+    today: `تنزيل ملف يدوي، وتنبيه بعد ${ar(BACKUP_REMINDER_DAYS)} يوم.`,
     withServer: "نسخ تلقائي مجدول، واسترجاع من أي جهاز.",
   },
   {
@@ -175,7 +178,7 @@ export default function StatusPage() {
         <p className="eyebrow">الحالة</p>
         <h1 className="section-title mt-1">ما هو مبني، وما يحتاج سيرفر</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          الصفحة دي حكم صادق مش قائمة أمنيات: كل اختبار من اختبارات القبول الثلاثة عشر بحكمه ودليله،
+          الصفحة دي حكم صادق مش قائمة أمنيات: اختبارات القبول الـ{ar(tests.length)} بحكمها ودليلها،
           وبعدها كل سطح و«إيه اللي بيبقى حقيقي لما يبقى فيه سيرفر». المنصة دلوقتي بتصدير ثابت بلا
           خادم، وكل حاجة بتحفظ على المتصفح.
         </p>
@@ -196,7 +199,7 @@ export default function StatusPage() {
       </header>
 
       <section className="space-y-3">
-        <h2 className="font-display text-lg font-bold text-ink">الاختبارات الثلاثة عشر</h2>
+        <h2 className="font-display text-lg font-bold text-ink">الاختبارات الـ{ar(tests.length)}</h2>
         <ul className="space-y-2">
           {tests.map((t) => (
             <li key={t.n} className="card p-4">
@@ -243,8 +246,8 @@ export default function StatusPage() {
         <p className="font-bold text-ink">القاعدة اللي ماشية عليها المنصة</p>
         <p className="mt-1">
           كل سطح محتاج خادم اتبنى كوضع محلي مكتوب عليه «محلي»، ومفيش حساب وهمي ولا دفع وهمي ولا مدرّس
-          آلي مقلَّد. الاختبار اللي مش بينجح بيتكتب «نصف ناجح» أو «فاشل» بسببه، زي اختبار ٢ (مفيش دروس
-          منشورة) و١٣ (النسخ التلقائي محتاج خادم).
+          آلي مقلَّد. الاختبار اللي مش بينجح بيتكتب «نصف ناجح» أو «فاشل» بسببه، زي اختبار {ar(tests[1].n)} (مفيش دروس
+          منشورة) و{ar(tests[tests.length - 1].n)} (النسخ التلقائي محتاج خادم).
         </p>
         <p className="mt-2">
           <Link href="/courses/" className="font-bold text-accent-strong hover:underline">

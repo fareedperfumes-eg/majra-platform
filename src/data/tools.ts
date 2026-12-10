@@ -17,7 +17,7 @@ export const tools: LegacyTool[] = [
   {
     "slug": "achievements",
     "title": "الإنجازات والمستويات",
-    "blurb": "النقاط والمستويات الستة والشارات وتقويم السلسلة.",
+    "blurb": "النقاط والمستويات والشارات وتقويم السلسلة.",
     "file": "achievements.html"
   },
   {

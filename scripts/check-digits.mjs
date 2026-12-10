@@ -29,6 +29,44 @@ function walk(dir, out = []) {
   return out;
 }
 
+/* أرقام مكتوبة حرفيًا جوّه نص عربي: مش من البيانات، لازم تتصلح أو تتسجّل في
+   الاستثناءات بسبب مكتوب. */
+const BAD_BEFORE = new Set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ<[-_/.".split(""));
+const BAD_AFTER = new Set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ>]-_/%.°".split(""));
+function stripAttrs(line) {
+  let out = "";
+  let i = 0;
+  const n = line.length;
+  while (i < n) {
+    const m = /^\s*(className|style|href|src|dir|key|id|aria-[a-z]+|value|width|height)=/.exec(line.slice(i));
+    if (m) {
+      i += m[0].length;
+      if (line[i] === '"' || line[i] === "'") {
+        const q = line[i];
+        const j = line.indexOf(q, i + 1);
+        i = j > 0 ? j + 1 : n;
+      } else if (line[i] === "{") {
+        let d = 0;
+        while (i < n) {
+          if (line[i] === "{") d += 1;
+          else if (line[i] === "}") {
+            d -= 1;
+            if (!d) {
+              i += 1;
+              break;
+            }
+          }
+          i += 1;
+        }
+      }
+      continue;
+    }
+    out += line[i];
+    i += 1;
+  }
+  return out;
+}
+
 const files = [...walk(path.join(ROOT, "src", "app")), ...walk(path.join(ROOT, "src", "components"))];
 const fails = [];
 for (const f of files) {
@@ -38,6 +76,17 @@ for (const f of files) {
     const s = line.trim();
     if (s.startsWith("//") || s.startsWith("*")) return;
     if (/^(description|title):/.test(s) || s.includes("export const metadata")) return;
+    const body = stripAttrs(line).replace(/\{[^{}]*\}/g, "\u0000");
+    for (const m of body.matchAll(/[0-9\u0660-\u0669]+/g)) {
+      const a = m.index;
+      const b = a + m[0].length;
+      if (a > 0 && BAD_BEFORE.has(body[a - 1])) continue;
+      if (b < body.length && BAD_AFTER.has(body[b])) continue;
+      if (!AR.test(body.slice(Math.max(0, a - 4), a)) && !AR.test(body.slice(b, b + 4))) continue;
+      const key = `${rel}:${m[0]}`;
+      if (allow[key]) continue;
+      fails.push(`${rel}:${i + 1}: رقم مكتوب بالإيد «${m[0]}» جنب نص عربي — ${s.slice(0, 90)}`);
+    }
     for (const m of line.matchAll(/\{[^{}]{1,90}\}/g)) {
       const after = line.slice(m.index + m[0].length, m.index + m[0].length + 3);
       if (!AR.test(after)) continue;

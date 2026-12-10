@@ -14,7 +14,6 @@ export const alternateDisinfectantsLesson: Lesson = {
   summary:
     "إمتى يُسمح بالبديل، وخمسة بدائل بخصائصها: الأوزون اللي مش بيسيب متبقي، وثاني أكسيد الكلور وخطر الكلورات، والكلورامينات اللي بتحتاج 10 إلى 15 ضعف الكمية، والأشعة فوق البنفسجية اللي بتتأثر بالعكارة. مع جدول 2-3 كامل.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 30,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

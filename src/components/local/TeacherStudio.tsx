@@ -1,8 +1,13 @@
 "use client";
 import { useEffect, useState } from "react";
 import { LocalBanner } from "./LocalBanner";
+import { ar } from "@/lib/ar";
 import { formatDateAr } from "@/lib/format";
 import { saveTeacher, teacher, uid, type LocalTeacher } from "@/lib/local";
+
+/** أقل طول لعنوان المحاضرة ونصها. */
+const MIN_TITLE_CHARS = 3;
+const MIN_BODY_CHARS = 20;
 
 export function TeacherStudio({ topics }: { topics: { id: string; ar: string }[] }) {
   const [data, setData] = useState<LocalTeacher>({ lectures: [], questions: [] });
@@ -26,7 +31,7 @@ export function TeacherStudio({ topics }: { topics: { id: string; ar: string }[]
 
   const addLecture = () => {
     if (lTitle.trim().length < 3 || lBody.trim().length < 20) {
-      setMsg("المحاضرة محتاجة عنوان (٣ حروف) ونص (٢٠ حرف على الأقل).");
+      setMsg(`المحاضرة محتاجة عنوان (${ar(MIN_TITLE_CHARS)} حروف) ونص (${ar(MIN_BODY_CHARS)} حرف على الأقل).`);
       return;
     }
     persist({

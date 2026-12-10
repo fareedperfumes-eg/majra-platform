@@ -18,7 +18,6 @@ export const samplingPreservationLesson: Lesson = {
   summary:
     "فصل حفظ العينات من دليل EPA: ليه الحفظ الكامل مستحيل، الطرق الأربعة للحفظ، تعارض الإضافات الكيماوية مع بعض التحاليل، وشروط الطرق البديلة، وجدول أزمنة الحفظ والحاويات للمتغيرات الأساسية بالأرقام من صفحته.",
   level: "LEVEL 3 · تطبيقي",
-  minutes: 32,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

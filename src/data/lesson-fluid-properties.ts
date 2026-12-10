@@ -16,7 +16,6 @@ export const fluidPropertiesLesson: Lesson = {
   summary:
     "درس تأسيسي من الفصل الأول في هيدروليكا NRCS: الكثافة والوزن النوعي والكثافة النوعية، وحداتها في النظامين، العلاقة ω = ρg، ومثال الزئبق محلول بالأرقام.",
   level: "LEVEL 1 · تأسيس",
-  minutes: 25,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,
