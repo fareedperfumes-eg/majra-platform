@@ -226,7 +226,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
         </p>
         <h1 className="section-title mt-1">{ch.titleAr}</h1>
         <p className="mt-2 text-[12px] text-muted">
-          <span className="num font-mono" dir="ltr">{ch.key}</span> · {ar(ch.count)} بطاقة
+          <span className="num font-mono" dir="ltr">{ch.key}</span> · {ar(ch.cards.length)} بطاقة
           {ch.titleEn ? <> · <span dir="ltr">{ch.titleEn}</span></> : null}
         </p>
       </header>

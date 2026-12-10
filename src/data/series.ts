@@ -43411,18 +43411,18 @@ export const seasons: Season[] = [
             "n_verified": false
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الصخور والمعادن وأصل المسامية",
             "topic": "gwvv102",
             "doc": "الصخور والمعادن وأصل المسامية",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "المسامية وأنواعها",
             "topic": "gwvv107",
             "doc": "المسامية وأنواعها",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -43645,25 +43645,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "المسامية وأنواعها",
             "topic": "gwvv107",
             "doc": "المسامية وأنواعها",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "النفاذية والتوصيل الهيدروليكي",
             "topic": "gwvv108",
             "doc": "النفاذية والتوصيل الهيدروليكي",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
             "doc": "السريان: دارسي والسرعة الفعلية",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -43910,25 +43910,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
             "doc": "الهيد والضاغط والسطح البيزومتري",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "أنواع الخزانات الجوفية",
             "topic": "gwvv110",
             "doc": "أنواع الخزانات الجوفية",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
             "doc": "معادلات السريان والظروف الحدية",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -44167,25 +44167,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
             "doc": "السريان: دارسي والسرعة الفعلية",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "النفاذية والتوصيل الهيدروليكي",
             "topic": "gwvv108",
             "doc": "النفاذية والتوصيل الهيدروليكي",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
             "doc": "معادلات السريان والظروف الحدية",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -44433,18 +44433,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
             "doc": "التغذية والتفريغ والينابيع",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
             "doc": "الدورة الهيدرولوجية والميزان المائي",
-            "source_unheld": true
+            "n_verified": true
           },
           {
             "n": 101,
@@ -44691,25 +44691,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
             "doc": "السريان: دارسي والسرعة الفعلية",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
             "doc": "الهيد والضاغط والسطح البيزومتري",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -44920,25 +44920,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
             "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -45130,25 +45130,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
             "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
             "doc": "معادلات السريان والظروف الحدية",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -45355,25 +45355,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
             "doc": "السريان: دارسي والسرعة الفعلية",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
             "doc": "الهيد والضاغط والسطح البيزومتري",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -45589,25 +45589,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
             "doc": "معادلات السريان والظروف الحدية",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
             "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
             "doc": "الناقلية ومعاملات التخزين",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -45848,11 +45848,11 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
             "doc": "التغذية والتفريغ والينابيع",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [
@@ -46076,18 +46076,18 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 41,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
             "doc": "التغذية والتفريغ والينابيع",
-            "source_unheld": true
+            "n_verified": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
             "doc": "الدورة الهيدرولوجية والميزان المائي",
-            "source_unheld": true
+            "n_verified": true
           },
           {
             "n": 101,
@@ -46332,11 +46332,11 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": null,
+            "n": 41,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
             "doc": "الدورة الهيدرولوجية والميزان المائي",
-            "source_unheld": true
+            "n_verified": true
           }
         ],
         "units": [

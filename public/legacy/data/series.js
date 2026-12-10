@@ -48022,20 +48022,18 @@ window.SERIES = {
        "doc": "مدخل إلى هندسة المياه الجوفية"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الصخور والمعادن وأصل المسامية",
        "topic": "gwvv102",
-       "n_verified": false,
-       "doc": "الصخور والمعادن وأصل المسامية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الصخور والمعادن وأصل المسامية"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "المسامية وأنواعها",
        "topic": "gwvv107",
-       "n_verified": false,
-       "doc": "المسامية وأنواعها",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "المسامية وأنواعها"
       }
      ],
      "topic": "gwvv101",
@@ -48276,28 +48274,25 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "المسامية وأنواعها",
        "topic": "gwvv107",
-       "n_verified": false,
-       "doc": "المسامية وأنواعها",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "المسامية وأنواعها"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "النفاذية والتوصيل الهيدروليكي",
        "topic": "gwvv108",
-       "n_verified": false,
-       "doc": "النفاذية والتوصيل الهيدروليكي",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "النفاذية والتوصيل الهيدروليكي"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "السريان: دارسي والسرعة الفعلية",
        "topic": "gwvv112",
-       "n_verified": false,
-       "doc": "السريان: دارسي والسرعة الفعلية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "السريان: دارسي والسرعة الفعلية"
       }
      ],
      "topic": "gwvv107",
@@ -48564,28 +48559,25 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "الهيد والضاغط والسطح البيزومتري",
        "topic": "gwvv111",
-       "n_verified": false,
-       "doc": "الهيد والضاغط والسطح البيزومتري",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الهيد والضاغط والسطح البيزومتري"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "أنواع الخزانات الجوفية",
        "topic": "gwvv110",
-       "n_verified": false,
-       "doc": "أنواع الخزانات الجوفية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "أنواع الخزانات الجوفية"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "معادلات السريان والظروف الحدية",
        "topic": "gwvv113",
-       "n_verified": false,
-       "doc": "معادلات السريان والظروف الحدية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "معادلات السريان والظروف الحدية"
       }
      ],
      "topic": "gwvv111",
@@ -48844,28 +48836,25 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "السريان: دارسي والسرعة الفعلية",
        "topic": "gwvv112",
-       "n_verified": false,
-       "doc": "السريان: دارسي والسرعة الفعلية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "السريان: دارسي والسرعة الفعلية"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "النفاذية والتوصيل الهيدروليكي",
        "topic": "gwvv108",
-       "n_verified": false,
-       "doc": "النفاذية والتوصيل الهيدروليكي",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "النفاذية والتوصيل الهيدروليكي"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "معادلات السريان والظروف الحدية",
        "topic": "gwvv113",
-       "n_verified": false,
-       "doc": "معادلات السريان والظروف الحدية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "معادلات السريان والظروف الحدية"
       }
      ],
      "topic": "gwvv112",
@@ -49140,20 +49129,18 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "التغذية والتفريغ والينابيع",
        "topic": "gwvv114",
-       "n_verified": false,
-       "doc": "التغذية والتفريغ والينابيع",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "التغذية والتفريغ والينابيع"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الدورة الهيدرولوجية والميزان المائي",
        "topic": "gwvv105",
-       "n_verified": false,
-       "doc": "الدورة الهيدرولوجية والميزان المائي",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الدورة الهيدرولوجية والميزان المائي"
       },
       {
        "n": 101,
@@ -49423,28 +49410,25 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
-       "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الناقلية ومعاملات التخزين"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "السريان: دارسي والسرعة الفعلية",
        "topic": "gwvv112",
-       "n_verified": false,
-       "doc": "السريان: دارسي والسرعة الفعلية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "السريان: دارسي والسرعة الفعلية"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الهيد والضاغط والسطح البيزومتري",
        "topic": "gwvv111",
-       "n_verified": false,
-       "doc": "الهيد والضاغط والسطح البيزومتري",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الهيد والضاغط والسطح البيزومتري"
       }
      ],
      "topic": "gwvv109",
@@ -49687,28 +49671,25 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "الرياضيات والوحدات والتحليل الإحصائي",
        "topic": "gwvv116",
-       "n_verified": false,
-       "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الرياضيات والوحدات والتحليل الإحصائي"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
-       "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الناقلية ومعاملات التخزين"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
-       "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الناقلية ومعاملات التخزين"
       }
      ],
      "topic": "gwvv116",
@@ -49925,28 +49906,25 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
-       "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الناقلية ومعاملات التخزين"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الرياضيات والوحدات والتحليل الإحصائي",
        "topic": "gwvv116",
-       "n_verified": false,
-       "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الرياضيات والوحدات والتحليل الإحصائي"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "معادلات السريان والظروف الحدية",
        "topic": "gwvv113",
-       "n_verified": false,
-       "doc": "معادلات السريان والظروف الحدية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "معادلات السريان والظروف الحدية"
       }
      ],
      "topic": "gwvv109",
@@ -50175,28 +50153,25 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "السريان: دارسي والسرعة الفعلية",
        "topic": "gwvv112",
-       "n_verified": false,
-       "doc": "السريان: دارسي والسرعة الفعلية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "السريان: دارسي والسرعة الفعلية"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
-       "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الناقلية ومعاملات التخزين"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الهيد والضاغط والسطح البيزومتري",
        "topic": "gwvv111",
-       "n_verified": false,
-       "doc": "الهيد والضاغط والسطح البيزومتري",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الهيد والضاغط والسطح البيزومتري"
       }
      ],
      "topic": "gwvv112",
@@ -50435,28 +50410,25 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "معادلات السريان والظروف الحدية",
        "topic": "gwvv113",
-       "n_verified": false,
-       "doc": "معادلات السريان والظروف الحدية",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "معادلات السريان والظروف الحدية"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الرياضيات والوحدات والتحليل الإحصائي",
        "topic": "gwvv116",
-       "n_verified": false,
-       "doc": "الرياضيات والوحدات والتحليل الإحصائي",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الرياضيات والوحدات والتحليل الإحصائي"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الناقلية ومعاملات التخزين",
        "topic": "gwvv109",
-       "n_verified": false,
-       "doc": "الناقلية ومعاملات التخزين",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الناقلية ومعاملات التخزين"
       }
      ],
      "topic": "gwvv113",
@@ -50731,12 +50703,11 @@ window.SERIES = {
        "source_unheld": true
       },
       {
-       "n": null,
+       "n": 41,
        "title": "التغذية والتفريغ والينابيع",
        "topic": "gwvv114",
-       "n_verified": false,
-       "doc": "التغذية والتفريغ والينابيع",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "التغذية والتفريغ والينابيع"
       }
      ],
      "topic": "gwvv104",
@@ -50987,20 +50958,18 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 41,
        "title": "التغذية والتفريغ والينابيع",
        "topic": "gwvv114",
-       "n_verified": false,
-       "doc": "التغذية والتفريغ والينابيع",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "التغذية والتفريغ والينابيع"
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الدورة الهيدرولوجية والميزان المائي",
        "topic": "gwvv105",
-       "n_verified": false,
-       "doc": "الدورة الهيدرولوجية والميزان المائي",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الدورة الهيدرولوجية والميزان المائي"
       },
       {
        "n": 101,
@@ -51270,12 +51239,11 @@ window.SERIES = {
        "source_unheld": true
       },
       {
-       "n": null,
+       "n": 41,
        "title": "الدورة الهيدرولوجية والميزان المائي",
        "topic": "gwvv105",
-       "n_verified": false,
-       "doc": "الدورة الهيدرولوجية والميزان المائي",
-       "source_unheld": true
+       "n_verified": true,
+       "doc": "الدورة الهيدرولوجية والميزان المائي"
       }
      ],
      "topic": "gwvv211",
