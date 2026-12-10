@@ -37,7 +37,7 @@ const practiceList = fs.existsSync(PRACTICE_FILE)
 const practiceSet = new Set(practiceList);
 let practiceCount = 0;
 const practiceSeen = new Set();
-const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check", "absence", "advisory"]);
+const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check", "absence", "advisory", "derived"]);
 const DERIVATIONS = new Set(["source", "inference", "advisory"]);
 let bad = 0;
 const fail = (m) => {

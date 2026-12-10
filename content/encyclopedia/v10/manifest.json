@@ -1,0 +1,79 @@
+{
+ "volume": 10,
+ "title_ar": "أعمال مياه الشرب — التغذية بمياه الشرب في القري و المجتمعات المنعزلة",
+ "title_en": "",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v10/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check",
+  "derived"
+ ],
+ "chapter_count": 6,
+ "card_count": 8,
+ "figures_dir": "figures/",
+ "note": "ترقيم الأبواب هنا بترتيب الفهرست. ص٥٥ مطبوع عليها «الباب الخامس» وهي الباب الثاني حسب الفهرست — خطأ ترقيم من المؤلف، والبطاقات تتبع الفهرست.",
+ "chapters": [
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "مصادر المياه العذبة للحصول علي مياه الشرب في القري و المناطق الصحراوية و المنعزلة",
+   "title_en": "",
+   "count": 8
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "إمداد القرى المتناثرة بمياه الشرب من محطة رئيسية (المحطة الأم)",
+   "title_en": "",
+   "count": 0
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "أزالة العسر المؤقت من المياه الجوفية",
+   "title_en": "",
+   "count": 0
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "أزالة العسر الدائم من المياه الجوفية",
+   "title_en": "",
+   "count": 0
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "محطات معالجة المياه الجوفية من العسر سابقة التصنيع",
+   "title_en": "",
+   "count": 0
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "تحلية المياه المالحة",
+   "title_en": "",
+   "count": 0
+  }
+ ]
+}
