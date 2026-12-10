@@ -121,7 +121,7 @@
       "unit_id": "V9.6.016",
       "type": "rule",
       "title": "أين تُصفّى الآبار المغلفة",
-      "body": "معظم الآبار المغلفة تُصفّى في الثلث أو النصف السفلي من الخزان لهذا السبب.",
+      "body": "تُصفّى الآبار المغلفة في الثلث أو النصف السفلي من الخزان الحر لأن الهبوط يبطل فاعلية الجزء العلوي، والآبار في الخزان الأرتيزي تُفتح على كامل السماكة.",
       "source_ref": "كود 104 · ص 166"
     },
     {
@@ -142,8 +142,9 @@
       "unit_id": "V9.6.019",
       "type": "rule",
       "title": "في غير الأرتيزي",
-      "body": "الزيادة محدودة، ويُفضّل ألا يتجاوز الهبوط ٦٠ إلى ٦٥% من سماكة الخزان.",
-      "source_ref": "كود 104 · ص 169"
+      "body": "الزيادة في السعة النوعية محدودة، وقدرها يتوقف على مقدار الهبوط، ويُفضّل ألا يتجاوز الهبوط ٦٠ إلى ٦٥% من سماكة الخزان.",
+      "source_ref": "كود 104 · ص 169",
+      "quote": "the increase in specific capacity is limited depending on the amount of drawdown experienced and the desirability of limiting it to 60 to 65 percent of the aquifer thickness. (p.169)"
     },
     {
       "unit_id": "V9.6.020",
@@ -192,7 +193,7 @@
       "unit_id": "V9.6.026",
       "type": "concept",
       "title": "الأساس النظري · سرعة الدخول",
-      "body": "عند هذه السرعة يبقى السريان صفحياً، فلا يضيف الاضطراب فقداً في البئر.",
+      "body": "عند سرعة دخول ٠٫٠٣ م/ث (٠٫١ قدم/ث) أو أقل يبقى السريان صفحيًا، فلا يضيف الاضطراب فقدًا في البئر.",
       "source_ref": "كود 104 · ص 171"
     },
     {
@@ -634,9 +635,9 @@
       "unit_id": "V9.6.085",
       "type": "mistake",
       "title": "سعة تزيد مع التصريف",
-      "body": "في بئر جديد تعني تطويراً غير كافٍ، لا أن البئر أفضل عند تصريف أعلى.",
+      "body": "سعة نوعية تزيد مع التصريف في بئر جديد تعني تطويرًا غير كافيًا، لا أن البئر أفضل عند تصريف أعلى. وفي البئر القديم تنقص السعة مع التصريف وطول زمن الضخ.",
       "source_ref": "كود 104 · ص 299",
-      "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate."
+      "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate. … The specific capacity of wells declines with increasing discharge and length of pumping time. (p.299)"
     },
     {
       "unit_id": "V9.6.086",
@@ -665,8 +666,9 @@
       "unit_id": "V9.6.089",
       "type": "rule",
       "title": "من أين يأتي التدهور",
-      "body": "الترسيب على المصفاة، وانسداد الخزان والحصى، وتدهور مواد البئر نفسه.",
-      "source_ref": "كود 104 · ص 299"
+      "body": "أسباب تدهور البئر: ترسيب القشور على المصفاة، وانسداد الخزان والحصى، وعوامل مشابهة.",
+      "source_ref": "كود 104 · ص 299",
+      "quote": "The yield of most wells declines with use because of general deterioration of the well through buildup of encrustation on screens, plugging of aquifers and gravel packs, and other similar factors. (p.299)"
     },
     {
       "unit_id": "V9.6.090",
