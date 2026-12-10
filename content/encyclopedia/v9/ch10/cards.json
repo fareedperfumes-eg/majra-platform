@@ -198,7 +198,8 @@
       "type": "concept",
       "title": "٤ أنواع من النماذج ولكل منها سؤال",
       "body": "النماذج الرياضية تُصنَّف بحسب السؤال: نموذج تدفق حين تكون المسألة إمدادًا أو منسوبًا، ونموذج نقل ملوثات حين تكون المسألة نوعية، ونموذج نقل حرارة حين تكون المسألة حرارية، ونموذج تشوه يجمع التدفق مع معادلات تشوه الخزان حين تكون المسألة هبوطًا أرضيًا. ولكل نوع فروضه، وليس هناك نوع واحد أفضل من الآخر في كل الحالات.",
-      "source_ref": "كود 104 · ص 34"
+      "source_ref": "كود 104 · ص 34",
+      "quote": "Four general types of ground-water models are listed on figure 2-2 … Each type of model has advantages and disadvantages. Consequently, no single approach should be considered superior to others for all applications. (Ground Water Manual, p.34)"
     },
     {
       "unit_id": "V9.10.027",
@@ -251,7 +252,8 @@
       "type": "rule",
       "title": "طول الشبكة في حصى داخل وسط ضعيف النفاذية",
       "body": "حين يكون المعرض محاطًا بحصى عالي النفاذية داخل وسط بطيء النفاذية، يُفترض أن للمجرى وصولًا مباشرًا إلى ردم الحصى، فينزل التدفق من جسم الماء إلى الحصى ثم إلى الماسورة، ويُحسب طول الشبكة بقسمة التصريف المطلوب على حاصل ضرب النفاذية في السمك الهيدروليكي في عرض الخندق. أي أن الطلب يزيد الطول، والنفاذية والعرض والسمك يقللونه.",
-      "source_ref": "كود 104 · ص 541"
+      "source_ref": "كود 104 · ص 541",
+      "quote": "For a gallery surrounded by highly permeable gravel pack in slowly permeable material … the river or lake is assumed to have direct access to the gravel pack or backfill. The flow moves directly downward from the water body into the pack and then into the pipe. The equation for determining the length of screen necessary to yield a given volume is: L = Q / (K H B). (Ground Water Manual, p.541)"
     },
     {
       "unit_id": "V9.10.034",

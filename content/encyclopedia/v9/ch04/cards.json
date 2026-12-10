@@ -420,7 +420,8 @@
       "type": "mistake",
       "title": "استخدام الانكسار فوق طبقة بطيئة",
       "body": "ما يُشاع: الانكسار يصلح في كل مكان.\nالصحيح: الطريقة لا تُوصى بها في المناطق التي قد توجد فيها طبقة بطيئة سميكة على عمق، لأن الأعماق المحسوبة تخرج خاطئة.",
-      "source_ref": "كود 104 · ص 114"
+      "source_ref": "كود 104 · ص 114",
+      "quote": "The seismic refraction method has the limitation that seismic velocity must increase with depth for the interface depths to be computed correctly. Therefore, this method is not recommended for areas where a relatively thick, low-velocity layer may exist at depth. (Ground Water Manual, p.114)"
     },
     {
       "unit_id": "V9.4.056",
