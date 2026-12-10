@@ -561,8 +561,9 @@
       "unit_id": "V9.9.078",
       "type": "rule",
       "title": "سد الحلقة عند أول طبقة كاتمة",
-      "body": "المواسير تُسد عند الوصول إلى أول طبقة كاتمة لمنع التلوث المتبادل بين النطاقات.",
-      "source_ref": "كود 104 · ص 96"
+      "body": "يجب تسدية كل مواسير آبار الرصد عند الوصول إلى أول طبقة كاتمة، لمنع التلوث المتبادل بين النطاقات.",
+      "source_ref": "كود 104 · ص 96",
+      "quote": "All casing must be sealed when the first aquitard is encountered to prevent cross contamination. (Ground Water Manual, p.96)"
     },
     {
       "unit_id": "V9.9.079",

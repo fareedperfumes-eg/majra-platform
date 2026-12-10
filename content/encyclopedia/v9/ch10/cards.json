@@ -318,8 +318,9 @@
       "unit_id": "V9.10.043",
       "type": "rule",
       "title": "اختيار الطريقة يبدأ من شكل الحفرة لا من المعدات",
-      "body": "قبل اختيار المنظومة تُقيَّم: موقع الحفر ونوعه وحجمه وعمقه، وسمك التربة وطباقيتها ونفاذيتها تحت منسوب الماء، والخطر المحتمل من فشل المنظومة، وتكلفة التركيب والتشغيل، ومتطلبات العمالة، ومدة الضخ المطلوبة. والمعدات تأتي بعد هذه القائمة لا قبلها.",
-      "source_ref": "كود 191 · ص 1-1، 1-2"
+      "body": "قبل تصميم المنظومة يجب تقييم: موقع الحفر ونوعه وحجمه وعمقه، وسمك التربة وطباقيتها ونفاذيتها تحت منسوب الماء، والخطر المحتمل من فشل المنظومة، وتكلفة التركيب والتشغيل، ومتطلبات العمالة، ومدة الضخ المطلوبة. والمعدات تأتي بعد هذه القائمة لا قبلها.",
+      "source_ref": "كود 191 · ص 1-1، 1-2",
+      "quote": "These factors, as well as the construction schedule, must be determined and evaluated before proceeding with the design of a dewatering system. (TM 5-818-5, p.1-2)"
     },
     {
       "unit_id": "V9.10.044",
@@ -842,10 +843,11 @@
     },
     {
       "unit_id": "V9.10.113",
-      "type": "rule",
+      "type": "concept",
       "title": "اختباران حقيليان للتربة تحت المنسوب",
       "body": "تحت منسوب المياه الجوفية يقيس الميدان الموصلية الهيدروليكية بطريقتين: اختبار الحفرة البئرية واختبار البييزومتر، وكلتاهما تراقب معدل تغيّر منسوب الماء في الحفرة مع الزمن بعد إحداث سحب. والفرق بينهما في الأداة وحدود العمق لا في المبدأ، فكلتاهما تقرأ منحنى الاسترجاع.",
-      "source_ref": "كود 78 · ص 61 · الباب III — FIELD AND LABORATORY PROCEDURES"
+      "source_ref": "كود 78 · ص 61 · الباب III — FIELD AND LABORATORY PROCEDURES",
+      "quote": "Two tests that have been found to be the most adaptable use the auger-hole and piezometer test procedures. Both procedures measure the rate of change of the water level in a hole or the difference of water-level elevation with time. (SCS Drainage Manual, p.61)"
     },
     {
       "unit_id": "V9.10.114",
@@ -1120,10 +1122,11 @@
     },
     {
       "unit_id": "V9.10.152",
-      "type": "rule",
+      "type": "concept",
       "title": "معادلة الاستقرار المستمر: التربيع يساوي أربعة K b على Qd",
       "body": "في طريقة الاستقرار المستمر يُحسب مربع التباعد بقسمة أربعة أمثال الموصلية مضروبة في المسافة المكافئة على معدل التغذية اليومي، ثم يُستخرج الجذر التربيعي. والفرق الجوهري عن طريقة الجريان العابر أن الزمن لا يدخل في المعادلة: الناتج تباعد يصلح للاستقرار الدائم لا لحالة موسم واحد.",
-      "source_ref": "كود 78 · ص 171 · الباب V — DESIGN AND CONSTRUCTION"
+      "source_ref": "كود 78 · ص 171 · الباب V — DESIGN AND CONSTRUCTION",
+      "quote": "Using Donnan's formula: L2 = (4)(3.05)(1.49) / 0.0009 = 20,200 m2 (217,000 ft2) and L = 142 meters (466 feet) … (SCS Drainage Manual, p.171)"
     },
     {
       "unit_id": "V9.10.153",
@@ -1207,10 +1210,11 @@
     },
     {
       "unit_id": "V9.10.164",
-      "type": "rule",
+      "type": "concept",
       "title": "منشآت السقوط حسب فرق المنسوب",
       "body": "منشآت السقوط تُختار بفرق المنسوب: من صفر إلى ٠٫٦ متر لا تُستعمل منشأة بل رشمة حجرية، ومن ٠٫٣ إلى ١٫٥ متر سقوط متدرج بالحجر مع ستائر، ومن ١٫٥ متر وأكثر مهدّئ أو سقوط مستطيل مائل. والمديات تتداخل لأن الاختيار يحكمه كذلك الغرض: حماية القاع من النحر عند الفرق الصغير، وتبديد الطاقة عند الفرق الكبير.",
-      "source_ref": "كود 78 · ص 200 · الباب V — DESIGN AND CONSTRUCTION"
+      "source_ref": "كود 78 · ص 200 · الباب V — DESIGN AND CONSTRUCTION",
+      "quote": "Conventional chute structures may be used where appropriate. Drop structures should be used as follows: 0 to 0.6 m — no structure but some riprap; 0.3 to 1.5 m — rock cascade drop with sheet piling; 1.5 m and over — baffled apron or rectangular-inclined (R.I.) drops. (SCS Drainage Manual, p.200)"
     },
     {
       "unit_id": "V9.10.165",
