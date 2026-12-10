@@ -523,7 +523,7 @@
       "unit_id": "V9.10.072",
       "type": "mistake",
       "title": "مضاعفة التوصيلية تنصّف الهبوط المحسوب",
-      "body": "المرجع ينص على أن الهبوط المحسوب يتناسب عكسيًا مع التوصيلية، وأن مضاعفة قيمة التوصيلية أو أنصافها وهو احتمال واقعي جدًا في الرواسب النهرية تقريبًا تنصّف الهبوط المحسوب أو تضاعفه. وفي خزان الماء الحر تنقص التوصيلية مع انخفاض المنسوب لأن سمك الخزان ينقص، فيستحسن الحساب على مدى من القيم لا على قيمة واحدة. كذلك ينبّه إلى أن خطأ بمرتبة كاملة في معامل المخزون قد يغيّر الهبوط المحسوب بنحو ٥٠٪. الغلط أن تُقدَّم نتيجة واحدة كأنها رقم تصميم نهائي.",
+      "body": "الهبوط المحسوب يتناسب عكسيًا مع التوصيلية، ومضاعفة قيمة التوصيلية أو أنصافها — وهي احتمال واقعي جدًا في الرواسب النهرية — تنصّف الهبوط المحسوب أو تضاعفه. وفي خزان الماء الحر تنقص التوصيلية مع انخفاض المنسوب لأن سمك الخزان ينقص، فيستحسن الحساب على مدى من القيم لا على قيمة واحدة. كذلك خطأ بمرتبة كاملة في معامل المخزون قد يغيّر الهبوط المحسوب بنحو ٥٠٪. الغلط أن تُقدَّم نتيجة واحدة كأنها رقم تصميم نهائي.",
       "source_ref": "كود 104 · ص 573، 575",
       "quote": "Because the calculated value for drawdown is inversely proportional to T, it is important to remember that the value of T in the well array can be significantly different from the value used in the calculation … Also, in water-table aquifers, T decreases as the water-table declines because of the decreased aquifer thickness. … A doubling or halving of the T value, which is a very real possibility in alluvial aquifers, would approximately halve or double the calculated drawdown.",
       "quote2": "Errors in coefficient of storage also affect the computation. An order of magnitude difference in S, which is quite possible in artesian aquifers and also possible in water-table aquifers where a pronounced change in lithology exists, could affect the drawdown computation by as much as 50 percent."
@@ -532,7 +532,7 @@
       "unit_id": "V9.10.073",
       "type": "concept",
       "title": "تنفيذ بئر النزح يبدأ من اختيار طريقة الحفر",
-      "body": "الدليل يعرض ٣ طرق لتنفيذ الآبار العميقة: الحفر الدوراني العكسي، أو دق وكسوة ماسورة بالماء ثم تنظيفها بالبريمة أو النفث، أو الحفر بالبريمة الكبيرة. والاختيار بينها يتبع التربة والعمق والمعدات المتاحة، لكن النتيجة المطلوبة واحدة: حفرة رأسية تُنزل فيها المنخل والماسورة الصاعدة مستقيمتين ومتعامدتين، مع استعمال أدلة لتوسيط المنخل وحفظه رأسيًا.",
+      "body": "تنفيذ بئر النزح يبدأ من اختيار طريقة الحفر. والآبار العميقة تُنفَّذ بإحدى ٣ طرق: الحفر الدوراني العكسي، أو دق وكسوة ماسورة بالماء ثم تنظيفها بالبريمة أو النفث، أو الحفر بالبريمة الكبيرة. والاختيار بينها يتبع التربة والعمق والمعدات المتاحة، لكن النتيجة المطلوبة واحدة: حفرة رأسية تُنزل فيها المنخل والماسورة الصاعدة مستقيمتين ومتعامدتين، مع استعمال أدلة لتوسيط المنخل وحفظه رأسيًا.",
       "source_ref": "كود 191 · ص 5-1"
     },
     {
