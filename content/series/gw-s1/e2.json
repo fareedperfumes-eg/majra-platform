@@ -22,28 +22,25 @@
  ],
  "material": [
   {
-   "n": null,
+   "n": 41,
    "title": "المسامية وأنواعها",
    "topic": "gwvv107",
-   "n_verified": false,
-   "doc": "المسامية وأنواعها",
-   "source_unheld": true
+   "n_verified": true,
+   "doc": "المسامية وأنواعها"
   },
   {
-   "n": null,
+   "n": 41,
    "title": "النفاذية والتوصيل الهيدروليكي",
    "topic": "gwvv108",
-   "n_verified": false,
-   "doc": "النفاذية والتوصيل الهيدروليكي",
-   "source_unheld": true
+   "n_verified": true,
+   "doc": "النفاذية والتوصيل الهيدروليكي"
   },
   {
-   "n": null,
+   "n": 41,
    "title": "السريان: دارسي والسرعة الفعلية",
    "topic": "gwvv112",
-   "n_verified": false,
-   "doc": "السريان: دارسي والسرعة الفعلية",
-   "source_unheld": true
+   "n_verified": true,
+   "doc": "السريان: دارسي والسرعة الفعلية"
   }
  ],
  "topic": "gwvv107",

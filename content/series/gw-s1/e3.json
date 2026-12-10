@@ -22,28 +22,25 @@
  ],
  "material": [
   {
-   "n": null,
+   "n": 41,
    "title": "الهيد والضاغط والسطح البيزومتري",
    "topic": "gwvv111",
-   "n_verified": false,
-   "doc": "الهيد والضاغط والسطح البيزومتري",
-   "source_unheld": true
+   "n_verified": true,
+   "doc": "الهيد والضاغط والسطح البيزومتري"
   },
   {
-   "n": null,
+   "n": 41,
    "title": "أنواع الخزانات الجوفية",
    "topic": "gwvv110",
-   "n_verified": false,
-   "doc": "أنواع الخزانات الجوفية",
-   "source_unheld": true
+   "n_verified": true,
+   "doc": "أنواع الخزانات الجوفية"
   },
   {
-   "n": null,
+   "n": 41,
    "title": "معادلات السريان والظروف الحدية",
    "topic": "gwvv113",
-   "n_verified": false,
-   "doc": "معادلات السريان والظروف الحدية",
-   "source_unheld": true
+   "n_verified": true,
+   "doc": "معادلات السريان والظروف الحدية"
   }
  ],
  "topic": "gwvv111",

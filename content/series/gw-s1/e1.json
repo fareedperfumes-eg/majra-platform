@@ -29,20 +29,18 @@
    "doc": "مدخل إلى هندسة المياه الجوفية"
   },
   {
-   "n": null,
+   "n": 41,
    "title": "الصخور والمعادن وأصل المسامية",
    "topic": "gwvv102",
-   "n_verified": false,
-   "doc": "الصخور والمعادن وأصل المسامية",
-   "source_unheld": true
+   "n_verified": true,
+   "doc": "الصخور والمعادن وأصل المسامية"
   },
   {
-   "n": null,
+   "n": 41,
    "title": "المسامية وأنواعها",
    "topic": "gwvv107",
-   "n_verified": false,
-   "doc": "المسامية وأنواعها",
-   "source_unheld": true
+   "n_verified": true,
+   "doc": "المسامية وأنواعها"
   }
  ],
  "topic": "gwvv101",
