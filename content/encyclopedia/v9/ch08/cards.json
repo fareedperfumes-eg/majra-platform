@@ -1,880 +1,880 @@
 {
- "volume": 9,
- "chapter": "ch08",
- "order": 8,
- "kicker": "الموديول الثامن",
- "title_ar": "جودة المياه الجوفية",
- "title_en": "Groundwater Quality",
- "count": 108,
- "cards": [
-  {
-   "unit_id": "V9.8.001",
-   "type": "concept",
-   "title": "ما الذي يُقاس في الحقل وما الذي يُقاس في المعمل",
-   "body": "بعض المعاملات تُقاس في موقع البئر لحظة السحب، وبعضها لا يبقى كما هو حتى يصل المعمل. قبل أن تكتب أي رقم، اسأل: هل قُرئ في الحقل أم في المعمل؟",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects"
-  },
-  {
-   "unit_id": "V9.8.002",
-   "type": "concept",
-   "title": "القبول جزء من الجودة لا زينة عليها",
-   "body": "الماء الذي يُرفض شكله أو طعمه أو رائحته يدفع الناس إلى مصدر آخر أقل أمانًا. لذلك يُتعامل مع العكارة واللون والطعم كأسباب حقيقية لفقد الثقة في المصدر، لا كتفاصيل تجميلية.",
-   "source_ref": "كود 246 · ص 237 · الباب 10 — Acceptability aspects",
-   "quote": "Water that is aesthetically unacceptable… could lead to the use of water from sources that are less safe"
-  },
-  {
-   "unit_id": "V9.8.003",
-   "type": "number",
-   "title": "حد قبول: العكارة ٤ وحدات قياس عكارة",
-   "body": "الماء الذي لا تتجاوز عكارته ٤ وحدات قياس عكارة لا تُرى عكارته بالعين، وما زاد عن ذلك يُرى. هذا حد قبول تعبيري عن المظهر، وليس حدًّا صحيًّا.",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "Below 4 NTU… detected only using instruments, but at 4 NTU and above… can be visible"
-  },
-  {
-   "unit_id": "V9.8.004",
-   "type": "number",
-   "title": "قيمة تشغيلية: ٠٫٥ و٠٫٢ وحدة قبل التعقيم وفي المتوسط",
-   "body": "في الإمدادات الكبيرة يُطلب أن تكون العكارة أقل من ٠٫٥ وحدة قبل التعقيم، وبمتوسط لا يزيد على ٠٫٢ وحدة. هذان رقمان تشغيليان لضمان فعالية التعقيم، وليسا حدًّا صحيًّا.",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "0.5 NTU before disinfection at all times and average 0.2 NTU or less"
-  },
-  {
-   "unit_id": "V9.8.005",
-   "type": "rule",
-   "title": "العكارة مؤشر على خلل في المصدر أو الشبكة",
-   "body": "العكارة نفسها قد لا تحمل خطرًا صحيًّا مباشرًا، لكنها مؤشر على وجود جزيئات تحمي الأحياء الدقيقة أو على خلل في المصدر أو في الشبكة. لذلك تُقرأ كإنذار تشغيلي.",
-   "source_ref": "كود 246 · ص 246–247 · الباب 10 — Acceptability aspects",
-   "quote": "most particles… have no health significance… may indicate the presence of hazardous chemical and microbial contaminants"
-  },
-  {
-   "unit_id": "V9.8.006",
-   "type": "example",
-   "title": "مثال · بئر ماء صافٍ يعكر بعد التخزين",
-   "body": "بئر في مياه جوفية لا هوائية يعطي ماءً صافيًا بلا لون عند الضخ، ويحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر. بعد التخزين يتلامس الماء مع الهواء فيتأكسد الحديد ويظهر اللون والعكارة. القراءة الصحيحة: المشكلة ليست في العينة لحظة السحب، بل في التغيّر بعدها.",
-   "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
-   "quote": "Anaerobic groundwater may contain ferrous iron… On exposure to the atmosphere… oxidizes to ferric iron, giving an objectionable reddish-brown colour"
-  },
-  {
-   "unit_id": "V9.8.007",
-   "type": "number",
-   "title": "حد قبول: كبريتيد الهيدروجين ٠٫٠٥–٠٫١ ملغم/لتر",
-   "body": "عند هذا المدى تبدأ رائحة «البيض الفاسد» في الماء. التصنيف: حد قبول سببه الرائحة، ولا حد صحيًّا مشتقًّا لهذه المادة.",
-   "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
-   "quote": "a health-based guideline value has not been derived"
-  },
-  {
-   "unit_id": "V9.8.008",
-   "type": "check",
-   "title": "سؤال: هل الرقم قبول أم تشغيلي أم صحي؟",
-   "body": "قبل كتابة أي رقم في التقرير، حدّد نوعه. الرقم الذي لا تعرف نوعه لا يُكتب.",
-   "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.009",
-   "type": "concept",
-   "title": "ثلاث فئات لا فئة واحدة",
-   "body": "ثلاثة أنواع تُخلط كثيرًا: حد صحي، وحد قبول (تعبيري)، وقيمة تشغيلية. الخلط بينها يجعل رقمًا جماليًّا يبدو كأنه حد صحي، أو يجعل قيمة تشغيلية تبدو كأنها إلزام صحي.",
-   "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects",
-   "figure": "V9_F30.svg"
-  },
-  {
-   "unit_id": "V9.8.010",
-   "type": "rule",
-   "title": "معنى الحد الصحي",
-   "body": "الحد الصحي هو التركيز الذي لا يؤدي استهلاك الماء عنده طوال العمر إلى خطر صحي ملحوظ. هذا تعريف مبني على مدى العمر، لا على قياس لحظي.",
-   "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.011",
-   "type": "concept",
-   "title": "القيمة المؤقتة تُكتب بحرفها",
-   "body": "في الجداول قيم مؤقتة، وتُعلَّم بحرف. والمعاني مختلفة: (P) مؤقت بسبب عدم يقين في قاعدة البيانات الصحية، و(A) مؤقت لأن القيمة المحسوبة أقل من مستوى القياس الممكن، و(T) مؤقت لأن القيمة المحسوبة أقل مما يمكن الوصول إليه بالمعالجة العملية. فنقل قيمة مؤقتة كأنها نهائية خطأ، وقراءة (P) كأنها قيد قياس خطأ آخر.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "A, provisional guideline value because calculated guideline value is below the achievable quantification level; P, provisional guideline value because of uncertainties in the health database; T, provisional guideline value because calculated guideline value is below the level that can be achieved through practical treatment methods, source protection, etc."
-  },
-  {
-   "unit_id": "V9.8.012",
-   "type": "number",
-   "title": "حد صحي: الكروم ٠٫٠٥ ملغم/لتر",
-   "body": "قيمة الكروم في جدول المواد ذات المنشأ الطبيعي ٥٠ ميكروغرام/لتر أي ٠٫٠٥ ملغم/لتر، وهي حد صحي. وللزرنيخ والفلورايد بطاقتاهما، فلا تُجمع ثلاث مواد في بطاقة رقم واحدة.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Chromium 50 0.05 For total chromium (جدول ٨.٩، ص192)"
-  },
-  {
-   "unit_id": "V9.8.013",
-   "type": "concept",
-   "title": "ما لا حد صحي له في جدول واحد",
-   "body": "الجدول المخصص لما لا حد صحي له يضم المواد الذائبة الكلية، والعسرة، والأس الهيدروجيني، والحديد، والكلوريد، والكبريتات، والصوديوم. غياب الحد هنا مقصود وليس نقصًا في البيانات.",
-   "source_ref": "كود 246 · ص 191 · الباب 8 — Chemical aspects",
-   "quote": "Table 8.8 Naturally occurring chemicals for which guideline values have not been established — Reason for not establishing a guideline value / Remarks: Total dissolved solids · Hardness · pH · Iron · Chloride · Sulfate · Sodium — \"Not of health concern at levels found in drinking-water\" و«May affect acceptability of drinking-water (see chapter 10)»"
-  },
-  {
-   "unit_id": "V9.8.014",
-   "type": "concept",
-   "title": "جدول منفصل لما يأتي من الزراعة",
-   "body": "المواد ذات الأصل الزراعي — ومنها النترات والنتريت — لها جدول خاص. الرقم يُقرأ من هذا الجدول، لا من جدول المواد الطبيعية.",
-   "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water — Non-pesticides: Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 (ص198)"
-  },
-  {
-   "unit_id": "V9.8.015",
-   "type": "rule",
-   "title": "لا تُقارن قيمة مؤقتة بحد نهائي بلا ذكر الحالة",
-   "body": "إذا كانت إحدى القيمتين مؤقتة، فالمقارنة نفسها تحتاج إلى سطر يوضح ذلك. الرقمان قد يكونان متساويين ومع ذلك مختلفين في درجة الثبوت.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.016",
-   "type": "check",
-   "title": "سؤال: من أي جدول قرأت الرقم؟",
-   "body": "لكل جدول بابُه. اذكر الجدول والصفحة، وإلا صار الرقم بلا سند.",
-   "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.017",
-   "type": "concept",
-   "title": "ما تعنيه المواد الذائبة الكلية",
-   "body": "المواد الذائبة الكلية مجموع ما يحمله الماء ذائبًا. أثرها المباشر على المستخدم ليس الطعم وحده: التركيزات العالية تسبب ترسيبًا زائدًا في المواسير والسخانات والغلايات والأجهزة المنزلية.",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "excessive scaling in water pipes, heaters, boilers and household appliances"
-  },
-  {
-   "unit_id": "V9.8.018",
-   "type": "number",
-   "title": "حد القبول في الطعم: ٦٠٠ ملغم/لتر",
-   "body": "نوع الحد: قبول. ماء بمواد ذائبة كلية أقل من نحو ٦٠٠ ملغم/لتر يُعد طعمه مقبولًا عمومًا. والماء يصبح غير مستساغ بدرجة واضحة ومتزايدة فوق نحو ١٠٠٠ ملغم/لتر.",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "less than about 600 mg/l… good; …unpalatable at TDS levels greater than about 1000 mg/l"
-  },
-  {
-   "unit_id": "V9.8.019",
-   "type": "rule",
-   "title": "لا حد صحي للمواد الذائبة الكلية",
-   "body": "نوع الحد: لا حد صحي. المواد الذائبة الكلية مصنّفة ضمن ما لا يُسبب قلقًا صحيًا عند المستويات الموجودة في مياه الشرب، ويحيل أثرها إلى القبول لا إلى الصحة.",
-   "source_ref": "كود 246 · ص 246 · الباب 8 — Chemical aspects",
-   "quote": "No health-based guideline value for TDS has been proposed"
-  },
-  {
-   "unit_id": "V9.8.020",
-   "type": "mistake",
-   "title": "رقم المواد الذائبة يُكتب كأنه حد صحي",
-   "body": "أكثر خطأ متوقع في هذا البند: بطاقة أو جدول يقول «الحد ١٠٠٠ ملغم/لتر» بلا نوع الحد. الرقم هنا عتبة قبول في الطعم، لا حدًّا صحيًّا، وخلطهما يجعل القارئ يظن أن ما فوقه خطر صحي وهو ليس كذلك.",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. No health-based guideline value for TDS has been proposed (الباب 10، ص246)"
-  },
-  {
-   "unit_id": "V9.8.021",
-   "type": "concept",
-   "title": "الوحدة التي تُكتب بها",
-   "body": "المواد الذائبة الكلية تُكتب بملغم/لتر. ووحدة «جزء في المليون» تُستخدم في تقارير قديمة، وهي في الماء قريبة من ملغم/لتر، لكن الخلط بين الوحدتين في جدول واحد يجعل الأرقام غير قابلة للمقارنة.",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. (الباب 10، ص246)"
-  },
-  {
-   "unit_id": "V9.8.022",
-   "type": "rule",
-   "title": "الرقم بلا طريقة قياس لا يُقارن",
-   "body": "قيمة المواد الذائبة الكلية قد تُقاس بالوزن بعد التبخير، وقد تُحسب من تحليل الأيونات. قبل مقارنة رقمين، تأكد أن الاثنين من طريقة واحدة، وإلا فأنت تقارن تقديرين لا قياسين.",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects"
-  },
-  {
-   "unit_id": "V9.8.023",
-   "type": "concept",
-   "title": "علاقة المواد الذائبة بالتوصيل الكهربائي",
-   "body": "المواد الذائبة الكلية والتوصيل الكهربائي يقيسان الشيء نفسه من زاويتين: الأول كتلة، والثاني قدرة المحلول على تمرير التيار. المصدر يذكر العلاقة ذكرًا نوعيًّا فقط، ولا يعطي معامل تحويل رقمي، والعلاقة في الماء الطبيعي تقريبية لأن التوصيل يعتمد على نوع الأيونات لا على كتلتها وحدها.",
-   "source_ref": "كود 65 · ص 9",
-   "quote_visual_verified": 9,
-   "quote": "Specific conductance, which is a measure of the ionized salts, gives an indication of the concentration of dissolved solids in the water (كود 65، ص9-10)",
-   "figure": "V9_F31.svg"
-  },
-  {
-   "unit_id": "V9.8.024",
-   "type": "absence",
-   "title": "فجوة معلنة: معامل تحويل بين التوصيل والمواد الذائبة",
-   "body": "المواصفة تحتاج ربطًا بين التوصيل الكهربائي والمواد الذائبة الكلية. لا معامل تحويل في المرجع الصحي، ولا مصدر معتمد في المكتبة يعطي معاملًا لمياه الشرب. الحالة: فجوة معلنة، ولا يُكتب معامل من الذاكرة.",
-   "source_ref": "فحص كود 246 كاملًا (614 صفحة) — لا قيمة",
-   "scope": "whole_document",
-   "scanned": "614 صفحة، منها 11 فاضية تمامًا (2 · 16 · 62 · 106 · 124 · 152 · 246 · 356 · 612 · 613 · 615)",
-   "terms": [
-    "معامل تحويل بين التوصيل والمواد الذائبة",
-    "conductivity to TDS conversion factor"
-   ],
-   "method": "مسح نصي كامل لكود 246 (614 صفحة، 603 منها بطبقة نص و11 فاضية) بحثاً عن معامل تحويل بين التوصيل الكهربائي والمواد الذائبة الكلية لمياه الشرب؛ لم يوجد.",
-   "scanned_source": "measured"
-  },
-  {
-   "unit_id": "V9.8.025",
-   "type": "check",
-   "title": "سؤال قبل استخدام أي رقم مواد ذائبة",
-   "body": "اسأل عن كل رقم: هل هو عتبة قبول أم حد صحي؟ وهل قيس أم حُسب؟ وإن حُسب، فمن أي طريقة وبأي معامل؟ الأسئلة الثلاثة تكشف معظم الأخطاء في هذا البند.",
-   "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects"
-  },
-  {
-   "unit_id": "V9.8.026",
-   "type": "concept",
-   "title": "ما يقيسه التوصيل الكهربائي",
-   "body": "قدرة المحلول على تمرير التيار الكهربائي دالة في تركيز الأيونات وشحنتها وفي سرعة حركتها تحت فرق جهد. لذلك هو مقياس لمحتوى الأملاح المذابة لا لنوعها.",
-   "source_ref": "كود 65 · ص 10",
-   "quote": "The ability of a solution to conduct an electrical current is a function of the concentration and charge of the ions… and of the rate at which the ions can move"
-  },
-  {
-   "unit_id": "V9.8.027",
-   "type": "rule",
-   "title": "التوصيل يُقاس في الميدان",
-   "body": "قيمة التوصيل تتغيّر بتغيّر الظروف بين لحظة أخذ العينة ولحظة التحليل. الحصول على قيمة ميدانية دقيقة أمر جوهري لا رفاهية.",
-   "source_ref": "كود 65 · ص 10",
-   "quote": "it is essential to obtain an accurate field determination"
-  },
-  {
-   "unit_id": "V9.8.028",
-   "type": "number",
-   "title": "وحدات التوصيل الكهربائي",
-   "body": "الوحدة المستخدمة في المصدر ميكرومهوس لكل سنتيمتر. وفي أدبيات الري تُستخدم الملّيمْهو لكل سنتيمتر، وهي تساوي الديسيسيمنز لكل متر. التحويل بينهما حسابي: ١ ملّيمْهو/سم = ١٠٠٠ ميكرومْهو/سم.",
-   "source_ref": "كود 65 · ص 10",
-   "quote": "The value obtained should be 1,000 micromhos/cm, regardless of the ambient temperature (كود 65، ص10)"
-  },
-  {
-   "unit_id": "V9.8.029",
-   "type": "rule",
-   "title": "المعايرة بمحلول قياسي قبل القياس",
-   "body": "محلول كلوريد البوتاسيوم العياري ٠٫٠٠٧٠٢ عياري يعطي ١٠٠٠ ميكرومهو/سم. يُقرأ عليه الجهاز، ويُفحص به في الوقت نفسه تعويض الحرارة والخلية والدائرة الكهربائية.",
-   "source_ref": "كود 65 · ص 10، 11",
-   "quote": "A 0.00702 N potassium chloride (KCl) solution (dissolve 0.5234 g KCl dried at 180C for 1 hour in distilled water and dilute to exactly 1 litre) has a specific conductance of 1,000 micromhos/cm at 25C"
-  },
-  {
-   "unit_id": "V9.8.030",
-   "type": "concept",
-   "title": "الحرارة تغيّر القراءة",
-   "body": "توصيل المحلول نفسه يتغيّر بتغيّر حرارته، ولهذا تُصحَّح القراءات إلى حرارة مرجعية، ويُفحص تعويض الحرارة عند المعايرة. قراءة بلا حرارة مرجعية ليست رقمًا قابلًا للمقارنة.",
-   "source_ref": "كود 65 · ص 11",
-   "quote": "Figure 6 - Specific conductance of a 0.00702 N potassium chloride solution at various temperatures (كود 65، ص11)"
-  },
-  {
-   "unit_id": "V9.8.031",
-   "type": "concept",
-   "title": "التوصيل والملوحة: مقياس واحد وسياقان",
-   "body": "التوصيل الكهربائي هو المقياس العملي لملوحة الماء. لكن ما يعنيه رقم معيّن يختلف باختلاف الاستخدام: مياه شرب، أو مياه ري، أو ماء صرف. الرقم نفسه لا يحمل حكمه معه.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote": "electrical conductivity of irrigation water including effective precipitation in millimhos per centimeter"
-  },
-  {
-   "unit_id": "V9.8.032",
-   "type": "absence",
-   "title": "فجوة معلنة: لا قيمة توصيل لمياه الشرب",
-   "body": "المواصفة تطلب بند التوصيل الكهربائي. لا قيمة توصيل لمياه الشرب في المرجع الصحي، ولا مصدر معتمد في المكتبة يضعها. الحالة: فجوة معلنة، ولا تُستعار قيمة من مجال الري لتملأها.",
-   "source_ref": "فحص كود 246 كاملًا (614 صفحة) — لا قيمة",
-   "scope": "whole_document",
-   "scanned": "614 صفحة، منها 11 فاضية تمامًا (2 · 16 · 62 · 106 · 124 · 152 · 246 · 356 · 612 · 613 · 615)",
-   "terms": [
-    "قيمة توصيل لمياه الشرب",
-    "specific conductance drinking water"
-   ],
-   "method": "مسح نصي كامل لكود 246 (614 صفحة، 603 منها بطبقة نص و11 فاضية) بحثاً عن قيمة توصيل كهربائي لمياه الشرب؛ لم يوجد.",
-   "scanned_source": "measured"
-  },
-  {
-   "unit_id": "V9.8.033",
-   "type": "rule",
-   "title": "تصنيف الري ليس حدًّا للشرب",
-   "body": "المصدر الزراعي يستخدم التوصيل لتصنيف مياه الري وحساب متطلب الغسل. هذا تصنيف لمياه صرف زراعي وريّ، وليس حدًّا لمياه الشرب، ولا يُنقل رقمه من سياقه.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote_visual_verified": 30,
-   "quote": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm (كود 78، ص30)"
-  },
-  {
-   "unit_id": "V9.8.034",
-   "type": "check",
-   "title": "سؤال قبل تسليم قراءة توصيل",
-   "body": "ثلاثة أسئلة: هل القياس ميداني أم مخبري؟ وهل الجهاز معاير بمحلول قياسي؟ وإلى أي حرارة مرجعية صُحّحت القراءة؟ إن غاب أحدها فالرقم غير مكتمل.",
-   "source_ref": "كود 65 · ص 10"
-  },
-  {
-   "unit_id": "V9.8.035",
-   "type": "concept",
-   "title": "الأس الهيدروجيني معامل تشغيلي",
-   "body": "الأس الهيدروجيني من أهم معاملات الجودة التشغيلية، وأثره المباشر على المستهلك قليل. قيمته تُقرأ لفهم سلوك المعالجة والشبكة.",
-   "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
-   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters"
-  },
-  {
-   "unit_id": "V9.8.036",
-   "type": "number",
-   "title": "قيمة تشغيلية: الأس الهيدروجيني أقل من ٨ للكلورة الفعالة",
-   "body": "لكي يكون التعقيم بالكلور فعالًا، يُفضَّل أن يكون الأس الهيدروجيني أقل من ٨. الرقم هنا شرط تشغيلي للتعقيم.",
-   "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
-   "quote": "For effective disinfection with chlorine, the pH should preferably be less than 8"
-  },
-  {
-   "unit_id": "V9.8.037",
-   "type": "number",
-   "title": "قيمة تشغيلية: ٧ أو أقل يزيد احتمال التآكل",
-   "body": "الماء الذي يقترب أسّه الهيدروجيني من ٧ أو ينزل تحته أكثر عرضة لأن يكون مسببًا للتآكل في المواسير والتوصيلات المنزلية.",
-   "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
-   "quote": "lower-pH water (approximately pH 7 or less) is more likely to be corrosive"
-  },
-  {
-   "unit_id": "V9.8.038",
-   "type": "rule",
-   "title": "الأس الهيدروجيني يُضبط عند دخول الماء إلى الشبكة",
-   "body": "الضبط لا يقتصر على لحظة المعالجة. الأس الهيدروجيني للماء الداخل إلى شبكة التوزيع يجب أن يُضبط لتقليل تآكل المواسير.",
-   "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
-   "quote": "The pH of the water entering the distribution system must be controlled to minimize the corrosion of water mains and pipes"
-  },
-  {
-   "unit_id": "V9.8.039",
-   "type": "concept",
-   "title": "لماذا لا حد صحي للأس الهيدروجيني",
-   "body": "الأس الهيدروجيني لا يُظهر أثرًا صحيًّا مباشرًا عند القيم المعتادة، ولذلك لا يُدرج كحد صحي. إدراجه في جدول ما لا حد له ليس إهمالًا بل تصنيفًا.",
-   "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
-   "quote": "No health-based guideline value has been proposed for pH"
-  },
-  {
-   "unit_id": "V9.8.040",
-   "type": "concept",
-   "title": "الأس الهيدروجيني لا يعمل وحده",
-   "body": "ضبط الأس الهيدروجيني يرتبط بالقلوية وإدارة الكالسيوم في الماء. قراءة الأس الهيدروجيني بمعزل عن العسرة والقلوية تعطي صورة ناقصة عن خطر التآكل.",
-   "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
-   "quote": "Alkalinity and calcium management also contribute to the stability of water and control its aggressiveness to pipes and appliances"
-  },
-  {
-   "unit_id": "V9.8.041",
-   "type": "mistake",
-   "title": "خطأ: كتابة الأس الهيدروجيني كأنه حد صحي",
-   "body": "بطاقة تقول «الحد الصحي للأس الهيدروجيني» خطأ تصنيفًا. الصواب أن يُقال إنه قيمة تشغيلية، مع سبب الضبط.",
-   "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
-   "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters. Careful attention to pH control is necessary at all stages of water treatment to ensure satisfactory water clarification and disinfection (10، ص245)"
-  },
-  {
-   "unit_id": "V9.8.042",
-   "type": "check",
-   "title": "سؤال: ما المشكلة التي يعالجها ضبط الأس الهيدروجيني؟",
-   "body": "إن كانت الإجابة «الطعم» فقط، فالسؤال لم يُفهم. الضبط يخدم فعالية التعقيم وتقليل التآكل.",
-   "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects"
-  },
-  {
-   "unit_id": "V9.8.043",
-   "type": "concept",
-   "title": "العسرة من الكالسيوم والمغنيسيوم",
-   "body": "العسرة تُنسب أساسًا إلى الكالسيوم والمغنيسيوم في الماء. قياسها يعبّر عن سلوك الماء في التسخين والترسيب، لا عن خطره الصحي.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum"
-  },
-  {
-   "unit_id": "V9.8.044",
-   "type": "number",
-   "title": "حد قبول: طعم الكالسيوم ١٠٠–٣٠٠ ملغم/لتر",
-   "body": "في هذا المدى يبدأ أثر الكالسيوم على الطعم. الرقم تعبيري عن القبول، لا حد صحي.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "The taste threshold for the calcium ion is in the range of 100–300 mg/l"
-  },
-  {
-   "unit_id": "V9.8.045",
-   "type": "example",
-   "title": "مثال · عسرة ٢٥٠ ملغم/لتر",
-   "body": "تحليل بئر يعطي عسرة ٢٥٠ ملغم/لتر. الرقم أعلى من ٢٠٠، فيُتوقع ترسيب في السخانات والمواسير. التصنيف: حد قبول. لا يُكتب في التقرير أنه تجاوز حدًّا صحيًّا.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "hardness above approximately 200 mg/l may cause scale deposition"
-  },
-  {
-   "unit_id": "V9.8.046",
-   "type": "number",
-   "title": "حد قبول: أقل من ١٠٠ ملغم/لتر قد يزيد التآكل",
-   "body": "الماء المنخفض العسرة قد يكون أكثر تآكلًا للمواسير. الرقم حد قبول وتشغيل معًا، ويُقرأ مع الأس الهيدروجيني.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "Soft water… with a hardness of less than 100 mg/l, may… have a low buffering capacity and so be more corrosive for water pipes"
-  },
-  {
-   "unit_id": "V9.8.047",
-   "type": "rule",
-   "title": "لا حد صحي للعسرة",
-   "body": "لا حد صحيًّا للعسرة. من يكتب لها «حدًّا صحيًّا» يستعير رقمًا من مجال آخر.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "No health-based guideline value is proposed for hardness"
-  },
-  {
-   "unit_id": "V9.8.048",
-   "type": "concept",
-   "title": "تحمّل المستهلكين يتفاوت",
-   "body": "تحمّل الطعم يختلف بين المستهلكين، وأن بعضهم قد يتقبل عسرة أعلى من العتبات المذكورة. لذلك تُقرأ الأرقام كعتبات قبول إرشادية.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "Public acceptability of the degree of hardness… may vary considerably from one community to another… consumers tolerate water hardness in excess of 500 mg/l"
-  },
-  {
-   "unit_id": "V9.8.049",
-   "type": "mistake",
-   "title": "خطأ: تحويل العسرة إلى قضية صحية",
-   "body": "العسرة مسألة قبول وتشغيل: ترسيب وتآكل وطعم. تقديمها كخطر صحي مباشر يضلل القارئ ويصرف الانتباه عن الحدود الصحية الحقيقية.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
-   "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum… In some instances, consumers tolerate water hardness in excess of 500 mg/l. …water with a hardness above approximately 200 mg/l may cause scale deposition (10، ص243)"
-  },
-  {
-   "unit_id": "V9.8.050",
-   "type": "check",
-   "title": "سؤال: العسرة لأي غرض تُقاس؟",
-   "body": "إن كانت الإجابة «للحكم على السلامة» فالتصنيف خطأ. تُقاس للطعم والترسيب والتآكل.",
-   "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects"
-  },
-  {
-   "unit_id": "V9.8.051",
-   "type": "concept",
-   "title": "الملوحة في سياق الري والصرف",
-   "body": "أملاح ماء الري تبقى في التربة بعد أن يستهلك النبات الماء، فتتراكم ما لم يُمرَّر ماء إضافي أسفل منطقة الجذور. هذا هو منشأ الحاجة إلى حساب متطلب الغسل.",
-   "source_ref": "كود 78 · ص 29، 30 · الباب II — BASIC DATA",
-   "quote": "Leaching Requirement and Salt Balance"
-  },
-  {
-   "unit_id": "V9.8.052",
-   "type": "rule",
-   "title": "تصنيف صرف زراعي — مش حد لمياه الشرب",
-   "body": "كل الأرقام في هذه الوحدة تصنيف لمياه ريّ وصرف زراعي من دليل صرف، وليست حدودًا لمياه الشرب. استخدامها في سياق الشرب نقل للرقم خارج سياقه، وهو ممنوع.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA"
-  },
-  {
-   "unit_id": "V9.8.053",
-   "type": "concept",
-   "title": "ما هو متطلب الغسل",
-   "body": "متطلب الغسل نسبة من ماء الري يجب أن تُمرَّر أسفل منطقة الجذور لتبقى أملاح التربة عند مستوى محدد. يُحسب للتخطيط من توصيل ماء الري وتوصيل ماء الصرف.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote_visual_verified": 30,
-   "quote": "leaching requirement may be determined from the equation… LR = ECiw/ECdw × 100"
-  },
-  {
-   "unit_id": "V9.8.054",
-   "type": "number",
-   "title": "معادلة متطلب الغسل",
-   "body": "متطلب الغسل بالنسبة المئوية = (توصيل ماء الري ÷ توصيل ماء الصرف) × ١٠٠. والتوصيلان بوحدة الملّيمْهو لكل سنتيمتر. الناتج نسبة، ويُستخدم بعد ذلك ككسر عشري في حساب الرشح.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote": "For planning purposes, the leaching requirement may be determined from the equation: LR = ECiw / ECdw × 100 … where LR = leaching requirement in percent (كود 78، ص30)"
-  },
-  {
-   "unit_id": "V9.8.055",
-   "type": "number",
-   "title": "مثال عددي: متطلب غسل ٢٤٪",
-   "body": "مع متطلب غسل ٢٤٪ واستهلاك ٨٠ ملليمترًا بين الرية والأخرى، يكون إجمالي الرشح ١٠٥ ملليمتر، والرشح العميق ٢٥ ملليمترًا. الرقم الأخير هو ما يغسل الأملاح أسفل الجذور.",
-   "source_ref": "كود 78 · ص 34 · الباب II — BASIC DATA",
-   "quote": "deep percolation per irrigation = 105 - 80 = 25 millimeters"
-  },
-  {
-   "unit_id": "V9.8.056",
-   "type": "concept",
-   "title": "من أين تأتي قيمة توصيل ماء الصرف",
-   "body": "قيمة توصيل ماء الصرف في المعادلة تُحدَّد من تحمّل الأملاح للمحصول الأقل تحمّلًا في المنطقة. أي أن الرقم ليس ثابتًا للمنطقة، بل يتبع المحصول المزروع.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote": "The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area."
-  },
-  {
-   "unit_id": "V9.8.057",
-   "type": "concept",
-   "title": "الصوديوم يعمل على بناء التربة لا على محصولها فقط",
-   "body": "زيادة الصوديوم تجعل التربة تتوحّل وتسوء بنيتها وتنخفض معدلات رشحها ونفاذيتها. معالجة ذلك تحتاج استبدال الصوديوم بالكالسيوم مع نظام صرف يسهّل غسل الأملاح المستبدلة.",
-   "source_ref": "كود 78 · ص 29 · الباب II — BASIC DATA",
-   "quote": "Soils with excess sodium tend to puddle, have poor structure, and develop poor infiltration and hydraulic conductivity rates… replacing the excessive sodium with calcium and installing a drainage system"
-  },
-  {
-   "unit_id": "V9.8.058",
-   "type": "absence",
-   "title": "فجوة معلنة: الملوحة في مياه الشرب",
-   "body": "المواصفة تطلب بند الملوحة. لا قيمة ملوحة لمياه الشرب في المرجع الصحي، ولا مصدر معتمد في المكتبة يضعها. الحالة: فجوة معلنة، والحل ليس استعارة تصنيف زراعي.",
-   "source_ref": "فحص كود 246 كاملًا (614 صفحة) — لا قيمة",
-   "scope": "whole_document",
-   "scanned": "614 صفحة، منها 11 فاضية تمامًا (2 · 16 · 62 · 106 · 124 · 152 · 246 · 356 · 612 · 613 · 615)",
-   "terms": [
-    "ملوحة مياه الشرب",
-    "salinity drinking water"
-   ],
-   "method": "مسح نصي كامل لكود 246 (614 صفحة، 603 منها بطبقة نص و11 فاضية) بحثاً عن قيمة ملوحة لمياه الشرب؛ لم يوجد.",
-   "scanned_source": "measured"
-  },
-  {
-   "unit_id": "V9.8.059",
-   "type": "check",
-   "title": "سؤال قبل استخدام رقم ملوحة",
-   "body": "اسأل: ملوحة لمين؟ ماء شرب، أم ماء ري، أم ماء صرف؟ ثم: هل الرقم تصنيف أم حد؟ الرقم بلا هذين الجوابين لا يصلح لقرار.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA"
-  },
-  {
-   "unit_id": "V9.8.060",
-   "type": "concept",
-   "title": "النترات من الأنشطة الزراعية",
-   "body": "النترات والنتريت مصنّفتان ضمن المواد ذات الأصل الزراعي التي لها دلالة صحية في مياه الشرب.",
-   "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
-   "quote": "Nitrate may be present as a consequence of tillage… from the application of excess inorganic or organic fertilizer and in slurry from animal production"
-  },
-  {
-   "unit_id": "V9.8.061",
-   "type": "number",
-   "title": "حد صحي: النترات ٥٠ ملغم/لتر كـ NO3",
-   "body": "قيمة النترات ٥٠ ملغم/لتر كـ NO3، من جدول المواد ذات الأصل الزراعي. القيمة مبنية على أثر قصير المدى وهي حامية للأثر طويل المدى، وأساسها دراسات لم تُظهر أثرًا صحيًّا عند الرضّع تحت هذا التركيز.",
-   "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Based on short-term effects, but protective for long-term effects"
-  },
-  {
-   "unit_id": "V9.8.062",
-   "type": "number",
-   "title": "حد صحي: النتريت ٣ ملغم/لتر كـ NO2",
-   "body": "قيمة النتريت ٣ ملغم/لتر كـ NO2، مبنية على أثر قصير المدى (الميثيموغلوبينية عند الرضّع) وحامية للأثر طويل المدى، ومحسوبة على أكثر الفئات حساسية: الرضّع تحت ٦ أشهر المعتمدون على الحليب المجفف.",
-   "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Nitrite (as NO2-) 3 000 3 Based on short-term effects, but protective for long-term effects (جدول ٨.١٤، ص198)"
-  },
-  {
-   "unit_id": "V9.8.063",
-   "type": "rule",
-   "title": "الرقم يُنسب إلى صيغته دائمًا",
-   "body": "الرقم نفسه يعني أشياء مختلفة بحسب الصيغة التي نُسب إليها: NO3 أم NO2 أم النتروجين. القاعدة: اكتب الصيغة مع الرقم في كل بطاقة وكل جدول.",
-   "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water",
-   "figure": "V9_F33.svg"
-  },
-  {
-   "unit_id": "V9.8.064",
-   "type": "number",
-   "title": "حد صحي مؤقت: السيلينيوم ٠٫٠٤ ملغم/لتر",
-   "body": "قيمة السيلينيوم في جدول المواد ذات المنشأ الطبيعي ٤٠ ميكروغرام/لتر أي ٠٫٠٤ ملغم/لتر، وهي قيمة مؤقتة معلَّمة بحرف (P).",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Selenium 40 (P) 0.04 (P) (جدول ٨.٩، ص192)"
-  },
-  {
-   "unit_id": "V9.8.065",
-   "type": "concept",
-   "title": "النتريت والخطر الحاد",
-   "body": "حماية الرضع من الميثيموغلوبينية مرتبطة بقيمة النتريت، ولهذا تُبنى قيمة النتريت على أثر قصير المدى.",
-   "source_ref": "كود 246 · ص 438 · الباب 12 — Chemical fact sheets",
-   "quote": "Nitrate can reach both surface water and groundwater as a consequence of agricultural activity… from wastewater disposal and from oxidation of nitrogenous waste products"
-  },
-  {
-   "unit_id": "V9.8.066",
-   "type": "rule",
-   "title": "النترات والنتريت لا يُخلطان في بطاقة واحدة",
-   "body": "بطاقة واحدة تحمل رقمين لصيغتين تُنتج خطأ قراءة شبه مؤكد. لكل صيغة بطاقتها ووحدتها وحدّها.",
-   "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 (جدول ٨.١٤، ص198)"
-  },
-  {
-   "unit_id": "V9.8.067",
-   "type": "check",
-   "title": "سؤال: بأي صيغة كُتب الرقم؟",
-   "body": "إن لم يكن الجواب واضحًا في السطر نفسه، فالسطر ناقص ويُعاد كتابته.",
-   "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.068",
-   "type": "number",
-   "title": "حد صحي: الفلورايد ١٫٥ ملغم/لتر",
-   "body": "قيمة الفلورايد في جدول المواد ذات المنشأ الطبيعي ١٫٥ ملغم/لتر. الرقم حد صحي، ويُكتب مع وحدته في العنوان نفسه.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Fluoride 1500 1.5 — Volume of water consumed and intake from other sources should be considered when setting national standards (جدول ٨.٩، ص192)"
-  },
-  {
-   "unit_id": "V9.8.069",
-   "type": "rule",
-   "title": "المدخول الكلي لا ماء الشرب وحده",
-   "body": "عند هذه القيمة: الماء ليس المصدر الوحيد للفلورايد. الحد الوطني يُبنى على مجموع المدخول، لا على كوب الماء وحده.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Volume of water consumed and intake from other sources should be considered when setting national standards"
-  },
-  {
-   "unit_id": "V9.8.070",
-   "type": "concept",
-   "title": "الفلورايد في خانة المنشأ الطبيعي",
-   "body": "الجدول الذي ترد فيه قيمة الفلورايد مخصص للمواد التي تصل إلى الماء من الصخور والتربة. لذلك يُتوقع وجودها في مياه جوفية دون أي نشاط بشري.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Table 8.9 Guideline values for naturally occurring chemicals that are of health significance in drinking-water (ص192)"
-  },
-  {
-   "unit_id": "V9.8.071",
-   "type": "rule",
-   "title": "قيمة الماء لا تُنقل إلى ماء الري",
-   "body": "حد الفلورايد في مياه الشرب لا يصلح حدًّا لمياه الري ولا للماشية. لكل استخدام مرجعه وحسابه.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.072",
-   "type": "concept",
-   "title": "القيمة نهائية لا مؤقتة",
-   "body": "سطر الفلورايد في الجدول لا يحمل علامة القيمة المؤقتة. هذا فرق عملي: القيمة تُنقل كحد نهائي، بخلاف القيم المعلَّمة بحرف (P).",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Fluoride 1500 1.5"
-  },
-  {
-   "unit_id": "V9.8.073",
-   "type": "mistake",
-   "title": "خطأ: رقم بلا وحدة أو بلا نوع حد",
-   "body": "بطاقة تقول «الفلورايد ١٫٥» دون ملغم/لتر ودون كلمة «حد صحي» تُقرأ كأنها كمية لا حدًّا. العنوان يجب أن يحمل النوع والوحدة.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.074",
-   "type": "concept",
-   "title": "الرقم يُقرأ مع سطر ملاحظاته",
-   "body": "سطور الجداول تحمل ملاحظات تُغيّر معنى الرقم، مثل مراعاة المدخول الكلي أو أساس اشتقاق القيمة. قراءة العمود وحده تُسقط نصف المعلومة.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Volume of water consumed and intake from other sources should be considered when setting national standards"
-  },
-  {
-   "unit_id": "V9.8.075",
-   "type": "check",
-   "title": "سؤال: هل المدخول الكلي محسوب؟",
-   "body": "إن كانت الإجابة لا، فالحد الوطني المطلوب ليس هو رقم المرجع كما هو.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.076",
-   "type": "rule",
-   "title": "لا حد صحي للحديد",
-   "body": "الحديد في جدول ما لا حد صحي له. سببه أن القيم التي تسبب مشاكل مظهر وطعم تسبق أي أثر صحي معروف.",
-   "source_ref": "كود 246 · ص 191 · الباب 8 — Chemical aspects",
-   "quote": "Not of health concern at levels causing acceptability problems"
-  },
-  {
-   "unit_id": "V9.8.077",
-   "type": "concept",
-   "title": "الحديد الثنائي لا يُرى في البئر",
-   "body": "مياه جوفية لا هوائية قد تحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر دون لون ولا عكارة عند الضخ. التغيّر يبدأ بعد التلامس مع الهواء.",
-   "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
-   "quote": "Anaerobic groundwater may contain ferrous iron at concentrations up to several milligrams per litre without discoloration or turbidity… when directly pumped from a well",
-   "figure": "V9_F32.svg"
-  },
-  {
-   "unit_id": "V9.8.078",
-   "type": "number",
-   "title": "حد صحي مؤقت: المنجنيز ٠٫٠٨ ملغم/لتر",
-   "body": "قيمة المنجنيز ٠٫٠٨ ملغم/لتر (٨٠ ميكروغرام/لتر) للشكل الكلي، وهي قيمة مؤقتة كما ينص الجدول. الرقم مأخوذ من النسخة المصحَّحة ٢٠٢٣.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Manganese 80 (P) 0.08 (P) For total manganese. Aesthetic as well as health aspects should be considered when setting national standards (جدول ٨.٩، ص192)"
-  },
-  {
-   "unit_id": "V9.8.079",
-   "type": "rule",
-   "title": "تصحيح ٢٠٢٣: عمودا الوحدات في جدول المنجنيز كانا مقلوبين",
-   "body": "ملف التصحيحات ينص على أن عمودي الوحدات في سطر المنجنيز كانا متبادلين، وأن الصواب ٨٠ ميكروغرام/لتر أي ٠٫٠٨ ملغم/لتر. من ينقل الرقم من نسخة غير مصحَّحة يقلب المعنى بمعامل ألف.",
-   "source_ref": "كود 247 · ص 2",
-   "quote": "Delete: Manganese 80 (P) [mg/l] 0.08 (P) [ug/l] → Insert: 0.08 (P) [mg/l] 80 (P) [ug/l]"
-  },
-  {
-   "unit_id": "V9.8.080",
-   "type": "rule",
-   "title": "الحد للمنجنيز الكلي",
-   "body": "سطر المنجنيز في الجدول محدد بأنه للمنجنيز الكلي، أي مجموع صوره في الماء، لا لصورة واحدة مقاسة.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Manganese 80 (P) 0.08 (P) For total manganese (جدول ٨.٩، ص192)"
-  },
-  {
-   "unit_id": "V9.8.081",
-   "type": "example",
-   "title": "مثال · بقع منجنيز تحت الحد الصحي",
-   "body": "ماء بتركيز منجنيز أقل من الحد الصحي المؤقت قد يترك بقعًا على الغسيل والأدوات، لأن أكاسيد المنجنيز تترسب عند تركيزات منخفضة تصل إلى ٠٫٠٢ ملغم/لتر. الشكوى مظهرية، والقراءة تحتاج الحدين معًا.",
-   "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
-   "quote": "At levels as low as 0.02 mg/l, manganese as insoluble manganese oxides… may cause discoloured water and staining of laundry and plumbing fixtures"
-  },
-  {
-   "unit_id": "V9.8.082",
-   "type": "concept",
-   "title": "الحد الصحي وحد القبول يُراعيان معًا",
-   "body": "في حالة المنجنيز يحتاج واضع الحد الوطني إلى النظر في الحد الصحي المؤقت وفي عتبة الشكوى على المظهر في الوقت نفسه. الاعتماد على أحدهما وحده يعطي قرارًا ناقصًا.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Aesthetic as well as health aspects should be considered when setting national standards"
-  },
-  {
-   "unit_id": "V9.8.083",
-   "type": "check",
-   "title": "سؤال: أي منجنيز وأي نسخة؟",
-   "body": "السؤالان يُطرحان معًا: هل الرقم للمنجنيز الكلي؟ وهل مصدره النسخة المصحَّحة ٢٠٢٣؟ إن غاب أحدهما فالبطاقة غير جاهزة.",
-   "source_ref": "كود 247 · ص 2",
-   "quote": "Manganese 0.08 (P) / 80 (P) For total manganese. Aesthetic as well as health aspects should be considered when setting national standards (جدول A3.3، ص527)"
-  },
-  {
-   "unit_id": "V9.8.084",
-   "type": "concept",
-   "title": "المعادن الثقيلة ليست حدًّا واحدًا",
-   "body": "لكل معدن رقمه وصفحته وأساس اشتقاقه. جمعها في «حد للمعادن الثقيلة» يُنشئ رقمًا لا وجود له في أي جدول.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.085",
-   "type": "number",
-   "title": "حد صحي: الزرنيخ ٠٫٠١ ملغم/لتر",
-   "body": "قيمة الزرنيخ في جدول المواد ذات المنشأ الطبيعي ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر.",
-   "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Arsenic 10 (A, T) 0.01 (A, T) (جدول ٨.٩، ص192)"
-  },
-  {
-   "unit_id": "V9.8.086",
-   "type": "number",
-   "title": "حد صحي: الكادميوم ٠٫٠٠٣ ملغم/لتر",
-   "body": "قيمة الكادميوم ٣ ميكروغرام/لتر أي ٠٫٠٠٣ ملغم/لتر، وهي في جدول المواد الآتية من مصادر صناعية ومساكن بشرية (جدول ٨.١١)، لا في جدول المواد ذات المنشأ الطبيعي (جدول ٨.٩).",
-   "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects",
-   "quote": "chemicals from industrial sources and human dwellings"
-  },
-  {
-   "unit_id": "V9.8.087",
-   "type": "number",
-   "title": "حد صحي: الرصاص ٠٫٠١ ملغم/لتر",
-   "body": "قيمة الرصاص ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر. الرقم يُنقل بعلامته التحذيرية من حيث المصدر: الرصاص قد يأتي من الشبكة لا من الماء الجوفي.",
-   "source_ref": "كود 246 · ص 527 · الباب ملحق 3 Chemical summary tables",
-   "quote": "Lead 0.01 (A, T) 10 (A, T) (جدول A3.3، ص527)"
-  },
-  {
-   "unit_id": "V9.8.088",
-   "type": "number",
-   "title": "حد صحي: الزئبق ٠٫٠٠٦ ملغم/لتر",
-   "body": "قيمة الزئبق ٦ ميكروغرام/لتر أي ٠٫٠٠٦ ملغم/لتر، محددة للمركبات غير العضوية. الصيغة جزء من الحد.",
-   "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects",
-   "quote": "Mercury 6 0.006 For inorganic mercury (جدول ٨.١١، ص194)"
-  },
-  {
-   "unit_id": "V9.8.089",
-   "type": "number",
-   "title": "حد صحي: النيكل ٠٫٠٧ ملغم/لتر",
-   "body": "قيمة النيكل ٧٠ ميكروغرام/لتر أي ٠٫٠٧ ملغم/لتر، ومبنية على أثر طويل المدى.",
-   "source_ref": "كود 246 · ص 527 · الباب ملحق 3 Chemical summary tables",
-   "quote": "Nickel 0.07 70 Based on long-term effects, but protective for short-term effects (جدول A3.3، ص527)"
-  },
-  {
-   "unit_id": "V9.8.090",
-   "type": "number",
-   "title": "حد صحي للنحاس ٢ ملغم/لتر، والتلوين عتبة قبول أدنى",
-   "body": "قيمة النحاس ٢ ملغم/لتر، وهي الحد الصحي، والماء عنده مقبول طعمًا. أما التلوين فيبدأ عند تركيزات أعلى من ١ ملغم/لتر، وفوق ٥ ملغم/لتر يظهر لون وطعم مر. ومصدر النحاس في الشبكة غالبًا تآكل المواسير، وتركيزه في الماء الراكد أعلى منه في الماء الجاري. فلا تُقرأ القيمة كأنها عتبة مظهر.",
-   "source_ref": "كود 246 · ص 243، 369، 525",
-   "quote": "it should be acceptable at the health-based guideline value of 2 mg/l"
-  },
-  {
-   "unit_id": "V9.8.091",
-   "type": "check",
-   "title": "سؤال: هل الرقم من الجدول الصحيح؟",
-   "body": "قيم المعادن موزعة على أكثر من جدول. اذكر الجدول مع الصفحة، وإلا فأنت لا تعرف من أين جاء الرقم.",
-   "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.092",
-   "type": "concept",
-   "title": "التلوث يُقرأ من مصدره لا من رقمه",
-   "body": "قبل أن تقرأ التركيز، حدّد المصدر المحتمل: صرف صحي، صناعة، نشاط زراعي، تعدين. كل مصدر يترك بصمة مختلفة في مجموعة المواد المرفوعة.",
-   "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
-   "quote": "Most chemicals that may arise from agriculture are pesticides… Contamination can result from application and subsequent movement following rainfall or from inappropriate disposal methods (8.5.3، ص195)"
-  },
-  {
-   "unit_id": "V9.8.093",
-   "type": "concept",
-   "title": "ارتفاع النترات مؤشر على تلوث من السطح",
-   "body": "النترات المرتفعة في مياه جوفية ضحلة مؤشر على تلوث من نشاط بشري في السطح. النترات تصل إلى المياه الجوفية من النشاط الزراعي، ومن التخلص من مياه الصرف، ومن أكسدة الفضلات النيتروجينية. التركيز يحمل معلومة عن المسار بقدر ما يحمل معلومة عن الكمية.",
-   "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
-   "quote": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production (8.5.3، ص195)"
-  },
-  {
-   "unit_id": "V9.8.094",
-   "type": "example",
-   "title": "مثال · كلوريد مرتفع قرب الساحل",
-   "body": "بئر قريب من الساحل يعطي كلوريدًا مرتفعًا. الكلوريد له مصادر متعددة، منها تسرب المياه المالحة، فلا يُقرأ الرقم تلقائيًّا كتلوث من الصرف. القرار يحتاج عينات إضافية ومعلومات الموقع قبل نسبة المصدر إلى مصدره.",
-   "source_ref": "كود 246 · ص 361 · الباب 12 — Chemical fact sheets",
-   "quote": "Chloride in drinking-water originates from natural sources, sewage and industrial effluents, urban runoff containing de-icing salt and saline intrusion"
-  },
-  {
-   "unit_id": "V9.8.095",
-   "type": "rule",
-   "title": "حدود القراءة تُكتب مع الرقم",
-   "body": "عند قراءة عينة واحدة لا يمكن الفصل بين مصدرين محتملين بلا عينات إضافية. القاعدة: اكتب حدود الاستنتاج مع الاستنتاج، لا بعده.",
-   "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.096",
-   "type": "concept",
-   "title": "المراقبة التشغيلية تكشف التغيّر قبل الحد",
-   "body": "هناك فرق بين مراقبة تشغيلية مستمرة وقياس عند الحد. التغيّر في مؤشر تشغيلي يُنبّه قبل أن يصل أي رقم إلى حدّه.",
-   "source_ref": "كود 246 · ص 62 · الباب 4 — Water safety plans",
-   "quote": "operational monitoring parameters… for which limits can be set to define the operational effectiveness of the activity"
-  },
-  {
-   "unit_id": "V9.8.097",
-   "type": "mistake",
-   "title": "خطأ: الحكم على التلوث من رقم واحد",
-   "body": "رقم واحد فوق الحد لا يثبت تلوثًا ولا يحدد مصدره، ورقم واحد تحت الحد لا ينفي وجود مسار تلوث. الحكم يحتاج فرضية وعينة مناسبة لها.",
-   "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.098",
-   "type": "concept",
-   "title": "بصمة المصدر تظهر في مجموعة مواد لا في مادة",
-   "body": "التمييز بين تلوث زراعي وتلوث صرف صحي لا يعتمد على النترات وحدها، بل على مجموعة المواد معًا ومعها معلومات الموقع والعمق.",
-   "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.099",
-   "type": "check",
-   "title": "سؤال: ما فرضية التلوث قبل العينة؟",
-   "body": "إن لم تكن هناك فرضية مكتوبة قبل أخذ العينة، فاختيار الموقع والعمق والتوقيت لم يكن مبنيًّا على شيء.",
-   "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects"
-  },
-  {
-   "unit_id": "V9.8.100",
-   "type": "concept",
-   "title": "لماذا المعاينة أصعب من التحليل",
-   "body": "كثير من المكوّنات في الماء الجوفي غير مستقرة: تتغيّر بعد لحظة الجمع. لذلك تحتاج طرق جمع خاصة وتحليلًا ميدانيًا فوريًا، ولا يكفي أن يكون المختبر جيدًا.",
-   "source_ref": "كود 65 · ص 1",
-   "quote": "The unstable nature of many chemical and physical constituents in ground water requires special collection procedures and field analysis immediately after collection"
-  },
-  {
-   "unit_id": "V9.8.101",
-   "type": "rule",
-   "title": "افترض الفرضية الجيوكيميائية قبل أخذ العينات",
-   "body": "قبل جمع أي عينة، يلزم تصوّر مبدئي للضوابط الجيوكيميائية التي تحكم ماء الخزان. بدونه تجمع عينات لا تجيب على سؤال، وتضيّع تحليلًا كان يمكن أن يكون حاسمًا.",
-   "source_ref": "كود 65 · ص 2",
-   "quote": "A working hypothesis on geochemical controls affecting the water in an aquifer is essential before collection of water samples is begun"
-  },
-  {
-   "unit_id": "V9.8.102",
-   "type": "rule",
-   "title": "سجّل بناء البئر وبيانات التشغيل",
-   "body": "سجل الحفر الذي يوضح بناء البئر ووصف الطبقات المخترقة ضروري لتفسير التحليل. ومع أي بئر تُسجَّل بيانات التصريف ومدة الضخ قبل أخذ العينة.",
-   "source_ref": "كود 65 · ص 4",
-   "quote": "A driller log that gives the construction details of the well as well as a lithologic description of the units penetrated is essential"
-  },
-  {
-   "unit_id": "V9.8.103",
-   "type": "rule",
-   "title": "خذ العينة قرب رأس البئر",
-   "body": "الجمع قرب رأس البئر يقلّل ثلاثة أخطاء في وقت واحد: احتمال التلوث، وترسيب المواد الذائبة، وفقد الغازات الذائبة.",
-   "source_ref": "كود 65 · ص 4",
-   "quote": "Potential contamination, precipitation of solutes, and loss of dissolved gases can be minimized by collecting the sample as close to the wellhead as possible"
-  },
-  {
-   "unit_id": "V9.8.104",
-   "type": "concept",
-   "title": "أدوات الجمع قد تلوّث العينة",
-   "body": "العينة المأخوذة بجرافة أو بكوب قد تختلط بماء راكد في البئر، وقد تلتقط جزيئات من القاع، وقد تتلوث بالأكسجين. ولذلك يُفضّل البناء البلاستيكي أو الفولاذ المقاوم للصدأ عند تحليل العناصر النادرة.",
-   "source_ref": "كود 65 · ص 6",
-   "quote": "Plastic and stainless-steel construction is preferable if analyses are to be made for trace metals"
-  },
-  {
-   "unit_id": "V9.8.105",
-   "type": "rule",
-   "title": "الترشيح في الميدان وبلا هواء",
-   "body": "الترشيح بالضغط من داخل البئر يمنع تلامس العينة مع الهواء. وقبل جمع المرشَّح تُغسل الوحدة بثلاثة إلى أربعة أحجام مرشَّح لتُزال بقايا الماء الملامس للهواء والشوائب الذائبة.",
-   "source_ref": "كود 65 · ص 7، 8",
-   "quote": "three or four filter volumes"
-  },
-  {
-   "unit_id": "V9.8.106",
-   "type": "concept",
-   "title": "مرشّح ٠٫١ ميكرومتر: حالة خاصة",
-   "body": "استخدام مرشّح ٠٫١ ميكرومتر يقلل التباين بين عينات العناصر النادرة، لكنه يحتاج زمنًا أطول بكثير لأن المسام تسدّ سريعًا بالعالق. لذلك يُستخدم في حالات خاصة لا كقاعدة.",
-   "source_ref": "كود 65 · ص 8",
-   "quote": "The use of 0.1-micrometre filter membrane may reduce variance of trace metals between aliquots… requires considerably more filtration time because of rapid plugging… only in special situations"
-  },
-  {
-   "unit_id": "V9.8.107",
-   "type": "concept",
-   "title": "الانحياز شيء والدقة شيء آخر",
-   "body": "طريقة تحليل جديدة قد تكون أدق من الطريقة المعتمدة ومع ذلك تحمل انحيازًا موجبًا: نتائجها متقاربة حول قيمة أعلى من الحقيقية. لذلك تُقرأ الدقة والانحياز معًا، لا واحدًا بدل الآخر.",
-   "source_ref": "كود 66 · ص 20",
-   "quote": "the new method has better precision than the accepted method, but shows a positive bias"
-  },
-  {
-   "unit_id": "V9.8.108",
-   "type": "rule",
-   "title": "قابلية المقارنة شرط في البيانات",
-   "body": "البيانات التحليلية يجب أن تكون قابلة للمقارنة أين ومتى ما حُلّلت، وأي طريقة أو تقنية تُتبع. بدون هذا الشرط لا يمكن قراءة اتجاه في ماء خزان عبر سنوات.",
-   "source_ref": "كود 66 · ص 2",
-   "quote": "Analytical data must be comparable no matter when and where the analyses were made and what methodology and specialized techniques were followed"
-  }
- ]
+  "volume": 9,
+  "chapter": "ch08",
+  "order": 8,
+  "kicker": "الموديول الثامن",
+  "title_ar": "جودة المياه الجوفية",
+  "title_en": "Groundwater Quality",
+  "count": 108,
+  "cards": [
+    {
+      "unit_id": "V9.8.001",
+      "type": "concept",
+      "title": "ما الذي يُقاس في الحقل وما الذي يُقاس في المعمل",
+      "body": "بعض المعاملات تُقاس في موقع البئر لحظة السحب، وبعضها لا يبقى كما هو حتى يصل المعمل. قبل أن تكتب أي رقم، اسأل: هل قُرئ في الحقل أم في المعمل؟",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects"
+    },
+    {
+      "unit_id": "V9.8.002",
+      "type": "concept",
+      "title": "القبول جزء من الجودة لا زينة عليها",
+      "body": "الماء الذي يُرفض شكله أو طعمه أو رائحته يدفع الناس إلى مصدر آخر أقل أمانًا. لذلك يُتعامل مع العكارة واللون والطعم كأسباب حقيقية لفقد الثقة في المصدر، لا كتفاصيل تجميلية.",
+      "source_ref": "كود 246 · ص 237 · الباب 10 — Acceptability aspects",
+      "quote": "Water that is aesthetically unacceptable… could lead to the use of water from sources that are less safe"
+    },
+    {
+      "unit_id": "V9.8.003",
+      "type": "number",
+      "title": "حد قبول: العكارة ٤ وحدات قياس عكارة",
+      "body": "الماء الذي لا تتجاوز عكارته ٤ وحدات قياس عكارة لا تُرى عكارته بالعين، وما زاد عن ذلك يُرى. هذا حد قبول تعبيري عن المظهر، وليس حدًّا صحيًّا.",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
+      "quote": "Below 4 NTU… detected only using instruments, but at 4 NTU and above… can be visible"
+    },
+    {
+      "unit_id": "V9.8.004",
+      "type": "number",
+      "title": "قيمة تشغيلية: ٠٫٥ و٠٫٢ وحدة قبل التعقيم وفي المتوسط",
+      "body": "في الإمدادات الكبيرة يُطلب أن تكون العكارة أقل من ٠٫٥ وحدة قبل التعقيم، وبمتوسط لا يزيد على ٠٫٢ وحدة. هذان رقمان تشغيليان لضمان فعالية التعقيم، وليسا حدًّا صحيًّا.",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
+      "quote": "0.5 NTU before disinfection at all times and average 0.2 NTU or less"
+    },
+    {
+      "unit_id": "V9.8.005",
+      "type": "rule",
+      "title": "العكارة مؤشر على خلل في المصدر أو الشبكة",
+      "body": "العكارة نفسها قد لا تحمل خطرًا صحيًّا مباشرًا، لكنها مؤشر على وجود جزيئات تحمي الأحياء الدقيقة أو على خلل في المصدر أو في الشبكة. لذلك تُقرأ كإنذار تشغيلي.",
+      "source_ref": "كود 246 · ص 246–247 · الباب 10 — Acceptability aspects",
+      "quote": "most particles… have no health significance… may indicate the presence of hazardous chemical and microbial contaminants"
+    },
+    {
+      "unit_id": "V9.8.006",
+      "type": "example",
+      "title": "مثال · بئر ماء صافٍ يعكر بعد التخزين",
+      "body": "بئر في مياه جوفية لا هوائية يعطي ماءً صافيًا بلا لون عند الضخ، ويحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر. بعد التخزين يتلامس الماء مع الهواء فيتأكسد الحديد ويظهر اللون والعكارة. القراءة الصحيحة: المشكلة ليست في العينة لحظة السحب، بل في التغيّر بعدها.",
+      "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
+      "quote": "Anaerobic groundwater may contain ferrous iron… On exposure to the atmosphere… oxidizes to ferric iron, giving an objectionable reddish-brown colour"
+    },
+    {
+      "unit_id": "V9.8.007",
+      "type": "number",
+      "title": "حد قبول: كبريتيد الهيدروجين ٠٫٠٥–٠٫١ ملغم/لتر",
+      "body": "عند هذا المدى تبدأ رائحة «البيض الفاسد» في الماء. التصنيف: حد قبول سببه الرائحة، ولا حد صحيًّا مشتقًّا لهذه المادة.",
+      "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
+      "quote": "a health-based guideline value has not been derived"
+    },
+    {
+      "unit_id": "V9.8.008",
+      "type": "check",
+      "title": "سؤال: هل الرقم قبول أم تشغيلي أم صحي؟",
+      "body": "قبل كتابة أي رقم في التقرير، حدّد نوعه. الرقم الذي لا تعرف نوعه لا يُكتب.",
+      "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.009",
+      "type": "concept",
+      "title": "ثلاث فئات لا فئة واحدة",
+      "body": "ثلاثة أنواع تُخلط كثيرًا: حد صحي، وحد قبول (تعبيري)، وقيمة تشغيلية. الخلط بينها يجعل رقمًا جماليًّا يبدو كأنه حد صحي، أو يجعل قيمة تشغيلية تبدو كأنها إلزام صحي.",
+      "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects",
+      "figure": "V9_F30.svg"
+    },
+    {
+      "unit_id": "V9.8.010",
+      "type": "rule",
+      "title": "معنى الحد الصحي",
+      "body": "الحد الصحي هو التركيز الذي لا يؤدي استهلاك الماء عنده طوال العمر إلى خطر صحي ملحوظ. هذا تعريف مبني على مدى العمر، لا على قياس لحظي.",
+      "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.011",
+      "type": "concept",
+      "title": "القيمة المؤقتة تُكتب بحرفها",
+      "body": "في الجداول قيم مؤقتة، وتُعلَّم بحرف. والمعاني مختلفة: (P) مؤقت بسبب عدم يقين في قاعدة البيانات الصحية، و(A) مؤقت لأن القيمة المحسوبة أقل من مستوى القياس الممكن، و(T) مؤقت لأن القيمة المحسوبة أقل مما يمكن الوصول إليه بالمعالجة العملية. فنقل قيمة مؤقتة كأنها نهائية خطأ، وقراءة (P) كأنها قيد قياس خطأ آخر.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "A, provisional guideline value because calculated guideline value is below the achievable quantification level; P, provisional guideline value because of uncertainties in the health database; T, provisional guideline value because calculated guideline value is below the level that can be achieved through practical treatment methods, source protection, etc."
+    },
+    {
+      "unit_id": "V9.8.012",
+      "type": "number",
+      "title": "حد صحي: الكروم ٠٫٠٥ ملغم/لتر",
+      "body": "قيمة الكروم في جدول المواد ذات المنشأ الطبيعي ٥٠ ميكروغرام/لتر أي ٠٫٠٥ ملغم/لتر، وهي حد صحي. وللزرنيخ والفلورايد بطاقتاهما، فلا تُجمع ثلاث مواد في بطاقة رقم واحدة.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Chromium 50 0.05 For total chromium (جدول ٨.٩، ص192)"
+    },
+    {
+      "unit_id": "V9.8.013",
+      "type": "concept",
+      "title": "ما لا حد صحي له في جدول واحد",
+      "body": "الجدول المخصص لما لا حد صحي له يضم المواد الذائبة الكلية، والعسرة، والأس الهيدروجيني، والحديد، والكلوريد، والكبريتات، والصوديوم. غياب الحد هنا مقصود وليس نقصًا في البيانات.",
+      "source_ref": "كود 246 · ص 191 · الباب 8 — Chemical aspects",
+      "quote": "Table 8.8 Naturally occurring chemicals for which guideline values have not been established — Reason for not establishing a guideline value / Remarks: Total dissolved solids · Hardness · pH · Iron · Chloride · Sulfate · Sodium — \"Not of health concern at levels found in drinking-water\" و«May affect acceptability of drinking-water (see chapter 10)»"
+    },
+    {
+      "unit_id": "V9.8.014",
+      "type": "concept",
+      "title": "جدول منفصل لما يأتي من الزراعة",
+      "body": "المواد ذات الأصل الزراعي — ومنها النترات والنتريت — لها جدول خاص. الرقم يُقرأ من هذا الجدول، لا من جدول المواد الطبيعية.",
+      "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
+      "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water — Non-pesticides: Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 (ص198)"
+    },
+    {
+      "unit_id": "V9.8.015",
+      "type": "rule",
+      "title": "لا تُقارن قيمة مؤقتة بحد نهائي بلا ذكر الحالة",
+      "body": "إذا كانت إحدى القيمتين مؤقتة، فالمقارنة نفسها تحتاج إلى سطر يوضح ذلك. الرقمان قد يكونان متساويين ومع ذلك مختلفين في درجة الثبوت.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.016",
+      "type": "check",
+      "title": "سؤال: من أي جدول قرأت الرقم؟",
+      "body": "لكل جدول بابُه. اذكر الجدول والصفحة، وإلا صار الرقم بلا سند.",
+      "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.017",
+      "type": "concept",
+      "title": "ما تعنيه المواد الذائبة الكلية",
+      "body": "المواد الذائبة الكلية مجموع ما يحمله الماء ذائبًا. أثرها المباشر على المستخدم ليس الطعم وحده: التركيزات العالية تسبب ترسيبًا زائدًا في المواسير والسخانات والغلايات والأجهزة المنزلية.",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
+      "quote": "excessive scaling in water pipes, heaters, boilers and household appliances"
+    },
+    {
+      "unit_id": "V9.8.018",
+      "type": "number",
+      "title": "حد القبول في الطعم: ٦٠٠ ملغم/لتر",
+      "body": "نوع الحد: قبول. ماء بمواد ذائبة كلية أقل من نحو ٦٠٠ ملغم/لتر يُعد طعمه مقبولًا عمومًا. والماء يصبح غير مستساغ بدرجة واضحة ومتزايدة فوق نحو ١٠٠٠ ملغم/لتر.",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
+      "quote": "less than about 600 mg/l… good; …unpalatable at TDS levels greater than about 1000 mg/l"
+    },
+    {
+      "unit_id": "V9.8.019",
+      "type": "rule",
+      "title": "لا حد صحي للمواد الذائبة الكلية",
+      "body": "نوع الحد: لا حد صحي. المواد الذائبة الكلية مصنّفة ضمن ما لا يُسبب قلقًا صحيًا عند المستويات الموجودة في مياه الشرب، ويحيل أثرها إلى القبول لا إلى الصحة.",
+      "source_ref": "كود 246 · ص 246 · الباب 8 — Chemical aspects",
+      "quote": "No health-based guideline value for TDS has been proposed"
+    },
+    {
+      "unit_id": "V9.8.020",
+      "type": "mistake",
+      "title": "رقم المواد الذائبة يُكتب كأنه حد صحي",
+      "body": "أكثر خطأ متوقع في هذا البند: بطاقة أو جدول يقول «الحد ١٠٠٠ ملغم/لتر» بلا نوع الحد. الرقم هنا عتبة قبول في الطعم، لا حدًّا صحيًّا، وخلطهما يجعل القارئ يظن أن ما فوقه خطر صحي وهو ليس كذلك.",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
+      "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. No health-based guideline value for TDS has been proposed (الباب 10، ص246)"
+    },
+    {
+      "unit_id": "V9.8.021",
+      "type": "concept",
+      "title": "الوحدة التي تُكتب بها",
+      "body": "المواد الذائبة الكلية تُكتب بملغم/لتر. ووحدة «جزء في المليون» تُستخدم في تقارير قديمة، وهي في الماء قريبة من ملغم/لتر، لكن الخلط بين الوحدتين في جدول واحد يجعل الأرقام غير قابلة للمقارنة.",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
+      "quote": "The palatability of water with a total dissolved solids (TDS) level of less than about 600 mg/l is generally considered to be good; drinking-water becomes significantly and increasingly unpalatable at TDS levels greater than about 1000 mg/l. (الباب 10، ص246)"
+    },
+    {
+      "unit_id": "V9.8.022",
+      "type": "rule",
+      "title": "الرقم بلا طريقة قياس لا يُقارن",
+      "body": "قيمة المواد الذائبة الكلية قد تُقاس بالوزن بعد التبخير، وقد تُحسب من تحليل الأيونات. قبل مقارنة رقمين، تأكد أن الاثنين من طريقة واحدة، وإلا فأنت تقارن تقديرين لا قياسين.",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects"
+    },
+    {
+      "unit_id": "V9.8.023",
+      "type": "concept",
+      "title": "علاقة المواد الذائبة بالتوصيل الكهربائي",
+      "body": "المواد الذائبة الكلية والتوصيل الكهربائي يقيسان الشيء نفسه من زاويتين: الأول كتلة، والثاني قدرة المحلول على تمرير التيار. والعلاقة مذكورة نوعيًّا فقط، بلا معامل تحويل رقمي، وهي في الماء الطبيعي تقريبية لأن التوصيل يعتمد على نوع الأيونات لا على كتلتها وحدها.",
+      "source_ref": "كود 65 · ص 9",
+      "quote_visual_verified": 9,
+      "quote": "Specific conductance, which is a measure of the ionized salts, gives an indication of the concentration of dissolved solids in the water (كود 65، ص9-10)",
+      "figure": "V9_F31.svg"
+    },
+    {
+      "unit_id": "V9.8.024",
+      "type": "absence",
+      "title": "فجوة معلنة: معامل تحويل بين التوصيل والمواد الذائبة",
+      "body": "المواصفة تحتاج ربطًا بين التوصيل الكهربائي والمواد الذائبة الكلية. لا معامل تحويل في المرجع الصحي، ولا مصدر معتمد في المكتبة يعطي معاملًا لمياه الشرب. الحالة: فجوة معلنة، ولا يُكتب معامل من الذاكرة.",
+      "source_ref": "فحص كود 246 كاملًا (614 صفحة) — لا قيمة",
+      "scope": "whole_document",
+      "scanned": "614 صفحة، منها 11 فاضية تمامًا (2 · 16 · 62 · 106 · 124 · 152 · 246 · 356 · 612 · 613 · 615)",
+      "terms": [
+        "معامل تحويل بين التوصيل والمواد الذائبة",
+        "conductivity to TDS conversion factor"
+      ],
+      "method": "مسح نصي كامل لكود 246 (614 صفحة، 603 منها بطبقة نص و11 فاضية) بحثاً عن معامل تحويل بين التوصيل الكهربائي والمواد الذائبة الكلية لمياه الشرب؛ لم يوجد.",
+      "scanned_source": "measured"
+    },
+    {
+      "unit_id": "V9.8.025",
+      "type": "check",
+      "title": "سؤال قبل استخدام أي رقم مواد ذائبة",
+      "body": "اسأل عن كل رقم: هل هو عتبة قبول أم حد صحي؟ وهل قيس أم حُسب؟ وإن حُسب، فمن أي طريقة وبأي معامل؟ الأسئلة الثلاثة تكشف معظم الأخطاء في هذا البند.",
+      "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects"
+    },
+    {
+      "unit_id": "V9.8.026",
+      "type": "concept",
+      "title": "ما يقيسه التوصيل الكهربائي",
+      "body": "قدرة المحلول على تمرير التيار الكهربائي دالة في تركيز الأيونات وشحنتها وفي سرعة حركتها تحت فرق جهد. لذلك هو مقياس لمحتوى الأملاح المذابة لا لنوعها.",
+      "source_ref": "كود 65 · ص 10",
+      "quote": "The ability of a solution to conduct an electrical current is a function of the concentration and charge of the ions… and of the rate at which the ions can move"
+    },
+    {
+      "unit_id": "V9.8.027",
+      "type": "rule",
+      "title": "التوصيل يُقاس في الميدان",
+      "body": "قيمة التوصيل تتغيّر بتغيّر الظروف بين لحظة أخذ العينة ولحظة التحليل. الحصول على قيمة ميدانية دقيقة أمر جوهري لا رفاهية.",
+      "source_ref": "كود 65 · ص 10",
+      "quote": "it is essential to obtain an accurate field determination"
+    },
+    {
+      "unit_id": "V9.8.028",
+      "type": "number",
+      "title": "وحدات التوصيل الكهربائي",
+      "body": "الوحدة المستخدمة في المصدر ميكرومهوس لكل سنتيمتر. وفي أدبيات الري تُستخدم الملّيمْهو لكل سنتيمتر، وهي تساوي الديسيسيمنز لكل متر. التحويل بينهما حسابي: ١ ملّيمْهو/سم = ١٠٠٠ ميكرومْهو/سم.",
+      "source_ref": "كود 65 · ص 10",
+      "quote": "The value obtained should be 1,000 micromhos/cm, regardless of the ambient temperature (كود 65، ص10)"
+    },
+    {
+      "unit_id": "V9.8.029",
+      "type": "rule",
+      "title": "المعايرة بمحلول قياسي قبل القياس",
+      "body": "محلول كلوريد البوتاسيوم العياري ٠٫٠٠٧٠٢ عياري يعطي ١٠٠٠ ميكرومهو/سم. يُقرأ عليه الجهاز، ويُفحص به في الوقت نفسه تعويض الحرارة والخلية والدائرة الكهربائية.",
+      "source_ref": "كود 65 · ص 10، 11",
+      "quote": "A 0.00702 N potassium chloride (KCl) solution (dissolve 0.5234 g KCl dried at 180C for 1 hour in distilled water and dilute to exactly 1 litre) has a specific conductance of 1,000 micromhos/cm at 25C"
+    },
+    {
+      "unit_id": "V9.8.030",
+      "type": "concept",
+      "title": "الحرارة تغيّر القراءة",
+      "body": "توصيل المحلول نفسه يتغيّر بتغيّر حرارته، ولهذا تُصحَّح القراءات إلى حرارة مرجعية، ويُفحص تعويض الحرارة عند المعايرة. قراءة بلا حرارة مرجعية ليست رقمًا قابلًا للمقارنة.",
+      "source_ref": "كود 65 · ص 11",
+      "quote": "Figure 6 - Specific conductance of a 0.00702 N potassium chloride solution at various temperatures (كود 65، ص11)"
+    },
+    {
+      "unit_id": "V9.8.031",
+      "type": "concept",
+      "title": "التوصيل والملوحة: مقياس واحد وسياقان",
+      "body": "التوصيل الكهربائي هو المقياس العملي لملوحة الماء. لكن ما يعنيه رقم معيّن يختلف باختلاف الاستخدام: مياه شرب، أو مياه ري، أو ماء صرف. الرقم نفسه لا يحمل حكمه معه.",
+      "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+      "quote": "electrical conductivity of irrigation water including effective precipitation in millimhos per centimeter"
+    },
+    {
+      "unit_id": "V9.8.032",
+      "type": "absence",
+      "title": "فجوة معلنة: لا قيمة توصيل لمياه الشرب",
+      "body": "المواصفة تطلب بند التوصيل الكهربائي. لا قيمة توصيل لمياه الشرب في المرجع الصحي، ولا مصدر معتمد في المكتبة يضعها. الحالة: فجوة معلنة، ولا تُستعار قيمة من مجال الري لتملأها.",
+      "source_ref": "فحص كود 246 كاملًا (614 صفحة) — لا قيمة",
+      "scope": "whole_document",
+      "scanned": "614 صفحة، منها 11 فاضية تمامًا (2 · 16 · 62 · 106 · 124 · 152 · 246 · 356 · 612 · 613 · 615)",
+      "terms": [
+        "قيمة توصيل لمياه الشرب",
+        "specific conductance drinking water"
+      ],
+      "method": "مسح نصي كامل لكود 246 (614 صفحة، 603 منها بطبقة نص و11 فاضية) بحثاً عن قيمة توصيل كهربائي لمياه الشرب؛ لم يوجد.",
+      "scanned_source": "measured"
+    },
+    {
+      "unit_id": "V9.8.033",
+      "type": "rule",
+      "title": "تصنيف الري ليس حدًّا للشرب",
+      "body": "المصدر الزراعي يستخدم التوصيل لتصنيف مياه الري وحساب متطلب الغسل. هذا تصنيف لمياه صرف زراعي وريّ، وليس حدًّا لمياه الشرب، ولا يُنقل رقمه من سياقه.",
+      "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+      "quote_visual_verified": 30,
+      "quote": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm (كود 78، ص30)"
+    },
+    {
+      "unit_id": "V9.8.034",
+      "type": "check",
+      "title": "سؤال قبل تسليم قراءة توصيل",
+      "body": "ثلاثة أسئلة: هل القياس ميداني أم مخبري؟ وهل الجهاز معاير بمحلول قياسي؟ وإلى أي حرارة مرجعية صُحّحت القراءة؟ إن غاب أحدها فالرقم غير مكتمل.",
+      "source_ref": "كود 65 · ص 10"
+    },
+    {
+      "unit_id": "V9.8.035",
+      "type": "concept",
+      "title": "الأس الهيدروجيني معامل تشغيلي",
+      "body": "الأس الهيدروجيني من أهم معاملات الجودة التشغيلية، وأثره المباشر على المستهلك قليل. قيمته تُقرأ لفهم سلوك المعالجة والشبكة.",
+      "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
+      "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters"
+    },
+    {
+      "unit_id": "V9.8.036",
+      "type": "number",
+      "title": "قيمة تشغيلية: الأس الهيدروجيني أقل من ٨ للكلورة الفعالة",
+      "body": "لكي يكون التعقيم بالكلور فعالًا، يُفضَّل أن يكون الأس الهيدروجيني أقل من ٨. الرقم هنا شرط تشغيلي للتعقيم.",
+      "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
+      "quote": "For effective disinfection with chlorine, the pH should preferably be less than 8"
+    },
+    {
+      "unit_id": "V9.8.037",
+      "type": "number",
+      "title": "قيمة تشغيلية: ٧ أو أقل يزيد احتمال التآكل",
+      "body": "الماء الذي يقترب أسّه الهيدروجيني من ٧ أو ينزل تحته أكثر عرضة لأن يكون مسببًا للتآكل في المواسير والتوصيلات المنزلية.",
+      "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
+      "quote": "lower-pH water (approximately pH 7 or less) is more likely to be corrosive"
+    },
+    {
+      "unit_id": "V9.8.038",
+      "type": "rule",
+      "title": "الأس الهيدروجيني يُضبط عند دخول الماء إلى الشبكة",
+      "body": "الضبط لا يقتصر على لحظة المعالجة. الأس الهيدروجيني للماء الداخل إلى شبكة التوزيع يجب أن يُضبط لتقليل تآكل المواسير.",
+      "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
+      "quote": "The pH of the water entering the distribution system must be controlled to minimize the corrosion of water mains and pipes"
+    },
+    {
+      "unit_id": "V9.8.039",
+      "type": "concept",
+      "title": "لماذا لا حد صحي للأس الهيدروجيني",
+      "body": "الأس الهيدروجيني لا يُظهر أثرًا صحيًّا مباشرًا عند القيم المعتادة، ولذلك لا يُدرج كحد صحي. إدراجه في جدول ما لا حد له ليس إهمالًا بل تصنيفًا.",
+      "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
+      "quote": "No health-based guideline value has been proposed for pH"
+    },
+    {
+      "unit_id": "V9.8.040",
+      "type": "concept",
+      "title": "الأس الهيدروجيني لا يعمل وحده",
+      "body": "ضبط الأس الهيدروجيني يرتبط بالقلوية وإدارة الكالسيوم في الماء. قراءة الأس الهيدروجيني بمعزل عن العسرة والقلوية تعطي صورة ناقصة عن خطر التآكل.",
+      "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
+      "quote": "Alkalinity and calcium management also contribute to the stability of water and control its aggressiveness to pipes and appliances"
+    },
+    {
+      "unit_id": "V9.8.041",
+      "type": "mistake",
+      "title": "خطأ: كتابة الأس الهيدروجيني كأنه حد صحي",
+      "body": "بطاقة تقول «الحد الصحي للأس الهيدروجيني» خطأ تصنيفًا. الصواب أن يُقال إنه قيمة تشغيلية، مع سبب الضبط.",
+      "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects",
+      "quote": "Although pH usually has no direct impact on consumers, it is one of the most important operational water quality parameters. Careful attention to pH control is necessary at all stages of water treatment to ensure satisfactory water clarification and disinfection (10، ص245)"
+    },
+    {
+      "unit_id": "V9.8.042",
+      "type": "check",
+      "title": "سؤال: ما المشكلة التي يعالجها ضبط الأس الهيدروجيني؟",
+      "body": "إن كانت الإجابة «الطعم» فقط، فالسؤال لم يُفهم. الضبط يخدم فعالية التعقيم وتقليل التآكل.",
+      "source_ref": "كود 246 · ص 245 · الباب 10 — Acceptability aspects"
+    },
+    {
+      "unit_id": "V9.8.043",
+      "type": "concept",
+      "title": "العسرة من الكالسيوم والمغنيسيوم",
+      "body": "العسرة تُنسب أساسًا إلى الكالسيوم والمغنيسيوم في الماء. قياسها يعبّر عن سلوك الماء في التسخين والترسيب، لا عن خطره الصحي.",
+      "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
+      "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum"
+    },
+    {
+      "unit_id": "V9.8.044",
+      "type": "number",
+      "title": "حد قبول: طعم الكالسيوم ١٠٠–٣٠٠ ملغم/لتر",
+      "body": "في هذا المدى يبدأ أثر الكالسيوم على الطعم. الرقم تعبيري عن القبول، لا حد صحي.",
+      "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
+      "quote": "The taste threshold for the calcium ion is in the range of 100–300 mg/l"
+    },
+    {
+      "unit_id": "V9.8.045",
+      "type": "example",
+      "title": "مثال · عسرة ٢٥٠ ملغم/لتر",
+      "body": "تحليل بئر يعطي عسرة ٢٥٠ ملغم/لتر. الرقم أعلى من ٢٠٠، فيُتوقع ترسيب في السخانات والمواسير. التصنيف: حد قبول. لا يُكتب في التقرير أنه تجاوز حدًّا صحيًّا.",
+      "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
+      "quote": "hardness above approximately 200 mg/l may cause scale deposition"
+    },
+    {
+      "unit_id": "V9.8.046",
+      "type": "number",
+      "title": "حد قبول: أقل من ١٠٠ ملغم/لتر قد يزيد التآكل",
+      "body": "الماء المنخفض العسرة قد يكون أكثر تآكلًا للمواسير. الرقم حد قبول وتشغيل معًا، ويُقرأ مع الأس الهيدروجيني.",
+      "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
+      "quote": "Soft water… with a hardness of less than 100 mg/l, may… have a low buffering capacity and so be more corrosive for water pipes"
+    },
+    {
+      "unit_id": "V9.8.047",
+      "type": "rule",
+      "title": "لا حد صحي للعسرة",
+      "body": "لا حد صحيًّا للعسرة. من يكتب لها «حدًّا صحيًّا» يستعير رقمًا من مجال آخر.",
+      "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
+      "quote": "No health-based guideline value is proposed for hardness"
+    },
+    {
+      "unit_id": "V9.8.048",
+      "type": "concept",
+      "title": "تحمّل المستهلكين يتفاوت",
+      "body": "تحمّل الطعم يختلف بين المستهلكين، وأن بعضهم قد يتقبل عسرة أعلى من العتبات المذكورة. لذلك تُقرأ الأرقام كعتبات قبول إرشادية.",
+      "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
+      "quote": "Public acceptability of the degree of hardness… may vary considerably from one community to another… consumers tolerate water hardness in excess of 500 mg/l"
+    },
+    {
+      "unit_id": "V9.8.049",
+      "type": "mistake",
+      "title": "خطأ: تحويل العسرة إلى قضية صحية",
+      "body": "العسرة مسألة قبول وتشغيل: ترسيب وتآكل وطعم. تقديمها كخطر صحي مباشر يضلل القارئ ويصرف الانتباه عن الحدود الصحية الحقيقية.",
+      "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects",
+      "quote": "Hardness caused by calcium and magnesium is usually indicated by precipitation of soap scum… In some instances, consumers tolerate water hardness in excess of 500 mg/l. …water with a hardness above approximately 200 mg/l may cause scale deposition (10، ص243)"
+    },
+    {
+      "unit_id": "V9.8.050",
+      "type": "check",
+      "title": "سؤال: العسرة لأي غرض تُقاس؟",
+      "body": "إن كانت الإجابة «للحكم على السلامة» فالتصنيف خطأ. تُقاس للطعم والترسيب والتآكل.",
+      "source_ref": "كود 246 · ص 243 · الباب 10 — Acceptability aspects"
+    },
+    {
+      "unit_id": "V9.8.051",
+      "type": "concept",
+      "title": "الملوحة في سياق الري والصرف",
+      "body": "أملاح ماء الري تبقى في التربة بعد أن يستهلك النبات الماء، فتتراكم ما لم يُمرَّر ماء إضافي أسفل منطقة الجذور. هذا هو منشأ الحاجة إلى حساب متطلب الغسل.",
+      "source_ref": "كود 78 · ص 29، 30 · الباب II — BASIC DATA",
+      "quote": "Leaching Requirement and Salt Balance"
+    },
+    {
+      "unit_id": "V9.8.052",
+      "type": "rule",
+      "title": "تصنيف صرف زراعي — مش حد لمياه الشرب",
+      "body": "كل الأرقام في هذه الوحدة تصنيف لمياه ريّ وصرف زراعي من دليل صرف، وليست حدودًا لمياه الشرب. استخدامها في سياق الشرب نقل للرقم خارج سياقه، وهو ممنوع.",
+      "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA"
+    },
+    {
+      "unit_id": "V9.8.053",
+      "type": "concept",
+      "title": "ما هو متطلب الغسل",
+      "body": "متطلب الغسل نسبة من ماء الري يجب أن تُمرَّر أسفل منطقة الجذور لتبقى أملاح التربة عند مستوى محدد. يُحسب للتخطيط من توصيل ماء الري وتوصيل ماء الصرف.",
+      "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+      "quote_visual_verified": 30,
+      "quote": "leaching requirement may be determined from the equation… LR = ECiw/ECdw × 100"
+    },
+    {
+      "unit_id": "V9.8.054",
+      "type": "number",
+      "title": "معادلة متطلب الغسل",
+      "body": "متطلب الغسل بالنسبة المئوية = (توصيل ماء الري ÷ توصيل ماء الصرف) × ١٠٠. والتوصيلان بوحدة الملّيمْهو لكل سنتيمتر. الناتج نسبة، ويُستخدم بعد ذلك ككسر عشري في حساب الرشح.",
+      "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+      "quote": "For planning purposes, the leaching requirement may be determined from the equation: LR = ECiw / ECdw × 100 … where LR = leaching requirement in percent (كود 78، ص30)"
+    },
+    {
+      "unit_id": "V9.8.055",
+      "type": "number",
+      "title": "مثال عددي: متطلب غسل ٢٤٪",
+      "body": "مع متطلب غسل ٢٤٪ واستهلاك ٨٠ ملليمترًا بين الرية والأخرى، يكون إجمالي الرشح ١٠٥ ملليمتر، والرشح العميق ٢٥ ملليمترًا. الرقم الأخير هو ما يغسل الأملاح أسفل الجذور.",
+      "source_ref": "كود 78 · ص 34 · الباب II — BASIC DATA",
+      "quote": "deep percolation per irrigation = 105 - 80 = 25 millimeters"
+    },
+    {
+      "unit_id": "V9.8.056",
+      "type": "concept",
+      "title": "من أين تأتي قيمة توصيل ماء الصرف",
+      "body": "قيمة توصيل ماء الصرف في المعادلة تُحدَّد من تحمّل الأملاح للمحصول الأقل تحمّلًا في المنطقة. أي أن الرقم ليس ثابتًا للمنطقة، بل يتبع المحصول المزروع.",
+      "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+      "quote": "The value for ECdw is determined from the relative salt tolerance of the least salt-tolerant crop to be grown in the area."
+    },
+    {
+      "unit_id": "V9.8.057",
+      "type": "concept",
+      "title": "الصوديوم يعمل على بناء التربة لا على محصولها فقط",
+      "body": "زيادة الصوديوم تجعل التربة تتوحّل وتسوء بنيتها وتنخفض معدلات رشحها ونفاذيتها. معالجة ذلك تحتاج استبدال الصوديوم بالكالسيوم مع نظام صرف يسهّل غسل الأملاح المستبدلة.",
+      "source_ref": "كود 78 · ص 29 · الباب II — BASIC DATA",
+      "quote": "Soils with excess sodium tend to puddle, have poor structure, and develop poor infiltration and hydraulic conductivity rates… replacing the excessive sodium with calcium and installing a drainage system"
+    },
+    {
+      "unit_id": "V9.8.058",
+      "type": "absence",
+      "title": "فجوة معلنة: الملوحة في مياه الشرب",
+      "body": "المواصفة تطلب بند الملوحة. لا قيمة ملوحة لمياه الشرب في المرجع الصحي، ولا مصدر معتمد في المكتبة يضعها. الحالة: فجوة معلنة، والحل ليس استعارة تصنيف زراعي.",
+      "source_ref": "فحص كود 246 كاملًا (614 صفحة) — لا قيمة",
+      "scope": "whole_document",
+      "scanned": "614 صفحة، منها 11 فاضية تمامًا (2 · 16 · 62 · 106 · 124 · 152 · 246 · 356 · 612 · 613 · 615)",
+      "terms": [
+        "ملوحة مياه الشرب",
+        "salinity drinking water"
+      ],
+      "method": "مسح نصي كامل لكود 246 (614 صفحة، 603 منها بطبقة نص و11 فاضية) بحثاً عن قيمة ملوحة لمياه الشرب؛ لم يوجد.",
+      "scanned_source": "measured"
+    },
+    {
+      "unit_id": "V9.8.059",
+      "type": "check",
+      "title": "سؤال قبل استخدام رقم ملوحة",
+      "body": "اسأل: ملوحة لمين؟ ماء شرب، أم ماء ري، أم ماء صرف؟ ثم: هل الرقم تصنيف أم حد؟ الرقم بلا هذين الجوابين لا يصلح لقرار.",
+      "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA"
+    },
+    {
+      "unit_id": "V9.8.060",
+      "type": "concept",
+      "title": "النترات من الأنشطة الزراعية",
+      "body": "النترات والنتريت مصنّفتان ضمن المواد ذات الأصل الزراعي التي لها دلالة صحية في مياه الشرب.",
+      "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
+      "quote": "Nitrate may be present as a consequence of tillage… from the application of excess inorganic or organic fertilizer and in slurry from animal production"
+    },
+    {
+      "unit_id": "V9.8.061",
+      "type": "number",
+      "title": "حد صحي: النترات ٥٠ ملغم/لتر كـ NO3",
+      "body": "قيمة النترات ٥٠ ملغم/لتر كـ NO3، من جدول المواد ذات الأصل الزراعي. القيمة مبنية على أثر قصير المدى وهي حامية للأثر طويل المدى، وأساسها دراسات لم تُظهر أثرًا صحيًّا عند الرضّع تحت هذا التركيز.",
+      "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
+      "quote": "Based on short-term effects, but protective for long-term effects"
+    },
+    {
+      "unit_id": "V9.8.062",
+      "type": "number",
+      "title": "حد صحي: النتريت ٣ ملغم/لتر كـ NO2",
+      "body": "قيمة النتريت ٣ ملغم/لتر كـ NO2، مبنية على أثر قصير المدى (الميثيموغلوبينية عند الرضّع) وحامية للأثر طويل المدى، ومحسوبة على أكثر الفئات حساسية: الرضّع تحت ٦ أشهر المعتمدون على الحليب المجفف.",
+      "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
+      "quote": "Nitrite (as NO2-) 3 000 3 Based on short-term effects, but protective for long-term effects (جدول ٨.١٤، ص198)"
+    },
+    {
+      "unit_id": "V9.8.063",
+      "type": "rule",
+      "title": "الرقم يُنسب إلى صيغته دائمًا",
+      "body": "الرقم نفسه يعني أشياء مختلفة بحسب الصيغة التي نُسب إليها: NO3 أم NO2 أم النتروجين. القاعدة: اكتب الصيغة مع الرقم في كل بطاقة وكل جدول.",
+      "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
+      "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water",
+      "figure": "V9_F33.svg"
+    },
+    {
+      "unit_id": "V9.8.064",
+      "type": "number",
+      "title": "حد صحي مؤقت: السيلينيوم ٠٫٠٤ ملغم/لتر",
+      "body": "قيمة السيلينيوم في جدول المواد ذات المنشأ الطبيعي ٤٠ ميكروغرام/لتر أي ٠٫٠٤ ملغم/لتر، وهي قيمة مؤقتة معلَّمة بحرف (P).",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Selenium 40 (P) 0.04 (P) (جدول ٨.٩، ص192)"
+    },
+    {
+      "unit_id": "V9.8.065",
+      "type": "concept",
+      "title": "النتريت والخطر الحاد",
+      "body": "حماية الرضع من الميثيموغلوبينية مرتبطة بقيمة النتريت، ولهذا تُبنى قيمة النتريت على أثر قصير المدى.",
+      "source_ref": "كود 246 · ص 438 · الباب 12 — Chemical fact sheets",
+      "quote": "Nitrate can reach both surface water and groundwater as a consequence of agricultural activity… from wastewater disposal and from oxidation of nitrogenous waste products"
+    },
+    {
+      "unit_id": "V9.8.066",
+      "type": "rule",
+      "title": "النترات والنتريت لا يُخلطان في بطاقة واحدة",
+      "body": "بطاقة واحدة تحمل رقمين لصيغتين تُنتج خطأ قراءة شبه مؤكد. لكل صيغة بطاقتها ووحدتها وحدّها.",
+      "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
+      "quote": "Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 (جدول ٨.١٤، ص198)"
+    },
+    {
+      "unit_id": "V9.8.067",
+      "type": "check",
+      "title": "سؤال: بأي صيغة كُتب الرقم؟",
+      "body": "إن لم يكن الجواب واضحًا في السطر نفسه، فالسطر ناقص ويُعاد كتابته.",
+      "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.068",
+      "type": "number",
+      "title": "حد صحي: الفلورايد ١٫٥ ملغم/لتر",
+      "body": "قيمة الفلورايد في جدول المواد ذات المنشأ الطبيعي ١٫٥ ملغم/لتر. الرقم حد صحي، ويُكتب مع وحدته في العنوان نفسه.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Fluoride 1500 1.5 — Volume of water consumed and intake from other sources should be considered when setting national standards (جدول ٨.٩، ص192)"
+    },
+    {
+      "unit_id": "V9.8.069",
+      "type": "rule",
+      "title": "المدخول الكلي لا ماء الشرب وحده",
+      "body": "عند هذه القيمة: الماء ليس المصدر الوحيد للفلورايد. الحد الوطني يُبنى على مجموع المدخول، لا على كوب الماء وحده.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Volume of water consumed and intake from other sources should be considered when setting national standards"
+    },
+    {
+      "unit_id": "V9.8.070",
+      "type": "concept",
+      "title": "الفلورايد في خانة المنشأ الطبيعي",
+      "body": "الجدول الذي ترد فيه قيمة الفلورايد مخصص للمواد التي تصل إلى الماء من الصخور والتربة. لذلك يُتوقع وجودها في مياه جوفية دون أي نشاط بشري.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Table 8.9 Guideline values for naturally occurring chemicals that are of health significance in drinking-water (ص192)"
+    },
+    {
+      "unit_id": "V9.8.071",
+      "type": "rule",
+      "title": "قيمة الماء لا تُنقل إلى ماء الري",
+      "body": "حد الفلورايد في مياه الشرب لا يصلح حدًّا لمياه الري ولا للماشية. لكل استخدام مرجعه وحسابه.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.072",
+      "type": "concept",
+      "title": "القيمة نهائية لا مؤقتة",
+      "body": "سطر الفلورايد في الجدول لا يحمل علامة القيمة المؤقتة. هذا فرق عملي: القيمة تُنقل كحد نهائي، بخلاف القيم المعلَّمة بحرف (P).",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Fluoride 1500 1.5"
+    },
+    {
+      "unit_id": "V9.8.073",
+      "type": "mistake",
+      "title": "خطأ: رقم بلا وحدة أو بلا نوع حد",
+      "body": "بطاقة تقول «الفلورايد ١٫٥» دون ملغم/لتر ودون كلمة «حد صحي» تُقرأ كأنها كمية لا حدًّا. العنوان يجب أن يحمل النوع والوحدة.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.074",
+      "type": "concept",
+      "title": "الرقم يُقرأ مع سطر ملاحظاته",
+      "body": "سطور الجداول تحمل ملاحظات تُغيّر معنى الرقم، مثل مراعاة المدخول الكلي أو أساس اشتقاق القيمة. قراءة العمود وحده تُسقط نصف المعلومة.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Volume of water consumed and intake from other sources should be considered when setting national standards"
+    },
+    {
+      "unit_id": "V9.8.075",
+      "type": "check",
+      "title": "سؤال: هل المدخول الكلي محسوب؟",
+      "body": "إن كانت الإجابة لا، فالحد الوطني المطلوب ليس هو رقم المرجع كما هو.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.076",
+      "type": "rule",
+      "title": "لا حد صحي للحديد",
+      "body": "الحديد في جدول ما لا حد صحي له. سببه أن القيم التي تسبب مشاكل مظهر وطعم تسبق أي أثر صحي معروف.",
+      "source_ref": "كود 246 · ص 191 · الباب 8 — Chemical aspects",
+      "quote": "Not of health concern at levels causing acceptability problems"
+    },
+    {
+      "unit_id": "V9.8.077",
+      "type": "concept",
+      "title": "الحديد الثنائي لا يُرى في البئر",
+      "body": "مياه جوفية لا هوائية قد تحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر دون لون ولا عكارة عند الضخ. التغيّر يبدأ بعد التلامس مع الهواء.",
+      "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
+      "quote": "Anaerobic groundwater may contain ferrous iron at concentrations up to several milligrams per litre without discoloration or turbidity… when directly pumped from a well",
+      "figure": "V9_F32.svg"
+    },
+    {
+      "unit_id": "V9.8.078",
+      "type": "number",
+      "title": "حد صحي مؤقت: المنجنيز ٠٫٠٨ ملغم/لتر",
+      "body": "قيمة المنجنيز ٠٫٠٨ ملغم/لتر (٨٠ ميكروغرام/لتر) للشكل الكلي، وهي قيمة مؤقتة كما ينص الجدول. الرقم مأخوذ من النسخة المصحَّحة ٢٠٢٣.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Manganese 80 (P) 0.08 (P) For total manganese. Aesthetic as well as health aspects should be considered when setting national standards (جدول ٨.٩، ص192)"
+    },
+    {
+      "unit_id": "V9.8.079",
+      "type": "rule",
+      "title": "تصحيح ٢٠٢٣: عمودا الوحدات في جدول المنجنيز كانا مقلوبين",
+      "body": "ملف التصحيحات ينص على أن عمودي الوحدات في سطر المنجنيز كانا متبادلين، وأن الصواب ٨٠ ميكروغرام/لتر أي ٠٫٠٨ ملغم/لتر. من ينقل الرقم من نسخة غير مصحَّحة يقلب المعنى بمعامل ألف.",
+      "source_ref": "كود 247 · ص 2",
+      "quote": "Delete: Manganese 80 (P) [mg/l] 0.08 (P) [ug/l] → Insert: 0.08 (P) [mg/l] 80 (P) [ug/l]"
+    },
+    {
+      "unit_id": "V9.8.080",
+      "type": "rule",
+      "title": "الحد للمنجنيز الكلي",
+      "body": "سطر المنجنيز في الجدول محدد بأنه للمنجنيز الكلي، أي مجموع صوره في الماء، لا لصورة واحدة مقاسة.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Manganese 80 (P) 0.08 (P) For total manganese (جدول ٨.٩، ص192)"
+    },
+    {
+      "unit_id": "V9.8.081",
+      "type": "example",
+      "title": "مثال · بقع منجنيز تحت الحد الصحي",
+      "body": "ماء بتركيز منجنيز أقل من الحد الصحي المؤقت قد يترك بقعًا على الغسيل والأدوات، لأن أكاسيد المنجنيز تترسب عند تركيزات منخفضة تصل إلى ٠٫٠٢ ملغم/لتر. الشكوى مظهرية، والقراءة تحتاج الحدين معًا.",
+      "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
+      "quote": "At levels as low as 0.02 mg/l, manganese as insoluble manganese oxides… may cause discoloured water and staining of laundry and plumbing fixtures"
+    },
+    {
+      "unit_id": "V9.8.082",
+      "type": "concept",
+      "title": "الحد الصحي وحد القبول يُراعيان معًا",
+      "body": "في حالة المنجنيز يحتاج واضع الحد الوطني إلى النظر في الحد الصحي المؤقت وفي عتبة الشكوى على المظهر في الوقت نفسه. الاعتماد على أحدهما وحده يعطي قرارًا ناقصًا.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Aesthetic as well as health aspects should be considered when setting national standards"
+    },
+    {
+      "unit_id": "V9.8.083",
+      "type": "check",
+      "title": "سؤال: أي منجنيز وأي نسخة؟",
+      "body": "السؤالان يُطرحان معًا: هل الرقم للمنجنيز الكلي؟ وهل مصدره النسخة المصحَّحة ٢٠٢٣؟ إن غاب أحدهما فالبطاقة غير جاهزة.",
+      "source_ref": "كود 247 · ص 2",
+      "quote": "Manganese 0.08 (P) / 80 (P) For total manganese. Aesthetic as well as health aspects should be considered when setting national standards (جدول A3.3، ص527)"
+    },
+    {
+      "unit_id": "V9.8.084",
+      "type": "concept",
+      "title": "المعادن الثقيلة ليست حدًّا واحدًا",
+      "body": "لكل معدن رقمه وصفحته وأساس اشتقاقه. جمعها في «حد للمعادن الثقيلة» يُنشئ رقمًا لا وجود له في أي جدول.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.085",
+      "type": "number",
+      "title": "حد صحي: الزرنيخ ٠٫٠١ ملغم/لتر",
+      "body": "قيمة الزرنيخ في جدول المواد ذات المنشأ الطبيعي ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر.",
+      "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
+      "quote": "Arsenic 10 (A, T) 0.01 (A, T) (جدول ٨.٩، ص192)"
+    },
+    {
+      "unit_id": "V9.8.086",
+      "type": "number",
+      "title": "حد صحي: الكادميوم ٠٫٠٠٣ ملغم/لتر",
+      "body": "قيمة الكادميوم ٣ ميكروغرام/لتر أي ٠٫٠٠٣ ملغم/لتر، وهي في جدول المواد الآتية من مصادر صناعية ومساكن بشرية (جدول ٨.١١)، لا في جدول المواد ذات المنشأ الطبيعي (جدول ٨.٩).",
+      "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects",
+      "quote": "chemicals from industrial sources and human dwellings"
+    },
+    {
+      "unit_id": "V9.8.087",
+      "type": "number",
+      "title": "حد صحي: الرصاص ٠٫٠١ ملغم/لتر",
+      "body": "قيمة الرصاص ١٠ ميكروغرام/لتر أي ٠٫٠١ ملغم/لتر. الرقم يُنقل بعلامته التحذيرية من حيث المصدر: الرصاص قد يأتي من الشبكة لا من الماء الجوفي.",
+      "source_ref": "كود 246 · ص 527 · الباب ملحق 3 Chemical summary tables",
+      "quote": "Lead 0.01 (A, T) 10 (A, T) (جدول A3.3، ص527)"
+    },
+    {
+      "unit_id": "V9.8.088",
+      "type": "number",
+      "title": "حد صحي: الزئبق ٠٫٠٠٦ ملغم/لتر",
+      "body": "قيمة الزئبق ٦ ميكروغرام/لتر أي ٠٫٠٠٦ ملغم/لتر، محددة للمركبات غير العضوية. الصيغة جزء من الحد.",
+      "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects",
+      "quote": "Mercury 6 0.006 For inorganic mercury (جدول ٨.١١، ص194)"
+    },
+    {
+      "unit_id": "V9.8.089",
+      "type": "number",
+      "title": "حد صحي: النيكل ٠٫٠٧ ملغم/لتر",
+      "body": "قيمة النيكل ٧٠ ميكروغرام/لتر أي ٠٫٠٧ ملغم/لتر، ومبنية على أثر طويل المدى.",
+      "source_ref": "كود 246 · ص 527 · الباب ملحق 3 Chemical summary tables",
+      "quote": "Nickel 0.07 70 Based on long-term effects, but protective for short-term effects (جدول A3.3، ص527)"
+    },
+    {
+      "unit_id": "V9.8.090",
+      "type": "number",
+      "title": "حد صحي للنحاس ٢ ملغم/لتر، والتلوين عتبة قبول أدنى",
+      "body": "قيمة النحاس ٢ ملغم/لتر، وهي الحد الصحي، والماء عنده مقبول طعمًا. أما التلوين فيبدأ عند تركيزات أعلى من ١ ملغم/لتر، وفوق ٥ ملغم/لتر يظهر لون وطعم مر. ومصدر النحاس في الشبكة غالبًا تآكل المواسير، وتركيزه في الماء الراكد أعلى منه في الماء الجاري. فلا تُقرأ القيمة كأنها عتبة مظهر.",
+      "source_ref": "كود 246 · ص 243، 369، 525",
+      "quote": "it should be acceptable at the health-based guideline value of 2 mg/l"
+    },
+    {
+      "unit_id": "V9.8.091",
+      "type": "check",
+      "title": "سؤال: هل الرقم من الجدول الصحيح؟",
+      "body": "قيم المعادن موزعة على أكثر من جدول. اذكر الجدول مع الصفحة، وإلا فأنت لا تعرف من أين جاء الرقم.",
+      "source_ref": "كود 246 · ص 194 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.092",
+      "type": "concept",
+      "title": "التلوث يُقرأ من مصدره لا من رقمه",
+      "body": "قبل أن تقرأ التركيز، حدّد المصدر المحتمل: صرف صحي، صناعة، نشاط زراعي، تعدين. كل مصدر يترك بصمة مختلفة في مجموعة المواد المرفوعة.",
+      "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
+      "quote": "Most chemicals that may arise from agriculture are pesticides… Contamination can result from application and subsequent movement following rainfall or from inappropriate disposal methods (8.5.3، ص195)"
+    },
+    {
+      "unit_id": "V9.8.093",
+      "type": "concept",
+      "title": "ارتفاع النترات مؤشر على تلوث من السطح",
+      "body": "النترات المرتفعة في مياه جوفية ضحلة مؤشر على تلوث من نشاط بشري في السطح. النترات تصل إلى المياه الجوفية من النشاط الزراعي، ومن التخلص من مياه الصرف، ومن أكسدة الفضلات النيتروجينية. التركيز يحمل معلومة عن المسار بقدر ما يحمل معلومة عن الكمية.",
+      "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects",
+      "quote": "Nitrate may be present as a consequence of tillage when there is no growth to take up nitrate released from decomposing plants, from the application of excess inorganic or organic fertilizer and in slurry from animal production (8.5.3، ص195)"
+    },
+    {
+      "unit_id": "V9.8.094",
+      "type": "example",
+      "title": "مثال · كلوريد مرتفع قرب الساحل",
+      "body": "بئر قريب من الساحل يعطي كلوريدًا مرتفعًا. الكلوريد له مصادر متعددة، منها تسرب المياه المالحة، فلا يُقرأ الرقم تلقائيًّا كتلوث من الصرف. القرار يحتاج عينات إضافية ومعلومات الموقع قبل نسبة المصدر إلى مصدره.",
+      "source_ref": "كود 246 · ص 361 · الباب 12 — Chemical fact sheets",
+      "quote": "Chloride in drinking-water originates from natural sources, sewage and industrial effluents, urban runoff containing de-icing salt and saline intrusion"
+    },
+    {
+      "unit_id": "V9.8.095",
+      "type": "rule",
+      "title": "حدود القراءة تُكتب مع الرقم",
+      "body": "عند قراءة عينة واحدة لا يمكن الفصل بين مصدرين محتملين بلا عينات إضافية. القاعدة: اكتب حدود الاستنتاج مع الاستنتاج، لا بعده.",
+      "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.096",
+      "type": "concept",
+      "title": "المراقبة التشغيلية تكشف التغيّر قبل الحد",
+      "body": "هناك فرق بين مراقبة تشغيلية مستمرة وقياس عند الحد. التغيّر في مؤشر تشغيلي يُنبّه قبل أن يصل أي رقم إلى حدّه.",
+      "source_ref": "كود 246 · ص 62 · الباب 4 — Water safety plans",
+      "quote": "operational monitoring parameters… for which limits can be set to define the operational effectiveness of the activity"
+    },
+    {
+      "unit_id": "V9.8.097",
+      "type": "mistake",
+      "title": "خطأ: الحكم على التلوث من رقم واحد",
+      "body": "رقم واحد فوق الحد لا يثبت تلوثًا ولا يحدد مصدره، ورقم واحد تحت الحد لا ينفي وجود مسار تلوث. الحكم يحتاج فرضية وعينة مناسبة لها.",
+      "source_ref": "كود 246 · ص 190 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.098",
+      "type": "concept",
+      "title": "بصمة المصدر تظهر في مجموعة مواد لا في مادة",
+      "body": "التمييز بين تلوث زراعي وتلوث صرف صحي لا يعتمد على النترات وحدها، بل على مجموعة المواد معًا ومعها معلومات الموقع والعمق.",
+      "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.099",
+      "type": "check",
+      "title": "سؤال: ما فرضية التلوث قبل العينة؟",
+      "body": "إن لم تكن هناك فرضية مكتوبة قبل أخذ العينة، فاختيار الموقع والعمق والتوقيت لم يكن مبنيًّا على شيء.",
+      "source_ref": "كود 246 · ص 195 · الباب 8 — Chemical aspects"
+    },
+    {
+      "unit_id": "V9.8.100",
+      "type": "concept",
+      "title": "لماذا المعاينة أصعب من التحليل",
+      "body": "كثير من المكوّنات في الماء الجوفي غير مستقرة: تتغيّر بعد لحظة الجمع. لذلك تحتاج طرق جمع خاصة وتحليلًا ميدانيًا فوريًا، ولا يكفي أن يكون المختبر جيدًا.",
+      "source_ref": "كود 65 · ص 1",
+      "quote": "The unstable nature of many chemical and physical constituents in ground water requires special collection procedures and field analysis immediately after collection"
+    },
+    {
+      "unit_id": "V9.8.101",
+      "type": "rule",
+      "title": "افترض الفرضية الجيوكيميائية قبل أخذ العينات",
+      "body": "قبل جمع أي عينة، يلزم تصوّر مبدئي للضوابط الجيوكيميائية التي تحكم ماء الخزان. بدونه تجمع عينات لا تجيب على سؤال، وتضيّع تحليلًا كان يمكن أن يكون حاسمًا.",
+      "source_ref": "كود 65 · ص 2",
+      "quote": "A working hypothesis on geochemical controls affecting the water in an aquifer is essential before collection of water samples is begun"
+    },
+    {
+      "unit_id": "V9.8.102",
+      "type": "rule",
+      "title": "سجّل بناء البئر وبيانات التشغيل",
+      "body": "سجل الحفر الذي يوضح بناء البئر ووصف الطبقات المخترقة ضروري لتفسير التحليل. ومع أي بئر تُسجَّل بيانات التصريف ومدة الضخ قبل أخذ العينة.",
+      "source_ref": "كود 65 · ص 4",
+      "quote": "A driller log that gives the construction details of the well as well as a lithologic description of the units penetrated is essential"
+    },
+    {
+      "unit_id": "V9.8.103",
+      "type": "rule",
+      "title": "خذ العينة قرب رأس البئر",
+      "body": "الجمع قرب رأس البئر يقلّل ثلاثة أخطاء في وقت واحد: احتمال التلوث، وترسيب المواد الذائبة، وفقد الغازات الذائبة.",
+      "source_ref": "كود 65 · ص 4",
+      "quote": "Potential contamination, precipitation of solutes, and loss of dissolved gases can be minimized by collecting the sample as close to the wellhead as possible"
+    },
+    {
+      "unit_id": "V9.8.104",
+      "type": "concept",
+      "title": "أدوات الجمع قد تلوّث العينة",
+      "body": "العينة المأخوذة بجرافة أو بكوب قد تختلط بماء راكد في البئر، وقد تلتقط جزيئات من القاع، وقد تتلوث بالأكسجين. ولذلك يُفضّل البناء البلاستيكي أو الفولاذ المقاوم للصدأ عند تحليل العناصر النادرة.",
+      "source_ref": "كود 65 · ص 6",
+      "quote": "Plastic and stainless-steel construction is preferable if analyses are to be made for trace metals"
+    },
+    {
+      "unit_id": "V9.8.105",
+      "type": "rule",
+      "title": "الترشيح في الميدان وبلا هواء",
+      "body": "الترشيح بالضغط من داخل البئر يمنع تلامس العينة مع الهواء. وقبل جمع المرشَّح تُغسل الوحدة بثلاثة إلى أربعة أحجام مرشَّح لتُزال بقايا الماء الملامس للهواء والشوائب الذائبة.",
+      "source_ref": "كود 65 · ص 7، 8",
+      "quote": "three or four filter volumes"
+    },
+    {
+      "unit_id": "V9.8.106",
+      "type": "concept",
+      "title": "مرشّح ٠٫١ ميكرومتر: حالة خاصة",
+      "body": "استخدام مرشّح ٠٫١ ميكرومتر يقلل التباين بين عينات العناصر النادرة، لكنه يحتاج زمنًا أطول بكثير لأن المسام تسدّ سريعًا بالعالق. لذلك يُستخدم في حالات خاصة لا كقاعدة.",
+      "source_ref": "كود 65 · ص 8",
+      "quote": "The use of 0.1-micrometre filter membrane may reduce variance of trace metals between aliquots… requires considerably more filtration time because of rapid plugging… only in special situations"
+    },
+    {
+      "unit_id": "V9.8.107",
+      "type": "concept",
+      "title": "الانحياز شيء والدقة شيء آخر",
+      "body": "طريقة تحليل جديدة قد تكون أدق من الطريقة المعتمدة ومع ذلك تحمل انحيازًا موجبًا: نتائجها متقاربة حول قيمة أعلى من الحقيقية. لذلك تُقرأ الدقة والانحياز معًا، لا واحدًا بدل الآخر.",
+      "source_ref": "كود 66 · ص 20",
+      "quote": "the new method has better precision than the accepted method, but shows a positive bias"
+    },
+    {
+      "unit_id": "V9.8.108",
+      "type": "rule",
+      "title": "قابلية المقارنة شرط في البيانات",
+      "body": "البيانات التحليلية يجب أن تكون قابلة للمقارنة أين ومتى ما حُلّلت، وأي طريقة أو تقنية تُتبع. بدون هذا الشرط لا يمكن قراءة اتجاه في ماء خزان عبر سنوات.",
+      "source_ref": "كود 66 · ص 2",
+      "quote": "Analytical data must be comparable no matter when and where the analyses were made and what methodology and specialized techniques were followed"
+    }
+  ]
 }

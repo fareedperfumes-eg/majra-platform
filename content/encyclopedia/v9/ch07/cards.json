@@ -637,8 +637,8 @@
     {
       "unit_id": "V9.7.079",
       "type": "rule",
-      "title": "الجدول ١-١ يجمع الحزم واختصاراتها وفئاتها",
-      "body": "الجدول ١-١ في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
+      "title": "الجدول يجمع الحزم واختصاراتها وفئاتها",
+      "body": "الجدول في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
       "source_ref": "كود 52 · ص 1–4",
       "quote": "Table 1-1 lists the various packages of the GWF Model that are documented in this publication, the three-character abbreviation used for each package, and the package category … The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections between cells (كود 52، ص1-4)"
     },
@@ -678,7 +678,7 @@
       "unit_id": "V9.7.084",
       "type": "number",
       "title": "ميزانية لونغ آيلاند بوحدة مليون غالون في اليوم",
-      "body": "التغذية من التساقط والماء المرتجع: ١٬١٢٦ قبل التطور و١٬٢٩٣ في ١٩٦٨–١٩٨٣. الضخ: صفر ثم ٤٠٧. تصريف الأنهار: ٤٦٠ ثم ٣٢٥. التصريف عند الشاطئ: ٥٨٥ ثم ٥٠٣.",
+      "body": "التغذية من التساقط والماء المرتجع: ١٬١٢٦ قبل التطور و١٬٢٩٣ في الفترة من ١٩٦٨ إلى ١٩٨٣. الضخ: صفر ثم ٤٠٧. تصريف الأنهار: ٤٦٠ ثم ٣٢٥. التصريف عند الشاطئ: ٥٨٥ ثم ٥٠٣.",
       "source_ref": "كود 63 · ص 23",
       "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 (جدول ٤، ص23)"
     },
@@ -694,7 +694,7 @@
       "unit_id": "V9.7.086",
       "type": "concept",
       "title": "الضخ لا يختفي، يظهر ناقصًا في مكان آخر",
-      "body": "في لونغ آيلاند ظهر الضخ ٤٠٧ ملايين غالون يوميًا في ١٩٦٨–١٩٨٣ ومعه نقص تصريف الأنهار والتصريف عند الشاطئ. الضخ في الميزانية يعني نقصًا في بند آخر، لا رقمًا زائدًا وحده.",
+      "body": "في لونغ آيلاند ظهر الضخ ٤٠٧ ملايين غالون يوميًا في الفترة من ١٩٦٨ إلى ١٩٨٣ ومعه نقص تصريف الأنهار والتصريف عند الشاطئ. الضخ في الميزانية يعني نقصًا في بند آخر، لا رقمًا زائدًا وحده.",
       "source_ref": "كود 63 · ص 23",
       "quote": "Pumpage 0 0 0 0 407 -407 · Stream discharge 0 460 -460 0 325 -325 · Discharge at the shore 0 585 (جدول ٤ — Long Island، ص23)"
     },
