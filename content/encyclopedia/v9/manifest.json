@@ -1,141 +1,141 @@
 {
- "volume": 9,
- "title_ar": "المياه الجوفية",
- "title_en": "Ground Water",
- "language": "ar",
- "direction": "rtl",
- "base_path": "/encyclopedia/v9/",
- "schema": [
-  "unit_id",
-  "type",
-  "title",
-  "body",
-  "figure?",
-  "source_ref"
- ],
- "types": [
-  "concept",
-  "rule",
-  "number",
-  "example",
-  "mistake",
-  "check"
- ],
- "chapter_count": 14,
- "card_count": 1248,
- "figures_dir": "figures/",
- "chapters": [
-  {
-   "order": 1,
-   "path": "ch01/",
-   "file": "ch01/cards.json",
-   "title_ar": "مدخل إلى المياه الجوفية",
-   "title_en": "Introduction to Ground Water",
-   "count": 100
-  },
-  {
-   "order": 2,
-   "path": "ch02/",
-   "file": "ch02/cards.json",
-   "title_ar": "الجيولوجيا والهيدروجيولوجيا",
-   "title_en": "Geology and Hydrogeology",
-   "count": 100
-  },
-  {
-   "order": 3,
-   "path": "ch03/",
-   "file": "ch03/cards.json",
-   "title_ar": "السريان الجوفي",
-   "title_en": "Groundwater Flow",
-   "count": 103
-  },
-  {
-   "order": 4,
-   "path": "ch04/",
-   "file": "ch04/cards.json",
-   "title_ar": "استكشاف الخزانات",
-   "title_en": "Aquifer Investigation",
-   "count": 107
-  },
-  {
-   "order": 5,
-   "path": "ch05/",
-   "file": "ch05/cards.json",
-   "title_ar": "اختبارات الضخ",
-   "title_en": "Aquifer Testing",
-   "count": 110
-  },
-  {
-   "order": 6,
-   "path": "ch06/",
-   "file": "ch06/cards.json",
-   "title_ar": "تصميم الآبار",
-   "title_en": "Well Engineering",
-   "count": 96
-  },
-  {
-   "order": 7,
-   "path": "ch07/",
-   "file": "ch07/cards.json",
-   "title_ar": "النمذجة الجوفية",
-   "title_en": "Groundwater Modeling",
-   "count": 130
-  },
-  {
-   "order": 8,
-   "path": "ch08/",
-   "file": "ch08/cards.json",
-   "title_ar": "جودة المياه الجوفية",
-   "title_en": "Groundwater Quality",
-   "count": 125
-  },
-  {
-   "order": 9,
-   "path": "ch09/",
-   "file": "ch09/cards.json",
-   "title_ar": "إدارة المياه الجوفية",
-   "title_en": "Groundwater Management",
-   "count": 113
-  },
-  {
-   "order": 10,
-   "path": "ch10/",
-   "file": "ch10/cards.json",
-   "title_ar": "التطبيقات المهنية للمياه الجوفية",
-   "title_en": "Professional Groundwater Applications",
-   "count": 174
-  },
-  {
-   "order": 11,
-   "path": "ch11/",
-   "file": "ch11/cards.json",
-   "title_ar": "اختبارات الآبار والتراكب ومنحنيات النوع",
-   "title_en": "",
-   "count": 40
-  },
-  {
-   "order": 12,
-   "path": "ch12/",
-   "file": "ch12/cards.json",
-   "title_ar": "الحفر واللباب والقياسات البئرية",
-   "title_en": "",
-   "count": 20
-  },
-  {
-   "order": 13,
-   "path": "ch13/",
-   "file": "ch13/cards.json",
-   "title_ar": "حمل المواد المذابة واستنزاف المجرى",
-   "title_en": "",
-   "count": 20
-  },
-  {
-   "order": 14,
-   "path": "ch14/",
-   "file": "ch14/cards.json",
-   "title_ar": "مصطلحات المياه الجوفية وتعريفاتها",
-   "title_en": "",
-   "count": 10
-  }
- ]
+  "volume": 9,
+  "title_ar": "المياه الجوفية",
+  "title_en": "Ground Water",
+  "language": "ar",
+  "direction": "rtl",
+  "base_path": "/encyclopedia/v9/",
+  "schema": [
+    "unit_id",
+    "type",
+    "title",
+    "body",
+    "figure?",
+    "source_ref"
+  ],
+  "types": [
+    "concept",
+    "rule",
+    "number",
+    "example",
+    "mistake",
+    "check"
+  ],
+  "chapter_count": 14,
+  "card_count": 1248,
+  "figures_dir": "figures/",
+  "chapters": [
+    {
+      "order": 1,
+      "path": "ch01/",
+      "file": "ch01/cards.json",
+      "title_ar": "مدخل إلى المياه الجوفية",
+      "title_en": "Introduction to Ground Water",
+      "count": 100
+    },
+    {
+      "order": 2,
+      "path": "ch02/",
+      "file": "ch02/cards.json",
+      "title_ar": "الجيولوجيا والهيدروجيولوجيا",
+      "title_en": "Geology and Hydrogeology",
+      "count": 100
+    },
+    {
+      "order": 3,
+      "path": "ch03/",
+      "file": "ch03/cards.json",
+      "title_ar": "السريان الجوفي",
+      "title_en": "Groundwater Flow",
+      "count": 103
+    },
+    {
+      "order": 4,
+      "path": "ch04/",
+      "file": "ch04/cards.json",
+      "title_ar": "استكشاف الخزانات",
+      "title_en": "Aquifer Investigation",
+      "count": 107
+    },
+    {
+      "order": 5,
+      "path": "ch05/",
+      "file": "ch05/cards.json",
+      "title_ar": "اختبارات الضخ",
+      "title_en": "Aquifer Testing",
+      "count": 110
+    },
+    {
+      "order": 6,
+      "path": "ch06/",
+      "file": "ch06/cards.json",
+      "title_ar": "تصميم الآبار",
+      "title_en": "Well Engineering",
+      "count": 96
+    },
+    {
+      "order": 7,
+      "path": "ch07/",
+      "file": "ch07/cards.json",
+      "title_ar": "النمذجة الجوفية",
+      "title_en": "Groundwater Modeling",
+      "count": 130
+    },
+    {
+      "order": 8,
+      "path": "ch08/",
+      "file": "ch08/cards.json",
+      "title_ar": "جودة المياه الجوفية",
+      "title_en": "Groundwater Quality",
+      "count": 125
+    },
+    {
+      "order": 9,
+      "path": "ch09/",
+      "file": "ch09/cards.json",
+      "title_ar": "إدارة المياه الجوفية",
+      "title_en": "Groundwater Management",
+      "count": 113
+    },
+    {
+      "order": 10,
+      "path": "ch10/",
+      "file": "ch10/cards.json",
+      "title_ar": "التطبيقات المهنية للمياه الجوفية",
+      "title_en": "Professional Groundwater Applications",
+      "count": 174
+    },
+    {
+      "order": 11,
+      "path": "ch11/",
+      "file": "ch11/cards.json",
+      "title_ar": "اختبارات الآبار والتراكب ومنحنيات النوع",
+      "title_en": "",
+      "count": 40
+    },
+    {
+      "order": 12,
+      "path": "ch12/",
+      "file": "ch12/cards.json",
+      "title_ar": "الحفر واللباب والقياسات البئرية",
+      "title_en": "",
+      "count": 20
+    },
+    {
+      "order": 13,
+      "path": "ch13/",
+      "file": "ch13/cards.json",
+      "title_ar": "حمل المواد المذابة واستنزاف المجرى",
+      "title_en": "",
+      "count": 20
+    },
+    {
+      "order": 14,
+      "path": "ch14/",
+      "file": "ch14/cards.json",
+      "title_ar": "مصطلحات المياه الجوفية وتعريفاتها",
+      "title_en": "",
+      "count": 10
+    }
+  ]
 }

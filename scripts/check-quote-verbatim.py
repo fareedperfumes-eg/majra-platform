@@ -276,6 +276,33 @@ def _plain(quote, cp):
     return "tail_missing", f"آخر الاقتباس مش على الصفحة ({ratio:.0%})"
 
 
+QMAX_WORDS = 25
+SENT_END = ".?!؟"
+
+
+def starts_sentence(q):
+    q = q.strip()
+    if not q:
+        return False
+    ch = q[0]
+    return ch.isupper() or ch.isdigit() or ch in "«\"([§#\u00a7"
+
+
+def ends_sentence(q, page):
+    """آخر كلمة في الاقتباس لازم وراها نقطة/؟/! في نص الصفحة، حتى لو الحقل مش محفوظ بنقطة."""
+    words = norm(q).split()
+    if not words:
+        return False
+    for take in (6, 4, 2, 1):
+        tail = " ".join(words[-take:])
+        i = page.find(canon(tail))
+        if i >= 0:
+            after = page[i + len(canon(tail)):]
+            after = after.lstrip(' \u00ad"\'\u2019\u201d)]')
+            return bool(after[:1]) and after[0] in SENT_END
+    return False
+
+
 def commit():
     try:
         return subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, timeout=20).stdout.decode().strip() or "?"
@@ -332,6 +359,7 @@ def main(selftest=False):
         print(f"selftest على كود {code} ص {pg}: اقتباس حرفي ({len(verbatim.split())} كلمة) + اقتباس مستحيل")
 
     bad = []
+    rule_bad = []
     measured = 0
     not_measured = 0
     tail_notes = 0
@@ -394,16 +422,29 @@ def main(selftest=False):
             not_measured += 1
             continue
         measured += 1
+        if os.environ.get("QV_DUMP"):
+            with open(os.environ["QV_DUMP"], "a", encoding="utf-8") as _f:
+                _f.write(f"{os.path.basename(os.path.dirname(os.path.dirname(f))) if False else c.get('unit_id')}\t{f}\n")
         for key, val in quote_fields(c):
             state, detail = "head_missing", ""
+            hit_page = ""
             for page_norm in cands:
                 state, detail = compare(val, page_norm)
                 if state == "ok":
+                    hit_page = page_norm
                     break
             if state != "ok":
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
-            elif detail:
+                continue
+            if detail:
                 tail_notes += 1
+            qtxt = str(val).strip()
+            if len(qtxt.split()) > QMAX_WORDS:
+                rule_bad.append((c.get("unit_id"), key, "طول", f"{len(qtxt.split())} كلمة"))
+            elif not starts_sentence(qtxt):
+                rule_bad.append((c.get("unit_id"), key, "بداية", qtxt[:40]))
+            elif not ends_sentence(qtxt, hit_page):
+                rule_bad.append((c.get("unit_id"), key, "نهاية", qtxt[-40:]))
         if len(quote_fields(c)) == 1 and re.split(r"[.!؟]\s+|\n+", str(c.get("body") or "").strip() or "x").__len__() > 1:
             two_claims.append(c.get("unit_id"))
         if any(k != "quote" for k, _ in quote_fields(c)):
@@ -418,6 +459,28 @@ def main(selftest=False):
     for uid, key, state, detail in bad[:20]:
         print(f"✗ {uid} · {key} · {state} — {detail}")
 
+    # اقتباس واحد على بطاقتين في نفس الفصل = تكرار بطاقات، مش اقتباس.
+    dup_bad = []
+    per_ch = {}
+    for f, c in with_quote:
+        for k, v in quote_fields(c):
+            n = canon(str(v))
+            if len(n.split()) >= 5:
+                per_ch.setdefault((f, n), []).append(c.get("unit_id"))
+    for (f, n), ids in per_ch.items():
+        if len(ids) > 1:
+            dup_bad.append((f.split("content/encyclopedia/")[-1], sorted(ids)))
+    if rule_bad or dup_bad:
+        by_reason = {}
+        for uid, key, reason, _d in rule_bad:
+            by_reason[reason] = by_reason.get(reason, 0) + 1
+        print(f"قواعد الاقتباس: {len(rule_bad)} مخالفة — " + " · ".join(f"{k} {v}" for k, v in sorted(by_reason.items())))
+        for uid, key, reason, d in rule_bad[:20]:
+            print(f"✗ {uid} · {key} · {reason} — {d}")
+        print(f"اقتباس مكرر في نفس الفصل: {len(dup_bad)}")
+        for ch, ids in dup_bad[:10]:
+            print(f"✗ {ch} · {ids}")
+
     if selftest:
         uids = {b[0] for b in bad}
         if uids == {"SELFTEST.BAD"} and measured >= 2:
@@ -425,8 +488,8 @@ def main(selftest=False):
             return 0
         print(f"SELFTEST: مقلوب — الفاشل {sorted(uids)} · اتقاس {measured}")
         return 1
-    if bad:
-        print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته (اتقاس {measured}) · الدين {debt}")
+    if bad or rule_bad or dup_bad:
+        print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته · {len(rule_bad)} مخالفة قاعدة · {len(dup_bad)} اقتباس مكرر (اتقاس {measured}) · الدين {debt}")
         return 1
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
