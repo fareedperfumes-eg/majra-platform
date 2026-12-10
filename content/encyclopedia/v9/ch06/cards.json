@@ -55,7 +55,7 @@
    "unit_id": "V9.6.007",
    "type": "number",
    "title": "أقل زمن ضخ حسب مادة الخزان",
-   "body": "طمي وطين: 170 ساعة · رمل ناعم: 30 ساعة · رمل متوسط وخشن: 4 ساعات. الزمن بالساعات كما في جدول المصدر.",
+   "body": "طمي وطين: ١٧٠ ساعة · رمل ناعم: ٣٠ ساعة · رمل متوسط وخشن: ٤ ساعات. الزمن بالساعات كما في جدول المصدر.",
    "source_ref": "كود 104 · ص 200"
   },
   {
@@ -92,21 +92,21 @@
    "unit_id": "V9.6.012",
    "type": "number",
    "title": "ماذا يلزم لمضاعفة العائد",
-   "body": "نظرياً: نحو 90 ضعف القطر في الأرتيزي، ونحو 45 ضعفاً في غير الأرتيزي.",
+   "body": "نظرياً: نحو ٩٠ ضعف القطر في الأرتيزي، ونحو ٤٥ ضعفاً في غير الأرتيزي.",
    "source_ref": "كود 104 · ص 168"
   },
   {
    "unit_id": "V9.6.013",
    "type": "number",
    "title": "ما تقوله التجربة",
-   "body": "مضاعفة القطر قد تزيد العائد في بعض الحالات حتى 25%.",
+   "body": "مضاعفة القطر قد تزيد العائد في بعض الحالات حتى ٢٥%.",
    "source_ref": "كود 104 · ص 168 إلى 169",
    "quote": "Experience has indicated, however, that doubling the diameter of wells will, in some instances, result in an increase in yield of as much as 25 percent."
   },
   {
    "unit_id": "V9.6.014",
    "type": "concept",
-   "title": "من أين يأتي فرق الـ25%",
+   "title": "من أين يأتي فرق الـ٢٥%",
    "body": "من تقليل الاضطراب في الخزان وفي البئر، وزيادة مساحة الدخول، وعوامل تقلل فواقد البئر.",
    "source_ref": "كود 104 · ص 169"
   },
@@ -114,7 +114,7 @@
    "unit_id": "V9.6.015",
    "type": "rule",
    "title": "حد الهبوط في غير الأرتيزي",
-   "body": "العلاقة خطية حتى 50% من السماكة المشبعة، ومقبولة حتى 65%، وبعدها تهبط السعة النوعية بسرعة.",
+   "body": "العلاقة خطية حتى ٥٠% من السماكة المشبعة، ومقبولة حتى ٦٥%، وبعدها تهبط السعة النوعية بسرعة.",
    "source_ref": "كود 104 · ص 166"
   },
   {
@@ -142,7 +142,7 @@
    "unit_id": "V9.6.019",
    "type": "rule",
    "title": "في غير الأرتيزي",
-   "body": "الزيادة محدودة، ويُفضّل ألا يتجاوز الهبوط 60 إلى 65% من سماكة الخزان.",
+   "body": "الزيادة محدودة، ويُفضّل ألا يتجاوز الهبوط ٦٠ إلى ٦٥% من سماكة الخزان.",
    "source_ref": "كود 104 · ص 169"
   },
   {
@@ -164,7 +164,7 @@
    "unit_id": "V9.6.022",
    "type": "number",
    "title": "مثال القطر الفعّال",
-   "body": "مصفاة 300 مم (12 بوصة) بمساحة فتح 25% تعادل قطراً فعّالاً 75 مم (3 بوصات).",
+   "body": "مصفاة ٣٠٠ مم (١٢ بوصة) بمساحة فتح ٢٥% تعادل قطراً فعّالاً ٧٥ مم (٣ بوصات).",
    "source_ref": "كود 104 · ص 169"
   },
   {
@@ -185,7 +185,7 @@
    "unit_id": "V9.6.025",
    "type": "number",
    "title": "السرعة المقبولة",
-   "body": "متوسط سرعة الدخول على مساحة فتح المصفاة يجب أن يكون 0.03 م/ث (0.1 قدم/ث) أو أقل.",
+   "body": "متوسط سرعة الدخول على مساحة فتح المصفاة يجب أن يكون ٠٫٠٣ م/ث (٠٫١ قدم/ث) أو أقل.",
    "source_ref": "كود 104 · ص 171"
   },
   {
@@ -199,7 +199,7 @@
    "unit_id": "V9.6.027",
    "type": "rule",
    "title": "المتوسط مضلل",
-   "body": "السرعة في أعلى 10% من المصفاة تقارب 70 ضعف سرعتها في أدنى 10% في خزان مثالي.",
+   "body": "السرعة في أعلى ١٠% من المصفاة تقارب ٧٠ ضعف سرعتها في أدنى ١٠% في خزان مثالي.",
    "source_ref": "كود 104 · ص 171",
    "quote": "Soliman (1965) and Li (1954) analyzed flow to a well, and they showed that the entrance velocity in the upper 10 percent of a screen was about 70 times that of the lower 10 percent in an ideal aquifer."
   },
@@ -207,7 +207,7 @@
    "unit_id": "V9.6.028",
    "type": "number",
    "title": "كم تُفقد من مساحة الفتح",
-   "body": "قد تُفقد حتى 78% من المساحة المفتوحة بسبب المصفاة والمادة، والتقدير العملي الأكثر قبولاً 50%.",
+   "body": "قد تُفقد حتى ٧٨% من المساحة المفتوحة بسبب المصفاة والمادة، والتقدير العملي الأكثر قبولاً ٥٠%.",
    "source_ref": "كود 104 · ص 171"
   },
   {
@@ -221,7 +221,7 @@
   {
    "unit_id": "V9.6.030",
    "type": "rule",
-   "title": "إن تعذر 15% فتح",
+   "title": "إن تعذر ١٥% فتح",
    "body": "تُعدّل معايير أخرى للحفاظ على السرعة القصوى، بزيادة قطر المصفاة أو طولها.",
    "source_ref": "كود 104 · ص 172"
   },
@@ -229,14 +229,14 @@
    "unit_id": "V9.6.031",
    "type": "rule",
    "title": "هل النزول تحت الحد مطلوب؟",
-   "body": "إن سمحت الظروف والاقتصاد، فخفض السرعة دون 0.03 م/ث ميزة في إطالة عمر البئر وكفاءته.",
+   "body": "إن سمحت الظروف والاقتصاد، فخفض السرعة دون ٠٫٠٣ م/ث ميزة في إطالة عمر البئر وكفاءته.",
    "source_ref": "كود 104 · ص 172"
   },
   {
    "unit_id": "V9.6.032",
    "type": "check",
    "title": "هل حسبت على المساحة الفعلية؟",
-   "body": "اطرح الفاقد (50% تقديراً عملياً) قبل قسمة التصريف على المساحة.",
+   "body": "اطرح الفاقد (٥٠% تقديراً عملياً) قبل قسمة التصريف على المساحة.",
    "source_ref": "كود 104 · ص 171",
    "authored_addendum": "اطرح الفاقد (50% تقديراً عملياً) قبل قسمة التصريف على المساحة."
   },
@@ -244,7 +244,7 @@
    "unit_id": "V9.6.033",
    "type": "number",
    "title": "أثر نسبة الفتح على الفقد",
-   "body": "فقد المنسوب يهبط بسرعة حتى نحو 15% فتح، ثم بسرعة أقل حتى 25%، ثم ببطء بين 25 و60%.",
+   "body": "فقد المنسوب يهبط بسرعة حتى نحو ١٥% فتح، ثم بسرعة أقل حتى ٢٥%، ثم ببطء بين ٢٥ و٦٠%.",
    "figure": "V9_F23.svg",
    "source_ref": "كود 104 · ص 172",
    "quote": "In a screen of a given length and diameter, the head loss decreases rapidly with an increase in percentage of open area up to about 15 percent, less rapidly up to about 25 percent, and relatively slowly between about 25 and 60 percent."
@@ -260,14 +260,14 @@
    "unit_id": "V9.6.035",
    "type": "number",
    "title": "فتح المواسير المشقوقة",
-   "body": "نسبة المساحة المفتوحة في الأنابيب المشقوقة (slotted pipe) من نحو 1.0% لفتحة 0.5 مم (0.020 بوصة) إلى نحو 12% لفتحة 6.25 مم (0.250 بوصة)، في أنماط شق لا تُضعف الأنبوب بشكل جسيم.",
+   "body": "نسبة المساحة المفتوحة في الأنابيب المشقوقة (slotted pipe) من نحو 1.0% لفتحة ٠٫٥ مم (٠٫٠٢٠ بوصة) إلى نحو ١٢% لفتحة ٦٫٢٥ مم (٠٫٢٥٠ بوصة)، في أنماط شق لا تُضعف الأنبوب بشكل جسيم.",
    "source_ref": "كود 104 · ص 172"
   },
   {
    "unit_id": "V9.6.036",
    "type": "number",
    "title": "فتح الأسلاك الملتفة",
-   "body": "نسبة المساحة المفتوحة في المصافي الشبكية الملفوفة من نوع القفص (cage-type wire wound screens) من نحو 2% لفتحة 0.15 مم (0.006 بوصة) إلى 62% لفتحة 3.75 مم (0.150 بوصة).",
+   "body": "نسبة المساحة المفتوحة في المصافي الشبكية الملفوفة من نوع القفص (cage-type wire wound screens) من نحو 2% لفتحة ٠٫١٥ مم (٠٫٠٠٦ بوصة) إلى ٦٢% لفتحة ٣٫٧٥ مم (٠٫١٥٠ بوصة).",
    "source_ref": "كود 104 · ص 172"
   },
   {
@@ -282,14 +282,14 @@
    "unit_id": "V9.6.038",
    "type": "number",
    "title": "الفتحات الدقيقة",
-   "body": "فتحات 0.15 إلى 0.50 مم (0.006 إلى 0.020 بوصة) تُقصر على الآبار الصغيرة قليلة السعة.",
+   "body": "فتحات ٠٫١٥ إلى ٠٫٥٠ مم (٠٫٠٠٦ إلى ٠٫٠٢٠ بوصة) تُقصر على الآبار الصغيرة قليلة السعة.",
    "source_ref": "كود 104 · ص 173"
   },
   {
    "unit_id": "V9.6.039",
    "type": "rule",
    "title": "متى يصبح الحصى ضرورياً",
-   "body": "إن لزمت فتحة أصغر من 0.75 مم (0.030 بوصة) لتثبيت المادة، فالتغليف الحصوي مستحسن في الآبار الكبيرة.",
+   "body": "إن لزمت فتحة أصغر من ٠٫٧٥ مم (٠٫٠٣٠ بوصة) لتثبيت المادة، فالتغليف الحصوي مستحسن في الآبار الكبيرة.",
    "source_ref": "كود 104 · ص 173",
    "quote": "A gravel pack is advisable in large-capacity wells if a slot size smaller than 0.75 millimeter (0.030 inch) would be required to stabilize the base material."
   },
@@ -297,7 +297,7 @@
    "unit_id": "V9.6.040",
    "type": "rule",
    "title": "اختيار الفتحة من معامل الانتظام",
-   "body": "معامل انتظام 5 أو أقل: احتجاز 40 إلى 50% من الخزان؛ وأكثر من 5: احتجاز 30 إلى 50%؛ والعينة المشكوك فيها 40 إلى 45%.",
+   "body": "معامل انتظام ٥ أو أقل: احتجاز ٤٠ إلى ٥٠% من الخزان؛ وأكثر من ٥: احتجاز ٣٠ إلى ٥٠%؛ والعينة المشكوك فيها ٤٠ إلى ٤٥%.",
    "source_ref": "كود 104 · ص 449",
    "quote": "If the uniformity coefficient of a sample for a naturally developed well is 5 or less, a slot size should be selected which will retain from 40 to 50 percent of the aquifer. If representation of the sample is questionable, or if corrosion may be a problem, a slot size which will retain 40 to 45 percent of the aquifer should be used. … If the uniformity coefficient of a sample is greater than 5, a slot size which will retain from 30 to 50 percent of the aquifer should be selected."
   },
@@ -328,7 +328,7 @@
    "unit_id": "V9.6.044",
    "type": "concept",
    "title": "الأساس النظري · التغليف الحصوي",
-   "body": "نفاذية الحصى قد تكون أكبر من نفاذية الخزان بـ10 إلى 1000 مرة، فيزيد القطر الفعّال للبئر.",
+   "body": "نفاذية الحصى قد تكون أكبر من نفاذية الخزان بـ١٠ إلى ١٠٠٠ مرة، فيزيد القطر الفعّال للبئر.",
    "source_ref": "كود 104 · ص 173",
    "quote": "The theory of gravel packs holds that surrounding the screen with a more permeable material than the aquifer increases the effective diameter of the well. Because the theoretical permeabilities of packs may be from 10 to 1,000 times"
   },
@@ -336,7 +336,7 @@
    "unit_id": "V9.6.045",
    "type": "number",
    "title": "ما يعطيه الحصى في العائد",
-   "body": "مضاعفة القطر الفعّال مع فوائد الحصى الأخرى قد تزيد العائد حتى 25%.",
+   "body": "مضاعفة القطر الفعّال مع فوائد الحصى الأخرى قد تزيد العائد حتى ٢٥%.",
    "source_ref": "كود 104 · ص 174 إلى 175"
   },
   {
@@ -351,7 +351,7 @@
    "unit_id": "V9.6.047",
    "type": "rule",
    "title": "علاقة المصفاة بالحصى",
-   "body": "المصفاة تُختار لتمرير ما لا يزيد على 5% من مادة الحصى.",
+   "body": "المصفاة تُختار لتمرير ما لا يزيد على ٥% من مادة الحصى.",
    "source_ref": "كود 104 · ص 473",
    "quote": "Screens should then be selected to pass not more than 5 percent of the pack material."
   },
@@ -359,7 +359,7 @@
    "unit_id": "V9.6.048",
    "type": "check",
    "title": "هل الحصى ضروري؟",
-   "body": "إن كانت المادة متماسكة والفتحة المطلوبة أكبر من 0.75 مم (0.030 بوصة)، فقد يكون الحصى تكلفة بلا مقابل.",
+   "body": "إن كانت المادة متماسكة والفتحة المطلوبة أكبر من ٠٫٧٥ مم (٠٫٠٣٠ بوصة)، فقد يكون الحصى تكلفة بلا مقابل.",
    "source_ref": "كود 104 · ص 173، 473",
    "quote": "A gravel pack is advisable in large-capacity wells if a slot size smaller than 0.75 millimeter (0.030 inch) would be required to stabilize the base material. Use of a pack usually increases the cost and difficulty of constructing a well."
   },
@@ -367,7 +367,7 @@
    "unit_id": "V9.6.049",
    "type": "number",
    "title": "أكبر حبيبة",
-   "body": "أكبر حبيبة 9 مم (3/8 بوصة) إن صُبّ الحصى عبر أنبوب صب اسمي 100 مم (4 بوصات).",
+   "body": "أكبر حبيبة ٩ مم (3/8 بوصة) إن صُبّ الحصى عبر أنبوب صب اسمي ١٠٠ مم (٤ بوصات).",
    "source_ref": "كود 104 · ص 473",
    "quote": "Maximum grain size of a pack should be 9 millimeters (3/8 inch) if placed through a nominal 100-millimeter (4-inch) tremie pipe."
   },
@@ -375,14 +375,14 @@
    "unit_id": "V9.6.050",
    "type": "number",
    "title": "سمك التغليف",
-   "body": "السمك النظري الأدنى 12 مم (1/2 بوصة)، والأقصى الموصى به 200 مم (8 بوصات) لصعوبة التطوير في الأسمك.",
+   "body": "السمك النظري الأدنى ١٢ مم (1/2 بوصة)، والأقصى الموصى به ٢٠٠ مم (٨ بوصات) لصعوبة التطوير في الأسمك.",
    "source_ref": "كود 104 · ص 473"
   },
   {
    "unit_id": "V9.6.051",
    "type": "rule",
    "title": "ارتفاع الحصى فوق المصفاة",
-   "body": "يُمدّ الحصى 3 م (10 أقدام) على الأقل فوق أعلى مصفاة، مع وسيلة تعويض دائمة من السطح.",
+   "body": "يُمدّ الحصى ٣ م (١٠ أقدام) على الأقل فوق أعلى مصفاة، مع وسيلة تعويض دائمة من السطح.",
    "figure": "V9_F24.svg",
    "source_ref": "كود 104 · ص 472",
    "quote": "Prudent design calls for both adequate and protected storage for the gravel pack by continuing the pack for at least 3 meters (10 feet) above the top of the screen. Also, a means of permanent replenishment of the pack from the surface should be provided."
@@ -391,7 +391,7 @@
    "unit_id": "V9.6.052",
    "type": "number",
    "title": "ما تفعله بعض التصاميم",
-   "body": "معظم التصاميم تمدّ الحصى 6 م (20 قدماً) على الأقل فوق أعلى مصفاة.",
+   "body": "معظم التصاميم تمدّ الحصى ٦ م (٢٠ قدماً) على الأقل فوق أعلى مصفاة.",
    "source_ref": "كود 104 · ص 472",
    "quote": "Most designs provide for the gravel pack to be extended at least 6 meters (20 feet) above the top of the uppermost screen."
   },
@@ -406,14 +406,14 @@
    "unit_id": "V9.6.054",
    "type": "rule",
    "title": "طريقة التركيب",
-   "body": "في الآبار حتى 150 م (500 قدم): أنبوبا صبّ متقابلان 180 درجة، يصلان ابتداءً إلى نحو 1.5 م (5 أقدام) من قاع الحفرة.",
+   "body": "في الآبار حتى ١٥٠ م (٥٠٠ قدم): أنبوبا صبّ متقابلان ١٨٠ درجة، يصلان ابتداءً إلى نحو ١٫٥ م (٥ أقدام) من قاع الحفرة.",
    "source_ref": "كود 104 · ص 473"
   },
   {
    "unit_id": "V9.6.055",
    "type": "number",
    "title": "قطر أنبوب الصب",
-   "body": "القطر الداخلي ≥12 ضعف قطر أكبر حبيبة إن صُبّ بالجاذبية، و10 أضعاف إن ضُخّ.",
+   "body": "القطر الداخلي ≥١٢ ضعف قطر أكبر حبيبة إن صُبّ بالجاذبية، و١٠ أضعاف إن ضُخّ.",
    "source_ref": "كود 104 · ص 473",
    "quote": "The inside diameter of the tremie pipes should be at least 12 times the diameter of the coarsest pack material if placed by gravity and 10 times if pumped."
   },
@@ -421,7 +421,7 @@
    "unit_id": "V9.6.056",
    "type": "rule",
    "title": "التحكم في السقوط الحر",
-   "body": "يُرفع أنبوب الصب بحيث لا يزيد السقوط الحر للحصى على 1.5 م (5 أقدام)، ويستمر الصب بمعدل منتظم.",
+   "body": "يُرفع أنبوب الصب بحيث لا يزيد السقوط الحر للحصى على ١٫٥ م (٥ أقدام)، ويستمر الصب بمعدل منتظم.",
    "source_ref": "كود 104 · ص 474",
    "quote": "As the pack is being placed, the tremie pipes are raised in such a manner that the free fall of pack material below the bottom of the pipe does not exceed 1.5 meters (5 feet). The placement of gravel should be continued at a uniform rate until completed."
   },
@@ -466,14 +466,14 @@
    "unit_id": "V9.6.062",
    "type": "number",
    "title": "محتوى الرمل المقبول",
-   "body": "0.01 مل أي 20 ملغم/لتر بالوزن للمياه البلدية والمنزلية والصناعية، و0.025 مل أي 50 ملغم/لتر للري بالرش.",
+   "body": "٠٫٠١ مل أي ٢٠ ملغم/لتر بالوزن للمياه البلدية والمنزلية والصناعية، و٠٫٠٢٥ مل أي ٥٠ ملغم/لتر للري بالرش.",
    "source_ref": "كود 104 · ص 509"
   },
   {
    "unit_id": "V9.6.063",
    "type": "number",
    "title": "قياس الرمل",
-   "body": "أصغر تدريجة في مخروط Imhoff تساوي 0.1 مل (0.006 بوصة³)، وعُشر التدريجة يقارب 10 ملغم/لتر حجماً.",
+   "body": "أصغر تدريجة في مخروط Imhoff تساوي 0.1 مل (٠٫٠٠٦ بوصة³)، وعُشر التدريجة يقارب ١٠ ملغم/لتر حجماً.",
    "source_ref": "كود 104 · ص 509",
    "quote": "The smallest division on a cone is 0.1 milliliter (0.006 in³). About one-tenth of the smallest division on the scale is approximately 10 mg/L by volume or 20 mg/L by weight."
   },
@@ -525,7 +525,7 @@
    "unit_id": "V9.6.070",
    "type": "number",
    "title": "مثال المصدر",
-   "body": "مضختان 300 مم (12 بوصة) عند 1760 دورة/دقيقة، ويختلف منحناهما لاختلاف تصميم المروحة والجسم.",
+   "body": "مضختان ٣٠٠ مم (١٢ بوصة) عند ١٧٦٠ دورة/دقيقة، ويختلف منحناهما لاختلاف تصميم المروحة والجسم.",
    "source_ref": "كود 104 · ص 586"
   },
   {
@@ -553,7 +553,7 @@
    "unit_id": "V9.6.074",
    "type": "rule",
    "title": "حدود الحساب",
-   "body": "إن لم يكن البئر مفتوحاً 100%، فآثار الاختراق الجزئي وعدم التماثل قد تكون كبيرة ويصعب تحديدها.",
+   "body": "إن لم يكن البئر مفتوحاً ١٠٠%، فآثار الاختراق الجزئي وعدم التماثل قد تكون كبيرة ويصعب تحديدها.",
    "source_ref": "كود 104 · ص 176"
   },
   {
@@ -581,7 +581,7 @@
    "unit_id": "V9.6.078",
    "type": "concept",
    "title": "سرعة الدخول وفواقد البئر",
-   "body": "قاعدة مقبولة في تصميم الآبار: متوسط سرعة الدخول Q/A يجب ألا يزيد على 0.03 متر (0.1 قدم) في الثانية. عند هذه السرعة المنخفضة يكون السريان صفحياً بالكامل، فالاضطراب لا يُسهم في فواقد البئر. وإذا تعذّر تحقيقها، تُعدَّل معايير أخرى للحفاظ عليها، وتُحصَّل بزيادة قطر المصفاة أو طولها، أي بزيادة المساحة المفتوحة الكلية.",
+   "body": "قاعدة مقبولة في تصميم الآبار: متوسط سرعة الدخول Q/A يجب ألا يزيد على ٠٫٠٣ متر (٠٫١ قدم) في الثانية. عند هذه السرعة المنخفضة يكون السريان صفحياً بالكامل، فالاضطراب لا يُسهم في فواقد البئر. وإذا تعذّر تحقيقها، تُعدَّل معايير أخرى للحفاظ عليها، وتُحصَّل بزيادة قطر المصفاة أو طولها، أي بزيادة المساحة المفتوحة الكلية.",
    "source_ref": "كود 104 · ص 171 إلى 172",
    "quote": "The hydraulic theory behind this criteria holds that at such low velocities, flow is entirely laminar; thus, turbulence will not contribute to well loss. ... This velocity may be obtained by increasing the diameter or length of the screen or perforated casing used and, hence, the total open area for any pattern of perforations."
   },
@@ -612,7 +612,7 @@
    "unit_id": "V9.6.082",
    "type": "rule",
    "title": "متى تفقد دلالتها",
-   "body": "في غير الأرتيزي تهبط بسرعة بعد أن يتجاوز الهبوط نحو 65% من السماكة المشبعة.",
+   "body": "في غير الأرتيزي تهبط بسرعة بعد أن يتجاوز الهبوط نحو ٦٥% من السماكة المشبعة.",
    "source_ref": "كود 104 · ص 166"
   },
   {
@@ -642,7 +642,7 @@
    "unit_id": "V9.6.086",
    "type": "rule",
    "title": "مدة اختبار التصريف الثابت",
-   "body": "للآبار الكبيرة: 72 ساعة على الأقل بتصريف منتظم، ما لم تكن ظروف الخزان بسيطة ومعروفة.",
+   "body": "للآبار الكبيرة: ٧٢ ساعة على الأقل بتصريف منتظم، ما لم تكن ظروف الخزان بسيطة ومعروفة.",
    "source_ref": "كود 104 · ص 300",
    "quote": "Normally, unless aquifer conditions are simple and uniform or are well known, such a test should be continued at a uniform rate for a minimum of 72 hours."
   },

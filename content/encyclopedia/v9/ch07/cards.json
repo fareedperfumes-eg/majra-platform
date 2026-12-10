@@ -89,8 +89,8 @@
     {
       "unit_id": "V9.7.011",
       "type": "rule",
-   "title": "ست صور رياضية للنهر",
-   "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. الشكل V9_F27 يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
+      "title": "ست صور رياضية للنهر",
+      "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. الشكل V9_F27 يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
       "figure": "V9_F27.svg",
       "source_ref": "كود 63 · ص 3 إلى 5",
       "quote": "The three remaining ways… are nonlinear variations"
@@ -122,8 +122,8 @@
     {
       "unit_id": "V9.7.015",
       "type": "concept",
-   "title": "البحيرات والخزانات: خمس صور تحت أربعة عناوين",
-   "body": "القائمة عند المصدر بأربعة عناوين مرقَّمة، والعنوان الثالث بفرعين، فالمجموع خمس صور: (١) حدّ بمنسوب ثابت، (٢) حدّ معتمد على المنسوب (leaky/general head)، (٣أ) بحيرة بمنسوب ثابت قد تنفصل عن المنطقة المشبعة، (٣ب) بحيرة منسوبها ومساحتها يُحسبان داخل الحل، (٤) جسم عالي التوصيلية تُحسب تغذيته من التساقط ناقص تبخر البحيرة. والصورة الرابعة ليست حدًّا بالمعنى الدقيق بل طريقة لتمثيل أثر البحيرة.",
+      "title": "البحيرات والخزانات: خمس صور تحت أربعة عناوين",
+      "body": "القائمة عند المصدر بأربعة عناوين مرقَّمة، والعنوان الثالث بفرعين، فالمجموع خمس صور: (١) حدّ بمنسوب ثابت، (٢) حدّ معتمد على المنسوب (leaky/general head)، (٣أ) بحيرة بمنسوب ثابت قد تنفصل عن المنطقة المشبعة، (٣ب) بحيرة منسوبها ومساحتها يُحسبان داخل الحل، (٤) جسم عالي التوصيلية تُحسب تغذيته من التساقط ناقص تبخر البحيرة. والصورة الرابعة ليست حدًّا بالمعنى الدقيق بل طريقة لتمثيل أثر البحيرة.",
       "source_ref": "كود 63 · ص 6"
     },
     {
@@ -195,7 +195,7 @@
       "title": "حدّ التدفق المعتمد على المنسوب",
       "body": "التدفق عبر طبقة شبه كاتمة يتناسب خطيًا مع فرق المنسوب بين الجسم المائي والخزان (قانون دارسي): يزيد كلما انخفض منسوب الخزان، وينقص كلما ارتفع.",
       "source_ref": "كود 61 · ص 5",
-   "quote": "Thus, flux is a linear function of head in the aquifer—as head falls, flux across the semiconfining bed increases, and as head rises, flux decreases."
+      "quote": "Thus, flux is a linear function of head in the aquifer—as head falls, flux across the semiconfining bed increases, and as head rises, flux decreases."
     },
     {
       "unit_id": "V9.7.025",
@@ -362,7 +362,7 @@
       "body": "الحل المباشر يسأل عن المنسوب، والحل العكسي يسأل عن المعاملات. الأول هو مسألة الفيزياء الرياضية الكلاسيكية، والثاني هو مسألة تقدير معاملات.",
       "source_ref": "كود 59 · القسم ١ · ص 2",
       "quote_visual_verified": 2,
-   "quote": "The classical problem of mathematical physics (and, by assumption, of ground-water hydrology) is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t)."
+      "quote": "The classical problem of mathematical physics (and, by assumption, of ground-water hydrology) is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t)."
     },
     {
       "unit_id": "V9.7.046",
@@ -387,7 +387,7 @@
       "body": "الحل العكسي يحل المعادلات لأحد المعاملات: التوصيلية، أو التغذية، أو معامل الخزن، أو غيرها. المعاملات التي لا تدخل في المشتقات يمكن حلّها جبريًا، أما التوصيلية فتدخل في المشتقات وتحتاج حل معادلة تفاضلية.",
       "source_ref": "كود 59 · القسم ١ · ص 2",
       "quote_visual_verified": 2,
-   "quote": "Because R, S, W, Qf, α, and β are not involved in derivatives, theoretically they may be solved for algebraically. Unless Tξξ is constant, it is involved in derivatives and, thus, must be obtained by solving a differential equation."
+      "quote": "Because R, S, W, Qf, α, and β are not involved in derivatives, theoretically they may be solved for algebraically. Unless Tξξ is constant, it is involved in derivatives and, thus, must be obtained by solving a differential equation."
     },
     {
       "unit_id": "V9.7.049",
@@ -403,7 +403,7 @@
       "title": "المنسوب غير معروف بدقة، والخطأ ينتقل",
       "body": "قياسات المنسوب ليست موجودة في كل نقطة، وحيث توجد فهي ليست دقيقة. ولأن المنسوب يظهر مشتقًا في معاملات الحل العكسي، ينتقل خطؤه إلى المعاملات المستخرجة.",
       "source_ref": "كود 59 · القسم ١ · ص 3",
-   "quote": "Because the head distribution is not known exactly, coefficients a, b, c, d, and F in equation 1.2-1 are in error. Furthermore, head appears as a derivative in all of these quantities. Hence, any error in h is propagated into the inverse solution…"
+      "quote": "Because the head distribution is not known exactly, coefficients a, b, c, d, and F in equation 1.2-1 are in error. Furthermore, head appears as a derivative in all of these quantities. Hence, any error in h is propagated into the inverse solution…"
     },
     {
       "unit_id": "V9.7.051",
@@ -428,7 +428,7 @@
       "body": "إن كان سؤالك كم يهبط المنسوب تحت ضخ معروف، فأنت في الحل المباشر. وإن كان سؤالك ما توصيلية الطبقة، فأنت في الحل العكسي، ولك شروطه الإضافية.",
       "source_ref": "كود 59 · القسم ١ · ص 2",
       "quote_visual_verified": 2,
-   "quote": "The classical problem of mathematical physics … is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t). … An inverse solution involves solving equations 1.1-1 through 1.1-4 for one or more of the variables Tξξ, R, S, W, Qf, α, or β, over the region"
+      "quote": "The classical problem of mathematical physics … is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t). … An inverse solution involves solving equations 1.1-1 through 1.1-4 for one or more of the variables Tξξ, R, S, W, Qf, α, or β, over the region"
     },
     {
       "unit_id": "V9.7.054",
@@ -591,16 +591,16 @@
       "type": "concept",
       "title": "أساس الحل: أحجام تحكم بفروق محدودة",
       "body": "نموذج السريان في MODFLOW 6 مبني على طريقة أحجام التحكم بفروق محدودة معمَّمة، حيث يمكن أن تتصل الخلية بأي عدد من الخلايا المحيطة بها، لا بست جيران فقط.",
-   "source_ref": "كود 52 · ص 1–7، 2–1",
-   "quote": "connected… to any number of adjacent cells"
+      "source_ref": "كود 52 · ص 1–7، 2–1",
+      "quote": "connected… to any number of adjacent cells"
     },
     {
       "unit_id": "V9.7.074",
       "type": "rule",
       "title": "ثلاث حزم لتقطيع الشبكة",
       "body": "الشبكة تُعرَّف بواحدة من ثلاث حزم: تقطيع منظم بطبقات وصفوف وأعمدة، أو تقطيع بالرؤوس لشبكات غير منظمة ذات طبقات، أو تقطيع عام غير منظم يحدد الخلايا وخصائص اتصالاتها.",
-   "source_ref": "كود 52 · ص 1–7",
-   "quote": "The Discretization by Vertices (DISV) Package defines a grid using a list of (x, y) vertex pairs and the number of layers … unlike the MODFLOW-USG approach, there is no concept of a layer in the DISU Package in MODFLOW 6, but cells may still overlie or underlie one another (كود 52، ص1-7)"
+      "source_ref": "كود 52 · ص 1–7",
+      "quote": "The Discretization by Vertices (DISV) Package defines a grid using a list of (x, y) vertex pairs and the number of layers … unlike the MODFLOW-USG approach, there is no concept of a layer in the DISU Package in MODFLOW 6, but cells may still overlie or underlie one another (كود 52، ص1-7)"
     },
     {
       "unit_id": "V9.7.075",
@@ -637,8 +637,8 @@
     {
       "unit_id": "V9.7.079",
       "type": "rule",
-   "title": "الجدول ١-١ يجمع الحزم واختصاراتها وفئاتها",
-   "body": "الجدول ١-١ في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
+      "title": "الجدول ١-١ يجمع الحزم واختصاراتها وفئاتها",
+      "body": "الجدول ١-١ في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
       "source_ref": "كود 52 · ص 1–4",
       "quote": "Table 1-1 lists the various packages of the GWF Model that are documented in this publication, the three-character abbreviation used for each package, and the package category … The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections between cells (كود 52، ص1-4)"
     },
@@ -823,15 +823,15 @@
       "body": "عند حساب فاصل لعدة نقاط في الوقت نفسه، يزيد احتمال أن يقع خطأ كبير في إحداها، فيُستخدم فاصل مشترك أوسع. وفي الغالب يُحسب فاصل التنبؤ لنقطة واحدة.",
       "source_ref": "كود 59 · القسم ٥ · ص 176",
       "quote_visual_verified": 176,
-   "quote": "…values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also. Usually the prediction interval is computed using k=1."
+      "quote": "…values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also. Usually the prediction interval is computed using k=1."
     },
     {
       "unit_id": "V9.7.103",
       "type": "number",
       "title": "مستوى الثقة وحدوده",
-      "body": "الفاصل يُحسب عند مستوى ثقة 1 − α، وكل القطع الناقصة التي تقابل مستويات احتمال أصغر من 1 − α تقع داخل القطع الخارجي.",
+      "body": "الفاصل يُحسب عند مستوى ثقة ١ − α، وكل القطع الناقصة التي تقابل مستويات احتمال أصغر من ١ − α تقع داخل القطع الخارجي.",
       "source_ref": "كود 59 · القسم ٥ · ص 174",
-   "quote": "All ellipsoids corresponding to probability levels smaller than 1−α lie within the outermost ellipsoid, which is defined by strict equality in equation 5.6-13."
+      "quote": "All ellipsoids corresponding to probability levels smaller than 1−α lie within the outermost ellipsoid, which is defined by strict equality in equation 5.6-13."
     },
     {
       "unit_id": "V9.7.104",
