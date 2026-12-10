@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import shelfRaw from "@/data/shelf-static.json";
 import counts from "@/data/counts.json";
+import libraryCounts from "@/data/library-counts.json";
 import { ar } from "@/lib/ar";
 
 type Item = {
@@ -37,7 +38,7 @@ export default function ShelfPage() {
         <p className="eyebrow">المكتبة الهندسية</p>
         <h1 className="section-title mt-1">رف المجلدات</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          {ar(shelf.count)} عنوانًا على {ar(shelves.length)} رفًا، بترتيب الرف: النوع، وعدد الصفحات،
+          <span data-count="shelf">{ar(libraryCounts.shelf)}</span> عنوانًا على {ar(shelves.length)} رفًا، بترتيب الرف: النوع، وعدد الصفحات،
           والحجم، وملاحظة الحقوق زي ما هي في السجل. العنوان مش تحميل — دي فهرسة لما هو موجود،
           والتحقق من الحقوق قبل أي إعادة نشر مسؤولية المحرر.
         </p>

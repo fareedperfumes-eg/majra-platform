@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { sources } from "@/data/sources";
 import { canServeFile, referenceOf } from "@/lib/rights";
 import { volumes, VOLUME_STATUS_LABEL } from "@/data/volumes";
+import libraryCounts from "@/data/library-counts.json";
 import { lessons } from "@/data/lessons";
 import { StatusBadge } from "@/components/ui/StatusBadge";
 import { ar } from "@/lib/ar";
@@ -46,7 +47,7 @@ export default function LibraryPage() {
         <div className="border-b border-line bg-surface-2 px-4 py-3">
           <h2 className="font-display text-lg font-bold text-ink">مجلدات مَجْرَى</h2>
           <p className="text-[11px] leading-6 text-muted">
-            {ar(volumes.length)} مجلدًا في {ar(seriesGroups.length)} سلاسل · كل رقم صفحة هنا مقيس من
+            <span data-count="volumes">{ar(libraryCounts.volumes)}</span> مجلدًا في {ar(seriesGroups.length)} سلاسل · كل رقم صفحة هنا مقيس من
             الملف نفسه بـpdfinfo، مفيش رقم مخمّن · الحالة المكتوبة هي الحالة الحقيقية، واللي ملفه مش
             عندنا مكتوب كده صريح
           </p>

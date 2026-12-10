@@ -26,7 +26,7 @@ export default function ReferencesPage() {
         <p className="eyebrow">المكتبة الهندسية</p>
         <h1 className="section-title mt-1">المصادر</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          {ar(items.length)} مادة من مواد المنصة، مرتبة بتخصصها: كتاب، لوحة، كورس، فيديو، أو تقرير.
+          <span data-count="references">{ar(items.length)}</span> مادة من مواد المنصة، مرتبة بتخصصها: كتاب، لوحة، كورس، فيديو، أو تقرير.
           كل مادة بموضوعها، وبتفتح من مكانها في الموضوع اللي بتخدمه.
         </p>
       </header>

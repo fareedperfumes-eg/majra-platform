@@ -79,14 +79,17 @@ export default function EncyclopediaIndex() {
       <section className="space-y-3">
         <h2 className="section-title">المجلدات كما هي</h2>
         <p className="max-w-3xl text-sm leading-8 text-muted">
-          نفس المجلدات ({ar(encyclopediaStats.volumes)}) بترتيبها الأصلي — دي مصدر البطاقات، والتجميع فوقها عرض مش إعادة توزيع.
+          نفس المجلدات ({ar(encyclopediaStats.volumes)}): المجلد {ar(9)} الأول لأنه أحدث ما كُتب، وبعده المجلدات {ar(1)}–{ar(8)} بترتيبها الأصلي — دي مصدر البطاقات، والتجميع فوقها عرض مش إعادة توزيع.
         </p>
         <div className="grid gap-3 sm:grid-cols-2">
-          {volumes.map((v) => {
+          {[...volumes].sort((a, b) => b.v - a.v).map((v) => {
             const cards = v.chapters.reduce((a, c) => a + c.count, 0);
             return (
               <Link key={v.v} href={`/encyclopedia/v${v.v}/`} className="card p-4 transition hover:border-accent">
-                <p className="num font-mono text-[11px] text-muted">المجلد {ar(v.v)}</p>
+                <p className="num font-mono text-[11px] text-muted">
+                  المجلد {ar(v.v)}
+                  {v.v === 9 ? <span className="ms-2 rounded bg-accent-soft px-1.5 py-0.5 text-[10px] text-ink">الأحدث — ابدأ هنا</span> : null}
+                </p>
                 <h3 className="mt-1 font-display text-[15px] font-extrabold text-ink">{v.titleAr}</h3>
                 <p className="mt-2 text-[11px] text-muted">
                   {ar(v.chapters.length)} فصلًا · {ar(cards)} بطاقة
