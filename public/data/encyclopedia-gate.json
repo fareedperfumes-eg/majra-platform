@@ -9,9 +9,9 @@
  "not_measured_detail": [],
  "fail_chapters": [],
  "citation_only": 1,
- "head_sha": "b6c3e5f640fc91509ceaaed2768881d87a7420fd",
+ "head_sha": "9dcd19417f6dd90abccacc7bd19dc2941be0c655",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "f805748b1c3200498ca2c61d24d0bd701ad811b0703debcab337024ac84d3b21",
+ "checker_sha256": "0976fb5122f8adea4abac80c33e469f5d4e5c7a65702e5a8ad51b3ed0f034108",
  "baselines": {
   "check-offsets": {
    "fail": 424,

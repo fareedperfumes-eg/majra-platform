@@ -1,9 +1,9 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
  "total": 8862,
- "parsed": 6069,
+ "parsed": 6068,
  "not_document": 2775,
- "unresolved": 18,
+ "unresolved": 19,
  "malformed": 0,
  "by_scheme": {
   "section_page": 1712,
@@ -11,7 +11,6 @@
   "composite": 91,
   "appendix_page": 48,
   "sheet": 14,
-  "pdf_page": 1,
   "letter_page": 37,
   "roman_page": 1
  },
@@ -28,7 +27,7 @@
  },
  "by_reason": {
   "unrecognized-shape:A.#-#-A.#-#": 1,
-  "no-page-field": 14,
+  "no-page-field": 15,
   "no-code": 3
  },
  "source_not_held": 248,
@@ -37256,14 +37255,14 @@
    "card_id": "V4.4.037",
    "volume": "v4",
    "chapter": "ch04",
-   "source_ref": "كود 172 (ط.1 1995) · pdf:5",
+   "source_ref": "كود 172 (ط.1 1995)",
    "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "172",
-   "printed_page": "pdf:5",
-   "page_scheme": "pdf_page",
-   "parse_status": "parsed",
-   "unresolved_reason": ""
+   "printed_page": "",
+   "page_scheme": "",
+   "parse_status": "unresolved",
+   "unresolved_reason": "no-page-field"
   },
   {
    "card_id": "V4.4.038",

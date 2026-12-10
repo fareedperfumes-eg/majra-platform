@@ -695,6 +695,31 @@ function codesOnlyEarly() {
   _codesOnlyEarly = new Set(list);
   return _codesOnlyEarly;
 }
+// أنواع صفحة المرجع: قاموس مسمّى في docs/page-kinds.txt. النوع المش معروف بيطلع بالاسم،
+// ومحدش بيغيّر source_ref بسببه — النوع بيوصف شكل الإحالة بس.
+const PAGE_KIND_FILE = path.join(process.cwd(), "docs/page-kinds.txt");
+const pageKindList = fs.existsSync(PAGE_KIND_FILE)
+  ? fs.readFileSync(PAGE_KIND_FILE, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#"))
+  : [];
+const pageKindSet = new Set(pageKindList);
+const pageKindOf = (c) => {
+  const ex = String(c.page_kind || "").trim();
+  if (ex) return ex;
+  const ref = String(c.source_ref || "");
+  if (/الأبواب\s*[\d\u0660-\u0669]+\s*[–\-]\s*[\d\u0660-\u0669]+/.test(ref)) return "chapter_range";
+  if (/ص\s*[\d\u0660-\u0669]+-[\d\u0660-\u0669]+/.test(ref)) return "section_page";
+  return "";
+};
+const pageKindTally = {}; const pageKindBad = [];
+for (const c of cards) {
+  const k = pageKindOf(c);
+  if (!k) continue;
+  pageKindTally[k] = (pageKindTally[k] || 0) + 1;
+  if (!pageKindSet.has(k)) pageKindBad.push(`${c.unit_id}: «${k}»`);
+}
+console.log(`تقرير أنواع-الصفحة (${pageKindList.length} نوع معروف: ${pageKindList.join(" · ")}): ${Object.entries(pageKindTally).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(" · ") || "—"}`);
+if (pageKindBad.length && SOURCED) bad(4, `نوع صفحة مش معروف: ${pageKindBad.slice(0, 8).join(" · ")}`);
+
 // 4د — تقرير: كل رقم في متن أي بطاقة لازم يكون مغطى بمصدر بصفحة، أو جنبه سطر «المصدر المطلوب:».
 // مفيش وسم بيعفي رقمًا: لا «مش ادعاء» ولا «سؤال مراجعة» ولا «مفهوم» ولا «قياس داخلي».
 let numTotal4 = 0, numCovered4 = 0; const numBad4 = [];
