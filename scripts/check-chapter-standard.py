@@ -10,7 +10,10 @@ import csv, json, re, sys, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAN = os.path.join(ROOT, "docs", "source-manifest.csv")
-TYPES = {"concept", "rule", "number", "example", "mistake", "check"}
+# قرار المالك (١٠ ديسمبر ٢٠٢٦): `absence` نوع من إنتاجنا (إعلان فجوة معلنة)،
+# ومعيار بيرفض حاجة إحنا بنعملها بالتصميم = معيار غلط مش محتوى غلط.
+RANGE_RX = re.compile(r"(?<![A-Za-z٠-٩0-9])([٠-٩0-9]{1,4})\s*[–-]\s*([٠-٩0-9]{1,4})(?![٠-٩0-9-])")
+TYPES = {"concept", "rule", "number", "example", "mistake", "check", "absence"}
 AR = "٠١٢٣٤٥٦٧٨٩"
 # الفصول المُرحَّلة — تُضاف واحدًا واحدًا، ولا تُحذف إلا بتراجع مُعلن.
 STRICT_CHAPTERS = {
@@ -24,6 +27,9 @@ SHEET_REF_CODES = {"274"}
 def sheet_ref_ok(ref):
     m = re.match(r"^كود\s+(\d+)\s+·\s+ورقة\s+[A-Za-z][A-Za-z0-9_().]*(?:\s+·\s+[A-Za-z][A-Za-z0-9_().]*)*$", ref)
     return bool(m) and m.group(1) in SHEET_REF_CODES
+
+
+thin = []
 
 
 def codes():
@@ -68,8 +74,16 @@ def check_one(arg):
         titles.add(t)
         if len(t) > 60:
             fail(f"{uid}: عنوان {len(t)} حرفًا")
-        if len(c.get("body", "")) < 200:
-            fail(f"{uid}: جسم {len(c.get('body',''))} حرفًا — أقصر من المعيار")
+        # قرار المالك (١٠ ديسمبر ٢٠٢٦): الطول مش جودة. البطاقة الكاملة ممكن تكون ٩٦ حرف،
+        # وكتابتها ٢٠٠ حرف حشو. الأرضية ٦٠ حرف تمسك الفاضي بس، والرقيق (أقل من ٢٠٠)
+        # بيتسجل في قايمة مراجعة بشرية، مش بيترفض آليًا.
+        body = c.get("body", "")
+        if len(body) < 60:
+            fail(f"{uid}: جسم {len(body)} حرفًا — تحت أرضية ٦٠")
+        elif not re.search(r"[.؟!:»)]\s*$", body.strip()):
+            fail(f"{uid}: متن مش جملة كاملة — مفيش علامة نهاية")
+        elif len(body) < 200:
+            thin.append(uid)
         blob = t + " " + c.get("body", "") + " " + c.get("source_ref", "")
         for code in re.findall(r"كود\s+(\d+)", blob):
             code = "".join(str(AR.index(ch)) if ch in AR else ch for ch in code)
@@ -118,7 +132,9 @@ def check_one(arg):
             if re.search(r"\b" + w + r"\b", c.get("body", "")):
                 fail(f"{uid}: رقم بالحروف — {w}")
         # مدى بشرطة بدل «من … إلى …»
-        if re.search(r"[٠-٩]\s*[–-]\s*[٠-٩]", c.get("body", "")):
+        # المدى: عربي ولاتيني. الحروف/الأرقام الملتصقة مستثناة عشان أكواد الوثائق
+        # زي USACE TM 5-818-5 ما تتقريش مدى (المجموعة التانية بتلتصق بشرطة تالتة).
+        if RANGE_RX.search(c.get("body", "")):
             fail(f"{uid}: مدى بشرطة بدل «من … إلى …»")
 
     print(f"{vol}/{ch}: {len(cards)} بطاقة · {len(titles)} عنوانًا فريدًا")
