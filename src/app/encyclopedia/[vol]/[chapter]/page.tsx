@@ -240,13 +240,14 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
           // مفيش رقم مسلسل تاني مالوش معنى للقارئ (كان `{c.id} · {i + 1}`).
           const ref = sourceRef(vNum, chapter, c.id);
           const shown = ref ? ref.replace(/^كود\s+\d+\s*·\s*/, "").trim() : null;
-          const chipPage = shown ? (/(?:^|[·\s])(ص\s+[^\s·]+)/.exec(shown)?.[1] ?? null) : null;
+          // السطر عربي والتقسيم اللاتيني («§6.2») بيتعرض dir=ltr عشان «§» ما تقلبش الترتيب.
+          const segs = shown ? shown.split("·").map((t) => ({ t: t.trim(), ltr: !/[\u0621-\u064A]/.test(t) })) : [];
           return (
           <article key={c.id} id={c.id} className="card scroll-mt-24 p-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="chip text-[10px] font-bold text-accent-strong">{TYPE_AR[c.type] ?? c.type}</span>
               <span className="num font-mono text-[10px] text-muted" dir="ltr">
-                {chipPage ?? c.id}
+                {c.id}
               </span>
             </div>
             <h2 className="mt-2 font-display text-[15px] font-extrabold leading-8 text-ink">{iso(title(c.title))}</h2>
@@ -280,7 +281,19 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
                 الحقول (source_ref · quote · page · edition) زي ما هي في الملفات والبوابات. */}
             {shown ? (
               <p className="mt-2 text-[11px] leading-6 text-muted" data-source-ref="1">
-                المصدر: <span className="num">{shown}</span>
+                المصدر:{" "}
+                {segs.map((g, k) => (
+                  <span key={k}>
+                    {k > 0 ? " · " : null}
+                    {g.ltr ? (
+                      <span className="num" dir="ltr">
+                        {g.t}
+                      </span>
+                    ) : (
+                      g.t
+                    )}
+                  </span>
+                ))}
               </p>
             ) : null}
           </article>

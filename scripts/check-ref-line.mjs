@@ -48,7 +48,11 @@ for (const s of sample) {
   if (expectPage && !text.includes(expectPage)) { hasCode++; bad.push(`${s.id} · السطر مش فيه الصفحة «${expectPage}»: ${text.slice(0, 40)}`); continue; }
   const chipM = /class="num font-mono[^"]*"[^>]*>([\s\S]*?)<\/span>/.exec(block);
   const chip = chipM ? chipM[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() : '';
-  if (/·/.test(chip)) { chipSeq++; bad.push(`${s.id} · الشيب لسه فيه مسلسل: «${chip}»`); continue; }
+  // الشيب = التصنيف بس: مفيش صفحة ولا مسلسل ولا معرّف (الصفحة مرة واحدة في سطر المصدر).
+  // اليمين بيعرض المعرّف لوحده: مفيش «·» ولا مسلسل ولا صفحة (الصفحة مرة واحدة في سطر المصدر).
+  if (chip !== s.id) { chipSeq++; bad.push(`${s.id} · اليمين مش المعرّف لوحده: «${chip}»`); continue; }
+  const ltr = /<span[^>]*dir="ltr"[^>]*>([\s\S]*?)<\/span>/.exec(m[1]);
+  if (/§/.test(text) && !ltr) { hasCode++; bad.push(`${s.id} · «§» بلا dir=ltr في السطر`); continue; }
   ok++;
 }
 
