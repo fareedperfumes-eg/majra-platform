@@ -55,11 +55,24 @@ export default function CurriculumPage() {
           المنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلسلة.
         </p>
         <p className="mt-2 text-[11px] leading-7 text-muted">
-          وقت الدراسة المقيس على المنصة: <span className="font-bold text-ink">{formatSpan(hours.platform.total_s)}</span> —
-          فيديو مقيس {formatSpan(hours.platform.video_s)} · قراءة {ar(hours.platform.cards)} بطاقة
-          ({ar(hours.platform.words)} كلمة) على {ar(hours.constants.reading_wpm)} كلمة/دقيقة = {formatSpan(hours.platform.reading_s)} ·
-          تمارين {ar(hours.platform.quiz_n)} سؤال على {ar(hours.constants.quiz_seconds)} ثانية = {formatSpan(hours.platform.quiz_s)}.
-          الرقم بيتحسب في البناء من الملفات نفسها، وأي «ساعة» مكتوبة بالإيد بتفشل البوابة.
+          وقت الدراسة على المنصة، مفكوك مش مجموع في رقم واحد مخفي — كل مكوّن وأساسه ظاهرين:
+        </p>
+        <div className="mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { label: "فيديو مقيس", value: hours.platform.video_s, basis: `${ar(hours.platform.episodes)} حلقة، كل واحدة بمدتها المقيسة من ملفها` },
+            { label: "قراءة", value: hours.platform.reading_s, basis: `${ar(hours.platform.cards)} بطاقة · ${ar(hours.platform.words)} كلمة ÷ ${ar(hours.constants.reading_wpm)} كلمة/دقيقة` },
+            { label: "تمارين", value: hours.platform.quiz_s, basis: `${ar(hours.platform.quiz_n)} سؤال × ${ar(hours.constants.quiz_seconds)} ثانية` },
+            { label: "الإجمالي", value: hours.platform.total_s, basis: "مجموع التلاتة، بيتحسب في كل بناء" },
+          ].map((x) => (
+            <div key={x.label} className="card p-3">
+              <p className="text-[10px] font-bold uppercase tracking-wide text-muted">{x.label}</p>
+              <p className="mt-1 font-display text-lg font-extrabold text-ink">{formatSpan(x.value)}</p>
+              <p className="mt-1 text-[10px] leading-5 text-muted">{x.basis}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-2 text-[10px] leading-6 text-muted">
+          الرقم بيتحسب في البناء من الملفات نفسها (src/data/hours.json)، وأي «ساعة» مكتوبة بالإيد بتفشل البوابة.
         </p>
       </header>
 
@@ -86,7 +99,7 @@ export default function CurriculumPage() {
 
       <section className="card overflow-hidden">
         <div className="border-b border-line bg-surface-2 px-4 py-3">
-          <h2 className="font-display text-lg font-bold text-ink">المستويات السبعة</h2>
+          <h2 className="font-display text-lg font-bold text-ink">المستويات الـ{ar(c.levels.length)}</h2>
           <p className="text-[11px] text-muted">{c.levelsNote}</p>
         </div>
         <ul className="divide-y divide-line/70">
@@ -107,7 +120,7 @@ export default function CurriculumPage() {
       <section className="space-y-3">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
-            <h2 className="font-display text-xl font-bold text-ink">السلاسل الأربع والعشرون</h2>
+            <h2 className="font-display text-xl font-bold text-ink">السلاسل الـ{ar(c.series.length)}</h2>
             <p className="text-[11px] text-muted">
               كل سلسلة مستقلة مكتملة بذاتها · اضغط على السلسلة لعرض وحداتها</p>
             <p className="mt-1 text-[11px] font-bold text-majra-orange">
@@ -195,7 +208,7 @@ export default function CurriculumPage() {
       <section className="grid gap-4 lg:grid-cols-2">
         <div className="card overflow-hidden">
           <div className="border-b border-line bg-surface-2 px-4 py-3">
-            <h2 className="font-display text-lg font-bold text-ink">المسارات الاثنا عشر</h2>
+            <h2 className="font-display text-lg font-bold text-ink">المسارات الـ{ar(c.paths.length)}</h2>
             <p className="text-[11px] text-muted">{c.pathsIntro}</p>
           </div>
           <ul className="divide-y divide-line/70">

@@ -103,7 +103,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
           <p className="mt-2 text-[12px] leading-7 text-muted">{c.tagline}</p>
           <p className="mt-2 text-[11px] leading-7 text-muted">
             المستويات المسجَّلة: {ar(c.levels.length)} — من {ar(c.series.length)} سلسلة في المنهج،
-            بمجموع {ar(c.units)} وحدة، وفيديو مقيس {formatSpan(c.videoSeconds)}.
+            بمجموع {ar(c.units)} وحدة، وفيديو مقيس {formatSpan(c.videoSeconds)}{c.quizSeconds ? ` وتمارين ${formatSpan(c.quizSeconds)}` : ""}.
           </p>
         </div>
         <div className="card p-5">
@@ -265,7 +265,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         <div className="border-b border-line bg-surface-2 px-4 py-3">
           <h2 className="font-display text-lg font-bold text-ink">سلاسل الكورس في المنهج</h2>
           <p className="text-[11px] text-muted">
-            {ar(c.series.length)} سلسلة · {ar(c.units)} وحدة · فيديو مقيس {formatSpan(c.videoSeconds)}
+            {ar(c.series.length)} سلسلة · {ar(c.units)} وحدة · فيديو مقيس {formatSpan(c.videoSeconds)}{c.quizSeconds ? ` · تمارين ${formatSpan(c.quizSeconds)}` : ""}
           </p>
         </div>
         <ul className="divide-y divide-line/70">
@@ -281,7 +281,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
                   </span>
                   <p className="min-w-[180px] flex-1 text-[13px] font-semibold text-ink">{s.ar}</p>
                   <p className="text-[11px] text-muted">{ar(s.units)} وحدة</p>
-                  <p className="text-[11px] text-muted">{s.videoSeconds ? formatSpan(s.videoSeconds) : "—"}</p>
+                  <p className="text-[11px] text-muted">{s.videoSeconds ? formatSpan(s.videoSeconds) : "—"}{s.quizSeconds ? ` + ${formatSpan(s.quizSeconds)}` : ""}</p>
                   <span className="chip text-[10px]">{ar(s.linkedUnits)} مربوطة</span>
                 </summary>
                 <ol className="mt-2 space-y-1 ps-2">

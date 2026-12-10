@@ -1,0 +1,58 @@
+#!/usr/bin/env node
+/* scripts/check-counts.mjs — بوابة الأرقام: مفيش عدد مكتوب بالإيد في الشاشات.
+ *
+ * السبب: نفس غلطة الـ٤١٨ مدة والـ١٨٠–٢٤٠ ساعة. أي عدد بيوصف المنصة (سلاسل، حلقات،
+ * بطاقات، وحدات، أسئلة، محاكاة، عناوين، أقسام) لازم يتولّد من الملفات وقت البناء،
+ * مش يتكتب في الشاشة. البوابة بتفشل لو لقيت رقم قبل اسم من أسماء العدّ.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+/* أسماء العدّ: لو رقم لازق في واحد منهم، يبقى ادعاء عدد. */
+const NOUN = "(?:سلسل[ةه]|سلاسل|حلق[ةه]|حلقات|بطاق[ةه]|بطاقات|وحد[ةه]|وحدات|مستوى|مستويات|موضوع|موضوعات|مواضيع|قسم|أقسام|درس|دروس|مجلد|مجلدات|فصل|فصول|ماد[ةه]|مواد|كورس|كورسات|مسار|مسارات|امتحان|امتحانات|محاكاة|محاكيات|عنوان|عناوين|رف|رفوف|سؤال|أسئلة)";
+const DIGIT_CLAIM = new RegExp(`[٠-٩0-9]+\\s*${NOUN}`, "g");
+/* الأعداد المكتوبة بالحروف: «السلاسل الأربع والعشرون»، «المستويات السبعة عشر». */
+const WORD_NUM = "(?:الستة|الست|السبعة|سبعة عشر|السبعة عشر|الأربع|أربعة وعشرون|الأربع والعشرون|اثنا عشر|اثني عشر|العشرون|الثلاثون|التسعة|التسع|الثمانية|الخمسة|الأربعة)";
+/* الرقم قبل الاسم («٢٢ محاكاة») أو بعده («السلاسل الأربع والعشرون») — الاتنين ادعاء عدد. */
+const WORD_CLAIM = new RegExp(`${WORD_NUM}\\s*${NOUN}|${NOUN}\\s+(?:ال)?${WORD_NUM}`, "g");
+
+function walk(dir, out = []) {
+  if (!fs.existsSync(dir)) return out;
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walk(p, out);
+    else if (/\.(ts|tsx)$/.test(e.name)) out.push(p);
+  }
+  return out;
+}
+
+const files = [...walk(path.join(ROOT, "src", "app")), ...walk(path.join(ROOT, "src", "components"))];
+const fails = [];
+for (const f of files) {
+  const rel = path.relative(ROOT, f);
+  fs.readFileSync(f, "utf8").split(/\r?\n/).forEach((line, i) => {
+    const s = line.trim();
+    if (s.startsWith("//") || s.startsWith("*") || s.startsWith("/*")) return;
+    for (const m of line.matchAll(DIGIT_CLAIM)) fails.push(`${rel}:${i + 1}: عدد مكتوب بالإيد «${m[0].trim()}» — ${s.slice(0, 80)}`);
+    for (const m of line.matchAll(WORD_CLAIM)) fails.push(`${rel}:${i + 1}: عدد مكتوب بالحروف «${m[0].trim()}» — ${s.slice(0, 80)}`);
+  });
+}
+
+/* النضارة: counts.json لازم يطابق إعادة الحساب. */
+const { computeCounts } = await import("./build-counts.mjs");
+const OUT = path.join(ROOT, "src", "data", "counts.json");
+const fresh = `${JSON.stringify(computeCounts(), null, 1)}\n`;
+if ((fs.existsSync(OUT) ? fs.readFileSync(OUT, "utf8") : "") !== fresh) {
+  fails.push("src/data/counts.json مش متزامن مع المصادر — شغّل node scripts/build-counts.mjs");
+}
+
+console.log(`▶ بوابة الأعداد · ${files.length} ملف شاشة`);
+if (fails.length) {
+  for (const f of fails.slice(0, 60)) console.log(" - " + f);
+  console.log(`RESULT: FAIL — ${fails.length} عدد مكتوب بالإيد`);
+  process.exit(1);
+}
+console.log("RESULT: OK — صفر عدد مكتوب بالإيد · counts.json مطابق لإعادة الحساب");

@@ -1,0 +1,30 @@
+{
+ "generated_by": "scripts/build-counts.mjs",
+ "series": {
+  "curriculum": 24,
+  "written": 23,
+  "episodes": 418,
+  "episodesWithVideo": 418
+ },
+ "encyclopedia": {
+  "volumes": 9,
+  "chapters": 144,
+  "cards": 8657,
+  "words": 304887
+ },
+ "curriculum": {
+  "levels": 7,
+  "units": 470
+ },
+ "tracks": 6,
+ "sections": 30,
+ "sims": 22,
+ "exam": {
+  "questions": 991,
+  "bank": 3938
+ },
+ "shelf": {
+  "titles": 252,
+  "shelves": 21
+ }
+}

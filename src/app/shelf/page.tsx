@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import shelfRaw from "@/data/shelf-static.json";
+import counts from "@/data/counts.json";
 import { ar } from "@/lib/ar";
 
 type Item = {
@@ -19,7 +20,7 @@ const shelf = shelfRaw as unknown as { count: number; items: Item[] };
 
 export const metadata: Metadata = {
   title: "رف المجلدات",
-  description: "٢٥٢ عنوانًا على ٢١ رفًا: أكواد ومواصفات ومراجع تنفيذ، بأحجامها وملاحظات حقوقها.",
+  description: `${ar(counts.shelf.titles)} عنوانًا على ${ar(counts.shelf.shelves)} رفًا: أكواد ومواصفات ومراجع تنفيذ، بأحجامها وملاحظات حقوقها.`,
 };
 
 export default function ShelfPage() {

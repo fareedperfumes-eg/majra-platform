@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { iso } from "@/lib/bidi";
+import { ar } from "@/lib/ar";
 import { tracks } from "@/data/tracks";
 import { lessons, publishedLessons } from "@/data/lessons";
 import { selfStats } from "@/data/self-stats";
@@ -101,7 +102,7 @@ export default function HomePage() {
       <section id="tracks" className="scroll-mt-24">
         <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
           <div>
-            <p className="eyebrow">المسارات الستة</p>
+            <p className="eyebrow">المسارات الـ{ar(tracks.length)}</p>
             <h2 className="section-title mt-1">عمود فقري واحد، ست مستويات</h2>
           </div>
           <Link href="/lessons/" className="text-xs font-bold text-accent-strong link-underline">

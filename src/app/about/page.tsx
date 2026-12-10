@@ -92,7 +92,7 @@ export default function AboutPage() {
           <div>
             <p className="text-[12px] font-bold text-ink">شغال</p>
             <ul className="mt-1 space-y-1 text-[12px] leading-6 text-muted">
-              <li>· الرئيسية والمسارات الستة</li>
+              <li>· الرئيسية والمسارات</li>
               <li>· المنهج: {curriculum.series.length} سلسلة، {curriculum.levels.length} مستويات، {curriculum.paths.length} مسارًا، {curriculum.prereqMatrix.length} صف متطلبات</li>
               <li>· المكتبة: {sources.length} مصدرًا مسجّلًا بـSRC</li>
               <li>· الحاسبات: مانينج، فرويد، هدار</li>

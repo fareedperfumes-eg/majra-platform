@@ -24,6 +24,10 @@ const videoSecondsOf = (code) => {
   const s = HOURS.series[code];
   return s ? s.video_s : 0;
 };
+const quizSecondsOf = (code) => {
+  const s = HOURS.series[code];
+  return s ? s.quiz_s : 0;
+};
 const fail = (msg) => {
   console.error("✗", msg);
   process.exit(1);
@@ -157,6 +161,7 @@ const courses = plan.map((p) => {
       n: s.n,
       ar: s.ar,
       videoSeconds: videoSecondsOf(s.n),
+      quizSeconds: quizSecondsOf(s.n),
       units: s.units.length,
       prereq: s.prereq,
       level: s.level,
@@ -169,6 +174,7 @@ const courses = plan.map((p) => {
   });
 
   const videoSeconds = series.reduce((a, s) => a + s.videoSeconds, 0);
+  const quizSeconds = series.reduce((a, s) => a + s.quizSeconds, 0);
 
   return {
     id: p.id,
@@ -180,6 +186,7 @@ const courses = plan.map((p) => {
     levels,
     series,
     videoSeconds,
+    quizSeconds,
     units: series.reduce((a, s) => a + s.units, 0),
     linkedUnits: series.reduce((a, s) => a + s.linkedUnits, 0),
     topics: levels.reduce((a, l) => a + l.topics.length, 0),
@@ -211,7 +218,7 @@ const header = `/* مولَّد آليًا — scripts/build-courses.mjs — ل�
 export interface CourseTopic { id: string; ar: string; linkable?: boolean }
 export interface CourseLevel { id: string; ar: string; en: string; sub: string; topics: CourseTopic[] }
 export interface CourseUnit { t: string; topicId?: string; why?: string }
-export interface CourseSeries { n: string; ar: string; videoSeconds: number; units: number; prereq: string; level: string; unitList: CourseUnit[]; linkedUnits: number }
+export interface CourseSeries { n: string; ar: string; videoSeconds: number; quizSeconds: number; units: number; prereq: string; level: string; unitList: CourseUnit[]; linkedUnits: number }
 export interface Course {
   id: string;
   code: string;
@@ -222,6 +229,7 @@ export interface Course {
   levels: CourseLevel[];
   series: CourseSeries[];
   videoSeconds: number;
+  quizSeconds: number;
   units: number;
   linkedUnits: number;
   topics: number;
@@ -231,7 +239,7 @@ export interface Course {
 export const capstone = ${JSON.stringify(
   (() => {
     const s = seriesByN.get("23");
-    return { n: s.n, ar: s.ar, units: s.units.length, videoSeconds: videoSecondsOf(s.n), prereq: s.prereq };
+    return { n: s.n, ar: s.ar, units: s.units.length, videoSeconds: videoSecondsOf(s.n), quizSeconds: quizSecondsOf(s.n), prereq: s.prereq };
   })(),
   null,
   2

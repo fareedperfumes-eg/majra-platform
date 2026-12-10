@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { sims } from "@/data/sims";
+import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "المحاكيات التفاعلية",
-  description: "٢٢ محاكاة هيدروليكية، كل واحدة صفحة مستقلة تحسب أمامك من المعادلة المعروضة عليها.",
+  description: `${ar(sims.length)} محاكاة هيدروليكية، كل واحدة صفحة مستقلة تحسب أمامك من المعادلة المعروضة عليها.`,
 };
 
 export default function SimsPage() {

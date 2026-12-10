@@ -4,6 +4,7 @@ import { publishedLessons } from "@/data/lessons";
 import { arDigits } from "@/lib/format";
 import { contentStats } from "@/lib/content-stats";
 import { circularInternalRefCards, foundationLessons, foundationPublishedLessons, totalCards } from "@/data/defect-stats";
+import { MIN_TOPIC_QUESTIONS, PER_ROUND } from "@/lib/quiz";
 
 const publishedCount = arDigits(String(contentStats.lessonsPublished));
 
@@ -48,14 +49,14 @@ const tests: { n: number; title: string; verdict: Verdict; evidence: string }[] 
     title: "حل امتحان بتصحيح وتفسير",
     verdict: "ناجح",
     evidence:
-      "جولة ١٠ أسئلة من بنك الأسئلة، تصحيح فوري، سطر شرح تحت كل سؤال، والنتيجة محفوظة على الجهاز.",
+      `جولة ${arDigits(String(PER_ROUND))} أسئلة من بنك الأسئلة، تصحيح فوري، سطر شرح تحت كل سؤال، والنتيجة محفوظة على الجهاز.`,
   },
   {
     n: 5,
     title: "تحليل نقاط الضعف",
     verdict: "ناجح",
     evidence:
-      "كل سؤال بيتسجل بموضوعه، وصفحة «تحليل نقاط الضعف» بتجمع الإصابة على مستوى الموضوع وترتبها من الأضعف. الموضوع اللي عليه أقل من ٣ أسئلة بيتكتب عليه «محتاج أسئلة أكتر» بدل ما يتحسب ضعيف.",
+      `كل سؤال بيتسجل بموضوعه، وصفحة «تحليل نقاط الضعف» بتجمع الإصابة على مستوى الموضوع وترتبها من الأضعف. الموضوع اللي عليه أقل من ${arDigits(String(MIN_TOPIC_QUESTIONS))} أسئلة بيتكتب عليه «محتاج أسئلة أكتر» بدل ما يتحسب ضعيف.`,
   },
   {
     n: 6,

@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ar } from "@/lib/ar";
+import counts from "@/data/counts.json";
 
 type Row = { v: number; c: string; id: string; y: string; t: string; d?: string; b: string };
 
@@ -140,7 +141,7 @@ export function EncSearch() {
           {ar(hits.length)} نتيجة{q && hits.length === 200 ? " (أول ٢٠٠)" : ""}
         </p>
       ) : (
-        <p className="text-[12px] text-muted">اكتب كلمة، والبحث بيمشي على العنوان والجسم في المجلدات الثمانية.</p>
+        <p className="text-[12px] text-muted">اكتب كلمة، والبحث بيمشي على العنوان والجسم في المجلدات الـ{ar(counts.encyclopedia.volumes)}.</p>
       )}
 
       <ul className="space-y-2">

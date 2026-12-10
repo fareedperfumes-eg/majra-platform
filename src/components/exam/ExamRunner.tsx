@@ -2,11 +2,11 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { pushExam } from "@/lib/local";
+import { PER_ROUND } from "@/lib/quiz";
 
 type Q = { i: string; t: string; g: string; q: string; e: string; o: string[]; a: number; x: string; tr: string; tt: string };
 type Bank = { v: number; count: number; items: Q[] };
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-const PER_ROUND = 10;
 /** ٣٦ سؤالًا في البنك مفتوحة (توصيل أو إكمال) بلا اختيارات: تتعرض بلا اختيارات، وما تدخلش جولة عشوائية. */
 const hasOptions = (q: Q) => Array.isArray(q.o) && q.o.length > 1;
 const STORE = "majra:exam:last";

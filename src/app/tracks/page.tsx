@@ -3,13 +3,15 @@ import Link from "next/link";
 import { tracks } from "@/data/tracks";
 import { curriculum } from "@/data/curriculum";
 import { lessons } from "@/data/lessons";
+import { contentStats } from "@/lib/content-stats";
+import { ar } from "@/lib/ar";
 import TrackGate from "@/components/tracks/TrackGate";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
   title: "المسارات التعليمية",
-  description: "ستة مسارات تعليمية من التأسيس للبحث المتقدم، واثنا عشر مسار بداية حسب هدف الطالب.",
+  description: `${ar(tracks.length)} مسارات تعليمية من التأسيس للبحث المتقدم، و${ar(contentStats.paths)} مسار بداية حسب هدف الطالب.`,
 };
 
 const accentRing: Record<string, string> = {
@@ -23,9 +25,9 @@ export default function TracksPage() {
     <div className="space-y-8">
       <header>
         <p className="eyebrow">المسارات التعليمية</p>
-        <h1 className="section-title mt-1">ستة مسارات، وكل مسار وراه قرار</h1>
+        <h1 className="section-title mt-1">{ar(tracks.length)} مسارات، وكل مسار وراه قرار</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          المسارات الستة هي العمود اللي المنصة ماشية عليه: من التأسيس للبحث المتقدم. وتحتهم اثنا عشر
+          المسارات هي العمود اللي المنصة ماشية عليه: من التأسيس للبحث المتقدم. وتحتهم {ar(contentStats.paths)}
           مسار بداية، كل واحد بيقول للطالب من فين يبدأ ويمشي في أي ترتيب حسب هدفه.
         </p>
         <p className="mt-2 max-w-3xl text-[12px] leading-7 text-muted">

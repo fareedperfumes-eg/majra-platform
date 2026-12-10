@@ -71,7 +71,8 @@ export function formatClock(seconds: number): string {
 
 /* ---------- مدة بالعربي: «٣ ساعات و١٢ دقيقة» ----------
    كل مدة على المنصة بتتحسب بالثانية من مكوّن مقيس، وبتتعرض هنا بوحدة واحدة مفهومة.
-   مفيش «ساعة» بتتكتب بإيد: الرقم بييجي من src/data/hours.json. */
+   مفيش «ساعة» بتتكتب بإيد: الرقم بييجي من src/data/hours.json.
+   أرقام عربية-هندية زي باقي الواجهة، عشان السطر ما يبقاش نصّه لاتيني ونصّه عربي. */
 export function formatSpan(seconds: number): string {
   if (!Number.isFinite(seconds) || seconds <= 0) return "—";
   const total = Math.round(seconds / 60);
@@ -79,7 +80,7 @@ export function formatSpan(seconds: number): string {
   const m = total % 60;
   const hour = (n: number) => (n === 1 ? "ساعة" : n === 2 ? "ساعتين" : n <= 10 ? `${n} ساعات` : `${n} ساعة`);
   const minute = (n: number) => (n === 1 ? "دقيقة" : n === 2 ? "دقيقتين" : n <= 10 ? `${n} دقائق` : `${n} دقيقة`);
-  if (!h) return minute(m);
-  if (!m) return hour(h);
-  return `${hour(h)} و${minute(m)}`;
+  if (!h) return arDigits(minute(m));
+  if (!m) return arDigits(hour(h));
+  return `${arDigits(hour(h))} و${arDigits(minute(m))}`;
 }

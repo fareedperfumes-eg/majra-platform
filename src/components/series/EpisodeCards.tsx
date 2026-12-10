@@ -1,6 +1,7 @@
 "use client";
 
 import { richText } from "@/components/series/RichText";
+import { ar } from "@/lib/ar";
 import { formatClock } from "@/lib/format";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -236,7 +237,7 @@ export function EpisodeCards({ id, n, title, idea, durationS, seriesTitle, block
             </article>
             <div className="cards-meta">
               <p className="num text-[11px] text-muted" dir="rtl">
-                {i + 1} / {cards.length} · {formatClock(durationS)}
+                {ar(i + 1)} / {ar(cards.length)} · {ar(formatClock(durationS))}
               </p>
               {last ? (
                 <button type="button" className="cards-first" onClick={first}>

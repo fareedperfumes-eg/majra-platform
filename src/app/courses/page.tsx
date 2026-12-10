@@ -80,6 +80,7 @@ export default function CoursesPage() {
                     <span className="chip">{ar(c.topics)} موضوعًا</span>
                     <span className="chip">{ar(c.units)} وحدة</span>
                     <span className="chip">فيديو مقيس: {formatSpan(c.videoSeconds)}</span>
+                    {c.quizSeconds ? <span className="chip">تمارين: {formatSpan(c.quizSeconds)}</span> : null}
                   </p>
                   <p className="mt-3 text-[11px] font-bold text-accent-strong">افتح الكورس ←</p>
                 </div>
@@ -90,9 +91,9 @@ export default function CoursesPage() {
       </ul>
 
       <p className="text-[11px] leading-7 text-muted">
-        المدة على كل كورس هي مجموع مدة فيديو حلقات سلاسله — كل حلقة بمدتها المقيسة من ملفها، مفيش رقم
-        مكتوب بالإيد. وقت الدراسة الكامل (فيديو + قراءة بطاقات الموسوعة + تمارين) على صفحة{" "}
-        <Link href="/curriculum/" className="link-underline">المنهج</Link>.
+        مدة كل كورس هي مجموع مدة فيديو حلقات سلاسله + زمن أسئلتها — كل حلقة بمدتها المقيسة من ملفها،
+        ومفيش رقم مكتوب بالإيد. الموسوعة مش مربوطة بكورس، فقراءتها مش محسوبة هنا؛ وقت الدراسة الكامل
+        (فيديو + قراءة + تمارين) على صفحة <Link href="/curriculum/" className="link-underline">المنهج</Link>.
       </p>
 
       <section className="card p-4 text-[11px] leading-7 text-muted">
@@ -103,7 +104,7 @@ export default function CoursesPage() {
         </p>
         <p className="mt-3 font-bold text-ink">حالة المستويات</p>
         <p className="mt-1">
-          المستويات السبعة عشر كلها من الهيكل المسجَّل: {ar(spineLevelSum)} منهم موزّعين على الكورسات
+          المستويات كلها من الهيكل المسجَّل: {ar(spineLevelSum)} منهم موزّعين على الكورسات
           الـ{ar(String(contentStats.courses))}. وفوقهم مستويين مضافين جوه الكورسات: «فصول المكتبة المكتوبة» في كورس الجامعي، ومستوى
           محور البرامج والأدوات في كورسه — فالمجموع اللي فوق {ar(allLevels)} مستوى. الكورسات اللي مستوياتها صفر ({ar(courses.filter((c) => spineLevels(c) === 0).length)}{" "}
           كورسات) ليها سلاسلها ووحداتها في المنهج، بس مواضيعها وامتحاناتها لسه مش مربوطة في الهيكل —

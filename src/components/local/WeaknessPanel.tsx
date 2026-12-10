@@ -5,7 +5,8 @@ import { LocalBanner } from "./LocalBanner";
 import { examHistory, weakness } from "@/lib/local";
 import { formatDateTimeAr } from "@/lib/format";
 
-const MIN = 3;
+import { MIN_TOPIC_QUESTIONS } from "@/lib/quiz";
+const MIN = MIN_TOPIC_QUESTIONS;
 
 export function WeaknessPanel() {
   const [data, setData] = useState<ReturnType<typeof weakness> | null>(null);
