@@ -20,8 +20,8 @@
   "mistake",
   "check"
  ],
- "chapter_count": 18,
- "card_count": 1292,
+ "chapter_count": 19,
+ "card_count": 1301,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -167,6 +167,14 @@
    "title_ar": "التصميم الكامل والرسومات وجدول الكميات",
    "title_en": "Complete Design, Drawings and BOQ",
    "count": 117
+  },
+  {
+   "order": 18,
+   "path": "ch18/",
+   "file": "ch18/cards.json",
+   "title_ar": "النزح Dewatering",
+   "title_en": "Dewatering",
+   "count": 9
   }
  ],
  "figure_count": 33
