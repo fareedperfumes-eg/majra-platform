@@ -190,6 +190,7 @@
    "title": "علاقة المواد الذائبة بالتوصيل الكهربائي",
    "body": "المواد الذائبة الكلية والتوصيل الكهربائي يقيسان الشيء نفسه من زاويتين: الأول كتلة، والثاني قدرة المحلول على تمرير التيار. المصدر يذكر العلاقة ذكرًا نوعيًّا فقط، ولا يعطي معامل تحويل رقمي، والعلاقة في الماء الطبيعي تقريبية لأن التوصيل يعتمد على نوع الأيونات لا على كتلتها وحدها.",
    "source_ref": "كود 65 · ص 9",
+   "quote_visual_verified": 9,
    "quote": "Specific conductance, which is a measure of the ionized salts, gives an indication of the concentration of dissolved solids in the water (كود 65، ص9-10)",
    "figure": "V9_F31.svg"
   },
@@ -244,8 +245,8 @@
    "type": "rule",
    "title": "المعايرة بمحلول قياسي قبل القياس",
    "body": "محلول كلوريد البوتاسيوم العياري ٠٫٠٠٧٠٢ عياري يعطي ١٠٠٠ ميكرومهو/سم. يُقرأ عليه الجهاز، ويُفحص به في الوقت نفسه تعويض الحرارة والخلية والدائرة الكهربائية.",
-   "source_ref": "كود 65 · ص 11",
-   "quote": "Figure 6 - Specific conductance of a 0.00702 N potassium chloride solution at various temperatures · The value obtained should be 1,000 micromhos/cm (كود 65، ص10-11)"
+   "source_ref": "كود 65 · ص 10، 11",
+   "quote": "A 0.00702 N potassium chloride (KCl) solution (dissolve 0.5234 g KCl dried at 180C for 1 hour in distilled water and dilute to exactly 1 litre) has a specific conductance of 1,000 micromhos/cm at 25C"
   },
   {
    "unit_id": "V9.8.030",
@@ -284,6 +285,7 @@
    "title": "تصنيف الري ليس حدًّا للشرب",
    "body": "المصدر الزراعي يستخدم التوصيل لتصنيف مياه الري وحساب متطلب الغسل. هذا تصنيف لمياه صرف زراعي وريّ، وليس حدًّا لمياه الشرب، ولا يُنقل رقمه من سياقه.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+   "quote_visual_verified": 30,
    "quote": "LR = leaching requirement in percent · ECiw = electrical conductivity of irrigation water … in millimhos per centimeter · ECdw = electrical conductivity of drainage water in mmho/cm (كود 78، ص30)"
   },
   {
@@ -424,7 +426,7 @@
    "type": "concept",
    "title": "الملوحة في سياق الري والصرف",
    "body": "أملاح ماء الري تبقى في التربة بعد أن يستهلك النبات الماء، فتتراكم ما لم يُمرَّر ماء إضافي أسفل منطقة الجذور. هذا هو منشأ الحاجة إلى حساب متطلب الغسل.",
-   "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+   "source_ref": "كود 78 · ص 29، 30",
    "quote": "Leaching Requirement and Salt Balance"
   },
   {
@@ -440,6 +442,7 @@
    "title": "ما هو متطلب الغسل",
    "body": "متطلب الغسل نسبة من ماء الري يجب أن تُمرَّر أسفل منطقة الجذور لتبقى أملاح التربة عند مستوى محدد. يُحسب للتخطيط من توصيل ماء الري وتوصيل ماء الصرف.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
+   "quote_visual_verified": 30,
    "quote": "leaching requirement may be determined from the equation… LR = ECiw/ECdw × 100"
   },
   {

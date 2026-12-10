@@ -360,6 +360,7 @@
       "title": "حلّان مختلفان لنفس المعادلة",
       "body": "الحل المباشر يسأل عن المنسوب، والحل العكسي يسأل عن المعاملات. الأول هو مسألة الفيزياء الرياضية الكلاسيكية، والثاني هو مسألة تقدير معاملات.",
       "source_ref": "كود 59 · القسم ١ · ص 2",
+      "quote_visual_verified": 2,
    "quote": "The classical problem of mathematical physics (and, by assumption, of ground-water hydrology) is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t)."
     },
     {
@@ -384,6 +385,7 @@
       "title": "الحل العكسي للمعاملات",
       "body": "الحل العكسي يحل المعادلات لأحد المعاملات: التوصيلية، أو التغذية، أو معامل الخزن، أو غيرها. المعاملات التي لا تدخل في المشتقات يمكن حلّها جبريًا، أما التوصيلية فتدخل في المشتقات وتحتاج حل معادلة تفاضلية.",
       "source_ref": "كود 59 · القسم ١ · ص 2",
+      "quote_visual_verified": 2,
    "quote": "Because R, S, W, Qf, α, and β are not involved in derivatives, theoretically they may be solved for algebraically. Unless Tξξ is constant, it is involved in derivatives and, thus, must be obtained by solving a differential equation."
     },
     {
@@ -424,6 +426,7 @@
       "title": "سؤال: أي حل تحتاجه؟",
       "body": "إن كان سؤالك كم يهبط المنسوب تحت ضخ معروف، فأنت في الحل المباشر. وإن كان سؤالك ما توصيلية الطبقة، فأنت في الحل العكسي، ولك شروطه الإضافية.",
       "source_ref": "كود 59 · القسم ١ · ص 2",
+      "quote_visual_verified": 2,
    "quote": "The classical problem of mathematical physics … is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t). … An inverse solution involves solving equations 1.1-1 through 1.1-4 for one or more of the variables Tξξ, R, S, W, Qf, α, or β, over the region"
     },
     {
@@ -815,6 +818,7 @@
       "title": "عدة نقاط معًا تعني فاصلًا أوسع",
       "body": "عند حساب فاصل لعدة نقاط في الوقت نفسه، يزيد احتمال أن يقع خطأ كبير في إحداها، فيُستخدم فاصل مشترك أوسع. وفي الغالب يُحسب فاصل التنبؤ لنقطة واحدة.",
       "source_ref": "كود 59 · القسم ٥ · ص 176",
+      "quote_visual_verified": 176,
    "quote": "…values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also. Usually the prediction interval is computed using k=1."
     },
     {
