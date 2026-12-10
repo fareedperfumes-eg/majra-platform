@@ -428,7 +428,27 @@ const cardsPath = path.join(root, "content/encyclopedia", vol, ch, "cards.json")
 const manifestPath = path.join(root, "content/encyclopedia", vol, "manifest.json");
 const srcManifest = parseCsv(path.join(root, "docs/source-manifest.csv"));
 const LIC_COL = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("license");
-const offsets = parseCsv(path.join(root, "docs/page-offsets.csv"));
+// صفوف إزاحات طبعة تانية (بصمتها مش بصمة المانيفست) بدائل مش مدايات تانية:
+// الوثيقة اللي المانيفست بيشور عليها بالبصمة هي المرجع.
+const SHA_COL = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("sha256");
+const SHA_HIST_COL = (srcManifest[0] || []).map((x) => String(x).trim()).indexOf("sha256_historical");
+const manifestSha = new Map();
+for (const row of srcManifest.slice(1)) {
+  const code = String(row[0] || "").trim();
+  if (!code) continue;
+  manifestSha.set(code, new Set([String(row[SHA_COL] || "").trim().toLowerCase(), String(row[SHA_HIST_COL] || "").trim().toLowerCase()].filter(Boolean)));
+}
+const offsetsRaw = parseCsv(path.join(root, "docs/page-offsets.csv"));
+const offHead0 = (offsetsRaw[0] || []).map((x) => String(x).trim());
+const OFF_SHA = offHead0.indexOf("file_sha256");
+const offsets = offHead0.length ? [offsetsRaw[0], ...offsetsRaw.slice(1).filter((row) => {
+  const code = String(row[0] || "").trim();
+  const sha = String(row[OFF_SHA] || "").trim().toLowerCase();
+  if (!sha) return true;
+  const known = manifestSha.get(code);
+  if (!known || !known.size) return true;
+  return known.has(sha);
+})] : offsetsRaw;
 
 const cardsDoc = JSON.parse(fs.readFileSync(cardsPath, "utf8"));
 const volManifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
