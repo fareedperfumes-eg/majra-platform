@@ -7,6 +7,7 @@ import { ar } from "@/lib/ar";
 import { contentStats } from "@/lib/content-stats";
 import { formatSpan } from "@/lib/format";
 import hours from "@/data/hours.json";
+import counts from "@/data/counts.json";
 
 export const metadata: Metadata = {
   title: "المنهج الأكاديمي",
@@ -76,10 +77,13 @@ export default function CurriculumPage() {
         </p>
       </header>
 
-      <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-        {c.counts.map((item) => (
+      <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          { n: counts.series.curriculum, label: "سلسلة تعليمية مستقلة" },
+          ...counts.curriculum.seriesGroups,
+        ].map((item) => (
           <div key={item.label} className="card p-4">
-            <p className="num font-display text-3xl font-extrabold text-ink">{item.n}</p>
+            <p className="num font-display text-3xl font-extrabold text-ink">{ar(item.n)}</p>
             <p className="mt-1 text-[11px] leading-5 text-muted">{item.label}</p>
           </div>
         ))}

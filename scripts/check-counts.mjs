@@ -41,6 +41,12 @@ for (const f of files) {
   });
 }
 
+/* ملفات البيانات: عدد المنصة ما يتكتبش فيها كمان («counts» مكتوبة بالإيد). */
+for (const rel of ["src/data/curriculum.ts", "src/data/courses.ts"]) {
+  const src = fs.existsSync(path.join(ROOT, rel)) ? fs.readFileSync(path.join(ROOT, rel), "utf8") : "";
+  if (/^\s*"counts":\s*\[/m.test(src)) fails.push(`${rel}: فيها مصفوفة «counts» مكتوبة بالإيد — الأعداد من src/data/counts.json`);
+}
+
 /* النضارة: counts.json لازم يطابق إعادة الحساب. */
 const { computeCounts } = await import("./build-counts.mjs");
 const OUT = path.join(ROOT, "src", "data", "counts.json");

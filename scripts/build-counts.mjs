@@ -69,6 +69,21 @@ export function computeCounts() {
   const sections = (readText("src/data/nav.ts").match(/href: "/g) ?? []).length;
   const sims = (readText("src/data/sims.ts").match(/"slug": "/g) ?? []).length;
 
+  /* تقسيم السلاسل على المجموعات — من حقل group في المنهج، مش مكتوب في شاشة.
+     لو ظهرت مجموعة جديدة من غير تسمية، البناء بيفشل بدل ما الرقم يختفي. */
+  const GROUP_LABEL = {
+    "التأسيس والعلوم الهندسية الأساسية": "سلاسل تأسيسية وأساسية",
+    "التخصصات المستقلة في المياه والري": "سلاسل تخصصية للمياه والري",
+    "التنفيذ والبرامج والاحتراف": "سلاسل تنفيذ وإدارة وبرامج",
+  };
+  const groupCount = {};
+  for (const s of cur.series) groupCount[s.group ?? ""] = (groupCount[s.group ?? ""] ?? 0) + 1;
+  const unknown = Object.keys(groupCount).filter((g) => !(g in GROUP_LABEL));
+  if (unknown.length) throw new Error(`مجموعة سلاسل من غير تسمية في counts: ${unknown.join(" · ")}`);
+  const seriesGroups = Object.entries(GROUP_LABEL).map(([g, label]) => ({ label, n: groupCount[g] ?? 0 }));
+  const groupSum = seriesGroups.reduce((a, x) => a + x.n, 0);
+  if (groupSum !== cur.series.length) throw new Error(`مجموع المجموعات ${groupSum} ≠ عدد السلاسل ${cur.series.length}`);
+
   const exam = readJson("public/data/exam.json");
   const bank = readJson("public/data/bank.json");
   const shelf = readJson("public/data/shelf.json");
@@ -77,7 +92,7 @@ export function computeCounts() {
     generated_by: "scripts/build-counts.mjs",
     series: { curriculum: cur.series.length, written, episodes, episodesWithVideo: released },
     encyclopedia: { volumes: new Set(cardFiles.map((f) => f.split(path.sep).at(-3))).size, chapters: cardFiles.length, cards, words },
-    curriculum: { levels: cur.levels.length, units: cur.series.reduce((a, s) => a + (s.units?.length ?? 0), 0) },
+    curriculum: { levels: cur.levels.length, units: cur.series.reduce((a, s) => a + (s.units?.length ?? 0), 0), seriesGroups },
     tracks,
     sections,
     sims,
