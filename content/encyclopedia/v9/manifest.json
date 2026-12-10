@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 10,
- "card_count": 1007,
+ "card_count": 1073,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -103,7 +103,7 @@
    "file": "ch10/cards.json",
    "title_ar": "التطبيقات المهنية للمياه الجوفية",
    "title_en": "Professional Groundwater Applications",
-   "count": 108
+   "count": 174
   }
  ]
 }
