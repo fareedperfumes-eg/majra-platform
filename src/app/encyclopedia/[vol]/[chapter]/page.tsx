@@ -269,21 +269,9 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
                 loading="lazy"
               />
             ) : null}
-            {sourceRef(v.v, chapter, c.id) ? (
-              <p
-                dir="auto"
-                className="mt-3 text-[13px] leading-6 text-muted"
-                data-ref-format={EXTERNAL_REF.test(String(sourceRef(v.v, chapter, c.id))) ? "strict" : "loose"}
-              >
-                {"المصدر: "}
-                {sourceRef(v.v, chapter, c.id)}
-              </p>
-            ) : null}
-            {pageUnverified(v.v, chapter, c.id) ? (
-              <p dir="auto" className="mt-1 text-[11px] leading-5 text-muted">
-                الصفحة غير متحققة
-              </p>
-            ) : null}
+            {/* قرار المالك (١٠ ديسمبر ٢٠٢٦): مفيش سطر مصدر ظاهر للطالب.
+                الحقول (source_ref · quote · page · edition) تفضل في الملفات
+                وكل البوابات بتقرا منها — العرض بس اللي اتشال. */}
           </article>
         ))}
       </section>
