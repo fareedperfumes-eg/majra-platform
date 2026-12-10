@@ -112,7 +112,10 @@ def ref_pairs(card):
             if mm2:
                 a, b = _int(mm2.group(1)), _int(mm2.group(2))
                 if a is not None and b is not None:
-                    out.append((a, b))
+                    if a > 50:      # «ص 246–247» مدى صفحات عادي مش فصل-صفحة
+                        out.append((None, a)); out.append((None, b))
+                    else:
+                        out.append((a, b))
                 continue
             mm3 = re.match(r"^(\d+)", part)
             if mm3:
@@ -338,6 +341,9 @@ def main(selftest=False):
                 off2 = _int(ar_digits(r2.get("offset") or 0)) or 0
                 cands.append(page_text(pdf2, max(1, pno + off2)))
         cands = [norm(x) for x in cands if x and len(norm(x)) >= 40]
+        # اقتباس بيمتد على صفحتين متتاليتين: نجرب الصفحتين مجمّعين بنفس الترتيب
+        if len(cands) > 1:
+            cands.append(" ".join(cands))
         if not cands:
             not_measured += 1
             continue
