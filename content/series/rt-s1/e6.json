@@ -374,14 +374,11 @@
   {
    "v": "⁦5⁩",
    "what": "عدد الخصائص الجديدة على الأقل اللي محتاجة اعتبارات أمنية خاصة في التوأم",
-   "src": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) — الفصل 7 §7.1 — ص13",
-   "crop": "/downloads/rt-s1-crops/22-06-p13-e6-1.png",
+   "src": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) — الفصل 7 §7.1",
    "crop_kind": "page",
    "source_id": "SRC/NIST-IR-8356-2025",
    "type": "source_unheld",
    "code": null,
-   "page": 13,
-   "page_source": "prose",
    "id": "n-1"
   }
  ],

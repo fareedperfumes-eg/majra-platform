@@ -182,40 +182,31 @@
   {
    "v": "⁦3⁩",
    "what": "عدد الطرق اللي بيسردها المصدر لاستيفاء شرط التكافؤ عند خط الأساس",
-   "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §Step 4. Baseline equivalence standard — ص53",
-   "crop": "/downloads/rt-s1-crops/22-18-p53-e18-1.png",
+   "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §Step 4. Baseline equivalence standard",
    "crop_kind": "page",
    "source_id": "SRC/WWC-HANDBOOK-5",
    "type": "source_unheld",
    "code": null,
-   "page": 53,
-   "page_source": "prose",
    "id": "n-1"
   },
   {
    "v": "⁦0.05⁩",
    "what": "حد حجم الأثر عند خط الأساس اللي يستوفي شرط التكافؤ تلقائيًا (أو أقل)",
-   "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations — ص53",
-   "crop": "/downloads/rt-s1-crops/22-18-p53-e18-1.png",
+   "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations",
    "crop_kind": "page",
    "source_id": "SRC/WWC-HANDBOOK-5",
    "type": "source_unheld",
    "code": null,
-   "page": 53,
-   "page_source": "prose",
    "id": "n-2"
   },
   {
    "v": "⁦0.25⁩",
    "what": "أقصى فرق عند خط الأساس يقبل التعديل الإحصائي، وفوقه الشرط مش بيتوّفى",
-   "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations — ص54",
-   "crop": "/downloads/rt-s1-crops/22-18-p54-e18-2.png",
+   "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations",
    "crop_kind": "page",
    "source_id": "SRC/WWC-HANDBOOK-5",
    "type": "source_unheld",
    "code": null,
-   "page": 54,
-   "page_source": "prose",
    "id": "n-3"
   }
  ],

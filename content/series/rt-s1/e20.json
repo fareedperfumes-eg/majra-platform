@@ -174,14 +174,11 @@
   {
    "v": "⁦500,000⁩",
    "what": "عتبة التكاليف المباشرة في السنة الواحدة اللي بتستدعي خطة لمشاركة البيانات (دولار)",
-   "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 6 «Data Management Practices» §6d. Data Sharing (NIH Data Sharing Policy) — ص96",
-   "crop": "/downloads/rt-s1-crops/22-20-p96-e20-2.png",
+   "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 6 «Data Management Practices» §6d. Data Sharing (NIH Data Sharing Policy)",
    "crop_kind": "page",
    "source_id": "SRC/ORI-RCR-INTRO",
    "type": "source_unheld",
    "code": null,
-   "page": 96,
-   "page_source": "prose",
    "id": "n-1"
   }
  ],
