@@ -1,11 +1,4 @@
 {
-  "volume": 9,
-  "chapter": "ch06",
-  "order": 6,
-  "kicker": "الموديول السادس",
-  "title_ar": "تصميم الآبار",
-  "title_en": "Well Engineering",
-  "count": 96,
   "cards": [
     {
       "unit_id": "V9.6.001",
@@ -92,8 +85,9 @@
       "unit_id": "V9.6.012",
       "type": "number",
       "title": "ماذا يلزم لمضاعفة العائد",
-      "body": "نظرياً: نحو ٩٠ ضعف القطر في الأرتيزي، ونحو ٤٥ ضعفاً في غير الأرتيزي.",
-      "source_ref": "كود 104 · ص 168"
+      "body": "لمضاعفة العائد نظريًا يجب زيادة قطر البئر نحو ٩٠ ضعفًا في الأرتيزي، ونحو ٤٥ ضعفًا في غير الأرتيزي.",
+      "source_ref": "كود 104 · ص 168",
+      "quote": "To theoretically double the yield within these parameters would require increasing the diameter of the well in the artesian aquifer about 90 times and in the unconfined aquifer about 45 times. (Ground Water Manual, p.168)"
     },
     {
       "unit_id": "V9.6.013",
