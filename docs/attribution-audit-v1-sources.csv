@@ -1,0 +1,19 @@
+code,library_pages,library_sha256_16,copy_sha256_16,match,state,source
+10,186,07b429b9e8105572ca92,,,pending,not attempted yet (all-rights-reserved)
+39,478,9f7517dee40d71846909,9f7517dee40d71846909,exact,fetched,https://www.fhwa.dot.gov/engineering/hydraulics/pubs/10009/10009.pdf
+43,622,cc419fb1e80fdb9a204c,,,pending,not attempted yet (USACE CEM chapters)
+48,1069,92c31cc1,split3,split,held,Drive: 48 HEC-HMS 4.12 ج١/ج٢/ج٣ (535 · 536–800 · 801–1069)
+70,21,1448c520d42192d6,1448c520d42192d6,exact,held,library copy on disk
+71,484,adf99da3ba821cc8,adf99da3ba821cc8,exact,held,library copy on disk
+158,79,e12fd20d3c813dc8f815,e12fd20d3c813dc8f815,exact,fetched,https://directives.nrcs.usda.gov/sites/default/files2/1720460920/Chapter%2010%20-%20Estimation%20of%20Direct%20Runoff%20from%20Storm%20Rainfall.pdf
+174,302,38e9194517699daf6814,843f6ed8c9d8c283def7,pages+pagination,fetched,https://www.hydrology.nl/images/docs/hwrp/WMO_Guide_168_Vol_II_en.pdf
+254,168,2ada3990b661ea04e72c,2ada3990b661ea04e72c,exact,fetched,https://pubs.usgs.gov/tm/04/b05/tm4b5.pdf
+255,11,ca5970508e9ae83154e3,,,not_held,Hindawi/Wiley returned 5 KB HTML twice
+256,50,315d67fd890d0b9213b9,315d67fd890d0b9213b9,exact,fetched,https://directives.nrcs.usda.gov/sites/default/files2/1720461096/Chapter%2016%20-%20Hydrographs.pdf
+257,29,aba5033b805af863a7da,aba5033b805af863a7da,exact,fetched,https://directives.nrcs.usda.gov/sites/default/files2/1720461053/Chapter%2015%20-%20Time%20of%20Concentration.pdf
+258,73,f09627ee7ec2da9f9f9d,f09627ee7ec2da9f9f9d,exact,fetched,https://directives.nrcs.usda.gov/sites/default/files2/1720460743/Chapter%204%20-%20Storm%20Rainfall%20Depth%20and%20Distribution.pdf
+259,84,3322ec517174d0bd33b7,4ff82181062a9a7abc59,pages+pagination,fetched,https://files.knowyourh2o.com/Waterlibrary/Stormwater/infiltvo1.pdf
+260,233,b0436987bfe34bb445db,b0436987bfe34bb445db,exact,fetched,https://downloads.tuflow.com/SWMM/SWMM5_Reference_Manual_Volume1_Hydrology_P100NYRA.pdf
+269,1,7713fd6509e49c52,7713fd6509e49c52,exact,fetched,https://meetingorganizer.copernicus.org/EGU2017/EGU2017-14230.pdf
+270,16,2bee73cc06f45e44,2bee73cc06f45e44,exact,fetched,https://www.mdpi.com/2073-4441/9/8/612/pdf
+274,11,e3a0567b28faafda72aa,,,pending,not attempted yet
