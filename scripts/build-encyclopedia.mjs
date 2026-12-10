@@ -27,6 +27,10 @@ const TOKENS = buildTokens(ROOT);
 const SRC = path.join(ROOT, "content/encyclopedia");
 const OUT_DATA = path.join(ROOT, "public/data/encyclopedia");
 // advisory = تعليق من فريق المنصة، مش مقتبس من الوثيقة (قرار المالك ٢٠٢٦-١٢-٠٩).
+// سقف الممارسات: اتجاه واحد لتحت — أي كوميت بيزوّد العدد = FAIL.
+const PRACTICE_CEILING = 3;
+const PRACTICE_TITLE = /^(احسب|قدّر|قدر|قارن|اشرح|لماذا|علل|اذكر|بيّن|بين)\b|؟\s*$/;
+let practiceCount = 0;
 const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check", "absence", "advisory"]);
 const DERIVATIONS = new Set(["source", "inference", "advisory"]);
 let bad = 0;
@@ -79,9 +83,17 @@ for (const dir of vols) {
     const adm = [];
     for (const [k, c] of cards.entries()) {
       const where = `${dir}/${key} بطاقة ${k + 1}`;
-      const requiredFields = c.type === "advisory" ? ["unit_id", "type", "title"] : ["unit_id", "type", "title", "source_ref"];
+      // قرار المالك (١٠ ديسمبر ٢٠٢٦): البطاقة «ممارسة» (source_practice: true) بيبقى source_ref فاضي —
+      // العلم هو الإسناد. بس العلم مش باب خلفي: العنوان لازم صيغة تمرين، والعدد بسقف اتجاه واحد.
+      const isPractice = c.source_practice === true;
+      const requiredFields = c.type === "advisory" || isPractice ? ["unit_id", "type", "title"] : ["unit_id", "type", "title", "source_ref"];
       for (const f of requiredFields) {
         if (!c[f]) fail(`${where}: ناقص ${f}`);
+      }
+      if (isPractice) {
+        if (c.source_ref) fail(`${where}: ممارسة ومعاها source_ref`);
+        practiceCount += 1;
+        if (!PRACTICE_TITLE.test(String(c.title || "").trim())) fail(`${where}: ممارسة وعنوانها مش صيغة تمرين: «${c.title}»`);
       }
       if (c.type === "advisory" && c.source_ref) fail(`${where}: advisory معاها source_ref`);
       // جسم فاضي مسموح بس لو البطاقة شكل (figure) — ٨٥ بطاقة في الموسوعة كده.
@@ -352,4 +364,9 @@ for (const dir of vols) {
 fs.writeFileSync(path.join(OUT_DATA, "search-index.json"), JSON.stringify(searchIndex));
 console.log(`بحث: ${searchIndex.length} بطاقة في الفهرس`);
 console.log(`encyclopedia: ${volumes.length} مجلد · ${totalChapters} فصل · ${totalCards} بطاقة · ملفات ${fs.readdirSync(OUT_DATA).length} مجلد في public/data/encyclopedia`);
+console.log(`ℹ ممارسة: ${practiceCount} من ${PRACTICE_CEILING}`);
+if (practiceCount > PRACTICE_CEILING) {
+  console.error(`✗ سقف الممارسات اتزوّد: ${practiceCount} فوق ${PRACTICE_CEILING}`);
+  process.exit(1);
+}
 console.log(`موضوعات: ${topics.length} · ${topics.reduce((a, t) => a + t.chapters, 0)} فصل مُجمَّع · ${topics.reduce((a, t) => a + t.cards, 0)} بطاقة`);
