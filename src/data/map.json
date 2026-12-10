@@ -7,12 +7,12 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-10T00:08:46.146Z",
+ "generated_at": "2026-12-10T00:15:14.357Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
-  "units_with_video": 281,
+  "units_with_video": 283,
   "cards": 8591,
   "live_links": 1041,
   "episodes": 418,
@@ -276,6 +276,18 @@
      "id": "bm-s1-e18",
      "n": 18,
      "title": "النمذجة الهيدروليكية والعددية: المعادلة اللي واقفة ورا الزرار",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e19",
+     "n": 19,
+     "title": "إعداد التقارير الآلية: الخريطة اللي تطلع من غير ما تفتحها",
+     "units": 1
+    },
+    {
+     "id": "bm-s1-e20",
+     "n": 20,
+     "title": "تنسيق CAD وGIS والنماذج الهندسية: البيانات مش بتوصل جاهزة",
      "units": 1
     }
    ]
