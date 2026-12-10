@@ -1,0 +1,8 @@
+code,library_pages,library_sha256_16,copy_sha256_16,match,state,offset,source
+39,478,9f7517dee40d71846909,9f7517dee40d71846909,exact,held,50,FHWA HEC-22 — نسخة المكتبة
+53,1667,4fea81f934ff9127,,,edition_mismatch,,QGIS 3.44 Desktop User Guide (٦ أجزاء، 1667 ص) — الترقيم مش مطابق لترقيم البطاقات
+120,498,366a2a5c3014cd45,366a2a5c3014cd45de,pages+pagination,held,13,Drive: 120 USACE EM 1110-1-1005
+158,79,e12fd20d3c813dc8f815,e12fd20d3c813dc8f815,exact,held,6,NRCS NEH 630 Ch10 — نسخة المكتبة
+174,302,38e9194517699daf6814,843f6ed8c9d8c283def7,pages+pagination,held,,WMO Guide 168 Vol II — نسخة مطابقة
+256,50,315d67fd890d0b9213b9,315d67fd890d0b9213b9,exact,held,8,NRCS NEH 630 Ch16 — نسخة المكتبة
+257,29,aba5033b805af863a7da,aba5033b805af863a7da,exact,held,6,NRCS NEH 630 Ch15 — نسخة المكتبة
