@@ -17,6 +17,7 @@ function topicCount(t: (typeof encyclopediaTopics)[number]): string {
 }
 
 export default function EncyclopediaIndex() {
+  const newest = [...volumes].sort((a, b) => b.v - a.v)[0];
   return (
     <div className="space-y-10">
       <header>
@@ -27,6 +28,15 @@ export default function EncyclopediaIndex() {
           {ar(encyclopediaStats.chapters)} فصلًا، مُجمَّعة تحت موضوعات: كل موضوع فصوله تحت بعض بالترتيب.
           المجلدات هي مصدر البطاقات — مفيش بطاقة اتنقلت بين ملفات، ولا رابط فصل اتغيّر.
         </p>
+        <Link
+          href="/encyclopedia/v9/"
+          className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-accent bg-accent-soft/40 px-4 py-3 transition hover:border-line-strong"
+        >
+          <span className="text-[13px] font-bold text-ink">
+            ابدأ بأحدث مجلد: {newest.titleAr} — المجلد {ar(newest.v)}، {ar(newest.chapters.length)} فصولًا
+          </span>
+          <span className="num font-mono text-[11px] text-accent-strong">المجلد {ar(newest.v)} ←</span>
+        </Link>
         <ul className="mt-4 flex flex-wrap gap-2">
           {encyclopediaTopics.map((t) => (
             <li key={t.slug}>
