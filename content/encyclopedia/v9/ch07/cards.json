@@ -1,870 +1,1031 @@
 {
-  "volume": 9,
-  "chapter": "ch07",
-  "order": 7,
-  "kicker": "الموديول السابع",
-  "title_ar": "النمذجة الجوفية",
-  "title_en": "Groundwater Modeling",
-  "count": 107,
-  "cards": [
-    {
-      "unit_id": "V9.7.001",
-      "type": "concept",
-      "title": "النموذج نظير رياضي لنظام حقيقي",
-      "body": "النموذج الجوفي يحاول تمثيل النظام الفعلي بنظير رياضي. ودقته تتوقف أول ما تتوقف على تصوّر كيف يدخل الماء النظام وكيف يخرج منه.",
-      "source_ref": "كود 63 · ص 2",
-      "quote": "their selection is critical to the development of an accurate model … Not only is the location of the boundaries important, but also their numerical or mathematical representation in the model. (TWRI 3-B8, p.2)"
-    },
-    {
-      "unit_id": "V9.7.002",
-      "type": "concept",
-      "title": "خطوات عملية النمذجة",
-      "body": "حدّد المشكلة، ثم طوّر النموذج التصوري، ثم النموذج الرياضي، ثم حلّ وقايس. تصوّر الحدود واختيارها يقع داخل خطوة النموذج التصوري، وتمثيلها الرياضي يقع في الخطوة التالية.",
-      "figure": "V9_F26.svg",
-      "source_ref": "كود 63 · ص 2"
-    },
-    {
-      "unit_id": "V9.7.003",
-      "type": "rule",
-      "title": "هدف الدراسة يحكم التصوّر",
-      "body": "هدف الدراسة يحدّد مساحة الاهتمام وعمقها وحجم شبكة التقطيع وطريقة تمثيل الحدود. نموذج بُني لمنطقة لهدف معيّن قد لا يصلح لنفس المنطقة بهدف آخر.",
-      "source_ref": "كود 63 · ص 2",
-      "quote": "A model of a particular area developed for one study with a particular set of objectives may not necessarily be appropriate for another"
-    },
-    {
-      "unit_id": "V9.7.004",
-      "type": "concept",
-      "title": "ما يجعل الشيء حدًّا",
-      "body": "الحدّ هو ما يضبط كيف يدخل الماء النظام وكيف يخرج منه. موضع الحدّ مهم، وتمثيله الرياضي مهم بالقدر نفسه.",
-      "source_ref": "كود 63 · ص 2",
-      "quote": "Not only is the location of the boundaries important, but also their numerical or mathematical representation in the model"
-    },
-    {
-      "unit_id": "V9.7.005",
-      "type": "rule",
-      "title": "الحدّ الواحد له أكثر من تمثيل رياضي",
-      "body": "كثير من المعالم المائية التي تحدّ النظام يمكن تمثيلها رياضيًا بأكثر من طريقة، والاختيار بينها يتبع هدف الدراسة.",
-      "source_ref": "كود 63 · ص 2",
-      "quote": "many physical features that are hydrologic boundaries can be mathematically represented in more than one way. The determination of which mathematical representation… is best usually is dependent upon the objectives of the study"
-    },
-    {
-      "unit_id": "V9.7.006",
-      "type": "concept",
-      "title": "الإجهاد يغيّر الحدّ نفسه",
-      "body": "حين يُجهد النظام بقوة، قد تتغيّر المعالم التي تحدّه: نهر يجف، أو بحيرة تنفصل عن المنطقة المشبعة. التمثيل لازم يستوعب هذا التغيّر أو يعلن قصوره.",
-      "source_ref": "كود 63 · ص 3",
-      "quote": "When ground-water systems are heavily stressed, the physical features that bound the system can change in response to the stress. Any representation of these features must account for these potential changes…"
-    },
-    {
-      "unit_id": "V9.7.007",
-      "type": "number",
-      "title": "حجم شبكة نموذج ألبوكيركي",
-      "body": "نموذج حوض ألبوكيركي بُني بـ ١١ طبقة وشبكة من ٢٤٤ صفًا و١٧٨ عمودًا. تباعد الخلايا يبدأ من ٦٥٦ قدمًا (٢٠٠ متر) في منطقة ألبوكيركي ويصل إلى ٣٢٨٠ قدمًا (١ كيلومتر) عند الأطراف.",
-      "source_ref": "كود 63 · ص 16",
-      "quote": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer (ص16)"
-    },
-    {
-      "unit_id": "V9.7.008",
-      "type": "check",
-      "title": "قبل أن تبدأ",
-      "body": "سمِّ ثلاثة معالم تحدّ نظامك، وقل لأيّها يتغيّر موضعه أو حالته لو ضُخّ منه على المدى الطويل. المعلم الذي يتغيّر لا يُثبَّت بلا تبرير.",
-      "source_ref": "كود 63 · ص 3"
-    },
-    {
-      "unit_id": "V9.7.009",
-      "type": "concept",
-      "title": "النهر حدّ شائع للنظام الجوفي",
-      "body": "النهر سطح مائي يحدّ نظام الماء الجوفي، ويؤثر في مناسيبه وتدفقاته. النهر قد يكسب ماءً من النظام أو يفقد ماءً إليه.",
-      "source_ref": "كود 63 · ص 3",
-      "quote": "Streams are surface features that commonly form a boundary of the saturated ground-water flow system"
-    },
-    {
-      "unit_id": "V9.7.010",
-      "type": "concept",
-      "title": "كاسب وفاقد ومنفصل",
-      "body": "النهر الكاسب يستقبل ماءً من المنطقة المشبعة، والفاقد يغذّيها، والثالث منفصل عن المنطقة المشبعة تمامًا في أثناء الفقد. التمييز بين الثلاثة يسبق اختيار التمثيل.",
-      "source_ref": "كود 63 · ص 5",
-      "quote": "streams that are disconnected from the ground-water system"
-    },
-    {
-      "unit_id": "V9.7.011",
-      "type": "rule",
-      "title": "ست صور رياضية للنهر",
-      "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. الشكل V9_F27 يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
-      "figure": "V9_F27.svg",
-      "source_ref": "كود 63 · ص 5",
-      "quote": "The three remaining ways… are nonlinear variations"
-    },
-    {
-      "unit_id": "V9.7.012",
-      "type": "rule",
-      "title": "متى يصلح منسوب النهر الثابت",
-      "body": "يصلح للأنهار الكبيرة، أو للأنهار جيدة الاتصال بالخزان حين لا يُتوقع تغيّر منسوب النهر أثناء المحاكاة.",
-      "source_ref": "كود 63 · ص 5",
-      "quote": "This representation may be appropriate for large streams or for systems in which the stream is well connected to the ground-water system and the stream stage is not expected to change"
-    },
-    {
-      "unit_id": "V9.7.013",
-      "type": "rule",
-      "title": "متى يصلح تدفق النهر الثابت",
-      "body": "يصلح حين يكون معدل الكسب أو الفقد معروفًا، أو لنهر منفصل عن النظام كأنهار المرتفعات التي تفقد ماءها عند دخول رواسب الوادي، أو في محاكاة مستقرة قيست فيها المناقلة جيدًا.",
-      "source_ref": "كود 63 · ص 5",
-      "quote": "A stream can be simulated as a specified flow boundary if the loss or gain rate of the stream is known… appropriate for streams that are disconnected… or for some steady-state simulations… well measured and no changes in stress will be simulated"
-    },
-    {
-      "unit_id": "V9.7.014",
-      "type": "mistake",
-      "title": "المصرف لا يعرف ما يجري في المقطع المجاور",
-      "body": "كل عقدة ممثلة كمصرف مستقلة عن غيرها. فلو جفّ وسط مجرى النهر الممثّل كمصرف، لا يستطيع النموذج أن يمثّل عودة الماء من المقطع الأعلى إلى المجرى الجاف ثم إلى الخزان.",
-      "source_ref": "كود 63 · ص 5",
-      "quote": "each node represented as a drain is independent of all the other nodes… if a stream represented as a drain goes dry in the middle of its reach, it cannot represent the fact that water… upstream from the dry section could infiltrate in the dry stream"
-    },
-    {
-      "unit_id": "V9.7.015",
-      "type": "concept",
-      "title": "البحيرات والخزانات: خمس صور تحت أربعة عناوين",
-      "body": "القائمة عند المصدر بأربعة عناوين مرقَّمة، والعنوان الثالث بفرعين، فالمجموع خمس صور: (١) حدّ بمنسوب ثابت، (٢) حدّ معتمد على المنسوب (leaky/general head)، (٣أ) بحيرة بمنسوب ثابت قد تنفصل عن المنطقة المشبعة، (٣ب) بحيرة منسوبها ومساحتها يُحسبان داخل الحل، (٤) جسم عالي التوصيلية تُحسب تغذيته من التساقط ناقص تبخر البحيرة. والصورة الرابعة ليست حدًّا بالمعنى الدقيق بل طريقة لتمثيل أثر البحيرة.",
-      "source_ref": "كود 63 · ص 6"
-    },
-    {
-      "unit_id": "V9.7.016",
-      "type": "rule",
-      "title": "الترحيل بين السطحي والجوفي مطلوب أحيانًا",
-      "body": "الترحيل المزدوج يلزم حين تكون التقلبات قصيرة الأمد في النظام الجوفي مهمة لهدف الدراسة، أو حين قد يجف النهر ويُعاد ترطيبه في أثناء المحاكاة.",
-      "source_ref": "كود 63 · ص 6",
-      "quote": "This coupling of ground-water and surface-water models is needed where the short-term fluctuations in the ground-water system due to the influence of the surface water are important… also necessary if the stream may dry up or rewet"
-    },
-    {
-      "unit_id": "V9.7.017",
-      "type": "concept",
-      "title": "فارق زمن الاستجابة بين النهر والخزان",
-      "body": "زمن استجابة السريان في الأنهار أقصر بكثير من زمن استجابة النظام الجوفي، وهذا الفارق قد يربك اختيار استراتيجية المحاكاة، وقد تُفقد استقرارية بعض طرق الحل مع صور النهر المركبة.",
-      "source_ref": "كود 63 · ص 6",
-      "quote": "The response times for flow in streams is usually significantly faster than response times for ground-water systems and this incongruity can cause problems in determining an appropriate simulation strategy"
-    },
-    {
-      "unit_id": "V9.7.018",
-      "type": "concept",
-      "title": "ما المقصود بنظام السريان",
-      "body": "نظام السريان هو الجزء المعزول من النظام الجوفي لأجل الدراسة: جسم ثلاثي الأبعاد من مادة أرضية مشبع بماء متحرك، مع حدود تحدّد ما يدخل وما يخرج.",
-      "source_ref": "كود 61 · ص 2",
-      "quote": "the part of the ground-water regime that has been isolated for study… three-dimensional body… closed surface called the boundary surface… inflow and outflow occur through at least part of the boundary surface"
-    },
-    {
-      "unit_id": "V9.7.019",
-      "type": "rule",
-      "title": "سبع حالات حدّية، والجدول ١ يجمع خمسًا منها في ثلاث فئات",
-      "body": "التقرير يعدّد سبع حالات حدّية شائعة. الجدول ١ يجمع الخمس الأولى في ثلاث فئات رياضية: منسوب محدَّد (نوع ١، ديريكليه)، وتدفق محدَّد (نوع ٢، نويمان)، وحدّ مختلط (نوع ٣، كوشي). والسطح الحر والسطح المتسرب حالتان إضافيتان خاصتان بسريان الماء، ومالهما مقابل في أنظمة انتقال الحرارة أو التيار الكهربي.",
-      "source_ref": "كود 61 · ص 6"
-    },
-    {
-      "unit_id": "V9.7.020",
-      "type": "concept",
-      "title": "المنسوب الهيدروليكي = منسوب + ضغط",
-      "body": "المنسوب الهيدروليكي مجموع منسوب الارتفاع وضغط الماء مقسومًا على الوزن النوعي. عمليًا هو منسوب الماء في بييزومتر أو بئر مراقبة مفتوح عند النقطة المعنية فقط.",
-      "source_ref": "كود 61 · ص 2",
-      "quote": "Physically, hydraulic head represents the water level above datum in a piezometer or observation well open only to the point in question"
-    },
-    {
-      "unit_id": "V9.7.021",
-      "type": "concept",
-      "title": "حدّ المنسوب الثابت",
-      "body": "يثبّت المنسوب على سطح أو خط، ويُستخدم حيث يتصل النظام بجسم مائي كبير يضبط منسوبه ولا يتأثر به.",
-      "source_ref": "كود 61 · ص 2",
-      "quote": "2. Specified-head boundary.—A more general type of boundary condition, of which the constant-head boundary is actually a special case, occurs wherever head can be specified as a function of position and time over a part of the boundary"
-    },
-    {
-      "unit_id": "V9.7.022",
-      "type": "concept",
-      "title": "سطح أو خط السريان: حدّ لا تدفق",
-      "body": "حدّ من النوع الثاني لا يمرّ عبره ماء. من أمثلته جدران الستائر المعدنية المدقوقة في الأرض، وأسطح السريان في مسائل التحليل.",
-      "source_ref": "كود 61 · ص 4",
-      "quote": "An example of a boundary that is effectively impermeable is the contact between unweathered granite and permeable unconsolidated material; another is a submerged sheet pile walls. Some examples of boundaries that are assumed to be no-flow (stream-surface) boundaries…"
-    },
-    {
-      "unit_id": "V9.7.023",
-      "type": "concept",
-      "title": "حدّ التدفق المحدَّد",
-      "body": "حدّ يُعرف فيه معدل التدفق عبر جزء من سطح النظام، ويبقى ثابتًا لا يتغيّر مع منسوب الخزان. حدّ لا تدفق هو حالة خاصة منه.",
-      "source_ref": "كود 61 · ص 4",
-      "quote": "Another general type of boundary, of which the stream-surface (or no-flow) boundary is a special case, is found wherever the flux… can be specified as a function of position and time… uniform in space and constant with time"
-    },
-    {
-      "unit_id": "V9.7.024",
-      "type": "concept",
-      "title": "حدّ التدفق المعتمد على المنسوب",
-      "body": "التدفق عبر طبقة شبه كاتمة يتناسب خطيًا مع فرق المنسوب بين الجسم المائي والخزان (قانون دارسي): يزيد كلما انخفض منسوب الخزان، وينقص كلما ارتفع.",
-      "source_ref": "كود 61 · ص 5",
-      "quote": "Thus, flux is a linear function of head in the aquifer—as head falls, flux across the semiconfining bed increases, and as head rises, flux decreases."
-    },
-    {
-      "unit_id": "V9.7.025",
-      "type": "rule",
-      "title": "لكل حدّ معتمد على المنسوب حدٌّ عملي",
-      "body": "في معظم حالات التدفق المعتمد على المنسوب يوجد حدّ عملي بعد تجاوزه لا يتغيّر التدفق بتغيّر المنسوب. مثال ذلك انخفاض المنسوب في الخزان تحت سقف الخزان فيصير غير محصور، ويبقى التدفق عبر الطبقة شبه الكاتمة ثابتًا عند قيمة يحددها منسوب قاع تلك الطبقة.",
-      "source_ref": "كود 61 · ص 5",
-      "quote": "Inherent in most head-dependent boundary situations is a practical limit beyond which changes in head cease to cause changes in flux. … the flux through the semiconfining bed remains constant, as given by the head at the surface of a static fluid body"
-    },
-    {
-      "unit_id": "V9.7.026",
-      "type": "concept",
-      "title": "السطح الحر والسطح المتسرب",
-      "body": "السطح الحر أشهر حالاته منسوب الماء الجوفي، حيث يتساوى المنسوب مع منسوب الارتفاع. والسطح المتسرب سطح يخرج عليه الماء من المادة الأرضية إلى الهواء دون ضغط.",
-      "source_ref": "كود 61 · ص 5 إلى 6",
-      "quote": "The most common free-surface boundary is the water table… its position is not fixed… The pressure at the water table is atmospheric… the total ground-water head at points along the water table is just equal to the elevation head, or h = z"
-    },
-    {
-      "unit_id": "V9.7.027",
-      "type": "rule",
-      "title": "ميّز حدّ الطبيعة من حدّ النموذج",
-      "body": "حدود النظام الطبيعي وحدود النموذج ليسا الشيء نفسه في الغالب، والخلط بينهما خطأ شائع. تمثيل حدّ في النموذج لا يعني أنه حدّ في الطبيعة.",
-      "source_ref": "كود 61 · ص 7",
-      "quote": "it is essential to distinguish carefully between the “physical” boundaries of the natural system and the boundaries of the model… they are often not the same"
-    },
-    {
-      "unit_id": "V9.7.028",
-      "type": "rule",
-      "title": "خطوتان لتبرير حدود النموذج",
-      "body": "أولًا: حدّد الحدود الفيزيائية الطبيعية للنظام بأكبر دقة ممكنة، ولو كانت بعيدة عن منطقة الاهتمام. ثانيًا: في كل موضع يختلف فيه حدّ النموذج عن الحدّ الطبيعي، اكتب تبريرًا مفهومًا في التقرير يبيّن أن حدّ النموذج مناسب ولن يجعل حلّ النموذج يختلف اختلافًا جوهريًا عن استجابة النظام الحقيقي.",
-      "quote": "Identify as precisely as possible the natural ‘physical’ boundaries of the system, even if they are distant from the area of concern; … Wherever the proposed model boundaries differ from the natural system boundaries, prepare a careful justification (both conceptually and in the written report of the investigation) to show that the proposed model boundary is appropriate and will not cause the model solution to differ substantially from the response that would occur in the real system.",
-      "source_ref": "كود 61 · ص 7"
-    },
-    {
-      "unit_id": "V9.7.029",
-      "type": "mistake",
-      "title": "الفاصل الجوفي ليس حدًّا",
-      "body": "الفاصل الجوفي ميزة في توزيع الجهد لا حدّ ثابت. تمثيله كحدّ لا تدفق يمنع إعادة توزيع الماء التي تحدث فعلاً حين يُضخّ قريبًا منه.",
-      "source_ref": "كود 61 · ص 8",
-      "quote": "Ground-water divides are not boundaries in the sense used in this report; rather, they are features of the potential distribution that can be expected to change or disappear when stresses are introduced"
-    },
-    {
-      "unit_id": "V9.7.030",
-      "type": "example",
-      "title": "سطح الماء العذب والماء المالح",
-      "body": "إذا كان الإجهاد صغيرًا وبعيدًا عن السطح الفاصل، يمكن تمثيله كحدّ لا تدفق ثابت. وإذا كان الإجهاد كبيرًا بما يكفي لتحريك السطح تحريكًا معتبرًا، لم يصلح تثبيته كسطح لا تدفق.",
-      "source_ref": "كود 61 · ص 8",
-      "quote": "If the stress is small and far enough from the interface, the interface may be [treated as a no-flow boundary]… to cause appreciable movement of the interface, use of the [moving boundary is required]"
-    },
-    {
-      "unit_id": "V9.7.031",
-      "type": "rule",
-      "title": "الحدود البديلة وثلاث مزايا",
-      "body": "الحدّ البديل حدّ يستخدمه الباحث في النموذج غير المجهد بدل الحدّ الذي يستخدمه في النموذج المجهد أو العابر لنفس النظام. مزاياه: تفسير أسهل للنتائج، وإمكانية نمذجة جزء من النظام بدل النظام كله، وإدخال أبسط في النموذج الرقمي. وهو في الغالب لا يصلح إلا في المحاكاة المستقرة غير المجهدة، ولازم يتوافق مع تصوّر الباحث للنظام الطبيعي.",
-      "source_ref": "كود 61 · ص 9",
-      "quote": "These ‘substitute’ boundary conditions may offer such advantages as (1) easier interpretation or manipulation of model results, (2) ability to model only a part of the flow system, as opposed to the entire system, or (3) easier input to a digital model. … these ‘substitute’ boundary conditions usually can be employed only in unstressed steady-state models and, furthermore, they must be compatible with the investigator’s concept of the natural flow system."
-    },
-    {
-      "unit_id": "V9.7.032",
-      "type": "example",
-      "title": "نهر صغير في نظام غير مجهد",
-      "body": "في محاكاة مستقرة لنظام غير مجهد يصبّ في نهر صغير، يمكن تمثيل النهر كمنسوب ثابت، ثم حساب التدفق من المناسيب المحسوبة ومقارنته بالقياسات الميدانية للكسب.",
-      "source_ref": "كود 61 · ص 9",
-      "quote": "In an unstressed steady-state model… the stream might be treated as a specified-head boundary. Flow to the stream… can be calculated from computed heads and compared with field measurements of stream gains"
-    },
-    {
-      "unit_id": "V9.7.033",
-      "type": "rule",
-      "title": "الحدّ يتبع حالة الإجهاد",
-      "body": "نفس النظام يحتاج حدودًا مختلفة في الحالة غير المجهدة والحالة المجهدة. ما يصلح في محاكاة مستقرة غير مجهدة قد لا يصلح في محاكاة عابرة مجهدة.",
-      "source_ref": "كود 61 · ص 9",
-      "quote": "these “substitute” boundary conditions usually can be employed only in unstressed steady-state models"
-    },
-    {
-      "unit_id": "V9.7.034",
-      "type": "concept",
-      "title": "سطح الماء حدًّا: مصدر ومصرف في الوقت نفسه",
-      "body": "في المسائل العابرة يكون سطح الماء مصدرًا أو مصرفًا للماء لأن موضعه غير ثابت. معامل الخزن المرتبط به كبير، فكميات معتبرة تُطلق من الخزن عند هبوط السطح وتُحتاج عند ارتفاعه.",
-      "source_ref": "كود 61 · ص 9",
-      "quote": "…it acts as a source or sink of water in [transient problems]… Because the storage coefficient associated with unconfined, or water-table, storage is large, significant quantities of water are released from storage during a decline in the [water table]"
-    },
-    {
-      "unit_id": "V9.7.035",
-      "type": "check",
-      "title": "سؤال يوقّي من الخطأ",
-      "body": "خذ حدًّا واحدًا في نموذجك واسأل: هل هذا الحدّ موجود في الطبيعة، أم أنه حدّ نموذج وضعته لأن الحساب توقّف عنده؟ إن كان الثاني، فأين تبريره المكتوب؟",
-      "source_ref": "كود 61 · ص 7"
-    },
-    {
-      "unit_id": "V9.7.036",
-      "type": "concept",
-      "title": "تعريف الشروط الابتدائية",
-      "body": "الشرط الابتدائي هو توزيع المنسوب في كل النظام في لحظة معيّنة، ويُعامل كمناسيب مرجعية تنطلق منها المحاكاة.",
-      "source_ref": "كود 61 · ص 11",
-      "quote": "Definition of initial conditions means specifying the head distribution throughout the system at some particular time. These specified heads can be considered reference heads"
-    },
-    {
-      "unit_id": "V9.7.037",
-      "type": "rule",
-      "title": "الشرط الابتدائي شرط حلّ لا تفصيلة إدخال",
-      "body": "في المسائل العابرة التي لا تحتوي حدودًا ثابتة المنسوب، المناسيب الابتدائية هي ما يجعل الحل وحيدًا. بدونها لا يوجد حل واحد للمسألة.",
-      "source_ref": "كود 61 · ص 10",
-      "quote": "In transient-state models of ground-water systems without constant-head boundaries, the initial heads… provide sufficient reference to establish a unique solution"
-    },
-    {
-      "unit_id": "V9.7.038",
-      "type": "concept",
-      "title": "المنسوب المرجعي لازم في كل أنواع النماذج",
-      "body": "كل نموذج يحتاج منسوبًا مرجعيًا ليحصل على حل وحيد. في أحد الأمثلة كان المنسوب المرجعي هو منسوب سطح الأرض.",
-      "source_ref": "كود 61 · ص 10",
-      "quote": "a reference elevation is necessary in all types of models to obtain a unique solution… the reference elevation… becomes the land-surface elevation"
-    },
-    {
-      "unit_id": "V9.7.039",
-      "type": "mistake",
-      "title": "أخذ مناسيب ميدانية مباشرة كشرط ابتدائي",
-      "body": "استخدام مناسيب مقيسة في لحظة اتزان كنظام ابتدائي يفترض أن كل المدخلات والمخرجات والمعاملات التي أنتجت هذا التوزيع ممثلة في النموذج تمثيلاً تامًا، وهذا في الواقع العملي مستحيل.",
-      "source_ref": "كود 61 · ص 11",
-      "quote": "the various natural hydrologic inputs (recharge and discharge) and field system parameters… that caused the observed distribution of heads must be represented exactly in the model—which is virtually impossible to achieve in practice"
-    },
-    {
-      "unit_id": "V9.7.040",
-      "type": "rule",
-      "title": "ابنِ الشرط الابتدائي من محاكاة مستقرة",
-      "body": "في المسألة العابرة، الأصح أن يُحدَّد الشرط الابتدائي من محاكاة مستقرة لنفس النظام، ثم تُشغَّل العابرة من نتيجتها.",
-      "source_ref": "كود 61 · ص 11",
-      "quote": "in a transient-state problem, the initial conditions should be determined through a steady-state simulation of the flow system at equilibrium"
-    },
-    {
-      "unit_id": "V9.7.041",
-      "type": "example",
-      "title": "هيدروغراف بئر في ناسو كاونتي",
-      "body": "مثال حقلي: هيدروغراف بئر N1614 في وسط مقاطعة ناسو على لونغ آيلاند. بدأت شبكة الصرف عملها في أوائل الخمسينيات، فانخفض المنسوب من متوسط مقدّر نحو ٦٩ قدمًا قبلها إلى نحو ٥٢ قدمًا بعد أن تكيّف النظام معها. والمرجع المختار يعتمد على زمن الإجهاد المدروس: إجهاد يبدأ سنة ١٩٧٥ يأخذ الخط السفلي كشرط ابتدائي، وإجهاد يبدأ سنة ١٩٦٣ يأخذ الخط العلوي ويمثّل عملية الصرف كلها مع الإجهاد الجديد.",
-      "source_ref": "كود 61 · ص 12",
-      "quote": "Figure 8.—Hydrograph of well N1614 tapping the upper glacial aquifer in central Nassau County, N.Y."
-    },
-    {
-      "unit_id": "V9.7.042",
-      "type": "number",
-      "title": "منسوبان ابتدائيان مختلفان يعطيان نتائج مختلفة",
-      "body": "في نظام غير خطي بترحيل سطحي، بدء الحل من منسوب ابتدائي ٢٠ مترًا أعطى عند العقدة ٢ منسوبًا ١٫٩٣ متر، وبدؤه من ١٠٠ متر أعطى عند نفس العقدة ١٫٤٦ متر. الفرق سببه أن الحل التكراري في الحالة الثانية قطع خلايا من المنطقة النشطة قبل أوانها.",
-      "source_ref": "كود 63 · ص 8",
-      "quote": "an attempt is made to slow down the convergence of the matrix problem in order to approach the correct solution smoothly and not cause any cells to dry up prematurely. (TWRI 3-B8, p.8)"
-    },
-    {
-      "unit_id": "V9.7.043",
-      "type": "concept",
-      "title": "المنسوب المرجعي يتحرك مع الزمن",
-      "body": "في المسألة العابرة تتغيّر المناسيب المرجعية مع كل خطوة زمنية: نهاية كل خطوة تصبح مرجعًا للخطوة التالية، وكلها مرتبطة ضمنيًا بالشرط الابتدائي.",
-      "source_ref": "كود 61 · ص 10",
-      "quote": "as new sets of head values are calculated for each time step, the reference heads continually change and equal the calculated heads at the end of the preceding time step… indirectly related to the initial heads"
-    },
-    {
-      "unit_id": "V9.7.044",
-      "type": "check",
-      "title": "قبل التشغيل: من أين جاء شرطك الابتدائي؟",
-      "body": "اسأل: هل شرطي الابتدائي مقيس، أم ناتج محاكاة مستقرة، أم رقم افتراضي؟ وإن كان افتراضيًا، فهل أثبتُّ أن الحل لا يعتمد عليه؟",
-      "source_ref": "كود 61 · ص 11"
-    },
-    {
-      "unit_id": "V9.7.045",
-      "type": "concept",
-      "title": "حلّان مختلفان لنفس المعادلة",
-      "body": "الحل المباشر يسأل عن المنسوب، والحل العكسي يسأل عن المعاملات. الأول هو مسألة الفيزياء الرياضية الكلاسيكية، والثاني هو مسألة تقدير معاملات.",
-      "source_ref": "كود 59 · القسم ١ · ص 2",
-      "quote_visual_verified": 2,
-      "quote": "The classical problem of mathematical physics (and, by assumption, of ground-water hydrology) is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t)."
-    },
-    {
-      "unit_id": "V9.7.046",
-      "type": "concept",
-      "title": "الحل المباشر للمنسوب",
-      "body": "في الحل المباشر تُحل معادلة السريان لإيجاد المنسوب في كل نقطة وزمن، بشرط أن تكون المسألة مطروحة طرحًا سليمًا فيكون لها حل.",
-      "source_ref": "كود 59 · القسم ١ · ص 2",
-      "quote": "The classical problem… is to directly solve equations 1.1-1 through 1.1-4 for h… Given that any specific problem is properly posed, such a solution will always exist"
-    },
-    {
-      "unit_id": "V9.7.047",
-      "type": "rule",
-      "title": "الطرح السليم يبدأ من الحدود",
-      "body": "الطرح السليم يشترط أن تكون مواضع الحدود الداخلية معروفة معرفة تامة، وأن تكون بقية شروط المسألة محددة تحديدًا كاملًا قبل الحل.",
-      "source_ref": "كود 59 · القسم ١ · ص 2",
-      "quote": "The positions of all internal boundaries are known exactly. Examples of internal boundaries are abrupt changes in T, R, S, or W; internal known flux (q) boundaries (كود 59، القسم ١، ص2)"
-    },
-    {
-      "unit_id": "V9.7.048",
-      "type": "concept",
-      "title": "الحل العكسي للمعاملات",
-      "body": "الحل العكسي يحل المعادلات لأحد المعاملات: التوصيلية، أو التغذية، أو معامل الخزن، أو غيرها. المعاملات التي لا تدخل في المشتقات يمكن حلّها جبريًا، أما التوصيلية فتدخل في المشتقات وتحتاج حل معادلة تفاضلية.",
-      "source_ref": "كود 59 · القسم ١ · ص 2",
-      "quote_visual_verified": 2,
-      "quote": "Because R, S, W, Qf, α, and β are not involved in derivatives, theoretically they may be solved for algebraically. Unless Tξξ is constant, it is involved in derivatives and, thus, must be obtained by solving a differential equation."
-    },
-    {
-      "unit_id": "V9.7.049",
-      "type": "rule",
-      "title": "شروط إضافية قبل استخراج التوصيلية",
-      "body": "لا يكفي لاستخراج التوصيلية ما يكفي لاستخراج بقية المعاملات. يلزم فوقها أن يكون اتجاه متجه السرعة معروفًا في كل مكان، أو أن تكون نسبة التوصيلية في الاتجاهين معروفة، أو أن تتوفر مقادير محددة عند نقطتين زمنيتين أو أكثر. السبب أن المعادلة الواحدة تحتوي مجهولين.",
-      "source_ref": "كود 59 · القسم ١ · ص 3",
-      "quote": "The direction of the velocity vector must be known everywhere, or Txx/Tyy must be known everywhere, or quantities a,b,c,d,F must be known at two (or more) points in time… because 1.2-1 is one equation in two unknowns"
-    },
-    {
-      "unit_id": "V9.7.050",
-      "type": "mistake",
-      "title": "المنسوب غير معروف بدقة، والخطأ ينتقل",
-      "body": "قياسات المنسوب ليست موجودة في كل نقطة، وحيث توجد فهي ليست دقيقة. ولأن المنسوب يظهر مشتقًا في معاملات الحل العكسي، ينتقل خطؤه إلى المعاملات المستخرجة.",
-      "source_ref": "كود 59 · القسم ١ · ص 3",
-      "quote": "Because the head distribution is not known exactly, coefficients a, b, c, d, and F in equation 1.2-1 are in error. Furthermore, head appears as a derivative in all of these quantities. Hence, any error in h is propagated into the inverse solution…"
-    },
-    {
-      "unit_id": "V9.7.051",
-      "type": "concept",
-      "title": "من أين يأتي خطأ بيانات المنسوب",
-      "body": "نموذج المنطقة يفترض أن المنسوب المستخدم متوسط على الارتفاع. والبئر قد لا يكون مفتوحًا على كامل الطبقة الممثلة، وإن كان فقد لا يقيس المتوسط.",
-      "source_ref": "كود 59 · القسم ١ · ص 4",
-      "quote": "models assume that the head used is the average over the vertical. However, wells may not be open over the entire interval modeled, and if they are, they may not measure the average"
-    },
-    {
-      "unit_id": "V9.7.052",
-      "type": "concept",
-      "title": "من أين يأتي خطأ بيانات المعاملات",
-      "body": "تقديرات المعاملات قد تكون أقل من أن تُحسب منها إحصاءات مستقرة كالمتوسط والتباين، ونتائج أخذ العينات النقطية منحازة في الغالب.",
-      "source_ref": "كود 59 · القسم ١ · ص 4",
-      "quote": "Too few estimates of parameters are available to compute stable estimates of statistics, such as mean and variance"
-    },
-    {
-      "unit_id": "V9.7.053",
-      "type": "check",
-      "title": "سؤال: أي حل تحتاجه؟",
-      "body": "إن كان سؤالك كم يهبط المنسوب تحت ضخ معروف، فأنت في الحل المباشر. وإن كان سؤالك ما توصيلية الطبقة، فأنت في الحل العكسي، ولك شروطه الإضافية.",
-      "source_ref": "كود 59 · القسم ١ · ص 2",
-      "quote_visual_verified": 2,
-      "quote": "The classical problem of mathematical physics … is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t). … An inverse solution involves solving equations 1.1-1 through 1.1-4 for one or more of the variables Tξξ, R, S, W, Qf, α, or β, over the region"
-    },
-    {
-      "unit_id": "V9.7.054",
-      "type": "concept",
-      "title": "المعايرة تعديل حتى تُقبل المطابقة",
-      "body": "بيانات المعاملات المقيسة أو المقدَّرة نادرًا ما تكون كافية ومكتملة لإعادة إنتاج المناسيب المقيسة بدرجة مطابقة مقبولة. لذلك تُعدَّل قيم المعاملات، وأحيانًا بنية النموذج نفسها، لتحسين المطابقة.",
-      "source_ref": "كود 59 · القسم ١ · ص 5",
-      "quote": "measured or estimated parameter data… rare. As a result, adjustment of parameter values, and sometimes basic model structure, is used to improve model fit"
-    },
-    {
-      "unit_id": "V9.7.055",
-      "type": "rule",
-      "title": "طريقتان للمعايرة",
-      "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات وتختلفان في التنظيم لا في الهدف.",
-      "source_ref": "كود 59 · القسم ١ · ص 5",
-      "quote": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst (كود 59، ص5)",
-      "authored_addendum": "تختلفان في التنظيم لا في الهدف"
-    },
-    {
-      "unit_id": "V9.7.056",
-      "type": "concept",
-      "title": "دالة الهدف",
-      "body": "دالة الهدف معيار رسمي لجودة المطابقة. تُصغَّر أو تُكبَّر بالنسبة للمعاملات حتى الوصول إلى حل أفضل مطابقة.",
-      "source_ref": "كود 59 · القسم ١ · ص 5",
-      "quote": "Optimization procedures utilize a formal criterion of goodness of fit, often called an objective function. This function is minimized (or sometimes maximized…)"
-    },
-    {
-      "unit_id": "V9.7.057",
-      "type": "concept",
-      "title": "القيود على المعاملات",
-      "body": "التحسين قد يخضع لقيود على قيم المعاملات أو على دوال منها: حد أدنى وحد أعلى لكل قيمة. القيد يمنع الحل الأفضل رياضيًا من الخروج عن نطاق معقول فيزيائيًا.",
-      "source_ref": "كود 59 · القسم ١ · ص 6",
-      "quote": "must simultaneously satisfy the appropriate constraints"
-    },
-    {
-      "unit_id": "V9.7.058",
-      "type": "rule",
-      "title": "إشارة الدالة تحدد اتجاه التحسين",
-      "body": "تصغير أي من دوال الهدف بالنسبة لمعاملات النموذج يعطي حلاً هو أفضل تطابق مع البيانات وفق تلك الدالة. ولو غُيّرت إشارات الدوال، فإن التكبير يعطي النتيجة نفسها.",
-      "authored_addendum": "قاعدة عملية مننا: الاتجاه يتبع صيغة الدالة لا العكس. اختر صيغة دالة الهدف أولاً، وبعدها حدد هل تُصغَّر أم تُكبَّر.",
-      "source_ref": "كود 59 · القسم ١ · ص 6",
-      "quote": "If the signs of the functions were changed, maximization would produce the same result"
-    },
-    {
-      "unit_id": "V9.7.059",
-      "type": "example",
-      "title": "قيد بصيغة حدين",
-      "body": "صورة القيد كما وردت: قيمة محصورة بين حد أدنى وحد أعلى، وقد تكون الحدود ثوابت أو دوالًا معروفة. الحل الأفضل يجب أن يحقق هذه الحدود في الوقت نفسه.",
-      "source_ref": "كود 59 · القسم ١ · ص 6",
-      "quote": "Examples of constraints are: … where a, b, c, and f are constants or known functions; superscript L refers to a lower limit; and superscript U refers to an upper limit. The best-fit solution obtained by minimizing (or maximizing) the appropriate objective function must simultaneously satisfy the appropriate constraints (كود 59، القسم ١، ص6)"
-    },
-    {
-      "unit_id": "V9.7.060",
-      "type": "concept",
-      "title": "ما يلي المعايرة",
-      "body": "بعد الحصول على المطابقة: اختبار جودة المطابقة، وتحديد موثوقية النموذج ومعاملاته ودلالتها، وتصحيح ما انتُهك من افتراضات، وتقدير موثوقية التنبؤات التي سيُنتجها النموذج.",
-      "source_ref": "كود 59 · القسم ١ · ص 6",
-      "quote": "estimating parameters, testing model fit, determining the reliability and significance of the model and the parameters… effecting corrective measures for violation of some assumptions, and estimating the reliability of predictions"
-    },
-    {
-      "unit_id": "V9.7.061",
-      "type": "mistake",
-      "title": "الاعتماد على المعاملات المقيسة كما هي",
-      "body": "استخدام بيانات المعاملات مباشرة في النموذج دون تعديل يعطي في الغالب مطابقة غير مقبولة، لأن البيانات نادرة وغير مكتملة. التعديل جزء من البناء لا استثناء عليه.",
-      "source_ref": "كود 59 · القسم ١ · ص 5",
-      "quote": "measured or estimated parameter data, either reliable or complete enough to employ directly in a model to reproduce measured head data with an acceptable model fit, are rare. As a result, adjustment of parameter values, and sometimes basic model structure, is used to improve model fit (كود 59، ص5)"
-    },
-    {
-      "unit_id": "V9.7.062",
-      "type": "check",
-      "title": "سؤال قبل تعديل أي معامل",
-      "body": "قبل أن تحرّك معاملًا اسأل: هل الحركة داخل نطاقه المعقول، أم أنني أستخدم المعامل لأغطي خطأً في بنية النموذج أو في حدوده؟ التقرير يسمح بتعديل البنية أيضًا، فالاختيار بينهما قرار واعٍ.",
-      "source_ref": "كود 59 · القسم ١ · ص 5",
-      "quote": "sometimes basic model structure",
-      "authored_addendum": "قبل أن تحرّك معاملًا اسأل: هل الحركة داخل نطاقه المعقول، أم أنني أستخدم المعامل لأغطي خطأً في بنية النموذج أو في حدوده؟"
-    },
-    {
-      "unit_id": "V9.7.063",
-      "type": "concept",
-      "title": "أول افتراض: يوجد نموذج صحيح",
-      "body": "الاستجابة المقيسة تُكتب كدالة في المعاملات زائد خطأ. هذا الافتراض هو ما يجعل التحليل الإحصائي ممكنًا أصلًا.",
-      "source_ref": "كود 59 · القسم ٥ · ص 164",
-      "quote": "A true model exists: that is, Y = f(b1 … bm) + e (5.2-1). The model response, Y, consists of two parts, a deterministic part, f, and an additive stochastic part (كود 59، ص164)"
-    },
-    {
-      "unit_id": "V9.7.064",
-      "type": "rule",
-      "title": "الجبر لا يفترض، والتحليل الإحصائي يفترض",
-      "body": "الانحدار كعملية جبرية لا يحمل افتراضات إضافية. لكن تحليل النتائج والتنبؤات إحصائيًا يحتاج افتراضات صريحة، وإن لم تُذكر صار كل استنتاج مبنيًا عليها بلا إعلان.",
-      "source_ref": "كود 59 · القسم ٥ · ص 163",
-      "quote": "As a purely algebraic process, regression contains no assumptions… However, to statistically analyze results… additional assumptions must be made"
-    },
-    {
-      "unit_id": "V9.7.065",
-      "type": "concept",
-      "title": "تباين الخطأ: مقياس المطابقة الكلية",
-      "body": "تباين الخطأ مقياس لجودة المطابقة الكلية. هو غير منحاز في النموذج الخطي، ومنحاز في غير الخطي، ويبقى مع ذلك مقياسًا مفيدًا للمطابقة.",
-      "source_ref": "كود 59 · القسم ٥ · ص 166",
-      "quote": "For a linear model this measure is an unbiased estimate… For a nonlinear model, s² is biased… Even when biased, s² gives a useful measure of overall goodness of fit"
-    },
-    {
-      "unit_id": "V9.7.066",
-      "type": "concept",
-      "title": "مصفوفة التباين والتماثل للمعاملات",
-      "body": "مصفوفة التباين والتماثل تعطي تقدير عدم دقة كل معامل، ومنها يُشتق الخطأ المعياري لكل قيمة مقدَّرة.",
-      "source_ref": "كود 59 · القسم ٥ · ص 167",
-      "quote": "The standard error of the estimate for the ith parameter is given by the square root of the ith diagonal component of (XT omega X)-1 s2. This estimate is a measure of the range over which the respective parameter may be varied to produce a similar solution for the dependent variable as that obtained using b. (5.4.3، ص167)"
-    },
-    {
-      "unit_id": "V9.7.067",
-      "type": "concept",
-      "title": "الارتباط بين معاملين يكشف سوء الاشتراط",
-      "body": "معامل الارتباط بين أي معاملين يقيس مدى ارتباطهما في التقدير. ارتباط قوي يعني أن البيانات لا تفصل بينهما، فالنتيجة توزيع مشترك لا قيمتان مستقلتان.",
-      "source_ref": "كود 59 · القسم ٥ · ص 167",
-      "quote": "Are there any evident problems with conditioning?"
-    },
-    {
-      "unit_id": "V9.7.068",
-      "type": "rule",
-      "title": "الإحصاءات مؤشر أولي، والبواقي هي الفحص",
-      "body": "فحص الإحصاءات يعطي مؤشرًا أوليًا فقط. الحكم على الافتراضات يحتاج فحص البواقي، لأنه هو ما يكشف الأنماط التي لا تُظهرها الأرقام المجملة.",
-      "source_ref": "كود 59 · القسم ٥ · ص 167",
-      "quote": "Examination of the statistics… should give a preliminary indication… However, a thorough analysis of residuals is necessary in order to examine the validity of the assumptions"
-    },
-    {
-      "unit_id": "V9.7.069",
-      "type": "concept",
-      "title": "مخطط الاحتمال الطبيعي ومجموعة ضبط",
-      "body": "تُرسم البواقي على مخطط احتمال طبيعي، وتُقارن بمجموعة بواقٍ مولّدة عشوائيًا (ثلاث مجموعات على الأقل) تعمل كمجموعة ضبط. إن كان نمط بواقيك كالنمط العشوائي فافتراض التوزيع الطبيعي مقبول.",
-      "source_ref": "كود 59 · القسم ٥ · ص 169",
-      "quote": "generate a set of uncorrelated random normal deviates d… for the number of sets (usually at least three) desired to form the control group"
-    },
-    {
-      "unit_id": "V9.7.070",
-      "type": "mistake",
-      "title": "شريط مائل في مخطط البواقي يعني خطأ نموذج",
-      "body": "الشريط المائل في مخطط البواقي لا ينتج عن الارتباط أو تفاوت التباين في نموذج خطي به حد ثابت. سببه الغالب إغفال الحد الثابت من النموذج، أي خطأ في بنية النموذج لا في بياناته.",
-      "source_ref": "كود 59 · القسم ٥ · ص 171",
-      "quote": "Sloping band… caused by omitting an intercept from the model. For a linear model having an intercept, a slope… cannot result from correlation and unequal variance",
-      "figure": "V9_F28.svg"
-    },
-    {
-      "unit_id": "V9.7.071",
-      "type": "check",
-      "title": "ثلاثة أسئلة بعد المعايرة",
-      "body": "ما قيمة تباين الخطأ؟ وهل المعاملات محدَّدة بدقة كافية؟ وهل يوجد ارتباط قوي بين معاملين يدل على سوء اشتراط؟ ثلاثة أسئلة تكفي للحكم على جودة التقدير قبل تفسيره.",
-      "source_ref": "كود 59 · القسم ٥ · ص 167",
-      "quote": "Using equation 5.4-13, compute Var(b). Are the parameters determined very precisely? Using equation 5.4-14, determine r, the correlation matrix. Are there any evident problems with conditioning? (Problem 5.4-1، ص167)"
-    },
-    {
-      "unit_id": "V9.7.072",
-      "type": "concept",
-      "title": "ما هو MODFLOW 6",
-      "body": "MODFLOW 6 نسخة جديدة من نموذج هيئة المساحة الجيولوجية الأمريكية المعروف باسم MODFLOW، وهذا التقرير يوثّق نموذج السريان الجوفي فيه. أهدافه كما في النسخ السابقة: مفهوم، وسهل الاستخدام والصيانة، ويعمل على حواسيب مختلفة بتغييرات قليلة، وكفء في الذاكرة ووقت التشغيل.",
-      "source_ref": "كود 52 · ص 1–1",
-      "quote": "MODFLOW 6 is a new version… This report documents the Groundwater Flow (GWF) Model… primary objectives… same as for prior versions: readily understood and modified, simple to use and maintain, easily executed on a variety of computers with minimal changes, efficient with respect to computer memory and execution time"
-    },
-    {
-      "unit_id": "V9.7.073",
-      "type": "concept",
-      "title": "أساس الحل: أحجام تحكم بفروق محدودة",
-      "body": "نموذج السريان في MODFLOW 6 مبني على طريقة أحجام التحكم بفروق محدودة معمَّمة، حيث يمكن أن تتصل الخلية بأي عدد من الخلايا المحيطة بها، لا بست جيران فقط.",
-      "source_ref": "كود 52 · ص 1–7، 2–1",
-      "quote": "connected… to any number of adjacent cells"
-    },
-    {
-      "unit_id": "V9.7.074",
-      "type": "rule",
-      "title": "ثلاث حزم لتقطيع الشبكة",
-      "body": "الشبكة تُعرَّف بواحدة من ثلاث حزم: تقطيع منظم بطبقات وصفوف وأعمدة، أو تقطيع بالرؤوس لشبكات غير منظمة ذات طبقات، أو تقطيع عام غير منظم يحدد الخلايا وخصائص اتصالاتها.",
-      "source_ref": "كود 52 · ص 1–7",
-      "quote": "The Discretization by Vertices (DISV) Package defines a grid using a list of (x, y) vertex pairs and the number of layers … unlike the MODFLOW-USG approach, there is no concept of a layer in the DISU Package in MODFLOW 6, but cells may still overlie or underlie one another (كود 52، ص1-7)"
-    },
-    {
-      "unit_id": "V9.7.075",
-      "type": "concept",
-      "title": "صيغة نيوتن-رافسون لحالات السطح الحر",
-      "body": "للمسائل الصعبة ذات ظروف منسوب الماء الحر، يمكن تشغيل صيغة نيوتن-رافسون الاختيارية المبنية على صيغ نسختين سابقتين، وهي غالبًا تحسّن التقارب وتتيح حل مسائل لا تُحل بالصيغة التقليدية.",
-      "source_ref": "كود 52 · ص 2–1",
-      "quote": "The Newton-Raphson method is another widely used method for solving unconfined groundwater flow… can improve solution convergence and avoid problems with the drying and rewetting of cells"
-    },
-    {
-      "unit_id": "V9.7.076",
-      "type": "concept",
-      "title": "حزمة الشروط الابتدائية",
-      "body": "حزمة الشروط الابتدائية في نموذج السريان تقرأ مناسيب البداية للنموذج. الشرط الابتدائي هنا مُدخل مستقل له حزمته الخاصة، لا سطر داخل حزمة أخرى.",
-      "source_ref": "كود 52 · ص 1–4",
-      "quote": "The Initial Conditions (IC) Package reads the starting heads for a GWF Model"
-    },
-    {
-      "unit_id": "V9.7.077",
-      "type": "concept",
-      "title": "حزمة خصائص العقدة",
-      "body": "حزمة خصائص العقدة تحسب المواصلة الهيدروليكية بين الخلايا المتجاورة، وتدير ترطيب الخلايا وتجفيفها، وتحسب التدفق بين الخلايا المتجاورة.",
-      "source_ref": "كود 52 · ص 1–4",
-      "quote": "The Node-Property Flow (NPF) Package calculates hydraulic conductance between adjacent cells, manages wetting and drying of cells, and calculates the flow between adjacent cells"
-    },
-    {
-      "unit_id": "V9.7.078",
-      "type": "concept",
-      "title": "حزم التقطيع وحزم السريان الداخلي",
-      "body": "حزم التقطيع تحسب أو تدير مساحات أسطح الخلايا وأحجامها وخصائص اتصالاتها. وحزم السريان الداخلي تحسب الحدود اللازمة لحل معادلة السريان أو تخزّن المعلومات اللازمة لحسابها.",
-      "source_ref": "كود 52 · ص 1–4",
-      "quote": "The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections"
-    },
-    {
-      "unit_id": "V9.7.079",
-      "type": "rule",
-      "title": "الجدول يجمع الحزم واختصاراتها وفئاتها",
-      "body": "الجدول في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
-      "source_ref": "كود 52 · ص 1–4",
-      "quote": "Table 1-1 lists the various packages of the GWF Model that are documented in this publication, the three-character abbreviation used for each package, and the package category … The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections between cells (كود 52، ص1-4)"
-    },
-    {
-      "unit_id": "V9.7.080",
-      "type": "concept",
-      "title": "مقابل الحزم في النسخة القديمة",
-      "body": "في النسخة الكلاسيكية من MODFLOW كان لكل معلم مائي حدّي حزمة تمثّله: حزمة الأساس للحدود ثابتة المنسوب، وحزمة الآبار للتدفق المحدد، وحزمة التغذية للتغذية المساحية. الجدول في الملحق ١ من التقرير نفسه يجمعها مع نوع الحدّ المقابل.",
-      "source_ref": "كود 63 · ص 26"
-    },
-    {
-      "unit_id": "V9.7.081",
-      "type": "concept",
-      "title": "الحدود تحدد الماء المتاح",
-      "body": "الحدود هي التي تحدد في النهاية كم الماء المتاح للاستخدام. لذلك تعريفها بدقة شرط لدقة تصوير الحوض كله، لا تفصيل في الإدخال.",
-      "source_ref": "كود 63 · ص 16",
-      "quote": "the location and amounts of the sources and sinks of water to the system (that is, the boundary conditions) ultimately constrain the amount of water available for use"
-    },
-    {
-      "unit_id": "V9.7.082",
-      "type": "concept",
-      "title": "الميزانية المائية أداة التفسير الأولى",
-      "body": "تُقرأ الميزانية كجدول: لكل آلية تدفق وارد وصادر وصافي الفرق بينهما، وتُقارن حالتان: قبل التطور وبعده. هذا ما يفسّر من أين جاء التغيّر.",
-      "source_ref": "كود 63 · ص 19",
-      "quote": "Table 3. Simulated annual water budgets for the Albuquerque Basin … (أعمدة: inflow / outflow / net) · Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 (ص19)",
-      "figure": "V9_F29.svg"
-    },
-    {
-      "unit_id": "V9.7.083",
-      "type": "number",
-      "title": "ميزانية حوض ألبوكيركي بوحدة acre-foot في السنة",
-      "body": "تساقط جبهة الجبل: ٩٩٬١٠٠ قبل التطور و١٣١٬٠٠٠ في ١٩٩٤. التغذية من الأحواض المجاورة: ٢٨٬٤٠٠ في الحالتين. تسرب النهر والقنوات والخزانات: ١٤١٬٠٠٠ داخلًا و٨٬١٧٠ خارجًا قبل التطور، و٢٤٧٬٠٠٠ و٤٤٬٤٠٠ في ١٩٩٤.",
-      "source_ref": "كود 63 · ص 19",
-      "quote": "Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400 (جدول ٣، ص19)"
-    },
-    {
-      "unit_id": "V9.7.084",
-      "type": "number",
-      "title": "ميزانية لونغ آيلاند بوحدة مليون غالون في اليوم",
-      "body": "التغذية من التساقط والماء المرتجع: ١٬١٢٦ قبل التطور و١٬٢٩٣ في الفترة من ١٩٦٨ إلى ١٩٨٣. الضخ: صفر ثم ٤٠٧. تصريف الأنهار: ٤٦٠ ثم ٣٢٥. التصريف عند الشاطئ: ٥٨٥ ثم ٥٠٣.",
-      "source_ref": "كود 63 · ص 23",
-      "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 (جدول ٤، ص23)"
-    },
-    {
-      "unit_id": "V9.7.085",
-      "type": "rule",
-      "title": "اقرأ عمود الصافي لا الوارد وحده",
-      "body": "الميزانية تُقرأ بعمود الصافي (وارد ناقص صادر). الرقم المفرد للوارد مش كافي لوحده، والصافي هو ما يفسّر التغيّر.",
-      "source_ref": "كود 63 · ص 23",
-      "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 · Pumpage 0 0 0 0 407 -407 (عمود الصافي، جدول ٤، ص23)"
-    },
-    {
-      "unit_id": "V9.7.086",
-      "type": "concept",
-      "title": "الضخ لا يختفي، يظهر ناقصًا في مكان آخر",
-      "body": "في لونغ آيلاند ظهر الضخ ٤٠٧ ملايين غالون يوميًا في الفترة من ١٩٦٨ إلى ١٩٨٣ ومعه نقص تصريف الأنهار والتصريف عند الشاطئ. الضخ في الميزانية يعني نقصًا في بند آخر، لا رقمًا زائدًا وحده.",
-      "source_ref": "كود 63 · ص 23",
-      "quote": "Pumpage 0 0 0 0 407 -407 · Stream discharge 0 460 -460 0 325 -325 · Discharge at the shore 0 585 (جدول ٤ — Long Island، ص23)"
-    },
-    {
-      "unit_id": "V9.7.087",
-      "type": "concept",
-      "title": "التغذية المرتجعة تُدخل كتدفق محدد",
-      "body": "في ألبوكيركي أُدخلت مياه الريّ كتدفق محدد بمعدل قدم واحدة في السنة على المساحة المروية، وكانت المساحة تتغيّر حجمًا وشكلًا فتتغيّر منطقة التدفق المحدد معها.",
-      "source_ref": "كود 63 · ص 16",
-      "quote": "approximately one third… one foot annually over the area being irrigated. Thus, a specified flow of one foot per year was simulated over the area of known irrigation. This area changed size and shape… and the area of the specified flow changed accordingly"
-    },
-    {
-      "unit_id": "V9.7.088",
-      "type": "example",
-      "title": "الحدّ الاصطناعي يُختار لتقليل أثره",
-      "body": "الفاصل الجوفي كحدّ اصطناعي: يُختار موضعه ونوعه لتقليل أثره على تحليل النظام. وحين مثّل أحد الأمثلة نصف النظام بحدّ لا تدفق عند الفاصل، مُنع إعادة توزيع الماء فظهر خطأ.",
-      "source_ref": "كود 63 · ص 14",
-      "quote": "In the half system, however, where the divide is represented as a no-flow boundary, this redistribution cannot take place and some error is introduced. (TWRI 3-B8, p.14)"
-    },
-    {
-      "unit_id": "V9.7.089",
-      "type": "check",
-      "title": "سؤال التفسير",
-      "body": "هل تفسيرك للنتيجة يقوم على ميزانية مقفولة تُبيّن من أين جاء الماء وإلى أين ذهب، أم على قراءة منسوب واحد في نقطة واحدة؟",
-      "source_ref": "كود 63 · ص 19"
-    },
-    {
-      "unit_id": "V9.7.090",
-      "type": "concept",
-      "title": "معامل الحساسية",
-      "body": "الحساسية هي معدل تغيّر استجابة النموذج بالنسبة إلى المعامل. تُجمع في مصفوفة الحساسية: سطر لكل رصد وعمود لكل معامل.",
-      "source_ref": "كود 59 · القسم ٣ · ص 62",
-      "quote": "The components of S are recognized as sensitivity coefficients, or simply sensitivities"
-    },
-    {
-      "unit_id": "V9.7.091",
-      "type": "rule",
-      "title": "عمود يقترب من الصفر يعني معاملًا غير مرئي",
-      "body": "إذا اقترب عمود في مصفوفة الحساسية من الصفر، فالنموذج غير حساس للمعامل المقابل، والمعامل لا يجب أن يبقى في التقدير.",
-      "source_ref": "كود 59 · القسم ٣ · ص 60",
-      "quote": "a column of X approaches zero… the model is insensitive to the parameter corresponding to the zero column… the parameter should be eliminated from the model"
-    },
-    {
-      "unit_id": "V9.7.092",
-      "type": "concept",
-      "title": "الحساسية تُبنى من مفكوك تايلور",
-      "body": "مصفوفة الحساسية هي مصفوفة المشتقات في مفكوك تايلور للدالة حول قيم المعاملات الابتدائية. إن كان النموذج خطيًا كان المفكوك تامًا، وإن كان غير خطي فهو تقريب.",
-      "source_ref": "كود 59 · القسم ٣ · ص 62",
-      "quote": "if the model is linear… the truncated Taylor series and hence equation 3.3-7 are exact. If the model is nonlinear, equation 3.3-7 is the approximate (linearized) model"
-    },
-    {
-      "unit_id": "V9.7.093",
-      "type": "rule",
-      "title": "الحساسية تُقاس عند نقطة، فتتغيّر معها",
-      "body": "الحساسيات تُحسب عند قيم المعاملات الحالية، فتُعاد الحساب مع كل تكرار. لا يوجد رقم حساسية واحد ثابت للنموذج غير الخطي.",
-      "source_ref": "كود 59 · القسم ٣ · ص 62",
-      "quote": "The components of J are recognized as sensitivity coefficients, or simply sensitivities (كود 59، القسم ٣، ص62)"
-    },
-    {
-      "unit_id": "V9.7.094",
-      "type": "rule",
-      "title": "معامل ماركوارت يضبط اتجاه الخطوة وحجمها",
-      "body": "نيوتن-غاوس لا يتقارب دائمًا. إضافة معامل ماركوارت الموجب إلى القطر الرئيسي لمصفوفة المعاملات تغيّر اتجاه الخطوة وتقلّل مقدارها، فتُستعاد الاستقرارية.",
-      "source_ref": "كود 59 · القسم ٣ · ص 63",
-      "quote": "the Gauss-Newton method… does not always converge. To help induce convergence, a damping parameter… known as the Marquardt parameter… adding a positive parameter λ to the main diagonal"
-    },
-    {
-      "unit_id": "V9.7.095",
-      "type": "concept",
-      "title": "الحساسية عملية مستقلة في MODFLOW",
-      "body": "في MODFLOW تُعد الحساسية عملية قائمة بذاتها إلى جانب عمليتي الرصد وتقدير المعاملات، والثلاث معًا يخدمون المعايرة وتقييم النموذج.",
-      "source_ref": "كود 52 · ص 1–2",
-      "quote": "Three processes—Observation, Sensitivity, and Parameter Estimation—aid calibration and model evaluation"
-    },
-    {
-      "unit_id": "V9.7.096",
-      "type": "concept",
-      "title": "الحساسية أساس تقدير عدم اليقين",
-      "body": "تقدير تباين المعاملات يقوم على مصفوفة الحساسية مضروبة في مصفوفة الأوزان، أي أن عدم اليقين لا يُحسب إلا بعد معرفة الحساسيات.",
-      "source_ref": "كود 59 · القسم ٥ · ص 167",
-      "quote": "Var(b) = (XT omega X)-1 s2 (5.4-13) — ومعه تعريف r_ij = Cov(b_i,b_j)/[Var(b_i)Var(b_j)]^0.5، وفيه: the variance and covariance terms are components of either (XT omega X)-1 s2 … an indication of the degree of linear dependency in the sensitivity matrix (ص167)"
-    },
-    {
-      "unit_id": "V9.7.097",
-      "type": "concept",
-      "title": "اختبار فرضية على مجموعة معاملات",
-      "body": "إحصاء المقارنة يقارن نموذجًا مقيّدًا بقيود على مجموعة معاملات بنموذج غير مقيّد، فيحكم على الفرضية كلها لا على معامل واحد.",
-      "source_ref": "كود 59 · القسم ٥ · ص 173",
-      "quote": "If the model is linear, either equation 5.6-7 or equation 5.6-11 may be used to compute w. Both equations require an unrestricted regression to obtain b and f … equation 5.6-7 requires, in addition, a restricted regression (ص173)"
-    },
-    {
-      "unit_id": "V9.7.098",
-      "type": "check",
-      "title": "هل معاملك مرئي في النتائج؟",
-      "body": "اسأل عن كل معامل في نموذجك: لو غيّرته قليلًا، هل يتغيّر أي رصد؟ إن كان الجواب لا، فهو معامل غير حساس، ووجوده في التقدير لا يضيف معلومة.",
-      "source_ref": "كود 59 · القسم ٣ · ص 60"
-    },
-    {
-      "unit_id": "V9.7.099",
-      "type": "concept",
-      "title": "عدم يقين التنبؤ يُحسب من المعاملات",
-      "body": "تباين القيمة المتنبأ بها يُشتق من مصفوفة التباين والتماثل للمعاملات مضروبة في حساسيات نقطة التنبؤ، لا من ملاحظة بصرية لتقارب المنحنيات.",
-      "source_ref": "كود 59 · القسم ٥ · ص 175",
-      "quote": "Syj = S sqrt(x_jT (XT omega X)-1 x_j) … and x_j is a row of a sensitivity matrix corresponding to the point j. The point j need not correspond to an observation point (5.7-8، ص176)"
-    },
-    {
-      "unit_id": "V9.7.100",
-      "type": "concept",
-      "title": "فاصل الثقة للمعامل",
-      "body": "فاصل الثقة يعطي المدى الذي يُتوقع أن تقع فيه القيمة الحقيقية للمعامل عند مستوى ثقة معيّن، وهو غير فاصل التنبؤ لرصد.",
-      "source_ref": "كود 59 · القسم ٥ · ص 175",
-      "quote": "Equation 5.7-8 gives a simultaneous confidence interval. That is, the probability is 1-alpha that f_sj lies within the interval indicated by equation 5.7-7, and that f_p for all other possible points lies within similar intervals simultaneously (ص176)"
-    },
-    {
-      "unit_id": "V9.7.101",
-      "type": "concept",
-      "title": "فاصل الثقة وفاصل التنبؤ شيئان مختلفان",
-      "body": "التقرير يفرد فاصلًا للقيمة المتوقعة من النموذج عند نقطة، وفاصلًا آخر للرصد المتوقع عند النقطة نفسها. الثاني أوسع لأنه يضم تباين الرصد فوق تباين التقدير.",
-      "source_ref": "كود 59 · القسم ٥ · ص 176",
-      "quote": "Equation 5.7-8 gives a simultaneous confidence interval … Usually the prediction interval is computed using k=1 (ص176)"
-    },
-    {
-      "unit_id": "V9.7.102",
-      "type": "rule",
-      "title": "عدة نقاط معًا تعني فاصلًا أوسع",
-      "body": "عند حساب فاصل لعدة نقاط في الوقت نفسه، يزيد احتمال أن يقع خطأ كبير في إحداها، فيُستخدم فاصل مشترك أوسع. وفي الغالب يُحسب فاصل التنبؤ لنقطة واحدة.",
-      "source_ref": "كود 59 · القسم ٥ · ص 176",
-      "quote_visual_verified": 176,
-      "quote": "…values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also. Usually the prediction interval is computed using k=1."
-    },
-    {
-      "unit_id": "V9.7.103",
-      "type": "number",
-      "title": "مستوى الثقة وحدوده",
-      "body": "الفاصل يُحسب عند مستوى ثقة ١ − α، وكل القطع الناقصة التي تقابل مستويات احتمال أصغر من ١ − α تقع داخل القطع الخارجي.",
-      "source_ref": "كود 59 · القسم ٥ · ص 174",
-      "quote": "All ellipsoids corresponding to probability levels smaller than 1−α lie within the outermost ellipsoid, which is defined by strict equality in equation 5.6-13."
-    },
-    {
-      "unit_id": "V9.7.104",
-      "type": "concept",
-      "title": "منطقة الثقة قطع ناقص",
-      "body": "لمعاملين أو أكثر، منطقة الثقة تُرسم قطعًا ناقصًا (أو سطحًا أعلى الأبعاد) متمركزًا حول التقدير. قراءتها كخط واحد لكل معامل تُفقد معلومة الارتباط.",
-      "source_ref": "كود 59 · القسم ٥ · ص 174",
-      "quote": "Equation 5.7-8 gives a simultaneous confidence interval … as the number of values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also (ص176)"
-    },
-    {
-      "unit_id": "V9.7.105",
-      "type": "rule",
-      "title": "تحقّق من الخطية قبل استخدام المنطقة",
-      "body": "إذا اختلفت القيمة المحسوبة كثيرًا عن الحد المعتمد على تباين الخطأ، فالنموذج أكثر لا خطية من أن تُستخدم له مناطق ثقة مبنية على الخطية، ويلزم مقياس لا خطية آخر.",
-      "source_ref": "كود 59 · القسم ٥ · ص 174",
-      "quote": "If this value is different enough from s²qFα(q,n-p) to change any conclusions, then the model is too nonlinear to use to generate linearized confidence regions"
-    },
-    {
-      "unit_id": "V9.7.106",
-      "type": "mistake",
-      "title": "منطقة مشتركة على كل المعاملات، وفاصل فردي على معامل واحد",
-      "body": "للمعاملات نوعان من مناطق الثقة. المنطقة المشتركة تغطي كل المعاملات في وقت واحد، وتُرسم قطعًا ناقصًا في فضاء المعاملات متمركزًا حول التقدير، وحدودها عند أقصى وأدنى قيمة يقدرها معامل وهو باقٍ داخلها. والفاصل الفردي يخص معاملًا واحدًا، وهو حالة المنطقة المشتركة عندما يكون القيد على معامل واحد.",
-      "authored_addendum": "سؤال للقارئ: لو احتجت الحكم على معاملات معًا، هل يكفي فاصل فردي لكل واحد منها؟",
-      "source_ref": "كود 59 · القسم ٥ · ص 173 إلى 174",
-      "quote": "the confidence region is on all parameters simultaneously. This confidence region is called a joint confidence region on all parameters. … In the other case, q=1 … and the confidence region is on only one parameter. The confidence region for this case is termed an individual confidence interval on parameter βp."
-    },
-    {
-      "unit_id": "V9.7.107",
-      "type": "check",
-      "title": "قبل أن تسلّم رقمًا تنبؤيًا",
-      "body": "اسأل: هل الرقم الذي سأسلّمه مصحوب بفاصل تنبؤ، أم رقم واحد يبدو حاسمًا؟ التقرير لا يعطي رقمًا واحدًا، بل صيغة فاصل.",
-      "source_ref": "كود 59 · القسم ٥ · ص 176",
-      "quote": "Usually the prediction interval is computed using k=1 · Equation 5.7-8 gives a simultaneous confidence interval (ص176)"
-    }
-  ]
+ "volume": 9,
+ "chapter": "ch07",
+ "order": 7,
+ "kicker": "الموديول السابع",
+ "title_ar": "النمذجة الجوفية",
+ "title_en": "Groundwater Modeling",
+ "count": 130,
+ "cards": [
+  {
+   "unit_id": "V9.7.001",
+   "type": "concept",
+   "title": "النموذج نظير رياضي لنظام حقيقي",
+   "body": "النموذج الجوفي يحاول تمثيل النظام الفعلي بنظير رياضي. ودقته تتوقف أول ما تتوقف على تصوّر كيف يدخل الماء النظام وكيف يخرج منه.",
+   "source_ref": "كود 63 · ص 2",
+   "quote": "their selection is critical to the development of an accurate model … Not only is the location of the boundaries important, but also their numerical or mathematical representation in the model. (TWRI 3-B8, p.2)"
+  },
+  {
+   "unit_id": "V9.7.002",
+   "type": "concept",
+   "title": "خطوات عملية النمذجة",
+   "body": "حدّد المشكلة، ثم طوّر النموذج التصوري، ثم النموذج الرياضي، ثم حلّ وقايس. تصوّر الحدود واختيارها يقع داخل خطوة النموذج التصوري، وتمثيلها الرياضي يقع في الخطوة التالية.",
+   "figure": "V9_F26.svg",
+   "source_ref": "كود 63 · ص 2"
+  },
+  {
+   "unit_id": "V9.7.003",
+   "type": "rule",
+   "title": "هدف الدراسة يحكم التصوّر",
+   "body": "هدف الدراسة يحدّد مساحة الاهتمام وعمقها وحجم شبكة التقطيع وطريقة تمثيل الحدود. نموذج بُني لمنطقة لهدف معيّن قد لا يصلح لنفس المنطقة بهدف آخر.",
+   "source_ref": "كود 63 · ص 2",
+   "quote": "A model of a particular area developed for one study with a particular set of objectives may not necessarily be appropriate for another"
+  },
+  {
+   "unit_id": "V9.7.004",
+   "type": "concept",
+   "title": "ما يجعل الشيء حدًّا",
+   "body": "الحدّ هو ما يضبط كيف يدخل الماء النظام وكيف يخرج منه. موضع الحدّ مهم، وتمثيله الرياضي مهم بالقدر نفسه.",
+   "source_ref": "كود 63 · ص 2",
+   "quote": "Not only is the location of the boundaries important, but also their numerical or mathematical representation in the model"
+  },
+  {
+   "unit_id": "V9.7.005",
+   "type": "rule",
+   "title": "الحدّ الواحد له أكثر من تمثيل رياضي",
+   "body": "كثير من المعالم المائية التي تحدّ النظام يمكن تمثيلها رياضيًا بأكثر من طريقة، والاختيار بينها يتبع هدف الدراسة.",
+   "source_ref": "كود 63 · ص 2",
+   "quote": "many physical features that are hydrologic boundaries can be mathematically represented in more than one way. The determination of which mathematical representation… is best usually is dependent upon the objectives of the study"
+  },
+  {
+   "unit_id": "V9.7.006",
+   "type": "concept",
+   "title": "الإجهاد يغيّر الحدّ نفسه",
+   "body": "حين يُجهد النظام بقوة، قد تتغيّر المعالم التي تحدّه: نهر يجف، أو بحيرة تنفصل عن المنطقة المشبعة. التمثيل لازم يستوعب هذا التغيّر أو يعلن قصوره.",
+   "source_ref": "كود 63 · ص 3",
+   "quote": "When ground-water systems are heavily stressed, the physical features that bound the system can change in response to the stress. Any representation of these features must account for these potential changes…"
+  },
+  {
+   "unit_id": "V9.7.007",
+   "type": "number",
+   "title": "حجم شبكة نموذج ألبوكيركي",
+   "body": "نموذج حوض ألبوكيركي بُني بـ ١١ طبقة وشبكة من ٢٤٤ صفًا و١٧٨ عمودًا. تباعد الخلايا يبدأ من ٦٥٦ قدمًا (٢٠٠ متر) في منطقة ألبوكيركي ويصل إلى ٣٢٨٠ قدمًا (١ كيلومتر) عند الأطراف.",
+   "source_ref": "كود 63 · ص 16",
+   "quote": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer (ص16)"
+  },
+  {
+   "unit_id": "V9.7.008",
+   "type": "check",
+   "title": "قبل أن تبدأ",
+   "body": "سمِّ ثلاثة معالم تحدّ نظامك، وقل لأيّها يتغيّر موضعه أو حالته لو ضُخّ منه على المدى الطويل. المعلم الذي يتغيّر لا يُثبَّت بلا تبرير.",
+   "source_ref": "كود 63 · ص 3"
+  },
+  {
+   "unit_id": "V9.7.009",
+   "type": "concept",
+   "title": "النهر حدّ شائع للنظام الجوفي",
+   "body": "النهر سطح مائي يحدّ نظام الماء الجوفي، ويؤثر في مناسيبه وتدفقاته. النهر قد يكسب ماءً من النظام أو يفقد ماءً إليه.",
+   "source_ref": "كود 63 · ص 3",
+   "quote": "Streams are surface features that commonly form a boundary of the saturated ground-water flow system"
+  },
+  {
+   "unit_id": "V9.7.010",
+   "type": "concept",
+   "title": "كاسب وفاقد ومنفصل",
+   "body": "النهر الكاسب يستقبل ماءً من المنطقة المشبعة، والفاقد يغذّيها، والثالث منفصل عن المنطقة المشبعة تمامًا في أثناء الفقد. التمييز بين الثلاثة يسبق اختيار التمثيل.",
+   "source_ref": "كود 63 · ص 5",
+   "quote": "streams that are disconnected from the ground-water system"
+  },
+  {
+   "unit_id": "V9.7.011",
+   "type": "rule",
+   "title": "ست صور رياضية للنهر",
+   "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. الشكل V9_F27 يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
+   "figure": "V9_F27.svg",
+   "source_ref": "كود 63 · ص 5",
+   "quote": "The three remaining ways… are nonlinear variations"
+  },
+  {
+   "unit_id": "V9.7.012",
+   "type": "rule",
+   "title": "متى يصلح منسوب النهر الثابت",
+   "body": "يصلح للأنهار الكبيرة، أو للأنهار جيدة الاتصال بالخزان حين لا يُتوقع تغيّر منسوب النهر أثناء المحاكاة.",
+   "source_ref": "كود 63 · ص 5",
+   "quote": "This representation may be appropriate for large streams or for systems in which the stream is well connected to the ground-water system and the stream stage is not expected to change"
+  },
+  {
+   "unit_id": "V9.7.013",
+   "type": "rule",
+   "title": "متى يصلح تدفق النهر الثابت",
+   "body": "يصلح حين يكون معدل الكسب أو الفقد معروفًا، أو لنهر منفصل عن النظام كأنهار المرتفعات التي تفقد ماءها عند دخول رواسب الوادي، أو في محاكاة مستقرة قيست فيها المناقلة جيدًا.",
+   "source_ref": "كود 63 · ص 5",
+   "quote": "A stream can be simulated as a specified flow boundary if the loss or gain rate of the stream is known… appropriate for streams that are disconnected… or for some steady-state simulations… well measured and no changes in stress will be simulated"
+  },
+  {
+   "unit_id": "V9.7.014",
+   "type": "mistake",
+   "title": "المصرف لا يعرف ما يجري في المقطع المجاور",
+   "body": "كل عقدة ممثلة كمصرف مستقلة عن غيرها. فلو جفّ وسط مجرى النهر الممثّل كمصرف، لا يستطيع النموذج أن يمثّل عودة الماء من المقطع الأعلى إلى المجرى الجاف ثم إلى الخزان.",
+   "source_ref": "كود 63 · ص 5",
+   "quote": "each node represented as a drain is independent of all the other nodes… if a stream represented as a drain goes dry in the middle of its reach, it cannot represent the fact that water… upstream from the dry section could infiltrate in the dry stream"
+  },
+  {
+   "unit_id": "V9.7.015",
+   "type": "concept",
+   "title": "البحيرات والخزانات: خمس صور تحت أربعة عناوين",
+   "body": "القائمة عند المصدر بأربعة عناوين مرقَّمة، والعنوان الثالث بفرعين، فالمجموع خمس صور: (١) حدّ بمنسوب ثابت، (٢) حدّ معتمد على المنسوب (leaky/general head)، (٣أ) بحيرة بمنسوب ثابت قد تنفصل عن المنطقة المشبعة، (٣ب) بحيرة منسوبها ومساحتها يُحسبان داخل الحل، (٤) جسم عالي التوصيلية تُحسب تغذيته من التساقط ناقص تبخر البحيرة. والصورة الرابعة ليست حدًّا بالمعنى الدقيق بل طريقة لتمثيل أثر البحيرة.",
+   "source_ref": "كود 63 · ص 6"
+  },
+  {
+   "unit_id": "V9.7.016",
+   "type": "rule",
+   "title": "الترحيل بين السطحي والجوفي مطلوب أحيانًا",
+   "body": "الترحيل المزدوج يلزم حين تكون التقلبات قصيرة الأمد في النظام الجوفي مهمة لهدف الدراسة، أو حين قد يجف النهر ويُعاد ترطيبه في أثناء المحاكاة.",
+   "source_ref": "كود 63 · ص 6",
+   "quote": "This coupling of ground-water and surface-water models is needed where the short-term fluctuations in the ground-water system due to the influence of the surface water are important… also necessary if the stream may dry up or rewet"
+  },
+  {
+   "unit_id": "V9.7.017",
+   "type": "concept",
+   "title": "فارق زمن الاستجابة بين النهر والخزان",
+   "body": "زمن استجابة السريان في الأنهار أقصر بكثير من زمن استجابة النظام الجوفي، وهذا الفارق قد يربك اختيار استراتيجية المحاكاة، وقد تُفقد استقرارية بعض طرق الحل مع صور النهر المركبة.",
+   "source_ref": "كود 63 · ص 6",
+   "quote": "The response times for flow in streams is usually significantly faster than response times for ground-water systems and this incongruity can cause problems in determining an appropriate simulation strategy"
+  },
+  {
+   "unit_id": "V9.7.018",
+   "type": "concept",
+   "title": "ما المقصود بنظام السريان",
+   "body": "نظام السريان هو الجزء المعزول من النظام الجوفي لأجل الدراسة: جسم ثلاثي الأبعاد من مادة أرضية مشبع بماء متحرك، مع حدود تحدّد ما يدخل وما يخرج.",
+   "source_ref": "كود 61 · ص 2",
+   "quote": "the part of the ground-water regime that has been isolated for study… three-dimensional body… closed surface called the boundary surface… inflow and outflow occur through at least part of the boundary surface"
+  },
+  {
+   "unit_id": "V9.7.019",
+   "type": "rule",
+   "title": "سبع حالات حدّية، والجدول ١ يجمع خمسًا منها في ثلاث فئات",
+   "body": "التقرير يعدّد سبع حالات حدّية شائعة. الجدول ١ يجمع الخمس الأولى في ثلاث فئات رياضية: منسوب محدَّد (نوع ١، ديريكليه)، وتدفق محدَّد (نوع ٢، نويمان)، وحدّ مختلط (نوع ٣، كوشي). والسطح الحر والسطح المتسرب حالتان إضافيتان خاصتان بسريان الماء، ومالهما مقابل في أنظمة انتقال الحرارة أو التيار الكهربي.",
+   "source_ref": "كود 61 · ص 6"
+  },
+  {
+   "unit_id": "V9.7.020",
+   "type": "concept",
+   "title": "المنسوب الهيدروليكي = منسوب + ضغط",
+   "body": "المنسوب الهيدروليكي مجموع منسوب الارتفاع وضغط الماء مقسومًا على الوزن النوعي. عمليًا هو منسوب الماء في بييزومتر أو بئر مراقبة مفتوح عند النقطة المعنية فقط.",
+   "source_ref": "كود 61 · ص 2",
+   "quote": "Physically, hydraulic head represents the water level above datum in a piezometer or observation well open only to the point in question"
+  },
+  {
+   "unit_id": "V9.7.021",
+   "type": "concept",
+   "title": "حدّ المنسوب الثابت",
+   "body": "يثبّت المنسوب على سطح أو خط، ويُستخدم حيث يتصل النظام بجسم مائي كبير يضبط منسوبه ولا يتأثر به.",
+   "source_ref": "كود 61 · ص 2",
+   "quote": "2. Specified-head boundary.—A more general type of boundary condition, of which the constant-head boundary is actually a special case, occurs wherever head can be specified as a function of position and time over a part of the boundary"
+  },
+  {
+   "unit_id": "V9.7.022",
+   "type": "concept",
+   "title": "سطح أو خط السريان: حدّ لا تدفق",
+   "body": "حدّ من النوع الثاني لا يمرّ عبره ماء. من أمثلته جدران الستائر المعدنية المدقوقة في الأرض، وأسطح السريان في مسائل التحليل.",
+   "source_ref": "كود 61 · ص 4",
+   "quote": "An example of a boundary that is effectively impermeable is the contact between unweathered granite and permeable unconsolidated material; another is a submerged sheet pile walls. Some examples of boundaries that are assumed to be no-flow (stream-surface) boundaries…"
+  },
+  {
+   "unit_id": "V9.7.023",
+   "type": "concept",
+   "title": "حدّ التدفق المحدَّد",
+   "body": "حدّ يُعرف فيه معدل التدفق عبر جزء من سطح النظام، ويبقى ثابتًا لا يتغيّر مع منسوب الخزان. حدّ لا تدفق هو حالة خاصة منه.",
+   "source_ref": "كود 61 · ص 4",
+   "quote": "Another general type of boundary, of which the stream-surface (or no-flow) boundary is a special case, is found wherever the flux… can be specified as a function of position and time… uniform in space and constant with time"
+  },
+  {
+   "unit_id": "V9.7.024",
+   "type": "concept",
+   "title": "حدّ التدفق المعتمد على المنسوب",
+   "body": "التدفق عبر طبقة شبه كاتمة يتناسب خطيًا مع فرق المنسوب بين الجسم المائي والخزان (قانون دارسي): يزيد كلما انخفض منسوب الخزان، وينقص كلما ارتفع.",
+   "source_ref": "كود 61 · ص 5",
+   "quote": "Thus, flux is a linear function of head in the aquifer—as head falls, flux across the semiconfining bed increases, and as head rises, flux decreases."
+  },
+  {
+   "unit_id": "V9.7.025",
+   "type": "rule",
+   "title": "لكل حدّ معتمد على المنسوب حدٌّ عملي",
+   "body": "في معظم حالات التدفق المعتمد على المنسوب يوجد حدّ عملي بعد تجاوزه لا يتغيّر التدفق بتغيّر المنسوب. مثال ذلك انخفاض المنسوب في الخزان تحت سقف الخزان فيصير غير محصور، ويبقى التدفق عبر الطبقة شبه الكاتمة ثابتًا عند قيمة يحددها منسوب قاع تلك الطبقة.",
+   "source_ref": "كود 61 · ص 5",
+   "quote": "Inherent in most head-dependent boundary situations is a practical limit beyond which changes in head cease to cause changes in flux. … the flux through the semiconfining bed remains constant, as given by the head at the surface of a static fluid body"
+  },
+  {
+   "unit_id": "V9.7.026",
+   "type": "concept",
+   "title": "السطح الحر والسطح المتسرب",
+   "body": "السطح الحر أشهر حالاته منسوب الماء الجوفي، حيث يتساوى المنسوب مع منسوب الارتفاع. والسطح المتسرب سطح يخرج عليه الماء من المادة الأرضية إلى الهواء دون ضغط.",
+   "source_ref": "كود 61 · ص 5 إلى 6",
+   "quote": "The most common free-surface boundary is the water table… its position is not fixed… The pressure at the water table is atmospheric… the total ground-water head at points along the water table is just equal to the elevation head, or h = z"
+  },
+  {
+   "unit_id": "V9.7.027",
+   "type": "rule",
+   "title": "ميّز حدّ الطبيعة من حدّ النموذج",
+   "body": "حدود النظام الطبيعي وحدود النموذج ليسا الشيء نفسه في الغالب، والخلط بينهما خطأ شائع. تمثيل حدّ في النموذج لا يعني أنه حدّ في الطبيعة.",
+   "source_ref": "كود 61 · ص 7",
+   "quote": "it is essential to distinguish carefully between the “physical” boundaries of the natural system and the boundaries of the model… they are often not the same"
+  },
+  {
+   "unit_id": "V9.7.028",
+   "type": "rule",
+   "title": "خطوتان لتبرير حدود النموذج",
+   "body": "أولًا: حدّد الحدود الفيزيائية الطبيعية للنظام بأكبر دقة ممكنة، ولو كانت بعيدة عن منطقة الاهتمام. ثانيًا: في كل موضع يختلف فيه حدّ النموذج عن الحدّ الطبيعي، اكتب تبريرًا مفهومًا في التقرير يبيّن أن حدّ النموذج مناسب ولن يجعل حلّ النموذج يختلف اختلافًا جوهريًا عن استجابة النظام الحقيقي.",
+   "quote": "Identify as precisely as possible the natural ‘physical’ boundaries of the system, even if they are distant from the area of concern; … Wherever the proposed model boundaries differ from the natural system boundaries, prepare a careful justification (both conceptually and in the written report of the investigation) to show that the proposed model boundary is appropriate and will not cause the model solution to differ substantially from the response that would occur in the real system.",
+   "source_ref": "كود 61 · ص 7"
+  },
+  {
+   "unit_id": "V9.7.029",
+   "type": "mistake",
+   "title": "الفاصل الجوفي ليس حدًّا",
+   "body": "الفاصل الجوفي ميزة في توزيع الجهد لا حدّ ثابت. تمثيله كحدّ لا تدفق يمنع إعادة توزيع الماء التي تحدث فعلاً حين يُضخّ قريبًا منه.",
+   "source_ref": "كود 61 · ص 8",
+   "quote": "Ground-water divides are not boundaries in the sense used in this report; rather, they are features of the potential distribution that can be expected to change or disappear when stresses are introduced"
+  },
+  {
+   "unit_id": "V9.7.030",
+   "type": "example",
+   "title": "سطح الماء العذب والماء المالح",
+   "body": "إذا كان الإجهاد صغيرًا وبعيدًا عن السطح الفاصل، يمكن تمثيله كحدّ لا تدفق ثابت. وإذا كان الإجهاد كبيرًا بما يكفي لتحريك السطح تحريكًا معتبرًا، لم يصلح تثبيته كسطح لا تدفق.",
+   "source_ref": "كود 61 · ص 8",
+   "quote": "If the stress is small and far enough from the interface, the interface may be [treated as a no-flow boundary]… to cause appreciable movement of the interface, use of the [moving boundary is required]"
+  },
+  {
+   "unit_id": "V9.7.031",
+   "type": "rule",
+   "title": "الحدود البديلة وثلاث مزايا",
+   "body": "الحدّ البديل حدّ يستخدمه الباحث في النموذج غير المجهد بدل الحدّ الذي يستخدمه في النموذج المجهد أو العابر لنفس النظام. مزاياه: تفسير أسهل للنتائج، وإمكانية نمذجة جزء من النظام بدل النظام كله، وإدخال أبسط في النموذج الرقمي. وهو في الغالب لا يصلح إلا في المحاكاة المستقرة غير المجهدة، ولازم يتوافق مع تصوّر الباحث للنظام الطبيعي.",
+   "source_ref": "كود 61 · ص 9",
+   "quote": "These ‘substitute’ boundary conditions may offer such advantages as (1) easier interpretation or manipulation of model results, (2) ability to model only a part of the flow system, as opposed to the entire system, or (3) easier input to a digital model. … these ‘substitute’ boundary conditions usually can be employed only in unstressed steady-state models and, furthermore, they must be compatible with the investigator’s concept of the natural flow system."
+  },
+  {
+   "unit_id": "V9.7.032",
+   "type": "example",
+   "title": "نهر صغير في نظام غير مجهد",
+   "body": "في محاكاة مستقرة لنظام غير مجهد يصبّ في نهر صغير، يمكن تمثيل النهر كمنسوب ثابت، ثم حساب التدفق من المناسيب المحسوبة ومقارنته بالقياسات الميدانية للكسب.",
+   "source_ref": "كود 61 · ص 9",
+   "quote": "In an unstressed steady-state model… the stream might be treated as a specified-head boundary. Flow to the stream… can be calculated from computed heads and compared with field measurements of stream gains"
+  },
+  {
+   "unit_id": "V9.7.033",
+   "type": "rule",
+   "title": "الحدّ يتبع حالة الإجهاد",
+   "body": "نفس النظام يحتاج حدودًا مختلفة في الحالة غير المجهدة والحالة المجهدة. ما يصلح في محاكاة مستقرة غير مجهدة قد لا يصلح في محاكاة عابرة مجهدة.",
+   "source_ref": "كود 61 · ص 9",
+   "quote": "these “substitute” boundary conditions usually can be employed only in unstressed steady-state models"
+  },
+  {
+   "unit_id": "V9.7.034",
+   "type": "concept",
+   "title": "سطح الماء حدًّا: مصدر ومصرف في الوقت نفسه",
+   "body": "في المسائل العابرة يكون سطح الماء مصدرًا أو مصرفًا للماء لأن موضعه غير ثابت. معامل الخزن المرتبط به كبير، فكميات معتبرة تُطلق من الخزن عند هبوط السطح وتُحتاج عند ارتفاعه.",
+   "source_ref": "كود 61 · ص 9",
+   "quote": "…it acts as a source or sink of water in [transient problems]… Because the storage coefficient associated with unconfined, or water-table, storage is large, significant quantities of water are released from storage during a decline in the [water table]"
+  },
+  {
+   "unit_id": "V9.7.035",
+   "type": "check",
+   "title": "سؤال يوقّي من الخطأ",
+   "body": "خذ حدًّا واحدًا في نموذجك واسأل: هل هذا الحدّ موجود في الطبيعة، أم أنه حدّ نموذج وضعته لأن الحساب توقّف عنده؟ إن كان الثاني، فأين تبريره المكتوب؟",
+   "source_ref": "كود 61 · ص 7"
+  },
+  {
+   "unit_id": "V9.7.036",
+   "type": "concept",
+   "title": "تعريف الشروط الابتدائية",
+   "body": "الشرط الابتدائي هو توزيع المنسوب في كل النظام في لحظة معيّنة، ويُعامل كمناسيب مرجعية تنطلق منها المحاكاة.",
+   "source_ref": "كود 61 · ص 11",
+   "quote": "Definition of initial conditions means specifying the head distribution throughout the system at some particular time. These specified heads can be considered reference heads"
+  },
+  {
+   "unit_id": "V9.7.037",
+   "type": "rule",
+   "title": "الشرط الابتدائي شرط حلّ لا تفصيلة إدخال",
+   "body": "في المسائل العابرة التي لا تحتوي حدودًا ثابتة المنسوب، المناسيب الابتدائية هي ما يجعل الحل وحيدًا. بدونها لا يوجد حل واحد للمسألة.",
+   "source_ref": "كود 61 · ص 10",
+   "quote": "In transient-state models of ground-water systems without constant-head boundaries, the initial heads… provide sufficient reference to establish a unique solution"
+  },
+  {
+   "unit_id": "V9.7.038",
+   "type": "concept",
+   "title": "المنسوب المرجعي لازم في كل أنواع النماذج",
+   "body": "كل نموذج يحتاج منسوبًا مرجعيًا ليحصل على حل وحيد. في أحد الأمثلة كان المنسوب المرجعي هو منسوب سطح الأرض.",
+   "source_ref": "كود 61 · ص 10",
+   "quote": "a reference elevation is necessary in all types of models to obtain a unique solution… the reference elevation… becomes the land-surface elevation"
+  },
+  {
+   "unit_id": "V9.7.039",
+   "type": "mistake",
+   "title": "أخذ مناسيب ميدانية مباشرة كشرط ابتدائي",
+   "body": "استخدام مناسيب مقيسة في لحظة اتزان كنظام ابتدائي يفترض أن كل المدخلات والمخرجات والمعاملات التي أنتجت هذا التوزيع ممثلة في النموذج تمثيلاً تامًا، وهذا في الواقع العملي مستحيل.",
+   "source_ref": "كود 61 · ص 11",
+   "quote": "the various natural hydrologic inputs (recharge and discharge) and field system parameters… that caused the observed distribution of heads must be represented exactly in the model—which is virtually impossible to achieve in practice"
+  },
+  {
+   "unit_id": "V9.7.040",
+   "type": "rule",
+   "title": "ابنِ الشرط الابتدائي من محاكاة مستقرة",
+   "body": "في المسألة العابرة، الأصح أن يُحدَّد الشرط الابتدائي من محاكاة مستقرة لنفس النظام، ثم تُشغَّل العابرة من نتيجتها.",
+   "source_ref": "كود 61 · ص 11",
+   "quote": "in a transient-state problem, the initial conditions should be determined through a steady-state simulation of the flow system at equilibrium"
+  },
+  {
+   "unit_id": "V9.7.041",
+   "type": "example",
+   "title": "هيدروغراف بئر في ناسو كاونتي",
+   "body": "مثال حقلي: هيدروغراف بئر N1614 في وسط مقاطعة ناسو على لونغ آيلاند. بدأت شبكة الصرف عملها في أوائل الخمسينيات، فانخفض المنسوب من متوسط مقدّر نحو ٦٩ قدمًا قبلها إلى نحو ٥٢ قدمًا بعد أن تكيّف النظام معها. والمرجع المختار يعتمد على زمن الإجهاد المدروس: إجهاد يبدأ سنة ١٩٧٥ يأخذ الخط السفلي كشرط ابتدائي، وإجهاد يبدأ سنة ١٩٦٣ يأخذ الخط العلوي ويمثّل عملية الصرف كلها مع الإجهاد الجديد.",
+   "source_ref": "كود 61 · ص 12",
+   "quote": "Figure 8.—Hydrograph of well N1614 tapping the upper glacial aquifer in central Nassau County, N.Y."
+  },
+  {
+   "unit_id": "V9.7.042",
+   "type": "number",
+   "title": "منسوبان ابتدائيان مختلفان يعطيان نتائج مختلفة",
+   "body": "في نظام غير خطي بترحيل سطحي، بدء الحل من منسوب ابتدائي ٢٠ مترًا أعطى عند العقدة ٢ منسوبًا ١٫٩٣ متر، وبدؤه من ١٠٠ متر أعطى عند نفس العقدة ١٫٤٦ متر. الفرق سببه أن الحل التكراري في الحالة الثانية قطع خلايا من المنطقة النشطة قبل أوانها.",
+   "source_ref": "كود 63 · ص 8",
+   "quote": "an attempt is made to slow down the convergence of the matrix problem in order to approach the correct solution smoothly and not cause any cells to dry up prematurely. (TWRI 3-B8, p.8)"
+  },
+  {
+   "unit_id": "V9.7.043",
+   "type": "concept",
+   "title": "المنسوب المرجعي يتحرك مع الزمن",
+   "body": "في المسألة العابرة تتغيّر المناسيب المرجعية مع كل خطوة زمنية: نهاية كل خطوة تصبح مرجعًا للخطوة التالية، وكلها مرتبطة ضمنيًا بالشرط الابتدائي.",
+   "source_ref": "كود 61 · ص 10",
+   "quote": "as new sets of head values are calculated for each time step, the reference heads continually change and equal the calculated heads at the end of the preceding time step… indirectly related to the initial heads"
+  },
+  {
+   "unit_id": "V9.7.044",
+   "type": "check",
+   "title": "قبل التشغيل: من أين جاء شرطك الابتدائي؟",
+   "body": "اسأل: هل شرطي الابتدائي مقيس، أم ناتج محاكاة مستقرة، أم رقم افتراضي؟ وإن كان افتراضيًا، فهل أثبتُّ أن الحل لا يعتمد عليه؟",
+   "source_ref": "كود 61 · ص 11"
+  },
+  {
+   "unit_id": "V9.7.045",
+   "type": "concept",
+   "title": "حلّان مختلفان لنفس المعادلة",
+   "body": "الحل المباشر يسأل عن المنسوب، والحل العكسي يسأل عن المعاملات. الأول هو مسألة الفيزياء الرياضية الكلاسيكية، والثاني هو مسألة تقدير معاملات.",
+   "source_ref": "كود 59 · القسم ١ · ص 2",
+   "quote_visual_verified": 2,
+   "quote": "The classical problem of mathematical physics (and, by assumption, of ground-water hydrology) is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t)."
+  },
+  {
+   "unit_id": "V9.7.046",
+   "type": "concept",
+   "title": "الحل المباشر للمنسوب",
+   "body": "في الحل المباشر تُحل معادلة السريان لإيجاد المنسوب في كل نقطة وزمن، بشرط أن تكون المسألة مطروحة طرحًا سليمًا فيكون لها حل.",
+   "source_ref": "كود 59 · القسم ١ · ص 2",
+   "quote": "The classical problem… is to directly solve equations 1.1-1 through 1.1-4 for h… Given that any specific problem is properly posed, such a solution will always exist"
+  },
+  {
+   "unit_id": "V9.7.047",
+   "type": "rule",
+   "title": "الطرح السليم يبدأ من الحدود",
+   "body": "الطرح السليم يشترط أن تكون مواضع الحدود الداخلية معروفة معرفة تامة، وأن تكون بقية شروط المسألة محددة تحديدًا كاملًا قبل الحل.",
+   "source_ref": "كود 59 · القسم ١ · ص 2",
+   "quote": "The positions of all internal boundaries are known exactly. Examples of internal boundaries are abrupt changes in T, R, S, or W; internal known flux (q) boundaries (كود 59، القسم ١، ص2)"
+  },
+  {
+   "unit_id": "V9.7.048",
+   "type": "concept",
+   "title": "الحل العكسي للمعاملات",
+   "body": "الحل العكسي يحل المعادلات لأحد المعاملات: التوصيلية، أو التغذية، أو معامل الخزن، أو غيرها. المعاملات التي لا تدخل في المشتقات يمكن حلّها جبريًا، أما التوصيلية فتدخل في المشتقات وتحتاج حل معادلة تفاضلية.",
+   "source_ref": "كود 59 · القسم ١ · ص 2",
+   "quote_visual_verified": 2,
+   "quote": "Because R, S, W, Qf, α, and β are not involved in derivatives, theoretically they may be solved for algebraically. Unless Tξξ is constant, it is involved in derivatives and, thus, must be obtained by solving a differential equation."
+  },
+  {
+   "unit_id": "V9.7.049",
+   "type": "rule",
+   "title": "شروط إضافية قبل استخراج التوصيلية",
+   "body": "لا يكفي لاستخراج التوصيلية ما يكفي لاستخراج بقية المعاملات. يلزم فوقها أن يكون اتجاه متجه السرعة معروفًا في كل مكان، أو أن تكون نسبة التوصيلية في الاتجاهين معروفة، أو أن تتوفر مقادير محددة عند نقطتين زمنيتين أو أكثر. السبب أن المعادلة الواحدة تحتوي مجهولين.",
+   "source_ref": "كود 59 · القسم ١ · ص 3",
+   "quote": "The direction of the velocity vector must be known everywhere, or Txx/Tyy must be known everywhere, or quantities a,b,c,d,F must be known at two (or more) points in time… because 1.2-1 is one equation in two unknowns"
+  },
+  {
+   "unit_id": "V9.7.050",
+   "type": "mistake",
+   "title": "المنسوب غير معروف بدقة، والخطأ ينتقل",
+   "body": "قياسات المنسوب ليست موجودة في كل نقطة، وحيث توجد فهي ليست دقيقة. ولأن المنسوب يظهر مشتقًا في معاملات الحل العكسي، ينتقل خطؤه إلى المعاملات المستخرجة.",
+   "source_ref": "كود 59 · القسم ١ · ص 3",
+   "quote": "Because the head distribution is not known exactly, coefficients a, b, c, d, and F in equation 1.2-1 are in error. Furthermore, head appears as a derivative in all of these quantities. Hence, any error in h is propagated into the inverse solution…"
+  },
+  {
+   "unit_id": "V9.7.051",
+   "type": "concept",
+   "title": "من أين يأتي خطأ بيانات المنسوب",
+   "body": "نموذج المنطقة يفترض أن المنسوب المستخدم متوسط على الارتفاع. والبئر قد لا يكون مفتوحًا على كامل الطبقة الممثلة، وإن كان فقد لا يقيس المتوسط.",
+   "source_ref": "كود 59 · القسم ١ · ص 4",
+   "quote": "models assume that the head used is the average over the vertical. However, wells may not be open over the entire interval modeled, and if they are, they may not measure the average"
+  },
+  {
+   "unit_id": "V9.7.052",
+   "type": "concept",
+   "title": "من أين يأتي خطأ بيانات المعاملات",
+   "body": "تقديرات المعاملات قد تكون أقل من أن تُحسب منها إحصاءات مستقرة كالمتوسط والتباين، ونتائج أخذ العينات النقطية منحازة في الغالب.",
+   "source_ref": "كود 59 · القسم ١ · ص 4",
+   "quote": "Too few estimates of parameters are available to compute stable estimates of statistics, such as mean and variance"
+  },
+  {
+   "unit_id": "V9.7.053",
+   "type": "check",
+   "title": "سؤال: أي حل تحتاجه؟",
+   "body": "إن كان سؤالك كم يهبط المنسوب تحت ضخ معروف، فأنت في الحل المباشر. وإن كان سؤالك ما توصيلية الطبقة، فأنت في الحل العكسي، ولك شروطه الإضافية.",
+   "source_ref": "كود 59 · القسم ١ · ص 2",
+   "quote_visual_verified": 2,
+   "quote": "The classical problem of mathematical physics … is to directly solve equations 1.1-1 through 1.1-4 for h=h(x,y,t). … An inverse solution involves solving equations 1.1-1 through 1.1-4 for one or more of the variables Tξξ, R, S, W, Qf, α, or β, over the region"
+  },
+  {
+   "unit_id": "V9.7.054",
+   "type": "concept",
+   "title": "المعايرة تعديل حتى تُقبل المطابقة",
+   "body": "بيانات المعاملات المقيسة أو المقدَّرة نادرًا ما تكون كافية ومكتملة لإعادة إنتاج المناسيب المقيسة بدرجة مطابقة مقبولة. لذلك تُعدَّل قيم المعاملات، وأحيانًا بنية النموذج نفسها، لتحسين المطابقة.",
+   "source_ref": "كود 59 · القسم ١ · ص 5",
+   "quote": "measured or estimated parameter data… rare. As a result, adjustment of parameter values, and sometimes basic model structure, is used to improve model fit"
+  },
+  {
+   "unit_id": "V9.7.055",
+   "type": "rule",
+   "title": "طريقتان للمعايرة",
+   "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات وتختلفان في التنظيم لا في الهدف.",
+   "source_ref": "كود 59 · القسم ١ · ص 5",
+   "quote": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst (كود 59، ص5)",
+   "authored_addendum": "تختلفان في التنظيم لا في الهدف"
+  },
+  {
+   "unit_id": "V9.7.056",
+   "type": "concept",
+   "title": "دالة الهدف",
+   "body": "دالة الهدف معيار رسمي لجودة المطابقة. تُصغَّر أو تُكبَّر بالنسبة للمعاملات حتى الوصول إلى حل أفضل مطابقة.",
+   "source_ref": "كود 59 · القسم ١ · ص 5",
+   "quote": "Optimization procedures utilize a formal criterion of goodness of fit, often called an objective function. This function is minimized (or sometimes maximized…)"
+  },
+  {
+   "unit_id": "V9.7.057",
+   "type": "concept",
+   "title": "القيود على المعاملات",
+   "body": "التحسين قد يخضع لقيود على قيم المعاملات أو على دوال منها: حد أدنى وحد أعلى لكل قيمة. القيد يمنع الحل الأفضل رياضيًا من الخروج عن نطاق معقول فيزيائيًا.",
+   "source_ref": "كود 59 · القسم ١ · ص 6",
+   "quote": "must simultaneously satisfy the appropriate constraints"
+  },
+  {
+   "unit_id": "V9.7.058",
+   "type": "rule",
+   "title": "إشارة الدالة تحدد اتجاه التحسين",
+   "body": "تصغير أي من دوال الهدف بالنسبة لمعاملات النموذج يعطي حلاً هو أفضل تطابق مع البيانات وفق تلك الدالة. ولو غُيّرت إشارات الدوال، فإن التكبير يعطي النتيجة نفسها.",
+   "authored_addendum": "قاعدة عملية مننا: الاتجاه يتبع صيغة الدالة لا العكس. اختر صيغة دالة الهدف أولاً، وبعدها حدد هل تُصغَّر أم تُكبَّر.",
+   "source_ref": "كود 59 · القسم ١ · ص 6",
+   "quote": "If the signs of the functions were changed, maximization would produce the same result"
+  },
+  {
+   "unit_id": "V9.7.059",
+   "type": "example",
+   "title": "قيد بصيغة حدين",
+   "body": "صورة القيد كما وردت: قيمة محصورة بين حد أدنى وحد أعلى، وقد تكون الحدود ثوابت أو دوالًا معروفة. الحل الأفضل يجب أن يحقق هذه الحدود في الوقت نفسه.",
+   "source_ref": "كود 59 · القسم ١ · ص 6",
+   "quote": "Examples of constraints are: … where a, b, c, and f are constants or known functions; superscript L refers to a lower limit; and superscript U refers to an upper limit. The best-fit solution obtained by minimizing (or maximizing) the appropriate objective function must simultaneously satisfy the appropriate constraints (كود 59، القسم ١، ص6)"
+  },
+  {
+   "unit_id": "V9.7.060",
+   "type": "concept",
+   "title": "ما يلي المعايرة",
+   "body": "بعد الحصول على المطابقة: اختبار جودة المطابقة، وتحديد موثوقية النموذج ومعاملاته ودلالتها، وتصحيح ما انتُهك من افتراضات، وتقدير موثوقية التنبؤات التي سيُنتجها النموذج.",
+   "source_ref": "كود 59 · القسم ١ · ص 6",
+   "quote": "estimating parameters, testing model fit, determining the reliability and significance of the model and the parameters… effecting corrective measures for violation of some assumptions, and estimating the reliability of predictions"
+  },
+  {
+   "unit_id": "V9.7.061",
+   "type": "mistake",
+   "title": "الاعتماد على المعاملات المقيسة كما هي",
+   "body": "استخدام بيانات المعاملات مباشرة في النموذج دون تعديل يعطي في الغالب مطابقة غير مقبولة، لأن البيانات نادرة وغير مكتملة. التعديل جزء من البناء لا استثناء عليه.",
+   "source_ref": "كود 59 · القسم ١ · ص 5",
+   "quote": "measured or estimated parameter data, either reliable or complete enough to employ directly in a model to reproduce measured head data with an acceptable model fit, are rare. As a result, adjustment of parameter values, and sometimes basic model structure, is used to improve model fit (كود 59، ص5)"
+  },
+  {
+   "unit_id": "V9.7.062",
+   "type": "check",
+   "title": "سؤال قبل تعديل أي معامل",
+   "body": "قبل أن تحرّك معاملًا اسأل: هل الحركة داخل نطاقه المعقول، أم أنني أستخدم المعامل لأغطي خطأً في بنية النموذج أو في حدوده؟ التقرير يسمح بتعديل البنية أيضًا، فالاختيار بينهما قرار واعٍ.",
+   "source_ref": "كود 59 · القسم ١ · ص 5",
+   "quote": "sometimes basic model structure",
+   "authored_addendum": "قبل أن تحرّك معاملًا اسأل: هل الحركة داخل نطاقه المعقول، أم أنني أستخدم المعامل لأغطي خطأً في بنية النموذج أو في حدوده؟"
+  },
+  {
+   "unit_id": "V9.7.063",
+   "type": "concept",
+   "title": "أول افتراض: يوجد نموذج صحيح",
+   "body": "الاستجابة المقيسة تُكتب كدالة في المعاملات زائد خطأ. هذا الافتراض هو ما يجعل التحليل الإحصائي ممكنًا أصلًا.",
+   "source_ref": "كود 59 · القسم ٥ · ص 164",
+   "quote": "A true model exists: that is, Y = f(b1 … bm) + e (5.2-1). The model response, Y, consists of two parts, a deterministic part, f, and an additive stochastic part (كود 59، ص164)"
+  },
+  {
+   "unit_id": "V9.7.064",
+   "type": "rule",
+   "title": "الجبر لا يفترض، والتحليل الإحصائي يفترض",
+   "body": "الانحدار كعملية جبرية لا يحمل افتراضات إضافية. لكن تحليل النتائج والتنبؤات إحصائيًا يحتاج افتراضات صريحة، وإن لم تُذكر صار كل استنتاج مبنيًا عليها بلا إعلان.",
+   "source_ref": "كود 59 · القسم ٥ · ص 163",
+   "quote": "As a purely algebraic process, regression contains no assumptions… However, to statistically analyze results… additional assumptions must be made"
+  },
+  {
+   "unit_id": "V9.7.065",
+   "type": "concept",
+   "title": "تباين الخطأ: مقياس المطابقة الكلية",
+   "body": "تباين الخطأ مقياس لجودة المطابقة الكلية. هو غير منحاز في النموذج الخطي، ومنحاز في غير الخطي، ويبقى مع ذلك مقياسًا مفيدًا للمطابقة.",
+   "source_ref": "كود 59 · القسم ٥ · ص 166",
+   "quote": "For a linear model this measure is an unbiased estimate… For a nonlinear model, s² is biased… Even when biased, s² gives a useful measure of overall goodness of fit"
+  },
+  {
+   "unit_id": "V9.7.066",
+   "type": "concept",
+   "title": "مصفوفة التباين والتماثل للمعاملات",
+   "body": "مصفوفة التباين والتماثل تعطي تقدير عدم دقة كل معامل، ومنها يُشتق الخطأ المعياري لكل قيمة مقدَّرة.",
+   "source_ref": "كود 59 · القسم ٥ · ص 167",
+   "quote": "The standard error of the estimate for the ith parameter is given by the square root of the ith diagonal component of (XT omega X)-1 s2. This estimate is a measure of the range over which the respective parameter may be varied to produce a similar solution for the dependent variable as that obtained using b. (5.4.3، ص167)"
+  },
+  {
+   "unit_id": "V9.7.067",
+   "type": "concept",
+   "title": "الارتباط بين معاملين يكشف سوء الاشتراط",
+   "body": "معامل الارتباط بين أي معاملين يقيس مدى ارتباطهما في التقدير. ارتباط قوي يعني أن البيانات لا تفصل بينهما، فالنتيجة توزيع مشترك لا قيمتان مستقلتان.",
+   "source_ref": "كود 59 · القسم ٥ · ص 167",
+   "quote": "Are there any evident problems with conditioning?"
+  },
+  {
+   "unit_id": "V9.7.068",
+   "type": "rule",
+   "title": "الإحصاءات مؤشر أولي، والبواقي هي الفحص",
+   "body": "فحص الإحصاءات يعطي مؤشرًا أوليًا فقط. الحكم على الافتراضات يحتاج فحص البواقي، لأنه هو ما يكشف الأنماط التي لا تُظهرها الأرقام المجملة.",
+   "source_ref": "كود 59 · القسم ٥ · ص 167",
+   "quote": "Examination of the statistics… should give a preliminary indication… However, a thorough analysis of residuals is necessary in order to examine the validity of the assumptions"
+  },
+  {
+   "unit_id": "V9.7.069",
+   "type": "concept",
+   "title": "مخطط الاحتمال الطبيعي ومجموعة ضبط",
+   "body": "تُرسم البواقي على مخطط احتمال طبيعي، وتُقارن بمجموعة بواقٍ مولّدة عشوائيًا (ثلاث مجموعات على الأقل) تعمل كمجموعة ضبط. إن كان نمط بواقيك كالنمط العشوائي فافتراض التوزيع الطبيعي مقبول.",
+   "source_ref": "كود 59 · القسم ٥ · ص 169",
+   "quote": "generate a set of uncorrelated random normal deviates d… for the number of sets (usually at least three) desired to form the control group"
+  },
+  {
+   "unit_id": "V9.7.070",
+   "type": "mistake",
+   "title": "شريط مائل في مخطط البواقي يعني خطأ نموذج",
+   "body": "الشريط المائل في مخطط البواقي لا ينتج عن الارتباط أو تفاوت التباين في نموذج خطي به حد ثابت. سببه الغالب إغفال الحد الثابت من النموذج، أي خطأ في بنية النموذج لا في بياناته.",
+   "source_ref": "كود 59 · القسم ٥ · ص 171",
+   "quote": "Sloping band… caused by omitting an intercept from the model. For a linear model having an intercept, a slope… cannot result from correlation and unequal variance",
+   "figure": "V9_F28.svg"
+  },
+  {
+   "unit_id": "V9.7.071",
+   "type": "check",
+   "title": "ثلاثة أسئلة بعد المعايرة",
+   "body": "ما قيمة تباين الخطأ؟ وهل المعاملات محدَّدة بدقة كافية؟ وهل يوجد ارتباط قوي بين معاملين يدل على سوء اشتراط؟ ثلاثة أسئلة تكفي للحكم على جودة التقدير قبل تفسيره.",
+   "source_ref": "كود 59 · القسم ٥ · ص 167",
+   "quote": "Using equation 5.4-13, compute Var(b). Are the parameters determined very precisely? Using equation 5.4-14, determine r, the correlation matrix. Are there any evident problems with conditioning? (Problem 5.4-1، ص167)"
+  },
+  {
+   "unit_id": "V9.7.072",
+   "type": "concept",
+   "title": "ما هو MODFLOW 6",
+   "body": "MODFLOW 6 نسخة جديدة من نموذج هيئة المساحة الجيولوجية الأمريكية المعروف باسم MODFLOW، وهذا التقرير يوثّق نموذج السريان الجوفي فيه. أهدافه كما في النسخ السابقة: مفهوم، وسهل الاستخدام والصيانة، ويعمل على حواسيب مختلفة بتغييرات قليلة، وكفء في الذاكرة ووقت التشغيل.",
+   "source_ref": "كود 52 · ص 1–1",
+   "quote": "MODFLOW 6 is a new version… This report documents the Groundwater Flow (GWF) Model… primary objectives… same as for prior versions: readily understood and modified, simple to use and maintain, easily executed on a variety of computers with minimal changes, efficient with respect to computer memory and execution time"
+  },
+  {
+   "unit_id": "V9.7.073",
+   "type": "concept",
+   "title": "أساس الحل: أحجام تحكم بفروق محدودة",
+   "body": "نموذج السريان في MODFLOW 6 مبني على طريقة أحجام التحكم بفروق محدودة معمَّمة، حيث يمكن أن تتصل الخلية بأي عدد من الخلايا المحيطة بها، لا بست جيران فقط.",
+   "source_ref": "كود 52 · ص 1–7، 2–1",
+   "quote": "connected… to any number of adjacent cells"
+  },
+  {
+   "unit_id": "V9.7.074",
+   "type": "rule",
+   "title": "ثلاث حزم لتقطيع الشبكة",
+   "body": "الشبكة تُعرَّف بواحدة من ثلاث حزم: تقطيع منظم بطبقات وصفوف وأعمدة، أو تقطيع بالرؤوس لشبكات غير منظمة ذات طبقات، أو تقطيع عام غير منظم يحدد الخلايا وخصائص اتصالاتها.",
+   "source_ref": "كود 52 · ص 1–7",
+   "quote": "The Discretization by Vertices (DISV) Package defines a grid using a list of (x, y) vertex pairs and the number of layers … unlike the MODFLOW-USG approach, there is no concept of a layer in the DISU Package in MODFLOW 6, but cells may still overlie or underlie one another (كود 52، ص1-7)"
+  },
+  {
+   "unit_id": "V9.7.075",
+   "type": "concept",
+   "title": "صيغة نيوتن-رافسون لحالات السطح الحر",
+   "body": "للمسائل الصعبة ذات ظروف منسوب الماء الحر، يمكن تشغيل صيغة نيوتن-رافسون الاختيارية المبنية على صيغ نسختين سابقتين، وهي غالبًا تحسّن التقارب وتتيح حل مسائل لا تُحل بالصيغة التقليدية.",
+   "source_ref": "كود 52 · ص 2–1",
+   "quote": "The Newton-Raphson method is another widely used method for solving unconfined groundwater flow… can improve solution convergence and avoid problems with the drying and rewetting of cells"
+  },
+  {
+   "unit_id": "V9.7.076",
+   "type": "concept",
+   "title": "حزمة الشروط الابتدائية",
+   "body": "حزمة الشروط الابتدائية في نموذج السريان تقرأ مناسيب البداية للنموذج. الشرط الابتدائي هنا مُدخل مستقل له حزمته الخاصة، لا سطر داخل حزمة أخرى.",
+   "source_ref": "كود 52 · ص 1–4",
+   "quote": "The Initial Conditions (IC) Package reads the starting heads for a GWF Model"
+  },
+  {
+   "unit_id": "V9.7.077",
+   "type": "concept",
+   "title": "حزمة خصائص العقدة",
+   "body": "حزمة خصائص العقدة تحسب المواصلة الهيدروليكية بين الخلايا المتجاورة، وتدير ترطيب الخلايا وتجفيفها، وتحسب التدفق بين الخلايا المتجاورة.",
+   "source_ref": "كود 52 · ص 1–4",
+   "quote": "The Node-Property Flow (NPF) Package calculates hydraulic conductance between adjacent cells, manages wetting and drying of cells, and calculates the flow between adjacent cells"
+  },
+  {
+   "unit_id": "V9.7.078",
+   "type": "concept",
+   "title": "حزم التقطيع وحزم السريان الداخلي",
+   "body": "حزم التقطيع تحسب أو تدير مساحات أسطح الخلايا وأحجامها وخصائص اتصالاتها. وحزم السريان الداخلي تحسب الحدود اللازمة لحل معادلة السريان أو تخزّن المعلومات اللازمة لحسابها.",
+   "source_ref": "كود 52 · ص 1–4",
+   "quote": "The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections"
+  },
+  {
+   "unit_id": "V9.7.079",
+   "type": "rule",
+   "title": "الجدول يجمع الحزم واختصاراتها وفئاتها",
+   "body": "الجدول في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
+   "source_ref": "كود 52 · ص 1–4",
+   "quote": "Table 1-1 lists the various packages of the GWF Model that are documented in this publication, the three-character abbreviation used for each package, and the package category … The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections between cells (كود 52، ص1-4)"
+  },
+  {
+   "unit_id": "V9.7.080",
+   "type": "concept",
+   "title": "مقابل الحزم في النسخة القديمة",
+   "body": "في النسخة الكلاسيكية من MODFLOW كان لكل معلم مائي حدّي حزمة تمثّله: حزمة الأساس للحدود ثابتة المنسوب، وحزمة الآبار للتدفق المحدد، وحزمة التغذية للتغذية المساحية. الجدول في الملحق ١ من التقرير نفسه يجمعها مع نوع الحدّ المقابل.",
+   "source_ref": "كود 63 · ص 26"
+  },
+  {
+   "unit_id": "V9.7.081",
+   "type": "concept",
+   "title": "الحدود تحدد الماء المتاح",
+   "body": "الحدود هي التي تحدد في النهاية كم الماء المتاح للاستخدام. لذلك تعريفها بدقة شرط لدقة تصوير الحوض كله، لا تفصيل في الإدخال.",
+   "source_ref": "كود 63 · ص 16",
+   "quote": "the location and amounts of the sources and sinks of water to the system (that is, the boundary conditions) ultimately constrain the amount of water available for use"
+  },
+  {
+   "unit_id": "V9.7.082",
+   "type": "concept",
+   "title": "الميزانية المائية أداة التفسير الأولى",
+   "body": "تُقرأ الميزانية كجدول: لكل آلية تدفق وارد وصادر وصافي الفرق بينهما، وتُقارن حالتان: قبل التطور وبعده. هذا ما يفسّر من أين جاء التغيّر.",
+   "source_ref": "كود 63 · ص 19",
+   "quote": "Table 3. Simulated annual water budgets for the Albuquerque Basin … (أعمدة: inflow / outflow / net) · Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 (ص19)",
+   "figure": "V9_F29.svg"
+  },
+  {
+   "unit_id": "V9.7.083",
+   "type": "number",
+   "title": "ميزانية حوض ألبوكيركي بوحدة acre-foot في السنة",
+   "body": "تساقط جبهة الجبل: ٩٩٬١٠٠ قبل التطور و١٣١٬٠٠٠ في ١٩٩٤. التغذية من الأحواض المجاورة: ٢٨٬٤٠٠ في الحالتين. تسرب النهر والقنوات والخزانات: ١٤١٬٠٠٠ داخلًا و٨٬١٧٠ خارجًا قبل التطور، و٢٤٧٬٠٠٠ و٤٤٬٤٠٠ في ١٩٩٤.",
+   "source_ref": "كود 63 · ص 19",
+   "quote": "Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400 (جدول ٣، ص19)"
+  },
+  {
+   "unit_id": "V9.7.084",
+   "type": "number",
+   "title": "ميزانية لونغ آيلاند بوحدة مليون غالون في اليوم",
+   "body": "التغذية من التساقط والماء المرتجع: ١٬١٢٦ قبل التطور و١٬٢٩٣ في الفترة من ١٩٦٨ إلى ١٩٨٣. الضخ: صفر ثم ٤٠٧. تصريف الأنهار: ٤٦٠ ثم ٣٢٥. التصريف عند الشاطئ: ٥٨٥ ثم ٥٠٣.",
+   "source_ref": "كود 63 · ص 23",
+   "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 (جدول ٤، ص23)"
+  },
+  {
+   "unit_id": "V9.7.085",
+   "type": "rule",
+   "title": "اقرأ عمود الصافي لا الوارد وحده",
+   "body": "الميزانية تُقرأ بعمود الصافي (وارد ناقص صادر). الرقم المفرد للوارد مش كافي لوحده، والصافي هو ما يفسّر التغيّر.",
+   "source_ref": "كود 63 · ص 23",
+   "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 · Pumpage 0 0 0 0 407 -407 (عمود الصافي، جدول ٤، ص23)"
+  },
+  {
+   "unit_id": "V9.7.086",
+   "type": "concept",
+   "title": "الضخ لا يختفي، يظهر ناقصًا في مكان آخر",
+   "body": "في لونغ آيلاند ظهر الضخ ٤٠٧ ملايين غالون يوميًا في الفترة من ١٩٦٨ إلى ١٩٨٣ ومعه نقص تصريف الأنهار والتصريف عند الشاطئ. الضخ في الميزانية يعني نقصًا في بند آخر، لا رقمًا زائدًا وحده.",
+   "source_ref": "كود 63 · ص 23",
+   "quote": "Pumpage 0 0 0 0 407 -407 · Stream discharge 0 460 -460 0 325 -325 · Discharge at the shore 0 585 (جدول ٤ — Long Island، ص23)"
+  },
+  {
+   "unit_id": "V9.7.087",
+   "type": "concept",
+   "title": "التغذية المرتجعة تُدخل كتدفق محدد",
+   "body": "في ألبوكيركي أُدخلت مياه الريّ كتدفق محدد بمعدل قدم واحدة في السنة على المساحة المروية، وكانت المساحة تتغيّر حجمًا وشكلًا فتتغيّر منطقة التدفق المحدد معها.",
+   "source_ref": "كود 63 · ص 16",
+   "quote": "approximately one third… one foot annually over the area being irrigated. Thus, a specified flow of one foot per year was simulated over the area of known irrigation. This area changed size and shape… and the area of the specified flow changed accordingly"
+  },
+  {
+   "unit_id": "V9.7.088",
+   "type": "example",
+   "title": "الحدّ الاصطناعي يُختار لتقليل أثره",
+   "body": "الفاصل الجوفي كحدّ اصطناعي: يُختار موضعه ونوعه لتقليل أثره على تحليل النظام. وحين مثّل أحد الأمثلة نصف النظام بحدّ لا تدفق عند الفاصل، مُنع إعادة توزيع الماء فظهر خطأ.",
+   "source_ref": "كود 63 · ص 14",
+   "quote": "In the half system, however, where the divide is represented as a no-flow boundary, this redistribution cannot take place and some error is introduced. (TWRI 3-B8, p.14)"
+  },
+  {
+   "unit_id": "V9.7.089",
+   "type": "check",
+   "title": "سؤال التفسير",
+   "body": "هل تفسيرك للنتيجة يقوم على ميزانية مقفولة تُبيّن من أين جاء الماء وإلى أين ذهب، أم على قراءة منسوب واحد في نقطة واحدة؟",
+   "source_ref": "كود 63 · ص 19"
+  },
+  {
+   "unit_id": "V9.7.090",
+   "type": "concept",
+   "title": "معامل الحساسية",
+   "body": "الحساسية هي معدل تغيّر استجابة النموذج بالنسبة إلى المعامل. تُجمع في مصفوفة الحساسية: سطر لكل رصد وعمود لكل معامل.",
+   "source_ref": "كود 59 · القسم ٣ · ص 62",
+   "quote": "The components of S are recognized as sensitivity coefficients, or simply sensitivities"
+  },
+  {
+   "unit_id": "V9.7.091",
+   "type": "rule",
+   "title": "عمود يقترب من الصفر يعني معاملًا غير مرئي",
+   "body": "إذا اقترب عمود في مصفوفة الحساسية من الصفر، فالنموذج غير حساس للمعامل المقابل، والمعامل لا يجب أن يبقى في التقدير.",
+   "source_ref": "كود 59 · القسم ٣ · ص 60",
+   "quote": "a column of X approaches zero… the model is insensitive to the parameter corresponding to the zero column… the parameter should be eliminated from the model"
+  },
+  {
+   "unit_id": "V9.7.092",
+   "type": "concept",
+   "title": "الحساسية تُبنى من مفكوك تايلور",
+   "body": "مصفوفة الحساسية هي مصفوفة المشتقات في مفكوك تايلور للدالة حول قيم المعاملات الابتدائية. إن كان النموذج خطيًا كان المفكوك تامًا، وإن كان غير خطي فهو تقريب.",
+   "source_ref": "كود 59 · القسم ٣ · ص 62",
+   "quote": "if the model is linear… the truncated Taylor series and hence equation 3.3-7 are exact. If the model is nonlinear, equation 3.3-7 is the approximate (linearized) model"
+  },
+  {
+   "unit_id": "V9.7.093",
+   "type": "rule",
+   "title": "الحساسية تُقاس عند نقطة، فتتغيّر معها",
+   "body": "الحساسيات تُحسب عند قيم المعاملات الحالية، فتُعاد الحساب مع كل تكرار. لا يوجد رقم حساسية واحد ثابت للنموذج غير الخطي.",
+   "source_ref": "كود 59 · القسم ٣ · ص 62",
+   "quote": "The components of J are recognized as sensitivity coefficients, or simply sensitivities (كود 59، القسم ٣، ص62)"
+  },
+  {
+   "unit_id": "V9.7.094",
+   "type": "rule",
+   "title": "معامل ماركوارت يضبط اتجاه الخطوة وحجمها",
+   "body": "نيوتن-غاوس لا يتقارب دائمًا. إضافة معامل ماركوارت الموجب إلى القطر الرئيسي لمصفوفة المعاملات تغيّر اتجاه الخطوة وتقلّل مقدارها، فتُستعاد الاستقرارية.",
+   "source_ref": "كود 59 · القسم ٣ · ص 63",
+   "quote": "the Gauss-Newton method… does not always converge. To help induce convergence, a damping parameter… known as the Marquardt parameter… adding a positive parameter λ to the main diagonal"
+  },
+  {
+   "unit_id": "V9.7.095",
+   "type": "concept",
+   "title": "الحساسية عملية مستقلة في MODFLOW",
+   "body": "في MODFLOW تُعد الحساسية عملية قائمة بذاتها إلى جانب عمليتي الرصد وتقدير المعاملات، والثلاث معًا يخدمون المعايرة وتقييم النموذج.",
+   "source_ref": "كود 52 · ص 1–2",
+   "quote": "Three processes—Observation, Sensitivity, and Parameter Estimation—aid calibration and model evaluation"
+  },
+  {
+   "unit_id": "V9.7.096",
+   "type": "concept",
+   "title": "الحساسية أساس تقدير عدم اليقين",
+   "body": "تقدير تباين المعاملات يقوم على مصفوفة الحساسية مضروبة في مصفوفة الأوزان، أي أن عدم اليقين لا يُحسب إلا بعد معرفة الحساسيات.",
+   "source_ref": "كود 59 · القسم ٥ · ص 167",
+   "quote": "Var(b) = (XT omega X)-1 s2 (5.4-13) — ومعه تعريف r_ij = Cov(b_i,b_j)/[Var(b_i)Var(b_j)]^0.5، وفيه: the variance and covariance terms are components of either (XT omega X)-1 s2 … an indication of the degree of linear dependency in the sensitivity matrix (ص167)"
+  },
+  {
+   "unit_id": "V9.7.097",
+   "type": "concept",
+   "title": "اختبار فرضية على مجموعة معاملات",
+   "body": "إحصاء المقارنة يقارن نموذجًا مقيّدًا بقيود على مجموعة معاملات بنموذج غير مقيّد، فيحكم على الفرضية كلها لا على معامل واحد.",
+   "source_ref": "كود 59 · القسم ٥ · ص 173",
+   "quote": "If the model is linear, either equation 5.6-7 or equation 5.6-11 may be used to compute w. Both equations require an unrestricted regression to obtain b and f … equation 5.6-7 requires, in addition, a restricted regression (ص173)"
+  },
+  {
+   "unit_id": "V9.7.098",
+   "type": "check",
+   "title": "هل معاملك مرئي في النتائج؟",
+   "body": "اسأل عن كل معامل في نموذجك: لو غيّرته قليلًا، هل يتغيّر أي رصد؟ إن كان الجواب لا، فهو معامل غير حساس، ووجوده في التقدير لا يضيف معلومة.",
+   "source_ref": "كود 59 · القسم ٣ · ص 60"
+  },
+  {
+   "unit_id": "V9.7.099",
+   "type": "concept",
+   "title": "عدم يقين التنبؤ يُحسب من المعاملات",
+   "body": "تباين القيمة المتنبأ بها يُشتق من مصفوفة التباين والتماثل للمعاملات مضروبة في حساسيات نقطة التنبؤ، لا من ملاحظة بصرية لتقارب المنحنيات.",
+   "source_ref": "كود 59 · القسم ٥ · ص 175",
+   "quote": "Syj = S sqrt(x_jT (XT omega X)-1 x_j) … and x_j is a row of a sensitivity matrix corresponding to the point j. The point j need not correspond to an observation point (5.7-8، ص176)"
+  },
+  {
+   "unit_id": "V9.7.100",
+   "type": "concept",
+   "title": "فاصل الثقة للمعامل",
+   "body": "فاصل الثقة يعطي المدى الذي يُتوقع أن تقع فيه القيمة الحقيقية للمعامل عند مستوى ثقة معيّن، وهو غير فاصل التنبؤ لرصد.",
+   "source_ref": "كود 59 · القسم ٥ · ص 175",
+   "quote": "Equation 5.7-8 gives a simultaneous confidence interval. That is, the probability is 1-alpha that f_sj lies within the interval indicated by equation 5.7-7, and that f_p for all other possible points lies within similar intervals simultaneously (ص176)"
+  },
+  {
+   "unit_id": "V9.7.101",
+   "type": "concept",
+   "title": "فاصل الثقة وفاصل التنبؤ شيئان مختلفان",
+   "body": "التقرير يفرد فاصلًا للقيمة المتوقعة من النموذج عند نقطة، وفاصلًا آخر للرصد المتوقع عند النقطة نفسها. الثاني أوسع لأنه يضم تباين الرصد فوق تباين التقدير.",
+   "source_ref": "كود 59 · القسم ٥ · ص 176",
+   "quote": "Equation 5.7-8 gives a simultaneous confidence interval … Usually the prediction interval is computed using k=1 (ص176)"
+  },
+  {
+   "unit_id": "V9.7.102",
+   "type": "rule",
+   "title": "عدة نقاط معًا تعني فاصلًا أوسع",
+   "body": "عند حساب فاصل لعدة نقاط في الوقت نفسه، يزيد احتمال أن يقع خطأ كبير في إحداها، فيُستخدم فاصل مشترك أوسع. وفي الغالب يُحسب فاصل التنبؤ لنقطة واحدة.",
+   "source_ref": "كود 59 · القسم ٥ · ص 176",
+   "quote_visual_verified": 176,
+   "quote": "…values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also. Usually the prediction interval is computed using k=1."
+  },
+  {
+   "unit_id": "V9.7.103",
+   "type": "number",
+   "title": "مستوى الثقة وحدوده",
+   "body": "الفاصل يُحسب عند مستوى ثقة ١ − α، وكل القطع الناقصة التي تقابل مستويات احتمال أصغر من ١ − α تقع داخل القطع الخارجي.",
+   "source_ref": "كود 59 · القسم ٥ · ص 174",
+   "quote": "All ellipsoids corresponding to probability levels smaller than 1−α lie within the outermost ellipsoid, which is defined by strict equality in equation 5.6-13."
+  },
+  {
+   "unit_id": "V9.7.104",
+   "type": "concept",
+   "title": "منطقة الثقة قطع ناقص",
+   "body": "لمعاملين أو أكثر، منطقة الثقة تُرسم قطعًا ناقصًا (أو سطحًا أعلى الأبعاد) متمركزًا حول التقدير. قراءتها كخط واحد لكل معامل تُفقد معلومة الارتباط.",
+   "source_ref": "كود 59 · القسم ٥ · ص 174",
+   "quote": "Equation 5.7-8 gives a simultaneous confidence interval … as the number of values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also (ص176)"
+  },
+  {
+   "unit_id": "V9.7.105",
+   "type": "rule",
+   "title": "تحقّق من الخطية قبل استخدام المنطقة",
+   "body": "إذا اختلفت القيمة المحسوبة كثيرًا عن الحد المعتمد على تباين الخطأ، فالنموذج أكثر لا خطية من أن تُستخدم له مناطق ثقة مبنية على الخطية، ويلزم مقياس لا خطية آخر.",
+   "source_ref": "كود 59 · القسم ٥ · ص 174",
+   "quote": "If this value is different enough from s²qFα(q,n-p) to change any conclusions, then the model is too nonlinear to use to generate linearized confidence regions"
+  },
+  {
+   "unit_id": "V9.7.106",
+   "type": "mistake",
+   "title": "منطقة مشتركة على كل المعاملات، وفاصل فردي على معامل واحد",
+   "body": "للمعاملات نوعان من مناطق الثقة. المنطقة المشتركة تغطي كل المعاملات في وقت واحد، وتُرسم قطعًا ناقصًا في فضاء المعاملات متمركزًا حول التقدير، وحدودها عند أقصى وأدنى قيمة يقدرها معامل وهو باقٍ داخلها. والفاصل الفردي يخص معاملًا واحدًا، وهو حالة المنطقة المشتركة عندما يكون القيد على معامل واحد.",
+   "authored_addendum": "سؤال للقارئ: لو احتجت الحكم على معاملات معًا، هل يكفي فاصل فردي لكل واحد منها؟",
+   "source_ref": "كود 59 · القسم ٥ · ص 173 إلى 174",
+   "quote": "the confidence region is on all parameters simultaneously. This confidence region is called a joint confidence region on all parameters. … In the other case, q=1 … and the confidence region is on only one parameter. The confidence region for this case is termed an individual confidence interval on parameter βp."
+  },
+  {
+   "unit_id": "V9.7.107",
+   "type": "check",
+   "title": "قبل أن تسلّم رقمًا تنبؤيًا",
+   "body": "اسأل: هل الرقم الذي سأسلّمه مصحوب بفاصل تنبؤ، أم رقم واحد يبدو حاسمًا؟ التقرير لا يعطي رقمًا واحدًا، بل صيغة فاصل.",
+   "source_ref": "كود 59 · القسم ٥ · ص 176",
+   "quote": "Usually the prediction interval is computed using k=1 · Equation 5.7-8 gives a simultaneous confidence interval (ص176)"
+  },
+  {
+   "unit_id": "V9.7.108",
+   "type": "concept",
+   "title": "الأودية والأنهار كحدود",
+   "body": "النهر أو الوادي يمكن أن يكون حدًا ثابت المَنْسُوب إذا كان يتصل بالخزان اتصالًا جيدًا، أو حدًا متغيرًا إذا كانت الطبقة بينهما قليلة النَّفَاذِيَّة. الاختيار يعتمد على قياسات ميدانية لا على الشكل. الفرق كبير في النتيجة: النهر المتصل يعوّض الماء المسحوب، والنهر المنفصل يجعل الضخ يستنزف المَخْزُون وحده. ومن العلامات العملية أن منسوب الآبار القريبة من النهر يتغير مع منسوبه بسرعة، وهذا دليل على اتصال جيد. غياب هذا التغير يدل على طبقة بينية قليلة النفاذية. ويُستحسن رسم مقطع يبيّن العلاقة بين قاع النهر والطبقة، لأن الشكل وحده قد يكشف وجود طبقة بينية قبل أي قياس.",
+   "source_ref": "كود 63 · ص 9"
+  },
+  {
+   "unit_id": "V9.7.109",
+   "type": "concept",
+   "title": "البحيرات والخزانات",
+   "body": "البحيرة الكبيرة تعمل غالبًا كحد ثابت المَنْسُوب، لأن حجمها يجعل تغير المنسوب بطيئًا بالنسبة لتغيرات الضخ. لكن هذا يبقى افتراضًا يحتاج تحققًا: بحيرة صغيرة أو موسمية قد تتغير بسرعة وتؤثر في الحساب. في النماذج الطويلة الأمد، تجاهل التغير الموسمي في منسوب البحيرة ينتج خطأً يتراكم مع السنوات. وفي المناطق القاحلة، قد تكون البحيرة المصدر الوحيد للتغذية، ولذلك يُقاس منسوبها ومنسوب الآبار حولها معًا. الانفصال بين القياسين يكشف وجود طبقة عازلة تحت قاعها.",
+   "source_ref": "كود 63 · ص 13"
+  },
+  {
+   "unit_id": "V9.7.110",
+   "type": "concept",
+   "title": "الأراضي الرطبة والينابيع",
+   "body": "الأراضي الرطبة والينابيع علامات على أن الماء يخرج إلى السطح في هذا الموضع. في النموذج تُعالج كحد ثابت المَنْسُوب أو كتصرف خارجي محدد. المشكلة العملية أن قياس تصرف الينبوع نادرًا ما يكون متاحًا بدقة، ولذلك تُستخدم القياسات الموسمية والملاحظات الميدانية لتقدير نطاق معقول بدلًا من رقم واحد. هذه الملاحظات تُستخدم لضبط النموذج حين تغيب الأرقام الدقيقة.",
+   "source_ref": "كود 63 · ص 17"
+  },
+  {
+   "unit_id": "V9.7.111",
+   "type": "concept",
+   "title": "التغذية عند منسوب الماء الأرضي",
+   "body": "التَّغْذِيَة من الأمطار تُدخل إلى النموذج كتصرف موزع على السطح، وتُقدَّر من فرق الميزان المائي أو من قياسات في المنطقة غير المشبعة. الرقم غير مؤكد بطبيعته، ولذلك يُختبر في نطاق لا كقيمة واحدة. النموذج الذي يُضبط على رقم تغذية واحد ثم يُستخدم للتنبؤ يفقد مصداقيته عند أول موسم مخالف. وكل زيادة في دقة تقدير التغذية تحتاج قياسات في المنطقة غير المشبعة أو تجارب صغيرة على مساحات محدودة. بلا ذلك، يبقى الرقم افتراضًا يُدار في نطاق.",
+   "source_ref": "كود 63 · ص 21"
+  },
+  {
+   "unit_id": "V9.7.112",
+   "type": "concept",
+   "title": "الطبقات قليلة النفاذية كحدود داخلية",
+   "body": "طبقة طينية أو صخرية قليلة النَّفَاذِيَّة لا تمنع الماء تمامًا، لكنها تفصل بين نظامين بسرعة مختلفة. في النموذج تُعالج كخلايا بخواصها الحقيقية، لا كحد صمّاء إلا إذا ثبت ذلك. هذا التفصيل يحدد هل الماء ينتقل بين الطبقتين على مدى سنوات أو لا ينتقل، وهو ما يغير نتيجة أي سيناريو ضخ طويل. الرقم قد يكون عشرات السنين، وهذا يغير كل حسابات الإدارة.",
+   "source_ref": "كود 63 · ص 25"
+  },
+  {
+   "unit_id": "V9.7.113",
+   "type": "concept",
+   "title": "الجريان بين الأحواض",
+   "body": "الماء قد ينتقل من حوض إلى آخر تحت سطح الأرض، خارج الحدود الظاهرة على الخريطة. تحديد هذه الحركة يحتاج مقطعًا أعمق من حدود الحوض السطحي. تجاهل الجريان بين الأحواض يجعل النموذج يفسر الماء الداخل كأنه تغذية محلية، فيبالغ في تقدير الموارد المتاحة داخل الحدود. وفي التصميم، يُرسم مقطع أوسع من حدود الحوض، ويُقدّر التَّصَرُّف المتبادل من فرق المَنْسُوب بين الحوضين والتوصيل بينهما. حتى تقدير تقريبي أفضل من افتراض الصفر.",
+   "source_ref": "كود 63 · ص 29"
+  },
+  {
+   "unit_id": "V9.7.114",
+   "type": "concept",
+   "title": "النتح الجوفي",
+   "body": "في المناطق ذات المَنْسُوب الضحل، تستهلك النباتات ماءً من الطبقة مباشرة عبر الجذور. هذا النتح يظهر في النموذج كتصرف خارج، ويُقدَّر من نوع الغطاء النباتي وعمق الجذور والمنسوب. إهماله يجعل الميزان المائي مغلقًا على الورق فقط، فيُفسر النقص في المنسوب خطأً على أنه ضخ أو تغير في التَّغْذِيَة. وفي المناطق ذات الغطاء النباتي الكثيف، قد يكون النتح أكبر بند في الميزان. تجاهله يجعل النموذج يبالغ في الماء المتاح، وهو خطأ يظهر في صورة توقعات لا تتحقق.",
+   "source_ref": "كود 63 · ص 31"
+  },
+  {
+   "unit_id": "V9.7.115",
+   "type": "concept",
+   "title": "اختلاف كثافة الماء",
+   "body": "الماء المالح أثقل من العذب، واختلاف الكثافة يؤثر في اتجاه الحركة قرب السواحل وفي الطبقات العميقة. النماذج التي تفترض كثافة واحدة لا تصلح لهذه الحالات، ويجب فيها استخدام نموذج يراعي الكثافة. استخدام نموذج بسيط في حالة ساحلية يعطي نتائج تبدو منطقية لكنها لا تصف تقدم الماء المالح. وعمليًا، تُؤخذ عينات من أعماق مختلفة لتحديد الحد الفاصل بين العذب والمالح، وتُراقب حركته مع الزمن. النموذج بلا هذا الحد لا يصلح لتقييم الضخ قرب الساحل. وفي المشاريع الساحلية، يُعدّ هذا البند جزءًا أساسيًّا من الدراسة لا تفصيلًا إضافيًّا.",
+   "source_ref": "كود 63 · ص 34"
+  },
+  {
+   "unit_id": "V9.7.116",
+   "type": "concept",
+   "title": "لماذا تُعرَّف الحدود قبل الحل",
+   "body": "أي حل لمسألة جريان جوفي يحتاج تعريف ما يحدث على أطراف المساحة: منسوب معروف، أو تصرف معروف، أو حد صمّاء. بدون ذلك تكون المسألة غير محددة رياضيًا، والحل يخرج بأرقام لا معنى لها. الحدود ليست تفصيلًا فنيًا، بل نصف المسألة. وفي الممارسة، يُرسم المقطع أولًا ويُسأل: أين النهر؟ أين الصخر الصلب؟ أين حدود الحوض؟ ثم تُختار صيغة الحد المناسبة لكل حالة.",
+   "source_ref": "كود 61 · ص 3"
+  },
+  {
+   "unit_id": "V9.7.117",
+   "type": "concept",
+   "title": "الشروط الابتدائية",
+   "body": "الشروط الابتدائية تصف حالة المنسوب قبل بدء الضخ. في المسائل الانتقالية تؤثر هذه الحالة في النتائج لسنوات، بينما في الحالة المستقرة لا تؤثر. اختيار شرط ابتدائي غير واقعي ينتج تغيرًا وهميًّا في المنسوب في أول سنوات المحاكاة.",
+   "source_ref": "كود 61 · ص 13"
+  },
+  {
+   "unit_id": "V9.7.118",
+   "type": "concept",
+   "title": "سطح الماء الحر وشروط التسرب",
+   "body": "في الخزانات الحرة يكون سطح الماء الحر حدًّا داخلي متغيرًا، لا حدًّا خارجيًّا. تمثيله يحتاج شرطًا خاصًّا يسمح للماء بالخروج عند السطح دون أن يعلوه. تبسيط هذا الشرط خطأً شائع ينتج مبالغة في المنسوب عند مناطق الصرف.",
+   "source_ref": "كود 61 · ص 15"
+  },
+  {
+   "unit_id": "V9.7.119",
+   "type": "concept",
+   "title": "حدود الآبار والأنهار المتقطعة",
+   "body": "البئر نفسه ليس حدًّا، بل مصدر أو مصرف داخل المساحة، ويُعالج كتصرف معروف. أما النهر المتقطع فيُعالج كحد يمكن أن يتحول من مصدر إلى مصرف حسب المنسوب. هذه المرونة ضرورية في المناطق التي ينقطع فيها الجريان موسميًّا. وفي النماذج الطويلة، يُراقب التحول بين الحالتين لأنه يغيّر الميزان المائي ويؤثر في استمرارية الجريان.",
+   "source_ref": "كود 61 · ص 17"
+  },
+  {
+   "unit_id": "V9.7.120",
+   "type": "concept",
+   "title": "أثر الحدود على النتيجة",
+   "body": "نفس الخصائص مع حدود مختلفة تعطي نتائج مختلفة تمامًا. لذلك فإن ضبط النموذج بالتاريخ لا يكفي إن كانت الحدود غير صحيحة: قد يُطابق النموذج الماضي بخطأين متعاكسين، ثم يفشل في التنبؤ. الحدود تُبنى من الجيولوجيا والقياسات، لا من المطابقة.",
+   "source_ref": "كود 61 · ص 19"
+  },
+  {
+   "unit_id": "V9.7.121",
+   "type": "concept",
+   "title": "التوثيق والقرار",
+   "body": "تقرير النموذج يجب أن يعرض الحدود المستخدمة وسبب اختيارها وما لا يمثله النموذج. القارئ الذي يعرف الحدود يستطيع الحكم على النتائج، ومن لا يعرفها يأخذ الأرقام كحقائق. التوثيق هنا جزء من المسؤولية المهنية.",
+   "source_ref": "كود 61 · ص 21"
+  },
+  {
+   "unit_id": "V9.7.122",
+   "type": "concept",
+   "title": "التوزيعات الاحتمالية",
+   "body": "لكل متغير هيدرولوجي توزيع قد يناسبه: طبيعي للقيم المتوسطة، أو لوغاريتمي للقيم المتطرفة. اختيار التوزيع قرار يُبنى على شكل البيانات لا على الراحة. وفي العينات الصغيرة، يكون التوزيع المختار أقل ثقة، ويجب أن يُقال ذلك صراحة.",
+   "source_ref": "كود 59 · ص 9"
+  },
+  {
+   "unit_id": "V9.7.123",
+   "type": "concept",
+   "title": "المتوسط والتباين",
+   "body": "المتوسط يصف المركز، والتباين يصف الانتشار. الاثنان معًا يعطيان صورة، والاكتفاء بالمتوسط يخفي التطرف الذي يهم في التصميم. وفي الممارسة، تُستخدم مقاييس الانتشار لتقدير فترات الثقة حول النتائج.",
+   "source_ref": "كود 59 · ص 15"
+  },
+  {
+   "unit_id": "V9.7.124",
+   "type": "concept",
+   "title": "الانحدار: الفكرة",
+   "body": "الانحدار يبحث عن علاقة بين متغير يُراد تقديره ومتغيرات أخرى معروفة. في الهيدرولوجيا، يُستخدم لتقدير تصرف من خصائص حوض، أو منسوب من مطر. والعلاقة الإحصائية لا تعني السببية: ارتباط قوي قد ينشأ من عامل ثالث غير داخل النموذج. وفي الممارسة، يُختبر النموذج على بيانات لم تُستخدم في بنائه، لأن ذلك هو الاختبار الحقيقي.",
+   "source_ref": "كود 59 · ص 31"
+  },
+  {
+   "unit_id": "V9.7.125",
+   "type": "concept",
+   "title": "المربعات الصغرى",
+   "body": "طريقة المربعات الصغرى تختار المعاملات التي تقلل مجموع مربعات الفروق بين القيم المقاسة والمحسوبة. شروطها: أخطاء مستقلة، وتباين ثابت، وعلاقة خطية في المعاملات. وفي الممارسة، تُفحص البواقي (الفروق) بحثًا عن نمط، لأن النمط يكشف انتهاك شرط.",
+   "source_ref": "كود 59 · ص 35"
+  },
+  {
+   "unit_id": "V9.7.126",
+   "type": "concept",
+   "title": "جودة التوفيق وحدوده",
+   "body": "معامل التحديد يصف نسبة التغير المفسر، لكنه لا يقيس صلاحية النموذج للتنبؤ. نموذج بتوفيق عالٍ قد يفشل خارج نطاق البيانات. وفي الممارسة، يُحتفظ بجزء من البيانات للاختبار، ويُقاس الأداء عليه لا على بيانات البناء.",
+   "source_ref": "كود 59 · ص 41"
+  },
+  {
+   "unit_id": "V9.7.127",
+   "type": "concept",
+   "title": "عدم اليقين في النتائج",
+   "body": "كل تقدير إحصائي يحمل عدم يقين من العينة ومن اختيار النموذج. تجاهله يعطي انطباعًا بدقة غير موجودة. وفي القرارات، يُستخدم الحد الأعلى عند تقدير المخاطر، والحد الأدنى عند تقدير الموارد.",
+   "source_ref": "كود 59 · ص 45"
+  },
+  {
+   "unit_id": "V9.7.128",
+   "type": "concept",
+   "title": "تحليل الحساسية",
+   "body": "تحليل الحساسية يبيّن أي متغير يؤثر أكثر في النتيجة. قيمته أنه يوجّه جمع البيانات المستقبلي إلى المتغير الأهم. وفي الممارسة، يُغيَّر كل متغير في نطاق معقول ويُلاحظ أثر التغير على النتيجة.",
+   "source_ref": "كود 59 · ص 49"
+  },
+  {
+   "unit_id": "V9.7.129",
+   "type": "concept",
+   "title": "نماذج الانحدار في المياه الجوفية",
+   "body": "تُستخدم نماذج الانحدار لتقدير المنسوب أو التصرف من متغيرات مثل المطر والضخ والزمن. قيمتها أنها سريعة وشفافة، وعيبها أنها لا تفسر الفيزياء. وفي الممارسة، تُقارن نتائجها بنموذج فيزيائي إن وُجد، لأن الاتفاق يزيد الثقة.",
+   "source_ref": "كود 59 · ص 53"
+  },
+  {
+   "unit_id": "V9.7.130",
+   "type": "concept",
+   "title": "البيانات قبل الطريقة",
+   "body": "لا توجد طريقة إحصائية تعوّض بيانات رديئة. الفجوات، والقيم الشاذة، وتغير طريقة القياس: كلها تؤثر في النتيجة أكثر من اختيار الطريقة. وفي الممارسة، تُحفظ نسخة من البيانات الأصلية قبل أي تعديل، لأن الرجوع إليها قد يكون ضروريًّا.",
+   "source_ref": "كود 59 · ص 7"
+  }
+ ]
 }

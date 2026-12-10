@@ -21,8 +21,8 @@
   "mistake",
   "check"
  ],
- "chapter_count": 10,
- "card_count": 1073,
+ "chapter_count": 14,
+ "card_count": 1163,
  "figures_dir": "figures/",
  "chapters": [
   {
@@ -104,6 +104,38 @@
    "title_ar": "التطبيقات المهنية للمياه الجوفية",
    "title_en": "Professional Groundwater Applications",
    "count": 174
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "اختبارات الآبار والتراكب ومنحنيات النوع",
+   "title_en": "",
+   "count": 40
+  },
+  {
+   "order": 12,
+   "path": "ch12/",
+   "file": "ch12/cards.json",
+   "title_ar": "الحفر واللباب والقياسات البئرية",
+   "title_en": "",
+   "count": 20
+  },
+  {
+   "order": 13,
+   "path": "ch13/",
+   "file": "ch13/cards.json",
+   "title_ar": "حمل المواد المذابة واستنزاف المجرى",
+   "title_en": "",
+   "count": 20
+  },
+  {
+   "order": 14,
+   "path": "ch14/",
+   "file": "ch14/cards.json",
+   "title_ar": "مصطلحات المياه الجوفية وتعريفاتها",
+   "title_en": "",
+   "count": 10
   }
  ]
 }
