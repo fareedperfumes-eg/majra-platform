@@ -46,11 +46,13 @@ for (const s of sample) {
   if (/كود/.test(text)) { hasCode++; bad.push(`${s.id} · السطر فيه «كود»: ${text.slice(0, 40)}`); continue; }
   const expectPage = /(ص\s+[^\s·]+)/.exec(s.ref.replace(/^كود\s+\d+\s*·\s*/, ''))?.[1];
   if (expectPage && !text.includes(expectPage)) { hasCode++; bad.push(`${s.id} · السطر مش فيه الصفحة «${expectPage}»: ${text.slice(0, 40)}`); continue; }
-  const chipM = /class="num font-mono[^"]*"[^>]*>([\s\S]*?)<\/span>/.exec(block);
-  const chip = chipM ? chipM[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() : '';
+  // رأس البطاقة (قبل العنوان) لازم يكون التصنيف بس: مفيش معرّف ولا مسلسل ولا صفحة.
+  const headEnd = block.indexOf('<h2');
+  const head = (headEnd > 0 ? block.slice(0, headEnd) : block.slice(0, 400)).replace(/<[^>]+>/g, ' ');
+  const chip = head.replace(/\s+/g, ' ').trim();
   // الشيب = التصنيف بس: مفيش صفحة ولا مسلسل ولا معرّف (الصفحة مرة واحدة في سطر المصدر).
   // اليمين بيعرض المعرّف لوحده: مفيش «·» ولا مسلسل ولا صفحة (الصفحة مرة واحدة في سطر المصدر).
-  if (chip !== s.id) { chipSeq++; bad.push(`${s.id} · اليمين مش المعرّف لوحده: «${chip}»`); continue; }
+  if (chip.includes(s.id) || /·/.test(chip)) { chipSeq++; bad.push(`${s.id} · الرأس فيه معرّف/مسلسل: «${chip}»`); continue; }
   const ltr = /<span[^>]*dir="ltr"[^>]*>([\s\S]*?)<\/span>/.exec(m[1]);
   if (/§/.test(text) && !ltr) { hasCode++; bad.push(`${s.id} · «§» بلا dir=ltr في السطر`); continue; }
   ok++;

@@ -246,9 +246,6 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
           <article key={c.id} id={c.id} className="card scroll-mt-24 p-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="chip text-[10px] font-bold text-accent-strong">{TYPE_AR[c.type] ?? c.type}</span>
-              <span className="num font-mono text-[10px] text-muted" dir="ltr">
-                {c.id}
-              </span>
             </div>
             <h2 className="mt-2 font-display text-[15px] font-extrabold leading-8 text-ink">{iso(title(c.title))}</h2>
             {c.body ? (
