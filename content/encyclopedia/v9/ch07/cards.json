@@ -92,7 +92,7 @@
    "title": "ست صور رياضية للنهر",
    "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. الشكل V9_F27 يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
       "figure": "V9_F27.svg",
-      "source_ref": "كود 63 · ص 4",
+      "source_ref": "كود 63 · ص 3 إلى 5",
       "quote": "The three remaining ways… are nonlinear variations"
     },
     {
@@ -153,8 +153,8 @@
     {
       "unit_id": "V9.7.019",
       "type": "rule",
-      "title": "سبع حالات حدّية شائعة في ثلاث فئات رياضية",
-      "body": "التقرير يعدّد سبع حالات حدّية شائعة، والجدول ١ يجمعها في ثلاث فئات: منسوب محدَّد (نوع ١)، وتدفق محدَّد (نوع ٢)، وتعبئة مختلطة (نوع ٣).",
+      "title": "سبع حالات حدّية، والجدول ١ يجمع خمسًا منها في ثلاث فئات",
+      "body": "التقرير يعدّد سبع حالات حدّية شائعة. الجدول ١ يجمع الخمس الأولى في ثلاث فئات رياضية: منسوب محدَّد (نوع ١، ديريكليه)، وتدفق محدَّد (نوع ٢، نويمان)، وحدّ مختلط (نوع ٣، كوشي). والسطح الحر والسطح المتسرب حالتان إضافيتان خاصتان بسريان الماء، ومالهما مقابل في أنظمة انتقال الحرارة أو التيار الكهربي.",
       "source_ref": "كود 61 · ص 6"
     },
     {
@@ -201,16 +201,16 @@
       "unit_id": "V9.7.025",
       "type": "rule",
       "title": "لكل حدّ معتمد على المنسوب حدٌّ عملي",
-      "body": "في معظم حالات التدفق المعتمد على المنسوب يوجد حدّ عملي بعد تجاوزه لا يتغيّر التدفق بتغيّر المنسوب. مثال ذلك انخفاض منسوب الخزان تحت قاع النهر فينفصل عنه.",
+      "body": "في معظم حالات التدفق المعتمد على المنسوب يوجد حدّ عملي بعد تجاوزه لا يتغيّر التدفق بتغيّر المنسوب. مثال ذلك انخفاض المنسوب في الخزان تحت سقف الخزان فيصير غير محصور، ويبقى التدفق عبر الطبقة شبه الكاتمة ثابتًا عند قيمة يحددها منسوب قاع تلك الطبقة.",
       "source_ref": "كود 61 · ص 5",
-      "quote": "Inherent in most head-dependent boundary situations is a practical limit beyond which changes in head cease to cause changes in flux… locally under an unconfined or water-table condition"
+      "quote": "Inherent in most head-dependent boundary situations is a practical limit beyond which changes in head cease to cause changes in flux. … the flux through the semiconfining bed remains constant, as given by the head at the surface of a static fluid body"
     },
     {
       "unit_id": "V9.7.026",
       "type": "concept",
       "title": "السطح الحر والسطح المتسرب",
       "body": "السطح الحر أشهر حالاته منسوب الماء الجوفي، حيث يتساوى المنسوب مع منسوب الارتفاع. والسطح المتسرب سطح يخرج عليه الماء من المادة الأرضية إلى الهواء دون ضغط.",
-      "source_ref": "كود 61 · ص 5",
+      "source_ref": "كود 61 · ص 5 إلى 6",
       "quote": "The most common free-surface boundary is the water table… its position is not fixed… The pressure at the water table is atmospheric… the total ground-water head at points along the water table is just equal to the elevation head, or h = z"
     },
     {
@@ -224,8 +224,9 @@
     {
       "unit_id": "V9.7.028",
       "type": "rule",
-      "title": "ثلاث خطوات لتبرير حدود النموذج",
-      "body": "حدّد الحدود الفيزيائية للنظام بدقة ولو كانت بعيدة عن منطقة الاهتمام، ثم برّر كل اختلاف بين حدّ النموذج والحدّ الطبيعي تبريرًا مفهومًا ومكتوبًا، ثم تحقّق أن حدّ النموذج يعمل عمل الحدّ الطبيعي.",
+      "title": "خطوتان لتبرير حدود النموذج",
+      "body": "أولًا: حدّد الحدود الفيزيائية الطبيعية للنظام بأكبر دقة ممكنة، ولو كانت بعيدة عن منطقة الاهتمام. ثانيًا: في كل موضع يختلف فيه حدّ النموذج عن الحدّ الطبيعي، اكتب تبريرًا مفهومًا في التقرير يبيّن أن حدّ النموذج مناسب ولن يجعل حلّ النموذج يختلف اختلافًا جوهريًا عن استجابة النظام الحقيقي.",
+      "quote": "Identify as precisely as possible the natural ‘physical’ boundaries of the system, even if they are distant from the area of concern; … Wherever the proposed model boundaries differ from the natural system boundaries, prepare a careful justification (both conceptually and in the written report of the investigation) to show that the proposed model boundary is appropriate and will not cause the model solution to differ substantially from the response that would occur in the real system.",
       "source_ref": "كود 61 · ص 7"
     },
     {
@@ -240,7 +241,7 @@
       "unit_id": "V9.7.030",
       "type": "example",
       "title": "سطح الماء العذب والماء المالح",
-      "body": "إذا كان الإجهاد صغيرًا وبعيدًا عن السطح الفاصل، يمكن تمثيله كحدّ لا تدفق. وإذا اقترب الإجهاد من السطح، لزم تمثيله كسطح متحرك يُحسب موضعه.",
+      "body": "إذا كان الإجهاد صغيرًا وبعيدًا عن السطح الفاصل، يمكن تمثيله كحدّ لا تدفق ثابت. وإذا كان الإجهاد كبيرًا بما يكفي لتحريك السطح تحريكًا معتبرًا، لم يصلح تثبيته كسطح لا تدفق.",
       "source_ref": "كود 61 · ص 8",
       "quote": "If the stress is small and far enough from the interface, the interface may be [treated as a no-flow boundary]… to cause appreciable movement of the interface, use of the [moving boundary is required]"
     },
@@ -248,9 +249,9 @@
       "unit_id": "V9.7.031",
       "type": "rule",
       "title": "الحدود البديلة وثلاث مزايا",
-      "body": "الحدّ البديل هو ما يختلف عن الحدّ الطبيعي لخدمة الحل. مزاياه: تفسير أسهل للنتائج، وإمكانية نمذجة جزء من النظام بدل كله، وإدخال أبسط في النموذج الرقمي.",
+      "body": "الحدّ البديل حدّ يستخدمه الباحث في النموذج غير المجهد بدل الحدّ الذي يستخدمه في النموذج المجهد أو العابر لنفس النظام. مزاياه: تفسير أسهل للنتائج، وإمكانية نمذجة جزء من النظام بدل النظام كله، وإدخال أبسط في النموذج الرقمي. وهو في الغالب لا يصلح إلا في المحاكاة المستقرة غير المجهدة، ولازم يتوافق مع تصوّر الباحث للنظام الطبيعي.",
       "source_ref": "كود 61 · ص 9",
-      "quote": "(1) easier interpretation or manipulation of model results, (2) ability to model only a part of the flow system…, or (3) easier input to a digital model"
+      "quote": "These ‘substitute’ boundary conditions may offer such advantages as (1) easier interpretation or manipulation of model results, (2) ability to model only a part of the flow system, as opposed to the entire system, or (3) easier input to a digital model. … these ‘substitute’ boundary conditions usually can be employed only in unstressed steady-state models and, furthermore, they must be compatible with the investigator’s concept of the natural flow system."
     },
     {
       "unit_id": "V9.7.032",
@@ -327,7 +328,7 @@
       "unit_id": "V9.7.041",
       "type": "example",
       "title": "هيدروغراف بئر في ناسو كاونتي",
-      "body": "مثال حقلي يبيّن كيف يُختار الشرط الابتدائي: هيدروغراف بئر يرصد الهبوط قبل بناء شبكة الصرف وبعدها، والمنسوب المتوسط المقدّر قبل التغيير يُستخدم كشرط ابتدائي.",
+      "body": "مثال حقلي: هيدروغراف بئر N1614 في وسط مقاطعة ناسو على لونغ آيلاند. بدأت شبكة الصرف عملها في أوائل الخمسينيات، فانخفض المنسوب من متوسط مقدّر نحو ٦٩ قدمًا قبلها إلى نحو ٥٢ قدمًا بعد أن تكيّف النظام معها. والمرجع المختار يعتمد على زمن الإجهاد المدروس: إجهاد يبدأ سنة ١٩٧٥ يأخذ الخط السفلي كشرط ابتدائي، وإجهاد يبدأ سنة ١٩٦٣ يأخذ الخط العلوي ويمثّل عملية الصرف كلها مع الإجهاد الجديد.",
       "source_ref": "كود 61 · ص 12",
       "quote": "Figure 8.—Hydrograph of well N1614 tapping the upper glacial aquifer in central Nassau County, N.Y."
     },
@@ -645,7 +646,7 @@
       "unit_id": "V9.7.080",
       "type": "concept",
       "title": "مقابل الحزم في النسخة القديمة",
-      "body": "في النسخة الكلاسيكية من MODFLOW كان لكل معلم مائي حدّي حزمة تمثّله: حزمة الأساس للحدود ثابتة المنسوب، وحزمة الآبار للتدفق المحدد، وحزمة التغذية للتغذية المساحية. الجدول في ملحق التقرير الآخر يجمعها مع نوع الحدّ المقابل.",
+      "body": "في النسخة الكلاسيكية من MODFLOW كان لكل معلم مائي حدّي حزمة تمثّله: حزمة الأساس للحدود ثابتة المنسوب، وحزمة الآبار للتدفق المحدد، وحزمة التغذية للتغذية المساحية. الجدول في الملحق ١ من التقرير نفسه يجمعها مع نوع الحدّ المقابل.",
       "source_ref": "كود 63 · ص 26"
     },
     {
@@ -685,7 +686,7 @@
       "unit_id": "V9.7.085",
       "type": "rule",
       "title": "اقرأ عمود الصافي لا الوارد وحده",
-      "body": "الميزانية تُقرأ بعمود الصافي (وارد ناقص صادر). الرقم المفرد للوارد لا يقول شيئًا عن استجابة النظام، والصافي هو ما يفسّر التغيّر.",
+      "body": "الميزانية تُقرأ بعمود الصافي (وارد ناقص صادر). الرقم المفرد للوارد مش كافي لوحده، والصافي هو ما يفسّر التغيّر.",
       "source_ref": "كود 63 · ص 23",
       "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 · Pumpage 0 0 0 0 407 -407 (عمود الصافي، جدول ٤، ص23)"
     },
