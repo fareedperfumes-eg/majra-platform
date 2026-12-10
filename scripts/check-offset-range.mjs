@@ -545,6 +545,7 @@ console.log(`بطاقات بكود وصفحة: ${st.cards} · داخل مدى و
 // إعادة بناء العدّ من غير تجميل: كل بطاقة في المجلد بتتعدّ، وكل واحدة بتسقط بتتسمّى بسببها.
 console.log(`البطاقات في المجلد: ${st.seen} · بكود: ${st.seen - st.skipNoCode} · بلا كود: ${st.skipNoCode} · بكود وصفحة: ${st.cards} · بكود بلا رقم صفحة: ${st.skipCodeNoPage} · صفحة فيها حروف: ${st.skipLetterPage} · قسم من خريطة القياس: ${st.bySection || 0} · مصدر بلا نص (missing_document): ${st.missingDoc || 0}`);
 console.log(`بالصيغة: ${JSON.stringify(st.byScheme)}`);
+console.log("وسم appendix_page عدّاد تسمية — التغطية مقاسة بمسار المدى المطبوع");
 console.log(`مدى مطبوع: جوّه مدى مقيس ${st.byPrinted} · بره مدى مقيس وجوّه الوثيقة ${st.none.length} · بره الوثيقة ${st.outsideDoc.length}`);
 
 // حالتين بيتلخبطوا وبيروحوا لنفس السلة: «السجل ناقص» و«البطاقة بتشاور على حاجة مش موجودة».
