@@ -131,7 +131,7 @@ for (const line of GOV_LINES.slice(1)) {
       const dash = (v) => (v || "").trim().replace(/[\u2013\u2014]/g, "-");
       const pfE = edgeOf(dash(c[24])), ptE = edgeOf(dash(c[25]));
       const pfPre = pfE && ptE && pfE.pre === ptE.pre && pfE.n <= ptE.n ? pfE.pre : null;
-      rows.get(code).push({ vo: (I_VO >= 0 ? c[I_VO] || "" : "").trim(), key: (I_KEY >= 0 ? c[I_KEY] || "" : "").trim(), pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : null, b: rng ? rng[1] - +off : null, off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
+      rows.get(code).push({ vo: (I_VO >= 0 ? c[I_VO] || "" : "").trim(), key: (I_KEY >= 0 ? c[I_KEY] || "" : "").trim(), pfPre, pfN: pfPre === null ? null : pfE.n, ptN: pfPre === null ? null : ptE.n, a: rng ? rng[0] - +off : (pfE && Number.isFinite(pfE.n) && pfPre !== null ? pfE.n : null), b: rng ? rng[1] - +off : (ptE && Number.isFinite(ptE.n) && pfPre !== null ? ptE.n : null), off: +off, ch, scheme: sch, measured: ch.startsWith("مقيس"), dup: /duplicate_printed_page/.test(AR(c[10] || "")), rs: (c[20] || "").trim(), col: (c[17] || "").trim(), src: rngSrc });
     }
   // صيغة معادلة: «ص3-N = PDF (50+N)» — القسم في chapter والقاعدة في offset
   const fm = /PDF\s*\((\d+)\+N\)/.exec(off);
@@ -958,6 +958,9 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
     ["داخل مدى مقيس", st.ok],
     ["وثيقة من صفحة واحدة (single_page)", st.singlePage],
     ["صفحة رقمية رومانية (مقدمة)", st.romanPage || 0],
+    // كل continue لازم يكون له خانة: البطاقات اللي اتقاست على نسخة تانية (بصمة مختلفة)
+    // كانت بتخرج من التوزيع وتسيب فرق صامت (22 بطاقة بعد توسيع مدى الصفوف).
+    ["إزاحة مقيسة على نسخة تانية (other_copy)", st.otherCopy || 0],
     ["بره المدى المقيس وجوّه الوثيقة", st.none.length],
     ["وثيقة مقاسة جزئيًا (partial_document_measured)", (st.partial || []).length],
     ["متحقق بالبارامتر بلا صفحة (parameter_verified_no_page)", st.paramVerified || 0],
@@ -1010,6 +1013,7 @@ if (st.two.length) console.log(`تداخل — صفوف متناقضة (١٠): $
   {
     const nb = Object.entries(st.noneByCode).sort((a, b) => b[1] - a[1]);
     console.log(`section_as_page: ${st.sectionAsPage.length} بطاقة في ${Object.keys(st.sectionAsPageByCode).length} كود — ${Object.entries(st.sectionAsPageByCode).map(([k, v]) => k + "=" + v).join(" · ")}`);
+  console.log(`  · بطاقات section_as_page: ${st.sectionAsPage.join(" · ")}`);
   console.log(`chapter_number_as_page: ${st.chapterAsPage.length} بطاقة — ${Object.entries(st.chapterAsPageByCode).map(([k, v]) => k + "=" + v).join(" · ")}`);
   console.log(`  · البطاقات: ${st.chapterAsPage.join(" · ")}`);
   console.log(`بره المدى بالكود (${nb.reduce((a, [, v]) => a + v, 0)} بطاقة في ${nb.length} كود): ${nb.slice(0, 12).map(([k, v]) => `${k}=${v}`).join(" · ")}`);
