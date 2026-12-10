@@ -43,6 +43,10 @@ QUOTE_KEY = re.compile(r"(quote\d*|verify_quote)")
 
 def norm(s):
     s = AR_TASHKEEL.sub("", str(s or ""))
+    # شرطة لينة (U+00AD) بتطلع من فصل الكلمة آخر السطر في نص الـPDF — بتتشال عشان الكلمة ترجع كاملة
+    # الشرطة اللينة في نهاية السطر بتفصل الكلمة: بتتشال هي والسطر اللي بعدها فترجع الكلمة كاملة
+    s = re.sub("\u00ad[ \t]*\n[ \t]*", "", str(s or ""))
+    s = s.replace("\u00ad", "").replace("\u200b", "")
     s = s.translate(str.maketrans(DASHES, " " * len(DASHES)))
     s = re.sub("[إأآا]", "ا", s)
     s = s.replace("ى", "ي").replace("ة", "ه").replace("ؤ", "و").replace("ئ", "ي")
@@ -143,6 +147,25 @@ def row_for(rows, page):
 
 def compare(quote, page_norm):
     """يرجع (state, تفصيل): 'ok' · 'head_missing' · 'tail_missing'."""
+    state, detail = _compare_plain(quote, page_norm)
+    if state == "ok":
+        return state, detail
+    # اقتباس فيه «…» بيشيل كلام من النص: لو الفحص العادي فشل، كل جزء لازم يبقى موجود بنفس الترتيب
+    segs = [norm(x) for x in re.split(r"\s*(?:\u2026|\.\.\.)\s*", str(quote or ""))]
+    segs = [x for x in segs if x]
+    if len(segs) > 1:
+        pos = 0
+        for sg in segs:
+            i = page_norm.find(sg, pos)
+            if i < 0:
+                break
+            pos = i + len(sg)
+        else:
+            return "ok", ""
+    return state, detail
+
+
+def _compare_plain(quote, page_norm):
     words = norm(quote).split()
     if not words:
         return "head_missing", "اقتباس فاضي"
@@ -249,12 +272,14 @@ def main(selftest=False):
                 return _flat(re.sub(r"[^0-9\u0660-\u0669]", "", str(r.get("chapter") or "")))
             chap = [r for r in rows
                     if _chap_no(r) == str(pg[0])
-                    and _flat(r.get("key")) == str(pg[0])
                     and _span_ok(r)]
             if chap and pg[1] != pg[0]:
                 row, page_no = chap[0], pg[1]
             else:
                 row = row_for(rows, pg[0])
+                # مرجع «فصل-صفحة» (ص 1–4): الرقم التاني هو الصفحة المطبوعة، مش رقم الفصل
+                if row is not None and _flat(row.get("page_from")).startswith(f"{pg[0]}-") and pg[1] != pg[0]:
+                    page_no = pg[1]
         pdf = find_pdf(row.get("file") or "") if row else None
         text = None
         if pdf and page_no is not None:
