@@ -53,8 +53,19 @@ const FRAGMENT = [
 const isFragment = (name) => !!name && FRAGMENT.some((re) => re.test(name));
 
 // ١. بصمة لكل صف: صف بلا بصمة مش صف قابل للتحقق.
-const noSha = MANIFEST.filter((r) => !r.sha256);
-line(noSha.length ? `FAIL ١. ${noSha.length} صف مانيفست بلا sha256 — ${noSha.slice(0, 6).map((r) => r.code).join(" · ")}` : "OK ١. كل صف مانيفست له sha256");
+// صف الوثيقة اللي مش عندنا ملهوش بصمة حالية — البصمة اللي اتقاست وقت ما كانت عندنا بتتحفظ في
+// sha256_historical، والغياب مكتوب في file_state والسببه في note. دي حالة صحيحة مش خطأ:
+// مفيش بايتات تتقاس. اللي بيفشّل هو صف بلا بصمة ولا تاريخ ولا سبب.
+const ABSENT_STATE = new Set(["مش موجود", "not_on_disk", "no_file", "missing"]);
+const noShaAll = MANIFEST.filter((r) => !r.sha256);
+const noSha = noShaAll.filter((r) => {
+  const st = (r.file_state || "").trim();
+  return !(ABSENT_STATE.has(st) && (r.sha256_historical || "").trim() && (r.note || "").trim());
+});
+const histSha = noShaAll.length - noSha.length;
+line(noSha.length
+  ? `FAIL ١. ${noSha.length} صف مانيفست بلا sha256 — ${noSha.slice(0, 6).map((r) => r.code).join(" · ")}`
+  : `OK ١. كل صف مانيفست له بصمة${histSha ? ` · ${histSha} صف وثيقته مش عندنا وبصمته التاريخية محفوظة (sha256_historical)` : ""}`);
 if (noSha.length) fail += 1;
 
 // صف الملف مش على الديسك مالوش بصمة مقيسة، وده مش تناقض: الغياب بيتسجل في file_state
