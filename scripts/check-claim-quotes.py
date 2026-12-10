@@ -52,6 +52,26 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
+LAM_RUN = re.compile(r"[ال]{2,}")
+DIA_SPAN = re.compile(r"[\u064B-\u0652\u0640]\s*|\s*[\u064B-\u0652\u0640]")
+
+
+def lam_norm(s):
+    """نفس طبقة check-quote-verbatim: تطبيع ليجاتشر لا فقط (ا/ل متبدّل أو ألف زايدة)."""
+    def fix(m):
+        run = m.group(0)
+        return "ا" + "ل" * run.count("ل")
+    s = LAM_RUN.sub(fix, s)
+    while "اا" in s:
+        s = s.replace("اا", "ا")
+    return s
+
+
+def dia_norm(s):
+    """نفس طبقة التشكيل: تشكيل/تطويل + أي مسافة ملتصقة بيه بتتشال قبل norm()."""
+    return norm(DIA_SPAN.sub("", str(s or "")))
+
+
 def sentences(text):
     if not isinstance(text, str):
         return []
@@ -113,6 +133,8 @@ if os.path.exists(DEBT_FILE):
 # ── ٢) تكرار الادعاء داخل الفصل ────────────────────────────────────────────
 dups = {}
 samples = []
+pair_layer = {}
+LAYERS = (("exact", lambda x: x), ("normalised", lam_norm), ("diacritics", dia_norm))
 for path in chapter_files():
     cards = load(path)
     sents = []
@@ -120,25 +142,36 @@ for path in chapter_files():
         for field in CLAIM_FIELDS:
             for s in sentences(c.get(field)):
                 sents.append((c.get("unit_id"), field, s))
-    words = [set(s.split()) for _, _, s in sents]
-    index = collections.defaultdict(list)
-    for i, w in enumerate(words):
-        for t in w:
-            index[t].append(i)
+    found = {}
+    for lname, fn in LAYERS:
+        texts = [(u, f, fn(t)) for u, f, t in sents]
+        words = [set(t.split()) for _, _, t in texts]
+        index = collections.defaultdict(list)
+        for i, w in enumerate(words):
+            for t in w:
+                index[t].append(i)
+        pairs = set()
+        for i, w in enumerate(words):
+            shared_count = collections.Counter()
+            for t in w:
+                for j in index[t]:
+                    if j > i:
+                        shared_count[j] += 1
+            for j, shared in shared_count.items():
+                if shared < MIN_SHARED or texts[i][0] == texts[j][0]:
+                    continue
+                if shared / len(w | words[j]) >= JACCARD:
+                    pairs.add((i, j))
+                    if lname != "exact" and len(samples) < 5:
+                        samples.append((chapter_key(path) + " [" + lname + "]", texts[i][0], texts[j][0], texts[i][2][:70]))
+        found[lname] = pairs
     pairs = set()
-    for i, w in enumerate(words):
-        shared_count = collections.Counter()
-        for t in w:
-            for j in index[t]:
-                if j > i:
-                    shared_count[j] += 1
-        for j, shared in shared_count.items():
-            if shared < MIN_SHARED or sents[i][0] == sents[j][0]:
+    for lname, _fn in LAYERS:
+        for pr in found[lname]:
+            if pr in pairs:
                 continue
-            if shared / len(w | words[j]) >= JACCARD:
-                pairs.add((i, j))
-                if len(samples) < 5:
-                    samples.append((chapter_key(path), sents[i][0], sents[j][0], sents[i][2][:70]))
+            pairs.add(pr)
+            pair_layer[(chapter_key(path), pr)] = lname
     if pairs:
         dups[chapter_key(path)] = len(pairs)
 
@@ -179,6 +212,9 @@ for k, n in sorted(dups.items()):
     base = baseline.get(k, 0)
     if n > base:
         new_dups.append("%s %d/%d" % (k, n, base))
+_lay = collections.Counter(pair_layer.values())
+print("طبقات التكرار: exact=%d normalised=%d diacritics=%d failed=%d"
+      % (_lay.get("exact", 0), _lay.get("normalised", 0), _lay.get("diacritics", 0), len(new_dups)))
 print("فصول فيها تكرار: %d · أزواج: %d · سقف مسجّل لـ%d فصل" % (len(dups), sum(dups.values()), len(baseline)))
 if new_dups:
     fails.append("تكرار ادعاء فوق السقف في %d فصل: %s" % (len(new_dups), " · ".join(new_dups[:6])))

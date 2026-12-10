@@ -229,19 +229,70 @@ def row_for(rows, page):
     return rows[0] if rows else None
 
 
+LAM_RUN = re.compile(r"[ال]{2,}")
+DIA_SPAN = re.compile(r"[\u064B-\u0652\u0640]\s*|\s*[\u064B-\u0652\u0640]")
+
+
+def lam_norm(s):
+    """طبقة «normalised»: تطبّع عيب استخراج واحد بس — تفكيك ليجاتشر لا/لأ/لإ/لآ.
+    الليجاشر بيتفكّ لـ«ال» + «ا»، فبتطلع «ا» زايدة قبل «ل» أو ترتيب ا/ل متبدّل
+    («األساسات» ← «االساسات»)، وبيطلع كمان «اا» من غير لام («ماأخذ» ← «مااخذ»).
+    القاعدة: أي مجموعة متصلة من ا/ل (٢ أو أكتر) بتتطبّع لـ«ا» + «ل» بعدد اللامات،
+    وأي «اا» بتتحوّل «ا». مفيش تساهل تاني: التاء المربوطة والهمزات والياء والتشكيل
+    وترتيب الكلمات زي ما هي — أي فرق برّا النمط ده = FAIL."""
+    def fix(m):
+        run = m.group(0)
+        return "ا" + "ل" * run.count("ل")
+    s = LAM_RUN.sub(fix, s)
+    while "اا" in s:
+        s = s.replace("اا", "ا")
+    return s
+
+
+def dia_norm(s):
+    """طبقة «diacritics»: الطبقة بتفصل التشكيل في span لوحده («الحُرب» ← «ال ُحرب»).
+    بنشيل التشكيل (U+064B–U+0652) والتطويل (U+0640) مع أي مسافة ملتصقة بيه،
+    وبعدها norm(). الحروف نفسها لازم تفضل متطابقة — «المياة» ≠ «المياه» تفضل FAIL."""
+    return norm(DIA_SPAN.sub("", str(s or "")))
+
+
+def layer_form(quote, page_norm):
+    """الصيغة الخام اللي الطبقة كتبتها جنب الصيغة المطبوعة: كلمات أول الاقتباس
+    مع فتح أي مجموعة ا/ل على [ال]+."""
+    words = norm(quote).split()[:HEAD_WORDS]
+    pats = []
+    for w in words:
+        out, i = [], 0
+        while i < len(w):
+            if w[i] in "ال":
+                j = i
+                while j < len(w) and w[j] in "ال":
+                    j += 1
+                out.append("[ال]+")
+                i = j
+            else:
+                out.append(re.escape(w[i]))
+                i += 1
+        pats.append("".join(out))
+    if not pats:
+        return ""
+    m = re.compile(r"\s*".join(pats)).search(page_norm)
+    return re.sub(r"\s+", " ", m.group(0)) if m else ""
+
+
 def canon(s):
     """مقارنة على الحروف نفسها: المسافات والأسطر بتتشال، والفواصل العشرية بتتشال،
     فـ«leaching requirement in» = «leachingrequirementin» و«0.00702» = «0 00702» = «0,00702»."""
     return norm(s).replace(" ", "")
 
 
-def compare(quote, page_norm):
-    """يرجع (state, تفصيل): 'ok' · 'head_missing' · 'tail_missing'."""
+def compare(quote, page_norm, page_raw=None):
+    """الترتيب: exact → normalised (ألف/ليجاتشر) → diacritics. أول واحدة تنجح هي الحكم.
+    'ok' · 'ok_norm' · 'ok_dia' · 'head_missing' · 'tail_missing'."""
     cp = canon(page_norm)
     state, detail = _plain(quote, cp)
     if state == "ok":
         return state, detail
-    # اقتباس فيه «…»: كل جزء لازم يظهر في الصفحة بنفس الترتيب
     segs = [canon(x) for x in re.split(r"\s*(?:\u2026|\.\.\.)\s*", str(quote or ""))]
     segs = [x for x in segs if x]
     if len(segs) > 1:
@@ -253,6 +304,41 @@ def compare(quote, page_norm):
             pos = i + len(sg)
         else:
             return "ok", ""
+    # الطبقة التانية: تطبيع ليجاتشر لا فقط
+    cp2 = lam_norm(cp)
+    q2 = lam_norm(norm(quote))
+    st2, _d2 = _plain(q2, cp2)
+    if st2 != "ok" and len(segs) > 1:
+        segs2 = [lam_norm(canon(x)) for x in re.split(r"\s*(?:\u2026|\.\.\.)\s*", str(quote or ""))]
+        segs2 = [x for x in segs2 if x]
+        pos = 0
+        for sg in segs2:
+            i = cp2.find(sg, pos)
+            if i < 0:
+                break
+            pos = i + len(sg)
+        else:
+            st2 = "ok"
+    if st2 == "ok":
+        return "ok_norm", ""
+    # الطبقة التالتة: فصل التشكيل بمسافة في الطبقة (على النص الخام)
+    if page_raw is not None:
+        cp3 = canon(dia_norm(page_raw))
+        q3 = dia_norm(quote)
+        st3, _d3 = _plain(q3, cp3)
+        if st3 != "ok" and len(segs) > 1:
+            segs3 = [canon(dia_norm(x)) for x in re.split(r"\s*(?:\u2026|\.\.\.)\s*", str(quote or ""))]
+            segs3 = [x for x in segs3 if x]
+            pos = 0
+            for sg in segs3:
+                i = cp3.find(sg, pos)
+                if i < 0:
+                    break
+                pos = i + len(sg)
+            else:
+                st3 = "ok"
+        if st3 == "ok":
+            return "ok_dia", ""
     return state, detail
 
 
@@ -360,6 +446,10 @@ def main(selftest=False):
 
     bad = []
     rule_bad = []
+    layer_hits = []
+    exact_hits = 0
+    normalised_hits = 0
+    dia_hits = 0
     measured = 0
     not_measured = 0
     tail_notes = 0
@@ -430,11 +520,24 @@ def main(selftest=False):
             state, detail = "head_missing", ""
             hit_page = ""
             for _idx, page_norm in enumerate(cands):
-                state, detail = compare(val, page_norm)
-                if state == "ok":
+                raw = cands_raw[_idx] if _idx < len(cands_raw) else None
+                state, detail = compare(val, page_norm, raw)
+                if state in ("ok", "ok_norm", "ok_dia"):
                     hit_page = cands_raw[_idx] if _idx < len(cands_raw) else page_norm
+                    if state == "ok_norm":
+                        layer_hits.append(("normalised", c.get("unit_id"), key, str(val).strip(),
+                                           layer_form(val, page_norm), code, page_no))
+                    elif state == "ok_dia":
+                        layer_hits.append(("diacritics", c.get("unit_id"), key, str(val).strip(),
+                                           "", code, page_no))
                     break
-            if state != "ok":
+            if state == "ok":
+                exact_hits += 1
+            elif state == "ok_norm":
+                normalised_hits += 1
+            elif state == "ok_dia":
+                dia_hits += 1
+            else:
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
                 continue
             if detail:
@@ -454,6 +557,14 @@ def main(selftest=False):
     print(f"كوميت القياس: {commit()} · ملفات في الشجرة: {len(files)} · ملفات اتفحصت: {len(files)}")
     print(f"بطاقات ليها مرجع كود: {len(coded)} · عليها اقتباس: {len(with_quote)} · بلا اقتباس: {debt}")
     print(f"اقتباسات اتقاست: {measured} · مش قابلة للقياس (وثيقة/نص مش عندنا): {not_measured}")
+    print(f"مطابقة: exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)}")
+    if layer_hits:
+        with open(os.path.join(ROOT, "docs/quote-normalised.csv"), "w", encoding="utf-8-sig") as _f:
+            _f.write("card_id,field,layer,printed_form,layer_form,code,page\n")
+            for lay, uid, key, printed, form, cd, pgn in layer_hits:
+                _f.write(",".join([uid, key, lay, '"' + printed.replace('"', "'") + '"',
+                                   '"' + str(form).replace('"', "'") + '"', str(cd), str(pgn)]) + "\n")
+        print(f"اقتباسات عدّت بطبقة مش حرفية: {len(layer_hits)} — docs/quote-normalised.csv")
     print(f"ادعاءين · اقتباس واحد: {len(two_claims)}" + (f" — {two_claims[:6]}" if two_claims else ""))
     if warn_q2:
         print(f"تحذير · حقول اقتباس غير quote: {len(warn_q2)} — {warn_q2[:6]}")
@@ -499,12 +610,12 @@ def main(selftest=False):
     if rule_bad or dup_bad:
         print(f"WARN قواعد الاقتباس: {len(rule_bad)} مخالفة · {len(dup_bad)} اقتباس مكرر — تحت القياس، مش FAIL")
     if bad:
-        print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته (اتقاس {measured}) · الدين {debt}")
+        print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)} · الدين {debt}")
         return 1
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
         return 0
-    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured}")
+    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0")
     return 0
 
 
