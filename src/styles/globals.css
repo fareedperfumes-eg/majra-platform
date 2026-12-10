@@ -186,6 +186,12 @@
 @keyframes cardsSlidePrev { from { transform: translateX(-56%); } to { transform: none; } }
 .cards-slide-next { animation: cardsSlideNext 0.3s cubic-bezier(0.22, 0.61, 0.36, 1); }
 .cards-slide-prev { animation: cardsSlidePrev 0.3s cubic-bezier(0.22, 0.61, 0.36, 1); }
+/* في RTL «التالي» بيدخل من الشمال و«السابق» من اليمين. الأساس فوق بيفضل LTR،
+   والتبديل بيحصل تحت :dir(rtl) بس — عشان لو الموقع بقى فيه نسخة إنجليزي، متتكسرش. */
+@keyframes cardsSlideNextRtl { from { transform: translateX(-56%); } to { transform: none; } }
+@keyframes cardsSlidePrevRtl { from { transform: translateX(56%); } to { transform: none; } }
+:dir(rtl) .cards-slide-next { animation-name: cardsSlideNextRtl; }
+:dir(rtl) .cards-slide-prev { animation-name: cardsSlidePrevRtl; }
 @media (prefers-reduced-motion: reduce) {
   .cards-slide-next, .cards-slide-prev { animation: none; }
   .cards-progress > span { transition: none; }

@@ -1396,7 +1396,10 @@ const stamp = `(checker ${selfSha} on commit ${selfCommit})`;
         if (miss.length) extBad.push(`${c.unit_id}: ناقص ${miss.join(" + ")}`);
         if (!EXT_TYPES.has(String(c.external_type || "").trim())) extBad.push(`${c.unit_id}: نوع «${c.external_type}» مش في القاموس`);
         if (/كود\s*\d+|(?:^|[\s·])ص\s*\d/.test(String(c.source_ref || ""))) extBad.push(`${c.unit_id}: مرجع خارجي وفيه كود أو صفحة`);
-      } else if (kind !== "document") extBad.push(`${c.unit_id}: source_kind «${kind}» مش في القاموس`);
+      } else if (!["document", "definition"].includes(kind))
+        extBad.push(`${c.unit_id}: source_kind «${kind}» مش في القاموس`);
+      // «definition» = تعريف عام بديهي مش محتاج سند وثيقة، وquote اختياري معاه.
+
     }
     if (extBad.length) bad(13, "مرجع خارجي ناقص أو غلط: " + extBad.join(" · "));
     else ok(13, `نوع الإسناد سليم — مراجع خارجية ${extCount}، والباقي وثائق`);

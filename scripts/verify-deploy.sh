@@ -4,6 +4,7 @@
 # بيبقى بيفحص نفسه مش الموقع. وكل محاولة بتسحب HTML جديد من غير كاش.
 # ٣ محاولات بفاصل ٤٥ ثانية. لو التلاتة فشلت، النشر فاشل فعلًا.
 SITE="https://fareedperfumes-eg.github.io/majra-platform/"
+INNER="https://fareedperfumes-eg.github.io/majra-platform/encyclopedia/v9/ch05/"
 ATTEMPTS=3
 i=1
 while [ "$i" -le "$ATTEMPTS" ]; do
@@ -11,7 +12,9 @@ while [ "$i" -le "$ATTEMPTS" ]; do
   html=$(curl -s -H "Cache-Control: no-cache" -H "Pragma: no-cache" -o "$TMP" -w "%{http_code}" "$SITE?verify=$i-$(date +%s)")
   assets=$(grep -oE '(href|src)="[^"]+\.(css|js)"' "$TMP" | sed -E 's/^(href|src)="//; s/"$//' | head -3)
   fail=0
-  echo "محاولة $i — الصفحة: $html"
+  inner=$(curl -s -H "Cache-Control: no-cache" -o /dev/null -w "%{http_code}" "$INNER?verify=$i")
+  echo "محاولة $i — الصفحة: $html · داخلية: $inner"
+  [ "$inner" = "200" ] || fail=1
   if [ "$html" != "200" ] || [ -z "$assets" ]; then
     fail=1
   else
