@@ -311,5 +311,31 @@ if (aliasGroups.length) {
   } else line("OK ١٣. كل حجم على صف مقيس (بصمة حالية أو تاريخية)");
 }
 
+// ١٤. عمود manifest_sha_match محسوب من الملفين، مش مكتوب بالإيد: أي صف قيمته تخالف
+// المقارنة الحقيقية (file_sha256 مقابل sha256 المانيفست لنفس الكود) = FAIL.
+{
+  const manShaByCode = new Map();
+  for (const r of MANIFEST) {
+    const c = (r.code || "").trim();
+    const sh = (r.sha256 || "").trim().toLowerCase();
+    if (!c || !sh) continue;
+    if (!manShaByCode.has(c)) manShaByCode.set(c, new Set());
+    manShaByCode.get(c).add(sh);
+  }
+  const bad = [];
+  for (const r of OFFSETS || []) {
+    const c = (r.code || "").trim();
+    const sh = (r.file_sha256 || "").trim().toLowerCase();
+    const col = (r.manifest_sha_match || "").trim();
+    if (!c || !sh || !manShaByCode.has(c)) continue;
+    const truth = manShaByCode.get(c).has(sh) ? "yes" : "no";
+    if (col !== truth) bad.push(`${c}: العمود «${col || "—"}» والحقيقة «${truth}»`);
+  }
+  if (bad.length) {
+    fail += 1;
+    line(`FAIL ١٤. ${bad.length} صف manifest_sha_match مخالف للمقارنة الحقيقية — ${bad.slice(0, 6).join(" · ")}`);
+  } else line("OK ١٤. manifest_sha_match مطابق للمقارنة الحقيقية في كل صف");
+}
+
 console.log(fail ? `RESULT: FAIL (${fail})` : "RESULT: OK");
 process.exit(fail ? 1 : 0);
