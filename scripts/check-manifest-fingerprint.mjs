@@ -104,7 +104,9 @@ for (const r of OFFSETS || []) {
   const key = `${code}|${normName(r.file || r.doc)}`;
   const sameDoc = manByKey.get(key);
   if (sameDoc && sameDoc.length) {
-    if (!sameDoc.some((m) => m.sha256 && m.sha256 === r.file_sha256))
+    // نفس منطق الشرط ١: صف وثيقته مش عندنا بصمته الحالية فاضية والتاريخية هي الحكم.
+    const shaOf = (m) => (m.sha256 || "").trim() || (ABSENT_STATE.has((m.file_state || "").trim()) ? (m.sha256_historical || "").trim() : "");
+    if (!sameDoc.some((m) => shaOf(m) && shaOf(m) === r.file_sha256))
       mismatch.push({ code, doc: r.file || r.doc, m: (sameDoc[0].sha256 || "").slice(0, 12), o: r.file_sha256.slice(0, 12) });
     continue;
   }
