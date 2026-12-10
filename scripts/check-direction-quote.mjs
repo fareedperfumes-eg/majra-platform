@@ -105,6 +105,9 @@ for (const f of changed) {
     }
     scanned++;
     if (hasQuote) return;
+    // قرار المالك (١٠ ديسمبر ٢٠٢٦): بطاقة `hidden` أو `merged_into` مش بتنشر،
+    // فادعاء الاتجاه فيها مش بيوصل لطالب. البوابة بتحكم على المنشور.
+    if (c.hidden === true || c.merged_into) { exemptHidden++; return; }
     // إعفاء الإرشاد: بطاقة مصدرها تعليق فريق المنصة (type = advisory، أو source_ref
     // بيبدأ بـ«إرشاد · تعليق فريق المنصة، مش نص الوثيقة») مفيش اقتباس ممكن يوجد لها،
     // لأن مفيش وثيقة تتقتبس منها. بوابة بتطلب اقتباس من وثيقة على بطاقة مصدرها إحنا
@@ -117,6 +120,7 @@ for (const f of changed) {
 // حجم الدين على الشجرة كلها: كام بطاقة فيها كلمة اتجاه، وكام منهم عندهم quote.
 // الرقمين مع بعض بيقولوا إن الدين مش بيزيد — والبوابة بتحكم على اللي بيتغير بس.
 let allCards = 0, allDirection = 0, allWithQuote = 0, allComparative = 0, allQuant = 0, allQuantQuote = 0;
+var exemptHidden = 0;
 for (const f of files) {
   let doc;
   try { doc = JSON.parse(git(`show HEAD:${f}`)); } catch { continue; }

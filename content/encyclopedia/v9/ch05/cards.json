@@ -323,8 +323,8 @@
    "title": "من أين تأتي التوصيلية والخزن",
    "body": "بعد المطابقة تُحسب التوصيلية من إزاحة المحور الرأسي، ومعامل الخزن من إزاحة المحور الأفقي، عند نقطة مطابقة واحدة.",
    "source_ref": "كود 55 · ص 4",
-
-   "quote": "An arbitrary point is selected anywhere on the overlapping [part] of the sheets and the coordinates of this common point are recorded … These data are then used with equations 3 and 4 to solve for T and S."  },
+   "quote": "An arbitrary point is selected anywhere on the overlapping [part] of the sheets and the coordinates of this common point are recorded … These data are then used with equations 3 and 4 to solve for T and S."
+  },
   {
    "unit_id": "V9.5.046",
    "type": "mistake",
@@ -357,7 +357,7 @@
    "unit_id": "V9.5.050",
    "type": "rule",
    "title": "صيغة التقريب",
-   "body": "s = (2.303Q/4πT)·log(2.25Tt/r²S). والثابت 2.303 ناتج تحويل اللوغاريتم الطبيعي إلى عشري كما ورد في المصدر.",
+   "body": "s = (2.303Q/4πT)·log(2.25Tt/r²S). والثابت 2.303 ناتج تحويل اللوغاريتم الطبيعي إلى عشري.",
    "source_ref": "كود 104 · ص 142"
   },
   {
@@ -366,8 +366,8 @@
    "title": "التوصيلية من ميل الزمن",
    "body": "في مخطط الهبوط مقابل الزمن: T = 2.303Q/(4πΔs)، حيث Δs الفرق في الهبوط على دورة لوغاريتمية كاملة.",
    "source_ref": "كود 104 · ص 250، 251",
-
-   "quote": "the straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis … AS is the difference in draw down over one log cycle."  },
+   "quote": "the straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis … AS is the difference in draw down over one log cycle."
+  },
   {
    "unit_id": "V9.5.052",
    "type": "rule",
