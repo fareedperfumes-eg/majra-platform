@@ -20,7 +20,6 @@
    "title": "القبول جزء من الجودة لا زينة عليها",
    "body": "الماء الذي يُرفض شكله أو طعمه أو رائحته يدفع الناس إلى مصدر آخر أقل أمانًا. لذلك يُتعامل مع العكارة واللون والطعم كأسباب حقيقية لفقد الثقة في المصدر، لا كتفاصيل تجميلية.",
    "source_ref": "كود 246 · ص 237 · الباب 10 — Acceptability aspects",
-   "quote": "will lead to complaints and, more importantly, could lead to the use of water from sources that are less safe",
    "quote": "Water that is aesthetically unacceptable… could lead to the use of water from sources that are less safe"
   },
   {
@@ -29,7 +28,6 @@
    "title": "حد قبول: العكارة ٤ وحدات قياس عكارة",
    "body": "الماء الذي لا تتجاوز عكارته ٤ وحدات قياس عكارة لا تُرى عكارته بالعين، وما زاد عن ذلك يُرى. هذا حد قبول تعبيري عن المظهر، وليس حدًّا صحيًّا.",
    "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "Increasing turbidity reduces the clarity of water to transmitted light. Below 4 NTU, turbidity can be detected only using instruments, but at 4 NTU and above, a milky-white, muddy, red-brown or black suspension can be visible (10، ص246)",
    "quote": "Below 4 NTU… detected only using instruments, but at 4 NTU and above… can be visible"
   },
   {
@@ -38,7 +36,6 @@
    "title": "قيمة تشغيلية: ٠٫٥ و٠٫٢ وحدة قبل التعقيم وفي المتوسط",
    "body": "في الإمدادات الكبيرة يُطلب أن تكون العكارة أقل من ٠٫٥ وحدة قبل التعقيم، وبمتوسط لا يزيد على ٠٫٢ وحدة. هذان رقمان تشغيليان لضمان فعالية التعقيم، وليسا حدًّا صحيًّا.",
    "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "Large municipal supplies should consistently produce water with no visible turbidity (and should be able to achieve 0.5 NTU before disinfection at all times and average 0.2 NTU or less) (10، ص246)",
    "quote": "0.5 NTU before disinfection at all times and average 0.2 NTU or less"
   },
   {
@@ -47,7 +44,6 @@
    "title": "العكارة مؤشر على خلل في المصدر أو الشبكة",
    "body": "العكارة نفسها قد لا تحمل خطرًا صحيًّا مباشرًا، لكنها مؤشر على وجود جزيئات تحمي الأحياء الدقيقة أو على خلل في المصدر أو في الشبكة. لذلك تُقرأ كإنذار تشغيلي.",
    "source_ref": "كود 246 · ص 246–247 · الباب 10 — Acceptability aspects",
-   "quote": "Turbidity can be caused by poor source water quality, poor treatment and, within distribution systems, disturbance of sediments and biofilms or the ingress of dirty water through main breaks and other faults",
    "quote": "most particles… have no health significance… may indicate the presence of hazardous chemical and microbial contaminants"
   },
   {
@@ -56,7 +52,6 @@
    "title": "مثال · بئر ماء صافٍ يعكر بعد التخزين",
    "body": "بئر في مياه جوفية لا هوائية يعطي ماءً صافيًا بلا لون عند الضخ، ويحمل حديدًا حرًّا بتركيزات عدة ملغم/لتر. بعد التخزين يتلامس الماء مع الهواء فيتأكسد الحديد ويظهر اللون والعكارة. القراءة الصحيحة: المشكلة ليست في العينة لحظة السحب، بل في التغيّر بعدها.",
    "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
-   "quote": "Anaerobic groundwater may contain ferrous iron at concentrations up to several milligrams per litre without discoloration or turbidity in the water when directly pumped from a well. On exposure to the atmosphere, however, the ferrous iron oxidizes to ferric iron, giving an objectionable reddish-brown colour to the water (10، ص244)",
    "quote": "Anaerobic groundwater may contain ferrous iron… On exposure to the atmosphere… oxidizes to ferric iron, giving an objectionable reddish-brown colour"
   },
   {
@@ -65,7 +60,6 @@
    "title": "حد قبول: كبريتيد الهيدروجين ٠٫٠٥–٠٫١ ملغم/لتر",
    "body": "عند هذا المدى تبدأ رائحة «البيض الفاسد» في الماء. التصنيف: حد قبول سببه الرائحة، والمرجع لم يشتق حدًّا صحيًّا لهذه المادة.",
    "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
-   "quote": "The presence of hydrogen sulfide in drinking-water can be easily detected by the consumer and requires immediate corrective action",
    "quote": "a health-based guideline value has not been derived"
   },
   {
@@ -96,7 +90,6 @@
    "title": "القيمة المؤقتة تُكتب بحرفها",
    "body": "بعض القيم في جداول المرجع مؤقتة، وتُعلَّم بحرف. والمعاني مختلفة: (P) مؤقت بسبب عدم يقين في قاعدة البيانات الصحية، و(A) مؤقت لأن القيمة المحسوبة أقل من مستوى القياس الممكن، و(T) مؤقت لأن القيمة المحسوبة أقل مما يمكن الوصول إليه بالمعالجة العملية. فنقل قيمة مؤقتة كأنها نهائية خطأ، وقراءة (P) كأنها قيد قياس خطأ آخر.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "P, provisional guideline value because of uncertainties in the health database; T, provisional guideline value because calculated guideline value is below the level that can be achieved through practical treatment methods, source protection, etc. (حاشية جدول ٨.٩، ص192)",
    "quote": "A, provisional guideline value because calculated guideline value is below the achievable quantification level; P, provisional guideline value because of uncertainties in the health database; T, provisional guideline value because calculated guideline value is below the level that can be achieved through practical treatment methods, source protection, etc."
   },
   {

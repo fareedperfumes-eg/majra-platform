@@ -27,7 +27,8 @@
    "type": "rule",
    "title": "اقرأ تاريخ الآبار المجاورة",
    "body": "العمق والتصميم وتاريخ التآكل والترسيب وضخ الرمل والهبوط في الآبار القائمة بيانات تصميم جاهزة بلا كلفة.",
-   "source_ref": "كود 104 · ص 448"
+   "source_ref": "كود 104 · ص 448",
+   "authored_addendum": "بيانات تصميم جاهزة بلا كلفة"
   },
   {
    "unit_id": "V9.6.004",
@@ -62,7 +63,8 @@
    "type": "check",
    "title": "هل تعرف مادة الخزان قبل الاختبار؟",
    "body": "مدة الاختبار تُقدَّر من مادة الخزان من السجلات والعينات، لا من عادة أو من وقت متاح.",
-   "source_ref": "كود 104 · ص 200"
+   "source_ref": "كود 104 · ص 200",
+   "authored_addendum": "لا من عادة أو من وقت متاح"
   },
   {
    "unit_id": "V9.6.009",
@@ -97,7 +99,7 @@
    "type": "number",
    "title": "ما تقوله التجربة",
    "body": "مضاعفة القطر قد تزيد العائد في بعض الحالات حتى 25%.",
-   "source_ref": "كود 104 · ص 169"
+   "source_ref": "كود 104 · ص 168 إلى 169"
   },
   {
    "unit_id": "V9.6.014",
@@ -146,7 +148,7 @@
    "type": "rule",
    "title": "أرخص زيادة في العائد",
    "body": "إن توفرت سماكة إضافية، فأرخص طريقة هي زيادة العمق أو نسبة الفتح أو الاثنين.",
-   "source_ref": "كود 104 · ص 170"
+   "source_ref": "كود 104 · ص 169 إلى 170"
   },
   {
    "unit_id": "V9.6.021",
@@ -232,7 +234,8 @@
    "type": "check",
    "title": "هل حسبت على المساحة الفعلية؟",
    "body": "اطرح الفاقد (50% تقديراً عملياً) قبل قسمة التصريف على المساحة.",
-   "source_ref": "كود 104 · ص 171"
+   "source_ref": "كود 104 · ص 171",
+   "authored_addendum": "اطرح الفاقد (50% تقديراً عملياً) قبل قسمة التصريف على المساحة."
   },
   {
    "unit_id": "V9.6.033",
@@ -300,7 +303,7 @@
    "type": "concept",
    "title": "وظائف التغليف الحصوي",
    "body": "تثبيت الخزان ومنع ضخ الرمل، والسماح بأكبر فتحة مصفاة، وتكوين نطاق عالي النفاذية يزيد نصف القطر الفعّال.",
-   "source_ref": "كود 104 · ص 472، 473",
+   "source_ref": "كود 104 · ص 472 إلى 473",
    "quote": "The principal functions of a gravel pack are to: Stabilize the aquifer and minimize sand pumping. Permit use of the largest possible screen slot with resultant maximum open area. Provide an annular zone of high permeability, thus increasing the effective radius of the well and the yield"
   },
   {
@@ -331,7 +334,7 @@
    "type": "number",
    "title": "ما يعطيه الحصى في العائد",
    "body": "مضاعفة القطر الفعّال مع فوائد الحصى الأخرى قد تزيد العائد حتى 25%.",
-   "source_ref": "كود 104 · ص 175"
+   "source_ref": "كود 104 · ص 174 إلى 175"
   },
   {
    "unit_id": "V9.6.046",
@@ -476,7 +479,8 @@
    "type": "mistake",
    "title": "التطوير بالضخ الزائد فقط",
    "body": "يترك النصف السفلي من المصفاة غير مطوّر، ويستمر ضخ الرمل عند كل تشغيل لشهور.",
-   "source_ref": "كود 104 · ص 508"
+   "source_ref": "كود 104 · ص 508",
+   "authored_addendum": "يترك النصف السفلي من المصفاة غير مطوّر"
   },
   {
    "unit_id": "V9.6.065",
@@ -539,7 +543,7 @@
    "type": "rule",
    "title": "تعريف الكفاءة",
    "body": "الكفاءة تساوي الهبوط المحسوب مقسوماً على الهبوط المقاس.",
-   "source_ref": "كود 104 · ص 176"
+   "source_ref": "كود 104 · ص 175 إلى 176"
   },
   {
    "unit_id": "V9.6.074",
@@ -574,7 +578,7 @@
    "type": "concept",
    "title": "سرعة الدخول وفواقد البئر",
    "body": "قاعدة مقبولة في تصميم الآبار: متوسط سرعة الدخول Q/A يجب ألا يزيد على 0.03 متر (0.1 قدم) في الثانية. عند هذه السرعة المنخفضة يكون السريان صفحياً بالكامل، فالاضطراب لا يُسهم في فواقد البئر. وإذا تعذّر تحقيقها، تُعدَّل معايير أخرى للحفاظ عليها، وتُحصَّل بزيادة قطر المصفاة أو طولها، أي بزيادة المساحة المفتوحة الكلية.",
-   "source_ref": "كود 104 · ص 171، 172",
+   "source_ref": "كود 104 · ص 171 إلى 172",
    "quote": "The hydraulic theory behind this criteria holds that at such low velocities, flow is entirely laminar; thus, turbulence will not contribute to well loss. ... This velocity may be obtained by increasing the diameter or length of the screen or perforated casing used and, hence, the total open area for any pattern of perforations."
   },
   {
@@ -582,7 +586,8 @@
    "type": "check",
    "title": "مع من تقارن؟",
    "body": "المقارنة المفيدة للبئر نفسه مع الزمن، لا بين آبار مختلفة الظروف.",
-   "source_ref": "كود 104 · ص 176"
+   "source_ref": "كود 104 · ص 176",
+   "authored_addendum": "لا بين آبار مختلفة الظروف"
   },
   {
    "unit_id": "V9.6.080",
@@ -596,7 +601,8 @@
    "type": "concept",
    "title": "تعريفها",
    "body": "السعة النوعية هي التصريف لكل وحدة هبوط.",
-   "source_ref": "كود 104 · ص 166"
+   "source_ref": "كود 104 · ص 303",
+   "quote": "Figure 5-4 in section 5-3 shows the general relationship between specific capacity, in gallons per minute of discharge versus feet of drawdown, and transmissivity."
   },
   {
    "unit_id": "V9.6.082",
@@ -610,7 +616,8 @@
    "type": "rule",
    "title": "السعة النوعية المقارنة",
    "body": "اختبار المراحل يعطي سعة نوعية عند تصريفات مختلفة، وهي المقارنة المفيدة بين الآبار.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "authored_addendum": "وهي المقارنة المفيدة بين الآبار"
   },
   {
    "unit_id": "V9.6.084",
@@ -647,7 +654,8 @@
    "type": "check",
    "title": "كم تصريفاً قست؟",
    "body": "سعة نوعية من تصريف واحد لا تكفي للحكم على فواقد البئر.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "authored_addendum": "سعة نوعية من تصريف واحد لا تكفي للحكم على فواقد البئر."
   },
   {
    "unit_id": "V9.6.089",
@@ -675,28 +683,32 @@
    "type": "rule",
    "title": "شرط المقارنة",
    "body": "نفس طريقة التحليل ونفس نقاط القياس، وإلا فالمقارنة بلا معنى.",
-   "source_ref": "كود 104 · ص 176"
+   "source_ref": "كود 104 · ص 176",
+   "authored_addendum": "نفس طريقة التحليل ونفس نقاط القياس، وإلا فالمقارنة بلا معنى."
   },
   {
    "unit_id": "V9.6.093",
    "type": "check",
    "title": "هل عندك اختبار مرجعي؟",
    "body": "بلا اختبار عند الإنجاز لا يوجد أساس للمقارنة، ويبقى الحكم تقديرياً.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "authored_addendum": "ويبقى الحكم تقديرياً"
   },
   {
    "unit_id": "V9.6.094",
    "type": "concept",
    "title": "أثر المادة على التدهور",
    "body": "التآكل والترسيب يتأثران بمادة المصفاة، ولذلك تُختار المادة من كيمياء الماء لا من السعر.",
-   "source_ref": "كود 104 · ص 448"
+   "source_ref": "كود 104 · ص 448",
+   "authored_addendum": "ولذلك تُختار المادة من كيمياء الماء لا من السعر"
   },
   {
    "unit_id": "V9.6.095",
    "type": "mistake",
    "title": "الحكم من قياس واحد",
    "body": "قياس منسوب واحد أو تصريف واحد لا يكشف اتجاهاً، والتدهور ظاهرة زمنية.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "authored_addendum": "قياس منسوب واحد أو تصريف واحد لا يكشف اتجاهاً"
   },
   {
    "unit_id": "V9.6.096",
