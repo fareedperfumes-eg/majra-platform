@@ -30,7 +30,7 @@ def codes():
     out = set()
     with open(MAN, encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
-            c = (row.get("الكود") or "").strip()
+            c = (row.get("code") or row.get("الكود") or "").strip()
             if c:
                 out.add(c)
     return out
@@ -87,9 +87,16 @@ def check_one(arg):
                    r"(?:[٠-٩0-9]+[أ-يA-Za-z]-|[أ-يA-Za-z]-)?(?:[IVX]+[.\-])?[٠-٩0-9]+(?:[.\-][٠-٩0-9]+)*"
                    r"(?:\s+إلى\s+[٠-٩0-9]+(?:[.\-][٠-٩0-9]+)*)?"
                    r"(?:\s+\((?:فُحص|فحص|المطبوع|الباب|ملحق|خريطة)[^)]*\))?$")
+        # اسم المصدر قبل الكود مسموح («Freeze & Cherry (كود 41) · §2.6 · ص 44»)،
+        # ومقطع قسم قبل الصفحة أو وصف بعدها مسموح كذلك. الشرط الباقي:
+        # رقم الكود ظاهر، وصفحة مطبوعة ظاهرة برقم.
+        parts = [x.strip() for x in ref.split("·")]
+        code_ok = bool(re.match(r"^(?:[^()]{2,60}?\s*\()?كود\s*\d+\)?$", parts[0]))
+        page_ok = any(re.match(r"^ص\s*[٠-٩0-9]", x) for x in parts[1:])
         if not (re.match(PAGE_RE, ref)
                 or sheet_ref_ok(ref)
-                or ref.startswith("فحص ")):
+                or ref.startswith("فحص ")
+                or (code_ok and page_ok)):
             fail(f"{uid}: صيغة مصدر غير مطابقة — {ref}")
         if "المجلد" in ref and "ص" in ref:
             fail(f"{uid}: إحالة داخلية للمجلد — {ref}")
