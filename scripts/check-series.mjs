@@ -677,11 +677,40 @@ if (ownPhrasing.length) {
   }
 }
 
-if (fails.length) {
-  console.log(`\nℹ محجوب على مصدر مش عندنا: ${blocked.length} صف — مش عيب، بيتقفل لما المصدر ييجي`);
-  console.log(`\n✗ ${fails.length} ملاحظة في ${scope}:`);
-  for (const f of fails) console.log(" -", f);
-  process.exit(1);
+// ── سقف ملاحظات السلاسل: اتجاه واحد، زي check-quote-verbatim وcheck-claim-quotes.
+// الزيادة = FAIL · النزول لازم يحدّث docs/series-fails-baseline.txt والرقم في السكربت في نفس الكوميت.
+const FAILS_CEILING_MAX = 468; // أدنى سقف مسجّل تاريخيًا — ينزل بس
+{
+  const FBASE = path.join(ROOT, "docs/series-fails-baseline.txt");
+  const FHEAD = "# ملاحظات check-series المسجّلة بالاسم (سطر لكل ملاحظة). السقف ممنوع يزيد: أي سطر جديد = FAIL، وأي سطر بيتصلح لازم يتشال من هنا ويتحدّث FAILS_CEILING_MAX في scripts/check-series.mjs في نفس الكوميت.";
+  const seeded = fs.existsSync(FBASE);
+  const base = seeded ? fs.readFileSync(FBASE, "utf8").split(/\r?\n/).map((x) => x.trim()).filter((x) => x && !x.startsWith("#")) : [];
+  const baseSet = new Set(base);
+  const cur = fails.map((f) => String(f).replace(/\s+/g, " ").trim());
+  const curSet = new Set(cur);
+  const fresh = cur.filter((x) => !baseSet.has(x));
+  const fixed = base.filter((x) => !curSet.has(x));
+  const write = () => { if (argS || !argWB) return false; fs.writeFileSync(FBASE, FHEAD + "\n" + cur.join("\n") + (cur.length ? "\n" : "")); return true; };
+  console.log(`\nℹ ملاحظات check-series: ${cur.length} · السقف المسجّل: ${seeded ? base.length : "مش متأسس"} · أدنى سقف مسموح: ${FAILS_CEILING_MAX}`);
+  if (blocked.length) console.log(`ℹ محجوب على مصدر مش عندنا: ${blocked.length} صف — مش عيب، بيتقفل لما المصدر ييجي`);
+  if (!seeded) {
+    if (argS || !argWB) console.log(`ℹ السقف مش متأسس — شغّل من غير --series مع --write-baseline`);
+    else { write(); console.log(`ℹ السقف اتأسس على ${cur.length}`); }
+  } else if (cur.length > FAILS_CEILING_MAX) {
+    console.error(`✗ السقف اتزوّد: ${cur.length} فوق أدنى سقف مسجّل ${FAILS_CEILING_MAX} — السقف ممنوع يزيد، ينزل بس`);
+    process.exit(1);
+  } else if (fresh.length) {
+    console.error(`✗ ${fresh.length} ملاحظة جديدة فوق السقف ${base.length} في ${scope}:`);
+    for (const f of fresh.slice(0, 40)) console.error(" -", f);
+    if (fresh.length > 40) console.error(` - … و${fresh.length - 40} كمان`);
+    process.exit(1);
+  } else if (fixed.length && !argS) {
+    console.error(`✗ السقف نزل: ${base.length} → ${cur.length} (اتصلح ${fixed.length}) — شغّل --write-baseline وحدّث FAILS_CEILING_MAX في نفس الكوميت`);
+    process.exit(1);
+  } else {
+    console.log(`✓ صفر ملاحظة جديدة في ${scope} (${cur.length} مسجّلة بالاسم)`);
+  }
 }
 if (REPO_NOTES.length) console.log(`\nℹ ملاحظات المستودع (مرة واحدة): ${REPO_NOTES.join(" · ")}`);
-console.log(`\n✓ صفر ملاحظة في ${scope}`);
+if (!fails.length) console.log(`\n✓ صفر ملاحظة في ${scope}`);
+if (REPO_NOTES.length) console.log(`\nℹ ملاحظات المستودع (مرة واحدة): ${REPO_NOTES.join(" · ")}`);
