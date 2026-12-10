@@ -66,6 +66,53 @@ for (const f of files) {
   if (served !== claimed) fails.push(`بطاقات الموسوعة: counts.json بيقول ${claimed} واللي بيتخدم فعلًا ${served}`);
 }
 
+/* المقام الحقيقي: خام على الديسك − المخفي/المدموج = المنشور.
+   والمنشور لازم يساوي counts.json والصفحة المطبوعة، التلاتة مع بعض. */
+{
+  const AR = "٠١٢٣٤٥٦٧٨٩";
+  const toLatin = (t) => t.replace(/[٠-٩]/g, (d) => String(AR.indexOf(d)));
+  const counts = JSON.parse(fs.readFileSync(path.join(ROOT, "src", "data", "counts.json"), "utf8")).encyclopedia;
+  let raw = 0, hidden = 0;
+  const walkSrc = (dir) => {
+    if (!fs.existsSync(dir)) return;
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p2 = path.join(dir, e.name);
+      if (e.isDirectory()) walkSrc(p2);
+      else if (e.name === "cards.json") {
+        try {
+          const cards = JSON.parse(fs.readFileSync(p2, "utf8")).cards || [];
+          raw += cards.length;
+          hidden += cards.filter((c) => c.hidden === true || c.merged_into).length;
+        } catch {
+          /* ملف مش فصل */
+        }
+      }
+    }
+  };
+  walkSrc(path.join(ROOT, "content", "encyclopedia"));
+  const published = raw - hidden;
+  console.log(`ℹ المقام: خام ${raw} − مخفي/مدموج ${hidden} = منشور ${published} · counts.json ${counts.cards}`);
+  if (published !== counts.cards) fails.push(`المنشور من الملفات ${published} ≠ counts.json ${counts.cards}`);
+
+  const page = path.join(ROOT, "out", "encyclopedia", "index.html");
+  if (fs.existsSync(page)) {
+    // الصفحة مبنية من شرائح React: النص متقسم على عناصر، فبنشيل الوسوم والاقتباس والفواصل قبل المطابقة.
+    const html = toLatin(fs.readFileSync(page, "utf8"))
+      .replace(/<[^>]+>/g, " ")
+      .replace(/[\\"',]/g, " ")
+      .replace(/\s+/g, " ");
+    const m = /(\d+)\s*بطاقة في\s*(\d+)\s*مجلدات و\s*(\d+)\s*فصلًا/.exec(html);
+    if (m) {
+      const [, pc, pv, pch] = m;
+      console.log(`ℹ الصفحة المطبوعة: ${pc} بطاقة · ${pv} مجلدات · ${pch} فصلًا`);
+      if (Number(pc) !== counts.cards) fails.push(`الصفحة بتعرض ${pc} بطاقة وcounts.json بيقول ${counts.cards}`);
+      if (Number(pch) !== counts.chapters) fails.push(`الصفحة بتعرض ${pch} فصلًا وcounts.json بيقول ${counts.chapters}`);
+    } else {
+      fails.push("مش لاقي سطر «N بطاقة في M مجلدات وK فصلًا» في out/encyclopedia/index.html — الرقم اللي المستخدم بيقراه مش مقيس");
+    }
+  }
+}
+
 /* ملفات البيانات: عدد المنصة ما يتكتبش فيها كمان («counts» مكتوبة بالإيد). */
 {
   for (const f of fs.readdirSync(path.join(ROOT, "src/data")).filter((n) => /^lessons?\.ts$|^lesson-.*\.ts$/.test(n))) {
