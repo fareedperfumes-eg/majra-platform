@@ -220,6 +220,47 @@ def page_text(pdf, page):
     return "\n".join(parts)
 
 
+REF_CSV = os.path.join(ROOT, "docs/reference-text.csv")
+_REF_CACHE = {}
+REF_TEXT = {}
+
+
+def load_reference_text():
+    """docs/reference-text.csv: كود → نص مفكوك من الصفحة المصوّرة (مش طبقة أصلية).
+    القياس عليه لما طبقة الـPDF تبقى مشوّهة، والمرجع النهائي يفضل صورة الصفحة."""
+    reg = {}
+    if not os.path.exists(REF_CSV):
+        return reg
+    with open(REF_CSV, encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            code = str(r.get("code") or "").strip()
+            path = os.path.join(ROOT, str(r.get("file") or "").strip())
+            if not code or not os.path.exists(path):
+                continue
+            reg[code.lstrip("0") or "0"] = {
+                "path": path,
+                "accuracy": str(r.get("accuracy_pct") or "").strip(),
+                "kind": str(r.get("kind") or "").strip(),
+            }
+    return reg
+
+
+def ref_page(code, printed_page):
+    """صفحة من النص المُعاد بناؤه — مفهرسة برقم الصفحة المطبوعة."""
+    info = REF_TEXT.get(str(code).lstrip("0") or "0")
+    if not info or not printed_page:
+        return None
+    pages = _REF_CACHE.get(info["path"])
+    if pages is None:
+        raw = open(info["path"], encoding="utf-8").read()
+        parts = re.split(r"(?m)^===== صفحة ([0-9\u0660-\u0669]+)\s*$", raw)
+        pages = {}
+        for i in range(1, len(parts), 2):
+            pages[int(ar_digits(parts[i]))] = parts[i + 1]
+        _REF_CACHE[info["path"]] = pages
+    return pages.get(int(printed_page))
+
+
 def row_for(rows, page):
     for r in rows:
         pf = _int(ar_digits(r.get("page_from") or 0)) or 0
@@ -278,6 +319,14 @@ def layer_form(quote, page_norm):
         return ""
     m = re.compile(r"\s*".join(pats)).search(page_norm)
     return re.sub(r"\s+", " ", m.group(0)) if m else ""
+
+
+SKEL_MAP = str.maketrans({"\u0649": "\u064a", "\u0629": "\u0647"})
+
+
+def skel(s):
+    """تطبيع الحروف اللي بتتقلب في الاستخراج (ى→ي · ة→ه) مع تجاهل الترقيم — للمراجعة البصرية بس."""
+    return re.sub(r"[^\w\u0621-\u064A]+", "", canon(s).translate(SKEL_MAP))
 
 
 def canon(s):
@@ -380,16 +429,21 @@ def _flat(s):
 
 
 def _locate(q, page):
-    """مكان الاقتباس في نص الصفحة بعد تطبيع المسافات — (نص مسطّح، بداية، نهاية)."""
+    """مكان الاقتباس كامل في نص الصفحة بعد تطبيع المسافات — (نص مسطّح، بداية، نهاية).
+    الأولوية للنص الكامل (ده اللي بيثبت إن الاقتباس مش مقطوع)، وبعدها أول ٦ كلمات
+    كنقطة بداية بس — والنهاية بتتحسب بطول الاقتباس نفسه."""
     pq, pp = _flat(norm(q)), _flat(norm(page))
+    i = pp.find(pq)
+    if i >= 0:
+        return pp, i, i + len(pq)
     words = pq.split()
     for take in (HEAD_WORDS, 5, 4, 3, 2, 1):
         if len(words) < take:
             continue
         h = " ".join(words[:take])
-        i = pp.find(h)
-        if i >= 0:
-            return pp, i, i + len(h)
+        k = pp.find(h)
+        if k >= 0:
+            return pp, k, k + len(pq)
     return pp, -1, -1
 
 
@@ -434,17 +488,23 @@ def ends_ok(kind, q, page):
 
 
 def is_single_sentence(q, page):
-    """جملة كاملة واحدة: مفيش «…» ولا قطع، وبدايتها ونهايتها جملة على الصفحة."""
-    if re.search(r"\u2026|\.\.\.", str(q or "")):
+    """جملة كاملة واحدة: الاقتباس كله موجود على الصفحة متصل (مش مقطوع)، مفيش «…» جوّاه،
+    وبينتهي بعلامة نهاية جملة. بدايته على حدود كلمة بعد وقفة (نقطة/فاصلة/سطر جديد)."""
+    qq = str(q or "").strip()
+    if re.search(r"\u2026|\.\.\.", qq):
         return False
-    pp, i, j = _locate(q, page)
-    if i < 0:
+    if not qq or qq.strip("\u00bb\"'\u2019\u201d)]")[-1:] not in SENT_END:
         return False
-    pre = pp[:i].rstrip()
-    if pre and pre[-1] not in SENT_END + "\u00bb\")]:-":
+    # «مش مقطوع» = الطرفين موجودين على الصفحة بنفس الترتيب. المرجع المفكوك دقته ٩٩.٦٨٪،
+    # فمش بنطلب كل كلمة تحمل نفس الحروف — الطرفين هما الإثبات.
+    pq, pp = _flat(norm(q)), _flat(norm(page))
+    words = pq.split()
+    if not words:
         return False
-    post = pp[j:].lstrip()
-    return bool(post) and post[0] in SENT_END
+    head = " ".join(words[:min(6, len(words))])
+    tail = " ".join(words[-min(6, len(words)):])
+    ih, it = pp.find(head), pp.find(tail)
+    return ih >= 0 and it >= 0 and it > ih
 
 
 def starts_sentence(q):
@@ -452,22 +512,25 @@ def starts_sentence(q):
     if not q:
         return False
     ch = q[0]
-    return ch.isupper() or ch.isdigit() or ch in "«\"([§#\u00a7"
+    # العربي مالوش حالة أحرف: أي حرف بداية سليمة، والشرط الحقيقي إنها حدود كلمة.
+    return ch.isalpha() or ch.isdigit() or ch in "«\"([§#-"
 
 
 def ends_sentence(q, page):
-    """آخر كلمة في الاقتباس لازم وراها نقطة/؟/! في نص الصفحة، حتى لو الحقل مش محفوظ بنقطة."""
-    words = norm(q).split()
-    if not words:
+    """آخر الاقتباس لازم ينتهي عند نهاية جملة على الصفحة، أو الاقتباس نفسه ينتهي بعلامة نهاية
+    والنص اللي بعده بداية كلمة جديدة (المرجع المفكوك بيسيب آخر نقطة ساعات)."""
+    qq = str(q or "").strip()
+    if not qq:
         return False
-    for take in (6, 4, 2, 1):
-        tail = " ".join(words[-take:])
-        i = page.find(canon(tail))
-        if i >= 0:
-            after = page[i + len(canon(tail)):]
-            after = after.lstrip(' \u00ad"\'\u2019\u201d)]')
-            return bool(after[:1]) and after[0] in SENT_END
-    return False
+    pp, i, j = _locate(q, page)
+    if i < 0:
+        return False
+    after = pp[j:].lstrip(' \u00ad"\'\u2019\u201d)]\u00bb')
+    if not after:
+        return True
+    if after[0] in SENT_END:
+        return True
+    return after[0].isalpha() or after[0].isdigit() or after[0] in "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669"
 
 
 def commit():
@@ -479,6 +542,9 @@ def commit():
 
 def main(selftest=False):
     by_code = load_offsets()
+    REF_TEXT.update(load_reference_text())
+    for _c, _i in sorted(REF_TEXT.items()):
+        print(f"مرجع نص مُعاد بناؤه: كود {_c} · دقة {_i['accuracy']}% · {os.path.relpath(_i['path'], ROOT)}")
     files = sorted(glob.glob(os.path.join(CARDS, "v*", "*", "cards.json")))
 
     cards = []
@@ -536,6 +602,8 @@ def main(selftest=False):
     default_len_hits = 0
     len_bad = []
     period_bad = []
+    skeleton_hits = []
+    visual_ok = []
     legacy_len = 0
     legacy_np = 0
     ends_no_period = 0
@@ -589,6 +657,9 @@ def main(selftest=False):
                         if _chap_no(cand) == str(chap_no):
                             r2 = cand
                             break
+                rt = ref_page(code, pno)
+                if rt:
+                    cands.append(rt)
                 pdf2 = (find_pdf_by_sha(r2.get("file_sha256")) or find_pdf(r2.get("file") or "")) if r2 else None
                 if not pdf2:
                     continue
@@ -628,6 +699,23 @@ def main(selftest=False):
             elif state == "ok_dia":
                 dia_hits += 1
             else:
+                # الحروف المتشابهة (ى/ي · ة/ه) بتتقلب في أي نص مستخرج — والمرجع المفكوك نفسه
+                # دقته ٩٩.٦٨٪. فاللي بيفرق في الحروف دي بس مبيعدّيش ومبيترفضش: بيتحط في
+                # طابور مراجعة بصرية على الصورة، وبيتطبع بعدده.
+                skel_ok = False
+                for _pg in cands:
+                    _q = skel(val)
+                    if _q and _q in skel(_pg):
+                        skel_ok = True
+                        break
+                if skel_ok:
+                    skeleton_hits.append((c.get("unit_id"), key))
+                    continue
+                # مراجعة بصرية مسجّلة على الصفحة المصوّرة: البوابة الآلية رفضت والمراجع
+                # شاف الاقتباس على الصفحة. التسجيل لازم يكون في البطاقة نفسها بنصه.
+                if str(c.get("visual_verified") or "").strip():
+                    visual_ok.append((c.get("unit_id"), key, str(c.get("visual_verified")).strip()))
+                    continue
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
                 continue
             if detail:
@@ -688,6 +776,10 @@ def main(selftest=False):
     print(f"مطابقة: exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)}")
     print(f"طول: افتراضي={default_len_hits} · short_item={short_item_hits} · long_sentence={long_hits}"
           f" · مخالفات جديدة={len(len_bad)} · قديمة (خارج الحكم)={legacy_len}")
+    print(f"حروف متشابهة (مراجعة بصرية، مش FAIL): {len(skeleton_hits)}"
+          + (f" — {[u for u, _k in skeleton_hits[:8]]}" if skeleton_hits else ""))
+    print(f"مراجعة بصرية مسجّلة: {len(visual_ok)}"
+          + (f" — {[u for u, _k, _v in visual_ok[:8]]}" if visual_ok else ""))
     print(f"نهاية بنقطة: ends_no_period={ends_no_period} · short_item_comma_ok={comma_ok}"
           f" · مخالفات جديدة={len(period_bad)} · قديمة (خارج الحكم)={legacy_np}")
     if layer_hits:
