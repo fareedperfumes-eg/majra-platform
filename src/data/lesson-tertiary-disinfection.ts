@@ -17,7 +17,6 @@ export const tertiaryDisinfectionLesson: Lesson = {
   summary:
     "المعالجة الثلاثية بتضيف خطوة على الثانوية لتحسين جودة الناتج، والتطهير بيقتل الممرضات قبل الصرف. الاتنين ليهم أرقام تصميم واضحة: معدلات تحميل للترشيح الدقيق، وجرعات كلور حسب نوع المعالجة، و15 دقيقة تلامس، وحدود نضارة للـUV.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 30,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

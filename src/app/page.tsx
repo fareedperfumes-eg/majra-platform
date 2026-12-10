@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { iso } from "@/lib/bidi";
 import { ar } from "@/lib/ar";
+import { readingMinutes } from "@/lib/reading";
 import { tracks } from "@/data/tracks";
 import { lessons, publishedLessons } from "@/data/lessons";
 import { selfStats } from "@/data/self-stats";
@@ -8,6 +9,7 @@ import { TrackCard } from "@/components/home/TrackCard";
 
 export default function HomePage() {
   const featured = publishedLessons[0];
+  const demoQuiz = featured?.quiz?.length ?? 0;
 
   const stats = [
     { label: "مسارات تعليمية", value: tracks.length, note: "من التأسيس للبحث" },
@@ -72,7 +74,7 @@ export default function HomePage() {
               >
                 <dt className="text-[11px] font-semibold text-white/60">{stat.label}</dt>
                 <dd className="num mt-1 font-display text-3xl font-extrabold text-white">
-                  {stat.value}
+                  {ar(stat.value)}
                 </dd>
                 <dd className="mt-1 text-[12px] font-semibold text-majra-aqua">{stat.note}</dd>
               </div>
@@ -85,7 +87,7 @@ export default function HomePage() {
         <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
           <div>
             <p className="eyebrow">المسارات الـ{ar(tracks.length)}</p>
-            <h2 className="section-title mt-1">عمود فقري واحد، ست مستويات</h2>
+            <h2 className="section-title mt-1">عمود فقري واحد، {ar(tracks.length)} مستويات</h2>
           </div>
           <Link href="/lessons/" className="text-xs font-bold text-accent-strong link-underline">
             كل الدروس
@@ -105,7 +107,7 @@ export default function HomePage() {
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="chip">{featured.level}</span>
-                <span className="chip">{ar(featured.minutes)} دقيقة</span>
+                <span className="chip">≈ {ar(readingMinutes(featured))} دقيقة قراءة</span>
               </div>
               <h2 className="mt-4 font-display text-2xl font-extrabold leading-snug text-ink md:text-3xl">
                 {featured.title}
@@ -139,7 +141,7 @@ export default function HomePage() {
                   <span className="text-accent">04</span> تحذير حدود المعادلة
                 </li>
                 <li className="flex gap-2">
-                  <span className="text-accent">05</span> اختبار من أربع أسئلة
+                  <span className="text-accent">05</span> اختبار من {ar(demoQuiz)} أسئلة
                 </li>
               </ul>
             </div>

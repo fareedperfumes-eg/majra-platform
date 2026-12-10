@@ -14,7 +14,6 @@ export const rapidSandFiltersLesson: Lesson = {
   summary:
     "الترشيح هو آخر حاجز قبل التطهير: معدل الترشيح، عمق الرمل وحجمه الفعّال ومعامل انتظامه، وسط الأنثراسيت والمتعدد الطبقات، الحصى، عدد المرشحات بمعادلة 2.7 جذر Q، وحدود حجم الوحدة والغسيل العكسي.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 34,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

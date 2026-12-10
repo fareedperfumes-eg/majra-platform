@@ -56,7 +56,9 @@ export type LocalAdmin = {
   subscriptions: LocalSubscription[];
 };
 
-const ITER = 120000;
+export const ITER = 120000;
+/** بعد كام يوم من غير نسخة احتياطية يظهر التنبيه. */
+export const BACKUP_REMINDER_DAYS = 7;
 
 export function readJSON<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;

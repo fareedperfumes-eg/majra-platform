@@ -5,10 +5,11 @@ import { tracks } from "@/data/tracks";
 import { lessons } from "@/data/lessons";
 import { contentStats } from "@/lib/content-stats";
 import { ar } from "@/lib/ar";
+import { readingMinutes } from "@/lib/reading";
 
 export const metadata: Metadata = {
   title: "المسارات والدروس",
-  description: "ستة مسارات تعليمية، الدروس المنشورة بتفتح والباقي قيد التأليف، بلا صفحة فاضية.",
+  description: `${ar(String(contentStats.courses))} مسارات تعليمية، الدروس المنشورة بتفتح والباقي قيد التأليف، بلا صفحة فاضية.`,
 };
 
 export default function LessonsPage() {
@@ -65,7 +66,7 @@ export default function LessonsPage() {
                     >
                       <div className="flex items-center gap-2">
                         <span className="chip">{lesson.level}</span>
-                        <span className="chip">{ar(lesson.minutes)} دقيقة</span>
+                        <span className="chip">≈ {ar(readingMinutes(lesson))} دقيقة قراءة</span>
                       </div>
                       <h3 className="mt-3 font-display text-base font-bold leading-snug text-ink">
                         {lesson.title}

@@ -15,7 +15,6 @@ export const secondaryClarifierLesson: Lesson = {
   summary:
     "درس مبني على الفصل 70 من معايير Ten States طبعة 2014: العمق الأدنى، معدل التدفق السطحي، معدل التحميل الصلب، قاعدة «خد الأكبر»، ثم مثال محلول كامل مع حساب تحقق داخلي.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 35,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

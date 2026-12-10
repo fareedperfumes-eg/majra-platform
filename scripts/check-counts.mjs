@@ -41,7 +41,38 @@ for (const f of files) {
   });
 }
 
+/* تطابق مع اللي بيتخدم فعلًا: عدد بطاقات الموسوعة لازم يساوي مجموع بطاقات
+   public/data/encyclopedia (المخفية والمدموجة مش بتتخدم هناك). */
+{
+  const encDir = path.join(ROOT, "public", "data", "encyclopedia");
+  let served = 0;
+  const walkEnc = (dir) => {
+    if (!fs.existsSync(dir)) return;
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p2 = path.join(dir, e.name);
+      if (e.isDirectory()) walkEnc(p2);
+      else if (e.name.endsWith(".json") && e.name !== "search-index.json") {
+        try {
+          const d = JSON.parse(fs.readFileSync(p2, "utf8"));
+          if (Array.isArray(d.cards)) served += d.cards.length;
+        } catch {
+          /* ملف مش فصل */
+        }
+      }
+    }
+  };
+  walkEnc(encDir);
+  const claimed = JSON.parse(fs.readFileSync(path.join(ROOT, "src", "data", "counts.json"), "utf8")).encyclopedia.cards;
+  if (served !== claimed) fails.push(`بطاقات الموسوعة: counts.json بيقول ${claimed} واللي بيتخدم فعلًا ${served}`);
+}
+
 /* ملفات البيانات: عدد المنصة ما يتكتبش فيها كمان («counts» مكتوبة بالإيد). */
+{
+  for (const f of fs.readdirSync(path.join(ROOT, "src/data")).filter((n) => /^lessons?\.ts$|^lesson-.*\.ts$/.test(n))) {
+    const les = fs.readFileSync(path.join(ROOT, "src/data", f), "utf8");
+    if (/^\s*minutes:/m.test(les)) fails.push(`src/data/${f}: فيها «minutes» مكتوبة بالإيد — المدة بتتحسب من عدد الكلمات ÷ ١٥٠ (src/lib/reading.ts)`);
+  }
+}
 for (const rel of ["src/data/curriculum.ts", "src/data/courses.ts"]) {
   const src = fs.existsSync(path.join(ROOT, rel)) ? fs.readFileSync(path.join(ROOT, rel), "utf8") : "";
   if (/^\s*"counts":\s*\[/m.test(src)) fails.push(`${rel}: فيها مصفوفة «counts» مكتوبة بالإيد — الأعداد من src/data/counts.json`);

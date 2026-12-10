@@ -146,6 +146,8 @@ for (const dir of vols) {
 // مفيش بطاقة بتتحرك، والمجلدات وروابط /encyclopedia/v<N>/<chapter>/ ما تتغيّرش.
 // الحارس: كل فصل لازم يكون تحت موضوع واحد بالضبط — فصل ساقط أو مكرر = فشل البناء.
 const topics = [];
+const AR_DIGITS = "٠١٢٣٤٥٦٧٨٩";
+const arD = (n) => String(n).replace(/\d/g, (d) => AR_DIGITS[Number(d)]);
 const topicOf = {};
 const topicSpecPath = path.join(SRC, "topics.json");
 if (!fs.existsSync(topicSpecPath)) {
@@ -192,6 +194,15 @@ if (!fs.existsSync(topicSpecPath)) {
       if (rows.length) groups.push({ v: g.v, titleAr: vol.titleAr, chapters: rows, count: groupCards });
       cardTotal += groupCards;
     }
+    /* عدد الفصول بدون مقدمة المجلد (ch00) — النص بيقول «خمسة فصول ومعاها المقدمة». */
+    const chaptersNoIntro = chapterTotal - groups.reduce((a, g) => a + g.chapters.filter((c) => c.key === "ch00").length, 0);
+    const fillCounts = (text) =>
+      String(text ?? "")
+        .replace(/\{\{volumes\}\}/g, arD(groups.length))
+        .replace(/\{\{chaptersNoIntro\}\}/g, arD(chaptersNoIntro))
+        .replace(/\{\{chapters\}\}/g, arD(chapterTotal));
+    for (const out of [fillCounts(t.summary), fillCounts(t.note)])
+      if (/\{\{[a-zA-Z]+\}\}/.test(out)) fail(`${where}: placeholder مش معروف في نص الموضوع — ${out.match(/\{\{[a-zA-Z]+\}\}/)[0]}`);
     if (t.status === "gap" && chapterTotal > 0)
       fail(`${where}: موضوع status=gap مالوش فصول — أي فصل بيتكلم عن الموضوع بيتحسب في فصوله`);
 
@@ -227,8 +238,8 @@ if (!fs.existsSync(topicSpecPath)) {
       titleAr: t.titleAr,
       titleEn: t.titleEn ?? "",
       status: t.status ?? "core",
-      summary: t.summary ?? "",
-      note: t.note ?? "",
+      summary: fillCounts(t.summary),
+      note: fillCounts(t.note),
       volumes: groups,
       chapters: chapterTotal,
       cards: cardTotal,

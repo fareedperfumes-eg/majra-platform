@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { AccountPanel } from "@/components/local/AccountPanel";
+import { ar } from "@/lib/ar";
+import { ITER } from "@/lib/local";
 
 export const metadata: Metadata = {
   title: "الحساب المحلي",
@@ -15,7 +17,7 @@ export default function AccountPage() {
         <h1 className="section-title mt-1">حسابك المحلي</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           حساب واحد على المتصفح ده، بكلمة سر ومفتاح استرجاع. كلمة السر بتتحوّل لبصمة PBKDF2-SHA256
-          بملح عشوائي ١٢٠ ألف مرة، ومفتاح الاسترجاع بيتحفظ بصمته بس. مفيش خادم بيستقبل حاجة، ومفيش بريد
+          بملح عشوائي {ar(ITER)} مرة، ومفتاح الاسترجاع بيتحفظ بصمته بس. مفيش خادم بيستقبل حاجة، ومفيش بريد
           استرجاع.
         </p>
       </header>

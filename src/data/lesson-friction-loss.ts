@@ -16,7 +16,6 @@ export const frictionLossLesson: Lesson = {
   summary:
     "درس من فصل الأنابيب في دليل NRCS: معادلة دارسي–فايسباخ، رقم رينولدز وحدود الأنظمة، الخشونة المطلقة للمواد، معامل الاحتكاك في السريان الصفحي والمضطرب، وصيغة التصرف، مع مثال 4-6 محلول بالأرقام.",
   level: "LEVEL 2 · أساسيات",
-  minutes: 35,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

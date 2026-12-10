@@ -14,7 +14,6 @@ export const disinfectionLesson: Lesson = {
   summary:
     "التطهير مش مجرد إضافة كلور: طلب الكلور، والمتبقي الحر والمتحد، والكلورامينات، ونقطة الانكسار، والحدود الدنيا للمتبقي في الشبكة. الدرس ده بيقرا البند 2-7 ويحسب جرعة انكسار من نسبة الأمونيا.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 32,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

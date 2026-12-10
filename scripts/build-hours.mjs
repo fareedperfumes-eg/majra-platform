@@ -72,6 +72,8 @@ export function computeHours() {
   for (const f of walk(path.join(ROOT, "content", "encyclopedia"), (n) => n === "cards.json")) {
     const d = JSON.parse(fs.readFileSync(f, "utf8"));
     for (const c of d.cards ?? []) {
+      /* نفس قاعدة build-encyclopedia: المخفية والمدموجة مش بتتخدم على المنصة. */
+      if (c.hidden === true || c.merged_into) continue;
       cards += 1;
       words += `${c.title ?? ""} ${c.body ?? ""}`.split(/\s+/).filter(Boolean).length;
     }

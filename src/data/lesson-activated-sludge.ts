@@ -19,7 +19,6 @@ export const activatedSludgeLesson: Lesson = {
   summary:
     "البند 92 من معايير Ten States بيحكم الحمأة المنشطة بخمسة أرقام: حمل عضوي على حجم الحوض، نسبة غذاء/أحياء، تركيز مواد صلبة في المخلوط، أكسجين مطلوب، ونسبة إرجاع حمأة. الدرس ده بيربطهم ببعض وبيطلع منهم حجم الحوض واحتياج الهوا في مثال محلول.",
   level: "LEVEL 4 · تصميم",
-  minutes: 36,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

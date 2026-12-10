@@ -1,4 +1,15 @@
 {
  "src/app/courses/[id]/page.tsx:{c.series[0]?.ar}": "اسم سلسلة، مش رقم — الـ[0] هو فهرس المصفوفة",
- "src/app/lectures/page.tsx:{items.length}": "رسالة خطأ للمطوّر في throw، مش بتتعرض للمستخدم"
+ "src/app/lectures/page.tsx:{items.length}": "رسالة خطأ للمطوّر في throw، مش بتتعرض للمستخدم",
+ "src/app/projects/page.tsx:٣": "تسمية مستوى ثابت في بيانات المشروع (مستوى ٣)",
+ "src/app/status/page.tsx:٠": "قيمة مثال في وصف اختبار (موضع ٠:٤٥)",
+ "src/app/status/page.tsx:٤٥": "قيمة مثال في وصف اختبار (٠:٤٥)",
+ "src/app/status/page.tsx:0": "قيمة مثال في وصف اختبار (0:45)",
+ "src/app/status/page.tsx:45": "قيمة مثال في وصف اختبار (0:45)",
+ "src/app/status/page.tsx:٣٩٠": "عرض الشاشة اللي اتجرّب عليه الاختبار",
+ "src/components/calculators/FroudeCalculator.tsx:0": "رقم حد نظام التدفق (فرود) — التصنيف نفسه",
+ "src/components/calculators/FroudeCalculator.tsx:1": "رقم حد نظام التدفق (فرود) — التصنيف نفسه",
+ "src/components/calculators/FroudeCalculator.tsx:2": "رقم حد نظام التدفق (فرود) — التصنيف نفسه",
+ "src/components/calculators/ManningCalculator.tsx:90": "مثال في تلميح الحاسبة (0.0009 = 90 سم/كم)",
+ "src/components/calculators/ManningCalculator.tsx:3": "مدى هندسي معلن (0.3–3 م/ث) مش عدد منصة"
 }

@@ -14,7 +14,6 @@ export const coagulationLesson: Lesson = {
   summary:
     "الغرويات في مياه المصدر صغيرة لدرجة إن الترسيب لوحده مش بيشيلها. التلبيد بيكسر القوى اللي بتباعدها، والتنديف بيجمّعها في ندفة كبيرة تقدر تغرق. الدرس ده بيقرا البند 2-4: الملبّدات، وpH الأمثل، ومعايير G وGt بالحساب.",
   level: "LEVEL 3 · تخصصي",
-  minutes: 32,
   status: "PUBLISHED",
   updatedAt: "2026-12-07",
   published: true,

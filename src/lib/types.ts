@@ -144,7 +144,6 @@ export interface Lesson {
   subtitle: string;
   summary: string;
   level: string;
-  minutes: number;
   status: ContentStatus;
   updatedAt: string;
   published: boolean;
