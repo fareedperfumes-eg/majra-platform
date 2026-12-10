@@ -64,7 +64,8 @@
    "title": "هل تعرف مادة الخزان قبل الاختبار؟",
    "body": "مدة الاختبار تُقدَّر من مادة الخزان من السجلات والعينات، لا من عادة أو من وقت متاح.",
    "source_ref": "كود 104 · ص 200",
-   "authored_addendum": "لا من عادة أو من وقت متاح"
+   "authored_addendum": "لا من عادة أو من وقت متاح",
+   "quote": "To estimate the nature of the aquifer materials, the well logs and sample cuttings should be carefully examined. From this examination, the minimum planned time for a test should be estimated on the basis of the following tabulation:"
   },
   {
    "unit_id": "V9.6.009",
@@ -99,7 +100,8 @@
    "type": "number",
    "title": "ما تقوله التجربة",
    "body": "مضاعفة القطر قد تزيد العائد في بعض الحالات حتى 25%.",
-   "source_ref": "كود 104 · ص 168 إلى 169"
+   "source_ref": "كود 104 · ص 168 إلى 169",
+   "quote": "Experience has indicated, however, that doubling the diameter of wells will, in some instances, result in an increase in yield of as much as 25 percent."
   },
   {
    "unit_id": "V9.6.014",
@@ -148,7 +150,8 @@
    "type": "rule",
    "title": "أرخص زيادة في العائد",
    "body": "إن توفرت سماكة إضافية، فأرخص طريقة هي زيادة العمق أو نسبة الفتح أو الاثنين.",
-   "source_ref": "كود 104 · ص 169 إلى 170"
+   "source_ref": "كود 104 · ص 169 إلى 170",
+   "quote": "But in either case, if sufficient additional aquifer thickness is available, the least expensive way to increase specific capacity and yield is usually to increase either the depth of the well, the percentage of open hole, or both, if possible (Bentall, 1963)."
   },
   {
    "unit_id": "V9.6.021",
@@ -478,9 +481,10 @@
    "unit_id": "V9.6.064",
    "type": "mistake",
    "title": "التطوير بالضخ الزائد فقط",
-   "body": "يترك النصف السفلي من المصفاة غير مطوّر، ويستمر ضخ الرمل عند كل تشغيل لشهور.",
+   "body": "التطوير بالضخ الزائد يتركز في الربع أو النصف العلوي من المصفاة، ويستمر ضخ الرمل عند كل تشغيل لشهور.",
    "source_ref": "كود 104 · ص 508",
-   "authored_addendum": "يترك النصف السفلي من المصفاة غير مطوّر"
+   "authored_addendum": "تقدير مننا: النصف السفلي يبقى أقل تطويرًا.",
+   "quote": "The pump is normally set above the top of the screen; hence, development is primarily concentrated in the upper one-quarter or one-half the screen length. … A well so developed may pump sand for several minutes each time the pump is started. This may continue for months or even years"
   },
   {
    "unit_id": "V9.6.065",
