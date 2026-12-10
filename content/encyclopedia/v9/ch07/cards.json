@@ -343,7 +343,7 @@
     {
       "unit_id": "V9.7.043",
       "type": "concept",
-      "title": "المرجع يتحرك مع الزمن",
+      "title": "المنسوب المرجعي يتحرك مع الزمن",
       "body": "في المسألة العابرة تتغيّر المناسيب المرجعية مع كل خطوة زمنية: نهاية كل خطوة تصبح مرجعًا للخطوة التالية، وكلها مرتبطة ضمنيًا بالشرط الابتدائي.",
       "source_ref": "كود 61 · ص 10",
       "quote": "as new sets of head values are calculated for each time step, the reference heads continually change and equal the calculated heads at the end of the preceding time step… indirectly related to the initial heads"
