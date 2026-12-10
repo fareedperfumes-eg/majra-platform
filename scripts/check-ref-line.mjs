@@ -48,7 +48,10 @@ for (const s of sample) {
   if (expectPage && !text.includes(expectPage)) { hasCode++; bad.push(`${s.id} · السطر مش فيه الصفحة «${expectPage}»: ${text.slice(0, 40)}`); continue; }
   // رأس البطاقة (قبل العنوان) لازم يكون التصنيف بس: مفيش معرّف ولا مسلسل ولا صفحة.
   const headEnd = block.indexOf('<h2');
-  const head = (headEnd > 0 ? block.slice(0, headEnd) : block.slice(0, 400)).replace(/<[^>]+>/g, ' ');
+  // سمة `id` على <article> مش عرض — بنشيلها قبل الفحص عشان ما تتقراش كمعرّف ظاهر.
+  const head = (headEnd > 0 ? block.slice(0, headEnd) : block.slice(0, 400))
+    .replace(/\bid="[^"]*"/g, ' ')
+    .replace(/<[^>]+>/g, ' ');
   const chip = head.replace(/\s+/g, ' ').trim();
   // الشيب = التصنيف بس: مفيش صفحة ولا مسلسل ولا معرّف (الصفحة مرة واحدة في سطر المصدر).
   // اليمين بيعرض المعرّف لوحده: مفيش «·» ولا مسلسل ولا صفحة (الصفحة مرة واحدة في سطر المصدر).
