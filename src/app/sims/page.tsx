@@ -13,7 +13,7 @@ export default function SimsPage() {
     <div className="space-y-6">
       <header>
         <p className="eyebrow">المختبر · المحاكيات</p>
-        <h1 className="section-title mt-1">{sims.length} محاكاة، كل واحدة تحسب أمامك</h1>
+        <h1 className="section-title mt-1">{ar(sims.length)} محاكاة، كل واحدة تحسب أمامك</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           كل محاكاة صفحة مستقلة: تحرّك مدخلًا، فيتغيّر الرسم والأرقام من المعادلة المكتوبة على الصفحة نفسها.
           المحاكيات منقولة من النسخة القديمة بمحركها كما هو، مش معاد بناؤها.

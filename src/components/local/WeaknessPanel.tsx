@@ -6,6 +6,7 @@ import { examHistory, weakness } from "@/lib/local";
 import { formatDateTimeAr } from "@/lib/format";
 
 import { MIN_TOPIC_QUESTIONS } from "@/lib/quiz";
+import { ar } from "@/lib/ar";
 const MIN = MIN_TOPIC_QUESTIONS;
 
 export function WeaknessPanel() {
@@ -61,7 +62,7 @@ export function WeaknessPanel() {
       <section className="card p-4">
         <p className="text-[12px] font-bold text-ink">المواضيع مرتبة من الأضعف</p>
         <p className="mt-1 text-[11px] leading-6 text-muted">
-          الموضوع محتاج {MIN} أسئلة على الأقل عشان يتحسب ضعيف أو قوي. الأقل من كده مكتوب عليه «محتاج
+          الموضوع محتاج {ar(MIN)} أسئلة على الأقل عشان يتحسب ضعيف أو قوي. الأقل من كده مكتوب عليه «محتاج
           أسئلة أكتر» بدل ما نخمّن.
         </p>
         <ul className="mt-3 space-y-2">
@@ -90,7 +91,7 @@ export function WeaknessPanel() {
 
       {data.stats.length > 0 && data.stats.every((s) => s.total < MIN) ? (
         <p className="rounded-md border border-accent/40 bg-accent-soft px-3 py-2 text-[11px] leading-6 text-ink">
-          <span className="font-bold">اقرأ الرقم ده صح:</span> الإصابة {pct}% جاية من جولة واحدة، وكل
+          <span className="font-bold">اقرأ الرقم ده صح:</span> الإصابة {ar(pct)}% جاية من جولة واحدة، وكل
           موضوع فيها عليه سؤال واحد. الأسئلة دي مش كفاية تحكم على مستواك في أي موضوع، عشان كده كل
           موضوع مكتوب عليه «محتاج أسئلة أكتر» مش «ضعيف». حل جولتين تلاتة زيادة والتحليل يبقى له معنى.
         </p>

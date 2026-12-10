@@ -17,6 +17,7 @@ import {
   backupAgeDays,
   markBackup,
 } from "@/lib/local";
+import { ar } from "@/lib/ar";
 
 type Mode = "register" | "login" | "recover" | "manage";
 
@@ -269,7 +270,7 @@ export function AccountPanel() {
             <span className="font-bold">تنبيه نسخة احتياطية:</span>{" "}
             {backupAge === null
               ? "معملتش نسخة احتياطية على الجهاز ده لحد الآن."
-              : `آخر نسخة كانت من ${backupAge} يوم.`}{" "}
+              : `آخر نسخة كانت من ${ar(backupAge)} يوم.`}{" "}
             خد نسخة دلوقتي — ده تنبيه مش نسخ تلقائي: المتصفح ما بينسخش نفسه لوحده، والنسخ التلقائي
             محتاج خادم.
           </p>
@@ -293,10 +294,10 @@ export function AccountPanel() {
                 if (!f) return;
                 const text = await f.text();
                 const r = restore(text);
-                setImportNote(`${f.name} · ${text.length} حرف · ${r.ok ? `اترجعت ${r.keys} مجموعة` : r.error}`);
+                setImportNote(`${f.name} · ${ar(text.length)} حرف · ${r.ok ? `اترجعت ${ar(r.keys)} مجموعة` : r.error}`);
                 setMsg(
                   r.ok
-                    ? { kind: "ok", text: `اترجعت ${r.keys} مجموعة بيانات.` }
+                    ? { kind: "ok", text: `اترجعت ${ar(r.keys)} مجموعة بيانات.` }
                     : { kind: "err", text: r.error || "فشل الاسترجاع." },
                 );
                 refresh();

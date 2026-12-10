@@ -258,7 +258,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
       <header className="card p-5 md:p-6">
         <div className="flex flex-wrap items-center gap-2">
           <span className="chip">{lesson.level}</span>
-          <span className="chip">{lesson.minutes} دقيقة</span>
+          <span className="chip">{ar(lesson.minutes)} دقيقة</span>
           <span className="chip">
             المسار {track?.code} · {track?.nameAr}
           </span>

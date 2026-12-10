@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { scenes } from "@/data/lab3d";
+import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "المشاهد ثلاثية الأبعاد",
@@ -12,7 +13,7 @@ export default function Lab3DPage() {
     <div className="space-y-6">
       <header>
         <p className="eyebrow">المختبر · ثلاثة أبعاد</p>
-        <h1 className="section-title mt-1">{scenes.length} مشاهد، كل رقم فيها محسوب</h1>
+        <h1 className="section-title mt-1">{ar(scenes.length)} مشاهد، كل رقم فيها محسوب</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           مشاهد WebGL مكتوبة يدويًا بلا مكتبات ولا صور: القطاع يُرسم على الأبعاد التي تخرج من المعادلة،
           مش على شكل مختار. المشهد بيدور، ولو المتصفح مش بيدعم WebGL بيرسم بديلًا ثنائي الأبعاد بالأرقام نفسها.

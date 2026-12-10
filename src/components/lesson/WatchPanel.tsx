@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { ar } from "@/lib/ar";
 
 interface Chapter {
   at: string;
@@ -36,7 +37,7 @@ export function WatchPanel({ chapters, note }: { chapters: Chapter[]; note: stri
             </div>
             <div>
               <p className="mb-2 text-[11px] font-bold text-majra-gold">
-                الفصل {active + 1} من {chapters.length}
+                الفصل {ar(active + 1)} من {ar(chapters.length)}
               </p>
               <h3 className="font-display text-xl font-extrabold leading-snug md:text-2xl">
                 {chapter.title}

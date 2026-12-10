@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { pushExam } from "@/lib/local";
 import { PER_ROUND } from "@/lib/quiz";
+import { ar } from "@/lib/ar";
 
 type Q = { i: string; t: string; g: string; q: string; e: string; o: string[]; a: number; x: string; tr: string; tt: string };
 type Bank = { v: number; count: number; items: Q[] };
@@ -62,7 +63,7 @@ export function ExamRunner() {
 
   const grade = () => {
     setGraded(true);
-    const text = `${score} من ${round.length}`;
+    const text = `${ar(score)} من ${ar(round.length)}`;
     try { localStorage.setItem(STORE, text); setLast(text); } catch {}
     // تحليل نقاط الضعف بيقرا من هنا: كل سؤال بيتسجل بموضوعه وبصحته.
     try {
@@ -89,7 +90,7 @@ export function ExamRunner() {
             {topics.map(([id, ar]) => (<option key={id} value={id}>{ar}</option>))}
           </select>
         </label>
-        <button onClick={start} className="btn-primary" disabled={!bank}>ابدأ جولة {PER_ROUND} أسئلة</button>
+        <button onClick={start} className="btn-primary" disabled={!bank}>ابدأ جولة {ar(PER_ROUND)} أسئلة</button>
         {last ? <p className="text-[11px] text-muted">آخر نتيجة محفوظة: <span className="num font-bold text-ink">{last}</span></p> : null}
       </div>
 
@@ -137,11 +138,11 @@ export function ExamRunner() {
       )}
 
       {round.length && !graded ? (
-        <button onClick={grade} className="btn-primary">صحّح ({Object.keys(answers).length}/{round.length} متجاوب)</button>
+        <button onClick={grade} className="btn-primary">صحّح ({ar(Object.keys(answers).length)}/{ar(round.length)} متجاوب)</button>
       ) : null}
       {graded ? (
         <div className="card p-4">
-          <p className="text-[13px] font-bold text-ink">نتيجتك: <span className="num">{score} من {round.length}</span></p>
+          <p className="text-[13px] font-bold text-ink">نتيجتك: <span className="num">{ar(score)} من {ar(round.length)}</span></p>
           <p className="mt-1 text-[11px] text-muted">النتيجة اتحفظت على جهازك، وهتفضل ظاهرة لما ترجع.</p>
           <button onClick={start} className="btn btn-ghost mt-2">جولة جديدة</button>
         </div>

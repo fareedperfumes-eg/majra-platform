@@ -12,7 +12,7 @@ export default function HomePage() {
   const stats = [
     { label: "مسارات تعليمية", value: tracks.length, note: "من التأسيس للبحث" },
     { label: "حاسبات مهندسية", value: selfStats.calculators, note: "مانينج · فرويد · هدار" },
-    { label: "دروس في الفهرس", value: lessons.length, note: `${publishedLessons.length} منشور` },
+    { label: "دروس في الفهرس", value: lessons.length, note: `${ar(publishedLessons.length)} منشور` },
   ];
 
   return (
@@ -105,7 +105,7 @@ export default function HomePage() {
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="chip">{featured.level}</span>
-                <span className="chip">{featured.minutes} دقيقة</span>
+                <span className="chip">{ar(featured.minutes)} دقيقة</span>
               </div>
               <h2 className="mt-4 font-display text-2xl font-extrabold leading-snug text-ink md:text-3xl">
                 {featured.title}

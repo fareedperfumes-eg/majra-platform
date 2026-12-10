@@ -147,7 +147,7 @@ export default function CurriculumPage() {
                     </p>
                   </div>
                   <span className="num shrink-0 rounded-full border border-line px-2 py-0.5 text-[10px] font-bold text-muted">
-                    {s.units.length} وحدة
+                    {ar(s.units.length)} وحدة
                   </span>
                 </div>
               </summary>

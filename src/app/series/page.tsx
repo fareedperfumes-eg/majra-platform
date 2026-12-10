@@ -108,7 +108,7 @@ export default function SeriesPage() {
                 </div>
                 <p className="mt-1 text-[11px] leading-6 text-muted">
                   {ep.units.length ? <>{ar(ep.units.length)} وحدة من المنهج · </> : null}
-                  {ep.material.length} مادة من الفهرس
+                  {ar(ep.material.length)} مادة من الفهرس
                   {ep.material.length ? ` · ${ep.material.map((m) => m.title).join(" · ")}` : ""}
                 </p>
                 {ep.idea ? <p className="mt-1 text-[11.5px] leading-7 text-ink/80">{iso(ep.idea)}</p> : null}

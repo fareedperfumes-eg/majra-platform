@@ -3,6 +3,7 @@ import Link from "next/link";
 import { iso } from "@/lib/bidi";
 import { readTopic, stripTags, topicIds } from "@/lib/topics";
 import TopicVisit from "@/components/topics/TopicVisit";
+import { ar } from "@/lib/ar";
 
 /* كل نص في الصفحة دي بيمر على stripTags؛ بنعزله في نفس الخطوة. */
 const T = (x?: string | null) => iso(stripTags(x ?? ""));
@@ -82,7 +83,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
         <section className="card overflow-hidden">
           <div className="border-b border-line bg-surface-2 px-4 py-3">
             <h2 className="font-display text-lg font-bold text-ink">أسئلة الموضوع</h2>
-            <p className="text-[11px] text-muted">{t.bank?.length} سؤالًا بنص إجابته</p>
+            <p className="text-[11px] text-muted">{ar(t.bank?.length ?? 0)} سؤالًا بنص إجابته</p>
           </div>
           <ol className="divide-y divide-line/70">
             {(t.bank ?? []).map((q, i) => (

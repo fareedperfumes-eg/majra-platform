@@ -5,6 +5,7 @@ import { sources } from "@/data/sources";
 import { lessons } from "@/data/lessons";
 import { tracks } from "@/data/tracks";
 import { curriculum } from "@/data/curriculum";
+import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "عن المنصة",
@@ -93,8 +94,8 @@ export default function AboutPage() {
             <p className="text-[12px] font-bold text-ink">شغال</p>
             <ul className="mt-1 space-y-1 text-[12px] leading-6 text-muted">
               <li>· الرئيسية والمسارات</li>
-              <li>· المنهج: {curriculum.series.length} سلسلة، {curriculum.levels.length} مستويات، {curriculum.paths.length} مسارًا، {curriculum.prereqMatrix.length} صف متطلبات</li>
-              <li>· المكتبة: {sources.length} مصدرًا مسجّلًا بـSRC</li>
+              <li>· المنهج: {ar(curriculum.series.length)} سلسلة، {ar(curriculum.levels.length)} مستويات، {ar(curriculum.paths.length)} مسارًا، {ar(curriculum.prereqMatrix.length)} صف متطلبات</li>
+              <li>· المكتبة: {ar(sources.length)} مصدرًا مسجّلًا بـSRC</li>
               <li>· الحاسبات: مانينج، فرويد، هدار</li>
               <li>· الدرس النموذجي بخمس تبويبات</li>
             </ul>
@@ -106,7 +107,7 @@ export default function AboutPage() {
               <li>· بنك الأسئلة والامتحانات</li>
               <li>· الخرائط الذهنية الكاملة</li>
               <li>· الـ3D الحقيقي (دلوقتي CSS)</li>
-              <li>· باقي {tracks.length} مسارات كدروس كاملة</li>
+              <li>· باقي {ar(tracks.length)} مسارات كدروس كاملة</li>
             </ul>
           </div>
         </div>

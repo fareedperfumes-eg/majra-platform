@@ -69,7 +69,7 @@ export default function TracksPage() {
                 </p>
               </div>
               <span className="num shrink-0 rounded-full border border-line px-2 py-0.5 text-[10px] font-bold text-muted">
-                {track.published} منشور / {track.lessonTotal}
+                {ar(track.published)} منشور / {ar(track.lessonTotal)}
               </span>
             </div>
             <p className="mt-3 text-[13px] font-semibold text-ink">{track.tagline}</p>
@@ -111,7 +111,7 @@ export default function TracksPage() {
       </div>
 
       <p className="text-[11px] text-muted">
-        {lessons.length} درسًا في الفهرس، المنشور منها {lessons.filter((l) => l.published).length}.
+        {ar(lessons.length)} درسًا في الفهرس، المنشور منها {ar(lessons.filter((l) => l.published).length)}.
         اللي مش منشور مكتوب عليه كده ومش بيفتح صفحة فاضية.
       </p>
     </div>

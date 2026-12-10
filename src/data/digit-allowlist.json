@@ -1,0 +1,4 @@
+{
+ "src/app/courses/[id]/page.tsx:{c.series[0]?.ar}": "اسم سلسلة، مش رقم — الـ[0] هو فهرس المصفوفة",
+ "src/app/lectures/page.tsx:{items.length}": "رسالة خطأ للمطوّر في throw، مش بتتعرض للمستخدم"
+}
