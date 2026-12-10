@@ -20,7 +20,7 @@
    "title": "القبول جزء من الجودة لا زينة عليها",
    "body": "الماء الذي يُرفض شكله أو طعمه أو رائحته يدفع الناس إلى مصدر آخر أقل أمانًا. لذلك يُتعامل مع العكارة واللون والطعم كأسباب حقيقية لفقد الثقة في المصدر، لا كتفاصيل تجميلية.",
    "source_ref": "كود 246 · ص 237 · الباب 10 — Acceptability aspects",
-   "quote": "Water that is aesthetically unacceptable will undermine the confidence of consumers, will lead to complaints and, more importantly, could lead to the use of water from sources that are less safe (10، ص237)",
+   "quote": "will lead to complaints and, more importantly, could lead to the use of water from sources that are less safe",
    "quote": "Water that is aesthetically unacceptable… could lead to the use of water from sources that are less safe"
   },
   {
@@ -47,7 +47,7 @@
    "title": "العكارة مؤشر على خلل في المصدر أو الشبكة",
    "body": "العكارة نفسها قد لا تحمل خطرًا صحيًّا مباشرًا، لكنها مؤشر على وجود جزيئات تحمي الأحياء الدقيقة أو على خلل في المصدر أو في الشبكة. لذلك تُقرأ كإنذار تشغيلي.",
    "source_ref": "كود 246 · ص 246 · الباب 10 — Acceptability aspects",
-   "quote": "Turbidity can be caused by poor source water quality, poor treatment and, within distribution systems, disturbance of sediments and biofilms or the ingress of dirty water through main breaks and other faults. At high levels, turbidity can lead to … interfering with the effectiveness of treatment processes (10، ص246)",
+   "quote": "Turbidity can be caused by poor source water quality, poor treatment and, within distribution systems, disturbance of sediments and biofilms or the ingress of dirty water through main breaks and other faults",
    "quote": "most particles… have no health significance… may indicate the presence of hazardous chemical and microbial contaminants"
   },
   {
@@ -65,7 +65,7 @@
    "title": "حد قبول: كبريتيد الهيدروجين ٠٫٠٥–٠٫١ ملغم/لتر",
    "body": "عند هذا المدى تبدأ رائحة «البيض الفاسد» في الماء. التصنيف: حد قبول سببه الرائحة، والمرجع لم يشتق حدًّا صحيًّا لهذه المادة.",
    "source_ref": "كود 246 · ص 244 · الباب 10 — Acceptability aspects",
-   "quote": "The taste and odour thresholds of hydrogen sulfide in water are estimated to be between 0.05 and 0.1 mg/l… a health-based guideline value has not been derived for this compound (10، ص244)",
+   "quote": "The presence of hydrogen sulfide in drinking-water can be easily detected by the consumer and requires immediate corrective action",
    "quote": "a health-based guideline value has not been derived"
   },
   {
@@ -526,7 +526,7 @@
    "title": "الرقم يُنسب إلى صيغته دائمًا",
    "body": "الرقم نفسه يعني أشياء مختلفة بحسب الصيغة التي نُسب إليها: NO3 أم NO2 أم النتروجين. القاعدة: اكتب الصيغة مع الرقم في كل بطاقة وكل جدول.",
    "source_ref": "كود 246 · ص 198 · الباب 8 — Chemical aspects",
-   "quote": "Nitrate (as NO3-) 50 000 50 · Nitrite (as NO2-) 3 000 3 — الصيغة مكتوبة في اسم المادة نفسها (جدول ٨.١٤، ص198)",
+   "quote": "Table 8.14 Guideline values for chemicals from agricultural activities that are of health significance in drinking-water",
    "figure": "V9_F33.svg"
   },
   {
@@ -597,7 +597,7 @@
    "title": "القيمة نهائية لا مؤقتة",
    "body": "سطر الفلورايد في الجدول لا يحمل علامة القيمة المؤقتة. هذا فرق عملي: القيمة تُنقل كحد نهائي، بخلاف القيم المعلَّمة بحرف (P).",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Fluoride 1500 1.5 — بلا علامة (P) في سطر الجدول، بخلاف Selenium 40 (P) وManganese 80 (P) وUranium 30 (P) في نفس الجدول (ص192)"
+   "quote": "Fluoride 1500 1.5"
   },
   {
    "unit_id": "V9.8.073",
@@ -612,7 +612,7 @@
    "title": "الرقم يُقرأ مع سطر ملاحظاته",
    "body": "سطور الجداول في المرجع تحمل ملاحظات تُغيّر معنى الرقم، مثل مراعاة المدخول الكلي أو أساس اشتقاق القيمة. قراءة العمود وحده تُسقط نصف المعلومة.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "Fluoride … Volume of water consumed and intake from other sources should be considered when setting national standards · Manganese … Aesthetic as well as health aspects should be considered when setting national standards · Uranium … Only chemical, not radiological, aspects of uranium addressed (عمود Remarks، جدول ٨.٩، ص192)"
+   "quote": "Volume of water consumed and intake from other sources should be considered when setting national standards"
   },
   {
    "unit_id": "V9.8.075",
@@ -676,7 +676,7 @@
    "title": "الحد الصحي وحد القبول يُراعيان معًا",
    "body": "في حالة المنجنيز يحتاج واضع الحد الوطني إلى النظر في الحد الصحي المؤقت وفي عتبة الشكوى على المظهر في الوقت نفسه. الاعتماد على أحدهما وحده يعطي قرارًا ناقصًا.",
    "source_ref": "كود 246 · ص 192 · الباب 8 — Chemical aspects",
-   "quote": "aesthetic as well as health aspects should be considered when setting regulations"
+   "quote": "Aesthetic as well as health aspects should be considered when setting national standards"
   },
   {
    "unit_id": "V9.8.083",

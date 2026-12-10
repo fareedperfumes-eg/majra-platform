@@ -189,12 +189,16 @@ def compare(quote, page_norm):
     segs = [norm(x) for x in re.split(r"\s*(?:\u2026|\.\.\.)\s*", str(quote or ""))]
     segs = [x for x in segs if x]
     if len(segs) > 1:
+        cp = page_norm.replace(" ", "")
         pos = 0
         for sg in segs:
             i = page_norm.find(sg, pos)
-            if i < 0:
-                break
-            pos = i + len(sg)
+            if i >= 0:
+                pos = i + len(sg)
+                continue
+            if sg.replace(" ", "") in cp:
+                continue
+            break
         else:
             return "ok", ""
     return state, detail
@@ -206,6 +210,10 @@ def _compare_plain(quote, page_norm):
         return "head_missing", "اقتباس فاضي"
     head = " ".join(words[:HEAD_WORDS])
     if head not in page_norm:
+        # pdftotext بيفصل الكلمة بمسافة من غير شرطة («un acceptable» · «under mine»)
+        # فلو الحروف بنفس الترتيب من غير مسافات، الاقتباس موجود
+        if head.replace(" ", "") in page_norm.replace(" ", ""):
+            return "ok", "مسافات مقطوعة في نص الـPDF"
         return "head_missing", head
     if len(words) <= HEAD_WORDS:
         return "ok", ""
