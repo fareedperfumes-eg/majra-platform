@@ -48,6 +48,30 @@ def page_of(ref):
     return int(m.group(1).translate(AR)) if m else None
 
 
+def ar_ascii(s):
+    return str(s or "").translate(AR)
+
+
+def normalise_ref(ref, code):
+    """يكمّل الوسم: «ص٦٢» → «كود 02 · ص 62».
+
+    قرار المالك ١١ ديسمبر ٢٠٢٦: إكمال حقل ناقص من عمود `code` في نفس الصف،
+    مش تعديل محتوى. أي شكل تاني بيتساب زي ما هو بعد توحيد الأرقام.
+    """
+    t = ar_ascii(str(ref or "")).strip()
+    if re.fullmatch(r"ص\s*\d+", t):
+        page = re.search(r"(\d+)", t).group(1)
+    else:
+        m = re.fullmatch(r"كود\s*(\d+)\s*·\s*ص\s*(\d+)", t)
+        if not m:
+            return t
+        page = m.group(2)
+    c = ar_ascii(code).strip()
+    if not re.fullmatch(r"\d+", c or ""):
+        return t
+    return "كود %02d · ص %s" % (int(c), page)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv")
@@ -95,24 +119,26 @@ def main():
             problems.append("%s: صفحة %d بره حدود الأبواب" % (cid, page))
             continue
         t_raw = str(r.get("type") or "").strip()
-        if t_raw not in TYPE_MAP:
-            problems.append("%s: نوع مش معروف «%s»" % (cid, t_raw))
-            continue
         kind = str(r.get("source_kind") or "").strip()
         quote = str(r.get("quote") or "").strip()
-        ctype = TYPE_MAP[t_raw]
+        # قرار المالك ١١ ديسمبر ٢٠٢٦: `source_kind` هو مصدر الحقيقة للنوع.
+        # derived = اقتباس فاضي وbody من صياغتنا. عمود `type` العربي مش مرجع للنوع.
+        if kind == "derived":
+            ctype = "derived"
+        elif quote:
+            ctype = TYPE_MAP.get(t_raw, "concept")
+        else:
+            problems.append("%s: اقتباس فاضي وsource_kind «%s» — مش derived" % (cid, kind or "فاضي"))
+            continue
         if ctype == "derived" and quote:
             problems.append("%s: derived باقتباس فيه نص — البوابة بترفضه" % cid)
-            continue
-        if ctype != "derived" and not quote:
-            problems.append("%s: نوع %s باقتباس فاضي" % (cid, ctype))
             continue
         per_ch.setdefault(ch, []).append({
             "ref": cid,
             "type": ctype,
             "title": str(r.get("title") or "").strip(),
             "body": str(r.get("body") or "").strip(),
-            "source_ref": ref,
+            "source_ref": normalise_ref(ref, str(r.get("code") or "").strip()),
             "quote": quote,
             "quote_form": kind if kind in QUOTE_FORMS else "",
         })
