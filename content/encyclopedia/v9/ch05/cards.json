@@ -172,8 +172,9 @@
       "unit_id": "V9.5.024",
       "type": "mistake",
       "title": "بئر مراقبة قريب جداً",
-      "body": "يرى الجزء الحاد فقط، فلا يعطي معامل الخزن. القرب الزائد يضيع معلومة.",
-      "source_ref": "كود 55 · ص 10"
+      "body": "بئر مراقبة قريب جدًا: قياسات أول دقيقة غير ممكنة عمليًا، فلا يُعرَّف من المنحنى إلا جزؤه المسطّح، ومعامل الخزن لا يُستخرج حتى بحدود مرتبة قدر واحدة. وللحصول على التوصيلية والخزن معًا يجب رصد الجزأين الحاد والمسطّح.",
+      "source_ref": "كود 55 · ص 10",
+      "quote": "It is practically impossible to obtain meaningful measurements of drawdown during the first minute of the test. Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well … it is unlikely the storage coefficient could be obtained within an order of magnitude. If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve. (Stallman 1971, p.10)"
     },
     {
       "unit_id": "V9.5.025",
