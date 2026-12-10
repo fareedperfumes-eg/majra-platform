@@ -5,6 +5,8 @@ import Link from "next/link";
 import coverage from "@/data/coverage.json";
 import { ar } from "@/lib/ar";
 import { contentStats } from "@/lib/content-stats";
+import { formatSpan } from "@/lib/format";
+import hours from "@/data/hours.json";
 
 export const metadata: Metadata = {
   title: "المنهج الأكاديمي",
@@ -13,6 +15,8 @@ export const metadata: Metadata = {
 };
 
 const c = curriculum;
+const videoByCode = hours.series as Record<string, { video_s: number }>;
+const videoOf = (n: string) => videoByCode[n]?.video_s ?? 0;
 
 const episodesByUnit = (() => {
   const map = new Map<string, { id: string; title: string }[]>();
@@ -49,6 +53,13 @@ export default function CurriculumPage() {
           الخطة {ar(coverage.total)} وحدة · متغطّي {ar(coverage.covered)} وحدة بحلقة كاملة ·{" "}
           {ar(coverage.partialSourceNotHeld)} وحدة مستنية مصدرها · {ar(coverage.referred)} وحدة بالإحالة ·{" "}
           المنشور {ar(coverage.episodes)} حلقة في {ar(coverage.series)} سلسلة.
+        </p>
+        <p className="mt-2 text-[11px] leading-7 text-muted">
+          وقت الدراسة المقيس على المنصة: <span className="font-bold text-ink">{formatSpan(hours.platform.total_s)}</span> —
+          فيديو مقيس {formatSpan(hours.platform.video_s)} · قراءة {ar(hours.platform.cards)} بطاقة
+          ({ar(hours.platform.words)} كلمة) على {ar(hours.constants.reading_wpm)} كلمة/دقيقة = {formatSpan(hours.platform.reading_s)} ·
+          تمارين {ar(hours.platform.quiz_n)} سؤال على {ar(hours.constants.quiz_seconds)} ثانية = {formatSpan(hours.platform.quiz_s)}.
+          الرقم بيتحسب في البناء من الملفات نفسها، وأي «ساعة» مكتوبة بالإيد بتفشل البوابة.
         </p>
       </header>
 
@@ -134,7 +145,7 @@ export default function CurriculumPage() {
                   {s.prereq ? (
                     <span className="chip">المتطلبات: {s.prereq}</span>
                   ) : null}
-                  {s.hours ? <span className="chip">المدة: {s.hours}</span> : null}
+                  {videoOf(s.n) ? <span className="chip">فيديو مقيس: {formatSpan(videoOf(s.n))}</span> : null}
                 </div>
                 {s.units.length ? (
                   <div>

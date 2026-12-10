@@ -16,6 +16,14 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
+
+/* الساعات مش من المنهج المكتوب بإيد: بتيجي من src/data/hours.json المحسوب
+   (فيديو مقيس + قراءة بطاقات + تمارين). سلسلة بلا مدى مقيس بتاخد صفر، مش رقم مخترع. */
+const HOURS = JSON.parse(read("src/data/hours.json"));
+const videoSecondsOf = (code) => {
+  const s = HOURS.series[code];
+  return s ? s.video_s : 0;
+};
 const fail = (msg) => {
   console.error("✗", msg);
   process.exit(1);
@@ -94,14 +102,6 @@ const trackBlock = (id) => {
   return { ar: grab("nameAr"), en: grab("nameEn"), code: grab("code"), tagline: grab("tagline"), description: grab("description") };
 };
 
-/** "180–240 ساعة." → [180, 240] — أي سلسلة ساعاتها مش قابلة للقراءة بتفشّل البناء. */
-function parseHours(str, where) {
-  const nums = String(str).match(/\d+/g) ?? [];
-  if (!nums.length) fail(`ساعات مش قابلة للقراءة في ${where}: ${JSON.stringify(str)}`);
-  const v = nums.map(Number);
-  return [Math.min(...v), Math.max(...v)];
-}
-
 const courses = plan.map((p) => {
   const t = trackBlock(p.id);
   if (!t.ar || !t.code) fail(`المسار ${p.id} ناقص اسم أو كود في tracks.ts`);
@@ -156,7 +156,7 @@ const courses = plan.map((p) => {
     return {
       n: s.n,
       ar: s.ar,
-      hours: s.hours,
+      videoSeconds: videoSecondsOf(s.n),
       units: s.units.length,
       prereq: s.prereq,
       level: s.level,
@@ -168,13 +168,7 @@ const courses = plan.map((p) => {
     };
   });
 
-  let hMin = 0;
-  let hMax = 0;
-  for (const s of series) {
-    const [a, b] = parseHours(s.hours, `السلسلة ${s.n}`);
-    hMin += a;
-    hMax += b;
-  }
+  const videoSeconds = series.reduce((a, s) => a + s.videoSeconds, 0);
 
   return {
     id: p.id,
@@ -185,8 +179,7 @@ const courses = plan.map((p) => {
     description: t.description,
     levels,
     series,
-    hoursMin: hMin,
-    hoursMax: hMax,
+    videoSeconds,
     units: series.reduce((a, s) => a + s.units, 0),
     linkedUnits: series.reduce((a, s) => a + s.linkedUnits, 0),
     topics: levels.reduce((a, l) => a + l.topics.length, 0),
@@ -218,7 +211,7 @@ const header = `/* مولَّد آليًا — scripts/build-courses.mjs — ل�
 export interface CourseTopic { id: string; ar: string; linkable?: boolean }
 export interface CourseLevel { id: string; ar: string; en: string; sub: string; topics: CourseTopic[] }
 export interface CourseUnit { t: string; topicId?: string; why?: string }
-export interface CourseSeries { n: string; ar: string; hours: string; units: number; prereq: string; level: string; unitList: CourseUnit[]; linkedUnits: number }
+export interface CourseSeries { n: string; ar: string; videoSeconds: number; units: number; prereq: string; level: string; unitList: CourseUnit[]; linkedUnits: number }
 export interface Course {
   id: string;
   code: string;
@@ -228,8 +221,7 @@ export interface Course {
   description: string;
   levels: CourseLevel[];
   series: CourseSeries[];
-  hoursMin: number;
-  hoursMax: number;
+  videoSeconds: number;
   units: number;
   linkedUnits: number;
   topics: number;
@@ -239,7 +231,7 @@ export interface Course {
 export const capstone = ${JSON.stringify(
   (() => {
     const s = seriesByN.get("23");
-    return { n: s.n, ar: s.ar, units: s.units.length, hours: s.hours, prereq: s.prereq };
+    return { n: s.n, ar: s.ar, units: s.units.length, videoSeconds: videoSecondsOf(s.n), prereq: s.prereq };
   })(),
   null,
   2
@@ -257,5 +249,5 @@ fs.writeFileSync(path.join(ROOT, "src/data/courses.ts"), header + body, "utf8");
 
 console.log(`✓ ${courses.length} كورسات · ${assigned.size} موضوعًا في كورسات · ${missing.length} موضوعًا مستقلًا (صفحة /topic/<id> بلا كورس) · ${courseUnits} وحدة في الكورسات من ${totalUnits}`);
 for (const c of courses) {
-  console.log(`  ${c.code} ${c.ar} — ${c.levels.length} مستوى · ${c.topics} موضوعًا · ${c.series.length} سلسلة · ${c.units} وحدة (${c.linkedUnits} مربوطة بموضوع) · ${c.hoursMin}–${c.hoursMax} ساعة`);
+  console.log(`  ${c.code} ${c.ar} — ${c.levels.length} مستوى · ${c.topics} موضوعًا · ${c.series.length} سلسلة · ${c.units} وحدة (${c.linkedUnits} مربوطة بموضوع) · ${Math.round(c.videoSeconds / 60)} دقيقة فيديو مقيس`);
 }

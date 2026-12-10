@@ -7,6 +7,7 @@ import type { Lesson } from "@/lib/types";
 import fs from "node:fs";
 import path from "node:path";
 import { ar } from "@/lib/ar";
+import { formatSpan } from "@/lib/format";
 import { EnrollButton } from "@/components/local/EnrollButton";
 
 type ExamRow = { t: string };
@@ -102,7 +103,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
           <p className="mt-2 text-[12px] leading-7 text-muted">{c.tagline}</p>
           <p className="mt-2 text-[11px] leading-7 text-muted">
             المستويات المسجَّلة: {ar(c.levels.length)} — من {ar(c.series.length)} سلسلة في المنهج،
-            بمجموع {ar(c.units)} وحدة و{ar(c.hoursMin)}–{ar(c.hoursMax)} ساعة مسجَّلة في المنهج.
+            بمجموع {ar(c.units)} وحدة، وفيديو مقيس {formatSpan(c.videoSeconds)}.
           </p>
         </div>
         <div className="card p-5">
@@ -264,7 +265,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         <div className="border-b border-line bg-surface-2 px-4 py-3">
           <h2 className="font-display text-lg font-bold text-ink">سلاسل الكورس في المنهج</h2>
           <p className="text-[11px] text-muted">
-            {ar(c.series.length)} سلسلة · {ar(c.units)} وحدة · {ar(c.hoursMin)}–{ar(c.hoursMax)} ساعة
+            {ar(c.series.length)} سلسلة · {ar(c.units)} وحدة · فيديو مقيس {formatSpan(c.videoSeconds)}
           </p>
         </div>
         <ul className="divide-y divide-line/70">
@@ -280,7 +281,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
                   </span>
                   <p className="min-w-[180px] flex-1 text-[13px] font-semibold text-ink">{s.ar}</p>
                   <p className="text-[11px] text-muted">{ar(s.units)} وحدة</p>
-                  <p className="text-[11px] text-muted">{s.hours}</p>
+                  <p className="text-[11px] text-muted">{s.videoSeconds ? formatSpan(s.videoSeconds) : "—"}</p>
                   <span className="chip text-[10px]">{ar(s.linkedUnits)} مربوطة</span>
                 </summary>
                 <ol className="mt-2 space-y-1 ps-2">
@@ -320,7 +321,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
 
       <p className="text-[10px] leading-6 text-muted">
         المصادر: هيكل المستويات والمواضيع من <code dir="ltr">public/legacy/data/spine.js</code> ·
-        السلاسل والساعات والوحدات من <code dir="ltr">src/data/curriculum.ts</code> · أسماء المسارات من{" "}
+        السلاسل والوحدات من <code dir="ltr">src/data/curriculum.ts</code>، والمدد من <code dir="ltr">src/data/hours.json</code> · أسماء المسارات من{" "}
         <code dir="ltr">src/data/tracks.ts</code>. الأرقام محسوبة وقت البناء، وأي تعارض بيفشّل البناء.
       </p>
     </article>

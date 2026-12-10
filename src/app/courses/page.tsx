@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { courses, capstone } from "@/data/courses";
 import { ar } from "@/lib/ar";
+import { formatSpan } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "الكورسات",
@@ -78,9 +79,7 @@ export default function CoursesPage() {
                     <span className="chip">{ar(c.levels.length)} مستوى</span>
                     <span className="chip">{ar(c.topics)} موضوعًا</span>
                     <span className="chip">{ar(c.units)} وحدة</span>
-                    <span className="chip">
-                      {ar(c.hoursMin)}–{ar(c.hoursMax)} ساعة
-                    </span>
+                    <span className="chip">فيديو مقيس: {formatSpan(c.videoSeconds)}</span>
                   </p>
                   <p className="mt-3 text-[11px] font-bold text-accent-strong">افتح الكورس ←</p>
                 </div>
@@ -91,15 +90,15 @@ export default function CoursesPage() {
       </ul>
 
       <p className="text-[11px] leading-7 text-muted">
-        الساعات المكتوبة على كل كورس هي مجموع ساعات سلاسله في المنهج، مش مدة محاضرات: كورس المهني فيه{" "}
-        {ar(courses.find((c) => c.id === "professional")!.series.length)} سلسلة تخصصية، فمجموع ساعاتها
-        بيطلع كبير. عدد الساعات الفعلي لأي محتوى بيتحسب من الدروس المنشورة، مش من المنهج.
+        المدة على كل كورس هي مجموع مدة فيديو حلقات سلاسله — كل حلقة بمدتها المقيسة من ملفها، مفيش رقم
+        مكتوب بالإيد. وقت الدراسة الكامل (فيديو + قراءة بطاقات الموسوعة + تمارين) على صفحة{" "}
+        <Link href="/curriculum/" className="link-underline">المنهج</Link>.
       </p>
 
       <section className="card p-4 text-[11px] leading-7 text-muted">
         <p className="font-bold text-ink">مشروع التخرج</p>
         <p className="mt-1">
-          سلسلة «{capstone.ar}» ({capstone.hours}) واقفة فوق الـ{ar(String(contentStats.courses))}: بتاخد سلسلة أو أكتر من
+          سلسلة «{capstone.ar}» واقفة فوق الـ{ar(String(contentStats.courses))}: بتاخد سلسلة أو أكتر من
           التخصصات المرتبطة، و{ar(capstone.units)} وحدة مسجّلة فيها لحد الآن.
         </p>
         <p className="mt-3 font-bold text-ink">حالة المستويات</p>

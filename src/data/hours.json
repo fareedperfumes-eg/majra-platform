@@ -1,0 +1,181 @@
+{
+ "generated_by": "scripts/build-hours.mjs",
+ "constants": {
+  "reading_wpm": 150,
+  "quiz_seconds": 30,
+  "note": "معدل القراءة وزمن السؤال معلنين مش مقيسين. الفيديو مقيس من ملف الحلقة نفسه."
+ },
+ "series": {
+  "10": {
+   "id": "ir-s1",
+   "episodes": 21,
+   "video_s": 1852.9,
+   "quiz_n": 84,
+   "quiz_s": 2520
+  },
+  "11": {
+   "id": "fi-s1",
+   "episodes": 17,
+   "video_s": 3413.7,
+   "quiz_n": 51,
+   "quiz_s": 1530
+  },
+  "12": {
+   "id": "dr-s1",
+   "episodes": 16,
+   "video_s": 2986.2,
+   "quiz_n": 48,
+   "quiz_s": 1440
+  },
+  "13": {
+   "id": "ps-s1",
+   "episodes": 14,
+   "video_s": 1185.6,
+   "quiz_n": 56,
+   "quiz_s": 1680
+  },
+  "14": {
+   "id": "hs-s1",
+   "episodes": 29,
+   "video_s": 4900.2,
+   "quiz_n": 116,
+   "quiz_s": 3480
+  },
+  "15": {
+   "id": "dm-s1",
+   "episodes": 17,
+   "video_s": 3181.6,
+   "quiz_n": 51,
+   "quiz_s": 1530
+  },
+  "16": {
+   "id": "rn-s1",
+   "episodes": 15,
+   "video_s": 2861.9,
+   "quiz_n": 45,
+   "quiz_s": 1350
+  },
+  "17": {
+   "id": "wd-s1",
+   "episodes": 16,
+   "video_s": 1757.9,
+   "quiz_n": 65,
+   "quiz_s": 1950
+  },
+  "18": {
+   "id": "co-s1",
+   "episodes": 15,
+   "video_s": 2230.6,
+   "quiz_n": 47,
+   "quiz_s": 1410
+  },
+  "19": {
+   "id": "gt-s1",
+   "episodes": 21,
+   "video_s": 4814.6,
+   "quiz_n": 88,
+   "quiz_s": 2640
+  },
+  "20": {
+   "id": "ex-s1",
+   "episodes": 25,
+   "video_s": 4889,
+   "quiz_n": 106,
+   "quiz_s": 3180
+  },
+  "21": {
+   "id": "bm-s1",
+   "episodes": 22,
+   "video_s": 3246.3,
+   "quiz_n": 95,
+   "quiz_s": 2850
+  },
+  "22": {
+   "id": "rt-s1",
+   "episodes": 20,
+   "video_s": 4946.1,
+   "quiz_n": 80,
+   "quiz_s": 2400
+  },
+  "00": {
+   "id": "fd-s1",
+   "episodes": 23,
+   "video_s": 4801.6,
+   "quiz_n": 118,
+   "quiz_s": 3540
+  },
+  "01": {
+   "id": "fm-s1",
+   "episodes": 16,
+   "video_s": 3034.4,
+   "quiz_n": 50,
+   "quiz_s": 1500
+  },
+  "02": {
+   "id": "pp-s1",
+   "episodes": 15,
+   "video_s": 2333,
+   "quiz_n": 60,
+   "quiz_s": 1800
+  },
+  "03": {
+   "id": "oc-s1",
+   "episodes": 15,
+   "video_s": 3909.9,
+   "quiz_n": 58,
+   "quiz_s": 1740
+  },
+  "04": {
+   "id": "hy-s1",
+   "episodes": 12,
+   "video_s": 1152.2,
+   "quiz_n": 48,
+   "quiz_s": 1440
+  },
+  "05": {
+   "id": "fl-s1",
+   "episodes": 17,
+   "video_s": 2430.4,
+   "quiz_n": 61,
+   "quiz_s": 1830
+  },
+  "06": {
+   "id": "gw-s1",
+   "episodes": 13,
+   "video_s": 1043.1,
+   "quiz_n": 52,
+   "quiz_s": 1560
+  },
+  "07": {
+   "id": "ds-s1",
+   "episodes": 15,
+   "video_s": 1426.5,
+   "quiz_n": 60,
+   "quiz_s": 1800
+  },
+  "08": {
+   "id": "wt-s1",
+   "episodes": 20,
+   "video_s": 3649.5,
+   "quiz_n": 81,
+   "quiz_s": 2430
+  },
+  "09": {
+   "id": "cl-s1",
+   "episodes": 24,
+   "video_s": 3662.3,
+   "quiz_n": 73,
+   "quiz_s": 2190
+  }
+ },
+ "platform": {
+  "episodes": 418,
+  "video_s": 69709.5,
+  "cards": 8657,
+  "words": 304887,
+  "reading_s": 121954.8,
+  "quiz_n": 1593,
+  "quiz_s": 47790,
+  "total_s": 239454.3
+ }
+}

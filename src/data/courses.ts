@@ -6,7 +6,7 @@
 export interface CourseTopic { id: string; ar: string; linkable?: boolean }
 export interface CourseLevel { id: string; ar: string; en: string; sub: string; topics: CourseTopic[] }
 export interface CourseUnit { t: string; topicId?: string; why?: string }
-export interface CourseSeries { n: string; ar: string; hours: string; units: number; prereq: string; level: string; unitList: CourseUnit[]; linkedUnits: number }
+export interface CourseSeries { n: string; ar: string; videoSeconds: number; units: number; prereq: string; level: string; unitList: CourseUnit[]; linkedUnits: number }
 export interface Course {
   id: string;
   code: string;
@@ -16,8 +16,7 @@ export interface Course {
   description: string;
   levels: CourseLevel[];
   series: CourseSeries[];
-  hoursMin: number;
-  hoursMax: number;
+  videoSeconds: number;
   units: number;
   linkedUnits: number;
   topics: number;
@@ -28,7 +27,7 @@ export const capstone = {
   "n": "23",
   "ar": "المشروعات الهندسية المتكاملة",
   "units": 0,
-  "hours": "200–350 ساعة، حسب المشروع.",
+  "videoSeconds": 0,
   "prereq": "سلسلة أو أكثر من التخصصات المرتبطة بالمشروع."
 } as const;
 
@@ -74,7 +73,7 @@ export const courses: Course[] = [
    {
     "n": "00",
     "ar": "التأسيس الهندسي الشامل",
-    "hours": "180–240 ساعة.",
+    "videoSeconds": 4801.6,
     "units": 22,
     "prereq": "لا يوجد.",
     "level": "A0 – B1",
@@ -149,8 +148,7 @@ export const courses: Course[] = [
     "linkedUnits": 0
    }
   ],
-  "hoursMin": 180,
-  "hoursMax": 240,
+  "videoSeconds": 4801.6,
   "units": 22,
   "linkedUnits": 0,
   "topics": 4
@@ -269,7 +267,7 @@ export const courses: Course[] = [
    {
     "n": "01",
     "ar": "ميكانيكا الموائع والهيدروليكا",
-    "hours": "180–240 ساعة.",
+    "videoSeconds": 3034.4,
     "units": 18,
     "prereq": "أساسيات الرياضيات والفيزياء والوحدات.",
     "level": "A1 – C1",
@@ -334,7 +332,7 @@ export const courses: Course[] = [
    {
     "n": "02",
     "ar": "هيدروليكا الأنابيب والشبكات",
-    "hours": "120–170 ساعة.",
+    "videoSeconds": 2333,
     "units": 18,
     "prereq": "السلسلة 01.",
     "level": "B1 – C2",
@@ -399,7 +397,7 @@ export const courses: Course[] = [
    {
     "n": "03",
     "ar": "هيدروليكا القنوات المفتوحة",
-    "hours": "150–200 ساعة.",
+    "videoSeconds": 3909.9,
     "units": 20,
     "prereq": "السلسلة 01، ومبادئ التفاضل والتكامل.",
     "level": "B1 – C2",
@@ -470,7 +468,7 @@ export const courses: Course[] = [
    {
     "n": "04",
     "ar": "الهيدرولوجيا والموارد المائية",
-    "hours": "120–170 ساعة.",
+    "videoSeconds": 1152.2,
     "units": 20,
     "prereq": "رياضيات وإحصاء وميكانيكا الموائع الأساسية.",
     "level": "B1 – C2",
@@ -539,8 +537,7 @@ export const courses: Course[] = [
     "linkedUnits": 0
    }
   ],
-  "hoursMin": 570,
-  "hoursMax": 780,
+  "videoSeconds": 10429.5,
   "units": 76,
   "linkedUnits": 0,
   "topics": 17
@@ -1428,7 +1425,7 @@ export const courses: Course[] = [
    {
     "n": "05",
     "ar": "هندسة السيول والفيضانات",
-    "hours": "180–250 ساعة.",
+    "videoSeconds": 2430.4,
     "units": 25,
     "prereq": "03 و04، مبادئ المساحة وGIS.",
     "level": "B1 – E1",
@@ -1514,7 +1511,7 @@ export const courses: Course[] = [
    {
     "n": "06",
     "ar": "المياه الجوفية والهيدروجيولوجيا",
-    "hours": "160–220 ساعة.",
+    "videoSeconds": 1043.1,
     "units": 23,
     "prereq": "00 و01، ومبادئ التربة والهيدرولوجيا.",
     "level": "B1 – E1",
@@ -1594,7 +1591,7 @@ export const courses: Course[] = [
    {
     "n": "07",
     "ar": "هندسة تحلية المياه",
-    "hours": "160–220 ساعة.",
+    "videoSeconds": 1426.5,
     "units": 23,
     "prereq": "01 و02 و13، ومبادئ الكيمياء.",
     "level": "B1 – E1",
@@ -1674,7 +1671,7 @@ export const courses: Course[] = [
    {
     "n": "08",
     "ar": "معالجة مياه الشرب والصرف الصحي",
-    "hours": "180–240 ساعة.",
+    "videoSeconds": 3649.5,
     "units": 24,
     "prereq": "01 و02، ومبادئ الكيمياء والأحياء الدقيقة.",
     "level": "B1 – E1",
@@ -1757,7 +1754,7 @@ export const courses: Course[] = [
    {
     "n": "09",
     "ar": "تبطين الترع والتحكم في التسرب",
-    "hours": "150–210 ساعات.",
+    "videoSeconds": 3662.3,
     "units": 24,
     "prereq": "00 و01 و03، ومبادئ ميكانيكا التربة والخرسانة.",
     "level": "B1 – C2",
@@ -1840,7 +1837,7 @@ export const courses: Course[] = [
    {
     "n": "10",
     "ar": "أعمال الري وشبكات الترع",
-    "hours": "180–240 ساعة.",
+    "videoSeconds": 1852.9,
     "units": 22,
     "prereq": "03 و04، و00 في المساحة والرسم.",
     "level": "B1 – C2",
@@ -1917,7 +1914,7 @@ export const courses: Course[] = [
    {
     "n": "11",
     "ar": "الري الحقلي والري الحديث",
-    "hours": "110–160 ساعة.",
+    "videoSeconds": 3413.7,
     "units": 17,
     "prereq": "00 و04 و06 و10",
     "level": "A2 – C2",
@@ -1979,7 +1976,7 @@ export const courses: Course[] = [
    {
     "n": "12",
     "ar": "هندسة الصرف الزراعي",
-    "hours": "130–180 ساعة.",
+    "videoSeconds": 2986.2,
     "units": 16,
     "prereq": "00 و04 و06 و10 و03",
     "level": "B1 – C2",
@@ -2038,7 +2035,7 @@ export const courses: Course[] = [
    {
     "n": "13",
     "ar": "الطلمبات ومحطات الرفع",
-    "hours": "130–180 ساعة.",
+    "videoSeconds": 1185.6,
     "units": 21,
     "prereq": "01 و02 و03.",
     "level": "B1 – C2",
@@ -2112,7 +2109,7 @@ export const courses: Course[] = [
    {
     "n": "14",
     "ar": "تصميم المنشآت الهيدروليكية",
-    "hours": "200–280 ساعة.",
+    "videoSeconds": 4900.2,
     "units": 28,
     "prereq": "01 و03 و19.",
     "level": "B2 – E1",
@@ -2207,7 +2204,7 @@ export const courses: Course[] = [
    {
     "n": "15",
     "ar": "السدود والخزانات",
-    "hours": "160–220 ساعة.",
+    "videoSeconds": 3181.6,
     "units": 17,
     "prereq": "04 و03 و14 و19",
     "level": "B2 – E1",
@@ -2269,7 +2266,7 @@ export const courses: Course[] = [
    {
     "n": "16",
     "ar": "هندسة الأنهار والنقل الرسوبي",
-    "hours": "140–200 ساعة.",
+    "videoSeconds": 2861.9,
     "units": 15,
     "prereq": "03 و04 و05 و19",
     "level": "B2 – E1",
@@ -2325,7 +2322,7 @@ export const courses: Course[] = [
    {
     "n": "17",
     "ar": "شبكات توزيع المياه",
-    "hours": "120–170 ساعة.",
+    "videoSeconds": 1757.9,
     "units": 14,
     "prereq": "02 و13 و08",
     "level": "B1 – C2",
@@ -2378,7 +2375,7 @@ export const courses: Course[] = [
    {
     "n": "18",
     "ar": "الهندسة الساحلية وهندسة الموانئ",
-    "hours": "130–190 ساعة.",
+    "videoSeconds": 2230.6,
     "units": 15,
     "prereq": "01 و03 و04 و19.",
     "level": "B2 – E1",
@@ -2434,7 +2431,7 @@ export const courses: Course[] = [
    {
     "n": "19",
     "ar": "الهندسة الجيوتقنية والإنشائية لمشروعات المياه",
-    "hours": "180–240 ساعة.",
+    "videoSeconds": 4814.6,
     "units": 21,
     "prereq": "00 و01، ومبادئ ميكانيكا التربة ومقاومة المواد والخرسانة المسلحة",
     "level": "B2 – E1",
@@ -2506,8 +2503,7 @@ export const courses: Course[] = [
     "linkedUnits": 0
    }
   ],
-  "hoursMin": 2310,
-  "hoursMax": 3200,
+  "videoSeconds": 41396.99999999999,
   "units": 305,
   "linkedUnits": 0,
   "topics": 150
@@ -2608,7 +2604,7 @@ export const courses: Course[] = [
    {
     "n": "21",
     "ar": "النمذجة وإدارة البيانات الهندسية",
-    "hours": "200–300 ساعة.",
+    "videoSeconds": 3246.3,
     "units": 22,
     "prereq": "تتغير حسب البرنامج، لكن يجب فهم المشكلة الهندسية قبل استخدام الأداة.",
     "level": "A1 – E1",
@@ -2687,8 +2683,7 @@ export const courses: Course[] = [
     "linkedUnits": 2
    }
   ],
-  "hoursMin": 200,
-  "hoursMax": 300,
+  "videoSeconds": 3246.3,
   "units": 22,
   "linkedUnits": 2,
   "topics": 15
@@ -2705,7 +2700,7 @@ export const courses: Course[] = [
    {
     "n": "20",
     "ar": "التنفيذ والمكتب الفني",
-    "hours": "160–220 ساعة.",
+    "videoSeconds": 4889,
     "units": 25,
     "prereq": "أساسيات الرسم والمساحة والخرسانة والهيدروليكا.",
     "level": "B1 – C2",
@@ -2797,8 +2792,7 @@ export const courses: Course[] = [
     "linkedUnits": 4
    }
   ],
-  "hoursMin": 160,
-  "hoursMax": 220,
+  "videoSeconds": 4889,
   "units": 25,
   "linkedUnits": 4,
   "topics": 0
@@ -2815,7 +2809,7 @@ export const courses: Course[] = [
    {
     "n": "22",
     "ar": "البحث المتقدم والتكنولوجيا الحديثة",
-    "hours": "140–220 ساعة.",
+    "videoSeconds": 4946.1,
     "units": 20,
     "prereq": "دراسة تخصصية سابقة، رياضيات متقدمة، ومبادئ النمذجة.",
     "level": "C1 – E1",
@@ -2892,8 +2886,7 @@ export const courses: Course[] = [
     "linkedUnits": 4
    }
   ],
-  "hoursMin": 140,
-  "hoursMax": 220,
+  "videoSeconds": 4946.1,
   "units": 20,
   "linkedUnits": 4,
   "topics": 0

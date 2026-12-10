@@ -67,3 +67,19 @@ export function formatClock(seconds: number): string {
   const s = Math.round(seconds);
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 }
+
+
+/* ---------- مدة بالعربي: «٣ ساعات و١٢ دقيقة» ----------
+   كل مدة على المنصة بتتحسب بالثانية من مكوّن مقيس، وبتتعرض هنا بوحدة واحدة مفهومة.
+   مفيش «ساعة» بتتكتب بإيد: الرقم بييجي من src/data/hours.json. */
+export function formatSpan(seconds: number): string {
+  if (!Number.isFinite(seconds) || seconds <= 0) return "—";
+  const total = Math.round(seconds / 60);
+  const h = Math.floor(total / 60);
+  const m = total % 60;
+  const hour = (n: number) => (n === 1 ? "ساعة" : n === 2 ? "ساعتين" : n <= 10 ? `${n} ساعات` : `${n} ساعة`);
+  const minute = (n: number) => (n === 1 ? "دقيقة" : n === 2 ? "دقيقتين" : n <= 10 ? `${n} دقائق` : `${n} دقيقة`);
+  if (!h) return minute(m);
+  if (!m) return hour(h);
+  return `${hour(h)} و${minute(m)}`;
+}
