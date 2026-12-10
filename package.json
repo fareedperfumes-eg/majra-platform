@@ -21,7 +21,8 @@
     "license:sync": "node scripts/gen-manifest-license.mjs && node scripts/gen-license-exposure.mjs",
     "check:deployed": "node scripts/check-deployed-assets.mjs",
     "check:artifact": "node scripts/check-artifact.mjs",
-    "check:served": "node scripts/check-served.mjs"
+    "check:served": "node scripts/check-served.mjs",
+    "postdeploy": "sh scripts/verify-deploy.sh"
   },
   "dependencies": {
     "katex": "^0.16.11",
