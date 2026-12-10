@@ -39,7 +39,7 @@ MIN_SHARED = 5
 JACCARD = 0.8
 # السقف ممنوع يزيد أبدًا: أدنى رقم مسجّل تاريخيًا. ينزل بس، ولما ينزل يتكتب هنا
 # وفي docs/claim-quote-debt.txt في نفس الكوميت.
-CEILING_MAX = 5627
+CEILING_MAX = 5626
 
 write_baseline = "--write-baseline" in sys.argv
 

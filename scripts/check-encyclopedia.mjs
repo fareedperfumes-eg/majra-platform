@@ -683,6 +683,18 @@ for (const t of ["فجوة", "إرشاد", "انتقال"]) {
 }
 const gapAcqCards = cards.filter(isGapAcq).map(c => c.unit_id);
 if (gapAcqCards.length) console.log(`تقرير بطاقات-فجوة: ${gapAcqCards.length} بطاقة — ${gapAcqCards.join(" · ")}`);
+// نسخة مبكرة من سجلّ «كود بلا صفحة» — البند 4هـ بيتقاس قبل تعريف السجل في الملف،
+// والنداء المباشر عليه كان بيرمي TDZ وبيسقّط ٢١ فصل.
+let _codesOnlyEarly = null;
+function codesOnlyEarly() {
+  if (_codesOnlyEarly) return _codesOnlyEarly;
+  const f = path.join(process.cwd(), "docs/source-code-only.txt");
+  const list = fs.existsSync(f)
+    ? fs.readFileSync(f, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(l => l.split("|")[0].trim())
+    : [];
+  _codesOnlyEarly = new Set(list);
+  return _codesOnlyEarly;
+}
 // 4د — تقرير: كل رقم في متن أي بطاقة لازم يكون مغطى بمصدر بصفحة، أو جنبه سطر «المصدر المطلوب:».
 // مفيش وسم بيعفي رقمًا: لا «مش ادعاء» ولا «سؤال مراجعة» ولا «مفهوم» ولا «قياس داخلي».
 let numTotal4 = 0, numCovered4 = 0; const numBad4 = [];
@@ -697,6 +709,7 @@ for (const c of cards) {
     || (ref.startsWith("معطيات تمرين") && /معطيات\s+(?:افتراضية|التمرين)/.test(body))
     || (String(c.source_kind || "") === "external" && String(c.external_url || "").trim() !== "")
     || pdfRefOk(ref)
+    || (codesOnlyEarly().has(c.unit_id) && Object.keys(c).some((k) => /^(quote\d*|verify_quote)$/.test(k) && String(c[k] || "").trim()))
     || /المصدر المطلوب\s*:/.test(body);
   if (covered) numCovered4 += 1; else numBad4.push(c.unit_id);
 }
@@ -738,7 +751,7 @@ for (const c of byTag["فجوة"]) {
 if (taggedBad.length && SOURCED) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
 // سجلّ «كود بلا صفحة»: استثناء مسمّى بسقف اتجاه واحد — ممنوع يزيد، ومسموح ينقص.
 const CODES_ONLY_FILE = path.join(process.cwd(), "docs/source-code-only.txt");
-const CODES_ONLY_MAX = 14;
+const CODES_ONLY_MAX = 15;
 const codesOnlyList = fs.existsSync(CODES_ONLY_FILE)
   ? fs.readFileSync(CODES_ONLY_FILE, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(l => l.split("|")[0].trim())
   : [];

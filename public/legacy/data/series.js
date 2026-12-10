@@ -19638,6 +19638,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -34764,6 +34768,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "جرعة 30 mg/L من مندّف فيه 0.16 مادة فعالة معناها 187.5 mg/L مادة فعالة فعلاً. المقارنة بين مندّفين لازم تكون بالمادة الفعالة، مش بوزن الكيس، وإلا المقارنة بتطلع غلط والفاتورة بتطلع أرخص من الحقيقة.",
        "en": ""
       }
@@ -43711,6 +43719,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب أرقام كيمياء، ومش بتقول إن المصدر مناسب. اختيار المصدر بيحتاج قياس موسمي وتحليل كامل، والحكم على الصلاحية بيتم في وحدة المعالجة الأولية والتصميم، مش من متوسط سنة واحدة.",
        "en": ""
       }
@@ -44008,6 +44020,10 @@ window.SERIES = {
        "t": "h",
        "ar": "الضغط اللي الغشاء بيشوفه",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -44343,6 +44359,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب استرجاع، ومش بتقول إن المرحلتين كفاية. عدد المراحل وأعداد الأوعية بيتحدد من فيض الغشاء المسموح وتوزيع التدفق، وده بيتم في وحدة تصميم الأغشية بمعادلاتها التفصيلية.",
        "en": ""
       }
@@ -44624,6 +44644,10 @@ window.SERIES = {
        "t": "h",
        "ar": "السرعة بتوفر كهرباء",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -44996,6 +45020,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب تكلفة بمُدخلات معلنة، ومش بتعطي أرقام سوق. أي تكلفة حقيقية بتحتاج عروض أسعار وبيانات تشغيل فعلية، والأرقام هنا مثال حسابي مش تسعيرة.",
        "en": ""
       }
@@ -45261,6 +45289,10 @@ window.SERIES = {
        "t": "h",
        "ar": "اللي الحلقة دي ما بتحلهوش",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -45558,6 +45590,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتقرا البصمة، ومش بتثبت النوع بتحليل مخبري. تأكيد الترسيب أو التلوث الحيوي محتاج تحليل عينة من الغشاء وفحص سطح، ومحتاج كمان حدود التنظيف الحقيقية من ورقة المصنّع لكل نوع غشاء على حدة.",
        "en": ""
       }
@@ -45852,6 +45888,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب جرعة وتشرح مكانها، ومش بتصمم وحدة معالجة أولية. عدد المرشحات ومساحة غشاء الترشيح الفائق وتوزيع الجرعات على مراحل المحطة محتاج أمثلة الفصل المحلولة بأرقامها، ومحتاج تحليل مية التغذية الفعلي مش متوسطات.",
        "en": ""
       }
@@ -46137,6 +46177,10 @@ window.SERIES = {
        "t": "h",
        "ar": "اللي الحلقة دي ما بتحلهوش",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -46456,6 +46500,10 @@ window.SERIES = {
        "t": "h",
        "ar": "اللي الحلقة دي ما بتحلهوش",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -47009,6 +47057,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب خطأ جهاز ومخرج تناسبي، ومش بتضبط حلقة تحكم كاملة. ضبط معاملات الحلقة محتاج استجابة المحطة الحقيقية وتجارب خطوة، ومحتاج كمان معايرة الأجهزة بمعايير مرجعية مش بقراءة تانية من نفس النوع.",
        "en": ""
       }
@@ -47270,6 +47322,10 @@ window.SERIES = {
        "t": "h",
        "ar": "اللي الحلقة دي ما بتحلهوش",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -47548,6 +47604,10 @@ window.SERIES = {
        "t": "h",
        "ar": "اللي الحلقة دي ما بتحلهوش",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -48364,6 +48424,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب مسامية وتصرفًا من مقطع صغير، ومش بتقول التصرف المسموح من الخزان. ده محتاج ناقلية وسماكة وشروط حدود، وده موضوع وحدات التخزين والسريان.",
        "en": ""
       }
@@ -48932,6 +48996,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب سرعة وتصرفًا من شبكة مرسومة، ومش بترسم الشبكة نفسها. رسم الشبكة وتحديد الظروف الحدية محتاج مقاطع وبيانات مناسيب، والحل الدقيق محتاج نموذج رقمي.",
        "en": ""
       }
@@ -49223,6 +49291,10 @@ window.SERIES = {
        "t": "h",
        "ar": "اللي الحلقة دي ما بتحلهوش",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -49764,6 +49836,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب ناقلية من ميل، ومش بتحلل اختبارًا كامل. تحليل الاختبار محتاج بيانات مراقبة بان آبار ومحتاج ظروف حدود، وتفسير الفقد محتاج اختبار مراحل بأرقامه الكاملة.",
        "en": ""
       }
@@ -50262,6 +50338,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب تصرف نزح من دارسي وبتشرح التداخل، ومش بتحسب التداخل رقميًا بين آبار محددة. حساب التداخل محتاج مواقع ومسافات وناقلية ومدة ضخ، وبيتعمل بمعادلات التداخل أو بنموذج.",
        "en": ""
       }
@@ -50519,6 +50599,10 @@ window.SERIES = {
        "t": "h",
        "ar": "اللي الحلقة دي ما بتحلوش",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -50802,6 +50886,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب نسبة خلط وفرق تحليل، ومش بتحدد مسافة التداخل. تحديد المسافة محتاج مقطعًا هيدرولوجيًا وكثافات ومعاملات انتشار، ومحتاج أرصدة كلوريد على شبكة آبار.",
        "en": ""
       }
@@ -51072,6 +51160,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب تغذية ومخزون، ومش بتصمم حوضًا ولا تقيّم جودة المية المحقونة. التصميم محتاج اختبار رشح حقلي وجودة مية وتأثير على الخزان، وده شغل متعدد التخصصات.",
        "en": ""
       }
@@ -51337,6 +51429,10 @@ window.SERIES = {
        "t": "h",
        "ar": "اللي الحلقة دي ما بتحلوش",
        "en": ""
+      },
+      {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
       },
       {
        "t": "p",
@@ -52913,6 +53009,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "الحلقة بتحسب ذروة وحجمًا لهيدروغراف وحدي، ومش بتستخرجه من بيانات قياس. الاستخراج محتاج هيدروغرافات مقيسة وعواصف منفردة وتحليلًا لفصل الأساس، وده شغل بيانات كامل. وأرقام المثال 12 و25 و6 معطيات اختيار توضيحي، مش قيم تصميم.",
        "en": ""
       }
@@ -52940,44 +53040,36 @@ window.SERIES = {
        "v": "⁦2.08⁩",
        "what": "معامل التحويل في معادلة ذروة الهيدروغراف (النظام الدولي، العمق بالسنتيمتر)",
        "type": "source_unheld",
-       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff» — ص55",
+       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
        "external_source": "SRC-901",
        "code": null,
-       "page": 55,
-       "page_source": "writer",
        "unverified": false
       },
       {
        "v": "⁦29⁩",
        "what": "أقصى نسبة للخطوة الزمنية من زمن التأخر",
        "type": "source_unheld",
-       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff» — ص55",
+       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
        "external_source": "SRC-901",
        "code": null,
-       "page": 55,
-       "page_source": "writer",
        "unverified": false
       },
       {
        "v": "⁦50⁩",
        "what": "أدنى نسبة بين زمن التأخر وزمن التركيز",
        "type": "source_unheld",
-       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff» — ص55",
+       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
        "external_source": "SRC-901",
        "code": null,
-       "page": 55,
-       "page_source": "writer",
        "unverified": false
       },
       {
        "v": "⁦75⁩",
        "what": "أقصى نسبة بين زمن التأخر وزمن التركيز",
        "type": "source_unheld",
-       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff» — ص55",
+       "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 6 «Modeling Direct Runoff»",
        "external_source": "SRC-901",
        "code": null,
-       "page": 55,
-       "page_source": "writer",
        "unverified": false
       },
       {
@@ -53332,6 +53424,10 @@ window.SERIES = {
       },
       {
        "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
+       "t": "p",
        "ar": "التوجيه مش صندوق أسود: مقام واحد وتلات معاملات ومجموع لازم يساوي 1. أي حد عنده الأرقام دي يقدر يعيد الحساب على ورقة، ويعرف ليه الذروة وصلت متأخرة ومخفوضة.",
        "en": ""
       }
@@ -53344,8 +53440,6 @@ window.SERIES = {
        "src": "HEC-HMS Technical Reference Manual (CPD-74B) — الفصل 8 «Modeling Channel Flow» — معادلة 80، ص81",
        "external_source": "SRC-901",
        "code": null,
-       "page": 81,
-       "page_source": "writer",
        "unverified": false
       },
       {
@@ -178559,6 +178653,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -178745,10 +178843,8 @@ window.SERIES = {
        "v": "⁦5⁩",
        "what": "عدد الخصائص الجديدة على الأقل اللي محتاجة اعتبارات أمنية خاصة في التوأم",
        "type": "source_unheld",
-       "src": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) — الفصل 7 §7.1 — ص13",
+       "src": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) — الفصل 7 §7.1",
        "code": null,
-       "page": 13,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -179073,6 +179169,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -179105,80 +179205,64 @@ window.SERIES = {
        "v": "⁦15⁩",
        "what": "الحد الأعلى للإطار الزمني لقرارات الحماية والتنفيذ المرتبط بيها (مللي ثانية)",
        "type": "source_unheld",
-       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.3 — ص42",
+       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.3",
        "code": null,
-       "page": 42,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦28⁩",
        "what": "عدد تعاونيات التوزيع التابعة لشركة Great River Energy في مثال مينيسوتا",
        "type": "source_unheld",
-       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
+       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2",
        "code": null,
-       "page": 41,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦700000⁩",
        "what": "عدد المشتركين اللي بتخدمهم التعاونيات في المثال",
        "type": "source_unheld",
-       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
+       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2",
        "code": null,
-       "page": 41,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦200000⁩",
        "what": "عدد المشتركين المشاركين في برامج استجابة الطلب",
        "type": "source_unheld",
-       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
+       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2",
        "code": null,
-       "page": 41,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦400⁩",
        "what": "قدرة استجابة الطلب في المثال (ميجاوات)",
        "type": "source_unheld",
-       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
+       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2",
        "code": null,
-       "page": 41,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦12⁩",
        "what": "نسبة قدرة استجابة الطلب من موارد التوليد عند التعاونية (بالمية)",
        "type": "source_unheld",
-       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
+       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2",
        "code": null,
-       "page": 41,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦8⁩",
        "what": "نسبة الوفر من إجمالي الإيرادات في برامج إدارة الأحمال عند Dakota Electric (بالمية)",
        "type": "source_unheld",
-       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2 — ص41",
+       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.3.2",
        "code": null,
-       "page": 41,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦500⁩",
        "what": "نسبة خطأ القياس اللي رصدتها دراسة قديمة على عدادات ذكية (بالمية)",
        "type": "source_unheld",
-       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.4.1 — ص44",
+       "src": "NIST SP 1108r4 — Framework and Roadmap for Smart Grid Interoperability Standards, Release 4.0 — الفصل 3 §3.4.1",
        "code": null,
-       "page": 44,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -179927,6 +180011,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -179959,60 +180047,48 @@ window.SERIES = {
        "v": "⁦96569⁩",
        "what": "مياه الري المستهلكة في المساحة التقليدية خلال الموسم (لتر)",
        "type": "source_unheld",
-       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1 — ص12",
+       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦44290⁩",
        "what": "مياه الري المستهلكة في المساحة المروية بالنظام الذكي (لتر)",
        "type": "source_unheld",
-       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1 — ص12",
+       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦52279⁩",
        "what": "المياه الموفرة بين الطريقتين (لتر)",
        "type": "source_unheld",
-       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1 — ص12",
+       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦46⁩",
        "what": "نسبة المياه الموفرة من استهلاك الطريقة التقليدية (بالمية)",
        "type": "source_unheld",
-       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1 — ص12",
+       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.1",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦91⁩",
        "what": "إنتاج الليمون لكل شجرة في المساحة المروية بالنظام الذكي (كيلو جرام)",
        "type": "source_unheld",
-       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.2 — ص12",
+       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 §3.2",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦9⁩",
        "what": "مدة الدراسة على بستان الليمون (شهور)",
        "type": "source_unheld",
-       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3 — ص12",
+       "src": "Zia et al., «An Experimental Comparison of IoT-Based and Traditional Irrigation Scheduling on a Flood-Irrigated Subtropical Lemon Farm», Sensors 2021, 21, 4175 — الفصل 3",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -181212,6 +181288,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -181244,110 +181324,88 @@ window.SERIES = {
        "v": "⁦0.881⁩",
        "what": "معامل التحديد لطريقة تجميع الأشجار (الأعلى في المقارنة)",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 Discussion of Results — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 Discussion of Results",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.872⁩",
        "what": "معامل التحديد للغابة العشوائية",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.853⁩",
        "what": "معامل التحديد للشبكة العصبية",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.809⁩",
        "what": "معامل التحديد لدالة الدعم المتجهات",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.2",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.318⁩",
        "what": "معامل التحديد للمشتركين السكنيين قبل الجائحة",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.280⁩",
        "what": "معامل التحديد للمشتركين السكنيين بعد الجائحة",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.205⁩",
        "what": "معامل التحديد للمشتركين التجاريين قبل الجائحة",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.132⁩",
        "what": "معامل التحديد للمشتركين التجاريين بعد الجائحة",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.616⁩",
        "what": "معامل التحديد للمشتركين الرسميين قبل الجائحة",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.607⁩",
        "what": "معامل التحديد للمشتركين الرسميين بعد الجائحة",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.439⁩",
        "what": "معامل التحديد للمشتركين الرسميين في وسط الجائحة",
        "type": "source_unheld",
-       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4 — ص12",
+       "src": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 — الفصل 4 §4.1 Table 4",
        "code": null,
-       "page": 12,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -182514,6 +182572,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -182546,60 +182608,48 @@ window.SERIES = {
        "v": "⁦2007⁩",
        "what": "سنة العاصفة اللي اتاخدت عليها حالة أوريجون (ديسمبر 2007)",
        "type": "source_unheld",
-       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
+       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3",
        "code": null,
-       "page": 36,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦129⁩",
        "what": "سرعة الرياح المسجلة على الساحل في عاصفة ديسمبر 2007 (ميل في الساعة)",
        "type": "source_unheld",
-       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
+       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3",
        "code": null,
-       "page": 36,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦18⁩",
        "what": "عدد الوفيات المنسوبة للعاصفة (على الأقل)",
        "type": "source_unheld",
-       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
+       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3",
        "code": null,
-       "page": 36,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦300⁩",
        "what": "إجمالي الخسائر المباشرة المقدّرة (مليون دولار)",
        "type": "source_unheld",
-       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
+       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3",
        "code": null,
-       "page": 36,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦62⁩",
        "what": "أضرار البنية التحتية من الخسائر المباشرة (مليون دولار)",
        "type": "source_unheld",
-       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
+       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3",
        "code": null,
-       "page": 36,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦1.5⁩",
        "what": "الخسائر غير المباشرة المقدّرة (مليار دولار، على الأقل)",
        "type": "source_unheld",
-       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3 — ص36",
+       "src": "FHWA HIF-23-008 — Geohazards, Extreme Weather Events, and Climate Change Resilience Manual (2023) — الفصل 5 §5.1.3",
        "code": null,
-       "page": 36,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -182911,6 +182961,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -182943,20 +182997,16 @@ window.SERIES = {
        "v": "⁦65⁩",
        "what": "السرعة اللي بتسمح بيها القاعدة في المثال (ميل في الساعة)",
        "type": "source_unheld",
-       "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 1 §1d — ص14",
+       "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 1 §1d",
        "code": null,
-       "page": 14,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦55⁩",
        "what": "السرعة الأأمن في بعض الظروف بحسب المثال (ميل في الساعة)",
        "type": "source_unheld",
-       "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 1 §1d — ص14",
+       "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 1 §1d",
        "code": null,
-       "page": 14,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -183285,6 +183335,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -183317,30 +183371,24 @@ window.SERIES = {
        "v": "⁦16⁩",
        "what": "عدد بنود قائمة التحقق اللي بيشير ليها المصدر لتوثيق استراتيجية البحث",
        "type": "source_unheld",
-       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Documenting the search strategy — ص147",
+       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Documenting the search strategy",
        "code": null,
-       "page": 147,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦3⁩",
        "what": "عدد الطرق اللي بيسمّيها المصدر لتحسين نص البحث (أولًا/ثانيًا/ثالثًا)",
        "type": "source_unheld",
-       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Documenting the search strategy — ص147",
+       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Documenting the search strategy",
        "code": null,
-       "page": 147,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦4⁩",
        "what": "أول صف دراسي في خانة السكان بمثال مصطلحات البحث",
        "type": "source_unheld",
-       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Crafting the search string — ص146",
+       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Literature search procedures» §Crafting the search string",
        "code": null,
-       "page": 146,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -183659,6 +183707,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -183691,30 +183743,24 @@ window.SERIES = {
        "v": "⁦3⁩",
        "what": "عدد الطرق اللي بيسردها المصدر لاستيفاء شرط التكافؤ عند خط الأساس",
        "type": "source_unheld",
-       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §Step 4. Baseline equivalence standard — ص53",
+       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §Step 4. Baseline equivalence standard",
        "code": null,
-       "page": 53,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.05⁩",
        "what": "حد حجم الأثر عند خط الأساس اللي يستوفي شرط التكافؤ تلقائيًا (أو أقل)",
        "type": "source_unheld",
-       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations — ص53",
+       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations",
        "code": null,
-       "page": 53,
-       "page_source": "prose",
        "unverified": false
       },
       {
        "v": "⁦0.25⁩",
        "what": "أقصى فرق عند خط الأساس يقبل التعديل الإحصائي، وفوقه الشرط مش بيتوّفى",
        "type": "source_unheld",
-       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations — ص54",
+       "src": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) — الفصل «Standards for randomized controlled trials» §When studies must demonstrate that baseline differences are no greater than 0.25 standard deviations",
        "code": null,
-       "page": 54,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -184025,6 +184071,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -184057,10 +184107,8 @@ window.SERIES = {
        "v": "⁦3⁩",
        "what": "عدد شروط التأليف المجتمعة اللي بيرقمها المصدر (1 و2 و3) واللي لازم تتوفر مع بعض",
        "type": "source_unheld",
-       "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 9 «Authorship and Publication» §9a. Authorship — ص135",
+       "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 9 «Authorship and Publication» §9a. Authorship",
        "code": null,
-       "page": 135,
-       "page_source": "prose",
        "unverified": false
       }
      ],
@@ -184367,6 +184415,10 @@ window.SERIES = {
        "en": ""
       },
       {
+       "t": "p",
+       "ar": "المرجع ده كتاب مطبوع مش متاح عندنا كنسخة رقمية، فالإحالة بالباب والفصل مش بالصفحة."
+      },
+      {
        "t": "ul",
        "items": [
         {
@@ -184399,10 +184451,8 @@ window.SERIES = {
        "v": "⁦500,000⁩",
        "what": "عتبة التكاليف المباشرة في السنة الواحدة اللي بتستدعي خطة لمشاركة البيانات (دولار)",
        "type": "source_unheld",
-       "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 6 «Data Management Practices» §6d. Data Sharing (NIH Data Sharing Policy) — ص96",
+       "src": "ORI Introduction to the Responsible Conduct of Research (Office of Research Integrity, HHS) — الفصل 6 «Data Management Practices» §6d. Data Sharing (NIH Data Sharing Policy)",
        "code": null,
-       "page": 96,
-       "page_source": "prose",
        "unverified": false
       }
      ],
