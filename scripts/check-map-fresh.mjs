@@ -26,13 +26,22 @@ if (!fs.existsSync(page)) {
   notMeasured("check-map-fresh", "out/map/index.html مش موجود — مفيش بناء، مقارنة الصفحة اتخطّت", { count: 0 });
 } else {
   // النص من غير وسوم: الرقم واللي جنبه في عنصرين مختلفين، فالمطابقة على HTML خام بتفشل دايمًا.
-  const html = fs.readFileSync(page, "utf8")
+  const rawHtml = fs.readFileSync(page, "utf8");
+  const html = rawHtml
     .replace(/<!-- -->/g, "")
     .replace(/<[^>]+>/g, " ")
     .replace(/\s+/g, " ");
   const keys = { families: "عائلة", index_units: "وحدة في خطة المنهج", written_units: "مغطّاة بحلقة كاملة", units_with_video: "حلقة عليها فيديو", cards: "بطاقة في الفهرس", live_links: "صفحة حية" };
   for (const [k, label] of Object.entries(keys)) {
-    const m = new RegExp(`([٠-٩]+)\\s*${label}`).exec(html);
+    // المطابقة على العنصر نفسه: الرقم في <p class="num"> والتسمية في الـ<p> اللي بعده مباشرة.
+    // لو الشكل اتغيّر نرجع للمطابقة النصية «رقم ثم كلمة» ونقول كده بصراحة — مش بتتسكت.
+    const esc = label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    let m = new RegExp(`<p[^>]*class="[^"]*\\bnum\\b[^"]*"[^>]*>\\s*([٠-٩0-9]+)\\s*</p>\\s*<p[^>]*>\\s*${esc}[^<]*</p>`).exec(rawHtml);
+    if (m) console.log(`· مطابقة على العنصر: «${label}»`);
+    else {
+      m = new RegExp(`([٠-٩]+)\\s*${label}`).exec(html);
+      if (m) console.log(`· مطابقة على الرقم والكلمة بدل العنصر (شكل العنصر اتغيّر): «${label}» — أول ظهور في النص`);
+    }
     if (!m) { fails.push(`out/map: رقم «${label}» مش موجود على الصفحة`); console.log("✗", `رقم «${label}» مش موجود`); continue; }
     ok(toNum(m[1]) === now.totals[k], `out/map: ${label} المطبوع ${toNum(m[1])} = المحسوب ${now.totals[k]}`);
   }
