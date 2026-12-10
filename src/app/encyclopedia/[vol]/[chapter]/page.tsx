@@ -234,12 +234,19 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
       {chapterNav}
 
       <section className="space-y-3">
-        {ch.cards.map((c, i) => (
+        {ch.cards.map((c) => {
+          // قرار المالك (١٠ ديسمبر ٢٠٢٦ · 89552150): المرجع يرجع على البطاقة والكود يتشال.
+          // الشيب بيعرض صفحة الوثيقة لو المرجع فيه صفحة، ولو مفيش صفحة يفضل المعرّف لوحده —
+          // مفيش رقم مسلسل تاني مالوش معنى للقارئ (كان `{c.id} · {i + 1}`).
+          const ref = sourceRef(vNum, chapter, c.id);
+          const shown = ref ? ref.replace(/^كود\s+\d+\s*·\s*/, "").trim() : null;
+          const chipPage = shown ? (/(?:^|[·\s])(ص\s+[^\s·]+)/.exec(shown)?.[1] ?? null) : null;
+          return (
           <article key={c.id} id={c.id} className="card scroll-mt-24 p-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="chip text-[10px] font-bold text-accent-strong">{TYPE_AR[c.type] ?? c.type}</span>
               <span className="num font-mono text-[10px] text-muted" dir="ltr">
-                {c.id} · {ar(i + 1)}
+                {chipPage ?? c.id}
               </span>
             </div>
             <h2 className="mt-2 font-display text-[15px] font-extrabold leading-8 text-ink">{iso(title(c.title))}</h2>
@@ -269,11 +276,16 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
                 loading="lazy"
               />
             ) : null}
-            {/* قرار المالك (١٠ ديسمبر ٢٠٢٦): مفيش سطر مصدر ظاهر للطالب.
-                الحقول (source_ref · quote · page · edition) تفضل في الملفات
-                وكل البوابات بتقرا منها — العرض بس اللي اتشال. */}
+            {/* قرار المالك (١٠ ديسمبر ٢٠٢٦ · 89552150): سطر المرجع ظاهر، والكود مش ظاهر.
+                الحقول (source_ref · quote · page · edition) زي ما هي في الملفات والبوابات. */}
+            {shown ? (
+              <p className="mt-2 text-[11px] leading-6 text-muted" data-source-ref="1">
+                المصدر: <span className="num">{shown}</span>
+              </p>
+            ) : null}
           </article>
-        ))}
+          );
+        })}
       </section>
 
       {chapterNav}

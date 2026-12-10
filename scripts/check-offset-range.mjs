@@ -276,7 +276,10 @@ for (const v of fs.readdirSync(path.join(ROOT, "content/encyclopedia")).filter((
       // الشرطة الطويلة/القصيرة في source_ref بتتطبع قبل التحليل — «15–11» مش «15».
       // التطبيع قبل التحليل: شرطة طويلة/قصيرة ← "-"، و«ص 3.2» = «ص 3-2» (ترقيمين لنفس الصفحة).
       const ARX = { "أ": "A", "إ": "A", "آ": "A", "ب": "B", "ج": "C", "د": "D", "ه": "E", "و": "F", "ز": "G" };
-      const refN0 = AR_DIGITS(ref);
+      // كل أشكال الشرطة (en-dash – · em-dash — · hyphen ‐ · non-breaking hyphen ‑ · minus −) لشرطة واحدة
+      // قبل أي تحليل: «ص 15–6» كانت بتتقري ١٥ وتتحسب رقم باب.
+      const DASHES = /[\u2010\u2011\u2012\u2013\u2014\u2015\u2212]/g;
+      const refN0 = AR_DIGITS(String(ref).replace(DASHES, "-"));
       let refN = AR_DIGITS(ref).replace(/(\d)([أإآبجدهوز])(?=-)/g, (m, d, l) => d + (ARX[l] || l)).replace(/[\u2013\u2014\u2212]/g, "-").replace(/(?:^|[^\u0621-\u064A])ص\s*(\d+)\.(\d+)/g, "ص $1-$2");
       // المرجع ممكن يشيل أكتر من «ص»: «كود 268 (ص 1–15) · ص 13» — اللي في القوس علامة فصل،
       // والصفحة الحقيقية هي آخر «ص». أول مطابقة مش المطابقة الصح.
