@@ -57,28 +57,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div className="card p-4">
                 <SideNav />
               </div>
-              <div className="card p-4">
-                <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-muted">
-                  المرحلة الأولى
-                </p>
-                <ul className="mt-2 space-y-1.5 text-[11px] leading-5 text-muted">
-                  <li className="flex gap-2">
-                    <span className="text-accent">✓</span> هوية وتوكنز في ملف واحد
-                  </li>
-                  <li className="flex gap-2">
-                    <span className="text-accent">✓</span> نموذج محتوى Prisma كامل
-                  </li>
-                  <li className="flex gap-2">
-                    <span className="text-accent">✓</span> ثلاث حاسبات مختبَرة
-                  </li>
-                  <li className="flex gap-2">
-                    <span className="text-accent">✓</span> درس نموذجي بخمس تبويبات
-                  </li>
-                  <li className="flex gap-2">
-                    <span className="text-muted">○</span> تصدير ثابت بلا سيرفر
-                  </li>
-                </ul>
-              </div>
             </div>
           </aside>
           <main id="main" className="min-w-0 flex-1 pb-10">

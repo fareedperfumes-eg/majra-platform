@@ -76,7 +76,7 @@ export default function HomePage() {
                 href="/library/"
                 className="btn text-white/70 hover:text-white"
               >
-                سجل المصادر
+                المكتبة الهندسية
               </Link>
             </div>
           </div>

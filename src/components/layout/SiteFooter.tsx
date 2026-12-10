@@ -16,8 +16,7 @@ export function SiteFooter() {
             </div>
           </div>
           <p className="mt-4 max-w-sm text-sm leading-7 text-muted">
-            منصة هندسة عربية: كل سطر معلومة مربوط بمصدره، وكل رقم فيه تحته حساب. المرحلة الأولى
-            بتبني الأساس: الهوية، نموذج المحتوى، والكود الشغال.
+            منصة هندسة عربية: كل سطر معلومة مربوط بمصدره، وكل رقم فيه تحته حساب.
           </p>
         </div>
         <div>
@@ -35,27 +34,15 @@ export function SiteFooter() {
             </li>
             <li>
               <Link className="link-underline" href="/library/">
-                سجل المصادر
+                المكتبة الهندسية
               </Link>
             </li>
-          </ul>
-        </div>
-        <div>
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-muted">المرحلة الأولى</p>
-          <ul className="space-y-2 text-sm text-muted">
-            <li>ستة مسارات تعليمية</li>
-            <li>درس نموذجي كامل</li>
-            <li>ثلاث حاسبات مهندسية</li>
-            <li>تصدير ثابت بلا سيرفر</li>
           </ul>
         </div>
       </div>
       <div className="border-t border-line">
         <div className="mx-auto flex max-w-shell flex-col gap-2 px-4 py-5 text-xs text-muted md:flex-row md:items-center md:justify-between md:px-6">
           <p>© 2026 مَجْرَى · محتوى مؤلَّف داخليًا، والمكتبة المفهرسة تُشار إليها ولا تُنشر.</p>
-          <p className="font-mono" dir="ltr">
-            Phase 1 · static export
-          </p>
         </div>
       </div>
     </footer>
