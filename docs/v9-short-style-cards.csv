@@ -1,0 +1,837 @@
+unit_id,chapter,chars,class,type,title
+V9.6.081,ch06,39,رقيقة,concept,تعريفها
+V9.2.018,ch02,43,رقيقة,number,مسامية رمال الرياح
+V9.6.071,ch06,46,رقيقة,concept,كيف يُعبَّر عن الضغط
+V9.2.068,ch02,49,رقيقة,concept,تعريف الخزان الحر
+V9.2.075,ch02,49,رقيقة,concept,تعريف الخزان المحصور
+V9.6.018,ch06,49,رقيقة,rule,في الأرتيزي
+V9.6.034,ch06,50,رقيقة,rule,حد الجدوى
+V9.6.013,ch06,51,رقيقة,number,ما تقوله التجربة
+V9.6.084,ch06,52,رقيقة,rule,اتجاه التغير الطبيعي
+V9.6.047,ch06,54,رقيقة,rule,علاقة المصفاة بالحصى
+V9.6.088,ch06,54,رقيقة,check,كم تصريفاً قست؟
+V9.2.033,ch02,55,رقيقة,check,سؤال مراجعة · رمل مقابل طمي
+V9.6.068,ch06,55,رقيقة,concept,ما يحدد الأداء
+V9.6.073,ch06,55,رقيقة,rule,تعريف الكفاءة
+V9.1.078,ch01,58,رقيقة,concept,مثال الطبقة شبه المنفذة
+V9.6.092,ch06,60,رقيقة,rule,شرط المقارنة
+V9.8.016,ch08,60,رقيقة,check,سؤال: من أي جدول قرأت الرقم؟
+V9.1.010,ch01,62,رقيقة,rule,كمية الماء في الدورة ثابتة
+V9.6.032,ch06,62,رقيقة,check,هل حسبت على المساحة الفعلية؟
+V9.6.091,ch06,62,رقيقة,rule,الكفاءة الظاهرة كمؤشر
+V9.1.041,ch01,63,رقيقة,check,سؤال مراجعة · عينة مشبعة
+V9.1.069,ch01,64,رقيقة,rule,نوعا الخزانات
+V9.5.088,ch05,64,رقيقة,check,هل يوجد استرجاع أصلاً؟
+V9.6.079,ch06,64,رقيقة,check,مع من تقارن؟
+V9.5.003,ch05,65,رقيقة,rule,ثلاث مراحل
+V9.6.052,ch06,65,رقيقة,number,ما تفعله بعض التصاميم
+V9.8.067,ch08,65,رقيقة,check,سؤال: بأي صيغة كُتب الرقم؟
+V9.1.023,ch01,66,رقيقة,concept,أعلى الخزانات إنتاجية
+V9.6.045,ch06,66,رقيقة,number,ما يعطيه الحصى في العائد
+V9.8.075,ch08,66,رقيقة,check,سؤال: هل المدخول الكلي محسوب؟
+V9.1.008,ch01,67,رقيقة,check,سؤال مراجعة · مسار الماء
+V9.1.090,ch01,67,رقيقة,check,سؤال مراجعة · التمييز بين ثلاثة مصطلحات
+V9.6.085,ch06,67,رقيقة,mistake,سعة تزيد مع التصريف
+V9.6.089,ch06,67,رقيقة,rule,من أين يأتي التدهور
+V9.6.093,ch06,67,رقيقة,check,هل عندك اختبار مرجعي؟
+V9.5.024,ch05,68,رقيقة,mistake,بئر مراقبة قريب جداً
+V9.6.012,ch06,68,رقيقة,number,ماذا يلزم لمضاعفة العائد
+V9.6.095,ch06,68,رقيقة,mistake,الحكم من قياس واحد
+V9.6.019,ch06,69,رقيقة,rule,في غير الأرتيزي
+V9.6.026,ch06,69,رقيقة,concept,الأساس النظري · سرعة الدخول
+V9.6.080,ch06,70,short_style,concept,فقد الخزان وفقد البئر
+V9.1.016,ch01,71,short_style,check,سؤال مراجعة · إشارة الموازنة
+V9.3.050,ch03,71,short_style,number,مدى معامل الخزن في المحصور
+V9.6.010,ch06,71,short_style,rule,شكل العلاقة
+V9.2.020,ch02,72,short_style,number,مسامية الطفل بعد الانضغاط
+V9.2.070,ch02,72,short_style,rule,الخزان الحر قريب من السطح
+V9.6.006,ch06,73,short_style,rule,حدّان في موقع واحد
+V9.6.009,ch06,73,short_style,mistake,القطر يتناسب طردياً مع العائد
+V9.6.016,ch06,73,short_style,rule,أين تُصفّى الآبار المغلفة
+V9.6.030,ch06,73,short_style,rule,إن تعذر ١٥% فتح
+V9.8.008,ch08,73,short_style,check,سؤال: هل الرقم قبول أم تشغيلي أم صحي؟
+V9.8.047,ch08,73,short_style,rule,لا حد صحي للعسرة
+V9.8.089,ch08,73,short_style,number,حد صحي: النيكل ٠٫٠٧ ملغم/لتر
+V9.1.057,ch01,74,short_style,check,سؤال مراجعة · معنى ضغط سالب
+V9.2.062,ch02,74,short_style,rule,شرط توسيع الفتحات
+V9.6.022,ch06,74,short_style,number,مثال القطر الفعّال
+V9.6.055,ch06,74,short_style,number,قطر أنبوب الصب
+V9.5.031,ch05,75,short_style,mistake,نقطة قياس غير مؤشرة
+V9.6.020,ch06,75,short_style,rule,أرخص زيادة في العائد
+V9.6.046,ch06,75,short_style,rule,مواصفة الحبيبات
+V9.6.058,ch06,75,short_style,concept,ماذا يُزال فعلاً
+V9.6.082,ch06,75,short_style,rule,متى تفقد دلالتها
+V9.6.027,ch06,76,short_style,rule,المتوسط مضلل
+V9.6.049,ch06,76,short_style,number,أكبر حبيبة
+V9.6.067,ch06,76,short_style,concept,التوربيني الرأسي
+V9.6.090,ch06,76,short_style,rule,كيف يُقاس التدهور
+V9.2.096,ch02,77,short_style,check,سؤال مراجعة · حد قريب
+V9.5.034,ch05,77,short_style,rule,حد التذبذب المسموح
+V9.6.069,ch06,77,short_style,rule,منحنى الأداء
+V9.8.044,ch08,77,short_style,number,حد قبول: طعم الكالسيوم ١٠٠–٣٠٠ ملغم/لتر
+V9.2.086,ch02,78,short_style,rule,التكميم مؤجل
+V9.3.047,ch03,78,short_style,example,مثال حسابي · انتقالية
+V9.6.017,ch06,78,short_style,rule,ما يحكم السعة النوعية
+V9.6.065,ch06,78,short_style,concept,وظيفة المضخة
+V9.2.006,ch02,79,short_style,concept,الطبقات الحاجزة تحدد الشكل
+V9.2.025,ch02,79,short_style,check,سؤال مراجعة · مسامية أم نفاذية
+V9.8.050,ch08,79,short_style,check,سؤال: العسرة لأي غرض تُقاس؟
+V9.1.065,ch01,80,short_style,check,سؤال مراجعة · منسوبان في موقع واحد
+V9.5.063,ch05,80,short_style,check,هل عندك نصف قطر ثانٍ؟
+V9.6.025,ch06,80,short_style,number,السرعة المقبولة
+V9.6.096,ch06,80,short_style,concept,التطوير الجيد يشتري عمراً
+V9.2.063,ch02,81,short_style,rule,مناطق تركيز الشقوق
+V9.8.085,ch08,81,short_style,number,حد صحي: الزرنيخ ٠٫٠١ ملغم/لتر
+V9.9.050,ch09,81,short_style,rule,التعقيم قبل الحقن أو الرشح
+V9.1.026,ch01,82,short_style,check,سؤال مراجعة · اختيار التكوين
+V9.1.059,ch01,82,short_style,rule,الرأس عند منسوب الماء
+V9.6.033,ch06,82,short_style,number,أثر نسبة الفتح على الفقد
+V9.6.083,ch06,82,short_style,rule,السعة النوعية المقارنة
+V9.9.022,ch09,82,short_style,concept,ثلاث وسائل للتغذية الاصطناعية
+V9.2.074,ch02,83,short_style,check,سؤال مراجعة · تغذية أم ضخ
+V9.5.067,ch05,83,short_style,concept,Hantush 1960
+V9.6.008,ch06,83,short_style,check,هل تعرف مادة الخزان قبل الاختبار؟
+V9.6.024,ch06,83,short_style,concept,من أين جاء مفهوم القطر الفعّال
+V9.6.031,ch06,83,short_style,rule,هل النزول تحت الحد مطلوب؟
+V9.6.038,ch06,83,short_style,number,الفتحات الدقيقة
+V9.6.051,ch06,83,short_style,rule,ارتفاع الحصى فوق المصفاة
+V9.1.050,ch01,84,short_style,concept,تعريف النطاق المشبع
+V9.1.053,ch01,84,short_style,rule,الحركة في المشبع
+V9.2.021,ch02,84,short_style,number,تناقص المسامية مع عمق الدفن
+V9.2.054,ch02,84,short_style,concept,الشقوق شبه الأفقية في الجرانيت
+V9.2.058,ch02,84,short_style,check,سؤال مراجعة · لماذا ينقص العائد
+V9.3.010,ch03,84,short_style,rule,اتجاه التدرج
+V9.6.014,ch06,84,short_style,concept,من أين يأتي فرق الـ٢٥%
+V9.6.086,ch06,84,short_style,rule,مدة اختبار التصريف الثابت
+V9.1.020,ch01,85,short_style,rule,الصخور الرسوبية المتماسكة
+V9.1.077,ch01,85,short_style,rule,التخزين في الطبقة شبه المنفذة
+V9.2.015,ch02,85,short_style,check,سؤال مراجعة · نوع الصخر وحالته
+V9.5.042,ch05,85,short_style,concept,دالة البئر
+V9.1.049,ch01,86,short_style,check,سؤال مراجعة · حفر إلى عدسة مشنوقة
+V9.1.063,ch01,86,short_style,rule,دور المنسوب المشنوق
+V9.1.083,ch01,86,short_style,check,سؤال مراجعة · طبقة سميكة
+V9.5.052,ch05,86,short_style,rule,التوصيلية من ميل المسافة
+V9.6.029,ch06,86,short_style,mistake,حساب السرعة على المساحة الاسمية
+V9.1.034,ch01,87,short_style,check,سؤال مراجعة · اختيار الجهاز
+V9.5.040,ch05,87,short_style,check,هل المقياس معاير؟
+V9.5.050,ch05,87,short_style,rule,صيغة التقريب
+V9.6.057,ch06,87,short_style,rule,غرض التطوير
+V9.6.075,ch06,87,short_style,mistake,اعتبار الكفاءة النظرية عاملاً حاسماً
+V9.6.087,ch06,87,short_style,rule,السعة النوعية النظرية
+V9.6.094,ch06,87,short_style,concept,أثر المادة على التدهور
+V9.8.042,ch08,87,short_style,check,سؤال: ما المشكلة التي يعالجها ضبط الأس الهيدروجيني؟
+V9.1.075,ch01,88,short_style,check,سؤال مراجعة · الخلط بين المنسوبين
+V9.2.069,ch02,88,short_style,rule,التوازن مع الضغط الجوي
+V9.5.020,ch05,88,short_style,rule,كل الآبار على ورقة واحدة
+V9.5.025,ch05,88,short_style,number,دقة القياس المطلوبة
+V9.5.028,ch05,88,short_style,rule,عشر نقاط لكل دورة
+V9.5.089,ch05,88,short_style,rule,أول خطوة في التحليل
+V9.6.044,ch06,88,short_style,concept,الأساس النظري · التغليف الحصوي
+V9.6.066,ch06,88,short_style,rule,الأنواع الأساسية
+V9.1.072,ch01,89,short_style,rule,متى يكون الوضع ارتوازياً
+V9.4.075,ch04,89,short_style,number,أصغر قطر مفيد
+V9.5.011,ch05,89,short_style,rule,متطلبات آبار المراقبة
+V9.8.060,ch08,89,short_style,concept,النترات من الأنشطة الزراعية
+V9.8.066,ch08,89,short_style,rule,النترات والنتريت لا يُخلطان في بطاقة واحدة
+V9.1.017,ch01,90,short_style,rule,شرط تواجد الماء في الصخر
+V9.1.067,ch01,90,short_style,concept,التعريف الصناعي للخزان
+V9.1.085,ch01,90,short_style,concept,تعريف الطبقة الصمّاء في المرجع الأكاديمي
+V9.3.058,ch03,90,short_style,number,مدى المردود النوعي
+V9.5.017,ch05,90,short_style,rule,المنحنى يحتاج جزأين
+V9.5.039,ch05,90,short_style,mistake,تصريف يهبط بلا رصد
+V9.5.061,ch05,90,short_style,rule,مقابل Theis
+V9.5.071,ch05,90,short_style,check,هل يستقر الهبوط؟
+V9.5.079,ch05,90,short_style,number,معادلة Hvorslev
+V9.6.015,ch06,90,short_style,rule,حد الهبوط في غير الأرتيزي
+V9.6.070,ch06,90,short_style,number,مثال المصدر
+V9.8.071,ch08,90,short_style,rule,قيمة الماء لا تُنقل إلى ماء الري
+V9.5.007,ch05,91,short_style,concept,الهبوط والاسترجاع
+V9.5.047,ch05,91,short_style,check,هل غطيت الجزأين؟
+V9.5.058,ch05,91,short_style,concept,شكل المنسوب
+V9.5.064,ch05,91,short_style,concept,أين يظهر المخروط
+V9.5.081,ch05,91,short_style,rule,خطوات اختبار المراحل
+V9.5.084,ch05,91,short_style,mistake,سعة نوعية تزيد مع التصريف
+V9.1.091,ch01,92,short_style,concept,تعريف التكوين عديم النفاذية
+V9.5.019,ch05,92,short_style,number,أثر المسافة على الزمن
+V9.5.038,ch05,92,short_style,rule,اختبار المراحل وصمام التصريف
+V9.5.066,ch05,92,short_style,concept,Hantush وJacob 1955
+V9.5.096,ch05,92,short_style,check,قبل تفسير أي شاذة
+V9.6.042,ch06,92,short_style,rule,لا تُضف حصى بلا سبب
+V9.6.077,ch06,92,short_style,rule,الكفاءة الظاهرة من اختبار المراحل
+V9.1.036,ch01,93,short_style,rule,المحتوى المائي والمسامية
+V9.1.081,ch01,93,short_style,concept,أهميتها الهيدرولوجية
+V9.3.004,ch03,93,short_style,concept,التوصيلية الهيدروليكية K
+V9.3.021,ch03,93,short_style,number,مثال · منسوب بئر
+V9.4.056,ch04,93,short_style,check,سؤال مراجعة · سيزمي أو مقاومية
+V9.4.080,ch04,93,short_style,check,سؤال مراجعة · أي طريقة
+V9.6.021,ch06,93,short_style,concept,القطر الفعّال
+V9.6.028,ch06,93,short_style,number,كم تُفقد من مساحة الفتح
+V9.6.043,ch06,93,short_style,rule,ظروف تحبذ الحصى
+V9.6.056,ch06,93,short_style,rule,التحكم في السقوط الحر
+V9.6.074,ch06,93,short_style,rule,حدود الحساب
+V9.5.065,ch05,94,short_style,concept,Jacob 1946
+V9.7.021,ch07,94,short_style,concept,حدّ المنسوب الثابت
+V9.8.076,ch08,94,short_style,rule,لا حد صحي للحديد
+V9.8.080,ch08,94,short_style,rule,الحد للمنجنيز الكلي
+V9.8.088,ch08,94,short_style,number,حد صحي: الزئبق ٠٫٠٠٦ ملغم/لتر
+V9.8.091,ch08,94,short_style,check,سؤال: هل الرقم من الجدول الصحيح؟
+V9.1.096,ch01,95,short_style,check,سؤال مراجعة · حدود النموذج
+V9.2.016,ch02,95,short_style,concept,تعريف المسامية
+V9.2.090,ch02,95,short_style,rule,الهيدروغراف أداة الشكل والزمن
+V9.3.084,ch03,95,short_style,rule,شكل السطح الحر
+V9.5.005,ch05,95,short_style,mistake,اختبار بلا تصميم
+V9.5.032,ch05,95,short_style,check,هل هناك اتجاه سابق؟
+V9.5.075,ch05,95,short_style,rule,قبل الإطلاق
+V9.6.063,ch06,95,short_style,number,قياس الرمل
+V9.1.001,ch01,96,short_style,concept,تعريف المياه الجوفية
+V9.1.018,ch01,96,short_style,concept,أين يوجد الماء الجوفي
+V9.1.043,ch01,96,short_style,rule,الشد ورأس الضغط
+V9.1.048,ch01,96,short_style,mistake,النطاق غير المشبع جاف
+V9.1.054,ch01,96,short_style,concept,استمرارية النطاق المشبع
+V9.1.088,ch01,96,short_style,concept,دورها في التحليل
+V9.5.037,ch05,96,short_style,rule,جدول قياس التصريف
+V9.5.051,ch05,96,short_style,rule,التوصيلية من ميل الزمن
+V9.5.093,ch05,96,short_style,mistake,تصحيح Jacob في غير موضعه
+V9.9.051,ch09,96,short_style,concept,الأوزون بديل الكلور
+V9.3.019,ch03,97,short_style,rule,الضغط من عمود الماء
+V9.3.069,ch03,97,short_style,number,في الطين يُهمل حد الماء
+V9.4.088,ch04,97,short_style,check,سؤال مراجعة · تصميم بئر
+V9.5.073,ch05,97,short_style,concept,ما اختبار Slug
+V9.6.076,ch06,97,short_style,concept,الطريقة العملية
+V9.7.066,ch07,97,short_style,concept,مصفوفة التباين والتماثل للمعاملات
+V9.9.009,ch09,97,short_style,check,سؤال قبل أي رقم مردود: بأي طريقة قُدِّر؟
+V9.5.059,ch05,98,short_style,rule,ما تعطيه معادلة ثيم
+V9.6.004,ch06,98,short_style,concept,المواسير والمصفاة ليسا الشيء نفسه
+V9.6.011,ch06,98,short_style,number,ماذا تعطي مضاعفة نصف القطر
+V9.6.039,ch06,98,short_style,rule,متى يصبح الحصى ضرورياً
+V9.6.050,ch06,98,short_style,number,سمك التغليف
+V9.6.060,ch06,98,short_style,rule,الضخ الزائد وحده
+V9.8.065,ch08,98,short_style,concept,النتريت والخطر الحاد
+V9.8.099,ch08,98,short_style,check,سؤال: ما فرضية التلوث قبل العينة؟
+V9.9.090,ch09,98,short_style,check,سؤال: ما مسار الملوث المحتمل؟
+V9.1.037,ch01,99,short_style,rule,تغير المحتوى مع العمق
+V9.2.085,ch02,99,short_style,rule,التفريق عن ظروف الحدود
+V9.3.026,ch03,99,short_style,rule,v = K i
+V9.5.062,ch05,99,short_style,mistake,ثيم قبل الاستقرار
+V9.6.002,ch06,99,short_style,rule,متى يبدأ تصميم المصفاة
+V9.6.064,ch06,99,short_style,mistake,التطوير بالضخ الزائد فقط
+V9.1.006,ch01,100,short_style,concept,الأساس الكمي · قانون دارسي
+V9.3.003,ch03,100,short_style,rule,صيغة التصريف الكلي
+V9.5.027,ch05,100,short_style,rule,رصد قبل الاختبار
+V9.5.072,ch05,100,short_style,concept,التباس مع غير الأرتيزي
+V9.6.007,ch06,100,short_style,number,أقل زمن ضخ حسب مادة الخزان
+V9.6.072,ch06,100,short_style,number,نطاق الحرارة المفترض
+V9.8.084,ch08,100,short_style,concept,المعادن الثقيلة ليست حدًّا واحدًا
+V9.1.011,ch01,101,short_style,rule,موازنة الخزان الجوفي
+V9.1.089,ch01,101,short_style,mistake,الصمّاء جافة
+V9.2.066,ch02,101,short_style,rule,الكهوف والنفاذية الموضعية
+V9.5.056,ch05,101,short_style,mistake,تقريب على بيانات مبكرة
+V9.5.076,ch05,101,short_style,rule,أداة القياس
+V9.5.091,ch05,101,short_style,rule,من الخزن الظاهري إلى الخزن
+V9.6.048,ch06,101,short_style,check,هل الحصى ضروري؟
+V9.6.053,ch06,101,short_style,rule,التعويض الدائم
+V9.7.012,ch07,101,short_style,rule,متى يصلح منسوب النهر الثابت
+V9.8.041,ch08,101,short_style,mistake,خطأ: كتابة الأس الهيدروجيني كأنه حد صحي
+V9.9.046,ch09,101,short_style,concept,مصادر ماء التغذية
+V9.9.052,ch09,101,short_style,rule,إزالة الكلور بعد الكلورة تقلل الهيدروكربونات المكلورة
+V9.9.092,ch09,101,short_style,concept,المراقبة تكشف الاتجاه قبل الأزمة
+V9.2.032,ch02,102,short_style,mistake,المسامية الكلية تساوي الماء المتاح
+V9.3.075,ch03,102,short_style,rule,المربعات منحنية لا حرفية
+V9.4.007,ch04,102,short_style,check,سؤال مراجعة · ترتيب العمل
+V9.5.057,ch05,102,short_style,rule,معادلة ثيم
+V9.5.082,ch05,102,short_style,rule,طول كل مرحلة
+V9.5.083,ch05,102,short_style,rule,ماذا تقيس المراحل
+V9.6.003,ch06,102,short_style,rule,اقرأ تاريخ الآبار المجاورة
+V9.6.023,ch06,102,short_style,check,على أي أساس اخترت القطر؟
+V9.6.059,ch06,102,short_style,rule,مبدأ العمل
+V9.6.062,ch06,102,short_style,number,محتوى الرمل المقبول
+V9.7.004,ch07,102,short_style,concept,ما يجعل الشيء حدًّا
+V9.1.013,ch01,103,short_style,concept,مصادر التصريف
+V9.1.084,ch01,103,short_style,concept,تعريف الطبقة الصمّاء في الدليل
+V9.2.007,ch02,103,short_style,check,سؤال مراجعة · قراءة مقطع
+V9.2.011,ch02,103,short_style,rule,الطفل في المكشف وفي العمق
+V9.3.008,ch03,103,short_style,check,سؤال مراجعة · قبل تطبيق دارسي
+V9.5.044,ch05,103,short_style,concept,الشكل العام
+V9.5.053,ch05,103,short_style,rule,الخزن من التقاطع
+V9.5.060,ch05,103,short_style,concept,أقدم من Theis
+V9.6.041,ch06,103,short_style,concept,وظائف التغليف الحصوي
+V9.9.056,ch09,103,short_style,rule,الانضغاط والهبوط مرتبطان بتغيّر الإجهاد الفعّال
+V9.9.072,ch09,103,short_style,check,سؤال: هل الواجهة مقيسة أم محسوبة؟
+V9.3.020,ch03,104,short_style,rule,مستوى الإسناد
+V9.7.038,ch07,104,short_style,concept,المنسوب المرجعي لازم في كل أنواع النماذج
+V9.1.005,ch01,105,short_style,concept,الماء مورد ومشكلة في الوقت نفسه
+V9.1.092,ch01,105,short_style,rule,التمييز الثلاثي
+V9.2.001,ch02,105,short_style,rule,٤٫١ الصخرية والطباقية والتركيبية
+V9.3.001,ch03,105,short_style,concept,قانون دارسي · من التجربة
+V9.3.027,ch03,105,short_style,example,مثال حسابي · تصريف نوعي
+V9.5.002,ch05,105,short_style,rule,أربعة عناصر قبل أي تنبؤ
+V9.5.048,ch05,105,short_style,concept,حدود المطابقة
+V9.7.036,ch07,105,short_style,concept,تعريف الشروط الابتدائية
+V9.7.056,ch07,105,short_style,concept,دالة الهدف
+V9.8.036,ch08,105,short_style,number,قيمة تشغيلية: الأس الهيدروجيني أقل من ٨ للكلورة الفعالة
+V9.8.046,ch08,105,short_style,number,حد قبول: أقل من ١٠٠ ملغم/لتر قد يزيد التآكل
+V9.1.061,ch01,106,short_style,rule,المنسوب في الخزان الحر
+V9.1.066,ch01,106,short_style,concept,تعريف الخزان الجوفي
+V9.3.037,ch03,106,short_style,rule,أين تهم سرعة الرشح
+V9.5.016,ch05,106,short_style,rule,مدة اختبار التصريف الثابت
+V9.6.005,ch06,106,short_style,rule,أين يوضع البئر
+V9.9.078,ch09,106,short_style,rule,سد الحلقة عند أول طبقة كاتمة
+V9.9.099,ch09,106,short_style,check,سؤال: أي عنصر إداري ناقص في التقرير؟
+V9.1.035,ch01,107,short_style,concept,المحتوى المائي الحجمي
+V9.1.062,ch01,107,short_style,concept,المنسوب المشنوق
+V9.2.072,ch02,107,short_style,rule,الاستجابة المتأخرة
+V9.3.082,ch03,107,short_style,rule,معادلة التصريف
+V9.5.077,ch05,107,short_style,concept,طرق التحليل
+V9.5.086,ch05,107,short_style,rule,الاسترجاع يتحقق من التوصيلية
+V9.7.063,ch07,107,short_style,concept,أول افتراض: يوجد نموذج صحيح
+V9.9.042,ch09,107,short_style,rule,الهواء المحبوس يُعالج بتغيير إجراء الحقن
+V9.1.002,ch01,108,short_style,concept,نطاق هندسة المياه الجوفية
+V9.1.029,ch01,108,short_style,concept,النطاق غير المشبع
+V9.1.087,ch01,108,short_style,rule,الفرق عن عديمة النفاذية
+V9.2.076,ch02,108,short_style,rule,ارتفاع الماء في البئر
+V9.2.093,ch02,108,short_style,rule,التراكب في تخطيط الآبار
+V9.3.055,ch03,108,short_style,example,مثال حسابي · ماء من الخزن
+V9.3.091,ch03,108,short_style,rule,معادلة الانتشار وصيغة T و S
+V9.5.006,ch05,108,short_style,check,هل الحدود معروفة؟
+V9.5.029,ch05,108,short_style,number,جدول القياس الابتدائي
+V9.5.090,ch05,108,short_style,rule,تصحيح السحب في غير الأرتيزي
+V9.8.096,ch08,108,short_style,concept,المراقبة التشغيلية تكشف التغيّر قبل الحد
+V9.1.009,ch01,109,short_style,concept,الدورة الهيدرولوجية
+V9.1.031,ch01,109,short_style,rule,سلوك التوصيلية في النطاقين
+V9.1.095,ch01,109,short_style,mistake,الجرانيت لا ماء فيه أبداً
+V9.3.066,ch03,109,short_style,rule,أبعاد غريبة لكنها صحيحة
+V9.8.068,ch08,109,short_style,number,حد صحي: الفلورايد ١٫٥ ملغم/لتر
+V9.9.062,ch09,109,short_style,concept,الهبوط ليس ظاهرة قطرية
+V9.1.058,ch01,110,short_style,concept,تعريف منسوب الماء
+V9.2.026,ch02,110,short_style,rule,المسامية ليست كلها ماءً متاحاً
+V9.2.042,ch02,110,short_style,check,سؤال مراجعة · اتجاه الحبيبات
+V9.2.043,ch02,110,short_style,rule,التوصيلية تقل مع العمق في المواد الطينية
+V9.2.073,ch02,110,short_style,mistake,الحر يعني سطحاً مستوياً
+V9.2.088,ch02,110,short_style,check,سؤال مراجعة · بئر في خزان تحت طين
+V9.3.035,ch03,110,short_style,rule,v̄ أكبر من v دائماً
+V9.4.032,ch04,110,short_style,check,سؤال مراجعة · طريقتان
+V9.5.022,ch05,110,short_style,rule,متى يفسد السريان العمودي القياس
+V9.5.041,ch05,110,short_style,rule,معادلة Theis
+V9.5.087,ch05,110,short_style,rule,الاسترجاع بعد كل مرحلة
+V9.6.037,ch06,110,short_style,rule,شكل الفتحة
+V9.7.085,ch07,110,short_style,rule,اقرأ عمود الصافي لا الوارد وحده
+V9.8.069,ch08,110,short_style,rule,المدخول الكلي لا ماء الشرب وحده
+V9.8.103,ch08,110,short_style,rule,خذ العينة قرب رأس البئر
+V9.9.107,ch09,110,short_style,rule,التحقق قبل النشر
+V9.1.032,ch01,111,short_style,rule,سمك النطاقين يتغير بالزمن
+V9.1.052,ch01,111,short_style,concept,سطح الماء كحد بين النطاقين
+V9.2.045,ch02,111,short_style,number,عمق تأثير الشقوق
+V9.3.033,ch03,111,short_style,concept,v̄ = v/n
+V9.5.055,ch05,111,short_style,example,مثال المصدر · تحليل مسافة
+V9.6.061,ch06,111,short_style,rule,Rawhiding
+V9.7.005,ch07,111,short_style,rule,الحدّ الواحد له أكثر من تمثيل رياضي
+V9.2.050,ch02,112,short_style,check,سؤال مراجعة · قراءتان متعارضتان
+V9.2.084,ch02,112,short_style,rule,أثر التسرب على الاستجابة
+V9.3.025,ch03,112,short_style,concept,التصريف النوعي v = Q/A
+V9.5.045,ch05,112,short_style,rule,من أين تأتي التوصيلية والخزن
+V9.5.070,ch05,112,short_style,rule,عامل التسرب
+V9.1.045,ch01,113,short_style,concept,تقسيم النطاقات في الجدول ١-١
+V9.1.047,ch01,113,short_style,rule,حركة الماء في غير المشبع
+V9.2.029,ch02,113,short_style,concept,التصريف المتأخر
+V9.2.067,ch02,113,short_style,check,سؤال مراجعة · بئران متجاوران
+V9.3.045,ch03,113,short_style,concept,الانتشارية الهيدروليكية
+V9.5.054,ch05,113,short_style,example,مثال المصدر · تحليل زمني
+V9.6.054,ch06,113,short_style,rule,طريقة التركيب
+V9.7.009,ch07,113,short_style,concept,النهر حدّ شائع للنظام الجوفي
+V9.7.040,ch07,113,short_style,rule,ابنِ الشرط الابتدائي من محاكاة مستقرة
+V9.9.060,ch09,113,short_style,concept,أثر الهبوط على المنشآت
+V9.2.019,ch02,114,short_style,number,مسامية الكربونات
+V9.2.057,ch02,114,short_style,rule,البازلت: النفاذية اتجاهية
+V9.4.083,ch04,114,short_style,rule,السيل شرط لا خيار
+V9.5.015,ch05,114,short_style,concept,أربع معلومات للتصميم
+V9.5.046,ch05,114,short_style,mistake,التقاطعات والحالات الخاصة
+V9.7.090,ch07,114,short_style,concept,معامل الحساسية
+V9.7.091,ch07,114,short_style,rule,عمود يقترب من الصفر يعني معاملًا غير مرئي
+V9.7.107,ch07,114,short_style,check,قبل أن تسلّم رقمًا تنبؤيًا
+V9.8.059,ch08,114,short_style,check,سؤال قبل استخدام رقم ملوحة
+V9.8.083,ch08,114,short_style,check,سؤال: أي منجنيز وأي نسخة؟
+V9.9.019,ch09,114,short_style,concept,تعريف التغذية الاصطناعية
+V9.1.025,ch01,115,short_style,mistake,الغزارة الأولية تدوم
+V9.1.094,ch01,115,short_style,rule,التصنيف يعتمد على الحالة في الموقع
+V9.2.046,ch02,115,short_style,rule,السرعة في الطفل السليم
+V9.2.071,ch02,115,short_style,concept,المشنوق حالة خاصة
+V9.2.082,ch02,115,short_style,concept,التغذية غير المباشرة
+V9.3.009,ch03,115,short_style,concept,تعريف التدرج
+V9.3.036,ch03,115,short_style,example,مثال حسابي · زمن انتقال
+V9.3.044,ch03,115,short_style,rule,b في الخزان الحر
+V9.3.053,ch03,115,short_style,rule,S في المحصور و Sy في الحر
+V9.3.090,ch03,115,short_style,rule,معادلة السريان العابر
+V9.4.021,ch04,115,short_style,rule,جودة الماء كبيان خريطة
+V9.4.053,ch04,115,short_style,rule,ما يعطيه الانكسار
+V9.4.091,ch04,115,short_style,rule,قياس المنسوب أولاً
+V9.5.023,ch05,115,short_style,number,مثال على طول الانتظار
+V9.5.049,ch05,115,short_style,rule,شرط الصلاحية
+V9.5.069,ch05,115,short_style,mistake,Theis على خزان متسرب
+V9.6.040,ch06,115,short_style,rule,اختيار الفتحة من معامل الانتظام
+V9.7.100,ch07,115,short_style,concept,فاصل الثقة للمعامل
+V9.7.103,ch07,115,short_style,number,مستوى الثقة وحدوده
+V9.8.007,ch08,115,short_style,number,حد قبول: كبريتيد الهيدروجين ٠٫٠٥–٠٫١ ملغم/لتر
+V9.8.038,ch08,115,short_style,rule,الأس الهيدروجيني يُضبط عند دخول الماء إلى الشبكة
+V9.1.033,ch01,116,short_style,mistake,منسوب الماء هو حد التشبع دائماً
+V9.1.042,ch01,116,short_style,concept,تعريف النطاق غير المشبع
+V9.2.028,ch02,116,short_style,rule,لا تصريف طبيعي من وجه غير مشبع
+V9.2.087,ch02,116,short_style,mistake,كل طبقة بين خزانين حاجز مطلق
+V9.4.040,ch04,116,short_style,check,سؤال مراجعة · مقاومتان
+V9.4.094,ch04,116,short_style,number,حجم العينة
+V9.5.021,ch05,116,short_style,concept,الأرتيزي أسهل من غيره
+V9.9.047,ch09,116,short_style,rule,الاعتبارات الصحية هي العامل الحاكم
+V9.9.077,ch09,116,short_style,rule,تصميم بئر المراقبة يتبع الغرض
+V9.1.060,ch01,117,short_style,concept,كيف يُرى المنسوب في الحقل
+V9.3.005,ch03,117,short_style,number,مدى K: ثلاثة عشر رتبة مقدار
+V9.3.023,ch03,117,short_style,rule,السريان يتبع المنسوب لا الضغط
+V9.3.041,ch03,117,short_style,concept,T = K b
+V9.4.023,ch04,117,short_style,check,سؤال مراجعة · ما يعرضه المقطع
+V9.4.072,ch04,117,short_style,check,سؤال مراجعة · سجلان
+V9.5.092,ch05,117,short_style,example,مثال Nevius
+V9.7.093,ch07,117,short_style,rule,الحساسية تُقاس عند نقطة، فتتغيّر معها
+V9.8.037,ch08,117,short_style,number,قيمة تشغيلية: ٧ أو أقل يزيد احتمال التآكل
+V9.8.064,ch08,117,short_style,number,حد صحي مؤقت: السيلينيوم ٠٫٠٤ ملغم/لتر
+V9.1.082,ch01,118,short_style,mistake,كل طبقة طينية تمنع الماء
+V9.1.086,ch01,118,short_style,rule,تراجع استخدام المصطلح
+V9.3.056,ch03,118,short_style,check,سؤال مراجعة · هبوط واحد
+V9.3.059,ch03,118,short_style,rule,n = Sy + Sr
+V9.4.044,ch04,118,short_style,rule,التقييد بسبر واحد
+V9.5.009,ch05,118,short_style,rule,تقييم الموقع أولاً
+V9.5.018,ch05,118,short_style,rule,بئر واحد يكفي أحياناً
+V9.5.035,ch05,118,short_style,number,فرق المصدر بين المحركات
+V9.7.023,ch07,118,short_style,concept,حدّ التدفق المحدَّد
+V9.7.089,ch07,118,short_style,check,سؤال التفسير
+V9.1.039,ch01,119,short_style,example,مثال افتراضي · حساب المحتوى المائي
+V9.3.017,ch03,119,short_style,concept,المنسوب = ارتفاع + ضغط
+V9.3.060,ch03,119,short_style,number,أرقام مرجعية · مسامية ومردود واحتفاظ
+V9.3.070,ch03,119,short_style,rule,متى تستخدم Ss بدل S
+V9.4.048,ch04,119,short_style,check,سؤال مراجعة · خريطة مقاومية
+V9.5.008,ch05,119,short_style,number,تقدير افتراضي عند غياب البيانات
+V9.5.036,ch05,119,short_style,number,كيف تقيس التصريف
+V9.8.027,ch08,119,short_style,rule,التوصيل يُقاس في الميدان
+V9.8.098,ch08,119,short_style,concept,بصمة المصدر تظهر في مجموعة مواد لا في مادة
+V9.9.063,ch09,119,short_style,check,سؤال: هل الهبوط يُقاس أم يُستنتج؟
+V9.9.065,ch09,119,short_style,number,الكثافة: نحو ١ للعذب و١٫٠٢٥ للمالح غ/سم³
+V9.9.106,ch09,119,short_style,rule,ما يُكتب مع كل رقم في هذا الموديول
+V9.2.003,ch02,120,short_style,concept,الرواسب غير المتماسكة
+V9.2.012,ch02,120,short_style,concept,الفحم كخزان
+V9.3.024,ch03,120,short_style,check,سؤال مراجعة · منسوبان متساويان
+V9.3.028,ch03,120,short_style,rule,v ليست سرعة الجزيئات
+V9.3.049,ch03,120,short_style,concept,S = Ss b وتعريفها بالكلمات
+V9.3.095,ch03,120,short_style,number,مثال · حل تحليلي بسيط
+V9.4.008,ch04,120,short_style,number,أرقام من المصدر · الزمن
+V9.8.014,ch08,120,short_style,concept,جدول منفصل لما يأتي من الزراعة
+V9.8.049,ch08,120,short_style,mistake,خطأ: تحويل العسرة إلى قضية صحية
+V9.8.073,ch08,120,short_style,mistake,خطأ: رقم بلا وحدة أو بلا نوع حد
+V9.9.055,ch09,120,short_style,concept,تعريف هبوط الأرض
+V9.9.095,ch09,120,short_style,concept,الهبوط يحدّ السحب من أسفل
+V9.1.014,ch01,121,short_style,rule,الماء يتحرك استجابةً لفرق الرأس
+V9.1.027,ch01,121,short_style,rule,ثلاثة نطاقات تحت السطح
+V9.1.028,ch01,121,short_style,concept,النطاق المشبع
+V9.2.022,ch02,121,short_style,rule,المسامية وتغير المخزون
+V9.2.081,ch02,121,short_style,check,سؤال مراجعة · خريطة مشبوهة
+V9.3.038,ch03,121,short_style,mistake,نسيان المسامية
+V9.3.063,ch03,121,short_style,mistake,اعتبار المردود النوعي هو المسامية
+V9.4.016,ch04,121,short_style,check,سؤال مراجعة · قبل المسح
+V9.4.026,ch04,121,short_style,concept,سطحية وبئرية
+V9.4.082,ch04,121,short_style,rule,تطوير بئر المراقبة
+V9.5.001,ch05,121,short_style,concept,ما اختبار الضخ
+V9.7.022,ch07,121,short_style,concept,سطح أو خط السريان: حدّ لا تدفق
+V9.7.044,ch07,121,short_style,check,قبل التشغيل: من أين جاء شرطك الابتدائي؟
+V9.7.097,ch07,121,short_style,concept,اختبار فرضية على مجموعة معاملات
+V9.8.043,ch08,121,short_style,concept,العسرة من الكالسيوم والمغنيسيوم
+V9.9.018,ch09,121,short_style,check,سؤال: هل الميزانية مقفولة؟
+V9.1.030,ch01,122,short_style,concept,الشريط الشعري · النطاق المشبع بالشد
+V9.1.093,ch01,122,short_style,concept,حالة الجرانيت الصلب
+V9.3.072,ch03,122,short_style,check,سؤال مراجعة · وحدات
+V9.4.029,ch04,122,short_style,rule,عوامل الاختيار الأربعة
+V9.4.064,ch04,122,short_style,check,سؤال مراجعة · اختيار وتعليل
+V9.4.092,ch04,122,short_style,rule,العينات من بئر قائم
+V9.5.010,ch05,122,short_style,rule,متطلبات بئر التحكم
+V9.5.094,ch05,122,short_style,example,مثال Boulton
+V9.7.046,ch07,122,short_style,concept,الحل المباشر للمنسوب
+V9.7.081,ch07,122,short_style,concept,الحدود تحدد الماء المتاح
+V9.8.035,ch08,122,short_style,concept,الأس الهيدروجيني معامل تشغيلي
+V9.1.022,ch01,123,short_style,concept,الصخور القابلة للذوبان
+V9.1.044,ch01,123,short_style,rule,لا تصريف طبيعي منه إلى السطح
+V9.2.036,ch02,123,short_style,number,نسبة التوصيل الأفقي إلى الرأسي في الحجر الرملي
+V9.2.049,ch02,123,short_style,mistake,التوصيلية رقم واحد للتكوين
+V9.3.013,ch03,123,short_style,number,مقياس التدرجات الجوفية
+V9.3.016,ch03,123,short_style,check,سؤال مراجعة · اتجاه التدرج
+V9.4.019,ch04,123,short_style,number,مقياس التصوير الجوي
+V9.4.093,ch04,123,short_style,rule,عينات من أعماق محددة
+V9.7.096,ch07,123,short_style,concept,الحساسية أساس تقدير عدم اليقين
+V9.8.048,ch08,123,short_style,concept,تحمّل المستهلكين يتفاوت
+V9.8.072,ch08,123,short_style,concept,القيمة نهائية لا مؤقتة
+V9.8.095,ch08,123,short_style,rule,حدود القراءة تُكتب مع الرقم
+V9.9.039,ch09,123,short_style,number,كفاءة استعادة الماء المحقون ٣٥ إلى ٧٥٪
+V9.9.108,ch09,123,short_style,absence,خريطة الفجوات في هذا الموديول
+V9.1.012,ch01,124,short_style,concept,مصادر التغذية
+V9.1.064,ch01,124,short_style,mistake,أي ماء في بئر يمثل الخزان الإقليمي
+V9.3.002,ch03,124,short_style,rule,الصيغة التفاضلية والإشارة
+V9.3.085,ch03,124,short_style,number,صيغة دوبوي بين نقطتين
+V9.4.051,ch04,124,short_style,rule,شرط الانكسار
+V9.1.071,ch01,125,short_style,concept,الخزان المحصور
+V9.3.052,ch03,125,short_style,concept,السطح البيزومتري
+V9.3.064,ch03,125,short_style,check,سؤال مراجعة · عيّنة
+V9.4.014,ch04,125,short_style,concept,مصادر أخرى للبيانات تحت السطحية
+V9.5.026,ch05,125,short_style,rule,نقطة القياس
+V9.7.001,ch07,125,short_style,concept,النموذج نظير رياضي لنظام حقيقي
+V9.7.047,ch07,125,short_style,rule,الطرح السليم يبدأ من الحدود
+V9.7.052,ch07,125,short_style,concept,من أين يأتي خطأ بيانات المعاملات
+V9.9.053,ch09,125,short_style,concept,اختيار موقع أحواض التغذية قيد بيئي
+V9.9.089,ch09,125,short_style,mistake,خطأ: اعتبار البئر المهجورة غير مؤثرة
+V9.1.038,ch01,126,short_style,concept,الماء المحبوس
+V9.1.040,ch01,126,short_style,mistake,المحتوى المائي ثابت مع العمق
+V9.1.056,ch01,126,short_style,mistake,كل ما تحت السطح مشبع
+V9.1.079,ch01,126,short_style,rule,معظم التتابعات خزان أو شبه منفذ
+V9.2.023,ch02,126,short_style,rule,مسامية الشقوق في الكربونات
+V9.3.030,ch03,126,short_style,number,حد صلاحية دارسي · رقم رينولدز
+V9.3.040,ch03,126,short_style,check,سؤال مراجعة · مساميتان
+V9.3.042,ch03,126,short_style,rule,أبعاد ووحدات الانتقالية
+V9.5.043,ch05,126,short_style,rule,المطابقة اللوغاريتمية
+V9.5.080,ch05,126,short_style,mistake,تجاهل التغليف الحصوي
+V9.5.095,ch05,126,short_style,concept,حدود اليقين
+V9.9.025,ch09,126,short_style,concept,التغذية العامة مقابل التخزين والاستعادة
+V9.3.083,ch03,127,short_style,rule,المعادلة في صورة h²
+V9.7.029,ch07,127,short_style,mistake,الفاصل الجوفي ليس حدًّا
+V9.8.077,ch08,127,short_style,concept,الحديد الثنائي لا يُرى في البئر
+V9.8.097,ch08,127,short_style,mistake,خطأ: الحكم على التلوث من رقم واحد
+V9.1.068,ch01,128,short_style,rule,المصطلح نسبي لا رقمي
+V9.3.018,ch03,128,short_style,concept,المنسوب طاقة لكل وحدة وزن
+V9.3.048,ch03,128,short_style,check,سؤال مراجعة · خزانان
+V9.4.045,ch04,128,short_style,rule,أيهما أقوى
+V9.7.095,ch07,128,short_style,concept,الحساسية عملية مستقلة في MODFLOW
+V9.8.015,ch08,128,short_style,rule,لا تُقارن قيمة مؤقتة بحد نهائي بلا ذكر الحالة
+V9.8.078,ch08,128,short_style,number,حد صحي مؤقت: المنجنيز ٠٫٠٨ ملغم/لتر
+V9.8.092,ch08,128,short_style,concept,التلوث يُقرأ من مصدره لا من رقمه
+V9.9.032,ch09,128,short_style,rule,كومة الماء لا تؤثر على الرشح ما دامت تحت القاع
+V9.1.080,ch01,129,short_style,rule,أمثلة شائعة
+V9.3.051,ch03,129,short_style,rule,ماذا يعني رقم S صغير
+V9.3.077,ch03,129,short_style,example,مثال محسوب · تصريف من شبكة
+V9.5.068,ch05,129,short_style,rule,معامل التسرب
+V9.9.066,ch09,129,short_style,number,العلاقة ٤٠: العمق تحت سطح البحر يساوي ٤٠ ضعف ارتفاع المنسوب
+V9.9.069,ch09,129,short_style,concept,تصريف الماء العذب إلى البحر بند في الميزانية
+V9.2.048,ch02,130,short_style,rule,اتجاه التوصيل يتغير بالتماسك
+V9.2.065,ch02,130,short_style,rule,حد التعرف على الخطوط
+V9.2.083,ch02,130,short_style,rule,الطبقة شبه المنفذة لا تمنع
+V9.3.087,ch03,130,short_style,rule,متى يُقبل الافتراض
+V9.7.037,ch07,130,short_style,rule,الشرط الابتدائي شرط حلّ لا تفصيلة إدخال
+V9.7.065,ch07,130,short_style,concept,تباين الخطأ: مقياس المطابقة الكلية
+V9.8.074,ch08,130,short_style,concept,الرقم يُقرأ مع سطر ملاحظاته
+V9.9.082,ch09,130,short_style,concept,أنشطة على السطح قد تلوث الخزان
+V9.1.024,ch01,131,short_style,rule,الصخور النارية والمتحولة
+V9.3.067,ch03,131,short_style,rule,آليتان لإنتاج الماء
+V9.3.078,ch03,131,short_style,rule,الشبكة عديمة الأبعاد
+V9.3.089,ch03,131,short_style,concept,معادلة لابلاس للسريان المستقر
+V9.4.037,ch04,131,short_style,rule,الطين يقلب الصورة
+V9.8.010,ch08,131,short_style,rule,معنى الحد الصحي
+V9.9.094,ch09,131,short_style,rule,التغذية أداة داخل برنامج حوض
+V9.2.055,ch02,132,short_style,number,توسع الشقوق بالإذابة
+V9.4.030,ch04,132,short_style,rule,الجيوفيزياء تقلل الحفر لا تلغيه
+V9.7.008,ch07,132,short_style,check,قبل أن تبدأ
+V9.9.010,ch09,132,short_style,concept,عناصر الدورة المائية تُكتب معادلة
+V9.2.039,ch02,133,short_style,number,توصيل الطفل السليم
+V9.4.038,ch04,133,short_style,rule,الحرارة عامل إضافي
+V9.5.078,ch05,133,short_style,rule,طريقة Hvorslev
+V9.7.027,ch07,133,short_style,rule,ميّز حدّ الطبيعة من حدّ النموذج
+V9.7.077,ch07,133,short_style,concept,حزمة خصائص العقدة
+V9.9.027,ch09,133,short_style,check,سؤال: ما الغرض قبل اختيار الوسيلة؟
+V9.9.061,ch09,133,short_style,number,مثال من المرجع: ٢٫٧ متر بين ١٩٤٣ و١٩٧٨
+V9.1.021,ch01,134,short_style,concept,نفاذية أولية ونفاذية ثانوية
+V9.3.080,ch03,134,short_style,check,سؤال مراجعة · شبكة تحت سد
+V9.3.096,ch03,134,short_style,check,سؤال مراجعة · أي معادلة
+V9.5.085,ch05,134,short_style,concept,كفاءة البئر
+V9.7.068,ch07,134,short_style,rule,الإحصاءات مؤشر أولي، والبواقي هي الفحص
+V9.7.082,ch07,134,short_style,concept,الميزانية المائية أداة التفسير الأولى
+V9.8.063,ch08,134,short_style,rule,الرقم يُنسب إلى صيغته دائمًا
+V9.8.102,ch08,134,short_style,rule,سجّل بناء البئر وبيانات التشغيل
+V9.9.059,ch09,134,short_style,concept,أثر الهبوط على البئر نفسه
+V9.2.024,ch02,135,short_style,mistake,المسامية العالية تعني خزاناً جيداً
+V9.2.061,ch02,135,short_style,rule,النفاذية الثانوية
+V9.2.092,ch02,135,short_style,rule,افتراض نصف قطر التأثير
+V9.3.039,ch03,135,short_style,concept,لماذا ε = ١ أضعف في المشققة
+V9.3.043,ch03,135,short_style,number,عتبة خزان جيد
+V9.3.068,ch03,135,short_style,concept,لماذا يخرج ماء عند الهبوط
+V9.3.073,ch03,135,short_style,concept,ما هي شبكة السريان
+V9.4.011,ch04,135,short_style,rule,ما يُقرأ من سجل بئر قديم
+V9.4.042,ch04,135,short_style,rule,البروفايل الكهربائي
+V9.5.030,ch05,135,short_style,rule,التصحيح البارومتري
+V9.7.098,ch07,135,short_style,check,هل معاملك مرئي في النتائج؟
+V9.7.099,ch07,135,short_style,concept,عدم يقين التنبؤ يُحسب من المعاملات
+V9.8.070,ch08,135,short_style,concept,الفلورايد في خانة المنشأ الطبيعي
+V9.9.040,ch09,135,short_style,concept,مخروط الضغط عكس مخروط الهبوط
+V9.9.048,ch09,135,short_style,concept,مكونات القلق الأربعة
+V9.9.058,ch09,135,short_style,concept,انخفاض الضغط الأرتيزي قد يكون دائمًا
+V9.9.091,ch09,135,short_style,concept,الميزانية تحكم السحب
+V9.2.027,ch02,136,short_style,concept,الماء المحبوس
+V9.2.041,ch02,136,short_style,rule,تباين التوصيل داخل تكوين واحد
+V9.2.053,ch02,136,short_style,rule,العائد يتناقص مع العمق في البلورية
+V9.3.061,ch03,136,short_style,concept,كيف يُقرأ المردود النوعي
+V9.3.076,ch03,136,short_style,rule,التصريف من الشبكة
+V9.4.052,ch04,136,short_style,rule,السرعة تتبع التماسك والتشبع
+V9.4.089,ch04,136,short_style,rule,الجودة تتغير مكانياً
+V9.8.087,ch08,136,short_style,number,حد صحي: الرصاص ٠٫٠١ ملغم/لتر
+V9.9.030,ch09,136,short_style,concept,السدود المطاطية بديل إنشائي
+V9.1.007,ch01,137,short_style,mistake,المياه الجوفية أنهار تحت الأرض
+V9.1.019,ch01,137,short_style,rule,أفضل الخزانات
+V9.2.008,ch02,137,short_style,rule,الرواسب المفككة أولاً
+V9.2.030,ch02,137,short_style,rule,أثر التصريف المتأخر على القراءة
+V9.3.032,ch03,137,short_style,check,سؤال مراجعة · أي سرعة؟
+V9.4.049,ch04,137,short_style,concept,التوليد والاستقبال
+V9.9.031,ch09,137,short_style,concept,كومة الماء تحت الحوض
+V9.9.034,ch09,137,short_style,concept,الانسداد أخطر ما يواجه الحوض
+V9.9.096,ch09,137,short_style,rule,قرار الإدارة يحتاج ثلاثة تقييمات
+V9.3.006,ch03,138,short_style,rule,دارسي قانون خطي
+V9.3.057,ch03,138,short_style,concept,تعريف المردود النوعي
+V9.4.003,ch04,138,short_style,rule,مستويات الدراسة
+V9.4.043,ch04,138,short_style,rule,pseudosection ليست مقطعاً
+V9.7.033,ch07,138,short_style,rule,الحدّ يتبع حالة الإجهاد
+V9.7.045,ch07,138,short_style,concept,حلّان مختلفان لنفس المعادلة
+V9.7.053,ch07,138,short_style,check,سؤال: أي حل تحتاجه؟
+V9.8.034,ch08,138,short_style,check,سؤال قبل تسليم قراءة توصيل
+V9.9.017,ch09,138,short_style,rule,كل عنصر في الميزانية له طريقة قياس لا طريقة تقدير بالحدس
+V9.9.028,ch09,138,short_style,concept,السدود الترابية في أحواض التغذية
+V9.1.076,ch01,139,short_style,concept,تعريف الطبقة شبه المنفذة
+V9.2.013,ch02,139,short_style,rule,البازلت الشاب
+V9.2.080,ch02,139,short_style,mistake,المنسوب البيزومتري هو منسوب الماء
+V9.3.012,ch03,139,short_style,rule,وحدات التدرج
+V9.7.016,ch07,139,short_style,rule,الترحيل بين السطحي والجوفي مطلوب أحيانًا
+V9.7.051,ch07,139,short_style,concept,من أين يأتي خطأ بيانات المنسوب
+V9.7.055,ch07,139,short_style,rule,طريقتان للمعايرة
+V9.8.003,ch08,139,short_style,number,حد قبول: العكارة ٤ وحدات قياس عكارة
+V9.4.018,ch04,140,short_style,rule,أدوات عرض النتيجة
+V9.4.050,ch04,140,short_style,concept,انكسار وانعكاس
+V9.5.074,ch05,140,short_style,rule,رفع أم خفض
+V9.7.076,ch07,140,short_style,concept,حزمة الشروط الابتدائية
+V9.8.001,ch08,140,short_style,concept,ما الذي يُقاس في الحقل وما الذي يُقاس في المعمل
+V9.1.051,ch01,141,short_style,rule,خمس خواص للنطاق المشبع
+V9.2.005,ch02,141,short_style,mistake,منحنى واحد لمنسوبين مختلفين
+V9.4.024,ch04,141,short_style,concept,التقرير النهائي
+V9.7.003,ch07,141,short_style,rule,هدف الدراسة يحكم التصوّر
+V9.7.018,ch07,141,short_style,concept,ما المقصود بنظام السريان
+V9.7.024,ch07,141,short_style,concept,حدّ التدفق المعتمد على المنسوب
+V9.7.043,ch07,141,short_style,concept,المرجع يتحرك مع الزمن
+V9.8.039,ch08,141,short_style,concept,لماذا لا حد صحي للأس الهيدروجيني
+V9.8.040,ch08,141,short_style,concept,الأس الهيدروجيني لا يعمل وحده
+V9.9.088,ch09,141,short_style,rule,حماية الخزان تبدأ من تحديد الأنشطة لا من تحديد الحدود
+V9.2.037,ch02,142,short_style,number,نفاذية رمال الرياح
+V9.3.034,ch03,142,short_style,rule,معامل ε
+V9.3.081,ch03,142,short_style,concept,الافتراضان
+V9.8.025,ch08,142,short_style,check,سؤال قبل استخدام أي رقم مواد ذائبة
+V9.2.002,ch02,143,short_style,rule,في التضاريس المطوية والمصدوعة
+V9.4.079,ch04,143,short_style,number,عمق الثقب المطلوب
+V9.7.006,ch07,143,short_style,concept,الإجهاد يغيّر الحدّ نفسه
+V9.2.044,ch02,144,short_style,number,أثر الشقوق على التوصيل الكلي
+V9.4.074,ch04,144,short_style,rule,طرق التثبيت الست
+V9.7.059,ch07,144,short_style,example,قيد بصيغة حدين
+V9.7.104,ch07,144,short_style,concept,منطقة الثقة قطع ناقص
+V9.9.104,ch09,144,short_style,concept,القياس المحلي بدل نقل المعيار
+V9.2.009,ch02,145,short_style,rule,الرسوبية المتماسكة
+V9.3.011,ch03,145,short_style,example,مثال محسوب · بئران على ٧٨٠ م
+V9.4.009,ch04,145,short_style,rule,الرسم الجيولوجي الميداني
+V9.4.020,ch04,145,short_style,rule,المناخ والجريان السطحي
+V9.4.054,ch04,145,short_style,rule,الانعكاس مقابل الانكسار
+V9.7.035,ch07,145,short_style,check,سؤال يوقّي من الخطأ
+V9.7.067,ch07,145,short_style,concept,الارتباط بين معاملين يكشف سوء الاشتراط
+V9.7.102,ch07,145,short_style,rule,عدة نقاط معًا تعني فاصلًا أوسع
+V9.9.021,ch09,145,short_style,rule,شرطان لنجاح أي مشروع تغذية
+V9.9.068,ch09,145,short_style,concept,المد يجعل التسلل والتراجع متناوبين
+V9.2.038,ch02,146,short_style,number,النفاذية الأولية للكربونات القديمة
+V9.3.065,ch03,146,short_style,concept,Ss = ρg(α + nβ)
+V9.4.081,ch04,146,short_style,rule,مبدأ التصميم
+V9.8.033,ch08,146,short_style,rule,تصنيف الري ليس حدًّا للشرب
+V9.8.053,ch08,146,short_style,concept,ما هو متطلب الغسل
+V9.9.036,ch09,146,short_style,check,سؤال: هل الحوض يُدار أم يُترك؟
+V9.3.062,ch03,147,short_style,rule,لماذا الخزانات الحرة أكفأ
+V9.3.071,ch03,147,short_style,mistake,الخلط بين Ss و S
+V9.8.026,ch08,147,short_style,concept,ما يقيسه التوصيل الكهربائي
+V9.8.052,ch08,147,short_style,rule,تصنيف صرف زراعي — مش حد لمياه الشرب
+V9.2.094,ch02,148,short_style,concept,الأودية المدفونة
+V9.3.029,ch03,148,short_style,mistake,حساب زمن الانتقال بـ v
+V9.4.070,ch04,148,short_style,rule,تسجيل الحرارة
+V9.8.056,ch08,148,short_style,concept,من أين تأتي قيمة توصيل ماء الصرف
+V9.9.005,ch09,148,short_style,rule,الميزانية هي التي تحدد الاتجاه
+V9.9.076,ch09,148,short_style,concept,من الهيدروغراف إلى الخرائط
+V9.2.077,ch02,149,short_style,rule,السطح البيزومتري خريطة رأس
+V9.2.095,ch02,149,short_style,mistake,الشكل من خريطة واحدة
+V9.3.079,ch03,149,short_style,rule,انكسار خطوط التدفق · قانون الظل
+V9.7.050,ch07,149,short_style,mistake,المنسوب غير معروف بدقة، والخطأ ينتقل
+V9.7.084,ch07,149,short_style,number,ميزانية لونغ آيلاند بوحدة مليون غالون في اليوم
+V9.7.094,ch07,149,short_style,rule,معامل ماركوارت يضبط اتجاه الخطوة وحجمها
+V9.8.051,ch08,149,short_style,concept,الملوحة في سياق الري والصرف
+V9.8.108,ch08,149,short_style,rule,قابلية المقارنة شرط في البيانات
+V9.7.057,ch07,150,short_style,concept,القيود على المعاملات
+V9.7.073,ch07,150,short_style,concept,أساس الحل: أحجام تحكم بفروق محدودة
+V9.8.100,ch08,150,short_style,concept,لماذا المعاينة أصعب من التحليل
+V9.9.074,ch09,150,short_style,rule,قراءة بئر يعمل ليست قراءة منسوب ساكن
+V9.9.100,ch09,150,short_style,concept,حدود ما يقوله المصدر
+V9.1.074,ch01,151,short_style,mistake,كل خزان محصور بئره فوار
+V9.4.078,ch04,151,short_style,rule,تباعد الثقوب
+V9.7.032,ch07,151,short_style,example,نهر صغير في نظام غير مجهد
+V9.8.045,ch08,151,short_style,example,مثال · عسرة ٢٥٠ ملغم/لتر
+V9.9.043,ch09,151,short_style,number,معيار سرعة الدخول: أقل من ٠٫٠٣ م/ث
+V9.9.054,ch09,151,short_style,concept,العلاقات العامة شرط تشغيل
+V9.9.083,ch09,151,short_style,example,مثال · بئر مهجورة تُستخدم للدفن
+V9.4.013,ch04,152,short_style,rule,استشارة الجيوفيزيائي قبل المسح
+V9.7.101,ch07,152,short_style,concept,فاصل الثقة وفاصل التنبؤ شيئان مختلفان
+V9.8.019,ch08,152,short_style,rule,لا حد صحي للمواد الذائبة الكلية
+V9.8.101,ch08,152,short_style,rule,افترض الفرضية الجيوكيميائية قبل أخذ العينات
+V9.3.088,ch03,153,short_style,check,سؤال مراجعة · مقطع حر
+V9.4.015,ch04,153,short_style,rule,التربة والغطاء النباتي
+V9.4.036,ch04,153,short_style,rule,اتجاه العلاقة
+V9.7.026,ch07,153,short_style,concept,السطح الحر والسطح المتسرب
+V9.8.018,ch08,153,short_style,number,حد القبول في الطعم: ٦٠٠ ملغم/لتر
+V9.8.058,ch08,153,short_style,absence,فجوة معلنة: الملوحة في مياه الشرب
+V9.2.014,ch02,154,short_style,rule,النارية والمتحولة
+V9.4.010,ch04,154,short_style,rule,البيانات الموجودة أولاً
+V9.7.092,ch07,154,short_style,concept,الحساسية تُبنى من مفكوك تايلور
+V9.8.029,ch08,154,short_style,rule,المعايرة بمحلول قياسي قبل القياس
+V9.9.024,ch09,154,short_style,concept,جودة مياه التغذية تحكم النتيجة
+V9.9.033,ch09,154,short_style,number,نطاق ٥ إلى ١٠ أمتار تحت سطح الأرض
+V9.9.045,ch09,154,short_style,check,سؤال: هل جودة الماء تسمح بالحقن في بئر؟
+V9.9.087,ch09,154,short_style,concept,فقد القنوات والتسرب العميق مصدر تغذية غير مقصود
+V9.7.020,ch07,155,short_style,concept,المنسوب الهيدروليكي = منسوب + ضغط
+V9.7.087,ch07,155,short_style,concept,التغذية المرتجعة تُدخل كتدفق محدد
+V9.8.005,ch08,155,short_style,rule,العكارة مؤشر على خلل في المصدر أو الشبكة
+V9.4.001,ch04,156,short_style,concept,المراحل الأربع
+V9.4.058,ch04,156,short_style,rule,مزايا EM على المقاومية
+V9.4.065,ch04,156,short_style,concept,ما هو السجل الجيوفيزيائي
+V9.1.015,ch01,157,short_style,example,مثال افتراضي · موازنة سنة واحدة
+V9.2.017,ch02,157,short_style,rule,المسامية ونسبة الفراغات
+V9.2.056,ch02,157,short_style,rule,عرض الشق يحكم التدفق
+V9.3.015,ch03,157,short_style,mistake,الخلط بين العمق والمنسوب
+V9.3.054,ch03,157,short_style,mistake,معامل خزن كبير لمحصور
+V9.3.094,ch03,157,short_style,concept,الوسط الممثل
+V9.4.022,ch04,157,short_style,mistake,خريطة مناسيب بلا إسناد واحد
+V9.7.058,ch07,157,short_style,rule,إشارة الدالة تحدد اتجاه التحسين
+V9.7.061,ch07,157,short_style,mistake,الاعتماد على المعاملات المقيسة كما هي
+V9.7.064,ch07,157,short_style,rule,الجبر لا يفترض، والتحليل الإحصائي يفترض
+V9.8.082,ch08,157,short_style,concept,الحد الصحي وحد القبول يُراعيان معًا
+V9.9.013,ch09,157,short_style,concept,تصريف الينابيع يُقاس دوريًّا
+V9.2.064,ch02,158,short_style,rule,الحفر على الخطوط الأرضية
+V9.2.078,ch02,158,short_style,rule,حدود صلاحية السطح البيزومتري
+V9.7.010,ch07,158,short_style,concept,كاسب وفاقد ومنفصل
+V9.7.071,ch07,158,short_style,check,ثلاثة أسئلة بعد المعايرة
+V9.7.105,ch07,158,short_style,rule,تحقّق من الخطية قبل استخدام المنطقة
+V9.3.031,ch03,159,short_style,rule,الحد الأدنى · تدرج حدّي
+V9.9.008,ch09,159,short_style,concept,التغذية الاصطناعية أداة إدارة لا حلًّا منفصلًا
+V9.3.046,ch03,160,short_style,mistake,الانتقالية في مسألة ثلاثية الأبعاد
+V9.4.071,ch04,160,short_style,mistake,تفسير سجل واحد
+V9.5.004,ch05,160,short_style,concept,فرضيات Theis
+V9.8.009,ch08,160,short_style,concept,ثلاث فئات لا فئة واحدة
+V9.8.031,ch08,160,short_style,concept,التوصيل والملوحة: مقياس واحد وسياقان
+V9.3.093,ch03,161,short_style,rule,طرق الحل الخمسة
+V9.4.017,ch04,161,short_style,rule,الخريطة قبل الأرقام
+V9.7.014,ch07,161,short_style,mistake,المصرف لا يعرف ما يجري في المقطع المجاور
+V9.8.055,ch08,161,short_style,number,مثال عددي: متطلب غسل ٢٤٪
+V9.9.004,ch09,161,short_style,concept,تقدير المردود طريقة لا رقم ثابت
+V9.9.070,ch09,161,short_style,rule,اقرأ العلاقة قبل أي قرار سحب قرب الساحل
+V9.2.089,ch02,163,short_style,concept,المقاطع والمخططات السياجية
+V9.8.004,ch08,163,short_style,number,قيمة تشغيلية: ٠٫٥ و٠٫٢ وحدة قبل التعقيم وفي المتوسط
+V9.8.012,ch08,163,short_style,number,حد صحي: الكروم ٠٫٠٥ ملغم/لتر
+V9.8.057,ch08,163,short_style,concept,الصوديوم يعمل على بناء التربة لا على محصولها فقط
+V9.9.026,ch09,163,short_style,example,مثال · فقاعة مياه عذبة في خزان مالح
+V9.4.004,ch04,164,short_style,rule,خطة الدراسة
+V9.4.033,ch04,164,short_style,concept,كيف تُقاس
+V9.4.047,ch04,164,short_style,mistake,تفسير pseudosection كطبقات
+V9.7.074,ch07,164,short_style,rule,ثلاث حزم لتقطيع الشبكة
+V9.8.106,ch08,164,short_style,concept,مرشّح ٠٫١ ميكرومتر: حالة خاصة
+V9.9.035,ch09,165,short_style,concept,دورات الجفاف والبلل وتنظيف القاع
+V9.1.055,ch01,166,short_style,example,مثال افتراضي · عدسة فوق طبقة طينية
+V9.2.059,ch02,166,short_style,concept,تكوين الكربونات
+V9.6.036,ch06,166,short_style,number,فتح الأسلاك الملتفة
+V9.7.002,ch07,166,short_style,concept,خطوات عملية النمذجة
+V9.7.060,ch07,166,short_style,concept,ما يلي المعايرة
+V9.8.086,ch08,166,short_style,number,حد صحي: الكادميوم ٠٫٠٠٣ ملغم/لتر
+V9.4.012,ch04,167,short_style,mistake,الأخذ بكلام الحفارين بلا تحقق
+V9.4.035,ch04,167,short_style,rule,ما الذي يحدد مقاومية المادة
+V9.7.078,ch07,167,short_style,concept,حزم التقطيع وحزم السريان الداخلي
+V9.7.086,ch07,167,short_style,concept,الضخ لا يختفي، يظهر ناقصًا في مكان آخر
+V9.7.088,ch07,167,short_style,example,الحدّ الاصطناعي يُختار لتقليل أثره
+V9.8.030,ch08,167,short_style,concept,الحرارة تغيّر القراءة
+V9.8.054,ch08,167,short_style,number,معادلة متطلب الغسل
+V9.2.051,ch02,168,short_style,concept,شقوق ضحلة في الطفل والطين
+V9.7.013,ch07,168,short_style,rule,متى يصلح تدفق النهر الثابت
+V9.9.011,ch09,168,short_style,concept,التغذية من الترسيب ليست كل ما يسقط
+V9.9.081,ch09,168,short_style,concept,اشتراطات آبار المراقبة تختلف بين الجهات
+V9.9.085,ch09,168,short_style,concept,الأحياء الدقيقة ومنتجات التعقيم حركتها محدودة تحت السطح
+V9.9.102,ch09,168,short_style,absence,فجوة معلنة: معدل تحميل عددي لأحواض التغذية
+V9.4.096,ch04,169,short_style,rule,الحفظ والنقل
+V9.8.002,ch08,169,short_style,concept,القبول جزء من الجودة لا زينة عليها
+V9.8.022,ch08,169,short_style,rule,الرقم بلا طريقة قياس لا يُقارن
+V9.9.014,ch09,169,short_style,concept,تسرب الجداول يُحسب من فرق التدفق
+V9.9.023,ch09,169,short_style,rule,اختيار الوسيلة يتبع الحالة لا التفضيل
+V9.9.029,ch09,169,short_style,rule,تشغيل بوابة التجاوز عمل يومي
+V9.2.010,ch02,170,short_style,concept,الطفل أوسع طبقة حاجزة
+V9.2.034,ch02,170,short_style,rule,التباين الاتجاهي في الرواسب النهرية
+V9.7.030,ch07,170,short_style,example,سطح الماء العذب والماء المالح
+V9.7.034,ch07,170,short_style,concept,سطح الماء حدًّا: مصدر ومصرف في الوقت نفسه
+V9.8.105,ch08,170,short_style,rule,الترشيح في الميدان وبلا هواء
+V9.9.007,ch09,170,short_style,concept,الاستخدام المشترك يحتاج ثلاثة شروط
+V9.9.015,ch09,170,short_style,concept,مكوّنات التدفق بين الأحواض
+V9.7.070,ch07,171,short_style,mistake,شريط مائل في مخطط البواقي يعني خطأ نموذج
+V9.8.032,ch08,171,short_style,absence,فجوة معلنة: لا قيمة توصيل لمياه الشرب
+V9.2.047,ch02,172,short_style,rule,الصخور البلورية مع العمق
+V9.4.025,ch04,172,short_style,concept,ما تقيسه الجيوفيزياء
+V9.7.007,ch07,172,short_style,number,حجم شبكة نموذج ألبوكيركي
+V9.8.013,ch08,172,short_style,concept,ما لا حد صحي له في جدول واحد
+V9.9.057,ch09,172,short_style,example,مثال · هبوط لا يشتكي منه أحد
+V9.9.105,ch09,172,short_style,mistake,خطأ: قراءة معيار موقع كأنه حد سحب
+V9.1.004,ch01,173,short_style,concept,مسائل هندسة المياه الجوفية
+V9.8.079,ch08,173,short_style,rule,تصحيح ٢٠٢٣: عمودا الوحدات في جدول المنجنيز كانا مقلوبين
+V9.7.017,ch07,174,short_style,concept,فارق زمن الاستجابة بين النهر والخزان
+V9.2.035,ch02,175,short_style,number,قياسات على رواسب نهرية
+V9.4.041,ch04,175,short_style,rule,السبر الكهربائي العمودي
+V9.4.055,ch04,175,short_style,mistake,استخدام الانكسار فوق طبقة بطيئة
+V9.4.076,ch04,175,short_style,number,أرقام من المصدر · أعماق وأحجام
+V9.6.035,ch06,175,short_style,number,فتح المواسير المشقوقة
+V9.7.039,ch07,175,short_style,mistake,أخذ مناسيب ميدانية مباشرة كشرط ابتدائي
+V9.8.107,ch08,176,short_style,concept,الانحياز شيء والدقة شيء آخر
+V9.9.037,ch09,177,short_style,concept,آبار الحقن تصلح لخزان محصور وغير محصور
+V9.9.064,ch09,177,short_style,concept,الماء العذب يلتقي المالح عند الساحل
+V9.2.052,ch02,178,short_style,concept,أصل شبكات الشقوق العميقة
+V9.9.103,ch09,178,short_style,concept,ما يفعله المصدر بدل المعيار العددي
+V9.2.079,ch02,180,short_style,rule,خطر الخريطة المبسطة
+V9.4.002,ch04,180,short_style,rule,الغرض يحدد الحجم
+V9.7.075,ch07,180,short_style,concept,صيغة نيوتن-رافسون لحالات السطح الحر
+V9.9.003,ch09,180,short_style,concept,المردود الدائم سؤال قبل أن يكون رقمًا
+V9.7.062,ch07,181,short_style,check,سؤال قبل تعديل أي معامل
+V9.4.031,ch04,182,short_style,mistake,طلب صورة مباشرة من الجهاز
+V9.7.069,ch07,182,short_style,concept,مخطط الاحتمال الطبيعي ومجموعة ضبط
+V9.8.017,ch08,182,short_style,concept,ما تعنيه المواد الذائبة الكلية
+V9.9.016,ch09,182,short_style,concept,الجرد يحتاج خرائط وتوصيلية مقيسة
+V9.2.004,ch02,183,short_style,concept,أدوات تمثيل التكوين
+V9.3.022,ch03,183,short_style,mistake,منسوبان في منحنى واحد
+V9.4.063,ch04,183,short_style,rule,الجاذبية تحتاج تصحيحات
+V9.4.084,ch04,183,short_style,number,أقطار المواسير
+V9.4.005,ch04,184,short_style,rule,المقايضة بين المثالي والمتاح
+V9.9.086,ch09,184,short_style,concept,الري يغيّر الظروف الطبيعية للخزان
+V9.9.097,ch09,184,short_style,absence,لا إطار إدارة مياه متكاملة في المصدر
+V9.2.091,ch02,185,short_style,rule,أثر الحد على الهبوط
+V9.8.028,ch08,185,short_style,number,وحدات التوصيل الكهربائي
+V9.8.020,ch08,186,short_style,mistake,رقم المواد الذائبة يُكتب كأنه حد صحي
+V9.9.006,ch09,186,short_style,mistake,خطأ: اعتبار سنة ماطرة تعويضًا للمخزون
+V9.8.021,ch08,187,short_style,concept,الوحدة التي تُكتب بها
+V9.8.081,ch08,188,short_style,example,مثال · بقع منجنيز تحت الحد الصحي
+V9.9.084,ch09,188,short_style,rule,مسافة انتقال الملوث تعتمد على أربعة عوامل
+V9.4.060,ch04,189,short_style,rule,الكهرومغناطيسية في النطاق الزمني
+V9.3.007,ch03,190,short_style,mistake,تطبيق دارسي بلا حد
+V9.8.062,ch08,190,short_style,number,حد صحي: النتريت ٣ ملغم/لتر كـ NO2
+V9.8.104,ch08,190,short_style,concept,أدوات الجمع قد تلوّث العينة
+V9.9.002,ch09,190,short_style,rule,الإدارة تبدأ بمعرفة المقدار والتوزيع والنضوب والتغذية
+V9.9.093,ch09,190,short_style,concept,الاستخدام المشترك يقلل الاعتماد على مصدر واحد
+V9.9.098,ch09,190,short_style,mistake,خطأ: تقرير سحب بلا ميزانية
+V9.7.054,ch07,191,short_style,concept,المعايرة تعديل حتى تُقبل المطابقة
+V9.8.061,ch08,191,short_style,number,حد صحي: النترات ٥٠ ملغم/لتر كـ NO3
+V9.3.086,ch03,192,short_style,mistake,استخدام دوبوي قرب منطقة التصريف
+V9.4.090,ch04,193,short_style,example,مثال محسوب · حجم التطهير
+V9.4.095,ch04,193,short_style,rule,العبوات
+V9.5.013,ch05,193,short_style,mistake,تجاهل تقييم الموقع
+V9.4.057,ch04,194,short_style,concept,مبدأ الكهرومغناطيسية
+V9.4.061,ch04,194,short_style,rule,تطبيقات TDEM
+V9.4.085,ch04,194,short_style,rule,البيزومتر ٣ أجزاء
+V9.9.038,ch09,195,short_style,number,معايير موقع التخزين والاستعادة: الطلب والتوصيلية والتسرب والمواد الذائبة
+V9.4.077,ch04,196,short_style,rule,ما تفقده الطريقة
+V9.4.087,ch04,197,short_style,rule,أجهزة القياس وبرنامج القراءة
+V9.8.024,ch08,198,short_style,absence,فجوة معلنة: معامل تحويل بين التوصيل والمواد الذائبة

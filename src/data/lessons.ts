@@ -379,7 +379,7 @@ export const lessons: Lesson[] = [
     status: "DRAFT",
     updatedAt: "2026-12-07",
     published: false,
-    primarySrcId: "SRC-0003",
+    primarySrcId: "",
     read: { intro: "", sections: [], symbols: [] },
     watch: { chapters: [], note: "" },
     solve: { problem: "", given: [], steps: [], answer: [] },

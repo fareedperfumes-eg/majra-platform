@@ -38,15 +38,6 @@ export default function SearchPage() {
         </p>
       </header>
       <SearchClient />
-      <div className="card p-3 text-[11px] leading-7 text-muted">
-        <p className="font-bold text-ink">سجل المصدر</p>
-        <ul className="mt-1 space-y-0.5">
-          <li>الفهرس: <code dir="ltr">public/data/search.json</code></li>
-          <li>من <code dir="ltr">src/data</code> (المنهج · المجلدات · المسرد · الموضوعات · الدروس)</li>
-          <li>ومن <code dir="ltr">content/references.json</code> ({ar(kindCount("مرجع"))} مرجعًا) و<code dir="ltr">public/data/exam.json</code> ({ar(examData.count)} سؤالًا)</li>
-          <li>يُبنى بالأمر <code dir="ltr">node scripts/build-search.mjs</code> قبل كل نشر.</li>
-        </ul>
-      </div>
     </div>
   );
 }

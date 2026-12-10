@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
 import { ar } from "@/lib/ar";
 import { iso } from "@/lib/bidi";
 import { SYNONYMS } from "@/data/synonyms";
@@ -49,7 +49,11 @@ export default function SearchClient() {
   const [kind, setKind] = useState<string>("الكل");
   const [err, setErr] = useState("");
 
-  useEffect(() => {
+  // الفهرس ٣ ميجا: بيتحمّل أول ما الطالب يبدأ يكتب أو يلمس الخانة، مش مع فتح الصفحة.
+  const asked = useRef(false);
+  const load = useCallback(() => {
+    if (asked.current) return;
+    asked.current = true;
     fetch(`${BASE}/data/search.json`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((d) => setAll(d.items as Item[]))
@@ -109,11 +113,18 @@ export default function SearchClient() {
         <input
           id="q"
           value={q}
-          onChange={(e) => setQ(e.target.value)}
+          onFocus={load}
+          onChange={(e) => {
+            load();
+            setQ(e.target.value);
+          }}
           autoComplete="off"
           placeholder="مثال: مانينج، سحب، معايرة، SCADA…"
           className="w-full rounded-lg border border-line bg-surface px-3 py-3 text-base text-ink outline-none focus:border-accent"
         />
+        {!all && !err ? (
+          <p className="mt-2 text-[11px] text-muted">الفهرس بيتحمّل أول ما تبدأ تكتب.</p>
+        ) : null}
         <div className="mt-3 flex flex-wrap gap-2">
           {kinds.map(({ k, n }) => (
             <button

@@ -5,7 +5,6 @@ import { tracks } from "@/data/tracks";
 import { lessons } from "@/data/lessons";
 import { contentStats } from "@/lib/content-stats";
 import { ar } from "@/lib/ar";
-import { StatusBadge } from "@/components/ui/StatusBadge";
 
 export const metadata: Metadata = {
   title: "المسارات والدروس",
@@ -65,7 +64,6 @@ export default function LessonsPage() {
                       className="card card-hover flex flex-col p-4"
                     >
                       <div className="flex items-center gap-2">
-                        <StatusBadge status={lesson.status} />
                         <span className="chip">{lesson.level}</span>
                         <span className="chip">{lesson.minutes} دقيقة</span>
                       </div>
@@ -81,7 +79,6 @@ export default function LessonsPage() {
                       className="card flex flex-col border-dashed p-4 opacity-90"
                     >
                       <div className="flex items-center gap-2">
-                        <StatusBadge status={lesson.status} withHint />
                         <span className="chip">{lesson.level}</span>
                       </div>
                       <h3 className="mt-3 font-display text-base font-bold leading-snug text-ink">

@@ -172,7 +172,7 @@ export default async function EncyclopediaPage({ params }: { params: Promise<{ s
                 </ol>
               ) : (
                 <p className="mt-3 text-[12px] text-muted">
-                  فهرس هذا المجلد لم يُستخرج بعد — الصفحات تُقرأ من القارئ، وأسماء الفصول بحاجة لتحقق.
+                  فهرس هذا المجلد لم يُستخرج بعد — الصفحات تُقرأ من القارئ، وأسماء الفصول بتتجمّع من الفهرس المطبوع.
                 </p>
               )}
             </article>

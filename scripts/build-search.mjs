@@ -183,8 +183,10 @@ try {
 }
 
 try {
-  const refs = JSON.parse(read("content/references.json")).items ?? [];
-  for (const r of refs) add(r.t, `مرجع · ${r.sp ?? ""} · ${r.ty ?? ""}`, "/references/", "مرجع", `${r.au ?? ""} ${r.host ?? ""} ${(r.tr ?? []).join(" ")}`);
+  const refs = (JSON.parse(read("content/references.json")).items ?? []).filter(
+    (r) => !(r.src ?? "").includes("prof-eng.net"),
+  );
+  for (const r of refs) add(r.t, `مادة · ${r.sp ?? ""} · ${r.ty ?? ""}`, "/references/", "مرجع", `${r.au ?? ""} ${r.host ?? ""} ${(r.tr ?? []).join(" ")}`);
 } catch (e) {
   console.warn("تخطي المراجع", e.message.slice(0, 60));
 }

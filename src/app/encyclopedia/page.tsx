@@ -5,18 +5,6 @@ import { encyclopediaTopics } from "@/data/encyclopedia-topics";
 import { TopicChapters } from "@/components/encyclopedia/TopicChapters";
 import { TopicMentions } from "@/components/encyclopedia/TopicMentions";
 import { ar } from "@/lib/ar";
-import fs from "node:fs";
-import path from "node:path";
-
-/* بوابة المحتوى: الأرقام بتتقرا من ملف البناء، مش مكتوبة بالإيد. */
-const gate = (() => {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/data/encyclopedia-gate.json"), "utf8"));
-  } catch {
-    return null;
-  }
-})();
-
 export const metadata: Metadata = {
   title: "الموسوعة",
   description: `${ar(encyclopediaTopics.length)} موضوعات في ${ar(encyclopediaStats.volumes)} مجلدات: ${encyclopediaTopics.map((t) => t.titleAr).join(" · ")}. ${ar(encyclopediaStats.cards)} بطاقة تُقرأ فصولًا داخل المنصة.`,
@@ -39,13 +27,6 @@ export default function EncyclopediaIndex() {
           {ar(encyclopediaStats.chapters)} فصلًا، مُجمَّعة تحت موضوعات: كل موضوع فصوله تحت بعض بالترتيب.
           المجلدات هي مصدر البطاقات — مفيش بطاقة اتنقلت بين ملفات، ولا رابط فصل اتغيّر.
         </p>
-        {gate ? (
-          <p className="mt-2 text-[11px] leading-7 text-muted">
-            بوابة المحتوى: {ar(gate.chapters.ok)} من {ar(gate.chapters.total)} فصلًا عدّوا ·{" "}
-            {ar(gate.chapters.not_measured)} مش مقاس · {ar(gate.chapters.fail)} فاشل · منهم{" "}
-            {ar(gate.citation_only ?? 0)} إسناد خارجي.
-          </p>
-        ) : null}
         <ul className="mt-4 flex flex-wrap gap-2">
           {encyclopediaTopics.map((t) => (
             <li key={t.slug}>
