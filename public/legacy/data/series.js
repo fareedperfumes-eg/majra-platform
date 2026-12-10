@@ -157088,7 +157088,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",
@@ -157097,7 +157097,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦5⁩",
@@ -157106,7 +157106,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -157115,7 +157115,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -157124,7 +157124,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1⁩",
@@ -157133,7 +157133,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦12⁩",
@@ -157142,7 +157142,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -157151,7 +157151,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦7⁩",
@@ -157160,7 +157160,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -157169,7 +157169,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص12 (7.1-12) (صفحة 31 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦220⁩",
@@ -157178,7 +157178,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — شكل 2 Utilization of Atterberg Plasticity Limits — ص18 (7.1-18) (صفحة 37 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦140⁩",
@@ -157187,7 +157187,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — شكل 2 Utilization of Atterberg Plasticity Limits — ص18 (7.1-18) (صفحة 37 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦60⁩",
@@ -157196,7 +157196,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -157205,7 +157205,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦30⁩",
@@ -157214,7 +157214,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦40⁩",
@@ -158137,7 +158137,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2/3⁩",
@@ -158146,7 +158146,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2⁩",
@@ -158155,7 +158155,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2b Seepage pressure and boiling — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -158164,7 +158164,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 1 Rules for flow net construction — ص261 (7.1-261)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.4⁩",
@@ -158173,7 +158173,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.50⁩",
@@ -158182,7 +158182,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.20⁩",
@@ -158191,7 +158191,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -158200,7 +158200,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -158209,7 +158209,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2×10⁻⁶⁩",
@@ -158218,7 +158218,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦4⁩",
@@ -158227,7 +158227,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦6⁩",
@@ -158236,7 +158236,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.05⁩",
@@ -158245,7 +158245,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       }
      ],
      "rules": [
@@ -158577,7 +158577,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦15⁩",
@@ -158586,7 +158586,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦50⁩",
@@ -158595,7 +158595,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.02⁩",
@@ -158604,7 +158604,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦0.4⁩",
@@ -158613,7 +158613,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦1/2⁩",
@@ -158622,7 +158622,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦2/3⁩",
@@ -158631,7 +158631,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦10⁩",
@@ -158640,7 +158640,7 @@ window.SERIES = {
        "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 1 Rules for flow net construction — ص261 (7.1-261)",
        "code": "106",
        "code_source": "registry",
-       "unverified": true
+       "unverified": false
       },
       {
        "v": "⁦3⁩",

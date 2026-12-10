@@ -141651,7 +141651,7 @@ export const seasons: Season[] = [
             "what": "رقم المنخل اللي بيفصل الحبيبات الخشنة عن الناعمة في التصنيف الموحد",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141660,7 +141660,7 @@ export const seasons: Season[] = [
             "what": "أكبر مقاس بيدخل في التصنيف: نص المادة لازم تكون أخشن من منخل 3 بوصة عشان التربة تبقى خشنة",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141669,7 +141669,7 @@ export const seasons: Season[] = [
             "what": "أقصى نسبة مارّة من منخل 200 عشان الحصى أو الرمل يبقى نظيفاً (بالمية)",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141678,7 +141678,7 @@ export const seasons: Season[] = [
             "what": "أقل معامل انتظام للحصى النظيف جيد التدرج GW",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141687,7 +141687,7 @@ export const seasons: Season[] = [
             "what": "أقل معامل انتظام للرمل النظيف جيد التدرج SW",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141696,7 +141696,7 @@ export const seasons: Season[] = [
             "what": "أقل قيمة لمعامل التدرج المطلوبة للتربة جيدة التدرج، وأعلاها 3",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141705,7 +141705,7 @@ export const seasons: Season[] = [
             "what": "نسبة المارّة من منخل 200 اللي بتفرّق الحصى عن الرمل في التصنيف (بالمية)",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141714,7 +141714,7 @@ export const seasons: Season[] = [
             "what": "أعلى حد لدونة للحصى الطميي GM، ومنه لحد 7 حالة حدية",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141723,7 +141723,7 @@ export const seasons: Season[] = [
             "what": "أدنى حد لدونة للحصى الطيني GC",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص10 (7.1-10) (صفحة 29 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141732,7 +141732,7 @@ export const seasons: Season[] = [
             "what": "حد السيولة اللي بيفصل التربة الناعمة منخفضة اللدونة عن عالية اللدونة",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص12 (7.1-12) (صفحة 31 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141741,7 +141741,7 @@ export const seasons: Season[] = [
             "what": "أقصى حد سيولة على المحور الأفقي في خريطة اللدونة",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — شكل 2 Utilization of Atterberg Plasticity Limits — ص18 (7.1-18) (صفحة 37 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141750,7 +141750,7 @@ export const seasons: Season[] = [
             "what": "أقصى حد لدونة على المحور الرأسي في خريطة اللدونة",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — شكل 2 Utilization of Atterberg Plasticity Limits — ص18 (7.1-18) (صفحة 37 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141759,7 +141759,7 @@ export const seasons: Season[] = [
             "what": "النسبة المئوية المقابلة لقطر الحبيبة D60 في تعريف معامل الانتظام",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141768,7 +141768,7 @@ export const seasons: Season[] = [
             "what": "النسبة المئوية المقابلة لقطر الحبيبة D10 في تعريف معامل الانتظام",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -141777,7 +141777,7 @@ export const seasons: Season[] = [
             "what": "النسبة المئوية المقابلة لقطر الحبيبة D30 في تعريف معامل التدرج",
             "type": "source",
             "src": "NAVFAC DM 7.01 — Soil Mechanics — الفصل 1 «Identification and Classification of Soil and Rock» — جدول 3 Unified Soil Classification System — ص9 (7.1-9) (صفحة 28 من الملف)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142616,7 +142616,7 @@ export const seasons: Season[] = [
             "what": "أدنى نسبة معتادة بين عدد خطوط الجريان وعدد هبوطات الطاقة في شبكة جريان مرسومة كويس",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142625,7 +142625,7 @@ export const seasons: Season[] = [
             "what": "أعلى نسبة معتادة لنفس النسبة بين خطوط الجريان وهبوطات الطاقة",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142634,7 +142634,7 @@ export const seasons: Season[] = [
             "what": "أدنى معامل أمان ضد الغليان (التدرج الحرج مقسوم على التدرج الفعلي)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2b Seepage pressure and boiling — ص262 (7.1-262)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142643,7 +142643,7 @@ export const seasons: Season[] = [
             "what": "نسبة النفاذية بين طبقتين اللي فوقها بتتحول خطوط الجريان لرأسية في الطبقة الأقل نفاذية",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 1 Rules for flow net construction — ص261 (7.1-261)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142652,7 +142652,7 @@ export const seasons: Season[] = [
             "what": "التدرج الهيدروليكي المتوسط في مثال طبقة الصرف تحت أرض مروية",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142661,7 +142661,7 @@ export const seasons: Season[] = [
             "what": "عمق الطبقة الصارفة في نفس المثال (قدم)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142670,7 +142670,7 @@ export const seasons: Season[] = [
             "what": "فرق المنسوب الزائد على الطبقة الصارفة في نفس المثال (قدم)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142679,7 +142679,7 @@ export const seasons: Season[] = [
             "what": "عدد الأيام اللي بيتصرف فيها نص الماء الزائد في المثال",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142688,7 +142688,7 @@ export const seasons: Season[] = [
             "what": "نسبة الماء الزائد المطلوب تصريفها في المثال (بالمية)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 7 Analysis of drainage layer performance — ص278 (7.1-278)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142697,7 +142697,7 @@ export const seasons: Season[] = [
             "what": "أقصى نفاذية مقبولة لتربة بطانة خزان مياه شرب (قدم/دقيقة)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142706,7 +142706,7 @@ export const seasons: Season[] = [
             "what": "أقصى سماكة معتادة للبطانة الترابية في الخزانات (قدم)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142715,7 +142715,7 @@ export const seasons: Season[] = [
             "what": "سماكة الطبقة الترابية اللي بيتخلط عليها المشتت الكيميائي (بوصة)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -142724,7 +142724,7 @@ export const seasons: Season[] = [
             "what": "معدل رش المشتت الكيميائي على الطبقة الترابية (رطل/قدم مربع)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الجدول 2 Impermeable reservoir linings — ص288 (7.1-288)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           }
@@ -143017,7 +143017,7 @@ export const seasons: Season[] = [
             "what": "عدد مسارات الجريان في شبكة المثال المحلول تحت حوض جاف",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -143026,7 +143026,7 @@ export const seasons: Season[] = [
             "what": "عدد هبوطات الطاقة في نفس الشبكة",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -143035,7 +143035,7 @@ export const seasons: Season[] = [
             "what": "فرق المنسوب بين الماء الحر ومنسوب الصرف في المثال (قدم)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -143044,7 +143044,7 @@ export const seasons: Season[] = [
             "what": "معامل النفاذية المستخدم في المثال (قدم/دقيقة)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -143053,7 +143053,7 @@ export const seasons: Season[] = [
             "what": "كمية التسرب لكل قدم طول من المنشأ في المثال (قدم مكعب/دقيقة)",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — الشكل 1 Flow net construction and seepage analysis — ص260 (7.1-260)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -143062,7 +143062,7 @@ export const seasons: Season[] = [
             "what": "أدنى نسبة معتادة بين عدد مسارات الجريان وعدد هبوطات الطاقة",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -143071,7 +143071,7 @@ export const seasons: Season[] = [
             "what": "أعلى نسبة معتادة بين عدد مسارات الجريان وعدد هبوطات الطاقة",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 2a Seepage quantity — ص262 (7.1-262)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
@@ -143080,7 +143080,7 @@ export const seasons: Season[] = [
             "what": "نسبة النفاذية بين طبقتين اللي فوقها الجريان بيبقى رأسياً تقريباً في الطبقة الأقل نفاذية",
             "type": "source",
             "src": "NAVFAC DM 7.01 Soil Mechanics (2020) — الفصل 6 «Seepage and Drainage» — البند 1 Rules for flow net construction — ص261 (7.1-261)",
-            "unverified": true,
+            "unverified": false,
             "code": "106",
             "code_source": "registry"
           },
