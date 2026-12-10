@@ -389,7 +389,10 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
                 {m.n != null && m.source_verified === true ? (
                   <span className="font-mono text-[10px]" dir="ltr">#{m.n}</span>
                 ) : m.doc ? (
-                  <span className="text-[10px] text-muted" dir="rtl">{m.doc}</span>
+                  <span className="text-[10px] text-muted" dir="rtl">
+                    {m.doc}
+                    {m.doc_section ? <span className="block text-[10px] opacity-80">{m.doc_section}</span> : null}
+                  </span>
                 ) : m.n != null ? (
                   <span className="text-[10px] text-muted">رقم الصفحة مش متحقق — مش معروض</span>
                 ) : (

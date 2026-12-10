@@ -33,7 +33,7 @@ export type Episode = {
   id: string; n: number; title: string; idea: string; durationS: number; topic: string;
   poster: string; video: string; videos: { id: string; title: string; url: string; channel: string }[]; status: string;
   comes_from: EpisodeLink | null; leads_to: EpisodeLink | null;
-  material: { n?: number | null; title: string; topic: string; doc?: string; source_unheld?: boolean; n_verified?: boolean; source_verified?: boolean; document_held_no_code?: boolean }[];
+  material: { n?: number | null; title: string; topic: string; doc?: string; doc_section?: string; source_unheld?: boolean; n_verified?: boolean; source_verified?: boolean; document_held_no_code?: boolean }[];
   units: EpisodeUnit[];
   transcript: TranscriptBlock[];
   numbers: EpisodeNumber[];
@@ -39484,11 +39484,10 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 103,
             "title": "كيمياء مياه البحر",
             "topic": "dsvv103",
             "doc": "كيمياء مياه البحر",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": null,
@@ -39761,11 +39760,10 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 201,
             "title": "نظرة شاملة على التناضح العكسي",
             "topic": "dsvv201",
             "doc": "نظرة شاملة على التناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -40056,11 +40054,10 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 201,
             "title": "نظرة شاملة على التناضح العكسي",
             "topic": "dsvv201",
             "doc": "نظرة شاملة على التناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": null,
@@ -40310,11 +40307,10 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 202,
             "title": "هندسة مآخذ مياه البحر",
             "topic": "dsvv202",
             "doc": "هندسة مآخذ مياه البحر",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": null,
@@ -40886,11 +40882,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 302,
             "title": "مراقبة أداء التناضح العكسي",
             "topic": "dsvv302",
             "doc": "مراقبة أداء التناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": null,
@@ -41140,11 +41135,10 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 302,
             "title": "مراقبة أداء التناضح العكسي",
             "topic": "dsvv302",
             "doc": "مراقبة أداء التناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -42186,18 +42180,16 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 201,
             "title": "نظرة شاملة على التناضح العكسي",
             "topic": "dsvv201",
             "doc": "نظرة شاملة على التناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 302,
             "title": "مراقبة أداء التناضح العكسي",
             "topic": "dsvv302",
             "doc": "مراقبة أداء التناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -42661,11 +42653,10 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 302,
             "title": "مراقبة أداء التناضح العكسي",
             "topic": "dsvv302",
             "doc": "مراقبة أداء التناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -43126,11 +43117,10 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 201,
             "title": "نظرة شاملة على التناضح العكسي",
             "topic": "dsvv201",
             "doc": "نظرة شاملة على التناضح العكسي",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "title": "إدارة المحلول المركّز والهندسة البيئية",
@@ -43404,24 +43394,25 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 101,
             "title": "مدخل إلى هندسة المياه الجوفية",
             "topic": "gwvv101",
             "doc": "مدخل إلى هندسة المياه الجوفية",
-            "n_verified": false
+            "source_unheld": true
           },
           {
             "n": 41,
             "title": "الصخور والمعادن وأصل المسامية",
             "topic": "gwvv102",
-            "doc": "الصخور والمعادن وأصل المسامية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الصخور والمعادن وأصل المسامية",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "المسامية وأنواعها",
             "topic": "gwvv107",
-            "doc": "المسامية وأنواعها",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "المسامية وأنواعها",
             "n_verified": true
           }
         ],
@@ -43648,21 +43639,24 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "المسامية وأنواعها",
             "topic": "gwvv107",
-            "doc": "المسامية وأنواعها",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "المسامية وأنواعها",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "النفاذية والتوصيل الهيدروليكي",
             "topic": "gwvv108",
-            "doc": "النفاذية والتوصيل الهيدروليكي",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "النفاذية والتوصيل الهيدروليكي",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
-            "doc": "السريان: دارسي والسرعة الفعلية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "السريان: دارسي والسرعة الفعلية",
             "n_verified": true
           }
         ],
@@ -43913,21 +43907,24 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
-            "doc": "الهيد والضاغط والسطح البيزومتري",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الهيد والضاغط والسطح البيزومتري",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "أنواع الخزانات الجوفية",
             "topic": "gwvv110",
-            "doc": "أنواع الخزانات الجوفية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "أنواع الخزانات الجوفية",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
-            "doc": "معادلات السريان والظروف الحدية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "معادلات السريان والظروف الحدية",
             "n_verified": true
           }
         ],
@@ -44170,21 +44167,24 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
-            "doc": "السريان: دارسي والسرعة الفعلية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "السريان: دارسي والسرعة الفعلية",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "النفاذية والتوصيل الهيدروليكي",
             "topic": "gwvv108",
-            "doc": "النفاذية والتوصيل الهيدروليكي",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "النفاذية والتوصيل الهيدروليكي",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
-            "doc": "معادلات السريان والظروف الحدية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "معادلات السريان والظروف الحدية",
             "n_verified": true
           }
         ],
@@ -44436,22 +44436,23 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
-            "doc": "التغذية والتفريغ والينابيع",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "التغذية والتفريغ والينابيع",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
-            "doc": "الدورة الهيدرولوجية والميزان المائي",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الدورة الهيدرولوجية والميزان المائي",
             "n_verified": true
           },
           {
-            "n": 101,
             "title": "مدخل إلى هندسة المياه الجوفية",
             "topic": "gwvv101",
             "doc": "مدخل إلى هندسة المياه الجوفية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -44694,21 +44695,24 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
-            "doc": "الناقلية ومعاملات التخزين",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الناقلية ومعاملات التخزين",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
-            "doc": "السريان: دارسي والسرعة الفعلية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "السريان: دارسي والسرعة الفعلية",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
-            "doc": "الهيد والضاغط والسطح البيزومتري",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الهيد والضاغط والسطح البيزومتري",
             "n_verified": true
           }
         ],
@@ -44923,21 +44927,24 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
-            "doc": "الرياضيات والوحدات والتحليل الإحصائي",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الرياضيات والوحدات والتحليل الإحصائي",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
-            "doc": "الناقلية ومعاملات التخزين",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الناقلية ومعاملات التخزين",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
-            "doc": "الناقلية ومعاملات التخزين",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الناقلية ومعاملات التخزين",
             "n_verified": true
           }
         ],
@@ -45133,21 +45140,24 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
-            "doc": "الناقلية ومعاملات التخزين",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الناقلية ومعاملات التخزين",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
-            "doc": "الرياضيات والوحدات والتحليل الإحصائي",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الرياضيات والوحدات والتحليل الإحصائي",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
-            "doc": "معادلات السريان والظروف الحدية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "معادلات السريان والظروف الحدية",
             "n_verified": true
           }
         ],
@@ -45358,21 +45368,24 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "السريان: دارسي والسرعة الفعلية",
             "topic": "gwvv112",
-            "doc": "السريان: دارسي والسرعة الفعلية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "السريان: دارسي والسرعة الفعلية",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
-            "doc": "الناقلية ومعاملات التخزين",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الناقلية ومعاملات التخزين",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الهيد والضاغط والسطح البيزومتري",
             "topic": "gwvv111",
-            "doc": "الهيد والضاغط والسطح البيزومتري",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الهيد والضاغط والسطح البيزومتري",
             "n_verified": true
           }
         ],
@@ -45592,21 +45605,24 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "معادلات السريان والظروف الحدية",
             "topic": "gwvv113",
-            "doc": "معادلات السريان والظروف الحدية",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "معادلات السريان والظروف الحدية",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الرياضيات والوحدات والتحليل الإحصائي",
             "topic": "gwvv116",
-            "doc": "الرياضيات والوحدات والتحليل الإحصائي",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الرياضيات والوحدات والتحليل الإحصائي",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الناقلية ومعاملات التخزين",
             "topic": "gwvv109",
-            "doc": "الناقلية ومعاملات التخزين",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الناقلية ومعاملات التخزين",
             "n_verified": true
           }
         ],
@@ -45851,7 +45867,8 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
-            "doc": "التغذية والتفريغ والينابيع",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "التغذية والتفريغ والينابيع",
             "n_verified": true
           }
         ],
@@ -46079,22 +46096,23 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "التغذية والتفريغ والينابيع",
             "topic": "gwvv114",
-            "doc": "التغذية والتفريغ والينابيع",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "التغذية والتفريغ والينابيع",
             "n_verified": true
           },
           {
             "n": 41,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
-            "doc": "الدورة الهيدرولوجية والميزان المائي",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الدورة الهيدرولوجية والميزان المائي",
             "n_verified": true
           },
           {
-            "n": 101,
             "title": "مدخل إلى هندسة المياه الجوفية",
             "topic": "gwvv101",
             "doc": "مدخل إلى هندسة المياه الجوفية",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -46335,7 +46353,8 @@ export const seasons: Season[] = [
             "n": 41,
             "title": "الدورة الهيدرولوجية والميزان المائي",
             "topic": "gwvv105",
-            "doc": "الدورة الهيدرولوجية والميزان المائي",
+            "doc": "Groundwater - Freeze and Cherry",
+            "doc_section": "الدورة الهيدرولوجية والميزان المائي",
             "n_verified": true
           }
         ],
@@ -83646,18 +83665,16 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 22,
             "title": "كتاب شبكات الري والصرف — الباب الأول: تصنيف درجات الترع",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 23,
             "title": "كتاب شبكات الري والصرف — الباب الأول: الرياحات والترع الرئيسية والفرعية والتوزيع والمساقي",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -83918,18 +83935,16 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 43,
             "title": "كتاب شبكات الري والصرف — الباب الأول: الميول الجانبية ونسبة العرض للعمق",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 45,
             "title": "كتاب شبكات الري والصرف — الباب الأول: رسم القطاعات العرضية والارتفاع الحر",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -84281,18 +84296,16 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 41,
             "title": "كتاب شبكات الري والصرف — الباب الأول: حساب الزمامات التصميمية",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 42,
             "title": "كتاب شبكات الري والصرف — الباب الأول: مثال حساب الزمامات لشبكة ترع",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -84670,18 +84683,16 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: منشآت التقاطعات (العبارة والكبري والسحارة والبدالة)",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 20,
             "title": "كتاب شبكات الري والصرف — الباب الأول: تصريف الماء الزائد والهدارات",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -84905,11 +84916,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: جدول الميول الجانبية والارتفاع الحر",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -85230,11 +85240,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: المنوابات ومقننات الري",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -85510,11 +85519,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: منشآت التحكم الأمامي وفتحات الري",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -85811,11 +85819,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: الهدارات والعبارات",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -86150,11 +86157,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: هدارات النصبة ومثال ٣-٣",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -86523,11 +86529,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: الهدار المغمور والعريض والعبارات",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -86870,11 +86875,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: البوابات المنزلقة والقطرية",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -87153,11 +87157,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: فتحات المواسير",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -87467,11 +87470,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: تطوير الري في مصر",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -87716,11 +87718,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: تصنيف درجات الترع",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -87943,11 +87944,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: تكوين الجسور وحدود نزع الملكية",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -88184,11 +88184,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: الخريطة الكنتورية وتكوين الجسور",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -88419,11 +88418,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: منشآت التقاطعات",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -88638,11 +88636,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: منشآت تصريف الماء الزائد والهدارات",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -88855,11 +88852,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: نظم التحكم ومنشآتها",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -89076,11 +89072,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: القطاعات الطولية وخط القاع",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -89319,11 +89314,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الأول: مسارات الترع والمخطط المائي",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -89577,11 +89571,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: فتحات المواسير ومعادلة الفقد",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -89801,11 +89794,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: الهدارات والعبارات",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -90068,11 +90060,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: البوابات المنزلقة",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -90341,11 +90332,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 18,
             "title": "كتاب شبكات الري والصرف — الباب الثالث: البوابات القطرية",
             "topic": "",
             "doc": "كتاب شبكات الري والصرف",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -90820,11 +90810,10 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 21,
             "title": "USBR Small Canal Structures — أنواع الهدارات ومعاملاتها",
             "topic": "",
             "doc": "USBR Small Canal Structures",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -91201,11 +91190,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "USBR Small Canal Structures — السقوط المائل المستطيل وسقوط المواسير",
             "topic": "",
             "doc": "USBR Small Canal Structures",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -91877,11 +91865,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "USBR Small Canal Structures — المزالق المفتوحة",
             "topic": "",
             "doc": "USBR Small Canal Structures",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -92398,11 +92385,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 18,
             "title": "USBR Small Canal Structures — العبّارات",
             "topic": "",
             "doc": "USBR Small Canal Structures",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -92785,11 +92771,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 19,
             "title": "USBR Design of Small Dams — الفصل ٩ المفيضات",
             "topic": "",
             "doc": "USBR Design of Small Dams",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -93290,11 +93275,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 19,
             "title": "USBR Design of Small Dams — الفصل ٩ المفيضات — المنشآت الطرفية",
             "topic": "",
             "doc": "USBR Design of Small Dams",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -93793,11 +93777,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 20,
             "title": "USBR Design of Small Dams — الفصل ٣ دراسات هيدرولوجيا الفيضان",
             "topic": "",
             "doc": "USBR Design of Small Dams",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -94201,11 +94184,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 21,
             "title": "USBR Small Canal Structures 1978 — الفصل ٦ مبددات الطاقة",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -94642,11 +94624,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 22,
             "title": "FAO 26 Small Hydraulic Structures — البند ٥.٦ مخرج السيفون البلاستيكي",
             "topic": "",
             "doc": "FAO 26 Small Hydraulic Structures",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -95079,11 +95060,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 23,
             "title": "USBR Small Canal Structures 1978 — الفصل ٨ المواسير وملحقاتها",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -96040,11 +96020,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 26,
             "title": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures — الفصل ٣ المآخذ",
             "topic": "",
             "doc": "FAO Irrigation and Drainage Paper 26",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -96572,11 +96551,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 27,
             "title": "USBR Small Canal Structures 1978 — الفصل ٥ منشآت قياس المياه",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -97126,11 +97104,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 28,
             "title": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures — ٣-٣ مأخذ الرأس الانتقائي للغرين",
             "topic": "",
             "doc": "FAO Irrigation and Drainage Paper 26",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -97530,11 +97507,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 29,
             "title": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» باب ROAD CROSSINGS + الفصل ٨ المواسير",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -98025,11 +98001,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 30,
             "title": "NPTEL — Irrigation Engineering Principles — Module 3 Lecture 8 — 3.8 منشآت التقاطع (Aqueduct وSyphon Aqueduct)",
             "topic": "",
             "doc": "NPTEL",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -98406,11 +98381,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 31,
             "title": "NPTEL — Irrigation Engineering Principles — Module 3 Lecture 8 — 3.8.4 منشآت تعدية القناة تحت مجرى طبيعي",
             "topic": "",
             "doc": "NPTEL",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -98629,11 +98603,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 32,
             "title": "USBR Small Canal Structures 1978 — الفصل ٤ منشآت الحماية — ب. Wasteways",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -99051,11 +99024,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 33,
             "title": "USBR Small Canal Structures 1978 — الفصل ١ الاستقرار (١-٩ إلى ١-١٤) والفصل ٨ سدادات المواسير والتسرب",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -99485,11 +99457,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 34,
             "title": "USBR Small Canal Structures 1978 — الفصل ٧ حماية من النحر (٧-١٢ إلى ٧-١٥)",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -100119,11 +100090,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 35,
             "title": "USBR Design of Small Dams 1973 — الفصل ٥ الأساسات ومواد الإنشاء",
             "topic": "",
             "doc": "USBR Design of Small Dams 1973",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -100579,11 +100549,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 36,
             "title": "USBR Design of Small Dams 1973 — الفصل ٥: الخرائط والمقاييس وحساب كميات الاستعارة",
             "topic": "",
             "doc": "USBR Design of Small Dams 1973",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -101257,11 +101226,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 37,
             "title": "USBR Design of Small Dams 1973 — الملحق هـ «Construction of Embankments» + الفصل ١٢ «Operation and Maintenance»",
             "topic": "",
             "doc": "USBR Design of Small Dams 1973",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -102389,11 +102357,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 20,
             "title": "Stitz-Zeager Precalculus — الفصل الأول",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -102685,11 +102652,10 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 37,
             "title": "Stitz-Zeager Precalculus — الفصل الثاني (المعادلات والمتباينات)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -104288,18 +104254,16 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 20,
             "title": "Stitz-Zeager Precalculus — ⁦§1.3⁩ و⁦§1.4⁩ (الدالة والترميز والمجال)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 58,
             "title": "Stitz-Zeager Precalculus — ⁦§1.6⁩ و⁦§1.7⁩ (الرسم والسلوك والتحولات)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -105798,18 +105762,16 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 14,
             "title": "Stitz-Zeager Precalculus — ⁦§8.1⁩ و⁦§8.2⁩ (حذف جاوس والمصفوفة الموسّعة)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 16,
             "title": "Stitz-Zeager Precalculus — ⁦§8.3⁩ (حساب المصفوفات)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -106511,18 +106473,16 @@ export const seasons: Season[] = [
         },
         "material": [
           {
-            "n": 20,
             "title": "OpenStax University Physics Vol 1 — ⁦§5.1⁩ إلى ⁦§5.5⁩ (القوانين التلاتة والكتلة والوزن)",
             "topic": "",
             "doc": "OpenStax University Physics Vol 1",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 22,
             "title": "OpenStax University Physics Vol 1 — ⁦§5.7⁩ (مخطط الجسم الحر)",
             "topic": "",
             "doc": "OpenStax University Physics Vol 1",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -106903,18 +106863,16 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 14,
             "title": "OpenStax University Physics Vol 1 — ⁦§1.2⁩ (الوحدات الأساسية والمشتقة)",
             "topic": "",
             "doc": "OpenStax University Physics Vol 1",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 16,
             "title": "OpenStax University Physics Vol 1 — ⁦§1.3⁩ (معامل التحويل) و⁦§1.4⁩ (تحليل الأبعاد)",
             "topic": "",
             "doc": "OpenStax University Physics Vol 1",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -107299,11 +107257,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 14,
             "title": "OpenStax University Physics Vol 1 — ⁦§1.6⁩ (الدقة والضبط والأرقام المعنوية)",
             "topic": "",
             "doc": "OpenStax University Physics Vol 1",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -108035,11 +107992,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 35,
             "title": "USBR Design of Small Dams 1973 — الفصل ٥: مكونات التربة وحدود أتربرج (٥-١٤ إلى ٥-١٦)",
             "topic": "",
             "doc": "USBR Design of Small Dams 1973",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -108480,11 +108436,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 15,
             "title": "OpenStax University Physics Vol 1 — الفصل 14: الموائع من ⁦§14.1⁩ إلى ⁦§14.7⁩",
             "topic": "",
             "doc": "OpenStax University Physics Vol 1",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -109117,11 +109072,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 16,
             "title": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 (أساسيات الرسم) والفصل 5 (المساقط)",
             "topic": "",
             "doc": "NAVEDTRA 14069 Engineering Aid 3",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -109747,11 +109701,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 17,
             "title": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 10: Construction Drawings",
             "topic": "",
             "doc": "NAVEDTRA 14069 Engineering Aid 3",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -110173,11 +110126,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 18,
             "title": "NAVEDTRA 14337 Engineering Aid 2 — الفصل 7: الميزانية غير المباشرة وحسابات القوائم والمسارات",
             "topic": "",
             "doc": "NAVEDTRA 14337 Engineering Aid 2",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -110665,11 +110617,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 19,
             "title": "World Bank Rural Water Supply Construction Supervision Manual — الفصل 1: تقرير المراقب (The Inspector's Report)",
             "topic": "",
             "doc": "World Bank Rural Water Supply Construction Supervision Manual",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -111037,11 +110988,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 20,
             "title": "OpenStax University Physics Vol 1 — المقدمة (بنية المثال والتمارين) + استراتيجيات الحل في فصل 3 وفصل 6",
             "topic": "",
             "doc": "OpenStax University Physics Vol 1",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -111430,11 +111380,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 21,
             "title": "Beginning Excel — الفصل 2 (الحسابات)، الفصل 3 (الصيغ والدوال)، الفصل 4 (الرسوم)، الفصل 5 (الجداول)",
             "topic": "",
             "doc": "Beginning Excel",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -119655,11 +119604,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 79,
             "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(a) Subgrade و§20(b) Embankments (ص 30)، وموقع القاع بالنسبة للمية الجوفية — ص 31",
             "topic": "",
             "doc": "USBR Linings for Irrigation Canals (1976)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -127834,11 +127782,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 166,
             "title": "USBR Embankment Dam Instrumentation Manual (Jan 1987) — الفصل 1، ص1 · 5 · 10",
             "topic": "",
             "doc": "USBR Embankment Dam Instrumentation Manual (Jan 1987)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -128677,11 +128624,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 168,
             "title": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص344 · 356 · 370 · 436",
             "topic": "",
             "doc": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -129059,11 +129005,10 @@ export const seasons: Season[] = [
             "n_verified": true
           },
           {
-            "n": 171,
             "title": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1",
             "topic": "",
             "doc": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -133027,11 +132972,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 116,
             "title": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — ص V-3-1 إلى V-3-116",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -133351,11 +133295,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 98,
             "title": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — ص II-7-1 إلى II-7-98",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -133739,18 +133682,16 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 79,
             "title": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — ص II-6-1 إلى II-6-79",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 115,
             "title": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — ص V-5-1 إلى V-5-115",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -134487,25 +134428,22 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 50,
             "title": "IPCC AR6 WG1 Chapter 9 — الجزء 2 من 3 (ص 1266–1315)",
             "topic": "",
             "doc": "IPCC AR6 WG1 Chapter 9",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 28,
             "title": "IPCC AR6 WG1 Chapter 9 — الجزء 1أ (ص 1211–1238)",
             "topic": "",
             "doc": "IPCC AR6 WG1 Chapter 9",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 27,
             "title": "IPCC AR6 WG1 Chapter 9 — الجزء 1ب (ص 1239–1265)",
             "topic": "",
             "doc": "IPCC AR6 WG1 Chapter 9",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -134908,25 +134846,22 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
-            "n": 50,
             "title": "IPCC AR6 WG1 Chapter 9 — الجزء 2 من 3 (ص 1266–1315)",
             "topic": "",
             "doc": "IPCC AR6 WG1 Chapter 9",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 28,
             "title": "IPCC AR6 WG1 Chapter 9 — الجزء 1أ (ص 1211–1238)",
             "topic": "",
             "doc": "IPCC AR6 WG1 Chapter 9",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 27,
             "title": "IPCC AR6 WG1 Chapter 9 — الجزء 1ب (ص 1239–1265)",
             "topic": "",
             "doc": "IPCC AR6 WG1 Chapter 9",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -160577,18 +160512,16 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 48,
             "title": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0) — ص8 وص12",
             "topic": "",
             "doc": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0)",
-            "n_verified": false
+            "source_unheld": true
           },
           {
-            "n": 48,
             "title": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) (ملكية عامة أمريكية) — الفصل 7 §7.1 ص13",
             "topic": "",
             "doc": "NIST IR 8356",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -161402,11 +161335,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 48,
             "title": "USACE EM 1110-2-3105 — Mechanical and Electrical Design of Pump Stations (30 أبريل 2020) (ملكية عامة أمريكية) — الفصل 22 «Control Equipment»",
             "topic": "",
             "doc": "USACE EM 1110-2-3105",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -162128,11 +162060,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 48,
             "title": "USGS Open-File Report 2014–1108 — Landsat and Water: Case Studies of the Uses and Benefits of the Landsat Archive (ملكية عامة أمريكية) — ص3 وص7",
             "topic": "",
             "doc": "USGS Open-File Report 2014–1108",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -162909,11 +162840,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 48,
             "title": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 (CC BY 4.0) — ص12",
             "topic": "",
             "doc": "Comparative Analysis of Machine Learning Techniques for Water Consumption Prediction: A Case Study from Kocaeli Province, Sensors 2024, 24, 5846 (CC BY 4.0)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -164702,11 +164632,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 49,
             "title": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) (ملكية عامة أمريكية) — ص145–147",
             "topic": "",
             "doc": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) (ملكية عامة أمريكية)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
@@ -165032,11 +164961,10 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": 50,
             "title": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) (ملكية عامة أمريكية) — ص53–54",
             "topic": "",
             "doc": "What Works Clearinghouse Procedures and Standards Handbook, Version 5.0 (U.S. Department of Education, IES) (ملكية عامة أمريكية)",
-            "n_verified": false
+            "source_unheld": true
           }
         ],
         "units": [
