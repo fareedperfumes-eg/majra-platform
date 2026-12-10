@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { extraLegacy, tools } from "@/data/tools";
 import { legacyViews } from "@/data/legacyViews";
+import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "أدوات المنصة",
@@ -13,7 +14,7 @@ export default function ToolsPage() {
     <div className="space-y-6">
       <header>
         <p className="eyebrow">الأدوات</p>
-        <h1 className="section-title mt-1">{tools.length} أداة، بمحركها القديم كما هو</h1>
+        <h1 className="section-title mt-1">{ar(tools.length)} أداة، بمحركها القديم كما هو</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
           كل أداة بتفتح جوه المنصة بمحركها الأصلي: حالتها وحساباتها وتخزينها في المتصفح زي ما كانت.
           المحتوى المحلي (تقدّمك، ملاحظاتك، بطاقاتك) محفوظ في متصفحك أنت، مش على سيرفر.
@@ -35,7 +36,7 @@ export default function ToolsPage() {
         <h2 className="font-display text-[14px] font-bold text-ink">صفحات بتقرأ معرّفًا من الرابط</h2>
         <p className="mt-1 text-[11px] leading-6 text-muted">
           الصفحات دي بتفتح فاضية لو دخلت عليها من غير معرّف. من هنا بتفتح بالمعرّف الصح:
-          {" "}{legacyViews.reduce((n, v) => n + v.count, 0)} معرّفًا متحقَّقًا من بيانات النسخة القديمة نفسها.
+          {" "}{ar(legacyViews.reduce((n, v) => n + v.count, 0))} معرّفًا متحقَّقًا من بيانات النسخة القديمة نفسها.
         </p>
         <ul className="mt-2 grid gap-2 md:grid-cols-2">
           {legacyViews.map((view) => (

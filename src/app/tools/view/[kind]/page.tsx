@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import ids from "@/data/legacy-ids.json";
 import { LegacyIdViewer } from "@/components/interactive/LegacyIdViewer";
 import { viewByKind, legacyViews } from "@/data/legacyViews";
+import { ar } from "@/lib/ar";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -39,13 +40,13 @@ export default async function LegacyViewPage({ params }: { params: Promise<{ kin
         <h1 className="section-title mt-1">{spec.title}</h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">{spec.blurb}</p>
         <p className="mt-2 text-[11px] text-muted">
-          {items.length} معرّفًا متحقَّقًا من بيانات النسخة القديمة. المعرّف بيتبعت للصفحة بالبارامتر{" "}
+          {ar(items.length)} معرّفًا متحقَّقًا من بيانات النسخة القديمة. المعرّف بيتبعت للصفحة بالبارامتر{" "}
           <span className="font-mono" dir="ltr">?{spec.param}=</span> اللي بتقرأه فعلًا.
         </p>
       </header>
       {outline > 0 ? (
         <p className="max-w-3xl rounded-md border border-line bg-surface p-3 text-[11px] leading-6 text-muted">
-          <span className="font-bold text-ink">من {items.length} معرّفًا: {items.length - outline} مبني و{outline} مخطط.</span>{" "}
+          <span className="font-bold text-ink">من {ar(items.length)} معرّفًا: {ar(items.length - outline)} مبني و{ar(outline)} مخطط.</span>{" "}
           المخطط معناه إن الموضوع متسجل في المنهج ومحتواه لسه مش مكتوب، فصفحته القديمة مش هتلاقي ملف محتوى وتعرض «غير متاح».
           القايمة بتبدأ بالمبني، والمخطط ظاهر ومعلَّم ومش مخفي.
         </p>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { iso } from "@/lib/bidi";
 import index from "@/data/topics-index.json";
+import { ar } from "@/lib/ar";
 
 export const metadata: Metadata = {
   title: "الموضوعات",
@@ -35,7 +36,7 @@ export default function TopicsPage() {
               {r.ar}
             </Link>
             <p className="mt-0.5 text-[11px] text-muted">
-              <span className="font-mono" dir="ltr">{r.track}</span> · {r.levels} مستويات · {r.questions} سؤالًا
+              <span className="font-mono" dir="ltr">{r.track}</span> · {ar(r.levels)} مستويات · {ar(r.questions)} سؤالًا
             </p>
             {r.summary ? <p className="mt-1 line-clamp-2 text-[11px] leading-6 text-muted">{iso(r.summary)}</p> : null}
           </li>

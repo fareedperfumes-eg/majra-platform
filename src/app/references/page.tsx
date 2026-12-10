@@ -63,7 +63,7 @@ export default function ReferencesPage() {
                     {r.parts ? ar(r.parts) : "—"}
                   </td>
                   <td className="num px-3 py-2 text-muted" data-label="الحجم">
-                    {r.mb ? `${r.mb} م.ب` : "—"}
+                    {r.mb ? `${ar(r.mb)} م.ب` : "—"}
                   </td>
                 </tr>
               ))}

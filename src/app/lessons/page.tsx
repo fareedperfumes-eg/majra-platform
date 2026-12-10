@@ -65,7 +65,7 @@ export default function LessonsPage() {
                     >
                       <div className="flex items-center gap-2">
                         <span className="chip">{lesson.level}</span>
-                        <span className="chip">{lesson.minutes} دقيقة</span>
+                        <span className="chip">{ar(lesson.minutes)} دقيقة</span>
                       </div>
                       <h3 className="mt-3 font-display text-base font-bold leading-snug text-ink">
                         {lesson.title}
