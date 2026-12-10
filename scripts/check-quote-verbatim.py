@@ -180,48 +180,47 @@ def row_for(rows, page):
     return rows[0] if rows else None
 
 
+def canon(s):
+    """مقارنة على الحروف نفسها: المسافات والأسطر بتتشال، والفواصل العشرية بتتشال،
+    فـ«leaching requirement in» = «leachingrequirementin» و«0.00702» = «0 00702» = «0,00702»."""
+    return norm(s).replace(" ", "")
+
+
 def compare(quote, page_norm):
     """يرجع (state, تفصيل): 'ok' · 'head_missing' · 'tail_missing'."""
-    state, detail = _compare_plain(quote, page_norm)
+    cp = canon(page_norm)
+    state, detail = _plain(quote, cp)
     if state == "ok":
         return state, detail
-    # اقتباس فيه «…» بيشيل كلام من النص: لو الفحص العادي فشل، كل جزء لازم يبقى موجود بنفس الترتيب
-    segs = [norm(x) for x in re.split(r"\s*(?:\u2026|\.\.\.)\s*", str(quote or ""))]
+    # اقتباس فيه «…»: كل جزء لازم يظهر في الصفحة بنفس الترتيب
+    segs = [canon(x) for x in re.split(r"\s*(?:\u2026|\.\.\.)\s*", str(quote or ""))]
     segs = [x for x in segs if x]
     if len(segs) > 1:
-        cp = page_norm.replace(" ", "")
         pos = 0
         for sg in segs:
-            i = page_norm.find(sg, pos)
-            if i >= 0:
-                pos = i + len(sg)
-                continue
-            if sg.replace(" ", "") in cp:
-                continue
-            break
+            i = cp.find(sg, pos)
+            if i < 0:
+                break
+            pos = i + len(sg)
         else:
             return "ok", ""
     return state, detail
 
 
-def _compare_plain(quote, page_norm):
+def _plain(quote, cp):
     words = norm(quote).split()
     if not words:
         return "head_missing", "اقتباس فاضي"
     head = " ".join(words[:HEAD_WORDS])
-    if head not in page_norm:
-        # pdftotext بيفصل الكلمة بمسافة من غير شرطة («un acceptable» · «under mine»)
-        # فلو الحروف بنفس الترتيب من غير مسافات، الاقتباس موجود
-        if head.replace(" ", "") in page_norm.replace(" ", ""):
-            return "ok", "مسافات مقطوعة في نص الـPDF"
+    if canon(head) not in cp:
         return "head_missing", head
     if len(words) <= HEAD_WORDS:
         return "ok", ""
     tail = " ".join(words[-TAIL_WORDS:])
-    if tail in page_norm:
+    if canon(tail) in cp:
         return "ok", ""
     rest = words[HEAD_WORDS:-TAIL_WORDS] or []
-    covered = sum(1 for w in rest if w in page_norm)
+    covered = sum(1 for w in rest if canon(w) in cp)
     ratio = covered / len(rest) if rest else 1.0
     if ratio >= TAIL_MIN_COVERAGE:
         return "ok", f"آخر الاقتباس متفرّق ({ratio:.0%} من الكلمات موجودة)"

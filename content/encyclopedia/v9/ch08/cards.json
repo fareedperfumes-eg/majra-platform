@@ -261,7 +261,7 @@
    "title": "التوصيل والملوحة: مقياس واحد وسياقان",
    "body": "التوصيل الكهربائي هو المقياس العملي لملوحة الماء. لكن ما يعنيه رقم معيّن يختلف باختلاف الاستخدام: مياه شرب، أو مياه ري، أو ماء صرف. الرقم نفسه لا يحمل حكمه معه.",
    "source_ref": "كود 78 · ص 30 · الباب II — BASIC DATA",
-   "quote": "ECiw = electrical conductivity of irrigation water including effective precipitation in millimhos per centimeter (mmho/cm) (كود 78، ص30)"
+   "quote": "electrical conductivity of irrigation water including effective precipitation in millimhos per centimeter"
   },
   {
    "unit_id": "V9.8.032",
