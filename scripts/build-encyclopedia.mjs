@@ -27,10 +27,16 @@ const TOKENS = buildTokens(ROOT);
 const SRC = path.join(ROOT, "content/encyclopedia");
 const OUT_DATA = path.join(ROOT, "public/data/encyclopedia");
 // advisory = تعليق من فريق المنصة، مش مقتبس من الوثيقة (قرار المالك ٢٠٢٦-١٢-٠٩).
-// سقف الممارسات: اتجاه واحد لتحت — أي كوميت بيزوّد العدد = FAIL.
+// سقف الممارسات: سجل بالاسم (docs/source-practice.txt) واتجاه واحد لتحت.
+// الحكم على الصياغة اتشال بقرار المالك (١٠ ديسمبر ٢٠٢٦): بوابة بتفشل نصوص سليمة أسوأ من مفيش بوابة.
 const PRACTICE_CEILING = 3;
-const PRACTICE_TITLE = /^(احسب|قدّر|قدر|قارن|اشرح|لماذا|علل|اذكر|بيّن|بين)\b|؟\s*$/;
+const PRACTICE_FILE = path.join(ROOT, "docs/source-practice.txt");
+const practiceList = fs.existsSync(PRACTICE_FILE)
+  ? fs.readFileSync(PRACTICE_FILE, "utf8").split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#"))
+  : [];
+const practiceSet = new Set(practiceList);
 let practiceCount = 0;
+const practiceSeen = new Set();
 const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check", "absence", "advisory"]);
 const DERIVATIONS = new Set(["source", "inference", "advisory"]);
 let bad = 0;
@@ -92,8 +98,9 @@ for (const dir of vols) {
       }
       if (isPractice) {
         if (c.source_ref) fail(`${where}: ممارسة ومعاها source_ref`);
+        if (!practiceSet.has(c.unit_id)) fail(`${where}: ممارسة مش في docs/source-practice.txt — الباب الخلفي مقفول: ${c.unit_id}`);
+        practiceSeen.add(c.unit_id);
         practiceCount += 1;
-        if (!PRACTICE_TITLE.test(String(c.title || "").trim())) fail(`${where}: ممارسة وعنوانها مش صيغة تمرين: «${c.title}»`);
       }
       if (c.type === "advisory" && c.source_ref) fail(`${where}: advisory معاها source_ref`);
       // جسم فاضي مسموح بس لو البطاقة شكل (figure) — ٨٥ بطاقة في الموسوعة كده.
@@ -365,6 +372,11 @@ fs.writeFileSync(path.join(OUT_DATA, "search-index.json"), JSON.stringify(search
 console.log(`بحث: ${searchIndex.length} بطاقة في الفهرس`);
 console.log(`encyclopedia: ${volumes.length} مجلد · ${totalChapters} فصل · ${totalCards} بطاقة · ملفات ${fs.readdirSync(OUT_DATA).length} مجلد في public/data/encyclopedia`);
 console.log(`ℹ ممارسة: ${practiceCount} من ${PRACTICE_CEILING}`);
+const practiceStale = practiceList.filter((u) => !practiceSeen.has(u));
+if (practiceStale.length) {
+  console.error(`✗ سجل الممارسات فيه ${practiceStale.length} صف مش مطابق — لازم ينزل: ${practiceStale.join(" · ")}`);
+  process.exit(1);
+}
 if (practiceCount > PRACTICE_CEILING) {
   console.error(`✗ سقف الممارسات اتزوّد: ${practiceCount} فوق ${PRACTICE_CEILING}`);
   process.exit(1);
