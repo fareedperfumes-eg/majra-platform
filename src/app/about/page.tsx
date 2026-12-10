@@ -32,12 +32,11 @@ const method = [
   {
     n: "04",
     t: "مصدر مسجّل",
-    d: "كل ادعاء مسجّل بيشاور على SRC برقمه وطبقته وحالة وصوله. اللي ما اتقرأش مكتوب إنه غير متاح. الإسناد بطاقة-ببطاقة مكتمل في المجلد التاسع، وباقي المجلدات لسه في مرحلة الإسناد.",
+    d: "كل معلومة مربوطة بمرجعها: كتاب أو دليل رسمي باسمه ومؤلفه وسنته. اللي لسه مش موثّق مش بيتنشر.",
   },
 ];
 
 export default function AboutPage() {
-  const verified = lessons.flatMap((l) => l.claims).filter((c) => c.status === "VERIFIED").length;
   return (
     <div className="space-y-8">
       <header>
@@ -46,8 +45,8 @@ export default function AboutPage() {
           {brand.ar} · {brand.tagAr}
         </h1>
         <p className="mt-2 max-w-3xl text-sm leading-8 text-muted">
-          منصة هندسة مياه عربية: مفيش رقم من غير حساب، وكل ادعاء معلّم بحالة إسناده — المجلد التاسع
-          مسند بطاقة-ببطاقة، والباقي في مرحلة الإسناد. الاسم اللاتيني {brand.en}، والتأسيس {brand.established}.
+          منصة هندسة مياه عربية: مفيش رقم من غير حساب، وكل معلومة مربوطة بمرجعها. الاسم اللاتيني{" "}
+          {brand.en}، والتأسيس {brand.established}.
         </p>
       </header>
 
@@ -111,10 +110,6 @@ export default function AboutPage() {
             </ul>
           </div>
         </div>
-        <p className="mt-4 text-[11px] leading-6 text-muted">
-          كل ادعاء في المنصة لسه معلّم «بحاجة لتحقق» إلا لو اتطابق مع مصدره. عدد الادعاءات الموثقة
-          حاليًا: {verified}.
-        </p>
       </section>
 
       <div className="flex flex-wrap gap-3">

@@ -42,6 +42,7 @@ export function SiteHeader() {
               <Link
                 key={item.id}
                 href={item.href!}
+                prefetch={false}
                 aria-current={active ? "page" : undefined}
                 className={`whitespace-nowrap rounded-md px-2.5 py-2 text-[13px] font-semibold transition-colors ${
                   active ? "bg-surface-2 text-accent-strong" : "text-ink hover:bg-surface-2"
@@ -61,6 +62,7 @@ export function SiteHeader() {
                   <Link
                     key={item.id}
                     href={item.href!}
+                    prefetch={false}
                     className="block rounded-md px-3 py-2 text-sm font-semibold text-ink transition-colors hover:bg-surface-2"
                   >
                     {item.label}

@@ -2,24 +2,16 @@ import Link from "next/link";
 import { iso } from "@/lib/bidi";
 import { tracks } from "@/data/tracks";
 import { lessons, publishedLessons } from "@/data/lessons";
-import { sources } from "@/data/sources";
 import { selfStats } from "@/data/self-stats";
 import { TrackCard } from "@/components/home/TrackCard";
-import { ProgressCard } from "@/components/home/ProgressCard";
-import { Pipeline } from "@/components/home/Pipeline";
-import { SourceRow } from "@/components/home/SourceRow";
-import { StatusBadge } from "@/components/ui/StatusBadge";
 import { VideoFrame } from "@/components/series/VideoFrame";
 
 export default function HomePage() {
   const featured = publishedLessons[0];
-  const allClaims = lessons.flatMap((lesson) => lesson.claims);
-  const verifiedClaims = allClaims.filter((claim) => claim.status === "VERIFIED").length;
 
   const stats = [
     { label: "مسارات تعليمية", value: tracks.length, note: "من التأسيس للبحث" },
     { label: "حاسبات مهندسية", value: selfStats.calculators, note: "مانينج · فرويد · هدار" },
-    { label: "مصادر بـSRC", value: sources.length, note: "بطبقة وحالة وصول" },
     { label: "دروس في الفهرس", value: lessons.length, note: `${publishedLessons.length} منشور` },
   ];
 
@@ -60,16 +52,15 @@ export default function HomePage() {
         <div className="relative grid gap-8 p-6 md:p-10 lg:grid-cols-[1.3fr_1fr]">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-majra-gold">
-              منصة هندسة عربية · المرحلة الأولى
+              منصة هندسة عربية
             </p>
             <h1 className="mt-3 font-display text-3xl font-extrabold leading-[1.2] md:text-[42px]">
               من الفكرة إلى التطبيق.
               <span className="mt-1 block text-majra-aqua">وكل رقم تحته حساب.</span>
             </h1>
             <p className="mt-4 max-w-xl text-sm leading-8 text-white/75 md:text-[15px]">
-              مَجْرَى بتبني طريق هندسي منظم: معادلة مشروحة، مثال محلول بالأرقام، تحذير صريح لحدود
-              المعادلة، ومصدر مسجّل لكل سطر. المرحلة الأولى بتحط الأساس: الهوية، نموذج المحتوى،
-              والكود الشغال اللي بتشوفه دلوقتي.
+              مَجْرَى بتبني طريق هندسي منظم: معادلة مشروحة، مثال محلول بالأرقام، وتحذير صريح لحدود
+              كل معادلة قبل ما تستخدمها في تصميم حقيقي.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href="/lessons/manning-equation/" className="btn-primary">
@@ -124,28 +115,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="grid gap-4 lg:grid-cols-[0.85fr_1.15fr]">
-        <ProgressCard
-          publishedLessons={publishedLessons.length}
-          totalLessons={lessons.length}
-          sources={sources.length}
-          verifiedClaims={verifiedClaims}
-          totalClaims={allClaims.length}
-        />
-        <Pipeline />
-      </section>
 
       {featured ? (
         <section className="card relative overflow-hidden">
           <div className="grid gap-6 p-6 md:grid-cols-[1.4fr_1fr] md:p-8">
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <StatusBadge status={featured.status} />
                 <span className="chip">{featured.level}</span>
                 <span className="chip">{featured.minutes} دقيقة</span>
-                <span className="chip font-mono" dir="ltr">
-                  {featured.primarySrcId}
-                </span>
               </div>
               <h2 className="mt-4 font-display text-2xl font-extrabold leading-snug text-ink md:text-3xl">
                 {featured.title}
@@ -187,52 +164,7 @@ export default function HomePage() {
         </section>
       ) : null}
 
-      <section className="card overflow-hidden">
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line bg-surface-2 px-4 py-3">
-          <div>
-            <h2 className="font-display text-lg font-bold text-ink">أحدث المصادر المسجّلة</h2>
-            <p className="text-[11px] text-muted">
-              كل مصدر برقم SRC وحالة: مقروء كامل، جزئي، أو غير متاح
-            </p>
-          </div>
-          <Link href="/library/" className="text-xs font-bold text-accent-strong link-underline">
-            السجل الكامل
-          </Link>
-        </div>
-        <ul>
-          {sources.map((source) => (
-            <SourceRow key={source.srcId} source={source} />
-          ))}
-        </ul>
-      </section>
 
-      <section className="rounded-2xl border border-line bg-surface p-6 md:p-8">
-        <div className="grid gap-6 md:grid-cols-[1.3fr_1fr] md:items-center">
-          <div>
-            <p className="eyebrow">المرحلة الأولى</p>
-            <h2 className="section-title mt-1">موقع بيتصدّر كملفات، مش سيرفر</h2>
-            <p className="mt-3 max-w-xl text-[13px] leading-7 text-muted">
-              البناء بيطلع مجلد <code className="font-mono text-ink">out/</code> فيه صفحات ثابتة
-              كاملة. المحتوى نفسه مبني على نموذج Prisma جاهز لقاعدة بيانات لاحقًا، فالنشر الحالي
-              خفيف، والترحيل مش هيبدأ من الصفر.
-            </p>
-          </div>
-          <div className="grid grid-cols-2 gap-3 text-center">
-            <div className="rounded-md border border-line bg-surface-2 p-3">
-              <p className="num font-display text-xl font-bold text-ink">{selfStats.prismaModels}</p>
-              <p className="text-[10px] text-muted">جدول في نموذج المحتوى</p>
-            </div>
-            <div className="rounded-md border border-line bg-surface-2 p-3">
-              <p className="num font-display text-xl font-bold text-ink">{selfStats.testCases}</p>
-              <p className="text-[10px] text-muted">حالة اختبار وحدة</p>
-            </div>
-            <div className="rounded-md border border-line bg-surface-2 p-3">
-              <p className="num font-display text-xl font-bold text-ink">RTL</p>
-              <p className="text-[10px] text-muted">افتراضي + وضع ليلي</p>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
