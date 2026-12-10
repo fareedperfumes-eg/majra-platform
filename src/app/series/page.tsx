@@ -4,6 +4,7 @@ import Link from "next/link";
 import { allEpisodes, episodesWithVideo, episodesWithoutVideo, seasons } from "@/data/series";
 import coverage from "@/data/coverage.json";
 import { iso } from "@/lib/bidi";
+import { formatClock } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "السلاسل",
@@ -14,6 +15,9 @@ const PLANNED_SERIES = 24;
 
 export default function SeriesPage() {
   const written = seasons.length;
+  const totalVideoSeconds = allEpisodes.reduce((a, e) => a + e.durationS, 0);
+  const totalVideoHours = Math.floor(totalVideoSeconds / 3600);
+  const totalVideoMinutes = Math.round((totalVideoSeconds % 3600) / 60);
   return (
     <div className="space-y-6">
       <header>
@@ -23,6 +27,8 @@ export default function SeriesPage() {
           {ar(allEpisodes.length)} حلقة في {ar(written)} سلاسل، بترتيب القوس التعليمي لا بترتيب الفهرس.
           {" "}
           {ar(episodesWithVideo)} منها بفيديو، و{ar(episodesWithoutVideo)} نصّها كامل وسكربت فيديوها جاهز.
+          {" "}
+          مجموع مدة الفيديو المقيسة {ar(totalVideoHours)} ساعة و{ar(totalVideoMinutes)} دقيقة.
         </p>
         <p className="mt-2 text-[11px] leading-7 text-muted">
           التغطية: {ar(coverage.covered)} من {ar(coverage.total)} وحدة — {ar(coverage.percent)}٪.
@@ -98,7 +104,7 @@ export default function SeriesPage() {
                   ) : (
                     <span className="chip">نص كامل، بلا فيديو</span>
                   )}
-                  <span className="ms-auto text-[11px] text-muted">{ar(ep.minutes)} دقائق</span>
+                  <span className="ms-auto text-[11px] text-muted">{ar(formatClock(ep.durationS))}</span>
                 </div>
                 <p className="mt-1 text-[11px] leading-6 text-muted">
                   {ep.units.length ? <>{ar(ep.units.length)} وحدة من المنهج · </> : null}

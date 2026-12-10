@@ -6,6 +6,7 @@ import { allEpisodes, episodeById, seasonOf } from "@/data/series";
 import { seriesVideo, seriesPoster } from "@/data/series-videos";
 import { VideoFrame } from "@/components/series/VideoFrame";
 import { ar } from "@/lib/ar";
+import { formatClock } from "@/lib/format";
 import { richText } from "@/components/series/RichText";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -62,7 +63,6 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
       : "";
   const posterSrc = ownPoster ? `${BASE}${ownPoster}` : ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
   const scenes = ep.script?.scenes ?? [];
-  const scriptSeconds = scenes.reduce((a, s) => a + s.dur, 0);
 
   return (
     <article className="space-y-6">
@@ -77,7 +77,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <span>{iso(ep.title)}</span>
         </h1>
         <p className="mt-2 text-[12px] text-muted">
-          {ar(ep.minutes)} دقائق · {ar(ep.material.length)} مادة من الفهرس
+          مدة الفيديو {ar(formatClock(ep.durationS))} · {ar(ep.material.length)} مادة من الفهرس
           {ep.topic ? <> · <Link href={`/topic/${ep.topic}/`} className="link-underline">الموضوع <span className="font-mono" dir="ltr">{ep.topic}</span></Link></> : null}
         </p>
       </header>
@@ -330,7 +330,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 className="font-display text-lg font-bold text-ink">سكربت الفيديو</h2>
             <p className="text-[11px] text-muted">
-              {ar(scenes.length)} مشاهد · {ar(Math.round(scriptSeconds / 60))} دقائق فيديو
+              {ar(scenes.length)} مشاهد · {ar(formatClock(ep.durationS))} فيديو
             </p>
           </div>
           <ol className="mt-3 space-y-3">

@@ -11,6 +11,24 @@ import { parseCsvLine } from "./lib/csv.mjs";
 import path from "node:path";
 import { ROOT, readSeasons, proseStrings, digits } from "./lib-series.mjs";
 
+/* المدة المنشورة لكل حلقة: docs/videos-release.csv بيقول مدة الملف المرفوع فعليًا.
+   الفحص بيقارن المدة المكتوبة في الحلقة بمدة الملف، فأي رقم مش متزامن مع الفيديو بيفشل. */
+const released = (() => {
+  const f = path.join(ROOT, "docs/videos-release.csv");
+  if (!fs.existsSync(f)) return null;
+  const lines = fs.readFileSync(f, "utf8").replace(/^\uFEFF/, "").trim().split(/\r?\n/);
+  const head = parseCsvLine(lines[0]).map((h) => h.trim());
+  const iEp = head.indexOf("episode"), iDur = head.indexOf("duration_s");
+  if (iEp < 0 || iDur < 0) return null;
+  const map = new Map();
+  for (const line of lines.slice(1)) {
+    const c = parseCsvLine(line);
+    const d = Number(c[iDur]);
+    if (c[iEp] && Number.isFinite(d)) map.set(c[iEp].trim(), d);
+  }
+  return map;
+})();
+
 const fails = [];
 const unverified = [];
 const unheld = [];
@@ -356,7 +374,11 @@ for (const s of seasons) {
     if (s.legacy) continue;
     ok(!!ep.title?.ar?.trim(), `${tag}: عنوان ناقص`);
     ok(!!ep.idea?.ar?.trim(), `${tag}: فكرة الحلقة ناقصة`);
-    ok(ep.minutes >= 4 && ep.minutes <= 15, `${tag}: مدة غير معقولة ${ep.minutes}`);
+    ok(typeof ep.duration_s === "number" && ep.duration_s > 30 && ep.duration_s < 900, `${tag}: مدة مقيسة غير معقولة ${ep.duration_s}`);
+    if (released) {
+      const rel = released.get(ep.id);
+      ok(typeof rel === "number" && Math.abs(rel - ep.duration_s) <= 0.5, `${tag}: المدة المكتوبة ${ep.duration_s} مش مدة الملف المنشور ${rel}`);
+    }
     ok((ep.units ?? []).length > 0, `${tag}: مفيش وحدات من المنهج`);
     for (const u of ep.units ?? []) {
       const m = /^(\d{2})-(\d{2})$/.exec(u.code ?? "");
@@ -409,7 +431,7 @@ for (const s of seasons) {
     const scenes = ep.script?.scenes ?? [];
     ok(scenes.length >= 4, `${tag}: مشاهد أقل من 4`);
     const total = scenes.reduce((a, x) => a + (x.dur ?? 0), 0);
-    ok(total === ep.minutes * 60, `${tag}: مجموع المشاهد ${total} ثانية مش ${ep.minutes * 60}`);
+    ok(total > 0, `${tag}: مجموع المشاهد صفر`);
     for (const [si, sc] of scenes.entries()) {
       ok(!!sc.vo && !!sc.screen, `${tag}: مشهد ${sc.n} ناقص تعليق أو شاشة`);
       const words = (sc.vo ?? "").split(/\s+/).filter(Boolean).length;

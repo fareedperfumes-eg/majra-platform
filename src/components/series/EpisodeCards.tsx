@@ -1,6 +1,7 @@
 "use client";
 
 import { richText } from "@/components/series/RichText";
+import { formatClock } from "@/lib/format";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
@@ -19,7 +20,7 @@ type Props = {
   n: number;
   title: string;
   idea: string;
-  minutes: number;
+  durationS: number;
   seriesTitle: string;
   blocks: Block[];
 };
@@ -30,7 +31,7 @@ const TAP_MAX = 10;
 const SWIPE_MIN = 56;
 const MAX_TILT = 6;
 
-export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks }: Props) {
+export function EpisodeCards({ id, n, title, idea, durationS, seriesTitle, blocks }: Props) {
   const cards = useMemo<CardItem[]>(() => {
     const list: Block[] = blocks.length ? blocks : [{ t: "p", ar: idea }];
     const out: CardItem[] = [];
@@ -235,7 +236,7 @@ export function EpisodeCards({ id, n, title, idea, minutes, seriesTitle, blocks 
             </article>
             <div className="cards-meta">
               <p className="num text-[11px] text-muted" dir="rtl">
-                {i + 1} / {cards.length} · دقايق {minutes}
+                {i + 1} / {cards.length} · {formatClock(durationS)}
               </p>
               {last ? (
                 <button type="button" className="cards-first" onClick={first}>

@@ -57,3 +57,13 @@ export function formatDateTimeAr(value: string | number | Date | null | undefine
   const suffix = h24 < 12 ? "ص" : "م";
   return `${formatDateAr(d)}، ${arDigits(`${h}:${m}`)} ${suffix}`;
 }
+
+
+/* ---------- مدة الفيديو: د:ث ----------
+   المدة المكتوبة على المنصة هي مدة الفيديو المقيسة بالثانية، فبتتعرض د:ث.
+   «دقائق» مقرّبة كانت بتخلي الطالب يستنى ٧ دقايق ويلاقي ٣. */
+export function formatClock(seconds: number): string {
+  if (!Number.isFinite(seconds) || seconds < 0) return "—";
+  const s = Math.round(seconds);
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+}

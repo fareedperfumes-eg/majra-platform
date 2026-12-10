@@ -27,7 +27,7 @@ export default async function EpisodeCardsPage({ params }: { params: Promise<{ e
       n={ep.n}
       title={ep.title}
       idea={ep.idea}
-      minutes={ep.minutes}
+      durationS={ep.durationS}
       seriesTitle={season ? season.title : ""}
       blocks={ep.transcript}
     />

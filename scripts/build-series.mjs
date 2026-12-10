@@ -31,6 +31,14 @@ const UNVERIFIED_CODES = (() => {
 
 const seasons = readSeasons();
 
+/* مدة الحلقة = مدة فيديوها المقيسة، مش رقم مكتوب بإيد. مفيش قيمة احتياطية:
+   حلقة بلا قياس بتوقّف البناء، عشان المنصة ما تعرضش مدة مش مقيسة. */
+function durOf(ep) {
+  const d = ep.duration_s;
+  if (typeof d !== "number" || !(d > 0)) throw new Error(`${ep.id}: مدة الفيديو المقيسة ناقصة (duration_s)`);
+  return Math.round(d * 10) / 10;
+}
+
 // ── تحذيرات سجل الإزاحات (بتطبع، مش بترفض): كود له صفوف بحالتين متعارضتين، أو صف على كتاب مُبوَّب بلا page_pdf
 (() => {
   const f = path.join(ROOT, 'docs/page-offsets.csv');
@@ -127,7 +135,7 @@ const legacySeason = (s) => ({
     n: ep.n,
     title: ep.title,
     idea: ep.idea,
-    minutes: ep.minutes,
+    durationS: durOf(ep),
     units: ep.units,
     material: ep.material,
     topic: ep.topic,
@@ -193,7 +201,7 @@ const tsSeason = (s) => ({
     n: ep.n,
     title: ep.title.ar,
     idea: ep.idea?.ar ?? "",
-    minutes: ep.minutes,
+    durationS: durOf(ep),
     topic: ep.topic,
     poster: ep.poster ?? "",
     video: ep.video ?? "",
@@ -249,7 +257,7 @@ export type EpisodeUnit = { code: string; title: string; part: boolean; part_sta
 export type EpisodeLink = { series: string; ep: number; title: string };
 
 export type Episode = {
-  id: string; n: number; title: string; idea: string; minutes: number; topic: string;
+  id: string; n: number; title: string; idea: string; durationS: number; topic: string;
   poster: string; video: string; videos: { id: string; title: string; url: string; channel: string }[]; status: string;
   comes_from: EpisodeLink | null; leads_to: EpisodeLink | null;
   material: { n?: number | null; title: string; topic: string; doc?: string; source_unheld?: boolean; n_verified?: boolean; source_verified?: boolean; document_held_no_code?: boolean }[];

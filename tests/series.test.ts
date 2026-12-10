@@ -52,10 +52,12 @@ describe("series data", () => {
     }
   });
 
-  it("keeps the video script the same length as the episode", () => {
+  it("writes the episode duration from the measured video, not from a plan", () => {
     for (const ep of seasons.find((s) => s.id === "fm-s1")?.episodes ?? []) {
+      expect(ep.durationS, ep.id).toBeGreaterThan(30);
+      expect(ep.durationS, ep.id).toBeLessThan(900);
       const total = ep.script.scenes.reduce((a, s) => a + s.dur, 0);
-      expect(total, ep.id).toBe(ep.minutes * 60);
+      expect(total, ep.id).toBeGreaterThan(0);
       for (const s of ep.script.scenes) {
         expect(s.vo.length).toBeGreaterThan(40);
         expect(s.screen.length).toBeGreaterThan(10);
