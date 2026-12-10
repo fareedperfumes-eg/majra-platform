@@ -1,4 +1,11 @@
 {
+  "volume": 9,
+  "chapter": "ch06",
+  "order": 6,
+  "kicker": "الموديول السادس",
+  "title_ar": "تصميم الآبار",
+  "title_en": "Well Engineering",
+  "count": 96,
   "cards": [
     {
       "unit_id": "V9.6.001",
