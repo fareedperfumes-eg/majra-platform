@@ -267,5 +267,49 @@ if (aliasGroups.length) {
   } else line("OK ١١. مفيش بصمة واحدة بعدد صفحات مختلف");
 }
 
+// ١٢. المانيفست هو الحكم: بصمة صف بيقول «موجود ببصمة مطابقة» لازم تكون من بصمات القرص
+// المسجّلة لنفس الكود. المقارنة على مستوى الكود، لأن العمل الواحد ممكن يكون عدة أجزاء
+// وكل جزء له صف — الشرط اتفاق، مش تطابق صف بصف.
+{
+  const offSha = new Map();
+  for (const r of OFFSETS || []) {
+    const c = (r.code || "").trim();
+    const sh = (r.file_sha256 || "").trim().toLowerCase();
+    if (!c || !sh) continue;
+    if (!offSha.has(c)) offSha.set(c, new Set());
+    offSha.get(c).add(sh);
+  }
+  const manSha = new Map();
+  for (const r of MANIFEST) {
+    const c = (r.code || "").trim();
+    const sh = (r.sha256 || "").trim().toLowerCase();
+    if (!c || !sh) continue;
+    if (!manSha.has(c)) manSha.set(c, new Set());
+    manSha.get(c).add(sh);
+  }
+  const bad = [];
+  for (const [c, shas] of offSha) {
+    const held = MANIFEST.filter((r) => (r.code || "").trim() === c && (r.file_state || "").trim() === "موجود ببصمة مطابقة");
+    if (!held.length) continue;
+    const ms = manSha.get(c) || new Set();
+    if (![...ms].some((x) => shas.has(x))) bad.push(`${c}: المانيفست ${[...ms].map((x) => x.slice(0, 12)).join("/") || "—"} · القرص ${[...shas].map((x) => x.slice(0, 12)).join("/")}`);
+  }
+  if (bad.length) {
+    fail += 1;
+    line(`FAIL ١٢. ${bad.length} كود بصمة القرص بتاعته مش من بصمات المانيفست — المانيفست هو الحكم`);
+    for (const b of bad.slice(0, 10)) line(`    ${b}`);
+  } else line("OK ١٢. كل كود بصمة القرص بتاعته موجودة في المانيفست");
+}
+
+// ١٣. رقم حجم بلا أي بصمة = رقم مش مقيس. الصف المقيس (حاليًا أو تاريخيًا) بيحمل بصمته،
+// فاللي بيفشّل هو bytes على صف مفيش له sha256 ولا sha256_historical.
+{
+  const bad = MANIFEST.filter((r) => (r.bytes || "").trim() && !(r.sha256 || "").trim() && !(r.sha256_historical || "").trim());
+  if (bad.length) {
+    fail += 1;
+    line(`FAIL ١٣. ${bad.length} صف فيه bytes وبلا أي بصمة (حالية أو تاريخية) — رقم مش مقيس · ${bad.slice(0, 6).map((r) => r.code).join(" · ")}`);
+  } else line("OK ١٣. كل حجم على صف مقيس (بصمة حالية أو تاريخية)");
+}
+
 console.log(fail ? `RESULT: FAIL (${fail})` : "RESULT: OK");
 process.exit(fail ? 1 : 0);
