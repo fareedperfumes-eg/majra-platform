@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""scripts/check-claim-quotes.py — بوابة الادعاء والاقتباس.
+
+بندين، والاثنان يرجعان بغير صفر:
+
+١) ادعاء بلا اقتباس: بطاقة بتشير لوثيقة («كود N» في source_ref) ومفيش عليها اقتباس حرفي
+   في أي حقل اقتباس (quote · quote2…quoteN · verify_quote). الرقم الحالي = دين الاقتباس،
+   وسقفه مسجّل في docs/claim-quote-debt.txt. أي زيادة فوق السقف = FAIL.
+
+٢) تكرار الادعاء داخل الفصل: نفس نص الادعاء (تشابه ≥ ٠٫٨ على كلمات الجملة، وجملة من
+   ٨ كلمات على الأقل) في أكتر من بطاقة في نفس الفصل = FAIL. المسح على مستوى الفصل،
+   وبيشمش كل الحقول النصية لكل البطاقات — بما فيها البطاقات اللي حالتها «مش ادعاء»
+   أو «إحالة داخلية»، لأن التكرار بيفضل تكرار.
+   سقف كل فصل مسجّل في docs/claim-dup-baseline.csv، وأي فصل يزيد عنه = FAIL.
+
+  python3 scripts/check-claim-quotes.py            # التشغيل العادي
+  python3 scripts/check-claim-quotes.py --write-baseline   # تسجيل السقوف بعد مراجعة الفرق
+"""
+import collections
+import glob
+import json
+import os
+import re
+import sys
+import unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CARDS = os.path.join(ROOT, "content/encyclopedia")
+DEBT_FILE = os.path.join(ROOT, "docs/claim-quote-debt.txt")
+BASE_FILE = os.path.join(ROOT, "docs/claim-dup-baseline.csv")
+
+QUOTE_KEY = re.compile(r"^(quote\d*|verify_quote)$")
+CODE_REF = re.compile(r"كود\s*\d+")
+TASHKEEL = re.compile(r"[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]")
+AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+CLAIM_FIELDS = ("title", "body", "note", "support", "method", "derivation", "scope", "terms")
+MIN_WORDS = 8
+MIN_SHARED = 5
+JACCARD = 0.8
+
+write_baseline = "--write-baseline" in sys.argv
+
+
+def norm(s):
+    s = TASHKEEL.sub("", s)
+    s = s.translate(AR_DIGITS)
+    s = unicodedata.normalize("NFKC", s)
+    s = re.sub(r"[^\w\s]", " ", s)
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def sentences(text):
+    if not isinstance(text, str):
+        return []
+    out = []
+    for part in re.split(r"[.؟!؛\n]+", text):
+        n = norm(part)
+        if len(n.split()) >= MIN_WORDS:
+            out.append(n)
+    return out
+
+
+def chapter_files():
+    return sorted(glob.glob(os.path.join(CARDS, "*", "*", "cards.json")))
+
+
+def chapter_key(path):
+    return "/".join(path.split(os.sep)[-3:-1])
+
+
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)["cards"]
+
+
+# ── ١) دين الاقتباس ────────────────────────────────────────────────────────
+debt = 0
+claims = 0
+no_quote = []
+for path in chapter_files():
+    for c in load(path):
+        ref = c.get("source_ref") or ""
+        if not CODE_REF.search(ref):
+            continue
+        claims += 1
+        if not any(QUOTE_KEY.match(k) and str(c.get(k) or "").strip() for k in c):
+            debt += 1
+            if len(no_quote) < 5:
+                no_quote.append("%s %s" % (c.get("unit_id"), ref[:40]))
+
+ceiling = None
+if os.path.exists(DEBT_FILE):
+    with open(DEBT_FILE, encoding="utf-8") as f:
+        ceiling = int(re.search(r"\d+", f.read()).group(0))
+
+# ── ٢) تكرار الادعاء داخل الفصل ────────────────────────────────────────────
+dups = {}
+samples = []
+for path in chapter_files():
+    cards = load(path)
+    sents = []
+    for c in cards:
+        for field in CLAIM_FIELDS:
+            for s in sentences(c.get(field)):
+                sents.append((c.get("unit_id"), field, s))
+    words = [set(s.split()) for _, _, s in sents]
+    index = collections.defaultdict(list)
+    for i, w in enumerate(words):
+        for t in w:
+            index[t].append(i)
+    pairs = set()
+    for i, w in enumerate(words):
+        shared_count = collections.Counter()
+        for t in w:
+            for j in index[t]:
+                if j > i:
+                    shared_count[j] += 1
+        for j, shared in shared_count.items():
+            if shared < MIN_SHARED or sents[i][0] == sents[j][0]:
+                continue
+            if shared / len(w | words[j]) >= JACCARD:
+                pairs.add((i, j))
+                if len(samples) < 5:
+                    samples.append((chapter_key(path), sents[i][0], sents[j][0], sents[i][2][:70]))
+    if pairs:
+        dups[chapter_key(path)] = len(pairs)
+
+baseline = {}
+if os.path.exists(BASE_FILE):
+    with open(BASE_FILE, encoding="utf-8") as f:
+        for line in f.read().splitlines()[1:]:
+            if not line.strip():
+                continue
+            k, v = line.split(",")[:2]
+            baseline[k] = int(v)
+
+if write_baseline:
+    with open(BASE_FILE, "w", encoding="utf-8") as f:
+        f.write("chapter,duplicate_pairs\n")
+        for k in sorted(dups):
+            f.write("%s,%d\n" % (k, dups[k]))
+    with open(DEBT_FILE, "w", encoding="utf-8") as f:
+        f.write("# سقف دين الاقتباس: بطاقات بتشير لوثيقة ومفيش عليها اقتباس حرفي.\n")
+        f.write("# البوابة بتفشل على أي زيادة فوق الرقم ده، والرقم بينزل لما حد يصلّح.\n")
+        f.write("%d\n" % debt)
+    print("اتكتب السقف: دين الاقتباس %d · فصول فيها تكرار %d · أزواج %d" % (debt, len(dups), sum(dups.values())))
+    sys.exit(0)
+
+fails = []
+print("ادعاءات بوثيقة: %d · بلا اقتباس حرفي: %d · السقف المسجّل: %s" % (claims, debt, ceiling))
+if ceiling is None:
+    fails.append("سقف دين الاقتباس مش مسجّل (%s)" % os.path.relpath(DEBT_FILE, ROOT))
+elif debt > ceiling:
+    fails.append("دين الاقتباس زاد: %d فوق السقف %d — أمثلة: %s" % (debt, ceiling, " · ".join(no_quote)))
+
+new_dups = []
+for k, n in sorted(dups.items()):
+    base = baseline.get(k, 0)
+    if n > base:
+        new_dups.append("%s %d/%d" % (k, n, base))
+print("فصول فيها تكرار: %d · أزواج: %d · سقف مسجّل لـ%d فصل" % (len(dups), sum(dups.values()), len(baseline)))
+if new_dups:
+    fails.append("تكرار ادعاء فوق السقف في %d فصل: %s" % (len(new_dups), " · ".join(new_dups[:6])))
+    for s in samples[:4]:
+        print("   مثال: %s %s ~ %s — %s" % s)
+
+print("")
+if fails:
+    print("RESULT: FAIL (%d) — %s" % (len(fails), " · ".join(f[:160] for f in fails)))
+    sys.exit(1)
+print("RESULT: OK — كل ادعاء جديد له اقتباس، ومفيش فصل زاد تكراره فوق سقفه")
