@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 13,
- "card_count": 488,
+ "card_count": 498,
  "figures_dir": "figures/",
  "chapter_numbering": {
   "mode": "position-derived",
@@ -82,7 +82,7 @@
    "file": "ch04/cards.json",
    "title_ar": "مشروع تصميم محطة تناضح عكسي تعليمي كامل",
    "title_en": "A Complete Educational SWRO Design Project",
-   "count": 37
+   "count": 43
   },
   {
    "order": 5,
@@ -90,7 +90,7 @@
    "file": "ch05/cards.json",
    "title_ar": "أحدث الابتكارات وتقنيات المستقبل",
    "title_en": "Recent Innovations and Future Technologies",
-   "count": 33
+   "count": 34
   },
   {
    "order": 6,
@@ -130,7 +130,7 @@
    "file": "apxA/cards.json",
    "title_ar": "كتيّب المعادلات",
    "title_en": "Formula Handbook",
-   "count": 36,
+   "count": 39,
    "appendix": true,
    "note": "ملحق بلا رقم فصل في المصدر"
   },

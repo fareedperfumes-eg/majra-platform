@@ -716,6 +716,13 @@ for (const c of byTag["فجوة"]) {
   if (/كود\s*[\d٠-٩]/.test(String(c.source_ref || ""))) taggedBad.push(`${c.unit_id}: وسم «فجوة» ومرجعها استشهاد بكود`);
 }
 if (taggedBad.length && SOURCED) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
+// سجلّ «كود بلا صفحة»: استثناء مسمّى بسقف اتجاه واحد — ممنوع يزيد، ومسموح ينقص.
+const CODES_ONLY_FILE = path.join(process.cwd(), "docs/source-code-only.txt");
+const CODES_ONLY_MAX = 63;
+const codesOnlyList = fs.existsSync(CODES_ONLY_FILE)
+  ? fs.readFileSync(CODES_ONLY_FILE, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(l => l.split("|")[0].trim())
+  : [];
+const codesOnlySet = new Set(codesOnlyList);
 const shapeCards = byTag["مسند"];
 // صيغة «كود N · ورقة <اسم>» مقفولة على أكواد بلا ترقيم مطبوع (274 · 276 · 172) — مش صيغة هروب.
 const noPrintCodes = new Set();
@@ -805,11 +812,22 @@ const chapRe = /كود\s+(\d+)\s*·\s*(?:الفصل|القسم)\s+\S/;
 const shapeBad = shapeCards.filter(c => {
   const ref = String(c.source_ref || "").trim();
   if (srcShape.test(ref) || sheetRe.test(ref) || pdfRefOk(ref)) return false;
+  if (codesOnlySet.has(c.unit_id)) return false;
   const m = chapRe.exec(ref);
   // حكم المالك: «قسم الإحالة == قسم البطاقة ⇒ علامة موقع ⇒ شيل الصفحة».
   // كود متعدد الإزاحات الصفحة فيه تحتمل موضعين، فاسم القسم هو المُعرِّب — يقبل بلا صفحة.
   return !(m && (noPrintCodes.has(normCode(m[1])) || multiOffset.has(normCode(m[1]))));
 }).map(c => c.unit_id);
+const codesOnlyUsed = shapeCards.filter(c => codesOnlySet.has(c.unit_id)).map(c => c.unit_id);
+const codesOnlyStale = codesOnlyList.filter(u => !codesOnlyUsed.includes(u));
+const codesOnlyOver = codesOnlyList.length > CODES_ONLY_MAX;
+console.log(`ℹ 4-سجل. كود بلا صفحة مسجّل بالاسم: ${codesOnlyUsed.length} من سقف ${CODES_ONLY_MAX}`
+  + (codesOnlyStale.length ? ` · صفوف مش مطابقة (لازم تنزل من الملف): ${codesOnlyStale.join(" · ")}` : ""));
+if (process.argv.includes("--dump-shape")) {
+  fs.writeFileSync("/tmp/shapebad.json", JSON.stringify({ bad: shapeBad, registered: codesOnlyUsed, stale: codesOnlyStale }, null, 1));
+}
+if (SOURCED && codesOnlyOver) bad(4, `سجلّ «كود بلا صفحة» فوق السقف: ${codesOnlyList.length} فوق ${CODES_ONLY_MAX}`);
+if (SOURCED && codesOnlyStale.length && (!argTarget || argTarget === "--all")) bad(4, `سجلّ «كود بلا صفحة» فيه ${codesOnlyStale.length} صف مش مطابق — لازم ينزل: ${codesOnlyStale.slice(0, 6).join(" · ")}`);
 const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x) && !offsetContradicted.has(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
 shapeBad.length && SOURCED
@@ -978,6 +996,8 @@ for (const c of cards) {
         // الإسناد بيقول من فين، والتصنيف بيقول إن الصياغة استنتاج. الحالة شرعية،
         // بس بتتعدّ وتتطبع بالاسم: القبول مش بيتحول لصمت.
         inferenceWithPage.push(`${c.unit_id}(كود ${code} · ص ${pg == null ? "?" : pg})`);
+      } else if (pg == null && codesOnlySet.has(c.unit_id)) {
+        // مسجّل بالاسم في docs/source-code-only.txt: استثناء معدود ومطبوع، مش صمت.
       } else {
         // استشهاد بلا صفحة: لو ده إثبات غياب فمكانه نوع `absence` بحقوله، مش مرساة غريبة.
         const hint = pg == null ? " ⟵ بلا صفحة: لو ده إثبات غياب اكتبه type=absence مع scope/scanned/terms/method، وإلا اكتب الصفحة" : "";
