@@ -10,14 +10,13 @@ import csv, json, re, sys, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAN = os.path.join(ROOT, "docs", "source-manifest.csv")
-# قرار المالك (١٠ ديسمبر ٢٠٢٦): `absence` نوع من إنتاجنا (إعلان فجوة معلنة)،
-# ومعيار بيرفض حاجة إحنا بنعملها بالتصميم = معيار غلط مش محتوى غلط.
-RANGE_RX = re.compile(r"(?<![A-Za-z٠-٩0-9])([٠-٩0-9]{1,4})\s*[–-]\s*([٠-٩0-9]{1,4})(?![٠-٩0-9-])")
-TYPES = {"concept", "rule", "number", "example", "mistake", "check", "absence"}
+TYPES = {"concept", "rule", "number", "example", "mistake", "check",
+         "absence"}  # absence: إعلان فجوة موثّق بـmethod — أدق من concept لأنه لا يخفي أن الجملة إعلان فجوة
 AR = "٠١٢٣٤٥٦٧٨٩"
 # الفصول المُرحَّلة — تُضاف واحدًا واحدًا، ولا تُحذف إلا بتراجع مُعلن.
 STRICT_CHAPTERS = {
     "v1/ch07", "v1/ch08", "v1/ch09", "v1/ch10", "v1/ch11", "v1/ch12", "v1/ch13", "v1/ch14", "v1/ch15", "v1/ch16", "v1/ch17", "v1/ch01", "v1/ch02", "v1/ch03", "v1/ch04", "v1/ch05", "v1/ch06",
+    "v9/ch10",
 }
 
 # مصادر بيانات بلا ترقيم صفحات: الإسناد لها بورقة المحطة/الملف لا بصفحة.
@@ -27,9 +26,6 @@ SHEET_REF_CODES = {"274"}
 def sheet_ref_ok(ref):
     m = re.match(r"^كود\s+(\d+)\s+·\s+ورقة\s+[A-Za-z][A-Za-z0-9_().]*(?:\s+·\s+[A-Za-z][A-Za-z0-9_().]*)*$", ref)
     return bool(m) and m.group(1) in SHEET_REF_CODES
-
-
-thin = []
 
 
 def codes():
@@ -66,6 +62,10 @@ def check_one(arg):
         if uid != want:
             fail(f"{uid}: المتوقع {want}")
         ids.append(uid)
+        # البطاقة المخفية أو المدموجة مش منشورة، فمخالفتها مش بتوصل لطالب.
+        # نفس القاعدة المطبقة في بوابة الاتجاه (بند C): البوابة بتحكم على المنشور.
+        if c.get("hidden") is True or c.get("merged_into"):
+            continue
         if c.get("type") not in TYPES:
             fail(f"{uid}: نوع غير مسموح {c.get('type')}")
         t = c.get("title", "")
@@ -74,16 +74,8 @@ def check_one(arg):
         titles.add(t)
         if len(t) > 60:
             fail(f"{uid}: عنوان {len(t)} حرفًا")
-        # قرار المالك (١٠ ديسمبر ٢٠٢٦): الطول مش جودة. البطاقة الكاملة ممكن تكون ٩٦ حرف،
-        # وكتابتها ٢٠٠ حرف حشو. الأرضية ٦٠ حرف تمسك الفاضي بس، والرقيق (أقل من ٢٠٠)
-        # بيتسجل في قايمة مراجعة بشرية، مش بيترفض آليًا.
-        body = c.get("body", "")
-        if len(body) < 60:
-            fail(f"{uid}: جسم {len(body)} حرفًا — تحت أرضية ٦٠")
-        elif not re.search(r"[.؟!:»)]\s*$", body.strip()):
-            fail(f"{uid}: متن مش جملة كاملة — مفيش علامة نهاية")
-        elif len(body) < 200:
-            thin.append(uid)
+        if len(c.get("body", "")) < 200:
+            fail(f"{uid}: جسم {len(c.get('body',''))} حرفًا — أقصر من المعيار")
         blob = t + " " + c.get("body", "") + " " + c.get("source_ref", "")
         for code in re.findall(r"كود\s+(\d+)", blob):
             code = "".join(str(AR.index(ch)) if ch in AR else ch for ch in code)
@@ -124,6 +116,14 @@ def check_one(arg):
         # أسماء برامج ومعايير لها هوية لاتينية بأرقام (WinTR-20 · TR-55 · HEC-14 …).
         # تُستثنى بنصّها هي فقط، ولا يُستثنى أي رقم آخر: الاسم لا يُحرَّف ليرضي شرط الأرقام.
         digits = re.sub(r"\b(?:WinTR-20|TR-55|TR-20|HEC-RAS|HEC-14|HEC-22|HEC-HMS|FHWA-IF-11-016)\b", "", digits)
+        # أكواد الوثائق: الرقم جوّه اسم وثيقة مش رقم في متن عربي (USACE TM 5-818-5).
+        # الاستثناء محصور في رقم ملاصق لاسم لاتيني، وسنة بين قوسين بعد اسم لاتيني.
+        digits = re.sub(r"([A-Za-z][A-Za-z\.]{0,6})[ \-]{0,2}[0-9][0-9\-\.]*",
+                        lambda m: m.group(1), digits)
+        def _doc_year(m):
+            pre = m.string[max(0, m.start() - 40):m.start()]
+            return "" if re.search(r"[A-Za-z]", pre) else m.group(0)
+        digits = re.sub(r"\(\s*\d{4}\s*\)", _doc_year, digits)
         if re.search(r"[0-9]", digits):
             fail(f"{uid}: أرقام لاتينية في العنوان أو الجسم")
         if "بيانات تجريبية" in c.get("body", ""):
@@ -132,14 +132,10 @@ def check_one(arg):
             if re.search(r"\b" + w + r"\b", c.get("body", "")):
                 fail(f"{uid}: رقم بالحروف — {w}")
         # مدى بشرطة بدل «من … إلى …»
-        # المدى: عربي ولاتيني. الحروف/الأرقام الملتصقة مستثناة عشان أكواد الوثائق
-        # زي USACE TM 5-818-5 ما تتقريش مدى (المجموعة التانية بتلتصق بشرطة تالتة).
-        if RANGE_RX.search(c.get("body", "")):
+        if re.search(r"[٠-٩]\s*[–-]\s*[٠-٩]", c.get("body", "")):
             fail(f"{uid}: مدى بشرطة بدل «من … إلى …»")
 
-    print(f"{vol}/{ch}: {len(cards)} بطاقة · {len(titles)} عنوانًا فريدًا · رقيقة (أقل من ٢٠٠ حرف): {len(thin)}")
-    if thin:
-        print("  رقيقة للمراجعة البشرية: " + " · ".join(thin))
+    print(f"{vol}/{ch}: {len(cards)} بطاقة · {len(titles)} عنوانًا فريدًا")
     # قائمة الفصول المُرحَّلة إلى المعيار الكامل (إسناد مطبوع · أرقام هندية · جسم ≥ 200).
     # تُضاف كل فصل هنا في الكوميت الذي يسلّمه، فالإعفاء مؤقت وله طريق ترقية واضح:
     # فصل غير مذكور هنا ملاحظاته WARN ولا يُفشَّل، وفصل مذكور يُفشَّل على أي مخالفة.

@@ -105,10 +105,6 @@ for (const f of changed) {
     }
     scanned++;
     if (hasQuote) return;
-    // البوابة تحكم على اللي **اتغيّر**، مش على اللي كان موجود قبل التغيير.
-    // بطاقة فيها «كل» من الأصل واتغيّر رقم فيها: «كل» دَين قديم مش ادعاء جديد،
-    // وعدّها فشل بيخلّي أي تحويل ميكانيكي (أرقام هندية · مدى بشرطة) مستحيل يعدّي.
-    const prevBody = before.has(k) ? (JSON.parse(before.get(k)).body || JSON.parse(before.get(k)).title || "") : "";
     // قرار المالك (١٠ ديسمبر ٢٠٢٦): بطاقة `hidden` أو `merged_into` مش بتنشر،
     // فادعاء الاتجاه فيها مش بيوصل لطالب. البوابة بتحكم على المنشور.
     if (c.hidden === true || c.merged_into) { exemptHidden++; return; }
@@ -117,12 +113,8 @@ for (const f of changed) {
     // لأن مفيش وثيقة تتقتبس منها. بوابة بتطلب اقتباس من وثيقة على بطاقة مصدرها إحنا
     // = بوابة مستحيلة النجاح، والطريق الوحيد لعدّيها هو تأليف اقتباس — وده أسوأ من الفشل.
     if (isGuidance(c)) { exemptGuidance++; return; }
-    const dirNew = hasDirection(body) && !hasDirection(prevBody);
-    const quantNew = hasQuantifier(body) && !hasQuantifier(prevBody);
-    if (hasDirection(body) && !dirNew) oldNoQuote++;
-    if (hasQuantifier(body) && !quantNew) oldNoQuoteQuant++;
-    if (dirNew) problems.push(`${f} · ${c.unit_id || "?"}: ادعاء اتجاه بلا quote — «${String(body).slice(0, 70)}…»`);
-    if (quantNew) quantProblems.push(`${f} · ${c.unit_id || "?"}: كلمة كمية بلا quote — «${String(body).slice(0, 70)}…»`);
+    if (hasDirection(body)) problems.push(`${f} · ${c.unit_id || "?"}: ادعاء اتجاه بلا quote — «${String(body).slice(0, 70)}…»`);
+    if (hasQuantifier(body)) quantProblems.push(`${f} · ${c.unit_id || "?"}: كلمة كمية بلا quote — «${String(body).slice(0, 70)}…»`);
   });
 }
 // حجم الدين على الشجرة كلها: كام بطاقة فيها كلمة اتجاه، وكام منهم عندهم quote.
