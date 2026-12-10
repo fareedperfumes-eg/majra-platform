@@ -679,7 +679,7 @@ if (ownPhrasing.length) {
 
 // ── سقف ملاحظات السلاسل: اتجاه واحد، زي check-quote-verbatim وcheck-claim-quotes.
 // الزيادة = FAIL · النزول لازم يحدّث docs/series-fails-baseline.txt والرقم في السكربت في نفس الكوميت.
-const FAILS_CEILING_MAX = 468; // أدنى سقف مسجّل تاريخيًا — ينزل بس
+const FAILS_CEILING_MAX = 266; // أدنى سقف مسجّل تاريخيًا — ينزل بس
 {
   const FBASE = path.join(ROOT, "docs/series-fails-baseline.txt");
   const FHEAD = "# ملاحظات check-series المسجّلة بالاسم (سطر لكل ملاحظة). السقف ممنوع يزيد: أي سطر جديد = FAIL، وأي سطر بيتصلح لازم يتشال من هنا ويتحدّث FAILS_CEILING_MAX في scripts/check-series.mjs في نفس الكوميت.";
