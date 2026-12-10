@@ -362,8 +362,89 @@ def _plain(quote, cp):
     return "tail_missing", f"آخر الاقتباس مش على الصفحة ({ratio:.0%})"
 
 
-QMAX_WORDS = 25
+# ── حدود الطول (قرار المالك ١٠ ديسمبر ٢٠٢٦) ───────────────────────────────
+# الافتراضي: ٦ كلمات على الأقل و١٥ على الأكثر. حالتان معروفتان بس بتفتحوا النطاق،
+# وكل واحدة بوسم من المكتبة وعدّاد لوحدها — والتحقق على الصفحة نفسها مش على الوسم:
+#   short_item    : بند مرقّم كامل — ٤ كلمات على الأقل، بينتهي بنقطة على الصفحة، ورقمه جنبه في الأصل.
+#   long_sentence : جملة كاملة واحدة — لحد ٤٥ كلمة، مفيش قطع ومفيش «…»، وبتقف جملة على الصفحة.
+QMIN_WORDS = 6
+QMIN_SHORT_ITEM = 4
+QMAX_WORDS = 15
+QMAX_LONG_SENTENCE = 45
 SENT_END = ".?!؟"
+DIGITS = re.compile(r"[0-9\u0660-\u0669]")
+
+
+def _flat(s):
+    return re.sub(r"\s+", " ", str(s or "")).strip()
+
+
+def _locate(q, page):
+    """مكان الاقتباس في نص الصفحة بعد تطبيع المسافات — (نص مسطّح، بداية، نهاية)."""
+    pq, pp = _flat(norm(q)), _flat(norm(page))
+    words = pq.split()
+    for take in (HEAD_WORDS, 5, 4, 3, 2, 1):
+        if len(words) < take:
+            continue
+        h = " ".join(words[:take])
+        i = pp.find(h)
+        if i >= 0:
+            return pp, i, i + len(h)
+    return pp, -1, -1
+
+
+def has_item_number(q, page):
+    """رقم البند جنب الاقتباس في الأصل: قبله أو بعده على نفس السطر، أو جوّه أول كلمتين."""
+    pp, i, j = _locate(q, page)
+    if i < 0:
+        return False
+    if DIGITS.search(pp[max(0, i - 8):i]) or DIGITS.search(pp[j:j + 8]):
+        return True
+    return bool(DIGITS.search(" ".join(_flat(norm(q)).split()[:2])))
+
+
+def _followed_by_new_line(q, page):
+    """بعد آخر كلمة في الاقتباس على الصفحة: نهاية سطر — بند جديد أو سطر جديد خالص."""
+    words = _flat(norm(q)).split()
+    if not words:
+        return False
+    last = words[-1]
+    raw = str(page or "")
+    idx = raw.rfind(last)
+    if idx < 0:
+        return False
+    after = raw[idx + len(last):].lstrip(" \t\u00ad\"'\u00bb\u2019\u201d")
+    return after == "" or after.startswith("\n")
+
+
+def ends_ok(kind, q, page):
+    """نهاية الاقتباس (قرار المالك ١٠ ديسمبر ٢٠٢٦): نقطة/؟/! دايمًا.
+    فاصلة مسموحة في `short_item` بس، وبشرط إن اللي بعدها بند جديد أو سطر جديد خالص.
+    `derived` مستثنى لأن اقتباسه فاضي."""
+    qq = str(q or "").strip().strip("\u00bb\"'\u2019\u201d)]")
+    if not qq:
+        return "empty"
+    if qq[-1] in SENT_END:
+        return "period"
+    if qq[-1] in ",\u060c":
+        if kind == "short_item" and _followed_by_new_line(q, page):
+            return "comma_ok"
+        return "no_period"
+    return "no_period"
+
+
+def is_single_sentence(q, page):
+    """جملة كاملة واحدة: مفيش «…» ولا قطع، وبدايتها ونهايتها جملة على الصفحة."""
+    if re.search(r"\u2026|\.\.\.", str(q or "")):
+        return False
+    pp, i, j = _locate(q, page)
+    if i < 0:
+        return False
+    pre = pp[:i].rstrip()
+    if pre and pre[-1] not in SENT_END + "\u00bb\")]:-":
+        return False
+    post = pp[j:].lstrip()
+    return bool(post) and post[0] in SENT_END
 
 
 def starts_sentence(q):
@@ -450,6 +531,15 @@ def main(selftest=False):
     exact_hits = 0
     normalised_hits = 0
     dia_hits = 0
+    short_item_hits = 0
+    long_hits = 0
+    default_len_hits = 0
+    len_bad = []
+    period_bad = []
+    legacy_len = 0
+    legacy_np = 0
+    ends_no_period = 0
+    comma_ok = 0
     measured = 0
     not_measured = 0
     tail_notes = 0
@@ -543,8 +633,46 @@ def main(selftest=False):
             if detail:
                 tail_notes += 1
             qtxt = str(val).strip()
-            if len(qtxt.split()) > QMAX_WORDS:
-                rule_bad.append((c.get("unit_id"), key, "طول", f"{len(qtxt.split())} كلمة"))
+            nwords = len(qtxt.split())
+            # وسم شكل الاقتباس في `quote_form` (source_kind محجوز لنوع الإسناد في بوابة ١٣)
+            kind = str(c.get("quote_form") or c.get("source_kind") or "").strip()
+            new_flow = bool(kind) or str(c.get("type") or "").strip() == "derived"
+            verdict = ""
+            if nwords < QMIN_WORDS:
+                if (kind == "short_item" and nwords >= QMIN_SHORT_ITEM
+                        and ends_sentence(qtxt, hit_page) and has_item_number(qtxt, hit_page)):
+                    short_item_hits += 1
+                else:
+                    verdict = "قصير"
+            elif nwords > QMAX_WORDS:
+                if (kind == "long_sentence" and nwords <= QMAX_LONG_SENTENCE
+                        and is_single_sentence(qtxt, hit_page)):
+                    long_hits += 1
+                else:
+                    verdict = "طول"
+            elif kind == "short_item":
+                short_item_hits += 1
+            elif kind == "long_sentence":
+                long_hits += 1
+            else:
+                default_len_hits += 1
+            if verdict:
+                if new_flow:
+                    len_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'}"))
+                else:
+                    legacy_len += 1
+                    rule_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'}"))
+            pend = ends_ok(kind, qtxt, hit_page)
+            if pend == "comma_ok":
+                comma_ok += 1
+            elif pend == "no_period":
+                ends_no_period += 1
+                if new_flow:
+                    period_bad.append((c.get("unit_id"), key, "نهاية", f"آخر محرف «{qtxt[-1]}» · {kind or 'بلا وسم'}"))
+                else:
+                    legacy_np += 1
+            if verdict:
+                pass
             elif not starts_sentence(qtxt):
                 rule_bad.append((c.get("unit_id"), key, "بداية", qtxt[:40]))
             elif not ends_sentence(qtxt, hit_page):
@@ -558,6 +686,10 @@ def main(selftest=False):
     print(f"بطاقات ليها مرجع كود: {len(coded)} · عليها اقتباس: {len(with_quote)} · بلا اقتباس: {debt}")
     print(f"اقتباسات اتقاست: {measured} · مش قابلة للقياس (وثيقة/نص مش عندنا): {not_measured}")
     print(f"مطابقة: exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)}")
+    print(f"طول: افتراضي={default_len_hits} · short_item={short_item_hits} · long_sentence={long_hits}"
+          f" · مخالفات جديدة={len(len_bad)} · قديمة (خارج الحكم)={legacy_len}")
+    print(f"نهاية بنقطة: ends_no_period={ends_no_period} · short_item_comma_ok={comma_ok}"
+          f" · مخالفات جديدة={len(period_bad)} · قديمة (خارج الحكم)={legacy_np}")
     if layer_hits:
         with open(os.path.join(ROOT, "docs/quote-normalised.csv"), "w", encoding="utf-8-sig") as _f:
             _f.write("card_id,field,layer,printed_form,layer_form,code,page\n")
@@ -609,6 +741,11 @@ def main(selftest=False):
     # لحد ما فحص «نهاية الجملة» يتأكد على نص الصفحة الخام.
     if rule_bad or dup_bad:
         print(f"WARN قواعد الاقتباس: {len(rule_bad)} مخالفة · {len(dup_bad)} اقتباس مكرر — تحت القياس، مش FAIL")
+    if len_bad or period_bad:
+        for uid, key, reason, d in (len_bad + period_bad)[:20]:
+            print(f"✗ {uid} · {key} · {reason} — {d}")
+        print(f"RESULT: FAIL — حدود الاقتباس: طول {len(len_bad)} · نهاية {len(period_bad)} (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits}")
+        return 1
     if bad:
         print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)} · الدين {debt}")
         return 1

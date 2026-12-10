@@ -109,6 +109,8 @@ if os.path.exists(CODES_ONLY):
 
 debt = 0
 claims = 0
+derived_cards = 0
+derived_with_quote = []
 exempt = 0
 no_quote = []
 for path in chapter_files():
@@ -120,7 +122,17 @@ for path in chapter_files():
             exempt += 1
             continue
         claims += 1
-        if not any(QUOTE_KEY.match(k) and str(c.get(k) or "").strip() for k in c):
+        has_q = any(QUOTE_KEY.match(k) and str(c.get(k) or "").strip() for k in c)
+        # قرار المالك (١٠ ديسمبر ٢٠٢٦): `type=derived` = المفهوم من الوثيقة والصياغة مننا،
+        # والاقتباس فيها فاضي بحكم التعريف — بتستثنى من الدين وبتتعدّ لوحدها.
+        # أي نوع تاني باقتباس فاضي = دين زي ما هو.
+        if str(c.get("type") or "").strip() == "derived":
+            derived_cards += 1
+            # قرار المالك (١٠ ديسمبر ٢٠٢٦): derived باقتباس فيه نص = اقتباس مرفوض مخبّي تحت الوسم.
+            if has_q:
+                derived_with_quote.append(str(c.get("unit_id") or ""))
+            continue
+        if not has_q:
             debt += 1
             if len(no_quote) < 5:
                 no_quote.append("%s %s" % (c.get("unit_id"), ref[:40]))
@@ -197,7 +209,9 @@ if write_baseline:
     sys.exit(0)
 
 fails = []
-print("ادعاءات بوثيقة: %d · بلا اقتباس حرفي: %d · السقف المسجّل: %s · أدنى سقف مسموح: %d" % (claims, debt, ceiling, CEILING_MAX))
+print("ادعاءات بوثيقة: %d · بلا اقتباس حرفي: %d · derived بلا اقتباس: %d · السقف المسجّل: %s · أدنى سقف مسموح: %d" % (claims, debt, derived_cards, ceiling, CEILING_MAX))
+if derived_with_quote:
+    fails.append("derived باقتباس فيه نص: %d — %s" % (len(derived_with_quote), " · ".join(derived_with_quote[:6])))
 if ceiling is None:
     fails.append("سقف دين الاقتباس مش مسجّل (%s)" % os.path.relpath(DEBT_FILE, ROOT))
 elif ceiling > CEILING_MAX:

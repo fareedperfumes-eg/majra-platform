@@ -7,13 +7,13 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-10T19:38:37.084Z",
+ "generated_at": "2026-12-10T19:45:35.371Z",
  "totals": {
   "families": 23,
   "index_units": 470,
   "written_units": 443,
   "units_with_video": 418,
-  "cards": 8871,
+  "cards": 8873,
   "live_links": 1047,
   "episodes": 418,
   "chapter_pages": 159,
