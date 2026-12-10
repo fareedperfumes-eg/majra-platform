@@ -56,6 +56,8 @@ def norm(s):
     # شرطة لينة (U+00AD) بتطلع من فصل الكلمة آخر السطر في نص الـPDF — بتتشال عشان الكلمة ترجع كاملة
     # الشرطة اللينة في نهاية السطر بتفصل الكلمة: بتتشال هي والسطر اللي بعدها فترجع الكلمة كاملة
     s = re.sub("\u00ad[ \t]*\n[ \t]*", "", str(s or ""))
+    # شرطة عادية آخر السطر («mat-» + سطر «ter») نفس الحكاية — بتتشال وترجع الكلمة كاملة
+    s = re.sub(r"(?<=[A-Za-z])-[ \t]*\n[ \t]*(?=[a-z])", "", s)
     s = s.replace("\u00ad", "").replace("\u200b", "")
     s = s.translate(str.maketrans(DASHES, " " * len(DASHES)))
     s = re.sub("[إأآا]", "ا", s)
@@ -105,7 +107,8 @@ def ref_pairs(card):
     """كل مراجع الصفحات في source_ref: (فصل, صفحة) — الفصل None لو المرجع صفحة عادية."""
     ref = ar_digits(card.get("source_ref") or "")
     out = []
-    for mm in re.finditer(r"ص\s*([0-9][0-9\s،,.]*(?:[-–][0-9]+)?)", ref):
+    # الشرطة داخل الصنف: مرجع مركّب زي «ص 1-1، 1-2» كان بيقف عند «1-1، 1»
+    for mm in re.finditer(r"ص\s*([0-9][0-9\s،,.\-–]*[0-9])", ref):
         blob = mm.group(1)
         for part in re.split(r"[،,]", blob):
             part = part.strip()
@@ -163,16 +166,24 @@ def find_pdf(name):
 
 
 def page_text(pdf, page):
-    try:
-        out = subprocess.run(
-            ["pdftotext", "-f", str(page), "-l", str(page), "-layout", pdf, "-"],
-            capture_output=True, timeout=60,
-        )
-    except Exception:
+    """نص الصفحة من استخراجين: -raw (ترتيب العمود الصحيح في ملفات العمودين)
+    و-layout (بيحافظ على الجداول). المطابقة بتحصل على الاتنين مع بعض، لأن
+    الاقتباس السليم من صفحة بعمودين بيتكسر في -layout (العمودين متداخلين)،
+    والاقتباس من جدول بيتكسر في -raw. النص واحد، والمقارنة على الحروف."""
+    parts = []
+    for mode in ("-raw", "-layout"):
+        try:
+            out = subprocess.run(
+                ["pdftotext", "-f", str(page), "-l", str(page), mode, pdf, "-"],
+                capture_output=True, timeout=60,
+            )
+        except Exception:
+            continue
+        if out.returncode == 0:
+            parts.append(out.stdout.decode("utf-8", "ignore"))
+    if not parts:
         return None
-    if out.returncode != 0:
-        return None
-    return out.stdout.decode("utf-8", "ignore")
+    return "\n".join(parts)
 
 
 def row_for(rows, page):

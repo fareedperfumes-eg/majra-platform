@@ -357,7 +357,7 @@
       "body": "المرحلة الواحدة من إبر الآبار، وهي الإبر المتصلة بمجمِّع على منسوب واحد، قادرة على خفض منسوب الماء الجوفي نحو ١٥ قدمًا (٤٫٦ م)، وأن خفض المنسوب أكثر من ذلك يستلزم عادة منظومة متعددة المراحل. وهذا سقف تشغيلي لا اختيار: من يتجاوزه في التصميم يجد الإبر تشفط هواءً بدل الماء.",
       "source_ref": "كود 191 · ص 2-2",
       "figure": "V9_F42.svg",
-      "quote": "A wellpoint system (wellpoints connected to a header at a common elevation) is capable of lowering the groundwater table about 15 feet; lowering the groundwater more than 15 feet generally requires a multistage installation of wellpoints. (TM 5-818-5, p.2-2)"
+      "quote": "Generally, a stage of wellpoints (wellpoints connected to a header at a common elevation) is capable of lowering the groundwater table about 15 feet; lowering the groundwater more than 15 feet generally requires a multistage installation of wellpoints. (TM 5-818-5, p.2-2)"
     },
     {
       "unit_id": "V9.10.048",
@@ -651,8 +651,8 @@
       "type": "rule",
       "title": "المعدات الاحتياطية تُشغَّل دوريًا لا تُخزَّن",
       "body": "تُوفَّر مضخات ووحدات قدرة احتياطية في حالة تشغيل، لتشغيلها عند تعطل وحدة ضخ أو أثناء الصيانة الدورية وتغيير الزيت، وأن تُشغَّل كل المعدات الاحتياطية دوريًا للتأكد من جاهزيتها. ويجوز إضافة بادئات أوتوماتيكية وقوابض ومحابس للنظام الاحتياطي، وأضواء إشارة أو أجراس إنذار تدل على تشغيل الوحدة أو تعطلها. وإذا كان التحكم في الماء حرجًا لسلامة الحفرة أو الأساس، فيجب وجود مشغلين على رأس العمل في كل الأوقات.",
-      "source_ref": "كود 191 · ص 6-2",
-      "quote": "This equipment should also be designed with appropriate valves, crossovers, and standby units so that the system can operate continuously, regardless of interruption for routine maintenance or breakdown. (TM 5-818-5, p.6-2)"
+      "source_ref": "كود 191 · ص 4-36",
+      "quote": "with appropriate valves, crossovers, and standby units so that the system can operate continuously, regardless of interruption for routine maintenance or breakdown. (TM 5-818-5, p.6-2)"
     },
     {
       "unit_id": "V9.10.089",
@@ -689,7 +689,7 @@
       "title": "الجار يهبط حين ينزل المنسوب",
       "body": "نزح الحفرة وسلامة المنشآت المجاورة مرتبطان في موضعين: مراقبة الهبوط عند الجيران واجبة، وإذا لزم تغذية الطبقة قرب منظومة النزح لمنع هبوط المنشآت المجاورة فتُركَّب بييزومترات تحكم في هذه المناطق لمتابعة أثر التغذية. والآلية الفيزيائية للهبوط: نقص الضغط المسامي يزيد الضغط الرأسي الفعّال على الطبقات، فتنضغط وتنخفض سطح الأرض، وقد يظهر الأثر في الأساسات القريبة قبل أن يظهر في أي قياس داخل الحفرة.",
       "source_ref": "كود 191 · ص 6-2",
-      "quote": "Where recharge of the aquifer near the dewatering system is required to prevent settlement of adjacent structures, control piezometers should be installed in these areas. (TM 5-818-5, p.6-2)"
+      "quote": "If recharge of the aquifer near the dewatering system is required to prevent settlement of adjacent structures, control piezometers should be installed in these areas. (TM 5-818-5, p.6-2)"
     },
     {
       "unit_id": "V9.10.094",

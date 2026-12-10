@@ -12,8 +12,8 @@
       "type": "concept",
       "title": "النموذج نظير رياضي لنظام حقيقي",
       "body": "النموذج الجوفي يحاول تمثيل النظام الفعلي بنظير رياضي. ودقته تتوقف أول ما تتوقف على تصوّر كيف يدخل الماء النظام وكيف يخرج منه.",
-      "source_ref": "كود 63 · ص 1",
-      "quote": "their selection is critical… the location of the boundaries… and their numerical or mathematical representation"
+      "source_ref": "كود 63 · ص 2",
+      "quote": "their selection is critical to the development of an accurate model … Not only is the location of the boundaries important, but also their numerical or mathematical representation in the model. (TWRI 3-B8, p.2)"
     },
     {
       "unit_id": "V9.7.002",
@@ -44,7 +44,7 @@
       "type": "rule",
       "title": "الحدّ الواحد له أكثر من تمثيل رياضي",
       "body": "كثير من المعالم المائية التي تحدّ النظام يمكن تمثيلها رياضيًا بأكثر من طريقة، والاختيار بينها يتبع هدف الدراسة.",
-      "source_ref": "كود 63 · ص 1",
+      "source_ref": "كود 63 · ص 2",
       "quote": "many physical features that are hydrologic boundaries can be mathematically represented in more than one way. The determination of which mathematical representation… is best usually is dependent upon the objectives of the study"
     },
     {
@@ -83,7 +83,7 @@
       "type": "concept",
       "title": "كاسب وفاقد ومنفصل",
       "body": "النهر الكاسب يستقبل ماءً من المنطقة المشبعة، والفاقد يغذّيها، والثالث منفصل عن المنطقة المشبعة تمامًا في أثناء الفقد. التمييز بين الثلاثة يسبق اختيار التمثيل.",
-      "source_ref": "كود 63 · ص 3",
+      "source_ref": "كود 63 · ص 5",
       "quote": "streams that are disconnected from the ground-water system"
     },
     {
@@ -92,7 +92,7 @@
       "title": "ست صور رياضية للنهر",
       "body": "النهر يُمثَّل بست صور: منسوب ثابت، أو تدفق ثابت، أو تدفق معتمد على المنسوب، أو مصرف لا يقبل ماءً من النهر (إذا نزل منسوب الخزان تحت قاعه توقف الدخل تمامًا)، أو تدفق ثابت يسمح بانفصال النهر عن المنطقة المشبعة (الفقد يُثبَّت على قيمة واحدة تحت قاع النهر)، أو نموذج نهر مقترن بنموذج المياه الجوفية يُحسب منسوبه داخل الحل. الشكل V9_F27 يرسم الخمس الأبسط؛ السادسة (النموذج المقترن) بلا رسم.",
       "figure": "V9_F27.svg",
-      "source_ref": "كود 63 · ص 3 إلى 5",
+      "source_ref": "كود 63 · ص 5",
       "quote": "The three remaining ways… are nonlinear variations"
     },
     {
@@ -337,8 +337,8 @@
       "type": "number",
       "title": "منسوبان ابتدائيان مختلفان يعطيان نتائج مختلفة",
       "body": "في نظام غير خطي بترحيل سطحي، بدء الحل من منسوب ابتدائي ٢٠ مترًا أعطى عند العقدة ٢ منسوبًا ١٫٩٣ متر، وبدؤه من ١٠٠ متر أعطى عند نفس العقدة ١٫٤٦ متر. الفرق سببه أن الحل التكراري في الحالة الثانية قطع خلايا من المنطقة النشطة قبل أوانها.",
-      "source_ref": "كود 63 · ص 9",
-      "quote": "must not cause any cells to dry up prematurely… iterative solution"
+      "source_ref": "كود 63 · ص 8",
+      "quote": "an attempt is made to slow down the convergence of the matrix problem in order to approach the correct solution smoothly and not cause any cells to dry up prematurely. (TWRI 3-B8, p.8)"
     },
     {
       "unit_id": "V9.7.043",
@@ -712,7 +712,7 @@
       "title": "الحدّ الاصطناعي يُختار لتقليل أثره",
       "body": "الفاصل الجوفي كحدّ اصطناعي: يُختار موضعه ونوعه لتقليل أثره على تحليل النظام. وحين مثّل أحد الأمثلة نصف النظام بحدّ لا تدفق عند الفاصل، مُنع إعادة توزيع الماء فظهر خطأ.",
       "source_ref": "كود 63 · ص 14",
-      "quote": "in the half system… where the divide is represented as a no-flow boundary, this redistribution cannot take place and some error is introduced"
+      "quote": "In the half system, however, where the divide is represented as a no-flow boundary, this redistribution cannot take place and some error is introduced. (TWRI 3-B8, p.14)"
     },
     {
       "unit_id": "V9.7.089",
