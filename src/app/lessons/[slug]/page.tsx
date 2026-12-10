@@ -8,12 +8,10 @@ import { ar } from "@/lib/ar";
 import { iso, keepUnits} from "@/lib/bidi";
 import { trackById } from "@/data/tracks";
 import { Math } from "@/components/ui/Math";
-import { SrcChip, StatusBadge } from "@/components/ui/StatusBadge";
 import { LessonTabs, type LessonTab } from "@/components/lesson/LessonTabs";
 import { WatchPanel } from "@/components/lesson/WatchPanel";
 import { QuizPanel } from "@/components/lesson/QuizPanel";
 import { CompleteButton } from "@/components/lesson/CompleteButton";
-import { ClaimsTable } from "@/components/lesson/ClaimsTable";
 import { LessonMindMap } from "@/components/mindmaps/LessonMindMap";
 import { ManningCalculator } from "@/components/calculators/ManningCalculator";
 import { Channel3D } from "@/components/3d/Channel3D";
@@ -53,7 +51,6 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
         <section key={section.heading}>
           <div className="flex flex-wrap items-center gap-2">
             <h2 className="font-display text-lg font-bold text-ink">{iso(section.heading)}</h2>
-            {section.srcId ? <SrcChip srcId={section.srcId} /> : null}
           </div>
           {section.body.map((paragraph) => (
             <p key={paragraph.slice(0, 24)} className="mt-2 text-[14px] leading-8 text-muted">
@@ -260,7 +257,6 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
 
       <header className="card p-5 md:p-6">
         <div className="flex flex-wrap items-center gap-2">
-          <StatusBadge status={lesson.status} withHint />
           <span className="chip">{lesson.level}</span>
           <span className="chip">{lesson.minutes} دقيقة</span>
           <span className="chip">
@@ -282,28 +278,17 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
             </Link>
           ) : null}
           <span className="text-[11px] text-muted">
-            المصدر الأساسي: <SrcChip srcId={lesson.primarySrcId} />
+            المصدر الأساسي: {primarySource?.title ?? ""}
           </span>
         </div>
       </header>
 
       <LessonTabs tabs={tabs} />
 
-      {lesson.claims.length ? (
-        <ClaimsTable claims={lesson.claims} />
-      ) : (
-        <section className="card p-4 text-[12px] leading-6 text-muted">
-          لا يوجد سجل ادعاءات لهذا الدرس بعد.
-        </section>
-      )}
-
       {primarySource ? (
         <section className="card p-5">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2 className="font-display text-base font-bold text-ink">بطاقة المصدر الأساسي</h2>
-            <SrcChip srcId={primarySource.srcId} />
-          </div>
-          <dl className="mt-3 grid gap-3 text-[12px] sm:grid-cols-2 lg:grid-cols-4">
+          <h2 className="font-display text-base font-bold text-ink">المصدر الأساسي</h2>
+          <dl className="mt-3 grid gap-3 text-[12px] sm:grid-cols-2">
             <div>
               <dt className="text-[10px] font-semibold text-muted">العنوان</dt>
               <dd className="mt-0.5 font-semibold text-ink">{primarySource.title}</dd>
@@ -312,18 +297,6 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
               <dt className="text-[10px] font-semibold text-muted">المؤلف / الجهة</dt>
               <dd className="mt-0.5 text-ink">
                 {primarySource.author} · {primarySource.year}
-              </dd>
-            </div>
-            <div>
-              <dt className="text-[10px] font-semibold text-muted">الطبقة والحقوق</dt>
-              <dd className="mt-0.5 text-ink">
-                طبقة {primarySource.tier} · {primarySource.rights}
-              </dd>
-            </div>
-            <div>
-              <dt className="text-[10px] font-semibold text-muted">الحالة</dt>
-              <dd className="mt-1">
-                <StatusBadge status={primarySource.status} withHint />
               </dd>
             </div>
           </dl>

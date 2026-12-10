@@ -43,6 +43,7 @@ export function SideNav({ onNavigate }: { onNavigate?: () => void }) {
               <Link
                 ref={active ? activeRef : undefined}
                 href={item.href}
+                prefetch={false}
                 onClick={onNavigate}
                 aria-current={active ? "page" : undefined}
                 className={`${base} ${

@@ -72,10 +72,12 @@ const bankSum = Object.entries(bank.groups).reduce((a, [, n]) => a + n, 0);
 ok(bankSum === bank.count, `البنك: مجموع الأنواع في البيانات ${bankSum} = ${bank.count}`);
 
 // ── المراجع · المسرد · الموضوعات · البحث ────────────────────────────────
-const refs = JSON.parse(read("content/references.json")).items ?? [];
+const refs = (JSON.parse(read("content/references.json")).items ?? []).filter(
+  (r) => !(r.src ?? "").includes("prof-eng.net"),
+);
 const refHtml = read("out/references/index.html");
 const refRows = [...refHtml.matchAll(/<tbody[\s\S]*?<\/tbody>/g)][0]?.[0].match(/<tr/g)?.length ?? 0;
-ok(refRows === refs.length, `المراجع: ${refRows} صفًا = ${refs.length} مرجعًا`);
+ok(refRows === refs.length, `المصادر: ${refRows} صفًا = ${refs.length} مادة`);
 
 const searchData = JSON.parse(read("out/data/search.json"));
 const gloss = searchData.items.filter((i) => i.kind === "مسرد").length;

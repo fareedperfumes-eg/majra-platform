@@ -42,7 +42,7 @@ export default function ShelfPage() {
         </p>
         <p className="mt-1 text-[11px] text-muted">
           نفس المحتوى بترتيب التخصص في <Link href="/library/" className="font-bold text-accent-strong hover:underline">المكتبة</Link>،
-          وبروابط المصدر في <Link href="/references/" className="font-bold text-accent-strong hover:underline">المراجع</Link>.
+          وبروابط المصدر في <Link href="/references/" className="font-bold text-accent-strong hover:underline">المصادر</Link>.
         </p>
       </header>
 
