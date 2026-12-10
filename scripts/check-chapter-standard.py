@@ -28,6 +28,9 @@ def sheet_ref_ok(ref):
     return bool(m) and m.group(1) in SHEET_REF_CODES
 
 
+thin = []
+
+
 def codes():
     out = set()
     with open(MAN, encoding="utf-8-sig") as f:
@@ -74,8 +77,16 @@ def check_one(arg):
         titles.add(t)
         if len(t) > 60:
             fail(f"{uid}: عنوان {len(t)} حرفًا")
-        if len(c.get("body", "")) < 200:
-            fail(f"{uid}: جسم {len(c.get('body',''))} حرفًا — أقصر من المعيار")
+        # قرار المالك (١٠ ديسمبر ٢٠٢٦): الطول مش جودة. البطاقة الكاملة ممكن تكون ٩٦ حرف،
+        # وكتابتها ٢٠٠ حرف حشو. الأرضية ٦٠ تمسك الفاضي، والشرط جملة كاملة، والرقيق
+        # (٦٠–١٩٩) بيتسجل في قايمة مراجعة بشرية، مش بيترفض.
+        _b = c.get("body", "")
+        if len(_b) < 60:
+            fail(f"{uid}: جسم {len(_b)} حرفًا — تحت أرضية ٦٠")
+        elif not re.search(r"[.؟!:»)]\s*$", _b.strip()):
+            fail(f"{uid}: متن مش جملة كاملة — مفيش علامة نهاية")
+        elif len(_b) < 200:
+            thin.append((uid, len(_b)))
         blob = t + " " + c.get("body", "") + " " + c.get("source_ref", "")
         for code in re.findall(r"كود\s+(\d+)", blob):
             code = "".join(str(AR.index(ch)) if ch in AR else ch for ch in code)
@@ -135,6 +146,7 @@ def check_one(arg):
         if re.search(r"[٠-٩]\s*[–-]\s*[٠-٩]", c.get("body", "")):
             fail(f"{uid}: مدى بشرطة بدل «من … إلى …»")
 
+    print(f"{vol}/{ch}: {len(cards)} بطاقة · رقيقة: {len(thin)}")
     print(f"{vol}/{ch}: {len(cards)} بطاقة · {len(titles)} عنوانًا فريدًا")
     # قائمة الفصول المُرحَّلة إلى المعيار الكامل (إسناد مطبوع · أرقام هندية · جسم ≥ 200).
     # تُضاف كل فصل هنا في الكوميت الذي يسلّمه، فالإعفاء مؤقت وله طريق ترقية واضح:
