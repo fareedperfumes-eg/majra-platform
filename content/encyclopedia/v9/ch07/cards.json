@@ -60,7 +60,8 @@
       "type": "number",
       "title": "حجم شبكة نموذج ألبوكيركي",
       "body": "نموذج حوض ألبوكيركي بُني بـ ١١ طبقة وشبكة من ٢٤٤ صفًا و١٧٨ عمودًا. تباعد الخلايا يبدأ من ٦٥٦ قدمًا (٢٠٠ متر) في منطقة ألبوكيركي ويصل إلى ٣٢٨٠ قدمًا (١ كيلومتر) عند الأطراف.",
-      "source_ref": "كود 63 · ص 16"
+      "source_ref": "كود 63 · ص 16",
+      "quote": "Kernodle and others (1995) used 11 layers … and a finite difference grid of 244 rows and 178 columns to represent the Santa Fe Group aquifer (ص16)"
     },
     {
       "unit_id": "V9.7.008",
@@ -374,7 +375,8 @@
       "type": "rule",
       "title": "الطرح السليم يبدأ من الحدود",
       "body": "الطرح السليم يشترط أن تكون مواضع الحدود الداخلية معروفة معرفة تامة، وأن تكون بقية شروط المسألة محددة تحديدًا كاملًا قبل الحل.",
-      "source_ref": "كود 59 · القسم ١ · ص 2"
+      "source_ref": "كود 59 · القسم ١ · ص 2",
+      "quote": "The positions of all internal boundaries are known exactly. Examples of internal boundaries are abrupt changes in T, R, S, or W; internal known flux (q) boundaries (كود 59، القسم ١، ص2)"
     },
     {
       "unit_id": "V9.7.048",
@@ -437,7 +439,8 @@
       "type": "rule",
       "title": "طريقتان للمعايرة",
       "body": "المعايرة تجري بالمحاولة والخطأ، أو بطرق التحسين التي تصغّر دالة هدف رسمية. الطريقتان تستخدمان نفس البيانات وتختلفان في التنظيم لا في الهدف.",
-      "source_ref": "كود 59 · القسم ١ · ص 5"
+      "source_ref": "كود 59 · القسم ١ · ص 5",
+      "quote": "Two basic groups of methods currently in use to accomplish this are: (1) trial and error procedures and (2) optimization methods that minimize a formal objective function. … Trial and error is the method of repeated simulation until the calculated head distribution obtained with a reasonable set of parameters fits closely enough to satisfy the analyst (كود 59، ص5)"
     },
     {
       "unit_id": "V9.7.056",
@@ -468,7 +471,8 @@
       "type": "example",
       "title": "قيد بصيغة حدين",
       "body": "صورة القيد كما وردت: قيمة محصورة بين حد أدنى وحد أعلى، وقد تكون الحدود ثوابت أو دوالًا معروفة. الحل الأفضل يجب أن يحقق هذه الحدود في الوقت نفسه.",
-      "source_ref": "كود 59 · القسم ١ · ص 6"
+      "source_ref": "كود 59 · القسم ١ · ص 6",
+      "quote": "Examples of constraints are: … where a, b, c, and f are constants or known functions; superscript L refers to a lower limit; and superscript U refers to an upper limit. The best-fit solution obtained by minimizing (or maximizing) the appropriate objective function must simultaneously satisfy the appropriate constraints (كود 59، القسم ١، ص6)"
     },
     {
       "unit_id": "V9.7.060",
@@ -483,7 +487,8 @@
       "type": "mistake",
       "title": "الاعتماد على المعاملات المقيسة كما هي",
       "body": "استخدام بيانات المعاملات مباشرة في النموذج دون تعديل يعطي في الغالب مطابقة غير مقبولة، لأن البيانات نادرة وغير مكتملة. التعديل جزء من البناء لا استثناء عليه.",
-      "source_ref": "كود 59 · القسم ١ · ص 5"
+      "source_ref": "كود 59 · القسم ١ · ص 5",
+      "quote": "measured or estimated parameter data, either reliable or complete enough to employ directly in a model to reproduce measured head data with an acceptable model fit, are rare. As a result, adjustment of parameter values, and sometimes basic model structure, is used to improve model fit (كود 59، ص5)"
     },
     {
       "unit_id": "V9.7.062",
@@ -498,7 +503,8 @@
       "type": "concept",
       "title": "أول افتراض: يوجد نموذج صحيح",
       "body": "الاستجابة المقيسة تُكتب كدالة في المعاملات زائد خطأ. هذا الافتراض هو ما يجعل التحليل الإحصائي ممكنًا أصلًا.",
-      "source_ref": "كود 59 · القسم ٥ · ص 164"
+      "source_ref": "كود 59 · القسم ٥ · ص 164",
+      "quote": "A true model exists: that is, Y = f(b1 … bm) + e (5.2-1). The model response, Y, consists of two parts, a deterministic part, f, and an additive stochastic part (كود 59، ص164)"
     },
     {
       "unit_id": "V9.7.064",
@@ -521,7 +527,8 @@
       "type": "concept",
       "title": "مصفوفة التباين والتماثل للمعاملات",
       "body": "مصفوفة التباين والتماثل تعطي تقدير عدم دقة كل معامل، ومنها يُشتق الخطأ المعياري لكل قيمة مقدَّرة.",
-      "source_ref": "كود 59 · القسم ٥ · ص 167"
+      "source_ref": "كود 59 · القسم ٥ · ص 167",
+      "quote": "The standard error of the estimate for the ith parameter is given by the square root of the ith diagonal component of (XT omega X)-1 s2. This estimate is a measure of the range over which the respective parameter may be varied to produce a similar solution for the dependent variable as that obtained using b. (5.4.3، ص167)"
     },
     {
       "unit_id": "V9.7.067",
@@ -561,7 +568,8 @@
       "type": "check",
       "title": "ثلاثة أسئلة بعد المعايرة",
       "body": "ما قيمة تباين الخطأ؟ وهل المعاملات محدَّدة بدقة كافية؟ وهل يوجد ارتباط قوي بين معاملين يدل على سوء اشتراط؟ ثلاثة أسئلة تكفي للحكم على جودة التقدير قبل تفسيره.",
-      "source_ref": "كود 59 · القسم ٥ · ص 167"
+      "source_ref": "كود 59 · القسم ٥ · ص 167",
+      "quote": "Using equation 5.4-13, compute Var(b). Are the parameters determined very precisely? Using equation 5.4-14, determine r, the correlation matrix. Are there any evident problems with conditioning? (Problem 5.4-1، ص167)"
     },
     {
       "unit_id": "V9.7.072",
@@ -584,7 +592,8 @@
       "type": "rule",
       "title": "ثلاث حزم لتقطيع الشبكة",
       "body": "الشبكة تُعرَّف بواحدة من ثلاث حزم: تقطيع منظم بطبقات وصفوف وأعمدة، أو تقطيع بالرؤوس لشبكات غير منظمة ذات طبقات، أو تقطيع عام غير منظم يحدد الخلايا وخصائص اتصالاتها.",
-   "source_ref": "كود 52 · ص 1–7"
+   "source_ref": "كود 52 · ص 1–7",
+   "quote": "The Discretization by Vertices (DISV) Package defines a grid using a list of (x, y) vertex pairs and the number of layers … unlike the MODFLOW-USG approach, there is no concept of a layer in the DISU Package in MODFLOW 6, but cells may still overlie or underlie one another (كود 52، ص1-7)"
     },
     {
       "unit_id": "V9.7.075",
@@ -622,8 +631,9 @@
       "unit_id": "V9.7.079",
       "type": "rule",
    "title": "الجدول ١-١ يجمع الحزم واختصاراتها وفئاتها",
-   "body": "لكل معلم مائي في النظام حزمة تمثّله، ولكل حزمة اختصار من ثلاثة أحرف وفئة. والجدول ١-١ في التقرير يسرد عشرين حزمة: اختصارها وفئتها. ومن حزم السريان الداخلي لا يُستخدم إلا نسخة واحدة من كل حزمة في النموذج الواحد، فحزمة الخزن مثلًا لا تتكرر.",
-      "source_ref": "كود 52 · ص 1–4"
+   "body": "الجدول ١-١ في التقرير يسرد حزم نموذج السريان كلها باختصار كل حزمة من ثلاثة أحرف وفئتها. والفئات أربع: داخلية هيدرولوجية (DIS/DISV/DISU · IC · NPF · HFB · GNC · STO)، وإجهادية هيدرولوجية (CHD · WEL · RCH · RIV · GHB · DRN · EVT)، وإجهادية متقدمة (SFR · LAK · MAW · UZF · MVR)، ومخرجات (OBS · OC).",
+      "source_ref": "كود 52 · ص 1–4",
+      "quote": "Table 1-1 lists the various packages of the GWF Model that are documented in this publication, the three-character abbreviation used for each package, and the package category … The Discretization (DIS, DISV, and DISU) Packages calculate or manage cell surface areas and volumes, and the geometric properties of the connections between cells (كود 52، ص1-4)"
     },
     {
       "unit_id": "V9.7.080",
@@ -646,6 +656,7 @@
       "title": "الميزانية المائية أداة التفسير الأولى",
       "body": "تُقرأ الميزانية كجدول: لكل آلية تدفق وارد وصادر وصافي الفرق بينهما، وتُقارن حالتان: قبل التطور وبعده. هذا ما يفسّر من أين جاء التغيّر.",
       "source_ref": "كود 63 · ص 19",
+      "quote": "Table 3. Simulated annual water budgets for the Albuquerque Basin … (أعمدة: inflow / outflow / net) · Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 (ص19)",
       "figure": "V9_F29.svg"
     },
     {
@@ -653,28 +664,32 @@
       "type": "number",
       "title": "ميزانية حوض ألبوكيركي بوحدة acre-foot في السنة",
       "body": "تساقط جبهة الجبل: ٩٩٬١٠٠ قبل التطور و١٣١٬٠٠٠ في ١٩٩٤. التغذية من الأحواض المجاورة: ٢٨٬٤٠٠ في الحالتين. تسرب النهر والقنوات والخزانات: ١٤١٬٠٠٠ داخلًا و٨٬١٧٠ خارجًا قبل التطور، و٢٤٧٬٠٠٠ و٤٤٬٤٠٠ في ١٩٩٤.",
-      "source_ref": "كود 63 · ص 19"
+      "source_ref": "كود 63 · ص 19",
+      "quote": "Mountain-front and tributary recharge 99,100 0 99,100 131,000 0 131,000 · Ground-water inflow from adjacent basins 28,400 0 28,400 28,400 0 28,400 (جدول ٣، ص19)"
     },
     {
       "unit_id": "V9.7.084",
       "type": "number",
       "title": "ميزانية لونغ آيلاند بوحدة مليون غالون في اليوم",
       "body": "التغذية من التساقط والماء المرتجع: ١٬١٢٦ قبل التطور و١٬٢٩٣ في ١٩٦٨–١٩٨٣. الضخ: صفر ثم ٤٠٧. تصريف الأنهار: ٤٦٠ ثم ٣٢٥. التصريف عند الشاطئ: ٥٨٥ ثم ٥٠٣.",
-      "source_ref": "كود 63 · ص 23"
+      "source_ref": "كود 63 · ص 23",
+      "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 (جدول ٤، ص23)"
     },
     {
       "unit_id": "V9.7.085",
       "type": "rule",
       "title": "اقرأ عمود الصافي لا الوارد وحده",
       "body": "الميزانية تُقرأ بعمود الصافي (وارد ناقص صادر). الرقم المفرد للوارد لا يقول شيئًا عن استجابة النظام، والصافي هو ما يفسّر التغيّر.",
-      "source_ref": "كود 63 · ص 23"
+      "source_ref": "كود 63 · ص 23",
+      "quote": "Recharge from precipitation and returned water 1,126 0 1,126 1,293 0 1,293 · Pumpage 0 0 0 0 407 -407 (عمود الصافي، جدول ٤، ص23)"
     },
     {
       "unit_id": "V9.7.086",
       "type": "concept",
       "title": "الضخ لا يختفي، يظهر ناقصًا في مكان آخر",
       "body": "في لونغ آيلاند ظهر الضخ ٤٠٧ ملايين غالون يوميًا في ١٩٦٨–١٩٨٣ ومعه نقص تصريف الأنهار والتصريف عند الشاطئ. الضخ في الميزانية يعني نقصًا في بند آخر، لا رقمًا زائدًا وحده.",
-      "source_ref": "كود 63 · ص 23"
+      "source_ref": "كود 63 · ص 23",
+      "quote": "Pumpage 0 0 0 0 407 -407 · Stream discharge 0 460 -460 0 325 -325 · Discharge at the shore 0 585 (جدول ٤ — Long Island، ص23)"
     },
     {
       "unit_id": "V9.7.087",
@@ -728,7 +743,8 @@
       "type": "rule",
       "title": "الحساسية تُقاس عند نقطة، فتتغيّر معها",
       "body": "الحساسيات تُحسب عند قيم المعاملات الحالية، فتُعاد الحساب مع كل تكرار. لا يوجد رقم حساسية واحد ثابت للنموذج غير الخطي.",
-      "source_ref": "كود 59 · القسم ٣ · ص 62"
+      "source_ref": "كود 59 · القسم ٣ · ص 62",
+      "quote": "The components of J are recognized as sensitivity coefficients, or simply sensitivities (كود 59، القسم ٣، ص62)"
     },
     {
       "unit_id": "V9.7.094",
@@ -751,14 +767,16 @@
       "type": "concept",
       "title": "الحساسية أساس تقدير عدم اليقين",
       "body": "تقدير تباين المعاملات يقوم على مصفوفة الحساسية مضروبة في مصفوفة الأوزان، أي أن عدم اليقين لا يُحسب إلا بعد معرفة الحساسيات.",
-      "source_ref": "كود 59 · القسم ٥ · ص 167"
+      "source_ref": "كود 59 · القسم ٥ · ص 167",
+      "quote": "Var(b) = (XT omega X)-1 s2 (5.4-13) — ومعه تعريف r_ij = Cov(b_i,b_j)/[Var(b_i)Var(b_j)]^0.5، وفيه: the variance and covariance terms are components of either (XT omega X)-1 s2 … an indication of the degree of linear dependency in the sensitivity matrix (ص167)"
     },
     {
       "unit_id": "V9.7.097",
       "type": "concept",
       "title": "اختبار فرضية على مجموعة معاملات",
       "body": "إحصاء المقارنة يقارن نموذجًا مقيّدًا بقيود على مجموعة معاملات بنموذج غير مقيّد، فيحكم على الفرضية كلها لا على معامل واحد.",
-      "source_ref": "كود 59 · القسم ٥ · ص 173"
+      "source_ref": "كود 59 · القسم ٥ · ص 173",
+      "quote": "If the model is linear, either equation 5.6-7 or equation 5.6-11 may be used to compute w. Both equations require an unrestricted regression to obtain b and f … equation 5.6-7 requires, in addition, a restricted regression (ص173)"
     },
     {
       "unit_id": "V9.7.098",
@@ -772,21 +790,24 @@
       "type": "concept",
       "title": "عدم يقين التنبؤ يُحسب من المعاملات",
       "body": "تباين القيمة المتنبأ بها يُشتق من مصفوفة التباين والتماثل للمعاملات مضروبة في حساسيات نقطة التنبؤ، لا من ملاحظة بصرية لتقارب المنحنيات.",
-      "source_ref": "كود 59 · القسم ٥ · ص 175"
+      "source_ref": "كود 59 · القسم ٥ · ص 175",
+      "quote": "Syj = S sqrt(x_jT (XT omega X)-1 x_j) … and x_j is a row of a sensitivity matrix corresponding to the point j. The point j need not correspond to an observation point (5.7-8، ص176)"
     },
     {
       "unit_id": "V9.7.100",
       "type": "concept",
       "title": "فاصل الثقة للمعامل",
       "body": "فاصل الثقة يعطي المدى الذي يُتوقع أن تقع فيه القيمة الحقيقية للمعامل عند مستوى ثقة معيّن، وهو غير فاصل التنبؤ لرصد.",
-      "source_ref": "كود 59 · القسم ٥ · ص 175"
+      "source_ref": "كود 59 · القسم ٥ · ص 175",
+      "quote": "Equation 5.7-8 gives a simultaneous confidence interval. That is, the probability is 1-alpha that f_sj lies within the interval indicated by equation 5.7-7, and that f_p for all other possible points lies within similar intervals simultaneously (ص176)"
     },
     {
       "unit_id": "V9.7.101",
       "type": "concept",
       "title": "فاصل الثقة وفاصل التنبؤ شيئان مختلفان",
       "body": "التقرير يفرد فاصلًا للقيمة المتوقعة من النموذج عند نقطة، وفاصلًا آخر للرصد المتوقع عند النقطة نفسها. الثاني أوسع لأنه يضم تباين الرصد فوق تباين التقدير.",
-      "source_ref": "كود 59 · القسم ٥ · ص 176"
+      "source_ref": "كود 59 · القسم ٥ · ص 176",
+      "quote": "Equation 5.7-8 gives a simultaneous confidence interval … Usually the prediction interval is computed using k=1 (ص176)"
     },
     {
       "unit_id": "V9.7.102",
@@ -809,7 +830,8 @@
       "type": "concept",
       "title": "منطقة الثقة قطع ناقص",
       "body": "لمعاملين أو أكثر، منطقة الثقة تُرسم قطعًا ناقصًا (أو سطحًا أعلى الأبعاد) متمركزًا حول التقدير. قراءتها كخط واحد لكل معامل تُفقد معلومة الارتباط.",
-      "source_ref": "كود 59 · القسم ٥ · ص 174"
+      "source_ref": "كود 59 · القسم ٥ · ص 174",
+      "quote": "Equation 5.7-8 gives a simultaneous confidence interval … as the number of values of Y considered simultaneously increases, the probability of an arbitrarily large error in at least one of them increases also (ص176)"
     },
     {
       "unit_id": "V9.7.105",
@@ -824,14 +846,16 @@
       "type": "mistake",
       "title": "فواصل منفردة تُقرأ كأنها مستقلة",
       "body": "قراءة فاصل ثقة لكل معامل على حدة تتجاهل ارتباط المعاملات. المنطقة المشتركة قد تكون أوسع بكثير من اتحاد الفواصل المنفردة، والقرار المبني على الفردي قرار على معلومة ناقصة.",
-      "source_ref": "كود 59 · القسم ٥ · ص 173"
+      "source_ref": "كود 59 · القسم ٥ · ص 173",
+      "quote": "r_ij … This measure gives an estimate of the degree of linear dependence of one parameter on another … an indication of the degree of linear dependency in the sensitivity matrix (5.4.4، ص167) · Equation 5.7-8 gives a simultaneous confidence interval (ص176)"
     },
     {
       "unit_id": "V9.7.107",
       "type": "check",
       "title": "قبل أن تسلّم رقمًا تنبؤيًا",
       "body": "اسأل: هل الرقم الذي سأسلّمه مصحوب بفاصل تنبؤ، أم رقم واحد يبدو حاسمًا؟ التقرير لا يعطي رقمًا واحدًا، بل صيغة فاصل.",
-      "source_ref": "كود 59 · القسم ٥ · ص 176"
+      "source_ref": "كود 59 · القسم ٥ · ص 176",
+      "quote": "Usually the prediction interval is computed using k=1 · Equation 5.7-8 gives a simultaneous confidence interval (ص176)"
     }
   ]
 }

@@ -41,6 +41,15 @@ DASHES = "\u2010\u2011\u2012\u2013\u2014\u2015\u2212"
 QUOTE_KEY = re.compile(r"(quote\d*|verify_quote)")
 
 
+# ── إصلاحات مقيسة في الفاحص — متشيلهاش ومترجّعهاش ─────────────────────────
+# 1) الشرطة اللينة U+00AD: نص الـPDF بيكسر الكلمة آخر السطر («Condi\xadtions»)،
+#    فبتتشال هي والسطر اللي بعدها قبل أي مقارنة. من غيرها الاقتباس السليم بيفشل.
+# 2) مرجع «ص 1–4» ترقيم فصل-صفحة: الفصل = الرقم الأول والصفحة المطبوعة = التاني (4).
+#    وصف الإزاحة بيتطابق على رقم الفصل، وإزاحة الصفحة من صف الفصل. قبل الإصلاح
+#    كان بيقرا صفحة 1، وكود 52 فصل 2 كان بيروح لصف الفصل 1.
+# 3) «…» في الاقتباس: بتتقارن كأجزاء لازم تظهر في الصفحة بنفس الترتيب،
+#    مش كنص واحد حرفي — وإلا الاقتباس المختصر السليم بيتحسب غلط.
+# ──────────────────────────────────────────────────────────────────────────
 def norm(s):
     s = AR_TASHKEEL.sub("", str(s or ""))
     # شرطة لينة (U+00AD) بتطلع من فصل الكلمة آخر السطر في نص الـPDF — بتتشال عشان الكلمة ترجع كاملة
@@ -89,6 +98,32 @@ def printed_page(card):
         a = _int(m.group(1))
         return (a, a) if a is not None else None
     return None
+
+
+def ref_pairs(card):
+    """كل مراجع الصفحات في source_ref: (فصل, صفحة) — الفصل None لو المرجع صفحة عادية."""
+    ref = ar_digits(card.get("source_ref") or "")
+    out = []
+    for mm in re.finditer(r"ص\s*([0-9][0-9\s،,.]*(?:[-–][0-9]+)?)", ref):
+        blob = mm.group(1)
+        for part in re.split(r"[،,]", blob):
+            part = part.strip()
+            mm2 = re.match(r"^(\d+)\s*[-–]\s*(\d+)$", part)
+            if mm2:
+                a, b = _int(mm2.group(1)), _int(mm2.group(2))
+                if a is not None and b is not None:
+                    out.append((a, b))
+                continue
+            mm3 = re.match(r"^(\d+)", part)
+            if mm3:
+                a = _int(mm3.group(1))
+                if a is not None:
+                    out.append((None, a))
+    seen, uniq = set(), []
+    for x in out:
+        if x not in seen:
+            seen.add(x); uniq.append(x)
+    return uniq
 
 
 def load_offsets():
@@ -280,18 +315,32 @@ def main(selftest=False):
                 # مرجع «فصل-صفحة» (ص 1–4): الرقم التاني هو الصفحة المطبوعة، مش رقم الفصل
                 if row is not None and _flat(row.get("page_from")).startswith(f"{pg[0]}-") and pg[1] != pg[0]:
                     page_no = pg[1]
-        pdf = find_pdf(row.get("file") or "") if row else None
-        text = None
-        if pdf and page_no is not None:
-            offset = _int(ar_digits(row.get("offset") or 0)) or 0
-            text = page_text(pdf, max(1, page_no + offset))
-        if text is None or len(norm(text)) < 40:
+        cands = []
+        if pg:
+            pairs = ref_pairs(c) or [(None, page_no)]
+            for chap_no, pno in pairs:
+                r2 = row
+                if chap_no is not None:
+                    for cand in rows:
+                        if _chap_no(cand) == str(chap_no):
+                            r2 = cand
+                            break
+                pdf2 = find_pdf(r2.get("file") or "") if r2 else None
+                if not pdf2:
+                    continue
+                off2 = _int(ar_digits(r2.get("offset") or 0)) or 0
+                cands.append(page_text(pdf2, max(1, pno + off2)))
+        cands = [norm(x) for x in cands if x and len(norm(x)) >= 40]
+        if not cands:
             not_measured += 1
             continue
-        page_norm = norm(text)
         measured += 1
         for key, val in quote_fields(c):
-            state, detail = compare(val, page_norm)
+            state, detail = "head_missing", ""
+            for page_norm in cands:
+                state, detail = compare(val, page_norm)
+                if state == "ok":
+                    break
             if state != "ok":
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
             elif detail:
