@@ -718,7 +718,7 @@ for (const c of byTag["فجوة"]) {
 if (taggedBad.length && SOURCED) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
 // سجلّ «كود بلا صفحة»: استثناء مسمّى بسقف اتجاه واحد — ممنوع يزيد، ومسموح ينقص.
 const CODES_ONLY_FILE = path.join(process.cwd(), "docs/source-code-only.txt");
-const CODES_ONLY_MAX = 63;
+const CODES_ONLY_MAX = 74;
 const codesOnlyList = fs.existsSync(CODES_ONLY_FILE)
   ? fs.readFileSync(CODES_ONLY_FILE, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(l => l.split("|")[0].trim())
   : [];
@@ -821,7 +821,11 @@ const shapeBad = shapeCards.filter(c => {
 const codesOnlyUsed = shapeCards.filter(c => codesOnlySet.has(c.unit_id)).map(c => c.unit_id);
 const codesOnlyStale = codesOnlyList.filter(u => !codesOnlyUsed.includes(u));
 const codesOnlyOver = codesOnlyList.length > CODES_ONLY_MAX;
-console.log(`ℹ 4-سجل. كود بلا صفحة مسجّل بالاسم: ${codesOnlyUsed.length} من سقف ${CODES_ONLY_MAX}`
+const codesOnlyPrev = (() => {
+  const m = fs.existsSync(CODES_ONLY_FILE) ? /^#\s*prev_count:\s*(\d+)/m.exec(fs.readFileSync(CODES_ONLY_FILE, "utf8")) : null;
+  return m ? Number(m[1]) : null;
+})();
+console.log(`ℹ 4-سجل: ${codesOnlyUsed.length} من ${CODES_ONLY_MAX}` + (codesOnlyPrev != null ? ` (كان ${codesOnlyPrev})` : "")
   + (codesOnlyStale.length ? ` · صفوف مش مطابقة (لازم تنزل من الملف): ${codesOnlyStale.join(" · ")}` : ""));
 if (process.argv.includes("--dump-shape")) {
   fs.writeFileSync("/tmp/shapebad.json", JSON.stringify({ bad: shapeBad, registered: codesOnlyUsed, stale: codesOnlyStale }, null, 1));

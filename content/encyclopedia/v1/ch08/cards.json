@@ -496,47 +496,53 @@
    "type": "concept",
    "title": "التحقق من النتيجة",
    "body": "بعد الحساب، تُقارن النتيجة بسلوك مشاهدة: تصريفات مسجلة، أو آثار فيضان قديمة، أو شهادات سكان. التحقق لا يثبت الرقم، لكنه يكشف الخطأ الكبير. النموذج الذي يعطي تصريفًا لا يشبه أي شيء رُصد في الحوض يحتاج مراجعة قبل التصميم.",
-   "source_ref": "كود 258"
+   "source_ref": "كود 258 · ص 630-4.34",
+   "quote": "Calibration involves verifying the proper assignment of the various hydrologic model input parameters"
   },
   {
    "unit_id": "V1.8.071",
    "type": "concept",
    "title": "بيانات المطر: من أين تبدأ الدراسة",
    "body": "أي حساب لتصريف المنشآت يبدأ من بيانات مطر موثوقة: محطات مطيرة موزعة على الحوض، وسلاسل زمنية طويلة، وسجلات للعواصف الكبيرة. جودة النتيجة لا تتجاوز جودة البيانات الداخلة، ولا يعوّض نقص المحطات أي أسلوب تحليل متقدم.",
-   "source_ref": "كود 258",
-   "note": "جزء ناقص فقط"
+   "source_ref": "كود 258 · ص 630-4.3",
+   "note": "جزء ناقص فقط",
+   "quote": "obtains, evaluates, manages, and disseminates climatic data to support agency programs"
   },
   {
    "unit_id": "V1.8.072",
    "type": "concept",
    "title": "عمق المطر وتكراره",
    "body": "الحساب التصميمي يبدأ من سؤال: ما العمق الذي يُتوقع تجاوزه مرة كل عدد معين من السنين؟ العلاقة بين العمق والتكرار والمدة تُشتق من تحليل إحصائي للسجل.",
-   "source_ref": "كود 258",
-   "note": "جزء ناقص فقط"
+   "source_ref": "كود 258 · ص 630-4.3",
+   "note": "جزء ناقص فقط",
+   "quote": "Precipitation-frequency data are available from NOAA Atlas 14"
   },
   {
    "unit_id": "V1.8.073",
    "type": "concept",
    "title": "تنعيم القيم واختيار الرقم التصميمي",
    "body": "القيم المستخرجة من الخرائط الإقليمية قد تتغير بشكل غير منتظم بين نقطتين متجاورتين، وهذا ناتج عن طريقة الاستخراج لا عن الطبيعة. التنعيم يعطي قيمة متسقة على مساحة العمل، لكنه لا يجوز أن يمحو تباينًا حقيقيًّا في التضاريس.",
-   "source_ref": "كود 258",
-   "note": "جزء ناقص فقط"
+   "source_ref": "كود 258 · ص 630-4.2",
+   "note": "جزء ناقص فقط",
+   "quote": "Values calculated by these methods may differ slightly based upon the method used"
   },
   {
    "unit_id": "V1.8.074",
    "type": "concept",
    "title": "مصادر البيانات وتحديثها",
    "body": "ومن الممارسات الجيدة تسجيل الإصدار المستخدم وتاريخه في تقرير التصميم، لأن ذلك يسمح بمراجعة القرار بعد سنوات. ومن المفيد مقارنة الإصدارين عند تحديث البيانات، لأن الفرق قد يكون محدودًا في مناطق وكبيرًا في أخرى.",
-   "source_ref": "كود 258",
-   "note": "جزء ناقص فقط"
+   "source_ref": "كود 258 · ص 630-4.3",
+   "note": "جزء ناقص فقط",
+   "quote": "The NWCC oversees the availability of agency-wide climatic data management and analysis services"
   },
   {
    "unit_id": "V1.8.075",
    "type": "concept",
    "title": "حدود ما تعطيه بيانات المطر",
    "body": "بيانات المطر تصف ما سقط، لا ما سيصل إلى المخرج. التحويل إلى تصريف يحتاج خصائص الحوض: نوع التربة، والغطاء، والمنحدرات، والاستخدام.",
-   "source_ref": "كود 258",
-   "note": "جزء ناقص فقط"
+   "source_ref": "كود 258 · ص 630-4.2",
+   "note": "جزء ناقص فقط",
+   "quote": "Precipitation analysis methods, data quality and quantity, data limitations, and recommended uses of data"
   }
  ]
 }

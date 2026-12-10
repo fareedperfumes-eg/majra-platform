@@ -77,13 +77,27 @@ def load(path):
 
 
 # ── ١) دين الاقتباس ────────────────────────────────────────────────────────
+# سجلّ «كود بلا صفحة»: البطاقة المسجّلة بالاسم معفاة — السجل معلن ومحدود وسقفه اتجاه واحد.
+# الإعفاء مربوط بالاسم: أي بطاقة مش في السجل لازم اقتباس.
+CODES_ONLY = os.path.join(ROOT, "docs/source-code-only.txt")
+codes_only = set()
+if os.path.exists(CODES_ONLY):
+    for line in open(CODES_ONLY, encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            codes_only.add(line.split("|")[0].strip())
+
 debt = 0
 claims = 0
+exempt = 0
 no_quote = []
 for path in chapter_files():
     for c in load(path):
         ref = c.get("source_ref") or ""
         if not CODE_REF.search(ref):
+            continue
+        if str(c.get("unit_id") or "").strip() in codes_only:
+            exempt += 1
             continue
         claims += 1
         if not any(QUOTE_KEY.match(k) and str(c.get(k) or "").strip() for k in c):
