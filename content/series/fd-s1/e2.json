@@ -18,11 +18,10 @@
  ],
  "material": [
   {
-   "n": 37,
    "title": "Stitz-Zeager Precalculus — الفصل الثاني (المعادلات والمتباينات)",
    "topic": "",
-   "n_verified": false,
-   "doc": "Stitz-Zeager Precalculus"
+   "doc": "Stitz-Zeager Precalculus",
+   "source_unheld": true
   }
  ],
  "topic": "math-algebra",

@@ -18,18 +18,16 @@
  ],
  "material": [
   {
-   "n": 14,
    "title": "Stitz-Zeager Precalculus — ⁦§8.1⁩ و⁦§8.2⁩ (حذف جاوس والمصفوفة الموسّعة)",
    "topic": "",
-   "n_verified": false,
-   "doc": "Stitz-Zeager Precalculus"
+   "doc": "Stitz-Zeager Precalculus",
+   "source_unheld": true
   },
   {
-   "n": 16,
    "title": "Stitz-Zeager Precalculus — ⁦§8.3⁩ (حساب المصفوفات)",
    "topic": "",
-   "n_verified": false,
-   "doc": "Stitz-Zeager Precalculus"
+   "doc": "Stitz-Zeager Precalculus",
+   "source_unheld": true
   }
  ],
  "topic": "",

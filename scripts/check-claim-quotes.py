@@ -37,6 +37,9 @@ CLAIM_FIELDS = ("title", "body", "note", "support", "method", "derivation", "sco
 MIN_WORDS = 8
 MIN_SHARED = 5
 JACCARD = 0.8
+# السقف ممنوع يزيد أبدًا: أدنى رقم مسجّل تاريخيًا. ينزل بس، ولما ينزل يتكتب هنا
+# وفي docs/claim-quote-debt.txt في نفس الكوميت.
+CEILING_MAX = 5627
 
 write_baseline = "--write-baseline" in sys.argv
 
@@ -147,11 +150,15 @@ if write_baseline:
     sys.exit(0)
 
 fails = []
-print("ادعاءات بوثيقة: %d · بلا اقتباس حرفي: %d · السقف المسجّل: %s" % (claims, debt, ceiling))
+print("ادعاءات بوثيقة: %d · بلا اقتباس حرفي: %d · السقف المسجّل: %s · أدنى سقف مسموح: %d" % (claims, debt, ceiling, CEILING_MAX))
 if ceiling is None:
     fails.append("سقف دين الاقتباس مش مسجّل (%s)" % os.path.relpath(DEBT_FILE, ROOT))
+elif ceiling > CEILING_MAX:
+    fails.append("السقف اتزوّد: %d فوق أدنى سقف مسجّل %d — السقف ممنوع يزيد، ينزل بس" % (ceiling, CEILING_MAX))
 elif debt > ceiling:
     fails.append("دين الاقتباس زاد: %d فوق السقف %d — أمثلة: %s" % (debt, ceiling, " · ".join(no_quote)))
+elif debt < ceiling:
+    fails.append("الدين نزل %d → %d والسقف لسه %d — حدّث docs/claim-quote-debt.txt (والرقم في السكربت) في نفس الكوميت" % (ceiling, debt, ceiling))
 
 new_dups = []
 for k, n in sorted(dups.items()):

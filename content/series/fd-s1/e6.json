@@ -18,18 +18,16 @@
  ],
  "material": [
   {
-   "n": 20,
    "title": "Stitz-Zeager Precalculus — ⁦§1.3⁩ و⁦§1.4⁩ (الدالة والترميز والمجال)",
    "topic": "",
-   "n_verified": false,
-   "doc": "Stitz-Zeager Precalculus"
+   "doc": "Stitz-Zeager Precalculus",
+   "source_unheld": true
   },
   {
-   "n": 58,
    "title": "Stitz-Zeager Precalculus — ⁦§1.6⁩ و⁦§1.7⁩ (الرسم والسلوك والتحولات)",
    "topic": "",
-   "n_verified": false,
-   "doc": "Stitz-Zeager Precalculus"
+   "doc": "Stitz-Zeager Precalculus",
+   "source_unheld": true
   }
  ],
  "topic": "",

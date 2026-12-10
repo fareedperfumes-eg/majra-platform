@@ -18,18 +18,16 @@
  ],
  "material": [
   {
-   "n": 14,
    "title": "OpenStax University Physics Vol 1 — ⁦§1.2⁩ (الوحدات الأساسية والمشتقة)",
    "topic": "",
-   "n_verified": false,
-   "doc": "OpenStax University Physics Vol 1"
+   "doc": "OpenStax University Physics Vol 1",
+   "source_unheld": true
   },
   {
-   "n": 16,
    "title": "OpenStax University Physics Vol 1 — ⁦§1.3⁩ (معامل التحويل) و⁦§1.4⁩ (تحليل الأبعاد)",
    "topic": "",
-   "n_verified": false,
-   "doc": "OpenStax University Physics Vol 1"
+   "doc": "OpenStax University Physics Vol 1",
+   "source_unheld": true
   }
  ],
  "topic": "",

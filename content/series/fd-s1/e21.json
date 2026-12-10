@@ -18,11 +18,10 @@
  ],
  "material": [
   {
-   "n": 20,
    "title": "OpenStax University Physics Vol 1 — المقدمة (بنية المثال والتمارين) + استراتيجيات الحل في فصل 3 وفصل 6",
    "topic": "",
-   "n_verified": false,
-   "doc": "OpenStax University Physics Vol 1"
+   "doc": "OpenStax University Physics Vol 1",
+   "source_unheld": true
   }
  ],
  "topic": "",

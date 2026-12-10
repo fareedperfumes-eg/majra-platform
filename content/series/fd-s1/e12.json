@@ -18,18 +18,16 @@
  ],
  "material": [
   {
-   "n": 20,
    "title": "OpenStax University Physics Vol 1 — ⁦§5.1⁩ إلى ⁦§5.5⁩ (القوانين التلاتة والكتلة والوزن)",
    "topic": "",
-   "n_verified": false,
-   "doc": "OpenStax University Physics Vol 1"
+   "doc": "OpenStax University Physics Vol 1",
+   "source_unheld": true
   },
   {
-   "n": 22,
    "title": "OpenStax University Physics Vol 1 — ⁦§5.7⁩ (مخطط الجسم الحر)",
    "topic": "",
-   "n_verified": false,
-   "doc": "OpenStax University Physics Vol 1"
+   "doc": "OpenStax University Physics Vol 1",
+   "source_unheld": true
   }
  ],
  "topic": "",

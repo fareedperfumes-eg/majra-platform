@@ -19,18 +19,16 @@
  ],
  "material": [
   {
-   "n": 48,
    "title": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0) — ص8 وص12",
    "topic": "",
-   "n_verified": false,
-   "doc": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0)"
+   "doc": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0)",
+   "source_unheld": true
   },
   {
-   "n": 48,
    "title": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) (ملكية عامة أمريكية) — الفصل 7 §7.1 ص13",
    "topic": "",
-   "n_verified": false,
-   "doc": "NIST IR 8356"
+   "doc": "NIST IR 8356",
+   "source_unheld": true
   }
  ],
  "topic": "",

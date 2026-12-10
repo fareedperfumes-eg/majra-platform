@@ -18,11 +18,10 @@
  ],
  "material": [
   {
-   "n": 18,
    "title": "كتاب شبكات الري والصرف — الباب الثالث: نظم التحكم ومنشآتها",
    "topic": "",
-   "n_verified": false,
-   "doc": "كتاب شبكات الري والصرف"
+   "doc": "كتاب شبكات الري والصرف",
+   "source_unheld": true
   }
  ],
  "topic": "ir-operation",
