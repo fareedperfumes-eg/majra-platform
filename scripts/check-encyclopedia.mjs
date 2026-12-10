@@ -718,7 +718,7 @@ for (const c of byTag["فجوة"]) {
 if (taggedBad.length && SOURCED) bad(4, "وسوم: " + taggedBad.slice(0, 8).join(" · ") + (taggedBad.length > 8 ? ` … و${taggedBad.length - 8}` : ""));
 // سجلّ «كود بلا صفحة»: استثناء مسمّى بسقف اتجاه واحد — ممنوع يزيد، ومسموح ينقص.
 const CODES_ONLY_FILE = path.join(process.cwd(), "docs/source-code-only.txt");
-const CODES_ONLY_MAX = 74;
+const CODES_ONLY_MAX = 14;
 const codesOnlyList = fs.existsSync(CODES_ONLY_FILE)
   ? fs.readFileSync(CODES_ONLY_FILE, "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(l => l.split("|")[0].trim())
   : [];

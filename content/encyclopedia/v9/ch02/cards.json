@@ -705,16 +705,18 @@
    "type": "concept",
    "title": "المياه الجوفية في دورة الماء",
    "body": "المياه الجوفية ليست خزانًا منفصلًا، بل جزء من دورة متصلة مع المطر والأنهار والبحار. فهم الدورة شرط لفهم أي مسألة محلية.",
-   "source_ref": "كود 41",
-   "note": "جزء ناقص فقط"
+   "source_ref": "كود 41 · ص 292",
+   "note": "جزء ناقص فقط",
+   "quote": "the almost limitless variety of chemicals that are now being released into the hydrologic cycle"
   },
   {
    "unit_id": "V9.2.100",
    "type": "concept",
    "title": "التجانس وعدم التجانس",
    "body": "الواقع دائمًا غير متجانس بدرجات، والسؤال هو: هل التغير مهم بالنسبة للمسألة؟ ومن هنا أن التبسيط إلى طبقة متجانسة مقبول في مسائل معينة ومرفوض في أخرى، بحسب الغرض.",
-   "source_ref": "كود 41",
-   "note": "جزء ناقص فقط"
+   "source_ref": "كود 41 · ص 309",
+   "note": "جزء ناقص فقط",
+   "quote": "this is questionable except in very homogeneous deposits"
   }
  ]
 }

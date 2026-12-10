@@ -22,6 +22,7 @@
 """
 import csv
 import glob
+import hashlib
 import json
 import os
 import re
@@ -143,7 +144,40 @@ def load_offsets():
     return by_code
 
 
-def find_pdf(name):
+_SHA_CACHE = {}
+
+
+def _sha_of(path):
+    if path in _SHA_CACHE:
+        return _SHA_CACHE[path]
+    h = hashlib.sha256()
+    try:
+        with open(path, "rb") as f:
+            for chunk in iter(lambda: f.read(1 << 20), b""):
+                h.update(chunk)
+    except Exception:
+        _SHA_CACHE[path] = None
+        return None
+    _SHA_CACHE[path] = h.hexdigest()
+    return _SHA_CACHE[path]
+
+
+def find_pdf_by_sha(sha):
+    """الملف اللي المانيفست بيشاور عليه بالبصمة — مش أول ملف بيلاقيه بالكود.
+    لو الوثيقة ليها أكتر من طبعة على الجهاز، ده اللي بيمنع قراءة الطبع الغلط."""
+    sha = str(sha or "").strip().lower()
+    if not sha:
+        return None
+    for d in PDF_DIRS:
+        if not os.path.isdir(d):
+            continue
+        for p in glob.glob(os.path.join(d, "*.pdf")):
+            if _sha_of(p) == sha:
+                return p
+    return None
+
+
+def find_pdf(name, sha=None):
     if not name:
         return None
     base = os.path.basename(str(name).strip())
@@ -272,7 +306,7 @@ def main(selftest=False):
             for r in rows:
                 off = _int(ar_digits(r.get("offset") or 0)) or 0
                 pf = _int(ar_digits(r.get("page_from") or 0))
-                pdf = find_pdf(r.get("file") or "")
+                pdf = find_pdf_by_sha(r.get("file_sha256")) or find_pdf(r.get("file") or "")
                 if not pdf or not pf:
                     continue
                 t = page_text(pdf, max(1, pf + off))
@@ -347,7 +381,7 @@ def main(selftest=False):
                         if _chap_no(cand) == str(chap_no):
                             r2 = cand
                             break
-                pdf2 = find_pdf(r2.get("file") or "") if r2 else None
+                pdf2 = (find_pdf_by_sha(r2.get("file_sha256")) or find_pdf(r2.get("file") or "")) if r2 else None
                 if not pdf2:
                     continue
                 off2 = _int(ar_digits(r2.get("offset") or 0)) or 0
