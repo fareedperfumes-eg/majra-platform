@@ -97,6 +97,9 @@ for (const dir of vols) {
       }
       if (seen.has(c.unit_id)) fail(`${where}: unit_id مكرر ${c.unit_id}`);
       seen.add(c.unit_id);
+      // قرار المالك (١٠ ديسمبر ٢٠٢٦): بطاقة `hidden: true` (ملاحظة تدقيق) أو `merged_into`
+      // (اندمجت في غيرها) تفضل في المحتوى للتدقيق، ومبتنشرش على المنصة. البطاقة بتتحقق فوق عادي.
+      if (c.hidden === true || c.merged_into) continue;
       const unk = unknownTokens(c.body);
       if (unk.length) fail(`${where}: توكن مش معروف ${unk.join(" · ")} — الرقم المحسوب بيتكتب {{…}}، والتوكن الغلط ميطلعش حرفيًا على الصفحة`);
       pub.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, derivation: c.derivation || undefined, duplicate_of: c.duplicate_of ? String(c.duplicate_of).trim() : undefined });

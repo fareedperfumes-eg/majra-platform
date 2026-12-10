@@ -13,14 +13,16 @@
    "title": "المراحل الأربع",
    "body": "كل دراسة جوفية تمر بأربع مراحل: التخطيط، ثم جمع البيانات والعمل الميداني، ثم التحليل، ثم إعداد التقرير. الترتيب ليس شكلياً: كل مرحلة تنتج مدخلات اللي بعدها.",
    "source_ref": "كود 104 · ص 29",
-   "figure": "V9_F14.svg"
+   "figure": "V9_F14.svg",
+   "quote": "Most ground-water investigations proceed in four stages: Planning, Data collection and field work, Data analysis, Report preparation"
   },
   {
    "unit_id": "V9.4.002",
    "type": "rule",
    "title": "الغرض يحدد الحجم",
    "body": "بئر منزلي واحد قد يحتاج يوماً أو يومين من الاستطلاع السريع، وتخفيض منسوب حفرة محدودة قد يحتاج آبار اختبار واختبار ضخ بأسابيع إلى أشهر، ومناطق واسعة معقدة قد تحتاج أشهراً إلى سنوات.",
-   "source_ref": "كود 104 · ص 30"
+   "source_ref": "كود 104 · ص 30",
+   "quote": "The location of a single small well may require only a cursory reconnaissance of an area and an examination of a few existing wells, all of which may be accomplished in a day or two"
   },
   {
    "unit_id": "V9.4.003",
@@ -34,14 +36,16 @@
    "type": "rule",
    "title": "خطة الدراسة",
    "body": "التخطيط ينتهي بوثيقة تحدد المهام كلها: العمل الميداني المطلوب، وحجم منطقة الدراسة، والجدول الزمني، ومستوى الدراسة، والمشاكل الخاصة كالتصاريح والوصول والمواد الخطرة.",
-   "source_ref": "كود 104 · ص 45"
+   "source_ref": "كود 104 · ص 45",
+   "quote": "To complete the planning stage, a plan of study (POS) that defines all of the tasks that will need to be completed to produce the final product should be written"
   },
   {
    "unit_id": "V9.4.005",
    "type": "rule",
    "title": "المقايضة بين المثالي والمتاح",
    "body": "العمل الميداني محكوم بالبيانات المطلوبة فعلاً، وبالأفراد والمعدات والتمويل والوصول. وفي الغالب لا بد من مقايضة، ولذلك يجب أن يكون المخطط واضحاً في ما هو ضروري فعلاً للإجابة على السؤال.",
-   "source_ref": "كود 104 · ص 47"
+   "source_ref": "كود 104 · ص 47",
+   "quote": "Equipment needs and availability must be considered. Choices often must be made between methods which have different strengths and weaknesses … Funding almost always imposes restraints on the amount and type of data that can be obtained"
   },
   {
    "unit_id": "V9.4.006",
@@ -62,7 +66,8 @@
    "type": "number",
    "title": "أرقام من المصدر · الزمن",
    "body": "تقديرات المصدر لزمن الدراسة: بئر صغير يومان، تخفيض منسوب حفرة محدودة أسابيع إلى أشهر، ومناطق واسعة معقدة أشهر إلى سنوات.",
-   "source_ref": "كود 104 · ص 30"
+   "source_ref": "كود 104 · ص 30",
+   "quote": "Investigations leading to dewatering of an excavation of limited size may require one or more test wells and a pumping test, which usually can be completed in several weeks to several months"
   },
   {
    "unit_id": "V9.4.009",
@@ -174,21 +179,24 @@
    "type": "concept",
    "title": "التقرير النهائي",
    "body": "بعد الميدان: مراجعة نهائية للبيانات، ثم ملخص مكتوب للعمل الميداني، ثم تقرير يجمع البيانات ونتائج تحليلها والخرائط والأشكال والجداول المساندة.",
-   "source_ref": "كود 104 · ص 31"
+   "source_ref": "كود 104 · ص 31",
+   "quote": "Upon completion of the field investigations and data collection, a final review of the data should be conducted and a written summary of the field investigations should be prepared"
   },
   {
    "unit_id": "V9.4.025",
    "type": "concept",
    "title": "ما تقيسه الجيوفيزياء",
    "body": "الطرق الجيوفيزيائية تحدد خصائص فيزيائية للمواد تحت السطح من قياسات على السطح أو في البئر: المرونة، والمقاومية الكهربائية، والكثافة، والقابلية المغناطيسية، والنشاط الإشعاعي.",
-   "source_ref": "كود 104 · ص 111"
+   "source_ref": "كود 104 · ص 111",
+   "quote": "Geophysical investigations involve determining physical properties of subsurface materials by analyzing measurements made on or above the ground surface or in a borehole"
   },
   {
    "unit_id": "V9.4.026",
    "type": "concept",
    "title": "سطحية وبئرية",
    "body": "الطرق السطحية تُقاس بأجهزة على السطح أو فوقه، وطرق البئر تُقاس بأداة تُنزل في الثقب، إما وهي ثابتة أو وهي تتحرك باستمرار.",
-   "source_ref": "كود 104 · ص 111"
+   "source_ref": "كود 104 · ص 111",
+   "quote": "Surface methods are performed by making measurements with instruments that are placed on the ground surface, carried above the ground, or in a few cases towed behind an airplane. Borehole methods involve making measurements with a tool that is lowered into a borehole"
   },
   {
    "unit_id": "V9.4.027",
@@ -196,28 +204,32 @@
    "title": "الهدف يقود الطريقة",
    "body": "جدول ٤-١ في المصدر يربط كل هدف بطرق تصلح له: شكل الصخر الأساسي، والطباقية، والصدوع الإقليمية، ومناطق الشقوق المحلية، والتسرب والسريان، وسطح الماء، والمسامية، والكثافة، ونسبة الطين، وملوحة الماء النسبية.",
    "source_ref": "كود 104 · ص 112",
-   "figure": "V9_F16.svg"
+   "figure": "V9_F16.svg",
+   "quote": "Table 4-1.—Examples of geologic/hydrologic targets and geophysical methods that may be applicable for each target"
   },
   {
    "unit_id": "V9.4.028",
    "type": "rule",
    "title": "ثلاثة أهداف وأمثلتها",
    "body": "سطح الماء: انكسار أو انعكاس سيزمي، أو مقاومية كهربائية، أو كهرومغناطيسية. شكل الصخر الأساسي: انكسار أو انعكاس، أو مقاومية، أو كهرومغناطيسية، أو مغناطيسية، أو جاذبية. التسرب والسريان: الجهد الذاتي وتسجيل الحرارة والعدادات.",
-   "source_ref": "كود 104 · ص 112"
+   "source_ref": "كود 104 · ص 112",
+   "quote": "Top of water table: Seismic refraction or reflection, electrical resistivity, EM · Bedrock configuration: Seismic refraction or reflection, electrical resistivity, EM, magnetics, gravity"
   },
   {
    "unit_id": "V9.4.029",
    "type": "rule",
    "title": "عوامل الاختيار الأربعة",
    "body": "اختيار الطريقة يعتمد على الهدف، ومساحة المسح، والعمق المطلوب، ودرجة التفصيل المطلوبة. تغيير أي عامل قد يغيّر الطريقة كلها.",
-   "source_ref": "كود 104 · ص 111"
+   "source_ref": "كود 104 · ص 111",
+   "quote": "The most appropriate technique for a particular problem depends on several factors, including the objective, or targeting, of the survey, the size of the survey area, the required depth of investigation, and the degree of detail desired"
   },
   {
    "unit_id": "V9.4.030",
    "type": "rule",
    "title": "الجيوفيزياء تقلل الحفر لا تلغيه",
    "body": "المسح الجيوفيزائي قد يقلل عدد الثقوب المطلوبة ويكلفة الدراسة كلها، لكنه يعطي خصائص فيزيائية تحتاج معايرة بما يُرى في الحفر والعينات.",
-   "source_ref": "كود 104 · ص 111"
+   "source_ref": "كود 104 · ص 111",
+   "quote": "Geophysical surveys may reduce drilling requirements and overall costs of a ground-water investigation"
   },
   {
    "unit_id": "V9.4.031",
@@ -239,7 +251,8 @@
    "title": "كيف تُقاس",
    "body": "يُرسَل تيار كهربائي بشدة معلومة إلى الأرض بين زوج من الأقطاب، ويُقاس فرق الجهد الناتج بين زوج آخر من الأقطاب، ومن الاثنين تُحسب المقاومية الظاهرية للمواد تحت السطح.",
    "source_ref": "كود 104 · ص 114",
-   "figure": "V9_F15.svg"
+   "figure": "V9_F15.svg",
+   "quote": "These methods involve sending an electric current of known intensity into the ground through a pair of electrodes and measuring the resulting electric potential (voltage) between another pair of electrodes. Apparent resistivities of subsurface materials are then computed"
   },
   {
    "unit_id": "V9.4.034",
@@ -253,14 +266,16 @@
    "type": "rule",
    "title": "ما الذي يحدد مقاومية المادة",
    "body": "التيار في الصخر أو التربة الخالية من الطين يحمله أيونات الماء في المسام. لذلك المقاومية تحددها المسامية والنفاذية ودرجة التشبع وملوحة ماء المسام، لا نوع الحبيبات وحده.",
-   "source_ref": "كود 104 · ص 114–115"
+   "source_ref": "كود 104 · ص 114–115",
+   "quote": "Almost all of the electric current passing through rock or clay-free soil is carried by ions in the pore fluid. Hence, the electrical resistivity of such a material is determined largely by its porosity, permeability, degree of saturation, and the salinity of the pore fluid"
   },
   {
    "unit_id": "V9.4.036",
    "type": "rule",
    "title": "اتجاه العلاقة",
    "body": "زيادة أي من هذه الخصائص (المسامية، النفاذية، التشبع، الملوحة) تقلل المقاومية. ودرجة التماسك وتوزيع الحبيبات يؤثران بشكل غير مباشر عبر المسامية والنفاذية.",
-   "source_ref": "كود 104 · ص 115"
+   "source_ref": "كود 104 · ص 115",
+   "quote": "An increase in any of these properties decreases the resistivity of the soil or rock. The degree of compaction and the grain size distribution indirectly affect the resistivity by changing the porosity and permeability"
   },
   {
    "unit_id": "V9.4.037",
@@ -268,7 +283,7 @@
    "title": "الطين يقلب الصورة",
    "body": "وجود معادن الطين يقلل المقاومية بشدة بسبب التوصيل الكهربائي العالي على سطوح حبيبات الطين. فطبقة طينية قد تُقرأ كطبقة مالحة، والعكس.",
    "source_ref": "كود 104 · ص 115",
-   "quote": "The presence of clay minerals greatly reduces the resistivity of a material because of high electrical conductivity along the surfaces of clay particles. … Hence, to determine which factor is affecting the resistivity in a particular area, other geological or geophysical information is required."
+   "quote": "The presence of clay minerals greatly reduces the resistivity of a material because of high electrical conductivity along the surfaces of clay particles"
   },
   {
    "unit_id": "V9.4.038",
@@ -276,7 +291,7 @@
    "title": "الحرارة عامل إضافي",
    "body": "ارتفاع الحرارة يقلل المقاومية لأنه يقلل لزوجة ماء المسام فتزيد حركة الأيونات. لذلك لا تُقارن قراءات من أعماق مختلفة الحرارة بلا حساب.",
    "source_ref": "كود 104 · ص 115",
-   "quote": "Increasing temperature decreases the resistivity by lowering the viscosity of the pore fluid and thereby increasing the mobility of the ions.",
+   "quote": "Increasing temperature decreases the resistivity by lowering the viscosity of the pore fluid and thereby increasing the mobility of the ions",
    "quote2": "Changes in resistivity within a survey area may be caused by any combination of the above factors. Hence, to determine which factor is affecting the resistivity in a particular area, other geological or geophysical information is required."
   },
   {
@@ -298,35 +313,40 @@
    "type": "rule",
    "title": "السبر الكهربائي العمودي",
    "body": "في السبر العمودي تُبعد الأقطاب تدريجياً في موقع واحد، فيتعمق التيار أكثر فأكثر. الناتج منحنى مقاومية ظاهرية مقابل تباعد الأقطاب، يُنمذج إلى توزيع مقاومية مع العمق في بعد واحد.",
-   "source_ref": "كود 104 · ص 115"
+   "source_ref": "كود 104 · ص 115",
+   "quote": "This type of survey measures apparent resistivity values at one location. The electrodes are moved farther and farther apart, and as a result, the electric current penetrates progressively deeper into the subsurface"
   },
   {
    "unit_id": "V9.4.042",
    "type": "rule",
    "title": "البروفايل الكهربائي",
    "body": "البروفايل يقيس على طول خط، وبتباعدات مختلفة يحصل على مقاطع مقاومية لنطاقات أعماق مختلفة. تُعرض عادةً في صورة pseudosection بعمق متزايد.",
-   "source_ref": "كود 104 · ص 115"
+   "source_ref": "كود 104 · ص 115",
+   "quote": "The electrical profiling survey measures apparent resistivity values along the length of a survey line. By using different electrode spacings, apparent resistivity profiles representing different depth ranges are obtained"
   },
   {
    "unit_id": "V9.4.043",
    "type": "rule",
    "title": "pseudosection ليست مقطعاً",
    "body": "الـpseudosection تمثيل لعدة بروفايلات مقاومية ظاهرية، وليست مقطعاً حقيقياً للطبقات. المقطع الحقيقي يُبنى بنمذجة بيانات المقاومية الظاهرية.",
-   "source_ref": "كود 104 · ص 115–116"
+   "source_ref": "كود 104 · ص 115–116",
+   "quote": "The resistivities are normally presented in a pseudosection format … A cross section of material resistivities can be constructed by modeling the apparent resistivity data in the pseudosection"
   },
   {
    "unit_id": "V9.4.044",
    "type": "rule",
    "title": "التقييد بسبر واحد",
    "body": "في العادة تُستخدم نتيجة سبر عمودي واحد على الأقل لتقييد عملية النمذجة، لأن السبر يعطي توزيعاً رأسياً أدق من البروفايل.",
-   "source_ref": "كود 104 · ص 116"
+   "source_ref": "كود 104 · ص 116",
+   "quote": "Results from at least one VES are often used to constrain the modeling process"
   },
   {
    "unit_id": "V9.4.045",
    "type": "rule",
    "title": "أيهما أقوى",
    "body": "البروفايل مخصص للتباين الجانبي ودقته الرأسية أضعف، والسبر مخصص للتباين الرأسي. الاختيار يتبع السؤال: امتداد طبقة أم تغيّر جانبي.",
-   "source_ref": "كود 104 · ص 116"
+   "source_ref": "كود 104 · ص 116",
+   "quote": "The profiling survey method is used to investigate lateral changes in resistivity and has poorer vertical resolution than VES"
   },
   {
    "unit_id": "V9.4.046",
@@ -340,7 +360,8 @@
    "type": "mistake",
    "title": "تفسير pseudosection كطبقات",
    "body": "ما يُشاع: ما تراه في الـpseudosection هو شكل الطبقات.\nالصحيح: هي مقاومية ظاهرية مرسومة عند نقاط قياس، وتحويلها إلى طبقات يحتاج نمذجة مع افتراضات وتقييد بسبر أو بئر.",
-   "source_ref": "كود 104 · ص 115–116"
+   "source_ref": "كود 104 · ص 115–116",
+   "quote": "A cross section of material resistivities can be constructed by modeling the apparent resistivity data in the pseudosection"
   },
   {
    "unit_id": "V9.4.048",
@@ -355,7 +376,8 @@
    "type": "concept",
    "title": "التوليد والاستقبال",
    "body": "الطاقة السيزمية تُولَّد بمطرقة كبيرة أو هزاز ميكانيكي أو متفجرات، وتُستقبل بجيوفونات تُثبت على السطح بمسافات متساوية على خط مستقيم عادةً.",
-   "source_ref": "كود 104 · ص 113"
+   "source_ref": "كود 104 · ص 113",
+   "quote": "The seismic energy is normally generated with either a large sledge hammer, a mechanical vibrator, or an explosive source"
   },
   {
    "unit_id": "V9.4.050",
@@ -412,14 +434,16 @@
    "type": "concept",
    "title": "مبدأ الكهرومغناطيسية",
    "body": "لا يُحقن تيار في الأرض مباشرة: حقل مغناطيسي أولي يُستحث أو يكون موجوداً، فيولّد تياراً في تحت السطح، وهذا التيار يولّد حقلاً ثانوياً يُقاس على السطح. تغيّر الحقل الثانوي يدل على تغيّر المقاومية.",
-   "source_ref": "كود 104 · ص 116–117"
+   "source_ref": "كود 104 · ص 116–117",
+   "quote": "A (primary) magnetic field is either actively induced or passively existing in the subsurface, causing an electric current to flow. This subsurface electric current induces a secondary magnetic field that is measured at or above the ground surface"
   },
   {
    "unit_id": "V9.4.058",
    "type": "rule",
    "title": "مزايا EM على المقاومية",
    "body": "EM يقيس نفس الأهداف التي تقيسها المقاومية لكن بلا حقن تيار، ودقته الجانبية أفضل من البروفايل الكهربائي، لذلك يصلح لتحديد الصدوع الشديدة الميل ومناطق الشقوق.",
-   "source_ref": "كود 104 · ص 117–118"
+   "source_ref": "كود 104 · ص 117–118",
+   "quote": "EM methods are applied to the same types of targets as resistivity methods … These EM techniques give better lateral resolution than electrical resistivity profiling methods"
   },
   {
    "unit_id": "V9.4.059",
@@ -434,7 +458,8 @@
    "type": "rule",
    "title": "الكهرومغناطيسية في النطاق الزمني",
    "body": "في TDEM تُفرش حلقة مربعة على السطح، ويوضع ملف استقبال في مركزها. يُقطع التيار فتتولد تيارات دوامية تنتشر أعمق مع الوقت ويضمحل حقلها الثانوي، وشكل الاضمحلال يدل على تغيّر المقاومية مع العمق.",
-   "source_ref": "كود 104 · ص 118"
+   "source_ref": "كود 104 · ص 118",
+   "quote": "A square transmitting loop is laid on the ground surface, and a smaller receiver coil is placed in the center of the transmitting loop"
   },
   {
    "unit_id": "V9.4.061",
@@ -448,7 +473,8 @@
    "type": "rule",
    "title": "المغناطيسية",
    "body": "قياس شدة المجال المغناطيسي الأرضي براً أو جواً يعطي تقديراً نوعياً لعمق الصخر الأساسي ووجود التراكيب كالسدود والقواطع والصدوع. ميزتها السرعة وقلة الكلفة، وتُستخدم أيضاً لكشف المعادن المدفونة التي تُفسد نتائج المسح الكهربائي.",
-   "source_ref": "كود 104 · ص 119"
+   "source_ref": "كود 104 · ص 119",
+   "quote": "Analysis of the profiles or contour map indicates qualitatively the relative depths to bedrock and the presence of structural features such as dikes, sills, or faults"
   },
   {
    "unit_id": "V9.4.063",

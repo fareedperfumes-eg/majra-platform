@@ -1351,7 +1351,10 @@ const chOrder = isApx
   : (mapCh && mapCh.order ? mapCh.order : parseInt(chSlug.replace(/^ch/, ""), 10));
 const PREFIX = `V${volManifest.volume}.${chOrder}`;
 const seqBad = cards.filter((c, i) => c.unit_id !== `${PREFIX}.${String(i + 1).padStart(3, "0")}`).map(c => c.unit_id);
-const shortBody = cards.filter(c => { const b = String(c.body || "").trim(), t = String(c.title || "").trim(); return !t || !b || b.length < 25; }).map(c => c.unit_id);
+// قرار المالك (١٠ ديسمبر ٢٠٢٦): بطاقة `hidden: true` أو `merged_into` مش بتنشر، ومتنها مقصود
+// يكون قصير (ملاحظة تدقيق أو «اندمجت مع …»). البند بيتطبق على المنشور بس.
+const published = cards.filter(c => c.hidden !== true && !c.merged_into);
+const shortBody = published.filter(c => { const b = String(c.body || "").trim(), t = String(c.title || "").trim(); return !t || !b || b.length < 25; }).map(c => c.unit_id);
 const titles = cards.map(c => c.title);
 const dupTitles = [...new Set(titles.filter((t, i) => titles.indexOf(t) !== i))];
 const objectives = cards.filter(c => /أهداف التعلم/.test(c.title)).map(c => c.unit_id);
