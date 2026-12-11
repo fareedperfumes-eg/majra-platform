@@ -527,7 +527,9 @@ def is_single_sentence(q, page):
         return False
     # «مش مقطوع» = الطرفين موجودين على الصفحة بنفس الترتيب. المرجع المفكوك دقته ٩٩.٦٨٪،
     # فمش بنطلب كل كلمة تحمل نفس الحروف — الطرفين هما الإثبات.
-    pq, pp = _flat(norm(q)), _flat(norm(page))
+    # تطبيع ليجاتشر لا/لأ زي المطابقة: «ملامستها» في البطاقة = «مالمستها» في الطبقة،
+    # وإلا بنرفض اقتباس صح. lam_norm بيطبّع العيب ده بس ومش بيتساهل في حرف تاني.
+    pq, pp = _flat(lam_norm(norm(q))), _flat(lam_norm(norm(page)))
     words = pq.split()
     if not words:
         return False
