@@ -38,6 +38,28 @@ QUOTE_FORMS = {"short_item", "long_sentence", "printed_caption"}
 AR = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 
 
+def load_ledger(repo):
+    """docs/card-id-ledger.csv هو المرجع الوحيد لأرقام C-0xxx (قرار المالك ١١ ديسمبر ٢٠٢٦)."""
+    p = os.path.join(repo, "docs/card-id-ledger.csv")
+    out = {}
+    if not os.path.exists(p):
+        return out
+    with open(p, encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            cid = str(r.get("card_id") or "").strip()
+            if cid:
+                out.setdefault(cid, r)
+    return out
+
+
+def ledger_owner(ledger, cid):
+    """None = مش في السجل (جديد) · "" = متخصّص ولسه ما اتطبّقش · «V10.x.yyy» = مصادمة."""
+    r = ledger.get(str(cid or "").strip())
+    if r is None:
+        return None
+    return str(r.get("unit_id") or "").strip()
+
+
 # حدود الأبواب مفتاحها الكود، مش الصفحة لوحدها.
 # قرار المالك ١١ ديسمبر ٢٠٢٦: الحدود دي حدود كود ٠٢. لما الأداة كانت بتقرا الصفحة
 # من غير الكود، أي ملف من كود تاني كان بيتوزّع على باب ١ بصمت — والبوابة مش هتشوفه
@@ -95,13 +117,42 @@ def page_of(ref):
     return int(m.group(1).translate(AR)) if m else None
 
 
+def selftest_ids(ledger):
+    """اختبار فشل مقصود: رقم مستخدم في الشجرة بيترفض، والجديد والرقم المتخصّص لسه ما اتطبّقش بيعدّوا."""
+    cases = [
+        ("C-0885", True, "رقم بيت بطاقة كود ٠٢ (V10.4.004)"),
+        ("C-9999", False, "رقم جديد مش في السجل"),
+    ]
+    allocated = [k for k, r in ledger.items() if not str(r.get("unit_id") or "").strip()]
+    if allocated:
+        cases.append((allocated[0], False, "رقم متخصّص للدفعة ولسه ما اتطبّقش"))
+    fails = []
+    for cid, should_refuse, why in cases:
+        got = bool(ledger_owner(ledger, cid))
+        print("%s %s → %s (%s)" % ("✓" if got == should_refuse else "✗", cid, "مرفوض" if got else "بيعدّي", why))
+        if got != should_refuse:
+            fails.append(cid)
+    if not allocated:
+        print("· مفيش رقم متخصّص غير مطبَّق في السجل — الحالة التالتة مااتقاستش")
+    if fails:
+        print("RESULT: FAIL — حراسة السجل غلط في %s" % fails)
+        return 1
+    print("RESULT: OK — الحراسة بترفض المصادمة وبتعدّي الجديد")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("csv")
+    ap.add_argument("csv", nargs="?")
     ap.add_argument("--repo", default="/downloads/majra-platform")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--volume", default="v10", help="مجلد الموسوعة اللي الدفعة تروح له (v10 افتراضي)")
+    ap.add_argument("--selftest-ids", action="store_true", help="اختبار فشل مقصود لحراسة السجل")
     a = ap.parse_args()
+
+    LEDGER = load_ledger(a.repo)
+    if a.selftest_ids:
+        return selftest_ids(LEDGER)
 
     V = os.path.join(a.repo, "content/encyclopedia", a.volume)
     man_path = os.path.join(V, "manifest.json")
@@ -134,6 +185,13 @@ def main():
         code = str(r.get("code") or "").strip() or (_m.group(1) if _m else "")
         if not cid:
             problems.append("صف بلا card_id")
+            continue
+        owner = ledger_owner(LEDGER, cid)
+        if owner:
+            # عيب الأداة اللي كشفته دفعة كود ٠٥: كانت بتولّد معرّفات من غير ما تسأل السجل،
+            # فطلع صفّين (C-0885 · C-0886) بأرقام بتاعة بطاقات كود ٠٢.
+            problems.append("%s: الرقم مسجّل في السجل لبطاقة تانية (%s) — مصادمة معرّف، الصف مش هيتطبّق"
+                            % (cid, owner))
             continue
         if cid in have:
             skipped.append((cid, have[cid][1]))
