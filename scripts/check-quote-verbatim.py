@@ -631,6 +631,7 @@ def main(selftest=False):
     dia_hits = 0
     short_item_hits = 0
     long_hits = 0
+    caption_hits = 0
     default_len_hits = 0
     len_bad = []
     period_bad = []
@@ -789,7 +790,13 @@ def main(selftest=False):
                 else:
                     legacy_len += 1
                     rule_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'}"))
-            pend = ends_ok(kind, qtxt, hit_page)
+            # printed_caption: تعليق شكل/جدول مطبوع — مش جملة، ومش لازم ينتهي بنقطة.
+            # النوع ده وحده بيتخطى شرط آخر محرف (قرار الفاضل ١١ ديسمبر ٢٠٢٦).
+            if str(c.get('type') or '').strip() == 'printed_caption':
+                caption_hits += 1
+                pend = 'period'
+            else:
+                pend = ends_ok(kind, qtxt, hit_page)
             if pend == "comma_ok":
                 comma_ok += 1
             elif pend == "no_period":
@@ -819,6 +826,7 @@ def main(selftest=False):
           + (f" — {[u for u, _k in skeleton_hits[:8]]}" if skeleton_hits else ""))
     print(f"اقتباس مقروء بصريًا (خارج طبقة النص): {len(visual_qv)}"
           + (f" — {[u for u, _k, _n in visual_qv]}" if visual_qv else ""))
+    print(f"تعليق شكل/جدول مطبوع (printed_caption، معفى من آخر محرف): {caption_hits}")
     print(f"مراجعة بصرية مسجّلة: {len(visual_ok)}"
           + (f" — {[u for u, _k, _v in visual_ok[:8]]}" if visual_ok else ""))
     print(f"نهاية بنقطة: ends_no_period={ends_no_period} · short_item_comma_ok={comma_ok}"
