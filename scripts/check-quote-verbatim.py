@@ -766,7 +766,12 @@ def main(selftest=False):
             kind = str(c.get("quote_form") or c.get("source_kind") or "").strip()
             new_flow = bool(kind) or str(c.get("type") or "").strip() == "derived"
             verdict = ""
-            if nwords < QMIN_WORDS:
+            is_caption = str(c.get('type') or '').strip() == 'printed_caption'
+            if nwords < QMIN_WORDS and is_caption:
+                # تعليق الشكل/الجدول مش جملة: حدّ الـ٦ كلمات مش منطبق عليه (قرار الفاضل ١١ ديسمبر ٢٠٢٦).
+                caption_hits += 1
+                default_len_hits += 0
+            elif nwords < QMIN_WORDS:
                 if (kind == "short_item" and nwords >= QMIN_SHORT_ITEM
                         and ends_sentence(qtxt, hit_page) and has_item_number(qtxt, hit_page)):
                     short_item_hits += 1
