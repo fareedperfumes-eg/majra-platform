@@ -2,6 +2,7 @@
 
 import { richText } from "@/components/series/RichText";
 import { ar } from "@/lib/ar";
+import { dirSign } from "@/lib/bidi";
 import { formatClock } from "@/lib/format";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -164,7 +165,7 @@ export function EpisodeCards({ id, n, title, idea, durationS, seriesTitle, block
     const dy = e.clientY - s.y;
     const dt = Date.now() - s.t;
     if (Math.abs(dx) >= SWIPE_MIN && Math.abs(dx) > Math.abs(dy)) {
-      go(dx < 0 ? 1 : -1);
+      go(dirSign() * (dx < 0 ? 1 : -1));
       return;
     }
     if (!wasDrag && Math.abs(dx) < TAP_MAX && Math.abs(dy) < TAP_MAX && dt < 600 && !last) go(1);

@@ -48,3 +48,18 @@ export function iso(text: string): ReactNode {
   if (last < text.length) out.push(text.slice(last));
   return out;
 }
+
+/** إشارة الاتجاه للسحب باللمس.
+ *
+ * قرار المالك ١١ ديسمبر ٢٠٢٦: أي تفاعل بيقرا إحداثيات فيزيائية (clientX · pageX · deltaX)
+ * لازم يعدّي على dirSign. في RTL «التالي» على شمال القارئ، فالسحب لليسار لازم يبقى
+ * «السابق» — من غير القلبة دي المستخدم بيسحب في الاتجاه الطبيعي وبيطلع له الكارت الغلط.
+ * الأنيميشن مش داخل هنا: :dir(rtl) في globals.css بيتعامل مع الاتجاه بنفسه.
+ */
+export function dirSign(): 1 | -1 {
+  if (typeof document === "undefined") return 1;
+  const d =
+    document.documentElement.getAttribute("dir") ||
+    getComputedStyle(document.documentElement).direction;
+  return String(d).toLowerCase().startsWith("rtl") ? -1 : 1;
+}

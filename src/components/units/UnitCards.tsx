@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ar } from "@/lib/ar";
+import { dirSign } from "@/lib/bidi";
 import type { UnitCard } from "@/data/cards";
 
 const TYPE_AR: Record<string, string> = {
@@ -112,7 +113,7 @@ export function UnitCards({ code, cards }: { code: string; cards: UnitCard[] }) 
     const dx = e.clientX - s.x;
     const dt = Date.now() - s.t;
     if (Math.abs(dx) >= SWIPE_MIN) {
-      go(dx < 0 ? 1 : -1);
+      go(dirSign() * (dx < 0 ? 1 : -1));
       return;
     }
     if (Math.abs(dx) <= TAP_MAX && dt <= 600) go(1);

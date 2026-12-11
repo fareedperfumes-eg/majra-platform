@@ -16,7 +16,7 @@ export const GOV_ROWS = 469;
 // الصف: code · old_value · new_value · reason · source_url · date
 export const CORR_FILE = "docs/license-governor-corrections.csv";
 // sha256(بايتات الحاكم + بايتات التصحيحات)
-export const GOV_COMBINED_SHA256 = "d683ef4392a37e39e6e1718c68e1d7f1ff1813332e460c135136f19123e29251";
+export const GOV_COMBINED_SHA256 = "aad5d796049fb02acbd36fade45c8a935a2f8cda7258749ecf089f5c7f660ce9";
 
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
 export const PUBLISH_SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "مملوك (عملنا)"]);
