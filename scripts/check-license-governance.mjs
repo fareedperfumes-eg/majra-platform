@@ -16,6 +16,9 @@ if (!fs.existsSync(path.join(root, "docs/license-governor-464.csv"))) notMeasure
 const gov = loadGovernance(root);
 line(`الحاكم: ${path.relative(root, gov.path)} · ${gov.rows} صف · ${gov.byCode.size} كود بعد الطي · بصمة ${gov.shaOk ? "OK" : "مش مطابقة"}`);
 if (!gov.shaOk) { fail += 1; line(`FAIL ٠. بصمة الحاكم اتغيرت (${gov.sha}) — سجّل البصمة الجديدة في scripts/lib/license-governance.mjs بعد مراجعة الفرق`); }
+line(`تصحيحات فوق الحاكم: ${gov.corrections.length} صف · مطبّقة ${gov.corrApplied.length} · قديمة ${gov.corrStale.length} · بصمة الحاكم+التصحيحات ${gov.combinedOk ? "OK" : "مش مطابقة"}`);
+if (!gov.combinedOk) { fail += 1; line(`FAIL ٠ب. بصمة الحاكم+التصحيحات مش مطابقة (${gov.combined}) — حدّث GOV_COMBINED_SHA256 بعد مراجعة الفرق`); }
+if (gov.corrStale.length) { fail += 1; line(`FAIL ٠ج. تصحيح قديم: ${gov.corrStale.map((x) => `${x.code} متوقع «${x.expected}» ولقى «${x.found}»`).join(" · ")}`); }
 
 line(`قاعدة الطي: (code,file) · أكواد بعدة ملفات ${gov.dupCodes} (${gov.dupRows} صف زيادة) · تعارض نفس الملف ${gov.conflicts.length}`);
 if (gov.conflicts.length) {

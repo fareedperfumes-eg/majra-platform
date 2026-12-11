@@ -10,6 +10,14 @@ export const GOV_FILE = "docs/license-governor-464.csv";
 export const GOV_SHA256 = "95eb7aa494fdc788b56a159b03096bdefc0dd988bd1d8f4730178f93b49d468c";
 export const GOV_ROWS = 469;
 
+// طبقة التصحيح (قرار المالك ١١ ديسمبر ٢٠٢٦): الحاكم مربوط ببصمة، فلو فيه صف غلط
+// الخيارات كلها وحشة — تعدّله فتقَع البصمة، أو تسيبه فيفضل الغلط للأبد. الحل سجل
+// تصحيحات فوقه، والبصمة تغطي الاتنين مع بعض فالرقم لسه قابل لإعادة الإنتاج.
+// الصف: code · old_value · new_value · reason · source_url · date
+export const CORR_FILE = "docs/license-governor-corrections.csv";
+// sha256(بايتات الحاكم + بايتات التصحيحات)
+export const GOV_COMBINED_SHA256 = "d683ef4392a37e39e6e1718c68e1d7f1ff1813332e460c135136f19123e29251";
+
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
 export const PUBLISH_SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "مملوك (عملنا)"]);
 
@@ -112,8 +120,29 @@ export function loadGovernance(root = process.cwd()) {
     mixed.get(code).set(cls, (mixed.get(code).get(cls) || 0) + 1);
   }
   for (const [code, n] of perCode) if (n > 1) dupCodes += 1;
+
+  // تطبيق التصحيحات بالترتيب فوق الحاكم.
+  const corrPath = path.join(root, CORR_FILE);
+  const corrections = [], corrApplied = [], corrStale = [];
+  if (fs.existsSync(corrPath)) {
+    const { rows: crow } = readCsvObjects(fs.readFileSync(corrPath, "utf8"));
+    for (const c of crow) {
+      const code = String(c.code || "").trim();
+      const from = String(c.old_value || "").trim();
+      const to = String(c.new_value || "").trim();
+      if (!code || !to) continue;
+      corrections.push({ code, from, to, reason: String(c.reason || "").trim(), source_url: String(c.source_url || "").trim(), date: String(c.date || "").trim() });
+      const cur = byCode.get(code);
+      if (cur !== from) { corrStale.push({ code, expected: from, found: cur ?? "(بلا صف)", to }); continue; }
+      byCode.set(code, to);
+      rawByCode.set(code, to);
+      corrApplied.push({ code, from, to });
+    }
+  }
+  const corrSha = fs.existsSync(corrPath) ? crypto.createHash("sha256").update(fs.readFileSync(corrPath)).digest("hex") : "";
+  const combined = crypto.createHash("sha256").update(Buffer.concat([fs.readFileSync(abs), fs.existsSync(corrPath) ? fs.readFileSync(corrPath) : Buffer.alloc(0)])).digest("hex");
   const mixedCodes = [...mixed].filter(([, m]) => m.size > 1).map(([code, m]) => ({ code, parts: Object.fromEntries(m), chosen: byCode.get(code) }));
-  return { path: abs, sha: got, shaOk: got === GOV_SHA256, rows: rows.length, byCode, rawByCode, mixedCodes, conflicts, dupCodes, dupRows };
+  return { path: abs, sha: got, shaOk: got === GOV_SHA256, combined, combinedOk: combined === GOV_COMBINED_SHA256, corrections, corrApplied, corrStale, corrSha, rows: rows.length, byCode, rawByCode, mixedCodes, conflicts, dupCodes, dupRows };
 }
 
 // مقارنة عمود license في المانيفست بالحاكم. ترجع الصفوف المختلفة فقط.
