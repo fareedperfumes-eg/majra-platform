@@ -1,5 +1,31 @@
 ﻿card_id,field,code,page,quote,state,reject_reason
+V10.1.109,quote,02,24,"عمق البئر في حدود 15 متر حسب الوصول إلى الطبقة الحاملة للمياه.",head_missing,text_layer_absent
+V10.1.112,quote,02,5,"يكون حقل الآبار الجوفية Well Field من عدة آبار متجاورة بحيث تكون المسافة بين الآبار مناسبة و بحيث لا يؤثر البئر علي البئر المجاور و بحيث نحصل علي أعلي تصرف من الطلبات و أن يكون الموقع بعيدا عن مصادر أي تلوث .",head_missing,text_layer_absent
+V10.1.116,quote,02,54,"محطات مدمجة متنقلة لتنقية المياه لقرية أو حي",head_missing,text_layer_absent
+V10.1.117,quote,02,9,"15 متر علي الأقل إذا كان موقع بئر المياه فوق اتجاه سريان المياه بالنسبة لخزانات التحليل Up Stream of Septic Tanks.",head_missing,text_layer_absent
+V10.3.004,quote,02,59,"تعتبر عملية إزالة الكالسيوم الانتقالية أحادية المرحلة Single-Stage مناسبة لمصادر المياه ذات عسر المغنسيوم 40 مجم / لتر أو أقل.",head_missing,text_layer_absent
 V10.4.004,quote,02,98,"ملينات المياه الصناعية Industrial Water Softeners :",head_missing,text_layer_absent
+V10.4.012,quote,02,64,"1 - كربونات الكالسيوم . 2 - كربونات الماغنسيوم . 3 - كبريتات الكالسيوم . 4 - كبريتات الماغنسيوم 5 - أملاح الحديد والألومنيوم ، نادرا ما تتواجد في الماء إلى الدرجة التي تسبب عسرا ملحوظا .",head_missing,text_layer_absent
+V10.4.022,quote,02,68,"4 - أحواض المزج السريع Flash Mixing : الغرض منه أنتشار المواد المروبة في المياه بأسرع طريقة و يتم ذلك في مدة 20 – 60 ثانية",head_missing,text_layer_absent
+V10.4.023,quote,02,69,"تحديد جرعة المروبات Coagulant Process and Jar Testing",head_missing,text_layer_absent
+V10.4.035,quote,02,73,"تعقيم المياه بغاز الكلور Chlorination By Gas Method",head_missing,text_layer_absent
+V10.4.037,quote,02,74,"أضافة صودا الغسيل Washing Soda أو Sodium Carbonat . طريقة التبادل الأيوني Ion Exchange Method . عملية كالغون Calgon's Process . أزالة العسر الدائم للمياه تليين الزيوليت Zeolite Softening Process أزالة العسر الدائم بالأغشية Permanent Hardness with Membrane Technology",head_missing,text_layer_absent
+V10.4.041,quote,02,76,"بيكربونات الكالسيوم + الجير ← كربونات الكالسيوم + ماء . بيكربونات الماغنسيوم + الجير ← أيدروكسيد ماغنسيوم + كربونات الكالسيوم + ماء .",head_missing,text_layer_absent
+V10.4.046,quote,02,78,"ملين الماء من بئر جوفي Water Softeners for Well Water",head_missing,text_layer_absent
+V10.4.050,quote,02,83,"نظام تليين بواسطة رماد الصودا Soda Ash Systems",head_missing,text_layer_absent
+V10.4.051,quote,02,83,"يزيل تليين ACTIFLO العسر والقلوية لتحسين جودة المياه للبلديات والصناعات. فهو يجمع بين كل من عمليتي التصفية والتليين لتحقيق المعالجة المثلى للمياه.",head_missing,text_layer_absent
+V10.4.052,quote,02,84,"يعد ACTIFLO Softening حلًا مثاليًا للعديد من التطبيقات الصناعية والبلدية : 1 - تطبيقات البلدية : معالجة عسر المياه السطحية والجوفية لإنتاج مياه الشرب .",head_missing,text_layer_absent
+V10.4.053,quote,02,84,"مساحة صغيرة جدًا: Actiflo® Softening أصغر حتى 10 مرات من عمليات التليين التقليدية . ارتفاع معدل الارتفاع : حتى 120 م / ساعة High Rise Rate: Up To 120 M/H .",head_missing,text_layer_absent
+V10.4.054,quote,02,85,"تم تجهيز الحوض Actiflo Softening بما يلي : خزان تليين مع أنبوب سحب Turbomixtm وإعادة تدوير حمأة الكربونات . خزان التخثر Coagulation Tank . خزان التلبد Flocculation Tank مع Turbomixtm . خزان ترسيب مع صفيحة وكاشطة A Settling Tank With Lamella And Scraper .",head_missing,text_layer_absent
+V10.4.078,quote,02,97,"بمجرد تشبع الحبيبات بالكالسيوم والمغنسيوم ، تدخل الوحدة دورة تجديد ثلاثية الطور.",head_missing,text_layer_absent
+V10.5.012,quote,02,126,"تجاوز مدمج Built-In Bypass : يقوم بإيقاف تشغيل إمداد المياه إلى جهاز تنقية المياه من أجل التجديد والصيانة والإصلاح ؛ يتم إمداد المنزل بمياه غير مخففة بينما يكون الصمام في وضع الالتفافية ؛ لا يأتي مع كل موديل .",head_missing,text_layer_absent
+V10.5.013,quote,02,127,"أنبوب الناهض Riser Tube : أنبوب الناهض ويعرف أيضًا باسم أنبوب التوزيع الموجود في وسط خزان الراتنج ؛ قنوات المياه من خزان الراتنج إلى صمام الرأس ؛ تحتوي على سلة في الأسفل مما يمنع الراتنج من دخول نظام السباكة في منزلك.",head_missing,text_layer_absent
+V10.5.014,quote,02,127,"أنبوب التعبئة Fill Tube : يربط خزان المحلول الملحي بالصمام الرأسي ؛ تستخدم لسحب المحلول الملحي أثناء التجديد وأيضًا لإعادة ملء خزان المحلول الملحي .",head_missing,text_layer_absent
+V10.5.015,quote,02,128,"لوحة الشبكة Grid Plate : توضع داخل خزان المحلول الملحي، يحدد ارتفاع شبكة الملح حجم الماء في خزان المحلول الملحي لمحلول ملحي مقاسة من محلول مشبع يحتوي على كمية ثابتة من الملح المذاب لكل جالون.",head_missing,text_layer_absent
+V10.5.016,quote,02,128,"المرشح المسبق Pre-Filter (اختياري) : يلتقط الجسيمات الكبيرة مثل الرمل والطمي لمنع الفشل المبكر للملين ؛ مهم بشكل خاص لإمدادات الآبار .",head_missing,text_layer_absent
+V10.5.019,quote,02,129,"يمكن استخدام كلوريد البوتاسيوم كمجد بدلًا من كلوريد الصوديوم إذا كنت تتبع نظامًا غذائيًا مقيّدًا بالملح.",head_missing,text_layer_absent
+V10.5.022,quote,02,130,"شكل (65) منقي المياه للمباني السكنية وفلاتر الوسائط Residential Water Softener & Filter Media",tail_missing,text_layer_absent
+V10.5.025,quote,02,132,"كمرشح جانبي في أنظمة تبريد الدائرة المفتوحة ، للحد من تركيز المواد الصلبة العالقة في مياه التبريد المعاد تدويرها.",head_missing,text_layer_absent
 V9.15.029,quote,07,32,"لا تستخدم المؤكسدات القوية مثل O3 و Cl2 و ClO2 و KMnO4 مع المخاطر المرتبطة بها .",head_missing,text_layer_absent
 V9.15.030,quote,07,34,"نموذج (3) : تنقية المياه بالأكسدة و ازالة المنجنيز باستعمال برمنجنات البوتاسيوم:",head_missing,text_layer_absent
 V9.15.074,quote,07,72,"أزالة المنجنيز في المياه الجوفية بالفلاتر الرملية",head_missing,text_layer_absent
