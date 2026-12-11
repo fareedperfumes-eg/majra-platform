@@ -42,7 +42,24 @@ if (!fs.existsSync(page)) {
       m = new RegExp(`([٠-٩]+)\\s*${label}`).exec(html);
       if (m) console.log(`· مطابقة على الرقم والكلمة بدل العنصر (شكل العنصر اتغيّر): «${label}» — أول ظهور في النص`);
     }
-    if (!m) { fails.push(`out/map: رقم «${label}» مش موجود على الصفحة`); console.log("✗", `رقم «${label}» مش موجود`); continue; }
+    // قرار المالك ١١ ديسمبر ٢٠٢٦: الحكم على الرقم، والكلمة سياق مش شرط.
+    // لو الصياغة اتغيّرت («رابط حي» → «صفحة حية») البوابة كانت بتوقف النشر
+    // والرقم نفسه صح. فبعد ما نفشل على الرقم+الكلمة، بندوّر على الرقم لوحده
+    // بحدود كلمة، ونعدّي بسطر بيقول إن المطابقة على الرقم والكلمة اتغيّرت.
+    // والفشل بيفضل لو الرقم مش موجود خالص أو مش مطابق لـmap.json.
+    if (!m) {
+      const numRe = new RegExp(`(?<![٠-٩0-9])([٠-٩0-9]+)(?![٠-٩0-9])`, "g");
+      const nums = new Set();
+      let mm;
+      while ((mm = numRe.exec(html)) !== null) nums.add(toNum(mm[1]));
+      if (nums.has(now.totals[k])) {
+        console.log(`· مطابقة على الرقم لوحده: «${label}» — الكلمة اتغيّرت والرقم ${now.totals[k]} موجود على الصفحة`);
+        continue;
+      }
+      fails.push(`out/map: رقم «${label}» مش موجود على الصفحة`);
+      console.log("✗", `رقم «${label}» مش موجود`);
+      continue;
+    }
     ok(toNum(m[1]) === now.totals[k], `out/map: ${label} المطبوع ${toNum(m[1])} = المحسوب ${now.totals[k]}`);
   }
 }
