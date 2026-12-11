@@ -54,7 +54,8 @@
    "quote": "محطة معالجة بإزالة الحديد بالتهوية بشلالات المياه و الأوزون :",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.006",
@@ -66,7 +67,8 @@
    "quote": "يجب وضع خطوة ترسيب بين التهوية والترشيح - شكل (4) في الحالات التالية :",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.007",
@@ -122,7 +124,8 @@
    "quote": "مرشح كتالوكس قادر على إزالة كل من أشكال الحديد والمغيسيوم وكبريتيد الهيدروجين",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.012",
@@ -134,7 +137,8 @@
    "quote": "حديد (تركيز المدخل حتى 80 مجم / لتر) .",
    "quote_form": "short_item",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.013",
@@ -146,19 +150,21 @@
    "quote": "وصف الوسائط : نسبة عالية (10٪) جاما ثاني أكسيد المنجنيز (MnO2) مغلف بـ ZEOSORB .",
    "quote_form": "long_sentence",
    "verified_by": "page_image",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.014",
    "ref": "C-0314",
    "type": "concept",
    "title": "تطبيقات تتجاوز إزالة الحديد",
-   "body": "قائمة «تطبيقات متقدمة» على الصفحة: الحد من نفايات النويدات المشعة في مياه الصرف الناتجة عن التكسير، ومياه الصرف الصناعي، وإعادة تدوير برج التبريد، والمعالجة المسبقة بالتناضح العكسي بزيادة عمر الغشاء 4-3 مرات، وإزالة السيانيد، وإزالة الزئبق بالترسيب المشترك، وإزالة النويدات المشعة (الراديوم واليورانيوم).",
+   "body": "قائمة «تطبيقات متقدمة» على الصفحة: الحد من نفايات النويدات المشعة في مياه الصرف الناتجة عن التكسير، ومياه الصرف الصناعي، وإعادة تدوير برج التبريد، والمعالجة المسبقة بالتناضح العكسي بزيادة عمر الغشاء من ٣ إلى ٤ مرات، وإزالة السيانيد، وإزالة الزئبق بالترسيب المشترك، وإزالة النويدات المشعة (الراديوم واليورانيوم).",
    "source_ref": "كود 07 · ص 15",
    "quote": "المعالجة المسبقة بالتناضح العكسي زيادة عمر الغشاء 4-3 مرات أكثر .",
    "quote_form": "short_item",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.015",
@@ -203,7 +209,8 @@
    "quote": "أنواع من الفلاتر متعددة الوسائط Multimedia Filters",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.019",
@@ -248,7 +255,8 @@
    "quote": "محطة تنقية جاهزة لأزالة الحديد من الأبار الجوفية باستعمال أغشية الترشيح الدقيق – نظام بال أريا",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.023",
@@ -260,7 +268,8 @@
    "quote": "مخطط ازالة الحديد من المياه",
    "quote_form": "short_item",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.024",
@@ -272,7 +281,8 @@
    "quote": "جهاز بسيط لأزالة الحديد لتنقية المياه",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.025",
@@ -295,7 +305,8 @@
    "quote": "تصلح هذه التقنية البسيطة في القري و الأماكن المنعزلة ، حيث تدخل المياه الخارجة من البئر (عن طريق الطلمبات اليدوية) لتصب من أعلي في الخزانات المحتوية علي مواد الزيوليت لتنقيتها من الحديد و المنجنيز بينما تخرج المياه منقاة من أسفل – شكل (20) .",
    "quote_form": "long_sentence",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.027",
@@ -329,7 +340,8 @@
    "quote": "لا تستخدم المؤكسدات القوية مثل O3 و Cl2 و ClO2 و KMnO4 مع المخاطر المرتبطة بها .",
    "quote_form": "long_sentence",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.030",
@@ -341,7 +353,8 @@
    "quote": "نموذج (3) : تنقية المياه بالأكسدة و ازالة المنجنيز باستعمال برمنجنات البوتاسيوم:",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.031",
@@ -354,7 +367,8 @@
    "quote_form": "printed_caption",
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
-   "figure_publishable": "no"
+   "figure_publishable": "no",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.032",
@@ -388,7 +402,8 @@
    "quote": "أوساط أزالة المنجنيز من المياه",
    "quote_form": "short_item",
    "verified_by": "page_image",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.035",
@@ -401,7 +416,8 @@
    "quote_form": "printed_caption",
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
-   "figure_publishable": "no"
+   "figure_publishable": "no",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.036",
@@ -413,7 +429,8 @@
    "quote": "طرق معالجة و ازالة المنجنيز في الماء :",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.037",
@@ -480,7 +497,8 @@
    "quote": "محطة أزالة الحديد و المنجنيز من أبار المياه باستخدام برج التهوية – الخزان الجوفي لوادي النيل",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.043",
@@ -504,7 +522,8 @@
    "quote_form": "printed_caption",
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
-   "figure_publishable": "no"
+   "figure_publishable": "no",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.045",
@@ -538,7 +557,8 @@
    "quote": "تقليل الحديد والمنجنيز والكبريت.",
    "quote_form": "short_item",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.048",
@@ -572,7 +592,8 @@
    "quote": "مخطط معالجة المياه الجوفية بالرمل الأخضر مع حقن الكلور",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.051",
@@ -584,7 +605,8 @@
    "quote": "اكوا ساينس 89 صمام تحكم رقمي .",
    "quote_form": "short_item",
    "verified_by": "page_image",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.052",
@@ -618,7 +640,8 @@
    "quote": "رسم تخطيطي لتنقية المياه باستعمال المرشح المحايد ومرشح بيرم",
    "quote_form": "printed_caption",
    "verified_by": "page_image",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.055",
@@ -686,7 +709,8 @@
    "quote_form": "short_item",
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
-   "figure_publishable": "no"
+   "figure_publishable": "no",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.061",
@@ -698,7 +722,8 @@
    "quote": "فلتر باستعمال وسيط بيرم",
    "verified_by": "page_image",
    "quote_form": "short_item",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.062",
@@ -732,7 +757,8 @@
    "quote": "على عكس وسائط الترشيح المطلية مثل Birm أو المنجنيز الأخضر ، فإن Pro-OX عبارة عن ثاني أكسيد منجنيز صلب يوفر معدلات تدفق أعلى ووقت رد فعل أسرع - شكل (45).",
    "verified_by": "page_image",
    "quote_form": "long_sentence",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.065",
@@ -744,7 +770,8 @@
    "quote": "إحدى نتائج ضاغط الهواء هي أن الماء نفسه يصبح مشبعًا بفقاعات هواء صغيرة.",
    "verified_by": "page_image",
    "quote_form": "long_sentence",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.066",
@@ -794,7 +821,8 @@
    "quote": "وحدة تنقية باستعمال Pro-OX Iron Filter",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.070",
@@ -817,7 +845,8 @@
    "quote": "وسائط ترشيح الحديد و المنجنيز في المياه",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.072",
@@ -829,7 +858,8 @@
    "quote": "يحتوي الماء الخام على تركيز حديد أكبر من 0.8 مجم / لتر وتركيز منجنيز أكبر من 0.1 مجم / لتر ، وهو ما يتجاوز معايير وكالة حماية البيئة الأمريكية البالغة 0.3 مجم / لتر حديد و 0.05 مجم / لتر منجنيز للمدينة لإزالة الحديد والمنجنيز على نطاق واسع في جورجيا باستخدام وحدة تحتوي اسطوانتين من الصلب الكربوني بقطر 72 بوصة بالتوازي لمعالجة ما يصل إلى 400 جالون في الدقيقة .",
    "verified_by": "page_image",
    "quote_form": "long_sentence",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.073",
@@ -852,7 +882,8 @@
    "quote": "أزالة المنجنيز في المياه الجوفية بالفلاتر الرملية",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.075",
@@ -875,7 +906,8 @@
    "quote": "يعمل ملين الماء على معالجة الماء العسر عن طريق إزالة الكالسيوم والمغيسيوم وبعض الكاتيونات المعدنية الأخرى في الماء العسر .",
    "verified_by": "page_image",
    "quote_form": "long_sentence",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.077",
@@ -887,7 +919,8 @@
    "quote": "ضغط الهواء من أسفل البئر ليختلط مع المياه",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.078",
@@ -899,7 +932,8 @@
    "quote": "شكل (55) تهوية المياه الجوفية",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.079",
@@ -955,7 +989,8 @@
    "quote": "تهوية باستخدام النافورات داخل الخزانات العلوية",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "yes"
+   "figure_publishable": "yes",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.084",
@@ -967,7 +1002,8 @@
    "quote": "التهوية باستخدام حاقات الهواء مغمورة فوق أرضية الحوض",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.085",
@@ -1001,7 +1037,8 @@
    "quote": "تهوية المياه تتدفق علي شكل شلالات",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.088",
@@ -1013,7 +1050,8 @@
    "quote": "نافورة لأكسدة الحديد و المنجنيز",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.089",
@@ -1036,7 +1074,8 @@
    "quote": "معالجة المياه متبوعة بالتهوية و الترشيح السريع",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.091",
@@ -1070,7 +1109,8 @@
    "quote": "مخطط التنقية باستخدام برمنجنات البوتاسيوم",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.094",
@@ -1192,7 +1232,8 @@
    "quote": "ضخ الأوزون عند أرضية الحوض لأكسدة الحديد و المنجنيز",
    "verified_by": "page_image",
    "quote_form": "printed_caption",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   },
   {
    "unit_id": "V9.15.105",
@@ -1205,7 +1246,8 @@
    "verified_by": "page_image",
    "quote_form": "printed_caption",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
-   "figure_publishable": "no"
+   "figure_publishable": "no",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.106",
@@ -1218,7 +1260,8 @@
    "verified_by": "page_image",
    "quote_form": "printed_caption",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
-   "figure_publishable": "no"
+   "figure_publishable": "no",
+   "numbers_covered_by": "figure"
   },
   {
    "unit_id": "V9.15.107",
@@ -1230,7 +1273,8 @@
    "quote": "أكسدة بعض المواد العضوية في الماء والتخفيف من الطعم والرائحة واللون في الماء.",
    "verified_by": "page_image",
    "quote_form": "long_sentence",
-   "figure_publishable": "na"
+   "figure_publishable": "na",
+   "numbers_covered_by": "quote"
   }
  ],
  "chapter": "ch15",

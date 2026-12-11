@@ -121,6 +121,11 @@ def main():
         with_nums += 1
         if exempt(c):
             continue
+        # قرار المالك ١١ ديسمبر ٢٠٢٦: الأرقام المطبوعة على رسم دليلها الصورة مش الاقتباس.
+        # الحقل numbers_covered_by بيقول الحقيقة دي، والبوابة بتحترمها بدل ما تطلب
+        # اقتباسًا مش موجود. أي قيمة تانية لازم يكون الرقم مغطّى في الاقتباس.
+        if str(c.get('numbers_covered_by') or '').strip() == 'figure':
+            continue
         q = norm(c.get('quote'))
         uncovered = sorted(n for n in nums if n not in q)
         if uncovered:
