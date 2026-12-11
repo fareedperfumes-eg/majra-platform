@@ -12,161 +12,184 @@
    "type": "concept",
    "title": "ما اختبار الضخ",
    "body": "تجربة حقلية مضبوطة لقياس الخصائص الهيدروليكية للصخور الحاملة والمجاورة، بمراقبة السريان الناتج عن حدود هيدروليكية معروفة.",
-   "source_ref": "كود 55 · ص 1"
+   "source_ref": "كود 55 · ص 1",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.002",
    "type": "rule",
    "title": "أربعة عناصر قبل أي تنبؤ",
    "body": "نوع التحكم ومقداره، ونصف قطر البئر والفواصل المفتوحة، وتوزيع التوصيلية في المنطقة المتأثرة، وخصائص الخزن.",
-   "source_ref": "كود 55 · ص 1"
+   "source_ref": "كود 55 · ص 1",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.003",
    "type": "rule",
    "title": "ثلاث مراحل",
    "body": "تصميم، ثم رصد ميداني، ثم تحليل بيانات. التصميم أهمها وأقلها شهرة.",
-   "source_ref": "كود 55 · ص 2"
+   "source_ref": "كود 55 · ص 2",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.004",
    "type": "concept",
    "title": "فرضيات Theis",
    "body": "تصريف يتغير بمقدار Q عند زمن مرجعي، وبئر نصف قطره مهمل مفتوح لكامل السماكة، ووسط متجانس متساوي الخواص ممتد لانهائياً بين طبقتين صمّاءين، وخزن يتناسب مع المنسوب.",
-   "source_ref": "كود 55 · ص 1"
+   "source_ref": "كود 55 · ص 1",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.005",
    "type": "mistake",
    "title": "اختبار بلا تصميم",
    "body": "إنفاق المال على قياسات لا تحدد المنحنى كاملاً. التصميم هو ما يحدد توقيت القياسات ومواضع الآبار.",
-   "source_ref": "كود 55 · ص 2"
+   "source_ref": "كود 55 · ص 2",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.006",
    "type": "check",
    "title": "هل الحدود معروفة؟",
    "body": "قبل التحليل اسأل: هل أعرف حدود الخزان، وهل البئر مفتوح لكامل السماكة؟ الإجابة تغيّر المنحنى الذي تطابق عليه.",
-   "source_ref": "كود 55 · ص 1"
+   "source_ref": "كود 55 · ص 1",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.007",
    "type": "concept",
    "title": "الهبوط والاسترجاع",
    "body": "الفرق الوحيد بين اختبار الهبوط واختبار الاسترجاع هو اتجاه تغير المنسوب، لا مقدار الاستجابة.",
-   "source_ref": "كود 55 · ص 1"
+   "source_ref": "كود 55 · ص 1",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.008",
    "type": "number",
    "title": "تقدير افتراضي عند غياب البيانات",
    "body": "التوصيلية T = ١٠٠٬٠٠٠ gal/day per ft، أي ١٣٬٠٠٠ ft²/day، ومعامل الخزن الأرتيزي = ١×١٠⁻⁶ مضروباً في سماكة الخزان بالقدم.",
-   "source_ref": "كود 55 · ص 8"
+   "source_ref": "كود 55 · ص 8",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.009",
    "type": "rule",
    "title": "تقييم الموقع أولاً",
    "body": "ابحث عن آبار إنتاج أو آبار مهجورة تصلح للاختبار قبل إنشاء آبار جديدة، فالغالب أن التركيبات القائمة غير صالحة للمراقبة.",
-   "source_ref": "كود 55 · ص 8"
+   "source_ref": "كود 55 · ص 8",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.010",
    "type": "rule",
    "title": "متطلبات بئر التحكم",
    "body": "طاقة ومضخة وتحكم تصريف موثوقة، وصرف المياه بعيداً عن الخزان، ووصول لرأس البئر، وإمكانية قياس العمق قبل الضخ وأثناءه وبعده.",
-   "source_ref": "كود 55 · ص 6"
+   "source_ref": "كود 55 · ص 6",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.011",
    "type": "rule",
    "title": "متطلبات آبار المراقبة",
    "body": "اختبار استجابة كل بئر بحقن حجم معروف، وتثبيت نقطة قياس، وقياس المسافة من بئر التحكم بدقة.",
-   "source_ref": "كود 55 · ص 6"
+   "source_ref": "كود 55 · ص 6",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.012",
    "type": "number",
    "title": "افتراضات عند غياب أي بيانات",
    "body": "في غياب أي بيانات تُفترض: التوصيلية ١٠٠٠٠٠ gal/day per ft، والخزن الأرتيزي ١×١٠⁻⁶ × السماكة، والإنتاج النوعي ٠٫٢٠ في الأنظمة غير المحصورة، والتوصيلية الرأسية ١٫٣ ft/day. والافتراضات تُعلن في التقرير لأنها تدخل توقع الاستجابة قبل الاختبار.",
-   "source_ref": "كود 55 · ص 8"
+   "source_ref": "كود 55 · ص 8",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.013",
    "type": "mistake",
    "title": "تجاهل تقييم الموقع",
    "body": "تجاهل التقييم دعوة صريحة لفشل الاختبار، وهو أهم ما يُراجَع قبل الضخ. والتقييم يبيّن صلاحية الآبار القائمة وتجهيزاتها للرصد، وعناصره تنطبق أيضًا لو حُفرت آبار جديدة للاختبار.",
-   "source_ref": "كود 55 · ص 8"
+   "source_ref": "كود 55 · ص 8",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.014",
    "type": "check",
    "title": "أين تذهب مياه التصريف؟",
    "body": "إن عادت المياه المصروفة إلى الخزان أثناء الاختبار فأنت تقيس شيئاً غير ما تظن. ويجب توصيل التصريف بعيدًا عن بئر التحكم حتى لا يعود إلى الخزان، والشرط خاص الأهمية في اختبار الخزانات غير المحصورة الضحلة.",
-   "source_ref": "كود 55 · ص 8"
+   "source_ref": "كود 55 · ص 8",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.015",
    "type": "concept",
    "title": "أربع معلومات للتصميم",
    "body": "وضع جيولوجي وهيدروليكي واضح، ومنحنيات استجابة متاحة أو قابلة للتطوير، ومعدات رصد، ومجموعة قياسات تعطي نتيجة حاسمة.",
-   "source_ref": "كود 55 · ص 2"
+   "source_ref": "كود 55 · ص 2",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.016",
    "type": "rule",
    "title": "مدة اختبار التصريف الثابت",
    "body": "للآبار الكبيرة التي تعمل فترات طويلة: ٧٢ ساعة على الأقل بتصريف منتظم، ما لم تكن ظروف الخزان بسيطة ومعروفة.",
-   "source_ref": "كود 104 · ص 300"
+   "source_ref": "كود 104 · ص 300",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.017",
    "type": "rule",
    "title": "المنحنى يحتاج جزأين",
    "body": "لقياس التوصيلية والخزن بدقة يجب أن تغطي البيانات الجزء الحاد والجزء المسطح من منحنى النوع.",
-   "source_ref": "كود 55 · ص 10"
+   "source_ref": "كود 55 · ص 10",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.018",
    "type": "rule",
    "title": "بئر واحد يكفي أحياناً",
    "body": "بئر مراقبة واحد على مسافة مناسبة يعطي بيانات حاسمة للتوصيلية والخزن، والمسافة هي التي تحدد أين يقع القياس على المنحنى.",
-   "source_ref": "كود 55 · ص 10"
+   "source_ref": "كود 55 · ص 10",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.019",
    "type": "number",
    "title": "أثر المسافة على الزمن",
    "body": "زمن الاستجابة يتناسب مع مربع المسافة، فمضاعفة المسافة ١٠ مرات تُزيح مقياس الزمن نحو ١٠٠ مرة.",
-   "source_ref": "كود 55 · ص 10"
+   "source_ref": "كود 55 · ص 10",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.020",
    "type": "rule",
    "title": "كل الآبار على ورقة واحدة",
    "body": "ارسم الهبوط المتوقع لكل بئر مقابل t/r² على ورقة واحدة، ليكمل مجموع البيانات شكل المنحنى.",
-   "source_ref": "كود 55 · ص 10"
+   "source_ref": "كود 55 · ص 10",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.021",
    "type": "concept",
    "title": "الأرتيزي أسهل من غيره",
    "body": "السريان الأرتيزي أبسط حدوداً؛ وفي غير الأرتيزي تتحرك الحدود العليا وتظهر مركبات سريان رأسية وإطلاق غير خطي من الخزن.",
-   "source_ref": "كود 55 · ص 10"
+   "source_ref": "كود 55 · ص 10",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.022",
    "type": "rule",
    "title": "متى يفسد السريان العمودي القياس",
    "body": "في غير الأرتيزي يتأثر الهبوط بالسريان العمودي عندما يكون الزمن أقل من ٥bS/Kv في النطاق بين صفر و٠٫٢ لقيمة r/b.",
-   "source_ref": "كود 55 · ص 11"
+   "source_ref": "كود 55 · ص 11",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.023",
    "type": "number",
    "title": "مثال على طول الانتظار",
    "body": "بسماكة ١٠٠ ft وإنتاج نوعي ٠٫٢ وتوصيلية رأسية ١٠ ft/day، يظل السريان العمودي مؤثراً نحو عشرة أيام قرب البئر المضخوخ.",
-   "source_ref": "كود 55 · ص 11"
+   "source_ref": "كود 55 · ص 11",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.024",
@@ -174,84 +197,96 @@
    "title": "بئر مراقبة قريب جداً",
    "body": "بئر مراقبة قريب جدًا: قياسات أول دقيقة غير ممكنة عمليًا، فلا يُعرَّف من المنحنى إلا جزؤه المسطّح، ومعامل الخزن لا يُستخرج حتى بحدود مرتبة قدر واحدة. وللحصول على التوصيلية والخزن معًا يجب رصد الجزأين الحاد والمسطّح.",
    "source_ref": "كود 55 · ص 10",
-   "quote": "It is practically impossible to obtain meaningful measurements of drawdown during the first minute of the test. Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well … it is unlikely the storage coefficient could be obtained within an order of magnitude. If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve. (Stallman 1971, p.10)"
+   "quote": "It is practically impossible to obtain meaningful measurements of drawdown during the first minute of the test. Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well … it is unlikely the storage coefficient could be obtained within an order of magnitude. If the pumping test is to provide accurate values of both T and S, drawdowns must be observed over both the steep and flat parts of the type curve. (Stallman 1971, p.10)",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.025",
    "type": "number",
    "title": "دقة القياس المطلوبة",
    "body": "عمق الماء ±٠٫٠١ ft، والمسافة بين الآبار ±٠٫٥%، وتزامن الزمن ±١% من الزمن منذ بدء التحكم.",
-   "source_ref": "كود 55 · ص 11"
+   "source_ref": "كود 55 · ص 11",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.026",
    "type": "rule",
    "title": "نقطة القياس",
    "body": "نقطة مرجعية ثابتة وحدّ حاد بحيث لا يتجاوز عدم اليقين في منسوب العلامة ٠٫٠٠٣ ft، وتُعلَّم بطلاء ليقيس الراصد في الموضع نفسه.",
-   "source_ref": "كود 55 · ص 15"
+   "source_ref": "كود 55 · ص 15",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.027",
    "type": "rule",
    "title": "رصد قبل الاختبار",
    "body": "الفترة السابقة للاختبار يجب أن تكون ضعف مدته على الأقل، وإلا تعذّر فصل الاستجابة عن الاتجاه الطبيعي.",
-   "source_ref": "كود 55 · ص 15"
+   "source_ref": "كود 55 · ص 15",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.028",
    "type": "rule",
    "title": "عشر نقاط لكل دورة",
    "body": "كل دورة لوغاريتمية في الزمن يجب أن تحتوي عشرة قياسات موزعة خلالها، لا قياساً عند كل طرف.",
-   "source_ref": "كود 55 · ص 16"
+   "source_ref": "كود 55 · ص 16",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.029",
    "type": "number",
    "title": "جدول القياس الابتدائي",
    "body": "بعد بدء الضخ: ١، ١٫٢، ١٫٥، ٢، ٢٫٥، ٣، ٤، ٥، ٦، ٧، ٨ دقائق، ثم مضاعفات عشرية لهذه الأرقام حتى نهاية الاختبار.",
-   "source_ref": "كود 55 · ص 16"
+   "source_ref": "كود 55 · ص 16",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.030",
    "type": "rule",
    "title": "التصحيح البارومتري",
    "body": "في الآبار الأرتيزية قد يصل أثر الضغط الجوي إلى قدم في أيام، فيُسجَّل الضغط الجوي بحساسية ٠٫٠١ inch of mercury ويُستخدم لتصحيح المناسيب.",
-   "source_ref": "كود 55 · ص 15"
+   "source_ref": "كود 55 · ص 15",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.031",
    "type": "mistake",
    "title": "نقطة قياس غير مؤشرة",
    "body": "راصد بلا نقطة مؤشَّرة يجد نقطته بنفسه، فيخرج منحنى متذبذب، وهذا سبب كافٍ للفشل.",
-   "source_ref": "كود 55 · ص 15"
+   "source_ref": "كود 55 · ص 15",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.032",
    "type": "check",
    "title": "هل هناك اتجاه سابق؟",
    "body": "قبل الحكم على الهبوط، مدّ خط الاتجاه السابق واستمر به، والهبوط هو الفرق عن الخط لا عن أول قياس.",
-   "source_ref": "كود 55 · ص 15"
+   "source_ref": "كود 55 · ص 15",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.033",
    "type": "number",
    "title": "دقة التصريف",
    "body": "تصريف بئر التحكم يُقاس بدقة ±١٠%، وعمق الماء في الآبار ±٠٫٠١ ft، والمسافة من بئر التحكم إلى بئر المراقبة ±٠٫٥%، والتوقيت المتزامن ±١% من الزمن منذ بدء التحكم، ومناسيب نقاط القياس ±٠٫٠١ ft. وهذه حدود السماح في السجل الميداني.",
-   "source_ref": "كود 55 · ص 11"
+   "source_ref": "كود 55 · ص 11",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.034",
    "type": "rule",
    "title": "حد التذبذب المسموح",
    "body": "لا يُسمح بتغير التصريف أكثر من ±١٠%، وإلا ظهرت تشوهات يصعب علاجها في التحليل.",
-   "source_ref": "كود 55 · ص 17"
+   "source_ref": "كود 55 · ص 17",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.035",
    "type": "number",
    "title": "فرق المصدر بين المحركات",
    "body": "المضخات الكهربائية تعطي تصريفاً أكثر ثباتاً، أما محركات الاحتراق فقد يتغير تصريفها بين الليل والنهار بنسبة ٢٥ إلى ٥٠%.",
-   "source_ref": "كود 55 · ص 16"
+   "source_ref": "كود 55 · ص 16",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.036",
@@ -259,49 +294,56 @@
    "title": "كيف تقيس التصريف",
    "body": "التصريفات الصغيرة حتى ٥٠ gal/min تُقاس بحجم معروف وزمن، وما يزيد على ١٠٠٠ gal/min يُقاس بالهدارات أو بطرق قياس المجاري.",
    "source_ref": "كود 55 · ص 16",
-   "quote": "Small discharge rates, say not more than 50 gpm (gallons per minute), can be measured conveniently by noting the time needed to fill a container of known volume. Discharge rates in excess of 1,000 gpm, if carried from the pump in an open channel, are sometimes measured by stream-gaging methods or by weirs temporarily installed in the channel."
+   "quote": "Small discharge rates, say not more than 50 gpm (gallons per minute), can be measured conveniently by noting the time needed to fill a container of known volume. Discharge rates in excess of 1,000 gpm, if carried from the pump in an open channel, are sometimes measured by stream-gaging methods or by weirs temporarily installed in the channel.",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.037",
    "type": "rule",
    "title": "جدول قياس التصريف",
    "body": "للمعدات الكهربائية: ٥، ١٠، ٢٠، ٣٠، ٦٠، ١٢٠، ٢٤٠، ٤٨٠، ٧٢٠، ١٤٤٠ دقيقة بعد بدء المضخة، ثم يومياً.",
-   "source_ref": "كود 55 · ص 16"
+   "source_ref": "كود 55 · ص 16",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.038",
    "type": "rule",
    "title": "اختبار المراحل وصمام التصريف",
    "body": "يُغلق الصمام جزئياً قبل التشغيل، ثم يُفتح تدريجياً كلما انخفض المنسوب للحفاظ على تصريف ثابت.",
-   "source_ref": "كود 55 · ص 16"
+   "source_ref": "كود 55 · ص 16",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.039",
    "type": "mistake",
    "title": "تصريف يهبط بلا رصد",
    "body": "تصريف أقل يعني هبوطاً أقل، فتُقرأ معاملات خاطئة. رصد التصريف جزء من الاختبار لا عمل إضافي.",
-   "source_ref": "كود 55 · ص 17"
+   "source_ref": "كود 55 · ص 17",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.040",
    "type": "check",
    "title": "هل المقياس معاير؟",
    "body": "العتاد يُعاير قبل الاختبار، والعدادات التالفة تُستبدل ولا تُصحَّح حسابياً بعد الاختبار.",
-   "source_ref": "كود 55 · ص 15"
+   "source_ref": "كود 55 · ص 15",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.041",
    "type": "rule",
    "title": "معادلة Theis",
    "body": "الهبوط s يُحسب بدلالة دالة البئر W(u)، والوسيط u = r²S/(٤Tt)، حيث r المسافة من البئر وt الزمن منذ بدء التصريف.",
-   "source_ref": "كود 55 · ص 4"
+   "source_ref": "كود 55 · ص 4",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.042",
    "type": "concept",
    "title": "دالة البئر",
    "body": "W(u) تسمى دالة البئر، وهي الجزء الذي يحمل شكل المنحنى؛ والباقي ثوابت للاختبار الواحد.",
-   "source_ref": "كود 55 · ص 5"
+   "source_ref": "كود 55 · ص 5",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.043",
@@ -309,14 +351,16 @@
    "title": "المطابقة اللوغاريتمية",
    "body": "ارسم s مقابل r²/t، أو مقابل ١/t لبئر واحدة، على ورق لوغاريتمي بنفس مقياس منحنى النوع، ثم حرّك الورقة بالتوازي حتى أفضل مطابقة.",
    "figure": "V9_F19.svg",
-   "source_ref": "كود 55 · ص 2"
+   "source_ref": "كود 55 · ص 2",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.044",
    "type": "concept",
    "title": "الشكل العام",
    "body": "كل اختبار يمكن كتابته على صورة s = C·f(r²S/Tt، α، β…)، حيث C وf يعتمدان على شكل الخزان وتوزيع معاملاته.",
-   "source_ref": "كود 55 · ص 4-6"
+   "source_ref": "كود 55 · ص 4-6",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.045",
@@ -324,42 +368,48 @@
    "title": "من أين تأتي التوصيلية والخزن",
    "body": "بعد المطابقة تُحسب التوصيلية من إزاحة المحور الرأسي، ومعامل الخزن من إزاحة المحور الأفقي، عند نقطة مطابقة واحدة.",
    "source_ref": "كود 55 · ص 4",
-   "quote": "An arbitrary point is selected anywhere on the overlapping [part] of the sheets and the coordinates of this common point are recorded … These data are then used with equations 3 and 4 to solve for T and S."
+   "quote": "An arbitrary point is selected anywhere on the overlapping [part] of the sheets and the coordinates of this common point are recorded … These data are then used with equations 3 and 4 to solve for T and S.",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.046",
    "type": "mistake",
    "title": "التقاطعات والحالات الخاصة",
    "body": "حفظ الصيغ المقيدة والتقاطعات لا يُحسّن دقة النتائج، والمطابقة اللوغاريتمية هي الطريق الأكثر أماناً.",
-   "source_ref": "كود 55 · ص 2"
+   "source_ref": "كود 55 · ص 2",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.047",
    "type": "check",
    "title": "هل غطيت الجزأين؟",
    "body": "إن كانت بياناتك على الجزء المسطح فقط فقد تصلح التوصيلية، وقد يخطئ معامل الخزن بمرتبة كاملة.",
-   "source_ref": "كود 55 · ص 10"
+   "source_ref": "كود 55 · ص 10",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.048",
    "type": "concept",
    "title": "حدود المطابقة",
    "body": "المطابقة تفترض تحقق فرضيات Theis؛ وإن كان الخزان متسرباً أو غير أرتيزي فالمطابقة تعطي أرقاماً لا معاملات.",
-   "source_ref": "كود 55 · ص 18"
+   "source_ref": "كود 55 · ص 18",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.049",
    "type": "rule",
    "title": "شرط الصلاحية",
    "body": "التقريب يصلح عندما تكون u أقل من ٠٫٠١، أي عندما تصبح r²/t صغيرة جداً؛ عنده تُهمل حدود المتسلسلة بعد الحدين الأولين.",
-   "source_ref": "كود 104 · ص 201"
+   "source_ref": "كود 104 · ص 201",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.050",
    "type": "rule",
    "title": "صيغة التقريب",
    "body": "s = (٢٫٣٠٣Q/٤πT)·log(٢٫٢٥Tt/r²S). والثابت ٢٫٣٠٣ ناتج تحويل اللوغاريتم الطبيعي إلى عشري.",
-   "source_ref": "كود 104 · ص 142"
+   "source_ref": "كود 104 · ص 142",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.051",
@@ -367,35 +417,40 @@
    "title": "التوصيلية من ميل الزمن",
    "body": "في مخطط الهبوط مقابل الزمن: T = ٢٫٣٠٣Q/(٤πΔs)، حيث Δs الفرق في الهبوط على دورة لوغاريتمية كاملة.",
    "source_ref": "كود 104 · ص 250، 251",
-   "quote": "the straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis … AS is the difference in draw down over one log cycle."
+   "quote": "the straight-line portion of this curve is projected to cover at least one log cycle and the zero drawdown axis … AS is the difference in draw down over one log cycle.",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.052",
    "type": "rule",
    "title": "التوصيلية من ميل المسافة",
    "body": "في مخطط الهبوط مقابل المسافة عند زمن واحد: T = ٢٫٣٠٣Q/(٢πΔs)؛ لاحظ أن المقام ٢π لا ٤π.",
-   "source_ref": "كود 104 · ص 142"
+   "source_ref": "كود 104 · ص 142",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.053",
    "type": "rule",
    "title": "الخزن من التقاطع",
    "body": "S = ٢٫٢٥T·t₀/r²، حيث t₀ زمن التقاطع مع محور الهبوط الصفري؛ وعند استخدام نصف قطر البئر تُوضع r_w مكان r.",
-   "source_ref": "كود 104 · ص 272"
+   "source_ref": "كود 104 · ص 272",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.054",
    "type": "example",
    "title": "مثال المصدر · تحليل زمني",
    "body": "تصريف ١٢١٠ gal/min وفرق هبوط ٠٫٩٠ ft على دورة: النتيجة التوصيلية قريبة من ٣٣ ft²/min، ومعامل الخزن قريب من ٠٫٠٥٦.",
-   "source_ref": "كود 104 · ص 248"
+   "source_ref": "كود 104 · ص 248",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.055",
    "type": "example",
    "title": "مثال المصدر · تحليل مسافة",
    "body": "فرق هبوط ١٫٨٤ ft على مسافة مرجعية ١٥١٠ ft: النتيجة التوصيلية قريبة من ٣٢٫٢ ft²/min، ومعامل الخزن قريب من ٠٫٠٦٥.",
-   "source_ref": "كود 104 · ص 248"
+   "source_ref": "كود 104 · ص 248",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.056",
@@ -403,35 +458,40 @@
    "title": "تقريب على بيانات مبكرة",
    "body": "تطبيق التقريب على قياسات تكون u فيها أكبر من ٠٫٠١ يعطي خطاً غير مستقيم، والتوصيلية من ميله غير صحيحة.",
    "source_ref": "كود 104 · ص 249",
-   "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r2S/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected and equation 9-9 may then be approximated by"
+   "quote": "When the value of u in equation 9-8 is less than 0.01 (i.e., when r2S/t becomes very small), the terms following the first two terms of the series equation for W(u) may be neglected and equation 9-9 may then be approximated by",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.057",
    "type": "rule",
    "title": "معادلة ثيم",
    "body": "في السريان الشعاعي المستقر يكون تغير المنسوب بالنسبة للوغاريتم الطبيعي للمسافة ثابتاً ويساوي Q/(٢πKb).",
-   "source_ref": "كود 57 · القسم III · ص 35"
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.058",
    "type": "concept",
    "title": "شكل المنسوب",
    "body": "المنسوب يتغير مع لوغاريتم المسافة، فيظهر مخروط الهبوط، وهو السمة الغالبة في كل مسائل البئر.",
-   "source_ref": "كود 57 · القسم III · ص 35"
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.059",
    "type": "rule",
    "title": "ما تعطيه معادلة ثيم",
    "body": "من التصريف ومن فرق المنسوب بين نصف قطرين تُحسب التوصيلية الهيدروليكية، بشرط وجود بئر مراقبة ثانية.",
-   "source_ref": "كود 57 · القسم III · ص 35"
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.060",
    "type": "concept",
    "title": "أقدم من Theis",
    "body": "ثيم (١٩٠٦) قدّم معادلة الاستجابة للسريان الشعاعي المستقر، وظلت أساس التحليل نحو ٣٠ عاماً قبل Theis.",
-   "source_ref": "كود 55 · ص 5"
+   "source_ref": "كود 55 · ص 5",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.061",
@@ -439,21 +499,24 @@
    "title": "مقابل Theis",
    "body": "Theis أضاف الخزن فسمح باختبارات أقصر بكثير؛ أما ثيم فيحتاج استقراراً قد لا يأتي في الخزان.",
    "source_ref": "كود 55 · ص 5",
-   "authored_addendum": "قد لا يأتي في الخزان"
+   "authored_addendum": "قد لا يأتي في الخزان",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.062",
    "type": "mistake",
    "title": "ثيم قبل الاستقرار",
    "body": "تطبيق ثيم على بيانات لم تستقر يعطي توصيلية تتغير مع الزمن، وهذا في نفسه دليل على أن الشرط غير محقق.",
-   "source_ref": "كود 57 · القسم III · ص 35"
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.063",
    "type": "check",
    "title": "هل عندك نصف قطر ثانٍ؟",
    "body": "بدون بئر مراقبة لا يوجد فرق منسوب بين نصف قطرين، فتسقط معادلة ثيم إلى تقدير خشن.",
-   "source_ref": "كود 57 · القسم III · ص 35"
+   "source_ref": "كود 57 · القسم III · ص 35",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.064",
@@ -461,35 +524,40 @@
    "title": "أين يظهر المخروط",
    "body": "فقد المنسوب قرب البئر هو أكبر فقد في المنظومة، وهو ما يجعل شكل المخروط أهم من أي تفصيل آخر.",
    "source_ref": "كود 57 · القسم III · ص 35",
-   "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this 'cone of depression' are normally the largest head losses associated with the operation of a well."
+   "quote": "It is in fact the dominant feature of such problems, since the head losses close to the well, within this 'cone of depression' are normally the largest head losses associated with the operation of a well.",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.065",
    "type": "concept",
    "title": "Jacob 1946",
    "body": "Jacob أدخل معادلة السريان المستقر لخزان متسرب، أي خزان إحدى طبقتيه الحاجزتين أو كلتاهما منفذة.",
-   "source_ref": "كود 55 · ص 5"
+   "source_ref": "كود 55 · ص 5",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.066",
    "type": "concept",
    "title": "Hantush وJacob 1955",
    "body": "قدّما حلاً للسريان غير المستقر في الخزان المتسرب بافتراض سريان مستقر مستمر في إحدى الطبقتين.",
-   "source_ref": "كود 55 · ص 5 إلى 6"
+   "source_ref": "كود 55 · ص 5 إلى 6",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.067",
    "type": "concept",
    "title": "Hantush 1960",
    "body": "حل يشمل المساهمتين غير المستقرتين من الطبقتين الحاجزتين، ويُعد الأعم من كل ما قبله.",
-   "source_ref": "كود 55 · ص 6"
+   "source_ref": "كود 55 · ص 6",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.068",
    "type": "rule",
    "title": "معامل التسرب",
    "body": "عندما يكون معامل التسرب صفراً فالخزان محكم ومنحناه هو منحنى Theis نفسه؛ وكلما زاد المعامل زادت مساهمة الطبقات المنفذة في السريان.",
-   "source_ref": "كود 55 · ص 18"
+   "source_ref": "كود 55 · ص 18",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.069",
@@ -497,84 +565,96 @@
    "title": "Theis على خزان متسرب",
    "body": "تطبيق منحنى Theis دون تمييز قد يخطئ التوصيلية بمرتبة كاملة، ويكون الخطأ في معامل الخزن أكبر إذا كانت الطبقات منفذة.",
    "source_ref": "كود 55 · ص 19",
-   "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable."
+   "quote": "It is easily seen that if the Theis type curve is applied to data without discrimination, errors in T may easily be as much as an order of magnitude, while the computed value of S can be in greater error if the confining beds are permeable.",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.070",
    "type": "rule",
    "title": "عامل التسرب",
    "body": "يُستخرج عامل التسرب من مطابقة البيانات على منحنيات Hantush، ويُستخدم مع التوصيلية لتقدير توصيلية الطبقة الحاجزة.",
-   "source_ref": "كود 104 · ص 268"
+   "source_ref": "كود 104 · ص 268",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.071",
    "type": "check",
    "title": "هل يستقر الهبوط؟",
    "body": "استقرار الهبوط مع الزمن إشارة تسرب أو حد قريب؛ واستمراره بلا استقرار إشارة خزان محكم ممتد.",
-   "source_ref": "كود 104 · ص 268"
+   "source_ref": "كود 104 · ص 268",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.072",
    "type": "concept",
    "title": "التباس مع غير الأرتيزي",
    "body": "في الخزانات غير الأرتيزية قد يجعل تأخر الإطلاق المنحنى يشبه المتسرب، وقد يلزم أسابيع للتفريق بينهما.",
-   "source_ref": "كود 104 · ص 268"
+   "source_ref": "كود 104 · ص 268",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.073",
    "type": "concept",
    "title": "ما اختبار Slug",
    "body": "إحداث تغيير مفاجئ في منسوب البئر، بإضافة ماء أو إخراجه أو إزاحة، ثم تسجيل عودة المنسوب إلى سكونه.",
-   "source_ref": "كود 104 · ص 367"
+   "source_ref": "كود 104 · ص 367",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.074",
    "type": "rule",
    "title": "رفع أم خفض",
    "body": "الاختيار حسب الموقع: الحقن أو سحب الماء حيث الماء قريب ونظيف، والإزاحة أو حقن الهواء حيث الماء عميق أو الموقع بعيد أو التخلص من الماء مشكلة.",
-   "source_ref": "كود 104 · ص 367"
+   "source_ref": "كود 104 · ص 367",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.075",
    "type": "rule",
    "title": "قبل الإطلاق",
    "body": "نظّف التجويف، وسجّل طوله وقطره بدقة، وقِس المنسوب الساكن، وابدأ القياس فوراً بعد إدخال الإزاحة.",
-   "source_ref": "كود 104 · ص 367"
+   "source_ref": "كود 104 · ص 367",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.076",
    "type": "rule",
    "title": "أداة القياس",
    "body": "الطريقة الأكثر موثوقية مِجس ضغط مع مسجل بيانات، لأنها تعطي قياسات أكثر تكراراً ودقة من القياس اليدوي.",
-   "source_ref": "كود 104 · ص 367"
+   "source_ref": "كود 104 · ص 367",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.077",
    "type": "concept",
    "title": "طرق التحليل",
    "body": "Hvorslev (1951)، وBouwer–Rice (1989)، وCooper–Bredehoeft–Papadopulos (1967)، مع طرق خاصة بالخزانات المشققة.",
-   "source_ref": "كود 104 · ص 367"
+   "source_ref": "كود 104 · ص 367",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.078",
    "type": "rule",
    "title": "طريقة Hvorslev",
    "body": "يُرسَم تغير منسوب البئر على مقياس نصف لوغاريتمي، ويُقرأ الزمن الأساسي عند نسبة ٠٫٣٧، ثم تُحسب التوصيلية من أبعاد التجويف وعامل الشكل.",
-   "source_ref": "كود 104 · ص 368"
+   "source_ref": "كود 104 · ص 368",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.079",
    "type": "number",
    "title": "معادلة Hvorslev",
    "body": "التوصيلية K = πr²/(F·T₀)، حيث F عامل شكل التجويف، وT₀ الزمن الأساسي المقروء عند نسبة ٠٫٣٧.",
-   "source_ref": "كود 104 · ص 368"
+   "source_ref": "كود 104 · ص 368",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.080",
    "type": "mistake",
    "title": "تجاهل التغليف الحصوي",
    "body": "طريقة Hvorslev تُهمل خزن البئر وقد تفقد دقتها عند وجود تغليف حصوي؛ وطريقة Bouwer تفترض خزناً بئرياً محدوداً بلا خزن في الخزان.",
-   "source_ref": "كود 104 · ص 367"
+   "source_ref": "كود 104 · ص 367",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.081",
@@ -582,21 +662,24 @@
    "title": "خطوات اختبار المراحل",
    "body": "يبدأ عند ٢٥% من السعة التصميمية، ثم يُزاد في ثلاث أو أربع درجات مثل ٥٠ و٧٥ و١٠٠ و١٢٥%.",
    "figure": "V9_F20.svg",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.082",
    "type": "rule",
    "title": "طول كل مرحلة",
    "body": "المرحلة الأولى تستمر حتى شبه استقرار المنسوب، عادة من ساعة إلى أربع ساعات، وكل مرحلة تالية بنفس المدة.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.083",
    "type": "rule",
    "title": "ماذا تقيس المراحل",
    "body": "السعة النوعية المقارنة، أي التصريف مقابل الهبوط عند تصريفات مختلفة، لتحديد أنسب سعة تشغيل وضبط المضخة.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.084",
@@ -604,14 +687,16 @@
    "title": "سعة نوعية تزيد مع التصريف",
    "body": "إن ظهر ذلك في بئر جديد فالاستنتاج أن تطوير البئر غير كافٍ، لا أن البئر أفضل عند تصريف أعلى.",
    "source_ref": "كود 104 · ص 299",
-   "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate."
+   "quote": "If a step test of a new well shows increasing specific capacity with increasing discharge, it probably indicates that the well is continuing to develop and that the original development was inadequate.",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.085",
    "type": "concept",
    "title": "كفاءة البئر",
    "body": "Jacob (1947) وRorabaugh (1953) استخدما تحليل اختبارات المراحل لتقدير كفاءة البئر، وMogg (1968) يرى أن الأساس هو السعة النوعية النظرية.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.086",
@@ -619,77 +704,88 @@
    "title": "الاسترجاع يتحقق من التوصيلية",
    "body": "يمكن التحقق التقريبي من التوصيلية بقياسات الاسترجاع بعد إيقاف التصريف، مع متوسط التصريف الموزون على الفترة.",
    "figure": "V9_F21.svg",
-   "source_ref": "كود 104 · ص 272"
+   "source_ref": "كود 104 · ص 272",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.087",
    "type": "rule",
    "title": "الاسترجاع بعد كل مرحلة",
    "body": "من الناحية المثالية تتبع كل مرحلة فترة استرجاع، لكن كلفة ذلك قد لا تبرر، ولذلك تُجرى الاختبارات عادة بلا توقف.",
-   "source_ref": "كود 104 · ص 299"
+   "source_ref": "كود 104 · ص 299",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.088",
    "type": "check",
    "title": "هل يوجد استرجاع أصلاً؟",
    "body": "إن لم تُسجل الاسترجاع فأنت تحرم نفسك من تحقق مستقل من التوصيلية.",
-   "source_ref": "كود 104 · ص 272"
+   "source_ref": "كود 104 · ص 272",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.089",
    "type": "rule",
    "title": "أول خطوة في التحليل",
    "body": "ارسم أعماق المناسيب والتصريف مقابل الزمن لكل نقطة رصد، ودوّن على المنحنيات مصادر الشواذ.",
-   "source_ref": "كود 55 · ص 17"
+   "source_ref": "كود 55 · ص 17",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.090",
    "type": "rule",
    "title": "تصحيح السحب في غير الأرتيزي",
    "body": "Jacob (١٩٦٣) بيّن أن طرح s²/٢b من الهبوط يجعل معادلات السريان الأرتيزي صالحة، ويُرسَم s − s²/٢b مقابل الزمن.",
-   "source_ref": "كود 55 · ص 17"
+   "source_ref": "كود 55 · ص 17",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.091",
    "type": "rule",
    "title": "من الخزن الظاهري إلى الخزن",
    "body": "S = S'·(b − s)/b، حيث s الهبوط التقريبي عند المتوسط الهندسي لأنصاف أقطار آبار المراقبة في نهاية الضخ.",
-   "source_ref": "كود 55 · ص 17"
+   "source_ref": "كود 55 · ص 17",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.092",
    "type": "example",
    "title": "مثال Nevius",
    "body": "هبوط ٩ ft من سماكة مشبعة ٣٨ ft في اختبار بتصريف ٢٠٠٠ gal/min استمر نحو ثلاثة أيام؛ صُححت البيانات للنزح قبل المطابقة.",
-   "source_ref": "كود 55 · ص 19"
+   "source_ref": "كود 55 · ص 19",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.093",
    "type": "mistake",
    "title": "تصحيح Jacob في غير موضعه",
    "body": "التصحيح يصلح للسريان الشعاعي الغالب فقط، ولا يُعتمد قرب بئر جزئي الاختراق أو في الأزمنة المبكرة.",
-   "source_ref": "كود 55 · ص 17"
+   "source_ref": "كود 55 · ص 17",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.094",
    "type": "example",
    "title": "مثال Boulton",
    "body": "عندما تتجاوز Tt/SB² القيمة ٣ عند r/B أقل من ٠٫٥ تصبح آثار الإطلاق المتأخر مهملة؛ وفي موقع Nevius تحقق ذلك بعد نحو ١٫٢ يوم.",
-   "source_ref": "كود 55 · ص 21"
+   "source_ref": "كود 55 · ص 21",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.095",
    "type": "concept",
    "title": "حدود اليقين",
    "body": "نتائج الخزانات غير الأرتيزية غير مؤكدة، ونسبة التوصيلية الرأسية إلى الأفقية لا تُستنتج من بيانات Nevius وحدها.",
-   "source_ref": "كود 55 · ص 23"
+   "source_ref": "كود 55 · ص 23",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.096",
    "type": "check",
    "title": "قبل تفسير أي شاذة",
    "body": "اسأل: هل الشاذة من الخزان أم من نقطة القياس أو التصريف أو الضغط الجوي؟ التصحيح يسبق التفسير.",
-   "source_ref": "كود 55 · ص 17"
+   "source_ref": "كود 55 · ص 17",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.097",
@@ -697,7 +793,8 @@
    "title": "تخطيط الاختبار قبل تنفيذه",
    "body": "اختبار الضخ ليس إجراءً ميدانيًّا يُدار بالحدس، بل تجربة تُصمم: ما الهدف؟ ما الخصائص المطلوبة؟ ما دقة الأرقام المطلوبة؟ من الإجابات تُشتق مدة الاختبار ومعدل الضخ ومواقع آبار المراقبة. اختبار بلا هدف واضح يعطي بيانات لا تُحلَّل. هذا يحدد ما يجب قياسه.",
    "source_ref": "كود 55 · ص 3",
-   "quote": "the analysis of the problem in the design phase contains uncertainties"
+   "quote": "the analysis of the problem in the design phase contains uncertainties",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.098",
@@ -705,7 +802,8 @@
    "title": "مراقبة المنسوب أثناء الاختبار",
    "body": "القياسات في بئر المراقبة هي ما يعطي خصائص الطبقة، أما القياس في بئر الضخ فيتأثر بفقد الضغط حول المصفاة. الاعتماد على بئر الضخ وحده يعطي نفاذية أقل من الحقيقية، لأن جزءًا من الهبوط يستهلكه البئر نفسه.",
    "source_ref": "كود 55 · ص 14",
-   "quote": "Float-operated recorders are convenient if the test is to be of long duration"
+   "quote": "Float-operated recorders are convenient if the test is to be of long duration",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.099",
@@ -713,7 +811,8 @@
    "title": "ضبط معدل الضخ",
    "body": "معدل الضخ يجب أن يبقى ثابتًا خلال الاختبار، لأن المعادلات تفترض ثباته. أي تغير يجب أن يُسجل بوقته، ويُعالج في التحليل. الاختبار الذي يتغير معدله بلا توثيق يعطي منحنى لا يمكن تفسيره بثقة. وفي الميدان، يُستخدم خزان معايرة وتُقاس الكمية دوريًّا، لأن الاعتماد على تقدير المضخة وحدها ليس قياسًا.",
    "source_ref": "كود 55 · ص 17",
-   "quote": "variations produce aberrations in drawdowns that are difficult to treat in data analysis"
+   "quote": "variations produce aberrations in drawdowns that are difficult to treat in data analysis",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.100",
@@ -721,7 +820,8 @@
    "title": "تطبيق منحنيات النوع",
    "body": "منحنيات النوع طريقة لمطابقة البيانات المقاسة بمنحنى نظري معروف، للحصول على خصائص الطبقة. تُستخدم عند عدم توفر حل مباشر أو عند الحاجة إلى التحقق من شكل المنحنى. المطابقة تحتاج اختيار الجزء الصحيح من البيانات، وهذا هو موضع الخطأ الأكثر شيوعًا.",
    "source_ref": "كود 55 · ص 19",
-   "quote": "if the Theis type curve is applied to data without discrimination"
+   "quote": "if the Theis type curve is applied to data without discrimination",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.101",
@@ -729,21 +829,24 @@
    "title": "الخزانات الحرة والتعامل معها",
    "body": "في الخزان الحر يتغير الجزء المشبع أثناء الضخ، فتصير السماكة متغيرة، وهذا يخالف افتراض المعادلات. الحل العملي تصحيح الهبوط إلى ما يعادل خزانًا محبوسًا، ثم تحليل البيانات. إغفال التصحيح يعطي معامل خزن مبالغًا فيه.",
    "source_ref": "كود 55 · ص 23",
-   "quote": "would better define specific yield and its variation with time"
+   "quote": "would better define specific yield and its variation with time",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.102",
    "type": "concept",
    "title": "مدة الاختبار",
    "body": "مدة الاختبار تحدد ما يمكن استنتاجه: اختبار قصير يعطي نفاذية، واختبار طويل يكشف الحدود والتغذية. من يريد معرفة أثر الحدود يحتاج وقتًا يكفي لوصول تأثيرها إلى بئر المراقبة. المدة تُحسب من المسافة ومن الانتشارية المتوقعة.",
-   "source_ref": "كود 55"
+   "source_ref": "كود 55",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.103",
    "type": "concept",
    "title": "من البيانات إلى التقرير",
    "body": "التقرير الجيد يعرض البيانات الخام، والافتراضات، وطريقة التحليل، والنتيجة مع نطاقها. رقم واحد بلا نطاق يوحي بدقة غير موجودة.",
-   "source_ref": "كود 55"
+   "source_ref": "كود 55",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.104",
@@ -751,7 +854,8 @@
    "title": "اختبارات الآبار وتقدير الإنتاجية",
    "body": "اختبار الضخ هو الطريقة العملية لتقدير النفاذية ومعامل الخزن من الموقع نفسه. يُضخ البئر بمعدل ثابت وتُسجل الهبوطات في البئر وفي آبار المراقبة مع الزمن، ثم يُحلّل المنحنى بطريقة تناسب نوع الخزان وحدوده. النتيجة تُستخدم في تصميم البئر ومعدل الضخ الآمن، وهي أدق من أي تقدير نظري من وصف الطبقة. من الأخطاء العملية إنهاء الاختبار بسرعة عند ثبات الهبوط في البئر فقط، دون مراقبة، فيصير الناتج وصفًا للبئر لا للخزان. وجود بئر مراقبة واحد على الأقل هو ما يجعل التفسير ممكنًا، وهو ما يغيب في كثير من الآبار المنفردة.",
    "source_ref": "كود 186 · ص 34",
-   "quote": "Determining the yield of ground-water systems"
+   "quote": "Determining the yield of ground-water systems",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.105",
@@ -760,7 +864,8 @@
    "body": "التَّصَرُّف الآمن هو أعلى تصرف يمكن سحبه دون أن يهبط المَنْسُوب إلى حد يضر بالبئر أو بالجيران أو بنوعية الماء. يُحسب من نتائج اختبار الضخ مع هامش، ويُقارن بالتَّغْذِيَة السنوية للخزان.",
    "source_ref": "كود 104 · ص 598",
    "note": "جزء ناقص فقط",
-   "quote": "All these factors should be considered in estimating probable maximum and minimum pumping levels"
+   "quote": "All these factors should be considered in estimating probable maximum and minimum pumping levels",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.106",
@@ -769,7 +874,8 @@
    "body": "في الخزانات المحبوسة يكون صغيرًا جدًا لأن الماء يأتي من انضغاط الماء والصخور، وفي الخزانات الحرة يقترب من المحصول النوعي. الفرق بين الحالتين يفسر لماذا يستجيب خزان محبوس للضخ بسرعة وبمخزون قليل، بينما يعطي خزان حر ماءً أكثر بهبوط أبطأ.",
    "source_ref": "كود 57 · ص 55",
    "note": "جزء ناقص فقط",
-   "quote": "the storage coefficient of the artesian zone will probably be smaller"
+   "quote": "the storage coefficient of the artesian zone will probably be smaller",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.107",
@@ -778,7 +884,8 @@
    "body": "لأن المعادلات خطية، يمكن جمع تأثير عدة آبار بالتراكب: هبوط أي نقطة هو مجموع هبوطات الآبار المفردة. هذا يسمح بحساب تداخل الآبار وحقول الضخ.",
    "source_ref": "كود 57 · ص 112",
    "note": "جزء ناقص فقط",
-   "quote": "h and the various derivatives of h occur only in the first power"
+   "quote": "h and the various derivatives of h occur only in the first power",
+   "verified_by": "unverified"
   },
   {
    "unit_id": "V9.5.108",
@@ -786,7 +893,8 @@
    "title": "الآبار الوهمية والحدود",
    "body": "الحل العملي هو إضافة بئر وهمي في الجهة الأخرى من الحد: موجب للحد الثابت المَنْسُوب وسالب للحد الصمّاء. الطريقة تعطي نتائج جيدة إذا كان الحد مستقيمًا وبعيدًا عن تعقيدات إضافية.",
    "source_ref": "كود 57",
-   "note": "جزء ناقص فقط"
+   "note": "جزء ناقص فقط",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.109",
@@ -794,7 +902,8 @@
    "title": "الخزان المتسرب والطبقات شبه الصمّاء",
    "body": "هذا التسرب يغير شكل الهَبُوط مع الزمن: يتباطأ الهبوط ويتوقف عمليًا عند حد أدنى، بدلًا من الاستمرار. في التصميم، هذا بمعنى أن تصرف البئر على المدى الطويل قد يكون أعلى من تقدير يعتمد على خزان مغلق، وأن اختبار الضخ القصير لا يكشف هذا السلوك.",
    "source_ref": "كود 57",
-   "note": "جزء ناقص فقط"
+   "note": "جزء ناقص فقط",
+   "verified_by": "none"
   },
   {
    "unit_id": "V9.5.110",
@@ -803,7 +912,8 @@
    "body": "منحنى الهَبُوط على ورقة نصف لوغاريتمية أو لوغاريتمية يكشف نوع الخزان: خط مستقيم في نطاق معين يدل على خزان محبوس، وانحناء متأخر يدل على تغذية أو تسرب. تحليل المنحنى يحتاج اختيار الجزء الصحيح من البيانات، لأن بداية الضخ مضطربة ونهايته قد تتأثر بحدود.",
    "source_ref": "كود 57 · ص 37",
    "note": "جزء ناقص فقط",
-   "quote": "is actually the drawdown in the pumping well"
+   "quote": "is actually the drawdown in the pumping well",
+   "verified_by": "unverified"
   }
  ]
 }
