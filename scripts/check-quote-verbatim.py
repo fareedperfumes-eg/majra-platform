@@ -109,6 +109,18 @@ def quote_verified_visual(card):
     return {"ok": True, "why": "", "note": f"ص{v.get('page')} · {v.get('image')} · {v.get('note')}"}
 
 
+def code_kind(code):
+    """نوع نص المرجع للكود: native (طبقة نص أصلية) أو reconstructed (نص مُعاد بناؤه).
+
+    قرار المالك ١١ ديسمبر ٢٠٢٦: الحكم على الفشل بيتعلّق بالكود مش بالبطاقة. لو الطبقة
+    مُعاد بناؤها، «مش لاقي الاقتباس على الصفحة» مش دليل إن الاقتباس غلط — دليل إن الطبقة
+    مش موثوقة. ساعتها السبب بيتسجّل «محتاج دليل بصري»، والبطاقة بتفضل مرفوضة لحد ما
+    تاخد quote_verified_visual (صفحة + صورة + ملاحظة). مش بيمرّ من غير دليل.
+    """
+    info = REF_TEXT.get(str(code).lstrip("0") or "0") if code else None
+    return (info or {}).get("kind", "")
+
+
 def code_of(card):
     m = re.search(r"كود\s*(\d+)", str(card.get("source_ref") or ""))
     return m.group(1) if m else None
@@ -638,6 +650,7 @@ def main(selftest=False):
     skeleton_hits = []
     visual_ok = []
     visual_qv = []
+    needs_visual = []
     legacy_len = 0
     legacy_np = 0
     ends_no_period = 0
@@ -756,6 +769,10 @@ def main(selftest=False):
                 if _vq and _vq["ok"]:
                     visual_qv.append((c.get("unit_id"), key, _vq["note"]))
                     continue
+                if code_kind(code) == "reconstructed":
+                    # فشل موضع على نص مُعاد بناؤه: السبب «محتاج دليل بصري» مش «اقتباس غلط».
+                    needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
+                                         str(val).strip(), state))
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
                 continue
             if detail:
@@ -829,6 +846,8 @@ def main(selftest=False):
           f" · مخالفات جديدة={len(len_bad)} · قديمة (خارج الحكم)={legacy_len}")
     print(f"حروف متشابهة (مراجعة بصرية، مش FAIL): {len(skeleton_hits)}"
           + (f" — {[u for u, _k in skeleton_hits[:8]]}" if skeleton_hits else ""))
+    print(f"محتاج دليل بصري (نص مُعاد بناؤه، مرفوض لحد الصورة): {len(needs_visual)}"
+          + (f" — {[u for u, _k, _c, _p, _q, _s in needs_visual[:8]]}" if needs_visual else ""))
     print(f"اقتباس مقروء بصريًا (خارج طبقة النص): {len(visual_qv)}"
           + (f" — {[u for u, _k, _n in visual_qv]}" if visual_qv else ""))
     print(f"تعليق شكل/جدول مطبوع (printed_caption، معفى من آخر محرف): {caption_hits}")
@@ -836,6 +855,12 @@ def main(selftest=False):
           + (f" — {[u for u, _k, _v in visual_ok[:8]]}" if visual_ok else ""))
     print(f"نهاية بنقطة: ends_no_period={ends_no_period} · short_item_comma_ok={comma_ok}"
           f" · مخالفات جديدة={len(period_bad)} · قديمة (خارج الحكم)={legacy_np}")
+    if needs_visual:
+        with open(os.path.join(ROOT, "docs/quote-needs-visual.csv"), "w", encoding="utf-8-sig") as _f:
+            _f.write("card_id,field,code,page,quote,state\n")
+            for uid, key, cd, pgn, qq, st in needs_visual:
+                _f.write(",".join([uid, key, cd, pgn, '"' + qq.replace('"', "'") + '"', st]) + "\n")
+        print(f"قايمة اللي محتاج صورة: docs/quote-needs-visual.csv ({len(needs_visual)} صف)")
     if layer_hits:
         with open(os.path.join(ROOT, "docs/quote-normalised.csv"), "w", encoding="utf-8-sig") as _f:
             _f.write("card_id,field,layer,printed_form,layer_form,code,page\n")
