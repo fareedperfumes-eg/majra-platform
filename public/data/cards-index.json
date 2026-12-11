@@ -1,16 +1,16 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
  "total": 9092,
- "parsed": 6299,
+ "parsed": 6302,
  "not_document": 2774,
  "unresolved": 16,
- "malformed": 3,
+ "malformed": 0,
  "by_scheme": {
   "section_page": 1712,
   "book_page": 4396,
   "composite": 91,
   "appendix_page": 48,
-  "sheet": 14,
+  "sheet": 17,
   "letter_page": 37,
   "roman_page": 1
  },
@@ -27,8 +27,7 @@
  },
  "by_reason": {
   "unrecognized-shape:A.#-#-A.#-#": 1,
-  "no-page-field": 15,
-  "page-token-not-a-page": 3
+  "no-page-field": 15
  },
  "source_not_held": 248,
  "unverified_file_state": 6,
@@ -54331,40 +54330,40 @@
    "card_id": "V5.13.092",
    "volume": "v5",
    "chapter": "ch13",
-   "source_ref": "كود 09 · ص PDF 28 (ترتيب الملف - بلا ترقيم مطبوع) · نزح المياه الجوفية",
-   "printed_page_raw": "PDF",
+   "source_ref": "كود 09 · ورقة 28 · نزح المياه الجوفية",
+   "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "09",
-   "printed_page": "PDF",
-   "page_scheme": "",
-   "parse_status": "malformed",
-   "unresolved_reason": "page-token-not-a-page"
+   "printed_page": "28",
+   "page_scheme": "sheet",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.13.093",
    "volume": "v5",
    "chapter": "ch13",
-   "source_ref": "كود 09 · ص PDF 28 (ترتيب الملف - بلا ترقيم مطبوع) · نزح المياه الجوفية",
-   "printed_page_raw": "PDF",
+   "source_ref": "كود 09 · ورقة 28 · نزح المياه الجوفية",
+   "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "09",
-   "printed_page": "PDF",
-   "page_scheme": "",
-   "parse_status": "malformed",
-   "unresolved_reason": "page-token-not-a-page"
+   "printed_page": "28",
+   "page_scheme": "sheet",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.13.094",
    "volume": "v5",
    "chapter": "ch13",
-   "source_ref": "كود 09 · ص PDF 26 (ترتيب الملف - بلا ترقيم مطبوع) · نزح المياه الجوفية",
-   "printed_page_raw": "PDF",
+   "source_ref": "كود 09 · ورقة 26 · نزح المياه الجوفية",
+   "printed_page_raw": "",
    "printed_page_kind": "page",
    "code": "09",
-   "printed_page": "PDF",
-   "page_scheme": "",
-   "parse_status": "malformed",
-   "unresolved_reason": "page-token-not-a-page"
+   "printed_page": "26",
+   "page_scheme": "sheet",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.14.001",
