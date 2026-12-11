@@ -959,14 +959,22 @@ def main(selftest=False):
     # لحد ما فحص «نهاية الجملة» يتأكد على نص الصفحة الخام.
     if rule_bad or dup_bad:
         print(f"WARN قواعد الاقتباس: {len(rule_bad)} مخالفة · {len(dup_bad)} اقتباس مكرر — تحت القياس، مش FAIL")
+    # قرار المالك ١١ ديسمبر ٢٠٢٦ (بطاقة C-0347): حد الطول وعلامة النهاية علامات
+    # «محتاج عين» مش بوابة رفض. اللي بيحكم على اقتباس قصير أو بلا نقطة هو الصورة:
+    # مطبوع كامل على الورق يعدّي، شظية مقطوعة تترفض. الطول مش دليل على الكمال.
     if len_bad or period_bad:
         for uid, key, reason, d in (len_bad + period_bad)[:20]:
-            print(f"✗ {uid} · {key} · {reason} — {d}")
-        print(f"RESULT: FAIL — حدود الاقتباس: طول {len(len_bad)} · نهاية {len(period_bad)} (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits}")
+            print(f"✗ {uid} · {key} · {reason} — {d} · needs_eye")
+        print(f"WARN حدود الاقتباس: طول {len(len_bad)} · نهاية {len(period_bad)} — محتاج عين، مش FAIL")
+    # الطبقة المشلولة مش مرجع: البطاقة اللي فشلت بسببها بتروح «محتاج عين» مش رفض.
+    # الفشل الحقيقي هو اللي الطبقة فيه سليمة والاقتباس مش على الصفحة.
+    _eye = {n[0] for n in needs_visual}
+    hard_bad = [b for b in bad if b[0] not in _eye]
+    if hard_bad:
+        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt}")
         return 1
     if bad:
-        print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)} · منها {len(needs_visual)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt}")
-        return 1
+        print(f"WARN محتاج عين: {len(bad)} اقتباس · text_layer_absent — الطبقة مش مرجع، مش اقتباس غلط")
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
         return 0

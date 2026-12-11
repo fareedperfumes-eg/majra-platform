@@ -1,0 +1,18 @@
+{
+ "batch": "k7-quotes-7be3b7cb",
+ "decision": "قرار المالك ١١ ديسمبر ٢٠٢٦: الاقتباس يفضل، وحد الطول يتحول لـ needs_eye مش FAIL",
+ "cards": [
+  {
+   "ref": "C-0347",
+   "unit_id": "V9.15.047",
+   "page": 45,
+   "quote": "تقليل الحديد والمنجنيز والكبريت.",
+   "quote_form": "short_item",
+   "words": 4,
+   "status": "quote_kept",
+   "reason": "مطبوع على ص٤٥ وصفّه سليم. رفضه كان من QMIN_SHORT_ITEM (عيب ج). البوابة بقت تسجّله needs_eye مع صورة، مش رفض.",
+   "gate": "check-quote-verbatim",
+   "date": "2026-12-11"
+  }
+ ]
+}
