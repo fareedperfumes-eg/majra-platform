@@ -183,6 +183,55 @@ def printed_page(card):
     return None
 
 
+def _flat_dash(v):
+    """«7.1–1» بالشرطة الطويلة أو الأرقام العربية → «7.1-1»."""
+    t = ar_digits(str(v or "")).strip()
+    for ch in "\u2010\u2011\u2012\u2013\u2014\u2015\u2212":
+        t = t.replace(ch, "-")
+    return t
+
+
+def _tail_int(v):
+    """آخر رقم في «7.1-19» = 19 · وفي «19» = 19."""
+    t = _flat_dash(v)
+    if not t:
+        return None
+    return _int(t.rsplit("-", 1)[-1]) if "-" in t else _int(t)
+
+
+def scheme_ref(ref):
+    """«ص 7.1-1» → («7.1», 1). مرجع مركّب بنظام ترقيم زي 7.1 (تقارير NAVFAC).
+    «ص 4-71» (فصل-صفحة) مش نظام ترقيم: مفيش نقطة، فبيرجع None ويمشي على المسار القديم."""
+    m = re.search(r"ص\s*(\d+\.\d+)\s*[-–]\s*(\d+)", ar_digits(str(ref or "")))
+    if not m:
+        return None
+    n = _int(m.group(2))
+    return (m.group(1), n) if n is not None else None
+
+
+def resolve_scheme(rows, ref):
+    """صف الإزاحة + الصفحة المطبوعة لنظام ترقيم مركّب.
+    بيرجع (row, printed_no, label) — أو (None, None, None) لو المرجع بره أي مدى مسجّل،
+    وساعتها البطاقة «مش قابلة للقياس» مش «عدّت»."""
+    sch = scheme_ref(ref)
+    if not sch:
+        return None, None, None
+    label, n = sch
+    for r in rows or []:
+        pf = _flat_dash(r.get("page_from"))
+        if not pf.startswith(label + "-"):
+            continue
+        a = _tail_int(pf)
+        b = _tail_int(r.get("page_to"))
+        if a is None:
+            continue
+        if b is None:
+            b = a
+        if a <= n <= b:
+            return r, n, f"{label}-{n}"
+    return None, None, None
+
+
 def ref_pairs(card):
     """كل مراجع الصفحات في source_ref: (فصل, صفحة) — الفصل None لو المرجع صفحة عادية."""
     ref = ar_digits(card.get("source_ref") or "")
@@ -621,6 +670,71 @@ def commit():
         return "?"
 
 
+def selftest_scheme(by_code):
+    """اختبار فشل مقصود لنظام الترقيم المركّب:
+    ١) مرجع «7.1-1» لازم يتحلّ لصفحة PDF = 1 + الإزاحة (٢٠ في كود ١٠٦)، مش ٧.
+    ٢) مرجع بره المدى المسجّل (7.1-999) لازم يرجع «مش قابل للقياس»، مش صفحة عشوائية.
+    من غير الاتنين دول، الإصلاح مش مقاس."""
+    target = None
+    for code, rows in sorted(by_code.items()):
+        for r in rows:
+            pf = _flat_dash(r.get("page_from"))
+            m_sch = re.match(r"^(\d+\.\d+)-(\d+)$", pf)
+            if not m_sch:
+                continue
+            sch = m_sch.group(1)
+            a = _tail_int(pf)
+            off = _int(ar_digits(r.get("offset") or 0)) or 0
+            pdf = find_pdf_by_sha(r.get("file_sha256")) or find_pdf(r.get("file") or "")
+            if a is None or not pdf:
+                continue
+            target = (code, rows, r, sch, a, off, pdf)
+            break
+        if target:
+            break
+    if not target:
+        print("RESULT: NOT_MEASURED — مفيش صف إزاحة بنظام ترقيم مركّب على الشجرة")
+        return 0
+    code, rows, r, sch, a, off, pdf = target
+    fails = []
+    # ١) المرجع الأول في المدى
+    ref_ok = f"كود {code} · ص {sch}-{a}"
+    row, n, label = resolve_scheme(rows, ref_ok)
+    if row is None or n != a:
+        fails.append(f"«{ref_ok}» اتحلّ {n} بدل {a}")
+    elif n + off != a + off:
+        fails.append("حساب الصفحة غلط")
+    else:
+        print(f"✓ «{ref_ok}» → صفحة مطبوعة {n} + إزاحة {off} = صفحة PDF {n + off}")
+        txt = page_text(pdf, max(1, n + off)) or ""
+        if len(norm(txt)) < 40:
+            fails.append(f"صفحة PDF {n + off} مالهاش نص — الصفحة نفسها مش مقروءة")
+        else:
+            print(f"✓ صفحة PDF {n + off} فيها نص ({len(norm(txt))} حرف) — يعني الصفحة اللي اتقيس عليها موجودة")
+    # ٢) مرجع بره المدى
+    b = _tail_int(r.get("page_to")) or a
+    far = 999          # بره آخر مدى مسجّل في الكود (المدى بينتهي عند 364) — مرجع مستحيل
+    ref_bad = f"كود {code} · ص {sch}-{far}"
+    row2, n2, _l2 = resolve_scheme(rows, ref_bad)
+    if row2 is not None or n2 is not None:
+        fails.append(f"«{ref_bad}» اتحلّ لصف/صفحة ({n2}) — المفروض يرفض")
+    else:
+        print(f"✓ «{ref_bad}» بره المدى → «مش قابل للقياس» (مش صفحة عشوائية)")
+    # ٣) المسار القديم مااتغيّرش: «ص 4-71» لازم يفضل فصل-صفحة
+    old_ref = "كود 1 · ص 4-71"
+    if scheme_ref(old_ref) is not None:
+        fails.append("«ص 4-71» اتقري نظام مركّب — المسار القديم اتكسر")
+    else:
+        print("✓ «ص 4-71» فضل فصل-صفحة زي ما كان")
+    if fails:
+        for f in fails:
+            print("✗ " + f)
+        print(f"RESULT: FAIL — اختبار النظام المركّب وقع ({len(fails)})")
+        return 1
+    print("RESULT: OK — النظام المركّب بيتقري صح، والمرجع البره بيفشل")
+    return 0
+
+
 def main(selftest=False):
     by_code = load_offsets()
     REF_TEXT.update(load_reference_text())
@@ -644,6 +758,9 @@ def main(selftest=False):
     coded = [(f, c) for f, c in cards if code_of(c)]
     with_quote = [(f, c) for f, c in coded if quote_fields(c)]
     debt = len(coded) - len(with_quote)
+
+    if "--selftest-scheme" in sys.argv:
+        return selftest_scheme(by_code)
 
     if selftest:
         picked = None
@@ -711,7 +828,14 @@ def main(selftest=False):
         # صف الإزاحة بيتطابق على رقم الصفحة، وصف الفصل بيقول الإزاحة الصح للفصل ده.
         row = None
         page_no = pg[0] if pg else None
-        if pg:
+        pairs_override = None
+        sch_row, sch_no, _sch_label = resolve_scheme(rows, c.get("source_ref"))
+        if sch_row is not None:
+            # نظام ترقيم مركّب (7.1-N): الصف هو اللي بيحكم، والصفحة المطبوعة هي N.
+            # قبل كده «ص 7.1-1» كانت بتتقري صفحة ٧ («7» من «7.1») وتقيس على صفحة غلط.
+            row, page_no, pg = sch_row, sch_no, (sch_no, sch_no)
+            pairs_override = [(None, sch_no)]
+        elif pg:
             def _flat(v):
                 t = ar_digits(str(v or "")).strip()
                 for ch in "\u2010\u2011\u2012\u2013\u2014\u2015\u2212":
@@ -738,7 +862,7 @@ def main(selftest=False):
                     page_no = pg[1]
         cands = []
         if pg:
-            pairs = ref_pairs(c) or [(None, page_no)]
+            pairs = pairs_override or (ref_pairs(c) or [(None, page_no)])
             for chap_no, pno in pairs:
                 r2 = row
                 if chap_no is not None:
@@ -977,6 +1101,10 @@ def main(selftest=False):
     _eye = {n[0] for n in needs_visual}
     hard_bad = [b for b in bad if b[0] not in _eye]
     if hard_bad:
+        # الفشل الحقيقي بيتطبع باسمه — قبل كده كان أول ٢٠ سطر بيروحوا لطابور «محتاج عين»
+        # والبطاقة اللي فشلت فعلاً مكانها في آخر القايمة، فماحدش كان بيعرف مين هي.
+        for uid, key, state, detail in hard_bad[:20]:
+            print(f"✗ {uid} · {key} · {state} — {detail}")
         print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits}")
         return 1
     if bad:
