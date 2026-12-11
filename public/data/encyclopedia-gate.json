@@ -1,7 +1,7 @@
 {
  "chapters": {
-  "total": 156,
-  "ok": 156,
+  "total": 157,
+  "ok": 157,
   "not_measured": 0,
   "fail": 0,
   "known_fail": 0
@@ -9,7 +9,7 @@
  "not_measured_detail": [],
  "fail_chapters": [],
  "citation_only": 1,
- "head_sha": "7a3a453906d92a7642ed0858c518adccbc265043",
+ "head_sha": "61e2c8845b9bead48f0da39351af45c4ebbefdb8",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
  "checker_sha256": "6aab13fd5ca40a613a93e048d1623292c6f9cf5bb71f5038473b9d550aba29a3",
  "baselines": {
