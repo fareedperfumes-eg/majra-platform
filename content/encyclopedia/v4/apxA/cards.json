@@ -209,7 +209,7 @@
   {
    "unit_id": "V4.A.030",
    "title": "خطأ شائع في الاسترجاع",
-   "type": "advisory",
+   "type": "mistake",
    "body": "حساب الاسترجاع على تدفق المضخة بدل تدفق التغذية الفعلي يعطي نسبة أعلى من الحقيقة. التدفق المرجعي يُحدد أولًا.",
    "source_ref": "كود 171 · ص 94 (مطبوع؛ PDF 113) · USBR Desalting Handbook for Planners، ط٣ ٢٠٠٣",
    "quote": "Recovery (R) is the term used to describe the efficiency of the process in terms of yield, and is usually measured as the fraction of feed water recovered as permeate. That is: R = (QP/QF) 100 percent",

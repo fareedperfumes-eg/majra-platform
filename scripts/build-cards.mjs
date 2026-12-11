@@ -20,7 +20,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const TYPES = new Set(["concept", "rule", "number", "example", "mistake", "check"]);
+import { CARD_TYPES_SET as TYPES } from "./lib/card-types.mjs";
 const SOURCE_KINDS = new Set(["public-domain", "authored", "all-rights-reserved", "encyclopedia", "unknown", "topic"]);
 const fail = (m) => {
   console.error(`✗ ${m}`);

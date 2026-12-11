@@ -6,6 +6,7 @@ import crypto from "node:crypto";
 import { parseCsvLine } from "./lib/csv.mjs";
 import fs from "node:fs";
 import { hasNumericRange } from "./lib/dash-rule.mjs";
+import { cardTypesFor } from "./lib/card-types.mjs";
 import path from "node:path";
 import { governingClass, governingRaw, PUBLISH_SAFE } from "./lib/license-governance.mjs";
 
@@ -1427,7 +1428,7 @@ nonExternal.length
 // ---------- بنود مساندة للشكل ----------
 // نوع خامس: «إثبات غياب» — دليله البحث نفسه مش صفحة، وله حقوله الإلزامية تحت.
 // advisory = تعليق من فريق المنصة، مش مقتبس من الوثيقة (قرار المالك ٢٠٢٦-١٢-٠٩).
-const TYPES = new Set([...(volManifest.types || []), "absence", "advisory", "printed_caption"]);
+const TYPES = cardTypesFor(volManifest.types || []);
 const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c.type}`);
 // الملاحق مسارها apxB مش chNN — فالبادئة V4.B مش V4.NaN (فشل كاذب ×18 كان من هنا).
 const chSlug = String(target).split("/")[1] || "";
