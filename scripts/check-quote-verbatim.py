@@ -109,6 +109,16 @@ def quote_verified_visual(card):
     return {"ok": True, "why": "", "note": f"ص{v.get('page')} · {v.get('image')} · {v.get('note')}"}
 
 
+def count_words(q):
+    """عدّ كلمات الاقتباس: الرموز لوحدها («-» · «/» · «.») مش كلمات.
+
+    قرار المالك ١١ ديسمبر ٢٠٢٦: العدّ بالرموز كان بيرفض اقتباسات مطبوعة صح
+    (بند مطبوع «2 - لا تعطى … 50 جزء / المليون .» = ١٧ رمز و١٣ كلمة). الحد
+    الأدنى والأقصى على الكلمات، مش على الترقيم.
+    """
+    return len([t for t in str(q or "").split() if re.search(r"[\w\u0600-\u06FF]", t)])
+
+
 def code_kind(code):
     """نوع نص المرجع للكود: native (طبقة نص أصلية) أو reconstructed (نص مُعاد بناؤه).
 
@@ -598,6 +608,10 @@ def main(selftest=False):
         except Exception:
             continue
         for c in doc.get("cards") or []:
+            # قرار المالك (١٠ ديسمبر ٢٠٢٦): hidden/merged_into مش بتنشر — فمش داخلة
+            # في حساب الاقتباس المنشور. البطاقة بتتوقف بعلامة، ومفيش حذف.
+            if c.get("hidden") is True or c.get("merged_into"):
+                continue
             cards.append((f, c))
 
     coded = [(f, c) for f, c in cards if code_of(c)]
@@ -778,12 +792,15 @@ def main(selftest=False):
             if detail:
                 tail_notes += 1
             qtxt = str(val).strip()
-            nwords = len(qtxt.split())
+            nwords = count_words(qtxt)
             # وسم شكل الاقتباس في `quote_form` (source_kind محجوز لنوع الإسناد في بوابة ١٣)
             kind = str(c.get("quote_form") or c.get("source_kind") or "").strip()
             new_flow = bool(kind) or str(c.get("type") or "").strip() == "derived"
             verdict = ""
-            is_caption = str(c.get('type') or '').strip() == 'printed_caption'
+            # تعليق مطبوع = النوع أو وسم شكل الاقتباس (دفعات القارئ بتحط source_kind
+            # = printed_caption والنوع concept؛ الحكم على الاقتباس مش على التصنيف).
+            is_caption = (str(c.get('type') or '').strip() == 'printed_caption'
+                          or str(c.get('quote_form') or '').strip() == 'printed_caption')
             if nwords < QMIN_WORDS and is_caption:
                 # تعليق الشكل/الجدول مش جملة: حدّ الـ٦ كلمات مش منطبق عليه (قرار الفاضل ١١ ديسمبر ٢٠٢٦).
                 caption_hits += 1
@@ -814,7 +831,7 @@ def main(selftest=False):
                     rule_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'}"))
             # printed_caption: تعليق شكل/جدول مطبوع — مش جملة، ومش لازم ينتهي بنقطة.
             # النوع ده وحده بيتخطى شرط آخر محرف (قرار الفاضل ١١ ديسمبر ٢٠٢٦).
-            if str(c.get('type') or '').strip() == 'printed_caption':
+            if is_caption:
                 caption_hits += 1
                 pend = 'period'
             else:
