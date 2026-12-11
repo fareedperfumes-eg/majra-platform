@@ -368,7 +368,7 @@
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "none"
   },
   {
    "unit_id": "V9.15.032",
@@ -417,7 +417,7 @@
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "none"
   },
   {
    "unit_id": "V9.15.036",
@@ -523,7 +523,7 @@
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "none"
   },
   {
    "unit_id": "V9.15.045",
@@ -710,7 +710,7 @@
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "none"
   },
   {
    "unit_id": "V9.15.061",
@@ -1247,7 +1247,7 @@
    "quote_form": "printed_caption",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "none"
   },
   {
    "unit_id": "V9.15.106",
@@ -1261,7 +1261,7 @@
    "quote_form": "printed_caption",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "none"
   },
   {
    "unit_id": "V9.15.107",
