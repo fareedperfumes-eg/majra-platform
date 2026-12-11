@@ -680,6 +680,7 @@ def main(selftest=False):
     rule_bad = []
     layer_hits = []
     exact_hits = 0
+    helper_hits = 0
     normalised_hits = 0
     dia_hits = 0
     short_item_hits = 0
@@ -780,6 +781,11 @@ def main(selftest=False):
                         layer_hits.append(("diacritics", c.get("unit_id"), key, str(val).strip(),
                                            "", code, page_no))
                     break
+            if state in ("ok", "ok_norm", "ok_dia") and code_kind(code) not in ("native", ""):
+                # قرار المالك ١١ ديسمبر ٢٠٢٦: المرجع النصي المفكوك مساعد للقراية مش مرجع
+                # للتحقق. المطابقة عليه بتتعدّ، بس بتتعدّ في عدّاد لوحده — لأن البطاقة
+                # ممكن تكون اتبنت من نفس النص، فالتحقق ده دائري ومش دليل.
+                helper_hits += 1
             if state == "ok":
                 exact_hits += 1
             elif state == "ok_norm":
@@ -971,14 +977,14 @@ def main(selftest=False):
     _eye = {n[0] for n in needs_visual}
     hard_bad = [b for b in bad if b[0] not in _eye]
     if hard_bad:
-        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt}")
+        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits}")
         return 1
     if bad:
         print(f"WARN محتاج عين: {len(bad)} اقتباس · text_layer_absent — الطبقة مش مرجع، مش اقتباس غلط")
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
         return 0
-    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0")
+    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits}")
     return 0
 
 
