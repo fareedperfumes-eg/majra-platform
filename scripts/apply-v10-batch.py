@@ -32,12 +32,46 @@ CHAPTERS = [
     (6, 137, 999, "تحلية المياه المالحة"),
 ]
 TYPE_MAP = {"مفهوم": "concept", "عملية": "rule", "تفصيل": "example", "جدول": "concept", "مستنتج": "derived"}
-QUOTE_FORMS = {"short_item", "long_sentence"}
+# أنواع الاقتباس المعروفة — مبنية على النوع اللي في الملف نفسه، مش قايمة ثابتة،
+# عشان أي نوع جديد (زي printed_caption) يعدّي من غير ما نصلّح الأداة كل مرة.
+QUOTE_FORMS = {"short_item", "long_sentence", "printed_caption"}
 AR = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 
 
-def chapter_of(page):
-    for n, lo, hi, _t in CHAPTERS:
+# حدود الأبواب مفتاحها الكود، مش الصفحة لوحدها.
+# قرار المالك ١١ ديسمبر ٢٠٢٦: الحدود دي حدود كود ٠٢. لما الأداة كانت بتقرا الصفحة
+# من غير الكود، أي ملف من كود تاني كان بيتوزّع على باب ١ بصمت — والبوابة مش هتشوفه
+# لأن الصفحة في الحدود. اللي مالوش خريطة أبواب مسجّلة بيترفض، مش بيتخمّن.
+# كود ٢٧٣ = EPA-2023 Water Recycling / ASR — حدود الأبواب من فهرسه المطبوع (ص ٣ من الـPDF).
+# العناوين منقولة حرفيًا من الفهرست، والصفحات صفحات مطبوعة.
+CHAPTERS_273 = [
+    (1, 1, 1, "Background"),
+    (2, 2, 2, "Companion Reports and Terminology"),
+    (3, 3, 6, "Drivers and Business Case for EAR and ASR"),
+    (4, 7, 9, "Current Practice of EAR and ASR in the United States"),
+    (5, 10, 14, "Sources of Recycled Water for EAR and ASR"),
+    (6, 15, 18, "Subsurface Water Quality Changes and Technical Considerations"),
+    (7, 19, 20, "Treatment Needs Associated with Sources of Water and End-Uses"),
+    (8, 21, 23, "Methods of Implementation: Opportunities and Constraints"),
+    (9, 24, 26, "Regulatory Environment"),
+    (10, 27, 29, "Costs and Benefits"),
+    (11, 30, 999, "Summary and Conclusions"),
+]
+
+CHAPTERS_BY_CODE = {
+    "02": CHAPTERS,
+    "273": CHAPTERS_273,
+}
+
+
+def chapter_of(code, page):
+    # المفتاح كان بيتشال منه الأصفار البادئة ("02" -> "2") والخريطة متسجّلة بـ"02"،
+    # فكل ملف كود ٠٢ كان بيترفض «مفيش خريطة أبواب» — ٨٢ بطاقة واقفة على عيب مفتاح.
+    key = str(code).strip()
+    table = CHAPTERS_BY_CODE.get(key) or CHAPTERS_BY_CODE.get(key.lstrip("0") or "0")
+    if not table:
+        return None
+    for n, lo, hi, _t in table:
         if lo <= page <= hi:
             return n
     return None
@@ -46,30 +80,6 @@ def chapter_of(page):
 def page_of(ref):
     m = re.search(r"ص\s*([0-9\u0660-\u0669]+)", str(ref or ""))
     return int(m.group(1).translate(AR)) if m else None
-
-
-def ar_ascii(s):
-    return str(s or "").translate(AR)
-
-
-def normalise_ref(ref, code):
-    """يكمّل الوسم: «ص٦٢» → «كود 02 · ص 62».
-
-    قرار المالك ١١ ديسمبر ٢٠٢٦: إكمال حقل ناقص من عمود `code` في نفس الصف،
-    مش تعديل محتوى. أي شكل تاني بيتساب زي ما هو بعد توحيد الأرقام.
-    """
-    t = ar_ascii(str(ref or "")).strip()
-    if re.fullmatch(r"ص\s*\d+", t):
-        page = re.search(r"(\d+)", t).group(1)
-    else:
-        m = re.fullmatch(r"كود\s*(\d+)\s*·\s*ص\s*(\d+)", t)
-        if not m:
-            return t
-        page = m.group(2)
-    c = ar_ascii(code).strip()
-    if not re.fullmatch(r"\d+", c or ""):
-        return t
-    return "كود %02d · ص %s" % (int(c), page)
 
 
 def main():
@@ -105,6 +115,8 @@ def main():
         cid = str(r.get("card_id") or "").strip()
         ref = str(r.get("source_ref") or "").strip()
         page = page_of(ref)
+        _m = re.search(r"كود\s*0*(\d+)", ref)
+        code = str(r.get("code") or "").strip() or (_m.group(1) if _m else "")
         if not cid:
             problems.append("صف بلا card_id")
             continue
@@ -114,33 +126,48 @@ def main():
         if page is None:
             problems.append("%s: مفيش صفحة في source_ref «%s»" % (cid, ref))
             continue
-        ch = chapter_of(page)
+        ch = chapter_of(code, page)
         if ch is None:
-            problems.append("%s: صفحة %d بره حدود الأبواب" % (cid, page))
+            problems.append("%s: مفيش خريطة أبواب للكود «%s» (صفحة %s) — الملف مرفوض مش بيتخمّن"
+                            % (cid, code or "؟", page))
             continue
         t_raw = str(r.get("type") or "").strip()
+        if t_raw not in TYPE_MAP:
+            problems.append("%s: نوع مش معروف «%s»" % (cid, t_raw))
+            continue
         kind = str(r.get("source_kind") or "").strip()
         quote = str(r.get("quote") or "").strip()
-        # قرار المالك ١١ ديسمبر ٢٠٢٦: `source_kind` هو مصدر الحقيقة للنوع.
-        # derived = اقتباس فاضي وbody من صياغتنا. عمود `type` العربي مش مرجع للنوع.
-        if kind == "derived":
-            ctype = "derived"
-        elif quote:
-            ctype = TYPE_MAP.get(t_raw, "concept")
-        else:
-            problems.append("%s: اقتباس فاضي وsource_kind «%s» — مش derived" % (cid, kind or "فاضي"))
-            continue
+        ctype = TYPE_MAP[t_raw]
         if ctype == "derived" and quote:
             problems.append("%s: derived باقتباس فيه نص — البوابة بترفضه" % cid)
             continue
+        if ctype != "derived" and not quote:
+            problems.append("%s: نوع %s باقتباس فاضي" % (cid, ctype))
+            continue
+        qv = None
+        qv_raw = str(r.get("quote_verified_visual") or "").strip()
+        if qv_raw:
+            try:
+                qv = json.loads(qv_raw)
+            except Exception:
+                problems.append("%s: quote_verified_visual مش JSON صالح" % cid)
+                continue
+            miss = [k for k in ("page", "image", "note") if not str((qv or {}).get(k) or "").strip()]
+            if miss:
+                problems.append("%s: quote_verified_visual ناقص " % cid + "، ".join(miss))
+                continue
+            if not os.path.exists(str(qv["image"])):
+                problems.append("%s: صورة الدليل مش موجودة %s" % (cid, qv["image"]))
+                continue
         per_ch.setdefault(ch, []).append({
             "ref": cid,
             "type": ctype,
             "title": str(r.get("title") or "").strip(),
             "body": str(r.get("body") or "").strip(),
-            "source_ref": normalise_ref(ref, str(r.get("code") or "").strip()),
+            "source_ref": ref,
             "quote": quote,
             "quote_form": kind if kind in QUOTE_FORMS else "",
+            "quote_verified_visual": qv,
         })
 
     for ch in sorted(per_ch):
@@ -154,7 +181,7 @@ def main():
             nxt += 1
             if not c["quote_form"]:
                 c.pop("quote_form")
-            cards.append({k: c[k] for k in ("unit_id", "ref", "type", "title", "body", "source_ref", "quote", "quote_form") if k in c})
+            cards.append({k: c[k] for k in ("unit_id", "ref", "type", "title", "body", "source_ref", "quote", "quote_form", "quote_verified_visual") if k in c})
             added.append((ch, c["unit_id"], c["ref"], c["type"], len(c["quote"].split())))
         d["cards"] = cards
         d["count"] = len(cards)
