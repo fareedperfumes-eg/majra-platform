@@ -783,10 +783,13 @@ def main(selftest=False):
                 if _vq and _vq["ok"]:
                     visual_qv.append((c.get("unit_id"), key, _vq["note"]))
                     continue
-                if code_kind(code) == "reconstructed":
-                    # فشل موضع على نص مُعاد بناؤه: السبب «محتاج دليل بصري» مش «اقتباس غلط».
+                # قرار المالك ١١ ديسمبر ٢٠٢٦: المرجع النصي لكود مش «native» هو طبقة
+                # مستخرجة من نفس المصدر — فالمرجع بيحكم على نفسه (اقتباس دائري). لما
+                # الطبقة ترفض، الأداة مش قادرة تحكم: السبب `text_layer_absent`،
+                # والبطاقة محتاجة عين على الصفحة مش إعادة كتابة.
+                if code_kind(code) in ("reconstructed", "decoded_layer"):
                     needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
-                                         str(val).strip(), state))
+                                         str(val).strip(), state, "text_layer_absent"))
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
                 continue
             if detail:
@@ -863,8 +866,8 @@ def main(selftest=False):
           f" · مخالفات جديدة={len(len_bad)} · قديمة (خارج الحكم)={legacy_len}")
     print(f"حروف متشابهة (مراجعة بصرية، مش FAIL): {len(skeleton_hits)}"
           + (f" — {[u for u, _k in skeleton_hits[:8]]}" if skeleton_hits else ""))
-    print(f"محتاج دليل بصري (نص مُعاد بناؤه، مرفوض لحد الصورة): {len(needs_visual)}"
-          + (f" — {[u for u, _k, _c, _p, _q, _s in needs_visual[:8]]}" if needs_visual else ""))
+    print(f"محتاج عين · text_layer_absent (الطبقة مش مرجع، مش اقتباس غلط): {len(needs_visual)}"
+          + (f" — {[n[0] for n in needs_visual[:8]]}" if needs_visual else ""))
     print(f"اقتباس مقروء بصريًا (خارج طبقة النص): {len(visual_qv)}"
           + (f" — {[u for u, _k, _n in visual_qv]}" if visual_qv else ""))
     print(f"تعليق شكل/جدول مطبوع (printed_caption، معفى من آخر محرف): {caption_hits}")
@@ -874,10 +877,10 @@ def main(selftest=False):
           f" · مخالفات جديدة={len(period_bad)} · قديمة (خارج الحكم)={legacy_np}")
     if needs_visual:
         with open(os.path.join(ROOT, "docs/quote-needs-visual.csv"), "w", encoding="utf-8-sig") as _f:
-            _f.write("card_id,field,code,page,quote,state\n")
-            for uid, key, cd, pgn, qq, st in needs_visual:
-                _f.write(",".join([uid, key, cd, pgn, '"' + qq.replace('"', "'") + '"', st]) + "\n")
-        print(f"قايمة اللي محتاج صورة: docs/quote-needs-visual.csv ({len(needs_visual)} صف)")
+            _f.write("card_id,field,code,page,quote,state,reject_reason\n")
+            for uid, key, cd, pgn, qq, st, rs in needs_visual:
+                _f.write(",".join([uid, key, cd, pgn, '"' + qq.replace('"', "'") + '"', st, rs]) + "\n")
+        print(f"قايمة اللي محتاج عين: docs/quote-needs-visual.csv ({len(needs_visual)} صف · reject_reason=text_layer_absent)")
     if layer_hits:
         with open(os.path.join(ROOT, "docs/quote-normalised.csv"), "w", encoding="utf-8-sig") as _f:
             _f.write("card_id,field,layer,printed_form,layer_form,code,page\n")
@@ -935,7 +938,7 @@ def main(selftest=False):
         print(f"RESULT: FAIL — حدود الاقتباس: طول {len(len_bad)} · نهاية {len(period_bad)} (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits}")
         return 1
     if bad:
-        print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)} · الدين {debt}")
+        print(f"RESULT: FAIL — {len(bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(bad)} · منها {len(needs_visual)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt}")
         return 1
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
