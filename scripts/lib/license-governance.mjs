@@ -16,7 +16,7 @@ export const GOV_ROWS = 469;
 // الصف: code · old_value · new_value · reason · source_url · date
 export const CORR_FILE = "docs/license-governor-corrections.csv";
 // sha256(بايتات الحاكم + بايتات التصحيحات)
-export const GOV_COMBINED_SHA256 = "aad5d796049fb02acbd36fade45c8a935a2f8cda7258749ecf089f5c7f660ce9";
+export const GOV_COMBINED_SHA256 = "b832df1e6b0a8101dfd8f337768cf3f8393a1f573cd25603abd6874225cc71df";
 
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
 export const PUBLISH_SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "مملوك (عملنا)"]);
@@ -40,10 +40,13 @@ export const KNOWN_CLASSES = new Set([
   "public domain", "مملوك (عملنا)", "مفتوح (مجاني)", "مسموح بشروط", "GNU-FDL",
   "CC-BY", "CC-BY-SA", "CC-BY-ND", "CC-BY-SA-ND", "CC-BY-NC", "CC-BY-NC-SA", "CC-BY-NC-ND",
   "محمي (استشهاد فقط)", "محمي", "غير مؤكد", "غير متحقَّق (مفتوحش)",
+  // no_file: الملف مش عند المنصة — مجهول، خارج الحساب في الاتجاهين (قرار المالك ١١ ديسمبر ٢٠٢٦).
+  "no_file",
 ]);
 // أسماء العرض في التقرير: الصنف اللي مش عربي بيتطبع باسمه المفهوم.
 export const CLASS_LABEL = {
   "غير متحقَّق (مفتوحش)": "هوية غير مثبتة (الملف الرسمي رجع HTML)",
+  no_file: "مفيش ملف — خارج الحساب",
 };
 export function isKnownClass(v) { return KNOWN_CLASSES.has(String(v ?? "").trim()); }
 export function normalizeClass(v) {
@@ -123,7 +126,7 @@ export function loadGovernance(root = process.cwd()) {
 
   // تطبيق التصحيحات بالترتيب فوق الحاكم.
   const corrPath = path.join(root, CORR_FILE);
-  const corrections = [], corrApplied = [], corrStale = [];
+  const corrections = [], corrApplied = [], corrStale = [], noFile = new Set();
   if (fs.existsSync(corrPath)) {
     const { rows: crow } = readCsvObjects(fs.readFileSync(corrPath, "utf8"));
     for (const c of crow) {
@@ -136,23 +139,25 @@ export function loadGovernance(root = process.cwd()) {
       if (cur !== from) { corrStale.push({ code, expected: from, found: cur ?? "(بلا صف)", to }); continue; }
       byCode.set(code, to);
       rawByCode.set(code, to);
+      if (to === "no_file") noFile.add(code);
       corrApplied.push({ code, from, to });
     }
   }
   const corrSha = fs.existsSync(corrPath) ? crypto.createHash("sha256").update(fs.readFileSync(corrPath)).digest("hex") : "";
   const combined = crypto.createHash("sha256").update(Buffer.concat([fs.readFileSync(abs), fs.existsSync(corrPath) ? fs.readFileSync(corrPath) : Buffer.alloc(0)])).digest("hex");
   const mixedCodes = [...mixed].filter(([, m]) => m.size > 1).map(([code, m]) => ({ code, parts: Object.fromEntries(m), chosen: byCode.get(code) }));
-  return { path: abs, sha: got, shaOk: got === GOV_SHA256, combined, combinedOk: combined === GOV_COMBINED_SHA256, corrections, corrApplied, corrStale, corrSha, rows: rows.length, byCode, rawByCode, mixedCodes, conflicts, dupCodes, dupRows };
+  return { path: abs, sha: got, shaOk: got === GOV_SHA256, combined, combinedOk: combined === GOV_COMBINED_SHA256, corrections, corrApplied, corrStale, noFile, corrSha, rows: rows.length, byCode, rawByCode, mixedCodes, conflicts, dupCodes, dupRows };
 }
 
 // مقارنة عمود license في المانيفست بالحاكم. ترجع الصفوف المختلفة فقط.
 export function compareManifest(root = process.cwd(), gov = loadGovernance(root), text = null) {
   const raw = (text ?? fs.readFileSync(path.join(root, "docs/source-manifest.csv"), "utf8")).replace(/^\uFEFF/, "");
   const { rows } = readCsvObjects(raw);
-  const out = { divergent: [], verbalOnly: [], missing: [], same: 0, total: rows.length };
+  const out = { divergent: [], verbalOnly: [], missing: [], same: 0, noFile: 0, total: rows.length };
   for (const r of rows) {
     const code = String(r.code || "").trim();
     if (!code) continue;
+    if (gov.noFile && gov.noFile.has(code)) { out.noFile += 1; continue; }
     const lic = String(r.license || "").trim();
     if (!gov.byCode.has(code)) { out.missing.push({ code, license: lic, evidence: String(r.license_evidence || "").trim() }); continue; }
     const g = gov.byCode.get(code);

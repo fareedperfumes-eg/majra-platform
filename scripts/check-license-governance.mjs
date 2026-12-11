@@ -69,6 +69,7 @@ const rank = (c) => (c in OPEN_RANK ? OPEN_RANK[c] : 2);
 
 const cmp = compareManifest(root, gov);
 line(`المانيفست: ${cmp.total} صف · مطابق ${cmp.same} · مختلف فعلًا ${cmp.divergent.length} · اختلاف لفظي بس ${cmp.verbalOnly.length} · بلا صف في الحاكم ${cmp.missing.length}`);
+line(`no_file: ${cmp.noFile} — خارج الحساب (مش مسموح بالسكوت)`);
 if (cmp.verbalOnly.length) line(`  اختلاف لفظي (نفس الصنف بصيغة تانية، مش خطأ): ${cmp.verbalOnly.slice(0, 6).map((d) => `${d.code} «${d.manifest}» = «${d.governing}»`).join(" · ")}${cmp.verbalOnly.length > 6 ? " …" : ""}`);
 if (cmp.divergent.length) {
   const open = cmp.divergent.filter((d) => d.openClaim);
