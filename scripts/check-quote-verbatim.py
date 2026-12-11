@@ -119,6 +119,30 @@ def count_words(q):
     return len([t for t in str(q or "").split() if re.search(r"[\w\u0600-\u06FF]", t)])
 
 
+BROKEN_FILE = os.path.join(ROOT, "docs/text-layer-broken.txt")
+_BROKEN = None
+
+
+def broken_layer_codes():
+    """أكواد طبقة نصها مشلولة (docs/text-layer-broken.txt).
+
+    قرار المالك ١١ ديسمبر ٢٠٢٦: كثافة الكلمات الوظيفية هي المقياس — عدّ الحروف
+    العربية مش بيكشف المشلول. أي اقتباس من كود هنا مبيتحققش بالنص: الصفحة هي المرجع.
+    """
+    global _BROKEN
+    if _BROKEN is None:
+        _BROKEN = set()
+        if os.path.exists(BROKEN_FILE):
+            for line in open(BROKEN_FILE, encoding="utf-8"):
+                line = line.strip()
+                if not line or line.startswith("#"):
+                    continue
+                c = line.split("|")[0].strip().lstrip("0")
+                if c:
+                    _BROKEN.add(c)
+    return _BROKEN
+
+
 def code_kind(code):
     """نوع نص المرجع للكود: native (طبقة نص أصلية) أو reconstructed (نص مُعاد بناؤه).
 
@@ -127,7 +151,10 @@ def code_kind(code):
     مش موثوقة. ساعتها السبب بيتسجّل «محتاج دليل بصري»، والبطاقة بتفضل مرفوضة لحد ما
     تاخد quote_verified_visual (صفحة + صورة + ملاحظة). مش بيمرّ من غير دليل.
     """
-    info = REF_TEXT.get(str(code).lstrip("0") or "0") if code else None
+    c = str(code).lstrip("0") or "0" if code else ""
+    if c and c in broken_layer_codes():
+        return "text_layer_broken"
+    info = REF_TEXT.get(c) if c else None
     return (info or {}).get("kind", "")
 
 
@@ -787,7 +814,7 @@ def main(selftest=False):
                 # مستخرجة من نفس المصدر — فالمرجع بيحكم على نفسه (اقتباس دائري). لما
                 # الطبقة ترفض، الأداة مش قادرة تحكم: السبب `text_layer_absent`،
                 # والبطاقة محتاجة عين على الصفحة مش إعادة كتابة.
-                if code_kind(code) in ("reconstructed", "decoded_layer"):
+                if code_kind(code) in ("reconstructed", "decoded_layer", "text_layer_broken"):
                     needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
                                          str(val).strip(), state, "text_layer_absent"))
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
