@@ -1,13 +1,13 @@
 {
  "generated_from": "content/encyclopedia/*/*/cards.json",
- "total": 9092,
- "parsed": 6302,
+ "total": 9095,
+ "parsed": 6305,
  "not_document": 2774,
  "unresolved": 16,
  "malformed": 0,
  "by_scheme": {
   "section_page": 1712,
-  "book_page": 4396,
+  "book_page": 4399,
   "composite": 91,
   "appendix_page": 48,
   "sheet": 17,
@@ -29,7 +29,7 @@
   "unrecognized-shape:A.#-#-A.#-#": 1,
   "no-page-field": 15
  },
- "source_not_held": 248,
+ "source_not_held": 243,
  "unverified_file_state": 6,
  "cards": [
   {
@@ -11458,6 +11458,45 @@
    "printed_page_kind": "page",
    "code": "282",
    "printed_page": "69",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.4.004",
+   "volume": "v10",
+   "chapter": "ch04",
+   "source_ref": "كود 02 · ص 98",
+   "printed_page_raw": "98",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "98",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.4.005",
+   "volume": "v10",
+   "chapter": "ch04",
+   "source_ref": "كود 02 · ص 103",
+   "printed_page_raw": "103",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "103",
+   "page_scheme": "book_page",
+   "parse_status": "parsed",
+   "unresolved_reason": ""
+  },
+  {
+   "card_id": "V10.4.006",
+   "volume": "v10",
+   "chapter": "ch04",
+   "source_ref": "كود 02 · ص 114",
+   "printed_page_raw": "114",
+   "printed_page_kind": "page",
+   "code": "02",
+   "printed_page": "114",
    "page_scheme": "book_page",
    "parse_status": "parsed",
    "unresolved_reason": ""
@@ -50983,8 +51022,7 @@
    "printed_page": "6.14",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.11.002",
@@ -51064,8 +51102,7 @@
    "printed_page": "6.14",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.11.008",
@@ -51078,8 +51115,7 @@
    "printed_page": "6.19",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.11.009",
@@ -51092,8 +51128,7 @@
    "printed_page": "6.15",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.11.010",
@@ -51244,8 +51279,7 @@
    "printed_page": "6.15",
    "page_scheme": "section_page",
    "parse_status": "parsed",
-   "unresolved_reason": "",
-   "source_not_held": true
+   "unresolved_reason": ""
   },
   {
    "card_id": "V5.11.021",
