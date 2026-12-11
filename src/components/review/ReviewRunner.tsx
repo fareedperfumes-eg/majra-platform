@@ -164,7 +164,7 @@ export default function ReviewRunner({ items }: { items: Item[] }) {
             </a>
             <div className="mt-4 flex flex-wrap gap-2">
               <button type="button" className="btn" onClick={() => bump(it.id, "again")}>
-                تاني (بعد ٦ ساعات)
+                تاني (بعد {ar(6)} ساعات)
               </button>
               <button type="button" className="btn btn-ghost" onClick={() => bump(it.id, "hard")}>
                 صعب
@@ -182,8 +182,9 @@ export default function ReviewRunner({ items }: { items: Item[] }) {
       </article>
 
       <p className="text-[11px] leading-7 text-muted">
-        الجدولة معلنة: «تاني» بترجّع البطاقة لبعد ٦ ساعات، و«صعب» بتقدّم نص خانة، و«سهل» خانة كاملة، والفاصل
-        بيكبر ١ · ٣ · ٧ · ١٦ · ٣٥ · ٧٥ يوم. مفيش بطاقة بتدخل المراجعة من غير اقتباس أو مراجعة بصرية ومرجع صفحة.
+        الجدولة معلنة: «تاني» بترجّع البطاقة لبعد {ar(6)} ساعات، و«صعب» بتقدّم نص خانة، و«سهل» خانة كاملة،
+        والفاصل بيكبر {STEPS.map((d) => ar(d)).join(" · ")} يوم. مفيش بطاقة بتدخل المراجعة من غير اقتباس أو
+        مراجعة بصرية ومرجع صفحة.
       </p>
     </div>
   );
