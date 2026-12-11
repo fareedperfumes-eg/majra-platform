@@ -83,6 +83,32 @@ def quote_fields(card):
     return out
 
 
+VISUAL_FIELDS = ("page", "image", "note")
+
+
+def quote_verified_visual(card):
+    """اقتباس مقروء على صورة الصفحة، مش على طبقة النص.
+
+    قرار المالك ١١ ديسمبر ٢٠٢٦: نص مرجع كود 07 عربي OCR ومفيهوش إنجليزي خالص، وفيه
+    بطاقات اقتباسها إنجليزي مطبوع على الصفحة قراه المراجع بعينه. رفض الاقتباس الصح
+    لأن فهرستنا للكتاب مفيهاش إنجليزي = البوابة غلط في حق الدنيا، مش البطاقة.
+
+    الحقل لازم يحمل التلاتة مع بعض، وإلا مبيتحسبش إعفاء:
+      page  — رقم الصفحة المطبوعة اللي اتقرأ منها
+      image — القصّة أو الصورة اللي القراءة جاءت منها
+      note  — سطر واحد: إيه اللي اتقرأ بالظبط
+    """
+    v = card.get("quote_verified_visual")
+    if not v:
+        return None
+    if not isinstance(v, dict):
+        return {"ok": False, "why": "quote_verified_visual مش كائن", "note": ""}
+    miss = [k for k in VISUAL_FIELDS if not str(v.get(k) or "").strip()]
+    if miss:
+        return {"ok": False, "why": "ناقص " + "، ".join(miss), "note": ""}
+    return {"ok": True, "why": "", "note": f"ص{v.get('page')} · {v.get('image')} · {v.get('note')}"}
+
+
 def code_of(card):
     m = re.search(r"كود\s*(\d+)", str(card.get("source_ref") or ""))
     return m.group(1) if m else None
@@ -608,6 +634,7 @@ def main(selftest=False):
     period_bad = []
     skeleton_hits = []
     visual_ok = []
+    visual_qv = []
     legacy_len = 0
     legacy_np = 0
     ends_no_period = 0
@@ -720,6 +747,12 @@ def main(selftest=False):
                 if str(c.get("visual_verified") or "").strip():
                     visual_ok.append((c.get("unit_id"), key, str(c.get("visual_verified")).strip()))
                     continue
+                # إعفاء القراءة البصرية المسجّلة (قرار المالك ١١ ديسمبر ٢٠٢٦) — بتلاتة حقول
+                # مع بعض، وبيتطبع عدّادها في كل تشغيل عشان يفضل رقم صغير ظاهر.
+                _vq = quote_verified_visual(c)
+                if _vq and _vq["ok"]:
+                    visual_qv.append((c.get("unit_id"), key, _vq["note"]))
+                    continue
                 bad.append((c.get("unit_id"), key, state, detail[:60]))
                 continue
             if detail:
@@ -782,6 +815,8 @@ def main(selftest=False):
           f" · مخالفات جديدة={len(len_bad)} · قديمة (خارج الحكم)={legacy_len}")
     print(f"حروف متشابهة (مراجعة بصرية، مش FAIL): {len(skeleton_hits)}"
           + (f" — {[u for u, _k in skeleton_hits[:8]]}" if skeleton_hits else ""))
+    print(f"اقتباس مقروء بصريًا (خارج طبقة النص): {len(visual_qv)}"
+          + (f" — {[u for u, _k, _n in visual_qv]}" if visual_qv else ""))
     print(f"مراجعة بصرية مسجّلة: {len(visual_ok)}"
           + (f" — {[u for u, _k, _v in visual_ok[:8]]}" if visual_ok else ""))
     print(f"نهاية بنقطة: ends_no_period={ends_no_period} · short_item_comma_ok={comma_ok}"
