@@ -903,7 +903,26 @@ if (process.argv.includes("--dump-shape")) {
 }
 if (SOURCED && codesOnlyOver) bad(4, `سجلّ «كود بلا صفحة» فوق السقف: ${codesOnlyList.length} فوق ${CODES_ONLY_MAX}`);
 if (SOURCED && codesOnlyStale.length && (!argTarget || argTarget === "--all")) bad(4, `سجلّ «كود بلا صفحة» فيه ${codesOnlyStale.length} صف مش مطابق — لازم ينزل: ${codesOnlyStale.slice(0, 6).join(" · ")}`);
-const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x) && !offsetContradicted.has(x));
+// قرار المالك ١١ ديسمبر ٢٠٢٦: الإزاحة خاصية ملف مش كود. كود ليه أكتر من ملف
+// (أو ليه صف إزاحة بحالة جزئي/غير متحقق) مش «بلا صف إزاحة» — ده «متقاسش على الملفات».
+// الفاحص بيفرّق بين غياب الصف (عيب في البيانات) وبين صف مش قادر يمثّل الكود (متقاسش).
+const offCodesAny = new Set(offsetsRaw.slice(1).map((r) => String(r[0] || "").trim()).filter(Boolean));
+const multiFileCodes = new Set();
+{
+  const cnt = new Map();
+  for (const r of srcManifest.slice(1)) {
+    const c = String(r[0] || "").trim();
+    if (c) cnt.set(c, (cnt.get(c) || 0) + 1);
+  }
+  for (const [c, n] of cnt) if (n > 1) multiFileCodes.add(c);
+}
+const offsetUnrepresentable = [...usedCodes].filter((x) =>
+  !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x) && !offsetContradicted.has(x)
+  && (offCodesAny.has(x) || multiFileCodes.has(x)));
+if (offsetUnrepresentable.length) {
+  nm(4, `إزاحة مش قابلة للتمثيل في صف واحد: ${offsetUnrepresentable.length} كود (${offsetUnrepresentable.slice(0, 6).join(" · ")}) — الكود ليه أكتر من ملف أو صفه «جزئي»، فالصف مش بيمثل الكود. محتاج صف لكل ملف بالبصمة.`);
+}
+const noOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && !offsetPartial.has(x) && !offsetUnmeasured.has(x) && !offsetContradicted.has(x) && !offsetUnrepresentable.includes(x));
 const softOffset = [...usedCodes].filter(x => !offsetVerified.has(x) && (offsetPartial.has(x) || offsetUnmeasured.has(x)));
 shapeBad.length && SOURCED
   ? bad(4, `استشهاد بلا صيغة «كود N · ص صفحة مطبوعة»: ${shapeBad.join(" · ")}`)
