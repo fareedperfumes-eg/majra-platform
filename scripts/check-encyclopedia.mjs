@@ -30,6 +30,8 @@ if (!argTarget || argTarget === "--all") {
   let nomesAll = 0; const nomesDetail = [];
   const redChapters = [];
   const redItemMap = new Map();
+  // نص عطل كل فصل، مش رقمه بس: «فصل ٤» من غير البند الفرعي مش تشخيص.
+  const redMsgMap = new Map();
   const bad4ids = [];
   for (const v of vols) {
     const chs = fsx.readdirSync(px.join(process.cwd(), "content/encyclopedia", v))
@@ -42,6 +44,7 @@ if (!argTarget || argTarget === "--all") {
       try { out = execFileSync(process.execPath, [self, `${v}/${c}`], { encoding: "utf8" }); }
       catch (e) { out = String(e.stdout || ""); }
       const chItems = new Set();
+      const chMsgs = [];
       for (const line of out.split("\n")) {
         // تقارير الفصل بتتجمع هنا، وإلا بتفضل صوت في فصل لوحده ومحدش بيشوفها في تشغيل الريبو كله.
         // \w في JS مش بيطابق عربي — الاسم هنا عربي، فالفصل على الفراغ مش على فئة حروف.
@@ -55,9 +58,9 @@ if (!argTarget || argTarget === "--all") {
         }
         if (!line.startsWith("FAIL")) continue;
         const m = /^FAIL\s+([^\s.]+)/.exec(line);
-        if (m) { tally.set(m[1], (tally.get(m[1]) || 0) + 1); chItems.add(m[1]); }
+        if (m) { tally.set(m[1], (tally.get(m[1]) || 0) + 1); chItems.add(m[1]); chMsgs.push(line.trim()); }
       }
-      if (/^RESULT: FAIL/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); redItemMap.set(`${v}/${c}`, [...chItems]); }
+      if (/^RESULT: FAIL/m.test(out)) { red += 1; redChapters.push(`${v}/${c}`); redItemMap.set(`${v}/${c}`, [...chItems]); redMsgMap.set(`${v}/${c}`, chMsgs); }
       else if (/^RESULT: NOT_MEASURED/m.test(out)) {
         nomes += 1;
         for (const l of out.split("\n")) if (l.startsWith("NOMES ")) nomesDetail.push(`${v}/${c} · ${l.slice(6)}`);
@@ -306,7 +309,12 @@ if (!argTarget || argTarget === "--all") {
   const knownCards = knownRows.reduce((a, r) => a + (Number(r.cards) || 0), 0);
   const newRed = redChapters.filter((c) => !knownChapters.has(c));
   // تشخيص: أي بند ولّع في كل فصل أحمر — الفصل ← البند، قبل أي تعديل.
-  for (const ch of redChapters) console.log(`تفصيل أحمر · ${ch} · البنود: ${(redItemMap.get(ch) || []).join(" · ") || "؟"}`);
+  for (const ch of redChapters) {
+    console.log(`تفصيل أحمر · ${ch} · البنود: ${(redItemMap.get(ch) || []).join(" · ") || "؟"}`);
+    const msgs = redMsgMap.get(ch) || [];
+    for (const m of msgs.slice(0, 3)) console.log(`    ${m.length > 400 ? m.slice(0, 400) + " …" : m}`);
+    if (msgs.length > 3) console.log(`    … و${msgs.length - 3} عطل تاني في نفس الفصل`);
+  }
   {
     // البند اللي بيقع على عشرات الفصول مش بيكشف عشرات عيوب — بيكشف عيب واحد في الفاحص.
     const dist = new Map();
