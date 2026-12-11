@@ -9,7 +9,7 @@
  "not_measured_detail": [],
  "fail_chapters": [],
  "citation_only": 1,
- "head_sha": "3f6a5a6807b658a9ad31c7afd30929e44f1fca91",
+ "head_sha": "c8a78ebec8dbd226d1f1b31f31b54824e645bc9f",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
  "checker_sha256": "9c0b62bf6621fbaf8f34dfa3e3160ac14f0f6cc0ff4e6283abff9003391967e9",
  "baselines": {
