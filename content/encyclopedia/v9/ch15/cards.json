@@ -55,7 +55,12 @@
    "quote_form": "printed_caption",
    "verified_by": "page_image",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "7",
+    "image": "docs/quote-visual-evidence/C-0305-p7.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.006",
@@ -66,7 +71,7 @@
    "source_ref": "كود 07 · ص 8",
    "quote": "يجب وضع خطوة ترسيب بين التهوية والترشيح - شكل (4) في الحالات التالية :",
    "quote_form": "printed_caption",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -125,7 +130,12 @@
    "quote_form": "printed_caption",
    "verified_by": "page_image",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "13",
+    "image": "docs/quote-visual-evidence/C-0311-p13.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.012",
@@ -136,7 +146,7 @@
    "source_ref": "كود 07 · ص 13",
    "quote": "حديد (تركيز المدخل حتى 80 مجم / لتر) .",
    "quote_form": "short_item",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -151,7 +161,12 @@
    "quote_form": "long_sentence",
    "verified_by": "page_image",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "14",
+    "image": "docs/quote-visual-evidence/C-0313-p14.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.014",
@@ -162,7 +177,7 @@
    "source_ref": "كود 07 · ص 15",
    "quote": "المعالجة المسبقة بالتناضح العكسي زيادة عمر الغشاء 4-3 مرات أكثر .",
    "quote_form": "short_item",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -210,7 +225,8 @@
    "quote_form": "printed_caption",
    "verified_by": "page_image",
    "figure_publishable": "na",
-   "numbers_covered_by": "quote"
+   "numbers_covered_by": "quote",
+   "supporting_evidence": "docs/quote-visual-evidence/C-0318-p18.png"
   },
   {
    "unit_id": "V9.15.019",
@@ -254,7 +270,7 @@
    "source_ref": "كود 07 · ص 24",
    "quote": "محطة تنقية جاهزة لأزالة الحديد من الأبار الجوفية باستعمال أغشية الترشيح الدقيق – نظام بال أريا",
    "quote_form": "printed_caption",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -267,7 +283,7 @@
    "source_ref": "كود 07 · ص 25",
    "quote": "مخطط ازالة الحديد من المياه",
    "quote_form": "short_item",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -282,7 +298,12 @@
    "quote_form": "printed_caption",
    "verified_by": "page_image",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "28",
+    "image": "docs/quote-visual-evidence/C-0324-p28.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.025",
@@ -304,7 +325,7 @@
    "source_ref": "كود 07 · ص 30",
    "quote": "تصلح هذه التقنية البسيطة في القري و الأماكن المنعزلة ، حيث تدخل المياه الخارجة من البئر (عن طريق الطلمبات اليدوية) لتصب من أعلي في الخزانات المحتوية علي مواد الزيوليت لتنقيتها من الحديد و المنجنيز بينما تخرج المياه منقاة من أسفل – شكل (20) .",
    "quote_form": "long_sentence",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -339,7 +360,7 @@
    "source_ref": "كود 07 · ص 32",
    "quote": "لا تستخدم المؤكسدات القوية مثل O3 و Cl2 و ClO2 و KMnO4 مع المخاطر المرتبطة بها .",
    "quote_form": "long_sentence",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -352,7 +373,7 @@
    "source_ref": "كود 07 · ص 34",
    "quote": "نموذج (3) : تنقية المياه بالأكسدة و ازالة المنجنيز باستعمال برمنجنات البوتاسيوم:",
    "quote_form": "printed_caption",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -368,7 +389,12 @@
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "none"
+   "numbers_covered_by": "none",
+   "quote_verified_visual": {
+    "page": "34",
+    "image": "docs/quote-visual-evidence/C-0331-p34.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.032",
@@ -403,7 +429,12 @@
    "quote_form": "short_item",
    "verified_by": "page_image",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "37",
+    "image": "docs/quote-visual-evidence/C-0334-p37.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.035",
@@ -417,7 +448,12 @@
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "none"
+   "numbers_covered_by": "none",
+   "quote_verified_visual": {
+    "page": "38",
+    "image": "docs/quote-visual-evidence/C-0335-p38.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.036",
@@ -428,7 +464,7 @@
    "source_ref": "كود 07 · ص 38",
    "quote": "طرق معالجة و ازالة المنجنيز في الماء :",
    "quote_form": "printed_caption",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -496,7 +532,7 @@
    "source_ref": "كود 07 · ص 41",
    "quote": "محطة أزالة الحديد و المنجنيز من أبار المياه باستخدام برج التهوية – الخزان الجوفي لوادي النيل",
    "quote_form": "printed_caption",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -523,7 +559,12 @@
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "none"
+   "numbers_covered_by": "none",
+   "quote_verified_visual": {
+    "page": "43",
+    "image": "docs/quote-visual-evidence/C-0344-p43.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.045",
@@ -556,7 +597,7 @@
    "source_ref": "كود 07 · ص 45",
    "quote": "تقليل الحديد والمنجنيز والكبريت.",
    "quote_form": "short_item",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -591,7 +632,7 @@
    "source_ref": "كود 07 · ص 48",
    "quote": "مخطط معالجة المياه الجوفية بالرمل الأخضر مع حقن الكلور",
    "quote_form": "printed_caption",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -606,7 +647,12 @@
    "quote_form": "short_item",
    "verified_by": "page_image",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "49",
+    "image": "docs/quote-visual-evidence/C-0351-p49.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.052",
@@ -639,7 +685,7 @@
    "source_ref": "كود 07 · ص 52",
    "quote": "رسم تخطيطي لتنقية المياه باستعمال المرشح المحايد ومرشح بيرم",
    "quote_form": "printed_caption",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
   },
@@ -710,7 +756,12 @@
    "verified_by": "page_image",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "none"
+   "numbers_covered_by": "none",
+   "quote_verified_visual": {
+    "page": "58",
+    "image": "docs/quote-visual-evidence/C-0360-p58.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.061",
@@ -723,7 +774,8 @@
    "verified_by": "page_image",
    "quote_form": "short_item",
    "figure_publishable": "na",
-   "numbers_covered_by": "quote"
+   "numbers_covered_by": "quote",
+   "supporting_evidence": "docs/quote-visual-evidence/C-0361-p59.png"
   },
   {
    "unit_id": "V9.15.062",
@@ -758,7 +810,12 @@
    "verified_by": "page_image",
    "quote_form": "long_sentence",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "62",
+    "image": "docs/quote-visual-evidence/C-0364-p62.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.065",
@@ -771,7 +828,12 @@
    "verified_by": "page_image",
    "quote_form": "long_sentence",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "63",
+    "image": "docs/quote-visual-evidence/C-0365-p63.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.066",
@@ -822,7 +884,12 @@
    "verified_by": "page_image",
    "quote_form": "printed_caption",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "66",
+    "image": "docs/quote-visual-evidence/C-0369-p66.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.070",
@@ -843,7 +910,7 @@
    "body": "الشكل (49) مقطع في وعاء ترشيح: طبقة أنثراسيت اختيارية (فحم ترشيح) في الأعلى، ثم الرمل الأخضر، ثم جارنت خشن، ثم حصى عند القاع حول الموزع. والمقطع من وحدة AQUAFLO، ويقابله في الصفحة بداية النموذج الأول لمحطة كبري بمدينة جورجيا.",
    "source_ref": "كود 07 · ص 69",
    "quote": "وسائط ترشيح الحديد و المنجنيز في المياه",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -859,7 +926,8 @@
    "verified_by": "page_image",
    "quote_form": "long_sentence",
    "figure_publishable": "na",
-   "numbers_covered_by": "quote"
+   "numbers_covered_by": "quote",
+   "supporting_evidence": "docs/quote-visual-evidence/C-0372-p70.png"
   },
   {
    "unit_id": "V9.15.073",
@@ -880,7 +948,7 @@
    "body": "الشكل (51) يعرض وسيط رمل المنجنيز ووعاءي ترشيح رملي أزرقين، وهو النموذج الثاني لإزالة المنجنيز في الفلاتر الرملية. وقبله في الصفحة مزايا النموذج الأول: مراقبة العكارة الداخلية ودرجة الحموضة وتأثير الكلور والنفايات السائلة، ومراقبة الضغط التفاضلي بمقاييس ضغط محلية وأجهزة استشعار تدفق، وتحكم منطقي قابل للبرمجة PLC بواجهة إنسان-آلة مع تحكم في مضخات الآبار والجرعات عن بعد.",
    "source_ref": "كود 07 · ص 72",
    "quote": "أزالة المنجنيز في المياه الجوفية بالفلاتر الرملية",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -904,7 +972,7 @@
    "body": "البند الأول في الصفحة عن ملين الماء Water Softener: يحجز الأيونات المعدنية التي تسبب صلابة وتلفا لمنزلك بواسطة الراتنج داخل النظام ويستبدلها بأيونات الصوديوم والبوتاسيوم. ويليه مرشح النترات Nitrate Filter لأزالة النترات من المياه، ثم مرشح بيرم Birm Filter من الفلاتر المؤكسدة Oxidizing Filters لتقليل مركبات الحديد والمنجنيز المذابة.",
    "source_ref": "كود 07 · ص 74",
    "quote": "يعمل ملين الماء على معالجة الماء العسر عن طريق إزالة الكالسيوم والمغيسيوم وبعض الكاتيونات المعدنية الأخرى في الماء العسر .",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "long_sentence",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -917,7 +985,7 @@
    "body": "الصفحة أول الباب الخامس «تهوية وأكسدة المياه الجوفية لأزالة عنصري الحديد والمنجنيز»، وتحته الطريقة الأولى: تهوية المياه الجوفية من البئر، بأن يدفق البئر المياه فيتم حقن الهواء من أعلى إلى أسفل في حوض خاص حتى يتم خلط الهواء كاملا. والشكل (54) رسمان بديلان لمهوي بئر عميق: ضغط هواء، ومياه خام داخلة، ومياه مهواة خارجة، وتصريف حمأة، وصفان من أنابيب الهواء.",
    "source_ref": "كود 07 · ص 75",
    "quote": "ضغط الهواء من أسفل البئر ليختلط مع المياه",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -930,7 +998,7 @@
    "body": "الشكل (55) صورة شلال مياه منحدر على حواجز خرسانية، وهو التهوية بالشلالات. وتحته الطريقة الثالثة: التهوية برذاذ الماء Spray Aeorator، والشكل (56) صورة رشاشات فوق حوض مياه داكنة، وتعليقه Dresden Sprayer.",
    "source_ref": "كود 07 · ص 76",
    "quote": "شكل (55) تهوية المياه الجوفية",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -990,7 +1058,12 @@
    "verified_by": "page_image",
    "quote_form": "printed_caption",
    "figure_publishable": "yes",
-   "numbers_covered_by": "figure"
+   "numbers_covered_by": "figure",
+   "quote_verified_visual": {
+    "page": "80",
+    "image": "docs/quote-visual-evidence/C-0383-p80.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.084",
@@ -1000,7 +1073,7 @@
    "body": "الشكل (62) صورة لحاقات هواء تحت سطح الماء في حوض: قبعات داكنة فوق أرضية الحوض يخرج منها الهواء. والنص يقول إن التهوية في حالة وجود الحديد والمنجنيز مع المياه تتم بكباسات هواء خاصة تدفع الهواء إلى مواسير من قاع أحواض تُنشأ لهذا الغرض، وتركب على القاع شبكة مواسير مثقبة أو أقراص مسامية، والشكل (63) صورة قرص موزع هواء مسامي من Evoqua Water Technologies وتعليقه التهوية بحاقات الهواء مغمورة علي أرضية الخزان Diffused Aeorators.",
    "source_ref": "كود 07 · ص 81",
    "quote": "التهوية باستخدام حاقات الهواء مغمورة فوق أرضية الحوض",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -1035,7 +1108,7 @@
    "body": "الشكل (65) صورتان: شلالات متوازية على حواجز خرسانية في محطة كبيرة، وتعليقه الأول التهوية بنظام الشلالات Cascade Aeorator، والثانية لنفس الشكل بذات الرقم وتعليقها المأخوذ في الاقتباس. وتحت الصفحة رابط فيديو على يوتيوب لنفس النوع من الشلالات.",
    "source_ref": "كود 07 · ص 84",
    "quote": "تهوية المياه تتدفق علي شكل شلالات",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -1048,7 +1121,7 @@
    "body": "الشكل (66) صورة نافورة مياه دائرية على حوض في أرض مكشوفة، وحولها المشعب والمضخة ولوحة التحكم. والنص هو البند الثاني عشر: التهوية على شكل نافورة، بأن ترش المياه على حوض ترسيب أو وحدة ترشيح، ويراعى أن تكون فتحات النافورة كبيرة نوعا ما لتجنب أن تسد، وأن ذلك يحقق نشر المياه في شكل حبيبات صغير. والشكل (65) فوقه صورة شلالات وتعليقه تهوية المياه تتدفق علي شكل شلالات.",
    "source_ref": "كود 07 · ص 85",
    "quote": "نافورة لأكسدة الحديد و المنجنيز",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -1072,7 +1145,7 @@
    "body": "الشكل (68) مقطع: بئر ثم مهوٍ متدرج ثم حوض بطبقة ترشيح، ومكتوب عليه أن مستوى الماء الرائق يزيد زمن المكوث فتزيد كمية أكسيد الحديديك الداخلة إلى طبقة الترشيح؛ فالأكسدة المتجانسة تحدث في الماء الرائق والمتغايرة في طبقة الترشيح. ثم النموذج الثالث شكل (69): بئر بمضخة، ثم مهوٍ متدرج Cascade aerator، ثم مرشح رمل سريع Rapid sand filter، ثم خزان تخزين Storage reservoir، ثم إلى شبكة التوزيع، وتعليقه العربي نموذج محطة تنقية المياه العسرة المؤقتة.",
    "source_ref": "كود 07 · ص 87",
    "quote": "معالجة المياه متبوعة بالتهوية و الترشيح السريع",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -1107,7 +1180,7 @@
    "body": "الشكل (71) مخطط من U.S EPA لمراحل المحطة: خلط سريع، ثم تلبد وترسيب، ثم ترشيح، ثم تخزين؛ وعليه نقاط حقن البرمنجنات والمخثر والصودا الكاوية. والنص يذكر أن برمنجنات البوتاسيوم من طرق الأكسدة القوية، سهلة الحصول عليها محليا بصورة نقية وسهلة الاستخدام والإضافة، وهي أكثر الطرق اقتصادا ويمكن الاعتماد عليها تماما. وتحته قسم التحكم في مشتقات الكلور: البرمنجنات تؤكسد المركبات العضوية وتحولها إلى صورة مبسطة سهلة التخلص منها نهائيا، وتضاف إلى خزانات مياه التغذية الأولى عند منطقة الخلط السريع أو قبل دخول المياه إلى الفلتر لفترة تلامس أطول، ويجهز لها خزان منفصل يضخ عبر طلمبة حقن كيماويات إلى منطقة المجلطات.",
    "source_ref": "كود 07 · ص 90",
    "quote": "مخطط التنقية باستخدام برمنجنات البوتاسيوم",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -1230,7 +1303,7 @@
    "body": "الشكل (78) مخطط محطة تنقية: مياه خام، ثم حوض تجميع وترسيب، ثم حوض أوزون بمولد أوزون، ثم حوض كربون نشط، ثم حوض ترشيح رملي، ثم مياه معالجة نظيفة. والشكل (79) مقطع في الحوض بأربع مناطق مرقمة تدخلها مواسير الأوزون من أعلى وتضخ عند أرضية الحوض من فتحات على طول القاع، والمياه داخلة من جهة وخارجة من الأخرى، والعمق المرسوم خمسة أمتار. وفوق الصفحة البند الخامس: تخرج المياه منقاه الي المستهلك.",
    "source_ref": "كود 07 · ص 101",
    "quote": "ضخ الأوزون عند أرضية الحوض لأكسدة الحديد و المنجنيز",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "printed_caption",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"
@@ -1247,7 +1320,12 @@
    "quote_form": "printed_caption",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "none"
+   "numbers_covered_by": "none",
+   "quote_verified_visual": {
+    "page": "103",
+    "image": "docs/quote-visual-evidence/C-0405-p103.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.106",
@@ -1261,7 +1339,12 @@
    "quote_form": "printed_caption",
    "source_error": "الرقم مطبوع في رسم عليه علامة تجارية، مش قابل للنشر",
    "figure_publishable": "no",
-   "numbers_covered_by": "none"
+   "numbers_covered_by": "none",
+   "quote_verified_visual": {
+    "page": "104",
+    "image": "docs/quote-visual-evidence/C-0406-p104.png",
+    "note": "صورة صفحة مطبوعة · الرقم مطبوع على الرسم · الصفحة والرقم ظاهرين في الإطار"
+   }
   },
   {
    "unit_id": "V9.15.107",
@@ -1271,7 +1354,7 @@
    "body": "الصفحة تعرض استخدامات الأوزون في معالجة المياه تحت عنوانها المطبوع: تعقيم مياه الشرب، وتعقيم مياه العبوات المخصصة للبيع، وتعقيم مياه الصناعات الغذائية، وتعقيم ماء أحواض السباحة، وأكسدة بعض المواد العضوية. وتحتها رابط دليل معالجة مياه الآبار The Definitive Guide to Well Water Treatment على جوجل درايف.",
    "source_ref": "كود 07 · ص 104",
    "quote": "أكسدة بعض المواد العضوية في الماء والتخفيف من الطعم والرائحة واللون في الماء.",
-   "verified_by": "page_image",
+   "verified_by": "decoded_text",
    "quote_form": "long_sentence",
    "figure_publishable": "na",
    "numbers_covered_by": "quote"

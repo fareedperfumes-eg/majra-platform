@@ -65,9 +65,30 @@ def main():
                 contradictions.append((str(c.get('unit_id') or ''), str(c.get('ref') or '')))
     for unit, ref in contradictions:
         print('✗ %s %s · numbers_covered_by=figure و figure_publishable=no — تناقض' % (unit, ref))
-    if bad_value or missing or contradictions:
-        print('RESULT: FAIL — verified_by: %d قيمة غلط · %d بطاقة باقتباس بلا حقل · %d تناقض دليل/نشر'
-              % (len(bad_value), len(missing), len(contradictions)))
+    # قرار المالك ١١ ديسمبر ٢٠٢٦: «verified_by = page_image بلا صورة = ادعاء تحقق من غير أثر».
+    # البوابة تفشل لو المسار مش موجود في الشجرة (مسار /tmp مش أثر).
+    missing_images = []
+    for p in sorted(_glob.glob(os.path.join(ROOT, 'content/encyclopedia/*/*/cards.json'))):
+        doc = json.load(io.open(p, encoding='utf-8'))
+        for c in doc.get('cards') or []:
+            paths = []
+            qv = c.get('quote_verified_visual')
+            if isinstance(qv, dict) and qv.get('image'):
+                paths.append(str(qv['image']))
+            if c.get('supporting_evidence'):
+                paths.append(str(c['supporting_evidence']))
+            if str(c.get('verified_by') or '') == 'page_image' and not paths:
+                missing_images.append((str(c.get('unit_id') or ''), str(c.get('ref') or ''), '(بلا مسار)'))
+                continue
+            for rel in paths:
+                full = rel if os.path.isabs(rel) else os.path.join(ROOT, rel)
+                if not os.path.exists(full):
+                    missing_images.append((str(c.get('unit_id') or ''), str(c.get('ref') or ''), rel))
+    for unit, ref, rel in missing_images[:20]:
+        print('✗ %s %s · دليل بصري مش موجود: %s' % (unit, ref, rel))
+    if bad_value or missing or contradictions or missing_images:
+        print('RESULT: FAIL — verified_by: %d قيمة غلط · %d بطاقة باقتباس بلا حقل · %d تناقض دليل/نشر · %d دليل بصري مفقود'
+              % (len(bad_value), len(missing), len(contradictions), len(missing_images)))
         return 1
     print('RESULT: OK — كل بطاقة ليها verified_by، وكل بطاقة عليها اقتباس ليها طريقة تحقق مسجّلة')
     return 0
