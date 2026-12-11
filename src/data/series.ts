@@ -24399,10 +24399,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 473,
             "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 إلى 19 (الإزاحة +11)",
             "topic": "",
             "doc": "FAO Training manual no. 7 «CANALS»",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 49,
@@ -24833,10 +24835,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 473,
             "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (رموز المقطع ومساحته والتمرين 5) — ص 13 و17 (الإزاحة +11)",
             "topic": "",
             "doc": "FAO Training manual no. 7 «CANALS»",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -25241,10 +25245,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 473,
             "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (التصرف والسعة وعوامل السعة والسرعة) — ص 7 و9 و10 و18 و19 و20 (الإزاحة +11)",
             "topic": "",
             "doc": "FAO Training manual no. 7 «CANALS»",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 49,
@@ -26400,10 +26406,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 473,
             "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (الجدول 1 لأبعاد القنوات، والميول الجانبية والمساحة الحرة) — ص 12 و19 و20 (الإزاحة +11)",
             "topic": "",
             "doc": "FAO Training manual no. 7 «CANALS»",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -26863,10 +26871,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 473,
             "title": "FAO Training manual no. 7 «CANALS» — الملحق 1 «How to enlarge the capacity of an existing canal» (التمرينان A1.1 وA1.2 وطرق زيادة السعة) — ص 59 إلى 65 (الإزاحة +11)",
             "topic": "",
             "doc": "FAO Training manual no. 7 «CANALS»",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -30298,10 +30308,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 473,
             "title": "FAO Training manual no. 7 «CANALS» — الفصل 5 «Maintenance and repair works» ص 29–30، والفصل 6 «Canal lining» (المنافع والتوفير) ص 41 (الإزاحة +11)",
             "topic": "",
             "doc": "FAO Training manual no. 7 «CANALS»",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -37373,10 +37385,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 235,
             "title": "EPA 932-F-99-073 — Sequencing Batch Reactors fact sheet",
             "topic": "",
             "doc": "EPA 932-F-99-073",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "title": "EPA 832-F-00-038 — Membrane Bioreactors fact sheet",

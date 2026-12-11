@@ -1,4 +1,4 @@
-value,bucket
+﻿value,bucket
 غير مؤكد,uncertain
 غير مذكور في الوثيقة,uncertain
 ,uncertain
@@ -10,3 +10,5 @@ public-domain (FEMA),public_domain
 public-domain (USACE) — الملف مش عندنا، يحتاج نسخة,public_domain
 CC-BY,free_license
 CC-BY-NC,free_license
+free_only (FAO — غير تجاري),free_license
+public_domain (US federal — 17 U.S.C. §105),public_domain

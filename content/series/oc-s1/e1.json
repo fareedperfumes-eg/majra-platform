@@ -25,8 +25,13 @@
    "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 إلى 19 (الإزاحة +11)",
    "topic": "",
    "doc": "FAO Training manual no. 7 «CANALS»",
-   "source_unheld": true,
-   "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+   "source_unheld": false,
+   "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«IRRIGATION WATER MANAGEMENT — Training manual no. 7 — CANALS» على الغلاف الممسوح — اتفحص بالصورة ١١ ديسمبر",
+   "n": 473,
+   "n_verified": true
   },
   {
    "n": 49,

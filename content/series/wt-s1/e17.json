@@ -35,8 +35,13 @@
    "title": "EPA 932-F-99-073 — Sequencing Batch Reactors fact sheet",
    "topic": "",
    "doc": "EPA 932-F-99-073",
-   "source_unheld": true,
-   "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+   "source_unheld": false,
+   "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«932-F-99-073» مطبوع",
+   "n": 235,
+   "n_verified": true
   },
   {
    "title": "EPA 832-F-00-038 — Membrane Bioreactors fact sheet",

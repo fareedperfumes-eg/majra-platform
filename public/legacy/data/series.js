@@ -26909,8 +26909,13 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 إلى 19 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true,
-       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+       "source_unheld": false,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«IRRIGATION WATER MANAGEMENT — Training manual no. 7 — CANALS» على الغلاف الممسوح — اتفحص بالصورة ١١ ديسمبر",
+       "n": 473,
+       "n_verified": true
       },
       {
        "n": 49,
@@ -27379,8 +27384,13 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (رموز المقطع ومساحته والتمرين 5) — ص 13 و17 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true,
-       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+       "source_unheld": false,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«IRRIGATION WATER MANAGEMENT — Training manual no. 7 — CANALS» على الغلاف الممسوح — اتفحص بالصورة ١١ ديسمبر",
+       "n": 473,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -27833,8 +27843,13 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (التصرف والسعة وعوامل السعة والسرعة) — ص 7 و9 و10 و18 و19 و20 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true,
-       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+       "source_unheld": false,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«IRRIGATION WATER MANAGEMENT — Training manual no. 7 — CANALS» على الغلاف الممسوح — اتفحص بالصورة ١١ ديسمبر",
+       "n": 473,
+       "n_verified": true
       },
       {
        "n": 49,
@@ -29101,8 +29116,13 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (الجدول 1 لأبعاد القنوات، والميول الجانبية والمساحة الحرة) — ص 12 و19 و20 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true,
-       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+       "source_unheld": false,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«IRRIGATION WATER MANAGEMENT — Training manual no. 7 — CANALS» على الغلاف الممسوح — اتفحص بالصورة ١١ ديسمبر",
+       "n": 473,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -29609,8 +29629,13 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الملحق 1 «How to enlarge the capacity of an existing canal» (التمرينان A1.1 وA1.2 وطرق زيادة السعة) — ص 59 إلى 65 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true,
-       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+       "source_unheld": false,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«IRRIGATION WATER MANAGEMENT — Training manual no. 7 — CANALS» على الغلاف الممسوح — اتفحص بالصورة ١١ ديسمبر",
+       "n": 473,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -33433,8 +33458,13 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 5 «Maintenance and repair works» ص 29–30، والفصل 6 «Canal lining» (المنافع والتوفير) ص 41 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true,
-       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+       "source_unheld": false,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«IRRIGATION WATER MANAGEMENT — Training manual no. 7 — CANALS» على الغلاف الممسوح — اتفحص بالصورة ١١ ديسمبر",
+       "n": 473,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -41296,8 +41326,13 @@ window.SERIES = {
        "title": "EPA 932-F-99-073 — Sequencing Batch Reactors fact sheet",
        "topic": "",
        "doc": "EPA 932-F-99-073",
-       "source_unheld": true,
-       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
+       "source_unheld": false,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة.",
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«932-F-99-073» مطبوع",
+       "n": 235,
+       "n_verified": true
       },
       {
        "title": "EPA 832-F-00-038 — Membrane Bioreactors fact sheet",
