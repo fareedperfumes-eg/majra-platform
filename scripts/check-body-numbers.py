@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""scripts/check-body-numbers.py — رقم في المتن لازم يكون له مصدر.
+
+قرار المالك ١١ ديسمبر ٢٠٢٦: «رقم في المتن بلا اقتباس مغطّي ليه ولا needs_eye = رفض».
+السبب: البوابة كانت تفحص الاقتباس فقط، وحقل body كان بيعدّي بلا فحص، فأي رقم
+يوضع في المتن بيسيب المنظومة كلها (C-0305: «سبعة أمتار… أربعين سنتيمترًا» واقتباسه فاضي).
+
+النطاق: البطاقات الجديدة أو اللي متنها اتغيّر من GATE_BASE_REF (افتراضي HEAD~1).
+القديم مش داخل الحكم — ده دين قديم ليه سقفه، زي check-new-material-numbers.
+مفيش تغيير = NOT_MEASURED، وبيبان في التقرير إن البوابة مش بتقيس حاجة.
+
+التغطية: الرقم بيتطابق مع الاقتباس بعد تطبيع الأرقام العربية-الهندية والفواصل
+والمسافات. الاستثناء: البطاقة عليها quote_verified_visual (الإعفاء البصري
+بصورة) أو needs_eye = true أو source_error (تصحيح موثّق).
+"""
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = os.environ.get('GATE_BASE_REF', 'HEAD~1')
+
+AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+NUM_RE = re.compile(r'[0-9\u0660-\u0669]+(?:[.,٫][0-9\u0660-\u0669]+)*')
+# مراجع الأشكال والجداول والفصول مش قيم تصميم: «شكل (33)» و«نموذج 3» و«ص 12»
+# لو دخلت الحكم، البوابة هتطلب مصدرًا لرقم الشكل وتضغط على القارئ يخترع اقتباسًا.
+REF_CONTEXT = re.compile(
+    r'(شكل|أشكال|نموذج|رسم|رسومات|جدول|جداول|صفحة|شريحة|فصل|قسم|رقم|ملحق|شكل رقم)\s*[\(\[]?\s*$')
+# الأرقام المكتوبة بالحروف بندقّقها على وحدة قياس بعدها، وإلا كل «واحد» و«أربع» تدخل الحكم
+UNIT_AFTER = re.compile(r'^\s*(متر|م\b|سم|سنتيمتر|مم|ملليمتر|لتر|كجم|كيلو|طن|بوصة|ساعة|يوم|دقيقة|درجة|٪|%|أضعاف)')
+WORDS = [
+    'واحد', 'اثنين', 'اثنتين', 'ثلاثة', 'ثلاث', 'أربعة', 'أربع', 'خمسة', 'خمس',
+    'ستة', 'ست', 'سبعة', 'سبع', 'ثمانية', 'ثماني', 'تسعة', 'تسع', 'عشرة', 'عشر',
+    'عشرين', 'ثلاثين', 'أربعين', 'خمسين', 'ستين', 'سبعين', 'ثمانين', 'تسعين',
+    'مئة', 'مائة', 'مئتين', 'ألف', 'آلاف', 'مليون', 'نصف', 'ثلث', 'ربع',
+]
+
+
+def git(args):
+    return subprocess.run(['git'] + args, cwd=ROOT, capture_output=True, text=True).stdout
+
+
+def cards_at(rev):
+    out = {}
+    files = git(['ls-tree', '-r', '--name-only', rev, '--', 'content/encyclopedia']).splitlines()
+    for f in files:
+        if not f.endswith('/cards.json'):
+            continue
+        try:
+            doc = json.loads(git(['show', '%s:%s' % (rev, f)]))
+        except Exception:
+            continue
+        for c in doc.get('cards') or []:
+            key = str(c.get('unit_id') or c.get('ref') or '')
+            out[key] = c
+    return out
+
+
+def norm(s):
+    s = str(s or '').translate(AR_DIGITS)
+    s = s.replace('٫', '.').replace('٬', '').replace(',', '')
+    s = re.sub(r'\s+', ' ', s)
+    return s
+
+
+def numbers_in(text):
+    text = str(text or '')
+    found = set()
+    for m in NUM_RE.finditer(text):
+        before = text[max(0, m.start() - 25):m.start()]
+        if REF_CONTEXT.search(before):
+            continue
+        v = norm(m.group(0)).rstrip('.')
+        if not v:
+            continue
+        # عدد صحيح مفرد (١–٩) من غير وحدة قياس بعده = غالبًا ترقيم بند أو إحالة،
+        # مش قيمة تصميم. القيم (٨٥٤ · ٠٫٣٠ · ١٨×٦٠ · ١٫٥) بتفضل في الحكم.
+        if re.match(r'^[0-9]$', v) and not UNIT_AFTER.search(text[m.end():m.end() + 15]):
+            continue
+        found.add(v)
+    for w in WORDS:
+        for m in re.finditer(r'(^|\s)' + w + r'(?=\s|$|[،.,:؛])', text):
+            if UNIT_AFTER.search(text[m.end():m.end() + 15]):
+                found.add(w)
+                break
+    return found
+
+
+def exempt(card):
+    if card.get('quote_verified_visual') or card.get('needs_eye') is True:
+        return True
+    se = card.get('source_error')
+    if se:
+        return True
+    return False
+
+
+def main():
+    head = cards_at('HEAD')
+    base = cards_at(BASE)
+    changed = []
+    for key, c in head.items():
+        b = base.get(key)
+        if b is None or norm(b.get('body')) != norm(c.get('body')):
+            changed.append((key, c))
+    print('بطاقات اتغيّر متنها أو اتضافت في %s..HEAD: %d' % (BASE, len(changed)))
+    if not changed:
+        print('RESULT: NOT_MEASURED — مفيش بطاقة متنها اتغيّر، فالبوابة مش بتقيس حاجة')
+        return 0
+
+    bad = []
+    with_nums = 0
+    for key, c in changed:
+        nums = numbers_in(c.get('body'))
+        if not nums:
+            continue
+        with_nums += 1
+        if exempt(c):
+            continue
+        q = norm(c.get('quote'))
+        uncovered = sorted(n for n in nums if n not in q)
+        if uncovered:
+            bad.append((key, str(c.get('ref') or ''), uncovered, bool(q)))
+    print('منهم فيهم أرقام في المتن: %d' % with_nums)
+    for key, ref, nums, hasq in bad[:25]:
+        print('✗ %s %s · أرقام في المتن بلا تغطية: %s · %s'
+              % (key, ref, ' · '.join(nums), 'الاقتباس موجود ومش مغطّي' if hasq else 'مفيش اقتباس خالص'))
+    if len(bad) > 25:
+        print('... و%d بطاقة تانية' % (len(bad) - 25))
+    if bad:
+        print('RESULT: FAIL — أرقام في المتن بلا مصدر: %d من %d بطاقة متغيرة' % (len(bad), len(changed)))
+        return 1
+    print('RESULT: OK — كل رقم في متن %d بطاقة متغيرة له تغطية في الاقتباس أو إعفاء مسجّل' % with_nums)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
