@@ -21,7 +21,12 @@
    "title": "Beginning Excel — الفصل 2 (الحسابات)، الفصل 3 (الصيغ والدوال)، الفصل 4 (الرسوم)، الفصل 5 (الجداول)",
    "topic": "",
    "doc": "Beginning Excel",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«Beginning Excel» على الغلاف",
+   "n": 139,
+   "n_verified": true
   }
  ],
  "topic": "",

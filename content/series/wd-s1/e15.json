@@ -21,7 +21,12 @@
    "title": "دليل EPANET 2.2 — الفصل الثالث: التحكم البسيط وأمثلته",
    "topic": "",
    "doc": "دليل EPANET 2.2",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«EPANET 2.2» على الغلاف — EPA/600/R-20/133",
+   "n": 227,
+   "n_verified": true
   },
   {
    "n": null,

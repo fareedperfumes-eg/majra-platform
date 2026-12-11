@@ -34478,11 +34478,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 180,
             "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 13 «Activated Sludge Plants» (ص13-1 إلى ص13-3)",
             "topic": "",
             "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -34872,11 +34873,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 180,
             "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 12 «Trickling Filter Plants» (ص12-1 إلى ص12-5)",
             "topic": "",
             "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -35278,11 +35280,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 180,
             "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 11 «Sedimentation» (ص11-4 · ص11-6) و Chapter 12 «Trickling Filter Plants» (ص12-8)",
             "topic": "",
             "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -38493,11 +38496,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 180,
             "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 15 «Filtration» (ص15-8 · ص15-9) و Chapter 17 «Disinfection» (ص17-1 إلى ص17-4)",
             "topic": "",
             "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -75462,11 +75466,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 227,
             "title": "دليل EPANET 2.2 — الفصل الثالث: المصادر الموزعة ومعادلة تصرف التسرب",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": null,
@@ -75801,11 +75806,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 227,
             "title": "دليل EPANET 2.2 — الفصل الثالث: معادلات الفقد وأسس التصرف ومعاملات الخشونة",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": null,
@@ -76106,11 +76112,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 227,
             "title": "دليل EPANET 2.2 — الفصل الثالث: تفاعلات الكتلة والجدار ومدى معامل التفاعل الجداري",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 31,
@@ -76427,10 +76434,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 227,
             "title": "دليل EPANET 2.2 — الفصل الثالث: التحكم البسيط وأمثلته",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": null,
@@ -76687,11 +76696,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
-            "n": null,
+            "n": 227,
             "title": "دليل EPANET 2.2 — الفصل الثالث: أمثلة التحكم بالقواعد",
             "topic": "",
             "doc": "دليل EPANET 2.2",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": null,
@@ -90904,10 +90914,12 @@ export const seasons: Season[] = [
             "source_unheld": true
           },
           {
+            "n": 160,
             "title": "USBR Small Canal Structures — أنواع الهدارات ومعاملاتها",
             "topic": "",
             "doc": "USBR Small Canal Structures",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -91284,10 +91296,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures — السقوط المائل المستطيل وسقوط المواسير",
             "topic": "",
             "doc": "USBR Small Canal Structures",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -91959,10 +91973,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures — المزالق المفتوحة",
             "topic": "",
             "doc": "USBR Small Canal Structures",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -92479,10 +92495,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures — العبّارات",
             "topic": "",
             "doc": "USBR Small Canal Structures",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -92865,10 +92883,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 74,
             "title": "USBR Design of Small Dams — الفصل ٩ المفيضات",
             "topic": "",
             "doc": "USBR Design of Small Dams",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -93369,10 +93389,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 74,
             "title": "USBR Design of Small Dams — الفصل ٩ المفيضات — المنشآت الطرفية",
             "topic": "",
             "doc": "USBR Design of Small Dams",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -93871,10 +93893,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 74,
             "title": "USBR Design of Small Dams — الفصل ٣ دراسات هيدرولوجيا الفيضان",
             "topic": "",
             "doc": "USBR Design of Small Dams",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -94278,10 +94302,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures 1978 — الفصل ٦ مبددات الطاقة",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -94718,10 +94744,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 73,
             "title": "FAO 26 Small Hydraulic Structures — البند ٥.٦ مخرج السيفون البلاستيكي",
             "topic": "",
             "doc": "FAO 26 Small Hydraulic Structures",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -95154,10 +95182,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures 1978 — الفصل ٨ المواسير وملحقاتها",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -95586,10 +95616,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures 1978 — الفصل ٧ الانتقالات وحماية من النحر",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -96114,10 +96146,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 73,
             "title": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures — الفصل ٣ المآخذ",
             "topic": "",
             "doc": "FAO Irrigation and Drainage Paper 26",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -96645,10 +96679,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures 1978 — الفصل ٥ منشآت قياس المياه",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -97198,10 +97234,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 73,
             "title": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures — ٣-٣ مأخذ الرأس الانتقائي للغرين",
             "topic": "",
             "doc": "FAO Irrigation and Drainage Paper 26",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -97601,10 +97639,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» باب ROAD CROSSINGS + الفصل ٨ المواسير",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -98697,10 +98737,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures 1978 — الفصل ٤ منشآت الحماية — ب. Wasteways",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -99118,10 +99160,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures 1978 — الفصل ١ الاستقرار (١-٩ إلى ١-١٤) والفصل ٨ سدادات المواسير والتسرب",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -99551,10 +99595,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 160,
             "title": "USBR Small Canal Structures 1978 — الفصل ٧ حماية من النحر (٧-١٢ إلى ٧-١٥)",
             "topic": "",
             "doc": "USBR Small Canal Structures 1978",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -102451,10 +102497,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 116,
             "title": "Stitz-Zeager Precalculus — الفصل الأول",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -103525,10 +103573,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 116,
             "title": "Stitz-Zeager Precalculus — ⁦§2.1⁩ (الميل ومعدل التغير والتحويل)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -103926,10 +103976,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 116,
             "title": "Stitz-Zeager Precalculus — ⁦§10.1⁩ (الزوايا والراديان والحركة الدائرية)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "title": "Stitz-Zeager Precalculus — ⁦§11.2⁩ و⁦§11.3⁩ (قانون الجيوب وقانون جيوب التمام)",
@@ -104348,10 +104400,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 116,
             "title": "Stitz-Zeager Precalculus — ⁦§1.3⁩ و⁦§1.4⁩ (الدالة والترميز والمجال)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "title": "Stitz-Zeager Precalculus — ⁦§1.6⁩ و⁦§1.7⁩ (الرسم والسلوك والتحولات)",
@@ -105856,10 +105910,12 @@ export const seasons: Season[] = [
         },
         "material": [
           {
+            "n": 116,
             "title": "Stitz-Zeager Precalculus — ⁦§8.1⁩ و⁦§8.2⁩ (حذف جاوس والمصفوفة الموسّعة)",
             "topic": "",
             "doc": "Stitz-Zeager Precalculus",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "title": "Stitz-Zeager Precalculus — ⁦§8.3⁩ (حساب المصفوفات)",
@@ -109166,10 +109222,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 195,
             "title": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 (أساسيات الرسم) والفصل 5 (المساقط)",
             "topic": "",
             "doc": "NAVEDTRA 14069 Engineering Aid 3",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -109795,10 +109853,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 195,
             "title": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 10: Construction Drawings",
             "topic": "",
             "doc": "NAVEDTRA 14069 Engineering Aid 3",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -110220,10 +110280,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 196,
             "title": "NAVEDTRA 14337 Engineering Aid 2 — الفصل 7: الميزانية غير المباشرة وحسابات القوائم والمسارات",
             "topic": "",
             "doc": "NAVEDTRA 14337 Engineering Aid 2",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -111474,10 +111536,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 139,
             "title": "Beginning Excel — الفصل 2 (الحسابات)، الفصل 3 (الصيغ والدوال)، الفصل 4 (الرسوم)، الفصل 5 (الجداول)",
             "topic": "",
             "doc": "Beginning Excel",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -111879,10 +111943,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 125,
             "title": "TPW: Technical & Professional Writing — الفصل 8 (النحو والأسلوب) والفصل 2.9 والفصل 7.2",
             "topic": "",
             "doc": "TPW: Technical & Professional Writing",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "title": "NAVEDTRA 14069 (الرسم) و14337 (المساحة) وUSGS WSP 2254 (المياه) — مصطلحات بأرقام صفحات",
@@ -119698,10 +119764,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 75,
             "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(a) Subgrade و§20(b) Embankments (ص 30)، وموقع القاع بالنسبة للمية الجوفية — ص 31",
             "topic": "",
             "doc": "USBR Linings for Irrigation Canals (1976)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -128718,10 +128786,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 107,
             "title": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص344 · 356 · 370 · 436",
             "topic": "",
             "doc": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -129099,10 +129169,12 @@ export const seasons: Season[] = [
             "n_verified": true
           },
           {
+            "n": 223,
             "title": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1",
             "topic": "",
             "doc": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -132350,10 +132422,12 @@ export const seasons: Season[] = [
             "n_verified": true
           },
           {
+            "n": 43,
             "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -132716,10 +132790,12 @@ export const seasons: Season[] = [
             "n_verified": true
           },
           {
+            "n": 43,
             "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -133066,10 +133142,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 43,
             "title": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — ص V-3-1 إلى V-3-116",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -133389,10 +133467,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 43,
             "title": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — ص II-7-1 إلى II-7-98",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -133776,10 +133856,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 43,
             "title": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — ص II-6-1 إلى II-6-79",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "title": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — ص V-5-1 إلى V-5-115",
@@ -134144,10 +134226,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 43,
             "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
             "topic": "",
             "doc": "USACE EM 1110-2-1100 (CEM)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -160606,10 +160690,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 208,
             "title": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0) — ص8 وص12",
             "topic": "",
             "doc": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0)",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "title": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) (ملكية عامة أمريكية) — الفصل 7 §7.1 ص13",
@@ -162136,10 +162222,12 @@ export const seasons: Season[] = [
         "leads_to": null,
         "material": [
           {
+            "n": 96,
             "title": "USGS Open-File Report 2014–1108 — Landsat and Water: Case Studies of the Uses and Benefits of the Landsat Archive (ملكية عامة أمريكية) — ص3 وص7",
             "topic": "",
             "doc": "USGS Open-File Report 2014–1108",
-            "source_unheld": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [

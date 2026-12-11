@@ -21,7 +21,12 @@
    "title": "Stitz-Zeager Precalculus — ⁦§1.3⁩ و⁦§1.4⁩ (الدالة والترميز والمجال)",
    "topic": "",
    "doc": "Stitz-Zeager Precalculus",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«Precalculus» + المؤلفان Stitz وZeager مطبوعان",
+   "n": 116,
+   "n_verified": true
   },
   {
    "title": "Stitz-Zeager Precalculus — ⁦§1.6⁩ و⁦§1.7⁩ (الرسم والسلوك والتحولات)",

@@ -21,7 +21,12 @@
    "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(a) Subgrade و§20(b) Embankments (ص 30)، وموقع القاع بالنسبة للمية الجوفية — ص 31",
    "topic": "",
    "doc": "USBR Linings for Irrigation Canals (1976)",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«Linings for Irrigation Canals» على الغلاف",
+   "n": 75,
+   "n_verified": true
   }
  ],
  "topic": "wsgv112",

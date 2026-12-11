@@ -21,7 +21,12 @@
    "title": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص344 · 356 · 370 · 436",
    "topic": "",
    "doc": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025)",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«EM 1110-2-4000» مطبوع",
+   "n": 107,
+   "n_verified": true
   }
  ],
  "topic": "wsgv111",

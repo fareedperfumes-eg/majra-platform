@@ -21,7 +21,12 @@
    "title": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 10: Construction Drawings",
    "topic": "",
    "doc": "NAVEDTRA 14069 Engineering Aid 3",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«NAVEDTRA 14069» مطبوع",
+   "n": 195,
+   "n_verified": true
   }
  ],
  "topic": "",

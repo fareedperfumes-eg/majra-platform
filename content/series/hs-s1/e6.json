@@ -29,7 +29,12 @@
    "title": "USBR Small Canal Structures — أنواع الهدارات ومعاملاتها",
    "topic": "",
    "doc": "USBR Small Canal Structures",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+   "n": 160,
+   "n_verified": true
   }
  ],
  "topic": "wsgv107",

@@ -27,7 +27,12 @@
    "title": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1",
    "topic": "",
    "doc": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«EP 1110-2-13» مطبوع",
+   "n": 223,
+   "n_verified": true
   }
  ],
  "topic": "dam-construction",

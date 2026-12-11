@@ -21,7 +21,12 @@
    "title": "NAVEDTRA 14337 Engineering Aid 2 — الفصل 7: الميزانية غير المباشرة وحسابات القوائم والمسارات",
    "topic": "",
    "doc": "NAVEDTRA 14337 Engineering Aid 2",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«NAVEDTRA 14337» مطبوع",
+   "n": 196,
+   "n_verified": true
   }
  ],
  "topic": "",

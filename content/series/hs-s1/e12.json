@@ -21,7 +21,12 @@
    "title": "USBR Design of Small Dams — الفصل ٣ دراسات هيدرولوجيا الفيضان",
    "topic": "",
    "doc": "USBR Design of Small Dams",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«Design of Small Dams» على الغلاف",
+   "n": 74,
+   "n_verified": true
   }
  ],
  "topic": "flvv108",

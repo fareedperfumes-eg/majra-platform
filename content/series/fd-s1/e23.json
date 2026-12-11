@@ -21,7 +21,12 @@
    "title": "TPW: Technical & Professional Writing — الفصل 8 (النحو والأسلوب) والفصل 2.9 والفصل 7.2",
    "topic": "",
    "doc": "TPW: Technical & Professional Writing",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«TPW: Technical & Professional Writing» على الغلاف",
+   "n": 125,
+   "n_verified": true
   },
   {
    "title": "NAVEDTRA 14069 (الرسم) و14337 (المساحة) وUSGS WSP 2254 (المياه) — مصطلحات بأرقام صفحات",

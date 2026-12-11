@@ -21,7 +21,12 @@
    "title": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures — الفصل ٣ المآخذ",
    "topic": "",
    "doc": "FAO Irrigation and Drainage Paper 26",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "نفس الوثيقة",
+   "n": 73,
+   "n_verified": true
   }
  ],
  "topic": "wsgv107",

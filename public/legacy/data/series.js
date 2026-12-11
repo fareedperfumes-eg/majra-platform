@@ -26909,7 +26909,8 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» — ص 7 إلى 19 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true
+       "source_unheld": true,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
       },
       {
        "n": 49,
@@ -27378,7 +27379,8 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (رموز المقطع ومساحته والتمرين 5) — ص 13 و17 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true
+       "source_unheld": true,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
       }
      ],
      "topic": "",
@@ -27831,7 +27833,8 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (التصرف والسعة وعوامل السعة والسرعة) — ص 7 و9 و10 و18 و19 و20 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true
+       "source_unheld": true,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
       },
       {
        "n": 49,
@@ -29098,7 +29101,8 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 3 «Discharge» (الجدول 1 لأبعاد القنوات، والميول الجانبية والمساحة الحرة) — ص 12 و19 و20 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true
+       "source_unheld": true,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
       }
      ],
      "topic": "",
@@ -29605,7 +29609,8 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الملحق 1 «How to enlarge the capacity of an existing canal» (التمرينان A1.1 وA1.2 وطرق زيادة السعة) — ص 59 إلى 65 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true
+       "source_unheld": true,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
       }
      ],
      "topic": "",
@@ -33428,7 +33433,8 @@ window.SERIES = {
        "title": "FAO Training manual no. 7 «CANALS» — الفصل 5 «Maintenance and repair works» ص 29–30، والفصل 6 «Canal lining» (المنافع والتوفير) ص 41 (الإزاحة +11)",
        "topic": "",
        "doc": "FAO Training manual no. 7 «CANALS»",
-       "source_unheld": true
+       "source_unheld": true,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
       }
      ],
      "topic": "",
@@ -38068,12 +38074,15 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 180,
        "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 13 «Activated Sludge Plants» (ص13-1 إلى ص13-3)",
        "topic": "",
-       "n_verified": false,
+       "n_verified": true,
        "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«TM 5-814-3» مطبوع على الغلاف"
       }
      ],
      "topic": "",
@@ -38515,12 +38524,15 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 180,
        "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 12 «Trickling Filter Plants» (ص12-1 إلى ص12-5)",
        "topic": "",
-       "n_verified": false,
+       "n_verified": true,
        "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«TM 5-814-3» مطبوع على الغلاف"
       }
      ],
      "topic": "",
@@ -38977,12 +38989,15 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 180,
        "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 11 «Sedimentation» (ص11-4 · ص11-6) و Chapter 12 «Trickling Filter Plants» (ص12-8)",
        "topic": "",
-       "n_verified": false,
+       "n_verified": true,
        "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«TM 5-814-3» مطبوع على الغلاف"
       }
      ],
      "topic": "",
@@ -41281,7 +41296,8 @@ window.SERIES = {
        "title": "EPA 932-F-99-073 — Sequencing Batch Reactors fact sheet",
        "topic": "",
        "doc": "EPA 932-F-99-073",
-       "source_unheld": true
+       "source_unheld": true,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
       },
       {
        "title": "EPA 832-F-00-038 — Membrane Bioreactors fact sheet",
@@ -42508,12 +42524,15 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 180,
        "title": "TM 5-814-3/AFM 88-11 Vol. III — Chapter 15 «Filtration» (ص15-8 · ص15-9) و Chapter 17 «Disinfection» (ص17-1 إلى ص17-4)",
        "topic": "",
-       "n_verified": false,
+       "n_verified": true,
        "doc": "TM 5-814-3/AFM 88-11 Vol. III",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«TM 5-814-3» مطبوع على الغلاف"
       }
      ],
      "topic": "",
@@ -83256,12 +83275,15 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 227,
        "title": "دليل EPANET 2.2 — الفصل الثالث: المصادر الموزعة ومعادلة تصرف التسرب",
        "topic": "",
-       "n_verified": false,
+       "n_verified": true,
        "doc": "دليل EPANET 2.2",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«EPANET 2.2» على الغلاف — EPA/600/R-20/133"
       },
       {
        "n": null,
@@ -83631,12 +83653,15 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 227,
        "title": "دليل EPANET 2.2 — الفصل الثالث: معادلات الفقد وأسس التصرف ومعاملات الخشونة",
        "topic": "",
-       "n_verified": false,
+       "n_verified": true,
        "doc": "دليل EPANET 2.2",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«EPANET 2.2» على الغلاف — EPA/600/R-20/133"
       },
       {
        "n": null,
@@ -83975,12 +84000,15 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 227,
        "title": "دليل EPANET 2.2 — الفصل الثالث: تفاعلات الكتلة والجدار ومدى معامل التفاعل الجداري",
        "topic": "",
-       "n_verified": false,
+       "n_verified": true,
        "doc": "دليل EPANET 2.2",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«EPANET 2.2» على الغلاف — EPA/600/R-20/133"
       },
       {
        "n": 31,
@@ -84335,7 +84363,12 @@ window.SERIES = {
        "title": "دليل EPANET 2.2 — الفصل الثالث: التحكم البسيط وأمثلته",
        "topic": "",
        "doc": "دليل EPANET 2.2",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«EPANET 2.2» على الغلاف — EPA/600/R-20/133",
+       "n": 227,
+       "n_verified": true
       },
       {
        "n": null,
@@ -84627,12 +84660,15 @@ window.SERIES = {
      ],
      "material": [
       {
-       "n": null,
+       "n": 227,
        "title": "دليل EPANET 2.2 — الفصل الثالث: أمثلة التحكم بالقواعد",
        "topic": "",
-       "n_verified": false,
+       "n_verified": true,
        "doc": "دليل EPANET 2.2",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«EPANET 2.2» على الغلاف — EPA/600/R-20/133"
       },
       {
        "n": null,
@@ -100514,7 +100550,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures — أنواع الهدارات ومعاملاتها",
        "topic": "",
        "doc": "USBR Small Canal Structures",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -100930,7 +100971,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures — السقوط المائل المستطيل وسقوط المواسير",
        "topic": "",
        "doc": "USBR Small Canal Structures",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -101651,7 +101697,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures — المزالق المفتوحة",
        "topic": "",
        "doc": "USBR Small Canal Structures",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -102213,7 +102264,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures — العبّارات",
        "topic": "",
        "doc": "USBR Small Canal Structures",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -102636,7 +102692,12 @@ window.SERIES = {
        "title": "USBR Design of Small Dams — الفصل ٩ المفيضات",
        "topic": "",
        "doc": "USBR Design of Small Dams",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Design of Small Dams» على الغلاف",
+       "n": 74,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -103184,7 +103245,12 @@ window.SERIES = {
        "title": "USBR Design of Small Dams — الفصل ٩ المفيضات — المنشآت الطرفية",
        "topic": "",
        "doc": "USBR Design of Small Dams",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Design of Small Dams» على الغلاف",
+       "n": 74,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -103717,7 +103783,12 @@ window.SERIES = {
        "title": "USBR Design of Small Dams — الفصل ٣ دراسات هيدرولوجيا الفيضان",
        "topic": "",
        "doc": "USBR Design of Small Dams",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Design of Small Dams» على الغلاف",
+       "n": 74,
+       "n_verified": true
       }
      ],
      "topic": "flvv108",
@@ -104167,7 +104238,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures 1978 — الفصل ٦ مبددات الطاقة",
        "topic": "",
        "doc": "USBR Small Canal Structures 1978",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -104650,7 +104726,12 @@ window.SERIES = {
        "title": "FAO 26 Small Hydraulic Structures — البند ٥.٦ مخرج السيفون البلاستيكي",
        "topic": "",
        "doc": "FAO 26 Small Hydraulic Structures",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«F A O IRRIGATION AND DRAINAGE PAPER» + «small hydraulic structures» على الغلاف",
+       "n": 73,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -105123,7 +105204,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures 1978 — الفصل ٨ المواسير وملحقاتها",
        "topic": "",
        "doc": "USBR Small Canal Structures 1978",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -105619,7 +105705,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures 1978 — الفصل ٧ الانتقالات وحماية من النحر",
        "topic": "",
        "doc": "USBR Small Canal Structures 1978",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -106190,7 +106281,12 @@ window.SERIES = {
        "title": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures — الفصل ٣ المآخذ",
        "topic": "",
        "doc": "FAO Irrigation and Drainage Paper 26",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "نفس الوثيقة",
+       "n": 73,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -106754,7 +106850,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures 1978 — الفصل ٥ منشآت قياس المياه",
        "topic": "",
        "doc": "USBR Small Canal Structures 1978",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv115",
@@ -107340,7 +107441,12 @@ window.SERIES = {
        "title": "FAO Irrigation and Drainage Paper 26 — Small Hydraulic Structures — ٣-٣ مأخذ الرأس الانتقائي للغرين",
        "topic": "",
        "doc": "FAO Irrigation and Drainage Paper 26",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "نفس الوثيقة",
+       "n": 73,
+       "n_verified": true
       }
      ],
      "topic": "wsgv111",
@@ -107798,7 +107904,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures 1978 — الفصل ٢ «Conveyance Structures» باب ROAD CROSSINGS + الفصل ٨ المواسير",
        "topic": "",
        "doc": "USBR Small Canal Structures 1978",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -109007,7 +109118,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures 1978 — الفصل ٤ منشآت الحماية — ب. Wasteways",
        "topic": "",
        "doc": "USBR Small Canal Structures 1978",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv107",
@@ -109461,7 +109577,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures 1978 — الفصل ١ الاستقرار (١-٩ إلى ١-١٤) والفصل ٨ سدادات المواسير والتسرب",
        "topic": "",
        "doc": "USBR Small Canal Structures 1978",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv113",
@@ -109931,7 +110052,12 @@ window.SERIES = {
        "title": "USBR Small Canal Structures 1978 — الفصل ٧ حماية من النحر (٧-١٢ إلى ٧-١٥)",
        "topic": "",
        "doc": "USBR Small Canal Structures 1978",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«DESIGN OF SMALL CANAL STRUCTURES 1978» مطبوع على الغلاف (المسح مشوّه)",
+       "n": 160,
+       "n_verified": true
       }
      ],
      "topic": "wsgv111",
@@ -113039,7 +113165,12 @@ window.SERIES = {
        "title": "Stitz-Zeager Precalculus — الفصل الأول",
        "topic": "",
        "doc": "Stitz-Zeager Precalculus",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Precalculus» + المؤلفان Stitz وZeager مطبوعان",
+       "n": 116,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -114236,7 +114367,12 @@ window.SERIES = {
        "title": "Stitz-Zeager Precalculus — ⁦§2.1⁩ (الميل ومعدل التغير والتحويل)",
        "topic": "",
        "doc": "Stitz-Zeager Precalculus",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Precalculus» + المؤلفان Stitz وZeager مطبوعان",
+       "n": 116,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -114675,7 +114811,12 @@ window.SERIES = {
        "title": "Stitz-Zeager Precalculus — ⁦§10.1⁩ (الزوايا والراديان والحركة الدائرية)",
        "topic": "",
        "doc": "Stitz-Zeager Precalculus",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Precalculus» + المؤلفان Stitz وZeager مطبوعان",
+       "n": 116,
+       "n_verified": true
       },
       {
        "title": "Stitz-Zeager Precalculus — ⁦§11.2⁩ و⁦§11.3⁩ (قانون الجيوب وقانون جيوب التمام)",
@@ -115135,7 +115276,12 @@ window.SERIES = {
        "title": "Stitz-Zeager Precalculus — ⁦§1.3⁩ و⁦§1.4⁩ (الدالة والترميز والمجال)",
        "topic": "",
        "doc": "Stitz-Zeager Precalculus",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Precalculus» + المؤلفان Stitz وZeager مطبوعان",
+       "n": 116,
+       "n_verified": true
       },
       {
        "title": "Stitz-Zeager Precalculus — ⁦§1.6⁩ و⁦§1.7⁩ (الرسم والسلوك والتحولات)",
@@ -116795,7 +116941,12 @@ window.SERIES = {
        "title": "Stitz-Zeager Precalculus — ⁦§8.1⁩ و⁦§8.2⁩ (حذف جاوس والمصفوفة الموسّعة)",
        "topic": "",
        "doc": "Stitz-Zeager Precalculus",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Precalculus» + المؤلفان Stitz وZeager مطبوعان",
+       "n": 116,
+       "n_verified": true
       },
       {
        "title": "Stitz-Zeager Precalculus — ⁦§8.3⁩ (حساب المصفوفات)",
@@ -120406,7 +120557,12 @@ window.SERIES = {
        "title": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 3 (أساسيات الرسم) والفصل 5 (المساقط)",
        "topic": "",
        "doc": "NAVEDTRA 14069 Engineering Aid 3",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«NAVEDTRA 14069» مطبوع",
+       "n": 195,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -121109,7 +121265,12 @@ window.SERIES = {
        "title": "NAVEDTRA 14069 Engineering Aid 3 — الفصل 10: Construction Drawings",
        "topic": "",
        "doc": "NAVEDTRA 14069 Engineering Aid 3",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«NAVEDTRA 14069» مطبوع",
+       "n": 195,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -121591,7 +121752,12 @@ window.SERIES = {
        "title": "NAVEDTRA 14337 Engineering Aid 2 — الفصل 7: الميزانية غير المباشرة وحسابات القوائم والمسارات",
        "topic": "",
        "doc": "NAVEDTRA 14337 Engineering Aid 2",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«NAVEDTRA 14337» مطبوع",
+       "n": 196,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -122998,7 +123164,12 @@ window.SERIES = {
        "title": "Beginning Excel — الفصل 2 (الحسابات)، الفصل 3 (الصيغ والدوال)، الفصل 4 (الرسوم)، الفصل 5 (الجداول)",
        "topic": "",
        "doc": "Beginning Excel",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Beginning Excel» على الغلاف",
+       "n": 139,
+       "n_verified": true
       }
      ],
      "topic": "",
@@ -123463,7 +123634,12 @@ window.SERIES = {
        "title": "TPW: Technical & Professional Writing — الفصل 8 (النحو والأسلوب) والفصل 2.9 والفصل 7.2",
        "topic": "",
        "doc": "TPW: Technical & Professional Writing",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«TPW: Technical & Professional Writing» على الغلاف",
+       "n": 125,
+       "n_verified": true
       },
       {
        "title": "NAVEDTRA 14069 (الرسم) و14337 (المساحة) وUSGS WSP 2254 (المياه) — مصطلحات بأرقام صفحات",
@@ -132168,7 +132344,12 @@ window.SERIES = {
        "title": "USBR Linings for Irrigation Canals (1976) — الفصل IV §20(a) Subgrade و§20(b) Embankments (ص 30)، وموقع القاع بالنسبة للمية الجوفية — ص 31",
        "topic": "",
        "doc": "USBR Linings for Irrigation Canals (1976)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Linings for Irrigation Canals» على الغلاف",
+       "n": 75,
+       "n_verified": true
       }
      ],
      "topic": "wsgv112",
@@ -142336,7 +142517,12 @@ window.SERIES = {
        "title": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025) — الفصل 8، ص344 · 356 · 370 · 436",
        "topic": "",
        "doc": "USACE EM 1110-2-4000 Sedimentation Investigations of Rivers and Reservoirs (4 Aug 2025)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«EM 1110-2-4000» مطبوع",
+       "n": 107,
+       "n_verified": true
       }
      ],
      "topic": "wsgv111",
@@ -142771,7 +142957,12 @@ window.SERIES = {
        "title": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996) — الفصل 5، ص5-1",
        "topic": "",
        "doc": "USACE EP 1110-2-13 Dam Safety Preparedness (28 Jun 1996)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«EP 1110-2-13» مطبوع",
+       "n": 223,
+       "n_verified": true
       }
      ],
      "topic": "dam-construction",
@@ -146461,7 +146652,12 @@ window.SERIES = {
        "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
        "topic": "",
        "doc": "USACE EM 1110-2-1100 (CEM)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«COASTAL ENGINEERING MANUAL» على غلاف الجزء",
+       "n": 43,
+       "n_verified": true
       }
      ],
      "topic": "coast-breakwaters",
@@ -146879,7 +147075,12 @@ window.SERIES = {
        "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
        "topic": "",
        "doc": "USACE EM 1110-2-1100 (CEM)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«COASTAL ENGINEERING MANUAL» على غلاف الجزء",
+       "n": 43,
+       "n_verified": true
       }
      ],
      "topic": "coast-seawalls",
@@ -147277,7 +147478,12 @@ window.SERIES = {
        "title": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.3 «Shore Protection Projects» — ص V-3-1 إلى V-3-116",
        "topic": "",
        "doc": "USACE EM 1110-2-1100 (CEM)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«COASTAL ENGINEERING MANUAL» على غلاف الجزء",
+       "n": 43,
+       "n_verified": true
       }
      ],
      "topic": "coast-protection",
@@ -147647,7 +147853,12 @@ window.SERIES = {
        "title": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — ص II-7-1 إلى II-7-98",
        "topic": "",
        "doc": "USACE EM 1110-2-1100 (CEM)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«COASTAL ENGINEERING MANUAL» على غلاف الجزء",
+       "n": 43,
+       "n_verified": true
       }
      ],
      "topic": "port-hydraulics",
@@ -148083,13 +148294,19 @@ window.SERIES = {
        "title": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.6 «Hydrodynamics of Tidal Inlets» — ص II-6-1 إلى II-6-79",
        "topic": "",
        "doc": "USACE EM 1110-2-1100 (CEM)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«COASTAL ENGINEERING MANUAL» على غلاف الجزء",
+       "n": 43,
+       "n_verified": true
       },
       {
        "title": "USACE EM 1110-2-1100 (CEM) — Part V, Ch.5 «Navigation Projects» — ص V-5-1 إلى V-5-115",
        "topic": "",
        "doc": "USACE EM 1110-2-1100 (CEM)",
-       "source_unheld": true
+       "source_unheld": true,
+       "source_unheld_note": "الغلاف متحقق بكود المكتبة، والكود مش في docs/source-manifest.csv — مستني صف المانيفست بالبصمة."
       }
      ],
      "topic": "port-basins",
@@ -148501,7 +148718,12 @@ window.SERIES = {
        "title": "USACE EM 1110-2-1100 (CEM) — Part VI, Ch.5 «Fundamentals of Design» — ص VI-5-1 إلى VI-5-378",
        "topic": "",
        "doc": "USACE EM 1110-2-1100 (CEM)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«COASTAL ENGINEERING MANUAL» على غلاف الجزء",
+       "n": 43,
+       "n_verified": true
       }
      ],
      "topic": "wsgv113",
@@ -178529,7 +178751,12 @@ window.SERIES = {
        "title": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0) — ص8 وص12",
        "topic": "",
        "doc": "Ramos et al., «New Challenges towards Smart Systems' Efficiency by Digital Twin in Water Distribution Networks», Water 2022, 14(8):1304 (CC BY 4.0)",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "«Digital Twin» في عنوان الورقة",
+       "n": 208,
+       "n_verified": true
       },
       {
        "title": "NIST IR 8356 — Security and Trust Considerations for Digital Twin Technology (فبراير 2025) (ملكية عامة أمريكية) — الفصل 7 §7.1 ص13",
@@ -180275,7 +180502,12 @@ window.SERIES = {
        "title": "USGS Open-File Report 2014–1108 — Landsat and Water: Case Studies of the Uses and Benefits of the Landsat Archive (ملكية عامة أمريكية) — ص3 وص7",
        "topic": "",
        "doc": "USGS Open-File Report 2014–1108",
-       "source_unheld": true
+       "source_unheld": false,
+       "source_verified": true,
+       "verified_by": "title_printed_on_cover",
+       "evidence": "غلاف: «Landsat and Water—Case Studies» + ص٢: «Open-File Report 2014–1108»",
+       "n": 96,
+       "n_verified": true
       }
      ],
      "topic": "",

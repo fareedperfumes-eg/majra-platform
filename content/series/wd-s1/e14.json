@@ -18,12 +18,15 @@
  ],
  "material": [
   {
-   "n": null,
+   "n": 227,
    "title": "دليل EPANET 2.2 — الفصل الثالث: تفاعلات الكتلة والجدار ومدى معامل التفاعل الجداري",
    "topic": "",
-   "n_verified": false,
+   "n_verified": true,
    "doc": "دليل EPANET 2.2",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«EPANET 2.2» على الغلاف — EPA/600/R-20/133"
   },
   {
    "n": 31,

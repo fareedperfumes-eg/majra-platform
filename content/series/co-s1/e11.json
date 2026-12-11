@@ -21,7 +21,12 @@
    "title": "USACE EM 1110-2-1100 (CEM) — Part II, Ch.7 «Harbor Hydrodynamics» — ص II-7-1 إلى II-7-98",
    "topic": "",
    "doc": "USACE EM 1110-2-1100 (CEM)",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "«COASTAL ENGINEERING MANUAL» على غلاف الجزء",
+   "n": 43,
+   "n_verified": true
   }
  ],
  "topic": "port-hydraulics",

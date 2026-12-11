@@ -22,7 +22,12 @@
    "title": "USGS Open-File Report 2014–1108 — Landsat and Water: Case Studies of the Uses and Benefits of the Landsat Archive (ملكية عامة أمريكية) — ص3 وص7",
    "topic": "",
    "doc": "USGS Open-File Report 2014–1108",
-   "source_unheld": true
+   "source_unheld": false,
+   "source_verified": true,
+   "verified_by": "title_printed_on_cover",
+   "evidence": "غلاف: «Landsat and Water—Case Studies» + ص٢: «Open-File Report 2014–1108»",
+   "n": 96,
+   "n_verified": true
   }
  ],
  "topic": "",
