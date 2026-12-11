@@ -1427,7 +1427,7 @@ nonExternal.length
 // ---------- بنود مساندة للشكل ----------
 // نوع خامس: «إثبات غياب» — دليله البحث نفسه مش صفحة، وله حقوله الإلزامية تحت.
 // advisory = تعليق من فريق المنصة، مش مقتبس من الوثيقة (قرار المالك ٢٠٢٦-١٢-٠٩).
-const TYPES = new Set([...(volManifest.types || []), "absence", "advisory"]);
+const TYPES = new Set([...(volManifest.types || []), "absence", "advisory", "printed_caption"]);
 const typeBad = cards.filter(c => !TYPES.has(c.type)).map(c => `${c.unit_id}:${c.type}`);
 // الملاحق مسارها apxB مش chNN — فالبادئة V4.B مش V4.NaN (فشل كاذب ×18 كان من هنا).
 const chSlug = String(target).split("/")[1] || "";
