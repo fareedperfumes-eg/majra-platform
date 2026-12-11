@@ -311,7 +311,6 @@ const built = usableRangeRows.map((r) => {
     sha_status: shaStatus(r),
     warning: UNVERIFIED_ROWS.get(unverifiedKey(r)) || WARNINGS[r.code.trim()] || "",
     file_state: (r.file_state || "").trim(),
-    manifest_sha_match: (r.manifest_sha_match || "").trim(),
   };
 });
 
@@ -388,7 +387,7 @@ console.log(`صفوف قديمة اندمجت في صف مقيس (نفس الك�
 
 // ------------------------------------------------------------------ التقرير
 
-const NEW_COLS = ["offset_source", "origin", "warning", "sha_status", "file_state", "manifest_sha_match"];
+const NEW_COLS = ["offset_source", "origin", "warning", "sha_status", "file_state"];
 const outHeader = [...curHeader, ...NEW_COLS.filter((c) => !curHeader.includes(c))];
 
 const countBy = (rows, k) => rows.reduce((m, r) => ((m[r[k]] = (m[r[k]] || 0) + 1), m), {});

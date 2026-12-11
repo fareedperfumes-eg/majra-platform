@@ -311,30 +311,16 @@ if (aliasGroups.length) {
   } else line("OK ١٣. كل حجم على صف مقيس (بصمة حالية أو تاريخية)");
 }
 
-// ١٤. عمود manifest_sha_match محسوب من الملفين، مش مكتوب بالإيد: أي صف قيمته تخالف
-// المقارنة الحقيقية (file_sha256 مقابل sha256 المانيفست لنفس الكود) = FAIL.
+// ١٤. قرار المالك ١١ ديسمبر ٢٠٢٦: عمود manifest_sha_match اتشال من page-offsets.csv.
+// كان إدخالًا يدويًا بيتعارض مع القرص في ٦ صفوف، والبوابة كانت بتقارنه بالحقيقة.
+// الحقيقة بقت في مكان واحد: sha256 + file_state في المانيفست، والمقارنة بالديسك
+// في البنود ١–١٣ فوق. فالبوابة بتتأكد بس إن العمود رجع تاني بالغلط.
 {
-  const manShaByCode = new Map();
-  for (const r of MANIFEST) {
-    const c = (r.code || "").trim();
-    const sh = (r.sha256 || "").trim().toLowerCase();
-    if (!c || !sh) continue;
-    if (!manShaByCode.has(c)) manShaByCode.set(c, new Set());
-    manShaByCode.get(c).add(sh);
-  }
-  const bad = [];
-  for (const r of OFFSETS || []) {
-    const c = (r.code || "").trim();
-    const sh = (r.file_sha256 || "").trim().toLowerCase();
-    const col = (r.manifest_sha_match || "").trim();
-    if (!c || !sh || !manShaByCode.has(c)) continue;
-    const truth = manShaByCode.get(c).has(sh) ? "yes" : "no";
-    if (col !== truth) bad.push(`${c}: العمود «${col || "—"}» والحقيقة «${truth}»`);
-  }
-  if (bad.length) {
+  const back = (OFFSETS || []).some((r) => Object.prototype.hasOwnProperty.call(r, "manifest_sha_match"));
+  if (back) {
     fail += 1;
-    line(`FAIL ١٤. ${bad.length} صف manifest_sha_match مخالف للمقارنة الحقيقية — ${bad.slice(0, 6).join(" · ")}`);
-  } else line("OK ١٤. manifest_sha_match مطابق للمقارنة الحقيقية في كل صف");
+    line("FAIL ١٤. عمود manifest_sha_match رجع للترويسة — الحقل ده اتشال بقرار، والمقارنة بالديسك هي الحكم");
+  } else line("OK ١٤. manifest_sha_match مش موجود (اتشال بقرار) — المقارنة بالديسك هي الحكم");
 }
 
 console.log(fail ? `RESULT: FAIL (${fail})` : "RESULT: OK");
