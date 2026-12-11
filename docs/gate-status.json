@@ -186,7 +186,7 @@
  ],
  "fail_chapters": [],
  "citation_only": 1,
- "head_sha": "51bee3c8f68722ffdc855951a2cc731a48d6dae3",
+ "head_sha": "519199fa70740034a7c07fe1720bf34402b15be3",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
  "checker_sha256": "ebf77bc0b4f4fa9bdb477c749ceb28c7bcb5d55ecd45a7cc0b9485a4da47c51a",
  "baselines": {
