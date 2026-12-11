@@ -312,4 +312,11 @@ console.log(`بالسبب: ${JSON.stringify(byReason)}`);
 console.log(`الوثيقة مش عندنا (الصف يقول غايب ومفيش أثر على وجوده): ${doc.source_not_held}`);
 console.log(`حالة الملف مش متحققة (الجدول ساكت أو بيناقض نفسه): ${doc.unverified_file_state}`);
 const bad = cards.filter((c) => c.parse_status === "malformed");
-if (bad.length) console.log(`malformed (${bad.length}): ${bad.map((c) => `${c.card_id}=${c.printed_page}`).join(" · ")}`);
+if (bad.length) {
+  // قرار المالك ١١ ديسمبر ٢٠٢٦: malformed مش رقم للعرض — رقم يفشل النشر.
+  // بطاقة رقم صفحتها مش صفحة بتطلع للناس، فالبناء لازم يبقى أحمر مش يعدّي.
+  console.error(`🔴 malformed (${bad.length}) — فشل البناء: ${bad.map((c) => `${c.card_id}=${c.printed_page}`).join(" · ")}`);
+  process.exitCode = 1;
+} else {
+  console.log("malformed: 0");
+}
