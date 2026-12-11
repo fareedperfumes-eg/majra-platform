@@ -54,9 +54,20 @@ def main():
         print('✗ %s (%s) · قيمة مش معروفة: %s' % (unit, chapter, v))
     for unit, chapter in missing[:20]:
         print('✗ %s (%s) · عليها اقتباس ومفيش verified_by' % (unit, chapter))
-    if bad_value or missing:
-        print('RESULT: FAIL — verified_by: %d قيمة غلط · %d بطاقة باقتباس بلا حقل'
-              % (len(bad_value), len(missing)))
+    # قرار المالك ١١ ديسمبر ٢٠٢٦: رقم دليله رسم مش هينشر = رقم بلا دليل متاح.
+    # الحقلان بوصفا حقيقتين، والتناقض بينهم لازم يوقف البناء مش يعدّي.
+    contradictions = []
+    import glob as _glob
+    for p in sorted(_glob.glob(os.path.join(ROOT, 'content/encyclopedia/*/*/cards.json'))):
+        doc = json.load(io.open(p, encoding='utf-8'))
+        for c in doc.get('cards') or []:
+            if str(c.get('numbers_covered_by') or '') == 'figure' and str(c.get('figure_publishable') or '') == 'no':
+                contradictions.append((str(c.get('unit_id') or ''), str(c.get('ref') or '')))
+    for unit, ref in contradictions:
+        print('✗ %s %s · numbers_covered_by=figure و figure_publishable=no — تناقض' % (unit, ref))
+    if bad_value or missing or contradictions:
+        print('RESULT: FAIL — verified_by: %d قيمة غلط · %d بطاقة باقتباس بلا حقل · %d تناقض دليل/نشر'
+              % (len(bad_value), len(missing), len(contradictions)))
         return 1
     print('RESULT: OK — كل بطاقة ليها verified_by، وكل بطاقة عليها اقتباس ليها طريقة تحقق مسجّلة')
     return 0
