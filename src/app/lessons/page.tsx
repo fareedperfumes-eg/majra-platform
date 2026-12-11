@@ -56,6 +56,15 @@ export default function LessonsPage() {
                 </span>
                 <span className="ms-auto text-[11px] text-muted">{track.tagline}</span>
               </div>
+              {trackLessons.length === 0 ? (
+                <div className="card border-dashed p-4">
+                  <p className="font-display text-[14px] font-bold text-ink">المسار ده قيد الإعداد</p>
+                  <p className="mt-1 max-w-2xl text-[12px] leading-7 text-muted">
+                    مفيش فيه دروس منشورة لحد الآن، ومفيش دروس مؤقتة بتتحط عشان المسار يبان مليان.
+                    الوحدات بتاعته موجودة في المنهج، والحلقات اللي بتخدمها شغالة — اللي ناقص هو الدرس.
+                  </p>
+                </div>
+              ) : null}
               <div className="grid gap-3 md:grid-cols-2">
                 {trackLessons.map((lesson) =>
                   lesson.published ? (

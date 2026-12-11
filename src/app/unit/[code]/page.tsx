@@ -5,6 +5,7 @@ import { curriculum } from "@/data/curriculum";
 import { seasons } from "@/data/series";
 import { cardsFor, unitCardStats } from "@/data/cards";
 import { UnitCards } from "@/components/units/UnitCards";
+import { courseOfUnit, courseMeta, lessonsByCourse } from "@/data/track-lessons";
 import { ar, arCount } from "@/lib/ar";
 
 type UnitMeta = { code: string; title: string; series: string; seriesAr: string; index: number };
@@ -51,6 +52,9 @@ export default async function UnitPage({ params }: { params: Promise<{ code: str
   const u = byCode.get(code);
   if (!u) notFound();
   const cards = cardsFor(code);
+  const course = courseOfUnit(code);
+  const trackLessons = course ? lessonsByCourse[course] ?? [] : [];
+  const trackPublished = trackLessons.filter((l) => l.published);
   const eps = episodesByUnit.get(code) ?? [];
   const idx = units.findIndex((x) => x.code === code);
   const prev = idx > 0 ? units[idx - 1] : null;
@@ -106,6 +110,42 @@ export default async function UnitPage({ params }: { params: Promise<{ code: str
           </ul>
         </section>
       ) : null}
+
+      <section className="card p-4">
+        <h2 className="font-display text-[14px] font-bold text-ink">
+          دروس المسار {course && courseMeta[course] ? courseMeta[course].ar : ""}
+        </h2>
+        {trackPublished.length ? (
+          <>
+            <p className="mt-1 text-[11px] text-muted">
+              {ar(trackPublished.length)} درس منشور في مسار الوحدة دي. الدرس هنا مبني على مصدر بيخص موضوعه،
+              مش على الوحدة نفسها — والوحدة بتوريك اللي بيخدمها من نفس المسار.
+            </p>
+            <ul className="mt-2 space-y-1 text-[12px] leading-7">
+              {trackPublished.slice(0, 8).map((l) => (
+                <li key={l.slug}>
+                  <Link href={`/lessons/${l.slug}/`} className="text-ink underline decoration-dotted hover:text-accent-strong">
+                    {l.title}
+                  </Link>
+                  <span className="ms-2 text-[10px] text-muted">{l.level}</span>
+                </li>
+              ))}
+            </ul>
+            {trackPublished.length > 8 ? (
+              <p className="mt-2 text-[11px]">
+                <Link href="/lessons/" className="font-bold text-accent-strong hover:underline">
+                  باقي {ar(trackPublished.length - 8)} درس في المسار
+                </Link>
+              </p>
+            ) : null}
+          </>
+        ) : (
+          <p className="mt-2 max-w-2xl text-[12px] leading-8 text-muted">
+            مسار الوحدة دي <strong>قيد الإعداد</strong>: مفيش فيه دروس منشورة لحد الآن، ومش هنعرض دروس
+            مسار تاني على إنها دروسه. اللي موجود للوحدة دلوقتي هو الحلقات والبطاقات فوق.
+          </p>
+        )}
+      </section>
 
       <nav aria-label="التنقل بين الوحدات" className="flex flex-wrap items-center justify-between gap-2 border-t border-line pt-4 text-[12px]">
         {prev ? (

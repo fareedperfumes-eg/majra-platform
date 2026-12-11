@@ -6,6 +6,7 @@ import { lessons } from "@/data/lessons";
 import { contentStats } from "@/lib/content-stats";
 import { ar } from "@/lib/ar";
 import TrackGate from "@/components/tracks/TrackGate";
+import { publishedByCourse } from "@/data/track-lessons";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -72,6 +73,11 @@ export default function TracksPage() {
                 {ar(track.published)} منشور / {ar(track.lessonTotal)}
               </span>
             </div>
+            {(publishedByCourse[track.id] ?? 0) === 0 ? (
+              <p className="mt-3 rounded-md border border-dashed border-line px-2.5 py-1.5 text-[11px] font-semibold text-muted">
+                قيد الإعداد — مفيش دروس منشورة في المسار ده لحد الآن
+              </p>
+            ) : null}
             <p className="mt-3 text-[13px] font-semibold text-ink">{track.tagline}</p>
             <p className="mt-1 text-[12px] leading-7 text-muted">{track.description}</p>
             <ul className="mt-3 flex flex-wrap gap-1.5">
