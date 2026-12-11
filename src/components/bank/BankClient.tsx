@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { ar } from "@/lib/ar";
+import SelfCheck from "@/components/bank/SelfCheck";
 import { iso } from "@/lib/bidi";
 
 interface Item {
@@ -150,17 +151,7 @@ export default function BankClient({ total }: { total: number }) {
                 {it.e}
               </p>
             ) : null}
-            <details className="mt-2">
-              <summary className="cursor-pointer text-[11px] font-bold text-accent-strong">
-                الإجابة النموذجية
-              </summary>
-              <p className="mt-2 text-[12px] leading-8 text-ink">{iso(it.n)}</p>
-              {it.h ? (
-                <p className="mt-2 rounded-md bg-surface-2 p-2 text-[11px] leading-6 text-muted">
-                  معايير التقييم: {iso(it.h)}
-                </p>
-              ) : null}
-            </details>
+            <SelfCheck id={it.i} model={iso(it.n)} modelText={it.n} hint={it.h ? iso(it.h) : undefined} />
           </li>
         ))}
       </ol>
