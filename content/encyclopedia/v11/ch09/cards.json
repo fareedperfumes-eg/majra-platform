@@ -1,0 +1,24 @@
+{
+ "volume": 11,
+ "chapter": "ch09",
+ "order": 9,
+ "kicker": "الباب ١١.9",
+ "title_ar": "Regulatory Environment",
+ "title_en": "Regulatory Environment",
+ "count": 1,
+ "source_pages": "24-26",
+ "cards": [
+  {
+   "unit_id": "V11.9.001",
+   "ref": "C-0110",
+   "type": "concept",
+   "title": "اللوائح والتصاريح: لا تنظيم وطني لإعادة استخدام المياه",
+   "body": "تقول الوثيقة إنه لا توجد في الولايات المتحدة لوائح وطنية خاصة بتطبيقات إعادة استخدام المياه، صالحة للشرب كانت أو غير صالحة.\nوبدلًا من ذلك للولايات سلطة وضع لوائحها، وقد وضعت عدة ولايات لوائح لإعادة الاستخدام الصالح وغير الصالح للشرب.\nوتضيف أن مشروعات آبار الحقن يخضع إنشاؤها وتشغيلها وترخيصها وإغلاقها لبرنامج التحكم في الحقن الجوفي (UIC) الذي تديره الوكالة الاتحادية أو الولايات ذات السلطة.\nوالقاعدة أن التصريح يتبع الولاية والطريق الذي يدخل منه الماء، لا اسم التقنية.",
+   "source_ref": "كود 273 · ص 24",
+   "quote": "In the United States, there are no national regulations specifically for water reuse applications, either potable or non-potable.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  }
+ ]
+}

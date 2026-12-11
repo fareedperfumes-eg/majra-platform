@@ -1,8 +1,8 @@
 {
  "chapters": {
-  "total": 157,
+  "total": 175,
   "ok": 0,
-  "not_measured": 157,
+  "not_measured": 175,
   "fail": 0,
   "known_fail": 0
  },
@@ -164,11 +164,29 @@
   "v10/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
   "v10/ch04 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
   "v10/ch05 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
-  "v10/ch06 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10"
+  "v10/ch06 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch01 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch02 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch04 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch05 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch06 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch07 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch08 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch09 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch10 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v11/ch11 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v12/ch01 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v12/ch02 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v12/ch03 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v12/ch04 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v12/ch05 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v12/ch06 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10",
+  "v12/ch07 · 14. قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: 16 قيمة في 93 صف — «no_file» · «unknown» · «cc by-nc-sa 3.0 igo» · «public-domain (usgs)» · «free-license (epa — غير تجاري)» · «cc by 4.0» … و10"
  ],
  "fail_chapters": [],
  "citation_only": 1,
- "head_sha": "4e8d2d7eb599389bb888ec603332e5deadde3127",
+ "head_sha": "a630c4cc768ba7c39aeafca261c7a8389b3a4ab2",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
  "checker_sha256": "ebf77bc0b4f4fa9bdb477c749ceb28c7bcb5d55ecd45a7cc0b9485a4da47c51a",
  "baselines": {

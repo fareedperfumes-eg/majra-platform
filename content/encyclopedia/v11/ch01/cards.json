@@ -1,0 +1,36 @@
+{
+ "volume": 11,
+ "chapter": "ch01",
+ "order": 1,
+ "kicker": "الباب ١١.1",
+ "title_ar": "Background",
+ "title_en": "Background",
+ "count": 2,
+ "source_pages": "1",
+ "cards": [
+  {
+   "unit_id": "V11.1.001",
+   "ref": "C-0101",
+   "type": "concept",
+   "title": "ما المقصود بالتغذية الجوفية المعززة (EAR)",
+   "body": "تعرّف الوثيقة التغذية الجوفية المعززة بأنها ممارسة تُغذّى فيها الخزانات الجوفية بوسائل صناعية، منها آبار الحقن وأساليب التسرب مثل الأحواض والخنادق المنشأة.\nوتفترق عن التغذية الطبيعية لأنها تشمل ممارسات تُغذّي الخزان عمدًا بما يتجاوز العمليات الطبيعية، لا أن تنتظر المطر.\nوتذكر الوثيقة أن EAR وASR يخزنان الماء لاستخدامات متعددة، ويعالجان مشكلات كمية ونوعية تمس الإمداد أو التدفقات البيئية.\nوالقاعدة أن الفرق بين التغذية الطبيعية والمعززة هو النية: الأولى تحدث، والثانية تُدار.",
+   "source_ref": "كود 273 · ص 1",
+   "quote": "Enhanced aquifer recharge (EAR) is a practice in which groundwater aquifers are recharged by artificial means, including injection wells and infiltration practices such as constructed basins or trenches.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V11.1.002",
+   "ref": "C-0102",
+   "type": "concept",
+   "title": "تخزين واسترجاع المياه الجوفية (ASR)",
+   "body": "تعرّف الوثيقة ASR بأنه صنف فرعي من التغذية المعززة: يُعاد ملء الخزان الجوفي، والماء المُغذّى به مقصود صراحةً للاستخراج والاستخدام لاحقًا.\nفالخزان هنا مخزن لا مكبّ: الماء يدخل بعقد نية أن يخرج.\nوالتعريف يفصل ASR عن بقية صور EAR التي قد تُغذّي الخزان لأغراض بيئية أو لمنع هبوط المنسوب دون استخراج.\nوالقاعدة أن ASR يُقاس بشيئين معًا: كمية تُخزَّن، وكمية تُستَرجَع بنوعية مقبولة.",
+   "source_ref": "كود 273 · ص 1",
+   "quote": "Aquifer storage and recovery (ASR) is a sub-category of EAR, in which an aquifer is replenished, and the recharge water is explicitly intended for later extraction and use.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  }
+ ]
+}

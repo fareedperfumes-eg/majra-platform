@@ -1,0 +1,72 @@
+{
+ "volume": 12,
+ "chapter": "ch02",
+ "order": 2,
+ "kicker": "الباب ١٢.2",
+ "title_ar": "FIELD EXPLORATION, TESTING, AND INSTRUMENTATION",
+ "title_en": "FIELD EXPLORATION, TESTING, AND INSTRUMENTATION",
+ "count": 5,
+ "source_pages": "",
+ "cards": [
+  {
+   "unit_id": "V12.2.001",
+   "ref": "C-0066",
+   "type": "example",
+   "title": "الاستكشاف الميداني: ما يشمله الفصل",
+   "body": "يحدد الفصل الثاني نطاقه: معلومات عن طرق الاستكشاف، ومنها استخدام الصور الجوية والاستشعار عن بعد، والطرق الجيوفيزيائية، وحفر الاختبار، والجسات الاختبارية، وأجهزة اختراق التربة.\nويضيف معلومات عن طرق أخذ العينات، وقياس خواص التربة والصخر في الموقع، والقياسات الحقلية، ومعدات المراقبة الجيوتقنية.\nفالاستكشاف عنده ستة أبواب لا باب واحد: صورة، وجيوفيزياء، وحفرة، وجسة، ومخروط، وعينة.\nوالقاعدة أن الاستكشاف الميداني يبدأ بما لا يحفر: الصور والاستشعار أولًا، ثم الجسة.",
+   "source_ref": "كود 106 · الفصل 2 · القسم 1 · SCOPE · ص PDF 68",
+   "quote": "This chapter contains information on exploration methods including use of air photos and remote sensing, geophysical methods, test pits, test borings, and penetrometers.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V12.2.002",
+   "ref": "C-0067",
+   "type": "concept",
+   "title": "الطرق الجيوفيزيائية: حدود ثم جسات تحقق",
+   "body": "تحدد الوثيقة قدرة الطرق الجيوفيزيائية: تستطيع رسم حدود الطبقات، لكنها لا تعطي إلا مؤشرًا تقريبيًا على خواص التربة.\nوتشرح مصادر الخطأ: اختلاف درجة التشبع، ووجود أملاح معدنية في المياه الجوفية، وتشابه الطبقات الذي يؤثر في انتقال الموجات الزلزالية — كلها قد تؤدي إلى نتائج غامضة أو مشوهة.\nولذلك يجب أن تُكمَّل المسوحات الجيوفيزيائية بجسات وأخذ عينات لتحديد خواص التربة وتأكيد الطباقية التي كشفها المسح.\nوالقاعدة أن الجيوفيزياء ترسم الخريطة، والجسة تثبت الرقم: من يبني على المسح وحده يبني على تخمين.",
+   "source_ref": "كود 106 · الفصل 2 · القسم 4 · GEOPHYSICAL METHODS · ص PDF 78",
+   "quote": "Geophysical surveys are able to outline boundaries between strata, but can only indicate approximate soil properties.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V12.2.003",
+   "ref": "C-0068",
+   "type": "concept",
+   "title": "الجسات: الطريقة الأكثر شيوعًا للاستكشاف",
+   "body": "تقول الوثيقة إن الجسات هي على الأرجح الطريقة الأكثر شيوعًا للاستكشاف تحت السطحي في الموقع.\nوتحيل تفاصيل طرق الجس والتجهيزات إلى مرجع متخصص، وإلى جدول يبين ملاءمة كل طريقة من طرق عمل الجسات.\nفالشيوع لا يعني الكفاية: لكل طريقة ملاءمتها، والاختيار يتبع نوع التربة وعمق الاستكشاف.\nوالقاعدة أن الجسة الشائعة هي البداية لا النهاية، وتفاصيلها هي التي تحدد جودة العينة.",
+   "source_ref": "كود 106 · الفصل 2 · القسم 5 · SOIL BORINGS · ص PDF 84",
+   "quote": "Soil borings are probably the most common method of subsurface exploration in the field.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V12.2.004",
+   "ref": "C-0069",
+   "type": "rule",
+   "title": "مستوى الماء الأرضي: يُقاس مرتين لا مرة",
+   "body": "توجب الوثيقة قياس منسوب المياه الجوفية عند العمق الذي يُصادف فيه الماء أول مرة، وعند المنسوب الذي يستقر عليه بعد الحفر.\nوإذا لزم الأمر يُترك الجس مفتوحًا بأنبوب مثقب حتى يتم الاستقرار، لأن المنسوب المقاس أثناء الحفر ليس هو المنسوب الطبيعي.\nوفي مشروعات كثيرة يكون تقلب المياه الجوفية موسميًا وذا أهمية، فتُحوَّل الجسات إلى بيزومترات لقياسات طويلة المدى.\nوالقاعدة أن منسوب الماء رقم متغير: قياس واحد أثناء الحفر لا يكفي لتسعير نزح ولا لتصميم أساس.",
+   "source_ref": "كود 106 · الفصل 2 · القسم 8 · GROUNDWATER MEASUREMENTS · ص PDF 112",
+   "quote": "The groundwater level should be measured at the depth at which water is first encountered as well as at the level at which it stabilizes after drilling.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V12.2.005",
+   "ref": "C-0070",
+   "type": "rule",
+   "title": "تقييم الموقع قبل التصميم: مكتب ثم ميدان",
+   "body": "تشترط الوثيقة أن تتضمن المرحلة الأولى من التحريات مراجعة تفصيلية للظروف الجيولوجية في الموقع ومحيطه العام.\nويشمل ذلك دراسة مكتبية للبيانات المتاحة: صور الاستشعار عن بعد، والتصوير الجوي، ثم استطلاع ميداني.\nوتضيف أن الجسات ينبغي أن تُكمَّل — قدر الإمكان — بتقنيات استكشاف أرخص مثل حفر الاختبار والمجسات، والانكسار الزلزالي، والمقاومة الكهربائية، وهي أرخص بكثير في البيئة البحرية حيث الجسات مكلفة.\nوالقاعدة أن التقييم يبدأ من المكتب لا من الحفرة: البيانات المتاحة تُقرأ أولًا، والجسة تتحقق منها.",
+   "source_ref": "كود 106 · الفصل 2 · القسم 3 · PLANNING FOR FIELD INVESTIGATIONS · ص PDF 68",
+   "quote": "This should include a desk top study of available data including remote sensing imagery, aerial photography, and a field reconnaissance.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  }
+ ]
+}

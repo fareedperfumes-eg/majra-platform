@@ -64,6 +64,17 @@ CHAPTERS_BY_CODE = {
 }
 
 
+# أكواد الإسناد بتاعها بيسمّي الفصل بنفسه — مفيش حدود نتخمّنها.
+CHAPTER_FROM_REF = {"106"}
+
+
+def chapter_from_ref(code, ref):
+    if str(code).strip() not in CHAPTER_FROM_REF:
+        return None
+    m = re.search(r"الفصل\s*([0-9\u0660-\u0669]+)", str(ref or ""))
+    return int(m.group(1).translate(AR)) if m else None
+
+
 def chapter_of(code, page):
     # المفتاح كان بيتشال منه الأصفار البادئة ("02" -> "2") والخريطة متسجّلة بـ"02"،
     # فكل ملف كود ٠٢ كان بيترفض «مفيش خريطة أبواب» — ٨٢ بطاقة واقفة على عيب مفتاح.
@@ -78,7 +89,9 @@ def chapter_of(code, page):
 
 
 def page_of(ref):
-    m = re.search(r"ص\s*([0-9\u0660-\u0669]+)", str(ref or ""))
+    # «ص 62» و«ص PDF 20» الاتنين رقم صفحة. القارئ كان بيشوف «ص » وبعدها «PDF»
+    # فمش بيلاقي رقم، فبطاقات كود ١٠٦ كانت بتترفض «مفيش صفحة» وهي سليمة.
+    m = re.search(r"ص\s*(?:PDF\s*)?([0-9\u0660-\u0669]+)", str(ref or ""), re.IGNORECASE)
     return int(m.group(1).translate(AR)) if m else None
 
 
@@ -87,12 +100,13 @@ def main():
     ap.add_argument("csv")
     ap.add_argument("--repo", default="/downloads/majra-platform")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--volume", default="v10", help="مجلد الموسوعة اللي الدفعة تروح له (v10 افتراضي)")
     a = ap.parse_args()
 
-    V = os.path.join(a.repo, "content/encyclopedia/v10")
+    V = os.path.join(a.repo, "content/encyclopedia", a.volume)
     man_path = os.path.join(V, "manifest.json")
     if not os.path.exists(man_path):
-        sys.exit("مفيش content/encyclopedia/v10/manifest.json — بنية المجلد مش في الشجرة")
+        sys.exit("مفيش content/encyclopedia/%s/manifest.json — بنية المجلد مش في الشجرة" % a.volume)
     man = json.load(open(man_path, encoding="utf-8"))
 
     rows = list(csv.DictReader(open(a.csv, encoding="utf-8-sig")))
@@ -101,7 +115,8 @@ def main():
 
     # البطاقات الموجودة بالفعل — للحماية من التكرار
     have = {}
-    for n, _lo, _hi, _t in CHAPTERS:
+    for e in man.get("chapters") or []:
+        n = e.get("order")
         p = os.path.join(V, "ch%02d/cards.json" % n)
         if not os.path.exists(p):
             continue
@@ -126,7 +141,7 @@ def main():
         if page is None:
             problems.append("%s: مفيش صفحة في source_ref «%s»" % (cid, ref))
             continue
-        ch = chapter_of(code, page)
+        ch = chapter_from_ref(code, ref) or chapter_of(code, page)
         if ch is None:
             problems.append("%s: مفيش خريطة أبواب للكود «%s» (صفحة %s) — الملف مرفوض مش بيتخمّن"
                             % (cid, code or "؟", page))
@@ -177,7 +192,7 @@ def main():
         nxt = 1 + max([int(str(c["unit_id"]).split(".")[-1]) for c in cards if str(c.get("unit_id", "")).count(".") == 2] or [0])
         for c in per_ch[ch]:
             c = dict(c)
-            c["unit_id"] = "V10.%d.%03d" % (ch, nxt)
+            c["unit_id"] = "V%s.%d.%03d" % (a.volume.lstrip("v"), ch, nxt)
             nxt += 1
             if not c["quote_form"]:
                 c.pop("quote_form")

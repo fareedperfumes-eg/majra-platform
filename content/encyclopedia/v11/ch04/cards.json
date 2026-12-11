@@ -1,0 +1,36 @@
+{
+ "volume": 11,
+ "chapter": "ch04",
+ "order": 4,
+ "kicker": "الباب ١١.4",
+ "title_ar": "Current Practice of EAR and ASR in the United States",
+ "title_en": "Current Practice of EAR and ASR in the United States",
+ "count": 2,
+ "source_pages": "7-9",
+ "cards": [
+  {
+   "unit_id": "V11.4.001",
+   "ref": "C-0108",
+   "type": "example",
+   "title": "مثالان تشغيليان: فلاشينج ميدوز وشارع ٢٣",
+   "body": "تذكر الوثيقة مثالين مبكرين في أريزونا: مشروع فلاشينج ميدوز في وادي نهر الملح، ومشروع شارع ٢٣ لإعادة التغذية في فينيكس.\nوالاثنان استخدما عدة أحواض تسريب وأعادا تغذية الخزانات بمياه صرف صحي معالجة.\nومن مرور هذا الماء في التربة تحسّنت جودته، فعُرفت العملية بعد ذلك بمعالجة التربة والخزان (SAT).\nوالقاعدة أن الفكرة لم تُخترع في مختبر: بدأت بأحواض في الصحراء ثم صار لها اسم وطريقة.",
+   "source_ref": "كود 273 · ص 7",
+   "quote": "The Flushing Meadows pilot project (Salt River Valley, Arizona) and the 23rd Avenue recharge project (Phoenix, Arizona) both used several infiltration basins and recharged the aquifers with treated municipal wastewater.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  },
+  {
+   "unit_id": "V11.4.002",
+   "ref": "C-0104",
+   "type": "example",
+   "title": "طرق الإدخال على الخريطة: أحواض أم آبار حقن",
+   "body": "تعرض الوثيقة خريطة لمشروعات التغذية المعززة في الولايات المتحدة، وتشرح مفتاحها: المواقع الزرقاء الداكنة تستخدم آبار الحقن، والبرتقالية أحواض وبِرَك تسريب.\nوالبرتقالي ينتشر في كاليفورنيا ويوتا وأريزونا وواشنطن وأوريجون وداكوتا الشمالية وكانساس ونيويورك ونيوجيرسي وفلوريدا، مع مشروعات في ألاسكا وهاواي غير ظاهرة على الخريطة.\nفالاختيار بين البئر والحوض ليس تفضيلًا: الحوض يحتاج أرضًا، والبئر يحتاج طبقة مناسبة وضغطًا.\nوالقاعدة أن الخريطة تقرأ كخريطة أرض: حيث تتوفر المساحات تظهر الأحواض، وحيث تضيق تظهر الآبار.",
+   "source_ref": "كود 273 · ص 8",
+   "quote": "Orange locations represent infiltration ponds and basins (spreading methods), used in EAR projects in California, Utah, Arizona, Washington, Oregon, North Dakota, Kansas, New York, New Jersey, and Florida.",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  }
+ ]
+}

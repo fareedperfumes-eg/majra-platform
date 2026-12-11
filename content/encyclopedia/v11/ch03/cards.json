@@ -1,0 +1,24 @@
+{
+ "volume": 11,
+ "chapter": "ch03",
+ "order": 3,
+ "kicker": "الباب ١١.3",
+ "title_ar": "Drivers and Business Case for EAR and ASR",
+ "title_en": "Drivers and Business Case for EAR and ASR",
+ "count": 1,
+ "source_pages": "3-6",
+ "cards": [
+  {
+   "unit_id": "V11.3.001",
+   "ref": "C-0109",
+   "type": "concept",
+   "title": "الطلب على المياه في سياق تغيّر المناخ",
+   "body": "تربط الوثيقة زيادة الطلب على المياه الجوفية بسياق تغيّر المناخ وما يحمله من عدم يقين وتغيّر في أنماط الطقس.\nوتفصّل الأثر في اتجاهين: جفاف أشد يضغط على الإمداد، وأمطار أعنف تتجاوز قدرة التربة على التسريب فتسبب فيضانات وتقلل ما يتغذى به الخزان.\nوتستشهد بتقرير التقييم المناخي الوطني الرابع الذي يعتبر تغيّر المناخ محركًا رئيسيًا لتكرار الجفاف ومدته وتوزيعه، خصوصًا في الجنوب الغربي.\nوالقاعدة أن التغذية المعززة ليست حلًا مناخيًا شاملًا: هي إدارة للمخزون في وقت صار فيه المطر أقل انتظامًا لا أقل أهمية.",
+   "source_ref": "كود 273 · ص 3",
+   "quote": "Increased groundwater demands are occurring in the context of climate change, with the associated uncertainties and changing weather patterns (Miller et al., 2021).",
+   "quote_form": "long_sentence",
+   "quote_verified_visual": null,
+   "verified_by": "none"
+  }
+ ]
+}

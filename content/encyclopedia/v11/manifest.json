@@ -1,0 +1,119 @@
+{
+ "volume": 11,
+ "title_ar": "إعادة استخدام المياه والتغذية المعززة للخزانات الجوفية (EAR وASR) — EPA 2023",
+ "title_en": "Water Recycling and Enhanced Aquifer Recharge / ASR — US EPA 2023",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v11/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check",
+  "derived"
+ ],
+ "chapter_count": 11,
+ "card_count": 10,
+ "figures_dir": "figures/",
+ "note": "مجلد مستقل لكود ٢٧٣ (EPA-2023 Water Recycling / ASR) بقرار المالك ١١ ديسمبر ٢٠٢٦: مفيش حشر وثيقة في مجلد موضوعي مش بتاعها. عناوين الأبواب منقولة حرفيًا من الفهرست المطبوع (ص٣ من الـPDF) وبالإنجليزية زي ما هي، والصفحات صفحات مطبوعة.",
+ "chapters": [
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "Background",
+   "title_en": "Background",
+   "count": 2
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "Companion Reports and Terminology",
+   "title_en": "Companion Reports and Terminology",
+   "count": 0
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "Drivers and Business Case for EAR and ASR",
+   "title_en": "Drivers and Business Case for EAR and ASR",
+   "count": 1
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "Current Practice of EAR and ASR in the United States",
+   "title_en": "Current Practice of EAR and ASR in the United States",
+   "count": 2
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "Sources of Recycled Water for EAR and ASR",
+   "title_en": "Sources of Recycled Water for EAR and ASR",
+   "count": 1
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "Subsurface Water Quality Changes and Technical Considerations",
+   "title_en": "Subsurface Water Quality Changes and Technical Considerations",
+   "count": 3
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "Treatment Needs Associated with Sources of Water and End-Uses",
+   "title_en": "Treatment Needs Associated with Sources of Water and End-Uses",
+   "count": 0
+  },
+  {
+   "order": 8,
+   "path": "ch08/",
+   "file": "ch08/cards.json",
+   "title_ar": "Methods of Implementation: Opportunities and Constraints",
+   "title_en": "Methods of Implementation: Opportunities and Constraints",
+   "count": 0
+  },
+  {
+   "order": 9,
+   "path": "ch09/",
+   "file": "ch09/cards.json",
+   "title_ar": "Regulatory Environment",
+   "title_en": "Regulatory Environment",
+   "count": 1
+  },
+  {
+   "order": 10,
+   "path": "ch10/",
+   "file": "ch10/cards.json",
+   "title_ar": "Costs and Benefits",
+   "title_en": "Costs and Benefits",
+   "count": 0
+  },
+  {
+   "order": 11,
+   "path": "ch11/",
+   "file": "ch11/cards.json",
+   "title_ar": "Summary and Conclusions",
+   "title_en": "Summary and Conclusions",
+   "count": 0
+  }
+ ]
+}

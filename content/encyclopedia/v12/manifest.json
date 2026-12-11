@@ -1,0 +1,87 @@
+{
+ "volume": 12,
+ "title_ar": "ميكانيكا التربة — NAVFAC DM 7.01 (ثلاثة أجزاء)",
+ "title_en": "NAVFAC DM 7.01 Soil Mechanics",
+ "language": "ar",
+ "direction": "rtl",
+ "base_path": "/encyclopedia/v12/",
+ "schema": [
+  "unit_id",
+  "type",
+  "title",
+  "body",
+  "figure?",
+  "source_ref"
+ ],
+ "types": [
+  "concept",
+  "rule",
+  "number",
+  "example",
+  "mistake",
+  "check",
+  "derived"
+ ],
+ "chapter_count": 7,
+ "card_count": 10,
+ "figures_dir": "figures/",
+ "note": "مجلد مستقل لكود ١٠٦ (NAVFAC DM 7.01) بقرار المالك ١١ ديسمبر ٢٠٢٦. الوثيقة ٣ ملفات، وكل إسناد بيسمّي فصله وقسمه بنفسه («الفصل 2 · القسم 5»)، فالباب بيتحدد من الإسناد مش من حدود مخمّنة. عناوين الأبواب منقولة حرفيًا من فهرست الجزء الأول (ص٩)؛ الباب ٥ عنوانه مش مقروء في الاستخراج فسايب فاضي مش مخترع.",
+ "chapters": [
+  {
+   "order": 1,
+   "path": "ch01/",
+   "file": "ch01/cards.json",
+   "title_ar": "IDENTIFICATION CLASSIFICATION OF SOIL AND ROCK",
+   "title_en": "IDENTIFICATION CLASSIFICATION OF SOIL AND ROCK",
+   "count": 5
+  },
+  {
+   "order": 2,
+   "path": "ch02/",
+   "file": "ch02/cards.json",
+   "title_ar": "FIELD EXPLORATION, TESTING, AND INSTRUMENTATION",
+   "title_en": "FIELD EXPLORATION, TESTING, AND INSTRUMENTATION",
+   "count": 5
+  },
+  {
+   "order": 3,
+   "path": "ch03/",
+   "file": "ch03/cards.json",
+   "title_ar": "LABORATORY TESTING",
+   "title_en": "LABORATORY TESTING",
+   "count": 0
+  },
+  {
+   "order": 4,
+   "path": "ch04/",
+   "file": "ch04/cards.json",
+   "title_ar": "DISTRIBUTION OF STRESSES",
+   "title_en": "DISTRIBUTION OF STRESSES",
+   "count": 0
+  },
+  {
+   "order": 5,
+   "path": "ch05/",
+   "file": "ch05/cards.json",
+   "title_ar": "",
+   "title_en": "",
+   "count": 0
+  },
+  {
+   "order": 6,
+   "path": "ch06/",
+   "file": "ch06/cards.json",
+   "title_ar": "SEEPAGE AND DRAINAGE",
+   "title_en": "SEEPAGE AND DRAINAGE",
+   "count": 0
+  },
+  {
+   "order": 7,
+   "path": "ch07/",
+   "file": "ch07/cards.json",
+   "title_ar": "SLOPE STABILITY AND PROTECTION",
+   "title_en": "SLOPE STABILITY AND PROTECTION",
+   "count": 0
+  }
+ ]
+}
