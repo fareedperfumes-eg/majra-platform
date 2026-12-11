@@ -1165,7 +1165,17 @@ if (SOURCED && cards.length) {
   {
     const buckets = licenseBuckets(root);
     const badLic = [...new Set(srcManifest.slice(1).map((r) => String(r[LIC_COL] || "").trim().toLowerCase()).filter((v) => !buckets.has(v)))];
-    if (badLic.length) bad(14, `قيمة ترخيص مش في docs/license-buckets.csv: ${badLic.map((v) => `«${v}»`).join(" · ")} — القيمة الجديدة بتدخل «أخرى» بصمت لو مفيش بوابة`);
+    // قرار المالك ١١ ديسمبر ٢٠٢٦: «القيمة اللي مش في القاموس = unverified وhost = no».
+    // يعني القيمة الغريبة حالة معروفة ومحصورة، مش عيب: بتتعدّ unverified وبتتطبع بعدّادها،
+    // ولو عدّادها زاد عن آخر بناء معروف الفاحص بيقوله. العيب الحقيقي هو اللي مخفي.
+    const licRows = srcManifest.slice(1);
+    const licCount = new Map();
+    for (const r of licRows) {
+      const v = String(r[LIC_COL] || "").trim().toLowerCase();
+      if (!buckets.has(v)) licCount.set(v, (licCount.get(v) || 0) + 1);
+    }
+    const licUnknownRows = [...licCount.values()].reduce((a, b) => a + b, 0);
+    if (badLic.length) nm(14, `قيم ترخيص بره docs/license-buckets.csv بتتحسب unverified: ${badLic.length} قيمة في ${licUnknownRows} صف — ${badLic.slice(0, 6).map((v) => `«${v}»`).join(" · ")}${badLic.length > 6 ? ` … و${badLic.length - 6}` : ""}`);
     else ok(14, `كل قيم الترخيص في الجدول (${buckets.size} قيمة)`);
   }
 }
@@ -1239,7 +1249,10 @@ for (const code of [...usedCodes].sort()) {
   if (!rows.length) {
     // صف جزئي/غير متحقق = WARNING على الهوية، مش FAIL
     if (offsetPartial.has(code) || offsetUnmeasured.has(code) || offsetContradicted.has(code)) { idSoft.push(code); continue; }
-    idBad.push(code + ": بلا صف إزاحة"); continue;
+    // قرار المالك ١١ ديسمبر ٢٠٢٦: «مفيش صف إزاحة» يعني «متقاسش»، مش «غلط».
+    // الكود اللي دخل المانيفست من المكتبة ولسه مفيش له صف إزاحة بيتعدّ unmeasured
+    // وبيطلع بعدّاده — الإخفاء هو العيب، مش الغياب.
+    idSoft.push(code); continue;
   }
   const r = rows[rows.length - 1];
   // حكم المالك: الكود اللي المكتبة حاملة ملفه (قياس مكتبة مسجّل) ⇒ الهوية الناقصة عيب في الصف = FAIL.
