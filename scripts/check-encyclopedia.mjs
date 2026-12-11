@@ -812,6 +812,10 @@ const printOnNoPrint = shapeCards.filter(c => {
   const m = /كود\s+(\d+)/.exec(ref);
   if (!m) return false;
   const code = normCode(m[1]);
+  // «شريحة N» نظام ترقيم بديل مقبول لكود بلا ترقيم مطبوع (قرار الفاضل ١١ ديسمبر ٢٠٢٦)،
+  // زي «ص PDF N» بالظبط: بيقول صراحةً إن الرقم ترتيب ملف/شريحة مش صفحة مطبوعة.
+  const pmS = /·\s*شريحة\s*([^·\s]+)/.exec(ref);
+  if (pmS) return false;
   const pm = /·\s*ص\s*([^·\s]+)/.exec(ref);
   if (!pm || /^PDF/i.test(pm[1])) return false;
   const tok = pm[1];
