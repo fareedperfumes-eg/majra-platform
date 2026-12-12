@@ -2,7 +2,7 @@
 sample-code55-p10-fa0449ec.png,55,10,V9.5.017,EYE_NEEDED,FOUND,damaged,الصورة فيها proportional to r² والاقتباس فيه رموز تالفة مكان الأس,"From the Theis type curve, we find the time scale is proportional to +'."
 sample-code55-p10-fa0449ec.png,55,10,V9.5.018,EYE_NEEDED,FOUND,damaged,الصورة فيها at distance r1 from a control well والاقتباس فيه pql بدل r1,Figure 2 shows schematically the drawdown versus time expected in a particular observation well located at distance pql from a control well.
 sample-code55-p10-fa0449ec.png,55,10,V9.5.019,NO_CLAIM,,no_claim,مفيش جملة تُقتبس على الصفحة لأنها علاقة حسابية,
-sample-code55-p10-fa0449ec.png,55,10,V9.5.020,OK,FOUND,match,تكبير ٤× على ص١٠: المطبوع «plotted as t/r² or r²/t» بلا سفلي في الحدين والجملة مطابقة — نص الاقتباس في CSV المكتبة لسه فيه r2 وrz من الطبقة النصية,"Where several wells are available, predicted response should be plotted as t/r2 or rz/t for all wells on one sheet of graph paper."
+sample-code55-p10-fa0449ec.png,55,10,V9.5.020,OK,FOUND,damaged,الصورة فيها as t/r1² or r1²/t والاقتباس فيه t/r2 or rz/t,"Where several wells are available, predicted response should be plotted as t/r2 or rz/t for all wells on one sheet of graph paper."
 sample-code55-p10-fa0449ec.png,55,10,V9.5.021,OK,FOUND,match,مطابق حرفيًا للصورة,Artesian or confined systems are generally more amenable to testing than unconfined systems.
 sample-code55-p10-fa0449ec.png,55,10,V9.5.024,DUPLICATE_SENTENCE,,duplicate,مكرر مع V9.5.017 بنفس السند,
 sample-code55-p10-fa0449ec.png,55,10,V9.5.047,OK,FOUND,match,مطابق حرفيًا للصورة,Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well.

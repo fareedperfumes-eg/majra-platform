@@ -1,5 +1,5 @@
-unit_id,code,printed_page,status,our_reason,library_said,evidence_file
-V9.5.085,104,299,confirmed_false_positive,الصورة فيها «efficiency of wells» والاقتباس ملزوق «efficiencyofwells» — التصاق كلمات من الطبقة النصية، مش اقتباس حرفي,OK / FOUND,sample-code104-p299-b8a3efbf.png
-V9.5.073,104,367,confirmed_false_positive,الاقتباس جوّاه رأس الصفحة ورقمها («1NELLS 367») و«1NELLS» مش «WELLS» — الرأس والدِمج من الاستخراج,OK / FOUND,sample-code104-p367-4204670b.png
-V9.5.083,104,299,confirmed_false_positive,الاقتباس جوّاه رأس الصفحة ورقمه («ANALYSIS OF DISCHARGING WELL AND OTHER TEST DATA 299») والمتن مطابق,OK / FOUND,sample-code104-p299-b8a3efbf.png
-V9.5.020,55,10,withdrawn_after_page_read,الحكم الأول «damaged» كان غلط: المطبوع «plotted as t/r² or r²/t» والمطابقة تامة. اللي تالف هو نص CSV المكتبة (r2 / rz) مش الصفحة — فلازم يتكتب من الصفحة قبل أي ترقية,OK / FOUND,proof-code55-p10-fa0449ec.png
+unit_id,code,printed_page,text_version,status,our_reason,library_said,evidence_file
+V9.5.085,104,299,original_ocr_text,confirmed_false_positive,الصورة فيها «efficiency of wells» والاقتباس ملزوق «efficiencyofwells» — مش حرفي,OK / FOUND,sample-code104-p299-b8a3efbf.png
+V9.5.073,104,367,original_ocr_text,confirmed_false_positive,الاقتباس جوّاه رأس الصفحة ورقمه («1NELLS 367») و«1NELLS» مش «WELLS»,OK / FOUND,sample-code104-p367-4204670b.png
+V9.5.083,104,299,original_ocr_text,confirmed_false_positive,الاقتباس جوّاه رأس الصفحة ورقمه («ANALYSIS OF DISCHARGING WELL AND OTHER TEST DATA 299») والمتن مطابق,OK / FOUND,sample-code104-p299-b8a3efbf.png
+V9.5.020,55,10,original_ocr_text,not_literal_but_claim_on_page,الادعاء موجود على الصفحة حرفًا، بس النص اللي وصل فيه r2 وrz بدل r² — فمش اقتباس حرفي زي ما هو. النسخة المكتوبة من الصفحة في docs/library-quotes-stage-v9ch05-transcribed.csv، ومحكومة لوحدها في docs/pilot-page-images-verdicts-transcribed-2026-12-12.csv,OK / FOUND,proof-code55-p10-fa0449ec.png

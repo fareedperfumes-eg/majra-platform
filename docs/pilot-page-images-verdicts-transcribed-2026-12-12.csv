@@ -1,0 +1,3 @@
+unit_id,text_version,our_verdict,our_reason,provenance
+V9.5.020,original_ocr_text,damaged,النص زي ما وصل من المكتبة فيه t/r2 or rz/t — مش حرفي مقابل المطبوع (r²),نفس النص في quotes-v9-ch05-2026-12-11-edb06197.csv و quotes-v9-ch05-2026-12-11-34305ba0.csv و docs/library-quotes-stage-v9ch05.csv
+V9.5.020,transcribed_from_page,match,النص المكتوب من الصفحة: plotted as t/r² or r²/t — الجملة والرموز مطابقة للمطبوع,ص١٠ المطبوعة · proof-code55-p10-fa0449ec.png · تكبير ٤× · قراءة بصرية ٢٠٢٦-١٢-١٢
