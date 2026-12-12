@@ -7,8 +7,8 @@ import { readCsvObjects } from "./csv.mjs";
 
 // الملف الحاكم: نسخة مثبّتة جوه الريبو، وبصمتها هنا (المكان الوحيد اللي البناء بيقرا منه).
 export const GOV_FILE = "docs/license-governor-464.csv";
-export const GOV_SHA256 = "95eb7aa494fdc788b56a159b03096bdefc0dd988bd1d8f4730178f93b49d468c";
-export const GOV_ROWS = 469;
+export const GOV_SHA256 = "86611b0c252647ab5db44ba088dbec0de232a5ed91038f80d7d3599177bc249f";
+export const GOV_ROWS = 576;
 
 // طبقة التصحيح (قرار المالك ١١ ديسمبر ٢٠٢٦): الحاكم مربوط ببصمة، فلو فيه صف غلط
 // الخيارات كلها وحشة — تعدّله فتقَع البصمة، أو تسيبه فيفضل الغلط للأبد. الحل سجل
@@ -16,7 +16,7 @@ export const GOV_ROWS = 469;
 // الصف: code · old_value · new_value · reason · source_url · date
 export const CORR_FILE = "docs/license-governor-corrections.csv";
 // sha256(بايتات الحاكم + بايتات التصحيحات)
-export const GOV_COMBINED_SHA256 = "b832df1e6b0a8101dfd8f337768cf3f8393a1f573cd25603abd6874225cc71df";
+export const GOV_COMBINED_SHA256 = "f7dd2937df3201453d97b3e2179524e2ba18f0196c83101591fa2321ae65bf59";
 
 // الأصناف اللي يُسمح بالمجاني عليها كما هي.
 export const PUBLISH_SAFE = new Set(["public domain", "مفتوح (مجاني)", "CC-BY", "مملوك (عملنا)"]);
@@ -26,7 +26,7 @@ export const OPEN_CLAIM = /^(public-domain|public domain|free-license|free licen
 
 // صف بلا صف في الحاكم: مش خطأ في المقارنة، لكنه تصنيف مش متحقَّق.
 // سيبة false يعني البوابة تطبعه وبتعدّيه؛ true يعني تفشل. القرار لصاحب العمل.
-export const FAIL_ON_MISSING_GOVERNING_ROW = false;
+export const FAIL_ON_MISSING_GOVERNING_ROW = true;
 
 // تطبيع واحد لكل مقارنة ترخيص: النص الخام مش تصنيف.
 // public-domain ≠ public domain في مقارنة نصية، والاتنين نفس الصنف.

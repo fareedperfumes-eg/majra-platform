@@ -7,6 +7,13 @@ import { loadGovernance, GOV_FILE } from "./lib/license-governance.mjs";
 import { readCsvObjects } from "./lib/csv.mjs";
 
 const root = process.cwd();
+const CHECK = process.argv.includes("--check");
+let drift = 0;
+const emit = (p, content) => {
+  if (!CHECK) { fs.writeFileSync(p, content, "utf8"); return; }
+  const cur = fs.existsSync(p) ? fs.readFileSync(p, "utf8") : "";
+  if (cur !== content) { drift += 1; console.error(`✗ متأخر: ${path.relative(root, p)} — الملف المكومت مش هو اللي السكربت بيطلعه`); }
+};
 const gov = loadGovernance(root);
 const adm = JSON.parse(fs.readFileSync(path.join(root, "src/data/encyclopedia-admin.json"), "utf8"));
 const cards = new Map(), chapters = new Map(), volumes = new Map();
@@ -30,7 +37,7 @@ const rows = codes.map((c) => [c, gov.byCode.get(c) ?? "—", cards.get(c), chap
   [...volumes.get(c)].sort((x, y) => Number(x.slice(1)) - Number(y.slice(1))).join("/")]);
 
 const csv = ["code,license_class,cards,chapters,volumes", ...rows.map((r) => r.map(cell).join(","))].join("\n") + "\n";
-fs.writeFileSync(path.join(root, "docs/license-exposure.csv"), csv, "utf8");
+emit(path.join(root, "docs/license-exposure.csv"), csv);
 
 const JUD = {
   "public domain": "يُنشر بحرية", "مفتوح (مجاني)": "يُنشر", "CC-BY": "يُنشر بالإسناد", "مملوك (عملنا)": "يُنشر (عملنا)",
@@ -103,5 +110,6 @@ if (pd) {
 md.push("**قرار العرض:** المنصة مبتعرضش رقم تراخيص ثابت. أي عرض يحسبه البناء من الحاكم ويطبع معاه المقام (مقيس · مش مقيس · غير مؤكد).");
 md.push("");
 md.push("**ملاحظة:** النسخة السابقة قاست على `encyclopedia-admin.json` نسخة ٠٨:٠٢ (٥٧٢٩ إشارة)؛ الرقم فوق مقيس على الحالة الحالية، والفرق ٤٤ إشارة جاي من محتوى اتضاف بعدها (أكبر فرق: `335` ٣→٢٦ · `74` ٥٦→٧٣ · `308` ٢→١٠).");
-fs.writeFileSync(path.join(root, "docs/license-exposure.md"), md.join("\n") + "\n", "utf8");
+emit(path.join(root, "docs/license-exposure.md"), md.join("\n") + "\n");
+if (CHECK && drift) process.exit(1);
 console.log(`exposure: ${rows.length} كود · ${total} إشارة · مقفول ${closed} · آمن ${safe} · NC ${nc}`);

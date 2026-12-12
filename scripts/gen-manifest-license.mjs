@@ -16,6 +16,7 @@ if (!gov.shaOk) {
 const file = path.join(root, "docs/source-manifest.csv");
 const raw = fs.readFileSync(file, "utf8");
 const bom = raw.startsWith("\uFEFF");
+const eol = raw.includes("\r\n") ? "\r\n" : "\n";
 const lines = raw.replace(/^\uFEFF/, "").split(/\r?\n/);
 const header = parseCsvLine(lines[0]);
 const li = header.indexOf("license");
@@ -37,7 +38,17 @@ for (const line of lines.slice(1)) {
   cells[li] = want;
   out.push(cells.map(cell).join(","));
 }
-fs.writeFileSync(file, (bom ? "\uFEFF" : "") + out.join("\n"), "utf8");
+const CHECK = process.argv.includes("--check");
+const payload = (bom ? "\uFEFF" : "") + out.join(eol);
+if (CHECK) {
+  const cur = fs.readFileSync(file, "utf8");
+  if (cur !== payload) {
+    console.error("✗ متأخر: docs/source-manifest.csv — الملف المكومت مش هو اللي السكربت بيطلعه");
+    process.exit(1);
+  }
+} else {
+  fs.writeFileSync(file, payload, "utf8");
+}
 console.log(`license:sync — الحاكم ${gov.rows} صف · بصمة OK`);
 console.log(`اتغيّر ${changed.length} صف · بلا صف في الحاكم ${missing.length} (${missing.join(" · ") || "لا شيء"})`);
 for (const [c, a, b] of changed) console.log(`  كود ${c}: ${a} → ${b}`);
