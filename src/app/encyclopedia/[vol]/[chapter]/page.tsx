@@ -271,7 +271,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
             </div>
             <h2 className="mt-2 font-display text-[15px] font-extrabold leading-8 text-ink">{iso(title(c.title))}</h2>
             {c.body ? (
-              <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-[#1f2937]">{iso(c.body)}</p>
+              <p className="mt-2 whitespace-pre-line text-[15px] leading-[1.9] text-ink">{iso(c.body)}</p>
             ) : null}
             {c.derivation === "inference" || c.derivation === "advisory" ? (
               <p
