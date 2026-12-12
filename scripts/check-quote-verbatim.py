@@ -615,11 +615,51 @@ def ends_ok(kind, q, page):
     return "no_period"
 
 
+CHECK_NUMBERS = "--check-numbers" in sys.argv
+
+
+def number_order_ok(q, page):
+    """ترتيب الأرقام في الاقتباس لازم يكون نفس ترتيبها في المقطع المقتبس من الصفحة.
+    «6-8» في البطاقة و«8-6» على الصفحة = غلط حقيقي، والبوابة كانت بتفوّته."""
+    pp, i, j = _locate(q, page)
+    if i < 0:
+        return True
+    qnums = re.findall(r"\d+(?:[.,]\d+)?", _flat(norm(q)))
+    if len(qnums) < 2:
+        return True
+    pnums = re.findall(r"\d+(?:[.,]\d+)?", pp[i:j])
+    it = iter(pnums)
+    return all(any(x == n for x in it) for n in qnums)
+
+
+def added_period(q, page):
+    """الاقتباس بينتهي بنقطة والمطبوع بعده «؛» أو حرف مكمّل — يعني النقطة مش مطبوعة."""
+    qq = str(q or "").strip()
+    if not qq or qq[-1] not in SENT_END:
+        return False
+    core = qq[:-1].rstrip()
+    if not core:
+        return False
+    pp, i, j = _locate(core, page)
+    if i < 0:
+        return False
+    nxt = pp[j:j + 1]
+    return bool(nxt) and nxt not in ".!؟\n"
+
+
 def is_single_sentence(q, page):
     """جملة كاملة واحدة: الاقتباس كله موجود على الصفحة متصل (مش مقطوع)، مفيش «…» جوّاه،
     وبينتهي بعلامة نهاية جملة. بدايته على حدود كلمة بعد وقفة (نقطة/فاصلة/سطر جديد)."""
     qq = str(q or "").strip()
     if re.search(r"\u2026|\.\.\.", qq):
+        return False
+    # قرار المالك (١٢ ديسمبر ٢٠٢٦): «جملة واحدة» تتحسب بالجمل مش بعلامة النهاية.
+    # علامة نهاية متبوعة بمسافة جوّه الاقتباس = جملة تانية → مش جملة واحدة.
+    # (النقطة العشرية «0.5» مش متبوعة بمسافة فمش بتعدّ فاصل جمل.)
+    _body = qq.rstrip('\u00bb"\'\u2019\u201d)] ')
+    if _body and _body[-1] in SENT_END:
+        _body = _body[:-1]
+    if len([x for x in re.split(r"[.!؟]\s+", _body) if x.strip()]) > 1:
         return False
     if not qq or qq.strip("\u00bb\"'\u2019\u201d)]")[-1:] not in SENT_END:
         return False
@@ -806,6 +846,8 @@ def main(selftest=False):
     default_len_hits = 0
     len_bad = []
     period_bad = []
+    numorder_bad = []
+    fakeperiod_bad = []
     skeleton_hits = []
     visual_ok = []
     visual_qv = []
@@ -957,6 +999,7 @@ def main(selftest=False):
             kind = str(c.get("quote_form") or c.get("source_kind") or "").strip()
             new_flow = bool(kind) or str(c.get("type") or "").strip() == "derived"
             verdict = ""
+            why = ""
             # تعليق مطبوع = النوع أو وسم شكل الاقتباس (دفعات القارئ بتحط source_kind
             # = printed_caption والنوع concept؛ الحكم على الاقتباس مش على التصنيف).
             is_caption = (str(c.get('type') or '').strip() == 'printed_caption'
@@ -971,12 +1014,30 @@ def main(selftest=False):
                     short_item_hits += 1
                 else:
                     verdict = "قصير"
+                    if kind != "short_item":
+                        why = "بلا وسم short_item"
+                    elif nwords < QMIN_SHORT_ITEM:
+                        why = f"أقل من {QMIN_SHORT_ITEM} كلمات"
+                    elif not ends_sentence(qtxt, hit_page):
+                        why = "مش منتهي عند نهاية جملة على الصفحة"
+                    elif not has_item_number(qtxt, hit_page):
+                        why = "مفيش رقم بند جنبه في الأصل"
+                    else:
+                        why = "غير معروف"
             elif nwords > QMAX_WORDS:
                 if (kind == "long_sentence" and nwords <= QMAX_LONG_SENTENCE
                         and is_single_sentence(qtxt, hit_page)):
                     long_hits += 1
                 else:
                     verdict = "طول"
+                    if kind != "long_sentence":
+                        why = f"أطول من السقف {QMAX_WORDS}"
+                    elif nwords > QMAX_LONG_SENTENCE:
+                        why = f"أطول من سقف الجملة {QMAX_LONG_SENTENCE}"
+                    elif not is_single_sentence(qtxt, hit_page):
+                        why = "مش جملة واحدة"
+                    else:
+                        why = "غير معروف"
             elif kind == "short_item":
                 short_item_hits += 1
             elif kind == "long_sentence":
@@ -985,10 +1046,16 @@ def main(selftest=False):
                 default_len_hits += 1
             if verdict:
                 if new_flow:
-                    len_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'}"))
+                    len_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'} · {why}"))
                 else:
                     legacy_len += 1
-                    rule_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'}"))
+                    rule_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'} · {why}"))
+            # عيب (د): ترتيب الأرقام ونقطة مضافة — تقرير يحتاج عين، مش FAIL.
+            if CHECK_NUMBERS and not is_caption:
+                if not number_order_ok(qtxt, hit_page):
+                    numorder_bad.append((c.get("unit_id"), key, "ترتيب الأرقام", qtxt[:60]))
+                if added_period(qtxt, hit_page):
+                    fakeperiod_bad.append((c.get("unit_id"), key, "نقطة مضافة", qtxt[-60:]))
             # printed_caption: تعليق شكل/جدول مطبوع — مش جملة، ومش لازم ينتهي بنقطة.
             # النوع ده وحده بيتخطى شرط آخر محرف (قرار الفاضل ١١ ديسمبر ٢٠٢٦).
             if is_caption:
@@ -1096,6 +1163,10 @@ def main(selftest=False):
         for uid, key, reason, d in (len_bad + period_bad)[:20]:
             print(f"✗ {uid} · {key} · {reason} — {d} · needs_eye")
         print(f"WARN حدود الاقتباس: طول {len(len_bad)} · نهاية {len(period_bad)} — محتاج عين، مش FAIL")
+    if numorder_bad or fakeperiod_bad:
+        for uid, key, reason, d in (numorder_bad + fakeperiod_bad)[:20]:
+            print(f"✗ {uid} · {key} · {reason} — {d} · needs_eye")
+        print(f"WARN أرقام/نقطة: ترتيب {len(numorder_bad)} · نقطة مضافة {len(fakeperiod_bad)} — محتاج عين، مش FAIL")
     # الطبقة المشلولة مش مرجع: البطاقة اللي فشلت بسببها بتروح «محتاج عين» مش رفض.
     # الفشل الحقيقي هو اللي الطبقة فيه سليمة والاقتباس مش على الصفحة.
     _eye = {n[0] for n in needs_visual}
