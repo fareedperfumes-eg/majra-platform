@@ -534,6 +534,9 @@ def _plain(quote, cp):
     rest = words[HEAD_WORDS:-TAIL_WORDS] or []
     covered = sum(1 for w in rest if canon(w) in cp)
     ratio = covered / len(rest) if rest else 1.0
+    # عتبة التسامح ٠.٨: أي اقتباس نهايته مش على الصفحة بس ٨٠٪+ من كلمات وسطه
+    # موجودة بيعدّي بملاحظة، واللي أقل بيرجع tail_missing ويروح «محتاج عين»
+    # أو فشل حقيقي حسب نوع طبقة الكود. مفيش اقتباس بيعدّي ووسطه مش على الصفحة.
     if ratio >= TAIL_MIN_COVERAGE:
         return "ok", f"آخر الاقتباس متفرّق ({ratio:.0%} من الكلمات موجودة)"
     return "tail_missing", f"آخر الاقتباس مش على الصفحة ({ratio:.0%})"
@@ -830,6 +833,12 @@ def main(selftest=False):
             "unit_id": "SELFTEST.BAD", "source_ref": f"كود {code} · ص {pg}",
             "body": "اقتباس مش موجود.", "quote": "هذا نص مستحيل الوجود في اي صفحة 1234567890",
         }))
+        # اقتباس سليم + كلمة دخيلة في آخره: مش لازم يتفشّل كاقتباس غلط (التسامح مقصود)،
+        # بس لازم يبان في عدّاد التسامح — لو اختفي من الأرقام يبقى البوابة ساكتة عنه.
+        cards.append(("<selftest>", {
+            "unit_id": "SELFTEST.TAIL", "source_ref": f"كود {code} · ص {pg}",
+            "body": "اقتباس سليم بكلمة مضافة في آخره.", "quote": verbatim + " زقزق زقزق زقزق",
+        }))
         with_quote = [(f, c) for f, c in cards if quote_fields(c)]
         print(f"selftest على كود {code} ص {pg}: اقتباس حرفي ({len(verbatim.split())} كلمة) + اقتباس مستحيل")
 
@@ -859,6 +868,7 @@ def main(selftest=False):
     measured = 0
     not_measured = 0
     tail_notes = 0
+    tail_note_ids = set()
     two_claims = []
     warn_q2 = []
 
@@ -993,6 +1003,7 @@ def main(selftest=False):
                 continue
             if detail:
                 tail_notes += 1
+                tail_note_ids.add(c.get("unit_id"))
             qtxt = str(val).strip()
             nwords = count_words(qtxt)
             # وسم شكل الاقتباس في `quote_form` (source_kind محجوز لنوع الإسناد في بوابة ١٣)
@@ -1169,10 +1180,14 @@ def main(selftest=False):
     # محتاجة عين، مش فاشلة — وكانت بتخلّي الـselftest أحمر على طول، فماكانش بيثبت حاجة.
     if selftest:
         uids = {b[0] for b in hard_bad}
-        if uids == {"SELFTEST.BAD"} and measured >= 2:
-            print("SELFTEST: عدّى الحرفي وفشّل المستحيل — الفاحص بيشوف في الاتجاهين")
+        eye = {n[0] for n in needs_visual}
+        tail_visible = "SELFTEST.TAIL" in tail_note_ids or "SELFTEST.TAIL" in eye
+        if uids == {"SELFTEST.BAD"} and measured >= 2 and tail_visible:
+            print("SELFTEST: عدّى الحرفي وفشّل المستحيل، والكلمة الدخيلة ظاهرة في عدّاد التسامح"
+                  f" — الفاحص بيشوف في الاتجاهين · تسامح {len(tail_note_ids)}")
             return 0
-        print(f"SELFTEST: مقلوب — الفاشل {sorted(uids)} · اتقاس {measured} · محتاج عين {len(bad) - len(hard_bad)}")
+        print(f"SELFTEST: مقلوب — الفاشل {sorted(uids)} · اتقاس {measured} · "
+              f"محتاج عين {len(bad) - len(hard_bad)} · الكلمة الدخيلة ظاهرة: {tail_visible}")
         return 1
     if hard_bad:
         # الفشل الحقيقي بيتطبع باسمه — قبل كده كان أول ٢٠ سطر بيروحوا لطابور «محتاج عين»
