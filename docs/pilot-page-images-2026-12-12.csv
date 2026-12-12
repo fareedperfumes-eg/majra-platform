@@ -1,0 +1,29 @@
+﻿image,code,printed_page,unit_id,library_check,library_verify,our_verdict,our_reason,quote
+sample-code55-p10-fa0449ec.png,55,10,V9.5.017,EYE_NEEDED,FOUND,damaged,الصورة فيها proportional to r² والاقتباس فيه رموز تالفة مكان الأس,"From the Theis type curve, we find the time scale is proportional to +'."
+sample-code55-p10-fa0449ec.png,55,10,V9.5.018,EYE_NEEDED,FOUND,damaged,الصورة فيها at distance r1 from a control well والاقتباس فيه pql بدل r1,Figure 2 shows schematically the drawdown versus time expected in a particular observation well located at distance pql from a control well.
+sample-code55-p10-fa0449ec.png,55,10,V9.5.019,NO_CLAIM,,no_claim,مفيش جملة تُقتبس على الصفحة لأنها علاقة حسابية,
+sample-code55-p10-fa0449ec.png,55,10,V9.5.020,OK,FOUND,damaged,الصورة فيها as t/r1² or r1²/t والاقتباس فيه t/r2 or rz/t,"Where several wells are available, predicted response should be plotted as t/r2 or rz/t for all wells on one sheet of graph paper."
+sample-code55-p10-fa0449ec.png,55,10,V9.5.021,OK,FOUND,match,مطابق حرفيًا للصورة,Artesian or confined systems are generally more amenable to testing than unconfined systems.
+sample-code55-p10-fa0449ec.png,55,10,V9.5.024,DUPLICATE_SENTENCE,,duplicate,مكرر مع V9.5.017 بنفس السند,
+sample-code55-p10-fa0449ec.png,55,10,V9.5.047,OK,FOUND,match,مطابق حرفيًا للصورة,Thus only the flat part of the right-hand curve can be defined by measurements in the available observation well.
+sample-code57-p35-49e7782d.png,57,35,V9.5.057,OK,EYE_CONFIRMED,match,مطابق حرفيًا والصيغة Q/2πKb ظاهرة,"This equation is equivalent to the original differential equation for the problem and states that the rate of change of hydraulic head, with respect to change in the natural logarithm of radial distan"
+sample-code57-p35-49e7782d.png,57,35,V9.5.058,OK,EYE_CONFIRMED,match,مطابق حرفيًا,"the decrease in cross-sectional area of flow as the well is approached, leading to the logarithmic ""cone of depression"" in the potentiometric surface, is a feature of every discharging well problem."
+sample-code57-p35-49e7782d.png,57,35,V9.5.059,OK,EYE_CONFIRMED,match,مطابق حرفيًا والرموز r1 و r2 باشتراك سفلي,"Alternatively, the equation can be viewed as a method of calculating the hydraulic conductivity, K, of the aquifer on the basis of field measurements of Q and h_e − h_w, or on the basis of head measur"
+sample-code57-p35-49e7782d.png,57,35,V9.5.062,UNVERIFIED,,not_on_page,الجملة مش على ص٣٥,
+sample-code57-p35-49e7782d.png,57,35,V9.5.063,DUPLICATE_SENTENCE,,duplicate,مكرر مع V9.5.059,
+sample-code57-p35-49e7782d.png,57,35,V9.5.064,OK,EYE_CONFIRMED,match,مطابق حرفيًا,"It is in fact the dominant feature of such problems, since the head losses close to the well, within this ""cone of depression"" are normally the largest head losses associated with the operation of the"
+sample-code104-p268-2b4ad32e.png,104,268,V9.5.070,OK,FOUND,match,مطابق حرفيًا,"Then, the leakage factor computed is a combined value of both layers."
+sample-code104-p268-2b4ad32e.png,104,268,V9.5.071,UNVERIFIED,,not_on_page,مش على ص٢٦٨ كجملة,
+sample-code104-p268-2b4ad32e.png,104,268,V9.5.072,OK,FOUND,match,مطابق حرفيًا,"In unconfined aquifers, delayed drainage may cause the plot of s versus t on log-log paper to appear similar to data plotted from a leaky aquifer."
+sample-code104-p299-b8a3efbf.png,104,299,V9.5.081,OK,FOUND,match,مطابق حرفيًا,"Usually the tests are started at a low step, such as 25 percent of design capacity, and increased in three or four incremental steps, such as 50, 75, 100, and 125 percent of capacity."
+sample-code104-p299-b8a3efbf.png,104,299,V9.5.082,OK,FOUND,match,مطابق حرفيًا,The first step is continued until the water level reaches approximate stabilization.
+sample-code104-p299-b8a3efbf.png,104,299,V9.5.083,OK,FOUND,head_extra,الاقتباس فيه رأس الصفحة ورقم 299 والمتن مطابق,"ANALYSIS OF DISCHARGING WELL AND OTHER TEST DATA 299 (a) Step Tests.-Step tests are used principally to determine the comparative specific capacity (i.e., yield versus drawdown, of a well at different"
+sample-code104-p299-b8a3efbf.png,104,299,V9.5.084,UNVERIFIED,,not_on_page,مش على ص٢٩٩ كجملة,
+sample-code104-p299-b8a3efbf.png,104,299,V9.5.085,OK,FOUND,damaged,الصورة فيها efficiency of wells والاقتباس ملزوق efficiencyofwells,Analyses of data from step tests of discharging wells have been used by Jacob (1947) and Rorabaugh (1953) to determine the efficiencyofwells.
+sample-code104-p299-b8a3efbf.png,104,299,V9.5.087,OK,FOUND,match,مطابق حرفيًا,"Ideally, a recovery period should follow each step, but the costs of such a procedure often cannot be justified."
+sample-code104-p367-4204670b.png,104,367,V9.5.073,OK,FOUND,head_extra,رأس الصفحة فيه 1NELLS بدل WELLS ورقم 367 جوه الاقتباس والمتن مطابق,PERMEABILITY TESTS IN INDIVIDUAL DRILL HOLES AND 1NELLS 367 (b) Conducting the Slug Test.-The choice of causing a rise or fall in the water table depends upon the purpose of the test and the condition
+sample-code104-p367-4204670b.png,104,367,V9.5.074,UNVERIFIED,,not_on_page,مش على ص٣٦٧ كجملة كاملة,
+sample-code104-p367-4204670b.png,104,367,V9.5.075,UNVERIFIED,,not_on_page,مش على ص٣٦٧ كجملة,
+sample-code104-p367-4204670b.png,104,367,V9.5.076,OK,FOUND,match,مطابق حرفيًا,"However, the most reliable method is to use a pressure transducer connected to an automatic data logger."
+sample-code104-p367-4204670b.png,104,367,V9.5.077,OK,FOUND,match,مطابق حرفيًا,"These methods include Hvorslev (1951), Bouwer and Rice (1989), and Cooper, Bredehoeft, and Papadopulos (1967)."
+sample-code104-p367-4204670b.png,104,367,V9.5.080,DUPLICATE_SENTENCE,,duplicate,مكرر مع V9.5.077,
