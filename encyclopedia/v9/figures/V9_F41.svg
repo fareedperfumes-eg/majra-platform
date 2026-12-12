@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="20" fill="#2b3a45" text-anchor="middle">معرض ارتشاح تحت قاع مجرى</text>
+<rect x="60" y="120" width="560" height="90" fill="#dceaf5"/>
+<line x1="60" y1="120" x2="620" y2="120" stroke="#1f5f8b" stroke-width="2.6"/>
+<text x="340" y="160" font-size="17" fill="#1f5f8b" text-anchor="middle">سطح الماء في المجرى</text>
+<line x1="60" y1="210" x2="620" y2="210" stroke="#7a5c3e" stroke-width="3"/>
+<text x="120" y="238" font-size="17" fill="#5a4227" text-anchor="middle">قاع المجرى</text>
+<rect x="60" y="210" width="560" height="150" fill="#efe6d6"/>
+<rect x="230" y="210" width="150" height="150" fill="#e3d3b4" stroke="#b99a63" stroke-width="1.6"/>
+<text x="305" y="250" font-size="17" fill="#7a5c1f" text-anchor="middle">ردم حصى</text>
+<rect x="285" y="296" width="40" height="56" fill="#cfd8df" stroke="#5b6b78" stroke-width="1.8"/>
+<text x="305" y="330" font-size="16" fill="#2b3a45" text-anchor="middle">شبكة</text>
+<line x1="305" y1="352" x2="305" y2="440" stroke="#5b6b78" stroke-width="4"/>
+<line x1="305" y1="440" x2="656" y2="440" stroke="#5b6b78" stroke-width="4"/>
+<rect x="650" y="340" width="110" height="180" fill="#eef5ea" stroke="#4a7a4a" stroke-width="2"/>
+<text x="705" y="382" font-size="18" fill="#2f5a26" text-anchor="middle">مجمع</text>
+<text x="705" y="410" font-size="16" fill="#2b3a45" text-anchor="middle">والمضخة</text>
+<line x1="588" y1="120" x2="588" y2="210" stroke="#a8661f" stroke-width="2"/>
+<line x1="580" y1="120" x2="596" y2="120" stroke="#a8661f" stroke-width="2"/>
+<line x1="580" y1="210" x2="596" y2="210" stroke="#a8661f" stroke-width="2"/>
+<text x="520" y="172" font-size="17" fill="#a8661f" text-anchor="middle">العمق المائي</text>
+<line x1="470" y1="210" x2="470" y2="324" stroke="#a8661f" stroke-width="2"/>
+<line x1="462" y1="210" x2="478" y2="210" stroke="#a8661f" stroke-width="2"/>
+<line x1="462" y1="324" x2="478" y2="324" stroke="#a8661f" stroke-width="2"/>
+<text x="575" y="270" font-size="17" fill="#a8661f" text-anchor="middle">من القاع إلى مركز الشبكة</text>
+<line x1="230" y1="388" x2="380" y2="388" stroke="#4a7a4a" stroke-width="2"/>
+<line x1="230" y1="380" x2="230" y2="396" stroke="#4a7a4a" stroke-width="2"/>
+<line x1="380" y1="380" x2="380" y2="396" stroke="#4a7a4a" stroke-width="2"/>
+<text x="170" y="404" font-size="17" fill="#2f5a26" text-anchor="middle">عرض الخندق</text>
+<text x="410" y="512" font-size="17" fill="#5b6b78" text-anchor="middle">سرعة دخول الماء للشبكة ٠٫٠٣ م/ث أو أقل</text>
+<text x="410" y="548" font-size="16" fill="#5b6b78" text-anchor="middle">وأسفل الشبكة مسافة قطر واحد على الأقل فوق قاع الحفر</text>
+</svg>

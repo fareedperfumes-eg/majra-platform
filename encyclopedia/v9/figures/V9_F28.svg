@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">مخطط البواقي · نمط مقبول مقابل شريط مائل</text>
+<rect x="90" y="90" width="300" height="380" fill="#ffffff" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="240" y="124" font-size="17" fill="#1f5f8b" text-anchor="middle">نمط مقبول</text>
+<line x1="120" y1="285.0" x2="360" y2="285.0" stroke="#4a5a68" stroke-width="1.4"/>
+<line x1="120" y1="150" x2="120" y2="420" stroke="#4a5a68" stroke-width="1.4"/>
+<circle cx="134.0" cy="307.0" r="5" fill="#8a6f2e"/>
+<circle cx="151.7" cy="251.0" r="5" fill="#8a6f2e"/>
+<circle cx="169.3" cy="326.0" r="5" fill="#8a6f2e"/>
+<circle cx="187.0" cy="270.0" r="5" fill="#8a6f2e"/>
+<circle cx="204.7" cy="239.0" r="5" fill="#8a6f2e"/>
+<circle cx="222.3" cy="313.0" r="5" fill="#8a6f2e"/>
+<circle cx="240.0" cy="277.0" r="5" fill="#8a6f2e"/>
+<circle cx="257.7" cy="320.0" r="5" fill="#8a6f2e"/>
+<circle cx="275.3" cy="245.0" r="5" fill="#8a6f2e"/>
+<circle cx="293.0" cy="297.0" r="5" fill="#8a6f2e"/>
+<circle cx="310.7" cy="315.0" r="5" fill="#8a6f2e"/>
+<circle cx="328.3" cy="259.0" r="5" fill="#8a6f2e"/>
+<circle cx="346.0" cy="291.0" r="5" fill="#8a6f2e"/>
+<rect x="430" y="90" width="300" height="380" fill="#ffffff" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="580" y="124" font-size="17" fill="#1f5f8b" text-anchor="middle">شريط مائل · خطأ نموذج</text>
+<line x1="460" y1="285.0" x2="700" y2="285.0" stroke="#4a5a68" stroke-width="1.4"/>
+<line x1="460" y1="150" x2="460" y2="420" stroke="#4a5a68" stroke-width="1.4"/>
+<circle cx="474.0" cy="213.0" r="5" fill="#8a6f2e"/>
+<circle cx="491.7" cy="225.0" r="5" fill="#8a6f2e"/>
+<circle cx="509.3" cy="237.0" r="5" fill="#8a6f2e"/>
+<circle cx="527.0" cy="249.0" r="5" fill="#8a6f2e"/>
+<circle cx="544.7" cy="261.0" r="5" fill="#8a6f2e"/>
+<circle cx="562.3" cy="273.0" r="5" fill="#8a6f2e"/>
+<circle cx="580.0" cy="285.0" r="5" fill="#8a6f2e"/>
+<circle cx="597.7" cy="297.0" r="5" fill="#8a6f2e"/>
+<circle cx="615.3" cy="309.0" r="5" fill="#8a6f2e"/>
+<circle cx="633.0" cy="321.0" r="5" fill="#8a6f2e"/>
+<circle cx="650.7" cy="333.0" r="5" fill="#8a6f2e"/>
+<circle cx="668.3" cy="345.0" r="5" fill="#8a6f2e"/>
+<circle cx="686.0" cy="357.0" r="5" fill="#8a6f2e"/>
+<text x="120" y="500" font-size="17" fill="#4a5a68">المحور الأفقي: الرصد</text>
+<text x="700" y="500" font-size="17" fill="#4a5a68" text-anchor="end">المحور الرأسي: الباقي</text>
+<text x="410" y="566" font-size="17" fill="#5d5340" text-anchor="middle">الرسم يوضح الشكل لا القيم · والحكم في البطاقات</text>
+</svg>

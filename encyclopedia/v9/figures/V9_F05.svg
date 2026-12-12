@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460" font-family="system-ui, sans-serif">
+  <rect width="840" height="460" fill="#fbfcfd"/>
+  <g>
+    <rect x="50" y="70" width="230" height="300" fill="#cfe3f2" stroke="#1f5f8b" stroke-width="2"/>
+    <text x="165" y="112" font-size="19" fill="#1f5f8b" text-anchor="middle">خزان</text>
+    <text x="165" y="150" font-size="17" fill="#2c4a63" text-anchor="middle">مشبع ومنفذ</text>
+    <text x="165" y="182" font-size="17" fill="#2c4a63" text-anchor="middle">يمرر كميات معتبرة</text>
+    <text x="165" y="214" font-size="17" fill="#2c4a63" text-anchor="middle">ويعطي ماءً للآبار</text>
+    <text x="165" y="256" font-size="17" fill="#6b5c3e" text-anchor="middle">مثال: رمل وحصى</text>
+    <text x="165" y="288" font-size="17" fill="#6b5c3e" text-anchor="middle">حجر رملي · جيري مكهف</text>
+  </g>
+  <g>
+    <rect x="305" y="70" width="230" height="300" fill="#dfeaf2" stroke="#2c4a63" stroke-width="2"/>
+    <text x="420" y="112" font-size="19" fill="#2c4a63" text-anchor="middle">شبه منفذة</text>
+    <text x="420" y="150" font-size="17" fill="#2c4a63" text-anchor="middle">مشبعة وقليلة النفاذية</text>
+    <text x="420" y="182" font-size="17" fill="#2c4a63" text-anchor="middle">تعوق ولا تمنع</text>
+    <text x="420" y="214" font-size="17" fill="#2c4a63" text-anchor="middle">قد تخزّن وتمرر لجيرانها</text>
+    <text x="420" y="256" font-size="17" fill="#6b5c3e" text-anchor="middle">مثال: طين رملي</text>
+    <text x="420" y="288" font-size="17" fill="#6b5c3e" text-anchor="middle">طفل · صخر بلوري كثيف</text>
+  </g>
+  <g>
+    <rect x="560" y="70" width="230" height="300" fill="#e9edf0" stroke="#4a5a68" stroke-width="2"/>
+    <text x="675" y="112" font-size="19" fill="#4a5a68" text-anchor="middle">صمّاء</text>
+    <text x="675" y="150" font-size="17" fill="#4a5a68" text-anchor="middle">مشبعة وغير منفذة نسبياً</text>
+    <text x="675" y="182" font-size="17" fill="#4a5a68" text-anchor="middle">لا تعطي ماءً معتبراً للآبار</text>
+    <text x="675" y="214" font-size="17" fill="#4a5a68" text-anchor="middle">مثال: طين</text>
+    <text x="675" y="256" font-size="17" fill="#6b5c3e" text-anchor="middle">المصطلح تراجع استخدامه</text>
+  </g>
+  <text x="420" y="420" font-size="16" fill="#5d5340" text-anchor="middle">والنوع الرابع: تكوين عديم النفاذية لا يحتوي الماء ولا يمرره · مثال: جرانيت صلب</text>
+</svg>

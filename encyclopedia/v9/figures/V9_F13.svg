@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="480" fill="#fdfbf6"/>
+<text x="410" y="40" font-size="19" fill="#2b3a45" text-anchor="middle">افتراضات دوبوي · السطح الحر</text>
+<text x="410" y="76" font-size="17" fill="#5d5340" text-anchor="middle">التدرج = ميل السطح الحر · ولا مكوّن رأسي</text>
+<path d="M110 190 C 300 200, 500 275, 700 330 L700 400 L110 400 Z" fill="#bfd8ea"/>
+<path d="M110 190 C 300 200, 500 275, 700 330" fill="none" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="80" y1="400" x2="740" y2="400" stroke="#6b5c3e" stroke-width="3"/>
+<text x="720" y="424" font-size="17" fill="#6b5c3e" text-anchor="end">قاعدة غير منفذة</text>
+<line x1="200" y1="196" x2="200" y2="398" stroke="#8a5a9a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<line x1="300" y1="215" x2="300" y2="398" stroke="#8a5a9a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<line x1="400" y1="240" x2="400" y2="398" stroke="#8a5a9a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<line x1="500" y1="272" x2="500" y2="398" stroke="#8a5a9a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<line x1="600" y1="305" x2="600" y2="398" stroke="#8a5a9a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<line x1="680" y1="325" x2="680" y2="398" stroke="#8a5a9a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="410" y="380" font-size="17" fill="#8a5a9a" text-anchor="middle">خطوط الجهد رأسية (دوبوي)</text>
+<line x1="150" y1="190" x2="150" y2="400" stroke="#2c4a63" stroke-width="2"/>
+<path d="M150 190 l-6 12 h12 z" fill="#2c4a63"/>
+<path d="M150 400 l-6 -12 h12 z" fill="#2c4a63"/>
+<text x="162" y="300" font-size="17" fill="#2c4a63">h₁</text>
+<line x1="720" y1="330" x2="720" y2="400" stroke="#2c4a63" stroke-width="2"/>
+<path d="M720 330 l-6 12 h12 z" fill="#2c4a63"/>
+<path d="M720 400 l-6 -12 h12 z" fill="#2c4a63"/>
+<text x="732" y="370" font-size="17" fill="#2c4a63">h₂</text>
+<line x1="110" y1="450" x2="700" y2="450" stroke="#8a7f68" stroke-width="2"/>
+<path d="M110 450 l12 -6 v12 z" fill="#8a7f68"/>
+<path d="M700 450 l-12 -6 v12 z" fill="#8a7f68"/>
+<text x="405" y="474" font-size="17" fill="#8a7f68" text-anchor="middle">L</text>
+</svg>

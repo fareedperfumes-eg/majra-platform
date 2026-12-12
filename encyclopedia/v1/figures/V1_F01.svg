@@ -1,0 +1,45 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 170" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <defs>
+    <marker id="f1a" markerWidth="8" markerHeight="8" refX="6" refY="2.6" orient="auto"><path d="M0,0 L6,2.6 L0,5.2 z" fill="#16697f"/></marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="170" fill="#fbfdfd"/>
+  <g>
+    <rect x="595" y="34" width="122" height="66" rx="2" fill="#eaf2f6" stroke="#16697f"/>
+    <text x="656" y="56" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="10" fill="#0d3b4a">⁦1⁩ · جمع البيانات</text>
+    <text x="656" y="76" text-anchor="middle" fill="#5d6f78" font-size="9">أمطار · تضاريس · تربة</text>
+    <text x="656" y="91" text-anchor="middle" fill="#5d6f78" font-size="9">سجلات تصريف</text>
+  </g>
+  <g>
+    <rect x="447" y="34" width="122" height="66" rx="2" fill="#eaf2f6" stroke="#16697f"/>
+    <text x="508" y="56" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="10" fill="#0d3b4a">⁦2⁩ · فحص البيانات</text>
+    <text x="508" y="76" text-anchor="middle" fill="#5d6f78" font-size="9">تجانس · ثغرات</text>
+    <text x="508" y="91" text-anchor="middle" fill="#5d6f78" font-size="9">أخطاء تسجيل</text>
+  </g>
+  <g>
+    <rect x="299" y="34" width="122" height="66" rx="2" fill="#eaf2f6" stroke="#16697f"/>
+    <text x="360" y="56" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="10" fill="#0d3b4a">⁦3⁩ · تحليل الأمطار</text>
+    <text x="360" y="76" text-anchor="middle" fill="#5d6f78" font-size="9">متوسط · IDF</text>
+    <text x="360" y="91" text-anchor="middle" fill="#5d6f78" font-size="9">عاصفة مصممة</text>
+  </g>
+  <g>
+    <rect x="151" y="34" width="122" height="66" rx="2" fill="#eaf2f6" stroke="#16697f"/>
+    <text x="212" y="56" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="10" fill="#0d3b4a">⁦4⁩ · المطر إلى جريان</text>
+    <text x="212" y="76" text-anchor="middle" fill="#5d6f78" font-size="9">فواقد · زمن تركيز</text>
+    <text x="212" y="91" text-anchor="middle" fill="#5d6f78" font-size="9">وحدة هيدروغراف</text>
+  </g>
+  <g>
+    <rect x="3" y="34" width="122" height="66" rx="2" fill="#f4ecda" stroke="#c9a227"/>
+    <text x="64" y="56" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="10" fill="#0d3b4a">⁦5⁩ · النتيجة كنطاق</text>
+    <text x="64" y="76" text-anchor="middle" fill="#5d6f78" font-size="9">ذروة · حجم</text>
+    <text x="64" y="91" text-anchor="middle" fill="#5d6f78" font-size="9">زمن · عدم يقين</text>
+  </g>
+  <g stroke="#16697f" stroke-width="1.4" fill="none">
+    <line x1="593" y1="67" x2="573" y2="67" marker-end="url(#f1a)"/>
+    <line x1="445" y1="67" x2="425" y2="67" marker-end="url(#f1a)"/>
+    <line x1="297" y1="67" x2="277" y2="67" marker-end="url(#f1a)"/>
+    <line x1="149" y1="67" x2="129" y2="67" marker-end="url(#f1a)"/>
+  </g>
+  <text x="360" y="130" text-anchor="middle" fill="#5d6f78" font-size="9.5">كل خطوة تعتمد على سابقتها؛ والخطأ في الخطوة الأولى لا يُصلحه أي حساب لاحق.</text>
+  <path d="M656 100 L656 116" stroke="#a4402f" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="656" y="132" text-anchor="middle" fill="#a4402f" font-size="9">من هنا يبدأ التصميم</text>
+</svg>

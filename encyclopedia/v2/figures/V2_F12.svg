@@ -1,0 +1,37 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="9">
+  <rect x="0" y="0" width="720" height="250" fill="#fbfdfd"/>
+  
+  <g stroke="#16697f" stroke-width="1.4" fill="#eef4f6">
+    <path d="M40,60 L150,45 L175,120 L70,135 Z"/>
+    <path d="M150,45 L250,55 L265,130 L175,120 Z"/>
+    <path d="M70,135 L175,120 L200,205 L95,200 Z"/>
+    <path d="M175,120 L265,130 L285,200 L200,205 Z"/>
+  </g>
+  <g font-size="8.6" fill="#0d3b4a" text-anchor="middle">
+    <text x="108" y="95">W1</text><text x="208" y="92">W2</text>
+    <text x="135" y="172">W3</text><text x="232" y="170">W4</text>
+  </g>
+  
+  <g stroke="#0d3b4a" stroke-width="2" fill="none">
+    <path d="M108,120 L135,150"/><path d="M208,120 L232,150"/>
+    <path d="M135,150 L232,150"/>
+    <path d="M232,150 L262,190"/>
+  </g>
+  <circle cx="135" cy="150" r="4" fill="#c9a227"/>
+  <circle cx="232" cy="150" r="4" fill="#c9a227"/>
+  <circle cx="262" cy="190" r="5" fill="#a4402f"/>
+  <g font-size="8.4" fill="#5a6b73">
+    <text x="120" y="146" text-anchor="end">J1</text>
+    <text x="246" y="144">J2</text>
+    <text x="276" y="200">outlet</text>
+  </g>
+  
+  <g font-size="8.4" fill="#5a6b73">
+    <text x="380" y="70">W⁦1⁩ to W⁦4⁩: sub-basins, each with its own area, length, slope</text>
+    <text x="380" y="92">J⁦1⁩, J⁦2⁩: junctions where two reaches meet</text>
+    <text x="380" y="114">reaches carry flow between junctions and to the outlet</text>
+    <text x="380" y="136">the model runs top to bottom: rain on each W, then routing</text>
+    <text x="380" y="166" font-size="8.2">the arrows of the map become rows in the basin model file</text>
+    <text x="380" y="188" font-size="8.2">topology errors here are not arithmetic errors: they change the hydrograph shape</text>
+  </g>
+</svg>

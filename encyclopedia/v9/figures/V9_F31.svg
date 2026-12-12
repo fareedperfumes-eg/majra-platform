@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="50" font-size="19" fill="#2b3a45" text-anchor="middle">المواد الذائبة والتوصيل الكهربائي · زاويتان للماء نفسه</text>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#8a6f2e"/></marker></defs>
+<rect x="56" y="110" width="340" height="190" fill="#ffffff" stroke="#b9c4cf" stroke-width="1.4"/>
+<rect x="424" y="110" width="340" height="190" fill="#ffffff" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="226" y="158" font-size="18" fill="#1f5f8b" text-anchor="middle">المواد الذائبة الكلية</text>
+<text x="594" y="158" font-size="18" fill="#1f5f8b" text-anchor="middle">التوصيل الكهربائي</text>
+<line x1="80" y1="180" x2="372" y2="180" stroke="#b9c4cf" stroke-width="1.2"/>
+<line x1="448" y1="180" x2="740" y2="180" stroke="#b9c4cf" stroke-width="1.2"/>
+<text x="226" y="228" font-size="17" fill="#2b3a45" text-anchor="middle">كتلة ما هو ذائب</text>
+<text x="226" y="262" font-size="17" fill="#2b3a45" text-anchor="middle">تُقاس بالوزن في حجم معلوم</text>
+<text x="594" y="228" font-size="17" fill="#2b3a45" text-anchor="middle">قدرة المحلول</text>
+<text x="594" y="262" font-size="17" fill="#2b3a45" text-anchor="middle">على تمرير التيار</text>
+<path d="M 396 205 L 424 205" stroke="#8a6f2e" stroke-width="2" marker-end="url(#a)"/>
+<text x="410" y="352" font-size="18" fill="#2b3a45" text-anchor="middle">العلاقة بينهما تقريبية لا معادلة ثابتة</text>
+<text x="410" y="390" font-size="17" fill="#2b3a45" text-anchor="middle">لأن التوصيل يعتمد على نوع الأيونات لا على كتلتها وحدها</text>
+<text x="410" y="448" font-size="17" fill="#8a6f2e" text-anchor="middle">لا يُكتب معامل تحويل بلا مصدر</text>
+</svg>

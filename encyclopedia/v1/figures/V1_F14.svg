@@ -1,0 +1,26 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="320" fill="#fbfdfd"/>
+  <g stroke="#e3eaee" stroke-width="0.8">
+    <line x1="120" y1="250" x2="660" y2="250"/><line x1="120" y1="200" x2="660" y2="200"/>
+    <line x1="120" y1="150" x2="660" y2="150"/><line x1="120" y1="100" x2="660" y2="100"/><line x1="120" y1="50" x2="660" y2="50"/>
+  </g>
+  <g stroke="#9aaaaa" stroke-width="1"><line x1="120" y1="250" x2="660" y2="250"/><line x1="120" y1="250" x2="120" y2="50"/></g>
+  <polyline fill="none" stroke="#16697f" stroke-width="2.4" points="120,215 160,212 200,200 240,160 270,96 300,70 330,84 380,130 440,168 500,190 560,200 620,206 660,208"/>
+  <line x1="120" y1="218" x2="660" y2="208" stroke="#b4761f" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <line x1="120" y1="218" x2="120" y2="250" stroke="#b4761f" stroke-width="1"/>
+  <line x1="660" y1="208" x2="660" y2="250" stroke="#b4761f" stroke-width="1"/>
+  <g fill="#33474f" font-size="9" text-anchor="middle">
+    <text x="300" y="62">القمة</text>
+    <text x="196" y="185">الساق الصاعدة</text>
+    <text x="470" y="182">الساق الهابطة</text>
+    <text x="390" y="232">الجريان الأساسي</text>
+  </g>
+  <g stroke="#7d8f96" stroke-width="0.9">
+    <line x1="300" y1="70" x2="300" y2="250" stroke-dasharray="3 3"/>
+  </g>
+  <text x="390" y="285" text-anchor="middle" fill="#33474f" font-size="9.5">الزمن (ساعة)</text>
+  <text x="40" y="150" text-anchor="middle" fill="#33474f" font-size="9.5" transform="rotate(-90 40 150)">التصريف (م³/ث)</text>
+  <g fill="#33474f" font-size="9" text-anchor="end">
+    <text x="112" y="253">⁦0⁩</text><text x="112" y="203">⁦20⁩</text><text x="112" y="153">⁦40⁩</text><text x="112" y="103">⁦60⁩</text><text x="112" y="53">⁦80⁩</text>
+  </g>
+</svg>

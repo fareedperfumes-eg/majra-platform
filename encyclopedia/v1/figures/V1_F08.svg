@@ -1,0 +1,27 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="340" fill="#fbfdfd"/>
+  <defs>
+    <clipPath id="basinB">
+      <path d="M150 62 C240 40 420 46 500 76 C545 96 545 240 505 266 C430 300 250 300 175 270 C130 250 118 100 150 62 Z"/>
+    </clippath>
+  </defs>
+  <g clip-path="url(#basinB)">
+    <rect x="110" y="35" width="450" height="280" fill="#e8f2f6"/>
+    <path d="M170 75 C250 55 415 60 480 90 C520 110 520 230 480 252 C415 282 260 282 195 255 C155 237 148 100 170 75 Z" fill="#cfe4ec" stroke="#16697f" stroke-width="1.4"/>
+    <path d="M215 105 C280 92 400 95 445 115 C470 128 470 215 440 232 C395 255 290 255 240 235 C210 222 200 118 215 105 Z" fill="#a9cfe0" stroke="#16697f" stroke-width="1.4"/>
+    <path d="M290 140 C340 133 415 137 430 155 C440 168 438 195 420 205 C390 218 340 218 315 205 C298 196 285 148 290 140 Z" fill="#7fb6cf" stroke="#0d3b4a" stroke-width="1.4"/>
+  </g>
+  <path d="M150 62 C240 40 420 46 500 76 C545 96 545 240 505 266 C430 300 250 300 175 270 C130 250 118 100 150 62 Z" fill="none" stroke="#0d3b4a" stroke-width="1.6"/>
+  <g fill="#0d3b4a" font-size="9.5" text-anchor="middle">
+    <text x="300" y="74">A⁦1⁩ — ⁦20⁩ إلى ⁦30⁩ مم</text>
+    <text x="318" y="120">A⁦2⁩ — ⁦30⁩ إلى ⁦40⁩ مم</text>
+    <text x="360" y="178">A⁦3⁩ — أعلى من ⁦40⁩</text>
+  </g>
+  <g font-size="9.5" text-anchor="start">
+    <rect x="566" y="86" width="132" height="92" fill="#ffffff" stroke="#cfd9de"/>
+    <rect x="574" y="98" width="18" height="9" fill="#e8f2f6" stroke="#16697f" stroke-width="0.8"/><text x="598" y="106" fill="#0d3b4a">أقل من ⁦20⁩ مم</text>
+    <rect x="574" y="120" width="18" height="9" fill="#cfe4ec" stroke="#16697f" stroke-width="0.8"/><text x="598" y="128" fill="#0d3b4a">⁦20⁩ إلى ⁦30⁩ مم</text>
+    <rect x="574" y="142" width="18" height="9" fill="#a9cfe0" stroke="#16697f" stroke-width="0.8"/><text x="598" y="150" fill="#0d3b4a">⁦30⁩ إلى ⁦40⁩ مم</text>
+    <rect x="574" y="164" width="18" height="9" fill="#7fb6cf" stroke="#0d3b4a" stroke-width="0.8"/><text x="598" y="172" fill="#0d3b4a">أعلى من ⁦40⁩ مم</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <defs>
+    <marker id="g4a" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#16697f"/></marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="320" fill="#fbfdfd"/>
+  
+  <rect x="230" y="52" width="250" height="216" fill="#f4f7f8" stroke="#93a4ac"/>
+  
+  <path d="M236 56 L474 56 L392 140 L318 140 Z" fill="#dfe9ee" stroke="#7f9aa6"/>
+  
+  <line x1="236" y1="42" x2="474" y2="42" stroke="#16697f" stroke-width="1" marker-start="url(#g4a)" marker-end="url(#g4a)"/>
+  <text x="355" y="34" text-anchor="middle" fill="#16697f" font-size="9.5">فتحة القمع ⁦200⁩ مم</text>
+  
+  <path d="M355 142 L355 168" stroke="#16697f" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#g4a)"/>
+  
+  <line x1="290" y1="176" x2="420" y2="176" stroke="#0d3b4a" stroke-width="2"/>
+  <circle cx="355" cy="176" r="4" fill="#0d3b4a"/>
+  
+  <path d="M292 176 L355 176 L323 208 Z" fill="#cddde5" stroke="#7f9aa6"/>
+  <path d="M355 176 L418 176 L387 208 Z" fill="#eaf2f6" stroke="#7f9aa6"/>
+  <text x="355" y="228" text-anchor="middle" fill="#5d6f78" font-size="9.5">دلو مقلوب — ⁦0.2⁩ مم لكل قلبة</text>
+  
+  <circle cx="424" cy="182" r="4" fill="#a4402f"/>
+  <text x="440" y="186" text-anchor="end" fill="#a4402f" font-size="9">مغناطيس ومفتاح نبضي</text>
+  
+  <rect x="520" y="210" width="150" height="58" rx="2" fill="#f4ecda" stroke="#c9a227"/>
+  <text x="595" y="232" text-anchor="middle" font-family="Noto Kufi Arabic" font-size="9.5" fill="#0d3b4a">مسجل البيانات</text>
+  <text x="595" y="250" text-anchor="middle" fill="#5d6f78" font-size="9">عداد نبضات + طابع زمني</text>
+  <path d="M470 240 C 495 240, 505 238, 518 236" fill="none" stroke="#16697f" stroke-width="1.4" marker-end="url(#g4a)"/>
+  
+  <rect x="220" y="268" width="270" height="12" fill="#efe6d2" stroke="#c9b98f"/>
+  <text x="355" y="298" text-anchor="middle" fill="#5d6f78" font-size="9.5">قاعدة أفقية مثبتة — الفتحة على ارتفاع قريب من سطح الأرض</text>
+</svg>

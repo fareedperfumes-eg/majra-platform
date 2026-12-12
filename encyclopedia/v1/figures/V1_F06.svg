@@ -1,0 +1,42 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" font-family="Noto Naskh Arabic" font-size="10">
+  <rect x="0" y="0" width="720" height="340" fill="#fbfdfd"/>
+  
+  <g stroke="#e2ebef" stroke-width="0.8">
+    <line x1="198" y1="40" x2="198" y2="280"/><line x1="306" y1="40" x2="306" y2="280"/>
+    <line x1="414" y1="40" x2="414" y2="280"/><line x1="523" y1="40" x2="523" y2="280"/>
+    <line x1="90" y1="232" x2="620" y2="232"/><line x1="90" y1="184" x2="620" y2="184"/>
+    <line x1="90" y1="136" x2="620" y2="136"/><line x1="90" y1="88" x2="620" y2="88"/>
+  </g>
+  
+  <line x1="90" y1="280" x2="620" y2="280" stroke="#0d3b4a" stroke-width="1.4"/>
+  <line x1="90" y1="40" x2="90" y2="280" stroke="#0d3b4a" stroke-width="1.4"/>
+  
+  <g fill="#5d6f78" font-size="9" text-anchor="middle">
+    <text x="198" y="296">⁦500⁩</text><text x="306" y="296">⁦1000⁩</text>
+    <text x="414" y="296">⁦1500⁩</text><text x="523" y="296">⁦2000⁩</text>
+  </g>
+  <g fill="#5d6f78" font-size="9" text-anchor="end">
+    <text x="84" y="235">⁦500⁩</text><text x="84" y="187">⁦1000⁩</text>
+    <text x="84" y="139">⁦1500⁩</text><text x="84" y="91">⁦2000⁩</text>
+  </g>
+  
+  <line x1="90" y1="280" x2="425" y2="161" stroke="#16697f" stroke-width="2.2"/>
+  
+  <line x1="425" y1="161" x2="620" y2="75" stroke="#16697f" stroke-width="2.2"/>
+  
+  <line x1="425" y1="161" x2="620" y2="92" stroke="#a4402f" stroke-width="1.3" stroke-dasharray="6,4"/>
+  
+  <circle cx="425" cy="161" r="4.5" fill="#c9a227" stroke="#0d3b4a" stroke-width="1"/>
+  <line x1="425" y1="167" x2="425" y2="182" stroke="#5d6f78" stroke-width="0.9"/>
+  <text x="432" y="196" text-anchor="end" fill="#0d3b4a" font-size="9.5">نقطة الكسر — تغيير الجهاز والموقع</text>
+  
+  <text x="196" y="208" text-anchor="middle" fill="#16697f" font-size="9.5">الميل ⁦0.80⁩</text>
+  <text x="545" y="86" text-anchor="middle" fill="#16697f" font-size="9.5">الميل ⁦1.00⁩</text>
+  
+  <line x1="620" y1="75" x2="632" y2="75" stroke="#a4402f" stroke-width="0.9"/>
+  <line x1="620" y1="92" x2="632" y2="92" stroke="#a4402f" stroke-width="0.9"/>
+  <text x="634" y="88" text-anchor="end" fill="#a4402f" font-size="9">فرق ⁦25%⁩ في الميل</text>
+  
+  <text x="355" y="318" text-anchor="middle" fill="#0d3b4a" font-size="10">تراكم المحطة المرجعية (مم)</text>
+  <text x="34" y="160" text-anchor="middle" fill="#0d3b4a" font-size="10" transform="rotate(-90 34 160)">تراكم المحطة (مم)</text>
+</svg>

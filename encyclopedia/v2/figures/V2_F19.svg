@@ -1,0 +1,38 @@
+<svg width="100%" style="height:auto;display:block" viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="9">
+  <rect x="0" y="0" width="720" height="260" fill="#fbfdfd"/>
+  <text x="360" y="16" text-anchor="middle" font-size="10" fill="#17262d">Solution chain, one watershed, eight steps</text>
+  <rect x="14" y="40" width="150" height="52" rx="3" fill="#eef4f6" stroke="#8fb8c9"/>
+  <text x="89" y="60" text-anchor="middle" font-size="8.5" fill="#17262d">⁦1⁩. inputs</text>
+  <text x="89" y="74" text-anchor="middle" font-size="8" fill="#33474f">A 1540.4 km2, P 60 mm</text>
+  <text x="89" y="86" text-anchor="middle" font-size="8" fill="#33474f">CN 74</text>
+  <rect x="194" y="40" width="150" height="52" rx="3" fill="#eef4f6" stroke="#8fb8c9"/>
+  <text x="269" y="60" text-anchor="middle" font-size="8.5" fill="#17262d">⁦2⁩. retention</text>
+  <text x="269" y="76" text-anchor="middle" font-size="9" fill="#0d3b4a">⁦S = 89.24 mm⁩</text>
+  <rect x="374" y="40" width="150" height="52" rx="3" fill="#eef4f6" stroke="#8fb8c9"/>
+  <text x="449" y="60" text-anchor="middle" font-size="8.5" fill="#17262d">⁦3⁩. runoff depth</text>
+  <text x="449" y="76" text-anchor="middle" font-size="9" fill="#0d3b4a">⁦Q = 13.52 mm⁩</text>
+  <rect x="554" y="40" width="150" height="52" rx="3" fill="#eef4f6" stroke="#8fb8c9"/>
+  <text x="629" y="60" text-anchor="middle" font-size="8.5" fill="#17262d">⁦4⁩. volume</text>
+  <text x="629" y="76" text-anchor="middle" font-size="9" fill="#0d3b4a">⁦V = 20.8 Mm3⁩</text>
+  <line x1="164" y1="66" x2="192" y2="66" stroke="#5d8b9c" stroke-width="1"/>
+  <line x1="344" y1="66" x2="372" y2="66" stroke="#5d8b9c" stroke-width="1"/>
+  <line x1="524" y1="66" x2="552" y2="66" stroke="#5d8b9c" stroke-width="1"/>
+  <rect x="554" y="150" width="150" height="52" rx="3" fill="#f7fbfc" stroke="#8fb8c9"/>
+  <text x="629" y="170" text-anchor="middle" font-size="8.5" fill="#17262d">⁦5⁩. transmission loss</text>
+  <text x="629" y="186" text-anchor="middle" font-size="9" fill="#0d3b4a">⁦Vn = 2.08 Mm3⁩</text>
+  <rect x="374" y="150" width="150" height="52" rx="3" fill="#f7fbfc" stroke="#8fb8c9"/>
+  <text x="449" y="170" text-anchor="middle" font-size="8.5" fill="#17262d">⁦6⁩. mean discharge</text>
+  <text x="449" y="186" text-anchor="middle" font-size="9" fill="#0d3b4a">⁦Q = 96.3 m3/s⁩</text>
+  <rect x="194" y="150" width="150" height="52" rx="3" fill="#f7fbfc" stroke="#8fb8c9"/>
+  <text x="269" y="170" text-anchor="middle" font-size="8.5" fill="#17262d">⁦7⁩. grid count</text>
+  <text x="269" y="186" text-anchor="middle" font-size="9" fill="#0d3b4a">⁦n = 1,711,556⁩</text>
+  <rect x="14" y="150" width="150" height="52" rx="3" fill="#f7fbfc" stroke="#8fb8c9"/>
+  <text x="89" y="170" text-anchor="middle" font-size="8.5" fill="#17262d">⁦8⁩. map output</text>
+  <text x="89" y="186" text-anchor="middle" font-size="9" fill="#0d3b4a">⁦mu = 25 m⁩</text>
+  <line x1="629" y1="92" x2="629" y2="148" stroke="#5d8b9c" stroke-width="1"/>
+  <line x1="554" y1="176" x2="526" y2="176" stroke="#5d8b9c" stroke-width="1"/>
+  <line x1="374" y1="176" x2="346" y2="176" stroke="#5d8b9c" stroke-width="1"/>
+  <line x1="194" y1="176" x2="166" y2="176" stroke="#5d8b9c" stroke-width="1"/>
+  <text x="360" y="232" text-anchor="middle" font-size="8" fill="#5d6f78">each arrow is a law from an earlier chapter; a wrong input travels multiplied, never added</text>
+  <text x="360" y="248" text-anchor="middle" font-size="8" fill="#5d6f78">A and CN after Mashaly &amp; Ghoneim ⁦2018⁩; the ⁦90%⁩ loss after Cools et al. 2012</text>
+</svg>

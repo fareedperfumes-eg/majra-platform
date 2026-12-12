@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" width="780" height="360" font-family="Noto Naskh Arabic, Amiri, serif">
+<rect width="780" height="360" fill="#ffffff"/>
+<text x="390.0" y="36" font-size="22" text-anchor="middle" fill="#111">كيف يُقرأ منحنى الشدة والمدة والتكرار</text>
+<rect x="502" y="76" width="214" height="126" rx="10" fill="#f4f7fb" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="700" y="112" font-size="20" text-anchor="end" fill="#1f5fbf">١</text>
+<text x="609.0" y="146" font-size="17" text-anchor="middle" fill="#111">اقرأ المدة على</text>
+<text x="609.0" y="174" font-size="17" text-anchor="middle" fill="#111">المحور الأفقي</text>
+<path d="M 488 139.0 l -14 0" stroke="#333" stroke-width="2"/>
+<path d="M 474 139.0 l 8 -6 l 0 12 z" fill="#333"/>
+<rect x="258" y="76" width="214" height="126" rx="10" fill="#f4f7fb" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="456" y="112" font-size="20" text-anchor="end" fill="#1f5fbf">٢</text>
+<text x="365.0" y="146" font-size="17" text-anchor="middle" fill="#111">اصعد رأسيًا إلى</text>
+<text x="365.0" y="174" font-size="17" text-anchor="middle" fill="#111">منحنى فترة العودة</text>
+<path d="M 244 139.0 l -14 0" stroke="#333" stroke-width="2"/>
+<path d="M 230 139.0 l 8 -6 l 0 12 z" fill="#333"/>
+<rect x="14" y="76" width="214" height="126" rx="10" fill="#f4f7fb" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="212" y="112" font-size="20" text-anchor="end" fill="#1f5fbf">٣</text>
+<text x="121.0" y="146" font-size="17" text-anchor="middle" fill="#111">اتجه يسارًا واقرأ</text>
+<text x="121.0" y="174" font-size="17" text-anchor="middle" fill="#111">الشدة</text>
+<rect x="64" y="240" width="652" height="54" rx="8" fill="#fdf3f2" stroke="#b3261e" stroke-width="1.4"/>
+<text x="390.0" y="274" font-size="17" text-anchor="middle" fill="#8a1c15">لا تبدأ من المحور الرأسي: من يبدأ بالشدة يقع على مدة أخرى</text>
+<text x="64" y="342" font-size="19" fill="#444">الترتيب من دليل التصريف الحضري — كود 39 · ص ⁦3-1⁩</text>
+</svg>

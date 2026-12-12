@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="520" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">اختبار الاسترجاع · بعد إيقاف الضخ</text>
+<line x1="110" y1="80" x2="110" y2="400" stroke="#4a5a68" stroke-width="2"/>
+<line x1="110" y1="400" x2="760" y2="400" stroke="#4a5a68" stroke-width="2"/>
+<text x="100" y="76" font-size="17" fill="#4a5a68" text-anchor="end">المنسوب</text>
+<text x="756" y="426" font-size="17" fill="#4a5a68" text-anchor="end">الزمن</text>
+<line x1="110" y1="120" x2="760" y2="120" stroke="#1f5f8b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="756" y="112" font-size="17" fill="#1f5f8b" text-anchor="end">المنسوب الساكن</text>
+<path d="M130 120 C 220 200, 300 320, 380 350" fill="none" stroke="#b5533c" stroke-width="3.5"/>
+<text x="230" y="270" font-size="17" fill="#b5533c" text-anchor="middle">فترة الضخ</text>
+<line x1="300" y1="276" x2="250" y2="225" stroke="#b5533c" stroke-width="1.2"/>
+<line x1="380" y1="90" x2="380" y2="400" stroke="#8a6f2e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="390" y="102" font-size="17" fill="#8a6f2e">إيقاف الضخ</text>
+<path d="M380 350 C 470 300, 560 200, 740 132" fill="none" stroke="#1f5f8b" stroke-width="3.5"/>
+<text x="600" y="330" font-size="17" fill="#1f5f8b" text-anchor="middle">الاسترجاع</text>
+<line x1="600" y1="316" x2="560" y2="240" stroke="#1f5f8b" stroke-width="1.2"/>
+<text x="410" y="472" font-size="17" fill="#5d5340" text-anchor="middle">الاسترجاع تحقق مستقل من التوصيلية · لا يحتاج تصريفاً ثابتاً</text>
+</svg>

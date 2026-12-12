@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" width="820" height="600" font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect width="820" height="600" fill="#fdfbf6"/>
+<text x="410" y="44" font-size="19" fill="#2b3a45" text-anchor="middle">ثلاث وسائل للتغذية الاصطناعية</text>
+<rect x="556" y="80" width="208" height="300" fill="#e8f1f8" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="660" y="120" font-size="18" fill="#1f5f8b" text-anchor="middle">حوض رشح</text>
+<text x="660" y="164" font-size="17" fill="#2b3a45" text-anchor="middle">تربة نافذة</text>
+<text x="660" y="194" font-size="17" fill="#2b3a45" text-anchor="middle">وخزان غير محصور</text>
+<line x1="576" y1="260" x2="744" y2="260" stroke="#4a5a68" stroke-width="1.6"/>
+<line x1="576" y1="324" x2="744" y2="324" stroke="#1f5f8b" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M 622 260 L 638 284 L 682 284 L 698 260 Z" fill="#ffffff" stroke="#4a5a68" stroke-width="1.4"/>
+<line x1="660" y1="284" x2="660" y2="316" stroke="#8a6f2e" stroke-width="2"/>
+<rect x="306" y="80" width="208" height="300" fill="#f7f2e4" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="410" y="120" font-size="18" fill="#1f5f8b" text-anchor="middle">بئر حقن</text>
+<text x="410" y="164" font-size="17" fill="#2b3a45" text-anchor="middle">خزان محصور</text>
+<text x="410" y="194" font-size="17" fill="#2b3a45" text-anchor="middle">أو غير محصور</text>
+<line x1="326" y1="260" x2="494" y2="260" stroke="#4a5a68" stroke-width="1.6"/>
+<line x1="326" y1="324" x2="494" y2="324" stroke="#1f5f8b" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="410" y1="260" x2="410" y2="316" stroke="#8a6f2e" stroke-width="3"/>
+<rect x="56" y="80" width="208" height="300" fill="#eef5ee" stroke="#b9c4cf" stroke-width="1.4"/>
+<text x="160" y="120" font-size="18" fill="#1f5f8b" text-anchor="middle">بئر عمودي</text>
+<text x="160" y="164" font-size="17" fill="#2b3a45" text-anchor="middle">ينتهي فوق</text>
+<text x="160" y="194" font-size="17" fill="#2b3a45" text-anchor="middle">منسوب الماء</text>
+<line x1="76" y1="260" x2="244" y2="260" stroke="#4a5a68" stroke-width="1.6"/>
+<line x1="76" y1="324" x2="244" y2="324" stroke="#1f5f8b" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="160" y1="260" x2="160" y2="294" stroke="#8a6f2e" stroke-width="3"/>
+<text x="410" y="430" font-size="17" fill="#4a5a68" text-anchor="middle">الأحواض تحتاج تربة نافذة وخزانًا غير محصور</text>
+<text x="410" y="462" font-size="17" fill="#4a5a68" text-anchor="middle">وآبار الحقن تعمل في الخزان المحصور وغير المحصور</text>
+<text x="410" y="508" font-size="17" fill="#8a6f2e" text-anchor="middle">والبئر العمودي ينتهي فوق منسوب الماء فلا يخدم خزانًا محصورًا</text>
+</svg>
