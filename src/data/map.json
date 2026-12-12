@@ -7,7 +7,7 @@
   "content/encyclopedia/*/*/cards.json"
  ],
  "generated_by": "scripts/build-map.mjs",
- "generated_at": "2026-12-12T20:50:28.164Z",
+ "generated_at": "2026-12-12T03:04:39+02:00",
  "totals": {
   "families": 23,
   "index_units": 470,

@@ -186,9 +186,8 @@
  ],
  "fail_chapters": [],
  "citation_only": 1,
- "head_sha": "0e5b233323bb46caadecfe8d3dc2e2bc2e74dc3a",
  "origin_main_sha": "e297cdd9a28104a8e7809082c0853beac5b4d64d",
- "checker_sha256": "98cd2377936b9ee6d9002d9494450387c42b78ba5bacfb5fc5ee79a5ebcd0167",
+ "checker_sha256": "5dbecc135d7b9d87676da60744daf3ba96fce5b05bfefb637b39d689bce508ae",
  "baselines": {
   "check-offsets": {
    "fail": 424,

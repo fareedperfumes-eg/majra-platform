@@ -361,7 +361,8 @@ if (!argTarget || argTarget === "--all") {
     not_measured_detail: nomesDetail,
     fail_chapters: redChapters,
     citation_only: citationOnly,
-    head_sha: oCommit,
+    // head_sha مش بيتكتب هنا: الملف متكومت، ولو حمل الكوميت بيتعدّل كل بناء
+    // والشجرة مش بتفضل نضيفة. بصمة التشغيل بتتطبع في سطر RESULT تحت.
     origin_main_sha: gateBase,
     checker_sha256: oSha,
   };

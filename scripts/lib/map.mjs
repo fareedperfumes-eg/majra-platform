@@ -5,6 +5,7 @@ import path from "node:path";
 import { parseCsvLine } from "./csv.mjs";
 import { computeCoverage } from "./coverage.mjs";
 import { readReleaseMap } from "./videos.mjs";
+import { execFileSync } from "node:child_process";
 
 // الحالات كلها من قاعدتين: التغطية (scripts/lib/coverage.mjs) والفيديو (content/series).
 // «مكتوبة» = مغطّاة بحلقة كاملة، نفس معنى الرقم اللي في /curriculum/.
@@ -15,6 +16,35 @@ export const STATES = {
   index_only: "في الفهرس بس (مفيش حلقة)",
   not_indexed: "في حلقة ومش في الفهرس",
 };
+
+// تاريخ التوليد لازم يبقى ثابت بين إعادات البناء، وإلا الملف المتكومت بيتعدّل كل بناء
+// والشجرة مش بتفضل نضيفة. فبناخده من آخر كوميت لمس ملفات المدخلات، مش من الساعة.
+// لو git مش متاح (نسخة بلا .git)، بنرجع لأحدث mtime في نفس الملفات.
+function lastTouchedISO(ROOT, rels) {
+  try {
+    const out = execFileSync("git", ["log", "-1", "--format=%cI", "--", ...rels], { cwd: ROOT, encoding: "utf8" }).trim();
+    if (out) return out;
+  } catch { /* مش مستودع git */ }
+  let newest = 0;
+  for (const rel of rels) {
+    const abs = path.join(ROOT, rel);
+    const stat = (p) => { try { return fs.statSync(p); } catch { return null; } };
+    const st = stat(abs);
+    if (!st) continue;
+    if (st.isDirectory()) {
+      const stack = [abs];
+      while (stack.length) {
+        const dir = stack.pop();
+        for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+          const child = path.join(dir, e.name);
+          if (e.isDirectory()) stack.push(child);
+          else newest = Math.max(newest, stat(child) ? stat(child).mtimeMs : 0);
+        }
+      }
+    } else newest = Math.max(newest, st.mtimeMs);
+  }
+  return new Date(newest || 0).toISOString();
+}
 
 export function computeMap(ROOT) {
   const seriesDir = path.join(ROOT, "content/series");
@@ -111,7 +141,8 @@ export function computeMap(ROOT) {
   return {
     generated_from: ["content/series/*/series.json", "content/series/*/e*.json", "docs/الوحدات-الناقصة.csv", "public/data/cards-index.json", "content/encyclopedia/*/*/cards.json"],
     generated_by: "scripts/build-map.mjs",
-    generated_at: new Date().toISOString(),
+    // ثابت: آخر كوميت لمس المدخلات، مش ساعة البناء.
+    generated_at: lastTouchedISO(ROOT, ["content/series", "content/encyclopedia", "docs/الوحدات-الناقصة.csv", "public/data/cards-index.json"]),
     totals: {
       families: families.length,
       index_units: index.size,
