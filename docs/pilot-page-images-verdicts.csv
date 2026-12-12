@@ -2,7 +2,7 @@ unit_id,our_verdict,our_reason
 V9.5.017,damaged,الصورة فيها proportional to r² والاقتباس فيه رموز تالفة مكان الأس
 V9.5.018,damaged,الصورة فيها at distance r1 from a control well والاقتباس فيه pql بدل r1
 V9.5.019,no_claim,مفيش جملة تُقتبس على الصفحة لأنها علاقة حسابية
-V9.5.020,damaged,الصورة فيها as t/r1² or r1²/t والاقتباس فيه t/r2 or rz/t
+V9.5.020,match,تكبير ٤× على ص١٠ (proof-code55-p10-fa0449ec.png): المطبوع «plotted as t/r² or r²/t» — r بلا سفلي في الحدين، والجملة مطابقة. الحكم الأول (damaged) كان غلط: الطبقة النصية هي اللي بتقرا r2 وrz
 V9.5.021,match,مطابق حرفيًا للصورة
 V9.5.024,duplicate,مكرر مع V9.5.017 بنفس السند
 V9.5.047,match,مطابق حرفيًا للصورة

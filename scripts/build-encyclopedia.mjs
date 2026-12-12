@@ -136,6 +136,8 @@ for (const dir of vols) {
       adm.push({ id: c.unit_id, type: c.type, title: c.title, body: applyTokens(c.body, TOKENS), figure: c.figure || undefined, source_ref: sourceRef });
     }
     const payload = { v: man.volume, key, titleAr: ch.title_ar ?? data.title_ar ?? "", titleEn: ch.title_en ?? data.title_en ?? "", count: pub.length, cards: pub };
+    // بطاقات اتنقلت لفصل تاني: بتفضل معرّفاتها القديمة في إحالات صغيرة، ومش بتتحسب في عدّ الفصل.
+    if (Array.isArray(data.moved_out) && data.moved_out.length) payload.moved_out = data.moved_out;
     const outDir = path.join(OUT_DATA, `v${man.volume}`);
     fs.mkdirSync(outDir, { recursive: true });
     fs.writeFileSync(path.join(outDir, `${key}.json`), JSON.stringify(payload));

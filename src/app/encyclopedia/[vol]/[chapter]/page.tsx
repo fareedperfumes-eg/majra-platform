@@ -33,7 +33,8 @@ const TYPE_AR: Record<string, string> = {
   check: "فحص",
 };
 
-type Chapter = { v: number; key: string; titleAr: string; titleEn: string; count: number; cards: EncCard[] };
+type MovedOut = { unit_id: string; title?: string; to: string; to_volume: string; to_chapter: string };
+type Chapter = { v: number; key: string; titleAr: string; titleEn: string; count: number; cards: EncCard[]; moved_out?: MovedOut[] };
 
 // نص المصدر (source_ref) مش في الـpayload العام للموسوعة. بنقراه وقت البناء من ملف الأدمن
 // ونربطه بالبطاقة بالـid — من غير ما نغيّر الـpayload ولا نعيد صياغة النص.
@@ -230,6 +231,29 @@ export default async function ChapterPage({ params }: { params: Promise<{ vol: s
           {ch.titleEn ? <> · <span dir="ltr">{ch.titleEn}</span></> : null}
         </p>
       </header>
+
+      {ch.moved_out?.length ? (
+        <section className="card border-dashed p-4">
+          <h2 className="font-display text-[13px] font-bold text-ink">بطاقات اتنقلت من الفصل ده</h2>
+          <p className="mt-1 text-[11px] leading-6 text-muted">
+            الفصل ده كان فيه {ar(ch.moved_out.length)} بطاقة مصدرها وثيقة تانية وموضوعها مش موضوع الفصل. اتنقلت لموضعها الصح، والمعرّف القديم باقي هنا كإحالة عشان أي رابط قديم ما يضيعش.
+          </p>
+          <ul className="mt-2 space-y-1 text-[12px] leading-7">
+            {ch.moved_out.map((m) => (
+              <li key={m.unit_id} id={m.unit_id} className="scroll-mt-24">
+                <span className="num font-mono text-[10px] text-muted" dir="ltr">{m.unit_id}</span>{" "}
+                <Link
+                  href={`/encyclopedia/${m.to_volume}/${m.to_chapter}/#${m.unit_id}`}
+                  className="text-ink underline decoration-dotted hover:text-accent-strong"
+                >
+                  {m.title ?? m.unit_id}
+                </Link>{" "}
+                <span className="text-[11px] text-muted">← اتنقلت لفصل البرك</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       {chapterNav}
 

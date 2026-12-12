@@ -57,7 +57,7 @@ export function articlesOf(html) {
 }
 
 /** يقارن بطاقات الفصل (من الشجرة) بأقسام الصفحة (من البناء). */
-export function judge(cards, html) {
+export function judge(cards, html, movedOut = []) {
   const problems = [];
   const hidden = [];
   const arts = articlesOf(html);
@@ -82,6 +82,14 @@ export function judge(cards, html) {
         problems.push([c.unit_id, `سطر المصدر مش فيه الصفحة ${page}`]);
     }
   }
+  // قرار المالك (١٢ ديسمبر ٢٠٢٦): البطاقة اللي اتنقلت بتسيب إحالة صغيرة في فصلها الأصلي بمعرّفها
+  // القديم عشان الروابط القديمة ما تضيعش. الإحالة مش <article> ومش بتتحسب في عد الفصل،
+  // بس لازم تكون على الصفحة فعلًا — وإلا الرابط القديم بيروح على صفحة فاضية.
+  for (const m of movedOut) {
+    const id = String(m.unit_id);
+    if (arts.has(id)) problems.push([id, "بطاقة منقولة لسه بتتعرض كاملة في الفصل القديم"]);
+    else if (!new RegExp(`id="${id}"`).test(html)) problems.push([id, "إحالة البطاقة المنقولة مش على صفحة الفصل القديم"]);
+  }
   const wantIds = new Set(want.map((c) => String(c.unit_id)));
   for (const id of arts.keys()) {
     if (!wantIds.has(id)) problems.push([id, "قسم على الصفحة مش موجود في الشجرة"]);
@@ -97,7 +105,7 @@ function chapters() {
       const f = path.join(ENC, vol, ch, "cards.json");
       if (!fs.existsSync(f)) continue;
       const doc = JSON.parse(fs.readFileSync(f, "utf8"));
-      out.push({ vol, ch, cards: doc.cards || [], page: path.join(OUT, vol, ch, "index.html") });
+      out.push({ vol, ch, cards: doc.cards || [], movedOut: doc.moved_out || [], page: path.join(OUT, vol, ch, "index.html") });
     }
   }
   return out;
@@ -118,16 +126,28 @@ function selftest() {
   const w = judge(cards, wrongPage);
   const l = judge(cards, noLine);
   const m = judge(cards, noCard);
+  // حالة الانتقال: بطاقة سابت إحالة في فصلها القديم.
+  const moved = [{ unit_id: "V99.1.003", to: "v4/ch12" }];
+  const withRef = good + '<li id="V99.1.003"><a href="/x">إحالة</a></li>';
+  const r = judge(cards, withRef, moved);   // الإحالة موجودة ← تعدي
+  const nr = judge(cards, good, moved);     // الإحالة غايبة ← تترفض
+  const stillCard = judge(cards, good + art("V99.1.003", "متن تالت.", "14"), moved); // لسه بطاقة كاملة ← تترفض
   const pass =
     g.problems.length === 0 &&
     w.problems.length === 1 &&
     l.problems.length === 1 &&
-    m.problems.length === 1;
+    m.problems.length === 1 &&
+    r.problems.length === 0 &&
+    nr.problems.length === 1 &&
+    stillCard.problems.some((p) => /كاملة/.test(p[1]));
   console.log(g.problems.length === 0 ? "✓ صفحة كاملة عدّت" : "✗ صفحة كاملة اترفضت: " + JSON.stringify(g.problems));
   console.log(w.problems.length === 1 ? `✓ صفحة بصفحة غلط اترفضت (${w.problems[0][1]})` : "✗ الصفحة الغلط مااتقفشتش");
   console.log(l.problems.length === 1 ? `✓ صفحة بلا سطر مصدر اترفضت (${l.problems[0][1]})` : "✗ الصفحة بلا سطر مصدر مااتقفشتش");
   console.log(m.problems.length === 1 ? `✓ صفحة ناقصة بطاقة اترفضت (${m.problems[0][1]})` : "✗ الصفحة الناقصة بطاقة مااتقفشتش");
-  console.log(pass ? "RESULT: OK — البوابة بتقيس العرض: البطاقة وسطر المصدر وصفحته" : "RESULT: FAIL — الاختبار مقلوب");
+  console.log(r.problems.length === 0 ? "✓ صفحة بإحالة انتقال عدّت" : "✗ صفحة بإحالة انتقال اترفضت: " + JSON.stringify(r.problems));
+  console.log(nr.problems.length === 1 ? `✓ إحالة غايبة اترفضت (${nr.problems[0][1]})` : "✗ الإحالة الغايبة مااتقفشتش");
+  console.log(stillCard.problems.some((p) => /كاملة/.test(p[1])) ? "✓ بطاقة منقولة لسه كاملة اترفضت" : "✗ البطاقة المنقولة الكاملة مااتقفشتش");
+  console.log(pass ? "RESULT: OK — البوابة بتقيس العرض: البطاقة وسطر المصدر وصفحته وإحالة المنقول" : "RESULT: FAIL — الاختبار مقلوب");
   return pass ? 0 : 1;
 }
 
@@ -153,7 +173,7 @@ function main() {
     }
     checked += 1;
     const html = fs.readFileSync(c.page, "utf8");
-    const v = judge(c.cards, html);
+    const v = judge(c.cards, html, c.movedOut);
     for (const [id, why] of v.problems) problems.push([`${c.vol}/${c.ch}`, id, why]);
     hiddenQuotes += v.hidden.length;
   }

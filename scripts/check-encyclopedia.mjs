@@ -1477,7 +1477,27 @@ const chOrder = isApx
   ? chSlug.replace(/^apx/i, "").toUpperCase()
   : (mapCh && mapCh.order ? mapCh.order : parseInt(chSlug.replace(/^ch/, ""), 10));
 const PREFIX = `V${volManifest.volume}.${chOrder}`;
-const seqBad = cards.filter((c, i) => c.unit_id !== `${PREFIX}.${String(i + 1).padStart(3, "0")}`).map(c => c.unit_id);
+// قرار المالك (١٢ ديسمبر ٢٠٢٦): البطاقة اللي اتنقلت لفصل تاني بيفضل معرّفها القديم في إحالة
+// صغيرة في فصلها الأصلي (`moved_out`)، وبتدخل فصلها الجديد ومعاها `moved_from`.
+// البند B بيسمح بالحالتين بس لما الإعلان مكتوب في المحتوى نفسه — مفيش استثناء بالسكوت.
+const numOf = (id) => {
+  const m = new RegExp(`^V${volManifest.volume}\\.${chOrder}\\.(\\d{3})$`).exec(String(id || ""));
+  return m ? parseInt(m[1], 10) : null;
+};
+const declaredHoles = new Set((Array.isArray(cardsDoc.moved_out) ? cardsDoc.moved_out : []).map(m => numOf(m.unit_id)).filter(n => n !== null));
+const locals = cards.filter(c => !c.moved_from);
+const seqBad = [];
+const seenNum = new Set();
+let maxNum = 0;
+for (const c of locals) {
+  const n = numOf(c.unit_id);
+  if (n === null) { seqBad.push(`${c.unit_id} (مش من ترقيم الفصل)`); continue; }
+  if (seenNum.has(n)) { seqBad.push(`${c.unit_id} (مكرر)`); continue; }
+  seenNum.add(n);
+  if (n > maxNum) maxNum = n;
+}
+for (let n = 1; n <= maxNum; n++) if (!seenNum.has(n) && !declaredHoles.has(n)) seqBad.push(`${PREFIX}.${String(n).padStart(3, "0")} (ناقص)`);
+const relocated = cards.filter(c => c.moved_from).map(c => c.unit_id);
 // قرار المالك (١٠ ديسمبر ٢٠٢٦): بطاقة `hidden: true` أو `merged_into` مش بتنشر، ومتنها مقصود
 // يكون قصير (ملاحظة تدقيق أو «اندمجت مع …»). البند بيتطبق على المنشور بس.
 const published = cards.filter(c => c.hidden !== true && !c.merged_into);
@@ -1500,7 +1520,8 @@ const unavailable = internalMeasure.has(target)
 if (internalMeasure.has(target)) notes.push("فصل قياس داخلي: بند F معفى — «المصدر غير متاح» هنا حالة فحص معلنة، مش مصدر مزعوم");
 
 if (typeBad.length) bad("A", `أنواع خارج المجموعة: ${typeBad.join(" · ")}`); else ok("A", "كل الأنواع من مجموعة الأنواع المعلنة");
-if (seqBad.length) bad("B", `ترقيم غير متصل: ${seqBad.join(" · ")}`); else ok("B", `ترقيم الوحدات متصل من ${PREFIX}.001`);
+if (seqBad.length) bad("B", `ترقيم غير متصل: ${seqBad.join(" · ")}`);
+else ok("B", relocated.length ? `ترقيم الوحدات متصل، وفيه ${relocated.length} بطاقة منقولة معلنة (moved_from): ${relocated.join(" · ")}` : `ترقيم الوحدات متصل من ${PREFIX}.001`);
 // الرسالة كانت بتقول ٦٠ والكود بيفحص ٢٥ — الرسالة اتظبطت على الكود، والرفع لـ٦٠ قرار محتوى مش إصلاح أداة.
 if (shortBody.length) bad("C", `أجسام أقصر من 25 حرفاً (أو فاضية): ${shortBody.join(" · ")}`); else ok("C", "لا بطاقة بجسم أقصر من 25 حرفاً");
 if (dupTitles.length) bad("D", `عناوين مكررة: ${dupTitles.join(" · ")}`); else ok("D", "لا عناوين مكررة");

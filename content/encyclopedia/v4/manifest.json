@@ -22,7 +22,7 @@
   "check"
  ],
  "chapter_count": 13,
- "card_count": 498,
+ "card_count": 501,
  "figures_dir": "figures/",
  "chapter_numbering": {
   "mode": "position-derived",
@@ -150,7 +150,7 @@
    "file": "ch12/cards.json",
    "title_ar": "حصاد المطر والبرك والتغذية الجوفية المعززة",
    "title_en": "",
-   "count": 10
+   "count": 13
   }
  ],
  "figure_count": 44
