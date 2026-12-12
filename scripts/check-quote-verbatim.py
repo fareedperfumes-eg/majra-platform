@@ -869,6 +869,7 @@ def main(selftest=False):
     not_measured = 0
     tail_notes = 0
     tail_note_ids = set()
+    len_on_layer = []
     two_claims = []
     warn_q2 = []
 
@@ -1055,6 +1056,14 @@ def main(selftest=False):
                 long_hits += 1
             else:
                 default_len_hits += 1
+            # عيب (ج): حكم الطول/النهاية على طبقة نص مش مرجع = حكم مش مقاس.
+            # قرار المالك ١٢ ديسمبر ٢٠٢٦: البطاقة تروح «محتاج عين» بسببها الحقيقي
+            # (text_layer_absent)، مش تتحسب «قصير» أو «أطول من السقف».
+            if verdict and code_kind(code) in ("reconstructed", "decoded_layer", "text_layer_broken"):
+                needs_visual.append((c.get("unit_id"), key, str(code), str(page_no),
+                                     qtxt, str(verdict), "text_layer_absent"))
+                len_on_layer.append((c.get("unit_id"), verdict, str(code), code_kind(code), why))
+                verdict = ""
             if verdict:
                 if new_flow:
                     len_bad.append((c.get("unit_id"), key, verdict, f"{nwords} كلمة · {kind or 'بلا وسم'} · {why}"))
@@ -1194,14 +1203,14 @@ def main(selftest=False):
         # والبطاقة اللي فشلت فعلاً مكانها في آخر القايمة، فماحدش كان بيعرف مين هي.
         for uid, key, state, detail in hard_bad[:20]:
             print(f"✗ {uid} · {key} · {state} — {detail}")
-        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes}")
+        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)}")
         return 1
     if bad:
         print(f"WARN محتاج عين: {len(bad)} اقتباس · text_layer_absent — الطبقة مش مرجع، مش اقتباس غلط")
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
         return 0
-    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes}")
+    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes} · حكم طول على طبقة مش مرجع: {len(len_on_layer)}")
     return 0
 
 
