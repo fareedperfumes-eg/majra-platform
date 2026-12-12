@@ -1145,13 +1145,6 @@ def main(selftest=False):
         for ch, ids in dup_bad[:10]:
             print(f"✗ {ch} · {ids}")
 
-    if selftest:
-        uids = {b[0] for b in bad}
-        if uids == {"SELFTEST.BAD"} and measured >= 2:
-            print("SELFTEST: عدّى الحرفي وفشّل المستحيل — الفاحص بيشوف في الاتجاهين")
-            return 0
-        print(f"SELFTEST: مقلوب — الفاشل {sorted(uids)} · اتقاس {measured}")
-        return 1
     # قواعد الصياغة (بداية/نهاية/طول/تكرار) لسه تحت القياس: بتتطبع كتقرير مش FAIL،
     # لحد ما فحص «نهاية الجملة» يتأكد على نص الصفحة الخام.
     if rule_bad or dup_bad:
@@ -1171,19 +1164,29 @@ def main(selftest=False):
     # الفشل الحقيقي هو اللي الطبقة فيه سليمة والاقتباس مش على الصفحة.
     _eye = {n[0] for n in needs_visual}
     hard_bad = [b for b in bad if b[0] not in _eye]
+    # اختبار الفشل المقصود: البوابة لازم تفشّل «SELFTEST.BAD» وتعدّي «SELFTEST.OK».
+    # المقارنة على الفشل الحقيقي (hard_bad) مش على bad: بطاقات text_layer_absent
+    # محتاجة عين، مش فاشلة — وكانت بتخلّي الـselftest أحمر على طول، فماكانش بيثبت حاجة.
+    if selftest:
+        uids = {b[0] for b in hard_bad}
+        if uids == {"SELFTEST.BAD"} and measured >= 2:
+            print("SELFTEST: عدّى الحرفي وفشّل المستحيل — الفاحص بيشوف في الاتجاهين")
+            return 0
+        print(f"SELFTEST: مقلوب — الفاشل {sorted(uids)} · اتقاس {measured} · محتاج عين {len(bad) - len(hard_bad)}")
+        return 1
     if hard_bad:
         # الفشل الحقيقي بيتطبع باسمه — قبل كده كان أول ٢٠ سطر بيروحوا لطابور «محتاج عين»
         # والبطاقة اللي فشلت فعلاً مكانها في آخر القايمة، فماحدش كان بيعرف مين هي.
         for uid, key, state, detail in hard_bad[:20]:
             print(f"✗ {uid} · {key} · {state} — {detail}")
-        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits}")
+        print(f"RESULT: FAIL — {len(hard_bad)} اقتباس مش في صفحته (اتقاس {measured}) · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed={len(hard_bad)} · منها {len(bad) - len(hard_bad)} محتاج عين (text_layer_absent: الطبقة مش مرجع، مش اقتباس غلط) · الدين {debt} · مطابق على طبقة مساعدة: {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes}")
         return 1
     if bad:
         print(f"WARN محتاج عين: {len(bad)} اقتباس · text_layer_absent — الطبقة مش مرجع، مش اقتباس غلط")
     if measured == 0:
         print(f"RESULT: NOT_MEASURED — مفيش تغيير في نطاق البوابة (اتقاس ٠ · الدين {debt} · مش قابل للقياس {not_measured})")
         return 0
-    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits}")
+    print(f"RESULT: OK — الدين {debt} · اتقاس {measured} · مش قابل للقياس {not_measured} · exact={exact_hits} normalised={normalised_hits} diacritics={dia_hits} failed=0 · مطابق على طبقة مساعدة (مش طبقة PDF): {helper_hits} · نهاية مش مثبتة (تسامح): {tail_notes}")
     return 0
 
 
