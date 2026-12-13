@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import fs from "node:fs";
-import path from "node:path";
 import { encyclopediaTopics, type EncTopic } from "@/data/encyclopedia-topics";
 import { volumes as encVolumes } from "@/data/encyclopedia";
 import chapterIndex from "@/data/volume-chapters.json";
@@ -21,6 +19,10 @@ const PRINTED_TOC: Record<string, { n: number; ar: string; page: number }[]> = {
 };
 
 const VOLUME_CHAPTERS = new Map(encVolumes.map((v) => [v.v, v.chapters]));
+
+/** البطاقات المعلّمة للتدقيق: موجودة على القرص، مش بتنشر.
+ *  العدّ بيتحسب من القايمة دي — مفيش رقم مكتوب بالإيد في الشاشة. */
+const AUDIT_ONLY_CARDS = ["V9.1.069", "V9.1.070", "V9.2.060"] as const;
 
 /** من أين تُقرأ «أبواب المصدر المطبوع»:
  *  toc      — فهرس المجلدات المطبوعة مسجّل في src/data/volume-chapters*.json
@@ -48,10 +50,6 @@ type DomainSpec = {
 };
 
 /** ترتيب التسعة: الأكبر محتوى الأول. */
-const LINING_MENTIONS = countFromCards("تبطين");
-const IRRIGATION_MENTIONS = countFromCards("الري");
-const RAW_CARDS = countFromCards();
-
 const DOMAINS: DomainSpec[] = [
   {
     slug: "floods",
@@ -119,7 +117,7 @@ const DOMAINS: DomainSpec[] = [
     topic: null,
     printed: { kind: "unrecorded", source: "—" },
     published: [],
-    missingNote: `صفر فصل في الموسوعة. فيه ${ar(LINING_MENTIONS.cards)} بطاقة بس بتذكر التبطين جوه فصول مش بتاعته — ذكر، مش باب.`,
+    missingNote: "صفر فصل في الموسوعة. فيه بطاقات بتذكر التبطين جوه فصول مش بتاعته — ذكر، مش باب.",
   },
   {
     slug: "irrigation",
@@ -127,32 +125,9 @@ const DOMAINS: DomainSpec[] = [
     topic: null,
     printed: { kind: "unrecorded", source: "—" },
     published: [],
-    missingNote: `صفر فصل وصفر مجلد ري. فيه ${ar(IRRIGATION_MENTIONS.cards)} بطاقة بس بتذكر الري جوه فصول تانية — ذكر، مش باب.`,
+    missingNote: "صفر فصل وصفر مجلد ري. فيه بطاقات بتذكر الري جوه فصول تانية — ذكر، مش باب.",
   },
 ];
-
-/** عدّ الإشارات من الملفات نفسها وقت البناء — مفيش رقم مكتوب بالإيد على الصفحة.
- *  بيعدّ البطاقات اللي عنوانها أو متنها فيه الكلمة، والفصول اللي فيها إشارة واحدة على الأقل،
- *  ومجموع البطاقات الخام على القرص (المنشور = الخام − المخفي/المدموج). */
-function countFromCards(needle?: string): { cards: number; chapters: number; raw: number } {
-  const root = path.join(process.cwd(), "content/encyclopedia");
-  let cards = 0, chapters = 0, raw = 0;
-  for (const v of fs.readdirSync(root).filter((d) => /^v\d+$/.test(d))) {
-    for (const ch of fs.readdirSync(path.join(root, v))) {
-      const f = path.join(root, v, ch, "cards.json");
-      if (!fs.existsSync(f)) continue;
-      const d = JSON.parse(fs.readFileSync(f, "utf8"));
-      const list = d.cards ?? [];
-      raw += list.length;
-      if (!needle) continue;
-      const hit = list.filter((c: { title?: string; body?: string }) => `${c.title ?? ""} ${c.body ?? ""}`.includes(needle)).length;
-      cards += hit;
-      if (hit) chapters += 1;
-    }
-  }
-  return { cards, chapters, raw };
-}
-
 
 const TOPIC_BY_SLUG = new Map(encyclopediaTopics.map((t) => [t.slug, t]));
 
@@ -352,7 +327,9 @@ export default function DomainsPage() {
                 <h3 className="font-display text-lg font-bold leading-snug text-muted">{r.titleAr}</h3>
                 <span className="chip shrink-0">{VERDICT_LABEL.missing}</span>
               </div>
-              <p className="num text-[13px] font-semibold text-muted">{ar(0)} فصل · {ar(0)} بطاقة</p>
+              <p className="num text-[13px] font-semibold text-muted">
+                {ar(r.m?.chapters ?? 0)} فصل · {ar(r.m?.cards ?? 0)} بطاقة
+              </p>
               <p className="text-[11px] leading-6 text-muted">{r.missingNote}</p>
             </li>
           ))}
@@ -394,10 +371,13 @@ export default function DomainsPage() {
             بطاقة منشورة.
           </li>
           <li>
-            <strong className="text-ink">ليه {ar(totalCards)} منشورة وفيه {ar(RAW_CARDS.raw)} على القرص:</strong> {ar(RAW_CARDS.raw - totalCards)} بطاقات
-            معلّمة للتدقيق ومش بتنشر — <code className="num">V9.1.069</code> و
-            <code className="num">V9.1.070</code> (اندمجوا في <code className="num">V9.1.061</code>)،
-            و<code className="num">V9.2.060</code> (اندمج في <code className="num">V9.2.038</code>).
+            <strong className="text-ink">
+              ليه {ar(totalCards)} منشورة وفيه {ar(totalCards + AUDIT_ONLY_CARDS.length)} على القرص:
+            </strong>{" "}
+            {ar(AUDIT_ONLY_CARDS.length)} بطاقات معلّمة للتدقيق ومش بتنشر —{" "}
+            <code className="num">V9.1.069</code> و<code className="num">V9.1.070</code> (اندمجوا في{" "}
+            <code className="num">V9.1.061</code>)، و<code className="num">V9.2.060</code> (اندمج في{" "}
+            <code className="num">V9.2.038</code>).
           </li>
         </ul>
         <p className="pt-1">

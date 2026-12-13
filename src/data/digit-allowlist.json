@@ -12,7 +12,7 @@
  "src/components/calculators/FroudeCalculator.tsx:2": "رقم حد نظام التدفق (فرود) — التصنيف نفسه",
  "src/components/calculators/ManningCalculator.tsx:90": "مثال في تلميح الحاسبة (0.0009 = 90 سم/كم)",
  "src/components/calculators/ManningCalculator.tsx:3": "مدى هندسي معلن (0.3–3 م/ث) مش عدد منصة",
- "src/app/encyclopedia/domains/page.tsx:٩": "نص دليل من الفهرس المطبوع: عدد أبواب المجلد الرابع وصفحاتها (٩ · ١٥ · ٢١ …) — مقتبس كدليل، مش محسوب",
- "src/app/encyclopedia/domains/page.tsx:١١": "نص الدليل: غلاف المجلد الرابع المطبوع بيقول ١١ لأنه بيعدّ الملحقين أبوابًا — ده الدليل نفسه",
+ "src/app/encyclopedia/domains/page.tsx:٩": "نص دليل من الفهرس المطبوع: عدد أبواب المجلد الرابع وصفحاتها — مقتبس كدليل، مش محسوب",
+ "src/app/encyclopedia/domains/page.tsx:١١": "نص الدليل: غلاف المجلد الرابع المطبوع بيقول ١١ لأنه بيعدّ الملحقين أبوابًا",
  "src/app/encyclopedia/domains/page.tsx:٧٦": "مثال توضيحي في شرح طريقة الحساب (مجال بفهرس ٧٦ بابًا)، مش قياس على الشجرة"
 }
