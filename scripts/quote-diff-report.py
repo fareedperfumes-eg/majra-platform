@@ -100,6 +100,10 @@ def main():
                 if not classes:
                     continue
                 rows.append({
+                    # حالة الصف: غير محسوم. الفرق متقاس، والحكم (اقتباس غلط ولا طبقة غلط)
+                    # لسه مش مقيس على الصورة — فالصف مش «متحقق» ولا «فشل»، ومش بيتحسب في عدّاد
+                    # المطابقات في البوابة (العدّاد ده بيعتمد على compare() بس).
+                    "status": "غير محسوم",
                     "card_id": c.get("unit_id"),
                     "ref": c.get("ref"),
                     "volume_chapter": "%s/%s" % (vol, ch),
@@ -115,7 +119,7 @@ def main():
                 })
     with open(OUT, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()) if rows else
-                           ["card_id", "ref", "volume_chapter", "field", "code", "page",
+                           ["status", "card_id", "ref", "volume_chapter", "field", "code", "page",
                             "layer", "state", "class", "words", "quote", "detail"])
         w.writeheader()
         w.writerows(rows)
