@@ -13073,7 +13073,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1 «Density» (ص686–688)",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.1 «Density» (ص686–688)",
             "topic": "",
             "n_verified": true
           },
@@ -13525,7 +13525,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 ص723–731",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.7 ص723–731",
             "topic": "",
             "n_verified": true
           },
@@ -13936,13 +13936,13 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 §14.7 (جدول 14.4 للزوجة) ص724",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.7 (جدول 14.4 للزوجة) ص724",
             "topic": "",
             "n_verified": true
           },
           {
             "n": 137,
-            "title": "OpenStax College Physics — الفصل 11 §11.8 (الشد السطحي والشعرية) ص411–419",
+            "title": "OpenStax College Physics (CC BY 4.0 · Revision CP-2012-005(03/16)-RS · © Rice University) — الفصل 11 §11.8 (الشد السطحي والشعرية) ص411–419",
             "topic": "",
             "n_verified": true
           }
@@ -14447,7 +14447,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 §14.1–§14.2 ص687–701",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.1–§14.2 ص687–701",
             "topic": "",
             "n_verified": true
           }
@@ -15170,7 +15170,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 §14.4 ص708–711",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.4 ص708–711",
             "topic": "",
             "n_verified": true
           },
@@ -15585,7 +15585,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5 «Fluid Dynamics» (ص711–715)",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.5 «Fluid Dynamics» (ص711–715)",
             "topic": "",
             "n_verified": true
           }
@@ -15906,7 +15906,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 §14.5–§14.7 ص713–729",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.5–§14.7 ص713–729",
             "topic": "",
             "n_verified": true
           }
@@ -17220,7 +17220,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0) — الفصل 14 §14.1: Fluids, Density, and Pressure — ص687 وص690",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.1: Fluids, Density, and Pressure — ص687 وص690",
             "topic": "",
             "n_verified": true
           }
@@ -17544,7 +17544,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0) — الفصل 14 §14.5: Fluid Dynamics — ص713",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.5: Fluid Dynamics — ص713",
             "topic": "",
             "n_verified": true
           },
@@ -17810,7 +17810,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0) — الفصل 1 §1.4: Dimensional Analysis — ص22",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 1 §1.4: Dimensional Analysis — ص22",
             "topic": "",
             "n_verified": true
           },
@@ -18109,7 +18109,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 — ص 729",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 — ص 729",
             "topic": "",
             "n_verified": true
           },
@@ -18425,7 +18425,7 @@ export const seasons: Season[] = [
         "material": [
           {
             "n": 202,
-            "title": "OpenStax University Physics Vol. 1 — الفصل 14 — ص 729",
+            "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 — ص 729",
             "topic": "",
             "n_verified": true
           },
@@ -151771,7 +151771,7 @@ export const seasons: Season[] = [
             "title": "GIS وQGIS وArcGIS",
             "part": true,
             "part_status": "declared_boundary",
-            "declared_limit": "الحد المعلن: الحلقة مش بتغطي ArcGIS لأنه برنامج تجاري. وترخيص دليل QGIS اللي اتبنت عليه لسه غير متحقَّق عندنا، فهو مرجع ثانوي مش أساسي."
+            "declared_limit": "الحد المعلن: الحلقة مش بتغطي ArcGIS لأنه برنامج تجاري. دليل QGIS مرجع ثانوي مش أساسي."
           }
         ],
         "transcript": [
