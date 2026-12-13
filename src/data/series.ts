@@ -13075,7 +13075,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.1 «Density» (ص686–688)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 203,
@@ -13527,7 +13528,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.7 ص723–731",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 206,
@@ -13938,13 +13940,15 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.7 (جدول 14.4 للزوجة) ص724",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 137,
             "title": "OpenStax College Physics (CC BY 4.0 · Revision CP-2012-005(03/16)-RS · © Rice University) — الفصل 11 §11.8 (الشد السطحي والشعرية) ص411–419",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -14449,7 +14453,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.1–§14.2 ص687–701",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -15172,7 +15177,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.4 ص708–711",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 217,
@@ -15587,7 +15593,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.5 «Fluid Dynamics» (ص711–715)",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -15908,7 +15915,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.5–§14.7 ص713–729",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -17222,7 +17230,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.1: Fluids, Density, and Pressure — ص687 وص690",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           }
         ],
         "units": [
@@ -17546,7 +17555,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 §14.5: Fluid Dynamics — ص713",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 201,
@@ -17812,7 +17822,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 1 §1.4: Dimensional Analysis — ص22",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 175,
@@ -18111,7 +18122,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 — ص 729",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 206,
@@ -18427,7 +18439,8 @@ export const seasons: Season[] = [
             "n": 202,
             "title": "OpenStax University Physics Vol. 1 (CC BY 4.0 · Revision UP1-2016-002(05/18)-MJ · © Rice University) — الفصل 14 — ص 729",
             "topic": "",
-            "n_verified": true
+            "n_verified": true,
+            "source_verified": true
           },
           {
             "n": 188,
