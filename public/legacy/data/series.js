@@ -14675,7 +14675,7 @@ window.SERIES = {
       }
      ],
      "topic": "",
-     "poster": "",
+     "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-fm-s1-e2-5e47bc72.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-fm-s1-e2-5e47bc72.mp4",
      "audio": "",
      "status": "available",
@@ -55939,7 +55939,7 @@ window.SERIES = {
       }
      ],
      "topic": "",
-     "poster": "",
+     "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-fl-s1-e13-7aa78324.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-fl-s1-e13-7aa78324.mp4",
      "audio": "",
      "status": "available",
@@ -150168,7 +150168,7 @@ window.SERIES = {
       }
      ],
      "topic": "",
-     "poster": "",
+     "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-rn-s1-e1-e536bdce.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-rn-s1-e1-e536bdce.mp4",
      "audio": "",
      "status": "available",
@@ -163603,7 +163603,7 @@ window.SERIES = {
       }
      ],
      "topic": "",
-     "poster": "",
+     "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-gt-s1-e16-b330385b.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-gt-s1-e16-b330385b.mp4",
      "audio": "",
      "status": "available",
@@ -176387,7 +176387,7 @@ window.SERIES = {
       }
      ],
      "topic": "",
-     "poster": "",
+     "poster": "https://github.com/fareedperfumes-eg/rafid/releases/download/thumbs-v2/majra-rt-s1-e1-fec7cb51.mp4.jpg",
      "video": "https://github.com/fareedperfumes-eg/rafid/releases/download/videos-v2/majra-rt-s1-e1-fec7cb51.mp4",
      "audio": "",
      "status": "available",

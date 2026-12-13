@@ -62,7 +62,13 @@ export default async function EpisodePage({ params }: { params: Promise<{ episod
     : ep.video
       ? isAbsUrl(ep.video) ? ep.video : `${BASE}/legacy/${ep.video}`
       : "";
-  const posterSrc = ownPoster ? `${BASE}${ownPoster}` : ep.poster ? `${BASE}/legacy/${ep.poster}` : undefined;
+  // البوستر بياخد نفس الشكلين: مسار محلي قديم (بيتخدم من /legacy) أو URL كامل على release
+  // (thumbs-v2: فريم من الفيديو نفسه). من غير الشرط ده الـURL المطلق بيتحول لمسار جوّه /legacy.
+  const posterSrc = ownPoster
+    ? `${BASE}${ownPoster}`
+    : ep.poster
+      ? isAbsUrl(ep.poster) ? ep.poster : `${BASE}/legacy/${ep.poster}`
+      : undefined;
   const scenes = ep.script?.scenes ?? [];
 
   return (
